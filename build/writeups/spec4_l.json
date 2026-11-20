@@ -1,0 +1,93 @@
+[
+ {
+  "company": "YETI Holdings",
+  "figure to forecast": "net sales",
+  "sources (exact CSV Names)": "ImportYeti",
+  "the user's idea": "Track a company's monthly US sea shipments before its earnings.",
+  "known weakness to state honestly": "the site refuses automated readers, so by hand; companies can ask customs to hide their names; US sea imports only"
+ },
+ {
+  "company": "SharkNinja",
+  "figure to forecast": "net sales",
+  "sources (exact CSV Names)": "ImportYeti",
+  "the user's idea": "Track a company's monthly US sea shipments before its earnings.",
+  "known weakness to state honestly": "same limits; production is moving out of China, which changes shipment counts"
+ },
+ {
+  "company": "Mattel",
+  "figure to forecast": "net sales",
+  "sources (exact CSV Names)": "ImportYeti; Google Trends",
+  "the user's idea": "Track a company's monthly US sea shipments before its earnings.",
+  "known weakness to state honestly": "same limits; shipments are seasonal ahead of Christmas"
+ },
+ {
+  "company": "Lovesac",
+  "figure to forecast": "net sales",
+  "sources (exact CSV Names)": "ImportYeti",
+  "the user's idea": "Track a company's monthly US sea shipments before its earnings.",
+  "known weakness to state honestly": "same limits; small company with few shipments a month"
+ },
+ {
+  "company": "Floor & Decor",
+  "figure to forecast": "net sales / comparable store sales",
+  "sources (exact CSV Names)": "ImportYeti; All The Places",
+  "the user's idea": "Track a company's monthly US sea shipments before its earnings.",
+  "known weakness to state honestly": "imports show stock arriving, not sales; check a Floor & Decor scraper exists"
+ },
+ {
+  "company": "Vita Coco",
+  "figure to forecast": "net sales (coconut water volume)",
+  "sources (exact CSV Names)": "ImportYeti; USITC DataWeb",
+  "the user's idea": "Track a company's monthly US sea shipments before its earnings.",
+  "known weakness to state honestly": "the importer may be recorded under another legal name"
+ },
+ {
+  "company": "Microchip Technology",
+  "figure to forecast": "net sales",
+  "sources (exact CSV Names)": "Octopart; Wayback Machine",
+  "the user's idea": "Track distributor chip stock, using the Internet Archive for history, as an industry proxy.",
+  "known weakness to state honestly": "live stock is free to view but history needs the paid API, so past levels must come from irregular archive captures; distributors are a slice of the market"
+ },
+ {
+  "company": "Avnet",
+  "figure to forecast": "sales and inventory",
+  "sources (exact CSV Names)": "Octopart; Wayback Machine",
+  "the user's idea": "Track distributor chip stock, using the Internet Archive for history, as an industry proxy.",
+  "known weakness to state honestly": "same limits; Avnet is itself one of the distributors listed"
+ },
+ {
+  "company": "Union Pacific",
+  "figure to forecast": "carloads / revenue carloads by commodity",
+  "sources (exact CSV Names)": "AAR rail traffic",
+  "the user's idea": "Use weekly rail traffic to read product volumes and shifts between rail and trucking.",
+  "known weakness to state honestly": "the railroad publishes its own weekly carloads (confirm)"
+ },
+ {
+  "company": "CSX",
+  "figure to forecast": "volume by commodity and intermodal",
+  "sources (exact CSV Names)": "AAR rail traffic; Port of Los Angeles container statistics",
+  "the user's idea": "Use weekly rail traffic to read product volumes and shifts between rail and trucking.",
+  "known weakness to state honestly": "the railroad publishes its own weekly carloads (confirm)"
+ },
+ {
+  "company": "Core Natural Resources (formerly CONSOL and Arch)",
+  "figure to forecast": "coal sales tons",
+  "sources (exact CSV Names)": "AAR rail traffic; EIA open data",
+  "the user's idea": "Use weekly rail traffic to read product volumes and shifts between rail and trucking.",
+  "known weakness to state honestly": "coal carloads cover every producer"
+ },
+ {
+  "company": "Greenbrier Companies",
+  "figure to forecast": "railcar orders and deliveries",
+  "sources (exact CSV Names)": "AAR rail traffic",
+  "the user's idea": "Use weekly rail traffic to read product volumes and shifts between rail and trucking.",
+  "known weakness to state honestly": "rail traffic is a slow, loose driver of railcar orders: weak exposure"
+ },
+ {
+  "company": "Knight-Swift Transportation",
+  "figure to forecast": "truckload revenue per mile and volumes",
+  "sources (exact CSV Names)": "AAR rail traffic; DAT Trendlines; Cass Freight Index",
+  "the user's idea": "Use weekly rail traffic to read product volumes and shifts between rail and trucking.",
+  "known weakness to state honestly": "rail intermodal gains are only one influence on truckload demand"
+ }
+]

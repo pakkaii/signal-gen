@@ -1,0 +1,159 @@
+"""Results of the tests run on real data (20 Nov 2026), applied to ideas.csv by build_ideas.py.
+
+TEST_RESULT:  one line per row, keyed by the exact company name, shown in the "test result" column.
+OVERRIDES:    field changes for rows whose scores the tests changed.
+NEW_ROWS:     store-count ideas for chains that passed or were tested, added as batch 5.
+"""
+from ideas_data2 import R
+
+S1 = "Market study 1 (studies/1_pests_and_prices): "
+S2 = "Market study 2 (studies/2_crop_conditions): "
+S3 = "Market study 3 (studies/3_gas_storage): "
+S4 = "Market study 4 (studies/4_rig_count): "
+S5 = "Market study 5 (studies/5_german_truck_toll): "
+S6 = "Market study 6 (studies/6_baltic_shipping): "
+ST = "Store-count test (studies/store_counts): "
+
+TEST_RESULT = {
+    "Cal-Maine Foods": S1 + "build with caution. Months with 5m+ hens lost were followed by egg prices up 15.4% over 3 months (0.5% otherwise), but only 6.0% and not reliable without 2022-23. Use hens lost, not first detections.",
+    "Dole plc": S1 + "skip for now. Too few dated banana disease events to test.",
+    "Deoleo": S1 + "skip for now. Too few dated olive disease events to test.",
+    "FMC Corporation": S1 + "skip for now. Pest events were not linked to chemical demand.",
+    "UPL Limited (India)": S1 + "skip for now. Locust data too thin to test.",
+    "Sao Martinho": S2 + "skip for now. US corn test was weak in Iowa; its cane regions were not tested.",
+    "Vylor (seed business spun out of Corteva on 1 Oct 2026)": S2 + "skip for now. Crop condition explains yield, not seed sales.",
+    "GrainCorp": S2 + "build with caution. Crop condition beat trend for US and Illinois corn but not Iowa; Australia not tested.",
+    "SLC Agricola": S2 + "build with caution. Link holds in Illinois and the US total; Brazil not tested.",
+    "Adecoagro": S2 + "build with caution. Link holds in Illinois and the US total; its regions not tested.",
+    "The Andersons": S2 + "build with caution. US corn condition explains 65% of yield misses nationally, 35% without 2012.",
+    "Bunge Global": S2 + "build with caution. Link holds in the US total; its other regions not tested.",
+    "Equinor": S3 + "build with caution. Storage gap explains about half the gas price level outside 2020-23, but not its monthly moves.",
+    "Var Energi": S3 + "build with caution. Storage gap explains price level, not timing; part of its gas is sold at fixed prices.",
+    "Yara International": S3 + "build with caution. Storage gap explains price level, not timing.",
+    "Centrica": S3 + "skip. Hedging blurs the price link and its storage site may close.",
+    "Uniper": S3 + "skip. Hedging blurs the price link; almost no free float.",
+    "Helmerich & Payne": S4 + "build with caution. Rigs no longer lead oil output since 2019 (R2 under 0.03 for US crude); its revenue is the public rig count itself.",
+    "Patterson-UTI Energy": S4 + "build with caution. Same as Helmerich & Payne, and it publishes its own monthly rig count.",
+    "Liberty Energy": S4 + "build with caution. Rig link faded since 2019; a frac-crew count was not tested.",
+    "Halliburton": S4 + "skip as a rig-led idea. Rigs no longer lead output since 2019.",
+    "Diamondback Energy": S4 + "skip as a rig-led idea. Permian link fell from R2 0.37 (2012-18) to 0.16 (2019-23).",
+    "Permian Resources": S4 + "skip as a rig-led idea.",
+    "Traton (MAN, Scania)": S5 + "skip. Truck mileage has no monthly link to industrial production outside 2020-23 (correlation -0.02).",
+    "KION Group": S5 + "skip. No market link outside the 2020 shock.",
+    "thyssenkrupp": S5 + "skip. No market link outside the 2020 shock.",
+    "BASF": S5 + "skip.",
+    "DHL Group": S5 + "build with caution. Quarterly link is moderate (0.49 without 2020-23); parcels pay no truck toll.",
+    "Neste": S6 + "skip. All three big tanker-call drops at its port were maintenance it had announced months earlier.",
+    "Orlen": S6 + "build with caution. Not tested; the Neste test suggests drops will mostly be planned maintenance.",
+    "HHLA (Hamburger Hafen und Logistik)": S6 + "build with caution. Not tested; check it is still listed.",
+    "UPM-Kymmene": S6 + "build with caution. Not tested.",
+    "DFDS": S6 + "skip. It publishes its own monthly volumes.",
+    "Tallink Grupp": S6 + "skip. It publishes its own monthly volumes.",
+    "Dutch Bros": ST + "build with caution. Count within 1% of reported; beat the simple forecast in 10 of 16 quarters; known about 37 days before the company reports.",
+    "Cava Group": ST + "not testable yet: only 6 quarters with a usable store-finder count.",
+    "Five Below": ST + "skip as an openings forecast. Beat the simple forecast in only 8 of 16 quarters.",
+    "Wingstop": ST + "build with caution. Beat the simple forecast in 7 of 12 in-step quarters; the scraper stopped picking up new restaurants in 2025.",
+    "Shake Shack": ST + "worth building. Beat the simple forecast in 11 of 12 quarters; known about 36 days before the company reports.",
+    "Dino Polska": ST + "no lead. Count matches, but Dino publishes its own count 2 to 5 days after each quarter.",
+    "3i Group": ST + "worth building with caution. Action count beat the simple forecast in 7 of 8 quarters, but 3i's own update gives the count close to release.",
+    "Zabka Group": ST + "skip as a store-count idea. The store count beat the simple forecast in only 3 of 7 quarters; cannibalisation itself was not tested.",
+}
+
+OVERRIDES = {
+    "Dutch Bros": {"quarters testable": "17 (tested 20 Nov 2026)", "score: quarters testable": 4},
+    "Five Below": {"quarters testable": "18 (tested 20 Nov 2026)", "score: quarters testable": 4},
+    "Shake Shack": {"quarters testable": "15 (tested 20 Nov 2026)", "score: quarters testable": 3},
+    "Wingstop": {"quarters testable": "15 (tested 20 Nov 2026)", "score: quarters testable": 3},
+    "Dino Polska": {"quarters testable": "10 (tested 20 Nov 2026)", "score: quarters testable": 3,
+                    "company's own earliest disclosure": "A store-count press release 2 to 5 days after each quarter end (for example 3,283 stores at 30 Sep 2026), then the quarterly report about 37 days after.",
+                    "days of lead": "About 0: the company publishes its own count within days", "score: lead": 1},
+    "3i Group": {"quarters testable": "10 (tested 20 Nov 2026)", "score: quarters testable": 3},
+}
+
+
+def _store_row(industry, company, ticker, reported, own, lead, quarters, pitfall, scores, link):
+    return R(industry, company, ticker,
+             f"Number of stores at period end and net openings in the period ({reported})",
+             "The change in the chain's own store-finder count between the first and last weekly All The Places run of the period.",
+             "All The Places",
+             "The rise in listed locations over the period is the period's net openings, which the company reports; tested against its own figures from 2022 to 2026.",
+             own, lead,
+             "Over 75% of the figure itself; it says nothing about sales per store",
+             "Weekly runs with location counts from November 2021 (258 runs to 14 Nov 2026)",
+             quarters, "Weekly", pitfall,
+             "None for the data (public domain). Check each quarter that the scraper still matches the company's last reported count.",
+             scores, link)
+
+
+NEW_ROWS = [
+    _store_row("Off-price clothing retail", "Burlington Stores (store count)", "BURL, NYSE", "1,287 stores at 1 Aug 2026",
+               "Quarterly earnings release about 26 days after quarter end, with the store count.",
+               "About 26", "11 in step (tested)",
+               "The scraper's count halved in mid-2026 after a change on its side, so it must be checked against the last reported figure before use.",
+               (3, 5, 3, 4, 4),
+               "https://github.com/alltheplaces/alltheplaces ; see studies/store_counts/data/reported_b.csv for the company sources"),
+    _store_row("Electric-vehicle charging", "Fastned (station count)", "FAST, Euronext Amsterdam", "451 stations at 30 Sep 2026",
+               "Quarterly trading update about 16 days after quarter end, with the number of operational stations.",
+               "About 16", "14 in step (tested)",
+               "Openings are 7 to 26 stations a quarter, so a single station listed early or late moves the result.",
+               (2, 5, 3, 4, 4),
+               "https://github.com/alltheplaces/alltheplaces ; see studies/store_counts/data/reported_b.csv for the company sources"),
+    _store_row("Fast-casual restaurants", "Sweetgreen (restaurant count)", "SG, NYSE", "about 290 restaurants in 2026",
+               "The total restaurant count first appears in the quarterly filing, one day after the earnings release, about 40 days after quarter end.",
+               "About 40", "12 in step (tested)",
+               "The store finder lists about 18% fewer restaurants than Sweetgreen reports, so use the change, not the level; openings are only about 6 a quarter.",
+               (3, 5, 3, 4, 4),
+               "https://github.com/alltheplaces/alltheplaces ; see studies/store_counts/data/reported_a.csv for the company sources"),
+    _store_row("Fast-casual restaurants", "Portillo's (restaurant count)", "PTLO, Nasdaq", "109 restaurants at Q3 2026",
+               "Quarterly earnings release about 39 days after quarter end.",
+               "About 39", "18 in step (tested)",
+               "It opens only about 2 restaurants a quarter, so the count says little about revenue.",
+               (3, 5, 4, 4, 4),
+               "https://github.com/alltheplaces/alltheplaces ; see studies/store_counts/data/reported_a.csv for the company sources"),
+    _store_row("Fast-casual restaurants", "Chipotle Mexican Grill (restaurant count)", "CMG, NYSE", "4,267 owned restaurants at Q3 2026",
+               "Quarterly earnings release about 26 days after quarter end.",
+               "About 26", "16 in step (tested)",
+               "Beat the simple forecast in only 5 of 13 quarters: the scraper's count jumps between quarters by more than real openings.",
+               (3, 5, 4, 4, 4),
+               "https://github.com/alltheplaces/alltheplaces ; see studies/store_counts/data/reported_a.csv for the company sources"),
+    _store_row("Sporting goods retail", "Academy Sports (store count)", "ASO, Nasdaq", "327 stores at 1 Aug 2026",
+               "Quarterly earnings release about 38 days after quarter end.",
+               "About 38", "11 in step (tested)",
+               "Beat the simple forecast in only 4 of 10 quarters; it opens only about 4 stores a quarter.",
+               (3, 5, 3, 4, 4),
+               "https://github.com/alltheplaces/alltheplaces ; see studies/store_counts/data/reported_a.csv for the company sources"),
+    _store_row("Discount retail", "Dollar General (store count)", "DG, NYSE", "21,148 stores at 31 Jul 2026",
+               "Quarterly earnings release about 32 days after quarter end.",
+               "About 32", "18 in step but frozen (tested)",
+               "The scraper sat frozen at 20,505 for over a year while the company kept opening stores; beat the simple forecast in only 6 of 16 quarters.",
+               (3, 5, 4, 2, 4),
+               "https://github.com/alltheplaces/alltheplaces ; see studies/store_counts/data/reported_b.csv for the company sources"),
+    _store_row("Bakery chain", "Greggs (shop count)", "GRG, London Stock Exchange", "2,796 shops at 26 Sep 2026",
+               "Trading update about 4 days after each period end, with the shop count.",
+               "About 0: the company publishes within days", "6 in step (tested)",
+               "The scraper's count fell by a quarter twice and recovered, and Greggs reports within days anyway.",
+               (1, 5, 2, 2, 4),
+               "https://github.com/alltheplaces/alltheplaces ; see studies/store_counts/data/reported_b.csv for the company sources"),
+    _store_row("Fuel retail", "Murphy USA (store count)", "MUSA, NYSE", "1,808 stores at Q3 2026",
+               "Quarterly earnings release about 32 days after quarter end.",
+               "About 32", "13 in step (tested)",
+               "The store finder misses about 9% of stores (probably the QuickChek brand), and openings are only about 3 a quarter; beat the simple forecast in 3 of 11.",
+               (3, 5, 3, 4, 4),
+               "https://github.com/alltheplaces/alltheplaces ; see studies/store_counts/data/reported_b.csv for the company sources"),
+]
+
+TEST_RESULT.update({
+    "Burlington Stores (store count)": ST + "worth building. Beat the simple forecast in 10 of 10 in-step quarters.",
+    "Fastned (station count)": ST + "worth building. Beat the simple forecast in 12 of 13 quarters.",
+    "Sweetgreen (restaurant count)": ST + "worth building. Beat the simple forecast in 8 of 10 quarters.",
+    "Portillo's (restaurant count)": ST + "build with caution. Beat the simple forecast in 11 of 17 quarters, but openings are tiny.",
+    "Chipotle Mexican Grill (restaurant count)": ST + "skip. Beat the simple forecast in 5 of 13 quarters.",
+    "Academy Sports (store count)": ST + "skip. Beat the simple forecast in 4 of 10 quarters.",
+    "Dollar General (store count)": ST + "skip until the scraper is fixed. Frozen for over a year.",
+    "Greggs (shop count)": ST + "skip. Scraper breaks and no lead.",
+    "Murphy USA (store count)": ST + "skip. Beat the simple forecast in 3 of 11 quarters.",
+})
+
+from test_results_round2 import apply_round2  # noqa: E402
+
+apply_round2(TEST_RESULT, NEW_ROWS, _store_row, ST)

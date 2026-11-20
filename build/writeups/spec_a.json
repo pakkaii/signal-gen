@@ -1,0 +1,62 @@
+[
+ {
+  "company": "CarMax",
+  "figure to forecast": "used unit sales and retail gross profit per unit",
+  "sources (exact CSV Names)": "Manheim Used Vehicle Value Index; CarGurus price trends",
+  "known weakness to state honestly": "both source pages were stale when the CSV was built; check whether the index is still published monthly"
+ },
+ {
+  "company": "Auto Trader Group (UK)",
+  "figure to forecast": "revenue / average revenue per retailer",
+  "sources (exact CSV Names)": "Auto Trader Retail Price Index (UK); SMMT car registrations (UK)",
+  "known weakness to state honestly": "the index is the company's own publication and revenue is dealer subscriptions"
+ },
+ {
+  "company": "Ford Motor",
+  "figure to forecast": "warranty expense / recall charges",
+  "sources (exact CSV Names)": "NHTSA datasets and APIs",
+  "known weakness to state honestly": "complaints are unverified and the mapping to a reported figure is unproven"
+ },
+ {
+  "company": "Renault Group",
+  "figure to forecast": "quarterly worldwide and European sales volumes",
+  "sources (exact CSV Names)": "ACEA figures; KBA new registrations (Germany); RDW open data (Netherlands)",
+  "known weakness to state honestly": "France is not covered by a fast free source; ACEA arrives about three weeks after month end"
+ },
+ {
+  "company": "Ferrari",
+  "figure to forecast": "quarterly shipments by region",
+  "sources (exact CSV Names)": "Eurostat Comext",
+  "known weakness to state honestly": "trade data takes six weeks and mixes other Italian makers; likely no lead"
+ },
+ {
+  "company": "Vertu Motors (UK dealer group)",
+  "figure to forecast": "like-for-like new and used vehicle volumes",
+  "sources (exact CSV Names)": "SMMT car registrations (UK); Auto Trader Retail Price Index (UK)",
+  "known weakness to state honestly": "market-wide signal; dealer share varies"
+ },
+ {
+  "company": "ChargePoint",
+  "figure to forecast": "ports under management / activated ports",
+  "sources (exact CSV Names)": "Alternative Fueling Station Locator",
+  "known weakness to state honestly": "the database covers the US and Canada only"
+ },
+ {
+  "company": "Lyft",
+  "figure to forecast": "rides and active riders",
+  "sources (exact CSV Names)": "Google Trends; Apple RSS feed generator",
+  "known weakness to state honestly": "interest and app rank are loose stand-ins for rides"
+ },
+ {
+  "company": "Safran",
+  "figure to forecast": "LEAP engine deliveries",
+  "sources (exact CSV Names)": "Airbus orders and deliveries; Boeing orders and deliveries",
+  "known weakness to state honestly": "engines reach the plane maker months before the aircraft is delivered; engine choice per Airbus aircraft is not in the file"
+ },
+ {
+  "company": "Kuehne+Nagel",
+  "figure to forecast": "air logistics tonnes and sea logistics container volumes",
+  "sources (exact CSV Names)": "WorldACD trends; IATA economics reports; Drewry World Container Index",
+  "known weakness to state honestly": "market-wide signals; free reports are summaries"
+ }
+]

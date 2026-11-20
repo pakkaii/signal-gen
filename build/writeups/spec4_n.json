@@ -1,0 +1,65 @@
+[
+ {
+  "company": "Compass Group",
+  "figure to forecast": "organic revenue growth, Business & Industry sector",
+  "sources (exact CSV Names)": "Kastle Back to Work Barometer; MTA ridership (New York); TfL open data (London)",
+  "the user's idea": "Use office attendance to read demand at places that feed office workers.",
+  "known weakness to state honestly": "office catering is one sector of several; Kastle covers ten US cities"
+ },
+ {
+  "company": "Aramark",
+  "figure to forecast": "organic revenue growth, US food services (business dining)",
+  "sources (exact CSV Names)": "Kastle Back to Work Barometer",
+  "the user's idea": "Use office attendance to read demand at places that feed office workers.",
+  "known weakness to state honestly": "business dining is a minority of revenue"
+ },
+ {
+  "company": "Sodexo",
+  "figure to forecast": "organic growth, corporate services",
+  "sources (exact CSV Names)": "Kastle Back to Work Barometer; TfL open data (London)",
+  "the user's idea": "Use office attendance to read demand at places that feed office workers.",
+  "known weakness to state honestly": "mostly outside the cities covered"
+ },
+ {
+  "company": "SL Green Realty",
+  "figure to forecast": "Manhattan same-store occupancy and leasing volume",
+  "sources (exact CSV Names)": "Kastle Back to Work Barometer; MTA ridership (New York)",
+  "the user's idea": "Use office attendance to read demand at places that feed office workers.",
+  "known weakness to state honestly": "attendance is not leasing; leases run for years"
+ },
+ {
+  "company": "ZipRecruiter",
+  "figure to forecast": "revenue and paid employers",
+  "sources (exact CSV Names)": "Indeed Hiring Lab data; Revelio Labs public labor statistics",
+  "the user's idea": "Use job postings by sector to spot a boom or bust in hiring.",
+  "known weakness to state honestly": "postings on a rival's site; the data is by sector and place, not by company"
+ },
+ {
+  "company": "SEEK",
+  "figure to forecast": "revenue / job ad volumes, Australia",
+  "sources (exact CSV Names)": "Indeed Hiring Lab data",
+  "the user's idea": "Use job postings by sector to spot a boom or bust in hiring.",
+  "known weakness to state honestly": "a rival's index for the same market; SEEK publishes its own monthly employment report (confirm)"
+ },
+ {
+  "company": "Hays",
+  "figure to forecast": "net fees by region",
+  "sources (exact CSV Names)": "Indeed Hiring Lab data",
+  "the user's idea": "Use job postings by sector to spot a boom or bust in hiring.",
+  "known weakness to state honestly": "quarterly trading updates come about two weeks after quarter end"
+ },
+ {
+  "company": "AMN Healthcare",
+  "figure to forecast": "nurse and allied staffing revenue",
+  "sources (exact CSV Names)": "Indeed Hiring Lab data; BLS data",
+  "the user's idea": "Use job postings by sector to spot a boom or bust in hiring.",
+  "known weakness to state honestly": "check the sector split includes nursing; travel-nurse demand has its own cycle"
+ },
+ {
+  "company": "Randstad",
+  "figure to forecast": "revenue / organic growth by country",
+  "sources (exact CSV Names)": "Indeed Hiring Lab data; Cedefop Skills-OVATE",
+  "the user's idea": "Use job postings by sector to spot a boom or bust in hiring.",
+  "known weakness to state honestly": "temporary staffing follows industrial activity more than white-collar postings"
+ }
+]

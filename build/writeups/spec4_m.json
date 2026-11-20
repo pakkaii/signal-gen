@@ -1,0 +1,79 @@
+[
+ {
+  "company": "DHL Group",
+  "figure to forecast": "Post & Parcel Germany volumes and freight volumes",
+  "sources (exact CSV Names)": "German truck toll mileage index; Dashboard Deutschland",
+  "the user's idea": "Test whether German truck toll mileage tracks industrial production and German industrial companies' output.",
+  "known weakness to state honestly": "an economy-wide index; parcels move mostly in vans, which pay no truck toll"
+ },
+ {
+  "company": "KION Group",
+  "figure to forecast": "order intake (forklifts and warehouse equipment)",
+  "sources (exact CSV Names)": "German truck toll mileage index; VDMA; ifo Business Climate Index",
+  "the user's idea": "Test whether German truck toll mileage tracks industrial production and German industrial companies' output.",
+  "known weakness to state honestly": "freight activity is a loose driver of equipment orders"
+ },
+ {
+  "company": "thyssenkrupp",
+  "figure to forecast": "Materials Services shipments and steel shipments",
+  "sources (exact CSV Names)": "German truck toll mileage index; worldsteel data; NASA FIRMS",
+  "the user's idea": "Test whether German truck toll mileage tracks industrial production and German industrial companies' output.",
+  "known weakness to state honestly": "a conglomerate; steel is one segment"
+ },
+ {
+  "company": "Salzgitter",
+  "figure to forecast": "crude steel production",
+  "sources (exact CSV Names)": "European Industrial Emissions Portal; Climate TRACE; NASA FIRMS",
+  "the user's idea": "Use European emissions year on year to estimate plant utilisation, like the China stack-monitor idea.",
+  "known weakness to state honestly": "the EU portal is yearly and about two years behind, so it explains but cannot forecast; the modelled estimates run months behind"
+ },
+ {
+  "company": "voestalpine",
+  "figure to forecast": "crude steel production",
+  "sources (exact CSV Names)": "European Industrial Emissions Portal; Climate TRACE; NASA FIRMS",
+  "the user's idea": "Use European emissions year on year to estimate plant utilisation, like the China stack-monitor idea.",
+  "known weakness to state honestly": "same limits; financial year ends in March"
+ },
+ {
+  "company": "Heidelberg Materials",
+  "figure to forecast": "cement and clinker volumes, Europe",
+  "sources (exact CSV Names)": "European Industrial Emissions Portal; Climate TRACE",
+  "the user's idea": "Use European emissions year on year to estimate plant utilisation, like the China stack-monitor idea.",
+  "known weakness to state honestly": "same limits; Europe is part of a global group"
+ },
+ {
+  "company": "Hitachi Construction Machinery",
+  "figure to forecast": "revenue by region",
+  "sources (exact CSV Names)": "Komatsu demand, orders and KOMTRAX",
+  "the user's idea": "Use machine working hours and demand data to read industrial companies and expansion.",
+  "known weakness to state honestly": "the hours come from a rival's machines"
+ },
+ {
+  "company": "Sany Heavy Industry",
+  "figure to forecast": "excavator sales / revenue, China",
+  "sources (exact CSV Names)": "Komatsu demand, orders and KOMTRAX; China NBS output data",
+  "the user's idea": "Use machine working hours and demand data to read industrial companies and expansion.",
+  "known weakness to state honestly": "a rival's fleet; Chinese New Year distorts single months"
+ },
+ {
+  "company": "United Rentals",
+  "figure to forecast": "rental revenue and fleet productivity",
+  "sources (exact CSV Names)": "Komatsu demand, orders and KOMTRAX; Census economic indicators",
+  "the user's idea": "Use machine working hours and demand data to read industrial companies and expansion.",
+  "known weakness to state honestly": "machine hours in North America are one region of a rival maker's fleet"
+ },
+ {
+  "company": "Epiroc",
+  "figure to forecast": "orders received, mining equipment",
+  "sources (exact CSV Names)": "Komatsu demand, orders and KOMTRAX",
+  "the user's idea": "Use machine working hours and demand data to read industrial companies and expansion.",
+  "known weakness to state honestly": "uses Komatsu's mining book-to-bill figure as an industry read"
+ },
+ {
+  "company": "Kubota",
+  "figure to forecast": "construction machinery and farm equipment revenue, North America",
+  "sources (exact CSV Names)": "Komatsu demand, orders and KOMTRAX; AEM market data",
+  "the user's idea": "Use machine working hours and demand data to read industrial companies and expansion.",
+  "known weakness to state honestly": "Kubota sells smaller machines than Komatsu"
+ }
+]

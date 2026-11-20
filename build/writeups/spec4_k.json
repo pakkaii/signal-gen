@@ -1,0 +1,65 @@
+[
+ {
+  "company": "Wizz Air",
+  "figure to forecast": "passengers and seat capacity",
+  "sources (exact CSV Names)": "Eurocontrol performance data; adsb.lol; OurAirports data",
+  "the user's idea": "Use flight data to read airlines, airports and tourism before they report; backtest for a coefficient.",
+  "known weakness to state honestly": "the airline publishes monthly traffic itself (confirm timing)"
+ },
+ {
+  "company": "Deutsche Lufthansa",
+  "figure to forecast": "passengers / flights, hub airlines",
+  "sources (exact CSV Names)": "Eurocontrol performance data; adsb.lol; OpenSky Network",
+  "the user's idea": "Use flight data to read airlines, airports and tourism before they report; backtest for a coefficient.",
+  "known weakness to state honestly": "check whether it still publishes monthly traffic; cargo and maintenance are separate businesses"
+ },
+ {
+  "company": "Flughafen Wien",
+  "figure to forecast": "passengers and aircraft movements",
+  "sources (exact CSV Names)": "Eurocontrol performance data; adsb.lol",
+  "the user's idea": "Use flight data to read airlines, airports and tourism before they report; backtest for a coefficient.",
+  "known weakness to state honestly": "the airport publishes monthly traffic itself (confirm timing)"
+ },
+ {
+  "company": "Athens International Airport",
+  "figure to forecast": "passengers",
+  "sources (exact CSV Names)": "Eurocontrol performance data; adsb.lol; Google Trends",
+  "the user's idea": "Use flight data to read airlines, airports and tourism before they report; backtest for a coefficient.",
+  "known weakness to state honestly": "the airport publishes monthly traffic itself (confirm timing)"
+ },
+ {
+  "company": "JetBlue Airways",
+  "figure to forecast": "unit revenue and capacity",
+  "sources (exact CSV Names)": "TSA passenger volumes; BLS data; adsb.lol",
+  "the user's idea": "Use flight data to read airlines, airports and tourism before they report; backtest for a coefficient.",
+  "known weakness to state honestly": "one national screening total; fares index is the national average"
+ },
+ {
+  "company": "BMW Group",
+  "figure to forecast": "battery-electric vehicle deliveries",
+  "sources (exact CSV Names)": "EU-EVs; KBA new registrations (Germany); RDW open data (Netherlands)",
+  "the user's idea": "Track daily EV registrations to read EV adoption and EV makers' revenue.",
+  "known weakness to state honestly": "the enthusiast tracker names no sources; Europe is part of global deliveries"
+ },
+ {
+  "company": "Leapmotor",
+  "figure to forecast": "overseas / European sales",
+  "sources (exact CSV Names)": "EU-EVs; RDW open data (Netherlands); CnEVPost",
+  "the user's idea": "Track daily EV registrations to read EV adoption and EV makers' revenue.",
+  "known weakness to state honestly": "the company publishes monthly deliveries itself; Europe is a small share"
+ },
+ {
+  "company": "Fastned",
+  "figure to forecast": "energy sold (kWh) and charging sessions",
+  "sources (exact CSV Names)": "EU-EVs; RDW open data (Netherlands); Alternative Fueling Station Locator",
+  "the user's idea": "Track daily EV registrations to read EV adoption and EV makers' revenue.",
+  "known weakness to state honestly": "the US station database does not cover Europe, so drop it if useless; the EV fleet grows slowly while Fastned's sales depend on its own new stations"
+ },
+ {
+  "company": "Kempower",
+  "figure to forecast": "order intake",
+  "sources (exact CSV Names)": "EU-EVs; Alternative Fueling Station Locator",
+  "the user's idea": "Track daily EV registrations to read EV adoption and EV makers' revenue.",
+  "known weakness to state honestly": "charger orders follow operators' spending plans, not registrations directly"
+ }
+]

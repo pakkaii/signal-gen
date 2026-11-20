@@ -1,0 +1,68 @@
+[
+ {
+  "company": "mixi",
+  "figure to forecast": "Digital Entertainment segment revenue (Monster Strike)",
+  "sources (exact CSV Names)": "AppMagic top charts; Apple RSS feed generator",
+  "known weakness to state honestly": "public pages show ranks without revenue; history must be self-recorded"
+ },
+ {
+  "company": "Nvidia (second idea, gaming only)",
+  "figure to forecast": "Gaming segment revenue",
+  "sources (exact CSV Names)": "Steam Hardware Survey; Geizhals; PCPartPicker price trends",
+  "known weakness to state honestly": "gaming is under 10% of revenue: weak exposure"
+ },
+ {
+  "company": "Apple",
+  "figure to forecast": "iPhone revenue",
+  "sources (exact CSV Names)": "Taiwan MOPS; IDC smartphone market share; Counterpoint Research",
+  "known weakness to state honestly": "supplier sales now mix iPhones with AI servers"
+ },
+ {
+  "company": "Texas Instruments",
+  "figure to forecast": "quarterly revenue",
+  "sources (exact CSV Names)": "WSTS; SIA global sales report; ESIA",
+  "known weakness to state honestly": "the monthly industry figure arrives about five weeks later, after most chipmakers report"
+ },
+ {
+  "company": "Alphabet",
+  "figure to forecast": "Google Search and other revenue",
+  "sources (exact CSV Names)": "StatCounter Global Stats",
+  "known weakness to state honestly": "search share moves by fractions of a point: weak signal"
+ },
+ {
+  "company": "Microsoft",
+  "figure to forecast": "Azure / AI revenue growth",
+  "sources (exact CSV Names)": "OpenRouter rankings; Ramp AI Index",
+  "known weakness to state honestly": "one router and one card platform; a tiny slice of revenue: weak exposure"
+ },
+ {
+  "company": "Alibaba Group",
+  "figure to forecast": "Cloud Intelligence revenue",
+  "sources (exact CSV Names)": "Hugging Face models; Ollama library",
+  "known weakness to state honestly": "downloads of its open Qwen models are free and earn nothing directly: weak exposure"
+ },
+ {
+  "company": "PDD Holdings (Temu)",
+  "figure to forecast": "revenue / transaction services revenue",
+  "sources (exact CSV Names)": "Meta Ad Library; Google Ads Transparency Center",
+  "known weakness to state honestly": "no spend figures outside the EU; automated collection breaks the terms, so by hand only"
+ },
+ {
+  "company": "Crocs",
+  "figure to forecast": "revenue",
+  "sources (exact CSV Names)": "TikTok Creative Center top ads; Google Trends; Pinterest Trends",
+  "known weakness to state honestly": "rankings and bands only, for adverts whose owners allow display"
+ },
+ {
+  "company": "AO World (UK online appliance retailer)",
+  "figure to forecast": "revenue",
+  "sources (exact CSV Names)": "Trustpilot",
+  "known weakness to state honestly": "only the current score and count are shown, so history must be self-recorded; automated collection needs permission"
+ },
+ {
+  "company": "SoFi Technologies",
+  "figure to forecast": "members and products added",
+  "sources (exact CSV Names)": "CFPB Consumer Complaint Database",
+  "known weakness to state honestly": "complaints follow service failures as much as customer numbers"
+ }
+]

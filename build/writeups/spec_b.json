@@ -1,0 +1,80 @@
+[
+ {
+  "company": "Wheels Up Experience",
+  "figure to forecast": "live flight legs",
+  "sources (exact CSV Names)": "adsb.lol; FAA aircraft registry download",
+  "known weakness to state honestly": "partner-operated flights are invisible; tracker licence not stated"
+ },
+ {
+  "company": "Delta Air Lines",
+  "figure to forecast": "domestic passenger revenue / unit revenue",
+  "sources (exact CSV Names)": "TSA passenger volumes; BLS data",
+  "known weakness to state honestly": "one national total; cannot be split by airline"
+ },
+ {
+  "company": "DFDS",
+  "figure to forecast": "ferry freight lane metres and passengers",
+  "sources (exact CSV Names)": "Danish Maritime Authority AIS archive",
+  "known weakness to state honestly": "DFDS publishes its own monthly volumes; ship movements do not show how full the ferries were"
+ },
+ {
+  "company": "Tallink Grupp",
+  "figure to forecast": "passengers and cargo units",
+  "sources (exact CSV Names)": "Digitraffic Marine (Finland)",
+  "known weakness to state honestly": "Tallink publishes its own monthly statistics"
+ },
+ {
+  "company": "Ferrovial",
+  "figure to forecast": "US managed-lanes toll revenue / traffic",
+  "sources (exact CSV Names)": "FHWA Traffic Volume Trends",
+  "known weakness to state honestly": "national traffic, two months behind; small part of the group"
+ },
+ {
+  "company": "Canadian Pacific Kansas City (CPKC)",
+  "figure to forecast": "cross-border carloads / revenue ton miles",
+  "sources (exact CSV Names)": "BTS border crossing data; AAR rail traffic",
+  "known weakness to state honestly": "monthly with a lag; the railway publishes its own weekly carloads"
+ },
+ {
+  "company": "SBS Transit (Singapore)",
+  "figure to forecast": "rail average daily ridership",
+  "sources (exact CSV Names)": "LTA DataMall (Singapore)",
+  "known weakness to state honestly": "the company posts its own monthly ridership"
+ },
+ {
+  "company": "OUTFRONT Media",
+  "figure to forecast": "transit advertising revenue",
+  "sources (exact CSV Names)": "MTA ridership (New York)",
+  "known weakness to state honestly": "ridership is only one driver of advertising rates; transit is a minority of revenue"
+ },
+ {
+  "company": "Traton (MAN, Scania)",
+  "figure to forecast": "European truck order intake / unit sales",
+  "sources (exact CSV Names)": "German truck toll mileage index; VDMA",
+  "known weakness to state honestly": "economy-wide freight activity, loose link to truck orders"
+ },
+ {
+  "company": "Royal Caribbean Group",
+  "figure to forecast": "booking volumes / customer deposits / net yield",
+  "sources (exact CSV Names)": "Google Trends; CruiseMapper",
+  "known weakness to state honestly": "search is a loose measure; the cruise tracker cannot be collected automatically"
+ },
+ {
+  "company": "Melia Hotels International",
+  "figure to forecast": "RevPAR, Spain in particular",
+  "sources (exact CSV Names)": "Eurocontrol performance data; Google Trends",
+  "known weakness to state honestly": "flights are not hotel guests; files arrive monthly"
+ },
+ {
+  "company": "Avolta (formerly Dufry)",
+  "figure to forecast": "organic growth in airport retail sales",
+  "sources (exact CSV Names)": "TSA passenger volumes; Eurocontrol performance data; IATA economics reports",
+  "known weakness to state honestly": "spend per passenger matters as much as passenger numbers"
+ },
+ {
+  "company": "CTS Eventim",
+  "figure to forecast": "ticketing volumes / revenue",
+  "sources (exact CSV Names)": "Google Trends; Tranco list",
+  "known weakness to state honestly": "on-sale spikes for a few big tours dominate"
+ }
+]

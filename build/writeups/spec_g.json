@@ -1,0 +1,86 @@
+[
+ {
+  "company": "Austevoll Seafood",
+  "figure to forecast": "pelagic catch / raw material intake in Peru and Chile",
+  "sources (exact CSV Names)": "Global Fishing Watch",
+  "known weakness to state honestly": "much of the data is licensed non-commercial; fishing is inferred"
+ },
+ {
+  "company": "Southern Copper",
+  "figure to forecast": "smelter and refined copper output",
+  "sources (exact CSV Names)": "Sentinel-5P pollution maps; NASA FIRMS",
+  "known weakness to state honestly": "wind and gas capture move the reading as much as output"
+ },
+ {
+  "company": "Diamondback Energy",
+  "figure to forecast": "oil production (Permian)",
+  "sources (exact CSV Names)": "VIIRS Nightfire (EOG); Baker Hughes rig count",
+  "known weakness to state honestly": "the flare data needs a licence application since January 2025; flaring reflects pipeline bottlenecks"
+ },
+ {
+  "company": "Universal Insurance Holdings",
+  "figure to forecast": "catastrophe losses / net losses incurred",
+  "sources (exact CSV Names)": "NOAA Emergency Response Imagery; Maxar Open Data Program; NOAA GOES Image Viewer",
+  "known weakness to state honestly": "needs the insurer's policy map; insurers pre-announce losses"
+ },
+ {
+  "company": "Permian Resources",
+  "figure to forecast": "oil and gas production",
+  "sources (exact CSV Names)": "Carbon Mapper; Baker Hughes rig count",
+  "known weakness to state honestly": "non-commercial terms; plumes measure leaks, not output"
+ },
+ {
+  "company": "Eutelsat Group (OneWeb) - but first check whether SpaceX is a listed company as of Nov 2026 and, if it is, use SpaceX/Starlink instead",
+  "figure to forecast": "LEO connectivity revenue / subscribers",
+  "sources (exact CSV Names)": "CelesTrak",
+  "known weakness to state honestly": "launches are public events, so little lead"
+ },
+ {
+  "company": "BASF",
+  "figure to forecast": "volumes, Ludwigshafen site",
+  "sources (exact CSV Names)": "PEGELONLINE river levels",
+  "known weakness to state honestly": "matters only below low-water thresholds: weak exposure"
+ },
+ {
+  "company": "Uniper",
+  "figure to forecast": "gas storage / midstream earnings",
+  "sources (exact CSV Names)": "AGSI gas storage",
+  "known weakness to state honestly": "storage earns pre-booked capacity fees; tiny free float (confirm ownership)"
+ },
+ {
+  "company": "Vistra",
+  "figure to forecast": "generation and realised power price, Texas",
+  "sources (exact CSV Names)": "GridStatus; EIA open data",
+  "known weakness to state honestly": "most output is sold ahead at fixed prices"
+ },
+ {
+  "company": "Saudi Aramco",
+  "figure to forecast": "crude production",
+  "sources (exact CSV Names)": "JODI Oil; OPEC Monthly Oil Market Report",
+  "known weakness to state honestly": "two to three months behind: no lead"
+ },
+ {
+  "company": "Antofagasta",
+  "figure to forecast": "realised copper price and copper sales",
+  "sources (exact CSV Names)": "LME warehouse stock reports; Trading Economics commodities; World Bank Pink Sheet",
+  "known weakness to state honestly": "warehouse stocks are not company data; price series are indicative"
+ },
+ {
+  "company": "SD Guthrie (formerly Sime Darby Plantation)",
+  "figure to forecast": "fresh fruit bunch (palm fruit) production",
+  "sources (exact CSV Names)": "NOAA ENSO Diagnostic Discussion; Open-Meteo; World Bank Pink Sheet",
+  "known weakness to state honestly": "planters publish monthly production; rainfall link has a 6 to 10 month lag"
+ },
+ {
+  "company": "Adani Green Energy",
+  "figure to forecast": "operational capacity added",
+  "sources (exact CSV Names)": "Copernicus Browser; Global Energy Monitor",
+  "known weakness to state honestly": "the company publishes a quick business update after quarter end (confirm timing)"
+ },
+ {
+  "company": "Vinh Son - Song Hinh Hydropower (Vietnam, VSH)",
+  "figure to forecast": "electricity output",
+  "sources (exact CSV Names)": "Copernicus Data Space APIs; Open-Meteo",
+  "known weakness to state honestly": "heavy image processing; thinly traded with foreign-ownership limits"
+ }
+]

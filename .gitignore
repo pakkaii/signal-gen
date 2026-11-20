@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded third-party data: each study's get_data.py fetches it again from the source
+studies/1_pests_and_prices/data/
+studies/2_crop_conditions/data/
+studies/3_gas_storage/data/
+studies/4_rig_count/data/
+studies/5_german_truck_toll/data/
+studies/6_baltic_shipping/data/
+studies/store_counts/data/raw/
+studies/store_counts/data/history.json
+studies/store_counts/data/panel.csv
+
+# Kept: studies/store_counts/data/reported_*.csv, summary.csv, comparison.csv, series_*.csv

@@ -1,0 +1,80 @@
+[
+ {
+  "company": "Dixon Technologies (India)",
+  "figure to forecast": "revenue, mobile phone segment",
+  "sources (exact CSV Names)": "Tradestat India",
+  "known weakness to state honestly": "about two months behind and marked for general reference"
+ },
+ {
+  "company": "Tesco",
+  "figure to forecast": "UK like-for-like sales",
+  "sources (exact CSV Names)": "Trolley; ONS real-time indicators (UK)",
+  "known weakness to state honestly": "shelf prices say nothing about volumes"
+ },
+ {
+  "company": "Persimmon",
+  "figure to forecast": "completions and average selling price",
+  "sources (exact CSV Names)": "UK Price Paid Data; Rightmove House Price Index (UK)",
+  "known weakness to state honestly": "new-build sales register months late and the file does not name the builder"
+ },
+ {
+  "company": "Nexity",
+  "figure to forecast": "reservations (homes reserved)",
+  "sources (exact CSV Names)": "DVF property sales (France)",
+  "known weakness to state honestly": "published twice a year, six months behind: no lead"
+ },
+ {
+  "company": "Wingstop",
+  "figure to forecast": "net new restaurants",
+  "sources (exact CSV Names)": "Wisconsin franchise search; All The Places",
+  "known weakness to state honestly": "franchise documents are annual; a Wingstop scraper exists in All The Places"
+ },
+ {
+  "company": "Shake Shack",
+  "figure to forecast": "new Shack openings",
+  "sources (exact CSV Names)": "NYC restaurant inspection results; All The Places",
+  "known weakness to state honestly": "one city is a small share of the chain: weak exposure; check whether a Shake Shack scraper exists in All The Places (github.com/alltheplaces/alltheplaces, locations/spiders)"
+ },
+ {
+  "company": "Alstom",
+  "figure to forecast": "order intake",
+  "sources (exact CSV Names)": "TED",
+  "known weakness to state honestly": "large awards are announced by the company the same day; award values often missing"
+ },
+ {
+  "company": "Regeneron Pharmaceuticals",
+  "figure to forecast": "US Eylea net product sales",
+  "sources (exact CSV Names)": "CMS spending by drug",
+  "known weakness to state honestly": "arrives more than a year late: no lead"
+ },
+ {
+  "company": "Dexcom",
+  "figure to forecast": "revenue",
+  "sources (exact CSV Names)": "openFDA",
+  "known weakness to state honestly": "adverse-event reports are unverified and follow reporting practice"
+ },
+ {
+  "company": "GoPro",
+  "figure to forecast": "camera units shipped and revenue",
+  "sources (exact CSV Names)": "FCC ID search; USPTO trademark search; ImportYeti",
+  "known weakness to state honestly": "filings hint at a launch but give no volume"
+ },
+ {
+  "company": "SSP Group",
+  "figure to forecast": "like-for-like sales, UK rail and air",
+  "sources (exact CSV Names)": "TfL open data (London); UK CAA airport data; Heathrow traffic statistics",
+  "known weakness to state honestly": "London station footfall is part of one division"
+ },
+ {
+  "company": "Cognizant Technology Solutions",
+  "figure to forecast": "revenue and headcount",
+  "sources (exact CSV Names)": "US foreign labor disclosure data",
+  "known weakness to state honestly": "applications are not hires; files are quarterly with a lag"
+ },
+ {
+  "company": "Corteva",
+  "figure to forecast": "seed net sales, North America",
+  "sources (exact CSV Names)": "USDA CropScape; AAFC Annual Crop Inventory (Canada); USDA NASS Quick Stats",
+  "known weakness to state honestly": "crop maps are published after the season"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "company": "NetEase",
+  "figure to forecast": "games revenue",
+  "sources (exact CSV Names)": "Steam Charts; SullyGnome",
+  "known weakness to state honestly": "most revenue is Chinese mobile and PC outside Steam: weak exposure"
+ },
+ {
+  "company": "Sega Sammy Holdings",
+  "figure to forecast": "full-game unit sales",
+  "sources (exact CSV Names)": "Steam Charts; Famitsu sales (via Gematsu)",
+  "known weakness to state honestly": "console sales are invisible on Steam"
+ },
+ {
+  "company": "Square Enix Holdings",
+  "figure to forecast": "HD games sales / unit sales",
+  "sources (exact CSV Names)": "Famitsu sales (via Gematsu); Steam Charts",
+  "known weakness to state honestly": "Japan boxed sales and Steam are both partial"
+ },
+ {
+  "company": "Corsair Gaming",
+  "figure to forecast": "Gamer and Creator Peripherals and Gaming Components revenue",
+  "sources (exact CSV Names)": "Steam official charts; Steam Hardware Survey; PCPartPicker price trends",
+  "known weakness to state honestly": "PC gaming activity is a loose driver of hardware purchases"
+ },
+ {
+  "company": "DraftKings",
+  "figure to forecast": "monthly unique payers / revenue",
+  "sources (exact CSV Names)": "Apple RSS feed generator; Google Trends",
+  "known weakness to state honestly": "rank and search are loose stand-ins; sports calendar dominates"
+ },
+ {
+  "company": "Netflix",
+  "figure to forecast": "revenue; any engagement figure it reports",
+  "sources (exact CSV Names)": "Netflix Top 10; Nielsen The Gauge",
+  "known weakness to state honestly": "Netflix no longer reports subscribers quarterly (confirm); revenue is subscriptions, not hours"
+ },
+ {
+  "company": "HYBE",
+  "figure to forecast": "recorded music streaming revenue and concert revenue",
+  "sources (exact CSV Names)": "YouTube Charts; Kworb; Spotify Charts",
+  "known weakness to state honestly": "streaming is about 5.5% of revenue: weak exposure"
+ },
+ {
+  "company": "IMAX Corporation",
+  "figure to forecast": "IMAX global box office",
+  "sources (exact CSV Names)": "The Numbers; Box Office Mojo",
+  "known weakness to state honestly": "the free sites do not split out IMAX screens"
+ },
+ {
+  "company": "The Walt Disney Company",
+  "figure to forecast": "Experiences segment: domestic parks attendance and revenue",
+  "sources (exact CSV Names)": "Queue-Times",
+  "known weakness to state honestly": "parks are a minority of the group; waits are indirect"
+ },
+ {
+  "company": "Compagnie des Alpes",
+  "figure to forecast": "leisure parks sales and ski area skier-days",
+  "sources (exact CSV Names)": "Queue-Times; Open-Meteo",
+  "known weakness to state honestly": "coverage of its parks in the wait-time site is unknown"
+ },
+ {
+  "company": "Melco Resorts & Entertainment",
+  "figure to forecast": "Macau property revenue",
+  "sources (exact CSV Names)": "Macau monthly gaming statistics",
+  "known weakness to state honestly": "market total; operator share drifts"
+ },
+ {
+  "company": "Warner Music Group",
+  "figure to forecast": "recorded music streaming revenue",
+  "sources (exact CSV Names)": "Spotify Charts; Kworb",
+  "known weakness to state honestly": "charts do not name the label"
+ }
+]

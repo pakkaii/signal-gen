@@ -1,0 +1,58 @@
+[
+ {
+  "company": "Dole plc",
+  "figure to forecast": "fresh fruit revenue / banana volumes and price",
+  "sources (exact CSV Names)": "EPPO Global Database; World Bank Pink Sheet",
+  "the user's idea": "Backtest whether past pest or disease detections moved commodity prices, then use new detections as an indicator.",
+  "known weakness to state honestly": "a detection is an event, not a volume; banana wilt spreads over years"
+ },
+ {
+  "company": "Deoleo",
+  "figure to forecast": "olive oil sales and raw material cost",
+  "sources (exact CSV Names)": "EPPO Global Database; EU Agri-food Data Portal; Copernicus Drought Observatories",
+  "the user's idea": "Backtest whether past pest or disease detections moved commodity prices, then use new detections as an indicator.",
+  "known weakness to state honestly": "drought has moved olive oil prices far more than the Xylella disease so far"
+ },
+ {
+  "company": "FMC Corporation",
+  "figure to forecast": "crop protection revenue (fungicides and insecticides)",
+  "sources (exact CSV Names)": "CIMMYT RustTracker; EPPO Global Database; FAO Locust Watch",
+  "the user's idea": "Backtest whether past pest or disease detections moved commodity prices, then use new detections as an indicator.",
+  "known weakness to state honestly": "the rust tracker had stale items; pest pressure is one small driver of sales: weak exposure"
+ },
+ {
+  "company": "UPL Limited (India)",
+  "figure to forecast": "crop protection revenue",
+  "sources (exact CSV Names)": "FAO Locust Watch; EPPO Global Database",
+  "the user's idea": "Backtest whether past pest or disease detections moved commodity prices, then use new detections as an indicator.",
+  "known weakness to state honestly": "desert locusts rarely reach major markets; very weak exposure"
+ },
+ {
+  "company": "SLC Agricola",
+  "figure to forecast": "crop yields and production (soybean, cotton, corn)",
+  "sources (exact CSV Names)": "USDA Crop Explorer; NASA GLAM; Open-Meteo",
+  "the user's idea": "Monitor crop conditions and test whether too wet or too dry led to a real change in production.",
+  "known weakness to state honestly": "the company farms specific regions of Brazil; map conditions to its farm states"
+ },
+ {
+  "company": "Adecoagro",
+  "figure to forecast": "crop and sugarcane production",
+  "sources (exact CSV Names)": "USDA Crop Explorer; NASA GLAM; NOAA ENSO Diagnostic Discussion",
+  "the user's idea": "Monitor crop conditions and test whether too wet or too dry led to a real change in production.",
+  "known weakness to state honestly": "operations span Argentina, Brazil and Uruguay"
+ },
+ {
+  "company": "The Andersons",
+  "figure to forecast": "grain volumes handled and ethanol results",
+  "sources (exact CSV Names)": "USDA Crop Explorer; USDA NASS Quick Stats; US Drought Monitor",
+  "the user's idea": "Monitor crop conditions and test whether too wet or too dry led to a real change in production.",
+  "known weakness to state honestly": "a grain handler earns on volume and price spreads, not yield alone"
+ },
+ {
+  "company": "Bunge Global",
+  "figure to forecast": "oilseed crush and merchandising volumes",
+  "sources (exact CSV Names)": "USDA Crop Explorer; USDA WASDE; USDA Export Sales",
+  "the user's idea": "Monitor crop conditions and test whether too wet or too dry led to a real change in production.",
+  "known weakness to state honestly": "a global trader: weak exposure to any one region; the export sales page looked stale"
+ }
+]

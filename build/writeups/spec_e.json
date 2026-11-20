@@ -1,0 +1,74 @@
+[
+ {
+  "company": "Douglas (German beauty retailer)",
+  "figure to forecast": "store sales / like-for-like sales, Germany in particular",
+  "sources (exact CSV Names)": "hystreet",
+  "known weakness to state honestly": "counts passers-by, not shoppers; Germany is part of the group"
+ },
+ {
+  "company": "Vicinity Centres",
+  "figure to forecast": "retail sales / centre visitation",
+  "sources (exact CSV Names)": "Melbourne Pedestrian Counting System",
+  "known weakness to state honestly": "city-centre streets are a small share of the portfolio: weak exposure"
+ },
+ {
+  "company": "Darden Restaurants",
+  "figure to forecast": "same-restaurant sales, fine dining in particular",
+  "sources (exact CSV Names)": "OpenTable State of the Industry",
+  "known weakness to state honestly": "reservation diners skew upscale and urban; no download"
+ },
+ {
+  "company": "Portillo's",
+  "figure to forecast": "same-restaurant sales and transactions",
+  "sources (exact CSV Names)": "BestTime; Google Maps popular times",
+  "known weakness to state honestly": "modelled relative forecasts; few free credits; Google data by hand only"
+ },
+ {
+  "company": "On Holding",
+  "figure to forecast": "net sales",
+  "sources (exact CSV Names)": "StockX; Google Trends",
+  "known weakness to state honestly": "resale covers a sliver of sales; no automated collection"
+ },
+ {
+  "company": "Watches of Switzerland Group",
+  "figure to forecast": "revenue",
+  "sources (exact CSV Names)": "WatchCharts; Google Trends",
+  "known weakness to state honestly": "sales are set by supply allocated by the brand, not second-hand prices"
+ },
+ {
+  "company": "Hermes International",
+  "figure to forecast": "leather goods and saddlery sales",
+  "sources (exact CSV Names)": "CITES Trade Database",
+  "known weakness to state honestly": "annual data one to two years late: no lead"
+ },
+ {
+  "company": "Remy Cointreau",
+  "figure to forecast": "Cognac division sales",
+  "sources (exact CSV Names)": "Eurostat Comext",
+  "known weakness to state honestly": "data arrives after the company's quarterly sales release for the last month"
+ },
+ {
+  "company": "ASML",
+  "figure to forecast": "net system sales by region",
+  "sources (exact CSV Names)": "Eurostat Comext",
+  "known weakness to state honestly": "ASML reports about two weeks after quarter end; trade data takes six"
+ },
+ {
+  "company": "Novo Nordisk",
+  "figure to forecast": "US obesity and diabetes care sales",
+  "sources (exact CSV Names)": "Eurostat Comext",
+  "known weakness to state honestly": "customs values are transfer prices and timing reflects stock building"
+ },
+ {
+  "company": "Mowi",
+  "figure to forecast": "harvest volumes and price achievement",
+  "sources (exact CSV Names)": "Eurostat Comext",
+  "known weakness to state honestly": "the company gives a trading update about two weeks after quarter end"
+ },
+ {
+  "company": "Becle (Jose Cuervo)",
+  "figure to forecast": "US and Canada net sales value / volume",
+  "sources (exact CSV Names)": "USITC DataWeb; USA Trade Online",
+  "known weakness to state honestly": "mixes every tequila brand; data five weeks behind"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "company": "Carnival Corporation (capacity and incidents)",
+  "figure to forecast": "available lower berth days (cruise capacity) and cruise operating costs",
+  "sources (exact CSV Names)": "CruiseMapper; Google Trends",
+  "the user's idea": "Track cruise ships to estimate activity and revenue, and spot costs: outbreaks, breakdowns, skipped stops.",
+  "known weakness to state honestly": "no download and automated collection needs permission, so by hand; sailings follow a published schedule and how full ships are cannot be seen. A Carnival bookings idea already exists in the list, so make this one about capacity, idle ships and incidents."
+ },
+ {
+  "company": "Viking Holdings",
+  "figure to forecast": "capacity passenger cruise days, occupancy and revenue",
+  "sources (exact CSV Names)": "CruiseMapper; PEGELONLINE river levels",
+  "the user's idea": "Track cruise ships to estimate activity and revenue, and spot costs: outbreaks, breakdowns, skipped stops.",
+  "known weakness to state honestly": "river cruises are hit by low or high water on the Rhine and Danube; the tracker must be read by hand"
+ },
+ {
+  "company": "Neste",
+  "figure to forecast": "refinery utilisation / sales volumes at the Porvoo refinery in Finland",
+  "sources (exact CSV Names)": "Digitraffic Marine (Finland); IMF PortWatch",
+  "the user's idea": "Track tankers and feeders through the Baltic and North Sea to spot a supply shortfall that would hit a company's output.",
+  "known weakness to state honestly": "ship calls show deliveries, not what the refinery processed; renewable plants in Rotterdam and Singapore are separate"
+ },
+ {
+  "company": "Orlen",
+  "figure to forecast": "refinery throughput (crude processed)",
+  "sources (exact CSV Names)": "Danish Maritime Authority AIS archive; IMF PortWatch",
+  "the user's idea": "Track tankers and feeders through the Baltic and North Sea to spot a supply shortfall that would hit a company's output.",
+  "known weakness to state honestly": "crude also arrives by pipeline; the archive files are very large"
+ },
+ {
+  "company": "HHLA (Hamburger Hafen und Logistik)",
+  "figure to forecast": "container throughput",
+  "sources (exact CSV Names)": "IMF PortWatch; Danish Maritime Authority AIS archive; Kiel Trade Indicator",
+  "the user's idea": "Track tankers and feeders through the Baltic and North Sea to spot a supply shortfall that would hit a company's output.",
+  "known weakness to state honestly": "Hamburg has a second terminal operator; tiny free float after the MSC deal (confirm)"
+ },
+ {
+  "company": "UPM-Kymmene",
+  "figure to forecast": "pulp and paper deliveries from Finland",
+  "sources (exact CSV Names)": "Digitraffic Marine (Finland)",
+  "the user's idea": "Track tankers and feeders through the Baltic and North Sea to spot a supply shortfall that would hit a company's output.",
+  "known weakness to state honestly": "port calls are a loose measure of one exporter's tonnes: weak exposure"
+ },
+ {
+  "company": "Var Energi",
+  "figure to forecast": "realised gas price",
+  "sources (exact CSV Names)": "AGSI gas storage; Trading Economics commodities; ENTSOG Transparency Platform",
+  "the user's idea": "Use European gas storage to read gas prices and spot odd points.",
+  "known weakness to state honestly": "storage level is a driver of price, not the price; the company sells part of its gas on fixed terms"
+ },
+ {
+  "company": "Yara International",
+  "figure to forecast": "European ammonia and fertiliser production / curtailments and gas cost",
+  "sources (exact CSV Names)": "AGSI gas storage; Trading Economics commodities; World Bank Pink Sheet",
+  "the user's idea": "Use European gas storage to read gas prices and spot odd points.",
+  "known weakness to state honestly": "storage is two steps removed from Yara's output"
+ },
+ {
+  "company": "Centrica",
+  "figure to forecast": "gas storage and trading results (Rough storage site)",
+  "sources (exact CSV Names)": "AGSI gas storage; Trading Economics commodities",
+  "the user's idea": "Use European gas storage to read gas prices and spot odd points.",
+  "known weakness to state honestly": "check whether AGSI covers the UK and Rough; trading results are opaque"
+ },
+ {
+  "company": "Halliburton",
+  "figure to forecast": "North America revenue",
+  "sources (exact CSV Names)": "Baker Hughes rig count",
+  "the user's idea": "Use the rig count to read drilling activity.",
+  "known weakness to state honestly": "fewer rigs now drill more wells; pricing matters as much as activity"
+ },
+ {
+  "company": "Liberty Energy",
+  "figure to forecast": "revenue (hydraulic fracturing services)",
+  "sources (exact CSV Names)": "Baker Hughes rig count; EIA open data",
+  "the user's idea": "Use the rig count to read drilling activity.",
+  "known weakness to state honestly": "the count is drilling rigs, not fracturing crews"
+ },
+ {
+  "company": "Patterson-UTI Energy",
+  "figure to forecast": "average rigs operating",
+  "sources (exact CSV Names)": "Baker Hughes rig count",
+  "the user's idea": "Use the rig count to read drilling activity.",
+  "known weakness to state honestly": "the company publishes its own monthly rig count (confirm)"
+ }
+]

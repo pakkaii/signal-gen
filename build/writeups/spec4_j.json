@@ -1,0 +1,72 @@
+[
+ {
+  "company": "Chagee Holdings",
+  "figure to forecast": "number of teahouses and net openings",
+  "sources (exact CSV Names)": "All The Places; OpenStreetMap; Wayback Machine",
+  "the user's idea": "Track store openings and closures week by week to forecast revenue, or a decline if stores close faster than expected.",
+  "known weakness to state honestly": "check whether a Chagee scraper exists in All The Places (github.com/alltheplaces/alltheplaces, locations/spiders); coverage of China in open maps is thin"
+ },
+ {
+  "company": "Mixue Group",
+  "figure to forecast": "number of stores",
+  "sources (exact CSV Names)": "All The Places; OpenStreetMap; Wayback Machine",
+  "the user's idea": "Track store openings and closures week by week to forecast revenue, or a decline if stores close faster than expected.",
+  "known weakness to state honestly": "check whether a Mixue scraper exists in All The Places; over 40,000 mostly franchised stores in China, thin open-map coverage"
+ },
+ {
+  "company": "H&M (Hennes & Mauritz)",
+  "figure to forecast": "number of stores and net closures",
+  "sources (exact CSV Names)": "All The Places; Overpass Turbo",
+  "the user's idea": "Track store openings and closures week by week to forecast revenue, or a decline if stores close faster than expected.",
+  "known weakness to state honestly": "check the scraper exists; store count is one driver beside online sales"
+ },
+ {
+  "company": "Macy's",
+  "figure to forecast": "store count and closures under its closure plan",
+  "sources (exact CSV Names)": "All The Places; Overpass Turbo",
+  "the user's idea": "Track store openings and closures week by week to forecast revenue, or a decline if stores close faster than expected.",
+  "known weakness to state honestly": "closures are announced in advance by the company"
+ },
+ {
+  "company": "Starbucks",
+  "figure to forecast": "net new stores / store closures, North America",
+  "sources (exact CSV Names)": "All The Places; Overpass Turbo",
+  "the user's idea": "Track store openings and closures week by week to forecast revenue, or a decline if stores close faster than expected.",
+  "known weakness to state honestly": "check the scraper exists; about 40,000 stores, licensed stores may be listed differently"
+ },
+ {
+  "company": "Advance Auto Parts",
+  "figure to forecast": "store count and closures",
+  "sources (exact CSV Names)": "All The Places",
+  "the user's idea": "Track store openings and closures week by week to forecast revenue, or a decline if stores close faster than expected.",
+  "known weakness to state honestly": "closures were announced as a programme; check the scraper exists"
+ },
+ {
+  "company": "Five Below",
+  "figure to forecast": "new store openings and total stores",
+  "sources (exact CSV Names)": "All The Places; Foursquare Open Source Places",
+  "the user's idea": "Track store openings and closures week by week to forecast revenue, or a decline if stores close faster than expected.",
+  "known weakness to state honestly": "no five_below scraper was found earlier under that name; search the spiders folder for the right file name before saying none exists"
+ },
+ {
+  "company": "Dutch Bros (cannibalisation)",
+  "figure to forecast": "same-shop sales growth",
+  "sources (exact CSV Names)": "All The Places; Overpass Turbo; QGIS",
+  "the user's idea": "Map store positions to measure how close a chain's own stores are to each other, to forecast cannibalisation before it shows in sales.",
+  "known weakness to state honestly": "the company calls this 'fortressing' and says it lowers same-shop sales; distance is a rough stand-in for overlap of customers. A store-count idea for Dutch Bros already exists; this one is about spacing between its own shops."
+ },
+ {
+  "company": "Zabka Group",
+  "figure to forecast": "like-for-like sales growth and store count",
+  "sources (exact CSV Names)": "All The Places; Overpass Turbo; QGIS",
+  "the user's idea": "Map store positions to measure how close a chain's own stores are to each other, to forecast cannibalisation before it shows in sales.",
+  "known weakness to state honestly": "check a Zabka scraper exists; over 11,000 small shops in Poland, so density is very high already"
+ },
+ {
+  "company": "Casey's General Stores",
+  "figure to forecast": "same-store fuel gallons and inside sales",
+  "sources (exact CSV Names)": "Overpass Turbo; All The Places; EIA open data",
+  "the user's idea": "Map store positions to measure how close a chain's own stores are to each other, to forecast cannibalisation before it shows in sales.",
+  "known weakness to state honestly": "open-map brand tags for petrol stations are incomplete in rural areas"
+ }
+]
