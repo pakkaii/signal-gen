@@ -2,7 +2,7 @@
 
 Can free, public data forecast a listed company's reported results before the company reports them?
 
-This repository holds 343 forecasting ideas built from a list of 578 free data sources. Seven of them were then tested on real data. Most ideas remain untested. Of those tested, the signals that measured a company directly, such as a chain counting its own stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of six patterns, set out under [Why ideas failed](#why-ideas-failed).
+This repository holds 343 forecasting ideas built from a list of 578 free data sources, and the results of testing 99 of them on real data. The tests were six market studies, a store-count test on 58 chains, and company-by-company tests of ten of the highest-ranked ideas. Signals that measured the company's own activity directly, such as its stores, its deliveries or its power stations, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of six patterns, set out under [Why ideas failed](#why-ideas-failed).
 
 Findings as of 20 November 2026. Nothing here is investment advice.
 
@@ -10,6 +10,11 @@ Findings as of 20 November 2026. Nothing here is investment advice.
 
 - **Store counts from public store-finder scrapers worked for 11 of 58 chains.** For these 11 the weekly count beat a simple forecast of the openings each company later reported in at least three quarters out of four. It was also known 16 to 45 days before the company published. Ross Stores won 14 of 14 quarters and Burlington 10 of 10.
 - **Store counts failed for 28 of the 58 chains.** Either they did no better than the simple forecast, or the company published its own count within days. Twelve more were mixed, five had too few quarters to judge and two could not be tested. The most common cause was the scraper itself: it froze, changed scope or dropped stores, and nothing in its own data showed it.
+- **Two of the ten top-ranked ideas passed their company tests.**
+  - Airbus's own monthly deliveries, weighted by aircraft price, forecast its commercial aircraft revenue: they beat the simple forecast in 23 of 25 quarters.
+  - Czech nuclear output from a public power-data site matched CEZ's nuclear generation almost exactly, in 33 of 34 quarters.
+  - Five more cut the average miss but did not win reliably: PBF Energy, CF Industries, Galaxy Entertainment, Avis and EVgo.
+  - Three failed: Builders FirstSource, Far East Hospitality Trust and Cameco.
 - **Market-wide signals were mostly weak.** Five of the six market studies found little or no link, and the sixth explained the price level but not its timing. In four, most of the link came from the 2020 to 2023 crisis years or from one disaster year.
 - **A signal that only confirms what a company already announced is worth nothing.** Neste's refinery shutdowns showed clearly in port traffic, but every one had been announced months earlier.
 - **Failed ideas are now demoted.** A failed test subtracts 4 points from an idea's score and a "caution" result subtracts 1, so the ranking in `ideas.csv` reflects the evidence.
@@ -30,6 +35,12 @@ Findings as of 20 November 2026. Nothing here is investment advice.
 3. **Wrote build pathways.** A short, step-by-step plan for each idea is in the `pathways*.md` files.
 4. **Rejected only what could not be built.** 81 ideas were set aside at first; 72 came back when the rule changed to "reject only ideas that need paid data, involve an unlisted company, or are impossible with free data". The 9 that stay rejected are in `rejected.csv` with reasons.
 5. **Tested on real data.** We ran six market studies and a store-count test on 58 chains, all on free data. Each test has its own folder under `studies/`, with the scripts that downloaded and analysed the data and a plain-language `results.md`.
+6. **Tested the top-ranked ideas one by one.** For ten of the highest-ranked untested ideas we collected the company's reported figure for every quarter we could find, usually back to 2015 and at least 12 periods.
+   - Each idea was forecast quarter by quarter, using only data public before each release.
+   - Each forecast was scored against the simple forecast.
+   - Each test was run with and without 2020 to 2023, and checked for any earlier company disclosure.
+
+   The method is in [studies/COMPANY_TEST_BRIEF.md](studies/COMPANY_TEST_BRIEF.md).
 
 ## What the tests found
 
@@ -75,6 +86,23 @@ Twelve more chains were mixed, marked "build with caution": Dutch Bros, Portillo
 
 Full results by chain are in [studies/store_counts/results.md](studies/store_counts/results.md).
 
+### Ten company tests
+
+| Company | Figure | Free signal | Verdict | Key numbers |
+|---|---|---|---|---|
+| Airbus | Commercial aircraft revenue | Its own monthly deliveries, weighted by model price | Worth building | Won 23 of 25 quarters (15 of 17 without 2020-23); average miss 5% against 25%. The lead is about 20 days, and every analyst reads the same file. |
+| CEZ | Nuclear generation | Czech nuclear output from Energy-Charts | Worth building (Q1 to Q3) | Won 33 of 34 quarters; average miss 0.1% against 9.5%. Q4 has no lead, because CEZ gives full-year output on 1 or 2 January. |
+| PBF Energy | Refining margin per barrel | EIA crack spreads (the gap between fuel and crude prices) | Caution | Average miss 40% smaller, but won only 21 of 39 quarters. |
+| CF Industries | Urea selling price | World Bank urea price | Caution | Average miss 30% smaller, but won 20 of 36 quarters; it overshoots in US summers. |
+| Galaxy Entertainment | Gaming and net revenue | Macau monthly gaming revenue | Caution | Won 23 of 30 quarters, but only 7 to 9 of 14 without 2020-23, because Galaxy's market share moves. |
+| Avis Budget Group | Americas revenue per rental day | US car rental price index | Caution | Won 25 of 39; most of the edge came from the 2020-22 price swings. |
+| EVgo | New charging stalls | US government station database | Caution | Won 9 of 13, but today's database is a re-dated snapshot, and counts as they stood at the time did worse. |
+| Builders FirstSource | Net sales growth | US single-family housing starts | Skip | Lost in every version, even after removing acquisitions and lumber prices. |
+| Far East Hospitality Trust | Revenue per available room | Singapore hotel statistics | Skip | The quarter's last month comes out after the trust reports; the first two months did not beat the simple forecast. |
+| Cameco | Realised uranium price | Uranium spot and long-term prices | No lead | Cameco's own published price-sensitivity table forecast the price better than the free signal did. |
+
+Each company's folder is `studies/c_<company>/`, with its scripts, the reported figures and their sources in `reported.csv`, and a `results.md`.
+
 ## Why ideas failed
 
 The failures fell into six patterns. Each shows something to check before trusting a free signal.
@@ -92,9 +120,22 @@ The failures fell into six patterns. Each shows something to check before trusti
 
    *Check:* compare the levels, not just the changes, before testing.
 3. **There was too little change to forecast.** Cheesecake Factory, Natural Grocers, Portillo's and Warby Parker open about one to three locations a quarter, so a single store listed a week early decides the result. *Check:* the signal is only useful when the change is large relative to the noise.
-4. **The company reports too fast.** Dino Polska, Greggs, Domino's Pizza Group and Wetherspoon publish their own counts within days of the period end, so there is no lead to exploit. *Check:* find the company's earliest disclosure, including trading updates, before building anything.
-5. **The signal only showed what was already public.** Neste's shutdowns were all announced in advance. *Check:* ask whether the signal tells you something the company has not already said.
-6. **Crisis years carried the result.** In four of the six market studies, removing 2020 to 2023 (or the 2012 drought) made the link mostly disappear. A market-level link also often vanishes at company level, because of contracts and hedging. *Check:* always rerun without the crisis years, and test the company link separately from the market link.
+4. **The company reports too fast, or the data comes too late.**
+   - Dino Polska, Greggs, Domino's Pizza Group and Wetherspoon publish their own counts within days of the period end, so there is no lead to exploit.
+   - Singapore's official hotel figures for a quarter's last month come out after Far East Hospitality Trust has already reported.
+
+   *Check:* find the company's earliest disclosure, including trading updates, and the date each signal is actually published, before building anything.
+5. **The signal only showed what was already public.**
+   - Neste's shutdowns were all announced in advance.
+   - Cameco's own price-sensitivity table already forecast its realised price better than the free prices did.
+
+   *Check:* ask whether the signal tells you something the company has not already said.
+6. **Crisis years carried the result, or the market link did not reach the company.**
+   - In four of the six market studies, removing 2020 to 2023 (or the 2012 drought) made the link mostly disappear.
+   - Galaxy, Avis, PBF and CF all looked strong across 2020 to 2023 and much weaker without it.
+   - A market-level link also often weakens at company level. Galaxy's market share drifts, CF sells some tons at prices fixed months earlier, and Builders FirstSource's sales are moved by lumber prices and acquisitions as much as by housing starts.
+
+   *Check:* always rerun without the crisis years, and test the company link separately from the market link.
 
 ## How the ranking works
 
@@ -102,13 +143,13 @@ The failures fell into six patterns. Each shows something to check before trusti
 
 | Test verdict | Penalty | Ideas |
 |---|---|---|
-| Passed | 0 | 10 |
-| Caution | -1 | 29 |
+| Passed | 0 | 12 |
+| Caution | -1 | 34 |
 | Too few quarters to judge | 0 | 4 |
 | Not testable | 0 | 1 |
-| Failed | -4 | 42 |
-| Failed: no lead | -4 | 3 |
-| Not tested | 0 | 254 |
+| Failed | -4 | 44 |
+| Failed: no lead | -4 | 4 |
+| Not tested | 0 | 244 |
 
 The penalty is worked out automatically from the `test result` column (see `test_verdict` in `build/build_ideas.py`). Ties are broken by the share score, then by name. The top untested ideas outrank the passed ones because they score higher on the five measures. A pass confirms an idea works; it does not add points.
 
@@ -121,7 +162,8 @@ The penalty is worked out automatically from the `test result` column (see `test
 | `pathways.md`, `pathways_batch2.md`, `pathways_batch3.md`, `pathways_batch4.md`, `pathways_rest.md` | Short build plans for the ideas |
 | `market_studies.md` | The six market studies as designed |
 | `studies/SUMMARY.md` | One-page summary of all seven tests |
-| `studies/<test>/` | Scripts (`get_data.py`, `analyse.py`) and `results.md` for each test |
+| `studies/<test>/` | Scripts (`get_data.py`, `analyse.py`) and `results.md` for each market study and the store-count test |
+| `studies/c_<company>/` | The ten company tests: scripts, `reported.csv` (reported figures with sources) and `results.md` |
 | `studies/store_counts/data/reported_*.csv` | Reported store counts collected from company releases and filings, each with its source link |
 | `studies/store_counts/data/summary.csv` | Per-chain results of the store-count test |
 | `ASSUMPTIONS.md` | Choices made, terms questions and company events found along the way |
@@ -161,4 +203,4 @@ Each market study has its own `get_data.py` and `analyse.py`. Downloaded data is
 - **Spot-checked, not fully checked.** Reported counts and company facts were gathered by AI agents using web search. They were spot-checked, not checked value by value. Rows that could not be confirmed say "unverified".
 - **Small samples.** The store-count results rest on 4 to 18 quarters per chain. Ten out of ten is unlikely by chance; eight out of ten is suggestive, not proof.
 - **Openings are not revenue.** A good openings forecast matters most for chains whose growth comes mainly from new stores.
-- **Most ideas are untested.** 254 of the 343 ideas have not been tested.
+- **Most ideas are untested.** 244 of the 343 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.

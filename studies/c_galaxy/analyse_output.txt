@@ -1,0 +1,109 @@
+﻿DICJ months loaded: 202 (2010-01 to 2026-10)
+
+=== Galaxy GGR: year-on-year growth, misses in percentage points ===
+[all quarters] tested quarters 30, correlation market vs Galaxy growth 0.992 (log 0.997)
+   last quarter's share   wins 23 of 30  avg miss     7.9 (simple   130.8)  median miss 3.5 (simple 20.4)
+   market growth          wins 20 of 30  avg miss    18.2 (simple   130.8)  median miss 7.7 (simple 20.4)
+   fitted line            wins 19 of 25  avg miss    19.3 (simple   153.4)  median miss 9.5 (simple 20.4)
+[without 2020-2023] tested quarters 14, correlation market vs Galaxy growth 0.907 (log 0.893)
+   last quarter's share   wins 7 of 14   avg miss     4.4 (simple    32.3)  median miss 2.5 (simple 5.7)
+   market growth          wins 5 of 14   avg miss     7.7 (simple    32.3)  median miss 7.9 (simple 5.7)
+   fitted line            wins 5 of 11   avg miss     9.5 (simple    40.3)  median miss 9.9 (simple 5.7)
+[from Q3 2024 (year-ago base no longer in recovery)] tested quarters 9, correlation market vs Galaxy growth 0.797 (log 0.798)
+   last quarter's share   wins 4 of 9    avg miss     4.7 (simple     8.0)  median miss 4.0 (simple 5.7)
+   market growth          wins 3 of 9    avg miss     7.5 (simple     8.0)  median miss 8.1 (simple 5.7)
+   fitted line            wins 3 of 9    avg miss     9.4 (simple     8.0)  median miss 9.9 (simple 5.7)
+
+=== Galaxy net revenue: year-on-year growth, misses in percentage points ===
+[all quarters] tested quarters 30, correlation market vs Galaxy growth 0.988 (log 0.996)
+   last quarter's share   wins 23 of 30  avg miss     9.3 (simple    61.8)  median miss 7.1 (simple 14.7)
+   market growth          wins 22 of 30  avg miss    44.5 (simple    61.8)  median miss 5.7 (simple 14.7)
+   fitted line            wins 19 of 25  avg miss     7.7 (simple    70.4)  median miss 4.5 (simple 14.7)
+[without 2020-2023] tested quarters 14, correlation market vs Galaxy growth 0.954 (log 0.949)
+   last quarter's share   wins 9 of 14   avg miss     4.0 (simple    21.9)  median miss 2.8 (simple 6.1)
+   market growth          wins 10 of 14  avg miss     4.4 (simple    21.9)  median miss 3.3 (simple 6.1)
+   fitted line            wins 6 of 11   avg miss     4.9 (simple    26.8)  median miss 4.5 (simple 6.1)
+[from Q3 2024 (year-ago base no longer in recovery)] tested quarters 9, correlation market vs Galaxy growth 0.798 (log 0.8)
+   last quarter's share   wins 5 of 9    avg miss     4.5 (simple     7.4)  median miss 2.7 (simple 6.1)
+   market growth          wins 6 of 9    avg miss     4.1 (simple     7.4)  median miss 3.4 (simple 6.1)
+   fitted line            wins 4 of 9    avg miss     4.6 (simple     7.4)  median miss 4.5 (simple 6.1)
+
+=== Quarter by quarter, GGR (growth %, forecasts %) ===
+                g     gm  f_share  f_naive  share%  NRgrowth  NR_f_share
+period_end                                                              
+2019-06-30  -11.6   -0.5    -13.9    -10.5    21.3      -5.4        -9.8
+2019-09-30   -9.5   -4.1     -7.4    -11.6    20.8      -2.2        -2.2
+2019-12-31  -15.2   -8.4    -14.3     -9.5    20.6      -8.4        -8.5
+2020-03-31  -64.1  -60.0    -60.3    -15.2    18.7     -61.1       -58.0
+2020-06-30  -96.8  -95.6    -96.1    -64.1    15.4     -91.2       -95.9
+2020-09-30  -93.9  -93.1    -94.9    -96.8    18.3     -87.8       -86.3
+2020-12-31  -67.9  -69.7    -73.2    -93.9    21.9     -60.7       -46.6
+2021-03-31  -13.2  -22.5     -8.9    -67.9    20.9       0.5         9.0
+2021-06-30  922.3  684.8    960.5    -13.2    20.1     382.7       374.5
+2021-09-30  325.0  284.1    322.8    922.3    20.2     176.3       165.4
+2021-12-31  -16.0  -12.6    -19.3    325.0    21.1      -6.9       -14.7
+2022-03-31  -29.5  -24.8    -24.2    -16.0    19.6     -19.5       -13.1
+2022-06-30  -71.9  -66.5    -67.4    -29.5    16.9     -56.4       -64.8
+2022-09-30  -75.1  -70.4    -75.3    -71.9    17.0     -52.5       -63.0
+2022-12-31  -53.2  -45.6    -56.0    -75.1    18.1     -38.6       -19.9
+2023-03-31   79.4   94.9     80.1    -53.2    18.0      72.0       137.4
+2023-06-30  449.4  435.5    471.4     79.4    17.3     257.3       282.2
+2023-09-30  852.7  779.7    795.2    449.4    18.5     374.4       356.9
+2023-12-31  406.7  421.3    431.5    852.7    17.6     253.9       266.9
+2024-03-31   58.7   65.5     61.5    406.7    17.3      49.6        55.0
+2024-06-30   35.0   24.0     23.7     58.7    18.9      26.1        19.9
+2024-09-30   16.1   13.9     16.5     35.0    18.8      10.5        11.5
+2024-12-31   19.3    6.1     13.4     16.1    19.8       9.4         6.8
+2025-03-31   13.6    0.6     15.0     19.3    19.5       6.2         7.5
+2025-06-30   16.1    8.3     12.1     13.6    20.2      10.3         8.8
+2025-09-30   20.6   12.5     21.1     16.1    20.2      14.0        15.6
+2025-12-31   26.5   15.0     17.2     20.6    21.8      22.5        13.7
+2026-03-31   16.4   14.2     27.2     26.5    19.9      10.7        23.1
+2026-06-30    0.3   -0.1     -1.8     16.4    20.3      -1.7        -4.6
+2026-09-30    5.2   -3.8     -2.9      0.3    22.0       4.3        -4.0
+
+=== Galaxy's share of Macau GGR ===
+period_end
+2018-03-31    23.13
+2018-06-30    24.04
+2018-09-30    22.09
+2018-12-31    22.28
+2019-03-31    20.80
+2019-06-30    21.34
+2019-09-30    20.85
+2019-12-31    20.62
+2020-03-31    18.65
+2020-06-30    15.45
+2020-09-30    18.28
+2020-12-31    21.90
+2021-03-31    20.87
+2021-06-30    20.12
+2021-09-30    20.23
+2021-12-31    21.05
+2022-03-31    19.59
+2022-06-30    16.90
+2022-09-30    17.04
+2022-12-31    18.10
+2023-03-31    18.03
+2023-06-30    17.34
+2023-09-30    18.46
+2023-12-31    17.59
+2024-03-31    17.30
+2024-06-30    18.87
+2024-09-30    18.81
+2024-12-31    19.78
+2025-03-31    19.54
+2025-06-30    20.24
+2025-09-30    20.15
+2025-12-31    21.75
+2026-03-31    19.90
+2026-06-30    20.33
+2026-09-30    22.02
+[all] share change vs previous quarter: mean abs 1.11 pp, max abs 3.62 pp, n=34
+[all] share change vs a year earlier:   mean abs 1.87 pp, max abs 5.89 pp, n=31
+[ex 2020-2023] share change vs previous quarter: mean abs 0.85 pp, max abs 1.95 pp, n=18
+[ex 2020-2023] share change vs a year earlier:   mean abs 1.46 pp, max abs 2.69 pp, n=15
+share range 2019: 20.6-21.3%; 2024-2026: 17.3-22.0%
+
+Days from quarter end+1 (DICJ quarter complete) to Galaxy's first release: median 42, min 24, max 58
+Q1/Q3 (KPI announcements): 40.0  Q2/Q4 (results): 48.0

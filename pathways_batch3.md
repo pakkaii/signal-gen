@@ -13,7 +13,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 18. Melco Resorts (MLCO) — Macau property revenue
+## 13. Melco Resorts (MLCO) — Macau property revenue
 *Exposure: Strong. Lead: Useful (about 34 days).*
 *Sources: Macau monthly gaming statistics.*
 
@@ -34,7 +34,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 41. CTS Eventim (EVD) — ticketing revenue
+## 38. CTS Eventim (EVD) — ticketing revenue
 *Exposure: Medium. Lead: Long (about 42 days).*
 *Sources: Google Trends; Tranco list.*
 
@@ -55,7 +55,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 42. CarMax (KMX) — used unit sales and profit per car
+## 39. CarMax (KMX) — used unit sales and profit per car
 *Exposure: Medium. Lead: Useful (about 21 days).*
 *Sources: Manheim Used Vehicle Value Index; CarGurus price trends.*
 
@@ -75,7 +75,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 49. Alphabet (GOOGL) — Google Search and other revenue
+## 46. Alphabet (GOOGL) — Google Search and other revenue
 *Exposure: Weak. Lead: Useful (about 28 days).*
 *Sources: StatCounter Global Stats.*
 
@@ -96,7 +96,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 63. Antofagasta (ANTO) — realised copper price
+## 60. Antofagasta (ANTO) — realised copper price
 *Exposure: Strong. Lead: Short (13 to 15 days).*
 *Sources: LME warehouse stock reports; Trading Economics commodities; World Bank Pink Sheet.*
 
@@ -117,7 +117,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 68. Saudi Aramco (2222) — crude production
+## 65. Saudi Aramco (2222) — crude production
 *Exposure: Strong. Lead: Short (0 to 20 days).*
 *Sources: JODI Oil; OPEC Monthly Oil Market Report.*
 
@@ -138,7 +138,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 77. Crocs (CROX) — quarterly revenue
+## 74. Crocs (CROX) — quarterly revenue
 *Exposure: Medium. Lead: Useful (about 29 days).*
 *Sources: TikTok Creative Center top ads; Google Trends; Pinterest Trends.*
 
@@ -159,7 +159,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 97. ASML (ASML) — net system sales by region
+## 94. ASML (ASML) — net system sales by region
 *Exposure: Strong. Lead: Little or none (ASML reports first).*
 *Sources: Eurostat Comext.*
 
@@ -181,7 +181,7 @@ This is an after-the-fact explanation, not a forecast: the release comes about 1
 
 ---
 
-## 102. Shake Shack (SHAK) — new Shack openings
+## 99. Shake Shack (SHAK) — new Shack openings
 *Exposure: Strong. Lead: Useful (30 to 36 days).*
 *Sources: All The Places; NYC restaurant inspection results.*
 
@@ -204,7 +204,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 116. Royal Caribbean (RCL) — customer deposits and net yield
+## 113. Royal Caribbean (RCL) — customer deposits and net yield
 *Exposure: Medium. Lead: Useful (about 27 days).*
 *Sources: Google Trends; CruiseMapper.*
 
@@ -225,7 +225,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 118. SoFi Technologies (SOFI) — members and products added
+## 115. SoFi Technologies (SOFI) — members and products added
 *Exposure: Medium. Lead: Short (about 12 days).*
 *Sources: CFPB Consumer Complaint Database.*
 
@@ -246,7 +246,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 119. Vertu Motors (VTU) — like-for-like vehicle volumes
+## 116. Vertu Motors (VTU) — like-for-like vehicle volumes
 *Exposure: Medium. Lead: Short (about 40 days on paper, less in practice).*
 *Sources: SMMT car registrations (UK); Auto Trader Retail Price Index (UK).*
 
@@ -267,7 +267,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 124. IMAX (IMAX) — IMAX global box office
+## 121. IMAX (IMAX) — IMAX global box office
 *Exposure: Weak. Lead: Useful (about 36 days).*
 *Sources: The Numbers; Box Office Mojo.*
 
@@ -288,7 +288,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 127. OUTFRONT Media (OUT) — transit advertising revenue
+## 124. OUTFRONT Media (OUT) — transit advertising revenue
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: MTA ridership (New York).*
 

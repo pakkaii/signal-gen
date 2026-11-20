@@ -145,4 +145,8 @@ The pool ran to about 180 candidates. 81 failed a check and are in `rejected.csv
   - Round 2 verdicts follow one fixed rule, set out in `studies/store_counts/results.md` and coded in `build/test_results_round2.py`. Rerunning the test and the build updates them.
   - No rows were added for Sleep Number or Mister Car Wash. Web search confirmed that Sleep Number's assets were sold to Sleep Country Canada (closed 31 Jul 2026) and its shares delisted, and that Mister Car Wash was taken private by Leonard Green (19 May 2026).
   - Dine Brands now has two rows (Applebee's and IHOP), within the limit.
-  - The five scores still ignore the test result, so failed store-count rows can rank high. Read the `test result` column first.
+  - The five scores still ignore the test result, so failed store-count rows can rank high. Read the `test result` column first. (Superseded later the same day: a failed test now subtracts 4 from the total and a caution result subtracts 1.)
+- **Company tests of ten top-ranked ideas (same day):** PBF Energy, CF Industries, Galaxy Entertainment, Far East Hospitality Trust, Avis, Builders FirstSource, Airbus, Cameco, EVgo and CEZ were tested against their own reported figures. The method is in `studies/COMPANY_TEST_BRIEF.md`, and the results are in `studies/c_<company>/results.md`.
+  - Duolingo, Paradox Interactive, 11 bit studios and AMC were not tested. Their signals rely on Google Trends, Steam player sites or box-office sites, which cannot be read by script within their terms.
+  - Reported figures come mainly from SEC EDGAR, HKEX filings and the companies' own results files, all outside the CSV and listed in each `reported.csv`.
+  - Sites that refused scripts were not worked around: Airbus's yearly archive files, the SingStat API (data.gov.sg was used instead), the BLS bulk download site and Changi Airport. NREL's API now lives at `developer.nlr.gov` and was used with the public `DEMO_KEY`.

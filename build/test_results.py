@@ -154,6 +154,24 @@ TEST_RESULT.update({
     "Murphy USA (store count)": ST + "skip. Beat the simple forecast in 3 of 11 quarters.",
 })
 
+def _ct(folder):
+    return f"Company test (studies/{folder}): "
+
+
+# Company-level tests of the top untested ideas (20 Nov 2026); see studies/COMPANY_TEST_BRIEF.md
+TEST_RESULT.update({
+    "Airbus": _ct("c_airbus") + "worth building. Price-weighted deliveries beat the simple forecast of commercial aircraft revenue in 23 of 25 quarters (15 of 17 without 2020-23, no-fit version); average miss 5% against 25%. Airbus publishes the deliveries itself, so the edge is in the 20 days before results.",
+    "CEZ": _ct("c_cez") + "worth building for nuclear output in Q1 to Q3: Czech nuclear generation from Energy-Charts beat the simple forecast in 33 of 34 quarters (18 of 18 without 2020-23), average miss 0.1% against 9.5%. Q4 has no lead (CEZ gives full-year output on 1 or 2 January); total generation is only build with caution.",
+    "PBF Energy": _ct("c_pbf_energy") + "build with caution. Crack spreads cut the average miss of margin per barrel by about 40% (2.26 against 3.64 dollars) but won only 21 of 39 quarters (11 of 23 without 2020-23); correlation of changes 0.90.",
+    "CF Industries": _ct("c_cf_industries") + "build with caution. The world urea price cut the average miss of CF's urea price by about 30% but won only 20 of 36 quarters (9 of 20 without 2020-23); it overshoots in US summer fill seasons.",
+    "Galaxy Entertainment Group": _ct("c_galaxy") + "build with caution. Macau market revenue times last quarter's share won 23 of 30 quarters with a much smaller average miss, but only 7 of 14 (gaming) and 9 of 14 (net revenue) without 2020-23, because Galaxy's share moves about 1 point a quarter.",
+    "Avis Budget Group": _ct("c_avis") + "build with caution. The car rental price index had a smaller average miss of Americas revenue per day (1.6 against 2.0 points without 2020-23) but won only 25 of 39 quarters (14 of 22 without 2020-23).",
+    "EVgo": _ct("c_evgo") + "build with caution. The Station Locator beat the simple forecast of new stalls on average (won 9 of 13) but not reliably, and today's file is a re-dated snapshot that understates past stalls; a check against counts at the time did worse.",
+    "Builders FirstSource": _ct("c_builders_firstsource") + "skip. Single-family housing starts lost to the simple forecast of sales growth in every version (at best 12 of 35 quarters), even on core organic growth without acquisitions and lumber.",
+    "Far East Hospitality Trust": _ct("c_far_east_hospitality") + "skip. The quarter's last month of official hotel data comes out after the trust reports; the first two months won 14 of 32 normal quarters with a larger average miss.",
+    "Cameco": _ct("c_cameco") + "no lead. Cameco's own price-sensitivity table from the previous report forecast the realized price better (miss 2.18 against 2.71 dollars a pound); the free price signal alone won only 16 of 30 quarters.",
+})
+
 from test_results_round2 import apply_round2  # noqa: E402
 
 apply_round2(TEST_RESULT, NEW_ROWS, _store_row, ST)
