@@ -34,7 +34,8 @@ The project owner works alone, is new to these industries, and wants plain langu
 - **Use the earliest official release of a statistic** (a preliminary figure), and record its publication date.
 - **If the company gives quarterly guidance, test the free signal against the guidance midpoint** as well as the simple forecasts. Find out first whether the guidance is in the filings or only on the company's website, and whether that site's terms allow scripts (Robert Half).
 - **Use only free, public sources.** Do not use any paid connector or subscription the owner may have, even if one is available in the session.
-- **For share-based forecasts, measure how steady the company's share is relative to its size first.** Among the Macau operators only the steadiest (Sands China) kept its edge recently.
+- **For share-based or ratio forecasts, measure how steady the company's share or ratio is relative to its size first.** Among the Macau operators only the steadiest (Sands China) kept its edge recently, and Vale's sales-to-exports ratio moved 11% a quarter and its test failed.
+- **Check early whether the company's filings are image-only** (some Vale 6-Ks are); SEC blocks image downloads from scripts without contact details.
 - **Report the result by era as well,** including the last eight to ten quarters on their own. Melco's edge came from 2014 to 2016 and was a coin toss after 2024.
 
 ## One verdict, using these exact words

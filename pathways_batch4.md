@@ -371,7 +371,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 # Crop conditions
 
-## 100. Adecoagro (AGRO) — sugarcane crushed
+## 99. Adecoagro (AGRO) — sugarcane crushed
 *Exposure: Medium. Lead: Useful (about 35 days).*
 *Sources: USDA Crop Explorer; NASA GLAM; NOAA ENSO Diagnostic Discussion.*
 
@@ -673,7 +673,7 @@ The company clusters shops on purpose and gives no figure for the drag, so read 
 
 # Flight data
 
-## 92. Athens Airport (AIA) — monthly passengers
+## 91. Athens Airport (AIA) — monthly passengers
 *Exposure: Strong. Lead: Little or none (under 7 days).*
 *Sources: Eurocontrol performance data; adsb.lol; Google Trends.*
 
@@ -695,7 +695,7 @@ The airport reports about 6 days after month end, so the flight count is a runni
 
 ---
 
-## 108. JetBlue (JBLU) — quarterly unit revenue and capacity
+## 107. JetBlue (JBLU) — quarterly unit revenue and capacity
 *Exposure: Medium. Lead: Useful (about 25 days).*
 *Sources: TSA passenger volumes; BLS data; adsb.lol.*
 
@@ -718,7 +718,7 @@ One national total cannot show JetBlue's own routes, so treat this as a market c
 
 ---
 
-## 130. Flughafen Wien (FLU) — monthly passengers and movements
+## 129. Flughafen Wien (FLU) — monthly passengers and movements
 *Exposure: Strong. Lead: Short (about 12 to 19 days).*
 *Sources: Eurocontrol performance data; adsb.lol.*
 
@@ -879,7 +879,7 @@ The company reports total deliveries the next morning, so this is an after-the-f
 
 # Shipment records
 
-## 133. Lovesac (LOVE) — quarterly net sales
+## 132. Lovesac (LOVE) — quarterly net sales
 *Exposure: Strong. Lead: Short (roughly 10 to 25 days, unverified).*
 *Sources: ImportYeti.*
 
@@ -1481,7 +1481,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 # Job postings
 
-## 99. AMN Healthcare (AMN) — nurse and allied staffing revenue
+## 98. AMN Healthcare (AMN) — nurse and allied staffing revenue
 *Exposure: Medium. Lead: Useful (about 29 days).*
 *Sources: Indeed Hiring Lab data; BLS data.*
 
@@ -1502,7 +1502,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 ---
 
-## 117. ZipRecruiter (ZIP) — revenue and paid employers
+## 116. ZipRecruiter (ZIP) — revenue and paid employers
 *Exposure: Medium. Lead: Useful (about 33 days).*
 *Sources: Indeed Hiring Lab data; Revelio Labs public labor statistics.*
 
