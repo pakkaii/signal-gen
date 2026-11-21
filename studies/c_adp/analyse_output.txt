@@ -1,0 +1,311 @@
+Reported quarters: 53 (2013-09-30 to 2026-09-30); tested from 2014-09-30: 49
+Versions tried (excluding the two simple forecasts): 14: guide_mid, guide_implied, BLS_gap, NER_gap, DTS_gap, BLS_level, BLS_change, NER_level, NER_change, DTS_level, DTS_change, NERsmall_gap, NERsmall_level, NERsmall_change
+
+Correlation of quarter-to-quarter change in signal growth with change in pays per control growth
+  BLS       all           n= 48 r=+0.96
+  BLS       excl 2020-23  n= 32 r=+0.15
+  NER       all           n= 48 r=+0.97
+  NER       excl 2020-23  n= 33 r=-0.03
+  DTS       all           n= 49 r=+0.66
+  DTS       excl 2020-23  n= 33 r=-0.04
+  NERsmall  all           n= 17 r=-0.06
+  NERsmall  excl 2020-23  n= 11 r=-0.09
+
+===== Against simple forecast: naive_lastq =====
+--- All tested
+  version            n  wins ties   miss simple exact s.exact     p
+  guide_mid         49    17   10   1.17   1.02    13      12  0.83
+  guide_implied     49    15    4   1.23   1.02     5      12  0.99
+  BLS_gap           48    24    0   0.51   1.02    14      12  0.56
+  NER_gap           48    24    0   0.50   1.04    14      11  0.56
+  DTS_gap           49     9    0   3.10   1.02     6      12  1.00
+  BLS_level         43    21    0   0.69   1.11    10      12  0.62
+  BLS_change        43    20    0   0.57   1.11    14      12  0.73
+  NER_level         43    20    0   0.73   1.13     9      11  0.73
+  NER_change        43    20    0   0.85   1.13    12      11  0.73
+  DTS_level         42    11    0   2.15   1.15     4      11  1.00
+  DTS_change        42    19    0   1.40   1.15    10      11  0.78
+  NERsmall_gap      17     6    0   0.65   0.53     8       8  0.93
+  NERsmall_level    17     2    0   1.10   0.53     4       8  1.00
+  NERsmall_change   17     6    0   0.93   0.53     6       8  0.93
+--- Without 2020-2023
+  version            n  wins ties   miss simple exact s.exact     p
+  guide_mid         33    12    9   0.35   0.31     9       9  0.58
+  guide_implied     33    12    4   0.49   0.31     4       9  0.87
+  BLS_gap           32    13    0   0.29   0.28     8       9  0.89
+  NER_gap           33    14    0   0.34   0.31     9       9  0.85
+  DTS_gap           33     6    0   2.11   0.31     6       9  1.00
+  BLS_level         27    12    0   0.34   0.29     6       9  0.78
+  BLS_change        27     9    0   0.32   0.29     7       9  0.97
+  NER_level         28    11    0   0.40   0.32     7       9  0.91
+  NER_change        28    10    0   0.43   0.32     7       9  0.96
+  DTS_level         26    10    0   0.64   0.33     4       8  0.92
+  DTS_change        26    12    0   0.48   0.33     7       8  0.72
+  NERsmall_gap      11     3    0   0.58   0.36     5       7  0.97
+  NERsmall_level    11     1    0   0.78   0.36     4       7  1.00
+  NERsmall_change   11     3    0   0.84   0.36     4       7  0.97
+--- FY2015 to Mar 2020 (one decimal)
+  version            n  wins ties   miss simple exact s.exact     p
+  guide_mid         23    10    5   0.27   0.28     4       2  0.41
+  guide_implied     23    10    2   0.35   0.28     1       2  0.67
+  BLS_gap           23    12    0   0.26   0.28     1       2  0.50
+  NER_gap           23    12    0   0.25   0.28     2       2  0.50
+  DTS_gap           23     2    0   2.40   0.28     2       2  1.00
+  BLS_level         18     9    0   0.29   0.29     0       2  0.59
+  BLS_change        18     8    0   0.30   0.29     0       2  0.76
+  NER_level         18     9    0   0.25   0.29     2       2  0.59
+  NER_change        18     9    0   0.30   0.29     1       2  0.59
+  DTS_level         16     8    0   0.34   0.31     2       1  0.60
+  DTS_change        16     9    0   0.31   0.31     2       1  0.40
+--- Jun 2020 to Dec 2023
+  version            n  wins ties   miss simple exact s.exact     p
+  guide_mid         15     5    1   3.00   2.63     4       3  0.91
+  guide_implied     15     3    0   2.88   2.63     1       3  1.00
+  BLS_gap           15    10    0   0.99   2.63     6       3  0.15
+  NER_gap           14    10    0   0.91   2.82     5       2  0.09
+  DTS_gap           15     3    0   5.20   2.63     0       3  1.00
+  BLS_level         15     9    0   1.33   2.63     4       3  0.30
+  BLS_change        15    10    0   1.05   2.63     7       3  0.15
+  NER_level         14     9    0   1.39   2.82     2       2  0.21
+  NER_change        14     9    0   1.74   2.82     5       2  0.21
+  DTS_level         15     1    0   4.86   2.63     0       3  1.00
+  DTS_change        15     6    0   3.08   2.63     3       3  0.85
+  NERsmall_gap       6     3    0   0.79   0.83     3       1  0.66
+  NERsmall_level     6     1    0   1.68   0.83     0       1  0.98
+  NERsmall_change    6     3    0   1.10   0.83     2       1  0.66
+--- 2024 on (11 quarters)
+  version            n  wins ties   miss simple exact s.exact     p
+  guide_mid         11     2    4   0.55   0.36     5       7  0.94
+  guide_implied     11     2    2   0.80   0.36     3       7  0.98
+  BLS_gap           10     2    0   0.36   0.30     7       7  0.99
+  NER_gap           11     2    0   0.51   0.36     7       7  0.99
+  DTS_gap           11     4    0   1.70   0.36     4       7  0.89
+  BLS_level         10     3    0   0.44   0.30     6       7  0.95
+  BLS_change        10     2    0   0.35   0.30     7       7  0.99
+  NER_level         11     2    0   0.66   0.36     5       7  0.99
+  NER_change        11     2    0   0.63   0.36     6       7  0.99
+  DTS_level         11     2    0   1.09   0.36     2       7  0.99
+  DTS_change        11     4    0   0.71   0.36     5       7  0.89
+  NERsmall_gap      11     3    0   0.58   0.36     5       7  0.97
+  NERsmall_level    11     1    0   0.78   0.36     4       7  1.00
+  NERsmall_change   11     3    0   0.84   0.36     4       7  0.97
+--- Last 10 quarters
+  version            n  wins ties   miss simple exact s.exact     p
+  guide_mid         10     2    4   0.55   0.40     4       6  0.89
+  guide_implied     10     2    2   0.78   0.40     3       6  0.96
+  BLS_gap            9     2    0   0.39   0.33     6       6  0.98
+  NER_gap           10     2    0   0.54   0.40     6       6  0.99
+  DTS_gap           10     4    0   1.07   0.40     4       6  0.83
+  BLS_level          9     3    0   0.45   0.33     5       6  0.91
+  BLS_change         9     2    0   0.38   0.33     6       6  0.98
+  NER_level         10     2    0   0.66   0.40     5       6  0.99
+  NER_change        10     2    0   0.66   0.40     5       6  0.99
+  DTS_level         10     2    0   1.17   0.40     1       6  0.99
+  DTS_change        10     4    0   0.52   0.40     5       6  0.83
+  NERsmall_gap      10     3    0   0.63   0.40     4       6  0.95
+  NERsmall_level    10     1    0   0.81   0.40     3       6  1.00
+  NERsmall_change   10     3    0   0.89   0.40     3       6  0.95
+
+===== Against simple forecast: naive_yago =====
+--- All tested
+  version            n  wins ties   miss simple exact s.exact     p
+  guide_mid         49    30    6   1.17   2.78    13       8  0.01
+  guide_implied     49    28    6   1.23   2.78     5       8  0.03
+  BLS_gap           48    34    0   0.51   2.80    14       8  0.00
+  NER_gap           48    34    0   0.50   2.82    14       8  0.00
+  DTS_gap           49    16    0   3.10   2.78     6       8  1.00
+  BLS_level         43    30    0   0.69   3.08    10       7  0.01
+  BLS_change        43    31    0   0.57   3.08    14       7  0.00
+  NER_level         43    28    0   0.73   3.10     9       7  0.03
+  NER_change        43    30    0   0.85   3.10    12       7  0.01
+  DTS_level         42    21    0   2.15   3.18     4       7  0.56
+  DTS_change        42    29    0   1.40   3.18    10       7  0.01
+  NERsmall_gap      17    13    0   0.65   1.53     8       4  0.02
+  NERsmall_level    17     9    0   1.10   1.53     4       4  0.50
+  NERsmall_change   17    12    0   0.93   1.53     6       4  0.07
+--- Without 2020-2023
+  version            n  wins ties   miss simple exact s.exact     p
+  guide_mid         33    16    6   0.35   0.52     9       8  0.22
+  guide_implied     33    15    5   0.49   0.52     4       8  0.43
+  BLS_gap           32    18    0   0.29   0.47     8       8  0.30
+  NER_gap           33    19    0   0.34   0.52     9       8  0.24
+  DTS_gap           33     7    0   2.11   0.52     6       8  1.00
+  BLS_level         27    15    0   0.34   0.50     6       7  0.35
+  BLS_change        27    15    0   0.32   0.50     7       7  0.35
+  NER_level         28    14    0   0.40   0.55     7       7  0.57
+  NER_change        28    15    0   0.43   0.55     7       7  0.43
+  DTS_level         26    11    0   0.64   0.55     4       7  0.84
+  DTS_change        26    14    0   0.48   0.55     7       7  0.42
+  NERsmall_gap      11     7    0   0.58   0.91     5       4  0.27
+  NERsmall_level    11     6    0   0.78   0.91     4       4  0.50
+  NERsmall_change   11     6    0   0.84   0.91     4       4  0.50
+--- FY2015 to Mar 2020 (one decimal)
+  version            n  wins ties   miss simple exact s.exact     p
+  guide_mid         23    10    5   0.27   0.36     4       4  0.41
+  guide_implied     23    10    4   0.35   0.36     1       4  0.50
+  BLS_gap           23    13    0   0.26   0.36     1       4  0.34
+  NER_gap           23    14    0   0.25   0.36     2       4  0.20
+  DTS_gap           23     3    0   2.40   0.36     2       4  1.00
+  BLS_level         18    10    0   0.29   0.37     0       3  0.41
+  BLS_change        18    10    0   0.30   0.37     0       3  0.41
+  NER_level         18     9    0   0.25   0.37     2       3  0.59
+  NER_change        18    10    0   0.30   0.37     1       3  0.41
+  DTS_level         16     8    0   0.34   0.34     2       3  0.60
+  DTS_change        16     9    0   0.31   0.34     2       3  0.40
+--- Jun 2020 to Dec 2023
+  version            n  wins ties   miss simple exact s.exact     p
+  guide_mid         15    13    0   3.00   7.86     4       0  0.00
+  guide_implied     15    12    1   2.88   7.86     1       0  0.01
+  BLS_gap           15    15    0   0.99   7.86     6       0  0.00
+  NER_gap           14    14    0   0.91   8.35     5       0  0.00
+  DTS_gap           15     9    0   5.20   7.86     0       0  0.30
+  BLS_level         15    14    0   1.33   7.86     4       0  0.00
+  BLS_change        15    15    0   1.05   7.86     7       0  0.00
+  NER_level         14    13    0   1.39   8.35     2       0  0.00
+  NER_change        14    14    0   1.74   8.35     5       0  0.00
+  DTS_level         15     9    0   4.86   7.86     0       0  0.30
+  DTS_change        15    14    0   3.08   7.86     3       0  0.00
+  NERsmall_gap       6     6    0   0.79   2.67     3       0  0.02
+  NERsmall_level     6     3    0   1.68   2.67     0       0  0.66
+  NERsmall_change    6     6    0   1.10   2.67     2       0  0.02
+--- 2024 on (11 quarters)
+  version            n  wins ties   miss simple exact s.exact     p
+  guide_mid         11     7    1   0.55   0.91     5       4  0.17
+  guide_implied     11     6    1   0.80   0.91     3       4  0.38
+  BLS_gap           10     6    0   0.36   0.80     7       4  0.38
+  NER_gap           11     6    0   0.51   0.91     7       4  0.50
+  DTS_gap           11     4    0   1.70   0.91     4       4  0.89
+  BLS_level         10     6    0   0.44   0.80     6       4  0.38
+  BLS_change        10     6    0   0.35   0.80     7       4  0.38
+  NER_level         11     6    0   0.66   0.91     5       4  0.50
+  NER_change        11     6    0   0.63   0.91     6       4  0.50
+  DTS_level         11     4    0   1.09   0.91     2       4  0.89
+  DTS_change        11     6    0   0.71   0.91     5       4  0.50
+  NERsmall_gap      11     7    0   0.58   0.91     5       4  0.27
+  NERsmall_level    11     6    0   0.78   0.91     4       4  0.50
+  NERsmall_change   11     6    0   0.84   0.91     4       4  0.50
+--- Last 10 quarters
+  version            n  wins ties   miss simple exact s.exact     p
+  guide_mid         10     6    1   0.55   0.80     4       4  0.25
+  guide_implied     10     5    1   0.78   0.80     3       4  0.50
+  BLS_gap            9     5    0   0.39   0.67     6       4  0.50
+  NER_gap           10     5    0   0.54   0.80     6       4  0.62
+  DTS_gap           10     4    0   1.07   0.80     4       4  0.83
+  BLS_level          9     5    0   0.45   0.67     5       4  0.50
+  BLS_change         9     5    0   0.38   0.67     6       4  0.50
+  NER_level         10     5    0   0.66   0.80     5       4  0.62
+  NER_change        10     5    0   0.66   0.80     5       4  0.62
+  DTS_level         10     3    0   1.17   0.80     1       4  0.95
+  DTS_change        10     6    0   0.52   0.80     5       4  0.38
+  NERsmall_gap      10     6    0   0.63   0.80     4       4  0.38
+  NERsmall_level    10     5    0   0.81   0.80     3       4  0.62
+  NERsmall_change   10     5    0   0.89   0.80     3       4  0.62
+
+===== Signals against ADP's own guidance midpoint (guide_mid as the base) =====
+--- All tested
+  guide_implied    n= 49 wins=  6 ties= 20 miss 1.23 vs guidance 1.17; exact 5 vs 13
+  BLS_gap          n= 48 wins= 29 ties=  0 miss 0.51 vs guidance 1.18; exact 14 vs 13
+  NER_gap          n= 48 wins= 27 ties=  0 miss 0.50 vs guidance 1.18; exact 14 vs 12
+  DTS_gap          n= 49 wins= 11 ties=  0 miss 3.10 vs guidance 1.17; exact 6 vs 13
+  BLS_level        n= 43 wins= 27 ties=  0 miss 0.69 vs guidance 1.27; exact 10 vs 13
+  BLS_change       n= 43 wins= 24 ties=  0 miss 0.57 vs guidance 1.27; exact 14 vs 13
+  NER_level        n= 43 wins= 23 ties=  0 miss 0.73 vs guidance 1.27; exact 9 vs 12
+  NER_change       n= 43 wins= 21 ties=  0 miss 0.85 vs guidance 1.27; exact 12 vs 12
+  DTS_level        n= 42 wins= 12 ties=  0 miss 2.15 vs guidance 1.32; exact 4 vs 11
+  DTS_change       n= 42 wins= 16 ties=  0 miss 1.40 vs guidance 1.32; exact 10 vs 11
+  NERsmall_gap     n= 17 wins=  8 ties=  0 miss 0.65 vs guidance 0.85; exact 8 vs 8
+  NERsmall_level   n= 17 wins=  6 ties=  0 miss 1.10 vs guidance 0.85; exact 4 vs 8
+  NERsmall_change  n= 17 wins=  7 ties=  0 miss 0.93 vs guidance 0.85; exact 6 vs 8
+--- Without 2020-2023
+  guide_implied    n= 33 wins=  4 ties= 16 miss 0.49 vs guidance 0.35; exact 4 vs 9
+  BLS_gap          n= 32 wins= 14 ties=  0 miss 0.29 vs guidance 0.35; exact 8 vs 9
+  NER_gap          n= 33 wins= 13 ties=  0 miss 0.34 vs guidance 0.35; exact 9 vs 9
+  DTS_gap          n= 33 wins=  6 ties=  0 miss 2.11 vs guidance 0.35; exact 6 vs 9
+  BLS_level        n= 27 wins= 13 ties=  0 miss 0.34 vs guidance 0.34; exact 6 vs 9
+  BLS_change       n= 27 wins= 10 ties=  0 miss 0.32 vs guidance 0.34; exact 7 vs 9
+  NER_level        n= 28 wins= 10 ties=  0 miss 0.40 vs guidance 0.34; exact 7 vs 9
+  NER_change       n= 28 wins=  9 ties=  0 miss 0.43 vs guidance 0.34; exact 7 vs 9
+  DTS_level        n= 26 wins= 10 ties=  0 miss 0.64 vs guidance 0.37; exact 4 vs 7
+  DTS_change       n= 26 wins=  8 ties=  0 miss 0.48 vs guidance 0.37; exact 7 vs 7
+  NERsmall_gap     n= 11 wins=  4 ties=  0 miss 0.58 vs guidance 0.55; exact 5 vs 5
+  NERsmall_level   n= 11 wins=  4 ties=  0 miss 0.78 vs guidance 0.55; exact 4 vs 5
+  NERsmall_change  n= 11 wins=  4 ties=  0 miss 0.84 vs guidance 0.55; exact 4 vs 5
+--- FY2015 to Mar 2020 (one decimal)
+  guide_implied    n= 23 wins=  3 ties= 10 miss 0.35 vs guidance 0.27; exact 1 vs 4
+  BLS_gap          n= 23 wins= 10 ties=  0 miss 0.26 vs guidance 0.27; exact 1 vs 4
+  NER_gap          n= 23 wins=  9 ties=  0 miss 0.25 vs guidance 0.27; exact 2 vs 4
+  DTS_gap          n= 23 wins=  2 ties=  0 miss 2.40 vs guidance 0.27; exact 2 vs 4
+  BLS_level        n= 18 wins=  9 ties=  0 miss 0.29 vs guidance 0.23; exact 0 vs 4
+  BLS_change       n= 18 wins=  6 ties=  0 miss 0.30 vs guidance 0.23; exact 0 vs 4
+  NER_level        n= 18 wins=  7 ties=  0 miss 0.25 vs guidance 0.23; exact 2 vs 4
+  NER_change       n= 18 wins=  6 ties=  0 miss 0.30 vs guidance 0.23; exact 1 vs 4
+  DTS_level        n= 16 wins=  6 ties=  0 miss 0.34 vs guidance 0.26; exact 2 vs 2
+  DTS_change       n= 16 wins=  5 ties=  0 miss 0.31 vs guidance 0.26; exact 2 vs 2
+--- Jun 2020 to Dec 2023
+  guide_implied    n= 15 wins=  2 ties=  4 miss 2.88 vs guidance 3.00; exact 1 vs 4
+  BLS_gap          n= 15 wins= 14 ties=  0 miss 0.99 vs guidance 3.00; exact 6 vs 4
+  NER_gap          n= 14 wins= 13 ties=  0 miss 0.91 vs guidance 3.18; exact 5 vs 3
+  DTS_gap          n= 15 wins=  5 ties=  0 miss 5.20 vs guidance 3.00; exact 0 vs 4
+  BLS_level        n= 15 wins= 13 ties=  0 miss 1.33 vs guidance 3.00; exact 4 vs 4
+  BLS_change       n= 15 wins= 13 ties=  0 miss 1.05 vs guidance 3.00; exact 7 vs 4
+  NER_level        n= 14 wins= 12 ties=  0 miss 1.39 vs guidance 3.18; exact 2 vs 3
+  NER_change       n= 14 wins= 11 ties=  0 miss 1.74 vs guidance 3.18; exact 5 vs 3
+  DTS_level        n= 15 wins=  2 ties=  0 miss 4.86 vs guidance 3.00; exact 0 vs 4
+  DTS_change       n= 15 wins=  7 ties=  0 miss 3.08 vs guidance 3.00; exact 3 vs 4
+  NERsmall_gap     n=  6 wins=  4 ties=  0 miss 0.79 vs guidance 1.42; exact 3 vs 3
+  NERsmall_level   n=  6 wins=  2 ties=  0 miss 1.68 vs guidance 1.42; exact 0 vs 3
+  NERsmall_change  n=  6 wins=  3 ties=  0 miss 1.10 vs guidance 1.42; exact 2 vs 3
+--- 2024 on (11 quarters)
+  guide_implied    n= 11 wins=  1 ties=  6 miss 0.80 vs guidance 0.55; exact 3 vs 5
+  BLS_gap          n= 10 wins=  5 ties=  0 miss 0.36 vs guidance 0.55; exact 7 vs 5
+  NER_gap          n= 11 wins=  5 ties=  0 miss 0.51 vs guidance 0.55; exact 7 vs 5
+  DTS_gap          n= 11 wins=  4 ties=  0 miss 1.70 vs guidance 0.55; exact 4 vs 5
+  BLS_level        n= 10 wins=  5 ties=  0 miss 0.44 vs guidance 0.55; exact 6 vs 5
+  BLS_change       n= 10 wins=  5 ties=  0 miss 0.35 vs guidance 0.55; exact 7 vs 5
+  NER_level        n= 11 wins=  4 ties=  0 miss 0.66 vs guidance 0.55; exact 5 vs 5
+  NER_change       n= 11 wins=  4 ties=  0 miss 0.63 vs guidance 0.55; exact 6 vs 5
+  DTS_level        n= 11 wins=  4 ties=  0 miss 1.09 vs guidance 0.55; exact 2 vs 5
+  DTS_change       n= 11 wins=  4 ties=  0 miss 0.71 vs guidance 0.55; exact 5 vs 5
+  NERsmall_gap     n= 11 wins=  4 ties=  0 miss 0.58 vs guidance 0.55; exact 5 vs 5
+  NERsmall_level   n= 11 wins=  4 ties=  0 miss 0.78 vs guidance 0.55; exact 4 vs 5
+  NERsmall_change  n= 11 wins=  4 ties=  0 miss 0.84 vs guidance 0.55; exact 4 vs 5
+--- Last 10 quarters
+  guide_implied    n= 10 wins=  1 ties=  6 miss 0.78 vs guidance 0.55; exact 3 vs 4
+  BLS_gap          n=  9 wins=  4 ties=  0 miss 0.39 vs guidance 0.56; exact 6 vs 4
+  NER_gap          n= 10 wins=  4 ties=  0 miss 0.54 vs guidance 0.55; exact 6 vs 4
+  DTS_gap          n= 10 wins=  4 ties=  0 miss 1.07 vs guidance 0.55; exact 4 vs 4
+  BLS_level        n=  9 wins=  4 ties=  0 miss 0.45 vs guidance 0.56; exact 5 vs 4
+  BLS_change       n=  9 wins=  4 ties=  0 miss 0.38 vs guidance 0.56; exact 6 vs 4
+  NER_level        n= 10 wins=  4 ties=  0 miss 0.66 vs guidance 0.55; exact 5 vs 4
+  NER_change       n= 10 wins=  3 ties=  0 miss 0.66 vs guidance 0.55; exact 5 vs 4
+  DTS_level        n= 10 wins=  3 ties=  0 miss 1.17 vs guidance 0.55; exact 1 vs 4
+  DTS_change       n= 10 wins=  4 ties=  0 miss 0.52 vs guidance 0.55; exact 5 vs 4
+  NERsmall_gap     n= 10 wins=  3 ties=  0 miss 0.63 vs guidance 0.55; exact 4 vs 4
+  NERsmall_level   n= 10 wins=  3 ties=  0 miss 0.81 vs guidance 0.55; exact 3 vs 4
+  NERsmall_change  n= 10 wins=  3 ties=  0 miss 0.89 vs guidance 0.55; exact 3 vs 4
+
+DTS withheld tax categories counted: {'Withheld Income and Employment Taxes': 2542, 'Taxes - Withheld Individual/FICA': 945}
+DTS quarterly YoY growth: sd of quarter-to-quarter change 5.89 points (BLS 3.13); range -11.0 to 29.7
+  2014-19 only: DTS sd of change 3.04, BLS 0.08
+
+Quarter-by-quarter, last 12 tested quarters (forecasts as made before each release)
+  quarter     rel        ppc  naive_lastq  naive_yago   guide_mid     BLS_gap  BLS_change     NER_gap  NER_change  DTS_change   BLSg   NERg
+  2023-12-31 2024-01-31   2.0         2.00        5.00        1.50        1.61        1.66        1.73        1.51        0.47   1.59   2.04
+  2024-03-31 2024-05-01   2.0         2.00        4.00        1.50        1.92        1.93        1.83        1.68        4.65   1.64   1.88
+  2024-06-30 2024-07-31   2.0         2.00        3.00        2.00        1.92        1.93        1.81        1.64        2.91   1.55   1.71
+  2024-09-30 2024-10-30   2.0         2.00        2.00        1.50        1.89        1.90        1.61        1.25        2.87   1.43   1.33
+  2024-12-31 2025-01-29   1.0         2.00        2.00        1.50        1.93        1.94        2.07        2.13        1.74   1.33    1.4
+  2025-03-31 2025-04-30   1.0         1.00        2.00        1.50        1.07        1.06        1.12        1.20        0.41   1.16   1.37
+  2025-06-30 2025-07-30   1.0         1.00        2.00        1.00        0.95        0.96        0.88        0.79        0.72   1.08   1.24
+  2025-09-30 2025-10-29   0.0         1.00        2.00        0.50                                0.78        0.63        0.46   None   1.02
+  2025-12-31 2026-01-28   1.0         0.00        1.00        0.00       -0.22       -0.19       -0.44       -0.74        0.18   0.71   0.58
+  2026-03-31 2026-04-29   1.0         1.00        1.00        0.00        1.02        1.01        0.89        0.82        1.03   0.36   0.26
+  2026-06-30 2026-07-29   1.0         1.00        1.00        1.00        1.12        1.10        1.27        1.44        0.96   0.47   0.53
+  2026-09-30 2026-10-28   2.0         1.00        0.00        0.50        1.07        1.06        1.05        1.09        1.59   0.51   0.58
+
+Lead: days after quarter end when the quarter's last month first appeared (ALFRED daily vintages)
+  NER     n=49: complete 1-8 days after quarter end (median 3); ADP reports 20-29 days later (median 27)
+  USPRIV  n=49: complete 1-10 days after quarter end (median 5); ADP reports 19-28 days later (median 26)
+  Guidance used for quarter t is given 55-67 days before quarter t ends (median 62), in the release for the previous quarter
+  Quarters with no BLS signal before ADP's release: ['2025-09-30']; no NER signal: ['2022-06-30']
+  ADP releases 25-35 days after quarter end (median 29)

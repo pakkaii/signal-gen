@@ -43,7 +43,7 @@ The project owner works alone, is new to these industries, and wants plain langu
 Start the verdict with one of these exact phrases:
 
 - **worth building:** at least 12 tested periods, the signal forecast won in at least 70% of them, and it had a smaller average miss, with or without 2020 to 2023.
-- **build with caution:** it beat the simple forecast on average but not reliably, or only with 2020 to 2023 included.
+- **build with caution:** it beat the simple forecast on average with or without 2020 to 2023, but not reliably. (If it beats it only with 2020 to 2023 included and loses without them, the verdict is skip.)
 - **skip:** no better than the simple forecast.
 - **no lead:** the company publishes the figure, or something that gives it away, before the signal is complete.
 - **not testable:** the free data or the reported history is not there.
