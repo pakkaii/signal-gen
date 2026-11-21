@@ -190,3 +190,12 @@ TEST_RESULT.update({
 from test_results_round2 import apply_round2  # noqa: E402
 
 apply_round2(TEST_RESULT, NEW_ROWS, _store_row, ST)
+
+# Deep test, Korean exporters (studies/f_korea_exporters), 22 Nov 2026
+TEST_RESULT.update({
+    "SK hynix": _ct("f_korea_exporters") + "worth building. Korea's chip export value in won times SK hynix's ratio to it last quarter beat 'same growth as last quarter' in 30 of 38 quarters (miss 9.4 against 28.3 points of growth), 19 of 23 without 2020 to 2023 and 7 of the last 8; it called the direction 87% of the time. With only two of the three months public, about 30 days ahead, it still won 7 of the last 8. Caveats: figures are the latest revision, not first prints, and publication dates are taken from calendars. Adding Micron's earlier results helped on the last eight quarters (6.8 against 11.4) but was not better before them.",
+    "Samyang Foods": _ct("f_korea_exporters") + "not testable by script yet. Only 12 quarters of overseas sales could be read (slide decks from 2024), leaving 6 testable quarters, where national noodle exports were a coin toss (3 of 6). Town-level noodle exports and filings back to 2016 need two free registered keys (data.go.kr and OpenDART) or monthly downloads by hand.",
+    "APR Corp": _ct("f_korea_exporters") + "not testable by script yet. APR listed in 2024 and its filings need a registered OpenDART key; no figures were collected.",
+    "Hyundai Motor": _ct("f_korea_exporters") + "not testable by script. The idea uses the 10-day and 20-day export counts, which the customs site does not give to scripts and which have no downloadable history; the full-month product data arrives about two weeks after Hyundai's own monthly sales notice.",
+})
+

@@ -1,0 +1,191 @@
+Panel rows with inputs: 86; tested quarters 2017-03-31 to 2026-09-30 (39); holdout 2024-12-31 to 2026-09-30
+Rows per company (tested, before holdout / holdout): {'skhynix': (30, 8), 'samsung_mem': (19, 8), 'samyang': (1, 7)}
+Stage 1 simple forecasts before the holdout (average miss, points): {'same growth as last quarter': 23.4, 'same as a year ago': 45.7} -> same growth as last quarter
+  outside 2020-23: {'last quarter': 29.9, 'year ago': 71.6}
+
+=== Does customs see the company? (ratio = revenue / customs export value of the product, in won) ===
+    company        quarters  n  ratio_median  ratio_first  ratio_last  ratio_move_per_quarter_pct  corr_yoy_growth  corr_qoq_change  corr_change_in_yoy
+samsung_mem             all 31         0.534        0.527       0.794                         6.0             0.98             0.83                0.87
+samsung_mem outside 2020-23 15         0.527        0.527       0.794                         7.5             0.96             0.87                0.82
+    samyang             all 12         0.766        0.661       0.926                         7.2             0.83             0.43                0.88
+    samyang outside 2020-23 11         0.788        0.726       0.926                         6.4             0.70             0.43                0.87
+    skhynix             all 58         0.316        0.211       0.590                         5.7             0.95             0.84                0.87
+    skhynix outside 2020-23 42         0.313        0.211       0.590                         5.2             0.97             0.88                0.92
+
+Inputs against dratio before the holdout (correlation, all / outside 2020-23):
+  lag1        n= 50   0.06 /  0.09
+  lag4        n= 48  -0.06 /  0.05
+  dfx         n= 50  -0.10 /  0.00
+  dchina      n= 50   0.28 / -0.08
+  dus         n= 50  -0.05 /  0.45
+  dprice      n= 50   0.53 /  0.45
+  duv         n= 50   0.49 /  0.46
+  lagmix      n= 50  -0.33 / -0.29
+  dmem        n= 49   0.61 /  0.14
+  dwiki       n= 50  -0.01 / -0.41
+  micron_gap  n= 48   0.34 /  0.17
+  peer_dr     n= 12   0.88 /  0.74
+
+=== All companies: wins against the simple forecast / rows, average miss, direction ===
+                                                before holdout outside 2020-23 before holdout (refit)            holdout
+simple: same growth as last quarter           0/48 23.35 d0.00                       0/18 29.88 d0.00   0/22 47.84 d0.00
+simple (other)                               11/48 45.71 d0.54                       2/18 71.56 d0.56  4/22 118.18 d0.50
+solo: customs x last ratio (no-fit)           36/48 9.29 d0.81                       15/18 7.92 d0.89  18/22 17.27 d0.91
+timing: months shifted one earlier (no-fit)  38/48 11.86 d0.83                      16/18 11.84 d0.94  18/22 27.43 d0.86
+S2 own history                               35/48 10.42 d0.81                       15/18 7.73 d0.94  16/22 16.74 d0.86
+S2 exchange rate                             36/48 10.06 d0.79                       16/18 8.33 d0.94  17/22 17.35 d0.86
+S2 destination split                         33/48 10.93 d0.75                       15/18 9.21 d0.89  17/22 18.50 d0.91
+S2 price (export price index, unit value)     37/48 9.08 d0.83                       15/18 8.58 d0.89  14/22 19.64 d0.77
+S2 timing (one-month lag)                     37/48 9.45 d0.81                       16/18 7.39 d0.94  15/22 15.97 d0.91
+S2 memory split                               39/48 8.26 d0.88                       15/18 8.11 d0.94  17/22 16.07 d0.86
+S2 Wikipedia views                           35/48 10.23 d0.79                       14/18 8.89 d0.89  17/22 17.56 d0.86
+S2 peers (Micron, other chip maker)           36/48 8.90 d0.81                       15/18 8.18 d0.94  16/22 16.00 d0.82
+S3 ridge                                      38/48 7.78 d0.85                       15/18 7.31 d0.94  18/22 13.97 d0.91
+S3 lasso                                      35/48 8.45 d0.79                       15/18 7.12 d0.94  17/22 14.95 d0.86
+S3 tree                                      32/48 10.85 d0.73                       15/18 7.73 d0.89  18/22 18.69 d0.91
+S3 forest                                     36/48 8.79 d0.83                       15/18 7.28 d0.94  19/22 15.59 d0.95
+S3 boost                                      40/48 8.22 d0.88                       15/18 7.79 d0.89  19/22 14.30 d0.95
+S3 ridge with peers                           40/48 7.43 d0.90                       15/18 6.99 d0.94  17/22 13.71 d0.86
+
+=== Against the solo signal: wins / rows, average miss (solo's miss in summary.csv) ===
+                                                before holdout outside 2020-23 before holdout (refit)            holdout
+solo: customs x last ratio (no-fit)            0/50 9.25 d0.00                        0/19 8.05 d0.00   0/23 17.05 d0.00
+timing: months shifted one earlier (no-fit)  20/50 11.54 d0.50                       6/19 11.57 d0.42   8/23 26.47 d0.35
+S2 own history                               15/50 10.36 d0.32                        8/19 7.76 d0.42  14/23 16.55 d0.61
+S2 exchange rate                              21/50 9.97 d0.42                       10/19 8.24 d0.53  14/23 16.78 d0.61
+S2 destination split                         19/50 10.96 d0.42                       11/19 9.02 d0.63   7/23 17.74 d0.35
+S2 price (export price index, unit value)     26/50 9.11 d0.64                       10/19 8.59 d0.58  12/23 18.88 d0.65
+S2 timing (one-month lag)                     22/50 9.48 d0.48                       10/19 7.47 d0.53  11/23 15.43 d0.61
+S2 memory split                               29/50 8.21 d0.68                        8/19 8.23 d0.47   6/23 15.91 d0.26
+S2 Wikipedia views                           14/50 10.23 d0.30                        5/19 8.47 d0.26  15/23 16.83 d0.65
+S2 peers (Micron, other chip maker)           21/50 8.79 d0.54                        6/19 8.30 d0.42  10/23 15.84 d0.48
+S3 ridge                                      27/50 7.86 d0.60                        9/19 7.16 d0.47  12/23 13.82 d0.65
+S3 lasso                                      24/50 8.53 d0.52                        9/19 6.85 d0.47  13/23 14.74 d0.70
+S3 tree                                      27/50 10.80 d0.64                        9/19 7.73 d0.47  14/23 18.33 d0.65
+S3 forest                                     27/50 8.77 d0.64                        9/19 7.22 d0.47  14/23 15.31 d0.65
+S3 boost                                      29/50 8.21 d0.68                        8/19 7.79 d0.42  12/23 14.12 d0.65
+S3 ridge with peers                           28/50 7.47 d0.62                        9/19 6.76 d0.47  12/23 13.59 d0.61
+
+--- SK hynix ---
+                                                before holdout outside 2020-23 before holdout (refit)           holdout
+simple: same growth as last quarter           0/30 24.10 d0.00                       0/15 26.27 d0.00   0/8 43.87 d0.00
+simple (other)                                6/30 46.61 d0.57                       2/15 62.54 d0.60  0/8 130.00 d0.38
+solo: customs x last ratio (no-fit)           23/30 8.85 d0.83                       12/15 7.61 d0.87   7/8 11.39 d1.00
+timing: months shifted one earlier (no-fit)  25/30 11.34 d0.87                      13/15 10.38 d0.93   8/8 23.59 d1.00
+S2 own history                                23/30 9.53 d0.87                       12/15 7.54 d0.93    7/8 9.57 d1.00
+S2 exchange rate                              24/30 9.24 d0.83                       13/15 7.73 d0.93    7/8 8.85 d1.00
+S2 destination split                         22/30 10.28 d0.80                       12/15 9.03 d0.87   7/8 10.70 d1.00
+S2 price (export price index, unit value)     23/30 9.16 d0.83                       12/15 8.99 d0.87   6/8 20.56 d1.00
+S2 timing (one-month lag)                     25/30 8.63 d0.87                       13/15 7.49 d0.93   6/8 15.29 d1.00
+S2 memory split                               25/30 7.90 d0.90                       12/15 7.93 d0.93    7/8 9.57 d1.00
+S2 Wikipedia views                            23/30 9.08 d0.83                       11/15 8.10 d0.87    7/8 9.30 d1.00
+S2 peers (Micron, other chip maker)           23/30 8.16 d0.83                       12/15 7.76 d0.93    7/8 6.83 d1.00
+S3 ridge                                      24/30 7.88 d0.87                       12/15 7.08 d0.93   7/8 14.80 d1.00
+S3 lasso                                      23/30 8.23 d0.83                       12/15 7.23 d0.93   7/8 14.30 d1.00
+S3 tree                                       21/30 9.84 d0.73                       12/15 7.29 d0.87   7/8 15.89 d1.00
+S3 forest                                     23/30 8.26 d0.83                       12/15 7.36 d0.93   7/8 12.86 d1.00
+S3 boost                                      26/30 7.67 d0.90                       12/15 7.77 d0.87   7/8 13.21 d1.00
+S3 ridge with peers                           25/30 7.56 d0.90                       12/15 7.00 d0.93   7/8 12.64 d1.00
+
+--- Samsung Electronics (memory division) ---
+                                                before holdout outside 2020-23 before holdout (refit)           holdout
+simple: same growth as last quarter           0/18 22.10 d0.00                        0/3 47.94 d0.00   0/8 78.59 d0.00
+simple (other)                                5/18 44.21 d0.50                       0/3 116.64 d0.33  4/8 165.92 d0.62
+solo: customs x last ratio (no-fit)          13/18 10.02 d0.78                         3/3 9.49 d1.00   8/8 27.14 d1.00
+timing: months shifted one earlier (no-fit)  13/18 12.72 d0.78                        3/3 19.13 d1.00   7/8 41.28 d0.88
+S2 own history                               12/18 11.90 d0.72                         3/3 8.67 d1.00   8/8 24.16 d1.00
+S2 exchange rate                             12/18 11.42 d0.72                        3/3 11.34 d1.00   8/8 28.05 d1.00
+S2 destination split                         11/18 12.02 d0.67                        3/3 10.11 d1.00   8/8 26.45 d1.00
+S2 price (export price index, unit value)     14/18 8.96 d0.83                         3/3 6.55 d1.00   6/8 22.54 d0.75
+S2 timing (one-month lag)                    12/18 10.82 d0.72                         3/3 6.89 d1.00   8/8 17.63 d1.00
+S2 memory split                               14/18 8.86 d0.83                         3/3 9.01 d1.00   7/8 25.67 d0.88
+S2 Wikipedia views                           12/18 12.13 d0.72                        3/3 12.87 d1.00   8/8 28.23 d1.00
+S2 peers (Micron, other chip maker)          13/18 10.12 d0.78                        3/3 10.32 d1.00   6/8 28.20 d0.75
+S3 ridge                                      14/18 7.62 d0.83                         3/3 8.48 d1.00   7/8 15.56 d0.88
+S3 lasso                                      12/18 8.82 d0.72                         3/3 6.56 d1.00   6/8 18.17 d0.75
+S3 tree                                      11/18 12.54 d0.72                         3/3 9.94 d1.00   8/8 25.90 d1.00
+S3 forest                                     13/18 9.67 d0.83                         3/3 6.90 d1.00   7/8 21.39 d0.88
+S3 boost                                      14/18 9.12 d0.83                         3/3 7.89 d1.00   7/8 18.67 d0.88
+S3 ridge with peers                           15/18 7.21 d0.89                         3/3 6.98 d1.00   6/8 17.24 d0.75
+
+--- Samyang Foods ---
+                                            before holdout outside 2020-23 before holdout (refit)          holdout
+simple: same growth as last quarter                                                                0/6 12.13 d0.00
+simple (other)                                                                                     0/6 38.76 d0.50
+solo: customs x last ratio (no-fit)                                                                3/6 11.96 d0.67
+timing: months shifted one earlier (no-fit)                                                        3/6 14.07 d0.67
+S2 own history                                                                                     1/6 16.39 d0.50
+S2 exchange rate                                                                                   2/6 14.43 d0.50
+S2 destination split                                                                               2/6 18.29 d0.67
+S2 price (export price index, unit value)                                                          2/6 14.53 d0.50
+S2 timing (one-month lag)                                                                          1/6 14.67 d0.67
+S2 memory split                                                                                    3/6 11.96 d0.67
+S2 Wikipedia views                                                                                 2/6 14.35 d0.50
+S2 peers (Micron, other chip maker)                                                                3/6 11.96 d0.67
+S3 ridge                                                                                           4/6 10.76 d0.83
+S3 lasso                                                                                           4/6 11.52 d0.83
+S3 tree                                                                                            3/6 12.82 d0.67
+S3 forest                                                                                          5/6 11.49 d1.00
+S3 boost                                                                                            5/6 9.93 d1.00
+S3 ridge with peers                                                                                4/6 10.41 d0.83
+
+Before the holdout, solo misses by 9.25 (all) and 8.05 (outside 2020-23). Challengers:
+  timing: months shifted one earlier (no-fit)        11.54   11.57 
+  S2 own history                                     10.36    7.76 
+  S2 exchange rate                                    9.97    8.24 
+  S2 destination split                               10.96    9.02 
+  S2 price (export price index, unit value)           9.11    8.59 
+  S2 timing (one-month lag)                           9.48    7.47 
+  S2 memory split                                     8.21    8.23 
+  S2 Wikipedia views                                 10.23    8.47 
+  S3 ridge                                            7.86    7.16 beats solo by 5% on both
+  S3 lasso                                            8.53    6.85 beats solo by 5% on both
+  S3 tree                                            10.80    7.73 
+  S3 forest                                           8.77    7.22 beats solo by 5% on both
+  S3 boost                                            8.21    7.79 
+
+=== Frozen choices (made on periods before the holdout) ===
+  target: year-on-year growth of quarterly revenue; models fit dratio
+  simple_forecast: same growth as last quarter
+  named_full_lead: S3 ridge
+  named_peer: S2 peers (Micron, other chip maker)
+  margin_rule: fitted challenger must beat solo by 5% on both views
+  first_test: 2017-03-31
+  holdout: 2024-12-31 to 2026-09-30
+  inputs_full: ['lag1', 'lag4', 'dfx', 'dchina', 'dus', 'dprice', 'duv', 'lagmix', 'dmem', 'dwiki']
+  inputs_peer: ['micron_gap', 'peer_dr', 'has_peer']
+  settings: least squares needs 12 earlier quarters, ridge/lasso/trees 16; protocol tree settings
+  holdout shown in this run: True
+===
+
+=== Named forecasters ===
+named     company  tested  wins  miss  miss_simple  median_miss  median_miss_simple  wins_v_solo  miss_solo  direction  big_n  big_wins  ex_n  ex_wins  ex_miss  ex_miss_simple  ex_wins_v_solo  ex_miss_solo  hold_n  hold_wins  hold_miss  hold_miss_simple  hold_direction  hold_big_n  hold_big_wins  hold_wins_v_solo  hold_miss_solo  hold_wins_v_other_simple  hold_miss_other_simple                                 verdict     verdict_v_solo
+ full         ALL      70    56  9.73        31.05         7.25               20.80           39      11.71       0.87     24        24    40       32    11.75           39.76              24         12.98      22         18      13.97             47.84            0.91           8              8                12           17.05                        22                  115.07                          worth building build with caution
+ full     skhynix      38    31  9.34        28.26         7.61               22.53           16       9.39       0.89     13        13    23       19     8.32           32.39              11          8.93       8          7      14.80             43.87            1.00           3              3                 3           11.39                         8                  130.00                          worth building               skip
+ full samsung_mem      26    21 10.06        39.49         4.47               22.76           19      14.95       0.85      9         9    11       10    18.12           70.23               8         22.33       8          7      15.56             78.59            0.88           3              3                 5           27.14                         7                  165.92                          worth building     worth building
+ full     samyang       6     4 10.76        12.13        11.28               13.88            4      11.79       0.83      2         2     6        3    13.26           12.13               5         11.79       6          4      10.76             12.13            0.83           2              2                 4           11.99                         7                   39.90                                    skip               skip
+ peer         ALL      70    52 11.13        31.05         8.34               20.80           31      11.71       0.81     24        23    40       32    14.39           39.76              14         12.98      22         16      16.00             47.84            0.82           8              7                10           17.05                        22                  115.07                          worth building               skip
+ peer     skhynix      38    30  7.88        28.26         7.29               22.53           18       9.39       0.87     13        13    23       19     7.62           32.39              10          8.93       8          7       6.83             43.87            1.00           3              3                 6           11.39                         8                  130.00                          worth building build with caution
+ peer samsung_mem      26    19 15.68        39.49        11.28               22.76           13      14.95       0.77      9         8    11       10    29.88           70.23               4         22.33       8          6      28.20             78.59            0.75           3              3                 4           27.14                         7                  165.92                          worth building               skip
+ peer     samyang       6     3 11.96        12.13        10.65               13.88            0      11.79       0.67      2         1     6        3    11.96           12.13               0         11.79       6          3      11.96             12.13            0.67           2              1                 0           11.99                         7                   39.90 promising but too few quarters to trust               skip
+ solo         ALL      70    54 11.80        31.05         7.74               20.80            0      11.71       0.84     24        24    40       33    13.07           39.76               0         12.98      22         18      17.27             47.84            0.91           8              8                 0           17.05                        22                  115.07                          worth building is the solo signal
+ solo     skhynix      38    30  9.39        28.26         6.92               22.53            0       9.39       0.87     13        13    23       19     8.93           32.39               0          8.93       8          7      11.39             43.87            1.00           3              3                 0           11.39                         8                  130.00                          worth building is the solo signal
+ solo samsung_mem      26    21 15.29        39.49         8.22               22.76            0      14.95       0.85      9         9    11       11    22.33           70.23               0         22.33       8          8      27.14             78.59            1.00           3              3                 0           27.14                         7                  165.92                          worth building is the solo signal
+ solo     samyang       6     3 11.96        12.13        10.65               13.88            0      11.79       0.67      2         1     6        3    11.96           12.13               0         11.79       6          3      11.96             12.13            0.67           2              1                 0           11.99                         7                   39.90 promising but too few quarters to trust is the solo signal
+Companies expected to clear the win-count bars by chance (coin toss each quarter): 0.01 of 2
+
+=== Timeline: named full-lead forecast, average miss by days before release ===
+era          before holdout  holdout  outside 2020-23 before holdout
+days_before                                                         
+60                    13.28    22.31                           14.37
+30                    10.45    15.98                           11.60
+14                     9.41    14.74                            9.70
+3                      7.78    13.97                            6.84
+company        ALL  samsung_mem  skhynix
+days_before                             
+60           13.28        12.70    13.63
+30           10.45        10.09    10.67
+14            9.41         7.74    10.41
+3             7.78         7.62     7.88
+
+Lead (days from the last month's customs detail, assumed public on the 15th, to the release): median by company {'samsung_mem': 14.0, 'samyang': 30.0, 'skhynix': 10.0} min {'samsung_mem': 12, 'samyang': 22, 'skhynix': 7}

@@ -174,6 +174,14 @@ Besides the average miss, report for every forecaster:
 - **A forecaster whose record flips at the holdout** (worst before, best on it) is not counted, and is listed for re-scoring after four more periods.
 - **Save the publication dates of official tables** when they are not recorded by the source.
 
+### Rules added after the Korean exporters test (fourth under version 2)
+
+- **Check at Stage 0 that the reported history can be read by a script,** not only the signal. If filings need a registered key, list the key and stop before collecting signals.
+- **Where a key-free series mirrors a keyed one,** validate it on the overlap and use it; say so.
+- **State the lead twice:** with data a script can get, and with data the owner could download by hand.
+- **For ratio signals, report how the ratio drifts** over the whole period, and test one drift-adjusted version of the solo signal.
+- **An input that fails the "sees the company" check is dropped from every model,** including the pooled ones.
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:
