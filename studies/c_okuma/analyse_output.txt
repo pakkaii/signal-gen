@@ -1,0 +1,198 @@
+=== Preliminary (速報) against final (確報), months with both: 93
+  total   : mean abs diff 0.15%, largest 3.01%
+  domestic: mean abs diff 0.38%, largest 4.37%
+  foreign : mean abs diff 0.20%, largest 4.25%
+  preliminary posted 9 to 17 days after month end (median 11), from 76 stated dates
+  final posted 22 to 37 days after month end (median 28), from 151 stated dates
+
+=== Okuma quarters: 40 2016-12-31 to 2026-09-30 | tested (simple forecast available): 39 2017-03-31 to 2026-09-30
+third-month JMTBA figure used: {'final': 24, 'prelim': 13, 'final as stand-in for prelim': 2}
+
+=== Seasonality: average share of the fiscal year's orders by fiscal quarter (%): {1: 23.1, 2: 25.1, 3: 25.5, 4: 26.3}
+
+=== Simple forecasts against each other (misses in percentage points of growth)
+  All quarters       n=39  last quarter's growth  14.7  same as a year ago  25.6
+  Without 2020-2023  n=23  last quarter's growth  13.1  same as a year ago  21.2
+  2017-2019          n=12  last quarter's growth  13.4  same as a year ago  24.5
+  2020-2023          n=16  last quarter's growth  17.0  same as a year ago  31.9
+  2024 on            n=11  last quarter's growth  12.8  same as a year ago  17.6
+  Last 10 quarters   n=10  last quarter's growth  13.0  same as a year ago  17.0
+
+=== Each signal forecast against each simple forecast
+  (wins = quarters the signal forecast was closer; misses are mean / median absolute misses in pp)
+  F1_market_growth           vs S1_last_growth  All quarters       25 of 39  mean  10.5 vs  14.7  median   7.4 vs  11.6  sign-test p 0.108
+  F1_market_growth           vs S1_last_growth  Without 2020-2023  15 of 23  mean   8.7 vs  13.1  median   7.2 vs  11.0  sign-test p 0.210
+  F1_market_growth           vs S1_last_growth  2017-2019           9 of 12  mean   8.2 vs  13.4  median   7.0 vs  11.6  sign-test p 0.146
+  F1_market_growth           vs S1_last_growth  2020-2023          10 of 16  mean  13.0 vs  17.0  median   7.8 vs  15.2  sign-test p 0.454
+  F1_market_growth           vs S1_last_growth  2024 on             6 of 11  mean   9.3 vs  12.8  median   8.8 vs  10.7  sign-test p 1.000
+  F1_market_growth           vs S1_last_growth  Last 10 quarters    6 of 10  mean   8.6 vs  13.0  median   7.5 vs  10.3  sign-test p 0.754
+  F1_market_growth           vs S2_year_ago     All quarters       30 of 39  mean  10.5 vs  25.6  median   7.4 vs  22.9  sign-test p 0.001
+  F1_market_growth           vs S2_year_ago     Without 2020-2023  18 of 23  mean   8.7 vs  21.2  median   7.2 vs  22.9  sign-test p 0.011
+  F1_market_growth           vs S2_year_ago     2017-2019          10 of 12  mean   8.2 vs  24.5  median   7.0 vs  26.7  sign-test p 0.039
+  F1_market_growth           vs S2_year_ago     2020-2023          12 of 16  mean  13.0 vs  31.9  median   7.8 vs  22.2  sign-test p 0.077
+  F1_market_growth           vs S2_year_ago     2024 on             8 of 11  mean   9.3 vs  17.6  median   8.8 vs  13.0  sign-test p 0.227
+  F1_market_growth           vs S2_year_ago     Last 10 quarters    7 of 10  mean   8.6 vs  17.0  median   7.5 vs  12.6  sign-test p 0.344
+  F2_last_q_share            vs S1_last_growth  All quarters       24 of 39  mean   9.3 vs  14.7  median   8.7 vs  11.6  sign-test p 0.200
+  F2_last_q_share            vs S1_last_growth  Without 2020-2023  13 of 23  mean   8.8 vs  13.1  median   7.9 vs  11.0  sign-test p 0.678
+  F2_last_q_share            vs S1_last_growth  2017-2019           7 of 12  mean   8.2 vs  13.4  median   8.4 vs  11.6  sign-test p 0.774
+  F2_last_q_share            vs S1_last_growth  2020-2023          11 of 16  mean  10.1 vs  17.0  median   8.9 vs  15.2  sign-test p 0.210
+  F2_last_q_share            vs S1_last_growth  2024 on             6 of 11  mean   9.4 vs  12.8  median   7.9 vs  10.7  sign-test p 1.000
+  F2_last_q_share            vs S1_last_growth  Last 10 quarters    5 of 10  mean   9.7 vs  13.0  median   7.9 vs  10.3  sign-test p 1.000
+  F2_last_q_share            vs S2_year_ago     All quarters       31 of 39  mean   9.3 vs  25.6  median   8.7 vs  22.9  sign-test p 0.000
+  F2_last_q_share            vs S2_year_ago     Without 2020-2023  18 of 23  mean   8.8 vs  21.2  median   7.9 vs  22.9  sign-test p 0.011
+  F2_last_q_share            vs S2_year_ago     2017-2019          11 of 12  mean   8.2 vs  24.5  median   8.4 vs  26.7  sign-test p 0.006
+  F2_last_q_share            vs S2_year_ago     2020-2023          13 of 16  mean  10.1 vs  31.9  median   8.9 vs  22.2  sign-test p 0.021
+  F2_last_q_share            vs S2_year_ago     2024 on             7 of 11  mean   9.4 vs  17.6  median   7.9 vs  13.0  sign-test p 0.549
+  F2_last_q_share            vs S2_year_ago     Last 10 quarters    6 of 10  mean   9.7 vs  17.0  median   7.9 vs  12.6  sign-test p 0.754
+  F3_split_growth            vs S1_last_growth  All quarters       24 of 36  mean  10.4 vs  14.8  median   7.3 vs  11.6  sign-test p 0.065
+  F3_split_growth            vs S1_last_growth  Without 2020-2023  14 of 20  mean   8.5 vs  13.0  median   6.7 vs  11.1  sign-test p 0.115
+  F3_split_growth            vs S1_last_growth  2017-2019           8 of  9  mean   7.5 vs  13.1  median   6.3 vs  11.6  sign-test p 0.039
+  F3_split_growth            vs S1_last_growth  2020-2023          10 of 16  mean  12.7 vs  17.0  median   7.7 vs  15.2  sign-test p 0.454
+  F3_split_growth            vs S1_last_growth  2024 on             6 of 11  mean   9.4 vs  12.8  median   8.9 vs  10.7  sign-test p 1.000
+  F3_split_growth            vs S1_last_growth  Last 10 quarters    6 of 10  mean   8.7 vs  13.0  median   7.6 vs  10.3  sign-test p 0.754
+  F3_split_growth            vs S2_year_ago     All quarters       28 of 36  mean  10.4 vs  26.1  median   7.3 vs  21.0  sign-test p 0.001
+  F3_split_growth            vs S2_year_ago     Without 2020-2023  16 of 20  mean   8.5 vs  21.5  median   6.7 vs  19.6  sign-test p 0.012
+  F3_split_growth            vs S2_year_ago     2017-2019           8 of  9  mean   7.5 vs  26.2  median   6.3 vs  28.0  sign-test p 0.039
+  F3_split_growth            vs S2_year_ago     2020-2023          12 of 16  mean  12.7 vs  31.9  median   7.7 vs  22.2  sign-test p 0.077
+  F3_split_growth            vs S2_year_ago     2024 on             8 of 11  mean   9.4 vs  17.6  median   8.9 vs  13.0  sign-test p 0.227
+  F3_split_growth            vs S2_year_ago     Last 10 quarters    7 of 10  mean   8.7 vs  17.0  median   7.6 vs  12.6  sign-test p 0.344
+  F4_split_share             vs S1_last_growth  All quarters       26 of 36  mean   8.5 vs  14.8  median   6.5 vs  11.6  sign-test p 0.011
+  F4_split_share             vs S1_last_growth  Without 2020-2023  18 of 20  mean   6.6 vs  13.0  median   4.7 vs  11.1  sign-test p 0.000
+  F4_split_share             vs S1_last_growth  2017-2019           8 of  9  mean   7.4 vs  13.1  median   8.6 vs  11.6  sign-test p 0.039
+  F4_split_share             vs S1_last_growth  2020-2023           8 of 16  mean  10.8 vs  17.0  median   7.3 vs  15.2  sign-test p 1.000
+  F4_split_share             vs S1_last_growth  2024 on            10 of 11  mean   6.1 vs  12.8  median   3.0 vs  10.7  sign-test p 0.012
+  F4_split_share             vs S1_last_growth  Last 10 quarters    9 of 10  mean   6.6 vs  13.0  median   3.0 vs  10.3  sign-test p 0.021
+  F4_split_share             vs S2_year_ago     All quarters       28 of 36  mean   8.5 vs  26.1  median   6.5 vs  21.0  sign-test p 0.001
+  F4_split_share             vs S2_year_ago     Without 2020-2023  16 of 20  mean   6.6 vs  21.5  median   4.7 vs  19.6  sign-test p 0.012
+  F4_split_share             vs S2_year_ago     2017-2019           7 of  9  mean   7.4 vs  26.2  median   8.6 vs  28.0  sign-test p 0.180
+  F4_split_share             vs S2_year_ago     2020-2023          12 of 16  mean  10.8 vs  31.9  median   7.3 vs  22.2  sign-test p 0.077
+  F4_split_share             vs S2_year_ago     2024 on             9 of 11  mean   6.1 vs  17.6  median   3.0 vs  13.0  sign-test p 0.065
+  F4_split_share             vs S2_year_ago     Last 10 quarters    8 of 10  mean   6.6 vs  17.0  median   3.0 vs  12.6  sign-test p 0.109
+  F5_fitted_line             vs S1_last_growth  All quarters       19 of 32  mean  11.6 vs  15.2  median   7.5 vs  11.4  sign-test p 0.377
+  F5_fitted_line             vs S1_last_growth  Without 2020-2023  10 of 16  mean   9.4 vs  13.3  median   6.2 vs  10.7  sign-test p 0.454
+  F5_fitted_line             vs S1_last_growth  2017-2019           4 of  5  mean  11.8 vs  14.4  median   9.9 vs  11.6  sign-test p 0.375
+  F5_fitted_line             vs S1_last_growth  2020-2023           9 of 16  mean  13.9 vs  17.0  median  11.0 vs  15.2  sign-test p 0.804
+  F5_fitted_line             vs S1_last_growth  2024 on             6 of 11  mean   8.3 vs  12.8  median   4.7 vs  10.7  sign-test p 1.000
+  F5_fitted_line             vs S1_last_growth  Last 10 quarters    6 of 10  mean   7.2 vs  13.0  median   4.3 vs  10.3  sign-test p 0.754
+  F5_fitted_line             vs S2_year_ago     All quarters       23 of 32  mean  11.6 vs  26.1  median   7.5 vs  17.7  sign-test p 0.020
+  F5_fitted_line             vs S2_year_ago     Without 2020-2023  11 of 16  mean   9.4 vs  20.2  median   6.2 vs  15.3  sign-test p 0.210
+  F5_fitted_line             vs S2_year_ago     2017-2019           4 of  5  mean  11.8 vs  26.0  median   9.9 vs  28.0  sign-test p 0.375
+  F5_fitted_line             vs S2_year_ago     2020-2023          12 of 16  mean  13.9 vs  31.9  median  11.0 vs  22.2  sign-test p 0.077
+  F5_fitted_line             vs S2_year_ago     2024 on             7 of 11  mean   8.3 vs  17.6  median   4.7 vs  13.0  sign-test p 0.549
+  F5_fitted_line             vs S2_year_ago     Last 10 quarters    6 of 10  mean   7.2 vs  17.0  median   4.3 vs  12.6  sign-test p 0.754
+  F1s_market_growth_strict   vs S1_last_growth  All quarters       25 of 39  mean   9.9 vs  14.7  median   8.1 vs  11.6  sign-test p 0.108
+  F1s_market_growth_strict   vs S1_last_growth  Without 2020-2023  15 of 23  mean   8.6 vs  13.1  median   8.1 vs  11.0  sign-test p 0.210
+  F1s_market_growth_strict   vs S1_last_growth  2017-2019           9 of 12  mean   8.1 vs  13.4  median   7.5 vs  11.6  sign-test p 0.146
+  F1s_market_growth_strict   vs S1_last_growth  2020-2023          10 of 16  mean  11.9 vs  17.0  median   7.3 vs  15.2  sign-test p 0.454
+  F1s_market_growth_strict   vs S1_last_growth  2024 on             6 of 11  mean   9.1 vs  12.8  median   8.8 vs  10.7  sign-test p 1.000
+  F1s_market_growth_strict   vs S1_last_growth  Last 10 quarters    6 of 10  mean   8.4 vs  13.0  median   7.3 vs  10.3  sign-test p 0.754
+  F1s_market_growth_strict   vs S2_year_ago     All quarters       30 of 39  mean   9.9 vs  25.6  median   8.1 vs  22.9  sign-test p 0.001
+  F1s_market_growth_strict   vs S2_year_ago     Without 2020-2023  17 of 23  mean   8.6 vs  21.2  median   8.1 vs  22.9  sign-test p 0.035
+  F1s_market_growth_strict   vs S2_year_ago     2017-2019          10 of 12  mean   8.1 vs  24.5  median   7.5 vs  26.7  sign-test p 0.039
+  F1s_market_growth_strict   vs S2_year_ago     2020-2023          13 of 16  mean  11.9 vs  31.9  median   7.3 vs  22.2  sign-test p 0.021
+  F1s_market_growth_strict   vs S2_year_ago     2024 on             7 of 11  mean   9.1 vs  17.6  median   8.8 vs  13.0  sign-test p 0.549
+  F1s_market_growth_strict   vs S2_year_ago     Last 10 quarters    6 of 10  mean   8.4 vs  17.0  median   7.3 vs  12.6  sign-test p 0.754
+
+=== Correlation of JMTBA growth with Okuma growth (year-on-year, i.e. changes against changes)
+  All quarters       total 0.91  domestic 0.96  foreign 0.84  | change in growth vs change in growth 0.66
+  Without 2020-2023  total 0.91  domestic 0.93  foreign 0.86  | change in growth vs change in growth 0.64
+  Last 10 quarters   total 0.83  domestic 0.88  foreign 0.78  | change in growth vs change in growth 0.39
+
+=== Okuma's quarterly orders as a share of the JMTBA total (final figures)
+  range 11.0% to 16.6%, mean 13.3%
+  quarter-to-quarter move: mean 1.16 pp (8.7% of level), largest 3.52 pp
+  move against the same quarter a year earlier: mean 1.26 pp (9.7% of level), largest 4.01 pp
+   2016: Dec: 11.6%
+   2017: Mar: 12.1%  Jun: 11.4%  Sep: 12.4%  Dec: 11.0%
+   2018: Mar: 11.8%  Jun: 12.1%  Sep: 12.5%  Dec: 13.8%
+   2019: Mar: 13.6%  Jun: 11.0%  Sep: 13.9%  Dec: 13.1%
+   2020: Mar: 13.4%  Jun: 14.9%  Sep: 13.5%  Dec: 12.1%
+   2021: Mar: 11.1%  Jun: 11.7%  Sep: 13.2%  Dec: 14.1%
+   2022: Mar: 12.5%  Jun: 13.0%  Sep: 14.1%  Dec: 14.7%
+   2023: Mar: 16.6%  Jun: 13.0%  Sep: 14.5%  Dec: 14.9%
+   2024: Mar: 13.7%  Jun: 12.7%  Sep: 14.2%  Dec: 13.7%
+   2025: Mar: 16.5%  Jun: 13.8%  Sep: 14.9%  Dec: 14.0%
+   2026: Mar: 13.9%  Jun: 13.2%  Sep: 14.0%
+  By half: Okuma Japan orders / JMTBA domestic, Okuma overseas / JMTBA foreign, Japan share of Okuma's orders
+   FY2017 H1: domestic share  14.4%  foreign share  11.0%  Japan in Okuma  50.0%
+   FY2017 H2: domestic share  13.3%  foreign share  11.0%  Japan in Okuma  43.7%
+   FY2018 H1: domestic share  12.9%  foreign share  11.2%  Japan in Okuma  42.8%
+   FY2018 H2: domestic share  12.5%  foreign share  10.7%  Japan in Okuma  41.6%
+   FY2019 H1: domestic share  13.0%  foreign share  11.8%  Japan in Okuma  44.7%
+   FY2019 H2: domestic share  13.3%  foreign share  14.0%  Japan in Okuma  39.6%
+   FY2020 H1: domestic share  13.7%  foreign share  11.5%  Japan in Okuma  45.2%
+   FY2020 H2: domestic share  13.1%  foreign share  13.3%  Japan in Okuma  39.5%
+   FY2021 H1: domestic share  15.8%  foreign share  13.2%  Japan in Okuma  39.8%
+   FY2021 H2: domestic share  12.7%  foreign share  11.0%  Japan in Okuma  34.4%
+   FY2022 H1: domestic share  12.9%  foreign share  12.3%  Japan in Okuma  34.4%
+   FY2022 H2: domestic share  13.9%  foreign share  13.0%  Japan in Okuma  36.1%
+   FY2023 H1: domestic share  13.5%  foreign share  13.5%  Japan in Okuma  35.5%
+   FY2023 H2: domestic share  14.8%  foreign share  16.0%  Japan in Okuma  30.9%
+   FY2024 H1: domestic share  13.4%  foreign share  13.9%  Japan in Okuma  31.8%
+   FY2024 H2: domestic share  13.2%  foreign share  14.8%  Japan in Okuma  27.9%
+   FY2025 H1: domestic share  14.1%  foreign share  13.2%  Japan in Okuma  31.4%
+   FY2025 H2: domestic share  16.3%  foreign share  14.6%  Japan in Okuma  31.2%
+   FY2026 H1: domestic share  14.2%  foreign share  14.4%  Japan in Okuma  27.8%
+   FY2026 H2: domestic share  14.4%  foreign share  13.8%  Japan in Okuma  25.5%
+   FY2027 H1: domestic share  13.8%  foreign share  13.6%  Japan in Okuma  27.4%
+
+=== Lead: Okuma release against JMTBA posting dates for the quarter's third month
+  Okuma releases 26 to 42 days after quarter end (median 31)
+  third month's final figure posted BEFORE Okuma's release in 25 of 39 quarters, same day 4, after 10
+  preliminary posting date known for 24 quarters: lead 15.0 to 33.0 days (median 20)
+  using the preliminary lag range (all months): lead about 20 days at the median
+  quarter, release, final posted, preliminary posted, source used:
+   2016-12-31  release 2017-01-31  final 2017-01-26  prelim ?  [final]
+   2017-03-31  release 2017-04-28  final 2017-05-02  prelim ?  [final as stand-in for prelim]
+   2017-06-30  release 2017-07-31  final 2017-07-26  prelim ?  [final]
+   2017-09-30  release 2017-10-30  final 2017-10-26  prelim 2017-10-11  [final]
+   2017-12-31  release 2018-01-31  final 2018-01-30  prelim 2018-01-15  [final]
+   2018-03-31  release 2018-04-27  final 2018-05-01  prelim ?  [prelim]
+   2018-06-30  release 2018-07-31  final 2018-07-26  prelim 2018-07-10  [final]
+   2018-09-30  release 2018-10-29  final 2018-10-30  prelim ?  [final as stand-in for prelim]
+   2018-12-31  release 2019-01-31  final 2019-01-30  prelim ?  [final]
+   2019-03-31  release 2019-04-26  final 2019-05-07  prelim 2019-04-10  [prelim]
+   2019-06-30  release 2019-07-31  final 2019-07-30  prelim ?  [final]
+   2019-09-30  release 2019-10-30  final 2019-11-01  prelim ?  [prelim]
+   2019-12-31  release 2020-01-31  final 2020-01-30  prelim ?  [final]
+   2020-03-31  release 2020-04-28  final 2020-04-28  prelim ?  [prelim]
+   2020-06-30  release 2020-07-31  final 2020-07-28  prelim ?  [final]
+   2020-09-30  release 2020-10-30  final 2020-10-27  prelim ?  [final]
+   2020-12-31  release 2021-01-29  final 2021-01-28  prelim 2021-01-13  [final]
+   2021-03-31  release 2021-04-27  final 2021-04-27  prelim 2021-04-12  [prelim]
+   2021-06-30  release 2021-07-30  final 2021-07-28  prelim 2021-07-12  [final]
+   2021-09-30  release 2021-10-29  final 2021-10-28  prelim 2021-10-11  [final]
+   2021-12-31  release 2022-01-31  final 2022-02-03  prelim 2022-01-13  [prelim]
+   2022-03-31  release 2022-05-12  final 2022-04-28  prelim 2022-04-11  [final]
+   2022-06-30  release 2022-07-29  final 2022-07-28  prelim ?  [final]
+   2022-09-30  release 2022-10-31  final 2022-11-01  prelim 2022-10-12  [prelim]
+   2022-12-31  release 2023-01-31  final 2023-02-02  prelim 2023-01-16  [prelim]
+   2023-03-31  release 2023-05-11  final 2023-04-27  prelim 2023-04-11  [final]
+   2023-06-30  release 2023-07-31  final 2023-07-27  prelim 2023-07-11  [final]
+   2023-09-30  release 2023-10-31  final 2023-11-02  prelim 2023-10-11  [prelim]
+   2023-12-31  release 2024-01-31  final 2024-02-01  prelim 2024-01-15  [prelim]
+   2024-03-31  release 2024-05-10  final 2024-04-25  prelim 2024-04-09  [final]
+   2024-06-30  release 2024-08-05  final 2024-07-30  prelim 2024-07-09  [final]
+   2024-09-30  release 2024-10-31  final 2024-10-31  prelim 2024-10-09  [prelim]
+   2024-12-31  release 2025-02-05  final 2025-02-04  prelim 2025-01-15  [final]
+   2025-03-31  release 2025-05-09  final 2025-05-01  prelim 2025-04-09  [final]
+   2025-06-30  release 2025-08-05  final 2025-07-30  prelim ?  [final]
+   2025-09-30  release 2025-11-06  final 2025-10-28  prelim ?  [final]
+   2025-12-31  release 2026-02-04  final 2026-02-03  prelim 2026-01-14  [final]
+   2026-03-31  release 2026-05-12  final ?  prelim 2026-04-09  [prelim]
+   2026-06-30  release 2026-08-05  final 2026-08-05  prelim 2026-07-09  [prelim]
+   2026-09-30  release 2026-11-04  final 2026-10-29  prelim ?  [final]
+
+=== Okuma's own second-half order forecast (full-year forecast in the half-year sheet minus first-half actual)
+  FY2018 H2: forecast growth   23.7%  actual   37.1%
+  FY2019 H2: forecast growth    3.8%  actual   -3.1%
+  FY2020 H2: forecast growth  -24.5%  actual  -38.2%
+  FY2021 H2: forecast growth   -0.6%  actual    4.4%
+  FY2022 H2: forecast growth   43.6%  actual   71.8%
+  FY2023 H2: forecast growth    1.3%  actual    7.6%
+  FY2024 H2: forecast growth   -8.2%  actual  -18.8%
+  FY2025 H2: forecast growth   12.9%  actual   13.5%
+  FY2026 H2: forecast growth   -1.0%  actual   10.9%
+  mean miss 10.7 pp over 9 halves
+
+wrote comparison.csv and summary.csv

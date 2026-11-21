@@ -2,9 +2,9 @@
 
 Can free, public data forecast a listed company's reported results before the company reports them?
 
-This repository holds 343 forecasting ideas built from a list of 578 free data sources, and the results of testing 99 of them on real data. The tests were six market studies, a store-count test on 58 chains, and company-by-company tests of ten of the highest-ranked ideas. Signals that measured the company's own activity directly, such as its stores, its deliveries or its power stations, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of six patterns, set out under [Why ideas failed](#why-ideas-failed).
+This repository holds 343 forecasting ideas built from a list of 578 free data sources, and the results of testing 105 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, and a running series of one-at-a-time tests. Signals that measured the company's own activity directly, such as its stores, its deliveries or its power stations, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of six patterns, set out under [Why ideas failed](#why-ideas-failed).
 
-Findings as of 20 November 2026. Nothing here is investment advice.
+Findings as of 21 November 2026. Nothing here is investment advice.
 
 ## Findings in brief
 
@@ -15,6 +15,7 @@ Findings as of 20 November 2026. Nothing here is investment advice.
   - Czech nuclear output from a public power-data site matched CEZ's nuclear generation almost exactly, in 33 of 34 quarters.
   - Five more cut the average miss but did not win reliably: PBF Energy, CF Industries, Galaxy Entertainment, Avis and EVgo.
   - Three failed: Builders FirstSource, Far East Hospitality Trust and Cameco.
+- **One of six one-at-a-time tests has passed so far.** Okuma's machine tool orders followed Japan's industry orders once the industry figure was split into domestic and export, as Okuma's sales are. That version won 18 of 20 quarters outside 2020 to 2023. D.R. Horton and Landstar failed, Robert Half's own guidance beat the free data, and Melco and Murphy USA were mixed.
 - **Market-wide signals were mostly weak.** Five of the six market studies found little or no link, and the sixth explained the price level but not its timing. In four, most of the link came from the 2020 to 2023 crisis years or from one disaster year.
 - **A signal that only confirms what a company already announced is worth nothing.** Neste's refinery shutdowns showed clearly in port traffic, but every one had been announced months earlier.
 - **Failed ideas are now demoted.** A failed test subtracts 4 points from an idea's score and a "caution" result subtracts 1, so the ranking in `ideas.csv` reflects the evidence.
@@ -103,6 +104,19 @@ Full results by chain are in [studies/store_counts/results.md](studies/store_cou
 
 Each company's folder is `studies/c_<company>/`, with its scripts, the reported figures and their sources in `reported.csv`, and a `results.md`.
 
+### One-at-a-time tests
+
+Further ideas are tested one at a time, in the order of [studies/test_queue.csv](studies/test_queue.csv). Each result is reviewed before the next test starts, and is logged in [studies/TEST_LOG.md](studies/TEST_LOG.md) with what it taught.
+
+| # | Company | Figure | Verdict | Key numbers |
+|---|---|---|---|---|
+| 1 | D.R. Horton | Net sales orders | Skip | Of six signal versions, only Redfin pending sales beat the simple forecast, narrowly (21 of 39 quarters). Resale and new-home orders moved in opposite directions in 14 of 48 quarters. |
+| 2 | Landstar System | Truck revenue per load and loads | Skip | A truckload price index and Cass shipments track the figures but lose to the simple forecast without 2020-23. The lead is only 5 to 10 days, and Landstar gave quarter-to-date figures early in 11 of 47 quarters. |
+| 3 | Melco Resorts | Macau operating revenue | Caution | Macau market revenue times last quarter's share won 24 of 32 quarters without 2020-23, but only 4 of 9 since Q3 2024; the edge came from the volatile 2014-16 market. |
+| 4 | Murphy USA | Retail fuel margin per gallon | Caution | The pump-minus-wholesale price gap beat "same as last quarter" in 28 of 41 quarters, but "same as a year ago" only narrowly in calm years (14 of 22). |
+| 5 | Okuma | Machine tool orders | Worth building | Japan's industry orders, split into domestic and export and multiplied by Okuma's share of each, won 26 of 36 quarters, 18 of 20 without 2020-23 and 9 of 10 recently. The lead is about 20 days. |
+| 6 | Robert Half | Temporary staffing revenue | No lead | Robert Half's own guidance missed by 1.9 points on average, against 4.1 for the government's temp-help job count; each call also gives the next quarter's first weeks. |
+
 ## Why ideas failed
 
 The failures fell into six patterns. Each shows something to check before trusting a free signal.
@@ -143,13 +157,13 @@ The failures fell into six patterns. Each shows something to check before trusti
 
 | Test verdict | Penalty | Ideas |
 |---|---|---|
-| Passed | 0 | 12 |
-| Caution | -1 | 34 |
+| Passed | 0 | 13 |
+| Caution | -1 | 36 |
 | Too few quarters to judge | 0 | 4 |
 | Not testable | 0 | 1 |
-| Failed | -4 | 44 |
-| Failed: no lead | -4 | 4 |
-| Not tested | 0 | 244 |
+| Failed | -4 | 46 |
+| Failed: no lead | -4 | 5 |
+| Not tested | 0 | 238 |
 
 The penalty is worked out automatically from the `test result` column (see `test_verdict` in `build/build_ideas.py`). Ties are broken by the share score, then by name. The top untested ideas outrank the passed ones because they score higher on the five measures. A pass confirms an idea works; it does not add points.
 
@@ -203,4 +217,4 @@ Each market study has its own `get_data.py` and `analyse.py`. Downloaded data is
 - **Spot-checked, not fully checked.** Reported counts and company facts were gathered by AI agents using web search. They were spot-checked, not checked value by value. Rows that could not be confirmed say "unverified".
 - **Small samples.** The store-count results rest on 4 to 18 quarters per chain. Ten out of ten is unlikely by chance; eight out of ten is suggestive, not proof.
 - **Openings are not revenue.** A good openings forecast matters most for chains whose growth comes mainly from new stores.
-- **Most ideas are untested.** 244 of the 343 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.
+- **Most ideas are untested.** 238 of the 343 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.

@@ -22,6 +22,20 @@ The project owner works alone, is new to these industries, and wants plain langu
 5. **Run it with and without 2020 to 2023.**
 6. **Check the lead.** Confirm the date the signal is complete each period against the company's first release. Look for any earlier company disclosure (monthly figures, trading updates, guidance that already gives the number). If the company publishes first, say so.
 
+## Lessons from earlier tests (added as the one-at-a-time log grows)
+
+- **Read the company's filings between earnings releases first** (for US companies, every 8-K). Landstar gave its own quarter-to-date figures in 11 of 47 quarters.
+- **Measure the real lead:** the date each signal is actually complete, not when its period ends. Landstar's idea said 31 days; it was 5 to 10.
+- **Test changes against changes from the start.** Growth figures are persistent, so a high correlation in levels means little.
+- **Report every version tried,** and count them. When the best of several versions wins only narrowly, treat it as luck (D.R. Horton).
+- **Read each source's terms of use, not just the source list.** Redfin and DAT forbid automated downloads.
+- **For a seasonal figure, test against both simple forecasts** ("same as last quarter" and "same as a year ago") on the same quarters, and use the harder one for the verdict (Murphy USA).
+- **Split the market signal the way the company's sales are split** (for example home and export, or by region) when the mix moves. For Okuma only the split version worked.
+- **Use the earliest official release of a statistic** (a preliminary figure), and record its publication date.
+- **If the company gives quarterly guidance, test the free signal against the guidance midpoint** as well as the simple forecasts. Find out first whether the guidance is in the filings or only on the company's website, and whether that site's terms allow scripts (Robert Half).
+- **Use only free, public sources.** Do not use any paid connector or subscription the owner may have, even if one is available in the session.
+- **Report the result by era as well,** including the last eight to ten quarters on their own. Melco's edge came from 2014 to 2016 and was a coin toss after 2024.
+
 ## One verdict, using these exact words
 
 Start the verdict with one of these exact phrases:

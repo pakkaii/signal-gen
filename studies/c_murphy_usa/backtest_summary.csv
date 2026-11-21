@@ -1,0 +1,17 @@
+label,n,wins,win%,miss_signal,miss_simple,p_wins,t_miss,target,set
+A weighted pump - Gulf spot,41,28,68,3.22,5.09,0.028,-2.9,qq,all
+A weighted pump - Gulf spot,25,18,72,2.57,4.94,0.043,-4.5,qq,no 2020-23
+B weighted pump - NYH spot,41,26,63,3.48,5.09,0.117,-2.28,qq,all
+B weighted pump - NYH spot,25,15,60,3.92,4.94,0.424,-1.31,qq,no 2020-23
+C US pump - Gulf spot,41,25,61,3.66,5.09,0.211,-2.24,qq,all
+C US pump - Gulf spot,25,16,64,3.07,4.94,0.23,-3.18,qq,no 2020-23
+D Gulf spot alone,41,21,51,5.27,5.09,1.0,0.74,qq,all
+D Gulf spot alone,25,13,52,5.15,4.94,1.0,1.1,qq,no 2020-23
+A weighted pump - Gulf spot,38,19,50,3.98,4.84,1.0,-0.91,yy,all
+A weighted pump - Gulf spot,22,11,50,3.31,2.96,1.0,0.5,yy,no 2020-23
+B weighted pump - NYH spot,38,18,47,5.0,4.84,0.871,0.19,yy,all
+B weighted pump - NYH spot,22,13,59,3.34,2.96,0.523,0.58,yy,no 2020-23
+C US pump - Gulf spot,38,20,53,4.12,4.84,0.871,-0.85,yy,all
+C US pump - Gulf spot,22,13,59,3.22,2.96,0.523,0.48,yy,no 2020-23
+D Gulf spot alone,38,12,32,5.26,4.84,0.034,1.54,yy,all
+D Gulf spot alone,22,7,32,3.41,2.96,0.134,2.17,yy,no 2020-23

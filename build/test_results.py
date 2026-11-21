@@ -172,6 +172,16 @@ TEST_RESULT.update({
     "Cameco": _ct("c_cameco") + "no lead. Cameco's own price-sensitivity table from the previous report forecast the realized price better (miss 2.18 against 2.71 dollars a pound); the free price signal alone won only 16 of 30 quarters.",
 })
 
+# One-at-a-time tests (studies/test_queue.csv, studies/TEST_LOG.md)
+TEST_RESULT.update({
+    "D.R. Horton": _ct("c_dr_horton") + "skip. Of six signal versions, only Redfin pending sales in its states beat the simple forecast of order growth on average, narrowly (miss 11.3 against 12.5 points, t 1.5) and winning 21 of 39 quarters; Zillow and Lennar did worse. Resale and D.R. Horton orders moved in opposite directions in 14 of 48 quarters. Redfin's terms forbid automated downloads.",
+    "Landstar System": _ct("c_landstar") + "skip. The truckload price index and Cass shipments track Landstar's revenue per load and loads (growth correlation 0.73 and 0.78) but did not beat the simple forecast without 2020-23 (revenue per load 5.5 against 4.9 points, loads 2.7 against 2.4). The real lead is only 5 to 10 days, and Landstar gave its own quarter-to-date figures early in 11 of 47 quarters. DAT forbids automated access.",
+    "Melco Resorts & Entertainment": _ct("c_melco") + "build with caution. Macau market revenue times Melco's share from the quarter before won 24 of 32 quarters without 2020-23 (miss 5.1 against 17.3 points; 37 of 48 overall), but the edge is almost all from 2014-19 (18 of 21); since Q3 2024 it won 4 of 9. Melco's share moves about 0.7 points a quarter, as Galaxy's does. Lead about 35 days; no earlier disclosure in 320 filings.",
+    "Murphy USA": _ct("c_murphy_usa") + "build with caution. The store-weighted pump-minus-Gulf-wholesale gap beat 'same as last quarter' for the retail fuel margin in 28 of 41 quarters (miss 3.2 against 5.1 cents; 18 of 25 without 2020-23), but against 'same as a year ago' it wins only narrowly in calm years (14 of 22, 2.7 against 3.0 cents). The wholesale price change alone does not work (correlation -0.13). Lead about 24 days; a June 2025 investor update gave the margin early once.",
+    "Okuma": _ct("c_okuma") + "worth building. JMTBA domestic and foreign orders, each times Okuma's share in the latest half-year published before the release, beat 'same growth as last quarter' in 26 of 36 quarters (miss 8.5 against 14.8 points), 18 of 20 without 2020-23 and 9 of 10 in the last ten quarters; it also beat 'same as a year ago' in 28 of 36. Best of five versions, but by a wide margin (p 0.011; under 0.001 without 2020-23). Lead about 20 days, using JMTBA's preliminary figure.",
+    "Robert Half": _ct("c_robert_half") + "no lead. Robert Half's own guidance for the quarter, given about 68 days before it ends, missed contract revenue growth by 1.9 points on average from Q2 2021, against 4.1 for BLS temp-help employment and 1.3 against 1.5 in 2024-26; each call also gives the first weeks' growth of the new quarter. Against the simple forecast alone, BLS won 25 of 39 quarters but was a coin toss without 2020-23 (14 of 23).",
+})
+
 from test_results_round2 import apply_round2  # noqa: E402
 
 apply_round2(TEST_RESULT, NEW_ROWS, _store_row, ST)
