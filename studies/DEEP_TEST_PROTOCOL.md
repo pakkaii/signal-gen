@@ -78,14 +78,74 @@ Then one verdict, using the same words as the brief (worth building, build with 
 - **The harder simple forecast is fixed at Stage 1** and used throughout.
 - **Hand-collected inputs** (figures typed from PDFs or releases) go in named CSV files with a source per row, and are committed so the analysis can be rerun.
 
-## What counts as an edge
+## What counts as an edge (revised 21 Nov 2026)
 
-A signal or model has an edge only if all of these hold:
+The question is whether the forecast is close to what the company actually reports, before it reports. Beating the company's own guidance is **not** required: companies miss their guidance, and how far results land from guidance is itself what moves the share price.
+
+A signal or model has an edge if all of these hold:
 
 1. It beats the harder simple forecast in at least 70% of at least 12 periods, with a smaller average miss, with and without 2020 to 2023.
-2. It also beats the company's own guidance or interim update, where one exists.
-3. It still wins on the eight-period holdout (at least 5 of 8, with a smaller average miss).
-4. It is available before the company reports, by a measured number of days.
+2. It still wins on the eight-period holdout (at least 5 of 8, with a smaller average miss).
+3. It is available before the company reports, by a measured number of days.
+
+"No lead" now applies only when the company publishes the **actual figure** (or enough to work it out exactly) before the signal is complete. Guidance does not count as giving the figure away.
+
+Where the company guides, report two extra things, for information:
+
+- **Guidance surprise:** did the forecast call the right side of the guidance midpoint (actual above or below it), and how often? This is the most useful output for a guided company.
+- **Guidance as an input:** guidance may be used as one input to a model. Say how much of the model's weight it carries, and report the free signals' result on their own as well.
+
+## Version 2 changes (after a review of the first three deep tests)
+
+The first three deep tests (PBF Energy, Airbus, CEZ) used only well-known public data: commodity prices, official statistics, exchange rates, a rival's results. None used the alternative sources in `open-signal-sources.csv` (satellite, ship tracking, flight tracking, emissions, web and app data, job postings, store scrapers). Extra inputs of the same conventional kind added nothing. Version 2 changes what goes in and how the models get enough data to learn from.
+
+### 1. Alternative data is required in Stage 2
+
+- At Stage 0, scan `open-signal-sources.csv` for every source that could physically observe the company's activity (its plants, ships, aircraft, stores, websites, apps, hiring), not only sources in the idea's own category.
+- Stage 2 must include **at least two inputs from alternative-data categories, from two different categories,** on top of any conventional inputs. Examples:
+  - a refinery: tanker calls at its docks (IMF PortWatch, ship tracking), heat and flaring seen from satellites (NASA FIRMS), air pollution over the site (Sentinel-5P), official emissions filings;
+  - an aircraft maker: test and delivery flights from its factories (OpenSky, ADS-B Exchange);
+  - a retailer or restaurant chain: store-finder counts (All The Places), app-store rank, web traffic rank (Tranco), job postings (Indeed Hiring Lab), review counts;
+  - a utility: plant-level output, cooling-water river levels, emissions.
+- For each alternative input, record: the physical link to the figure, how much history exists, when each reading became public, and its terms of use.
+- If a promising alternative source has no history (app ranks, web ranks, store finders before 2021), say so and add it to the collector list (see 4).
+
+### 2. Pool similar companies so the models have enough data
+
+One company gives 30 to 50 quarters, too few for tree models or for more than a handful of inputs. Where several listed companies report the same kind of figure and the same signals exist for each, fit **one model across all of them** (a panel), with the company as an input:
+
+- refiners (PBF, Valero, Marathon Petroleum, Phillips 66, HF Sinclair, Delek, CVR): margin per barrel;
+- Macau operators (Sands China, Galaxy, Melco, Wynn Macau, MGM China, SJM): revenue;
+- store and restaurant chains: net openings, and then sales;
+- homebuilders, airlines, staffing firms, utilities, and so on.
+
+A panel of 7 companies and 40 quarters gives about 280 observations instead of 40. The walk-forward and holdout rules stay the same, applied by date, so no company's future leaks into another's past. Each idea's verdict is still read off for its own company.
+
+### 3. Prefer monthly figures where the company reports them
+
+83 ideas involve companies that publish something monthly (traffic, sales, deliveries, orders). A monthly target gives three times the data and a faster check. Use it when it exists, and forecast the quarter from the monthly model.
+
+### 4. Start collecting signals that have no history
+
+Several of the most direct alternative signals cannot be backtested because nobody kept the history: app-store ranks, website ranks, job-posting counts by company, store-finder snapshots, prices on company websites. A small scheduled collector that saves these weekly builds a history that cannot be downloaded anywhere. Every deep test adds its no-history sources to `studies/collector_list.csv`.
+
+### 5. Work by signal family, not strictly by rank
+
+Ideas that share data are tested together (the three Macau operators, the refiners, the Comex Stat exporters, the store-count chains). This is what makes pooling possible and avoids downloading and parsing the same sources repeatedly. Within the plan, the next family is the one containing the highest-ranked untested idea.
+
+### 6. Cheaper, simpler machinery
+
+- A shared helper, `studies/deep_helpers.py`, holds the walk-forward loop, scoring, holdout switch and summary tables. Built once, with the next test.
+- With fewer than about 60 observations (no panel), run only ridge, lasso and the no-fit forecaster; tree models were the worst in all three tests. Run trees, forests and boosting only on panels.
+- One figure per idea unless a second (such as profit) is clearly what investors watch; second figures roughly tripled the cost in batch 1.
+
+### 7. Score what matters for a trade
+
+Besides the average miss, report for every forecaster:
+
+- **direction:** how often it called the right side of the simple forecast and, where there is guidance, of the guidance midpoint;
+- **big moves:** its record in the quarters where the figure moved most (the top third by size of change), since that is where a forecast pays;
+- **timeline:** the forecast as it stood at 30, 14 and 3 days before the release, where inputs arrive in stages.
 
 ## Outputs per idea
 

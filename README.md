@@ -114,6 +114,8 @@ Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_
 | 1 | Airbus | Worth building | The plain delivery signal passed the holdout (6 of 8 quarters). No combination or model was reliably better, and price weights added nothing over a plain delivery count. |
 | 2 | CEZ | Generation: caution. Profit: skip | Grid data times CEZ's latest share of each source halved the miss on total generation but won only 10 of 15 quarters outside 2020-23. For profit, free market data lost to the simple forecast and to CEZ's own outlook. |
 
+**Rule change, 21 November 2026.** A signal no longer has to beat the company's own guidance to count. Companies miss their guidance, and the gap between results and guidance is what moves the share price. Cameco and Robert Half, first recorded as "no lead" because the company's guidance forecast better, are now "caution". "No lead" is kept for companies that publish the actual figure first. Version 2 of the deep-test protocol also requires alternative data (satellite, ship and flight tracking, web and app data, store scrapers) in every test, and pools similar companies so the models have enough data.
+
 ### One-at-a-time tests
 
 Further ideas are tested one at a time, in the order of [studies/test_queue.csv](studies/test_queue.csv). Each result is reviewed before the next test starts, and is logged in [studies/TEST_LOG.md](studies/TEST_LOG.md) with what it taught.
@@ -173,11 +175,11 @@ The failures fell into six patterns. Each shows something to check before trusti
 | Test verdict | Penalty | Ideas |
 |---|---|---|
 | Passed | 0 | 14 |
-| Caution | -1 | 36 |
+| Caution | -1 | 38 |
 | Too few quarters to judge | 0 | 5 |
 | Not testable | 0 | 1 |
 | Failed | -4 | 49 |
-| Failed: no lead | -4 | 5 |
+| Failed: no lead | -4 | 3 |
 | Not tested | 0 | 233 |
 
 The penalty is worked out automatically from the `test result` column (see `test_verdict` in `build/build_ideas.py`). Ties are broken by the share score, then by name. The top untested ideas outrank the passed ones because they score higher on the five measures. A pass confirms an idea works; it does not add points.
