@@ -1,0 +1,157 @@
+figure,forecaster,era,quarters,wins,win_share,avg_miss,avg_miss_simple,named_full_lead,named_short_lead
+revenue,simple: same as a year ago,all tested,21,0,0.0,1480.0,1480.0,False,False
+revenue,simple: same as a year ago,models' quarters,17,0,0.0,1465.0,1465.0,False,False
+revenue,simple: same as a year ago,before holdout,13,0,0.0,1591.0,1591.0,False,False
+revenue,simple: same as a year ago,models' quarters before holdout,9,0,0.0,1611.0,1611.0,False,False
+revenue,simple: same as a year ago,2021-2023,10,0,0.0,1892.0,1892.0,False,False
+revenue,simple: same as a year ago,2024-2026,11,0,0.0,1106.0,1106.0,False,False
+revenue,simple: same as a year ago,holdout (last 8),8,0,0.0,1301.0,1301.0,False,False
+revenue,simple: same growth as last quarter,all tested,21,5,0.24,2402.0,1480.0,False,False
+revenue,simple: same growth as last quarter,models' quarters,17,4,0.24,2009.0,1465.0,False,False
+revenue,simple: same growth as last quarter,before holdout,13,4,0.31,2509.0,1591.0,False,False
+revenue,simple: same growth as last quarter,models' quarters before holdout,9,3,0.33,1813.0,1611.0,False,False
+revenue,simple: same growth as last quarter,2021-2023,10,3,0.3,2991.0,1892.0,False,False
+revenue,simple: same growth as last quarter,2024-2026,11,2,0.18,1867.0,1106.0,False,False
+revenue,simple: same growth as last quarter,holdout (last 8),8,1,0.12,2228.0,1301.0,False,False
+revenue,solo: weighted deliveries,all tested,21,18,0.86,492.0,1480.0,False,False
+revenue,solo: weighted deliveries,models' quarters,17,14,0.82,556.0,1465.0,False,False
+revenue,solo: weighted deliveries,before holdout,13,12,0.92,553.0,1591.0,False,False
+revenue,solo: weighted deliveries,models' quarters before holdout,9,8,0.89,700.0,1611.0,False,False
+revenue,solo: weighted deliveries,2021-2023,10,9,0.9,669.0,1892.0,False,False
+revenue,solo: weighted deliveries,2024-2026,11,9,0.82,330.0,1106.0,False,False
+revenue,solo: weighted deliveries,holdout (last 8),8,6,0.75,393.0,1301.0,False,False
+revenue,"C1 split (single-aisle, wide-body)",all tested,21,16,0.76,704.0,1480.0,False,False
+revenue,"C1 split (single-aisle, wide-body)",models' quarters,17,12,0.71,811.0,1465.0,False,False
+revenue,"C1 split (single-aisle, wide-body)",before holdout,13,10,0.77,822.0,1591.0,False,False
+revenue,"C1 split (single-aisle, wide-body)",models' quarters before holdout,9,6,0.67,1077.0,1611.0,False,False
+revenue,"C1 split (single-aisle, wide-body)",2021-2023,10,9,0.9,931.0,1892.0,False,False
+revenue,"C1 split (single-aisle, wide-body)",2024-2026,11,7,0.64,498.0,1106.0,False,False
+revenue,"C1 split (single-aisle, wide-body)",holdout (last 8),8,6,0.75,513.0,1301.0,False,False
+revenue,"C2 exchange rate (deliveries, EUR/USD, EUR/USD a year before)",all tested,21,17,0.81,486.0,1480.0,False,False
+revenue,"C2 exchange rate (deliveries, EUR/USD, EUR/USD a year before)",models' quarters,17,13,0.76,475.0,1465.0,False,False
+revenue,"C2 exchange rate (deliveries, EUR/USD, EUR/USD a year before)",before holdout,13,9,0.69,575.0,1591.0,False,False
+revenue,"C2 exchange rate (deliveries, EUR/USD, EUR/USD a year before)",models' quarters before holdout,9,5,0.56,594.0,1611.0,False,False
+revenue,"C2 exchange rate (deliveries, EUR/USD, EUR/USD a year before)",2021-2023,10,8,0.8,633.0,1892.0,False,False
+revenue,"C2 exchange rate (deliveries, EUR/USD, EUR/USD a year before)",2024-2026,11,9,0.82,351.0,1106.0,False,False
+revenue,"C2 exchange rate (deliveries, EUR/USD, EUR/USD a year before)",holdout (last 8),8,8,1.0,341.0,1301.0,False,False
+revenue,"C3 fourth quarter (deliveries, Q4 flag)",all tested,21,18,0.86,508.0,1480.0,False,False
+revenue,"C3 fourth quarter (deliveries, Q4 flag)",models' quarters,17,14,0.82,577.0,1465.0,False,False
+revenue,"C3 fourth quarter (deliveries, Q4 flag)",before holdout,13,12,0.92,563.0,1591.0,False,False
+revenue,"C3 fourth quarter (deliveries, Q4 flag)",models' quarters before holdout,9,8,0.89,718.0,1611.0,False,False
+revenue,"C3 fourth quarter (deliveries, Q4 flag)",2021-2023,10,9,0.9,680.0,1892.0,False,False
+revenue,"C3 fourth quarter (deliveries, Q4 flag)",2024-2026,11,9,0.82,352.0,1106.0,False,False
+revenue,"C3 fourth quarter (deliveries, Q4 flag)",holdout (last 8),8,6,0.75,418.0,1301.0,False,False
+revenue,"C4 own disclosure (deliveries, last quarter's and last year's gap)",all tested,21,19,0.9,506.0,1480.0,False,False
+revenue,"C4 own disclosure (deliveries, last quarter's and last year's gap)",models' quarters,17,15,0.88,486.0,1465.0,False,False
+revenue,"C4 own disclosure (deliveries, last quarter's and last year's gap)",before holdout,13,11,0.85,657.0,1591.0,False,False
+revenue,"C4 own disclosure (deliveries, last quarter's and last year's gap)",models' quarters before holdout,9,7,0.78,687.0,1611.0,False,False
+revenue,"C4 own disclosure (deliveries, last quarter's and last year's gap)",2021-2023,10,9,0.9,730.0,1892.0,False,False
+revenue,"C4 own disclosure (deliveries, last quarter's and last year's gap)",2024-2026,11,10,0.91,302.0,1106.0,False,False
+revenue,"C4 own disclosure (deliveries, last quarter's and last year's gap)",holdout (last 8),8,8,1.0,260.0,1301.0,False,False
+revenue,"C5 peer (deliveries, Hexcel sales)",all tested,21,18,0.86,553.0,1480.0,False,True
+revenue,"C5 peer (deliveries, Hexcel sales)",models' quarters,17,14,0.82,544.0,1465.0,False,True
+revenue,"C5 peer (deliveries, Hexcel sales)",before holdout,13,12,0.92,633.0,1591.0,False,True
+revenue,"C5 peer (deliveries, Hexcel sales)",models' quarters before holdout,9,8,0.89,651.0,1611.0,False,True
+revenue,"C5 peer (deliveries, Hexcel sales)",2021-2023,10,9,0.9,764.0,1892.0,False,True
+revenue,"C5 peer (deliveries, Hexcel sales)",2024-2026,11,9,0.82,362.0,1106.0,False,True
+revenue,"C5 peer (deliveries, Hexcel sales)",holdout (last 8),8,6,0.75,424.0,1301.0,False,True
+revenue,ref: plain delivery count,all tested,21,19,0.9,411.0,1480.0,False,False
+revenue,ref: plain delivery count,models' quarters,17,15,0.88,444.0,1465.0,False,False
+revenue,ref: plain delivery count,before holdout,13,12,0.92,484.0,1591.0,False,False
+revenue,ref: plain delivery count,models' quarters before holdout,9,8,0.89,578.0,1611.0,False,False
+revenue,ref: plain delivery count,2021-2023,10,10,1.0,575.0,1892.0,False,False
+revenue,ref: plain delivery count,2024-2026,11,9,0.82,262.0,1106.0,False,False
+revenue,ref: plain delivery count,holdout (last 8),8,7,0.88,294.0,1301.0,False,False
+revenue,"ref: no-fit (deliveries x revenue per delivery, last 4 quarters)",all tested,21,16,0.76,459.0,1480.0,True,False
+revenue,"ref: no-fit (deliveries x revenue per delivery, last 4 quarters)",models' quarters,17,12,0.71,543.0,1465.0,True,False
+revenue,"ref: no-fit (deliveries x revenue per delivery, last 4 quarters)",before holdout,13,11,0.85,451.0,1591.0,True,False
+revenue,"ref: no-fit (deliveries x revenue per delivery, last 4 quarters)",models' quarters before holdout,9,7,0.78,606.0,1611.0,True,False
+revenue,"ref: no-fit (deliveries x revenue per delivery, last 4 quarters)",2021-2023,10,9,0.9,453.0,1892.0,True,False
+revenue,"ref: no-fit (deliveries x revenue per delivery, last 4 quarters)",2024-2026,11,7,0.64,464.0,1106.0,True,False
+revenue,"ref: no-fit (deliveries x revenue per delivery, last 4 quarters)",holdout (last 8),8,5,0.62,472.0,1301.0,True,False
+revenue,ML ridge,all tested,17,15,0.88,499.0,1465.0,False,False
+revenue,ML ridge,models' quarters,17,15,0.88,499.0,1465.0,False,False
+revenue,ML ridge,before holdout,9,8,0.89,684.0,1611.0,False,False
+revenue,ML ridge,models' quarters before holdout,9,8,0.89,684.0,1611.0,False,False
+revenue,ML ridge,2021-2023,6,5,0.83,956.0,2124.0,False,False
+revenue,ML ridge,2024-2026,11,10,0.91,249.0,1106.0,False,False
+revenue,ML ridge,holdout (last 8),8,7,0.88,290.0,1301.0,False,False
+revenue,ML lasso,all tested,17,15,0.88,502.0,1465.0,False,False
+revenue,ML lasso,models' quarters,17,15,0.88,502.0,1465.0,False,False
+revenue,ML lasso,before holdout,9,8,0.89,690.0,1611.0,False,False
+revenue,ML lasso,models' quarters before holdout,9,8,0.89,690.0,1611.0,False,False
+revenue,ML lasso,2021-2023,6,5,0.83,966.0,2124.0,False,False
+revenue,ML lasso,2024-2026,11,10,0.91,249.0,1106.0,False,False
+revenue,ML lasso,holdout (last 8),8,7,0.88,290.0,1301.0,False,False
+revenue,ML tree,all tested,17,11,0.65,1069.0,1465.0,False,False
+revenue,ML tree,models' quarters,17,11,0.65,1069.0,1465.0,False,False
+revenue,ML tree,before holdout,9,5,0.56,1424.0,1611.0,False,False
+revenue,ML tree,models' quarters before holdout,9,5,0.56,1424.0,1611.0,False,False
+revenue,ML tree,2021-2023,6,3,0.5,1804.0,2124.0,False,False
+revenue,ML tree,2024-2026,11,8,0.73,668.0,1106.0,False,False
+revenue,ML tree,holdout (last 8),8,6,0.75,669.0,1301.0,False,False
+revenue,ML forest,all tested,17,10,0.59,1133.0,1465.0,False,False
+revenue,ML forest,models' quarters,17,10,0.59,1133.0,1465.0,False,False
+revenue,ML forest,before holdout,9,5,0.56,1163.0,1611.0,False,False
+revenue,ML forest,models' quarters before holdout,9,5,0.56,1163.0,1611.0,False,False
+revenue,ML forest,2021-2023,6,3,0.5,1503.0,2124.0,False,False
+revenue,ML forest,2024-2026,11,7,0.64,930.0,1106.0,False,False
+revenue,ML forest,holdout (last 8),8,5,0.62,1098.0,1301.0,False,False
+revenue,ML boost,all tested,17,11,0.65,926.0,1465.0,False,False
+revenue,ML boost,models' quarters,17,11,0.65,926.0,1465.0,False,False
+revenue,ML boost,before holdout,9,5,0.56,1078.0,1611.0,False,False
+revenue,ML boost,models' quarters before holdout,9,5,0.56,1078.0,1611.0,False,False
+revenue,ML boost,2021-2023,6,4,0.67,1414.0,2124.0,False,False
+revenue,ML boost,2024-2026,11,7,0.64,659.0,1106.0,False,False
+revenue,ML boost,holdout (last 8),8,6,0.75,755.0,1301.0,False,False
+revenue,ML average of ridge and boost,all tested,17,13,0.76,671.0,1465.0,False,False
+revenue,ML average of ridge and boost,models' quarters,17,13,0.76,671.0,1465.0,False,False
+revenue,ML average of ridge and boost,before holdout,9,7,0.78,815.0,1611.0,False,False
+revenue,ML average of ridge and boost,models' quarters before holdout,9,7,0.78,815.0,1611.0,False,False
+revenue,ML average of ridge and boost,2021-2023,6,4,0.67,1086.0,2124.0,False,False
+revenue,ML average of ridge and boost,2024-2026,11,9,0.82,444.0,1106.0,False,False
+revenue,ML average of ridge and boost,holdout (last 8),8,6,0.75,509.0,1301.0,False,False
+revenue,simple: same as a year ago,without 2020-23 (refitted),5,0,0.0,1561.0,1561.0,False,False
+revenue,simple: same growth as last quarter,without 2020-23 (refitted),5,0,0.0,3070.0,1561.0,False,False
+revenue,solo: weighted deliveries,without 2020-23 (refitted),5,4,0.8,471.0,1561.0,False,False
+revenue,"C1 split (single-aisle, wide-body)",without 2020-23 (refitted),5,4,0.8,585.0,1561.0,False,False
+revenue,"C2 exchange rate (deliveries, EUR/USD, EUR/USD a year before)",without 2020-23 (refitted),5,5,1.0,285.0,1561.0,False,False
+revenue,"C3 fourth quarter (deliveries, Q4 flag)",without 2020-23 (refitted),5,4,0.8,540.0,1561.0,False,False
+revenue,"C4 own disclosure (deliveries, last quarter's and last year's gap)",without 2020-23 (refitted),5,4,0.8,512.0,1561.0,False,False
+revenue,"C5 peer (deliveries, Hexcel sales)",without 2020-23 (refitted),5,4,0.8,501.0,1561.0,False,True
+revenue,ref: plain delivery count,without 2020-23 (refitted),5,4,0.8,375.0,1561.0,False,False
+revenue,"ref: no-fit (deliveries x revenue per delivery, last 4 quarters)",without 2020-23 (refitted),5,3,0.6,537.0,1561.0,True,False
+revenue,ML ridge,without 2020-23 (refitted),1,1,1.0,217.0,269.0,False,False
+revenue,ML lasso,without 2020-23 (refitted),1,1,1.0,211.0,269.0,False,False
+revenue,ML tree,without 2020-23 (refitted),1,1,1.0,234.0,269.0,False,False
+revenue,ML forest,without 2020-23 (refitted),1,0,0.0,395.0,269.0,False,False
+revenue,ML boost,without 2020-23 (refitted),1,0,0.0,347.0,269.0,False,False
+revenue,ML average of ridge and boost,without 2020-23 (refitted),1,0,0.0,282.0,269.0,False,False
+operating profit,simple: same as a year ago,all tested,15,0,0.0,297.0,297.0,False,False
+operating profit,simple: same as a year ago,before holdout,7,0,0.0,264.0,264.0,False,False
+operating profit,simple: same as a year ago,holdout (last 8),8,0,0.0,325.0,325.0,False,False
+operating profit,simple: same change as last quarter,all tested,15,5,0.33,538.0,297.0,False,False
+operating profit,simple: same change as last quarter,before holdout,7,3,0.43,495.0,264.0,False,False
+operating profit,simple: same change as last quarter,holdout (last 8),8,2,0.25,576.0,325.0,False,False
+operating profit,P-solo: deliveries-implied revenue change,all tested,15,9,0.6,312.0,297.0,False,False
+operating profit,P-solo: deliveries-implied revenue change,before holdout,7,3,0.43,459.0,264.0,False,False
+operating profit,P-solo: deliveries-implied revenue change,holdout (last 8),8,6,0.75,184.0,325.0,False,False
+operating profit,"P1 split (single-aisle, wide-body)",all tested,15,8,0.53,350.0,297.0,False,False
+operating profit,"P1 split (single-aisle, wide-body)",before holdout,7,3,0.43,405.0,264.0,False,False
+operating profit,"P1 split (single-aisle, wide-body)",holdout (last 8),8,5,0.62,301.0,325.0,False,False
+operating profit,"P2 exchange rate (deliveries, EUR/USD)",all tested,15,9,0.6,356.0,297.0,False,False
+operating profit,"P2 exchange rate (deliveries, EUR/USD)",before holdout,7,3,0.43,531.0,264.0,False,False
+operating profit,"P2 exchange rate (deliveries, EUR/USD)",holdout (last 8),8,6,0.75,203.0,325.0,False,False
+operating profit,"P3 own disclosure (deliveries, last quarter's profit change)",all tested,15,9,0.6,313.0,297.0,False,False
+operating profit,"P3 own disclosure (deliveries, last quarter's profit change)",before holdout,7,3,0.43,449.0,264.0,False,False
+operating profit,"P3 own disclosure (deliveries, last quarter's profit change)",holdout (last 8),8,6,0.75,194.0,325.0,False,False
+operating profit,P4 no-fit: last year's margin x deliveries-implied revenue,all tested,15,12,0.8,196.0,297.0,True,False
+operating profit,P4 no-fit: last year's margin x deliveries-implied revenue,before holdout,7,5,0.71,190.0,264.0,True,False
+operating profit,P4 no-fit: last year's margin x deliveries-implied revenue,holdout (last 8),8,7,0.88,202.0,325.0,True,False
+operating profit,simple: same as a year ago,without 2020-23 (refitted),1,0,0.0,181.0,181.0,False,False
+operating profit,simple: same change as last quarter,without 2020-23 (refitted),1,0,0.0,867.0,181.0,False,False
+operating profit,P-solo: deliveries-implied revenue change,without 2020-23 (refitted),1,1,1.0,30.0,181.0,False,False
+operating profit,"P1 split (single-aisle, wide-body)",without 2020-23 (refitted),1,0,0.0,274.0,181.0,False,False
+operating profit,"P2 exchange rate (deliveries, EUR/USD)",without 2020-23 (refitted),1,1,1.0,142.0,181.0,False,False
+operating profit,"P3 own disclosure (deliveries, last quarter's profit change)",without 2020-23 (refitted),1,1,1.0,172.0,181.0,False,False
+operating profit,P4 no-fit: last year's margin x deliveries-implied revenue,without 2020-23 (refitted),1,1,1.0,95.0,181.0,True,False

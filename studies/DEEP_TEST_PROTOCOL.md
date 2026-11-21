@@ -69,6 +69,15 @@ Then one verdict, using the same words as the brief (worth building, build with 
 - **"Without 2020 to 2023"** is judged over all tested periods outside those years, refitted without them; say how many there are.
 - **Reuse the shared helper** `studies/deep_helpers.py` for the walk-forward loop, scoring and summary tables once it exists (the first batch creates it from the pilot's code).
 
+### Rules added after batch 1 (Airbus, CEZ)
+
+- **Always include a no-fit forecaster** in Stage 2 where one exists (for example the market figure times the company's last-period share, or last year's margin times signal-implied revenue). It uses no training periods and beat the fitted models twice.
+- **With fewer than 12 tested periods before the holdout, the solo signal is the named full-lead forecaster by default,** and the machine-learning stage is reported for information only.
+- **If refitting without 2020 to 2023 leaves fewer than 12 tested periods,** score the periods after 2023 with models fitted on everything earlier, and say so.
+- **Company guidance inside a model:** when most of a model's weight is the company's own outlook, the deciding comparison is the refitted outlook alone against the outlook plus free data. If free data adds nothing, the free-signal verdict is skip or no lead, whatever the model scores.
+- **The harder simple forecast is fixed at Stage 1** and used throughout.
+- **Hand-collected inputs** (figures typed from PDFs or releases) go in named CSV files with a source per row, and are committed so the analysis can be rerun.
+
 ## What counts as an edge
 
 A signal or model has an edge only if all of these hold:

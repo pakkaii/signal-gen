@@ -1,0 +1,302 @@
+figure,forecaster,era,quarters,wins,win_share,avg_miss,avg_miss_simple,named_free_data,named_with_company
+A total generation,simple: same as last quarter,all from 2020,27,6,0.22,1.735,0.745,False,False
+A total generation,simple: same as last quarter,before holdout,19,2,0.11,1.962,0.672,False,False
+A total generation,simple: same as last quarter,2019 (combinations only),4,2,0.5,1.528,0.672,False,False
+A total generation,simple: same as last quarter,2020-2023,16,2,0.12,1.975,0.736,False,False
+A total generation,simple: same as last quarter,2024-2026,11,4,0.36,1.385,0.757,False,False
+A total generation,simple: same as last quarter,holdout (last 8),8,4,0.5,1.195,0.917,False,False
+A total generation,simple: same as a year ago,all from 2020,27,13,0.48,0.769,0.745,False,False
+A total generation,simple: same as a year ago,before holdout,19,7,0.37,0.807,0.672,False,False
+A total generation,simple: same as a year ago,2019 (combinations only),4,3,0.75,0.537,0.672,False,False
+A total generation,simple: same as a year ago,2020-2023,16,6,0.38,0.89,0.736,False,False
+A total generation,simple: same as a year ago,2024-2026,11,7,0.64,0.593,0.757,False,False
+A total generation,simple: same as a year ago,holdout (last 8),8,6,0.75,0.679,0.917,False,False
+A total generation,simple: same year-on-year growth as last quarter,all from 2020,27,0,0.0,0.745,0.745,False,False
+A total generation,simple: same year-on-year growth as last quarter,before holdout,19,0,0.0,0.672,0.672,False,False
+A total generation,simple: same year-on-year growth as last quarter,2019 (combinations only),4,0,0.0,0.672,0.672,False,False
+A total generation,simple: same year-on-year growth as last quarter,2020-2023,16,0,0.0,0.736,0.736,False,False
+A total generation,simple: same year-on-year growth as last quarter,2024-2026,11,0,0.0,0.757,0.757,False,False
+A total generation,simple: same year-on-year growth as last quarter,holdout (last 8),8,0,0.0,0.917,0.917,False,False
+A total generation,"A1a share-scaled, year-ago shares (no fit)",all from 2020,27,14,0.52,0.702,0.745,False,False
+A total generation,"A1a share-scaled, year-ago shares (no fit)",before holdout,19,8,0.42,0.874,0.672,False,False
+A total generation,"A1a share-scaled, year-ago shares (no fit)",2019 (combinations only),4,0,0.0,0.922,0.672,False,False
+A total generation,"A1a share-scaled, year-ago shares (no fit)",2020-2023,16,7,0.44,0.938,0.736,False,False
+A total generation,"A1a share-scaled, year-ago shares (no fit)",2024-2026,11,7,0.64,0.358,0.757,False,False
+A total generation,"A1a share-scaled, year-ago shares (no fit)",holdout (last 8),8,6,0.75,0.294,0.917,False,False
+A total generation,"A1b share-scaled, last-quarter shares (no fit)",all from 2020,27,19,0.7,0.389,0.745,True,True
+A total generation,"A1b share-scaled, last-quarter shares (no fit)",before holdout,19,14,0.74,0.346,0.672,True,True
+A total generation,"A1b share-scaled, last-quarter shares (no fit)",2019 (combinations only),4,4,1.0,0.231,0.672,True,True
+A total generation,"A1b share-scaled, last-quarter shares (no fit)",2020-2023,16,13,0.81,0.322,0.736,True,True
+A total generation,"A1b share-scaled, last-quarter shares (no fit)",2024-2026,11,6,0.55,0.485,0.757,True,True
+A total generation,"A1b share-scaled, last-quarter shares (no fit)",holdout (last 8),8,5,0.62,0.489,0.917,True,True
+A total generation,solo: nuclear + lignite,all from 2020,27,18,0.67,0.569,0.745,False,False
+A total generation,solo: nuclear + lignite,before holdout,19,12,0.63,0.611,0.672,False,False
+A total generation,solo: nuclear + lignite,2019 (combinations only),4,1,0.25,0.773,0.672,False,False
+A total generation,solo: nuclear + lignite,2020-2023,16,11,0.69,0.652,0.736,False,False
+A total generation,solo: nuclear + lignite,2024-2026,11,7,0.64,0.45,0.757,False,False
+A total generation,solo: nuclear + lignite,holdout (last 8),8,6,0.75,0.469,0.917,False,False
+A total generation,"A2 all sources (nuclear, lignite, gas, hydro)",all from 2020,27,12,0.44,0.661,0.745,False,False
+A total generation,"A2 all sources (nuclear, lignite, gas, hydro)",before holdout,19,6,0.32,0.733,0.672,False,False
+A total generation,"A2 all sources (nuclear, lignite, gas, hydro)",2019 (combinations only),4,4,1.0,0.268,0.672,False,False
+A total generation,"A2 all sources (nuclear, lignite, gas, hydro)",2020-2023,16,6,0.38,0.774,0.736,False,False
+A total generation,"A2 all sources (nuclear, lignite, gas, hydro)",2024-2026,11,6,0.55,0.497,0.757,False,False
+A total generation,"A2 all sources (nuclear, lignite, gas, hydro)",holdout (last 8),8,6,0.75,0.491,0.917,False,False
+A total generation,"A3 margins (nuclear, lignite, lignite margin, gas margin)",all from 2020,27,17,0.63,0.516,0.745,False,False
+A total generation,"A3 margins (nuclear, lignite, lignite margin, gas margin)",before holdout,19,11,0.58,0.49,0.672,False,False
+A total generation,"A3 margins (nuclear, lignite, lignite margin, gas margin)",2019 (combinations only),4,1,0.25,0.747,0.672,False,False
+A total generation,"A3 margins (nuclear, lignite, lignite margin, gas margin)",2020-2023,16,11,0.69,0.46,0.736,False,False
+A total generation,"A3 margins (nuclear, lignite, lignite margin, gas margin)",2024-2026,11,6,0.55,0.598,0.757,False,False
+A total generation,"A3 margins (nuclear, lignite, lignite margin, gas margin)",holdout (last 8),8,6,0.75,0.578,0.917,False,False
+A total generation,"A4 weather and demand (nuclear, lignite, degree days, load)",all from 2020,27,16,0.59,0.654,0.745,False,False
+A total generation,"A4 weather and demand (nuclear, lignite, degree days, load)",before holdout,19,10,0.53,0.726,0.672,False,False
+A total generation,"A4 weather and demand (nuclear, lignite, degree days, load)",2019 (combinations only),4,2,0.5,0.866,0.672,False,False
+A total generation,"A4 weather and demand (nuclear, lignite, degree days, load)",2020-2023,16,9,0.56,0.789,0.736,False,False
+A total generation,"A4 weather and demand (nuclear, lignite, degree days, load)",2024-2026,11,7,0.64,0.458,0.757,False,False
+A total generation,"A4 weather and demand (nuclear, lignite, degree days, load)",holdout (last 8),8,6,0.75,0.483,0.917,False,False
+A total generation,"A5 own disclosure (nuclear, lignite, last non-nuclear change)",all from 2020,27,20,0.74,0.432,0.745,False,False
+A total generation,"A5 own disclosure (nuclear, lignite, last non-nuclear change)",before holdout,19,14,0.74,0.467,0.672,False,False
+A total generation,"A5 own disclosure (nuclear, lignite, last non-nuclear change)",2019 (combinations only),3,3,1.0,0.473,0.721,False,False
+A total generation,"A5 own disclosure (nuclear, lignite, last non-nuclear change)",2020-2023,16,11,0.69,0.529,0.736,False,False
+A total generation,"A5 own disclosure (nuclear, lignite, last non-nuclear change)",2024-2026,11,9,0.82,0.292,0.757,False,False
+A total generation,"A5 own disclosure (nuclear, lignite, last non-nuclear change)",holdout (last 8),8,6,0.75,0.35,0.917,False,False
+A total generation,"A6 timing (solo, last 12 quarters only)",all from 2020,27,11,0.41,0.695,0.745,False,False
+A total generation,"A6 timing (solo, last 12 quarters only)",before holdout,19,5,0.26,0.773,0.672,False,False
+A total generation,"A6 timing (solo, last 12 quarters only)",2019 (combinations only),4,0,0.0,0.746,0.672,False,False
+A total generation,"A6 timing (solo, last 12 quarters only)",2020-2023,16,5,0.31,0.772,0.736,False,False
+A total generation,"A6 timing (solo, last 12 quarters only)",2024-2026,11,6,0.55,0.583,0.757,False,False
+A total generation,"A6 timing (solo, last 12 quarters only)",holdout (last 8),8,6,0.75,0.511,0.917,False,False
+A total generation,ML ridge,all from 2020,27,18,0.67,0.57,0.745,False,False
+A total generation,ML ridge,before holdout,19,11,0.58,0.645,0.672,False,False
+A total generation,ML ridge,2020-2023,16,10,0.62,0.694,0.736,False,False
+A total generation,ML ridge,2024-2026,11,8,0.73,0.388,0.757,False,False
+A total generation,ML ridge,holdout (last 8),8,7,0.88,0.39,0.917,False,False
+A total generation,ML lasso,all from 2020,27,18,0.67,0.57,0.745,False,False
+A total generation,ML lasso,before holdout,19,11,0.58,0.652,0.672,False,False
+A total generation,ML lasso,2020-2023,16,10,0.62,0.702,0.736,False,False
+A total generation,ML lasso,2024-2026,11,8,0.73,0.378,0.757,False,False
+A total generation,ML lasso,holdout (last 8),8,7,0.88,0.375,0.917,False,False
+A total generation,ML tree,all from 2020,27,14,0.52,0.752,0.745,False,False
+A total generation,ML tree,before holdout,19,8,0.42,0.873,0.672,False,False
+A total generation,ML tree,2020-2023,16,8,0.5,0.922,0.736,False,False
+A total generation,ML tree,2024-2026,11,6,0.55,0.504,0.757,False,False
+A total generation,ML tree,holdout (last 8),8,6,0.75,0.463,0.917,False,False
+A total generation,ML forest,all from 2020,27,17,0.63,0.632,0.745,False,False
+A total generation,ML forest,before holdout,19,11,0.58,0.712,0.672,False,False
+A total generation,ML forest,2020-2023,16,9,0.56,0.792,0.736,False,False
+A total generation,ML forest,2024-2026,11,8,0.73,0.398,0.757,False,False
+A total generation,ML forest,holdout (last 8),8,6,0.75,0.441,0.917,False,False
+A total generation,ML boost,all from 2020,27,17,0.63,0.59,0.745,False,False
+A total generation,ML boost,before holdout,19,11,0.58,0.664,0.672,False,False
+A total generation,ML boost,2020-2023,16,9,0.56,0.743,0.736,False,False
+A total generation,ML boost,2024-2026,11,8,0.73,0.368,0.757,False,False
+A total generation,ML boost,holdout (last 8),8,6,0.75,0.413,0.917,False,False
+A total generation,ML average of ridge and boost,all from 2020,27,16,0.59,0.556,0.745,False,False
+A total generation,ML average of ridge and boost,before holdout,19,10,0.53,0.639,0.672,False,False
+A total generation,ML average of ridge and boost,2020-2023,16,8,0.5,0.708,0.736,False,False
+A total generation,ML average of ridge and boost,2024-2026,11,8,0.73,0.334,0.757,False,False
+A total generation,ML average of ridge and boost,holdout (last 8),8,6,0.75,0.357,0.917,False,False
+A total generation,simple: same as last quarter,without 2020-23 (refitted),15,6,0.4,1.423,0.734,False,False
+A total generation,simple: same as last quarter,"without 2020-23, before holdout",7,2,0.29,1.683,0.526,False,False
+A total generation,simple: same as last quarter,"without 2020-23, holdout",8,4,0.5,1.195,0.917,False,False
+A total generation,simple: same as a year ago,without 2020-23 (refitted),15,10,0.67,0.578,0.734,False,False
+A total generation,simple: same as a year ago,"without 2020-23, before holdout",7,4,0.57,0.463,0.526,False,False
+A total generation,simple: same as a year ago,"without 2020-23, holdout",8,6,0.75,0.679,0.917,False,False
+A total generation,simple: same year-on-year growth as last quarter,without 2020-23 (refitted),15,0,0.0,0.734,0.734,False,False
+A total generation,simple: same year-on-year growth as last quarter,"without 2020-23, before holdout",7,0,0.0,0.526,0.526,False,False
+A total generation,simple: same year-on-year growth as last quarter,"without 2020-23, holdout",8,0,0.0,0.917,0.917,False,False
+A total generation,"A1a share-scaled, year-ago shares (no fit)",without 2020-23 (refitted),15,7,0.47,0.509,0.734,False,False
+A total generation,"A1a share-scaled, year-ago shares (no fit)","without 2020-23, before holdout",7,1,0.14,0.754,0.526,False,False
+A total generation,"A1a share-scaled, year-ago shares (no fit)","without 2020-23, holdout",8,6,0.75,0.294,0.917,False,False
+A total generation,"A1b share-scaled, last-quarter shares (no fit)",without 2020-23 (refitted),15,10,0.67,0.417,0.734,True,True
+A total generation,"A1b share-scaled, last-quarter shares (no fit)","without 2020-23, before holdout",7,5,0.71,0.335,0.526,True,True
+A total generation,"A1b share-scaled, last-quarter shares (no fit)","without 2020-23, holdout",8,5,0.62,0.489,0.917,True,True
+A total generation,solo: nuclear + lignite,without 2020-23 (refitted),15,9,0.6,0.46,0.734,False,False
+A total generation,solo: nuclear + lignite,"without 2020-23, before holdout",7,3,0.43,0.526,0.526,False,False
+A total generation,solo: nuclear + lignite,"without 2020-23, holdout",8,6,0.75,0.401,0.917,False,False
+A total generation,"A2 all sources (nuclear, lignite, gas, hydro)",without 2020-23 (refitted),15,10,0.67,0.37,0.734,False,False
+A total generation,"A2 all sources (nuclear, lignite, gas, hydro)","without 2020-23, before holdout",7,4,0.57,0.462,0.526,False,False
+A total generation,"A2 all sources (nuclear, lignite, gas, hydro)","without 2020-23, holdout",8,6,0.75,0.289,0.917,False,False
+A total generation,"A3 margins (nuclear, lignite, lignite margin, gas margin)",without 2020-23 (refitted),15,7,0.47,0.6,0.734,False,False
+A total generation,"A3 margins (nuclear, lignite, lignite margin, gas margin)","without 2020-23, before holdout",7,2,0.29,0.598,0.526,False,False
+A total generation,"A3 margins (nuclear, lignite, lignite margin, gas margin)","without 2020-23, holdout",8,5,0.62,0.602,0.917,False,False
+A total generation,"A4 weather and demand (nuclear, lignite, degree days, load)",without 2020-23 (refitted),15,11,0.73,0.506,0.734,False,False
+A total generation,"A4 weather and demand (nuclear, lignite, degree days, load)","without 2020-23, before holdout",7,5,0.71,0.572,0.526,False,False
+A total generation,"A4 weather and demand (nuclear, lignite, degree days, load)","without 2020-23, holdout",8,6,0.75,0.449,0.917,False,False
+A total generation,"A5 own disclosure (nuclear, lignite, last non-nuclear change)",without 2020-23 (refitted),14,12,0.86,0.259,0.75,False,False
+A total generation,"A5 own disclosure (nuclear, lignite, last non-nuclear change)","without 2020-23, before holdout",6,5,0.83,0.337,0.526,False,False
+A total generation,"A5 own disclosure (nuclear, lignite, last non-nuclear change)","without 2020-23, holdout",8,7,0.88,0.2,0.917,False,False
+A total generation,"A6 timing (solo, last 12 quarters only)",without 2020-23 (refitted),15,7,0.47,0.517,0.734,False,False
+A total generation,"A6 timing (solo, last 12 quarters only)","without 2020-23, before holdout",7,2,0.29,0.516,0.526,False,False
+A total generation,"A6 timing (solo, last 12 quarters only)","without 2020-23, holdout",8,5,0.62,0.517,0.917,False,False
+A total generation,ML ridge,without 2020-23 (refitted),11,6,0.55,0.518,0.757,False,False
+A total generation,ML ridge,"without 2020-23, before holdout",3,1,0.33,0.354,0.331,False,False
+A total generation,ML ridge,"without 2020-23, holdout",8,5,0.62,0.579,0.917,False,False
+A total generation,ML lasso,without 2020-23 (refitted),11,7,0.64,0.547,0.757,False,False
+A total generation,ML lasso,"without 2020-23, before holdout",3,1,0.33,0.361,0.331,False,False
+A total generation,ML lasso,"without 2020-23, holdout",8,6,0.75,0.617,0.917,False,False
+A total generation,ML tree,without 2020-23 (refitted),11,6,0.55,0.586,0.757,False,False
+A total generation,ML tree,"without 2020-23, before holdout",3,1,0.33,0.194,0.331,False,False
+A total generation,ML tree,"without 2020-23, holdout",8,5,0.62,0.733,0.917,False,False
+A total generation,ML forest,without 2020-23 (refitted),11,8,0.73,0.528,0.757,False,False
+A total generation,ML forest,"without 2020-23, before holdout",3,2,0.67,0.226,0.331,False,False
+A total generation,ML forest,"without 2020-23, holdout",8,6,0.75,0.641,0.917,False,False
+A total generation,ML boost,without 2020-23 (refitted),11,8,0.73,0.559,0.757,False,False
+A total generation,ML boost,"without 2020-23, before holdout",3,2,0.67,0.236,0.331,False,False
+A total generation,ML boost,"without 2020-23, holdout",8,6,0.75,0.681,0.917,False,False
+A total generation,ML average of ridge and boost,without 2020-23 (refitted),11,7,0.64,0.536,0.757,False,False
+A total generation,ML average of ridge and boost,"without 2020-23, before holdout",3,1,0.33,0.295,0.331,False,False
+A total generation,ML average of ridge and boost,"without 2020-23, holdout",8,6,0.75,0.626,0.917,False,False
+B group EBITDA,simple: same as last quarter,all from 2020,27,7,0.26,7.992,6.486,False,False
+B group EBITDA,simple: same as last quarter,before holdout,19,5,0.26,8.905,7.398,False,False
+B group EBITDA,simple: same as last quarter,2019 (combinations only),4,2,0.5,4.505,2.66,False,False
+B group EBITDA,simple: same as last quarter,2020-2023,16,5,0.31,9.075,8.127,False,False
+B group EBITDA,simple: same as last quarter,2024-2026,11,2,0.18,6.417,4.098,False,False
+B group EBITDA,simple: same as last quarter,holdout (last 8),8,2,0.25,5.823,4.318,False,False
+B group EBITDA,simple: same as a year ago,all from 2020,27,0,0.0,6.486,6.486,False,False
+B group EBITDA,simple: same as a year ago,before holdout,19,0,0.0,7.398,7.398,False,False
+B group EBITDA,simple: same as a year ago,2019 (combinations only),4,0,0.0,2.66,2.66,False,False
+B group EBITDA,simple: same as a year ago,2020-2023,16,0,0.0,8.127,8.127,False,False
+B group EBITDA,simple: same as a year ago,2024-2026,11,0,0.0,4.098,4.098,False,False
+B group EBITDA,simple: same as a year ago,holdout (last 8),8,0,0.0,4.318,4.318,False,False
+B group EBITDA,simple: same year-on-year growth as last quarter,all from 2020,27,11,0.41,10.178,6.486,False,False
+B group EBITDA,simple: same year-on-year growth as last quarter,before holdout,19,7,0.37,12.764,7.398,False,False
+B group EBITDA,simple: same year-on-year growth as last quarter,2019 (combinations only),4,2,0.5,3.608,2.66,False,False
+B group EBITDA,simple: same year-on-year growth as last quarter,2020-2023,16,6,0.38,13.521,8.127,False,False
+B group EBITDA,simple: same year-on-year growth as last quarter,2024-2026,11,5,0.45,5.315,4.098,False,False
+B group EBITDA,simple: same year-on-year growth as last quarter,holdout (last 8),8,4,0.5,4.036,4.318,False,False
+B group EBITDA,company: guidance-implied quarter,all from 2020,27,14,0.52,5.234,6.486,False,False
+B group EBITDA,company: guidance-implied quarter,before holdout,19,11,0.58,5.846,7.398,False,False
+B group EBITDA,company: guidance-implied quarter,2019 (combinations only),4,3,0.75,1.447,2.66,False,False
+B group EBITDA,company: guidance-implied quarter,2020-2023,16,11,0.69,5.822,8.127,False,False
+B group EBITDA,company: guidance-implied quarter,2024-2026,11,3,0.27,4.379,4.098,False,False
+B group EBITDA,company: guidance-implied quarter,holdout (last 8),8,3,0.38,3.781,4.318,False,False
+B group EBITDA,solo: output volume (nuclear + lignite),all from 2020,27,12,0.44,6.786,6.486,True,False
+B group EBITDA,solo: output volume (nuclear + lignite),before holdout,19,9,0.47,7.706,7.398,True,False
+B group EBITDA,solo: output volume (nuclear + lignite),2019 (combinations only),4,0,0.0,3.476,2.66,True,False
+B group EBITDA,solo: output volume (nuclear + lignite),2020-2023,16,8,0.5,8.362,8.127,True,False
+B group EBITDA,solo: output volume (nuclear + lignite),2024-2026,11,4,0.36,4.494,4.098,True,False
+B group EBITDA,solo: output volume (nuclear + lignite),holdout (last 8),8,3,0.38,4.602,4.318,True,False
+B group EBITDA,"B1 spot value (output x spot price, carbon cost)",all from 2020,27,12,0.44,7.38,6.486,False,False
+B group EBITDA,"B1 spot value (output x spot price, carbon cost)",before holdout,19,9,0.47,8.483,7.398,False,False
+B group EBITDA,"B1 spot value (output x spot price, carbon cost)",2019 (combinations only),4,2,0.5,2.714,2.66,False,False
+B group EBITDA,"B1 spot value (output x spot price, carbon cost)",2020-2023,16,9,0.56,9.1,8.127,False,False
+B group EBITDA,"B1 spot value (output x spot price, carbon cost)",2024-2026,11,3,0.27,4.878,4.098,False,False
+B group EBITDA,"B1 spot value (output x spot price, carbon cost)",holdout (last 8),8,3,0.38,4.759,4.318,False,False
+B group EBITDA,"B2 forward proxy (output x last year's price, last year's carbon)",all from 2020,27,9,0.33,7.907,6.486,False,False
+B group EBITDA,"B2 forward proxy (output x last year's price, last year's carbon)",before holdout,19,8,0.42,8.502,7.398,False,False
+B group EBITDA,"B2 forward proxy (output x last year's price, last year's carbon)",2020-2023,16,8,0.5,8.578,8.127,False,False
+B group EBITDA,"B2 forward proxy (output x last year's price, last year's carbon)",2024-2026,11,1,0.09,6.931,4.098,False,False
+B group EBITDA,"B2 forward proxy (output x last year's price, last year's carbon)",holdout (last 8),8,1,0.12,6.496,4.318,False,False
+B group EBITDA,"B3 spot + forward (spot value, forward value, carbon cost)",all from 2020,27,10,0.37,7.99,6.486,False,False
+B group EBITDA,"B3 spot + forward (spot value, forward value, carbon cost)",before holdout,19,7,0.37,9.062,7.398,False,False
+B group EBITDA,"B3 spot + forward (spot value, forward value, carbon cost)",2020-2023,16,6,0.38,9.275,8.127,False,False
+B group EBITDA,"B3 spot + forward (spot value, forward value, carbon cost)",2024-2026,11,4,0.36,6.122,4.098,False,False
+B group EBITDA,"B3 spot + forward (spot value, forward value, carbon cost)",holdout (last 8),8,3,0.38,5.444,4.318,False,False
+B group EBITDA,"B4 gas (spot value, gas price)",all from 2020,27,12,0.44,7.397,6.486,False,False
+B group EBITDA,"B4 gas (spot value, gas price)",before holdout,19,9,0.47,8.484,7.398,False,False
+B group EBITDA,"B4 gas (spot value, gas price)",2019 (combinations only),4,0,0.0,3.422,2.66,False,False
+B group EBITDA,"B4 gas (spot value, gas price)",2020-2023,16,8,0.5,9.144,8.127,False,False
+B group EBITDA,"B4 gas (spot value, gas price)",2024-2026,11,4,0.36,4.855,4.098,False,False
+B group EBITDA,"B4 gas (spot value, gas price)",holdout (last 8),8,3,0.38,4.815,4.318,False,False
+B group EBITDA,"B5 guidance, refitted",all from 2020,27,17,0.63,4.422,6.486,False,False
+B group EBITDA,"B5 guidance, refitted",before holdout,19,11,0.58,5.398,7.398,False,False
+B group EBITDA,"B5 guidance, refitted",2019 (combinations only),4,4,1.0,1.719,2.66,False,False
+B group EBITDA,"B5 guidance, refitted",2020-2023,16,10,0.62,5.736,8.127,False,False
+B group EBITDA,"B5 guidance, refitted",2024-2026,11,7,0.64,2.51,4.098,False,False
+B group EBITDA,"B5 guidance, refitted",holdout (last 8),8,6,0.75,2.103,4.318,False,False
+B group EBITDA,B6 guidance + spot value,all from 2020,27,16,0.59,5.052,6.486,False,False
+B group EBITDA,B6 guidance + spot value,before holdout,19,10,0.53,6.141,7.398,False,False
+B group EBITDA,B6 guidance + spot value,2019 (combinations only),4,4,1.0,1.806,2.66,False,False
+B group EBITDA,B6 guidance + spot value,2020-2023,16,9,0.56,6.613,8.127,False,False
+B group EBITDA,B6 guidance + spot value,2024-2026,11,7,0.64,2.78,4.098,False,False
+B group EBITDA,B6 guidance + spot value,holdout (last 8),8,6,0.75,2.464,4.318,False,False
+B group EBITDA,B7 guidance + own last change,all from 2020,27,17,0.63,4.788,6.486,False,False
+B group EBITDA,B7 guidance + own last change,before holdout,19,11,0.58,5.825,7.398,False,False
+B group EBITDA,B7 guidance + own last change,2019 (combinations only),3,2,0.67,2.382,2.961,False,False
+B group EBITDA,B7 guidance + own last change,2020-2023,16,10,0.62,6.246,8.127,False,False
+B group EBITDA,B7 guidance + own last change,2024-2026,11,7,0.64,2.667,4.098,False,False
+B group EBITDA,B7 guidance + own last change,holdout (last 8),8,6,0.75,2.324,4.318,False,False
+B group EBITDA,ML ridge,all from 2020,27,14,0.52,5.342,6.486,False,False
+B group EBITDA,ML ridge,before holdout,19,9,0.47,6.391,7.398,False,False
+B group EBITDA,ML ridge,2020-2023,16,9,0.56,6.453,8.127,False,False
+B group EBITDA,ML ridge,2024-2026,11,5,0.45,3.724,4.098,False,False
+B group EBITDA,ML ridge,holdout (last 8),8,5,0.62,2.849,4.318,False,False
+B group EBITDA,ML lasso,all from 2020,27,18,0.67,4.832,6.486,False,False
+B group EBITDA,ML lasso,before holdout,19,11,0.58,5.934,7.398,False,False
+B group EBITDA,ML lasso,2020-2023,16,9,0.56,6.421,8.127,False,False
+B group EBITDA,ML lasso,2024-2026,11,9,0.82,2.522,4.098,False,False
+B group EBITDA,ML lasso,holdout (last 8),8,7,0.88,2.216,4.318,False,False
+B group EBITDA,ML tree,all from 2020,27,17,0.63,5.546,6.486,False,False
+B group EBITDA,ML tree,before holdout,19,13,0.68,6.343,7.398,False,False
+B group EBITDA,ML tree,2020-2023,16,12,0.75,6.861,8.127,False,False
+B group EBITDA,ML tree,2024-2026,11,5,0.45,3.633,4.098,False,False
+B group EBITDA,ML tree,holdout (last 8),8,4,0.5,3.654,4.318,False,False
+B group EBITDA,ML forest,all from 2020,27,19,0.7,4.992,6.486,False,False
+B group EBITDA,ML forest,before holdout,19,12,0.63,5.809,7.398,False,False
+B group EBITDA,ML forest,2020-2023,16,11,0.69,6.24,8.127,False,False
+B group EBITDA,ML forest,2024-2026,11,8,0.73,3.177,4.098,False,False
+B group EBITDA,ML forest,holdout (last 8),8,7,0.88,3.052,4.318,False,False
+B group EBITDA,ML boost,all from 2020,27,16,0.59,5.16,6.486,False,False
+B group EBITDA,ML boost,before holdout,19,10,0.53,6.448,7.398,False,False
+B group EBITDA,ML boost,2020-2023,16,10,0.62,6.758,8.127,False,False
+B group EBITDA,ML boost,2024-2026,11,6,0.55,2.835,4.098,False,False
+B group EBITDA,ML boost,holdout (last 8),8,6,0.75,2.1,4.318,False,False
+B group EBITDA,ML average of lasso and forest,all from 2020,27,19,0.7,4.504,6.486,False,True
+B group EBITDA,ML average of lasso and forest,before holdout,19,11,0.58,5.387,7.398,False,True
+B group EBITDA,ML average of lasso and forest,2020-2023,16,9,0.56,5.797,8.127,False,True
+B group EBITDA,ML average of lasso and forest,2024-2026,11,10,0.91,2.624,4.098,False,True
+B group EBITDA,ML average of lasso and forest,holdout (last 8),8,8,1.0,2.407,4.318,False,True
+B group EBITDA,simple: same as last quarter,without 2020-23 (refitted),15,4,0.27,5.907,3.715,False,False
+B group EBITDA,simple: same as last quarter,"without 2020-23, before holdout",7,2,0.29,6.002,3.025,False,False
+B group EBITDA,simple: same as last quarter,"without 2020-23, holdout",8,2,0.25,5.823,4.318,False,False
+B group EBITDA,simple: same as a year ago,without 2020-23 (refitted),15,0,0.0,3.715,3.715,False,False
+B group EBITDA,simple: same as a year ago,"without 2020-23, before holdout",7,0,0.0,3.025,3.025,False,False
+B group EBITDA,simple: same as a year ago,"without 2020-23, holdout",8,0,0.0,4.318,4.318,False,False
+B group EBITDA,simple: same year-on-year growth as last quarter,without 2020-23 (refitted),15,7,0.47,4.86,3.715,False,False
+B group EBITDA,simple: same year-on-year growth as last quarter,"without 2020-23, before holdout",7,3,0.43,5.801,3.025,False,False
+B group EBITDA,simple: same year-on-year growth as last quarter,"without 2020-23, holdout",8,4,0.5,4.036,4.318,False,False
+B group EBITDA,company: guidance-implied quarter,without 2020-23 (refitted),15,6,0.4,3.597,3.715,False,False
+B group EBITDA,company: guidance-implied quarter,"without 2020-23, before holdout",7,3,0.43,3.386,3.025,False,False
+B group EBITDA,company: guidance-implied quarter,"without 2020-23, holdout",8,3,0.38,3.781,4.318,False,False
+B group EBITDA,solo: output volume (nuclear + lignite),without 2020-23 (refitted),15,6,0.4,3.935,3.715,True,False
+B group EBITDA,solo: output volume (nuclear + lignite),"without 2020-23, before holdout",7,1,0.14,3.583,3.025,True,False
+B group EBITDA,solo: output volume (nuclear + lignite),"without 2020-23, holdout",8,5,0.62,4.244,4.318,True,False
+B group EBITDA,"B1 spot value (output x spot price, carbon cost)",without 2020-23 (refitted),15,8,0.53,4.297,3.715,False,False
+B group EBITDA,"B1 spot value (output x spot price, carbon cost)","without 2020-23, before holdout",7,3,0.43,3.278,3.025,False,False
+B group EBITDA,"B1 spot value (output x spot price, carbon cost)","without 2020-23, holdout",8,5,0.62,5.189,4.318,False,False
+B group EBITDA,"B2 forward proxy (output x last year's price, last year's carbon)",without 2020-23 (refitted),11,6,0.55,4.734,4.098,False,False
+B group EBITDA,"B2 forward proxy (output x last year's price, last year's carbon)","without 2020-23, before holdout",3,2,0.67,4.527,3.511,False,False
+B group EBITDA,"B2 forward proxy (output x last year's price, last year's carbon)","without 2020-23, holdout",8,4,0.5,4.811,4.318,False,False
+B group EBITDA,"B3 spot + forward (spot value, forward value, carbon cost)",without 2020-23 (refitted),11,5,0.45,4.789,4.098,False,False
+B group EBITDA,"B3 spot + forward (spot value, forward value, carbon cost)","without 2020-23, before holdout",3,1,0.33,3.791,3.511,False,False
+B group EBITDA,"B3 spot + forward (spot value, forward value, carbon cost)","without 2020-23, holdout",8,4,0.5,5.163,4.318,False,False
+B group EBITDA,"B4 gas (spot value, gas price)",without 2020-23 (refitted),15,3,0.2,4.338,3.715,False,False
+B group EBITDA,"B4 gas (spot value, gas price)","without 2020-23, before holdout",7,2,0.29,3.296,3.025,False,False
+B group EBITDA,"B4 gas (spot value, gas price)","without 2020-23, holdout",8,1,0.12,5.25,4.318,False,False
+B group EBITDA,"B5 guidance, refitted",without 2020-23 (refitted),15,10,0.67,2.916,3.715,False,False
+B group EBITDA,"B5 guidance, refitted","without 2020-23, before holdout",7,5,0.71,2.703,3.025,False,False
+B group EBITDA,"B5 guidance, refitted","without 2020-23, holdout",8,5,0.62,3.102,4.318,False,False
+B group EBITDA,B6 guidance + spot value,without 2020-23 (refitted),15,12,0.8,3.197,3.715,False,False
+B group EBITDA,B6 guidance + spot value,"without 2020-23, before holdout",7,7,1.0,2.228,3.025,False,False
+B group EBITDA,B6 guidance + spot value,"without 2020-23, holdout",8,5,0.62,4.045,4.318,False,False
+B group EBITDA,B7 guidance + own last change,without 2020-23 (refitted),14,8,0.57,3.972,3.854,False,False
+B group EBITDA,B7 guidance + own last change,"without 2020-23, before holdout",6,3,0.5,4.3,3.236,False,False
+B group EBITDA,B7 guidance + own last change,"without 2020-23, holdout",8,5,0.62,3.726,4.318,False,False
+B group EBITDA,ML ridge,without 2020-23 (refitted),11,5,0.45,3.671,4.098,False,False
+B group EBITDA,ML ridge,"without 2020-23, before holdout",3,1,0.33,4.456,3.511,False,False
+B group EBITDA,ML ridge,"without 2020-23, holdout",8,4,0.5,3.376,4.318,False,False
+B group EBITDA,ML lasso,without 2020-23 (refitted),11,5,0.45,3.993,4.098,False,False
+B group EBITDA,ML lasso,"without 2020-23, before holdout",3,1,0.33,3.98,3.511,False,False
+B group EBITDA,ML lasso,"without 2020-23, holdout",8,4,0.5,3.998,4.318,False,False
+B group EBITDA,ML tree,without 2020-23 (refitted),11,6,0.55,4.545,4.098,False,False
+B group EBITDA,ML tree,"without 2020-23, before holdout",3,1,0.33,5.106,3.511,False,False
+B group EBITDA,ML tree,"without 2020-23, holdout",8,5,0.62,4.334,4.318,False,False
+B group EBITDA,ML forest,without 2020-23 (refitted),11,6,0.55,3.901,4.098,False,False
+B group EBITDA,ML forest,"without 2020-23, before holdout",3,1,0.33,3.575,3.511,False,False
+B group EBITDA,ML forest,"without 2020-23, holdout",8,5,0.62,4.024,4.318,False,False
+B group EBITDA,ML boost,without 2020-23 (refitted),11,6,0.55,3.88,4.098,False,False
+B group EBITDA,ML boost,"without 2020-23, before holdout",3,1,0.33,3.997,3.511,False,False
+B group EBITDA,ML boost,"without 2020-23, holdout",8,5,0.62,3.836,4.318,False,False
+B group EBITDA,ML average of lasso and forest,without 2020-23 (refitted),11,5,0.45,3.854,4.098,False,True
+B group EBITDA,ML average of lasso and forest,"without 2020-23, before holdout",3,1,0.33,3.777,3.511,False,True
+B group EBITDA,ML average of lasso and forest,"without 2020-23, holdout",8,4,0.5,3.883,4.318,False,True

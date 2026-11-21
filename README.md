@@ -111,6 +111,8 @@ Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_
 | # | Company | Deep verdict | What happened |
 |---|---|---|---|
 | Pilot | PBF Energy | Caution: no edge | Seven combinations and six model types did no better than the plain crack spread. The model picked before the holdout was 10% better before it and 30% worse on it. |
+| 1 | Airbus | Worth building | The plain delivery signal passed the holdout (6 of 8 quarters). No combination or model was reliably better, and price weights added nothing over a plain delivery count. |
+| 2 | CEZ | Generation: caution. Profit: skip | Grid data times CEZ's latest share of each source halved the miss on total generation but won only 10 of 15 quarters outside 2020-23. For profit, free market data lost to the simple forecast and to CEZ's own outlook. |
 
 ### One-at-a-time tests
 

@@ -10,7 +10,11 @@ studies/3_gas_storage/data/
 studies/4_rig_count/data/
 studies/5_german_truck_toll/data/
 studies/6_baltic_shipping/data/
-studies/c_*/data/
+studies/c_*/data/*
+# hand-collected inputs the scripts cannot re-download
+!studies/c_airbus/data/ebit_*.csv
+!studies/c_cez/data/ebitda_2015_2016.csv
+!studies/c_cez/data/guidance_collected.csv
 
 studies/store_counts/data/raw/
 studies/store_counts/data/history.json

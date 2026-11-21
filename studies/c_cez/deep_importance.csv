@@ -1,0 +1,22 @@
+figure,input,meaning,windows_selected,of_windows,weight_ridge,weight_lasso,weight_tree,weight_forest,weight_boost
+A total generation,nuc,Czech nuclear output (Energy-Charts),27,27,0.421,0.44,0.409,0.375,0.39
+A total generation,prev_rest,"CEZ's own non-nuclear output change, last quarter",20,27,0.287,0.295,0.429,0.349,0.366
+A total generation,lig,Czech lignite output,17,27,0.198,0.194,0.14,0.175,0.173
+A total generation,hard,Czech hard-coal output,11,27,0.055,0.052,0.018,0.055,0.045
+A total generation,hydro,"Czech hydro output (river, reservoir, pumped storage)",7,27,0.019,0.002,0.0,0.031,0.018
+A total generation,spark,gas-plant margin: power price minus gas and carbon cost,4,27,0.02,0.017,0.003,0.012,0.007
+A total generation,gas,Czech gas-fired output,1,27,0.0,0.0,0.0,0.002,0.002
+A total generation,load,Czech electricity demand,0,27,0.0,0.0,0.0,0.0,0.0
+A total generation,ren,Czech solar + wind + biomass output,0,27,0.0,0.0,0.0,0.0,0.0
+A total generation,dark,lignite margin: power price minus carbon cost,0,27,0.0,0.0,0.0,0.0,0.0
+A total generation,hdd,Prague heating degree days (how cold the quarter was),0,27,0.0,0.0,0.0,0.0,0.0
+B group EBITDA,guid,EBITDA implied by CEZ's full-year outlook,27,27,0.696,0.907,0.951,0.616,0.804
+B group EBITDA,co2lag,lignite output times the previous four quarters' carbon price,27,27,0.149,0.042,0.038,0.217,0.138
+B group EBITDA,fwdval,output valued at the average price of the previous four quarters,17,27,0.079,0.029,0.0,0.114,0.036
+B group EBITDA,spotval,output valued at this quarter's day-ahead price,7,27,0.026,0.006,0.004,0.023,0.007
+B group EBITDA,ttf,European gas price,7,27,0.036,0.009,0.004,0.023,0.008
+B group EBITDA,prev_dy,"CEZ's own EBITDA change, last quarter",1,27,0.008,0.007,0.003,0.005,0.006
+B group EBITDA,price,Czech day-ahead power price,1,27,0.005,0.0,0.0,0.003,0.001
+B group EBITDA,vol,Czech nuclear + lignite output,0,27,0.0,0.0,0.0,0.0,0.0
+B group EBITDA,co2cost,lignite output times this quarter's carbon price,0,27,0.0,0.0,0.0,0.0,0.0
+B group EBITDA,hdd,Prague heating degree days (how cold the quarter was),0,27,0.0,0.0,0.0,0.0,0.0
