@@ -38,6 +38,7 @@ The project owner works alone, is new to these industries, and wants plain langu
 - **Check early whether the company's filings are image-only** (some Vale 6-Ks are); SEC blocks image downloads from scripts without contact details.
 - **If the company's interim update already covers part of the period, use that update as the forecast to beat** (Port of Tauranga's October update gives July to September of its first half).
 - **Keep the number of versions small when there are few periods.** Seventy versions on 17 half-years makes any single pass look better than it is.
+- **Check whether one unusual period (a shutdown, a merger) carries the whole win,** and report the result without it (Sigma Lithium).
 - **Report the result by era as well,** including the last eight to ten quarters on their own. Melco's edge came from 2014 to 2016 and was a coin toss after 2024.
 
 ## One verdict, using these exact words
