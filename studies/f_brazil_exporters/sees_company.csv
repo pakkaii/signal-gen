@@ -1,0 +1,25 @@
+company,quarters,n,ratio_median,ratio_move_median_pct,ratio_move_mean_pct,n_moves,corr_yoy_growth,corr_qoq_change,corr_yoy_national,corr_yoy_portwatch,corr_ratio_move_v_pw_gap
+csnmineracao,before holdout,15,0.672,7.8,9.6,14,0.81,0.54,0.48,0.7,0.73
+csnmineracao,"before holdout, outside 2020-23",3,0.637,0.7,0.7,3,,,,,
+csnmineracao,all,23,0.673,8.5,9.3,22,0.79,0.65,0.5,0.66,0.67
+csnmineracao,holdout,8,0.68,8.8,8.8,8,0.55,0.8,0.83,0.57,0.36
+klabin,before holdout,19,0.985,11.3,10.5,18,0.76,0.78,0.15,-0.24,0.16
+klabin,"before holdout, outside 2020-23",3,0.914,13.3,12.0,3,,,,,
+klabin,all,27,0.995,13.1,12.1,26,0.64,0.68,0.23,-0.21,0.24
+klabin,holdout,8,1.021,17.2,15.8,8,0.34,0.42,0.49,0.01,0.45
+minerva,before holdout,23,2.368,13.4,14.7,22,0.77,0.43,0.43,0.25,0.69
+minerva,"before holdout, outside 2020-23",7,2.318,21.1,21.5,6,,-0.63,,,0.67
+minerva,all,27,2.45,12.9,14.3,25,0.69,0.5,0.54,0.21,0.71
+minerva,holdout,4,3.431,8.8,11.3,3,,,,,
+sigma,before holdout,5,0.597,37.7,38.1,4,,,,,
+sigma,"before holdout, outside 2020-23",3,0.597,26.7,33.1,3,,,,,
+sigma,all,13,0.759,51.0,inf,12,-0.02,0.28,-0.02,,
+sigma,holdout,8,0.817,56.4,inf,8,-0.13,0.39,-0.13,,
+suzano,before holdout,23,0.952,7.3,9.8,22,0.4,0.23,-0.05,0.28,0.17
+suzano,"before holdout, outside 2020-23",7,0.9,6.2,12.9,6,,0.17,,,0.45
+suzano,all,31,0.945,7.9,10.7,30,0.51,0.14,0.1,0.1,0.22
+suzano,holdout,8,0.932,9.1,13.3,8,0.78,-0.06,0.69,-0.29,0.29
+vale,before holdout,41,1.281,11.5,12.3,40,0.63,0.69,0.59,0.5,0.58
+vale,"before holdout, outside 2020-23",25,1.313,8.1,8.9,24,0.63,0.77,0.59,,0.76
+vale,all,49,1.266,10.9,11.2,48,0.59,0.72,0.58,0.47,0.5
+vale,holdout,8,1.232,4.1,5.6,8,-0.0,0.99,0.5,0.34,-0.12

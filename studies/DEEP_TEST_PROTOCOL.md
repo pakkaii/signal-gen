@@ -182,6 +182,13 @@ Besides the average miss, report for every forecaster:
 - **For ratio signals, report how the ratio drifts** over the whole period, and test one drift-adjusted version of the solo signal.
 - **An input that fails the "sees the company" check is dropped from every model,** including the pooled ones.
 
+### Rules added after the Brazilian exporters test (fifth under version 2)
+
+- **Judge ratio steadiness against the size of the growth being forecast.** A ratio that is right on average can still swing 11% a quarter (Klabin).
+- **When the ratio moves more than about 5% a quarter, name a smoothed ratio** (the four-quarter average) as the no-fit forecaster in advance.
+- **Customs counts departure; companies book delivery.** Before retesting an export-count idea for a quarterly figure, look for in-transit or arrival data, or test the half-year or yearly figure.
+- **Check "sees the company" correlations for a term shared by both sides,** which makes them look better than they are.
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:

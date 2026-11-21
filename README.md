@@ -117,6 +117,7 @@ Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_
 | 4 | 48 US store and restaurant chains, pooled, with alternative data | Family: skip | Wikipedia views, website rank, scraped store counts and job postings did not forecast revenue growth: none tracked it (correlations of 0.18 or less) and none improved a small model built on official retail statistics. That model itself only edged the simple forecast (2.94 against 3.06 points of growth on the last eight quarters, winning half of them). Only Casey's and Murphy USA cleared every bar, because their sales follow the petrol price. |
 | 5 | Six Macau casino operators, pooled, with alternative data | Family: keep the solo signal | Macau's monthly gaming revenue times each operator's share last quarter held up across all six (33 of 46 on the last eight quarters, miss 5.4 against 9.9 points of growth, direction right 95% of the time). Nothing forecast how shares move: the high-roller and mass-market split, visitor arrivals by border gate, Wikipedia views of each resort and rivals' earlier results all added nothing. |
 | 6 | Korean exporters (SK hynix, Samsung memory; Samyang, APR and Hyundai not testable) | Chip makers: passed | Korea's monthly chip export value times each company's share of it last quarter beat the simple forecast in 30 of 38 quarters for SK hynix (7 of the last 8, miss 11.4 against 43.9 points of growth), and still did with a month of the quarter missing. Noodles, cosmetics and cars could not be tested: Korean filings and detailed customs data need registered keys. |
+| 7 | Six Brazilian exporters (Suzano, Minerva, Klabin, CSN Mineração, Vale, Sigma Lithium) | Family: skip | Brazil's customs tonnes track these companies over a year but not quarter by quarter: cargo is counted when it leaves port and booked as a sale weeks later, so the link moves 7 to 13% a quarter. The customs forecast lost to "same as a year ago" on the last eight quarters (12.4 against 9.6 points of growth). Suzano and Minerva are recorded as caution. |
 
 **Rule change, 21 November 2026.** A signal no longer has to beat the company's own guidance to count. Companies miss their guidance, and the gap between results and guidance is what moves the share price. Cameco and Robert Half, first recorded as "no lead" because the company's guidance forecast better, are now "caution". "No lead" is kept for companies that publish the actual figure first. Version 2 of the deep-test protocol also requires alternative data (satellite, ship and flight tracking, web and app data, store scrapers) in every test, and pools similar companies so the models have enough data.
 
@@ -179,12 +180,12 @@ The failures fell into six patterns. Each shows something to check before trusti
 | Test verdict | Penalty | Ideas |
 |---|---|---|
 | Passed | 0 | 15 |
-| Caution | -1 | 38 |
+| Caution | -1 | 40 |
 | Too few quarters to judge | 0 | 5 |
 | Not testable | 0 | 4 |
 | Failed | -4 | 49 |
 | Failed: no lead | -4 | 3 |
-| Not tested | 0 | 229 |
+| Not tested | 0 | 227 |
 
 The penalty is worked out automatically from the `test result` column (see `test_verdict` in `build/build_ideas.py`). Ties are broken by the share score, then by name. The top untested ideas outrank the passed ones because they score higher on the five measures. A pass confirms an idea works; it does not add points.
 

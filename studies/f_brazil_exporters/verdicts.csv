@@ -1,0 +1,22 @@
+named,forecaster,company,name,in_pooled_models,tested,wins,miss,miss_simple,direction,big_wins,big_n,wins_v_solo,miss_solo,ex_n,ex_wins,ex_miss,ex_miss_simple,hold_n,hold_wins,hold_miss,hold_miss_simple,hold_wins_v_solo,hold_miss_solo,ratio_move_pct,lead_days,verdict,verdict_v_solo
+solo,solo: customs x last ratio (no-fit),ALL,kept companies together,True,48,25,10.5,12.43,0.73,15,16,0,10.5,25,12,10.77,9.76,16,6,12.42,9.64,0,12.42,,,skip,
+solo,solo: customs x last ratio (no-fit),csnmineracao,CSN Mineração (iron ore export volume),True,18,12,8.88,14.02,0.72,6,6,0,8.88,11,5,6.93,5.88,8,2,9.27,6.28,0,9.27,7.8,35.0,skip,
+solo,solo: customs x last ratio (no-fit),klabin,Klabin (pulp export volume),False,22,9,14.08,13.24,0.82,6,8,0,14.08,11,4,15.75,15.62,8,3,17.18,14.67,0,17.18,11.3,27.0,skip,
+solo,solo: customs x last ratio (no-fit),minerva,Minerva Foods (Brazil division sales volume),False,22,15,14.88,18.04,1.0,7,8,0,14.88,7,5,20.83,25.35,4,3,17.62,24.67,0,17.62,13.4,30.0,build with caution,
+solo,solo: customs x last ratio (no-fit),sigma,Sigma Lithium (concentrate sales volume),False,8,4,43.83,42.4,0.5,3,3,0,43.83,8,4,43.83,42.4,8,4,43.83,42.4,0,43.83,37.7,38.0,skip,
+solo,solo: customs x last ratio (no-fit),suzano,Suzano (pulp sales volume),True,30,13,11.47,11.48,0.73,9,10,0,11.47,14,7,13.79,12.8,8,4,15.57,13.01,0,15.57,7.3,31.0,skip,
+solo,solo: customs x last ratio (no-fit),vale,Vale (iron ore sales volume),False,48,13,11.2,6.38,0.6,10,16,0,11.2,32,11,8.12,6.24,8,2,5.75,4.22,0,5.75,11.5,18.0,skip,
+full,all inputs: ridge,ALL,kept companies together,True,48,25,9.29,12.43,0.73,14,16,20,10.5,25,12,8.68,9.76,16,7,10.05,9.64,13,12.42,,,build with caution,build with caution
+full,all inputs: ridge,csnmineracao,CSN Mineração (iron ore export volume),True,18,11,8.05,14.02,0.72,6,6,10,8.88,11,5,5.99,5.88,8,3,7.35,6.28,7,9.27,7.8,35.0,skip,build with caution
+full,all inputs: ridge,klabin,Klabin (pulp export volume),False,22,9,14.08,13.24,0.82,6,8,0,14.08,11,4,15.75,15.62,8,3,17.18,14.67,0,17.18,11.3,27.0,skip,skip
+full,all inputs: ridge,minerva,Minerva Foods (Brazil division sales volume),False,22,15,14.88,18.04,1.0,7,8,0,14.88,7,5,20.83,25.35,4,3,17.62,24.67,0,17.62,13.4,30.0,build with caution,skip
+full,all inputs: ridge,sigma,Sigma Lithium (concentrate sales volume),False,8,4,43.83,42.4,0.5,3,3,0,43.83,8,4,43.83,42.4,8,4,43.83,42.4,0,43.83,37.7,38.0,skip,skip
+full,all inputs: ridge,suzano,Suzano (pulp sales volume),True,30,14,10.04,11.48,0.73,8,10,10,11.47,14,7,10.8,12.8,8,4,12.76,13.01,6,15.57,7.3,31.0,build with caution,build with caution
+full,all inputs: ridge,vale,Vale (iron ore sales volume),False,48,13,11.2,6.38,0.6,10,16,0,11.2,32,11,8.12,6.24,8,2,5.75,4.22,0,5.75,11.5,18.0,skip,skip
+peer,all inputs with peer: ridge,ALL,kept companies together,True,48,26,9.5,12.43,0.75,15,16,17,10.5,25,13,8.98,9.76,16,8,9.81,9.64,10,12.42,,,build with caution,build with caution
+peer,all inputs with peer: ridge,csnmineracao,CSN Mineração (iron ore export volume),True,18,12,8.05,14.02,0.78,6,6,8,8.88,11,6,6.08,5.88,8,4,7.36,6.28,5,9.27,7.8,35.0,skip,build with caution
+peer,all inputs with peer: ridge,klabin,Klabin (pulp export volume),False,22,9,14.08,13.24,0.82,6,8,0,14.08,11,4,15.75,15.62,8,3,17.18,14.67,0,17.18,11.3,27.0,skip,skip
+peer,all inputs with peer: ridge,minerva,Minerva Foods (Brazil division sales volume),False,22,15,14.88,18.04,1.0,7,8,0,14.88,7,5,20.83,25.35,4,3,17.62,24.67,0,17.62,13.4,30.0,build with caution,skip
+peer,all inputs with peer: ridge,sigma,Sigma Lithium (concentrate sales volume),False,8,4,43.83,42.4,0.5,3,3,0,43.83,8,4,43.83,42.4,8,4,43.83,42.4,0,43.83,37.7,38.0,skip,skip
+peer,all inputs with peer: ridge,suzano,Suzano (pulp sales volume),True,30,14,10.37,11.48,0.73,9,10,9,11.47,14,7,11.26,12.8,8,4,12.27,13.01,5,15.57,7.3,31.0,build with caution,build with caution
+peer,all inputs with peer: ridge,vale,Vale (iron ore sales volume),False,48,13,11.2,6.38,0.6,10,16,0,11.2,32,11,8.12,6.24,8,2,5.75,4.22,0,5.75,11.5,18.0,skip,skip
