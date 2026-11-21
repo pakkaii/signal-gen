@@ -147,6 +147,15 @@ Besides the average miss, report for every forecaster:
 - **big moves:** its record in the quarters where the figure moved most (the top third by size of change), since that is where a forecast pays;
 - **timeline:** the forecast as it stood at 30, 14 and 3 days before the release, where inputs arrive in stages.
 
+### Rules added after the refiners test (first under version 2)
+
+- **Match the alternative data to the kind of figure.** Ship calls, satellite heat, flights, store counts and footfall measure **activity**, so test them against volume figures (throughput, units, deliveries, visits, openings). For price or margin figures, look for alternative **price** data (posted prices, scraped prices, credit costs, regional discounts).
+- **"Does it see the company" check first.** Before any forecasting, test each alternative input against the company's reported volume. If it does not track volume, drop it.
+- **In a panel, "one input per eight training periods" counts rows** across companies.
+- **Add a 60-day point to the forecast timeline,** and report the earliest point at which the forecast is as good as the final one.
+- **A named forecaster judged on several companies:** when it clears every bar for only a few of them, say how many would be expected by chance, and give the family verdict as well as each company's.
+- **Budget a shared release parser per family;** reading each company's releases is the largest cost.
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:

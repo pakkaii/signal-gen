@@ -1,0 +1,18 @@
+company,site,state,epa_facility_id,lat,lon,source
+DINO,Evansville,WY,1007218,,,EPA GHGRP facility "SINCLAIR CASPER REFINING COMPANY" (EIA lists the Casper refinery under Evansville)
+DINO,Tulsa East,OK,1002028,,,EPA GHGRP facility "HF SINCLAIR TULSA REFINING LLC - EAST"
+DINO,Tulsa West,OK,1002026,,,EPA GHGRP facility "HF SINCLAIR TULSA REFINING LLC - WEST"
+DINO,Woods Cross,UT,1005769,,,EPA GHGRP facility "HOLLYFRONTIER WOODS CROSS REFINING LLC" (city West Bountiful)
+MPC,Gallup,NM,1003355,,,EPA GHGRP facility "GALLUP REFINERY" (city Jamestown)
+MPC,Galveston Bay,TX,1005585,,,EPA GHGRP facility "Galveston Bay Refinery" (city Texas City)
+MPC,Saint Paul,MN,1002027,,,EPA GHGRP facility "St. Paul Park Refining Company, LLC"
+PARR,Ewa Beach,HI,1006932,,,EPA GHGRP facility "REFINERY KAPOLEI" (same refinery; EIA changed the site name)
+PARR,Kapolei,HI,1006932,,,EPA GHGRP facility "REFINERY KAPOLEI"
+PARR,New Castle,WY,1004459,,,EPA GHGRP facility "WYOMING REFINING COMPANY" (same refinery; EIA spelling changed)
+PSX,Sweeny,TX,1005992,,,EPA GHGRP facility "SWEENY REFINERY" (city Old Ocean)
+PSX,Wood River,IL,1007518,,,EPA GHGRP facility "WRB Refining LP Wood River Refinery" (city Roxana)
+VLO,Wilmington Asphalt Plant,CA,1010774,,,EPA GHGRP facility "Valero Wilmington Asphalt Plant"
+VLO,Wilmington Refinery,CA,1002461,,,EPA GHGRP facility "ULTRAMAR INC WILMINGTON REFINERY"
+VLO,Corpus Christi,TX,1008110,,,EPA GHGRP facility "VALERO CORPUS CHRISTI REFINERY" (west plant; the east plant is 4 km away)
+MPC,Carson,CA,1011327,,,EPA GHGRP facility "Tesoro Refining & Marketing - Carson Refinery"
+PBF,Toledo,OH,,41.6295,-83.4965,"EPA GHGRP facility 1001056 ""Toledo Refining Company"" (filed under a different industry code, so fetched by name: https://data.epa.gov/efservice/ghg.pub_dim_facility/year/equals/2023/state/equals/OH/facility_name/contains/TOLEDO/JSON)"

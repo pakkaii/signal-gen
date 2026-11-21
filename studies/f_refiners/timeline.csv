@@ -1,0 +1,46 @@
+days_before_release,forecaster,era,n,wins,win_share,avg_miss,avg_miss_simple,direction,big_n,big_wins,big_miss,big_miss_simple,big_direction,rows_with_a_peer
+60,by company: solo,before holdout,161,113,0.7,3.16,4.57,0.76,54,45,5.78,9.52,0.87,0
+60,by company: solo,holdout,56,44,0.79,4.04,6.77,0.88,19,17,8.88,16.13,0.89,0
+60,by company: solo,all tested,217,157,0.72,3.39,5.13,0.79,73,61,6.67,11.28,0.86,0
+60,pooled solo crack (one slope),before holdout,161,116,0.72,2.96,4.57,0.79,54,44,5.32,9.52,0.87,0
+60,pooled solo crack (one slope),holdout,56,42,0.75,3.92,6.77,0.88,19,17,8.56,16.13,0.89,0
+60,pooled solo crack (one slope),all tested,217,158,0.73,3.21,5.13,0.81,73,61,6.23,11.28,0.86,0
+60,peer no-fit (last margin + peers' average change),before holdout,161,116,0.72,2.96,4.57,0.79,54,44,5.32,9.52,0.87,0
+60,peer no-fit (last margin + peers' average change),holdout,56,42,0.75,3.92,6.77,0.88,19,17,8.56,16.13,0.89,0
+60,peer no-fit (last margin + peers' average change),all tested,217,158,0.73,3.21,5.13,0.81,73,61,6.23,11.28,0.86,0
+30,by company: solo,before holdout,161,106,0.66,3.1,4.57,0.73,54,42,5.55,9.52,0.81,2
+30,by company: solo,holdout,56,37,0.66,4.32,6.77,0.77,19,16,8.85,16.13,0.84,0
+30,by company: solo,all tested,217,143,0.66,3.42,5.13,0.74,73,56,6.56,11.28,0.79,2
+30,pooled solo crack (one slope),before holdout,161,113,0.7,2.86,4.57,0.76,54,45,5.03,9.52,0.85,2
+30,pooled solo crack (one slope),holdout,56,36,0.64,4.21,6.77,0.79,19,17,8.53,16.13,0.89,0
+30,pooled solo crack (one slope),all tested,217,149,0.69,3.21,5.13,0.77,73,61,6.06,11.28,0.84,2
+30,peer no-fit (last margin + peers' average change),before holdout,161,113,0.7,2.86,4.57,0.76,54,45,5.05,9.52,0.85,2
+30,peer no-fit (last margin + peers' average change),holdout,56,36,0.64,4.21,6.77,0.79,19,17,8.53,16.13,0.89,0
+30,peer no-fit (last margin + peers' average change),all tested,217,149,0.69,3.21,5.13,0.77,73,61,6.07,11.28,0.84,2
+14,by company: solo,before holdout,161,107,0.66,3.1,4.57,0.74,54,42,5.55,9.52,0.81,19
+14,by company: solo,holdout,56,37,0.66,4.33,6.77,0.77,19,16,8.79,16.13,0.84,8
+14,by company: solo,all tested,217,144,0.66,3.42,5.13,0.75,73,56,6.55,11.28,0.79,27
+14,pooled solo crack (one slope),before holdout,161,114,0.71,2.85,4.57,0.77,54,45,5.01,9.52,0.85,19
+14,pooled solo crack (one slope),holdout,56,35,0.62,4.24,6.77,0.79,19,17,8.51,16.13,0.89,8
+14,pooled solo crack (one slope),all tested,217,149,0.69,3.21,5.13,0.77,73,61,6.04,11.28,0.84,27
+14,peer no-fit (last margin + peers' average change),before holdout,161,110,0.68,2.97,4.57,0.76,54,44,5.28,9.52,0.83,19
+14,peer no-fit (last margin + peers' average change),holdout,56,34,0.61,4.23,6.77,0.77,19,16,8.5,16.13,0.84,8
+14,peer no-fit (last margin + peers' average change),all tested,217,144,0.66,3.3,5.13,0.76,73,59,6.23,11.28,0.81,27
+3,by company: solo,before holdout,161,107,0.66,3.1,4.57,0.74,54,42,5.55,9.52,0.81,118
+3,by company: solo,holdout,56,37,0.66,4.33,6.77,0.77,19,16,8.79,16.13,0.84,37
+3,by company: solo,all tested,217,144,0.66,3.42,5.13,0.75,73,56,6.55,11.28,0.79,155
+3,pooled solo crack (one slope),before holdout,161,114,0.71,2.85,4.57,0.77,54,45,5.01,9.52,0.85,118
+3,pooled solo crack (one slope),holdout,56,35,0.62,4.24,6.77,0.79,19,17,8.51,16.13,0.89,37
+3,pooled solo crack (one slope),all tested,217,149,0.69,3.21,5.13,0.77,73,61,6.04,11.28,0.84,155
+3,peer no-fit (last margin + peers' average change),before holdout,161,110,0.68,2.93,4.57,0.76,54,46,5.27,9.52,0.85,118
+3,peer no-fit (last margin + peers' average change),holdout,56,37,0.66,4.38,6.77,0.79,19,16,8.5,16.13,0.84,37
+3,peer no-fit (last margin + peers' average change),all tested,217,147,0.68,3.3,5.13,0.77,73,60,6.3,11.28,0.82,155
+0,by company: solo,before holdout,161,107,0.66,3.1,4.57,0.74,54,42,5.55,9.52,0.81,136
+0,by company: solo,holdout,56,37,0.66,4.33,6.77,0.77,19,16,8.79,16.13,0.84,46
+0,by company: solo,all tested,217,144,0.66,3.42,5.13,0.75,73,56,6.55,11.28,0.79,182
+0,pooled solo crack (one slope),before holdout,161,114,0.71,2.85,4.57,0.77,54,45,5.01,9.52,0.85,136
+0,pooled solo crack (one slope),holdout,56,35,0.62,4.24,6.77,0.79,19,17,8.51,16.13,0.89,46
+0,pooled solo crack (one slope),all tested,217,149,0.69,3.21,5.13,0.77,73,61,6.04,11.28,0.84,182
+0,peer no-fit (last margin + peers' average change),before holdout,161,107,0.66,2.91,4.57,0.76,54,46,4.96,9.52,0.85,136
+0,peer no-fit (last margin + peers' average change),holdout,56,35,0.62,4.81,6.77,0.77,19,16,8.91,16.13,0.84,46
+0,peer no-fit (last margin + peers' average change),all tested,217,142,0.65,3.4,5.13,0.76,73,61,6.08,11.28,0.84,182

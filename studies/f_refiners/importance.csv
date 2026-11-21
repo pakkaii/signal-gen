@@ -1,0 +1,16 @@
+model,crack (all company slopes / crack),company 0/1 columns,cracklag,bw,util,heat,port
+pooled ridge: conv,0.776,0.0,0.143,0.081,,,
+pooled lasso: conv,0.706,0.0,0.209,0.085,,,
+pooled tree: conv,0.743,0.018,0.202,0.038,,,
+pooled forest: conv,0.608,0.04,0.239,0.113,,,
+pooled boost: conv,0.66,0.013,0.2,0.126,,,
+pooled ridge: conv+util+heat,0.699,0.0,0.127,0.082,0.058,0.035,
+pooled lasso: conv+util+heat,0.559,0.0,0.295,0.088,0.036,0.021,
+pooled tree: conv+util+heat,0.743,0.015,0.202,0.038,0.0,0.002,
+pooled forest: conv+util+heat,0.568,0.028,0.205,0.076,0.092,0.03,
+pooled boost: conv+util+heat,0.577,0.006,0.164,0.083,0.13,0.04,
+pooled ridge: conv+util+heat+port,0.8,0.0,0.09,0.014,0.054,0.015,0.027
+pooled lasso: conv+util+heat+port,0.365,0.0,0.595,0.005,0.019,0.005,0.01
+pooled tree: conv+util+heat+port,0.711,0.012,0.225,0.0,0.037,0.015,0.0
+pooled forest: conv+util+heat+port,0.682,0.029,0.181,0.014,0.076,0.014,0.005
+pooled boost: conv+util+heat+port,0.726,0.011,0.125,0.022,0.097,0.019,0.001
