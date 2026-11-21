@@ -1,0 +1,46 @@
+days_before_release,forecaster,era,n,wins,win_share,avg_miss,avg_miss_simple,direction,big_n,big_wins,big_miss,big_miss_simple,big_direction
+60,conventional ridge,before holdout,898,431,0.48,12.43,11.18,0.66,300,195,28.13,29.01,0.75
+60,conventional ridge,holdout,357,184,0.52,3.0,3.06,0.64,119,74,5.6,6.42,0.62
+60,conventional ridge,all tested,1255,615,0.49,9.75,8.87,0.65,419,266,22.14,22.8,0.73
+60,average of best linear and best tree,before holdout,898,466,0.52,10.95,11.18,0.65,300,208,24.57,29.01,0.76
+60,average of best linear and best tree,holdout,357,173,0.48,3.02,3.06,0.55,119,67,6.04,6.42,0.56
+60,average of best linear and best tree,all tested,1255,639,0.51,8.69,8.87,0.62,419,279,19.59,22.8,0.72
+60,store no-fit: last growth + change in store-count growth,before holdout,61,26,0.43,3.3,3.11,0.48,21,11,6.23,6.44,0.52
+60,store no-fit: last growth + change in store-count growth,holdout,137,59,0.43,3.1,2.95,0.48,46,16,6.36,6.2,0.35
+60,store no-fit: last growth + change in store-count growth,all tested,198,85,0.43,3.16,3.0,0.48,66,28,6.33,6.33,0.42
+30,conventional ridge,before holdout,898,463,0.52,10.91,11.18,0.67,300,215,23.8,29.01,0.81
+30,conventional ridge,holdout,357,182,0.51,2.92,3.06,0.63,119,72,5.48,6.42,0.61
+30,conventional ridge,all tested,1255,645,0.51,8.64,8.87,0.66,419,290,18.99,22.8,0.78
+30,average of best linear and best tree,before holdout,898,492,0.55,10.08,11.18,0.67,300,220,22.06,29.01,0.79
+30,average of best linear and best tree,holdout,357,179,0.5,2.98,3.06,0.56,119,69,5.93,6.42,0.58
+30,average of best linear and best tree,all tested,1255,671,0.53,8.06,8.87,0.64,419,295,17.76,22.8,0.76
+30,store no-fit: last growth + change in store-count growth,before holdout,61,31,0.51,3.39,3.11,0.56,21,11,6.44,6.44,0.52
+30,store no-fit: last growth + change in store-count growth,holdout,137,58,0.42,3.18,2.89,0.5,46,19,6.25,6.07,0.41
+30,store no-fit: last growth + change in store-count growth,all tested,198,89,0.45,3.24,2.96,0.52,66,29,6.4,6.24,0.44
+14,conventional ridge,before holdout,898,469,0.52,10.67,11.18,0.68,300,217,23.04,29.01,0.82
+14,conventional ridge,holdout,357,180,0.5,2.95,3.06,0.64,119,76,5.57,6.42,0.64
+14,conventional ridge,all tested,1255,649,0.52,8.47,8.87,0.67,419,293,18.48,22.8,0.79
+14,average of best linear and best tree,before holdout,898,492,0.55,9.95,11.18,0.67,300,222,21.5,29.01,0.8
+14,average of best linear and best tree,holdout,357,177,0.5,2.98,3.06,0.56,119,70,5.9,6.42,0.59
+14,average of best linear and best tree,all tested,1255,669,0.53,7.96,8.87,0.64,419,297,17.38,22.8,0.76
+14,store no-fit: last growth + change in store-count growth,before holdout,61,31,0.51,3.38,3.11,0.56,21,11,6.42,6.44,0.52
+14,store no-fit: last growth + change in store-count growth,holdout,139,60,0.43,3.21,2.93,0.5,47,19,6.33,6.12,0.4
+14,store no-fit: last growth + change in store-count growth,all tested,200,91,0.46,3.26,2.98,0.52,67,30,6.41,6.28,0.45
+3,conventional ridge,before holdout,898,470,0.52,10.22,11.18,0.68,300,220,21.66,29.01,0.82
+3,conventional ridge,holdout,357,183,0.51,2.94,3.06,0.64,119,77,5.59,6.42,0.65
+3,conventional ridge,all tested,1255,653,0.52,8.15,8.87,0.67,419,297,17.52,22.8,0.79
+3,average of best linear and best tree,before holdout,898,482,0.54,9.68,11.18,0.67,300,218,20.63,29.01,0.8
+3,average of best linear and best tree,holdout,357,177,0.5,2.99,3.06,0.55,119,70,5.9,6.42,0.59
+3,average of best linear and best tree,all tested,1255,659,0.53,7.78,8.87,0.64,419,294,16.77,22.8,0.76
+3,store no-fit: last growth + change in store-count growth,before holdout,61,31,0.51,3.38,3.11,0.56,21,11,6.42,6.44,0.52
+3,store no-fit: last growth + change in store-count growth,holdout,139,60,0.43,3.21,2.93,0.5,47,19,6.33,6.12,0.4
+3,store no-fit: last growth + change in store-count growth,all tested,200,91,0.46,3.26,2.98,0.52,67,30,6.4,6.28,0.45
+1,conventional ridge,before holdout,898,470,0.52,10.11,11.18,0.68,300,220,21.32,29.01,0.82
+1,conventional ridge,holdout,357,183,0.51,2.94,3.06,0.64,119,77,5.59,6.42,0.65
+1,conventional ridge,all tested,1255,653,0.52,8.07,8.87,0.67,419,297,17.28,22.8,0.79
+1,average of best linear and best tree,before holdout,898,482,0.54,9.59,11.18,0.67,300,218,20.35,29.01,0.8
+1,average of best linear and best tree,holdout,357,177,0.5,2.98,3.06,0.55,119,70,5.9,6.42,0.59
+1,average of best linear and best tree,all tested,1255,659,0.53,7.71,8.87,0.64,419,294,16.57,22.8,0.76
+1,store no-fit: last growth + change in store-count growth,before holdout,61,31,0.51,3.38,3.11,0.56,21,11,6.42,6.44,0.52
+1,store no-fit: last growth + change in store-count growth,holdout,139,60,0.43,3.21,2.93,0.5,47,19,6.33,6.12,0.4
+1,store no-fit: last growth + change in store-count growth,all tested,200,91,0.46,3.26,2.98,0.52,67,30,6.4,6.28,0.45

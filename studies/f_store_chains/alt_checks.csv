@@ -1,0 +1,5 @@
+input,rows_before_holdout,companies_with_enough_rows,corr_change_vs_change_in_growth,median_company_corr_changes,share_of_companies_positive,corr_level_vs_growth,median_company_corr_levels,corr_with_what_conventional_misses,store_growth_vs_reported_store_growth,sees_the_company
+wiki,921,45,0.039,0.167,0.71,-0.035,0.179,-0.019,,True
+tranco,743,47,-0.053,0.01,0.51,-0.011,0.017,-0.033,,False
+hire,604,47,0.183,0.291,0.64,0.33,0.728,0.109,,True
+store,72,6,0.029,0.107,0.67,0.771,0.293,-0.082,corr 0.972 on 86 rows; median gap 0.72 points,True

@@ -156,6 +156,15 @@ Besides the average miss, report for every forecaster:
 - **A named forecaster judged on several companies:** when it clears every bar for only a few of them, say how many would be expected by chance, and give the family verdict as well as each company's.
 - **Budget a shared release parser per family;** reading each company's releases is the largest cost.
 
+### Rules added after the store-chains test (second under version 2)
+
+- **Use the nearest volume figure, not total revenue.** For footfall, web and store signals, the target is comparable sales, transactions or visits where the company reports them. Total revenue growth mixes new stores, prices and acquisitions.
+- **Sector-level alternative data does not count as "seeing the company".** Only company-level inputs count towards the two required alternative categories; sector series (such as job postings for all of retail) are treated as conventional.
+- **Rank forecasters before the holdout on both views:** all quarters, and outside 2020 to 2023, averaged. The 2020 to 2023 misses are several times larger and otherwise decide the choice alone.
+- **Keep a scope-changes file,** fixed before modelling, listing quarters distorted by acquisitions, disposals or accounting changes; exclude them.
+- **For US companies, take figures from SEC XBRL company facts** (with the year-ago figure from the same filing) and release dates from the 8-K filing date. No release parsing is needed.
+- **The per-company verdict list is outside the write-up's word limit.**
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:

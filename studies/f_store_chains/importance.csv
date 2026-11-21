@@ -1,0 +1,18 @@
+model,census,lag1,lag4,gas,is_restaurant,is_fuel,wiki,hire,store
+conventional ridge,0.431,0.219,0.269,0.082,,,,,
+conventional lasso,0.444,0.222,0.265,0.069,,,,,
+conventional tree,0.343,0.34,0.257,0.06,0.0,0.0,,,
+conventional forest,0.347,0.34,0.293,0.018,0.002,0.0,,,
+conventional boost,0.301,0.41,0.274,0.015,0.0,0.0,,,
+wiki alone (one slope),,,,,,,1.0,,
+conventional + wiki ridge,0.427,0.187,0.27,0.107,,,0.009,,
+hire alone (one slope),,,,,,,,1.0,
+conventional + hire ridge,0.301,0.354,0.164,0.031,,,,0.15,
+conventional + wiki + hire ridge,0.271,0.33,0.151,0.03,,,0.081,0.137,
+conventional + wiki + hire lasso,0.275,0.41,0.11,0.0,,,0.076,0.129,
+conventional + wiki tree,0.375,0.328,0.244,0.037,0.0,0.0,0.016,,
+conventional + wiki forest,0.346,0.295,0.28,0.029,0.001,0.0,0.049,,
+conventional + wiki boost,0.295,0.353,0.276,0.036,0.001,0.0,0.04,,
+conventional + store ridge,0.351,0.159,0.401,0.039,,,,,0.051
+conventional + store + wiki + hire ridge,0.31,0.101,0.339,0.032,,,0.152,0.029,0.036
+conventional + store forest,0.22,0.119,0.578,0.016,0.003,0.002,,,0.063
