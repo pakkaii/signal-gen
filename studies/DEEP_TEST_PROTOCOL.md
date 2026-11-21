@@ -189,6 +189,14 @@ Besides the average miss, report for every forecaster:
 - **Customs counts departure; companies book delivery.** Before retesting an export-count idea for a quarterly figure, look for in-transit or arrival data, or test the half-year or yearly figure.
 - **Check "sees the company" correlations for a term shared by both sides,** which makes them look better than they are.
 
+### Rules added after the European exporters test (sixth under version 2)
+
+- **Query one recent month of the customs line first** to see whether the country marks it confidential.
+- **A company counts as testable only after its reported history parses for at least 12 recent quarters.** Cap the parsing effort per company; past the cap, record "not testable by script" and list what the owner would need to collect by hand.
+- **When fewer than two of the quarter's three months are public at release,** name "growth of the latest three public months" as the no-fit forecaster in advance.
+- **Where revenue is booked on customer acceptance or delivery, not shipment,** test the half-year or yearly figure as well.
+- **Where a trading update gives the figure early, collect its dates first;** they set the lead.
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:

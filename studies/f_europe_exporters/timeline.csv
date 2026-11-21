@@ -1,0 +1,81 @@
+company,days_before,era,n,wins,avg_miss,avg_miss_simple,readings_public_avg,by_hand_avg
+asml,60,before holdout,39,18,33.54,28.2,0.0,0.0
+asml,60,"before holdout, outside 2020-23",23,9,33.09,23.73,0.0,0.0
+asml,60,all tested,47,22,32.72,27.19,0.0,0.0
+asml,60,outside 2020-23,31,13,31.97,23.34,0.0,0.0
+asml,60,holdout,8,4,28.74,22.23,0.0,0.0
+asml,30,before holdout,39,11,40.11,28.2,0.87,0.87
+asml,30,"before holdout, outside 2020-23",23,5,41.87,23.73,0.87,0.87
+asml,30,all tested,47,11,41.35,27.19,0.83,0.83
+asml,30,outside 2020-23,31,5,43.29,23.34,0.81,0.81
+asml,30,holdout,8,0,47.36,22.23,0.62,0.62
+asml,14,before holdout,39,9,44.73,28.2,1.0,1.0
+asml,14,"before holdout, outside 2020-23",23,5,46.29,23.73,1.0,1.0
+asml,14,all tested,47,10,43.81,27.19,1.0,1.0
+asml,14,outside 2020-23,31,6,44.48,23.34,1.0,1.0
+asml,14,holdout,8,1,39.3,22.23,1.0,1.0
+asml,3,before holdout,39,16,35.83,28.2,1.51,1.51
+asml,3,"before holdout, outside 2020-23",23,8,38.56,23.73,1.35,1.35
+asml,3,all tested,47,18,35.95,27.19,1.47,1.47
+asml,3,outside 2020-23,31,10,38.04,23.34,1.32,1.32
+asml,3,holdout,8,2,36.53,22.23,1.25,1.25
+mowi,60,before holdout,4,2,12.14,11.39,10.0,10.0
+mowi,60,"before holdout, outside 2020-23",2,1,9.41,16.08,9.5,9.5
+mowi,60,all tested,12,6,12.75,13.93,10.17,10.17
+mowi,60,outside 2020-23,2,1,9.41,16.08,9.5,9.5
+mowi,60,holdout,8,4,13.06,15.19,10.25,10.25
+mowi,30,before holdout,4,3,9.58,11.39,12.75,12.75
+mowi,30,"before holdout, outside 2020-23",2,2,7.39,16.08,12.5,12.5
+mowi,30,all tested,12,6,12.93,13.93,13.0,13.0
+mowi,30,outside 2020-23,2,2,7.39,16.08,12.5,12.5
+mowi,30,holdout,8,3,14.6,15.19,13.12,13.12
+mowi,14,before holdout,4,3,9.17,11.39,13.0,13.0
+mowi,14,"before holdout, outside 2020-23",2,2,6.57,16.08,13.0,13.0
+mowi,14,all tested,12,6,12.79,13.93,13.08,13.08
+mowi,14,outside 2020-23,2,2,6.57,16.08,13.0,13.0
+mowi,14,holdout,8,3,14.6,15.19,13.12,13.12
+mowi,3,before holdout,4,3,9.17,11.39,13.0,13.0
+mowi,3,"before holdout, outside 2020-23",2,2,6.57,16.08,13.0,13.0
+mowi,3,all tested,12,6,12.79,13.93,13.08,13.08
+mowi,3,outside 2020-23,2,2,6.57,16.08,13.0,13.0
+mowi,3,holdout,8,3,14.6,15.19,13.12,13.12
+novo,60,before holdout,16,4,20.29,6.77,0.0,0.06
+novo,60,"before holdout, outside 2020-23",5,2,19.56,6.44,0.0,0.2
+novo,60,all tested,24,4,28.77,8.73,0.0,0.08
+novo,60,outside 2020-23,9,2,34.02,10.64,0.0,0.11
+novo,60,holdout,8,0,45.72,12.64,0.0,0.12
+novo,30,before holdout,16,4,17.75,6.77,1.0,1.06
+novo,30,"before holdout, outside 2020-23",5,1,24.65,6.44,1.0,1.2
+novo,30,all tested,24,7,19.67,8.73,1.0,1.08
+novo,30,outside 2020-23,9,3,18.7,10.64,1.0,1.11
+novo,30,holdout,8,3,23.52,12.64,1.0,1.12
+novo,14,before holdout,16,4,16.65,6.77,1.94,2.0
+novo,14,"before holdout, outside 2020-23",5,0,23.65,6.44,2.0,2.0
+novo,14,all tested,24,6,20.16,8.73,1.96,2.0
+novo,14,outside 2020-23,9,2,20.63,10.64,2.0,2.0
+novo,14,holdout,8,2,27.19,12.64,2.0,2.0
+novo,3,before holdout,16,4,16.89,6.77,2.0,2.0
+novo,3,"before holdout, outside 2020-23",5,0,23.65,6.44,2.0,2.0
+novo,3,all tested,24,6,20.32,8.73,2.0,2.0
+novo,3,outside 2020-23,9,2,20.63,10.64,2.0,2.0
+novo,3,holdout,8,2,27.19,12.64,2.0,2.0
+ferrari,60,before holdout,17,5,21.48,14.42,0.0,0.0
+ferrari,60,"before holdout, outside 2020-23",3,0,7.29,1.7,0.0,0.0
+ferrari,60,all tested,25,7,17.35,10.54,0.0,0.0
+ferrari,60,outside 2020-23,11,2,8.24,2.14,0.0,0.0
+ferrari,60,holdout,8,2,8.6,2.3,0.0,0.0
+ferrari,30,before holdout,17,7,24.07,14.42,1.0,1.0
+ferrari,30,"before holdout, outside 2020-23",3,0,23.07,1.7,1.0,1.0
+ferrari,30,all tested,25,7,20.63,10.54,1.0,1.0
+ferrari,30,outside 2020-23,11,0,15.99,2.14,1.0,1.0
+ferrari,30,holdout,8,0,13.33,2.3,1.0,1.0
+ferrari,14,before holdout,17,5,15.72,14.42,2.0,2.0
+ferrari,14,"before holdout, outside 2020-23",3,0,9.74,1.7,2.0,2.0
+ferrari,14,all tested,25,7,14.14,10.54,2.0,2.0
+ferrari,14,outside 2020-23,11,2,10.5,2.14,2.0,2.0
+ferrari,14,holdout,8,2,10.79,2.3,2.0,2.0
+ferrari,3,before holdout,17,5,15.72,14.42,2.0,2.0
+ferrari,3,"before holdout, outside 2020-23",3,0,9.74,1.7,2.0,2.0
+ferrari,3,all tested,25,7,14.14,10.54,2.0,2.0
+ferrari,3,outside 2020-23,11,2,10.5,2.14,2.0,2.0
+ferrari,3,holdout,8,2,10.79,2.3,2.0,2.0

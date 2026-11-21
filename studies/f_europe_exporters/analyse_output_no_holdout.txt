@@ -1,0 +1,225 @@
+
+==============================================================================================================
+asml: ASML (net system sales)
+==============================================================================================================
+usable quarters 47: 2015-03-31 to 2026-09-30; holdout 2024-12-31 to 2026-09-30; before the holdout 39 (23 outside 2020-23)
+Stage 1, simple forecasts before the holdout (average miss, points): {'same growth as last quarter': 31.1, 'same as a year ago': 28.2} -> same as a year ago
+
+First check: does customs see the company?
+company                        quarters  n  ratio_median  ratio_first4  ratio_last4  ratio_move_median_pct  growth_surprise_median_pts  corr_yoy_growth  corr_qoq_change
+   asml                  before holdout 51         1.000         1.086        1.098                   14.8                        24.8             0.42             0.40
+   asml before holdout, outside 2020-23 35         0.994         1.086        1.067                   14.8                        21.0             0.52             0.33
+ratio moves 14.8% a quarter -> fitted models NOT run (no-fit forecasters only); no-fit forecaster named in advance: four-quarter average ratio (no-fit)
+
+Cell: wins v simple / quarters, miss v simple's | wins v solo, direction
+                                                                             before holdout      before holdout, outside 2020-23                            2015-2019                             2020-2023
+solo: customs x last ratio (no-fit)                     14/39 43.0v28.2 | v solo 0/39 d0.54   7/23 49.6v23.7 | v solo 0/23 d0.57   6/20 53.7v24.7 | v solo 0/20 d0.55    7/16 33.5v34.6 | v solo 0/16 d0.50
+four-quarter average ratio (no-fit)                    16/39 35.8v28.2 | v solo 23/39 d0.56  8/23 38.6v23.7 | v solo 16/23 d0.57  6/20 41.7v24.7 | v solo 13/20 d0.55    8/16 31.9v34.6 | v solo 7/16 d0.56
+timing: growth of latest three public months (no-fit)  19/39 27.2v28.2 | v solo 25/39 d0.72  9/23 28.1v23.7 | v solo 14/23 d0.65  9/20 28.4v24.7 | v solo 13/20 d0.75  10/16 26.0v34.6 | v solo 11/16 d0.81
+simple: same as a year ago                              0/39 28.2v28.2 | v solo 25/39 d0.00  0/23 23.7v23.7 | v solo 16/23 d0.00  0/20 24.7v24.7 | v solo 14/20 d0.00    0/16 34.6v34.6 | v solo 9/16 d0.00
+
+Ranking before the holdout:
+                                                       miss_all  miss_ex  beats_named_by_5pct_both  avg_rank
+timing: growth of latest three public months (no-fit)     27.25    28.14                      True       1.0
+four-quarter average ratio (no-fit)                       35.83    38.56                     False       2.0
+solo: customs x last ratio (no-fit)                       43.01    49.62                     False       3.0
+
+=== Frozen choices (made on periods before the holdout) ===
+  company: asml
+  target: year-on-year growth of the reported figure; fitted models forecast the change in log(reported / customs)
+  harder_simple_forecast: same as a year ago
+  ratio_move_pct: 14.8
+  fitted_models_run: False
+  no_fit_named_in_advance: four-quarter average ratio (no-fit)
+  full_lead_forecaster: timing: growth of latest three public months (no-fit)
+  peer_forecaster: none (no peer or earlier company disclosure was collected)
+  rule: a challenger replaces the no-fit forecaster only if it beats it on both views by 5%; those that did: ['timing: growth of latest three public months (no-fit)']
+  holdout: 2024-12-31 to 2026-09-30
+  versions: 3 forecasters
+  holdout shown in this run: False
+===
+
+Lead by script: the newest reading used was public a median 28 days before the release (minimum 3); readings of the quarter public then: 1.47 of 3 on average; the quarter's last reading arrives a median 29 days AFTER the release
+
+Timeline: the no-fit forecast as it stood N days before the release (average miss; falls back to the latest-three-months growth, then the simple forecast, when no month is public)
+era          before holdout  before holdout, outside 2020-23
+days_before                                                 
+60                    33.54                            33.09
+30                    40.11                            41.87
+14                    44.73                            46.29
+3                     35.83                            38.56
+days_before           60    30   14    3 
+readings_public_avg  0.0  0.87  1.0  1.51
+by_hand_avg          0.0  0.87  1.0  1.51
+
+==============================================================================================================
+mowi: Mowi (harvest volume)   [Stage 0: not testable: only 2019 to Q3 2022 of the harvest figure could be read by script (15 quarters with growth, none recent)]
+==============================================================================================================
+usable quarters 12: 2019-06-30 to 2022-09-30; holdout 2020-12-31 to 2022-09-30; before the holdout 4 (2 outside 2020-23)
+Stage 1, simple forecasts before the holdout (average miss, points): {'same growth as last quarter': 12.36, 'same as a year ago': 11.39} -> same as a year ago
+
+First check: does customs see the company?
+company                        quarters  n  ratio_median  ratio_first4  ratio_last4  ratio_move_median_pct  growth_surprise_median_pts  corr_yoy_growth  corr_qoq_change
+   mowi                  before holdout  4         0.478         0.478        0.478                    5.0                         7.0              NaN              NaN
+   mowi before holdout, outside 2020-23  2         0.447         0.447        0.447                    5.0                        16.1              NaN              NaN
+ratio moves 5.0% a quarter -> fitted models NOT run (no-fit forecasters only); no-fit forecaster named in advance: solo: customs x last ratio (no-fit)
+
+Cell: wins v simple / quarters, miss v simple's | wins v solo, direction
+                                                                         before holdout   before holdout, outside 2020-23                         2015-2019                           2020-2023
+solo: customs x last ratio (no-fit)                     3/4 9.2v11.4 | v solo 0/4 d0.75   2/2 6.6v16.1 | v solo 0/2 d1.00   2/2 6.6v16.1 | v solo 0/2 d1.00  4/10 14.0v13.5 | v solo 0/10 d0.80
+four-quarter average ratio (no-fit)                    2/4 11.6v11.4 | v solo 1/4 d0.50   2/2 8.4v16.1 | v solo 0/2 d1.00   2/2 8.4v16.1 | v solo 0/2 d1.00  5/10 12.5v13.5 | v solo 7/10 d0.60
+timing: growth of latest three public months (no-fit)  2/4 13.1v11.4 | v solo 1/4 d0.50  2/2 14.4v16.1 | v solo 0/2 d1.00  2/2 14.4v16.1 | v solo 0/2 d1.00  4/10 14.9v13.5 | v solo 6/10 d0.50
+simple: same as a year ago                             0/4 11.4v11.4 | v solo 1/4 d0.00  0/2 16.1v16.1 | v solo 0/2 d0.00  0/2 16.1v16.1 | v solo 0/2 d0.00  0/10 13.5v13.5 | v solo 6/10 d0.00
+
+Ranking before the holdout:
+                                                       miss_all  miss_ex  beats_named_by_5pct_both  avg_rank
+solo: customs x last ratio (no-fit)                        9.17     6.57                     False       1.0
+four-quarter average ratio (no-fit)                       11.58     8.45                     False       2.0
+timing: growth of latest three public months (no-fit)     13.10    14.45                     False       3.0
+
+=== Frozen choices (made on periods before the holdout) ===
+  company: mowi
+  target: year-on-year growth of the reported figure; fitted models forecast the change in log(reported / customs)
+  harder_simple_forecast: same as a year ago
+  ratio_move_pct: 5.0
+  fitted_models_run: False
+  no_fit_named_in_advance: solo: customs x last ratio (no-fit)
+  full_lead_forecaster: solo: customs x last ratio (no-fit)
+  peer_forecaster: none (no peer or earlier company disclosure was collected)
+  rule: a challenger replaces the no-fit forecaster only if it beats it on both views by 5%; those that did: none
+  holdout: 2020-12-31 to 2022-09-30
+  versions: 3 forecasters
+  holdout shown in this run: False
+===
+
+Lead by script: the quarter's customs readings are complete a median 42 days before the release (minimum 28); readings public at the release: 13.08 of 13
+
+Timeline: the no-fit forecast as it stood N days before the release (average miss; falls back to the latest-three-months growth, then the simple forecast, when no month is public)
+era          before holdout  before holdout, outside 2020-23
+days_before                                                 
+60                    12.14                             9.41
+30                     9.58                             7.39
+14                     9.17                             6.57
+3                      9.17                             6.57
+days_before            60     30    14    3 
+readings_public_avg  10.0  12.75  13.0  13.0
+by_hand_avg          10.0  12.75  13.0  13.0
+
+==============================================================================================================
+novo: Novo Nordisk (US sales)   [Stage 0: not testable: Denmark keeps its insulin and hormone-medicine export lines, and the destination of most pharmaceutical exports, confidential]
+==============================================================================================================
+usable quarters 24: 2018-06-30 to 2024-12-31; holdout 2023-03-31 to 2024-12-31; before the holdout 16 (5 outside 2020-23)
+Stage 1, simple forecasts before the holdout (average miss, points): {'same growth as last quarter': 6.77, 'same as a year ago': 13.43} -> same growth as last quarter
+
+First check: does customs see the company?
+company                        quarters  n  ratio_median  ratio_first4  ratio_last4  ratio_move_median_pct  growth_surprise_median_pts  corr_yoy_growth  corr_qoq_change
+   novo                  before holdout 20         0.876         1.167        0.907                   16.6                         4.9              0.1            -0.15
+   novo before holdout, outside 2020-23  9         0.948         1.167        0.843                   17.3                         4.8              NaN            -0.69
+ratio moves 16.6% a quarter -> fitted models NOT run (no-fit forecasters only); no-fit forecaster named in advance: four-quarter average ratio (no-fit)
+
+Cell: wins v simple / quarters, miss v simple's | wins v solo, direction
+                                                                          before holdout  before holdout, outside 2020-23                        2015-2019                          2020-2023
+solo: customs x last ratio (no-fit)                    2/16 20.2v6.8 | v solo 0/16 d0.50  0/5 17.6v6.4 | v solo 0/5 d0.20  0/5 17.6v6.4 | v solo 0/5 d0.20  2/15 21.7v7.6 | v solo 0/15 d0.53
+four-quarter average ratio (no-fit)                    4/16 16.9v6.8 | v solo 9/16 d0.56  0/5 23.6v6.4 | v solo 1/5 d0.20  0/5 23.6v6.4 | v solo 1/5 d0.20  4/15 20.1v7.6 | v solo 9/15 d0.60
+timing: growth of latest three public months (no-fit)  2/16 20.1v6.8 | v solo 8/16 d0.44  0/5 30.2v6.4 | v solo 1/5 d0.20  0/5 30.2v6.4 | v solo 1/5 d0.20  3/15 23.9v7.6 | v solo 8/15 d0.53
+simple: same growth as last quarter                    0/16 6.8v6.8 | v solo 14/16 d0.00   0/5 6.4v6.4 | v solo 5/5 d0.00   0/5 6.4v6.4 | v solo 5/5 d0.00  0/15 7.6v7.6 | v solo 13/15 d0.00
+
+Ranking before the holdout:
+                                                       miss_all  miss_ex  beats_named_by_5pct_both  avg_rank
+four-quarter average ratio (no-fit)                       16.89    23.65                     False       1.5
+solo: customs x last ratio (no-fit)                       20.21    17.56                     False       2.0
+timing: growth of latest three public months (no-fit)     20.14    30.19                     False       2.5
+
+=== Frozen choices (made on periods before the holdout) ===
+  company: novo
+  target: year-on-year growth of the reported figure; fitted models forecast the change in log(reported / customs)
+  harder_simple_forecast: same growth as last quarter
+  ratio_move_pct: 16.6
+  fitted_models_run: False
+  no_fit_named_in_advance: four-quarter average ratio (no-fit)
+  full_lead_forecaster: four-quarter average ratio (no-fit)
+  peer_forecaster: none (no peer or earlier company disclosure was collected)
+  rule: a challenger replaces the no-fit forecaster only if it beats it on both views by 5%; those that did: none
+  holdout: 2023-03-31 to 2024-12-31
+  versions: 3 forecasters
+  holdout shown in this run: False
+===
+
+Lead by script: the newest reading used was public a median 18 days before the release (minimum 13); readings of the quarter public then: 2.00 of 3 on average; the quarter's last reading arrives a median 13 days AFTER the release
+
+Timeline: the no-fit forecast as it stood N days before the release (average miss; falls back to the latest-three-months growth, then the simple forecast, when no month is public)
+era          before holdout  before holdout, outside 2020-23
+days_before                                                 
+60                    20.29                            19.56
+30                    17.75                            24.65
+14                    16.65                            23.65
+3                     16.89                            23.65
+days_before            60    30    14   3 
+readings_public_avg  0.00  1.00  1.94  2.0
+by_hand_avg          0.06  1.06  2.00  2.0
+
+==============================================================================================================
+ferrari: Ferrari (shipments)
+==============================================================================================================
+usable quarters 25: 2020-09-30 to 2026-09-30; holdout 2024-12-31 to 2026-09-30; before the holdout 17 (3 outside 2020-23)
+Stage 1, simple forecasts before the holdout (average miss, points): {'same growth as last quarter': 19.3, 'same as a year ago': 14.42} -> same as a year ago
+
+First check: does customs see the company?
+company                        quarters  n  ratio_median  ratio_first4  ratio_last4  ratio_move_median_pct  growth_surprise_median_pts  corr_yoy_growth  corr_qoq_change
+ferrari                  before holdout 17         0.481         0.495        0.501                   12.1                         9.7              0.6              0.1
+ferrari before holdout, outside 2020-23  3         0.536         0.530        0.530                   24.9                         2.2              NaN              NaN
+ratio moves 12.1% a quarter -> fitted models NOT run (no-fit forecasters only); no-fit forecaster named in advance: four-quarter average ratio (no-fit)
+
+Cell: wins v simple / quarters, miss v simple's | wins v solo, direction
+                                                                              before holdout  before holdout, outside 2020-23 2015-2019                           2020-2023
+solo: customs x last ratio (no-fit)                       6/17 19.0v14.4 | v solo 0/17 d0.71  0/3 18.7v1.7 | v solo 0/3 d1.00            6/14 19.0v17.1 | v solo 0/14 d0.64
+four-quarter average ratio (no-fit)                      5/17 15.7v14.4 | v solo 11/17 d0.71   0/3 9.7v1.7 | v solo 3/3 d1.00            5/14 17.0v17.1 | v solo 8/14 d0.64
+price side: other customs measure x last ratio (no-fit)  6/17 15.8v14.4 | v solo 11/17 d0.71  0/3 12.2v1.7 | v solo 2/3 d1.00            6/14 16.5v17.1 | v solo 9/14 d0.64
+timing: growth of latest three public months (no-fit)    7/17 11.8v14.4 | v solo 10/17 d0.53   1/3 6.1v1.7 | v solo 3/3 d0.33            6/14 13.0v17.1 | v solo 7/14 d0.57
+simple: same as a year ago                               0/17 14.4v14.4 | v solo 11/17 d0.00   0/3 1.7v1.7 | v solo 3/3 d0.00            0/14 17.1v17.1 | v solo 8/14 d0.00
+
+Ranking before the holdout:
+                                                         miss_all  miss_ex  beats_named_by_5pct_both  avg_rank
+timing: growth of latest three public months (no-fit)       11.79     6.08                      True       1.0
+four-quarter average ratio (no-fit)                         15.72     9.74                     False       2.0
+price side: other customs measure x last ratio (no-fit)     15.77    12.22                     False       3.0
+solo: customs x last ratio (no-fit)                         18.96    18.67                     False       4.0
+
+=== Frozen choices (made on periods before the holdout) ===
+  company: ferrari
+  target: year-on-year growth of the reported figure; fitted models forecast the change in log(reported / customs)
+  harder_simple_forecast: same as a year ago
+  ratio_move_pct: 12.1
+  fitted_models_run: False
+  no_fit_named_in_advance: four-quarter average ratio (no-fit)
+  full_lead_forecaster: timing: growth of latest three public months (no-fit)
+  peer_forecaster: none (no peer or earlier company disclosure was collected)
+  rule: a challenger replaces the no-fit forecaster only if it beats it on both views by 5%; those that did: ['timing: growth of latest three public months (no-fit)']
+  holdout: 2024-12-31 to 2026-09-30
+  versions: 4 forecasters
+  holdout shown in this run: False
+===
+
+Lead by script: the newest reading used was public a median 17 days before the release (minimum 14); readings of the quarter public then: 2.00 of 3 on average; the quarter's last reading arrives a median 14 days AFTER the release
+
+Timeline: the no-fit forecast as it stood N days before the release (average miss; falls back to the latest-three-months growth, then the simple forecast, when no month is public)
+era          before holdout  before holdout, outside 2020-23
+days_before                                                 
+60                    21.48                             7.29
+30                    24.07                            23.07
+14                    15.72                             9.74
+3                     15.72                             9.74
+days_before           60   30   14   3 
+readings_public_avg  0.0  1.0  2.0  2.0
+by_hand_avg          0.0  1.0  2.0  2.0
+
+=== Verdicts ===
+company which                                            forecaster  tested  wins  miss  miss_simple  direction  big_wins  big_n ex_n ex_wins ex_miss ex_miss_simple hold_n hold_wins hold_miss hold_miss_simple hold_wins_v_solo hold_miss_solo  ratio_move_pct  readings_public_at_release  lead_days_script  chance_of_clearing_all_bars  verdict_by_rule          verdict verdict_v_solo
+   asml  solo                   solo: customs x last ratio (no-fit)      39    14 43.01        28.20       0.54         8     13 None    None    None           None   None      None      None             None             None           None            14.8                        1.47              28.0                        0.002 (holdout hidden) (holdout hidden)               
+   asml named timing: growth of latest three public months (no-fit)      39    19 27.25        28.20       0.72        11     13 None    None    None           None   None      None      None             None             None           None            14.8                        1.47              28.0                        0.002 (holdout hidden) (holdout hidden)               
+   mowi  solo                   solo: customs x last ratio (no-fit)       4     3  9.17        11.39       0.75         2      2 None    None    None           None   None      None      None             None             None           None             5.0                       13.08              42.0                        0.043 (holdout hidden) (holdout hidden)               
+   mowi named                   solo: customs x last ratio (no-fit)       4     3  9.17        11.39       0.75         2      2 None    None    None           None   None      None      None             None             None           None             5.0                       13.08              42.0                        0.043 (holdout hidden) (holdout hidden)               
+   novo  solo                   solo: customs x last ratio (no-fit)      16     2 20.21         6.77       0.50         2      6 None    None    None           None   None      None      None             None             None           None            16.6                        2.00              18.0                        0.014 (holdout hidden) (holdout hidden)               
+   novo named                   four-quarter average ratio (no-fit)      16     4 16.89         6.77       0.56         1      6 None    None    None           None   None      None      None             None             None           None            16.6                        2.00              18.0                        0.014 (holdout hidden) (holdout hidden)               
+ferrari  solo                   solo: customs x last ratio (no-fit)      17     6 18.96        14.42       0.71         3      6 None    None    None           None   None      None      None             None             None           None            12.1                        2.00              17.0                        0.016 (holdout hidden) (holdout hidden)               
+ferrari named timing: growth of latest three public months (no-fit)      17     7 11.79        14.42       0.53         4      6 None    None    None           None   None      None      None             None             None           None            12.1                        2.00              17.0                        0.016 (holdout hidden) (holdout hidden)               

@@ -1,0 +1,21 @@
+company,h,readings_in_quarter,public_by_script_avg,public_by_script_min,public_by_script_max,public_by_hand_avg,days_quarter_end_to_release_median
+asml,3,3,1.47,1,2,1.47,18.0
+asml,14,3,1.0,1,1,1.0,18.0
+asml,30,3,0.83,0,1,0.83,18.0
+asml,60,3,0.0,0,0,0.0,18.0
+ferrari,3,3,2.0,2,2,2.0,33.5
+ferrari,14,3,2.0,2,2,2.0,33.5
+ferrari,30,3,1.0,1,1,1.0,33.5
+ferrari,60,3,0.0,0,0,0.0,33.5
+mowi,3,13,13.07,12,14,13.07,43.0
+mowi,14,13,13.07,12,14,13.07,43.0
+mowi,30,13,13.0,12,14,13.0,43.0
+mowi,60,13,10.07,8,12,10.07,43.0
+novo,3,3,2.0,2,2,2.0,34.0
+novo,14,3,1.97,1,2,2.0,34.0
+novo,30,3,1.0,1,1,1.09,34.0
+novo,60,3,0.0,0,0,0.12,34.0
+remy (release assumed 28 days after quarter end),3,3,2.0,2,2,2.0,28.0
+remy (release assumed 28 days after quarter end),14,3,1.0,1,1,2.0,28.0
+remy (release assumed 28 days after quarter end),30,3,1.0,1,1,1.0,28.0
+remy (release assumed 28 days after quarter end),60,3,0.0,0,0,0.0,28.0

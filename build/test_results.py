@@ -205,3 +205,12 @@ TEST_RESULT.update({
     "Minerva Foods": _ct("f_brazil_exporters") + "build with caution for sales volume: Brazil's beef export tonnes times last quarter's ratio beat 'same as a year ago' in 15 of 22 quarters (miss 14.9 against 18.0 points), 5 of 7 without 2020 to 2023 and 3 of the last 4, and called the direction every time; but the figure tested is the Brazil division's volume (home and export), the ratio moves 13% a quarter and there are few quarters. Export revenue: skip (16.1 against 12.3).",
 })
 
+# Deep test, European exporters (studies/f_europe_exporters), 22 Nov 2026
+TEST_RESULT.update({
+    "ASML": _ct("f_europe_exporters") + "skip. Dutch exports of chip-making machines do not forecast ASML's quarterly system sales: customs times last quarter's ratio won 18 of 47 quarters (miss 41.2 against 27.2 points of growth); the best version, growth of the latest three public months, only matched 'same as a year ago' (23 of 47, 26.7 against 27.2; 4 of the last 8). ASML reports 18 days after the quarter ends, when only about half the quarter's customs data is public, and it books a machine when the customer accepts it, not when it ships; the ratio moves 15% a quarter.",
+    "Ferrari": _ct("f_europe_exporters") + "skip. Italian exports of large-engine cars lost clearly to 'same as a year ago' (8 of 25 quarters, miss 12.3 against 10.5 points; 1 of the last 8, 13.4 against 2.3). Ferrari's shipments are planned and barely move, the customs codes cover other makers, and only two of three months are public before results. Tested from 2020 only.",
+    "Mowi": _ct("f_europe_exporters") + "not testable by script yet. Norway's weekly salmon exports are complete before Mowi reports, but only 19 quarters of harvest volume (2018 to 2022) could be read from Mowi's reports. On those the signal was a coin toss against the simple forecast (6 of 12), though it called the direction 83% of the time.",
+    "Novo Nordisk": _ct("f_europe_exporters") + "not testable. Denmark keeps its insulin and hormone-medicine export lines, and most destinations for medicines, confidential. The series that is visible had no link to US sales (4 of 24 quarters, miss 19.8 against 8.7 points).",
+    "Remy Cointreau": _ct("f_europe_exporters") + "not testable by script yet. The French cognac export series was downloaded, but the company's quarterly division sales could not be collected in this test (its site refused the script's first route). Two of three months are public before each sales release.",
+})
+

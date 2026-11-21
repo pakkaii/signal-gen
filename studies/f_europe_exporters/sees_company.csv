@@ -1,0 +1,17 @@
+company,quarters,n,ratio_median,ratio_first4,ratio_last4,ratio_move_median_pct,growth_surprise_median_pts,corr_yoy_growth,corr_qoq_change
+asml,before holdout,51,1.0,1.086,1.098,14.8,24.8,0.42,0.4
+asml,"before holdout, outside 2020-23",35,0.994,1.086,1.067,14.8,21.0,0.52,0.33
+asml,all,59,1.025,1.086,1.442,15.5,24.0,0.43,0.45
+asml,holdout,8,1.159,1.091,1.442,18.9,17.4,0.68,0.83
+mowi,before holdout,4,0.478,0.478,0.478,5.0,7.0,,
+mowi,"before holdout, outside 2020-23",2,0.447,0.447,0.447,5.0,16.1,,
+mowi,all,14,0.447,0.431,0.442,10.5,8.2,0.05,0.68
+mowi,holdout,8,0.438,0.459,0.442,16.3,9.0,0.07,0.71
+novo,before holdout,20,0.876,1.167,0.907,16.6,4.9,0.1,-0.15
+novo,"before holdout, outside 2020-23",9,0.948,1.167,0.843,17.3,4.8,,-0.69
+novo,all,33,1.025,1.167,2.147,15.9,7.0,-0.26,-0.07
+novo,holdout,8,1.888,1.525,2.064,17.9,10.9,-0.34,0.2
+ferrari,before holdout,17,0.481,0.495,0.501,12.1,9.7,0.6,0.1
+ferrari,"before holdout, outside 2020-23",3,0.536,0.53,0.53,24.9,2.2,,
+ferrari,all,25,0.518,0.495,0.558,11.9,4.4,0.64,0.16
+ferrari,holdout,8,0.532,0.548,0.558,8.2,1.7,-0.35,0.27
