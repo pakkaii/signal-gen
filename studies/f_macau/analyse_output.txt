@@ -1,0 +1,214 @@
+Panel: 270 company-quarters 2015-03-31 to 2026-09-30; with a usable figure: 257
+Tested quarters: 2019-03-31 to 2026-09-30 (31); holdout 2024-12-31 to 2026-09-30
+Stage 1, simple forecasts on tested quarters before the holdout (average miss, points): {'same growth as last quarter': 145.7, 'same as a year ago': 141.3} -> same as a year ago
+  the same outside 2020-23: {'last quarter': 52.36, 'year ago': 18.9}
+
+=== Does each input see the share movement? (correlation with dshare, quarters before the holdout) ===
+                         input                       kind  n_all  pooled_all  median_company_all  n_ex2020_23  pooled_ex2020_23  median_company_ex2020_23             kept
+                      dwiki_en alternative, company level    199       -0.04               -0.09          103             -0.00                      0.03 no: sees nothing
+                      dwiki_zh alternative, company level    199        0.06                0.05          103              0.10                      0.05              yes
+                  cotai_signed   alternative, place level    214       -0.11                0.02          118             -0.09                     -0.12 no: sees nothing
+              overnight_signed   alternative, place level    214       -0.08                0.06          118              0.12                      0.23              yes
+         vip_gap (per company)               market split    193       -0.08                0.00          108             -0.10                     -0.09                 
+                          lag1                own history    207       -0.20               -0.17          111              0.05                     -0.03                 
+                          lag4                own history    191       -0.01               -0.02           95              0.11                      0.08                 
+                      own_open             own disclosure    214        0.07                0.07          118              0.24                      0.26                 
+                    rival_open         rivals' disclosure    214       -0.02               -0.02          118             -0.14                     -0.17                 
+                      peer_adj            rivals' reports    175       -0.29               -0.04           95              0.18                      0.33                 
+                     peer_mean            rivals' reports    175       -0.27               -0.20           95             -0.22                     -0.26                 
+      arr_total (v market GGR)               sector level     42        0.84                 NaN           26              0.27                       NaN                 
+   arr_mainland (v market GGR)               sector level     42        0.83                 NaN           26              0.27                       NaN                 
+  arr_overnight (v market GGR)               sector level     42        0.88                 NaN           26              0.07                       NaN                 
+hotel_occupancy (v market GGR)               sector level     42        0.93                 NaN           26              0.29                       NaN                 
+        hk_hzmb (v market GGR)               sector level     14        0.69                 NaN            3               NaN                       NaN                 
+ hk_macau_ferry (v market GGR)               sector level      6        0.87                 NaN            3               NaN                       NaN                 
+alternative inputs kept for Stage 3: ['dwiki_zh', 'overnight_signed']
+
+=== All operators. Each cell: wins v simple / rows, average miss | wins v solo (solo's miss), direction v simple ===
+                                                                                before holdout before holdout, outside 2020-23 (refit)               2015-2018 (no-fit only)
+solo: market x last share (no-fit)                    125/138 10.6 | v solo 0/138 (10.6) d0.99     35/42 4.3 | v solo 0/42 (4.3) d0.98   62/73 4.8 | v solo 0/73 (4.8) d0.93
+peer: market left after rivals reported (no-fit)     115/138 15.9 | v solo 37/138 (10.6) d0.96    32/42 5.4 | v solo 11/42 (4.3) d0.95  60/73 5.3 | v solo 25/73 (4.8) d0.93
+split: VIP mix by operator (ridge)                   127/138 10.7 | v solo 67/138 (10.6) d0.99    36/42 4.3 | v solo 26/42 (4.3) d0.98                                      
+own history and openings (least squares)             125/138 16.6 | v solo 64/138 (10.6) d0.99    36/42 4.5 | v solo 23/42 (4.3) d0.98                                      
+Wikipedia views share (least squares)                125/138 10.5 | v solo 67/138 (10.6) d0.97    36/42 4.2 | v solo 23/42 (4.3) d0.98                                      
+border gates and overnight visitors (least squares)  123/138 12.4 | v solo 61/138 (10.6) d0.96    35/42 3.9 | v solo 20/42 (4.3) d0.95                                      
+rivals' reports, fitted (least squares)              124/138 10.8 | v solo 64/138 (10.6) d0.97    35/42 4.5 | v solo 22/42 (4.3) d0.95                                      
+all inputs, no rivals: ridge                         126/138 11.4 | v solo 50/138 (10.6) d0.99    35/42 4.6 | v solo 15/42 (4.3) d0.98                                      
+all inputs, with rivals: ridge                       126/138 11.2 | v solo 59/138 (10.6) d0.99    35/42 4.6 | v solo 14/42 (4.3) d0.98                                      
+all inputs, no rivals: lasso                         122/138 14.7 | v solo 55/138 (10.6) d0.98    34/42 4.6 | v solo 13/42 (4.3) d0.98                                      
+all inputs, with rivals: lasso                       117/138 12.0 | v solo 58/138 (10.6) d0.96    34/42 4.6 | v solo 16/42 (4.3) d0.98                                      
+all inputs, no rivals: tree                          123/138 12.4 | v solo 60/138 (10.6) d0.96    36/42 5.2 | v solo 17/42 (4.3) d0.98                                      
+all inputs, with rivals: tree                        125/138 11.3 | v solo 66/138 (10.6) d0.97    36/42 5.4 | v solo 16/42 (4.3) d0.98                                      
+all inputs, no rivals: forest                        125/138 12.2 | v solo 57/138 (10.6) d0.98    35/42 5.0 | v solo 13/42 (4.3) d0.98                                      
+all inputs, with rivals: forest                      123/138 11.5 | v solo 56/138 (10.6) d0.97    34/42 4.8 | v solo 13/42 (4.3) d0.98                                      
+all inputs, no rivals: boost                         125/138 11.8 | v solo 53/138 (10.6) d0.98    35/42 5.0 | v solo 12/42 (4.3) d0.98                                      
+all inputs, with rivals: boost                       122/138 11.6 | v solo 57/138 (10.6) d0.97    34/42 4.8 | v solo 16/42 (4.3) d0.98                                      
+all inputs, no rivals: average of ridge and boost    125/138 11.3 | v solo 51/138 (10.6) d0.99    35/42 4.7 | v solo 13/42 (4.3) d0.98                                      
+all inputs, with rivals: average of ridge and tree   125/138 11.1 | v solo 61/138 (10.6) d0.98    35/42 4.9 | v solo 15/42 (4.3) d0.98                                      
+simple: same as a year ago                            0/138 140.3 | v solo 13/138 (10.6) d0.00     0/42 18.9 | v solo 7/42 (4.3) d0.00  0/73 21.3 | v solo 11/73 (4.8) d0.00
+
+=== Ranking before the holdout (average of the rank on both views; lower is better) ===
+                                                     lead  miss_all  miss_ex  avg_rank_full  avg_rank_peer
+border gates and overnight visitors (least squares)  full     12.42     3.92            4.5            NaN
+Wikipedia views share (least squares)                full     10.46     4.23            1.5            NaN
+solo: market x last share (no-fit)                   full     10.56     4.30            2.5           1.00
+split: VIP mix by operator (ridge)                   full     10.73     4.32            3.5            NaN
+own history and openings (least squares)             full     16.64     4.51            8.0            NaN
+all inputs, no rivals: ridge                         full     11.38     4.57            5.5            NaN
+all inputs, no rivals: lasso                         full     14.69     4.60            8.5            NaN
+all inputs, no rivals: average of ridge and boost    full     11.32     4.73            6.0            NaN
+all inputs, no rivals: boost                         full     11.84     4.96            7.5            NaN
+all inputs, no rivals: forest                        full     12.20     4.98            8.5            NaN
+all inputs, no rivals: tree                          full     12.44     5.25           10.0            NaN
+rivals' reports, fitted (least squares)              peer     10.79     4.51            NaN           2.00
+all inputs, with rivals: ridge                       peer     11.17     4.56            NaN           3.50
+all inputs, with rivals: lasso                       peer     12.03     4.59            NaN           6.00
+all inputs, with rivals: boost                       peer     11.60     4.80            NaN           6.00
+all inputs, with rivals: forest                      peer     11.54     4.83            NaN           6.00
+all inputs, with rivals: average of ridge and tree   peer     11.07     4.90            NaN           5.00
+peer: market left after rivals reported (no-fit)     peer     15.93     5.38            NaN           8.75
+all inputs, with rivals: tree                        peer     11.30     5.38            NaN           6.75
+  (the solo signal ranked first even among the peer candidates; the best true peer forecaster is named instead)
+
+=== Frozen choices (made on periods before the holdout) ===
+  target: year-on-year growth of each operator's Macau revenue; models fit the share movement (dshare)
+  harder_simple_forecast: same as a year ago
+  full_lead_forecaster: Wikipedia views share (least squares)
+  peer_forecaster: rivals' reports, fitted (least squares)
+  inputs_full: lag1, lag4, own_open, rival_open, VIP mix x operator, dwiki_zh, overnight_signed, operator
+  inputs_peer: the same plus peer_adj, peer_mean, n_peers (rivals released at least one day earlier)
+  models: ridge/lasso (shrinkage searched inside each training window), tree depth 2, forest 200x3, boosting 50x2 at 0.05
+  tested: 2019-03-31 to 2026-09-30
+  holdout: 2024-12-31 to 2026-09-30
+  scope: quarters marked exclude in scope_changes.csv are never trained on or scored
+  versions: 19 forecasters, each also refitted without 2020-2023
+  holdout shown in this run: True
+===
+
+=== Holdout run ===
+                                                                                   all tested               outside 2020-23 (refit)                               holdout
+solo: market x last share (no-fit)                     158/184 9.3 | v solo 0/184 (9.3) d0.95   68/88 4.9 | v solo 0/88 (4.9) d0.91   33/46 5.4 | v solo 0/46 (5.4) d0.85
+peer: market left after rivals reported (no-fit)     148/184 13.1 | v solo 63/184 (9.3) d0.93  65/88 4.9 | v solo 37/88 (4.9) d0.90  33/46 4.5 | v solo 26/46 (5.4) d0.85
+split: VIP mix by operator (ridge)                    160/184 9.4 | v solo 86/184 (9.3) d0.96  70/88 5.0 | v solo 44/88 (4.9) d0.92  33/46 5.5 | v solo 19/46 (5.4) d0.85
+own history and openings (least squares)             158/184 13.8 | v solo 89/184 (9.3) d0.95  70/88 4.9 | v solo 49/88 (4.9) d0.91  33/46 5.1 | v solo 25/46 (5.4) d0.83
+Wikipedia views share (least squares)                 159/184 9.2 | v solo 88/184 (9.3) d0.95  70/88 4.8 | v solo 44/88 (4.9) d0.92  34/46 5.4 | v solo 21/46 (5.4) d0.87
+border gates and overnight visitors (least squares)  157/184 10.7 | v solo 84/184 (9.3) d0.94  69/88 4.8 | v solo 42/88 (4.9) d0.90  34/46 5.5 | v solo 23/46 (5.4) d0.87
+rivals' reports, fitted (least squares)               157/184 9.4 | v solo 88/184 (9.3) d0.94  68/88 4.8 | v solo 50/88 (4.9) d0.90  33/46 5.3 | v solo 24/46 (5.4) d0.85
+all inputs, no rivals: ridge                          160/184 9.9 | v solo 69/184 (9.3) d0.95  69/88 5.1 | v solo 36/88 (4.9) d0.92  34/46 5.4 | v solo 19/46 (5.4) d0.85
+all inputs, with rivals: ridge                        159/184 9.7 | v solo 79/184 (9.3) d0.95  69/88 5.0 | v solo 37/88 (4.9) d0.92  33/46 5.4 | v solo 20/46 (5.4) d0.85
+all inputs, no rivals: lasso                         156/184 12.4 | v solo 78/184 (9.3) d0.95  68/88 5.0 | v solo 34/88 (4.9) d0.92  34/46 5.4 | v solo 23/46 (5.4) d0.87
+all inputs, with rivals: lasso                       152/184 10.3 | v solo 82/184 (9.3) d0.93  67/88 5.0 | v solo 37/88 (4.9) d0.91  35/46 5.3 | v solo 24/46 (5.4) d0.87
+all inputs, no rivals: tree                          157/184 10.7 | v solo 83/184 (9.3) d0.93  70/88 5.6 | v solo 38/88 (4.9) d0.92  34/46 5.4 | v solo 23/46 (5.4) d0.87
+all inputs, with rivals: tree                         158/184 9.8 | v solo 89/184 (9.3) d0.94  69/88 5.4 | v solo 38/88 (4.9) d0.91  33/46 5.4 | v solo 23/46 (5.4) d0.85
+all inputs, no rivals: forest                        160/184 10.5 | v solo 78/184 (9.3) d0.95  68/88 5.4 | v solo 31/88 (4.9) d0.91  35/46 5.4 | v solo 21/46 (5.4) d0.87
+all inputs, with rivals: forest                      156/184 10.0 | v solo 80/184 (9.3) d0.94  67/88 5.1 | v solo 39/88 (4.9) d0.91  33/46 5.4 | v solo 24/46 (5.4) d0.85
+all inputs, no rivals: boost                         160/184 10.2 | v solo 75/184 (9.3) d0.95  68/88 5.4 | v solo 27/88 (4.9) d0.92  35/46 5.4 | v solo 22/46 (5.4) d0.87
+all inputs, with rivals: boost                       155/184 10.0 | v solo 77/184 (9.3) d0.94  67/88 5.1 | v solo 39/88 (4.9) d0.92  33/46 5.4 | v solo 20/46 (5.4) d0.85
+all inputs, no rivals: average of ridge and boost     159/184 9.8 | v solo 74/184 (9.3) d0.95  69/88 5.2 | v solo 30/88 (4.9) d0.92  34/46 5.4 | v solo 23/46 (5.4) d0.85
+all inputs, with rivals: average of ridge and tree    158/184 9.7 | v solo 88/184 (9.3) d0.95  68/88 5.2 | v solo 35/88 (4.9) d0.91  33/46 5.4 | v solo 27/46 (5.4) d0.85
+simple: same as a year ago                            0/184 107.7 | v solo 26/184 (9.3) d0.00  0/88 14.2 | v solo 20/88 (4.9) d0.00   0/46 9.9 | v solo 13/46 (5.4) d0.00
+
+By era:
+                                                                         2019                               2020-2023                   2024 before holdout                               holdout
+simple: same as a year ago                 0/24 8.4 | v solo 6/24 (3.6) d0.00   0/96 193.4 | v solo 6/96 (13.3) d0.00   0/18 32.9 | v solo 1/18 (5.2) d0.00   0/46 9.9 | v solo 13/46 (5.4) d0.00
+solo: market x last share (no-fit)        18/24 3.6 | v solo 0/24 (3.6) d0.96   90/96 13.3 | v solo 0/96 (13.3) d0.99   17/18 5.2 | v solo 0/18 (5.2) d1.00   33/46 5.4 | v solo 0/46 (5.4) d0.85
+Wikipedia views share (least squares)    19/24 3.5 | v solo 14/24 (3.6) d0.96  89/96 13.2 | v solo 42/96 (13.3) d0.97  17/18 4.9 | v solo 11/18 (5.2) d1.00  34/46 5.4 | v solo 21/46 (5.4) d0.87
+rivals' reports, fitted (least squares)  18/24 3.9 | v solo 13/24 (3.6) d0.92  89/96 13.5 | v solo 40/96 (13.3) d0.98  17/18 5.7 | v solo 11/18 (5.2) d1.00  33/46 5.3 | v solo 24/46 (5.4) d0.85
+
+Big moves (top third by distance of the actual from the simple forecast):
+  solo: market x last share (no-fit)                 all tested                 v simple 62/62, miss 15.62 v 283.56, direction 1.0; v solo 0/62
+  solo: market x last share (no-fit)                 outside 2020-23 (refit)    v simple 30/30, miss 6.16 v 29.78, direction 1.0; v solo 0/30
+  solo: market x last share (no-fit)                 holdout                    v simple 16/16, miss 5.71 v 17.49, direction 1.0; v solo 0/16
+  Wikipedia views share (least squares)              all tested                 v simple 62/62, miss 15.33 v 283.56, direction 1.0; v solo 30/62
+  Wikipedia views share (least squares)              outside 2020-23 (refit)    v simple 30/30, miss 5.99 v 29.78, direction 1.0; v solo 16/30
+  Wikipedia views share (least squares)              holdout                    v simple 16/16, miss 5.45 v 17.49, direction 1.0; v solo 9/16
+  rivals' reports, fitted (least squares)            all tested                 v simple 62/62, miss 15.53 v 283.56, direction 1.0; v solo 31/62
+  rivals' reports, fitted (least squares)            outside 2020-23 (refit)    v simple 30/30, miss 6.06 v 29.78, direction 1.0; v solo 22/30
+  rivals' reports, fitted (least squares)            holdout                    v simple 16/16, miss 5.43 v 17.49, direction 1.0; v solo 10/16
+
+Median miss (holdout): {'solo: market x last share (no-': np.float64(4.66), 'peer: market left after rivals': np.float64(3.32), 'split: VIP mix by operator (ri': np.float64(5.01), 'own history and openings (leas': np.float64(5.15), 'Wikipedia views share (least s': np.float64(4.78), 'border gates and overnight vis': np.float64(4.98), "rivals' reports, fitted (least": np.float64(4.52), 'all inputs, no rivals: ridge': np.float64(4.83), 'all inputs, with rivals: ridge': np.float64(4.88), 'all inputs, no rivals: lasso': np.float64(4.96), 'all inputs, with rivals: lasso': np.float64(4.88), 'all inputs, no rivals: tree': np.float64(4.82), 'all inputs, with rivals: tree': np.float64(4.44), 'all inputs, no rivals: forest': np.float64(4.97), 'all inputs, with rivals: fores': np.float64(4.64), 'all inputs, no rivals: boost': np.float64(4.8), 'all inputs, with rivals: boost': np.float64(4.74), 'all inputs, no rivals: average': np.float64(4.91), 'all inputs, with rivals: avera': np.float64(4.33), 'simple: same as a year ago': np.float64(9.11)}
+
+=== Lead in days before the operator's own release (median) ===
+         solo_lead_days  days_from_last_alt_input  quarters_with_a_rival_first  rivals_first_avg  peer_lead_days_median  peer_lead_days_min
+company                                                                                                                                    
+galaxy             42.0                      22.0                         0.97               3.9                    6.5                 1.0
+melco              36.0                      14.0                         0.94               2.7                    5.5                 1.0
+mgm                32.0                      11.0                         0.98               1.8                    6.0                 1.0
+sands              22.0                       7.0                         0.17               0.2                    1.5                 1.0
+sjm                35.0                      14.0                         0.96               3.1                    6.0                 1.0
+wynn               35.0                      15.0                         0.85               2.1                    6.0                 1.0
+
+=== Timeline: the named forecasts as they stood N days before each release (average miss) ===
+era                all tested  before holdout  before holdout, outside 2020-23  holdout  outside 2020-23
+named days_before                                                                                       
+full  60                41.59           53.35                             5.56     6.30             5.94
+      30                12.42           14.66                             4.77     5.69             5.25
+      14                 9.19           10.46                             4.09     5.37             4.76
+      3                  9.19           10.46                             4.09     5.37             4.76
+      1                  9.19           10.46                             4.09     5.37             4.76
+peer  60                41.88           53.71                             5.76     6.39             6.09
+      30                12.68           14.99                             4.90     5.75             5.34
+      14                 9.54           11.01                             4.31     5.13             4.74
+      3                  9.52           10.92                             4.66     5.30             4.99
+      1                  9.42           10.79                             4.62     5.31             4.98
+
+=== What the named models used (average share of weight) ===
+                                  model     input  share_of_weight
+  Wikipedia views share (least squares)  dwiki_zh            0.622
+  Wikipedia views share (least squares)  dwiki_en            0.378
+rivals' reports, fitted (least squares) peer_mean            0.704
+rivals' reports, fitted (least squares)  peer_adj            0.296
+
+[full] Wikipedia views share (least squares): companies expected to clear all three win-count bars if every quarter were a coin toss: 0.051
+
+[peer] rivals' reports, fitted (least squares): companies expected to clear all three win-count bars if every quarter were a coin toss: 0.053
+
+[solo] solo: market x last share (no-fit): companies expected to clear all three win-count bars if every quarter were a coin toss: 0.049
+
+Not named (for information): the no-fit peer forecaster by company, holdout and outside 2020-23
+                    era  group   n  wins  avg_miss  avg_miss_simple  wins_v_solo  miss_solo  median_miss
+             all tested    ALL 184   148     13.08           107.70           63       9.27         6.85
+             all tested  sands  31    25      8.77           128.81            0       8.77         4.78
+             all tested galaxy  31    23     17.58            70.35            8       9.18        10.07
+             all tested  melco  31    28     10.96            83.66           16       8.63         6.85
+             all tested   wynn  31    26     10.61           157.03           11       7.53         4.33
+             all tested    mgm  31    24     12.78           127.71           15      13.48         8.02
+             all tested    sjm  29    22     18.14            76.62           13       7.94         6.85
+outside 2020-23 (refit)    ALL  88    65      4.94            14.21           37       4.87         3.57
+outside 2020-23 (refit)  sands  15    10      4.70             8.34            0       4.70         3.74
+outside 2020-23 (refit) galaxy  15    10      5.65            12.60            7       4.07         3.52
+outside 2020-23 (refit)  melco  15    14      4.25            16.65           10       5.23         2.21
+outside 2020-23 (refit)   wynn  15    10      5.27            12.93            6       5.42         3.40
+outside 2020-23 (refit)    mgm  15    11      5.67            17.86            7       5.52         4.89
+outside 2020-23 (refit)    sjm  13    10      3.98            17.27            7       4.16         2.37
+                holdout    ALL  46    33      4.54             9.93           26       5.39         3.32
+                holdout  sands   8     6      4.52             7.84            0       4.52         3.68
+                holdout galaxy   8     5      5.18             9.90            5       4.95         5.33
+                holdout  melco   8     8      3.35            11.43            7       5.69         2.18
+                holdout   wynn   8     5      5.68             8.83            4       6.73         4.91
+                holdout    mgm   8     4      5.15             8.56            5       5.44         4.36
+                holdout    sjm   6     5      2.96            14.02            5       4.84         1.96
+
+=== Verdicts (v the simple forecast; v solo alongside) ===
+named company  tested  wins  miss  miss_simple  wins_v_solo  miss_solo  direction  ex_n  ex_wins  ex_miss  ex_miss_simple  ex_wins_v_solo  ex_miss_solo  hold_n  hold_wins  hold_miss  hold_miss_simple  hold_wins_v_solo  hold_miss_solo            verdict     verdict_v_solo
+ full     ALL     184   159  9.19       107.70           88       9.27       0.95    88       70     4.84           14.21              44          4.87      46         34       5.37              9.93                21            5.39     worth building build with caution
+ full   sands      31    25  8.35       128.81           15       8.77       0.94    15       10     4.77            8.34               7          4.70       8          6       4.63              7.84                 3            4.52 build with caution               skip
+ full  galaxy      31    27  9.21        70.35           15       9.18       0.97    15       12     4.12           12.60               6          4.07       8          5       4.90              9.90                 4            4.95     worth building               skip
+ full   melco      31    30  8.42        83.66           17       8.63       1.00    15       14     5.14           16.65               8          5.23       8          8       5.58             11.43                 4            5.69     worth building build with caution
+ full    wynn      31    27  7.52       157.03           12       7.53       0.94    15       11     5.46           12.93               7          5.42       8          5       6.51              8.83                 5            6.73     worth building               skip
+ full     mgm      31    25 13.26       127.71           16      13.48       0.90    15       12     5.37           17.86               8          5.52       8          5       5.09              8.56                 4            5.44     worth building build with caution
+ full     sjm      29    25  8.32        76.62           13       7.94       0.93    13       11     4.05           17.27               8          4.16       6          5       5.53             14.02                 1            4.84     worth building               skip
+ peer     ALL     184   157  9.42       107.70           88       9.27       0.94    88       68     4.84           14.21              50          4.87      46         33       5.31              9.93                24            5.39     worth building               skip
+ peer   sands      31    26  8.39       128.81           15       8.77       0.94    15       10     4.74            8.34               8          4.70       8          6       4.55              7.84                 4            4.52 build with caution               skip
+ peer  galaxy      31    26  8.97        70.35           14       9.18       0.97    15       12     4.11           12.60               8          4.07       8          5       4.94              9.90                 4            4.95     worth building               skip
+ peer   melco      31    29  8.87        83.66           18       8.63       0.97    15       13     5.10           16.65              10          5.23       8          8       5.11             11.43                 6            5.69     worth building               skip
+ peer    wynn      31    27  8.28       157.03           13       7.53       0.94    15       11     5.30           12.93               8          5.42       8          5       6.52              8.83                 5            6.73     worth building               skip
+ peer     mgm      31    24 12.51       127.71           17      13.48       0.87    15       11     5.66           17.86               8          5.52       8          4       4.80              8.56                 5            5.44 build with caution               skip
+ peer     sjm      29    25  9.49        76.62           11       7.94       0.97    13       11     4.00           17.27               8          4.16       6          5       6.13             14.02                 0            4.84     worth building               skip
+ solo     ALL     184   158  9.27       107.70            0       9.27       0.95    88       68     4.87           14.21               0          4.87      46         33       5.39              9.93                 0            5.39     worth building                   
+ solo   sands      31    25  8.77       128.81            0       8.77       0.94    15       10     4.70            8.34               0          4.70       8          6       4.52              7.84                 0            4.52 build with caution                   
+ solo  galaxy      31    26  9.18        70.35            0       9.18       0.97    15       12     4.07           12.60               0          4.07       8          5       4.95              9.90                 0            4.95     worth building                   
+ solo   melco      31    30  8.63        83.66            0       8.63       1.00    15       14     5.23           16.65               0          5.23       8          8       5.69             11.43                 0            5.69     worth building                   
+ solo    wynn      31    27  7.53       157.03            0       7.53       0.94    15       11     5.42           12.93               0          5.42       8          5       6.73              8.83                 0            6.73     worth building                   
+ solo     mgm      31    25 13.48       127.71            0      13.48       0.90    15       11     5.52           17.86               0          5.52       8          4       5.44              8.56                 0            5.44 build with caution                   
+ solo     sjm      29    25  7.94        76.62            0       7.94       0.97    13       10     4.16           17.27               0          4.16       6          5       4.84             14.02                 0            4.84     worth building                   

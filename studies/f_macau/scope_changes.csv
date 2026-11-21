@@ -1,0 +1,12 @@
+company,first_period,last_period,treatment,what,source
+ALL,2018-03-31,2018-03-31,exclude,"Accounting change (US ASC 606 / IFRS 15, 1 Jan 2018): revenue is now after commissions and loyalty costs. The quarter before is on the old basis, so the quarter-on-quarter share step is not real (Wynn and MGM China year-ago figures were restated by 5%, SJM by over 20%)",company releases for Q1 2018
+sjm,2016-12-31,2017-03-31,exclude,"SJM began reporting gaming revenue net of sales incentives in its 2016 annual results; Q4 2016 can only be worked out by mixing the two bases",https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0228/ltn20170228576.pdf
+sjm,2025-12-31,2026-03-31,exclude,"Satellite casinos (run by third parties under the SJM licence) closed: eight were open on 30 Sep 2025, against nine a year earlier, and the transition ended on 31 Dec 2025. Revenue fell in a step that is not a share movement a signal could see",https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1112/2025111200768.pdf
+melco,2015-12-31,2016-09-30,opening,"Studio City opened 27 Oct 2015",studies/c_melco/results.md
+sands,2016-09-30,2017-06-30,opening,"The Parisian Macao opened 13 Sep 2016",studies/c_sands_china/results.md
+wynn,2016-09-30,2017-06-30,opening,"Wynn Palace opened 22 Aug 2016",https://www.sec.gov/Archives/edgar/data/1174922/000117492217000167/ex991-erx093017.htm
+mgm,2018-03-31,2018-12-31,opening,"MGM Cotai opened 13 Feb 2018",MGM Resorts Q1 2018 release
+sjm,2021-09-30,2022-06-30,opening,"Grand Lisboa Palace opened 30 Jul 2021 (inside 2020 to 2023)",SJM 2021 interim results
+galaxy,2023-06-30,2024-03-31,opening,"Galaxy Macau phase 3 (Raffles, Galaxy International Convention Center, Andaz) opened in stages from Apr 2023",Galaxy 2023 announcements
+melco,2025-09-30,2026-06-30,flag,"Grand Dragon casino and three Mocha clubs closed Sep to Dec 2025 (about 1.4 points of growth)",studies/c_melco/results.md
+galaxy,2022-06-30,2022-09-30,flag,"City Clubs (satellite casinos) included only up to 26 Jun 2022 (inside 2020 to 2023)",studies/c_galaxy/reported.csv

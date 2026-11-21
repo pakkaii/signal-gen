@@ -165,6 +165,15 @@ Besides the average miss, report for every forecaster:
 - **For US companies, take figures from SEC XBRL company facts** (with the year-ago figure from the same filing) and release dates from the 8-K filing date. No release parsing is needed.
 - **The per-company verdict list is outside the write-up's word limit.**
 
+### Rules added after the Macau test (third under version 2)
+
+- **When a solo signal already passes, it is the forecast to beat.** Report every addition against it, and give a "verdict against solo" as well as the verdict against the simple forecast.
+- **For share-type figures, model the share movement,** not the growth rate, which can reach thousands of percent after a shutdown.
+- **Name a fitted challenger over the no-fit forecaster only if it wins on both views by a margin set beforehand** (at least 5% of the miss). Otherwise the no-fit forecaster is the named one.
+- **Re-check the harder simple forecast on the recent quarters.** It is fixed at Stage 1, but report the other one on the holdout too; the harder one can change once an unusual period ends.
+- **A forecaster whose record flips at the holdout** (worst before, best on it) is not counted, and is listed for re-scoring after four more periods.
+- **Save the publication dates of official tables** when they are not recorded by the source.
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:

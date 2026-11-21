@@ -1,0 +1,18 @@
+input,kind,n_all,pooled_all,median_company_all,n_ex2020_23,pooled_ex2020_23,median_company_ex2020_23,kept
+dwiki_en,"alternative, company level",199,-0.04,-0.09,103,-0.0,0.03,no: sees nothing
+dwiki_zh,"alternative, company level",199,0.06,0.05,103,0.1,0.05,yes
+cotai_signed,"alternative, place level",214,-0.11,0.02,118,-0.09,-0.12,no: sees nothing
+overnight_signed,"alternative, place level",214,-0.08,0.06,118,0.12,0.23,yes
+vip_gap (per company),market split,193,-0.08,0.0,108,-0.1,-0.09,
+lag1,own history,207,-0.2,-0.17,111,0.05,-0.03,
+lag4,own history,191,-0.01,-0.02,95,0.11,0.08,
+own_open,own disclosure,214,0.07,0.07,118,0.24,0.26,
+rival_open,rivals' disclosure,214,-0.02,-0.02,118,-0.14,-0.17,
+peer_adj,rivals' reports,175,-0.29,-0.04,95,0.18,0.33,
+peer_mean,rivals' reports,175,-0.27,-0.2,95,-0.22,-0.26,
+arr_total (v market GGR),sector level,42,0.84,,26,0.27,,
+arr_mainland (v market GGR),sector level,42,0.83,,26,0.27,,
+arr_overnight (v market GGR),sector level,42,0.88,,26,0.07,,
+hotel_occupancy (v market GGR),sector level,42,0.93,,26,0.29,,
+hk_hzmb (v market GGR),sector level,14,0.69,,3,,,
+hk_macau_ferry (v market GGR),sector level,6,0.87,,3,,,

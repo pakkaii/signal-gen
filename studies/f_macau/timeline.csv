@@ -1,0 +1,51 @@
+named,forecaster,days_before,era,n,wins,avg_miss,avg_miss_simple,wins_v_final_solo
+full,Wikipedia views share (least squares),60,before holdout,138,115,53.35,140.29,45
+full,Wikipedia views share (least squares),60,"before holdout, outside 2020-23",42,32,5.56,18.9,19
+full,Wikipedia views share (least squares),60,all tested,184,147,41.59,107.7,67
+full,Wikipedia views share (least squares),60,outside 2020-23,88,64,5.94,14.21,41
+full,Wikipedia views share (least squares),60,holdout,46,32,6.3,9.93,22
+full,Wikipedia views share (least squares),30,before holdout,138,123,14.66,140.29,57
+full,Wikipedia views share (least squares),30,"before holdout, outside 2020-23",42,35,4.77,18.9,19
+full,Wikipedia views share (least squares),30,all tested,184,155,12.42,107.7,77
+full,Wikipedia views share (least squares),30,outside 2020-23,88,67,5.25,14.21,39
+full,Wikipedia views share (least squares),30,holdout,46,32,5.69,9.93,20
+full,Wikipedia views share (least squares),14,before holdout,138,125,10.46,140.29,67
+full,Wikipedia views share (least squares),14,"before holdout, outside 2020-23",42,36,4.09,18.9,25
+full,Wikipedia views share (least squares),14,all tested,184,159,9.19,107.7,88
+full,Wikipedia views share (least squares),14,outside 2020-23,88,70,4.76,14.21,46
+full,Wikipedia views share (least squares),14,holdout,46,34,5.37,9.93,21
+full,Wikipedia views share (least squares),3,before holdout,138,125,10.46,140.29,67
+full,Wikipedia views share (least squares),3,"before holdout, outside 2020-23",42,36,4.09,18.9,25
+full,Wikipedia views share (least squares),3,all tested,184,159,9.19,107.7,88
+full,Wikipedia views share (least squares),3,outside 2020-23,88,70,4.76,14.21,46
+full,Wikipedia views share (least squares),3,holdout,46,34,5.37,9.93,21
+full,Wikipedia views share (least squares),1,before holdout,138,125,10.46,140.29,67
+full,Wikipedia views share (least squares),1,"before holdout, outside 2020-23",42,36,4.09,18.9,25
+full,Wikipedia views share (least squares),1,all tested,184,159,9.19,107.7,88
+full,Wikipedia views share (least squares),1,outside 2020-23,88,70,4.76,14.21,46
+full,Wikipedia views share (least squares),1,holdout,46,34,5.37,9.93,21
+peer,"rivals' reports, fitted (least squares)",60,before holdout,138,116,53.71,140.29,44
+peer,"rivals' reports, fitted (least squares)",60,"before holdout, outside 2020-23",42,32,5.76,18.9,18
+peer,"rivals' reports, fitted (least squares)",60,all tested,184,147,41.88,107.7,65
+peer,"rivals' reports, fitted (least squares)",60,outside 2020-23,88,63,6.09,14.21,39
+peer,"rivals' reports, fitted (least squares)",60,holdout,46,31,6.39,9.93,21
+peer,"rivals' reports, fitted (least squares)",30,before holdout,138,123,14.99,140.29,62
+peer,"rivals' reports, fitted (least squares)",30,"before holdout, outside 2020-23",42,35,4.9,18.9,18
+peer,"rivals' reports, fitted (least squares)",30,all tested,184,154,12.68,107.7,82
+peer,"rivals' reports, fitted (least squares)",30,outside 2020-23,88,66,5.34,14.21,38
+peer,"rivals' reports, fitted (least squares)",30,holdout,46,31,5.75,9.93,20
+peer,"rivals' reports, fitted (least squares)",14,before holdout,138,122,11.01,140.29,65
+peer,"rivals' reports, fitted (least squares)",14,"before holdout, outside 2020-23",42,34,4.31,18.9,24
+peer,"rivals' reports, fitted (least squares)",14,all tested,184,157,9.54,107.7,92
+peer,"rivals' reports, fitted (least squares)",14,outside 2020-23,88,69,4.74,14.21,51
+peer,"rivals' reports, fitted (least squares)",14,holdout,46,35,5.13,9.93,27
+peer,"rivals' reports, fitted (least squares)",3,before holdout,138,124,10.92,140.29,63
+peer,"rivals' reports, fitted (least squares)",3,"before holdout, outside 2020-23",42,35,4.66,18.9,23
+peer,"rivals' reports, fitted (least squares)",3,all tested,184,158,9.52,107.7,87
+peer,"rivals' reports, fitted (least squares)",3,outside 2020-23,88,69,4.99,14.21,47
+peer,"rivals' reports, fitted (least squares)",3,holdout,46,34,5.3,9.93,24
+peer,"rivals' reports, fitted (least squares)",1,before holdout,138,124,10.79,140.29,64
+peer,"rivals' reports, fitted (least squares)",1,"before holdout, outside 2020-23",42,35,4.62,18.9,24
+peer,"rivals' reports, fitted (least squares)",1,all tested,184,157,9.42,107.7,88
+peer,"rivals' reports, fitted (least squares)",1,outside 2020-23,88,68,4.98,14.21,48
+peer,"rivals' reports, fitted (least squares)",1,holdout,46,33,5.31,9.93,24

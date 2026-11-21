@@ -1,0 +1,22 @@
+named,forecaster,company,name,tested,wins,miss,miss_simple,wins_v_solo,miss_solo,direction,ex_n,ex_wins,ex_miss,ex_miss_simple,ex_wins_v_solo,ex_miss_solo,hold_n,hold_wins,hold_miss,hold_miss_simple,hold_wins_v_solo,hold_miss_solo,verdict,verdict_v_solo
+full,Wikipedia views share (least squares),ALL,All six operators,184,159,9.19,107.7,88,9.27,0.95,88,70,4.84,14.21,44,4.87,46,34,5.37,9.93,21,5.39,worth building,build with caution
+full,Wikipedia views share (least squares),sands,Sands China,31,25,8.35,128.81,15,8.77,0.94,15,10,4.77,8.34,7,4.7,8,6,4.63,7.84,3,4.52,build with caution,skip
+full,Wikipedia views share (least squares),galaxy,Galaxy Entertainment,31,27,9.21,70.35,15,9.18,0.97,15,12,4.12,12.6,6,4.07,8,5,4.9,9.9,4,4.95,worth building,skip
+full,Wikipedia views share (least squares),melco,Melco Resorts (Macau),31,30,8.42,83.66,17,8.63,1.0,15,14,5.14,16.65,8,5.23,8,8,5.58,11.43,4,5.69,worth building,build with caution
+full,Wikipedia views share (least squares),wynn,Wynn Macau,31,27,7.52,157.03,12,7.53,0.94,15,11,5.46,12.93,7,5.42,8,5,6.51,8.83,5,6.73,worth building,skip
+full,Wikipedia views share (least squares),mgm,MGM China,31,25,13.26,127.71,16,13.48,0.9,15,12,5.37,17.86,8,5.52,8,5,5.09,8.56,4,5.44,worth building,build with caution
+full,Wikipedia views share (least squares),sjm,SJM Holdings,29,25,8.32,76.62,13,7.94,0.93,13,11,4.05,17.27,8,4.16,6,5,5.53,14.02,1,4.84,worth building,skip
+peer,"rivals' reports, fitted (least squares)",ALL,All six operators,184,157,9.42,107.7,88,9.27,0.94,88,68,4.84,14.21,50,4.87,46,33,5.31,9.93,24,5.39,worth building,skip
+peer,"rivals' reports, fitted (least squares)",sands,Sands China,31,26,8.39,128.81,15,8.77,0.94,15,10,4.74,8.34,8,4.7,8,6,4.55,7.84,4,4.52,build with caution,skip
+peer,"rivals' reports, fitted (least squares)",galaxy,Galaxy Entertainment,31,26,8.97,70.35,14,9.18,0.97,15,12,4.11,12.6,8,4.07,8,5,4.94,9.9,4,4.95,worth building,skip
+peer,"rivals' reports, fitted (least squares)",melco,Melco Resorts (Macau),31,29,8.87,83.66,18,8.63,0.97,15,13,5.1,16.65,10,5.23,8,8,5.11,11.43,6,5.69,worth building,skip
+peer,"rivals' reports, fitted (least squares)",wynn,Wynn Macau,31,27,8.28,157.03,13,7.53,0.94,15,11,5.3,12.93,8,5.42,8,5,6.52,8.83,5,6.73,worth building,skip
+peer,"rivals' reports, fitted (least squares)",mgm,MGM China,31,24,12.51,127.71,17,13.48,0.87,15,11,5.66,17.86,8,5.52,8,4,4.8,8.56,5,5.44,build with caution,skip
+peer,"rivals' reports, fitted (least squares)",sjm,SJM Holdings,29,25,9.49,76.62,11,7.94,0.97,13,11,4.0,17.27,8,4.16,6,5,6.13,14.02,0,4.84,worth building,skip
+solo,solo: market x last share (no-fit),ALL,All six operators,184,158,9.27,107.7,0,9.27,0.95,88,68,4.87,14.21,0,4.87,46,33,5.39,9.93,0,5.39,worth building,
+solo,solo: market x last share (no-fit),sands,Sands China,31,25,8.77,128.81,0,8.77,0.94,15,10,4.7,8.34,0,4.7,8,6,4.52,7.84,0,4.52,build with caution,
+solo,solo: market x last share (no-fit),galaxy,Galaxy Entertainment,31,26,9.18,70.35,0,9.18,0.97,15,12,4.07,12.6,0,4.07,8,5,4.95,9.9,0,4.95,worth building,
+solo,solo: market x last share (no-fit),melco,Melco Resorts (Macau),31,30,8.63,83.66,0,8.63,1.0,15,14,5.23,16.65,0,5.23,8,8,5.69,11.43,0,5.69,worth building,
+solo,solo: market x last share (no-fit),wynn,Wynn Macau,31,27,7.53,157.03,0,7.53,0.94,15,11,5.42,12.93,0,5.42,8,5,6.73,8.83,0,6.73,worth building,
+solo,solo: market x last share (no-fit),mgm,MGM China,31,25,13.48,127.71,0,13.48,0.9,15,11,5.52,17.86,0,5.52,8,4,5.44,8.56,0,5.44,build with caution,
+solo,solo: market x last share (no-fit),sjm,SJM Holdings,29,25,7.94,76.62,0,7.94,0.97,13,10,4.16,17.27,0,4.16,6,5,4.84,14.02,0,4.84,worth building,

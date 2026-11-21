@@ -1,0 +1,5 @@
+model,input,share_of_weight
+Wikipedia views share (least squares),dwiki_zh,0.622
+Wikipedia views share (least squares),dwiki_en,0.378
+"rivals' reports, fitted (least squares)",peer_mean,0.704
+"rivals' reports, fitted (least squares)",peer_adj,0.296
