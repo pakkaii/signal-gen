@@ -1,0 +1,13 @@
+input,meaning,windows_selected,of_windows,weight_ridge,weight_lasso,weight_tree,weight_forest,weight_boost
+valero,Valero's refining margin per barrel (when released before PBF's),31,31,0.711,0.836,0.657,0.586,0.652
+cracklag,"blended crack, shifted one month earlier",29,31,0.109,0.042,0.152,0.166,0.148
+crack,"blended crack spread, weighted by PBF's regions",23,31,0.113,0.093,0.112,0.122,0.078
+dist,diesel-only crack,15,31,0.031,0.0,0.079,0.097,0.108
+gas,gasoline-only crack,7,31,0.022,0.016,0.001,0.019,0.01
+util,regional refinery utilisation,2,31,0.013,0.013,0.0,0.009,0.004
+bw,Brent minus WTI crude,0,31,0.0,0.0,0.0,0.0,0.0
+heavy,Brent minus refiners' imported crude cost (heavy/sour discount),0,31,0.0,0.0,0.0,0.0,0.0
+stocks,US gasoline + diesel stocks vs a year earlier,0,31,0.0,0.0,0.0,0.0,0.0
+natgas,Henry Hub natural gas price,0,31,0.0,0.0,0.0,0.0,0.0
+prev_m,PBF's own margin last quarter,0,31,0.0,0.0,0.0,0.0,0.0
+prev_capture,PBF's capture rate last quarter (margin / crack),0,31,0.0,0.0,0.0,0.0,0.0

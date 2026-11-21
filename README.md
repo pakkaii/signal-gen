@@ -104,6 +104,14 @@ Full results by chain are in [studies/store_counts/results.md](studies/store_cou
 
 Each company's folder is `studies/c_<company>/`, with its scripts, the reported figures and their sources in `reported.csv`, and a `results.md`.
 
+### Deep tests: combinations and machine learning
+
+Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_TEST_PROTOCOL.md](studies/DEEP_TEST_PROTOCOL.md)): the solo signal, at least three combinations with related signals, then ridge, lasso, tree, forest and boosting models, with the last eight quarters held out and scored once. The plan for all 343 ideas is in [studies/deep_test_plan.csv](studies/deep_test_plan.csv), and results are logged in [studies/DEEP_TEST_LOG.md](studies/DEEP_TEST_LOG.md).
+
+| # | Company | Deep verdict | What happened |
+|---|---|---|---|
+| Pilot | PBF Energy | Caution: no edge | Seven combinations and six model types did no better than the plain crack spread. The model picked before the holdout was 10% better before it and 30% worse on it. |
+
 ### One-at-a-time tests
 
 Further ideas are tested one at a time, in the order of [studies/test_queue.csv](studies/test_queue.csv). Each result is reviewed before the next test starts, and is logged in [studies/TEST_LOG.md](studies/TEST_LOG.md) with what it taught.

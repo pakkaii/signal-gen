@@ -1,0 +1,199 @@
+forecaster,era,quarters,wins,win_share,avg_miss,avg_miss_simple,chosen_before_holdout,chosen_before_holdout_no_peer
+simple: same as last quarter,all tested,31,0,0.0,4.17,4.17,False,False
+simple: same as last quarter,before holdout,23,0,0.0,4.11,4.11,False,False
+simple: same as last quarter,2019,4,0,0.0,1.75,1.75,False,False
+simple: same as last quarter,2020-2023,16,0,0.0,5.04,5.04,False,False
+simple: same as last quarter,2024-2026,11,0,0.0,3.78,3.78,False,False
+simple: same as last quarter,holdout (last 8),8,0,0.0,4.35,4.35,False,False
+simple: same as a year ago,all tested,31,6,0.19,7.5,4.17,False,False
+simple: same as a year ago,before holdout,23,5,0.22,7.34,4.11,False,False
+simple: same as a year ago,2019,4,2,0.5,0.66,1.75,False,False
+simple: same as a year ago,2020-2023,16,3,0.19,8.67,5.04,False,False
+simple: same as a year ago,2024-2026,11,1,0.09,8.29,3.78,False,False
+simple: same as a year ago,holdout (last 8),8,1,0.12,7.96,4.35,False,False
+solo: weighted crack,all tested,31,17,0.55,2.39,4.17,False,False
+solo: weighted crack,before holdout,23,13,0.57,2.44,4.11,False,False
+solo: weighted crack,2019,4,1,0.25,1.77,1.75,False,False
+solo: weighted crack,2020-2023,16,11,0.69,2.58,5.04,False,False
+solo: weighted crack,2024-2026,11,5,0.45,2.34,3.78,False,False
+solo: weighted crack,holdout (last 8),8,4,0.5,2.26,4.35,False,False
+"C1 product split (gasoline, diesel cracks)",all tested,31,20,0.65,2.43,4.17,False,False
+"C1 product split (gasoline, diesel cracks)",before holdout,23,16,0.7,2.56,4.11,False,False
+"C1 product split (gasoline, diesel cracks)",2019,4,2,0.5,1.86,1.75,False,False
+"C1 product split (gasoline, diesel cracks)",2020-2023,16,12,0.75,2.71,5.04,False,False
+"C1 product split (gasoline, diesel cracks)",2024-2026,11,6,0.55,2.23,3.78,False,False
+"C1 product split (gasoline, diesel cracks)",holdout (last 8),8,4,0.5,2.06,4.35,False,False
+"C2 crude discounts (crack, Brent-WTI, heavy)",all tested,31,19,0.61,2.48,4.17,False,False
+"C2 crude discounts (crack, Brent-WTI, heavy)",before holdout,23,15,0.65,2.48,4.11,False,False
+"C2 crude discounts (crack, Brent-WTI, heavy)",2019,4,2,0.5,1.83,1.75,False,False
+"C2 crude discounts (crack, Brent-WTI, heavy)",2020-2023,16,12,0.75,2.7,5.04,False,False
+"C2 crude discounts (crack, Brent-WTI, heavy)",2024-2026,11,5,0.45,2.39,3.78,False,False
+"C2 crude discounts (crack, Brent-WTI, heavy)",holdout (last 8),8,4,0.5,2.48,4.35,False,False
+"C3 energy cost (crack, natural gas)",all tested,31,21,0.68,2.23,4.17,False,True
+"C3 energy cost (crack, natural gas)",before holdout,23,17,0.74,2.01,4.11,False,True
+"C3 energy cost (crack, natural gas)",2019,4,3,0.75,1.37,1.75,False,True
+"C3 energy cost (crack, natural gas)",2020-2023,16,13,0.81,2.06,5.04,False,True
+"C3 energy cost (crack, natural gas)",2024-2026,11,5,0.45,2.78,3.78,False,True
+"C3 energy cost (crack, natural gas)",holdout (last 8),8,4,0.5,2.84,4.35,False,True
+"C4 activity (crack, utilisation, stocks)",all tested,31,18,0.58,2.39,4.17,False,False
+"C4 activity (crack, utilisation, stocks)",before holdout,23,13,0.57,2.51,4.11,False,False
+"C4 activity (crack, utilisation, stocks)",2019,4,1,0.25,1.99,1.75,False,False
+"C4 activity (crack, utilisation, stocks)",2020-2023,16,11,0.69,2.71,5.04,False,False
+"C4 activity (crack, utilisation, stocks)",2024-2026,11,6,0.55,2.07,3.78,False,False
+"C4 activity (crack, utilisation, stocks)",holdout (last 8),8,5,0.62,2.05,4.35,False,False
+"C5 own disclosure (crack, last change, last capture)",all tested,31,21,0.68,2.61,4.17,False,False
+"C5 own disclosure (crack, last change, last capture)",before holdout,23,16,0.7,2.69,4.11,False,False
+"C5 own disclosure (crack, last change, last capture)",2019,4,3,0.75,0.72,1.75,False,False
+"C5 own disclosure (crack, last change, last capture)",2020-2023,16,12,0.75,3.23,5.04,False,False
+"C5 own disclosure (crack, last change, last capture)",2024-2026,11,6,0.55,2.39,3.78,False,False
+"C5 own disclosure (crack, last change, last capture)",holdout (last 8),8,5,0.62,2.36,4.35,False,False
+"C6 peer (crack, Valero)",all tested,31,21,0.68,2.44,4.17,False,False
+"C6 peer (crack, Valero)",before holdout,23,15,0.65,2.46,4.11,False,False
+"C6 peer (crack, Valero)",2019,4,2,0.5,0.93,1.75,False,False
+"C6 peer (crack, Valero)",2020-2023,16,11,0.69,3.02,5.04,False,False
+"C6 peer (crack, Valero)",2024-2026,11,8,0.73,2.14,3.78,False,False
+"C6 peer (crack, Valero)",holdout (last 8),8,6,0.75,2.38,4.35,False,False
+"C7 timing (crack, crack one month earlier)",all tested,31,19,0.61,2.31,4.17,False,False
+"C7 timing (crack, crack one month earlier)",before holdout,23,15,0.65,2.3,4.11,False,False
+"C7 timing (crack, crack one month earlier)",2019,4,3,0.75,1.15,1.75,False,False
+"C7 timing (crack, crack one month earlier)",2020-2023,16,11,0.69,2.56,5.04,False,False
+"C7 timing (crack, crack one month earlier)",2024-2026,11,5,0.45,2.37,3.78,False,False
+"C7 timing (crack, crack one month earlier)",holdout (last 8),8,4,0.5,2.34,4.35,False,False
+solo: plain-average crack,all tested,31,21,0.68,2.43,4.17,False,False
+solo: plain-average crack,before holdout,23,17,0.74,2.48,4.11,False,False
+solo: plain-average crack,2019,4,3,0.75,1.69,1.75,False,False
+solo: plain-average crack,2020-2023,16,12,0.75,2.76,5.04,False,False
+solo: plain-average crack,2024-2026,11,6,0.55,2.21,3.78,False,False
+solo: plain-average crack,holdout (last 8),8,4,0.5,2.28,4.35,False,False
+ML ridge (change),all tested,31,24,0.77,2.31,4.17,False,False
+ML ridge (change),before holdout,23,19,0.83,2.37,4.11,False,False
+ML ridge (change),2019,4,4,1.0,0.89,1.75,False,False
+ML ridge (change),2020-2023,16,13,0.81,2.75,5.04,False,False
+ML ridge (change),2024-2026,11,7,0.64,2.18,3.78,False,False
+ML ridge (change),holdout (last 8),8,5,0.62,2.13,4.35,False,False
+ML lasso (change),all tested,31,23,0.74,2.35,4.17,False,False
+ML lasso (change),before holdout,23,18,0.78,2.38,4.11,False,False
+ML lasso (change),2019,4,3,0.75,1.06,1.75,False,False
+ML lasso (change),2020-2023,16,13,0.81,2.77,5.04,False,False
+ML lasso (change),2024-2026,11,7,0.64,2.21,3.78,False,False
+ML lasso (change),holdout (last 8),8,5,0.62,2.27,4.35,False,False
+ML tree (change),all tested,31,21,0.68,2.92,4.17,False,False
+ML tree (change),before holdout,23,18,0.78,2.88,4.11,False,False
+ML tree (change),2019,4,3,0.75,0.94,1.75,False,False
+ML tree (change),2020-2023,16,13,0.81,3.55,5.04,False,False
+ML tree (change),2024-2026,11,5,0.45,2.71,3.78,False,False
+ML tree (change),holdout (last 8),8,3,0.38,3.02,4.35,False,False
+ML forest (change),all tested,31,23,0.74,2.43,4.17,False,False
+ML forest (change),before holdout,23,17,0.74,2.69,4.11,False,False
+ML forest (change),2019,4,3,0.75,0.39,1.75,False,False
+ML forest (change),2020-2023,16,12,0.75,3.46,5.04,False,False
+ML forest (change),2024-2026,11,8,0.73,1.67,3.78,False,False
+ML forest (change),holdout (last 8),8,6,0.75,1.68,4.35,False,False
+ML boost (change),all tested,31,24,0.77,2.43,4.17,False,False
+ML boost (change),before holdout,23,18,0.78,2.73,4.11,False,False
+ML boost (change),2019,4,3,0.75,0.3,1.75,False,False
+ML boost (change),2020-2023,16,13,0.81,3.6,5.04,False,False
+ML boost (change),2024-2026,11,8,0.73,1.5,3.78,False,False
+ML boost (change),holdout (last 8),8,6,0.75,1.55,4.35,False,False
+ML ridge (level),all tested,31,22,0.71,2.18,4.17,False,False
+ML ridge (level),before holdout,23,18,0.78,1.89,4.11,False,False
+ML ridge (level),2019,4,3,0.75,0.51,1.75,False,False
+ML ridge (level),2020-2023,16,12,0.75,2.33,5.04,False,False
+ML ridge (level),2024-2026,11,7,0.64,2.55,3.78,False,False
+ML ridge (level),holdout (last 8),8,4,0.5,2.99,4.35,False,False
+ML lasso (level),all tested,31,21,0.68,2.15,4.17,True,False
+ML lasso (level),before holdout,23,17,0.74,1.88,4.11,True,False
+ML lasso (level),2019,4,3,0.75,0.45,1.75,True,False
+ML lasso (level),2020-2023,16,11,0.69,2.31,5.04,True,False
+ML lasso (level),2024-2026,11,7,0.64,2.54,3.78,True,False
+ML lasso (level),holdout (last 8),8,4,0.5,2.93,4.35,True,False
+ML tree (level),all tested,31,22,0.71,3.19,4.17,False,False
+ML tree (level),before holdout,23,16,0.7,2.93,4.11,False,False
+ML tree (level),2019,4,3,0.75,0.61,1.75,False,False
+ML tree (level),2020-2023,16,11,0.69,3.78,5.04,False,False
+ML tree (level),2024-2026,11,8,0.73,3.27,3.78,False,False
+ML tree (level),holdout (last 8),8,6,0.75,3.95,4.35,False,False
+ML forest (level),all tested,31,21,0.68,2.94,4.17,False,False
+ML forest (level),before holdout,23,17,0.74,2.82,4.11,False,False
+ML forest (level),2019,4,3,0.75,0.37,1.75,False,False
+ML forest (level),2020-2023,16,11,0.69,3.73,5.04,False,False
+ML forest (level),2024-2026,11,7,0.64,2.74,3.78,False,False
+ML forest (level),holdout (last 8),8,4,0.5,3.28,4.35,False,False
+ML boost (level),all tested,31,20,0.65,3.07,4.17,False,False
+ML boost (level),before holdout,23,17,0.74,3.13,4.11,False,False
+ML boost (level),2019,4,3,0.75,0.25,1.75,False,False
+ML boost (level),2020-2023,16,11,0.69,4.09,5.04,False,False
+ML boost (level),2024-2026,11,6,0.55,2.62,3.78,False,False
+ML boost (level),holdout (last 8),8,3,0.38,2.92,4.35,False,False
+ML average of lasso and forest (level),all tested,31,23,0.74,2.32,4.17,False,False
+ML average of lasso and forest (level),before holdout,23,19,0.83,2.29,4.11,False,False
+ML average of lasso and forest (level),2019,4,4,1.0,0.25,1.75,False,False
+ML average of lasso and forest (level),2020-2023,16,12,0.75,2.97,5.04,False,False
+ML average of lasso and forest (level),2024-2026,11,7,0.64,2.13,3.78,False,False
+ML average of lasso and forest (level),holdout (last 8),8,4,0.5,2.4,4.35,False,False
+simple: same as last quarter,without 2020-23 (refitted),15,0,0.0,3.24,3.24,False,False
+simple: same as last quarter,"without 2020-23, before holdout",7,0,0.0,1.97,1.97,False,False
+simple: same as last quarter,"without 2020-23, holdout",8,0,0.0,4.35,4.35,False,False
+simple: same as a year ago,without 2020-23 (refitted),15,3,0.2,6.26,3.24,False,False
+simple: same as a year ago,"without 2020-23, before holdout",7,2,0.29,4.31,1.97,False,False
+simple: same as a year ago,"without 2020-23, holdout",8,1,0.12,7.96,4.35,False,False
+solo: weighted crack,without 2020-23 (refitted),15,7,0.47,2.27,3.24,False,False
+solo: weighted crack,"without 2020-23, before holdout",7,2,0.29,1.98,1.97,False,False
+solo: weighted crack,"without 2020-23, holdout",8,5,0.62,2.53,4.35,False,False
+"C1 product split (gasoline, diesel cracks)",without 2020-23 (refitted),15,8,0.53,2.44,3.24,False,False
+"C1 product split (gasoline, diesel cracks)","without 2020-23, before holdout",7,3,0.43,2.13,1.97,False,False
+"C1 product split (gasoline, diesel cracks)","without 2020-23, holdout",8,5,0.62,2.72,4.35,False,False
+"C2 crude discounts (crack, Brent-WTI, heavy)",without 2020-23 (refitted),15,9,0.6,2.64,3.24,False,False
+"C2 crude discounts (crack, Brent-WTI, heavy)","without 2020-23, before holdout",7,4,0.57,1.89,1.97,False,False
+"C2 crude discounts (crack, Brent-WTI, heavy)","without 2020-23, holdout",8,5,0.62,3.3,4.35,False,False
+"C3 energy cost (crack, natural gas)",without 2020-23 (refitted),15,7,0.47,2.67,3.24,False,True
+"C3 energy cost (crack, natural gas)","without 2020-23, before holdout",7,4,0.57,1.95,1.97,False,True
+"C3 energy cost (crack, natural gas)","without 2020-23, holdout",8,3,0.38,3.31,4.35,False,True
+"C4 activity (crack, utilisation, stocks)",without 2020-23 (refitted),15,10,0.67,2.15,3.24,False,False
+"C4 activity (crack, utilisation, stocks)","without 2020-23, before holdout",7,4,0.57,1.95,1.97,False,False
+"C4 activity (crack, utilisation, stocks)","without 2020-23, holdout",8,6,0.75,2.33,4.35,False,False
+"C5 own disclosure (crack, last change, last capture)",without 2020-23 (refitted),15,8,0.53,2.37,3.24,False,False
+"C5 own disclosure (crack, last change, last capture)","without 2020-23, before holdout",7,4,0.57,1.46,1.97,False,False
+"C5 own disclosure (crack, last change, last capture)","without 2020-23, holdout",8,4,0.5,3.16,4.35,False,False
+"C6 peer (crack, Valero)",without 2020-23 (refitted),15,12,0.8,1.91,3.24,False,False
+"C6 peer (crack, Valero)","without 2020-23, before holdout",7,5,0.71,0.65,1.97,False,False
+"C6 peer (crack, Valero)","without 2020-23, holdout",8,7,0.88,3.0,4.35,False,False
+"C7 timing (crack, crack one month earlier)",without 2020-23 (refitted),15,9,0.6,2.2,3.24,False,False
+"C7 timing (crack, crack one month earlier)","without 2020-23, before holdout",7,4,0.57,2.08,1.97,False,False
+"C7 timing (crack, crack one month earlier)","without 2020-23, holdout",8,5,0.62,2.3,4.35,False,False
+solo: plain-average crack,without 2020-23 (refitted),15,12,0.8,2.12,3.24,False,False
+solo: plain-average crack,"without 2020-23, before holdout",7,6,0.86,1.76,1.97,False,False
+solo: plain-average crack,"without 2020-23, holdout",8,6,0.75,2.44,4.35,False,False
+ML ridge (change),without 2020-23 (refitted),15,12,0.8,2.29,3.24,False,False
+ML ridge (change),"without 2020-23, before holdout",7,7,1.0,0.92,1.97,False,False
+ML ridge (change),"without 2020-23, holdout",8,5,0.62,3.49,4.35,False,False
+ML lasso (change),without 2020-23 (refitted),15,11,0.73,2.26,3.24,False,False
+ML lasso (change),"without 2020-23, before holdout",7,6,0.86,0.96,1.97,False,False
+ML lasso (change),"without 2020-23, holdout",8,5,0.62,3.4,4.35,False,False
+ML tree (change),without 2020-23 (refitted),15,9,0.6,2.67,3.24,False,False
+ML tree (change),"without 2020-23, before holdout",7,4,0.57,1.93,1.97,False,False
+ML tree (change),"without 2020-23, holdout",8,5,0.62,3.32,4.35,False,False
+ML forest (change),without 2020-23 (refitted),15,11,0.73,2.18,3.24,False,False
+ML forest (change),"without 2020-23, before holdout",7,5,0.71,0.89,1.97,False,False
+ML forest (change),"without 2020-23, holdout",8,6,0.75,3.31,4.35,False,False
+ML boost (change),without 2020-23 (refitted),15,9,0.6,2.01,3.24,False,False
+ML boost (change),"without 2020-23, before holdout",7,5,0.71,0.83,1.97,False,False
+ML boost (change),"without 2020-23, holdout",8,4,0.5,3.05,4.35,False,False
+ML ridge (level),without 2020-23 (refitted),15,10,0.67,1.88,3.24,False,False
+ML ridge (level),"without 2020-23, before holdout",7,6,0.86,0.83,1.97,False,False
+ML ridge (level),"without 2020-23, holdout",8,4,0.5,2.79,4.35,False,False
+ML lasso (level),without 2020-23 (refitted),15,10,0.67,1.92,3.24,True,False
+ML lasso (level),"without 2020-23, before holdout",7,6,0.86,0.65,1.97,True,False
+ML lasso (level),"without 2020-23, holdout",8,4,0.5,3.04,4.35,True,False
+ML tree (level),without 2020-23 (refitted),15,8,0.53,3.44,3.24,False,False
+ML tree (level),"without 2020-23, before holdout",7,6,0.86,0.71,1.97,False,False
+ML tree (level),"without 2020-23, holdout",8,2,0.25,5.83,4.35,False,False
+ML forest (level),without 2020-23 (refitted),15,10,0.67,3.07,3.24,False,False
+ML forest (level),"without 2020-23, before holdout",7,6,0.86,0.63,1.97,False,False
+ML forest (level),"without 2020-23, holdout",8,4,0.5,5.21,4.35,False,False
+ML boost (level),without 2020-23 (refitted),15,10,0.67,2.71,3.24,False,False
+ML boost (level),"without 2020-23, before holdout",7,6,0.86,0.57,1.97,False,False
+ML boost (level),"without 2020-23, holdout",8,4,0.5,4.59,4.35,False,False
+ML average of lasso and forest (level),without 2020-23 (refitted),15,11,0.73,2.13,3.24,False,False
+ML average of lasso and forest (level),"without 2020-23, before holdout",7,7,1.0,0.47,1.97,False,False
+ML average of lasso and forest (level),"without 2020-23, holdout",8,4,0.5,3.59,4.35,False,False
