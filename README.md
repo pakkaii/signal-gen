@@ -122,6 +122,8 @@ Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_
 
 **Rule change, 21 November 2026.** A signal no longer has to beat the company's own guidance to count. Companies miss their guidance, and the gap between results and guidance is what moves the share price. Cameco and Robert Half, first recorded as "no lead" because the company's guidance forecast better, are now "caution". "No lead" is kept for companies that publish the actual figure first. Version 2 of the deep-test protocol also requires alternative data (satellite, ship and flight tracking, web and app data, store scrapers) in every test, and pools similar companies so the models have enough data.
 
+**Screen of the untested ideas, 22 November 2026.** After six family tests, the 222 untested ideas were checked on paper against the causes of earlier failures (`studies/SCREEN.md`; results in `studies/screen/screen_results.csv`). Two owner's rules apply: part of a quarter's data before the release is enough, and a signal covering a segment of at least 15% of revenue is enough. Outcome: 4 ready to test, 55 testable with hand work, 28 to collect data for first, and 135 set aside, mostly because the signal is broad attention data (search interest, web rank) and not a count of the company's own activity, or because goods are counted weeks before the sale is booked. Set-aside ideas keep their score and stay "Not tested".
+
 ### One-at-a-time tests
 
 Further ideas are tested one at a time, in the order of [studies/test_queue.csv](studies/test_queue.csv). Each result is reviewed before the next test starts, and is logged in [studies/TEST_LOG.md](studies/TEST_LOG.md) with what it taught.

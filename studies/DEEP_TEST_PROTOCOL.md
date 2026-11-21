@@ -197,6 +197,12 @@ Besides the average miss, report for every forecaster:
 - **Where revenue is booked on customer acceptance or delivery, not shipment,** test the half-year or yearly figure as well.
 - **Where a trading update gives the figure early, collect its dates first;** they set the lead.
 
+### Owner's rules, 22 November 2026
+
+- **Part of the period is enough.** A signal does not need the whole quarter before the company reports. If the first one or two months (or the first weeks) are public before the release, forecast the full figure from them. Late arrival of the last month is not a reason to fail or drop an idea; only "the company publishes the actual figure before any useful part of the signal exists" is.
+- **A segment of 15% of revenue or more is enough.** A signal may cover only one segment, product or region of the company. If that segment is at least 15% of revenue, the idea is fine; the figure forecast is the segment's own reported figure. Below 15%, drop it unless the segment drives the company's profit swings.
+- **Screen before deep-testing.** Every untested idea goes through the cheap screen in `studies/SCREEN.md` first; deep tests are run only on ideas that pass, in the order the screen gives.
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:
