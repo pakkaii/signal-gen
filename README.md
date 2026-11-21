@@ -2,7 +2,7 @@
 
 Can free, public data forecast a listed company's reported results before the company reports them?
 
-This repository holds 343 forecasting ideas built from a list of 578 free data sources, and the results of testing 108 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, and a running series of one-at-a-time tests. Signals that measured the company's own activity directly, such as its stores, its deliveries or its power stations, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of six patterns, set out under [Why ideas failed](#why-ideas-failed).
+This repository holds 343 forecasting ideas built from a list of 578 free data sources, and the results of testing 109 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, and a running series of one-at-a-time tests. Signals that measured the company's own activity directly, such as its stores, its deliveries or its power stations, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of six patterns, set out under [Why ideas failed](#why-ideas-failed).
 
 Findings as of 21 November 2026. Nothing here is investment advice.
 
@@ -15,7 +15,7 @@ Findings as of 21 November 2026. Nothing here is investment advice.
   - Czech nuclear output from a public power-data site matched CEZ's nuclear generation almost exactly, in 33 of 34 quarters.
   - Five more cut the average miss but did not win reliably: PBF Energy, CF Industries, Galaxy Entertainment, Avis and EVgo.
   - Three failed: Builders FirstSource, Far East Hospitality Trust and Cameco.
-- **Two of nine one-at-a-time tests have passed so far.** Okuma's machine tool orders followed Japan's industry orders once the industry figure was split into domestic and export, as Okuma's sales are; that version won 18 of 20 quarters outside 2020 to 2023. Sands China's revenue followed Macau's gaming revenue times its share, because its share is the steadiest of the three Macau operators tested. D.R. Horton, Landstar, Vale and ADP failed, Robert Half's own guidance beat the free data, and Melco and Murphy USA were mixed.
+- **Two of ten one-at-a-time tests have passed so far.** Okuma's machine tool orders followed Japan's industry orders once the industry figure was split into domestic and export, as Okuma's sales are; that version won 18 of 20 quarters outside 2020 to 2023. Sands China's revenue followed Macau's gaming revenue times its share, because its share is the steadiest of the three Macau operators tested. D.R. Horton, Landstar, Vale, ADP and Port of Tauranga failed, Robert Half's own guidance beat the free data, and Melco and Murphy USA were mixed.
 - **Market-wide signals were mostly weak.** Five of the six market studies found little or no link, and the sixth explained the price level but not its timing. In four, most of the link came from the 2020 to 2023 crisis years or from one disaster year.
 - **A signal that only confirms what a company already announced is worth nothing.** Neste's refinery shutdowns showed clearly in port traffic, but every one had been announced months earlier.
 - **Failed ideas are now demoted.** A failed test subtracts 4 points from an idea's score and a "caution" result subtracts 1, so the ranking in `ideas.csv` reflects the evidence.
@@ -119,6 +119,7 @@ Further ideas are tested one at a time, in the order of [studies/test_queue.csv]
 | 7 | Sands China | Total net revenues | Worth building | Macau market revenue times last quarter's share won 24 of 31 quarters without 2020-23 and 7 of the last 9; its share is steadier than Galaxy's or Melco's. |
 | 8 | Vale | Iron ore sales | Skip | Brazil's iron ore exports did not beat the simple forecasts, because Vale's sales drift from its exports by stock held in transit and in Asia (the ratio moves 11% a quarter). |
 | 9 | ADP | US pays per control | Skip | Government payroll growth helped only in the 2020-23 swings; without those years it lost to "same as last quarter" (13 of 32), and ADP's own monthly employment report did no better. |
+| 10 | Port of Tauranga | Container volumes and tonnes | Skip | Ship-tracking estimates barely move with box counts, because a quarter of boxes are transhipped, and the port's own October update already covers July to September. |
 
 ## Why ideas failed
 
@@ -164,9 +165,9 @@ The failures fell into six patterns. Each shows something to check before trusti
 | Caution | -1 | 36 |
 | Too few quarters to judge | 0 | 4 |
 | Not testable | 0 | 1 |
-| Failed | -4 | 48 |
+| Failed | -4 | 49 |
 | Failed: no lead | -4 | 5 |
-| Not tested | 0 | 235 |
+| Not tested | 0 | 234 |
 
 The penalty is worked out automatically from the `test result` column (see `test_verdict` in `build/build_ideas.py`). Ties are broken by the share score, then by name. The top untested ideas outrank the passed ones because they score higher on the five measures. A pass confirms an idea works; it does not add points.
 
@@ -220,4 +221,4 @@ Each market study has its own `get_data.py` and `analyse.py`. Downloaded data is
 - **Spot-checked, not fully checked.** Reported counts and company facts were gathered by AI agents using web search. They were spot-checked, not checked value by value. Rows that could not be confirmed say "unverified".
 - **Small samples.** The store-count results rest on 4 to 18 quarters per chain. Ten out of ten is unlikely by chance; eight out of ten is suggestive, not proof.
 - **Openings are not revenue.** A good openings forecast matters most for chains whose growth comes mainly from new stores.
-- **Most ideas are untested.** 235 of the 343 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.
+- **Most ideas are untested.** 234 of the 343 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.

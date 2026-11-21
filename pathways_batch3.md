@@ -13,7 +13,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 26. Melco Resorts (MLCO) — Macau property revenue
+## 25. Melco Resorts (MLCO) — Macau property revenue
 *Exposure: Strong. Lead: Useful (about 34 days).*
 *Sources: Macau monthly gaming statistics.*
 
@@ -34,7 +34,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 33. CTS Eventim (EVD) — ticketing revenue
+## 32. CTS Eventim (EVD) — ticketing revenue
 *Exposure: Medium. Lead: Long (about 42 days).*
 *Sources: Google Trends; Tranco list.*
 
@@ -55,7 +55,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 34. CarMax (KMX) — used unit sales and profit per car
+## 33. CarMax (KMX) — used unit sales and profit per car
 *Exposure: Medium. Lead: Useful (about 21 days).*
 *Sources: Manheim Used Vehicle Value Index; CarGurus price trends.*
 
@@ -75,7 +75,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 41. Alphabet (GOOGL) — Google Search and other revenue
+## 40. Alphabet (GOOGL) — Google Search and other revenue
 *Exposure: Weak. Lead: Useful (about 28 days).*
 *Sources: StatCounter Global Stats.*
 
@@ -96,7 +96,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 55. Antofagasta (ANTO) — realised copper price
+## 54. Antofagasta (ANTO) — realised copper price
 *Exposure: Strong. Lead: Short (13 to 15 days).*
 *Sources: LME warehouse stock reports; Trading Economics commodities; World Bank Pink Sheet.*
 
@@ -117,7 +117,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 60. Saudi Aramco (2222) — crude production
+## 59. Saudi Aramco (2222) — crude production
 *Exposure: Strong. Lead: Short (0 to 20 days).*
 *Sources: JODI Oil; OPEC Monthly Oil Market Report.*
 
@@ -138,7 +138,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 69. Crocs (CROX) — quarterly revenue
+## 68. Crocs (CROX) — quarterly revenue
 *Exposure: Medium. Lead: Useful (about 29 days).*
 *Sources: TikTok Creative Center top ads; Google Trends; Pinterest Trends.*
 
@@ -159,7 +159,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 89. ASML (ASML) — net system sales by region
+## 88. ASML (ASML) — net system sales by region
 *Exposure: Strong. Lead: Little or none (ASML reports first).*
 *Sources: Eurostat Comext.*
 
@@ -181,7 +181,7 @@ This is an after-the-fact explanation, not a forecast: the release comes about 1
 
 ---
 
-## 94. Shake Shack (SHAK) — new Shack openings
+## 93. Shake Shack (SHAK) — new Shack openings
 *Exposure: Strong. Lead: Useful (30 to 36 days).*
 *Sources: All The Places; NYC restaurant inspection results.*
 
@@ -204,7 +204,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 108. Royal Caribbean (RCL) — customer deposits and net yield
+## 107. Royal Caribbean (RCL) — customer deposits and net yield
 *Exposure: Medium. Lead: Useful (about 27 days).*
 *Sources: Google Trends; CruiseMapper.*
 
@@ -225,7 +225,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 110. SoFi Technologies (SOFI) — members and products added
+## 109. SoFi Technologies (SOFI) — members and products added
 *Exposure: Medium. Lead: Short (about 12 days).*
 *Sources: CFPB Consumer Complaint Database.*
 
@@ -246,7 +246,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 111. Vertu Motors (VTU) — like-for-like vehicle volumes
+## 110. Vertu Motors (VTU) — like-for-like vehicle volumes
 *Exposure: Medium. Lead: Short (about 40 days on paper, less in practice).*
 *Sources: SMMT car registrations (UK); Auto Trader Retail Price Index (UK).*
 
@@ -267,7 +267,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 116. IMAX (IMAX) — IMAX global box office
+## 115. IMAX (IMAX) — IMAX global box office
 *Exposure: Weak. Lead: Useful (about 36 days).*
 *Sources: The Numbers; Box Office Mojo.*
 
@@ -288,7 +288,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 119. OUTFRONT Media (OUT) — transit advertising revenue
+## 118. OUTFRONT Media (OUT) — transit advertising revenue
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: MTA ridership (New York).*
 
@@ -309,7 +309,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 137. Wingstop (WING) — net new restaurants
+## 136. Wingstop (WING) — net new restaurants
 *Exposure: Strong. Lead: Useful (25 to 32 days).*
 *Sources: All The Places; Wisconsin franchise search.*
 
@@ -330,7 +330,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 141. Avolta (AVOL) — organic growth in airport retail
+## 140. Avolta (AVOL) — organic growth in airport retail
 *Exposure: Medium. Lead: Useful (about 28 days).*
 *Sources: TSA passenger volumes; Eurocontrol performance data; IATA economics reports.*
 
@@ -351,7 +351,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 144. Dexcom (DXCM) — quarterly revenue
+## 143. Dexcom (DXCM) — quarterly revenue
 *Exposure: Medium. Lead: Little or none (0 days).*
 *Sources: openFDA.*
 
@@ -374,7 +374,7 @@ Because a quarter's reports are not complete until Dexcom has reported, this is 
 
 ---
 
-## 152. Lyft (LYFT) — rides and active riders
+## 151. Lyft (LYFT) — rides and active riders
 *Exposure: Medium. Lead: Useful (about 35 days).*
 *Sources: Google Trends; Apple RSS feed generator.*
 
@@ -395,7 +395,7 @@ Because a quarter's reports are not complete until Dexcom has reported, this is 
 
 ---
 
-## 157. Remy Cointreau (RCO) — Cognac division sales
+## 156. Remy Cointreau (RCO) — Cognac division sales
 *Exposure: Medium. Lead: Little or none for the last month; the first two months come ahead.*
 *Sources: Eurostat Comext.*
 
@@ -417,7 +417,7 @@ Use it as a running check: the full quarter's data arrives after the company's r
 
 ---
 
-## 160. Texas Instruments (TXN) — quarterly revenue
+## 159. Texas Instruments (TXN) — quarterly revenue
 *Exposure: Medium. Lead: Little or none (the industry figure arrives 13 days after the company reports).*
 *Sources: WSTS; SIA global sales report; ESIA.*
 
@@ -439,7 +439,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 163. Alstom (ALO) — order intake
+## 162. Alstom (ALO) — order intake
 *Exposure: Weak. Lead: Short (19 to 48 days on paper).*
 *Sources: TED.*
 
@@ -460,7 +460,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 164. Delta Air Lines (DAL) — domestic passenger revenue
+## 163. Delta Air Lines (DAL) — domestic passenger revenue
 *Exposure: Weak. Lead: Short (about 8 days).*
 *Sources: TSA passenger volumes; BLS data.*
 
@@ -481,7 +481,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 167. On Holding (ONON) — quarterly net sales
+## 166. On Holding (ONON) — quarterly net sales
 *Exposure: Weak. Lead: Long (about 41 days).*
 *Sources: StockX; Google Trends.*
 
@@ -502,7 +502,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 169. SD Guthrie (SDG) — palm fruit production
+## 168. SD Guthrie (SDG) — palm fruit production
 *Exposure: Weak. Lead: Long (over 70 days).*
 *Sources: NOAA ENSO Diagnostic Discussion; Open-Meteo; World Bank Pink Sheet.*
 
@@ -523,7 +523,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 170. Vistra (VST) — Texas generation and power price
+## 169. Vistra (VST) — Texas generation and power price
 *Exposure: Weak. Lead: Useful (about 35 days).*
 *Sources: GridStatus; EIA open data.*
 
@@ -544,7 +544,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 171. Warner Music (WMG) — recorded music streaming revenue
+## 170. Warner Music (WMG) — recorded music streaming revenue
 *Exposure: Weak. Lead: Long (about 50 days).*
 *Sources: Spotify Charts; Kworb.*
 
@@ -565,7 +565,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 174. Ferrovial (FER) — US managed-lanes traffic and tolls
+## 173. Ferrovial (FER) — US managed-lanes traffic and tolls
 *Exposure: Weak. Lead: Little or none (0 days).*
 *Sources: FHWA Traffic Volume Trends.*
 
@@ -587,7 +587,7 @@ The traffic report runs about two months behind and the company reports at 27 da
 
 ---
 
-## 175. Ford Motor (F) — quarterly warranty cost
+## 174. Ford Motor (F) — quarterly warranty cost
 *Exposure: Weak. Lead: Useful (about 28 days).*
 *Sources: NHTSA datasets and APIs.*
 
@@ -608,7 +608,7 @@ The traffic report runs about two months behind and the company reports at 27 da
 
 ---
 
-## 176. Square Enix (9684) — HD games net sales
+## 175. Square Enix (9684) — HD games net sales
 *Exposure: Weak. Lead: Long (about 42 days).*
 *Sources: Famitsu sales (via Gematsu); Steam Charts.*
 

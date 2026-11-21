@@ -1,0 +1,837 @@
+figure,signal,version,cut,bench,n,wins,miss_sig,miss_bench,corr
+kt,pw_calls,H1+Q1,all,S1,4,4,2.253,4.519,0.831
+kt,pw_calls,H1+Q1,all,S0,4,3,2.253,4.775,0.831
+kt,pw_calls,H1+Q1,all,SQ,4,2,2.253,2.6,0.831
+kt,pw_calls,H1+Q1,without 2020-23,S1,2,2,2.944,6.233,
+kt,pw_calls,H1+Q1,without 2020-23,S0,2,1,2.944,4.05,
+kt,pw_calls,H1+Q1,without 2020-23,SQ,2,1,2.944,2.7,
+kt,pw_calls,H1+Q1,2020-23,S1,2,2,1.562,2.805,
+kt,pw_calls,H1+Q1,2020-23,S0,2,2,1.562,5.5,
+kt,pw_calls,H1+Q1,2020-23,SQ,2,1,1.562,2.5,
+kt,pw_calls,H1+Q1,2024-26,S1,2,2,2.944,6.233,
+kt,pw_calls,H1+Q1,2024-26,S0,2,1,2.944,4.05,
+kt,pw_calls,H1+Q1,2024-26,SQ,2,1,2.944,2.7,
+kt,pw_calls,H1+Q1,last 8,S1,4,4,2.253,4.519,0.831
+kt,pw_calls,H1+Q1,last 8,S0,4,3,2.253,4.775,0.831
+kt,pw_calls,H1+Q1,last 8,SQ,4,2,2.253,2.6,0.831
+kt,pw_calls,Q1 direct,all,S1,7,5,3.484,4.653,0.845
+kt,pw_calls,Q1 direct,all,S0,7,5,3.484,6.6,0.845
+kt,pw_calls,Q1 direct,without 2020-23,S1,3,2,3.833,3.546,0.959
+kt,pw_calls,Q1 direct,without 2020-23,S0,3,2,3.833,6.1,0.959
+kt,pw_calls,Q1 direct,2020-23,S1,4,3,3.223,5.483,0.853
+kt,pw_calls,Q1 direct,2020-23,S0,4,3,3.223,6.975,0.853
+kt,pw_calls,Q1 direct,2024-26,S1,3,2,3.833,3.546,0.959
+kt,pw_calls,Q1 direct,2024-26,S0,3,2,3.833,6.1,0.959
+kt,pw_calls,Q1 direct,last 8,S1,7,5,3.484,4.653,0.845
+kt,pw_calls,Q1 direct,last 8,S0,7,5,3.484,6.6,0.845
+kt,pw_calls,Q1 fit,all,S1,5,2,4.651,4.249,0.815
+kt,pw_calls,Q1 fit,all,S0,5,4,4.651,6.86,0.815
+kt,pw_calls,Q1 fit,without 2020-23,S1,3,1,4.082,3.546,0.959
+kt,pw_calls,Q1 fit,without 2020-23,S0,3,2,4.082,6.1,0.959
+kt,pw_calls,Q1 fit,2020-23,S1,2,1,5.505,5.305,
+kt,pw_calls,Q1 fit,2020-23,S0,2,2,5.505,8.0,
+kt,pw_calls,Q1 fit,2024-26,S1,3,1,4.082,3.546,0.959
+kt,pw_calls,Q1 fit,2024-26,S0,3,2,4.082,6.1,0.959
+kt,pw_calls,Q1 fit,last 8,S1,5,2,4.651,4.249,0.815
+kt,pw_calls,Q1 fit,last 8,S0,5,4,4.651,6.86,0.815
+kt,pw_calls,direct,all,S1,13,9,4.95,6.185,0.535
+kt,pw_calls,direct,all,S0,13,6,4.95,4.9,0.535
+kt,pw_calls,direct,without 2020-23,S1,5,4,3.351,5.931,0.812
+kt,pw_calls,direct,without 2020-23,S0,5,3,3.351,4.498,0.812
+kt,pw_calls,direct,2020-23,S1,8,5,5.95,6.344,0.462
+kt,pw_calls,direct,2020-23,S0,8,3,5.95,5.152,0.462
+kt,pw_calls,direct,2024-26,S1,5,4,3.351,5.931,0.812
+kt,pw_calls,direct,2024-26,S0,5,3,3.351,4.498,0.812
+kt,pw_calls,direct,last 8,S1,8,6,3.344,4.681,0.786
+kt,pw_calls,direct,last 8,S0,8,5,3.344,4.772,0.786
+kt,pw_calls,fit,all,S1,9,4,4.496,4.206,0.592
+kt,pw_calls,fit,all,S0,9,6,4.496,4.32,0.592
+kt,pw_calls,fit,without 2020-23,S1,5,3,4.475,5.931,0.812
+kt,pw_calls,fit,without 2020-23,S0,5,3,4.475,4.498,0.812
+kt,pw_calls,fit,2020-23,S1,4,1,4.523,2.05,0.841
+kt,pw_calls,fit,2020-23,S0,4,3,4.523,4.098,0.841
+kt,pw_calls,fit,2024-26,S1,5,3,4.475,5.931,0.812
+kt,pw_calls,fit,2024-26,S0,5,3,4.475,4.498,0.812
+kt,pw_calls,fit,last 8,S1,8,4,4.272,4.681,0.786
+kt,pw_calls,fit,last 8,S0,8,6,4.272,4.772,0.786
+kt,pw_cont_calls,H1+Q1,all,S1,4,3,2.459,4.519,-0.46
+kt,pw_cont_calls,H1+Q1,all,S0,4,4,2.459,4.775,-0.46
+kt,pw_cont_calls,H1+Q1,all,SQ,4,2,2.459,2.6,-0.46
+kt,pw_cont_calls,H1+Q1,without 2020-23,S1,2,2,2.642,6.233,
+kt,pw_cont_calls,H1+Q1,without 2020-23,S0,2,2,2.642,4.05,
+kt,pw_cont_calls,H1+Q1,without 2020-23,SQ,2,1,2.642,2.7,
+kt,pw_cont_calls,H1+Q1,2020-23,S1,2,1,2.276,2.805,
+kt,pw_cont_calls,H1+Q1,2020-23,S0,2,2,2.276,5.5,
+kt,pw_cont_calls,H1+Q1,2020-23,SQ,2,1,2.276,2.5,
+kt,pw_cont_calls,H1+Q1,2024-26,S1,2,2,2.642,6.233,
+kt,pw_cont_calls,H1+Q1,2024-26,S0,2,2,2.642,4.05,
+kt,pw_cont_calls,H1+Q1,2024-26,SQ,2,1,2.642,2.7,
+kt,pw_cont_calls,H1+Q1,last 8,S1,4,3,2.459,4.519,-0.46
+kt,pw_cont_calls,H1+Q1,last 8,S0,4,4,2.459,4.775,-0.46
+kt,pw_cont_calls,H1+Q1,last 8,SQ,4,2,2.459,2.6,-0.46
+kt,pw_cont_calls,Q1 direct,all,S1,7,1,7.548,4.653,0.41
+kt,pw_cont_calls,Q1 direct,all,S0,7,3,7.548,6.6,0.41
+kt,pw_cont_calls,Q1 direct,without 2020-23,S1,3,1,4.443,3.546,0.824
+kt,pw_cont_calls,Q1 direct,without 2020-23,S0,3,3,4.443,6.1,0.824
+kt,pw_cont_calls,Q1 direct,2020-23,S1,4,0,9.877,5.483,-0.098
+kt,pw_cont_calls,Q1 direct,2020-23,S0,4,0,9.877,6.975,-0.098
+kt,pw_cont_calls,Q1 direct,2024-26,S1,3,1,4.443,3.546,0.824
+kt,pw_cont_calls,Q1 direct,2024-26,S0,3,3,4.443,6.1,0.824
+kt,pw_cont_calls,Q1 direct,last 8,S1,7,1,7.548,4.653,0.41
+kt,pw_cont_calls,Q1 direct,last 8,S0,7,3,7.548,6.6,0.41
+kt,pw_cont_calls,Q1 fit,all,S1,5,1,6.738,4.249,0.551
+kt,pw_cont_calls,Q1 fit,all,S0,5,3,6.738,6.86,0.551
+kt,pw_cont_calls,Q1 fit,without 2020-23,S1,3,0,7.527,3.546,0.824
+kt,pw_cont_calls,Q1 fit,without 2020-23,S0,3,1,7.527,6.1,0.824
+kt,pw_cont_calls,Q1 fit,2020-23,S1,2,1,5.554,5.305,
+kt,pw_cont_calls,Q1 fit,2020-23,S0,2,2,5.554,8.0,
+kt,pw_cont_calls,Q1 fit,2024-26,S1,3,0,7.527,3.546,0.824
+kt,pw_cont_calls,Q1 fit,2024-26,S0,3,1,7.527,6.1,0.824
+kt,pw_cont_calls,Q1 fit,last 8,S1,5,1,6.738,4.249,0.551
+kt,pw_cont_calls,Q1 fit,last 8,S0,5,3,6.738,6.86,0.551
+kt,pw_cont_calls,direct,all,S1,13,3,9.229,6.185,-0.1
+kt,pw_cont_calls,direct,all,S0,13,2,9.229,4.9,-0.1
+kt,pw_cont_calls,direct,without 2020-23,S1,5,1,7.37,5.931,-0.359
+kt,pw_cont_calls,direct,without 2020-23,S0,5,1,7.37,4.498,-0.359
+kt,pw_cont_calls,direct,2020-23,S1,8,2,10.39,6.344,-0.282
+kt,pw_cont_calls,direct,2020-23,S0,8,1,10.39,5.152,-0.282
+kt,pw_cont_calls,direct,2024-26,S1,5,1,7.37,5.931,-0.359
+kt,pw_cont_calls,direct,2024-26,S0,5,1,7.37,4.498,-0.359
+kt,pw_cont_calls,direct,last 8,S1,8,1,7.699,4.681,-0.246
+kt,pw_cont_calls,direct,last 8,S0,8,1,7.699,4.772,-0.246
+kt,pw_cont_calls,fit,all,S1,9,4,5.436,4.206,-0.206
+kt,pw_cont_calls,fit,all,S0,9,4,5.436,4.32,-0.206
+kt,pw_cont_calls,fit,without 2020-23,S1,5,3,6.511,5.931,-0.359
+kt,pw_cont_calls,fit,without 2020-23,S0,5,1,6.511,4.498,-0.359
+kt,pw_cont_calls,fit,2020-23,S1,4,1,4.092,2.05,0.45
+kt,pw_cont_calls,fit,2020-23,S0,4,3,4.092,4.098,0.45
+kt,pw_cont_calls,fit,2024-26,S1,5,3,6.511,5.931,-0.359
+kt,pw_cont_calls,fit,2024-26,S0,5,1,6.511,4.498,-0.359
+kt,pw_cont_calls,fit,last 8,S1,8,4,5.062,4.681,-0.246
+kt,pw_cont_calls,fit,last 8,S0,8,4,5.062,4.772,-0.246
+kt,pw_cont_tonnes,H1+Q1,all,S1,4,3,3.999,4.519,-0.236
+kt,pw_cont_tonnes,H1+Q1,all,S0,4,3,3.999,4.775,-0.236
+kt,pw_cont_tonnes,H1+Q1,all,SQ,4,2,3.999,2.6,-0.236
+kt,pw_cont_tonnes,H1+Q1,without 2020-23,S1,2,2,3.959,6.233,
+kt,pw_cont_tonnes,H1+Q1,without 2020-23,S0,2,1,3.959,4.05,
+kt,pw_cont_tonnes,H1+Q1,without 2020-23,SQ,2,1,3.959,2.7,
+kt,pw_cont_tonnes,H1+Q1,2020-23,S1,2,1,4.04,2.805,
+kt,pw_cont_tonnes,H1+Q1,2020-23,S0,2,2,4.04,5.5,
+kt,pw_cont_tonnes,H1+Q1,2020-23,SQ,2,1,4.04,2.5,
+kt,pw_cont_tonnes,H1+Q1,2024-26,S1,2,2,3.959,6.233,
+kt,pw_cont_tonnes,H1+Q1,2024-26,S0,2,1,3.959,4.05,
+kt,pw_cont_tonnes,H1+Q1,2024-26,SQ,2,1,3.959,2.7,
+kt,pw_cont_tonnes,H1+Q1,last 8,S1,4,3,3.999,4.519,-0.236
+kt,pw_cont_tonnes,H1+Q1,last 8,S0,4,3,3.999,4.775,-0.236
+kt,pw_cont_tonnes,H1+Q1,last 8,SQ,4,2,3.999,2.6,-0.236
+kt,pw_cont_tonnes,Q1 direct,all,S1,7,0,10.27,4.653,0.418
+kt,pw_cont_tonnes,Q1 direct,all,S0,7,1,10.27,6.6,0.418
+kt,pw_cont_tonnes,Q1 direct,without 2020-23,S1,3,0,6.762,3.546,0.781
+kt,pw_cont_tonnes,Q1 direct,without 2020-23,S0,3,1,6.762,6.1,0.781
+kt,pw_cont_tonnes,Q1 direct,2020-23,S1,4,0,12.901,5.483,0.071
+kt,pw_cont_tonnes,Q1 direct,2020-23,S0,4,0,12.901,6.975,0.071
+kt,pw_cont_tonnes,Q1 direct,2024-26,S1,3,0,6.762,3.546,0.781
+kt,pw_cont_tonnes,Q1 direct,2024-26,S0,3,1,6.762,6.1,0.781
+kt,pw_cont_tonnes,Q1 direct,last 8,S1,7,0,10.27,4.653,0.418
+kt,pw_cont_tonnes,Q1 direct,last 8,S0,7,1,10.27,6.6,0.418
+kt,pw_cont_tonnes,Q1 fit,all,S1,5,1,6.992,4.249,0.491
+kt,pw_cont_tonnes,Q1 fit,all,S0,5,2,6.992,6.86,0.491
+kt,pw_cont_tonnes,Q1 fit,without 2020-23,S1,3,1,5.062,3.546,0.781
+kt,pw_cont_tonnes,Q1 fit,without 2020-23,S0,3,2,5.062,6.1,0.781
+kt,pw_cont_tonnes,Q1 fit,2020-23,S1,2,0,9.888,5.305,
+kt,pw_cont_tonnes,Q1 fit,2020-23,S0,2,0,9.888,8.0,
+kt,pw_cont_tonnes,Q1 fit,2024-26,S1,3,1,5.062,3.546,0.781
+kt,pw_cont_tonnes,Q1 fit,2024-26,S0,3,2,5.062,6.1,0.781
+kt,pw_cont_tonnes,Q1 fit,last 8,S1,5,1,6.992,4.249,0.491
+kt,pw_cont_tonnes,Q1 fit,last 8,S0,5,2,6.992,6.86,0.491
+kt,pw_cont_tonnes,direct,all,S1,13,7,7.066,6.185,0.303
+kt,pw_cont_tonnes,direct,all,S0,13,6,7.066,4.9,0.303
+kt,pw_cont_tonnes,direct,without 2020-23,S1,5,2,7.265,5.931,-0.508
+kt,pw_cont_tonnes,direct,without 2020-23,S0,5,2,7.265,4.498,-0.508
+kt,pw_cont_tonnes,direct,2020-23,S1,8,5,6.941,6.344,0.279
+kt,pw_cont_tonnes,direct,2020-23,S0,8,4,6.941,5.152,0.279
+kt,pw_cont_tonnes,direct,2024-26,S1,5,2,7.265,5.931,-0.508
+kt,pw_cont_tonnes,direct,2024-26,S0,5,2,7.265,4.498,-0.508
+kt,pw_cont_tonnes,direct,last 8,S1,8,4,6.793,4.681,-0.02
+kt,pw_cont_tonnes,direct,last 8,S0,8,4,6.793,4.772,-0.02
+kt,pw_cont_tonnes,fit,all,S1,9,2,4.88,4.206,-0.023
+kt,pw_cont_tonnes,fit,all,S0,9,3,4.88,4.32,-0.023
+kt,pw_cont_tonnes,fit,without 2020-23,S1,5,2,4.929,5.931,-0.508
+kt,pw_cont_tonnes,fit,without 2020-23,S0,5,2,4.929,4.498,-0.508
+kt,pw_cont_tonnes,fit,2020-23,S1,4,0,4.818,2.05,-0.732
+kt,pw_cont_tonnes,fit,2020-23,S0,4,1,4.818,4.098,-0.732
+kt,pw_cont_tonnes,fit,2024-26,S1,5,2,4.929,5.931,-0.508
+kt,pw_cont_tonnes,fit,2024-26,S0,5,2,4.929,4.498,-0.508
+kt,pw_cont_tonnes,fit,last 8,S1,8,2,5.314,4.681,-0.02
+kt,pw_cont_tonnes,fit,last 8,S0,8,3,5.314,4.772,-0.02
+kt,pw_tonnes,H1+Q1,all,S1,4,3,2.719,4.519,-0.321
+kt,pw_tonnes,H1+Q1,all,S0,4,3,2.719,4.775,-0.321
+kt,pw_tonnes,H1+Q1,all,SQ,4,2,2.719,2.6,-0.321
+kt,pw_tonnes,H1+Q1,without 2020-23,S1,2,2,3.037,6.233,
+kt,pw_tonnes,H1+Q1,without 2020-23,S0,2,1,3.037,4.05,
+kt,pw_tonnes,H1+Q1,without 2020-23,SQ,2,1,3.037,2.7,
+kt,pw_tonnes,H1+Q1,2020-23,S1,2,1,2.4,2.805,
+kt,pw_tonnes,H1+Q1,2020-23,S0,2,2,2.4,5.5,
+kt,pw_tonnes,H1+Q1,2020-23,SQ,2,1,2.4,2.5,
+kt,pw_tonnes,H1+Q1,2024-26,S1,2,2,3.037,6.233,
+kt,pw_tonnes,H1+Q1,2024-26,S0,2,1,3.037,4.05,
+kt,pw_tonnes,H1+Q1,2024-26,SQ,2,1,3.037,2.7,
+kt,pw_tonnes,H1+Q1,last 8,S1,4,3,2.719,4.519,-0.321
+kt,pw_tonnes,H1+Q1,last 8,S0,4,3,2.719,4.775,-0.321
+kt,pw_tonnes,H1+Q1,last 8,SQ,4,2,2.719,2.6,-0.321
+kt,pw_tonnes,Q1 direct,all,S1,7,4,6.629,4.653,0.624
+kt,pw_tonnes,Q1 direct,all,S0,7,4,6.629,6.6,0.624
+kt,pw_tonnes,Q1 direct,without 2020-23,S1,3,2,7.594,3.546,0.975
+kt,pw_tonnes,Q1 direct,without 2020-23,S0,3,2,7.594,6.1,0.975
+kt,pw_tonnes,Q1 direct,2020-23,S1,4,2,5.904,5.483,0.63
+kt,pw_tonnes,Q1 direct,2020-23,S0,4,2,5.904,6.975,0.63
+kt,pw_tonnes,Q1 direct,2024-26,S1,3,2,7.594,3.546,0.975
+kt,pw_tonnes,Q1 direct,2024-26,S0,3,2,7.594,6.1,0.975
+kt,pw_tonnes,Q1 direct,last 8,S1,7,4,6.629,4.653,0.624
+kt,pw_tonnes,Q1 direct,last 8,S0,7,4,6.629,6.6,0.624
+kt,pw_tonnes,Q1 fit,all,S1,5,1,6.049,4.249,0.483
+kt,pw_tonnes,Q1 fit,all,S0,5,3,6.049,6.86,0.483
+kt,pw_tonnes,Q1 fit,without 2020-23,S1,3,0,6.052,3.546,0.975
+kt,pw_tonnes,Q1 fit,without 2020-23,S0,3,1,6.052,6.1,0.975
+kt,pw_tonnes,Q1 fit,2020-23,S1,2,1,6.046,5.305,
+kt,pw_tonnes,Q1 fit,2020-23,S0,2,2,6.046,8.0,
+kt,pw_tonnes,Q1 fit,2024-26,S1,3,0,6.052,3.546,0.975
+kt,pw_tonnes,Q1 fit,2024-26,S0,3,1,6.052,6.1,0.975
+kt,pw_tonnes,Q1 fit,last 8,S1,5,1,6.049,4.249,0.483
+kt,pw_tonnes,Q1 fit,last 8,S0,5,3,6.049,6.86,0.483
+kt,pw_tonnes,direct,all,S1,13,6,5.883,6.185,0.754
+kt,pw_tonnes,direct,all,S0,13,4,5.883,4.9,0.754
+kt,pw_tonnes,direct,without 2020-23,S1,5,2,5.972,5.931,0.84
+kt,pw_tonnes,direct,without 2020-23,S0,5,1,5.972,4.498,0.84
+kt,pw_tonnes,direct,2020-23,S1,8,4,5.828,6.344,0.746
+kt,pw_tonnes,direct,2020-23,S0,8,3,5.828,5.152,0.746
+kt,pw_tonnes,direct,2024-26,S1,5,2,5.972,5.931,0.84
+kt,pw_tonnes,direct,2024-26,S0,5,1,5.972,4.498,0.84
+kt,pw_tonnes,direct,last 8,S1,8,2,5.878,4.681,0.657
+kt,pw_tonnes,direct,last 8,S0,8,2,5.878,4.772,0.657
+kt,pw_tonnes,fit,all,S1,9,4,3.786,4.206,0.627
+kt,pw_tonnes,fit,all,S0,9,6,3.786,4.32,0.627
+kt,pw_tonnes,fit,without 2020-23,S1,5,3,3.063,5.931,0.84
+kt,pw_tonnes,fit,without 2020-23,S0,5,3,3.063,4.498,0.84
+kt,pw_tonnes,fit,2020-23,S1,4,1,4.69,2.05,0.431
+kt,pw_tonnes,fit,2020-23,S0,4,3,4.69,4.098,0.431
+kt,pw_tonnes,fit,2024-26,S1,5,3,3.063,5.931,0.84
+kt,pw_tonnes,fit,2024-26,S0,5,3,3.063,4.498,0.84
+kt,pw_tonnes,fit,last 8,S1,8,4,3.343,4.681,0.657
+kt,pw_tonnes,fit,last 8,S0,8,6,3.343,4.772,0.657
+kt,snz_value,H1+Q1,all,S1,8,7,3.445,7.288,0.543
+kt,snz_value,H1+Q1,all,S0,8,4,3.445,4.212,0.543
+kt,snz_value,H1+Q1,all,SQ,8,2,3.445,3.112,0.543
+kt,snz_value,H1+Q1,without 2020-23,S1,4,4,2.913,7.618,0.892
+kt,snz_value,H1+Q1,without 2020-23,S0,4,2,2.913,5.275,0.892
+kt,snz_value,H1+Q1,without 2020-23,SQ,4,1,2.913,2.25,0.892
+kt,snz_value,H1+Q1,2016-19,S1,2,2,3.924,9.004,
+kt,snz_value,H1+Q1,2016-19,S0,2,1,3.924,6.5,
+kt,snz_value,H1+Q1,2016-19,SQ,2,0,3.924,1.8,
+kt,snz_value,H1+Q1,2020-23,S1,4,3,3.977,6.958,0.775
+kt,snz_value,H1+Q1,2020-23,S0,4,2,3.977,3.15,0.775
+kt,snz_value,H1+Q1,2020-23,SQ,4,1,3.977,3.975,0.775
+kt,snz_value,H1+Q1,2024-26,S1,2,2,1.902,6.233,
+kt,snz_value,H1+Q1,2024-26,S0,2,1,1.902,4.05,
+kt,snz_value,H1+Q1,2024-26,SQ,2,1,1.902,2.7,
+kt,snz_value,H1+Q1,last 8,S1,8,7,3.445,7.288,0.543
+kt,snz_value,H1+Q1,last 8,S0,8,4,3.445,4.212,0.543
+kt,snz_value,H1+Q1,last 8,SQ,8,2,3.445,3.112,0.543
+kt,snz_value,Q1 direct,all,S1,11,3,10.42,5.166,0.486
+kt,snz_value,Q1 direct,all,S0,11,5,10.42,6.873,0.486
+kt,snz_value,Q1 direct,without 2020-23,S1,7,2,7.159,4.984,0.447
+kt,snz_value,Q1 direct,without 2020-23,S0,7,4,7.159,6.814,0.447
+kt,snz_value,Q1 direct,2016-19,S1,4,1,7.265,6.063,0.615
+kt,snz_value,Q1 direct,2016-19,S0,4,2,7.265,7.35,0.615
+kt,snz_value,Q1 direct,2020-23,S1,4,1,16.126,5.483,0.594
+kt,snz_value,Q1 direct,2020-23,S0,4,1,16.126,6.975,0.594
+kt,snz_value,Q1 direct,2024-26,S1,3,1,7.018,3.546,-0.211
+kt,snz_value,Q1 direct,2024-26,S0,3,2,7.018,6.1,-0.211
+kt,snz_value,Q1 direct,last 8,S1,8,3,11.968,5.688,0.455
+kt,snz_value,Q1 direct,last 8,S0,8,3,11.968,5.912,0.455
+kt,snz_value,Q1 fit,all,S1,9,5,5.68,5.22,0.474
+kt,snz_value,Q1 fit,all,S0,9,6,5.68,6.178,0.474
+kt,snz_value,Q1 fit,without 2020-23,S1,5,3,4.985,5.009,0.204
+kt,snz_value,Q1 fit,without 2020-23,S0,5,3,4.985,5.54,0.204
+kt,snz_value,Q1 fit,2016-19,S1,2,2,4.595,7.204,
+kt,snz_value,Q1 fit,2016-19,S0,2,1,4.595,4.7,
+kt,snz_value,Q1 fit,2020-23,S1,4,2,6.548,5.483,0.594
+kt,snz_value,Q1 fit,2020-23,S0,4,3,6.548,6.975,0.594
+kt,snz_value,Q1 fit,2024-26,S1,3,1,5.246,3.546,-0.211
+kt,snz_value,Q1 fit,2024-26,S0,3,2,5.246,6.1,-0.211
+kt,snz_value,Q1 fit,last 8,S1,8,4,6.345,5.688,0.455
+kt,snz_value,Q1 fit,last 8,S0,8,5,6.345,5.912,0.455
+kt,snz_value,direct,all,S1,21,9,9.682,5.983,0.488
+kt,snz_value,direct,all,S0,21,8,9.682,6.192,0.488
+kt,snz_value,direct,without 2020-23,S1,13,6,7.603,5.761,0.534
+kt,snz_value,direct,without 2020-23,S0,13,6,7.603,6.833,0.534
+kt,snz_value,direct,2016-19,S1,8,4,7.229,5.655,0.39
+kt,snz_value,direct,2016-19,S0,8,5,7.229,8.292,0.39
+kt,snz_value,direct,2020-23,S1,8,3,13.061,6.344,0.391
+kt,snz_value,direct,2020-23,S0,8,2,13.061,5.152,0.391
+kt,snz_value,direct,2024-26,S1,5,2,8.203,5.931,0.591
+kt,snz_value,direct,2024-26,S0,5,1,8.203,4.498,0.591
+kt,snz_value,direct,last 8,S1,8,3,10.06,4.681,0.626
+kt,snz_value,direct,last 8,S0,8,2,10.06,4.772,0.626
+kt,snz_value,fit,all,S1,17,10,5.954,6.354,0.491
+kt,snz_value,fit,all,S0,17,8,5.954,5.61,0.491
+kt,snz_value,fit,without 2020-23,S1,9,7,3.813,6.363,0.646
+kt,snz_value,fit,without 2020-23,S0,9,5,3.813,6.016,0.646
+kt,snz_value,fit,2016-19,S1,4,3,4.063,6.904,0.864
+kt,snz_value,fit,2016-19,S0,4,3,4.063,7.915,0.864
+kt,snz_value,fit,2020-23,S1,8,3,8.362,6.344,0.391
+kt,snz_value,fit,2020-23,S0,8,3,8.362,5.152,0.391
+kt,snz_value,fit,2024-26,S1,5,4,3.612,5.931,0.591
+kt,snz_value,fit,2024-26,S0,5,2,3.612,4.498,0.591
+kt,snz_value,fit,last 8,S1,8,5,4.218,4.681,0.626
+kt,snz_value,fit,last 8,S0,8,4,4.218,4.772,0.626
+kt,snz_weight,H1+Q1,all,S1,8,7,2.403,7.288,0.701
+kt,snz_weight,H1+Q1,all,S0,8,6,2.403,4.212,0.701
+kt,snz_weight,H1+Q1,all,SQ,8,6,2.403,3.112,0.701
+kt,snz_weight,H1+Q1,without 2020-23,S1,4,4,2.542,7.618,0.147
+kt,snz_weight,H1+Q1,without 2020-23,S0,4,3,2.542,5.275,0.147
+kt,snz_weight,H1+Q1,without 2020-23,SQ,4,3,2.542,2.25,0.147
+kt,snz_weight,H1+Q1,2016-19,S1,2,2,4.468,9.004,
+kt,snz_weight,H1+Q1,2016-19,S0,2,1,4.468,6.5,
+kt,snz_weight,H1+Q1,2016-19,SQ,2,1,4.468,1.8,
+kt,snz_weight,H1+Q1,2020-23,S1,4,3,2.264,6.958,0.973
+kt,snz_weight,H1+Q1,2020-23,S0,4,3,2.264,3.15,0.973
+kt,snz_weight,H1+Q1,2020-23,SQ,4,3,2.264,3.975,0.973
+kt,snz_weight,H1+Q1,2024-26,S1,2,2,0.616,6.233,
+kt,snz_weight,H1+Q1,2024-26,S0,2,2,0.616,4.05,
+kt,snz_weight,H1+Q1,2024-26,SQ,2,2,0.616,2.7,
+kt,snz_weight,H1+Q1,last 8,S1,8,7,2.403,7.288,0.701
+kt,snz_weight,H1+Q1,last 8,S0,8,6,2.403,4.212,0.701
+kt,snz_weight,H1+Q1,last 8,SQ,8,6,2.403,3.112,0.701
+kt,snz_weight,Q1 direct,all,S1,11,8,4.789,5.166,0.746
+kt,snz_weight,Q1 direct,all,S0,11,7,4.789,6.873,0.746
+kt,snz_weight,Q1 direct,without 2020-23,S1,7,4,6.461,4.984,0.708
+kt,snz_weight,Q1 direct,without 2020-23,S0,7,3,6.461,6.814,0.708
+kt,snz_weight,Q1 direct,2016-19,S1,4,3,4.777,6.063,0.449
+kt,snz_weight,Q1 direct,2016-19,S0,4,2,4.777,7.35,0.449
+kt,snz_weight,Q1 direct,2020-23,S1,4,4,1.862,5.483,0.924
+kt,snz_weight,Q1 direct,2020-23,S0,4,4,1.862,6.975,0.924
+kt,snz_weight,Q1 direct,2024-26,S1,3,1,8.707,3.546,0.912
+kt,snz_weight,Q1 direct,2024-26,S0,3,1,8.707,6.1,0.912
+kt,snz_weight,Q1 direct,last 8,S1,8,6,4.991,5.688,0.73
+kt,snz_weight,Q1 direct,last 8,S0,8,5,4.991,5.912,0.73
+kt,snz_weight,Q1 fit,all,S1,9,4,5.157,5.22,0.642
+kt,snz_weight,Q1 fit,all,S0,9,6,5.157,6.178,0.642
+kt,snz_weight,Q1 fit,without 2020-23,S1,5,2,5.724,5.009,0.603
+kt,snz_weight,Q1 fit,without 2020-23,S0,5,3,5.724,5.54,0.603
+kt,snz_weight,Q1 fit,2016-19,S1,2,1,6.843,7.204,
+kt,snz_weight,Q1 fit,2016-19,S0,2,1,6.843,4.7,
+kt,snz_weight,Q1 fit,2020-23,S1,4,2,4.449,5.483,0.924
+kt,snz_weight,Q1 fit,2020-23,S0,4,3,4.449,6.975,0.924
+kt,snz_weight,Q1 fit,2024-26,S1,3,1,4.978,3.546,0.912
+kt,snz_weight,Q1 fit,2024-26,S0,3,2,4.978,6.1,0.912
+kt,snz_weight,Q1 fit,last 8,S1,8,4,5.328,5.688,0.73
+kt,snz_weight,Q1 fit,last 8,S0,8,5,5.328,5.912,0.73
+kt,snz_weight,direct,all,S1,21,14,4.426,5.983,0.697
+kt,snz_weight,direct,all,S0,21,14,4.426,6.192,0.697
+kt,snz_weight,direct,without 2020-23,S1,13,7,5.945,5.761,0.47
+kt,snz_weight,direct,without 2020-23,S0,13,8,5.945,6.833,0.47
+kt,snz_weight,direct,2016-19,S1,8,3,7.662,5.655,0.015
+kt,snz_weight,direct,2016-19,S0,8,5,7.662,8.292,0.015
+kt,snz_weight,direct,2020-23,S1,8,7,1.957,6.344,0.922
+kt,snz_weight,direct,2020-23,S0,8,6,1.957,5.152,0.922
+kt,snz_weight,direct,2024-26,S1,5,4,3.198,5.931,0.955
+kt,snz_weight,direct,2024-26,S0,5,3,3.198,4.498,0.955
+kt,snz_weight,direct,last 8,S1,8,7,2.562,4.681,0.897
+kt,snz_weight,direct,last 8,S0,8,6,2.562,4.772,0.897
+kt,snz_weight,fit,all,S1,17,10,4.531,6.354,0.858
+kt,snz_weight,fit,all,S0,17,10,4.531,5.61,0.858
+kt,snz_weight,fit,without 2020-23,S1,9,7,4.009,6.363,0.789
+kt,snz_weight,fit,without 2020-23,S0,9,7,4.009,6.016,0.789
+kt,snz_weight,fit,2016-19,S1,4,3,7.216,6.904,0.555
+kt,snz_weight,fit,2016-19,S0,4,3,7.216,7.915,0.555
+kt,snz_weight,fit,2020-23,S1,8,3,5.118,6.344,0.922
+kt,snz_weight,fit,2020-23,S0,8,3,5.118,5.152,0.922
+kt,snz_weight,fit,2024-26,S1,5,4,1.443,5.931,0.955
+kt,snz_weight,fit,2024-26,S0,5,4,1.443,4.498,0.955
+kt,snz_weight,fit,last 8,S1,8,4,2.595,4.681,0.897
+kt,snz_weight,fit,last 8,S0,8,6,2.595,4.772,0.897
+kt,snz_weight_exlogs,H1+Q1,all,S1,8,7,2.955,7.288,0.631
+kt,snz_weight_exlogs,H1+Q1,all,S0,8,5,2.955,4.212,0.631
+kt,snz_weight_exlogs,H1+Q1,all,SQ,8,5,2.955,3.112,0.631
+kt,snz_weight_exlogs,H1+Q1,without 2020-23,S1,4,4,2.76,7.618,0.137
+kt,snz_weight_exlogs,H1+Q1,without 2020-23,S0,4,2,2.76,5.275,0.137
+kt,snz_weight_exlogs,H1+Q1,without 2020-23,SQ,4,2,2.76,2.25,0.137
+kt,snz_weight_exlogs,H1+Q1,2016-19,S1,2,2,4.352,9.004,
+kt,snz_weight_exlogs,H1+Q1,2016-19,S0,2,1,4.352,6.5,
+kt,snz_weight_exlogs,H1+Q1,2016-19,SQ,2,0,4.352,1.8,
+kt,snz_weight_exlogs,H1+Q1,2020-23,S1,4,3,3.149,6.958,0.978
+kt,snz_weight_exlogs,H1+Q1,2020-23,S0,4,3,3.149,3.15,0.978
+kt,snz_weight_exlogs,H1+Q1,2020-23,SQ,4,3,3.149,3.975,0.978
+kt,snz_weight_exlogs,H1+Q1,2024-26,S1,2,2,1.168,6.233,
+kt,snz_weight_exlogs,H1+Q1,2024-26,S0,2,1,1.168,4.05,
+kt,snz_weight_exlogs,H1+Q1,2024-26,SQ,2,2,1.168,2.7,
+kt,snz_weight_exlogs,H1+Q1,last 8,S1,8,7,2.955,7.288,0.631
+kt,snz_weight_exlogs,H1+Q1,last 8,S0,8,5,2.955,4.212,0.631
+kt,snz_weight_exlogs,H1+Q1,last 8,SQ,8,5,2.955,3.112,0.631
+kt,snz_weight_exlogs,Q1 direct,all,S1,11,4,8.71,5.166,0.686
+kt,snz_weight_exlogs,Q1 direct,all,S0,11,5,8.71,6.873,0.686
+kt,snz_weight_exlogs,Q1 direct,without 2020-23,S1,7,3,8.89,4.984,0.69
+kt,snz_weight_exlogs,Q1 direct,without 2020-23,S0,7,3,8.89,6.814,0.69
+kt,snz_weight_exlogs,Q1 direct,2016-19,S1,4,2,6.917,6.063,0.57
+kt,snz_weight_exlogs,Q1 direct,2016-19,S0,4,2,6.917,7.35,0.57
+kt,snz_weight_exlogs,Q1 direct,2020-23,S1,4,1,8.396,5.483,0.747
+kt,snz_weight_exlogs,Q1 direct,2020-23,S0,4,2,8.396,6.975,0.747
+kt,snz_weight_exlogs,Q1 direct,2024-26,S1,3,1,11.52,3.546,0.96
+kt,snz_weight_exlogs,Q1 direct,2024-26,S0,3,1,11.52,6.1,0.96
+kt,snz_weight_exlogs,Q1 direct,last 8,S1,8,3,8.705,5.688,0.814
+kt,snz_weight_exlogs,Q1 direct,last 8,S0,8,3,8.705,5.912,0.814
+kt,snz_weight_exlogs,Q1 fit,all,S1,9,5,5.701,5.22,0.618
+kt,snz_weight_exlogs,Q1 fit,all,S0,9,6,5.701,6.178,0.618
+kt,snz_weight_exlogs,Q1 fit,without 2020-23,S1,5,4,3.928,5.009,0.588
+kt,snz_weight_exlogs,Q1 fit,without 2020-23,S0,5,4,3.928,5.54,0.588
+kt,snz_weight_exlogs,Q1 fit,2016-19,S1,2,1,7.553,7.204,
+kt,snz_weight_exlogs,Q1 fit,2016-19,S0,2,1,7.553,4.7,
+kt,snz_weight_exlogs,Q1 fit,2020-23,S1,4,1,7.916,5.483,0.747
+kt,snz_weight_exlogs,Q1 fit,2020-23,S0,4,2,7.916,6.975,0.747
+kt,snz_weight_exlogs,Q1 fit,2024-26,S1,3,3,1.511,3.546,0.96
+kt,snz_weight_exlogs,Q1 fit,2024-26,S0,3,3,1.511,6.1,0.96
+kt,snz_weight_exlogs,Q1 fit,last 8,S1,8,5,5.874,5.688,0.814
+kt,snz_weight_exlogs,Q1 fit,last 8,S0,8,5,5.874,5.912,0.814
+kt,snz_weight_exlogs,direct,all,S1,21,9,8.669,5.983,0.398
+kt,snz_weight_exlogs,direct,all,S0,21,6,8.669,6.192,0.398
+kt,snz_weight_exlogs,direct,without 2020-23,S1,13,5,10.134,5.761,0.167
+kt,snz_weight_exlogs,direct,without 2020-23,S0,13,4,10.134,6.833,0.167
+kt,snz_weight_exlogs,direct,2016-19,S1,8,2,11.913,5.655,-0.276
+kt,snz_weight_exlogs,direct,2016-19,S0,8,3,11.913,8.292,-0.276
+kt,snz_weight_exlogs,direct,2020-23,S1,8,4,6.288,6.344,0.44
+kt,snz_weight_exlogs,direct,2020-23,S0,8,2,6.288,5.152,0.44
+kt,snz_weight_exlogs,direct,2024-26,S1,5,3,7.287,5.931,0.986
+kt,snz_weight_exlogs,direct,2024-26,S0,5,1,7.287,4.498,0.986
+kt,snz_weight_exlogs,direct,last 8,S1,8,4,6.73,4.681,0.989
+kt,snz_weight_exlogs,direct,last 8,S0,8,2,6.73,4.772,0.989
+kt,snz_weight_exlogs,fit,all,S1,17,10,6.228,6.354,0.64
+kt,snz_weight_exlogs,fit,all,S0,17,7,6.228,5.61,0.64
+kt,snz_weight_exlogs,fit,without 2020-23,S1,9,7,4.523,6.363,0.651
+kt,snz_weight_exlogs,fit,without 2020-23,S0,9,6,4.523,6.016,0.651
+kt,snz_weight_exlogs,fit,2016-19,S1,4,3,7.2,6.904,0.387
+kt,snz_weight_exlogs,fit,2016-19,S0,4,3,7.2,7.915,0.387
+kt,snz_weight_exlogs,fit,2020-23,S1,8,3,8.147,6.344,0.44
+kt,snz_weight_exlogs,fit,2020-23,S0,8,1,8.147,5.152,0.44
+kt,snz_weight_exlogs,fit,2024-26,S1,5,4,2.38,5.931,0.986
+kt,snz_weight_exlogs,fit,2024-26,S0,5,3,2.38,4.498,0.986
+kt,snz_weight_exlogs,fit,last 8,S1,8,4,4.279,4.681,0.989
+kt,snz_weight_exlogs,fit,last 8,S0,8,3,4.279,4.772,0.989
+teu,pw_calls,H1+Q1,all,S1,4,2,2.44,2.567,0.812
+teu,pw_calls,H1+Q1,all,S0,4,4,2.44,7.775,0.812
+teu,pw_calls,H1+Q1,all,SQ,4,3,2.44,4.742,0.812
+teu,pw_calls,H1+Q1,without 2020-23,S1,2,1,2.23,2.237,
+teu,pw_calls,H1+Q1,without 2020-23,S0,2,2,2.23,6.404,
+teu,pw_calls,H1+Q1,without 2020-23,SQ,2,2,2.23,6.596,
+teu,pw_calls,H1+Q1,2020-23,S1,2,1,2.651,2.896,
+teu,pw_calls,H1+Q1,2020-23,S0,2,2,2.651,9.145,
+teu,pw_calls,H1+Q1,2020-23,SQ,2,1,2.651,2.889,
+teu,pw_calls,H1+Q1,2024-26,S1,2,1,2.23,2.237,
+teu,pw_calls,H1+Q1,2024-26,S0,2,2,2.23,6.404,
+teu,pw_calls,H1+Q1,2024-26,SQ,2,2,2.23,6.596,
+teu,pw_calls,H1+Q1,last 8,S1,4,2,2.44,2.567,0.812
+teu,pw_calls,H1+Q1,last 8,S0,4,4,2.44,7.775,0.812
+teu,pw_calls,H1+Q1,last 8,SQ,4,3,2.44,4.742,0.812
+teu,pw_calls,Q1 direct,all,S1,7,3,7.349,6.245,0.645
+teu,pw_calls,Q1 direct,all,S0,7,5,7.349,9.629,0.645
+teu,pw_calls,Q1 direct,without 2020-23,S1,3,1,8.733,4.3,0.837
+teu,pw_calls,Q1 direct,without 2020-23,S0,3,2,8.733,9.533,0.837
+teu,pw_calls,Q1 direct,2020-23,S1,4,2,6.311,7.704,0.608
+teu,pw_calls,Q1 direct,2020-23,S0,4,3,6.311,9.7,0.608
+teu,pw_calls,Q1 direct,2024-26,S1,3,1,8.733,4.3,0.837
+teu,pw_calls,Q1 direct,2024-26,S0,3,2,8.733,9.533,0.837
+teu,pw_calls,Q1 direct,last 8,S1,7,3,7.349,6.245,0.645
+teu,pw_calls,Q1 direct,last 8,S0,7,5,7.349,9.629,0.645
+teu,pw_calls,Q1 fit,all,S1,5,3,9.31,4.894,0.594
+teu,pw_calls,Q1 fit,all,S0,5,3,9.31,10.26,0.594
+teu,pw_calls,Q1 fit,without 2020-23,S1,3,2,8.369,4.3,0.837
+teu,pw_calls,Q1 fit,without 2020-23,S0,3,2,8.369,9.533,0.837
+teu,pw_calls,Q1 fit,2020-23,S1,2,1,10.723,5.785,
+teu,pw_calls,Q1 fit,2020-23,S0,2,1,10.723,11.35,
+teu,pw_calls,Q1 fit,2024-26,S1,3,2,8.369,4.3,0.837
+teu,pw_calls,Q1 fit,2024-26,S0,3,2,8.369,9.533,0.837
+teu,pw_calls,Q1 fit,last 8,S1,5,3,9.31,4.894,0.594
+teu,pw_calls,Q1 fit,last 8,S0,5,3,9.31,10.26,0.594
+teu,pw_calls,direct,all,S1,13,6,6.778,6.591,0.29
+teu,pw_calls,direct,all,S0,13,5,6.778,5.761,0.29
+teu,pw_calls,direct,without 2020-23,S1,5,4,5.964,9.371,0.003
+teu,pw_calls,direct,without 2020-23,S0,5,2,5.964,5.701,0.003
+teu,pw_calls,direct,2020-23,S1,8,2,7.287,4.854,0.277
+teu,pw_calls,direct,2020-23,S0,8,3,7.287,5.798,0.277
+teu,pw_calls,direct,2024-26,S1,5,4,5.964,9.371,0.003
+teu,pw_calls,direct,2024-26,S0,5,2,5.964,5.701,0.003
+teu,pw_calls,direct,last 8,S1,8,5,7.272,8.491,0.298
+teu,pw_calls,direct,last 8,S0,8,3,7.272,7.449,0.298
+teu,pw_calls,fit,all,S1,9,6,7.144,7.964,0.343
+teu,pw_calls,fit,all,S0,9,6,7.144,7.206,0.343
+teu,pw_calls,fit,without 2020-23,S1,5,4,5.846,9.371,0.003
+teu,pw_calls,fit,without 2020-23,S0,5,3,5.846,5.701,0.003
+teu,pw_calls,fit,2020-23,S1,4,2,8.767,6.205,0.684
+teu,pw_calls,fit,2020-23,S0,4,3,8.767,9.087,0.684
+teu,pw_calls,fit,2024-26,S1,5,4,5.846,9.371,0.003
+teu,pw_calls,fit,2024-26,S0,5,3,5.846,5.701,0.003
+teu,pw_calls,fit,last 8,S1,8,6,7.386,8.491,0.298
+teu,pw_calls,fit,last 8,S0,8,5,7.386,7.449,0.298
+teu,pw_cont_calls,H1+Q1,all,S1,4,2,2.923,2.567,-0.407
+teu,pw_cont_calls,H1+Q1,all,S0,4,3,2.923,7.775,-0.407
+teu,pw_cont_calls,H1+Q1,all,SQ,4,3,2.923,4.742,-0.407
+teu,pw_cont_calls,H1+Q1,without 2020-23,S1,2,1,2.678,2.237,
+teu,pw_cont_calls,H1+Q1,without 2020-23,S0,2,1,2.678,6.404,
+teu,pw_cont_calls,H1+Q1,without 2020-23,SQ,2,2,2.678,6.596,
+teu,pw_cont_calls,H1+Q1,2020-23,S1,2,1,3.167,2.896,
+teu,pw_cont_calls,H1+Q1,2020-23,S0,2,2,3.167,9.145,
+teu,pw_cont_calls,H1+Q1,2020-23,SQ,2,1,3.167,2.889,
+teu,pw_cont_calls,H1+Q1,2024-26,S1,2,1,2.678,2.237,
+teu,pw_cont_calls,H1+Q1,2024-26,S0,2,1,2.678,6.404,
+teu,pw_cont_calls,H1+Q1,2024-26,SQ,2,2,2.678,6.596,
+teu,pw_cont_calls,H1+Q1,last 8,S1,4,2,2.923,2.567,-0.407
+teu,pw_cont_calls,H1+Q1,last 8,S0,4,3,2.923,7.775,-0.407
+teu,pw_cont_calls,H1+Q1,last 8,SQ,4,3,2.923,4.742,-0.407
+teu,pw_cont_calls,Q1 direct,all,S1,7,3,9.116,6.245,0.386
+teu,pw_cont_calls,Q1 direct,all,S0,7,3,9.116,9.629,0.386
+teu,pw_cont_calls,Q1 direct,without 2020-23,S1,3,1,7.276,4.3,0.627
+teu,pw_cont_calls,Q1 direct,without 2020-23,S0,3,2,7.276,9.533,0.627
+teu,pw_cont_calls,Q1 direct,2020-23,S1,4,2,10.496,7.704,0.012
+teu,pw_cont_calls,Q1 direct,2020-23,S0,4,1,10.496,9.7,0.012
+teu,pw_cont_calls,Q1 direct,2024-26,S1,3,1,7.276,4.3,0.627
+teu,pw_cont_calls,Q1 direct,2024-26,S0,3,2,7.276,9.533,0.627
+teu,pw_cont_calls,Q1 direct,last 8,S1,7,3,9.116,6.245,0.386
+teu,pw_cont_calls,Q1 direct,last 8,S0,7,3,9.116,9.629,0.386
+teu,pw_cont_calls,Q1 fit,all,S1,5,3,9.244,4.894,0.341
+teu,pw_cont_calls,Q1 fit,all,S0,5,4,9.244,10.26,0.341
+teu,pw_cont_calls,Q1 fit,without 2020-23,S1,3,2,8.284,4.3,0.627
+teu,pw_cont_calls,Q1 fit,without 2020-23,S0,3,2,8.284,9.533,0.627
+teu,pw_cont_calls,Q1 fit,2020-23,S1,2,1,10.684,5.785,
+teu,pw_cont_calls,Q1 fit,2020-23,S0,2,2,10.684,11.35,
+teu,pw_cont_calls,Q1 fit,2024-26,S1,3,2,8.284,4.3,0.627
+teu,pw_cont_calls,Q1 fit,2024-26,S0,3,2,8.284,9.533,0.627
+teu,pw_cont_calls,Q1 fit,last 8,S1,5,3,9.244,4.894,0.341
+teu,pw_cont_calls,Q1 fit,last 8,S0,5,4,9.244,10.26,0.341
+teu,pw_cont_calls,direct,all,S1,13,7,8.053,6.591,0.246
+teu,pw_cont_calls,direct,all,S0,13,4,8.053,5.761,0.246
+teu,pw_cont_calls,direct,without 2020-23,S1,5,3,5.367,9.371,0.122
+teu,pw_cont_calls,direct,without 2020-23,S0,5,2,5.367,5.701,0.122
+teu,pw_cont_calls,direct,2020-23,S1,8,4,9.732,4.854,0.016
+teu,pw_cont_calls,direct,2020-23,S0,8,2,9.732,5.798,0.016
+teu,pw_cont_calls,direct,2024-26,S1,5,3,5.367,9.371,0.122
+teu,pw_cont_calls,direct,2024-26,S0,5,2,5.367,5.701,0.122
+teu,pw_cont_calls,direct,last 8,S1,8,5,7.75,8.491,0.114
+teu,pw_cont_calls,direct,last 8,S0,8,3,7.75,7.449,0.114
+teu,pw_cont_calls,fit,all,S1,9,6,7.176,7.964,0.192
+teu,pw_cont_calls,fit,all,S0,9,4,7.176,7.206,0.192
+teu,pw_cont_calls,fit,without 2020-23,S1,5,4,6.329,9.371,0.122
+teu,pw_cont_calls,fit,without 2020-23,S0,5,2,6.329,5.701,0.122
+teu,pw_cont_calls,fit,2020-23,S1,4,2,8.235,6.205,0.601
+teu,pw_cont_calls,fit,2020-23,S0,4,2,8.235,9.087,0.601
+teu,pw_cont_calls,fit,2024-26,S1,5,4,6.329,9.371,0.122
+teu,pw_cont_calls,fit,2024-26,S0,5,2,6.329,5.701,0.122
+teu,pw_cont_calls,fit,last 8,S1,8,5,7.995,8.491,0.114
+teu,pw_cont_calls,fit,last 8,S0,8,3,7.995,7.449,0.114
+teu,pw_cont_tonnes,H1+Q1,all,S1,4,1,3.463,2.567,-0.548
+teu,pw_cont_tonnes,H1+Q1,all,S0,4,3,3.463,7.775,-0.548
+teu,pw_cont_tonnes,H1+Q1,all,SQ,4,2,3.463,4.742,-0.548
+teu,pw_cont_tonnes,H1+Q1,without 2020-23,S1,2,0,3.112,2.237,
+teu,pw_cont_tonnes,H1+Q1,without 2020-23,S0,2,1,3.112,6.404,
+teu,pw_cont_tonnes,H1+Q1,without 2020-23,SQ,2,2,3.112,6.596,
+teu,pw_cont_tonnes,H1+Q1,2020-23,S1,2,1,3.815,2.896,
+teu,pw_cont_tonnes,H1+Q1,2020-23,S0,2,2,3.815,9.145,
+teu,pw_cont_tonnes,H1+Q1,2020-23,SQ,2,0,3.815,2.889,
+teu,pw_cont_tonnes,H1+Q1,2024-26,S1,2,0,3.112,2.237,
+teu,pw_cont_tonnes,H1+Q1,2024-26,S0,2,1,3.112,6.404,
+teu,pw_cont_tonnes,H1+Q1,2024-26,SQ,2,2,3.112,6.596,
+teu,pw_cont_tonnes,H1+Q1,last 8,S1,4,1,3.463,2.567,-0.548
+teu,pw_cont_tonnes,H1+Q1,last 8,S0,4,3,3.463,7.775,-0.548
+teu,pw_cont_tonnes,H1+Q1,last 8,SQ,4,2,3.463,4.742,-0.548
+teu,pw_cont_tonnes,Q1 direct,all,S1,7,3,9.902,6.245,0.474
+teu,pw_cont_tonnes,Q1 direct,all,S0,7,2,9.902,9.629,0.474
+teu,pw_cont_tonnes,Q1 direct,without 2020-23,S1,3,1,5.471,4.3,0.928
+teu,pw_cont_tonnes,Q1 direct,without 2020-23,S0,3,1,5.471,9.533,0.928
+teu,pw_cont_tonnes,Q1 direct,2020-23,S1,4,2,13.226,7.704,0.133
+teu,pw_cont_tonnes,Q1 direct,2020-23,S0,4,1,13.226,9.7,0.133
+teu,pw_cont_tonnes,Q1 direct,2024-26,S1,3,1,5.471,4.3,0.928
+teu,pw_cont_tonnes,Q1 direct,2024-26,S0,3,1,5.471,9.533,0.928
+teu,pw_cont_tonnes,Q1 direct,last 8,S1,7,3,9.902,6.245,0.474
+teu,pw_cont_tonnes,Q1 direct,last 8,S0,7,2,9.902,9.629,0.474
+teu,pw_cont_tonnes,Q1 fit,all,S1,5,1,9.394,4.894,0.466
+teu,pw_cont_tonnes,Q1 fit,all,S0,5,4,9.394,10.26,0.466
+teu,pw_cont_tonnes,Q1 fit,without 2020-23,S1,3,0,8.583,4.3,0.928
+teu,pw_cont_tonnes,Q1 fit,without 2020-23,S0,3,2,8.583,9.533,0.928
+teu,pw_cont_tonnes,Q1 fit,2020-23,S1,2,1,10.611,5.785,
+teu,pw_cont_tonnes,Q1 fit,2020-23,S0,2,2,10.611,11.35,
+teu,pw_cont_tonnes,Q1 fit,2024-26,S1,3,0,8.583,4.3,0.928
+teu,pw_cont_tonnes,Q1 fit,2024-26,S0,3,2,8.583,9.533,0.928
+teu,pw_cont_tonnes,Q1 fit,last 8,S1,5,1,9.394,4.894,0.466
+teu,pw_cont_tonnes,Q1 fit,last 8,S0,5,4,9.394,10.26,0.466
+teu,pw_cont_tonnes,direct,all,S1,13,4,8.051,6.591,0.248
+teu,pw_cont_tonnes,direct,all,S0,13,6,8.051,5.761,0.248
+teu,pw_cont_tonnes,direct,without 2020-23,S1,5,2,3.664,9.371,0.549
+teu,pw_cont_tonnes,direct,without 2020-23,S0,5,4,3.664,5.701,0.549
+teu,pw_cont_tonnes,direct,2020-23,S1,8,2,10.792,4.854,-0.151
+teu,pw_cont_tonnes,direct,2020-23,S0,8,2,10.792,5.798,-0.151
+teu,pw_cont_tonnes,direct,2024-26,S1,5,2,3.664,9.371,0.549
+teu,pw_cont_tonnes,direct,2024-26,S0,5,4,3.664,5.701,0.549
+teu,pw_cont_tonnes,direct,last 8,S1,8,3,6.642,8.491,0.362
+teu,pw_cont_tonnes,direct,last 8,S0,8,5,6.642,7.449,0.362
+teu,pw_cont_tonnes,fit,all,S1,9,6,8.035,7.964,0.265
+teu,pw_cont_tonnes,fit,all,S0,9,3,8.035,7.206,0.265
+teu,pw_cont_tonnes,fit,without 2020-23,S1,5,4,6.901,9.371,0.549
+teu,pw_cont_tonnes,fit,without 2020-23,S0,5,2,6.901,5.701,0.549
+teu,pw_cont_tonnes,fit,2020-23,S1,4,2,9.453,6.205,-0.448
+teu,pw_cont_tonnes,fit,2020-23,S0,4,1,9.453,9.087,-0.448
+teu,pw_cont_tonnes,fit,2024-26,S1,5,4,6.901,9.371,0.549
+teu,pw_cont_tonnes,fit,2024-26,S0,5,2,6.901,5.701,0.549
+teu,pw_cont_tonnes,fit,last 8,S1,8,6,8.224,8.491,0.362
+teu,pw_cont_tonnes,fit,last 8,S0,8,3,8.224,7.449,0.362
+teu,pw_tonnes,H1+Q1,all,S1,4,2,2.65,2.567,-0.289
+teu,pw_tonnes,H1+Q1,all,S0,4,4,2.65,7.775,-0.289
+teu,pw_tonnes,H1+Q1,all,SQ,4,3,2.65,4.742,-0.289
+teu,pw_tonnes,H1+Q1,without 2020-23,S1,2,1,2.231,2.237,
+teu,pw_tonnes,H1+Q1,without 2020-23,S0,2,2,2.231,6.404,
+teu,pw_tonnes,H1+Q1,without 2020-23,SQ,2,2,2.231,6.596,
+teu,pw_tonnes,H1+Q1,2020-23,S1,2,1,3.069,2.896,
+teu,pw_tonnes,H1+Q1,2020-23,S0,2,2,3.069,9.145,
+teu,pw_tonnes,H1+Q1,2020-23,SQ,2,1,3.069,2.889,
+teu,pw_tonnes,H1+Q1,2024-26,S1,2,1,2.231,2.237,
+teu,pw_tonnes,H1+Q1,2024-26,S0,2,2,2.231,6.404,
+teu,pw_tonnes,H1+Q1,2024-26,SQ,2,2,2.231,6.596,
+teu,pw_tonnes,H1+Q1,last 8,S1,4,2,2.65,2.567,-0.289
+teu,pw_tonnes,H1+Q1,last 8,S0,4,4,2.65,7.775,-0.289
+teu,pw_tonnes,H1+Q1,last 8,SQ,4,3,2.65,4.742,-0.289
+teu,pw_tonnes,Q1 direct,all,S1,7,3,10.328,6.245,0.377
+teu,pw_tonnes,Q1 direct,all,S0,7,4,10.328,9.629,0.377
+teu,pw_tonnes,Q1 direct,without 2020-23,S1,3,1,11.89,4.3,0.869
+teu,pw_tonnes,Q1 direct,without 2020-23,S0,3,2,11.89,9.533,0.869
+teu,pw_tonnes,Q1 direct,2020-23,S1,4,2,9.157,7.704,0.292
+teu,pw_tonnes,Q1 direct,2020-23,S0,4,2,9.157,9.7,0.292
+teu,pw_tonnes,Q1 direct,2024-26,S1,3,1,11.89,4.3,0.869
+teu,pw_tonnes,Q1 direct,2024-26,S0,3,2,11.89,9.533,0.869
+teu,pw_tonnes,Q1 direct,last 8,S1,7,3,10.328,6.245,0.377
+teu,pw_tonnes,Q1 direct,last 8,S0,7,4,10.328,9.629,0.377
+teu,pw_tonnes,Q1 fit,all,S1,5,2,9.904,4.894,0.222
+teu,pw_tonnes,Q1 fit,all,S0,5,3,9.904,10.26,0.222
+teu,pw_tonnes,Q1 fit,without 2020-23,S1,3,1,9.021,4.3,0.869
+teu,pw_tonnes,Q1 fit,without 2020-23,S0,3,2,9.021,9.533,0.869
+teu,pw_tonnes,Q1 fit,2020-23,S1,2,1,11.229,5.785,
+teu,pw_tonnes,Q1 fit,2020-23,S0,2,1,11.229,11.35,
+teu,pw_tonnes,Q1 fit,2024-26,S1,3,1,9.021,4.3,0.869
+teu,pw_tonnes,Q1 fit,2024-26,S0,3,2,9.021,9.533,0.869
+teu,pw_tonnes,Q1 fit,last 8,S1,5,2,9.904,4.894,0.222
+teu,pw_tonnes,Q1 fit,last 8,S0,5,3,9.904,10.26,0.222
+teu,pw_tonnes,direct,all,S1,13,7,9.436,6.591,0.184
+teu,pw_tonnes,direct,all,S0,13,6,9.436,5.761,0.184
+teu,pw_tonnes,direct,without 2020-23,S1,5,2,11.223,9.371,0.063
+teu,pw_tonnes,direct,without 2020-23,S0,5,2,11.223,5.701,0.063
+teu,pw_tonnes,direct,2020-23,S1,8,5,8.319,4.854,0.211
+teu,pw_tonnes,direct,2020-23,S0,8,4,8.319,5.798,0.211
+teu,pw_tonnes,direct,2024-26,S1,5,2,11.223,9.371,0.063
+teu,pw_tonnes,direct,2024-26,S0,5,2,11.223,5.701,0.063
+teu,pw_tonnes,direct,last 8,S1,8,4,9.982,8.491,0.175
+teu,pw_tonnes,direct,last 8,S0,8,4,9.982,7.449,0.175
+teu,pw_tonnes,fit,all,S1,9,5,7.825,7.964,0.221
+teu,pw_tonnes,fit,all,S0,9,4,7.825,7.206,0.221
+teu,pw_tonnes,fit,without 2020-23,S1,5,3,6.757,9.371,0.063
+teu,pw_tonnes,fit,without 2020-23,S0,5,2,6.757,5.701,0.063
+teu,pw_tonnes,fit,2020-23,S1,4,2,9.159,6.205,0.665
+teu,pw_tonnes,fit,2020-23,S0,4,2,9.159,9.087,0.665
+teu,pw_tonnes,fit,2024-26,S1,5,3,6.757,9.371,0.063
+teu,pw_tonnes,fit,2024-26,S0,5,2,6.757,5.701,0.063
+teu,pw_tonnes,fit,last 8,S1,8,5,7.915,8.491,0.175
+teu,pw_tonnes,fit,last 8,S0,8,4,7.915,7.449,0.175
+teu,snz_value,H1+Q1,all,S1,8,5,2.714,2.754,0.834
+teu,snz_value,H1+Q1,all,S0,8,4,2.714,5.711,0.834
+teu,snz_value,H1+Q1,all,SQ,8,5,2.714,4.48,0.834
+teu,snz_value,H1+Q1,without 2020-23,S1,4,2,2.458,1.758,0.293
+teu,snz_value,H1+Q1,without 2020-23,S0,4,2,2.458,5.334,0.293
+teu,snz_value,H1+Q1,without 2020-23,SQ,4,3,2.458,5.007,0.293
+teu,snz_value,H1+Q1,2016-19,S1,2,1,2.497,1.279,
+teu,snz_value,H1+Q1,2016-19,S0,2,1,2.497,4.263,
+teu,snz_value,H1+Q1,2016-19,SQ,2,1,2.497,3.418,
+teu,snz_value,H1+Q1,2020-23,S1,4,3,2.97,3.751,0.971
+teu,snz_value,H1+Q1,2020-23,S0,4,2,2.97,6.089,0.971
+teu,snz_value,H1+Q1,2020-23,SQ,4,2,2.97,3.953,0.971
+teu,snz_value,H1+Q1,2024-26,S1,2,1,2.419,2.237,
+teu,snz_value,H1+Q1,2024-26,S0,2,1,2.419,6.404,
+teu,snz_value,H1+Q1,2024-26,SQ,2,2,2.419,6.596,
+teu,snz_value,H1+Q1,last 8,S1,8,5,2.714,2.754,0.834
+teu,snz_value,H1+Q1,last 8,S0,8,4,2.714,5.711,0.834
+teu,snz_value,H1+Q1,last 8,SQ,8,5,2.714,4.48,0.834
+teu,snz_value,Q1 direct,all,S1,11,5,8.641,5.959,0.702
+teu,snz_value,Q1 direct,all,S0,11,6,8.641,9.355,0.702
+teu,snz_value,Q1 direct,without 2020-23,S1,7,3,7.528,4.962,0.472
+teu,snz_value,Q1 direct,without 2020-23,S0,7,4,7.528,9.157,0.472
+teu,snz_value,Q1 direct,2016-19,S1,4,2,6.886,5.458,0.671
+teu,snz_value,Q1 direct,2016-19,S0,4,2,6.886,8.875,0.671
+teu,snz_value,Q1 direct,2020-23,S1,4,2,10.588,7.704,0.967
+teu,snz_value,Q1 direct,2020-23,S0,4,2,10.588,9.7,0.967
+teu,snz_value,Q1 direct,2024-26,S1,3,1,8.385,4.3,-0.482
+teu,snz_value,Q1 direct,2024-26,S0,3,2,8.385,9.533,-0.482
+teu,snz_value,Q1 direct,last 8,S1,8,3,8.849,5.752,0.726
+teu,snz_value,Q1 direct,last 8,S0,8,5,8.849,9.15,0.726
+teu,snz_value,Q1 fit,all,S1,9,2,7.977,5.333,0.713
+teu,snz_value,Q1 fit,all,S0,9,6,7.977,8.211,0.713
+teu,snz_value,Q1 fit,without 2020-23,S1,5,1,7.987,3.436,-0.594
+teu,snz_value,Q1 fit,without 2020-23,S0,5,3,7.987,7.02,-0.594
+teu,snz_value,Q1 fit,2016-19,S1,2,0,7.53,2.138,
+teu,snz_value,Q1 fit,2016-19,S0,2,1,7.53,3.25,
+teu,snz_value,Q1 fit,2020-23,S1,4,1,7.965,7.704,0.967
+teu,snz_value,Q1 fit,2020-23,S0,4,3,7.965,9.7,0.967
+teu,snz_value,Q1 fit,2024-26,S1,3,1,8.291,4.3,-0.482
+teu,snz_value,Q1 fit,2024-26,S0,3,2,8.291,9.533,-0.482
+teu,snz_value,Q1 fit,last 8,S1,8,2,7.468,5.752,0.726
+teu,snz_value,Q1 fit,last 8,S0,8,6,7.468,9.15,0.726
+teu,snz_value,direct,all,S1,21,8,8.883,6.007,0.545
+teu,snz_value,direct,all,S0,21,7,8.883,6.987,0.545
+teu,snz_value,direct,without 2020-23,S1,13,5,8.119,6.716,0.069
+teu,snz_value,direct,without 2020-23,S0,13,4,8.119,7.719,0.069
+teu,snz_value,direct,2016-19,S1,8,3,6.851,5.056,0.364
+teu,snz_value,direct,2016-19,S0,8,3,6.851,8.98,0.364
+teu,snz_value,direct,2020-23,S1,8,3,10.123,4.854,0.903
+teu,snz_value,direct,2020-23,S0,8,3,10.123,5.798,0.903
+teu,snz_value,direct,2024-26,S1,5,2,10.149,9.371,-0.524
+teu,snz_value,direct,2024-26,S0,5,1,10.149,5.701,-0.524
+teu,snz_value,direct,last 8,S1,8,3,10.753,8.491,0.49
+teu,snz_value,direct,last 8,S0,8,3,10.753,7.449,0.49
+teu,snz_value,fit,all,S1,17,6,7.467,6.06,0.541
+teu,snz_value,fit,all,S0,17,5,7.467,5.271,0.541
+teu,snz_value,fit,without 2020-23,S1,9,5,7.701,7.132,-0.487
+teu,snz_value,fit,without 2020-23,S0,9,2,7.701,4.802,-0.487
+teu,snz_value,fit,2016-19,S1,4,1,8.048,4.334,0.415
+teu,snz_value,fit,2016-19,S0,4,0,8.048,3.677,0.415
+teu,snz_value,fit,2020-23,S1,8,1,7.204,4.854,0.903
+teu,snz_value,fit,2020-23,S0,8,3,7.204,5.798,0.903
+teu,snz_value,fit,2024-26,S1,5,4,7.424,9.371,-0.524
+teu,snz_value,fit,2024-26,S0,5,2,7.424,5.701,-0.524
+teu,snz_value,fit,last 8,S1,8,5,7.522,8.491,0.49
+teu,snz_value,fit,last 8,S0,8,4,7.522,7.449,0.49
+teu,snz_weight,H1+Q1,all,S1,8,4,3.346,2.754,0.817
+teu,snz_weight,H1+Q1,all,S0,8,4,3.346,5.711,0.817
+teu,snz_weight,H1+Q1,all,SQ,8,4,3.346,4.48,0.817
+teu,snz_weight,H1+Q1,without 2020-23,S1,4,2,2.526,1.758,0.591
+teu,snz_weight,H1+Q1,without 2020-23,S0,4,2,2.526,5.334,0.591
+teu,snz_weight,H1+Q1,without 2020-23,SQ,4,3,2.526,5.007,0.591
+teu,snz_weight,H1+Q1,2016-19,S1,2,1,3.235,1.279,
+teu,snz_weight,H1+Q1,2016-19,S0,2,1,3.235,4.263,
+teu,snz_weight,H1+Q1,2016-19,SQ,2,1,3.235,3.418,
+teu,snz_weight,H1+Q1,2020-23,S1,4,2,4.167,3.751,0.761
+teu,snz_weight,H1+Q1,2020-23,S0,4,2,4.167,6.089,0.761
+teu,snz_weight,H1+Q1,2020-23,SQ,4,1,4.167,3.953,0.761
+teu,snz_weight,H1+Q1,2024-26,S1,2,1,1.816,2.237,
+teu,snz_weight,H1+Q1,2024-26,S0,2,1,1.816,6.404,
+teu,snz_weight,H1+Q1,2024-26,SQ,2,2,1.816,6.596,
+teu,snz_weight,H1+Q1,last 8,S1,8,4,3.346,2.754,0.817
+teu,snz_weight,H1+Q1,last 8,S0,8,4,3.346,5.711,0.817
+teu,snz_weight,H1+Q1,last 8,SQ,8,4,3.346,4.48,0.817
+teu,snz_weight,Q1 direct,all,S1,11,5,6.712,5.959,0.732
+teu,snz_weight,Q1 direct,all,S0,11,7,6.712,9.355,0.732
+teu,snz_weight,Q1 direct,without 2020-23,S1,7,3,7.615,4.962,0.692
+teu,snz_weight,Q1 direct,without 2020-23,S0,7,4,7.615,9.157,0.692
+teu,snz_weight,Q1 direct,2016-19,S1,4,2,4.671,5.458,0.883
+teu,snz_weight,Q1 direct,2016-19,S0,4,2,4.671,8.875,0.883
+teu,snz_weight,Q1 direct,2020-23,S1,4,2,5.133,7.704,0.922
+teu,snz_weight,Q1 direct,2020-23,S0,4,3,5.133,9.7,0.922
+teu,snz_weight,Q1 direct,2024-26,S1,3,1,11.54,4.3,0.756
+teu,snz_weight,Q1 direct,2024-26,S0,3,2,11.54,9.533,0.756
+teu,snz_weight,Q1 direct,last 8,S1,8,4,6.961,5.752,0.652
+teu,snz_weight,Q1 direct,last 8,S0,8,6,6.961,9.15,0.652
+teu,snz_weight,Q1 fit,all,S1,9,3,8.135,5.333,0.652
+teu,snz_weight,Q1 fit,all,S0,9,5,8.135,8.211,0.652
+teu,snz_weight,Q1 fit,without 2020-23,S1,5,1,6.587,3.436,0.684
+teu,snz_weight,Q1 fit,without 2020-23,S0,5,4,6.587,7.02,0.684
+teu,snz_weight,Q1 fit,2016-19,S1,2,0,8.24,2.138,
+teu,snz_weight,Q1 fit,2016-19,S0,2,1,8.24,3.25,
+teu,snz_weight,Q1 fit,2020-23,S1,4,2,10.069,7.704,0.922
+teu,snz_weight,Q1 fit,2020-23,S0,4,1,10.069,9.7,0.922
+teu,snz_weight,Q1 fit,2024-26,S1,3,1,5.485,4.3,0.756
+teu,snz_weight,Q1 fit,2024-26,S0,3,3,5.485,9.533,0.756
+teu,snz_weight,Q1 fit,last 8,S1,8,3,7.637,5.752,0.652
+teu,snz_weight,Q1 fit,last 8,S0,8,5,7.637,9.15,0.652
+teu,snz_weight,direct,all,S1,21,8,7.756,6.007,0.323
+teu,snz_weight,direct,all,S0,21,11,7.756,6.987,0.323
+teu,snz_weight,direct,without 2020-23,S1,13,5,7.208,6.716,0.149
+teu,snz_weight,direct,without 2020-23,S0,13,8,7.208,7.719,0.149
+teu,snz_weight,direct,2016-19,S1,8,3,6.432,5.056,-0.091
+teu,snz_weight,direct,2016-19,S0,8,6,6.432,8.98,-0.091
+teu,snz_weight,direct,2020-23,S1,8,3,8.646,4.854,-0.028
+teu,snz_weight,direct,2020-23,S0,8,3,8.646,5.798,-0.028
+teu,snz_weight,direct,2024-26,S1,5,2,8.449,9.371,0.241
+teu,snz_weight,direct,2024-26,S0,5,2,8.449,5.701,0.241
+teu,snz_weight,direct,last 8,S1,8,3,8.354,8.491,0.397
+teu,snz_weight,direct,last 8,S0,8,4,8.354,7.449,0.397
+teu,snz_weight,fit,all,S1,17,7,8.154,6.06,0.233
+teu,snz_weight,fit,all,S0,17,6,8.154,5.271,0.233
+teu,snz_weight,fit,without 2020-23,S1,9,4,6.923,7.132,0.126
+teu,snz_weight,fit,without 2020-23,S0,9,4,6.923,4.802,0.126
+teu,snz_weight,fit,2016-19,S1,4,0,9.222,4.334,-0.164
+teu,snz_weight,fit,2016-19,S0,4,0,9.222,3.677,-0.164
+teu,snz_weight,fit,2020-23,S1,8,3,9.538,4.854,-0.028
+teu,snz_weight,fit,2020-23,S0,8,2,9.538,5.798,-0.028
+teu,snz_weight,fit,2024-26,S1,5,4,5.084,9.371,0.241
+teu,snz_weight,fit,2024-26,S0,5,4,5.084,5.701,0.241
+teu,snz_weight,fit,last 8,S1,8,5,7.733,8.491,0.397
+teu,snz_weight,fit,last 8,S0,8,5,7.733,7.449,0.397
+teu,snz_weight_exlogs,H1+Q1,all,S1,8,3,3.475,2.754,0.829
+teu,snz_weight_exlogs,H1+Q1,all,S0,8,5,3.475,5.711,0.829
+teu,snz_weight_exlogs,H1+Q1,all,SQ,8,4,3.475,4.48,0.829
+teu,snz_weight_exlogs,H1+Q1,without 2020-23,S1,4,1,3.092,1.758,0.719
+teu,snz_weight_exlogs,H1+Q1,without 2020-23,S0,4,2,3.092,5.334,0.719
+teu,snz_weight_exlogs,H1+Q1,without 2020-23,SQ,4,3,3.092,5.007,0.719
+teu,snz_weight_exlogs,H1+Q1,2016-19,S1,2,1,2.792,1.279,
+teu,snz_weight_exlogs,H1+Q1,2016-19,S0,2,1,2.792,4.263,
+teu,snz_weight_exlogs,H1+Q1,2016-19,SQ,2,1,2.792,3.418,
+teu,snz_weight_exlogs,H1+Q1,2020-23,S1,4,2,3.858,3.751,0.824
+teu,snz_weight_exlogs,H1+Q1,2020-23,S0,4,3,3.858,6.089,0.824
+teu,snz_weight_exlogs,H1+Q1,2020-23,SQ,4,1,3.858,3.953,0.824
+teu,snz_weight_exlogs,H1+Q1,2024-26,S1,2,0,3.392,2.237,
+teu,snz_weight_exlogs,H1+Q1,2024-26,S0,2,1,3.392,6.404,
+teu,snz_weight_exlogs,H1+Q1,2024-26,SQ,2,2,3.392,6.596,
+teu,snz_weight_exlogs,H1+Q1,last 8,S1,8,3,3.475,2.754,0.829
+teu,snz_weight_exlogs,H1+Q1,last 8,S0,8,5,3.475,5.711,0.829
+teu,snz_weight_exlogs,H1+Q1,last 8,SQ,8,4,3.475,4.48,0.829
+teu,snz_weight_exlogs,Q1 direct,all,S1,11,3,7.296,5.959,0.799
+teu,snz_weight_exlogs,Q1 direct,all,S0,11,6,7.296,9.355,0.799
+teu,snz_weight_exlogs,Q1 direct,without 2020-23,S1,7,1,8.296,4.962,0.832
+teu,snz_weight_exlogs,Q1 direct,without 2020-23,S0,7,4,8.296,9.157,0.832
+teu,snz_weight_exlogs,Q1 direct,2016-19,S1,4,1,6.422,5.458,0.963
+teu,snz_weight_exlogs,Q1 direct,2016-19,S0,4,3,6.422,8.875,0.963
+teu,snz_weight_exlogs,Q1 direct,2020-23,S1,4,2,5.545,7.704,0.861
+teu,snz_weight_exlogs,Q1 direct,2020-23,S0,4,2,5.545,9.7,0.861
+teu,snz_weight_exlogs,Q1 direct,2024-26,S1,3,0,10.796,4.3,0.839
+teu,snz_weight_exlogs,Q1 direct,2024-26,S0,3,1,10.796,9.533,0.839
+teu,snz_weight_exlogs,Q1 direct,last 8,S1,8,2,7.497,5.752,0.778
+teu,snz_weight_exlogs,Q1 direct,last 8,S0,8,4,7.497,9.15,0.778
+teu,snz_weight_exlogs,Q1 fit,all,S1,9,3,7.158,5.333,0.762
+teu,snz_weight_exlogs,Q1 fit,all,S0,9,6,7.158,8.211,0.762
+teu,snz_weight_exlogs,Q1 fit,without 2020-23,S1,5,1,5.098,3.436,0.862
+teu,snz_weight_exlogs,Q1 fit,without 2020-23,S0,5,4,5.098,7.02,0.862
+teu,snz_weight_exlogs,Q1 fit,2016-19,S1,2,0,7.344,2.138,
+teu,snz_weight_exlogs,Q1 fit,2016-19,S0,2,1,7.344,3.25,
+teu,snz_weight_exlogs,Q1 fit,2020-23,S1,4,2,9.733,7.704,0.861
+teu,snz_weight_exlogs,Q1 fit,2020-23,S0,4,2,9.733,9.7,0.861
+teu,snz_weight_exlogs,Q1 fit,2024-26,S1,3,1,3.6,4.3,0.839
+teu,snz_weight_exlogs,Q1 fit,2024-26,S0,3,3,3.6,9.533,0.839
+teu,snz_weight_exlogs,Q1 fit,last 8,S1,8,3,6.727,5.752,0.778
+teu,snz_weight_exlogs,Q1 fit,last 8,S0,8,6,6.727,9.15,0.778
+teu,snz_weight_exlogs,direct,all,S1,21,6,8.451,6.007,0.447
+teu,snz_weight_exlogs,direct,all,S0,21,7,8.451,6.987,0.447
+teu,snz_weight_exlogs,direct,without 2020-23,S1,13,3,10.828,6.716,0.096
+teu,snz_weight_exlogs,direct,without 2020-23,S0,13,4,10.828,7.719,0.096
+teu,snz_weight_exlogs,direct,2016-19,S1,8,2,10.594,5.056,0.014
+teu,snz_weight_exlogs,direct,2016-19,S0,8,3,10.594,8.98,0.014
+teu,snz_weight_exlogs,direct,2020-23,S1,8,3,4.588,4.854,0.67
+teu,snz_weight_exlogs,direct,2020-23,S0,8,3,4.588,5.798,0.67
+teu,snz_weight_exlogs,direct,2024-26,S1,5,1,11.201,9.371,0.231
+teu,snz_weight_exlogs,direct,2024-26,S0,5,1,11.201,5.701,0.231
+teu,snz_weight_exlogs,direct,last 8,S1,8,2,8.154,8.491,0.671
+teu,snz_weight_exlogs,direct,last 8,S0,8,3,8.154,7.449,0.671
+teu,snz_weight_exlogs,fit,all,S1,17,7,7.516,6.06,0.528
+teu,snz_weight_exlogs,fit,all,S0,17,7,7.516,5.271,0.528
+teu,snz_weight_exlogs,fit,without 2020-23,S1,9,4,6.442,7.132,0.182
+teu,snz_weight_exlogs,fit,without 2020-23,S0,9,4,6.442,4.802,0.182
+teu,snz_weight_exlogs,fit,2016-19,S1,4,1,8.594,4.334,-0.161
+teu,snz_weight_exlogs,fit,2016-19,S0,4,0,8.594,3.677,-0.161
+teu,snz_weight_exlogs,fit,2020-23,S1,8,3,8.725,4.854,0.67
+teu,snz_weight_exlogs,fit,2020-23,S0,8,3,8.725,5.798,0.67
+teu,snz_weight_exlogs,fit,2024-26,S1,5,3,4.72,9.371,0.231
+teu,snz_weight_exlogs,fit,2024-26,S0,5,4,4.72,5.701,0.231
+teu,snz_weight_exlogs,fit,last 8,S1,8,4,7.088,8.491,0.671
+teu,snz_weight_exlogs,fit,last 8,S0,8,6,7.088,7.449,0.671
