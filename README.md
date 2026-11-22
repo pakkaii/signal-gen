@@ -6,6 +6,16 @@ This repository holds 343 forecasting ideas built from a list of 578 free data s
 
 Findings as of 21 November 2026. Nothing here is investment advice.
 
+## Independent review, 22 November 2026: read this first
+
+Every idea recorded as "passed" was given to independent reviewers whose job was to break it (31 reviews in all). **Of 17 passes, 6 stand and 11 were downgraded.** Details and reasons are in [studies/REVIEW_OF_PASSES.md](studies/REVIEW_OF_PASSES.md).
+
+- **Still passed:** Boeing and Airbus (deliveries by model forecast aircraft revenue), SK hynix (Korea's chip exports forecast its revenue), and scraped store counts for Outback, Fastned and B&M (forecasting openings).
+- **Downgraded to caution or "too few quarters":** Volkswagen, Sands China, Okuma, CEZ, and seven store-count chains (Ross, Burlington, Dollarama, Accor, McDonald's Japan, Sweetgreen, Shake Shack).
+- **Why:** no test used data from its own future. The faults were a simple forecast that was too easy to beat, a store-count filter that dropped quarters with hindsight, and company disclosures the tests had missed (Ross announces openings by press release; CEZ's plants post output daily).
+
+**The sections below were written before this review** and still describe the store-count, CEZ, Okuma, Sands China and Volkswagen results as passes. `ideas.csv` and the table under "How the ranking works" carry the reviewed verdicts.
+
 ## Findings in brief
 
 - **Store counts from public store-finder scrapers worked for 11 of 58 chains.** For these 11 the weekly count beat a simple forecast of the openings each company later reported in at least three quarters out of four. It was also known 16 to 45 days before the company published. Ross Stores won 14 of 14 quarters and Burlington 10 of 10.
@@ -189,9 +199,9 @@ The failures fell into six patterns. Each shows something to check before trusti
 
 | Test verdict | Penalty | Ideas |
 |---|---|---|
-| Passed | 0 | 17 |
-| Caution | -1 | 46 |
-| Too few quarters to judge | 0 | 6 |
+| Passed | 0 | 6 |
+| Caution | -1 | 55 |
+| Too few quarters to judge | 0 | 8 |
 | Not testable | 0 | 5 |
 | Failed | -4 | 57 |
 | Failed: no lead | -4 | 3 |

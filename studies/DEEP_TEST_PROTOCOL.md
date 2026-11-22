@@ -233,6 +233,17 @@ Besides the average miss, report for every forecaster:
 - **A result recorded as "worth building" gets an independent review** before it is recorded: one reviewer for use of future data, one for source figures, one for the verdict against these rules.
 - **Look for a regulator's list of the thing itself** (cargoes, deliveries, registrations) before turning to tracking data.
 
+### Rules added after the independent review of all passes (22 November 2026)
+
+See `REVIEW_OF_PASSES.md`: 11 of 17 passes were downgraded.
+
+- **The simple forecasts always include "same as last period" (the level)** as well as "same growth as last period" and "same as a year ago", and for counts of openings "the average of the last four periods". The harder one on the scored periods decides.
+- **A filter that decides which periods are tested may use only what was known before that period's figure was reported.** Dropping a period because the signal turned out to disagree with the reported figure is hindsight. Report results on all periods as well.
+- **Look for the company's own earlier disclosure in every channel:** press releases for openings, monthly sales or traffic notices, plant bulletins, trade newspapers. If the company gives the figure, or most of it, before the signal is complete, say so; it sets the lead or removes it.
+- **Check a scraped source for breaks at its latest date** before recording a result, and say in the result if it is broken now.
+- **Count 12 periods outside 2020 to 2023 strictly.** Eleven is "too few".
+- **A holdout scored a second time after data was added is not a holdout.** Say so and wait for new periods.
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:

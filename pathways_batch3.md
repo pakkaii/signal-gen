@@ -13,7 +13,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 25. Melco Resorts (MLCO) — Macau property revenue
+## 21. Melco Resorts (MLCO) — Macau property revenue
 *Exposure: Strong. Lead: Useful (about 34 days).*
 *Sources: Macau monthly gaming statistics.*
 
@@ -34,7 +34,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 32. CTS Eventim (EVD) — ticketing revenue
+## 30. CTS Eventim (EVD) — ticketing revenue
 *Exposure: Medium. Lead: Long (about 42 days).*
 *Sources: Google Trends; Tranco list.*
 
@@ -55,7 +55,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 33. CarMax (KMX) — used unit sales and profit per car
+## 31. CarMax (KMX) — used unit sales and profit per car
 *Exposure: Medium. Lead: Useful (about 21 days).*
 *Sources: Manheim Used Vehicle Value Index; CarGurus price trends.*
 
@@ -75,7 +75,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 39. Alphabet (GOOGL) — Google Search and other revenue
+## 37. Alphabet (GOOGL) — Google Search and other revenue
 *Exposure: Weak. Lead: Useful (about 28 days).*
 *Sources: StatCounter Global Stats.*
 
@@ -96,7 +96,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 52. Antofagasta (ANTO) — realised copper price
+## 50. Antofagasta (ANTO) — realised copper price
 *Exposure: Strong. Lead: Short (13 to 15 days).*
 *Sources: LME warehouse stock reports; Trading Economics commodities; World Bank Pink Sheet.*
 
@@ -117,7 +117,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 56. Saudi Aramco (2222) — crude production
+## 54. Saudi Aramco (2222) — crude production
 *Exposure: Strong. Lead: Short (0 to 20 days).*
 *Sources: JODI Oil; OPEC Monthly Oil Market Report.*
 
@@ -138,7 +138,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 66. Crocs (CROX) — quarterly revenue
+## 64. Crocs (CROX) — quarterly revenue
 *Exposure: Medium. Lead: Useful (about 29 days).*
 *Sources: TikTok Creative Center top ads; Google Trends; Pinterest Trends.*
 
@@ -159,30 +159,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 90. Shake Shack (SHAK) — new Shack openings
-*Exposure: Strong. Lead: Useful (30 to 36 days).*
-*Sources: All The Places; NYC restaurant inspection results.*
-
-**Data to collect.** The weekly All The Places file for Shake Shack, New York City's inspection dataset from the city open data portal, and reported openings each quarter (21 company-operated and 16 licensed in the quarter to 30 Sep 2026).
-
-**Build steps.**
-1. Download the weekly file and list every address.
-2. Save a dated copy every week.
-3. At quarter end, list addresses that were not there at the previous quarter end.
-4. In the city file, filter to Shake Shack and note sites not yet inspected, which are about to open.
-5. Compare the count of new addresses with reported openings.
-
-**First one-day test.** Count US locations in this week's file against the company's figure of over 480.
-
-**What would prove it wrong.** New addresses in the file miss reported openings by more than five in a quarter, or international sites turn out to be missing.
-
-**Simple forecast to beat.** The company's own yearly opening guidance less openings so far.
-
-New York City is about 26 sites, so the city file is only a cross-check.
-
----
-
-## 104. Royal Caribbean (RCL) — customer deposits and net yield
+## 102. Royal Caribbean (RCL) — customer deposits and net yield
 *Exposure: Medium. Lead: Useful (about 27 days).*
 *Sources: Google Trends; CruiseMapper.*
 
@@ -203,7 +180,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 106. SoFi Technologies (SOFI) — members and products added
+## 104. SoFi Technologies (SOFI) — members and products added
 *Exposure: Medium. Lead: Short (about 12 days).*
 *Sources: CFPB Consumer Complaint Database.*
 
@@ -224,7 +201,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 107. Vertu Motors (VTU) — like-for-like vehicle volumes
+## 105. Vertu Motors (VTU) — like-for-like vehicle volumes
 *Exposure: Medium. Lead: Short (about 40 days on paper, less in practice).*
 *Sources: SMMT car registrations (UK); Auto Trader Retail Price Index (UK).*
 
@@ -245,7 +222,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 112. IMAX (IMAX) — IMAX global box office
+## 110. IMAX (IMAX) — IMAX global box office
 *Exposure: Weak. Lead: Useful (about 36 days).*
 *Sources: The Numbers; Box Office Mojo.*
 
@@ -266,7 +243,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 115. OUTFRONT Media (OUT) — transit advertising revenue
+## 113. OUTFRONT Media (OUT) — transit advertising revenue
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: MTA ridership (New York).*
 
@@ -284,6 +261,29 @@ New York City is about 26 sites, so the city file is only a cross-check.
 **What would prove it wrong.** Quarters like Q3 2026, when transit revenue rose 20.4% on higher prices per display and World Cup adverts, are the rule. Ridership is only one driver of advertising rates, and New York is only part of the segment.
 
 **Simple forecast to beat.** Transit revenue grows at the same rate as in the previous quarter.
+
+---
+
+## 130. Shake Shack (SHAK) — new Shack openings
+*Exposure: Strong. Lead: Useful (30 to 36 days).*
+*Sources: All The Places; NYC restaurant inspection results.*
+
+**Data to collect.** The weekly All The Places file for Shake Shack, New York City's inspection dataset from the city open data portal, and reported openings each quarter (21 company-operated and 16 licensed in the quarter to 30 Sep 2026).
+
+**Build steps.**
+1. Download the weekly file and list every address.
+2. Save a dated copy every week.
+3. At quarter end, list addresses that were not there at the previous quarter end.
+4. In the city file, filter to Shake Shack and note sites not yet inspected, which are about to open.
+5. Compare the count of new addresses with reported openings.
+
+**First one-day test.** Count US locations in this week's file against the company's figure of over 480.
+
+**What would prove it wrong.** New addresses in the file miss reported openings by more than five in a quarter, or international sites turn out to be missing.
+
+**Simple forecast to beat.** The company's own yearly opening guidance less openings so far.
+
+New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 

@@ -39,7 +39,7 @@ for _g in "hijklmn":
         pass
 for _r in BATCH4:
     _r["batch"] = 4
-from test_results import TEST_RESULT, OVERRIDES, NEW_ROWS
+from test_results import TEST_RESULT, OVERRIDES, NEW_ROWS, REVIEWED
 for _r in NEW_ROWS:
     _r["batch"] = 5
 IDEAS = BATCH1 + IDEAS7 + BATCH3 + BATCH4 + NEW_ROWS
@@ -47,10 +47,14 @@ _names = {r["company"] for r in IDEAS}
 for _c, _ch in OVERRIDES.items():
     assert _c in _names, _c
     next(r for r in IDEAS if r["company"] == _c).update(_ch)
+for _c in REVIEWED:
+    assert _c in _names, "review for unknown company: " + _c
 for _c in TEST_RESULT:
     assert _c in _names, "test result for unknown company: " + _c
 for _r in IDEAS:
     _r["test result"] = TEST_RESULT.get(_r["company"], "Not tested")
+    if _r["company"] in REVIEWED:  # independent review of earlier passes replaces the earlier text
+        _r["test result"] = REVIEWED[_r["company"]]
 
 EXPOSURE = {5: "Strong", 4: "Strong", 3: "Medium", 2: "Weak", 1: "Weak"}
 LEAD = {5: "Long", 4: "Long", 3: "Useful", 2: "Short", 1: "Little or none: the company reports first or within days"}

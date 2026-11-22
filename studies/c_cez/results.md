@@ -1,5 +1,7 @@
 # CEZ: does Czech grid data forecast CEZ's reported generation?
 
+> **Independent review, 22 November 2026:** the nuclear-output pass below was downgraded to "no lead": CEZ's own plant bulletins give year-to-date nuclear output every working day, and their 1 October 2026 figures sum exactly to the nine-month output CEZ reported on 12 November. See `studies/REVIEW_OF_PASSES.md`.
+
 ## Verdict
 
 **worth building:** for CEZ's nuclear output in the first three quarters of each year. Czech nuclear generation from Energy-Charts beat the simple forecast in 33 of 34 quarters (18 of 18 without 2020 to 2023), with an average miss of 0.011 TWh against 0.735 TWh. Q4 nuclear has no lead, because CEZ publishes full-year nuclear output on 1 or 2 January. For total generation the signal is only build with caution.

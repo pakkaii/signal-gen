@@ -1,5 +1,7 @@
 # Sands China: does Macau's monthly gaming revenue forecast Sands China's quarter?
 
+> **Independent review, 22 November 2026:** downgraded to "build with caution": against "same revenue as last quarter", which this test did not score, the forecast won 18 of 31 quarters outside 2020 to 2023 and 4 of the last 8. See `studies/REVIEW_OF_PASSES.md`.
+
 ## Verdict
 
 **worth building:** for total net revenues, the Macau market total times Sands China's share from the quarter before beat both simple forecasts in at least 77% of quarters, with or without 2020 to 2023 (24 or 25 of 31 without; 39 or 40 of 47 with), and it held up recently (7 and 6 of the last 9). Casino revenue on its own is weaker against "same as a year ago" (22 of 31, and 5 of the last 9), so treat that figure as build with caution.

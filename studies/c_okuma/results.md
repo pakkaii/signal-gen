@@ -1,5 +1,7 @@
 # Okuma: do Japan's monthly machine tool orders forecast Okuma's quarterly orders?
 
+> **Independent review, 22 November 2026:** downgraded to "build with caution": against "same as last quarter", which this test did not score, the forecast won 24 of 36 quarters (67%); the split version was chosen from six on the quarters it was scored on; and a trade newspaper may publish Okuma's own monthly orders (unverified). See `studies/REVIEW_OF_PASSES.md`.
+
 ## Verdict
 
 **worth building:** the split version (JMTBA domestic and foreign orders times Okuma's share of each in the latest published half-year) beat "same growth as last quarter" in 26 of 36 quarters (average miss 8.5 against 14.8 points), 18 of 20 without 2020 to 2023 (6.6 against 13.0) and 9 of 10 in the last ten quarters. The plain total-market version is weaker (25 of 39; 15 of 23 without 2020 to 2023). The split version is the best of five tried, but it wins by a wide margin.

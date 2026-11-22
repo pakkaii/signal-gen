@@ -1,5 +1,7 @@
 # Store counts from All The Places: does the weekly count forecast reported openings?
 
+> **Independent review, 22 November 2026:** ten chains recorded here as "worth building" were reviewed; three still pass (Outback, Fastned, B&M) and seven were downgraded. The "in step" filter described below used the reported figure of the quarter being forecast, which is hindsight, and the only simple forecast was "same openings as last quarter". See `studies/REVIEW_OF_PASSES.md`.
+
 ## Verdict
 
 **Supported for some chains, not all.** Over two rounds, 58 chains were tested. For 11 of them the store-finder count beat the simple forecast in at least 75% of the quarters it could be tested on, and it was known 16 to 45 days before the company reported. For most of the rest it was no better than a coin toss, mostly because the scraper broke, froze or changed scope, or because the chain opens so few stores that one early listing decides the result. The count can only be trusted after checking it against the company's own past figures.
