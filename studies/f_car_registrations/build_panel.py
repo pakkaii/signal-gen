@@ -78,7 +78,12 @@ def main():
     v, _ = P.vw_reported()
     po = pd.read_csv(HERE / "polestar_reported.csv", parse_dates=["period_end", "release_date"]).rename(columns={"reported_value": "value"})
     po["company"] = "polestar"
-    panel = pd.concat([t, v, po], ignore_index=True)
+    # Volkswagen quarters a script could not read from the press releases: taken from the interim
+    # reports through the owner's Quartr connection (see vw_reported_extra.csv; release dates estimated).
+    vx = pd.read_csv(HERE / "vw_reported_extra.csv", parse_dates=["period_end", "release_date"]).rename(columns={"reported_value": "value"})
+    vx["company"] = "vw"
+    vx = vx[~vx.period_end.isin(v.period_end)][["company", "period_end", "value", "release_date", "source_url", "note"]]
+    panel = pd.concat([t, v, vx, po], ignore_index=True)
     panel["release_estimated"] = panel.release_date.isna() | ((panel.release_date - panel.period_end).dt.days > 60)
     panel.loc[panel.release_estimated, "release_date"] = panel.period_end + pd.Timedelta(days=12)
     panel = panel[["company", "period_end", "value", "release_date", "release_estimated", "source_url", "note"]].sort_values(["company", "period_end"])

@@ -1,25 +1,18 @@
 company,days_before,era,n,wins,avg_miss,avg_miss_simple,europe_months_public,germany_months_public
-tesla,30,before holdout,6,1,229.11,25.52,0.4,0.93
+tesla,30,before holdout,6,1,229.11,25.52,0.3,1.0
 tesla,30,holdout,7,2,24.96,14.91,0.88,1.0
-tesla,30,all tested,13,3,119.18,19.8,0.57,0.96
-vw,30,before holdout,7,5,7.13,12.22,1.0,1.7
-vw,30,holdout,6,3,3.31,3.28,0.86,2.0
-vw,30,all tested,13,8,5.37,8.09,0.94,1.82
-tesla,14,before holdout,6,1,229.11,25.52,0.4,1.8
+tesla,30,all tested,13,3,119.18,19.8,0.46,1.0
+tesla,14,before holdout,6,1,229.11,25.52,0.3,1.9
 tesla,14,holdout,7,2,25.32,14.91,1.0,2.0
-tesla,14,all tested,13,3,119.38,19.8,0.61,1.87
-vw,14,before holdout,7,5,6.16,12.22,2.0,1.7
-vw,14,holdout,7,6,0.78,3.22,2.0,2.0
-vw,14,all tested,14,11,3.47,7.72,2.0,1.82
-tesla,7,before holdout,6,0,191.78,25.52,0.87,1.8
+tesla,14,all tested,13,3,119.38,19.8,0.5,1.93
+tesla,7,before holdout,6,0,191.78,25.52,0.65,1.9
 tesla,7,holdout,8,2,22.62,16.43,2.0,2.0
-tesla,7,all tested,14,2,95.12,20.33,1.26,1.87
-vw,7,before holdout,7,5,6.16,12.22,2.0,1.7
-vw,7,holdout,7,6,0.78,3.22,2.0,2.29
-vw,7,all tested,14,11,3.47,7.72,2.0,1.94
-tesla,1,before holdout,6,0,191.78,25.52,0.87,1.8
+tesla,7,all tested,14,2,95.12,20.33,1.04,1.93
+vw,7,holdout,2,1,2.28,3.08,2.0,2.25
+vw,7,all tested,2,1,2.28,3.08,1.79,2.04
+tesla,1,before holdout,6,0,191.78,25.52,0.65,1.9
 tesla,1,holdout,8,2,22.62,16.43,2.0,2.0
-tesla,1,all tested,14,2,95.12,20.33,1.26,1.87
-vw,1,before holdout,7,5,6.16,12.22,2.0,2.6
-vw,1,holdout,7,6,0.78,3.22,2.0,3.0
-vw,1,all tested,14,11,3.47,7.72,2.0,2.76
+tesla,1,all tested,14,2,95.12,20.33,1.04,1.93
+vw,1,before holdout,17,13,3.02,18.83,1.7,2.9
+vw,1,holdout,8,5,2.25,3.44,2.0,3.0
+vw,1,all tested,25,18,2.78,13.9,1.79,2.93

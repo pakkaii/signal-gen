@@ -1,5 +1,5 @@
 company,which,forecaster,tested,wins,miss,miss_simple,direction,big_n,big_wins,ex_n,ex_wins,ex_miss,ex_miss_simple,hold_n,hold_wins,hold_miss,hold_miss_simple,hold_direction,hold_wins_v_other_simple,hold_miss_other_simple,wins_v_solo,miss_solo,hold_wins_v_solo,hold_miss_solo,verdict
 tesla,named,Europe-wide x 4-quarter ratio,14,2,95.12,20.33,0.57,5,1,11,2,27.25,15.86,8,2,22.62,16.43,0.88,2,10.65,7,74.54,3,17.34,skip
 tesla,solo,solo: Europe-wide x last ratio,14,4,74.54,20.33,0.57,5,1,11,4,23.96,15.86,8,4,17.34,16.43,0.88,4,10.65,0,74.54,0,17.34,skip
-vw,named,solo: Europe-wide x last ratio,14,11,3.47,7.72,0.93,5,5,10,8,2.54,3.52,7,6,0.78,3.22,1.0,7,4.74,0,3.47,0,0.78,worth building
-vw,solo,solo: Europe-wide x last ratio,14,11,3.47,7.72,0.93,5,5,10,8,2.54,3.52,7,6,0.78,3.22,1.0,7,4.74,0,3.47,0,0.78,worth building
+vw,named,blend: Europe-wide + Germany for the missing month,25,18,2.78,13.9,0.92,9,9,11,6,2.42,3.66,8,5,2.25,3.44,1.0,4,4.15,13,6.71,2,1.04,build with caution
+vw,solo,solo: Europe-wide x last ratio,25,19,6.71,13.9,0.92,9,9,11,9,2.57,3.66,8,7,1.04,3.44,1.0,7,4.15,0,6.71,0,1.04,worth building

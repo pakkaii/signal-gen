@@ -131,3 +131,25 @@ The forecast is as good as it gets once the second month is published, a median 
 - Polestar's 8 quarters were typed from the SEC releases the script downloaded (`polestar_reported.csv`).
 
 Scripts: `get_data.py`, `parsers.py`, `build_panel.py`, `features.py`, `analyse.py` (`--no-holdout` hides the last eight quarters), `append_collector.py`, shared `studies/deep_helpers.py` and the PDF reader in `studies/f_korea_exporters/pdftext.py`. Outputs: `panel.csv`, `registrations_monthly.csv`, `features.csv`, `summary.csv`, `verdicts.csv`, `sees_company.csv`, `timeline.csv`, `forecasts.csv`, `timing.csv`, `scope_changes.csv`, `hand_downloads.md`, `analyse_output.txt`. Sources outside the source list: Traficom (Finland), Volkswagen Group's press site, SEC EDGAR.
+
+## Update, 22 November 2026: Volkswagen with 12 more quarters
+
+The 12 quarters of Western Europe deliveries that a script could not read (Q1 and Q2 2019, the first three quarters of 2020, 2021 and 2022, and Q1 2026) were read from Volkswagen's interim reports through the owner's Quartr connection (`vw_reported_extra.csv`, one document link per value). The reports give passenger cars and trucks in separate tables, both running totals from January; the figure used is the two added together, less the earlier quarters.
+
+- **Check against known figures:** the sums reproduce five press-release figures within 1% (Q3 2019 to within 18 vehicles). From 2020 the truck table covers a slightly wider region ("EU27+3"), so ten of the twelve values run about 0.75% above the press-release definition. They were not adjusted.
+- **Release dates** for these quarters are estimated at 12 days after quarter end, Volkswagen's usual gap.
+
+Result for the forecaster named in the original run (Europe-wide registrations times last quarter's ratio, no fitting):
+
+| | Quarters won | Miss against the simple forecast's (points of growth) |
+|---|---|---|
+| All tested | 19 of 25 | 6.7 against 13.9 |
+| Outside 2020 to 2023 | 9 of 11 | 2.6 against 3.7 |
+| Last eight quarters | 7 of 8 | 1.0 against 3.4 |
+
+Direction right 92% of the time; all 9 of the biggest-move quarters won.
+
+**Verdict for Volkswagen: worth building,** with one caveat: only 11 quarters fall outside 2020 to 2023, one short of the 12 the rule asks for.
+
+With the longer history, the script's naming rule would now choose a blend that adds German registrations for the missing third month (18 of 25; 5 of 8 on the last eight, miss 2.3). It is not counted: the last eight quarters had already been seen when the rule picked it, and it did worse on them than the plain version.
+

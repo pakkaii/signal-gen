@@ -1,85 +1,84 @@
-Tested quarters 2020-12-31 to 2026-09-30 (23); holdout 2024-12-31 to 2026-09-30
-Rows per company with the solo forecast (before holdout / holdout): {'tesla': (13, 8), 'vw': (7, 7)}
+Tested quarters 2019-12-31 to 2026-09-30 (28); holdout 2024-12-31 to 2026-09-30
+Rows per company with the solo forecast (before holdout / holdout): {'tesla': (19, 8), 'vw': (20, 8)}
 
 === Do registrations see the company? (share = registrations / reported figure, full quarters) ===
  company             source  quarters  share_covered_median_pct  share_first_pct  share_last_pct  ratio_move_per_quarter_pct  typical_growth_size_pts  typical_change_in_growth_pts  n_growth  corr_yoy_growth  corr_change_in_growth
    tesla Europe-wide (ACEA)        18                      18.1             10.3            18.5                        12.2                     26.5                          18.1        14             0.93                   0.80
-   tesla      Germany (KBA)        25                       3.3              2.0             3.3                        28.0                     26.5                          18.1        21             0.70                   0.88
-      vw Europe-wide (ACEA)        19                     103.9            106.7           104.9                         1.7                      3.6                           5.8        14             0.98                   0.90
-      vw      Germany (KBA)        16                      34.7             32.2            34.9                         4.2                      3.6                           5.8        12             0.91                   0.82
-      vw Finland (Traficom)        33                       0.7              0.8             0.6                         7.8                      3.6                           5.8        26             0.45                   0.24
+   tesla      Germany (KBA)        31                       3.3              0.3             3.3                        28.8                     26.5                          18.1        26             0.51                   0.57
+      vw Europe-wide (ACEA)        29                     103.9            106.7           104.9                         1.6                      5.0                           6.6        25             0.99                   0.99
+      vw      Germany (KBA)        31                      34.7             31.6            34.9                         6.2                      5.0                           6.6        26             0.93                   0.93
+      vw Finland (Traficom)        45                       0.8              0.8             0.6                         9.1                      5.0                           6.6        41             0.77                   0.77
 polestar      Germany (KBA)         8                       8.3              5.6             9.6                        21.3                      5.4                          10.9         4             0.98                    NaN
 polestar Finland (Traficom)         8                       2.3              3.5             2.2                        24.3                      5.4                          10.9         4            -0.16                    NaN
-Simple forecasts before the holdout, tesla (average miss, points): {'same growth as last quarter': 22.4, 'same as a year ago': 42.2} -> same growth as last quarter
-Simple forecasts before the holdout, vw (average miss, points): {'same growth as last quarter': 21.9, 'same as a year ago': 12.2} -> same as a year ago
+Simple forecasts before the holdout, tesla (average miss, points): {'same growth as last quarter': 25.0, 'same as a year ago': 43.7} -> same growth as last quarter
+Simple forecasts before the holdout, vw (average miss, points): {'same growth as last quarter': 23.7, 'same as a year ago': 20.5} -> same as a year ago
 
 === Both companies: wins against the simple forecast / rows, average miss, direction ===
                                                        before holdout outside 2020-23 before holdout           holdout         all tested    outside 2020-23
-simple: the harder one for each company              0/22 18.04 d0.00                 0/6 9.28 d0.00  0/15 10.27 d0.00   0/37 14.89 d0.00    0/21 9.98 d0.00
-simple (the other one)                               5/22 37.89 d0.55                 2/6 7.99 d0.50   8/15 7.89 d0.60  13/37 25.73 d0.57   10/21 7.92 d0.57
-solo: Europe-wide x last ratio                       5/13 72.92 d0.54                2/6 24.12 d0.33  10/15 9.61 d0.93  15/28 39.00 d0.75  12/21 13.76 d0.76
-Europe-wide x 4-quarter ratio                       3/10 116.95 d0.40                2/6 22.75 d0.33  7/15 12.66 d0.87  10/25 54.38 d0.68   9/21 15.54 d0.71
-Europe-wide growth, no ratio                        5/14 128.12 d0.57                2/6 19.34 d0.33  8/15 15.08 d0.87  13/29 69.65 d0.72  10/21 16.30 d0.71
-Germany x last ratio                                 4/18 54.50 d0.44                1/6 24.54 d0.33  7/15 16.12 d0.93  11/33 37.06 d0.67   8/21 18.53 d0.76
-Germany growth, no ratio                             8/19 72.78 d0.74                2/6 23.71 d0.50  6/15 37.76 d0.87  14/34 57.33 d0.79   8/21 33.74 d0.76
-blend: Europe-wide + Germany for the missing month     4/6 4.09 d0.83                 1/3 2.86 d0.67    4/7 2.37 d1.00    8/13 3.17 d0.92    5/10 2.52 d0.90
-lag: Europe-wide, months moved one earlier           7/14 21.32 d0.71                3/6 11.04 d0.50  7/15 13.11 d0.73  14/29 17.07 d0.72  10/21 12.52 d0.67
+simple: the harder one for each company              0/40 22.17 d0.00                 0/8 9.97 d0.00   0/16 9.94 d0.00   0/56 18.68 d0.00    0/24 9.95 d0.00
+simple (the other one)                              16/40 34.38 d0.62                3/8 10.21 d0.50   9/16 7.40 d0.62  25/56 26.67 d0.62   12/24 8.34 d0.58
+solo: Europe-wide x last ratio                      12/23 46.27 d0.70                2/6 24.12 d0.33  11/16 9.19 d0.94  23/39 31.06 d0.79  13/22 13.26 d0.77
+Europe-wide x 4-quarter ratio                       12/23 56.92 d0.70                2/6 22.75 d0.33  8/16 12.11 d0.88  20/39 38.54 d0.77  10/22 15.01 d0.73
+Europe-wide growth, no ratio                        12/24 79.53 d0.71                2/6 19.34 d0.33  8/16 14.52 d0.81  20/40 53.52 d0.75  10/22 15.83 d0.68
+Germany x last ratio                                16/38 46.54 d0.63                2/8 30.90 d0.38  7/16 15.36 d0.94  23/54 37.30 d0.72   9/24 20.54 d0.75
+Germany growth, no ratio                            21/39 50.08 d0.79                3/8 42.56 d0.62  7/16 35.66 d0.88  28/55 45.89 d0.82  10/24 37.96 d0.79
+blend: Europe-wide + Germany for the missing month   13/17 3.02 d0.88                 1/3 2.86 d0.67    5/8 2.25 d1.00   18/25 2.78 d0.92    6/11 2.42 d0.91
+lag: Europe-wide, months moved one earlier          14/24 15.95 d0.79                3/6 11.04 d0.50  8/16 12.49 d0.75  22/40 14.57 d0.78  11/22 12.09 d0.68
 
 === Tesla (total deliveries): wins against the simple forecast / rows, average miss, direction ===
-                                               before holdout outside 2020-23 before holdout          holdout         all tested   outside 2020-23
-simple: the harder one for each company      0/15 20.75 d0.00                0/3 14.33 d0.00  0/8 16.43 d0.00   0/23 19.25 d0.00  0/11 15.86 d0.00
-simple (the other one)                       4/15 45.38 d0.67                 2/3 6.56 d1.00  6/8 10.65 d0.75  10/23 33.30 d0.70   8/11 9.53 d0.82
-solo: Europe-wide x last ratio               0/6 150.81 d0.17                0/3 41.61 d0.00  4/8 17.34 d0.88   4/14 74.54 d0.57  4/11 23.96 d0.64
-Europe-wide x 4-quarter ratio                0/6 191.78 d0.17                0/3 39.57 d0.00  2/8 22.62 d0.88   2/14 95.12 d0.57  2/11 27.25 d0.64
-Europe-wide growth, no ratio                 0/7 251.15 d0.29                0/3 34.50 d0.00  3/8 26.34 d0.88  3/15 131.25 d0.60  3/11 28.56 d0.64
-Germany x last ratio                         1/13 72.38 d0.31                0/3 42.85 d0.00  3/8 27.71 d1.00   4/21 55.36 d0.57  3/11 31.84 d0.73
-Germany growth, no ratio                    4/13 102.56 d0.69                1/3 41.82 d0.33  1/8 68.10 d0.75   5/21 89.43 d0.71  2/11 60.94 d0.64
-lag: Europe-wide, months moved one earlier    1/7 39.55 d0.57                1/3 17.88 d0.33  3/8 21.95 d0.75   4/15 30.16 d0.67  4/11 20.84 d0.64
+                                              before holdout outside 2020-23 before holdout          holdout         all tested   outside 2020-23
+simple: the harder one for each company     0/20 23.84 d0.00                0/4 12.58 d0.00  0/8 16.43 d0.00   0/28 21.72 d0.00  0/12 15.15 d0.00
+simple (the other one)                      6/20 45.10 d0.60                2/4 10.79 d0.75  6/8 10.65 d0.75  12/28 35.25 d0.64  8/12 10.70 d0.75
+solo: Europe-wide x last ratio              0/6 150.81 d0.17                0/3 41.61 d0.00  4/8 17.34 d0.88   4/14 74.54 d0.57  4/11 23.96 d0.64
+Europe-wide x 4-quarter ratio               0/6 191.78 d0.17                0/3 39.57 d0.00  2/8 22.62 d0.88   2/14 95.12 d0.57  2/11 27.25 d0.64
+Europe-wide growth, no ratio                0/7 251.15 d0.29                0/3 34.50 d0.00  3/8 26.34 d0.88  3/15 131.25 d0.60  3/11 28.56 d0.64
+Germany x last ratio                        3/19 86.30 d0.42                0/4 54.41 d0.00  3/8 27.71 d1.00   6/27 68.94 d0.59  3/12 36.61 d0.67
+Germany growth, no ratio                    6/19 94.58 d0.68                1/4 78.35 d0.50  1/8 68.10 d0.75   7/27 86.74 d0.70  2/12 71.52 d0.67
+lag: Europe-wide, months moved one earlier   1/7 39.55 d0.57                1/3 17.88 d0.33  3/8 21.95 d0.75   4/15 30.16 d0.67  4/11 20.84 d0.64
 
 === Volkswagen Group (Western Europe deliveries): wins against the simple forecast / rows, average miss, direction ===
-                                                     before holdout outside 2020-23 before holdout         holdout        all tested  outside 2020-23
-simple: the harder one for each company             0/7 12.22 d0.00                 0/3 4.23 d0.00  0/7 3.22 d0.00   0/14 7.72 d0.00  0/10 3.52 d0.00
-simple (the other one)                              1/7 21.86 d0.29                 0/3 9.41 d0.00  2/7 4.74 d0.43  3/14 13.30 d0.36  2/10 6.14 d0.30
-solo: Europe-wide x last ratio                       5/7 6.16 d0.86                 2/3 6.64 d0.67  6/7 0.78 d1.00  11/14 3.47 d0.93  8/10 2.54 d0.90
-Europe-wide x 4-quarter ratio                        3/4 4.71 d0.75                 2/3 5.93 d0.67  5/7 1.28 d0.86   8/11 2.53 d0.82  7/10 2.67 d0.80
-Europe-wide growth, no ratio                         5/7 5.09 d0.86                 2/3 4.19 d0.67  5/7 2.22 d0.86  10/14 3.65 d0.86  7/10 2.81 d0.80
-Germany x last ratio                                 3/5 8.04 d0.80                 1/3 6.23 d0.67  4/7 2.88 d0.86   7/12 5.03 d0.83  5/10 3.89 d0.80
-Germany growth, no ratio                             4/6 8.25 d0.83                 1/3 5.59 d0.67  5/7 3.08 d1.00   9/13 5.47 d0.92  6/10 3.83 d0.90
-blend: Europe-wide + Germany for the missing month   4/6 4.09 d0.83                 1/3 2.86 d0.67  4/7 2.37 d1.00   8/13 3.17 d0.92  5/10 2.52 d0.90
-lag: Europe-wide, months moved one earlier           6/7 3.08 d0.86                 2/3 4.19 d0.67  4/7 3.02 d0.71  10/14 3.05 d0.79  6/10 3.37 d0.70
+                                                       before holdout outside 2020-23 before holdout         holdout         all tested  outside 2020-23
+simple: the harder one for each company              0/20 20.51 d0.00                 0/4 7.36 d0.00  0/8 3.44 d0.00   0/28 15.63 d0.00  0/12 4.75 d0.00
+simple (the other one)                              10/20 23.67 d0.65                 1/4 9.64 d0.25  3/8 4.15 d0.50  13/28 18.09 d0.61  4/12 5.98 d0.42
+solo: Europe-wide x last ratio                       12/17 9.38 d0.88                 2/3 6.64 d0.67  7/8 1.04 d1.00   19/25 6.71 d0.92  9/11 2.57 d0.91
+Europe-wide x 4-quarter ratio                        12/17 9.33 d0.88                 2/3 5.93 d0.67  6/8 1.59 d0.88   18/25 6.85 d0.88  8/11 2.77 d0.82
+Europe-wide growth, no ratio                         12/17 8.86 d0.88                 2/3 4.19 d0.67  5/8 2.69 d0.75   17/25 6.89 d0.84  7/11 3.10 d0.73
+Germany x last ratio                                 13/19 6.77 d0.84                 2/4 7.39 d0.75  4/8 3.01 d0.88   17/27 5.66 d0.85  6/12 4.47 d0.83
+Germany growth, no ratio                             15/20 7.80 d0.90                 2/4 6.77 d0.75  6/8 3.22 d1.00   21/28 6.49 d0.93  8/12 4.40 d0.92
+blend: Europe-wide + Germany for the missing month   13/17 3.02 d0.88                 1/3 2.86 d0.67  5/8 2.25 d1.00   18/25 2.78 d0.92  6/11 2.42 d0.91
+lag: Europe-wide, months moved one earlier           13/17 6.23 d0.88                 2/3 4.19 d0.67  5/8 3.03 d0.75   18/25 5.21 d0.84  7/11 3.35 d0.73
 
 === Against the solo forecast: wins / rows, average miss ===
                                                        before holdout outside 2020-23 before holdout           holdout         all tested    outside 2020-23
-solo: Europe-wide x last ratio                       0/13 72.92 d0.00                0/6 24.12 d0.00   0/15 9.61 d0.00   0/28 39.00 d0.00   0/21 13.76 d0.00
-Europe-wide x 4-quarter ratio                       6/10 116.95 d0.70                4/6 22.75 d0.67  5/15 12.66 d0.47  11/25 54.38 d0.56   9/21 15.54 d0.52
-Europe-wide growth, no ratio                        6/13 137.14 d0.46                4/6 19.34 d0.67  4/15 15.08 d0.47  10/28 71.75 d0.46   8/21 16.30 d0.52
-Germany x last ratio                                 6/11 37.78 d0.64                3/6 24.54 d0.50  4/15 16.12 d0.53  10/26 25.28 d0.58   7/21 18.53 d0.52
-Germany growth, no ratio                             4/12 75.64 d0.50                3/6 23.71 d0.50  2/15 37.76 d0.60   6/27 54.60 d0.56   5/21 33.74 d0.57
-blend: Europe-wide + Germany for the missing month     4/6 4.09 d0.83                 2/3 2.86 d0.67    1/7 2.37 d0.71    5/13 3.17 d0.77    3/10 2.52 d0.70
-lag: Europe-wide, months moved one earlier          11/13 22.12 d0.92                5/6 11.04 d1.00  5/15 13.11 d0.60  16/28 17.30 d0.75  10/21 12.52 d0.71
+solo: Europe-wide x last ratio                       0/23 46.27 d0.00                0/6 24.12 d0.00   0/16 9.19 d0.00   0/39 31.06 d0.00   0/22 13.26 d0.00
+Europe-wide x 4-quarter ratio                       12/23 56.92 d0.57                4/6 22.75 d0.67  5/16 12.11 d0.44  17/39 38.54 d0.51   9/22 15.01 d0.50
+Europe-wide growth, no ratio                        12/23 82.52 d0.57                4/6 19.34 d0.67  4/16 14.52 d0.44  16/39 54.62 d0.51   8/22 15.83 d0.50
+Germany x last ratio                                12/22 22.16 d0.73                3/6 24.54 d0.50  5/16 15.36 d0.62  17/38 19.30 d0.68   8/22 17.86 d0.59
+Germany growth, no ratio                            10/23 43.30 d0.61                3/6 23.71 d0.50  2/16 35.66 d0.56  12/39 40.17 d0.59   5/22 32.40 d0.55
+blend: Europe-wide + Germany for the missing month   11/17 3.02 d0.71                 2/3 2.86 d0.67    2/8 2.25 d0.75   13/25 2.78 d0.72    4/11 2.42 d0.73
+lag: Europe-wide, months moved one earlier          13/23 16.17 d0.65                5/6 11.04 d1.00  6/16 12.49 d0.56  19/39 14.66 d0.62  11/22 12.09 d0.68
   tesla  solo: Europe-wide x last ratio                       before holdout 150.81 (n=6)  outside 2020-23  41.61  
   tesla  Europe-wide x 4-quarter ratio                        before holdout 191.78 (n=6)  outside 2020-23  39.57  
   tesla  Europe-wide growth, no ratio                         before holdout 251.15 (n=7)  outside 2020-23  34.50  
-  tesla  Germany x last ratio                                 before holdout  72.38 (n=13)  outside 2020-23  42.85  
-  tesla  Germany growth, no ratio                             before holdout 102.56 (n=13)  outside 2020-23  41.82  
+  tesla  Germany x last ratio                                 before holdout  86.30 (n=19)  outside 2020-23  54.41  
+  tesla  Germany growth, no ratio                             before holdout  94.58 (n=19)  outside 2020-23  78.35  
   tesla  blend: Europe-wide + Germany for the missing month   before holdout    nan (n=0)  outside 2020-23    nan  
   tesla  lag: Europe-wide, months moved one earlier           before holdout  39.55 (n=7)  outside 2020-23  17.88  beats the default by 5% on both
   (tesla: only 6 quarters before the holdout, so the default is named; best challenger was lag: Europe-wide, months moved one earlier)
   -> tesla: ratio moved 12.2% a quarter; default Europe-wide x 4-quarter ratio; named Europe-wide x 4-quarter ratio
-  vw     solo: Europe-wide x last ratio                       before holdout   6.16 (n=7)  outside 2020-23   6.64  
-  vw     Europe-wide x 4-quarter ratio                        before holdout   4.71 (n=4)  outside 2020-23   5.93  
-  vw     Europe-wide growth, no ratio                         before holdout   5.09 (n=7)  outside 2020-23   4.19  beats the default by 5% on both
-  vw     Germany x last ratio                                 before holdout   8.04 (n=5)  outside 2020-23   6.23  
-  vw     Germany growth, no ratio                             before holdout   8.25 (n=6)  outside 2020-23   5.59  
-  vw     blend: Europe-wide + Germany for the missing month   before holdout   4.09 (n=6)  outside 2020-23   2.86  
-  vw     lag: Europe-wide, months moved one earlier           before holdout   3.08 (n=7)  outside 2020-23   4.19  beats the default by 5% on both
-  (vw: only 7 quarters before the holdout, so the default is named; best challenger was lag: Europe-wide, months moved one earlier)
-  -> vw: ratio moved 1.7% a quarter; default solo: Europe-wide x last ratio; named solo: Europe-wide x last ratio
+  vw     solo: Europe-wide x last ratio                       before holdout   9.38 (n=17)  outside 2020-23   6.64  
+  vw     Europe-wide x 4-quarter ratio                        before holdout   9.33 (n=17)  outside 2020-23   5.93  
+  vw     Europe-wide growth, no ratio                         before holdout   8.86 (n=17)  outside 2020-23   4.19  beats the default by 5% on both
+  vw     Germany x last ratio                                 before holdout   6.77 (n=19)  outside 2020-23   7.39  
+  vw     Germany growth, no ratio                             before holdout   7.80 (n=20)  outside 2020-23   6.77  
+  vw     blend: Europe-wide + Germany for the missing month   before holdout   3.02 (n=17)  outside 2020-23   2.86  beats the default by 5% on both
+  vw     lag: Europe-wide, months moved one earlier           before holdout   6.23 (n=17)  outside 2020-23   4.19  beats the default by 5% on both
+  -> vw: ratio moved 1.6% a quarter; default solo: Europe-wide x last ratio; named blend: Europe-wide + Germany for the missing month
 
 === Frozen choices (made on periods before the holdout) ===
   target: year-on-year growth of quarterly deliveries
   simple_forecast: {'tesla': 'same growth as last quarter', 'vw': 'same as a year ago'}
-  named: {'tesla': 'Europe-wide x 4-quarter ratio', 'vw': 'solo: Europe-wide x last ratio'}
+  named: {'tesla': 'Europe-wide x 4-quarter ratio', 'vw': 'blend: Europe-wide + Germany for the missing month'}
   rule: solo; 4-quarter ratio if the ratio moved over 5% a quarter; a challenger must beat it by 5% on both views and needs 12 quarters before the holdout
   holdout: 2024-12-31 to 2026-09-30
   fitted_models: none (all forecasters are formulas)
@@ -87,39 +86,32 @@ lag: Europe-wide, months moved one earlier          11/13 22.12 d0.92           
 ===
 
 === Named forecasters and solo ===
-company which  tested  wins  miss  miss_simple  direction  big_n  big_wins  ex_n  ex_wins  ex_miss  ex_miss_simple  hold_n  hold_wins  hold_miss  hold_miss_simple  hold_direction  hold_wins_v_other_simple  hold_miss_other_simple  wins_v_solo  miss_solo  hold_wins_v_solo  hold_miss_solo        verdict
-  tesla named      14     2 95.12        20.33       0.57      5         1    11        2    27.25           15.86       8          2      22.62             16.43            0.88                         2                   10.65            7      74.54                 3           17.34           skip
-  tesla  solo      14     4 74.54        20.33       0.57      5         1    11        4    23.96           15.86       8          4      17.34             16.43            0.88                         4                   10.65            0      74.54                 0           17.34           skip
-     vw named      14    11  3.47         7.72       0.93      5         5    10        8     2.54            3.52       7          6       0.78              3.22            1.00                         7                    4.74            0       3.47                 0            0.78 worth building
-     vw  solo      14    11  3.47         7.72       0.93      5         5    10        8     2.54            3.52       7          6       0.78              3.22            1.00                         7                    4.74            0       3.47                 0            0.78 worth building
-Companies expected to clear the win-count bars by chance: 0.05 of 2
+company which  tested  wins  miss  miss_simple  direction  big_n  big_wins  ex_n  ex_wins  ex_miss  ex_miss_simple  hold_n  hold_wins  hold_miss  hold_miss_simple  hold_direction  hold_wins_v_other_simple  hold_miss_other_simple  wins_v_solo  miss_solo  hold_wins_v_solo  hold_miss_solo            verdict
+  tesla named      14     2 95.12        20.33       0.57      5         1    11        2    27.25           15.86       8          2      22.62             16.43            0.88                         2                   10.65            7      74.54                 3           17.34               skip
+  tesla  solo      14     4 74.54        20.33       0.57      5         1    11        4    23.96           15.86       8          4      17.34             16.43            0.88                         4                   10.65            0      74.54                 0           17.34               skip
+     vw named      25    18  2.78        13.90       0.92      9         9    11        6     2.42            3.66       8          5       2.25              3.44            1.00                         4                    4.15           13       6.71                 2            1.04 build with caution
+     vw  solo      25    19  6.71        13.90       0.92      9         9    11        9     2.57            3.66       8          7       1.04              3.44            1.00                         7                    4.15            0       6.71                 0            1.04     worth building
+Companies expected to clear the win-count bars by chance: 0.04 of 2
 
 === Timeline: named forecast by days before the release ===
 company  days_before            era  n  wins  avg_miss  avg_miss_simple  europe_months_public  germany_months_public
-  tesla           30 before holdout  6     1    229.11            25.52                  0.40                   0.93
+  tesla           30 before holdout  6     1    229.11            25.52                  0.30                   1.00
   tesla           30        holdout  7     2     24.96            14.91                  0.88                   1.00
-  tesla           30     all tested 13     3    119.18            19.80                  0.57                   0.96
-     vw           30 before holdout  7     5      7.13            12.22                  1.00                   1.70
-     vw           30        holdout  6     3      3.31             3.28                  0.86                   2.00
-     vw           30     all tested 13     8      5.37             8.09                  0.94                   1.82
-  tesla           14 before holdout  6     1    229.11            25.52                  0.40                   1.80
+  tesla           30     all tested 13     3    119.18            19.80                  0.46                   1.00
+  tesla           14 before holdout  6     1    229.11            25.52                  0.30                   1.90
   tesla           14        holdout  7     2     25.32            14.91                  1.00                   2.00
-  tesla           14     all tested 13     3    119.38            19.80                  0.61                   1.87
-     vw           14 before holdout  7     5      6.16            12.22                  2.00                   1.70
-     vw           14        holdout  7     6      0.78             3.22                  2.00                   2.00
-     vw           14     all tested 14    11      3.47             7.72                  2.00                   1.82
-  tesla            7 before holdout  6     0    191.78            25.52                  0.87                   1.80
+  tesla           14     all tested 13     3    119.38            19.80                  0.50                   1.93
+  tesla            7 before holdout  6     0    191.78            25.52                  0.65                   1.90
   tesla            7        holdout  8     2     22.62            16.43                  2.00                   2.00
-  tesla            7     all tested 14     2     95.12            20.33                  1.26                   1.87
-     vw            7 before holdout  7     5      6.16            12.22                  2.00                   1.70
-     vw            7        holdout  7     6      0.78             3.22                  2.00                   2.29
-     vw            7     all tested 14    11      3.47             7.72                  2.00                   1.94
-  tesla            1 before holdout  6     0    191.78            25.52                  0.87                   1.80
+  tesla            7     all tested 14     2     95.12            20.33                  1.04                   1.93
+     vw            7        holdout  2     1      2.28             3.08                  2.00                   2.25
+     vw            7     all tested  2     1      2.28             3.08                  1.79                   2.04
+  tesla            1 before holdout  6     0    191.78            25.52                  0.65                   1.90
   tesla            1        holdout  8     2     22.62            16.43                  2.00                   2.00
-  tesla            1     all tested 14     2     95.12            20.33                  1.26                   1.87
-     vw            1 before holdout  7     5      6.16            12.22                  2.00                   2.60
-     vw            1        holdout  7     6      0.78             3.22                  2.00                   3.00
-     vw            1     all tested 14    11      3.47             7.72                  2.00                   2.76
+  tesla            1     all tested 14     2     95.12            20.33                  1.04                   1.93
+     vw            1 before holdout 17    13      3.02            18.83                  1.70                   2.90
+     vw            1        holdout  8     5      2.25             3.44                  2.00                   3.00
+     vw            1     all tested 25    18      2.78            13.90                  1.79                   2.93
 tesla: days from the last public Europe-wide month to the release: median 11.0, Germany: 27.0; months public at release: Europe 2.0, Germany 2.0
 vw: days from the last public Europe-wide month to the release: median 21.0, Germany: 5.0; months public at release: Europe 2.0, Germany 3.0
 polestar: days from the last public Europe-wide month to the release: median nan, Germany: 2.5; months public at release: Europe nan, Germany 3.0
