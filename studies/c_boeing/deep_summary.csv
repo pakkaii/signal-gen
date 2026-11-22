@@ -1,0 +1,287 @@
+forecaster,era,group,n,wins,win_share,avg_miss,avg_miss_simple,direction,big_n,big_wins,big_miss,big_miss_simple,big_direction,unit,named
+simple: same as a year ago,all tested,ALL,47,0,0.0,2362.17,2362.17,0.0,16,0,4931.44,4931.44,0.0,USD million,False
+simple: same as a year ago,outside 2020-23,ALL,31,0,0.0,2363.26,2363.26,0.0,11,0,5138.82,5138.82,0.0,USD million,False
+simple: same as a year ago,unflagged,ALL,29,0,0.0,1798.72,1798.72,0.0,10,0,3625.3,3625.3,0.0,USD million,False
+simple: same as a year ago,outside 2020-23 and unflagged,ALL,24,0,0.0,1658.92,1658.92,0.0,8,0,3575.62,3575.62,0.0,USD million,False
+simple: same as a year ago,before the grounding (2015-18),ALL,16,0,0.0,1002.31,1002.31,0.0,6,0,1924.0,1924.0,0.0,USD million,False
+simple: same as a year ago,2019-2023,ALL,20,0,0.0,3150.25,3150.25,0.0,7,0,6178.14,6178.14,0.0,USD million,False
+simple: same as a year ago,2024 on,ALL,11,0,0.0,2907.27,2907.27,0.0,4,0,5214.5,5214.5,0.0,USD million,False
+simple: same as a year ago,"2024 on, unflagged",ALL,8,0,0.0,2972.12,2972.12,0.0,3,0,5046.33,5046.33,0.0,USD million,False
+simple: same as a year ago,before holdout,ALL,39,0,0.0,2163.15,2163.15,0.0,13,0,4592.77,4592.77,0.0,USD million,False
+simple: same as a year ago,"before holdout, outside 2020-23 and unflagged",ALL,17,0,0.0,1110.24,1110.24,0.0,6,0,2216.17,2216.17,0.0,USD million,False
+simple: same as a year ago,holdout (last 8),ALL,8,0,0.0,3332.38,3332.38,0.0,3,0,5735.67,5735.67,0.0,USD million,False
+simple: same as a year ago,"holdout, unflagged",ALL,7,0,0.0,2991.43,2991.43,0.0,3,0,5046.33,5046.33,0.0,USD million,False
+simple: same as last quarter,all tested,ALL,47,24,0.51,1889.0,2362.17,0.66,16,15,2321.94,4931.44,0.94,USD million,False
+simple: same as last quarter,outside 2020-23,ALL,31,15,0.48,1997.74,2363.26,0.65,11,11,2274.18,5138.82,1.0,USD million,False
+simple: same as last quarter,unflagged,ALL,29,14,0.48,1595.48,1798.72,0.66,10,9,1853.8,3625.3,1.0,USD million,False
+simple: same as last quarter,outside 2020-23 and unflagged,ALL,24,11,0.46,1461.79,1658.92,0.62,8,7,1618.88,3575.62,0.88,USD million,False
+simple: same as last quarter,before the grounding (2015-18),ALL,16,6,0.38,1335.06,1002.31,0.56,6,5,1281.83,1924.0,0.83,USD million,False
+simple: same as last quarter,2019-2023,ALL,20,12,0.6,2187.55,3150.25,0.7,7,7,2763.0,6178.14,1.0,USD million,False
+simple: same as last quarter,2024 on,ALL,11,6,0.55,2151.91,2907.27,0.73,4,4,1478.25,5214.5,1.0,USD million,False
+simple: same as last quarter,"2024 on, unflagged",ALL,8,5,0.62,1715.25,2972.12,0.75,3,3,1077.33,5046.33,1.0,USD million,False
+simple: same as last quarter,before holdout,ALL,39,19,0.49,1890.51,2163.15,0.64,13,12,2421.92,4592.77,0.92,USD million,False
+simple: same as last quarter,"before holdout, outside 2020-23 and unflagged",ALL,17,7,0.41,1335.94,1110.24,0.59,6,5,1426.17,2216.17,0.83,USD million,False
+simple: same as last quarter,holdout (last 8),ALL,8,5,0.62,1881.62,3332.38,0.75,3,3,1897.67,5735.67,1.0,USD million,False
+simple: same as last quarter,"holdout, unflagged",ALL,7,4,0.57,1767.43,2991.43,0.71,3,3,1077.33,5046.33,1.0,USD million,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,all tested,ALL,47,41,0.87,742.8,2362.17,0.94,16,16,1276.27,4931.44,1.0,USD million,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,outside 2020-23,ALL,31,28,0.9,800.3,2363.26,0.94,11,11,1372.38,5138.82,1.0,USD million,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,unflagged,ALL,29,26,0.9,471.07,1798.72,0.93,10,10,393.35,3625.3,1.0,USD million,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,outside 2020-23 and unflagged,ALL,24,21,0.88,466.6,1658.92,0.92,8,8,476.6,3575.62,1.0,USD million,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,before the grounding (2015-18),ALL,16,13,0.81,507.33,1002.31,0.88,6,6,433.05,1924.0,1.0,USD million,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,2019-2023,ALL,20,17,0.85,1138.38,3150.25,0.95,7,7,2262.16,6178.14,1.0,USD million,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,2024 on,ALL,11,11,1.0,366.08,2907.27,1.0,4,4,278.45,5214.5,1.0,USD million,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,"2024 on, unflagged",ALL,8,8,1.0,385.14,2972.12,1.0,3,3,230.24,5046.33,1.0,USD million,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,before holdout,ALL,39,33,0.85,817.23,2163.15,0.92,13,13,1509.21,4592.77,1.0,USD million,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,"before holdout, outside 2020-23 and unflagged",ALL,17,14,0.82,504.81,1110.24,0.88,6,6,471.55,2216.17,1.0,USD million,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,holdout (last 8),ALL,8,8,1.0,379.95,3332.38,1.0,3,3,290.88,5735.67,1.0,USD million,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,"holdout, unflagged",ALL,7,7,1.0,373.79,2991.43,1.0,3,3,230.24,5046.33,1.0,USD million,False
+2 no-fit: weighted deliveries x four-quarter average ratio,all tested,ALL,47,39,0.83,567.34,2362.17,0.91,16,16,753.18,4931.44,1.0,USD million,True
+2 no-fit: weighted deliveries x four-quarter average ratio,outside 2020-23,ALL,31,26,0.84,572.3,2363.26,0.9,11,11,822.57,5138.82,1.0,USD million,True
+2 no-fit: weighted deliveries x four-quarter average ratio,unflagged,ALL,29,24,0.83,393.73,1798.72,0.9,10,10,270.96,3625.3,1.0,USD million,True
+2 no-fit: weighted deliveries x four-quarter average ratio,outside 2020-23 and unflagged,ALL,24,19,0.79,352.56,1658.92,0.88,8,8,129.54,3575.62,1.0,USD million,True
+2 no-fit: weighted deliveries x four-quarter average ratio,before the grounding (2015-18),ALL,16,11,0.69,470.18,1002.31,0.81,6,5,393.04,1924.0,1.0,USD million,True
+2 no-fit: weighted deliveries x four-quarter average ratio,2019-2023,ALL,20,17,0.85,851.71,3150.25,0.95,7,7,1485.21,6178.14,1.0,USD million,True
+2 no-fit: weighted deliveries x four-quarter average ratio,2024 on,ALL,11,11,1.0,191.62,2907.27,1.0,4,4,271.18,5214.5,1.0,USD million,True
+2 no-fit: weighted deliveries x four-quarter average ratio,"2024 on, unflagged",ALL,8,8,1.0,117.33,2972.12,1.0,3,3,160.09,5046.33,1.0,USD million,True
+2 no-fit: weighted deliveries x four-quarter average ratio,before holdout,ALL,39,31,0.79,644.84,2163.15,0.9,13,13,938.7,4592.77,1.0,USD million,True
+2 no-fit: weighted deliveries x four-quarter average ratio,"before holdout, outside 2020-23 and unflagged",ALL,17,12,0.71,444.09,1110.24,0.82,6,6,171.87,2216.17,1.0,USD million,True
+2 no-fit: weighted deliveries x four-quarter average ratio,holdout (last 8),ALL,8,8,1.0,189.54,3332.38,1.0,3,3,309.48,5735.67,1.0,USD million,True
+2 no-fit: weighted deliveries x four-quarter average ratio,"holdout, unflagged",ALL,7,7,1.0,130.27,2991.43,1.0,3,3,160.09,5046.33,1.0,USD million,True
+3 no-fit: last year's revenue x growth of weighted deliveries,all tested,ALL,47,40,0.85,663.97,2362.17,0.96,16,16,871.9,4931.44,1.0,USD million,False
+3 no-fit: last year's revenue x growth of weighted deliveries,outside 2020-23,ALL,31,28,0.9,556.43,2363.26,0.97,11,11,958.13,5138.82,1.0,USD million,False
+3 no-fit: last year's revenue x growth of weighted deliveries,unflagged,ALL,29,26,0.9,473.95,1798.72,0.97,10,10,583.36,3625.3,1.0,USD million,False
+3 no-fit: last year's revenue x growth of weighted deliveries,outside 2020-23 and unflagged,ALL,24,21,0.88,375.72,1658.92,0.96,8,8,490.82,3575.62,1.0,USD million,False
+3 no-fit: last year's revenue x growth of weighted deliveries,before the grounding (2015-18),ALL,16,13,0.81,413.63,1002.31,0.94,6,6,475.84,1924.0,1.0,USD million,False
+3 no-fit: last year's revenue x growth of weighted deliveries,2019-2023,ALL,20,16,0.8,1060.26,3150.25,0.95,7,7,1433.39,6178.14,1.0,USD million,False
+3 no-fit: last year's revenue x growth of weighted deliveries,2024 on,ALL,11,11,1.0,307.57,2907.27,1.0,4,4,450.72,5214.5,1.0,USD million,False
+3 no-fit: last year's revenue x growth of weighted deliveries,"2024 on, unflagged",ALL,8,8,1.0,299.9,2972.12,1.0,3,3,391.94,5046.33,1.0,USD million,False
+3 no-fit: last year's revenue x growth of weighted deliveries,before holdout,ALL,39,32,0.82,723.61,2163.15,0.95,13,13,1036.83,4592.77,1.0,USD million,False
+3 no-fit: last year's revenue x growth of weighted deliveries,"before holdout, outside 2020-23 and unflagged",ALL,17,14,0.82,391.67,1110.24,0.94,6,6,472.23,2216.17,1.0,USD million,False
+3 no-fit: last year's revenue x growth of weighted deliveries,holdout (last 8),ALL,8,8,1.0,373.24,3332.38,1.0,3,3,521.52,5735.67,1.0,USD million,False
+3 no-fit: last year's revenue x growth of weighted deliveries,"holdout, unflagged",ALL,7,7,1.0,336.97,2991.43,1.0,3,3,391.94,5046.33,1.0,USD million,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",all tested,ALL,47,35,0.74,1126.93,2362.17,0.85,16,15,1671.8,4931.44,0.94,USD million,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",outside 2020-23,ALL,31,25,0.81,1050.89,2363.26,0.87,11,11,1664.41,5138.82,1.0,USD million,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",unflagged,ALL,29,22,0.76,865.17,1798.72,0.86,10,10,1047.59,3625.3,1.0,USD million,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",outside 2020-23 and unflagged,ALL,24,18,0.75,791.98,1658.92,0.83,8,8,1071.16,3575.62,1.0,USD million,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",before the grounding (2015-18),ALL,16,10,0.62,695.51,1002.31,0.75,6,6,608.07,1924.0,1.0,USD million,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",2019-2023,ALL,20,14,0.7,1591.97,3150.25,0.85,7,7,2230.72,6178.14,1.0,USD million,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",2024 on,ALL,11,11,1.0,908.92,2907.27,1.0,4,4,842.05,5214.5,1.0,USD million,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery","2024 on, unflagged",ALL,8,8,1.0,984.94,2972.12,1.0,3,3,754.52,5046.33,1.0,USD million,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",before holdout,ALL,39,27,0.69,1149.41,2163.15,0.82,13,12,1761.75,4592.77,0.92,USD million,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery","before holdout, outside 2020-23 and unflagged",ALL,17,11,0.65,704.33,1110.24,0.76,6,6,743.12,2216.17,1.0,USD million,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",holdout (last 8),ALL,8,8,1.0,1017.34,3332.38,1.0,3,3,954.43,5735.67,1.0,USD million,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery","holdout, unflagged",ALL,7,7,1.0,1004.86,2991.43,1.0,3,3,754.52,5046.33,1.0,USD million,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",all tested,ALL,47,35,0.74,939.78,2362.17,0.89,16,16,993.52,4931.44,1.0,USD million,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",outside 2020-23,ALL,31,25,0.81,786.26,2363.26,0.94,11,11,933.28,5138.82,1.0,USD million,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",unflagged,ALL,29,22,0.76,698.2,1798.72,0.9,10,10,526.23,3625.3,1.0,USD million,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",outside 2020-23 and unflagged,ALL,24,18,0.75,607.91,1658.92,0.92,8,8,342.77,3575.62,1.0,USD million,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",before the grounding (2015-18),ALL,16,10,0.62,744.58,1002.31,0.88,6,5,671.45,1924.0,1.0,USD million,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",2019-2023,ALL,20,14,0.7,1375.99,3150.25,0.85,7,7,1608.5,6178.14,1.0,USD million,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",2024 on,ALL,11,11,1.0,430.62,2907.27,1.0,4,4,551.85,5214.5,1.0,USD million,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery","2024 on, unflagged",ALL,8,8,1.0,334.58,2972.12,1.0,3,3,360.57,5046.33,1.0,USD million,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",before holdout,ALL,39,27,0.69,1037.35,2163.15,0.87,13,13,1151.56,4592.77,1.0,USD million,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery","before holdout, outside 2020-23 and unflagged",ALL,17,11,0.65,706.01,1110.24,0.88,6,6,377.29,2216.17,1.0,USD million,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",holdout (last 8),ALL,8,8,1.0,464.18,3332.38,1.0,3,3,714.16,5735.67,1.0,USD million,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery","holdout, unflagged",ALL,7,7,1.0,369.67,2991.43,1.0,3,3,360.57,5046.33,1.0,USD million,False
+"4c count, no-fit: last year's revenue x growth of deliveries",all tested,ALL,47,34,0.72,1229.57,2362.17,0.87,16,16,1256.92,4931.44,1.0,USD million,False
+"4c count, no-fit: last year's revenue x growth of deliveries",outside 2020-23,ALL,31,24,0.77,857.09,2363.26,0.9,11,11,1387.01,5138.82,1.0,USD million,False
+"4c count, no-fit: last year's revenue x growth of deliveries",unflagged,ALL,29,23,0.79,787.38,1798.72,0.9,10,10,1161.96,3625.3,1.0,USD million,False
+"4c count, no-fit: last year's revenue x growth of deliveries",outside 2020-23 and unflagged,ALL,24,19,0.79,635.83,1658.92,0.92,8,8,891.83,3575.62,1.0,USD million,False
+"4c count, no-fit: last year's revenue x growth of deliveries",before the grounding (2015-18),ALL,16,12,0.75,571.59,1002.31,0.94,6,6,654.58,1924.0,1.0,USD million,False
+"4c count, no-fit: last year's revenue x growth of deliveries",2019-2023,ALL,20,13,0.65,1997.12,3150.25,0.85,7,7,1730.92,6178.14,1.0,USD million,False
+"4c count, no-fit: last year's revenue x growth of deliveries",2024 on,ALL,11,9,0.82,791.1,2907.27,0.82,4,4,1214.78,5214.5,1.0,USD million,False
+"4c count, no-fit: last year's revenue x growth of deliveries","2024 on, unflagged",ALL,8,7,0.88,764.31,2972.12,0.88,3,3,1300.77,5046.33,1.0,USD million,False
+"4c count, no-fit: last year's revenue x growth of deliveries",before holdout,ALL,39,27,0.69,1301.07,2163.15,0.87,13,13,1346.71,4592.77,1.0,USD million,False
+"4c count, no-fit: last year's revenue x growth of deliveries","before holdout, outside 2020-23 and unflagged",ALL,17,13,0.76,539.32,1110.24,0.94,6,6,528.12,2216.17,1.0,USD million,False
+"4c count, no-fit: last year's revenue x growth of deliveries",holdout (last 8),ALL,8,7,0.88,881.03,3332.38,0.88,3,3,1343.77,5735.67,1.0,USD million,False
+"4c count, no-fit: last year's revenue x growth of deliveries","holdout, unflagged",ALL,7,6,0.86,870.21,2991.43,0.86,3,3,1300.77,5046.33,1.0,USD million,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",all tested,ALL,47,37,0.79,913.09,2362.17,0.94,16,16,1354.98,4931.44,1.0,USD million,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",outside 2020-23,ALL,31,25,0.81,823.03,2363.26,0.94,11,11,1333.12,5138.82,1.0,USD million,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",unflagged,ALL,29,23,0.79,495.12,1798.72,0.93,10,10,380.99,3625.3,1.0,USD million,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",outside 2020-23 and unflagged,ALL,24,18,0.75,522.8,1658.92,0.92,8,8,485.03,3575.62,1.0,USD million,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",before the grounding (2015-18),ALL,16,10,0.62,566.98,1002.31,0.88,6,6,324.35,1924.0,1.0,USD million,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",2019-2023,ALL,20,16,0.8,1470.48,3150.25,0.95,7,7,2499.76,6178.14,1.0,USD million,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",2024 on,ALL,11,11,1.0,403.08,2907.27,1.0,4,4,582.11,5214.5,1.0,USD million,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio","2024 on, unflagged",ALL,8,8,1.0,434.45,2972.12,1.0,3,3,541.28,5046.33,1.0,USD million,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",before holdout,ALL,39,29,0.74,1001.74,2163.15,0.92,13,13,1524.43,4592.77,1.0,USD million,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio","before holdout, outside 2020-23 and unflagged",ALL,17,11,0.65,553.21,1110.24,0.88,6,6,361.15,2216.17,1.0,USD million,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",holdout (last 8),ALL,8,8,1.0,480.92,3332.38,1.0,3,3,745.41,5735.67,1.0,USD million,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio","holdout, unflagged",ALL,7,7,1.0,448.96,2991.43,1.0,3,3,541.28,5046.33,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),all tested,ALL,36,31,0.86,861.1,2750.11,0.97,12,12,1401.96,5633.25,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),outside 2020-23,ALL,20,19,0.95,720.71,3062.15,1.0,7,7,1520.29,6425.57,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),unflagged,ALL,18,17,0.94,549.48,2230.28,1.0,6,6,559.01,4324.0,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),outside 2020-23 and unflagged,ALL,13,12,0.92,347.15,2138.15,1.0,5,5,399.03,4294.0,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),before the grounding (2015-18),ALL,5,4,0.8,411.24,803.8,1.0,2,2,428.08,1501.0,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),2019-2023,ALL,20,16,0.8,1281.03,3150.25,0.95,7,7,2061.16,6178.14,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),2024 on,ALL,11,11,1.0,302.08,2907.27,1.0,4,4,407.3,5214.5,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),"2024 on, unflagged",ALL,8,8,1.0,307.09,2972.12,1.0,3,3,368.13,5046.33,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),before holdout,ALL,28,23,0.82,1005.1,2583.75,0.96,10,10,1567.31,5190.7,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),"before holdout, outside 2020-23 and unflagged",ALL,6,5,0.83,363.48,1142.67,1.0,2,2,328.66,2377.5,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),holdout (last 8),ALL,8,8,1.0,357.11,3332.38,1.0,3,3,464.56,5735.67,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),"holdout, unflagged",ALL,7,7,1.0,333.15,2991.43,1.0,3,3,368.13,5046.33,1.0,USD million,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,all tested,ALL,21,17,0.81,1066.79,2253.81,0.95,7,7,619.35,4523.29,1.0,USD million,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,outside 2020-23,ALL,11,11,1.0,342.75,2907.27,1.0,4,4,478.61,5214.5,1.0,USD million,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,unflagged,ALL,13,13,1.0,685.78,2778.92,1.0,5,5,717.3,4621.4,1.0,USD million,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,outside 2020-23 and unflagged,ALL,8,8,1.0,325.51,2972.12,1.0,3,3,398.2,5046.33,1.0,USD million,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,2019-2023,ALL,10,6,0.6,1863.24,1535.0,0.9,4,4,1234.12,2842.5,1.0,USD million,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,2024 on,ALL,11,11,1.0,342.75,2907.27,1.0,4,4,478.61,5214.5,1.0,USD million,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,"2024 on, unflagged",ALL,8,8,1.0,325.51,2972.12,1.0,3,3,398.2,5046.33,1.0,USD million,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,before holdout,ALL,13,9,0.69,1469.83,1590.08,0.92,5,5,870.04,2890.8,1.0,USD million,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,"before holdout, outside 2020-23 and unflagged",ALL,1,1,1.0,29.09,2837.0,1.0,1,1,29.09,2837.0,1.0,USD million,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,holdout (last 8),ALL,8,8,1.0,411.86,3332.38,1.0,3,3,539.52,5735.67,1.0,USD million,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,"holdout, unflagged",ALL,7,7,1.0,367.86,2991.43,1.0,3,3,398.2,5046.33,1.0,USD million,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",all tested,ALL,23,18,0.78,715.23,2332.52,0.91,8,8,727.55,4505.62,1.0,USD million,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",outside 2020-23,ALL,11,11,1.0,295.82,2907.27,1.0,4,4,281.4,5214.5,1.0,USD million,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",unflagged,ALL,13,13,1.0,584.99,2778.92,1.0,5,5,588.1,4621.4,1.0,USD million,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",outside 2020-23 and unflagged,ALL,8,8,1.0,349.95,2972.12,1.0,3,3,322.98,5046.33,1.0,USD million,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",2019-2023,ALL,12,7,0.58,1099.68,1805.67,0.83,4,4,1404.8,3487.0,1.0,USD million,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",2024 on,ALL,11,11,1.0,295.82,2907.27,1.0,4,4,281.4,5214.5,1.0,USD million,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap","2024 on, unflagged",ALL,8,8,1.0,349.95,2972.12,1.0,3,3,322.98,5046.33,1.0,USD million,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",before holdout,ALL,15,10,0.67,918.89,1799.27,0.87,5,5,1181.7,3357.0,1.0,USD million,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap","before holdout, outside 2020-23 and unflagged",ALL,1,1,1.0,289.31,2837.0,1.0,1,1,289.31,2837.0,1.0,USD million,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",holdout (last 8),ALL,8,8,1.0,333.37,3332.38,1.0,3,3,352.18,5735.67,1.0,USD million,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap","holdout, unflagged",ALL,7,7,1.0,358.62,2991.43,1.0,3,3,322.98,5046.33,1.0,USD million,False
+simple: same as a year ago,all tested,ALL,47,0,0.0,33.61,33.61,0.0,16,0,77.16,77.16,0.0,points of year-on-year growth,False
+simple: same as a year ago,outside 2020-23,ALL,31,0,0.0,24.83,24.83,0.0,11,0,58.6,58.6,0.0,points of year-on-year growth,False
+simple: same as a year ago,unflagged,ALL,29,0,0.0,25.57,25.57,0.0,10,0,61.73,61.73,0.0,points of year-on-year growth,False
+simple: same as a year ago,outside 2020-23 and unflagged,ALL,24,0,0.0,21.17,21.17,0.0,8,0,53.51,53.51,0.0,points of year-on-year growth,False
+simple: same as a year ago,before the grounding (2015-18),ALL,16,0,0.0,6.71,6.71,0.0,6,0,13.09,13.09,0.0,points of year-on-year growth,False
+simple: same as a year ago,2019-2023,ALL,20,0,0.0,49.04,49.04,0.0,7,0,95.03,95.03,0.0,points of year-on-year growth,False
+simple: same as a year ago,2024 on,ALL,11,0,0.0,44.67,44.67,0.0,4,0,87.44,87.44,0.0,points of year-on-year growth,False
+simple: same as a year ago,"2024 on, unflagged",ALL,8,0,0.0,50.09,50.09,0.0,3,0,98.4,98.4,0.0,points of year-on-year growth,False
+simple: same as a year ago,before holdout,ALL,39,0,0.0,29.65,29.65,0.0,13,0,69.58,69.58,0.0,points of year-on-year growth,False
+simple: same as a year ago,"before holdout, outside 2020-23 and unflagged",ALL,17,0,0.0,8.2,8.2,0.0,6,0,17.18,17.18,0.0,points of year-on-year growth,False
+simple: same as a year ago,holdout (last 8),ALL,8,0,0.0,52.9,52.9,0.0,3,0,98.4,98.4,0.0,points of year-on-year growth,False
+simple: same as a year ago,"holdout, unflagged",ALL,7,0,0.0,52.66,52.66,0.0,3,0,98.4,98.4,0.0,points of year-on-year growth,False
+simple: same as last quarter,all tested,ALL,47,24,0.51,24.59,33.61,0.66,16,14,39.32,77.16,0.94,points of year-on-year growth,False
+simple: same as last quarter,outside 2020-23,ALL,31,15,0.48,19.24,24.83,0.65,11,10,31.55,58.6,0.91,points of year-on-year growth,False
+simple: same as last quarter,unflagged,ALL,29,14,0.48,18.71,25.57,0.66,10,9,32.57,61.73,1.0,points of year-on-year growth,False
+simple: same as last quarter,outside 2020-23 and unflagged,ALL,24,11,0.46,14.27,21.17,0.62,8,7,23.88,53.51,1.0,points of year-on-year growth,False
+simple: same as last quarter,before the grounding (2015-18),ALL,16,6,0.38,8.79,6.71,0.56,6,5,8.6,13.09,0.83,points of year-on-year growth,False
+simple: same as last quarter,2019-2023,ALL,20,12,0.6,34.11,49.04,0.7,7,5,57.94,95.03,0.86,points of year-on-year growth,False
+simple: same as last quarter,2024 on,ALL,11,6,0.55,30.24,44.67,0.73,4,4,37.44,87.44,1.0,points of year-on-year growth,False
+simple: same as last quarter,"2024 on, unflagged",ALL,8,5,0.62,25.23,50.09,0.75,3,3,41.39,98.4,1.0,points of year-on-year growth,False
+simple: same as last quarter,before holdout,ALL,39,19,0.49,24.19,29.65,0.64,13,11,38.99,69.58,0.92,points of year-on-year growth,False
+simple: same as last quarter,"before holdout, outside 2020-23 and unflagged",ALL,17,7,0.41,9.18,8.2,0.59,6,5,10.58,17.18,0.83,points of year-on-year growth,False
+simple: same as last quarter,holdout (last 8),ALL,8,5,0.62,26.52,52.9,0.75,3,3,41.39,98.4,1.0,points of year-on-year growth,False
+simple: same as last quarter,"holdout, unflagged",ALL,7,4,0.57,26.65,52.66,0.71,3,3,41.39,98.4,1.0,points of year-on-year growth,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,all tested,ALL,47,41,0.87,8.4,33.61,0.94,16,16,15.22,77.16,1.0,points of year-on-year growth,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,outside 2020-23,ALL,31,28,0.9,6.45,24.83,0.94,11,11,11.98,58.6,1.0,points of year-on-year growth,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,unflagged,ALL,29,26,0.9,4.78,25.57,0.93,10,10,6.94,61.73,1.0,points of year-on-year growth,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,outside 2020-23 and unflagged,ALL,24,21,0.88,4.21,21.17,0.92,8,8,5.82,53.51,1.0,points of year-on-year growth,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,before the grounding (2015-18),ALL,16,13,0.81,3.3,6.71,0.88,6,6,2.83,13.09,1.0,points of year-on-year growth,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,2019-2023,ALL,20,17,0.85,14.11,49.04,0.95,7,7,19.45,95.03,1.0,points of year-on-year growth,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,2024 on,ALL,11,11,1.0,5.42,44.67,1.0,4,4,8.47,87.44,1.0,points of year-on-year growth,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,"2024 on, unflagged",ALL,8,8,1.0,6.03,50.09,1.0,3,3,9.95,98.4,1.0,points of year-on-year growth,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,before holdout,ALL,39,33,0.85,8.91,29.65,0.92,13,13,17.35,69.58,1.0,points of year-on-year growth,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,"before holdout, outside 2020-23 and unflagged",ALL,17,14,0.82,3.42,8.2,0.88,6,6,3.44,17.18,1.0,points of year-on-year growth,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,holdout (last 8),ALL,8,8,1.0,5.88,52.9,1.0,3,3,9.95,98.4,1.0,points of year-on-year growth,False
+1 solo no-fit: weighted deliveries x last quarter's revenue per weighted delivery,"holdout, unflagged",ALL,7,7,1.0,6.14,52.66,1.0,3,3,9.95,98.4,1.0,points of year-on-year growth,False
+2 no-fit: weighted deliveries x four-quarter average ratio,all tested,ALL,47,39,0.83,6.56,33.61,0.91,16,16,9.98,77.16,1.0,points of year-on-year growth,True
+2 no-fit: weighted deliveries x four-quarter average ratio,outside 2020-23,ALL,31,26,0.84,4.35,24.83,0.9,11,11,6.75,58.6,1.0,points of year-on-year growth,True
+2 no-fit: weighted deliveries x four-quarter average ratio,unflagged,ALL,29,24,0.83,3.91,25.57,0.9,10,10,5.83,61.73,1.0,points of year-on-year growth,True
+2 no-fit: weighted deliveries x four-quarter average ratio,outside 2020-23 and unflagged,ALL,24,19,0.79,2.66,21.17,0.88,8,8,1.96,53.51,1.0,points of year-on-year growth,True
+2 no-fit: weighted deliveries x four-quarter average ratio,before the grounding (2015-18),ALL,16,11,0.69,3.09,6.71,0.81,6,5,2.68,13.09,1.0,points of year-on-year growth,True
+2 no-fit: weighted deliveries x four-quarter average ratio,2019-2023,ALL,20,17,0.85,11.55,49.04,0.95,7,7,13.48,95.03,1.0,points of year-on-year growth,True
+2 no-fit: weighted deliveries x four-quarter average ratio,2024 on,ALL,11,11,1.0,2.56,44.67,1.0,4,4,3.52,87.44,1.0,points of year-on-year growth,True
+2 no-fit: weighted deliveries x four-quarter average ratio,"2024 on, unflagged",ALL,8,8,1.0,1.82,50.09,1.0,3,3,2.78,98.4,1.0,points of year-on-year growth,True
+2 no-fit: weighted deliveries x four-quarter average ratio,before holdout,ALL,39,31,0.79,7.4,29.65,0.9,13,13,11.17,69.58,1.0,points of year-on-year growth,True
+2 no-fit: weighted deliveries x four-quarter average ratio,"before holdout, outside 2020-23 and unflagged",ALL,17,12,0.71,2.92,8.2,0.82,6,6,1.16,17.18,1.0,points of year-on-year growth,True
+2 no-fit: weighted deliveries x four-quarter average ratio,holdout (last 8),ALL,8,8,1.0,2.5,52.9,1.0,3,3,2.78,98.4,1.0,points of year-on-year growth,True
+2 no-fit: weighted deliveries x four-quarter average ratio,"holdout, unflagged",ALL,7,7,1.0,2.03,52.66,1.0,3,3,2.78,98.4,1.0,points of year-on-year growth,True
+3 no-fit: last year's revenue x growth of weighted deliveries,all tested,ALL,47,40,0.85,10.05,33.61,0.96,16,16,16.45,77.16,1.0,points of year-on-year growth,False
+3 no-fit: last year's revenue x growth of weighted deliveries,outside 2020-23,ALL,31,28,0.9,4.73,24.83,0.97,11,11,8.76,58.6,1.0,points of year-on-year growth,False
+3 no-fit: last year's revenue x growth of weighted deliveries,unflagged,ALL,29,26,0.9,5.73,25.57,0.97,10,10,11.21,61.73,1.0,points of year-on-year growth,False
+3 no-fit: last year's revenue x growth of weighted deliveries,outside 2020-23 and unflagged,ALL,24,21,0.88,3.55,21.17,0.96,8,8,5.8,53.51,1.0,points of year-on-year growth,False
+3 no-fit: last year's revenue x growth of weighted deliveries,before the grounding (2015-18),ALL,16,13,0.81,2.72,6.71,0.94,6,6,3.18,13.09,1.0,points of year-on-year growth,False
+3 no-fit: last year's revenue x growth of weighted deliveries,2019-2023,ALL,20,16,0.8,18.8,49.04,0.95,7,7,25.68,95.03,1.0,points of year-on-year growth,False
+3 no-fit: last year's revenue x growth of weighted deliveries,2024 on,ALL,11,11,1.0,4.79,44.67,1.0,4,4,9.77,87.44,1.0,points of year-on-year growth,False
+3 no-fit: last year's revenue x growth of weighted deliveries,"2024 on, unflagged",ALL,8,8,1.0,5.22,50.09,1.0,3,3,11.03,98.4,1.0,points of year-on-year growth,False
+3 no-fit: last year's revenue x growth of weighted deliveries,before holdout,ALL,39,32,0.82,10.9,29.65,0.95,13,13,17.56,69.58,1.0,points of year-on-year growth,False
+3 no-fit: last year's revenue x growth of weighted deliveries,"before holdout, outside 2020-23 and unflagged",ALL,17,14,0.82,2.59,8.2,0.94,6,6,3.19,17.18,1.0,points of year-on-year growth,False
+3 no-fit: last year's revenue x growth of weighted deliveries,holdout (last 8),ALL,8,8,1.0,5.91,52.9,1.0,3,3,11.03,98.4,1.0,points of year-on-year growth,False
+3 no-fit: last year's revenue x growth of weighted deliveries,"holdout, unflagged",ALL,7,7,1.0,5.9,52.66,1.0,3,3,11.03,98.4,1.0,points of year-on-year growth,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",all tested,ALL,47,35,0.74,15.39,33.61,0.85,16,16,25.5,77.16,1.0,points of year-on-year growth,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",outside 2020-23,ALL,31,25,0.81,9.79,24.83,0.87,11,11,18.57,58.6,1.0,points of year-on-year growth,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",unflagged,ALL,29,22,0.76,10.43,25.57,0.86,10,10,19.86,61.73,1.0,points of year-on-year growth,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",outside 2020-23 and unflagged,ALL,24,18,0.75,8.3,21.17,0.83,8,8,15.49,53.51,1.0,points of year-on-year growth,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",before the grounding (2015-18),ALL,16,10,0.62,4.51,6.71,0.75,6,6,4.04,13.09,1.0,points of year-on-year growth,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",2019-2023,ALL,20,14,0.7,24.95,49.04,0.85,7,7,30.47,95.03,1.0,points of year-on-year growth,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",2024 on,ALL,11,11,1.0,13.86,44.67,1.0,4,4,24.85,87.44,1.0,points of year-on-year growth,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery","2024 on, unflagged",ALL,8,8,1.0,15.88,50.09,1.0,3,3,29.62,98.4,1.0,points of year-on-year growth,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",before holdout,ALL,39,27,0.69,15.27,29.65,0.82,13,12,26.89,69.58,0.92,points of year-on-year growth,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery","before holdout, outside 2020-23 and unflagged",ALL,17,11,0.65,4.8,8.2,0.76,6,6,5.6,17.18,1.0,points of year-on-year growth,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery",holdout (last 8),ALL,8,8,1.0,16.0,52.9,1.0,3,3,29.62,98.4,1.0,points of year-on-year growth,False
+"4a count, no-fit: deliveries x last quarter's revenue per delivery","holdout, unflagged",ALL,7,7,1.0,16.78,52.66,1.0,3,3,29.62,98.4,1.0,points of year-on-year growth,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",all tested,ALL,47,35,0.74,11.78,33.61,0.89,16,16,12.53,77.16,1.0,points of year-on-year growth,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",outside 2020-23,ALL,31,25,0.81,6.36,24.83,0.94,11,11,9.0,58.6,1.0,points of year-on-year growth,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",unflagged,ALL,29,22,0.76,7.46,25.57,0.9,10,9,11.87,61.73,0.9,points of year-on-year growth,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",outside 2020-23 and unflagged,ALL,24,18,0.75,4.96,21.17,0.92,8,8,4.95,53.51,1.0,points of year-on-year growth,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",before the grounding (2015-18),ALL,16,10,0.62,4.93,6.71,0.88,6,5,4.48,13.09,1.0,points of year-on-year growth,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",2019-2023,ALL,20,14,0.7,20.52,49.04,0.85,7,7,11.61,95.03,1.0,points of year-on-year growth,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",2024 on,ALL,11,11,1.0,5.85,44.67,1.0,4,4,9.2,87.44,1.0,points of year-on-year growth,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery","2024 on, unflagged",ALL,8,8,1.0,5.03,50.09,1.0,3,3,8.68,98.4,1.0,points of year-on-year growth,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",before holdout,ALL,39,27,0.69,12.91,29.65,0.87,13,13,14.22,69.58,1.0,points of year-on-year growth,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery","before holdout, outside 2020-23 and unflagged",ALL,17,11,0.65,4.7,8.2,0.88,6,6,2.5,17.18,1.0,points of year-on-year growth,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery",holdout (last 8),ALL,8,8,1.0,6.24,52.9,1.0,3,3,8.68,98.4,1.0,points of year-on-year growth,False
+"4b count, no-fit: deliveries x four-quarter average revenue per delivery","holdout, unflagged",ALL,7,7,1.0,5.6,52.66,1.0,3,3,8.68,98.4,1.0,points of year-on-year growth,False
+"4c count, no-fit: last year's revenue x growth of deliveries",all tested,ALL,47,34,0.72,18.65,33.61,0.87,16,16,19.36,77.16,1.0,points of year-on-year growth,False
+"4c count, no-fit: last year's revenue x growth of deliveries",outside 2020-23,ALL,31,24,0.77,8.25,24.83,0.9,11,11,14.67,58.6,1.0,points of year-on-year growth,False
+"4c count, no-fit: last year's revenue x growth of deliveries",unflagged,ALL,29,23,0.79,10.27,25.57,0.9,10,9,21.99,61.73,0.9,points of year-on-year growth,False
+"4c count, no-fit: last year's revenue x growth of deliveries",outside 2020-23 and unflagged,ALL,24,19,0.79,6.84,21.17,0.92,8,8,13.53,53.51,1.0,points of year-on-year growth,False
+"4c count, no-fit: last year's revenue x growth of deliveries",before the grounding (2015-18),ALL,16,12,0.75,3.85,6.71,0.94,6,6,4.54,13.09,1.0,points of year-on-year growth,False
+"4c count, no-fit: last year's revenue x growth of deliveries",2019-2023,ALL,20,13,0.65,34.08,49.04,0.85,7,7,18.39,95.03,1.0,points of year-on-year growth,False
+"4c count, no-fit: last year's revenue x growth of deliveries",2024 on,ALL,11,9,0.82,12.11,44.67,0.82,4,4,21.86,87.44,1.0,points of year-on-year growth,False
+"4c count, no-fit: last year's revenue x growth of deliveries","2024 on, unflagged",ALL,8,7,0.88,12.82,50.09,0.88,3,3,26.1,98.4,1.0,points of year-on-year growth,False
+"4c count, no-fit: last year's revenue x growth of deliveries",before holdout,ALL,39,27,0.69,19.62,29.65,0.87,13,13,17.14,69.58,1.0,points of year-on-year growth,False
+"4c count, no-fit: last year's revenue x growth of deliveries","before holdout, outside 2020-23 and unflagged",ALL,17,13,0.76,3.64,8.2,0.94,6,6,3.68,17.18,1.0,points of year-on-year growth,False
+"4c count, no-fit: last year's revenue x growth of deliveries",holdout (last 8),ALL,8,7,0.88,13.93,52.9,0.88,3,3,26.1,98.4,1.0,points of year-on-year growth,False
+"4c count, no-fit: last year's revenue x growth of deliveries","holdout, unflagged",ALL,7,6,0.86,14.62,52.66,0.86,3,3,26.1,98.4,1.0,points of year-on-year growth,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",all tested,ALL,47,37,0.79,13.6,33.61,0.94,16,16,23.2,77.16,1.0,points of year-on-year growth,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",outside 2020-23,ALL,31,25,0.81,6.77,24.83,0.94,11,11,11.87,58.6,1.0,points of year-on-year growth,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",unflagged,ALL,29,23,0.79,4.91,25.57,0.93,10,10,6.22,61.73,1.0,points of year-on-year growth,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",outside 2020-23 and unflagged,ALL,24,18,0.75,4.82,21.17,0.92,8,8,6.84,53.51,1.0,points of year-on-year growth,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",before the grounding (2015-18),ALL,16,10,0.62,3.76,6.71,0.88,6,6,2.14,13.09,1.0,points of year-on-year growth,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",2019-2023,ALL,20,16,0.8,25.67,49.04,0.95,7,7,34.05,95.03,1.0,points of year-on-year growth,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",2024 on,ALL,11,11,1.0,5.99,44.67,1.0,4,4,11.39,87.44,1.0,points of year-on-year growth,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio","2024 on, unflagged",ALL,8,8,1.0,6.95,50.09,1.0,3,3,12.95,98.4,1.0,points of year-on-year growth,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",before holdout,ALL,39,29,0.74,14.89,29.65,0.92,13,13,25.82,69.58,1.0,points of year-on-year growth,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio","before holdout, outside 2020-23 and unflagged",ALL,17,11,0.65,3.76,8.2,0.88,6,6,2.64,17.18,1.0,points of year-on-year growth,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio",holdout (last 8),ALL,8,8,1.0,7.32,52.9,1.0,3,3,12.95,98.4,1.0,points of year-on-year growth,False
+"5 no-fit, drift-adjusted: weighted deliveries x year-ago ratio x latest yearly change of the ratio","holdout, unflagged",ALL,7,7,1.0,7.4,52.66,1.0,3,3,12.95,98.4,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),all tested,ALL,36,31,0.86,14.3,41.66,0.97,12,12,21.8,88.67,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),outside 2020-23,ALL,20,19,0.95,6.5,34.5,1.0,7,7,10.86,74.26,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),unflagged,ALL,18,17,0.94,8.36,36.76,1.0,6,6,13.74,83.05,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),outside 2020-23 and unflagged,ALL,13,12,0.92,4.3,32.95,1.0,5,5,7.51,75.27,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),before the grounding (2015-18),ALL,5,4,0.8,2.76,5.51,1.0,2,2,2.86,10.0,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),2019-2023,ALL,20,16,0.8,22.47,49.04,0.95,7,7,31.49,95.03,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),2024 on,ALL,11,11,1.0,4.7,44.67,1.0,4,4,9.5,87.44,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),"2024 on, unflagged",ALL,8,8,1.0,5.26,50.09,1.0,3,3,11.0,98.4,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),before holdout,ALL,28,23,0.82,16.76,38.45,0.96,10,10,28.71,79.54,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),"before holdout, outside 2020-23 and unflagged",ALL,6,5,0.83,2.54,9.94,1.0,2,2,2.44,22.28,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),holdout (last 8),ALL,8,8,1.0,5.71,52.9,1.0,3,3,11.0,98.4,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo'),"holdout, unflagged",ALL,7,7,1.0,5.81,52.66,1.0,3,3,11.0,98.4,1.0,points of year-on-year growth,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,all tested,ALL,21,17,0.81,23.2,37.88,0.95,7,7,13.76,78.98,1.0,points of year-on-year growth,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,outside 2020-23,ALL,11,11,1.0,5.2,44.67,1.0,4,4,10.17,87.44,1.0,points of year-on-year growth,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,unflagged,ALL,13,13,1.0,11.83,48.77,1.0,5,5,17.1,89.85,1.0,points of year-on-year growth,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,outside 2020-23 and unflagged,ALL,8,8,1.0,5.49,50.09,1.0,3,3,11.26,98.4,1.0,points of year-on-year growth,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,2019-2023,ALL,10,6,0.6,43.0,30.41,0.9,4,4,24.72,58.94,1.0,points of year-on-year growth,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,2024 on,ALL,11,11,1.0,5.2,44.67,1.0,4,4,10.17,87.44,1.0,points of year-on-year growth,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,"2024 on, unflagged",ALL,8,8,1.0,5.49,50.09,1.0,3,3,11.26,98.4,1.0,points of year-on-year growth,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,before holdout,ALL,13,9,0.69,33.59,28.64,0.92,5,5,19.84,53.57,1.0,points of year-on-year growth,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,"before holdout, outside 2020-23 and unflagged",ALL,1,1,1.0,0.33,32.09,1.0,1,1,0.33,32.09,1.0,points of year-on-year growth,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,holdout (last 8),ALL,8,8,1.0,6.31,52.9,1.0,3,3,11.26,98.4,1.0,points of year-on-year growth,False
+6 fitted: weighted-delivery growth + Airbus delivery growth,"holdout, unflagged",ALL,7,7,1.0,6.23,52.66,1.0,3,3,11.26,98.4,1.0,points of year-on-year growth,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",all tested,ALL,23,18,0.78,17.55,47.61,0.91,8,8,28.95,102.65,1.0,points of year-on-year growth,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",outside 2020-23,ALL,11,11,1.0,4.79,44.67,1.0,4,4,9.45,87.44,1.0,points of year-on-year growth,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",unflagged,ALL,13,13,1.0,10.18,48.77,1.0,5,5,16.03,89.85,1.0,points of year-on-year growth,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",outside 2020-23 and unflagged,ALL,8,8,1.0,5.88,50.09,1.0,3,3,12.11,98.4,1.0,points of year-on-year growth,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",2019-2023,ALL,12,7,0.58,29.25,50.31,0.83,4,4,53.08,115.91,1.0,points of year-on-year growth,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",2024 on,ALL,11,11,1.0,4.79,44.67,1.0,4,4,9.45,87.44,1.0,points of year-on-year growth,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap","2024 on, unflagged",ALL,8,8,1.0,5.88,50.09,1.0,3,3,12.11,98.4,1.0,points of year-on-year growth,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",before holdout,ALL,15,10,0.67,23.89,44.79,0.87,5,5,45.37,100.82,1.0,points of year-on-year growth,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap","before holdout, outside 2020-23 and unflagged",ALL,1,1,1.0,3.27,32.09,1.0,1,1,3.27,32.09,1.0,points of year-on-year growth,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap",holdout (last 8),ALL,8,8,1.0,5.66,52.9,1.0,3,3,12.11,98.4,1.0,points of year-on-year growth,False
+"7 ridge: weighted growth, wide-body part, last quarter's gap","holdout, unflagged",ALL,7,7,1.0,6.26,52.66,1.0,3,3,12.11,98.4,1.0,points of year-on-year growth,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo') [refitted without 2020-23 and flagged],outside 2020-23 and unflagged,ALL,13,12,0.92,405.3,2138.15,1.0,5,5,556.99,4294.0,1.0,USD million,False
+S fitted: straight line on weighted-delivery growth (the Airbus 'solo') [refitted without 2020-23 and flagged],"before holdout, outside 2020-23 and unflagged",ALL,6,5,0.83,376.56,1142.67,1.0,2,2,367.92,2377.5,1.0,USD million,False

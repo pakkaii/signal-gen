@@ -1,0 +1,159 @@
+figure,forecaster,days_before,era,n,wins,avg_miss,avg_miss_simple,official_months_public,portwatch_days_public
+TBtu,solo: official months x last ratio,60,holdout,1,1,6.29,15.4,0.12,59.0
+TBtu,solo: official months x last ratio,60,all tested,1,1,6.29,15.4,0.03,58.0
+TBtu,solo: official months x last ratio,60,2024 on,1,1,6.29,15.4,0.09,57.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,60,before holdout,20,11,10.91,12.12,0.0,58.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,60,holdout,8,3,8.56,5.69,0.12,59.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,60,all tested,28,14,10.24,10.28,0.03,58.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,60,2024 on,11,5,7.65,5.43,0.09,57.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,60,before holdout,22,13,11.79,12.51,0.0,58.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,60,holdout,8,2,17.97,5.69,0.12,59.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,60,all tested,30,15,13.44,10.69,0.03,58.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,60,2024 on,11,4,14.79,5.43,0.09,57.0
+TBtu,latest three public months x last ratio,60,before holdout,27,5,16.98,12.36,0.0,58.0
+TBtu,latest three public months x last ratio,60,holdout,8,3,5.83,5.69,0.12,59.0
+TBtu,latest three public months x last ratio,60,all tested,35,8,14.43,10.84,0.03,58.0
+TBtu,latest three public months x last ratio,60,2024 on,11,5,5.33,5.43,0.09,57.0
+TBtu,solo: official months x last ratio,30,before holdout,9,8,4.76,16.82,0.33,86.0
+TBtu,solo: official months x last ratio,30,holdout,8,5,3.07,5.69,1.12,86.0
+TBtu,solo: official months x last ratio,30,all tested,17,13,3.96,11.58,0.51,86.0
+TBtu,solo: official months x last ratio,30,2024 on,11,7,3.02,5.43,1.09,85.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,30,before holdout,21,15,7.91,12.0,0.33,86.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,30,holdout,8,6,4.01,5.69,1.12,86.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,30,all tested,29,21,6.83,10.26,0.51,86.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,30,2024 on,11,8,3.41,5.43,1.09,85.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,30,before holdout,22,12,9.18,12.51,0.33,86.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,30,holdout,8,1,13.3,5.69,1.12,86.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,30,all tested,30,13,10.28,10.69,0.51,86.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,30,2024 on,11,3,10.35,5.43,1.09,85.0
+TBtu,latest three public months x last ratio,30,before holdout,27,18,10.72,12.36,0.33,86.0
+TBtu,latest three public months x last ratio,30,holdout,8,3,4.8,5.69,1.12,86.0
+TBtu,latest three public months x last ratio,30,all tested,35,21,9.37,10.84,0.51,86.0
+TBtu,latest three public months x last ratio,30,2024 on,11,6,4.2,5.43,1.09,85.0
+TBtu,solo: official months x last ratio,14,before holdout,27,17,8.16,12.36,1.04,91.0
+TBtu,solo: official months x last ratio,14,holdout,8,5,3.17,5.69,1.25,91.0
+TBtu,solo: official months x last ratio,14,all tested,35,22,7.02,10.84,1.09,91.0
+TBtu,solo: official months x last ratio,14,2024 on,11,7,3.09,5.43,1.18,91.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,14,before holdout,21,16,5.69,12.0,1.04,91.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,14,holdout,8,5,4.15,5.69,1.25,91.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,14,all tested,29,21,5.27,10.26,1.09,91.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,14,2024 on,11,7,3.42,5.43,1.18,91.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,14,before holdout,22,14,9.39,12.51,1.04,91.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,14,holdout,8,1,13.04,5.69,1.25,91.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,14,all tested,30,15,10.36,10.69,1.09,91.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,14,2024 on,11,4,9.98,5.43,1.18,91.0
+TBtu,latest three public months x last ratio,14,before holdout,27,21,9.12,12.36,1.04,91.0
+TBtu,latest three public months x last ratio,14,holdout,8,3,4.47,5.69,1.25,91.0
+TBtu,latest three public months x last ratio,14,all tested,35,24,8.06,10.84,1.09,91.0
+TBtu,latest three public months x last ratio,14,2024 on,11,6,3.96,5.43,1.18,91.0
+TBtu,solo: official months x last ratio,3,before holdout,27,17,7.48,12.36,1.33,91.0
+TBtu,solo: official months x last ratio,3,holdout,8,5,2.16,5.69,1.88,91.0
+TBtu,solo: official months x last ratio,3,all tested,35,22,6.27,10.84,1.46,91.0
+TBtu,solo: official months x last ratio,3,2024 on,11,7,2.02,5.43,1.91,91.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,3,before holdout,21,17,5.0,12.0,1.33,91.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,3,holdout,8,6,1.81,5.69,1.88,91.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,3,all tested,29,23,4.12,10.26,1.46,91.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,3,2024 on,11,9,1.82,5.43,1.91,91.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,3,before holdout,22,14,9.39,12.51,1.33,91.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,3,holdout,8,1,13.04,5.69,1.88,91.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,3,all tested,30,15,10.36,10.69,1.46,91.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,3,2024 on,11,4,9.98,5.43,1.91,91.0
+TBtu,latest three public months x last ratio,3,before holdout,27,20,7.27,12.36,1.33,91.0
+TBtu,latest three public months x last ratio,3,holdout,8,5,3.52,5.69,1.88,91.0
+TBtu,latest three public months x last ratio,3,all tested,35,25,6.41,10.84,1.46,91.0
+TBtu,latest three public months x last ratio,3,2024 on,11,7,3.34,5.43,1.91,91.0
+TBtu,solo: official months x last ratio,0,before holdout,27,17,7.48,12.36,1.33,91.0
+TBtu,solo: official months x last ratio,0,holdout,8,5,2.27,5.69,2.12,91.0
+TBtu,solo: official months x last ratio,0,all tested,35,22,6.29,10.84,1.51,91.0
+TBtu,solo: official months x last ratio,0,2024 on,11,7,2.1,5.43,2.09,91.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,0,before holdout,21,17,5.0,12.0,1.33,91.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,0,holdout,8,6,1.89,5.69,2.12,91.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,0,all tested,29,23,4.14,10.26,1.51,91.0
+TBtu,blend: official months + PortWatch (Sabine Pass port) days,0,2024 on,11,9,1.87,5.43,2.09,91.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,0,before holdout,22,14,9.39,12.51,1.33,91.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,0,holdout,8,1,13.04,5.69,2.12,91.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,0,all tested,30,15,10.36,10.69,1.51,91.0
+TBtu,PortWatch alone (Sabine Pass port) x last ratio,0,2024 on,11,4,9.98,5.43,2.09,91.0
+TBtu,latest three public months x last ratio,0,before holdout,27,20,7.27,12.36,1.33,91.0
+TBtu,latest three public months x last ratio,0,holdout,8,5,3.26,5.69,2.12,91.0
+TBtu,latest three public months x last ratio,0,all tested,35,25,6.35,10.84,1.51,91.0
+TBtu,latest three public months x last ratio,0,2024 on,11,7,3.14,5.43,2.09,91.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,60,before holdout,20,11,10.56,11.5,0.0,58.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,60,holdout,8,3,8.04,4.93,0.12,59.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,60,all tested,28,14,9.84,9.62,0.03,58.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,60,2024 on,11,5,7.17,4.6,0.09,57.0
+cargoes,solo: official months x last ratio,60,holdout,1,1,6.28,13.17,0.12,59.0
+cargoes,solo: official months x last ratio,60,all tested,1,1,6.28,13.17,0.03,58.0
+cargoes,solo: official months x last ratio,60,2024 on,1,1,6.28,13.17,0.09,57.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,60,before holdout,22,12,11.22,12.0,0.0,58.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,60,holdout,8,1,17.77,4.93,0.12,59.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,60,all tested,30,13,12.97,10.11,0.03,58.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,60,2024 on,11,3,14.45,4.6,0.09,57.0
+cargoes,latest three public months x last ratio,60,before holdout,27,5,16.1,12.01,0.0,58.0
+cargoes,latest three public months x last ratio,60,holdout,8,3,5.14,4.93,0.12,59.0
+cargoes,latest three public months x last ratio,60,all tested,35,8,13.6,10.39,0.03,58.0
+cargoes,latest three public months x last ratio,60,2024 on,11,5,4.55,4.6,0.09,57.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,30,before holdout,21,12,7.55,11.24,0.33,86.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,30,holdout,8,6,3.89,4.93,1.12,86.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,30,all tested,29,18,6.54,9.5,0.51,86.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,30,2024 on,11,7,3.29,4.6,1.09,85.0
+cargoes,solo: official months x last ratio,30,before holdout,9,8,4.39,15.98,0.33,86.0
+cargoes,solo: official months x last ratio,30,holdout,8,5,3.14,4.93,1.12,86.0
+cargoes,solo: official months x last ratio,30,all tested,17,13,3.8,10.78,0.51,86.0
+cargoes,solo: official months x last ratio,30,2024 on,11,7,2.98,4.6,1.09,85.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,30,before holdout,22,12,8.73,12.0,0.33,86.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,30,holdout,8,1,13.15,4.93,1.12,86.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,30,all tested,30,13,9.91,10.11,0.51,86.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,30,2024 on,11,3,10.2,4.6,1.09,85.0
+cargoes,latest three public months x last ratio,30,before holdout,27,17,10.37,12.01,0.33,86.0
+cargoes,latest three public months x last ratio,30,holdout,8,2,4.56,4.93,1.12,86.0
+cargoes,latest three public months x last ratio,30,all tested,35,19,9.04,10.39,0.51,86.0
+cargoes,latest three public months x last ratio,30,2024 on,11,5,3.73,4.6,1.09,85.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,14,before holdout,21,14,5.17,11.24,1.04,91.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,14,holdout,8,6,4.05,4.93,1.25,91.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,14,all tested,29,20,4.86,9.5,1.09,91.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,14,2024 on,11,7,3.33,4.6,1.18,91.0
+cargoes,solo: official months x last ratio,14,before holdout,27,17,7.54,12.01,1.04,91.0
+cargoes,solo: official months x last ratio,14,holdout,8,5,3.23,4.93,1.25,91.0
+cargoes,solo: official months x last ratio,14,all tested,35,22,6.55,10.39,1.09,91.0
+cargoes,solo: official months x last ratio,14,2024 on,11,7,3.05,4.6,1.18,91.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,14,before holdout,22,13,8.98,12.0,1.04,91.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,14,holdout,8,1,12.9,4.93,1.25,91.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,14,all tested,30,14,10.03,10.11,1.09,91.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,14,2024 on,11,3,9.84,4.6,1.18,91.0
+cargoes,latest three public months x last ratio,14,before holdout,27,19,8.82,12.01,1.04,91.0
+cargoes,latest three public months x last ratio,14,holdout,8,2,4.2,4.93,1.25,91.0
+cargoes,latest three public months x last ratio,14,all tested,35,21,7.76,10.39,1.09,91.0
+cargoes,latest three public months x last ratio,14,2024 on,11,5,3.47,4.6,1.18,91.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,3,before holdout,21,15,4.44,11.24,1.33,91.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,3,holdout,8,5,1.78,4.93,1.88,91.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,3,all tested,29,20,3.7,9.5,1.46,91.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,3,2024 on,11,7,1.69,4.6,1.91,91.0
+cargoes,solo: official months x last ratio,3,before holdout,27,17,6.88,12.01,1.33,91.0
+cargoes,solo: official months x last ratio,3,holdout,8,6,2.09,4.93,1.88,91.0
+cargoes,solo: official months x last ratio,3,all tested,35,23,5.79,10.39,1.46,91.0
+cargoes,solo: official months x last ratio,3,2024 on,11,8,1.88,4.6,1.91,91.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,3,before holdout,22,13,8.98,12.0,1.33,91.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,3,holdout,8,1,12.9,4.93,1.88,91.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,3,all tested,30,14,10.03,10.11,1.46,91.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,3,2024 on,11,3,9.84,4.6,1.91,91.0
+cargoes,latest three public months x last ratio,3,before holdout,27,18,7.1,12.01,1.33,91.0
+cargoes,latest three public months x last ratio,3,holdout,8,5,3.13,4.93,1.88,91.0
+cargoes,latest three public months x last ratio,3,all tested,35,23,6.19,10.39,1.46,91.0
+cargoes,latest three public months x last ratio,3,2024 on,11,7,2.89,4.6,1.91,91.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,0,before holdout,21,15,4.44,11.24,1.33,91.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,0,holdout,8,5,1.75,4.93,2.12,91.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,0,all tested,29,20,3.7,9.5,1.51,91.0
+cargoes,blend: official months + PortWatch (Sabine Pass port) days,0,2024 on,11,7,1.67,4.6,2.09,91.0
+cargoes,solo: official months x last ratio,0,before holdout,27,17,6.88,12.01,1.33,91.0
+cargoes,solo: official months x last ratio,0,holdout,8,6,1.99,4.93,2.12,91.0
+cargoes,solo: official months x last ratio,0,all tested,35,23,5.77,10.39,1.51,91.0
+cargoes,solo: official months x last ratio,0,2024 on,11,8,1.81,4.6,2.09,91.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,0,before holdout,22,13,8.98,12.0,1.33,91.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,0,holdout,8,1,12.9,4.93,2.12,91.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,0,all tested,30,14,10.03,10.11,1.51,91.0
+cargoes,PortWatch alone (Sabine Pass port) x last ratio,0,2024 on,11,3,9.84,4.6,2.09,91.0
+cargoes,latest three public months x last ratio,0,before holdout,27,18,7.1,12.01,1.33,91.0
+cargoes,latest three public months x last ratio,0,holdout,8,5,2.84,4.93,2.12,91.0
+cargoes,latest three public months x last ratio,0,all tested,35,23,6.13,10.39,1.51,91.0
+cargoes,latest three public months x last ratio,0,2024 on,11,7,2.68,4.6,2.09,91.0

@@ -123,6 +123,9 @@ Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_
 | 10 | Seven ideas unblocked by reading company figures through a paid document service (signals still free) | 3 caution, 1 too few quarters, 2 skip, 1 not testable | Norway's weekly salmon exports for Mowi, French cognac exports for Rémy Cointreau and Korea's noodle exports for Samyang Foods each beat the simple forecast on average, but not reliably or on short histories. Europe-wide registrations look promising for Renault on 15 quarters. German registrations failed for BMW's electric cars, and Korea's cosmetics exports failed for APR: in both the signal's share of the company's figure swings about 15% a quarter. |
 | 11 | Seven US federal contractors, pooled (Maximus, GEO Group and peers) | Family: skip | Money the government commits to a contractor does not forecast its quarterly revenue: it is committed in lumps and billed over a year or more. A model with the commitments scored the same as one without (3.79 points of growth either way). |
 | 12 | Seven airport operators, pooled (Aena, Athens and peers) | Aena: skip; Athens: weak caution | Flight counts match the airports' own figures exactly, but the free official file is published monthly, after most airports report their passengers. A seasonal version of the forecast won 58 of 84 months in the final year across all seven airports; it was not the forecaster named in advance, and a lead would need a daily count collected from an open aircraft tracker. |
+| 13 | Boeing | Passed | Deliveries by model, weighted by price, forecast Commercial Airplanes revenue in 39 of 47 quarters and 7 of the last 8 against the harder simple forecast (miss $190m against $1,882m), a median 15 days before earnings. The same idea passed for Airbus. Three independent reviewers confirmed it. |
+| 14 | Rio Tinto | Caution | Tonnes leaving its two iron ore ports forecast shipments within about 1.2 million tonnes on 82, but won only 5 of the last 8 quarters; the gain comes from the few big-move quarters, and recent ship data looks undercounted. |
+| 15 | Cheniere | Caution | The US government's list of gas cargoes by terminal tracks Cheniere's volume almost exactly, but most of the gain over the simple forecast is knowing when new production units started, which is public. |
 
 **Rule change, 21 November 2026.** A signal no longer has to beat the company's own guidance to count. Companies miss their guidance, and the gap between results and guidance is what moves the share price. Cameco and Robert Half, first recorded as "no lead" because the company's guidance forecast better, are now "caution". "No lead" is kept for companies that publish the actual figure first. Version 2 of the deep-test protocol also requires alternative data (satellite, ship and flight tracking, web and app data, store scrapers) in every test, and pools similar companies so the models have enough data.
 
@@ -186,13 +189,13 @@ The failures fell into six patterns. Each shows something to check before trusti
 
 | Test verdict | Penalty | Ideas |
 |---|---|---|
-| Passed | 0 | 16 |
-| Caution | -1 | 44 |
+| Passed | 0 | 17 |
+| Caution | -1 | 46 |
 | Too few quarters to judge | 0 | 6 |
 | Not testable | 0 | 5 |
 | Failed | -4 | 57 |
 | Failed: no lead | -4 | 3 |
-| Not tested | 0 | 212 |
+| Not tested | 0 | 209 |
 
 The penalty is worked out automatically from the `test result` column (see `test_verdict` in `build/build_ideas.py`). Ties are broken by the share score, then by name. The top untested ideas outrank the passed ones because they score higher on the five measures. A pass confirms an idea works; it does not add points.
 

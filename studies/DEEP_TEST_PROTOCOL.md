@@ -221,6 +221,18 @@ Besides the average miss, report for every forecaster:
 - **Check row counts before designing around a download,** and build simple forecasts from undistorted periods only.
 - **Check a statistics office's newest months against the company's own releases** before using it for reported history; they can run low until revised.
 
+### Rules added after the Boeing, Rio Tinto and Cheniere tests and their independent review
+
+- **Compare forecasters on the same periods.** A version that can be scored on more periods is not better for that reason; report every comparison like for like.
+- **Where growth comes from known capacity changes** (new plants, new units, acquisitions), add a simple forecast that knows them: last year's figure plus the known addition. The free data has to beat that, not only "same as last year".
+- **Check the sign of recent misses.** If the last several misses are all on one side, say so: it points to a drifting ratio or an undercount in recent data, and the average miss understates the live risk.
+- **Check for company pre-announcements of the figure** (filings between the signal's date and the results), especially in disrupted periods; they set the true minimum lead.
+- **Read counts from the earliest document that gave them,** or spot-check that the later document did not restate them.
+- **State the fair holdout result against the harder simple forecast on the holdout itself,** and give a range for the expected miss from nearby versions, not the single best figure.
+- **A no-fit challenger replaces the no-fit default only with at least 12 scored periods on both views.**
+- **A result recorded as "worth building" gets an independent review** before it is recorded: one reviewer for use of future data, one for source figures, one for the verdict against these rules.
+- **Look for a regulator's list of the thing itself** (cargoes, deliveries, registrations) before turning to tracking data.
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:

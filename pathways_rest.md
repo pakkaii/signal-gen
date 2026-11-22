@@ -361,27 +361,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 56. Rio Tinto (RIO) — Pilbara iron ore shipments
-*Exposure: Strong. Lead: Short (about 10 days).*
-
-**Data to collect.** Daily bulk-carrier calls (ships built for loose cargo such as ore) and estimated export tonnes at Dampier and Port Walcott from IMF PortWatch, and Rio's quarterly Pilbara iron ore shipments.
-
-**Build steps.**
-1. Download the daily port file for both ports from 2019.
-2. Keep bulk carriers only, because Dampier also handles gas and salt.
-3. Sum estimated export tonnes by calendar quarter.
-4. Fit reported shipments on the summed tonnes over about 30 quarters.
-5. After each quarter ends, sum the latest data and apply the fit.
-
-**First one-day test.** Sum the two ports for Q3 2026 and compare with the 85.7 million tonnes Rio reported.
-
-**What would prove it wrong.** The ratio of port tonnes to reported shipments varies by more than 5% from quarter to quarter, which would suggest other cargo or other ports are involved (that Rio uses only these two ports is not confirmed).
-
-**Simple forecast to beat.** Shipments equal last quarter's.
-
----
-
-## 59. Subaru (7270) — quarterly consolidated unit sales and revenue
+## 58. Subaru (7270) — quarterly consolidated unit sales and revenue
 *Exposure: Strong. Lead: Little or none (about 1 day).*
 
 **Data to collect.** Monthly US sales by model from GoodCarBadCar, and Subaru's quarterly consolidated unit sales and revenue.
@@ -401,7 +381,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 60. Suzano (SUZB3) — quarterly pulp sales volume
+## 59. Suzano (SUZB3) — quarterly pulp sales volume
 *Exposure: Strong. Lead: Useful (about 25 to 35 days).*
 
 **Data to collect.** Monthly export tonnes of wood pulp (the fibre paper is made from) by Brazilian state from Comex Stat (Brazil), and Suzano's quarterly pulp sales volume in tonnes.
@@ -422,7 +402,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 62. Westports Holdings (WPRTS) — quarterly container throughput
+## 61. Westports Holdings (WPRTS) — quarterly container throughput
 *Exposure: Strong. Lead: Short (about 16 days).*
 
 **Data to collect.** Daily container-ship calls and estimated trade volume at Port Klang from IMF PortWatch, back to 2019, and Westports' quarterly container throughput in TEUs (the standard 20-foot box unit).
@@ -442,7 +422,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 63. e.l.f. Beauty (ELF) — quarterly net sales
+## 62. e.l.f. Beauty (ELF) — quarterly net sales
 *Exposure: Strong. Lead: Useful (about 35 days).*
 
 **Data to collect.** Weekly search interest in the brand and its hit products from Google Trends, the same from Pinterest Trends, the count of US sea shipments from ImportYeti, and quarterly net sales ($520.8m in the quarter ended 30 Sep 2026).
@@ -462,7 +442,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 64. Boeing (BA) — Commercial Airplanes revenue
+## 63. Boeing (BA) — Commercial Airplanes revenue
 *Exposure: Medium. Lead: Short (about 14 days).*
 
 **Data to collect.** Deliveries by model for each quarter from Boeing orders and deliveries, and Boeing's quarterly Commercial Airplanes revenue.
@@ -481,7 +461,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 65. Booking Holdings (BKNG) — quarterly room nights booked
+## 64. Booking Holdings (BKNG) — quarterly room nights booked
 *Exposure: Medium. Lead: Useful (about 34 days).*
 
 **Data to collect.** Search interest in "booking.com" by country from Google Trends, the site's daily popularity rank from Tranco list, daily European flight counts from Eurocontrol performance data, screened passengers from TSA passenger volumes, and Booking's quarterly room nights booked.
@@ -502,7 +482,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 66. Cal-Maine Foods (CALM) — selling price per dozen and net sales
+## 65. Cal-Maine Foods (CALM) — selling price per dozen and net sales
 *Exposure: Medium. Lead: Short (about 17 days for the full quarter).*
 
 **Data to collect.** The monthly average US retail price of a dozen large eggs from BLS data or FRED, laying-flock figures from USDA NASS Quick Stats, bird-flu outbreaks from WOAH WAHIS, and Cal-Maine's net average selling price per dozen and net sales.
@@ -522,7 +502,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 68. Helmerich & Payne (HP) — average active rigs, North America
+## 67. Helmerich & Payne (HP) — average active rigs, North America
 *Exposure: Medium. Lead: Useful (about 30 to 49 days).*
 
 **Data to collect.** The weekly US land drilling rig count from Baker Hughes rig count, and H&P's average active rigs in its North America Solutions division for each quarter.
@@ -542,7 +522,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 69. J.B. Hunt (JBHT) — quarterly intermodal loads
+## 68. J.B. Hunt (JBHT) — quarterly intermodal loads
 *Exposure: Medium. Lead: Short (about 10 days).*
 
 **Data to collect.** Weekly US rail container and trailer counts from AAR rail traffic, monthly loaded imports from Port of Los Angeles container statistics, and J.B. Hunt's quarterly intermodal loads (containers moved by rail then truck).
@@ -562,7 +542,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 70. Krafton (259960) — PC platform revenue
+## 69. Krafton (259960) — PC platform revenue
 *Exposure: Medium. Lead: Useful (about 35 days).*
 
 **Data to collect.** Monthly average and peak players for PUBG: Battlegrounds from Steam Charts, the live player count from Steam Web API, and Krafton's quarterly PC platform revenue.
@@ -583,7 +563,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 71. Minerva Foods (BEEF3) — export revenue and sales volume
+## 70. Minerva Foods (BEEF3) — export revenue and sales volume
 *Exposure: Medium. Lead: Useful (about 30 days).*
 
 **Data to collect.** Brazil's monthly beef export tonnes and dollars per tonne from Comex Stat (Brazil), back to 1997, and Minerva's quarterly export revenue and sales volume.
@@ -604,7 +584,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 72. Norwegian Cruise Line (NCLH) — quarterly net yield growth
+## 71. Norwegian Cruise Line (NCLH) — quarterly net yield growth
 *Exposure: Medium. Lead: Useful (about 30 days).*
 
 **Data to collect.** Carnival's reported net yield growth and onboard spending from its earnings releases, fetched through SEC EDGAR APIs with EdgarTools, and Norwegian's reported net yield growth. Net yield is net revenue per passenger day.
@@ -624,7 +604,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 73. Sweetgreen (SG) — same-store sales and traffic
+## 72. Sweetgreen (SG) — same-store sales and traffic
 *Exposure: Medium. Lead: Useful (about 39 days).*
 
 **Data to collect.** Weekly office attendance in ten big US cities from the Kastle Back to Work Barometer, daily subway entries at business-district stations from MTA ridership (New York), the change in seated diners from OpenTable State of the Industry, and Sweetgreen's quarterly same-store sales (sales at restaurants open over a year) and traffic.
@@ -644,27 +624,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 74. Cheniere Energy (LNG) — LNG cargoes exported
-*Exposure: Strong. Lead: Useful (about 35 days).*
-
-**Data to collect.** Ship positions near the Sabine Pass and Corpus Christi terminals from the MarineCadastre vessel traffic (US) archive and the live AISStream feed, port calls from IMF PortWatch, and Cheniere's quarterly count of cargoes of LNG (gas chilled to a liquid for shipping), 184 in Q2 2026.
-
-**Build steps.**
-1. Read the AISStream terms before commercial use; it allows three connections and promises no uptime.
-2. Start a log now of the live feed, because it has no history.
-3. Draw a box around each Cheniere berth, not the port, since other companies' terminals share the waterways.
-4. Count gas tankers leaving each box per quarter in the MarineCadastre vessel traffic (US) archive.
-5. Compare with reported cargoes, using IMF PortWatch as a rough check.
-
-**First one-day test.** Count departures for one past quarter in the archive and compare with the cargoes reported for it.
-
-**What would prove it wrong.** The berth count misses reported cargoes by more than 5% in most tested quarters.
-
-**Simple forecast to beat.** Cargoes equal last quarter's.
-
----
-
-## 83. Roblox (RBLX) — daily active users, hours and bookings
+## 81. Roblox (RBLX) — daily active users, hours and bookings
 *Exposure: Strong. Lead: Useful (about 29 days).*
 
 **Data to collect.** Platform-wide players online at once from RoMonitor Stats, and Roblox's daily active users, hours engaged and bookings (the value of what users bought in the quarter) from each shareholder letter.
@@ -684,7 +644,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 85. Samyang Foods (003230) — quarterly overseas sales
+## 83. Samyang Foods (003230) — quarterly overseas sales
 *Exposure: Strong. Lead: Useful (about 29 days).*
 
 **Data to collect.** South Korea's monthly export value of instant noodles from Korea Customs Service trade data, the early headline reads from Korea trade ministry releases, and Samyang's quarterly overseas sales (about KRW 660.8bn in Q3 2026).
@@ -704,7 +664,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 88. Cirrus Aircraft (2507) — half-year aircraft deliveries
+## 86. Cirrus Aircraft (2507) — half-year aircraft deliveries
 *Exposure: Strong. Lead: Long (about 57 days).*
 
 **Data to collect.** The full file from FAA aircraft registry download, filtered to aircraft made by Cirrus, and the company's half-year delivery count.
@@ -724,7 +684,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 89. Denso (6902) — quarterly revenue
+## 87. Denso (6902) — quarterly revenue
 *Exposure: Strong. Lead: Little or none (none for the last month).*
 
 **Data to collect.** Toyota's monthly worldwide production from Toyota sales, production and export results, a monthly production table from JAMA as a cross-check, and Denso's quarterly revenue.
@@ -744,7 +704,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 90. Greggs (GRG) — like-for-like sales growth
+## 88. Greggs (GRG) — like-for-like sales growth
 *Exposure: Strong. Lead: Little or none (none; Greggs reports first).*
 
 **Data to collect.** Weekly high-street and retail-park footfall (counts of people walking past) and card spending from ONS real-time indicators (UK), daily rain and temperature from Open-Meteo, and Greggs's like-for-like sales growth (growth in shops open in both periods).
@@ -764,7 +724,27 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 92. Toast (TOST) — quarterly gross payment volume
+## 89. Rio Tinto (RIO) — Pilbara iron ore shipments
+*Exposure: Strong. Lead: Short (about 10 days).*
+
+**Data to collect.** Daily bulk-carrier calls (ships built for loose cargo such as ore) and estimated export tonnes at Dampier and Port Walcott from IMF PortWatch, and Rio's quarterly Pilbara iron ore shipments.
+
+**Build steps.**
+1. Download the daily port file for both ports from 2019.
+2. Keep bulk carriers only, because Dampier also handles gas and salt.
+3. Sum estimated export tonnes by calendar quarter.
+4. Fit reported shipments on the summed tonnes over about 30 quarters.
+5. After each quarter ends, sum the latest data and apply the fit.
+
+**First one-day test.** Sum the two ports for Q3 2026 and compare with the 85.7 million tonnes Rio reported.
+
+**What would prove it wrong.** The ratio of port tonnes to reported shipments varies by more than 5% from quarter to quarter, which would suggest other cargo or other ports are involved (that Rio uses only these two ports is not confirmed).
+
+**Simple forecast to beat.** Shipments equal last quarter's.
+
+---
+
+## 91. Toast (TOST) — quarterly gross payment volume
 *Exposure: Strong. Lead: Useful (about 25 days).*
 
 **Data to collect.** The restaurant line of Fiserv Small Business Index, the year-on-year change in seated diners from OpenTable State of the Industry, and Toast's gross payment volume (the total value of card payments it handles) and location count each quarter.
@@ -785,7 +765,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 93. Tokyo Electron (8035) — quarterly net sales
+## 92. Tokyo Electron (8035) — quarterly net sales
 *Exposure: Strong. Lead: Short (about 9 days).*
 
 **Data to collect.** Monthly billings of Japanese-made chip equipment from SEAJ statistics, monthly exports of chip-making machines by destination from Japan trade statistics, back to 1988, and Tokyo Electron's quarterly net sales.
@@ -805,7 +785,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 96. Airbnb (ABNB) — quarterly nights and seats booked
+## 95. Airbnb (ABNB) — quarterly nights and seats booked
 *Exposure: Medium. Lead: Useful (about 36 days).*
 
 **Data to collect.** Listing calendar files for every available city from Inside Airbnb, search interest in "Airbnb" from Google Trends, and the company's quarterly nights and seats booked (155 million in Q3 2026).
@@ -825,7 +805,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 97. Block (XYZ) — Square gross payment volume
+## 96. Block (XYZ) — Square gross payment volume
 *Exposure: Medium. Lead: Useful (about 25 days).*
 
 **Data to collect.** The monthly US small-business sales index for restaurants and retail from Fiserv Small Business Index, monthly retail and food-service sales from Census economic indicators, and Square's gross payment volume (the value of card payments its sellers took) each quarter.
@@ -845,7 +825,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 98. Carnival Corporation (CCL) — customer deposits and booking volumes
+## 97. Carnival Corporation (CCL) — customer deposits and booking volumes
 *Exposure: Medium. Lead: Useful (about 29 days).*
 
 **Data to collect.** Search interest in "cruise" and in Carnival's brand names from Google Trends, page views of the same brands from Wikipedia Pageviews Analysis, ship schedules from CruiseMapper, and Carnival's customer deposits (money paid ahead for future cruises) each quarter.
@@ -866,7 +846,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 99. Caterpillar (CAT) — Construction Industries segment sales
+## 98. Caterpillar (CAT) — Construction Industries segment sales
 *Exposure: Medium. Lead: Short (about 9 days).*
 
 **Data to collect.** Monthly working hours of a rival's machines by region and its demand figures from Komatsu demand, orders and KOMTRAX, US construction spending from Census economic indicators as a check, and Caterpillar's quarterly Construction Industries segment sales.
@@ -886,7 +866,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 100. CoreWeave (CRWV) — active power and revenue
+## 99. CoreWeave (CRWV) — active power and revenue
 *Exposure: Medium. Lead: Long (about 41 days).*
 
 **Data to collect.** Capacity and switch-on dates for each CoreWeave-tenanted site from Epoch AI data centres, site checks from Open Infrastructure Map, and the company's active power (data-centre capacity switched on, over 1.7 GW at Q3 2026) and revenue.
@@ -906,7 +886,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 101. Daimler Truck (DTG) — Trucks North America unit sales
+## 100. Daimler Truck (DTG) — Trucks North America unit sales
 *Exposure: Medium. Lead: Long (about 8 days for the quarter; orders point one to two quarters ahead).*
 
 **Data to collect.** Preliminary monthly North American heavy-truck orders from the ACT Research press archive, and Daimler Truck's quarterly unit sales for Trucks North America.
@@ -926,7 +906,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 102. Huntington Ingalls (HII) — new contract awards in the quarter
+## 101. Huntington Ingalls (HII) — new contract awards in the quarter
 *Exposure: Medium. Lead: Useful (about 29 days).*
 
 **Data to collect.** Daily notices from US Defense Department contract announcements that name the company or its shipyards, the matching records in USAspending, and the company's reported contract awards each quarter.
@@ -947,7 +927,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 104. Live Nation Entertainment (LYV) — concert attendance and tickets sold
+## 103. Live Nation Entertainment (LYV) — concert attendance and tickets sold
 *Exposure: Medium. Lead: Useful (about 36 days).*
 
 **Data to collect.** Search interest in 'Ticketmaster' from Google Trends, its site's daily popularity rank from the Tranco list, views of the year's biggest tour pages from Wikipedia Pageviews Analysis, the standing of touring acts on YouTube Charts as a cross-check, and Live Nation's quarterly attendance and tickets sold.
@@ -967,7 +947,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 106. SK hynix (000660) — quarterly revenue
+## 105. SK hynix (000660) — quarterly revenue
 *Exposure: Medium. Lead: Useful (about 22 days).*
 
 **Data to collect.** South Korea's monthly semiconductor export value from Korea Customs Service trade data, the 10-day and 20-day counts from Korea trade ministry releases, and SK hynix's quarterly revenue.
@@ -987,7 +967,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 109. Whitbread (WTB) — Premier Inn UK sales and RevPAR growth
+## 108. Whitbread (WTB) — Premier Inn UK sales and RevPAR growth
 *Exposure: Medium. Lead: Short (0 to 5 days for the official bundle; search is live).*
 
 **Data to collect.** Weekly footfall, card spending on travel and flight counts from ONS real-time indicators (UK), search interest in 'Premier Inn' from Google Trends, and Premier Inn UK accommodation sales and RevPAR growth (revenue per available room) from each trading update.
@@ -1007,7 +987,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 110. Whitehaven Coal (WHC) — quarterly managed coal sales and realised price
+## 109. Whitehaven Coal (WHC) — quarterly managed coal sales and realised price
 *Exposure: Medium. Lead: Short (about 18 days).*
 
 **Data to collect.** Daily bulk-carrier calls and estimated export tonnes at Newcastle and Gladstone from IMF PortWatch, the monthly Australian coal price from World Bank Pink Sheet, and Whitehaven's quarterly managed coal sales and realised price (the average price it actually received).
@@ -1027,7 +1007,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 111. Xiaomi (1810) — quarterly smartphone shipments
+## 110. Xiaomi (1810) — quarterly smartphone shipments
 *Exposure: Medium. Lead: Short (about 19 to 35 days).*
 
 **Data to collect.** The research firms' estimates of Xiaomi's quarterly shipments from IDC smartphone market share and Counterpoint Research, and Xiaomi's own reported smartphone shipments.
@@ -1047,7 +1027,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 114. Nexon (3659) — revenue from Western PC and console games
+## 113. Nexon (3659) — revenue from Western PC and console games
 *Exposure: Weak. Lead: Long (about 41 days).*
 
 **Data to collect.** Monthly average players at once for ARC Raiders and The First Descendant from Steam Charts and Steam Web API, hours watched on Twitch from SullyGnome, and whatever revenue Nexon gives for these games each quarter.
@@ -1067,7 +1047,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 115. Nintendo (7974) — Switch 2 console unit sales
+## 114. Nintendo (7974) — Switch 2 console unit sales
 *Exposure: Weak. Lead: Useful (about 36 days).*
 
 **Data to collect.** Weekly console units sold in Japan from Famitsu sales (via Gematsu), and worldwide Switch 2 unit sales by quarter from Nintendo sales data.
@@ -1088,7 +1068,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 117. Ubisoft (UBI) — quarterly net bookings
+## 116. Ubisoft (UBI) — quarterly net bookings
 *Exposure: Weak. Lead: Useful (about 23 to 50 days).*
 
 **Data to collect.** Monthly average players for Rainbow Six Siege and Ubisoft's other main games from Steam Charts, Twitch hours watched for the same games from SullyGnome, and Ubisoft's quarterly net bookings (its measure of sales in the period).
@@ -1105,6 +1085,26 @@ These ideas have a pathway, but the first test is weaker than the others for the
 **What would prove it wrong.** Outside release quarters, players and bookings move in the same direction in fewer than 60% of about 24 quarters.
 
 **Simple forecast to beat.** Net bookings equal the same quarter last year.
+
+---
+
+## 117. Cheniere Energy (LNG) — LNG cargoes exported
+*Exposure: Strong. Lead: Useful (about 35 days).*
+
+**Data to collect.** Ship positions near the Sabine Pass and Corpus Christi terminals from the MarineCadastre vessel traffic (US) archive and the live AISStream feed, port calls from IMF PortWatch, and Cheniere's quarterly count of cargoes of LNG (gas chilled to a liquid for shipping), 184 in Q2 2026.
+
+**Build steps.**
+1. Read the AISStream terms before commercial use; it allows three connections and promises no uptime.
+2. Start a log now of the live feed, because it has no history.
+3. Draw a box around each Cheniere berth, not the port, since other companies' terminals share the waterways.
+4. Count gas tankers leaving each box per quarter in the MarineCadastre vessel traffic (US) archive.
+5. Compare with reported cargoes, using IMF PortWatch as a rough check.
+
+**First one-day test.** Count departures for one past quarter in the archive and compare with the cargoes reported for it.
+
+**What would prove it wrong.** The berth count misses reported cargoes by more than 5% in most tested quarters.
+
+**Simple forecast to beat.** Cargoes equal last quarter's.
 
 ---
 

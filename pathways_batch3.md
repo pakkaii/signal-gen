@@ -117,7 +117,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 57. Saudi Aramco (2222) — crude production
+## 56. Saudi Aramco (2222) — crude production
 *Exposure: Strong. Lead: Short (0 to 20 days).*
 *Sources: JODI Oil; OPEC Monthly Oil Market Report.*
 
@@ -138,7 +138,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 67. Crocs (CROX) — quarterly revenue
+## 66. Crocs (CROX) — quarterly revenue
 *Exposure: Medium. Lead: Useful (about 29 days).*
 *Sources: TikTok Creative Center top ads; Google Trends; Pinterest Trends.*
 
@@ -159,7 +159,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 91. Shake Shack (SHAK) — new Shack openings
+## 90. Shake Shack (SHAK) — new Shack openings
 *Exposure: Strong. Lead: Useful (30 to 36 days).*
 *Sources: All The Places; NYC restaurant inspection results.*
 
@@ -182,7 +182,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 105. Royal Caribbean (RCL) — customer deposits and net yield
+## 104. Royal Caribbean (RCL) — customer deposits and net yield
 *Exposure: Medium. Lead: Useful (about 27 days).*
 *Sources: Google Trends; CruiseMapper.*
 
@@ -203,7 +203,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 107. SoFi Technologies (SOFI) — members and products added
+## 106. SoFi Technologies (SOFI) — members and products added
 *Exposure: Medium. Lead: Short (about 12 days).*
 *Sources: CFPB Consumer Complaint Database.*
 
@@ -224,7 +224,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 108. Vertu Motors (VTU) — like-for-like vehicle volumes
+## 107. Vertu Motors (VTU) — like-for-like vehicle volumes
 *Exposure: Medium. Lead: Short (about 40 days on paper, less in practice).*
 *Sources: SMMT car registrations (UK); Auto Trader Retail Price Index (UK).*
 
@@ -245,7 +245,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 113. IMAX (IMAX) — IMAX global box office
+## 112. IMAX (IMAX) — IMAX global box office
 *Exposure: Weak. Lead: Useful (about 36 days).*
 *Sources: The Numbers; Box Office Mojo.*
 
@@ -266,7 +266,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 116. OUTFRONT Media (OUT) — transit advertising revenue
+## 115. OUTFRONT Media (OUT) — transit advertising revenue
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: MTA ridership (New York).*
 
