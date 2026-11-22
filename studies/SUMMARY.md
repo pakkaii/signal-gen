@@ -10,7 +10,7 @@ Seven tests were run on real, free data: the six market studies in `market_studi
 | 4. Rig count against oil output | Weak since 2019 | Rigs led output by 6 to 9 months in 2012-18; since 2019 they explain 3% or less of US crude output changes. Still holds in gas basins. | Drillers: caution. Halliburton, Diamondback, Permian Resources: skip as rig-led ideas. |
 | 5. German truck mileage against industrial production | Weak | Monthly correlation -0.02 without 2020-23; adds nothing beyond the EU business survey. | Traton, KION, thyssenkrupp, BASF: skip. DHL: caution. |
 | 6. Baltic ship traffic against plant output | Not supported for Neste | Tanker calls fell 44 to 46% in each big shutdown, but all three were announced months ahead. | Neste: skip. Orlen, HHLA, UPM: untested, caution. |
-| 7. Store-finder counts against reported openings | Supported for some chains | 58 chains in two rounds. Worth building for 11: Ross 14 of 14, Burlington 10 of 10, Fastned 12 of 13, Shake Shack 11 of 12, Outback 14 of 17, B&M 13 of 16, McDonald's Japan 12 of 15, Dollarama 9 of 11, Accor 11 of 14, Action 7 of 8, Sweetgreen 8 of 10. Known 16 to 45 days before the company reports. Skip, no lead or not testable for most of the rest. | 44 tested store-count ideas added (9 in round 1, 35 in round 2); test results on 3 more existing rows. |
+| 7. Store-finder counts against reported openings | Supported for 3 chains after review | **Independent review, 22 November 2026: only Outback, Fastned and B&M still pass; Ross, Burlington, Shake Shack, McDonald's Japan, Dollarama, Accor and Sweetgreen were downgraded (see `REVIEW_OF_PASSES.md`).** As first recorded: 58 chains in two rounds. Worth building for 11: Ross 14 of 14, Burlington 10 of 10, Fastned 12 of 13, Shake Shack 11 of 12, Outback 14 of 17, B&M 13 of 16, McDonald's Japan 12 of 15, Dollarama 9 of 11, Accor 11 of 14, Action 7 of 8, Sweetgreen 8 of 10. Known 16 to 45 days before the company reports. Skip, no lead or not testable for most of the rest. | 44 tested store-count ideas added (9 in round 1, 35 in round 2); test results on 3 more existing rows. |
 
 ## Ten company tests (added 20 November 2026)
 
@@ -18,8 +18,8 @@ Ten of the highest-ranked untested ideas were tested company by company, using t
 
 | Company | Verdict | The key number |
 |---|---|---|
-| Airbus | Worth building | Price-weighted deliveries won 23 of 25 quarters (15 of 17 without 2020-23); average miss 5% against 25%. |
-| CEZ (nuclear, Q1 to Q3) | Worth building | Czech nuclear output won 33 of 34 quarters; average miss 0.1% against 9.5%. Q4 has no lead. |
+| Airbus | Worth building (confirmed on review) | Price-weighted deliveries won 23 of 25 quarters (15 of 17 without 2020-23); average miss 5% against 25%. Against the harder simple forecast, 22 of 25. |
+| CEZ (nuclear, Q1 to Q3) | No lead (first recorded as worth building) | Czech nuclear output won 33 of 34 quarters; average miss 0.1% against 9.5%. The review found that CEZ's own plant bulletins give nuclear output every working day, so there is no lead in any quarter. |
 | PBF Energy | Caution | Crack spreads cut the average miss by 40%, but won 21 of 39 quarters. |
 | CF Industries | Caution | World urea price cut the average miss by 30%, but won 20 of 36 quarters. |
 | Galaxy Entertainment | Caution | Macau revenue won 23 of 30 quarters, but 7 to 9 of 14 without 2020-23. |

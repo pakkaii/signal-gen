@@ -2,11 +2,11 @@
 
 Can free, public data forecast a listed company's reported results before the company reports them?
 
-This repository holds 343 forecasting ideas built from a list of 578 free data sources, and the results of testing 110 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, and a running series of one-at-a-time tests. Signals that measured the company's own activity directly, such as its stores, its deliveries or its power stations, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of six patterns, set out under [Why ideas failed](#why-ideas-failed).
+This repository holds 343 forecasting ideas built from a list of 578 free data sources, and the results of testing 134 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 15 companies and families. Every result first recorded as a pass was then reviewed independently, and 6 of 17 survived. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
 
-Findings as of 21 November 2026. Nothing here is investment advice.
+Findings as of 22 November 2026. Nothing here is investment advice.
 
-## Independent review, 22 November 2026: read this first
+## Independent review, 22 November 2026
 
 Every idea recorded as "passed" was given to independent reviewers whose job was to break it (31 reviews in all). **Of 17 passes, 6 stand and 11 were downgraded.** Details and reasons are in [studies/REVIEW_OF_PASSES.md](studies/REVIEW_OF_PASSES.md).
 
@@ -14,21 +14,20 @@ Every idea recorded as "passed" was given to independent reviewers whose job was
 - **Downgraded to caution or "too few quarters":** Volkswagen, Sands China, Okuma, CEZ, and seven store-count chains (Ross, Burlington, Dollarama, Accor, McDonald's Japan, Sweetgreen, Shake Shack).
 - **Why:** no test used data from its own future. The faults were a simple forecast that was too easy to beat, a store-count filter that dropped quarters with hindsight, and company disclosures the tests had missed (Ross announces openings by press release; CEZ's plants post output daily).
 
-**The sections below were written before this review** and still describe the store-count, CEZ, Okuma, Sands China and Volkswagen results as passes. `ideas.csv` and the table under "How the ranking works" carry the reviewed verdicts.
+The rest of this page gives the reviewed verdicts. Where a table shows a result that was first recorded as a pass, it says so.
 
 ## Findings in brief
 
-- **Store counts from public store-finder scrapers worked for 11 of 58 chains.** For these 11 the weekly count beat a simple forecast of the openings each company later reported in at least three quarters out of four. It was also known 16 to 45 days before the company published. Ross Stores won 14 of 14 quarters and Burlington 10 of 10.
-- **Store counts failed for 28 of the 58 chains.** Either they did no better than the simple forecast, or the company published its own count within days. Twelve more were mixed, five had too few quarters to judge and two could not be tested. The most common cause was the scraper itself: it froze, changed scope or dropped stores, and nothing in its own data showed it.
-- **Two of the ten top-ranked ideas passed their company tests.**
-  - Airbus's own monthly deliveries, weighted by aircraft price, forecast its commercial aircraft revenue: they beat the simple forecast in 23 of 25 quarters.
-  - Czech nuclear output from a public power-data site matched CEZ's nuclear generation almost exactly, in 33 of 34 quarters.
-  - Five more cut the average miss but did not win reliably: PBF Energy, CF Industries, Galaxy Entertainment, Avis and EVgo.
-  - Three failed: Builders FirstSource, Far East Hospitality Trust and Cameco.
-- **Two of eleven one-at-a-time tests have passed so far.** Okuma's machine tool orders followed Japan's industry orders once the industry figure was split into domestic and export, as Okuma's sales are; that version won 18 of 20 quarters outside 2020 to 2023. Sands China's revenue followed Macau's gaming revenue times its share, because its share is the steadiest of the three Macau operators tested. D.R. Horton, Landstar, Vale, ADP and Port of Tauranga failed, Robert Half's own guidance beat the free data, and Melco and Murphy USA were mixed.
+- **Six ideas pass, and they are all the same kind of signal:** a public count of the company's own activity, booked as revenue at once, with a ratio to the reported figure that moves only a few percent a quarter.
+  - Boeing's and Airbus's monthly deliveries by model, weighted by aircraft price, forecast their commercial aircraft revenue 15 to 20 days before results. Boeing won 39 of 47 quarters and Airbus 22 of 25, each against the harder simple forecast.
+  - Korea's monthly chip exports times SK hynix's ratio to them last quarter forecast its revenue: 33 of 38 quarters against the hardest simple forecast found, and 8 of the last 8.
+  - Scraped store counts forecast the openings later reported by Outback (13 of 14 quarters against "same quarter a year ago"), Fastned (11 of 13 against a four-quarter average) and B&M (10 of 13 against both).
+- **Store counts work for 3 of 58 chains, not 11.** The first test compared only with "same openings as last quarter" and dropped quarters where the scraped count disagreed with the reported one, which is hindsight. Seven of the ten reviewed passes were downgraded. The other 48 chains were tested the same way and not reviewed; their verdicts can only be weaker than recorded.
+- **Four other first passes were downgraded.** Volkswagen has 11 quarters outside 2020 to 2023 where the rule needs 12. Sands China and Okuma lost their win rate against "same as last quarter". CEZ's own power plants post nuclear output every working day, so that signal has no lead.
+- **Many tested ideas cut the average miss without winning reliably.** 55 of the 134 tested are recorded as "caution": typically the signal is closer on average but beats the simple forecast in fewer than 70% of quarters, or only in the 2020 to 2023 swings.
 - **Market-wide signals were mostly weak.** Five of the six market studies found little or no link, and the sixth explained the price level but not its timing. In four, most of the link came from the 2020 to 2023 crisis years or from one disaster year.
 - **A signal that only confirms what a company already announced is worth nothing.** Neste's refinery shutdowns showed clearly in port traffic, but every one had been announced months earlier.
-- **Failed ideas are now demoted.** A failed test subtracts 4 points from an idea's score and a "caution" result subtracts 1, so the ranking in `ideas.csv` reflects the evidence.
+- **Failed ideas are demoted.** A failed test subtracts 4 points from an idea's score and a "caution" result subtracts 1, so the ranking in `ideas.csv` reflects the evidence.
 
 ## What we did
 
@@ -63,7 +62,7 @@ Every idea recorded as "passed" was given to independent reviewers whose job was
 | 4. Rig count | Do drilling rigs still lead oil output? | Weak since 2019 | Rigs led output by 6 to 9 months in 2012-18. Since 2019 they explain 3% or less of US crude output changes, because each rig now drills far more. |
 | 5. German truck toll | Does truck mileage track industrial production? | Weak | The monthly correlation is -0.02 without 2020-23, and mileage adds nothing beyond a standard business survey. |
 | 6. Baltic shipping | Do drops in tanker traffic reveal refinery problems? | Not supported | Tanker calls at Neste's main port fell 44 to 46% in each big shutdown, but all three were announced months ahead. |
-| 7. Store counts | Does a chain's weekly store-finder count forecast the openings it reports? | Works for 11 of 58 chains | See below. |
+| 7. Store counts | Does a chain's weekly store-finder count forecast the openings it reports? | Works for 3 of 58 chains after review | See below. |
 
 R² is the share of the variation the signal explains (0 is none, 1 is all). A correlation near 0 means no link.
 
@@ -75,34 +74,44 @@ All The Places scrapes the store finders of about 7,200 chains every week and pu
 - against a simple forecast, "same openings as last quarter";
 - with both checked against the net openings the company later reported (1,026 reported counts from the companies' own releases and filings).
 
-**The 11 chains where it worked**
+**The first result and what the review changed.** The test first recorded 11 chains as "worth building". It had two faults:
 
-| Chain | Quarters the store finder won | Days before the company reports |
-|---|---|---|
-| Ross Stores | 14 of 14 | 19 |
-| Burlington Stores | 10 of 10 | 26 |
-| Fastned (charging stations) | 12 of 13 | 16 |
-| Shake Shack | 11 of 12 | 36 |
-| Outback Steakhouse (Bloomin' Brands) | 14 of 17 | 38 |
-| B&M (UK) | 13 of 16 | 18 |
-| McDonald's Japan | 12 of 15 | 40 (may be shorter; not checked) |
-| Dollarama | 9 of 11 | 45 |
-| Accor (hotels) | 11 of 14 | 27 |
-| Action, owned by 3i Group | 7 of 8 | 39 |
-| Sweetgreen | 8 of 10 | 40 |
+- The only simple forecast was "same openings as last quarter", which is easy to beat. The review added "same quarter a year ago" and "the average of the last four quarters".
+- A quarter was tested only if the scraped count was "in step" with the reported count for that same quarter. So a quarter was dropped exactly when the scraper turned out wrong.
 
-Action counts as a pass, but its `ideas.csv` row (3i Group) is marked caution, because 3i publishes Action's store count close to its own results.
+**The three chains that still pass**
 
-Twelve more chains were mixed, marked "build with caution": Dutch Bros, Portillo's, Wingstop, Papa John's, Lovisa, Chili's, Firehouse Subs, Domino's US, Ulta Beauty, Leslie's, El Pollo Loco and Natural Grocers. Several of them won only about half the quarters, but missed by about half as much on average.
+| Chain | Against "same openings as last quarter" | Against the harder simple forecasts | Days before the company reports |
+|---|---|---|---|
+| Outback Steakhouse (Bloomin' Brands) | 14 of 17 | 13 of 14 against "same quarter a year ago" | 35 or more |
+| Fastned (charging stations) | 12 of 13 | 11 of 13 against a four-quarter average; 9 of 13 against "same quarter a year ago" | 7 to 16 |
+| B&M (UK) | 13 of 16 | 10 of 13 against both | as few as 7 |
 
-Full results by chain are in [studies/store_counts/results.md](studies/store_counts/results.md).
+None of the three had a quarter dropped by the filter. All three open only a few locations a quarter (Outback about 2, B&M about 5), and Fastned's misses have grown in its last three quarters.
+
+**The eight first recorded as passes and now lower**
+
+| Chain | First result | Now | Why |
+|---|---|---|---|
+| Ross Stores | 14 of 14 | Caution | Ross announces each batch of openings by press release before the quarter ends |
+| McDonald's Japan | 12 of 15 | Caution | The company publishes its restaurant count monthly; the lead is about a week, not 40 days |
+| Dollarama | 9 of 11 | Caution | 5 of 11 against "same quarter a year ago"; three quarters with a broken scraper were dropped with hindsight |
+| Accor (hotels) | 11 of 14 | Caution, close to skip | Larger average miss than a four-quarter average of its own openings |
+| Sweetgreen | 8 of 10 | Caution | Latest quarter dropped with hindsight; the scraper listed about 82% of restaurants |
+| Shake Shack | 11 of 12 | Caution | Two failed quarters dropped with hindsight; the scraper has been broken since October 2026 |
+| Burlington Stores | 10 of 10 | Too few quarters | Only 10 quarters; the one where the scraper broke was dropped with hindsight |
+| Action, owned by 3i Group | 7 of 8 | Caution (not reviewed) | 3i publishes Action's store count close to its own results |
+
+Twelve more chains were mixed from the start, marked "build with caution": Dutch Bros, Portillo's, Wingstop, Papa John's, Lovisa, Chili's, Firehouse Subs, Domino's US, Ulta Beauty, Leslie's, El Pollo Loco and Natural Grocers. These and the failed chains were tested with the same filter and the same single simple forecast and were not reviewed, so their verdicts can only be weaker than recorded.
+
+Full results by chain, as first recorded, are in [studies/store_counts/results.md](studies/store_counts/results.md).
 
 ### Ten company tests
 
 | Company | Figure | Free signal | Verdict | Key numbers |
 |---|---|---|---|---|
-| Airbus | Commercial aircraft revenue | Its own monthly deliveries, weighted by model price | Worth building | Won 23 of 25 quarters (15 of 17 without 2020-23); average miss 5% against 25%. The lead is about 20 days, and every analyst reads the same file. |
-| CEZ | Nuclear generation | Czech nuclear output from Energy-Charts | Worth building (Q1 to Q3) | Won 33 of 34 quarters; average miss 0.1% against 9.5%. Q4 has no lead, because CEZ gives full-year output on 1 or 2 January. |
+| Airbus | Commercial aircraft revenue | Its own monthly deliveries, weighted by model price | Worth building (confirmed on review) | Won 22 of 25 quarters against the harder simple forecast, "same as a year ago" (miss EUR 584m against 1,839m), and 6 of the last 8. The lead is 16 to 20 days, and every analyst reads the same file. |
+| CEZ | Nuclear generation | Czech nuclear output from Energy-Charts | No lead (first recorded as worth building) | The signal matched in 33 of 34 quarters, but CEZ's own power-plant bulletins give year-to-date nuclear output every working day, so the company publishes the figure itself the morning the signal completes. |
 | PBF Energy | Refining margin per barrel | EIA crack spreads (the gap between fuel and crude prices) | Caution | Average miss 40% smaller, but won only 21 of 39 quarters. |
 | CF Industries | Urea selling price | World Bank urea price | Caution | Average miss 30% smaller, but won 20 of 36 quarters; it overshoots in US summers. |
 | Galaxy Entertainment | Gaming and net revenue | Macau monthly gaming revenue | Caution | Won 23 of 30 quarters, but only 7 to 9 of 14 without 2020-23, because Galaxy's market share moves. |
@@ -125,11 +134,11 @@ Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_
 | 2 | CEZ | Generation: caution. Profit: skip | Grid data times CEZ's latest share of each source halved the miss on total generation but won only 10 of 15 quarters outside 2020-23. For profit, free market data lost to the simple forecast and to CEZ's own outlook. |
 | 3 | Seven US refiners, pooled, with alternative data | Family: caution | One crack-spread model across all seven cut the miss to 3.21 against 5.13 dollars a barrel and called the direction 77% of the time, as early as 60 days before results. Tanker calls and satellite heat tracked how much the refineries ran but added nothing to a margin forecast, because a margin is a price figure. |
 | 4 | 48 US store and restaurant chains, pooled, with alternative data | Family: skip | Wikipedia views, website rank, scraped store counts and job postings did not forecast revenue growth: none tracked it (correlations of 0.18 or less) and none improved a small model built on official retail statistics. That model itself only edged the simple forecast (2.94 against 3.06 points of growth on the last eight quarters, winning half of them). Only Casey's and Murphy USA cleared every bar, because their sales follow the petrol price. |
-| 5 | Six Macau casino operators, pooled, with alternative data | Family: keep the solo signal | Macau's monthly gaming revenue times each operator's share last quarter held up across all six (33 of 46 on the last eight quarters, miss 5.4 against 9.9 points of growth, direction right 95% of the time). Nothing forecast how shares move: the high-roller and mass-market split, visitor arrivals by border gate, Wikipedia views of each resort and rivals' earlier results all added nothing. |
-| 6 | Korean exporters (SK hynix, Samsung memory; Samyang, APR and Hyundai not testable) | Chip makers: passed | Korea's monthly chip export value times each company's share of it last quarter beat the simple forecast in 30 of 38 quarters for SK hynix (7 of the last 8, miss 11.4 against 43.9 points of growth), and still did with a month of the quarter missing. Noodles, cosmetics and cars could not be tested: Korean filings and detailed customs data need registered keys. |
+| 5 | Six Macau casino operators, pooled, with alternative data | Family: caution; the solo signal is the one to keep | Macau's monthly gaming revenue times each operator's share last quarter held up across all six (33 of 46 on the last eight quarters, miss 5.4 against 9.9 points of growth, direction right 95% of the time). Nothing forecast how shares move: the high-roller and mass-market split, visitor arrivals by border gate, Wikipedia views of each resort and rivals' earlier results all added nothing. On review, the solo signal for Sands China lost its win rate against "same revenue as last quarter", which this test had not scored. |
+| 6 | Korean exporters (SK hynix, Samsung memory; Samyang, APR and Hyundai not testable) | SK hynix: passed (confirmed on review) | Korea's monthly chip export value times SK hynix's ratio to it last quarter beat "same growth as last quarter" in 30 of 38 quarters (7 of the last 8), and the hardest simple forecast the reviewers found in 33 of 38 (8 of the last 8, miss 11.4 against 33.4 points of growth). It still did with a month of the quarter missing. Noodles, cosmetics and cars could not be tested: Korean filings and detailed customs data need registered keys. |
 | 7 | Six Brazilian exporters (Suzano, Minerva, Klabin, CSN Mineração, Vale, Sigma Lithium) | Family: skip | Brazil's customs tonnes track these companies over a year but not quarter by quarter: cargo is counted when it leaves port and booked as a sale weeks later, so the link moves 7 to 13% a quarter. The customs forecast lost to "same as a year ago" on the last eight quarters (12.4 against 9.6 points of growth). Suzano and Minerva are recorded as caution. |
 | 8 | European exporters (ASML, Ferrari; Mowi, Novo Nordisk and Rémy Cointreau not testable) | Family: skip | European customs data arrives too late and tracks too loosely: the quarter's last month is published after each company reports, and the link to the reported figure moves 12 to 17% a quarter. Dutch machine exports only matched the simple forecast for ASML (26.7 against 27.2 points of growth); Italian car exports lost for Ferrari. Denmark keeps its medicine exports confidential. |
-| 9 | Car registrations (Volkswagen, Tesla; Polestar, BMW, Renault and NIO not testable by script) | Volkswagen: passed; Tesla: skip | Europe-wide registrations of Volkswagen's brands forecast its Western Europe deliveries in 19 of 25 quarters (7 of the last 8, miss 1.0 against 3.4 points of growth), three weeks ahead, using the first two months of each quarter. For Tesla they failed: its European cars arrive mostly in the quarter's last month. Twelve of Volkswagen's quarters were read from its interim reports through a paid document service; the signal itself is free. |
+| 9 | Car registrations (Volkswagen, Tesla; Polestar, BMW, Renault and NIO not testable by script) | Volkswagen: too few quarters (first recorded as passed); Tesla: skip | Europe-wide registrations of Volkswagen's brands forecast its Western Europe deliveries in 19 of 25 quarters (7 of the last 8, miss 1.0 against 3.4 points of growth), three weeks ahead, using the first two months of each quarter. On review it has 11 quarters outside 2020 to 2023 where the rule needs 12, and the last eight were scored twice; the quarter due in January 2027 would settle it. For Tesla they failed: its European cars arrive mostly in the quarter's last month. Twelve of Volkswagen's quarters were read from its interim reports through a paid document service; the signal itself is free. |
 | 10 | Seven ideas unblocked by reading company figures through a paid document service (signals still free) | 3 caution, 1 too few quarters, 2 skip, 1 not testable | Norway's weekly salmon exports for Mowi, French cognac exports for Rémy Cointreau and Korea's noodle exports for Samyang Foods each beat the simple forecast on average, but not reliably or on short histories. Europe-wide registrations look promising for Renault on 15 quarters. German registrations failed for BMW's electric cars, and Korea's cosmetics exports failed for APR: in both the signal's share of the company's figure swings about 15% a quarter. |
 | 11 | Seven US federal contractors, pooled (Maximus, GEO Group and peers) | Family: skip | Money the government commits to a contractor does not forecast its quarterly revenue: it is committed in lumps and billed over a year or more. A model with the commitments scored the same as one without (3.79 points of growth either way). |
 | 12 | Seven airport operators, pooled (Aena, Athens and peers) | Aena: skip; Athens: weak caution | Flight counts match the airports' own figures exactly, but the free official file is published monthly, after most airports report their passengers. A seasonal version of the forecast won 58 of 84 months in the final year across all seven airports; it was not the forecaster named in advance, and a lead would need a daily count collected from an open aircraft tracker. |
@@ -151,9 +160,9 @@ Further ideas are tested one at a time, in the order of [studies/test_queue.csv]
 | 2 | Landstar System | Truck revenue per load and loads | Skip | A truckload price index and Cass shipments track the figures but lose to the simple forecast without 2020-23. The lead is only 5 to 10 days, and Landstar gave quarter-to-date figures early in 11 of 47 quarters. |
 | 3 | Melco Resorts | Macau operating revenue | Caution | Macau market revenue times last quarter's share won 24 of 32 quarters without 2020-23, but only 4 of 9 since Q3 2024; the edge came from the volatile 2014-16 market. |
 | 4 | Murphy USA | Retail fuel margin per gallon | Caution | The pump-minus-wholesale price gap beat "same as last quarter" in 28 of 41 quarters, but "same as a year ago" only narrowly in calm years (14 of 22). |
-| 5 | Okuma | Machine tool orders | Worth building | Japan's industry orders, split into domestic and export and multiplied by Okuma's share of each, won 26 of 36 quarters, 18 of 20 without 2020-23 and 9 of 10 recently. The lead is about 20 days. |
+| 5 | Okuma | Machine tool orders | Caution (first recorded as worth building) | Japan's industry orders, split into domestic and export and multiplied by Okuma's share of each, won 26 of 36 quarters against "same growth as last quarter". Against "same as last quarter", first scored in the review, it won 24 of 36 (67%) and 14 of 20 without 2020-23. The split version was chosen on the quarters it was scored on. Unverified: a trade newspaper may publish Okuma's own monthly orders, which would remove the lead. |
 | 6 | Robert Half | Temporary staffing revenue | No lead | Robert Half's own guidance missed by 1.9 points on average, against 4.1 for the government's temp-help job count; each call also gives the next quarter's first weeks. |
-| 7 | Sands China | Total net revenues | Worth building | Macau market revenue times last quarter's share won 24 of 31 quarters without 2020-23 and 7 of the last 9; its share is steadier than Galaxy's or Melco's. |
+| 7 | Sands China | Total net revenues | Caution (first recorded as worth building) | Macau market revenue times last quarter's share won 24 of 31 quarters without 2020-23 against the simple forecasts first tested. Against "same revenue as last quarter", first scored in the review, it won 18 of 31 and 4 of the last 8. The average miss is smaller on every cut (3.8 against 5.3 points); the win rate is not reliable. |
 | 8 | Vale | Iron ore sales | Skip | Brazil's iron ore exports did not beat the simple forecasts, because Vale's sales drift from its exports by stock held in transit and in Asia (the ratio moves 11% a quarter). |
 | 9 | ADP | US pays per control | Skip | Government payroll growth helped only in the 2020-23 swings; without those years it lost to "same as last quarter" (13 of 32), and ADP's own monthly employment report did no better. |
 | 10 | Port of Tauranga | Container volumes and tonnes | Skip | Ship-tracking estimates barely move with box counts, because a quarter of boxes are transhipped, and the port's own October update already covers July to September. |
@@ -161,7 +170,7 @@ Further ideas are tested one at a time, in the order of [studies/test_queue.csv]
 
 ## Why ideas failed
 
-The failures fell into six patterns. Each shows something to check before trusting a free signal.
+The failures fell into seven patterns. Each shows something to check before trusting a free signal. The seventh is a fault in the tests, found by the review.
 
 1. **The free data broke quietly.**
    - Dollar General's scraper sat frozen at 20,505 stores for over a year.
@@ -192,6 +201,12 @@ The failures fell into six patterns. Each shows something to check before trusti
    - A market-level link also often weakens at company level. Galaxy's market share drifts, CF sells some tons at prices fixed months earlier, and Builders FirstSource's sales are moved by lumber prices and acquisitions as much as by housing starts.
 
    *Check:* always rerun without the crisis years, and test the company link separately from the market link.
+7. **The test was set up too easily.** This is what the review found in 11 of 17 passes.
+   - The simple forecast was easy to beat. Sands China and Okuma were never scored against "same as last quarter", and the store-count test used only "same openings as last quarter".
+   - The store-count test dropped quarters where the scraped count disagreed with the reported one, using the figure it was trying to forecast.
+   - Ross's press releases, McDonald's Japan's monthly counts and CEZ's daily plant bulletins were missed.
+
+   *Check:* score against every simple forecast, including "same as last period" and "same period a year ago"; never drop a period using its own reported figure; search every channel for the company's own earlier disclosure; and have any pass reviewed independently before recording it.
 
 ## How the ranking works
 
@@ -217,7 +232,10 @@ The penalty is worked out automatically from the `test result` column (see `test
 | `rejected.csv` | Ideas set aside, with the reason and whether they came back |
 | `pathways.md`, `pathways_batch2.md`, `pathways_batch3.md`, `pathways_batch4.md`, `pathways_rest.md` | Short build plans for the ideas |
 | `market_studies.md` | The six market studies as designed |
-| `studies/SUMMARY.md` | One-page summary of all seven tests |
+| `studies/SUMMARY.md` | One-page summary of the first seven tests, with the review's corrections noted |
+| `studies/REVIEW_OF_PASSES.md` | The independent review of every pass: before, after and the deciding reason |
+| `studies/DEEP_TEST_PROTOCOL.md`, `studies/DEEP_TEST_LOG.md` | The deep-test method and a log of each deep test |
+| `studies/f_<family>/` | Deep tests of families of similar companies |
 | `studies/<test>/` | Scripts (`get_data.py`, `analyse.py`) and `results.md` for each market study and the store-count test |
 | `studies/c_<company>/` | The ten company tests: scripts, `reported.csv` (reported figures with sources) and `results.md` |
 | `studies/store_counts/data/reported_*.csv` | Reported store counts collected from company releases and filings, each with its source link |
@@ -257,6 +275,8 @@ Each market study has its own `get_data.py` and `analyse.py`. Downloaded data is
 ## Caveats
 
 - **Spot-checked, not fully checked.** Reported counts and company facts were gathered by AI agents using web search. They were spot-checked, not checked value by value. Rows that could not be confirmed say "unverified".
-- **Small samples.** The store-count results rest on 4 to 18 quarters per chain. Ten out of ten is unlikely by chance; eight out of ten is suggestive, not proof.
+- **Small samples.** The store-count results rest on 4 to 18 quarters per chain, and the three that pass rest on 13 to 17. That is suggestive, not proof.
+- **Only the passes were reviewed.** The independent review covered the 17 results recorded as passes. Results recorded as caution or failed were not reviewed.
+- **Company figures for some tests came through a paid document service.** Volkswagen, Mowi, Rémy Cointreau, Samyang, BMW, Renault and APR had their own past reported figures read that way. Every signal is free.
 - **Openings are not revenue.** A good openings forecast matters most for chains whose growth comes mainly from new stores.
-- **Most ideas are untested.** 233 of the 343 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.
+- **Most ideas are untested.** 209 of the 343 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.
