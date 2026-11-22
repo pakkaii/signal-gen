@@ -224,3 +224,11 @@ TEST_RESULT.update({
     "NIO": _ct("f_car_registrations") + "not testable by script. The weekly Chinese insurance registrations are reported only in news articles whose site bars scripts; the owner would need to type in about 200 weeks, or start saving them weekly.",
 })
 
+# Deep tests, federal contractors (studies/f_federal_contracts) and airports (studies/f_airports), 22 Nov 2026
+TEST_RESULT.update({
+    "Maximus": _ct("f_federal_contracts") + "skip. Federal money committed to Maximus is 85% of its federal segment's revenue over a year, but quarter by quarter the two do not move together (correlation -0.14): money is committed in lumps and billed over the following year or more. The commitments forecast won 6 of 26 quarters (miss 22.4 against 5.9 points of growth) and 2 of the last 8.",
+    "GEO Group": _ct("f_federal_contracts") + "skip. Only 38% of GEO's revenue appears as federal commitments under its name (many centres are contracted through local governments), and the two do not move together (correlation -0.03). The forecast won 3 of 38 quarters (miss 21.0 against 3.0 points of growth).",
+    "Aena": _ct("f_airports") + "skip. Flights at Aena's Spanish airports times last month's passengers per flight lost to the simple forecast (25 of 63 months outside 2020 to 2023, miss 2.46 against 2.08 points of growth; 5 of the last 12). The free official flight file is also published monthly, about 16 days after month end, after Aena's own release. A seasonal version did much better (46 of 63; 7 of the last 12) but was not the named forecaster; it needs a self-collected daily count and six more months to count.",
+    "Athens International Airport": _ct("f_airports") + "build with caution, weakly. Flights at Athens times last month's passengers per flight edged the simple forecast (31 of 67 months outside 2020 to 2023, miss 2.83 against 3.01 points of growth; 5 of the last 12, 2.61 against 2.80). The free official flight file arrives about 16 days after month end and Athens reports on day 6, so a script has no lead; a lead needs a daily count collected from an open aircraft tracker. A seasonal version did much better (42 of 67; 10 of the last 12) but was not the named forecaster.",
+})
+

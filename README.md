@@ -121,6 +121,8 @@ Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_
 | 8 | European exporters (ASML, Ferrari; Mowi, Novo Nordisk and Rémy Cointreau not testable) | Family: skip | European customs data arrives too late and tracks too loosely: the quarter's last month is published after each company reports, and the link to the reported figure moves 12 to 17% a quarter. Dutch machine exports only matched the simple forecast for ASML (26.7 against 27.2 points of growth); Italian car exports lost for Ferrari. Denmark keeps its medicine exports confidential. |
 | 9 | Car registrations (Volkswagen, Tesla; Polestar, BMW, Renault and NIO not testable by script) | Volkswagen: passed; Tesla: skip | Europe-wide registrations of Volkswagen's brands forecast its Western Europe deliveries in 19 of 25 quarters (7 of the last 8, miss 1.0 against 3.4 points of growth), three weeks ahead, using the first two months of each quarter. For Tesla they failed: its European cars arrive mostly in the quarter's last month. Twelve of Volkswagen's quarters were read from its interim reports through a paid document service; the signal itself is free. |
 | 10 | Seven ideas unblocked by reading company figures through a paid document service (signals still free) | 3 caution, 1 too few quarters, 2 skip, 1 not testable | Norway's weekly salmon exports for Mowi, French cognac exports for Rémy Cointreau and Korea's noodle exports for Samyang Foods each beat the simple forecast on average, but not reliably or on short histories. Europe-wide registrations look promising for Renault on 15 quarters. German registrations failed for BMW's electric cars, and Korea's cosmetics exports failed for APR: in both the signal's share of the company's figure swings about 15% a quarter. |
+| 11 | Seven US federal contractors, pooled (Maximus, GEO Group and peers) | Family: skip | Money the government commits to a contractor does not forecast its quarterly revenue: it is committed in lumps and billed over a year or more. A model with the commitments scored the same as one without (3.79 points of growth either way). |
+| 12 | Seven airport operators, pooled (Aena, Athens and peers) | Aena: skip; Athens: weak caution | Flight counts match the airports' own figures exactly, but the free official file is published monthly, after most airports report their passengers. A seasonal version of the forecast won 58 of 84 months in the final year across all seven airports; it was not the forecaster named in advance, and a lead would need a daily count collected from an open aircraft tracker. |
 
 **Rule change, 21 November 2026.** A signal no longer has to beat the company's own guidance to count. Companies miss their guidance, and the gap between results and guidance is what moves the share price. Cameco and Robert Half, first recorded as "no lead" because the company's guidance forecast better, are now "caution". "No lead" is kept for companies that publish the actual figure first. Version 2 of the deep-test protocol also requires alternative data (satellite, ship and flight tracking, web and app data, store scrapers) in every test, and pools similar companies so the models have enough data.
 
@@ -185,12 +187,12 @@ The failures fell into six patterns. Each shows something to check before trusti
 | Test verdict | Penalty | Ideas |
 |---|---|---|
 | Passed | 0 | 16 |
-| Caution | -1 | 43 |
+| Caution | -1 | 44 |
 | Too few quarters to judge | 0 | 6 |
 | Not testable | 0 | 5 |
-| Failed | -4 | 54 |
+| Failed | -4 | 57 |
 | Failed: no lead | -4 | 3 |
-| Not tested | 0 | 216 |
+| Not tested | 0 | 212 |
 
 The penalty is worked out automatically from the `test result` column (see `test_verdict` in `build/build_ideas.py`). Ties are broken by the share score, then by name. The top untested ideas outrank the passed ones because they score higher on the five measures. A pass confirms an idea works; it does not add points.
 

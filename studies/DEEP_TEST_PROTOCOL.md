@@ -211,6 +211,16 @@ Besides the average miss, report for every forecaster:
 - **Budget wall-clock time separately for sources with a crawl delay.**
 - **One downloader at a time for a source with a crawl delay.** Start the download once, and confirm from the process list that no earlier copy is still running before starting another; a stop command or a timeout does not prove it ended. In the car registrations test several copies ran at once and the German statistics site received about twice the request rate its robots file asks for, for about 40 minutes.
 
+### Rules added after the federal contracts and airports tests
+
+- **Orders, commitments and awards are not sales.** Treat them as a multi-year trend unless the one-year ratio to revenue moves less than the growth being forecast. In the screen they fail the booking check.
+- **For any fitted named forecaster, always score the same model without the free data.** The difference is what the data adds.
+- **Measure a source's publication lag and cadence on the day of the test,** from its newest visible record, before designing around it. A file of daily values may still be published monthly.
+- **For a seasonal ratio, the no-fit default is the ratio from the same period a year earlier** (with its recent year-on-year trend), not last period's ratio.
+- **For figures hit by a shutdown, rank forecasters on "outside 2020 to 2023" and "2024 on",** not on all periods.
+- **Check row counts before designing around a download,** and build simple forecasts from undistorted periods only.
+- **Check a statistics office's newest months against the company's own releases** before using it for reported history; they can run low until revised.
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:

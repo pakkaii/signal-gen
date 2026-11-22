@@ -33,3 +33,12 @@ Also recorded: a **priority** of 1 (strongest: direct, steady, monthly or long h
 - **A rival's results, weather, and whole-airport or whole-port totals** were treated as proxy.
 - **The screen is a judgement from each idea's notes, not a test.** A "drop" sets the idea aside and does not change its score or verdict in `ideas.csv`; it stays "Not tested". The largest group of drops (51 ideas) failed only on directness, because the signal is broad attention data. That rule rests on five tests of page views, website rank, sector job postings, satellite heat and ship calls; search interest and app rank themselves have not been tested, because they need hand downloads or have no history.
 - Result: 4 test, 55 test with hand work, 28 collect first, 135 drop. Nearly every survivor needs hand work, mostly because the company's past figures sit in PDFs or the source wants a manual download.
+
+## Notes after the first tests of screened ideas (22 November 2026)
+
+The four ideas the screen marked "test" (no hand work) were deep-tested: three failed and one was a weak caution. Two corrections to the checks follow.
+
+- **Booking:** money committed, orders and contract awards count as a **fail**, not a pass. They are booked as revenue over the following year or more, with no steady lag (Maximus, GEO Group).
+- **Timing:** check how often the source is **published**, not how fine its dates are. Eurocontrol's file has a value for every day but comes out once a month, after most airports report.
+- **What the screen cannot see:** whether the ratio between signal and figure is steady. That needs the first data check, which remains the first step of every deep test.
+

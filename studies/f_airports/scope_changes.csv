@@ -1,0 +1,10 @@
+operator,what,treatment
+aena,"London Luton (majority-owned) and the Brazilian airports are in the group figure but not in this test: the figure tested is the Spanish network, 83% of group passengers (30.5 of 36.6 million in October 2026)",excluded
+aena,"Murcia: San Javier (LELC) closed and Corvera (LEMI) opened in January 2019; only airports present in both sources for every month are summed, so both drop out",excluded from both sides
+aena,"Small Spanish airports below the Eurostat reporting threshold (Badajoz, Leon, Salamanca and others) are in the Aena figure but not in the tested sum",excluded
+athens,"One airport is the whole company; listed only since February 2024, but the airport figures go back further",none
+fraport,"Only Frankfurt is tested (its own monthly file). Group airports abroad (Greece, Brazil, Lima, Antalya, Ljubljana, Bulgaria) are excluded: Frankfurt was 4.8 of 12.2 million group passengers in April 2026",excluded
+vienna,Only the Vienna site is tested: Malta and Kosice are excluded (Vienna is about 30.5 of 42.5 million group passengers forecast for 2026),excluded
+zurich,"Only Zurich airport; the foreign concessions of the group (Brazil, Chile, India) are excluded",excluded
+copenhagen,Only Copenhagen (Kastrup); Roskilde is excluded,excluded
+adp,"Only Paris-Charles de Gaulle plus Paris-Orly; TAV Airports, GMR and other holdings are excluded (Paris was 8.3 of 27.8 million group passengers in March 2026)",excluded

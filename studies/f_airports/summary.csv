@@ -1,0 +1,577 @@
+forecaster,era,group,n,wins,win_share,avg_miss,avg_miss_simple,direction,big_n,big_wins,big_miss,big_miss_simple,big_direction,wins_v_solo,avg_miss_solo
+simple: the harder one for each operator,all tested,ALL,785,0,0.0,39.83,39.83,0.0,262,0,115.03,115.03,0.0,,
+simple: the harder one for each operator,all tested,adp,109,0,0.0,34.05,34.05,0.0,37,0,96.1,96.1,0.0,,
+simple: the harder one for each operator,all tested,aena,111,0,0.0,65.89,65.89,0.0,37,0,194.58,194.58,0.0,,
+simple: the harder one for each operator,all tested,athens,115,0,0.0,37.54,37.54,0.0,39,0,105.44,105.44,0.0,,
+simple: the harder one for each operator,all tested,copenhagen,110,0,0.0,34.78,34.78,0.0,37,0,99.08,99.08,0.0,,
+simple: the harder one for each operator,all tested,fraport,115,0,0.0,18.29,18.29,0.0,39,0,49.53,49.53,0.0,,
+simple: the harder one for each operator,all tested,vienna,114,0,0.0,52.05,52.05,0.0,38,0,151.42,151.42,0.0,,
+simple: the harder one for each operator,all tested,zurich,111,0,0.0,36.6,36.6,0.0,37,0,105.84,105.84,0.0,,
+simple: the harder one for each operator,before holdout,ALL,701,0,0.0,44.3,44.3,0.0,234,0,127.91,127.91,0.0,,
+simple: the harder one for each operator,before holdout,adp,97,0,0.0,38.03,38.03,0.0,33,0,107.04,107.04,0.0,,
+simple: the harder one for each operator,before holdout,aena,99,0,0.0,73.76,73.76,0.0,33,0,217.49,217.49,0.0,,
+simple: the harder one for each operator,before holdout,athens,103,0,0.0,41.59,41.59,0.0,35,0,116.54,116.54,0.0,,
+simple: the harder one for each operator,before holdout,copenhagen,98,0,0.0,38.63,38.63,0.0,33,0,110.26,110.26,0.0,,
+simple: the harder one for each operator,before holdout,fraport,103,0,0.0,19.94,19.94,0.0,35,0,54.12,54.12,0.0,,
+simple: the harder one for each operator,before holdout,vienna,102,0,0.0,57.89,57.89,0.0,34,0,168.35,168.35,0.0,,
+simple: the harder one for each operator,before holdout,zurich,99,0,0.0,40.78,40.78,0.0,33,0,117.85,117.85,0.0,,
+simple: the harder one for each operator,outside 2020-23,ALL,449,0,0.0,2.64,2.64,0.0,150,0,5.33,5.33,0.0,,
+simple: the harder one for each operator,outside 2020-23,adp,61,0,0.0,2.33,2.33,0.0,21,0,4.12,4.12,0.0,,
+simple: the harder one for each operator,outside 2020-23,aena,63,0,0.0,2.08,2.08,0.0,21,0,4.18,4.18,0.0,,
+simple: the harder one for each operator,outside 2020-23,athens,67,0,0.0,3.01,3.01,0.0,23,0,5.79,5.79,0.0,,
+simple: the harder one for each operator,outside 2020-23,copenhagen,62,0,0.0,2.65,2.65,0.0,21,0,5.24,5.24,0.0,,
+simple: the harder one for each operator,outside 2020-23,fraport,67,0,0.0,3.08,3.08,0.0,23,0,6.21,6.21,0.0,,
+simple: the harder one for each operator,outside 2020-23,vienna,66,0,0.0,2.95,2.95,0.0,22,0,6.12,6.12,0.0,,
+simple: the harder one for each operator,outside 2020-23,zurich,63,0,0.0,2.32,2.32,0.0,21,0,4.99,4.99,0.0,,
+simple: the harder one for each operator,outside 2020-23 before holdout,ALL,365,0,0.0,2.67,2.67,0.0,122,0,5.32,5.32,0.0,,
+simple: the harder one for each operator,outside 2020-23 before holdout,adp,49,0,0.0,2.45,2.45,0.0,17,0,4.26,4.26,0.0,,
+simple: the harder one for each operator,outside 2020-23 before holdout,aena,51,0,0.0,2.33,2.33,0.0,17,0,4.63,4.63,0.0,,
+simple: the harder one for each operator,outside 2020-23 before holdout,athens,55,0,0.0,3.06,3.06,0.0,19,0,5.8,5.8,0.0,,
+simple: the harder one for each operator,outside 2020-23 before holdout,copenhagen,50,0,0.0,2.48,2.48,0.0,17,0,4.96,4.96,0.0,,
+simple: the harder one for each operator,outside 2020-23 before holdout,fraport,55,0,0.0,2.84,2.84,0.0,19,0,5.61,5.61,0.0,,
+simple: the harder one for each operator,outside 2020-23 before holdout,vienna,54,0,0.0,3.06,3.06,0.0,18,0,6.24,6.24,0.0,,
+simple: the harder one for each operator,outside 2020-23 before holdout,zurich,51,0,0.0,2.37,2.37,0.0,17,0,5.07,5.07,0.0,,
+simple: the harder one for each operator,2017-19,ALL,231,0,0.0,2.53,2.53,0.0,77,0,5.16,5.16,0.0,,
+simple: the harder one for each operator,2017-19,adp,33,0,0.0,2.28,2.28,0.0,11,0,4.15,4.15,0.0,,
+simple: the harder one for each operator,2017-19,aena,33,0,0.0,2.42,2.42,0.0,11,0,4.85,4.85,0.0,,
+simple: the harder one for each operator,2017-19,athens,33,0,0.0,2.76,2.76,0.0,11,0,5.1,5.1,0.0,,
+simple: the harder one for each operator,2017-19,copenhagen,33,0,0.0,1.85,1.85,0.0,11,0,3.54,3.54,0.0,,
+simple: the harder one for each operator,2017-19,fraport,33,0,0.0,3.09,3.09,0.0,11,0,6.76,6.76,0.0,,
+simple: the harder one for each operator,2017-19,vienna,33,0,0.0,3.18,3.18,0.0,11,0,6.36,6.36,0.0,,
+simple: the harder one for each operator,2017-19,zurich,33,0,0.0,2.13,2.13,0.0,11,0,4.85,4.85,0.0,,
+simple: the harder one for each operator,2020-23,ALL,336,0,0.0,89.53,89.53,0.0,112,0,250.23,250.23,0.0,,
+simple: the harder one for each operator,2020-23,adp,48,0,0.0,74.35,74.35,0.0,16,0,202.72,202.72,0.0,,
+simple: the harder one for each operator,2020-23,aena,48,0,0.0,149.64,149.64,0.0,16,0,431.3,431.3,0.0,,
+simple: the harder one for each operator,2020-23,athens,48,0,0.0,85.73,85.73,0.0,16,0,235.71,235.71,0.0,,
+simple: the harder one for each operator,2020-23,copenhagen,48,0,0.0,76.28,76.28,0.0,16,0,210.1,210.1,0.0,,
+simple: the harder one for each operator,2020-23,fraport,48,0,0.0,39.54,39.54,0.0,16,0,103.97,103.97,0.0,,
+simple: the harder one for each operator,2020-23,vienna,48,0,0.0,119.58,119.58,0.0,16,0,339.27,339.27,0.0,,
+simple: the harder one for each operator,2020-23,zurich,48,0,0.0,81.59,81.59,0.0,16,0,227.59,227.59,0.0,,
+simple: the harder one for each operator,2024 on before holdout,ALL,134,0,0.0,2.9,2.9,0.0,45,0,5.51,5.51,0.0,,
+simple: the harder one for each operator,2024 on before holdout,adp,16,0,0.0,2.8,2.8,0.0,6,0,4.33,4.33,0.0,,
+simple: the harder one for each operator,2024 on before holdout,aena,18,0,0.0,2.17,2.17,0.0,6,0,4.18,4.18,0.0,,
+simple: the harder one for each operator,2024 on before holdout,athens,22,0,0.0,3.51,3.51,0.0,8,0,6.71,6.71,0.0,,
+simple: the harder one for each operator,2024 on before holdout,copenhagen,17,0,0.0,3.72,3.72,0.0,6,0,6.9,6.9,0.0,,
+simple: the harder one for each operator,2024 on before holdout,fraport,22,0,0.0,2.46,2.46,0.0,8,0,4.03,4.03,0.0,,
+simple: the harder one for each operator,2024 on before holdout,vienna,21,0,0.0,2.87,2.87,0.0,7,0,6.06,6.06,0.0,,
+simple: the harder one for each operator,2024 on before holdout,zurich,18,0,0.0,2.81,2.81,0.0,6,0,5.1,5.1,0.0,,
+simple: the harder one for each operator,holdout,ALL,84,0,0.0,2.53,2.53,0.0,28,0,5.35,5.35,0.0,,
+simple: the harder one for each operator,holdout,adp,12,0,0.0,1.83,1.83,0.0,4,0,3.25,3.25,0.0,,
+simple: the harder one for each operator,holdout,aena,12,0,0.0,1.01,1.01,0.0,4,0,1.63,1.63,0.0,,
+simple: the harder one for each operator,holdout,athens,12,0,0.0,2.8,2.8,0.0,4,0,5.68,5.68,0.0,,
+simple: the harder one for each operator,holdout,copenhagen,12,0,0.0,3.34,3.34,0.0,4,0,6.04,6.04,0.0,,
+simple: the harder one for each operator,holdout,fraport,12,0,0.0,4.18,4.18,0.0,4,0,9.05,9.05,0.0,,
+simple: the harder one for each operator,holdout,vienna,12,0,0.0,2.44,2.44,0.0,4,0,5.29,5.29,0.0,,
+simple: the harder one for each operator,holdout,zurich,12,0,0.0,2.09,2.09,0.0,4,0,4.66,4.66,0.0,,
+simple (the other one),all tested,ALL,785,133,0.17,74.7,39.83,0.58,262,58,193.68,115.03,0.63,,
+simple (the other one),all tested,adp,109,26,0.24,59.96,34.05,0.61,37,8,160.02,96.1,0.62,,
+simple (the other one),all tested,aena,111,10,0.09,101.26,65.89,0.53,37,7,276.32,194.58,0.68,,
+simple (the other one),all tested,athens,115,13,0.11,62.53,37.54,0.58,39,8,158.35,105.44,0.56,,
+simple (the other one),all tested,copenhagen,110,23,0.21,84.01,34.78,0.6,37,9,214.44,99.08,0.68,,
+simple (the other one),all tested,fraport,115,27,0.23,47.7,18.29,0.59,39,9,110.24,49.53,0.64,,
+simple (the other one),all tested,vienna,114,19,0.17,96.16,52.05,0.6,38,9,245.35,151.42,0.63,,
+simple (the other one),all tested,zurich,111,15,0.14,71.97,36.6,0.57,37,8,183.07,105.84,0.59,,
+simple (the other one),before holdout,ALL,701,113,0.16,83.05,44.3,0.59,234,46,213.16,127.91,0.61,,
+simple (the other one),before holdout,adp,97,23,0.24,67.05,38.03,0.62,33,7,176.35,107.04,0.64,,
+simple (the other one),before holdout,aena,99,10,0.1,113.07,73.76,0.54,33,7,306.41,217.49,0.67,,
+simple (the other one),before holdout,athens,103,10,0.1,69.18,41.59,0.57,35,7,172.87,116.54,0.57,,
+simple (the other one),before holdout,copenhagen,98,21,0.21,93.04,38.63,0.63,33,7,239.62,110.26,0.67,,
+simple (the other one),before holdout,fraport,103,19,0.18,52.91,19.94,0.56,35,7,121.71,54.12,0.63,,
+simple (the other one),before holdout,vienna,102,16,0.16,106.97,57.89,0.61,34,8,268.85,168.35,0.65,,
+simple (the other one),before holdout,zurich,99,14,0.14,79.98,40.78,0.6,33,5,204.9,117.85,0.55,,
+simple (the other one),outside 2020-23,ALL,449,94,0.21,6.16,2.64,0.57,150,54,7.21,5.33,0.57,,
+simple (the other one),outside 2020-23,adp,61,18,0.3,3.57,2.33,0.56,21,10,4.05,4.12,0.52,,
+simple (the other one),outside 2020-23,aena,63,5,0.08,6.3,2.08,0.51,21,4,7.52,4.18,0.52,,
+simple (the other one),outside 2020-23,athens,67,6,0.09,8.53,3.01,0.58,23,4,10.2,5.79,0.57,,
+simple (the other one),outside 2020-23,copenhagen,62,17,0.27,6.21,2.65,0.6,21,8,7.35,5.24,0.57,,
+simple (the other one),outside 2020-23,fraport,67,24,0.36,4.58,3.08,0.6,23,11,6.27,6.21,0.61,,
+simple (the other one),outside 2020-23,vienna,66,14,0.21,8.34,2.95,0.58,22,8,9.18,6.12,0.59,,
+simple (the other one),outside 2020-23,zurich,63,10,0.16,5.33,2.32,0.57,21,6,6.48,4.99,0.48,,
+simple (the other one),outside 2020-23 before holdout,ALL,365,74,0.2,6.42,2.67,0.58,122,41,7.45,5.32,0.56,,
+simple (the other one),outside 2020-23 before holdout,adp,49,15,0.31,3.81,2.45,0.55,17,9,3.68,4.26,0.59,,
+simple (the other one),outside 2020-23 before holdout,aena,51,5,0.1,6.88,2.33,0.51,17,4,7.72,4.63,0.53,,
+simple (the other one),outside 2020-23 before holdout,athens,55,3,0.05,9.21,3.06,0.56,19,3,10.25,5.8,0.63,,
+simple (the other one),outside 2020-23 before holdout,copenhagen,50,15,0.3,5.25,2.48,0.66,17,8,5.88,4.96,0.65,,
+simple (the other one),outside 2020-23 before holdout,fraport,55,16,0.29,4.94,2.84,0.55,19,7,6.71,5.61,0.53,,
+simple (the other one),outside 2020-23 before holdout,vienna,54,11,0.2,9.24,3.06,0.59,18,6,10.27,6.24,0.5,,
+simple (the other one),outside 2020-23 before holdout,zurich,51,9,0.18,5.21,2.37,0.63,17,5,6.77,5.07,0.47,,
+simple (the other one),2017-19,ALL,231,50,0.22,6.15,2.53,0.58,77,29,7.29,5.16,0.55,,
+simple (the other one),2017-19,adp,33,11,0.33,3.68,2.28,0.58,11,6,3.95,4.15,0.55,,
+simple (the other one),2017-19,aena,33,5,0.15,6.19,2.42,0.48,11,4,6.59,4.85,0.55,,
+simple (the other one),2017-19,athens,33,1,0.03,8.59,2.76,0.58,11,1,10.33,5.1,0.45,,
+simple (the other one),2017-19,copenhagen,33,13,0.39,2.61,1.85,0.7,11,7,2.72,3.54,0.73,,
+simple (the other one),2017-19,fraport,33,8,0.24,5.81,3.09,0.52,11,5,7.71,6.76,0.55,,
+simple (the other one),2017-19,vienna,33,5,0.15,11.82,3.18,0.58,11,2,12.61,6.36,0.36,,
+simple (the other one),2017-19,zurich,33,7,0.21,4.38,2.13,0.61,11,3,6.19,4.85,0.55,,
+simple (the other one),2020-23,ALL,336,39,0.12,166.3,89.53,0.6,112,34,371.69,250.23,0.57,,
+simple (the other one),2020-23,adp,48,8,0.17,131.61,74.35,0.69,16,6,298.49,202.72,0.62,,
+simple (the other one),2020-23,aena,48,5,0.1,225.91,149.64,0.56,16,5,580.31,431.3,0.62,,
+simple (the other one),2020-23,athens,48,7,0.15,137.9,85.73,0.58,16,7,299.16,235.71,0.62,,
+simple (the other one),2020-23,copenhagen,48,6,0.12,184.49,76.28,0.6,16,5,394.23,210.1,0.5,,
+simple (the other one),2020-23,fraport,48,3,0.06,107.88,39.54,0.58,16,2,210.97,103.97,0.56,,
+simple (the other one),2020-23,vienna,48,5,0.1,216.9,119.58,0.62,16,5,491.17,339.27,0.56,,
+simple (the other one),2020-23,zurich,48,5,0.1,159.42,81.59,0.56,16,4,327.46,227.59,0.56,,
+simple (the other one),2024 on before holdout,ALL,134,24,0.18,6.88,2.9,0.58,45,13,7.32,5.51,0.62,,
+simple (the other one),2024 on before holdout,adp,16,4,0.25,4.08,2.8,0.5,6,2,4.56,4.33,0.5,,
+simple (the other one),2024 on before holdout,aena,18,0,0.0,8.14,2.17,0.56,6,0,9.45,4.18,0.67,,
+simple (the other one),2024 on before holdout,athens,22,2,0.09,10.14,3.51,0.55,8,2,10.64,6.71,0.75,,
+simple (the other one),2024 on before holdout,copenhagen,17,2,0.12,10.37,3.72,0.59,6,2,7.16,6.9,0.67,,
+simple (the other one),2024 on before holdout,fraport,22,8,0.36,3.65,2.46,0.59,8,3,4.58,4.03,0.62,,
+simple (the other one),2024 on before holdout,vienna,21,6,0.29,5.19,2.87,0.62,7,4,6.59,6.06,0.71,,
+simple (the other one),2024 on before holdout,zurich,18,2,0.11,6.75,2.81,0.67,6,2,5.18,5.1,0.67,,
+simple (the other one),holdout,ALL,84,20,0.24,5.02,2.53,0.54,28,14,5.41,5.35,0.64,,
+simple (the other one),holdout,adp,12,3,0.25,2.62,1.83,0.58,4,2,2.18,3.25,0.75,,
+simple (the other one),holdout,aena,12,0,0.0,3.84,1.01,0.5,4,0,4.16,1.63,0.5,,
+simple (the other one),holdout,athens,12,3,0.25,5.4,2.8,0.67,4,1,7.83,5.68,0.25,,
+simple (the other one),holdout,copenhagen,12,2,0.17,10.22,3.34,0.33,4,2,8.79,6.04,0.5,,
+simple (the other one),holdout,fraport,12,8,0.67,2.92,4.18,0.83,4,4,3.87,9.05,1.0,,
+simple (the other one),holdout,vienna,12,3,0.25,4.28,2.44,0.5,4,2,4.7,5.29,0.75,,
+simple (the other one),holdout,zurich,12,1,0.08,5.85,2.09,0.33,4,1,5.26,4.66,0.5,,
+solo: flights x last month's ratio,all tested,ALL,785,432,0.55,10.74,39.83,0.74,262,234,25.01,115.03,0.94,0.0,10.74
+solo: flights x last month's ratio,all tested,adp,109,71,0.65,6.9,34.05,0.85,37,35,15.53,96.1,0.97,0.0,6.9
+solo: flights x last month's ratio,all tested,aena,111,65,0.59,9.8,65.89,0.8,37,36,24.9,194.58,1.0,0.0,9.8
+solo: flights x last month's ratio,all tested,athens,115,77,0.67,9.68,37.54,0.78,39,37,23.59,105.44,0.97,0.0,9.68
+solo: flights x last month's ratio,all tested,copenhagen,110,48,0.44,13.97,34.78,0.68,37,27,32.17,99.08,0.81,0.0,13.97
+solo: flights x last month's ratio,all tested,fraport,115,67,0.58,7.17,18.29,0.72,39,36,14.39,49.53,0.95,0.0,7.17
+solo: flights x last month's ratio,all tested,vienna,114,51,0.45,14.89,52.05,0.64,38,34,34.66,151.42,0.92,0.0,14.89
+solo: flights x last month's ratio,all tested,zurich,111,53,0.48,12.77,36.6,0.73,37,31,28.73,105.84,0.95,0.0,12.77
+solo: flights x last month's ratio,before holdout,ALL,701,400,0.57,11.65,44.3,0.76,234,214,27.31,127.91,0.96,0.0,11.65
+solo: flights x last month's ratio,before holdout,adp,97,65,0.67,7.47,38.03,0.86,33,32,16.94,107.04,1.0,0.0,7.47
+solo: flights x last month's ratio,before holdout,aena,99,60,0.61,10.78,73.76,0.82,33,32,27.64,217.49,1.0,0.0,10.78
+solo: flights x last month's ratio,before holdout,athens,103,72,0.7,10.51,41.59,0.81,35,33,25.86,116.54,0.97,0.0,10.51
+solo: flights x last month's ratio,before holdout,copenhagen,98,45,0.46,15.22,38.63,0.68,33,26,35.14,110.26,0.88,0.0,15.22
+solo: flights x last month's ratio,before holdout,fraport,103,62,0.6,7.68,19.94,0.74,35,33,15.76,54.12,0.94,0.0,7.68
+solo: flights x last month's ratio,before holdout,vienna,102,47,0.46,16.19,57.89,0.64,34,30,38.19,168.35,0.91,0.0,16.19
+solo: flights x last month's ratio,before holdout,zurich,99,49,0.49,13.73,40.78,0.76,33,29,31.61,117.85,0.97,0.0,13.73
+solo: flights x last month's ratio,outside 2020-23,ALL,449,161,0.36,3.87,2.64,0.63,150,94,4.2,5.33,0.73,0.0,3.87
+solo: flights x last month's ratio,outside 2020-23,adp,61,30,0.49,2.64,2.33,0.77,21,15,2.89,4.12,0.76,0.0,2.64
+solo: flights x last month's ratio,outside 2020-23,aena,63,25,0.4,2.46,2.08,0.68,21,14,2.95,4.18,0.81,0.0,2.46
+solo: flights x last month's ratio,outside 2020-23,athens,67,31,0.46,2.83,3.01,0.64,23,18,3.29,5.79,0.83,0.0,2.83
+solo: flights x last month's ratio,outside 2020-23,copenhagen,62,15,0.24,5.22,2.65,0.6,21,13,4.41,5.24,0.71,0.0,5.22
+solo: flights x last month's ratio,outside 2020-23,fraport,67,30,0.45,3.38,3.08,0.66,23,17,3.47,6.21,0.78,0.0,3.38
+solo: flights x last month's ratio,outside 2020-23,vienna,66,15,0.23,5.22,2.95,0.5,22,9,6.55,6.12,0.59,0.0,5.22
+solo: flights x last month's ratio,outside 2020-23,zurich,63,15,0.24,5.34,2.32,0.59,21,8,5.74,4.99,0.67,0.0,5.34
+solo: flights x last month's ratio,outside 2020-23 before holdout,ALL,365,129,0.35,4.04,2.67,0.63,122,78,4.24,5.32,0.72,0.0,4.04
+solo: flights x last month's ratio,outside 2020-23 before holdout,adp,49,24,0.49,2.72,2.45,0.76,17,11,3.02,4.26,0.71,0.0,2.72
+solo: flights x last month's ratio,outside 2020-23 before holdout,aena,51,20,0.39,2.64,2.33,0.69,17,13,2.82,4.63,0.88,0.0,2.64
+solo: flights x last month's ratio,outside 2020-23 before holdout,athens,55,26,0.47,2.88,3.06,0.65,19,16,3.18,5.8,0.89,0.0,2.88
+solo: flights x last month's ratio,outside 2020-23 before holdout,copenhagen,50,12,0.24,5.56,2.48,0.58,17,11,4.1,4.96,0.65,0.0,5.56
+solo: flights x last month's ratio,outside 2020-23 before holdout,fraport,55,25,0.45,3.5,2.84,0.67,19,14,3.64,5.61,0.79,0.0,3.5
+solo: flights x last month's ratio,outside 2020-23 before holdout,vienna,54,11,0.2,5.52,3.06,0.46,18,7,6.66,6.24,0.56,0.0,5.52
+solo: flights x last month's ratio,outside 2020-23 before holdout,zurich,51,11,0.22,5.45,2.37,0.61,17,5,6.41,5.07,0.59,0.0,5.45
+solo: flights x last month's ratio,2017-19,ALL,231,73,0.32,4.3,2.53,0.62,77,42,4.46,5.16,0.7,0.0,4.3
+solo: flights x last month's ratio,2017-19,adp,33,13,0.39,3.05,2.28,0.73,11,7,3.12,4.15,0.73,0.0,3.05
+solo: flights x last month's ratio,2017-19,aena,33,12,0.36,3.02,2.42,0.67,11,8,3.19,4.85,0.82,0.0,3.02
+solo: flights x last month's ratio,2017-19,athens,33,15,0.45,2.91,2.76,0.7,11,8,3.21,5.1,0.82,0.0,2.91
+solo: flights x last month's ratio,2017-19,copenhagen,33,5,0.15,5.88,1.85,0.52,11,4,4.97,3.54,0.45,0.0,5.88
+solo: flights x last month's ratio,2017-19,fraport,33,16,0.48,3.71,3.09,0.7,11,8,4.36,6.76,0.73,0.0,3.71
+solo: flights x last month's ratio,2017-19,vienna,33,6,0.18,5.88,3.18,0.42,11,4,6.28,6.36,0.64,0.0,5.88
+solo: flights x last month's ratio,2017-19,zurich,33,6,0.18,5.63,2.13,0.64,11,3,6.75,4.85,0.64,0.0,5.63
+solo: flights x last month's ratio,2020-23,ALL,336,271,0.81,19.92,89.53,0.89,112,105,48.52,250.23,0.97,0.0,19.92
+solo: flights x last month's ratio,2020-23,adp,48,41,0.85,12.32,74.35,0.96,16,15,29.31,202.72,1.0,0.0,12.32
+solo: flights x last month's ratio,2020-23,aena,48,40,0.83,19.43,149.64,0.96,16,16,52.14,431.3,1.0,0.0,19.43
+solo: flights x last month's ratio,2020-23,athens,48,46,0.96,19.25,85.73,0.98,16,15,46.93,235.71,0.94,0.0,19.25
+solo: flights x last month's ratio,2020-23,copenhagen,48,33,0.69,25.28,76.28,0.79,16,13,62.43,210.1,0.94,0.0,25.28
+solo: flights x last month's ratio,2020-23,fraport,48,37,0.77,12.47,39.54,0.81,16,16,25.68,103.97,1.0,0.0,12.47
+solo: flights x last month's ratio,2020-23,vienna,48,36,0.75,28.19,119.58,0.83,16,14,71.95,339.27,0.94,0.0,28.19
+solo: flights x last month's ratio,2020-23,zurich,48,38,0.79,22.53,81.59,0.92,16,16,52.33,227.59,1.0,0.0,22.53
+solo: flights x last month's ratio,2024 on before holdout,ALL,134,56,0.42,3.58,2.9,0.64,45,31,4.25,5.51,0.73,0.0,3.58
+solo: flights x last month's ratio,2024 on before holdout,adp,16,11,0.69,2.05,2.8,0.81,6,4,2.51,4.33,0.67,0.0,2.05
+solo: flights x last month's ratio,2024 on before holdout,aena,18,8,0.44,1.94,2.17,0.72,6,6,1.49,4.18,1.0,0.0,1.94
+solo: flights x last month's ratio,2024 on before holdout,athens,22,11,0.5,2.83,3.51,0.59,8,7,3.51,6.71,0.88,0.0,2.83
+solo: flights x last month's ratio,2024 on before holdout,copenhagen,17,7,0.41,4.94,3.72,0.71,6,5,3.96,6.9,0.83,0.0,4.94
+solo: flights x last month's ratio,2024 on before holdout,fraport,22,9,0.41,3.18,2.46,0.64,8,5,2.91,4.03,0.75,0.0,3.18
+solo: flights x last month's ratio,2024 on before holdout,vienna,21,5,0.24,4.95,2.87,0.52,7,3,7.26,6.06,0.43,0.0,4.95
+solo: flights x last month's ratio,2024 on before holdout,zurich,18,5,0.28,5.12,2.81,0.56,6,3,5.44,5.1,0.5,0.0,5.12
+solo: flights x last month's ratio,holdout,ALL,84,32,0.38,3.13,2.53,0.64,28,20,3.31,5.35,0.82,0.0,3.13
+solo: flights x last month's ratio,holdout,adp,12,6,0.5,2.28,1.83,0.83,4,4,1.95,3.25,1.0,0.0,2.28
+solo: flights x last month's ratio,holdout,aena,12,5,0.42,1.7,1.01,0.67,4,2,1.66,1.63,0.75,0.0,1.7
+solo: flights x last month's ratio,holdout,athens,12,5,0.42,2.61,2.8,0.58,4,3,3.48,5.68,0.75,0.0,2.61
+solo: flights x last month's ratio,holdout,copenhagen,12,3,0.25,3.8,3.34,0.67,4,2,4.78,6.04,1.0,0.0,3.8
+solo: flights x last month's ratio,holdout,fraport,12,5,0.42,2.81,4.18,0.58,4,4,1.72,9.05,1.0,0.0,2.81
+solo: flights x last month's ratio,holdout,vienna,12,4,0.33,3.86,2.44,0.67,4,2,4.83,5.29,0.75,0.0,3.86
+solo: flights x last month's ratio,holdout,zurich,12,4,0.33,4.87,2.09,0.5,4,3,2.87,4.66,1.0,0.0,4.87
+seasonal: flight growth x ratio trend,all tested,ALL,785,488,0.62,32.37,39.83,0.75,262,181,93.14,115.03,0.76,430.0,10.74
+seasonal: flight growth x ratio trend,all tested,adp,109,68,0.62,24.75,34.05,0.76,37,28,69.12,96.1,0.81,45.0,6.9
+seasonal: flight growth x ratio trend,all tested,aena,111,76,0.68,50.43,65.89,0.79,37,28,148.82,194.58,0.81,62.0,9.8
+seasonal: flight growth x ratio trend,all tested,athens,115,70,0.61,28.36,37.54,0.71,39,26,79.17,105.44,0.69,57.0,9.68
+seasonal: flight growth x ratio trend,all tested,copenhagen,110,65,0.59,28.55,34.78,0.73,37,24,80.57,99.08,0.73,65.0,13.97
+seasonal: flight growth x ratio trend,all tested,fraport,115,75,0.65,14.94,18.29,0.79,39,28,39.97,49.53,0.77,66.0,7.17
+seasonal: flight growth x ratio trend,all tested,vienna,114,69,0.61,48.23,52.05,0.7,38,26,138.79,151.42,0.71,66.0,14.89
+seasonal: flight growth x ratio trend,all tested,zurich,111,65,0.59,31.52,36.6,0.76,37,25,90.89,105.84,0.81,69.0,12.77
+seasonal: flight growth x ratio trend,before holdout,ALL,701,430,0.61,36.09,44.3,0.74,234,161,103.4,127.91,0.76,366.0,11.65
+seasonal: flight growth x ratio trend,before holdout,adp,97,62,0.64,27.61,38.03,0.77,33,25,76.98,107.04,0.82,39.0,7.47
+seasonal: flight growth x ratio trend,before holdout,aena,99,69,0.7,56.44,73.76,0.82,33,24,166.55,217.49,0.79,54.0,10.78
+seasonal: flight growth x ratio trend,before holdout,athens,103,60,0.58,31.53,41.59,0.68,35,22,87.77,116.54,0.66,47.0,10.51
+seasonal: flight growth x ratio trend,before holdout,copenhagen,98,57,0.58,31.82,38.63,0.72,33,22,89.83,110.26,0.76,55.0,15.22
+seasonal: flight growth x ratio trend,before holdout,fraport,103,66,0.64,16.51,19.94,0.78,35,24,44.32,54.12,0.74,57.0,7.68
+seasonal: flight growth x ratio trend,before holdout,vienna,102,59,0.58,53.76,57.89,0.69,34,23,154.57,168.35,0.71,56.0,16.19
+seasonal: flight growth x ratio trend,before holdout,zurich,99,57,0.58,35.15,40.78,0.74,33,21,101.54,117.85,0.79,58.0,13.73
+seasonal: flight growth x ratio trend,outside 2020-23,ALL,449,284,0.63,1.82,2.64,0.78,150,131,2.5,5.33,0.9,344.0,3.87
+seasonal: flight growth x ratio trend,outside 2020-23,adp,61,37,0.61,1.81,2.33,0.8,21,17,2.15,4.12,0.95,36.0,2.64
+seasonal: flight growth x ratio trend,outside 2020-23,aena,63,46,0.73,1.07,2.08,0.79,21,19,1.72,4.18,0.9,51.0,2.46
+seasonal: flight growth x ratio trend,outside 2020-23,athens,67,42,0.63,1.99,3.01,0.76,23,20,2.59,5.79,0.87,44.0,2.83
+seasonal: flight growth x ratio trend,outside 2020-23,copenhagen,62,37,0.6,2.08,2.65,0.74,21,18,2.51,5.24,0.86,53.0,5.22
+seasonal: flight growth x ratio trend,outside 2020-23,fraport,67,46,0.69,1.63,3.08,0.87,23,23,2.06,6.21,1.0,52.0,3.38
+seasonal: flight growth x ratio trend,outside 2020-23,vienna,66,41,0.62,2.25,2.95,0.74,22,18,3.3,6.12,0.82,54.0,5.22
+seasonal: flight growth x ratio trend,outside 2020-23,zurich,63,35,0.56,1.87,2.32,0.75,21,19,2.75,4.99,0.95,54.0,5.34
+seasonal: flight growth x ratio trend,outside 2020-23 before holdout,ALL,365,226,0.62,1.92,2.67,0.77,122,105,2.65,5.32,0.89,280.0,4.04
+seasonal: flight growth x ratio trend,outside 2020-23 before holdout,adp,49,31,0.63,1.85,2.45,0.84,17,14,2.21,4.26,0.94,30.0,2.72
+seasonal: flight growth x ratio trend,outside 2020-23 before holdout,aena,51,39,0.76,1.13,2.33,0.84,17,16,1.7,4.63,0.94,43.0,2.64
+seasonal: flight growth x ratio trend,outside 2020-23 before holdout,athens,55,32,0.58,2.16,3.06,0.71,19,16,2.82,5.8,0.84,34.0,2.88
+seasonal: flight growth x ratio trend,outside 2020-23 before holdout,copenhagen,50,29,0.58,2.15,2.48,0.74,17,13,2.78,4.96,0.76,43.0,5.56
+seasonal: flight growth x ratio trend,outside 2020-23 before holdout,fraport,55,37,0.67,1.65,2.84,0.85,19,19,2.06,5.61,1.0,43.0,3.5
+seasonal: flight growth x ratio trend,outside 2020-23 before holdout,vienna,54,31,0.57,2.49,3.06,0.72,18,15,3.33,6.24,0.83,44.0,5.52
+seasonal: flight growth x ratio trend,outside 2020-23 before holdout,zurich,51,27,0.53,1.95,2.37,0.71,17,15,2.8,5.07,0.94,43.0,5.45
+seasonal: flight growth x ratio trend,2017-19,ALL,231,146,0.63,1.81,2.53,0.78,77,67,2.59,5.16,0.87,188.0,4.3
+seasonal: flight growth x ratio trend,2017-19,adp,33,25,0.76,1.25,2.28,0.88,11,11,1.21,4.15,1.0,25.0,3.05
+seasonal: flight growth x ratio trend,2017-19,aena,33,25,0.76,1.3,2.42,0.82,11,10,2.16,4.85,0.91,30.0,3.02
+seasonal: flight growth x ratio trend,2017-19,athens,33,19,0.58,1.92,2.76,0.73,11,9,2.22,5.1,0.82,22.0,2.91
+seasonal: flight growth x ratio trend,2017-19,copenhagen,33,19,0.58,1.98,1.85,0.73,11,7,2.86,3.54,0.73,29.0,5.88
+seasonal: flight growth x ratio trend,2017-19,fraport,33,24,0.73,1.51,3.09,0.88,11,11,2.18,6.76,1.0,27.0,3.71
+seasonal: flight growth x ratio trend,2017-19,vienna,33,20,0.61,2.69,3.18,0.76,11,9,4.22,6.36,0.82,27.0,5.88
+seasonal: flight growth x ratio trend,2017-19,zurich,33,14,0.42,1.99,2.13,0.67,11,10,2.7,4.85,0.91,28.0,5.63
+seasonal: flight growth x ratio trend,2020-23,ALL,336,204,0.61,73.2,89.53,0.71,112,85,193.39,250.23,0.83,86.0,19.92
+seasonal: flight growth x ratio trend,2020-23,adp,48,31,0.65,53.91,74.35,0.71,16,12,144.21,202.72,0.81,9.0,12.32
+seasonal: flight growth x ratio trend,2020-23,aena,48,30,0.62,115.21,149.64,0.79,16,13,325.14,431.3,0.94,11.0,19.43
+seasonal: flight growth x ratio trend,2020-23,athens,48,28,0.58,65.18,85.73,0.65,16,11,171.96,235.71,0.69,13.0,19.25
+seasonal: flight growth x ratio trend,2020-23,copenhagen,48,28,0.58,62.73,76.28,0.71,16,12,154.44,210.1,0.88,12.0,25.28
+seasonal: flight growth x ratio trend,2020-23,fraport,48,29,0.6,33.53,39.54,0.69,16,10,83.09,103.97,0.69,14.0,12.47
+seasonal: flight growth x ratio trend,2020-23,vienna,48,28,0.58,111.45,119.58,0.65,16,13,296.53,339.27,0.88,12.0,28.19
+seasonal: flight growth x ratio trend,2020-23,zurich,48,30,0.62,70.43,81.59,0.77,16,12,185.92,227.59,0.81,15.0,22.53
+seasonal: flight growth x ratio trend,2024 on before holdout,ALL,134,80,0.6,2.1,2.9,0.76,45,38,2.74,5.51,0.89,92.0,3.58
+seasonal: flight growth x ratio trend,2024 on before holdout,adp,16,6,0.38,3.1,2.8,0.75,6,4,3.55,4.33,0.83,5.0,2.05
+seasonal: flight growth x ratio trend,2024 on before holdout,aena,18,14,0.78,0.81,2.17,0.89,6,6,1.11,4.18,1.0,13.0,1.94
+seasonal: flight growth x ratio trend,2024 on before holdout,athens,22,13,0.59,2.53,3.51,0.68,8,7,3.44,6.71,0.88,12.0,2.83
+seasonal: flight growth x ratio trend,2024 on before holdout,copenhagen,17,10,0.59,2.47,3.72,0.76,6,5,3.21,6.9,0.83,14.0,4.94
+seasonal: flight growth x ratio trend,2024 on before holdout,fraport,22,13,0.59,1.86,2.46,0.82,8,8,2.14,4.03,1.0,16.0,3.18
+seasonal: flight growth x ratio trend,2024 on before holdout,vienna,21,11,0.52,2.16,2.87,0.67,7,6,1.93,6.06,0.86,17.0,4.95
+seasonal: flight growth x ratio trend,2024 on before holdout,zurich,18,13,0.72,1.88,2.81,0.78,6,5,2.94,5.1,0.83,15.0,5.12
+seasonal: flight growth x ratio trend,holdout,ALL,84,58,0.69,1.4,2.53,0.81,28,27,1.76,5.35,0.96,64.0,3.13
+seasonal: flight growth x ratio trend,holdout,adp,12,6,0.5,1.66,1.83,0.67,4,3,1.22,3.25,0.75,6.0,2.28
+seasonal: flight growth x ratio trend,holdout,aena,12,7,0.58,0.83,1.01,0.58,4,3,0.8,1.63,0.75,8.0,1.7
+seasonal: flight growth x ratio trend,holdout,athens,12,10,0.83,1.2,2.8,1.0,4,4,1.86,5.68,1.0,10.0,2.61
+seasonal: flight growth x ratio trend,holdout,copenhagen,12,8,0.67,1.82,3.34,0.75,4,4,1.54,6.04,1.0,10.0,3.8
+seasonal: flight growth x ratio trend,holdout,fraport,12,9,0.75,1.52,4.18,0.92,4,4,1.68,9.05,1.0,9.0,2.81
+seasonal: flight growth x ratio trend,holdout,vienna,12,10,0.83,1.21,2.44,0.83,4,4,1.66,5.29,1.0,10.0,3.86
+seasonal: flight growth x ratio trend,holdout,zurich,12,8,0.67,1.52,2.09,0.92,4,4,2.54,4.66,1.0,11.0,4.87
+flights x 12-month ratio,all tested,ALL,785,349,0.44,15.5,39.83,0.72,262,200,36.2,115.03,0.87,300.0,10.74
+flights x 12-month ratio,all tested,adp,109,67,0.61,11.59,34.05,0.81,37,32,28.62,96.1,0.92,46.0,6.9
+flights x 12-month ratio,all tested,aena,111,45,0.41,16.8,65.89,0.69,37,29,41.54,194.58,0.89,41.0,9.8
+flights x 12-month ratio,all tested,athens,115,66,0.57,14.89,37.54,0.78,39,29,36.28,105.44,0.85,35.0,9.68
+flights x 12-month ratio,all tested,copenhagen,110,42,0.38,18.87,34.78,0.68,37,29,43.53,99.08,0.92,47.0,13.97
+flights x 12-month ratio,all tested,fraport,115,45,0.39,12.23,18.29,0.69,39,27,24.45,49.53,0.82,41.0,7.17
+flights x 12-month ratio,all tested,vienna,114,44,0.39,20.04,52.05,0.72,38,28,46.91,151.42,0.87,45.0,14.89
+flights x 12-month ratio,all tested,zurich,111,40,0.36,14.05,36.6,0.68,37,27,30.11,105.84,0.84,45.0,12.77
+flights x 12-month ratio,before holdout,ALL,701,323,0.46,16.91,44.3,0.73,234,183,39.63,127.91,0.88,260.0,11.65
+flights x 12-month ratio,before holdout,adp,97,62,0.64,12.72,38.03,0.81,33,29,31.48,107.04,0.94,41.0,7.47
+flights x 12-month ratio,before holdout,aena,99,42,0.42,18.54,73.76,0.7,33,26,46.05,217.49,0.88,34.0,10.78
+flights x 12-month ratio,before holdout,athens,103,60,0.58,16.2,41.59,0.79,35,27,39.35,116.54,0.86,31.0,10.51
+flights x 12-month ratio,before holdout,copenhagen,98,40,0.41,20.56,38.63,0.69,33,26,48.32,110.26,0.91,42.0,15.22
+flights x 12-month ratio,before holdout,fraport,103,39,0.38,13.2,19.94,0.69,35,24,26.95,54.12,0.83,35.0,7.68
+flights x 12-month ratio,before holdout,vienna,102,42,0.41,21.97,57.89,0.73,34,26,51.41,168.35,0.88,38.0,16.19
+flights x 12-month ratio,before holdout,zurich,99,38,0.38,15.17,40.78,0.7,33,24,33.14,117.85,0.82,39.0,13.73
+flights x 12-month ratio,outside 2020-23,ALL,449,169,0.38,4.42,2.64,0.69,150,102,3.99,5.33,0.79,218.0,3.87
+flights x 12-month ratio,outside 2020-23,adp,61,35,0.57,2.44,2.33,0.77,21,17,2.13,4.12,0.86,36.0,2.64
+flights x 12-month ratio,outside 2020-23,aena,63,21,0.33,3.63,2.08,0.67,21,12,3.22,4.18,0.81,30.0,2.46
+flights x 12-month ratio,outside 2020-23,athens,67,35,0.52,3.64,3.01,0.78,23,21,3.26,5.79,0.96,23.0,2.83
+flights x 12-month ratio,outside 2020-23,copenhagen,62,18,0.29,5.52,2.65,0.63,21,14,4.19,5.24,0.76,35.0,5.22
+flights x 12-month ratio,outside 2020-23,fraport,67,23,0.34,4.87,3.08,0.69,23,17,3.72,6.21,0.78,27.0,3.38
+flights x 12-month ratio,outside 2020-23,vienna,66,21,0.32,5.48,2.95,0.68,22,12,6.34,6.12,0.73,33.0,5.22
+flights x 12-month ratio,outside 2020-23,zurich,63,16,0.25,5.28,2.32,0.65,21,11,4.51,4.99,0.71,34.0,5.34
+flights x 12-month ratio,outside 2020-23 before holdout,ALL,365,143,0.39,4.58,2.67,0.7,122,89,3.78,5.32,0.83,178.0,4.04
+flights x 12-month ratio,outside 2020-23 before holdout,adp,49,30,0.61,2.45,2.45,0.78,17,13,2.33,4.26,0.82,31.0,2.72
+flights x 12-month ratio,outside 2020-23 before holdout,aena,51,18,0.35,3.9,2.33,0.67,17,10,3.25,4.63,0.82,23.0,2.64
+flights x 12-month ratio,outside 2020-23 before holdout,athens,55,29,0.53,3.64,3.06,0.78,19,17,3.43,5.8,0.95,19.0,2.88
+flights x 12-month ratio,outside 2020-23 before holdout,copenhagen,50,16,0.32,5.61,2.48,0.64,17,13,3.58,4.96,0.82,30.0,5.56
+flights x 12-month ratio,outside 2020-23 before holdout,fraport,55,17,0.31,5.08,2.84,0.69,19,13,4.08,5.61,0.79,21.0,3.5
+flights x 12-month ratio,outside 2020-23 before holdout,vienna,54,19,0.35,5.89,3.06,0.69,18,10,6.48,6.24,0.72,26.0,5.52
+flights x 12-month ratio,outside 2020-23 before holdout,zurich,51,14,0.27,5.38,2.37,0.69,17,9,4.54,5.07,0.76,28.0,5.45
+flights x 12-month ratio,2017-19,ALL,231,82,0.35,4.95,2.53,0.7,77,51,4.08,5.16,0.83,112.0,4.3
+flights x 12-month ratio,2017-19,adp,33,17,0.52,2.98,2.28,0.73,11,9,2.4,4.15,0.91,19.0,3.05
+flights x 12-month ratio,2017-19,aena,33,11,0.33,4.46,2.42,0.7,11,6,3.96,4.85,0.82,15.0,3.02
+flights x 12-month ratio,2017-19,athens,33,18,0.55,3.64,2.76,0.82,11,10,2.64,5.1,1.0,14.0,2.91
+flights x 12-month ratio,2017-19,copenhagen,33,7,0.21,6.02,1.85,0.55,11,6,4.34,3.54,0.73,19.0,5.88
+flights x 12-month ratio,2017-19,fraport,33,11,0.33,5.29,3.09,0.7,11,9,3.41,6.76,0.82,13.0,3.71
+flights x 12-month ratio,2017-19,vienna,33,11,0.33,6.47,3.18,0.79,11,6,6.48,6.36,0.82,15.0,5.88
+flights x 12-month ratio,2017-19,zurich,33,7,0.21,5.82,2.13,0.64,11,3,5.77,4.85,0.73,17.0,5.63
+flights x 12-month ratio,2020-23,ALL,336,180,0.54,30.31,89.53,0.76,112,95,65.53,250.23,0.88,82.0,19.92
+flights x 12-month ratio,2020-23,adp,48,32,0.67,23.21,74.35,0.85,16,15,52.11,202.72,0.94,10.0,12.32
+flights x 12-month ratio,2020-23,aena,48,24,0.5,34.09,149.64,0.73,16,12,84.83,431.3,0.81,11.0,19.43
+flights x 12-month ratio,2020-23,athens,48,31,0.65,30.58,85.73,0.79,16,14,67.8,235.71,0.94,12.0,19.25
+flights x 12-month ratio,2020-23,copenhagen,48,24,0.5,36.12,76.28,0.75,16,13,81.15,210.1,0.88,12.0,25.28
+flights x 12-month ratio,2020-23,fraport,48,22,0.46,22.51,39.54,0.69,16,13,43.65,103.97,0.88,14.0,12.47
+flights x 12-month ratio,2020-23,vienna,48,23,0.48,40.05,119.58,0.77,16,13,90.13,339.27,0.88,12.0,28.19
+flights x 12-month ratio,2020-23,zurich,48,24,0.5,25.57,81.59,0.71,16,13,46.47,227.59,0.81,11.0,22.53
+flights x 12-month ratio,2024 on before holdout,ALL,134,61,0.46,3.93,2.9,0.71,45,35,3.67,5.51,0.82,66.0,3.58
+flights x 12-month ratio,2024 on before holdout,adp,16,13,0.81,1.37,2.8,0.88,6,5,1.77,4.33,0.83,12.0,2.05
+flights x 12-month ratio,2024 on before holdout,aena,18,7,0.39,2.86,2.17,0.61,6,4,2.16,4.18,0.83,8.0,1.94
+flights x 12-month ratio,2024 on before holdout,athens,22,11,0.5,3.65,3.51,0.73,8,7,4.53,6.71,0.88,5.0,2.83
+flights x 12-month ratio,2024 on before holdout,copenhagen,17,9,0.53,4.8,3.72,0.82,6,5,4.38,6.9,0.83,11.0,4.94
+flights x 12-month ratio,2024 on before holdout,fraport,22,6,0.27,4.76,2.46,0.68,8,4,4.89,4.03,0.62,8.0,3.18
+flights x 12-month ratio,2024 on before holdout,vienna,21,8,0.38,4.98,2.87,0.52,7,4,6.48,6.06,0.57,11.0,4.95
+flights x 12-month ratio,2024 on before holdout,zurich,18,7,0.39,4.59,2.81,0.78,6,5,3.06,5.1,0.83,11.0,5.12
+flights x 12-month ratio,holdout,ALL,84,26,0.31,3.73,2.53,0.65,28,18,3.79,5.35,0.71,40.0,3.13
+flights x 12-month ratio,holdout,adp,12,5,0.42,2.41,1.83,0.75,4,4,1.46,3.25,1.0,5.0,2.28
+flights x 12-month ratio,holdout,aena,12,3,0.25,2.5,1.01,0.67,4,3,1.06,1.63,1.0,7.0,1.7
+flights x 12-month ratio,holdout,athens,12,6,0.5,3.62,2.8,0.75,4,3,3.01,5.68,0.75,4.0,2.61
+flights x 12-month ratio,holdout,copenhagen,12,2,0.17,5.15,3.34,0.58,4,1,7.07,6.04,0.75,5.0,3.8
+flights x 12-month ratio,holdout,fraport,12,6,0.5,3.92,4.18,0.67,4,4,2.4,9.05,1.0,6.0,2.81
+flights x 12-month ratio,holdout,vienna,12,2,0.17,3.65,2.44,0.67,4,2,4.46,5.29,0.75,7.0,3.86
+flights x 12-month ratio,holdout,zurich,12,2,0.17,4.84,2.09,0.5,4,2,4.37,4.66,0.5,6.0,4.87
+flight growth alone,all tested,ALL,785,323,0.41,42.98,39.83,0.68,262,133,120.07,115.03,0.72,312.0,10.74
+flight growth alone,all tested,adp,109,45,0.41,30.49,34.05,0.7,37,19,83.68,96.1,0.73,35.0,6.9
+flight growth alone,all tested,aena,111,48,0.43,62.8,65.89,0.66,37,19,182.22,194.58,0.76,43.0,9.8
+flight growth alone,all tested,athens,115,60,0.52,36.96,37.54,0.73,39,21,101.73,105.44,0.69,43.0,9.68
+flight growth alone,all tested,copenhagen,110,45,0.41,45.67,34.78,0.7,37,19,126.66,99.08,0.73,53.0,13.97
+flight growth alone,all tested,fraport,115,51,0.44,23.75,18.29,0.7,39,20,59.53,49.53,0.77,49.0,7.17
+flight growth alone,all tested,vienna,114,41,0.36,61.53,52.05,0.67,38,18,169.54,151.42,0.71,43.0,14.89
+flight growth alone,all tested,zurich,111,33,0.3,39.9,36.6,0.62,37,16,110.15,105.84,0.65,46.0,12.77
+flight growth alone,before holdout,ALL,701,277,0.4,47.9,44.3,0.68,234,113,132.61,127.91,0.71,261.0,11.65
+flight growth alone,before holdout,adp,97,38,0.39,34.07,38.03,0.68,33,17,92.94,107.04,0.73,29.0,7.47
+flight growth alone,before holdout,aena,99,42,0.42,70.28,73.76,0.67,33,16,203.44,217.49,0.73,35.0,10.78
+flight growth alone,before holdout,athens,103,53,0.51,41.07,41.59,0.7,35,19,112.01,116.54,0.69,36.0,10.51
+flight growth alone,before holdout,copenhagen,98,36,0.37,51.02,38.63,0.69,33,17,141.35,110.26,0.76,44.0,15.22
+flight growth alone,before holdout,fraport,103,45,0.44,26.14,19.94,0.69,35,16,66.06,54.12,0.74,44.0,7.68
+flight growth alone,before holdout,vienna,102,35,0.34,68.57,57.89,0.68,34,16,187.98,168.35,0.71,35.0,16.19
+flight growth alone,before holdout,zurich,99,28,0.28,44.46,40.78,0.64,33,12,123.18,117.85,0.61,38.0,13.73
+flight growth alone,outside 2020-23,ALL,449,213,0.47,2.65,2.64,0.7,150,116,3.22,5.33,0.83,277.0,3.87
+flight growth alone,outside 2020-23,adp,61,25,0.41,2.67,2.33,0.67,21,14,2.72,4.12,0.76,29.0,2.64
+flight growth alone,outside 2020-23,aena,63,33,0.52,1.58,2.08,0.7,21,17,2.05,4.18,0.9,41.0,2.46
+flight growth alone,outside 2020-23,athens,67,38,0.57,2.3,3.01,0.78,23,21,2.84,5.79,0.91,38.0,2.83
+flight growth alone,outside 2020-23,copenhagen,62,31,0.5,3.03,2.65,0.74,21,16,3.78,5.24,0.81,46.0,5.22
+flight growth alone,outside 2020-23,fraport,67,37,0.55,2.18,3.08,0.72,23,20,2.79,6.21,0.91,42.0,3.38
+flight growth alone,outside 2020-23,vienna,66,27,0.41,3.95,2.95,0.68,22,14,4.83,6.12,0.82,39.0,5.22
+flight growth alone,outside 2020-23,zurich,63,22,0.35,2.86,2.32,0.63,21,14,3.52,4.99,0.71,42.0,5.34
+flight growth alone,outside 2020-23 before holdout,ALL,365,167,0.46,2.82,2.67,0.7,122,90,3.48,5.32,0.81,226.0,4.04
+flight growth alone,outside 2020-23 before holdout,adp,49,18,0.37,2.94,2.45,0.63,17,10,3.13,4.26,0.71,23.0,2.72
+flight growth alone,outside 2020-23 before holdout,aena,51,27,0.53,1.68,2.33,0.73,17,16,1.93,4.63,1.0,33.0,2.64
+flight growth alone,outside 2020-23 before holdout,athens,55,31,0.56,2.44,3.06,0.73,19,17,3.06,5.8,0.89,31.0,2.88
+flight growth alone,outside 2020-23 before holdout,copenhagen,50,22,0.44,3.29,2.48,0.74,17,11,4.36,4.96,0.71,37.0,5.56
+flight growth alone,outside 2020-23 before holdout,fraport,55,31,0.56,1.96,2.84,0.71,19,17,2.54,5.61,0.95,37.0,3.5
+flight growth alone,outside 2020-23 before holdout,vienna,54,21,0.39,4.45,3.06,0.7,18,11,5.36,6.24,0.78,31.0,5.52
+flight growth alone,outside 2020-23 before holdout,zurich,51,17,0.33,3.0,2.37,0.67,17,11,3.63,5.07,0.71,34.0,5.45
+flight growth alone,2017-19,ALL,231,93,0.4,3.01,2.53,0.67,77,54,3.74,5.16,0.77,139.0,4.3
+flight growth alone,2017-19,adp,33,9,0.27,3.11,2.28,0.58,11,6,3.15,4.15,0.64,15.0,3.05
+flight growth alone,2017-19,aena,33,18,0.55,1.73,2.42,0.7,11,10,2.09,4.85,1.0,22.0,3.02
+flight growth alone,2017-19,athens,33,18,0.55,2.64,2.76,0.73,11,9,3.84,5.1,0.82,18.0,2.91
+flight growth alone,2017-19,copenhagen,33,15,0.45,2.23,1.85,0.76,11,8,3.1,3.54,0.73,29.0,5.88
+flight growth alone,2017-19,fraport,33,19,0.58,1.95,3.09,0.7,11,10,3.13,6.76,0.91,22.0,3.71
+flight growth alone,2017-19,vienna,33,7,0.21,5.99,3.18,0.64,11,5,6.89,6.36,0.64,13.0,5.88
+flight growth alone,2017-19,zurich,33,7,0.21,3.47,2.13,0.58,11,5,4.59,4.85,0.55,20.0,5.63
+flight growth alone,2020-23,ALL,336,110,0.33,96.88,89.53,0.65,112,62,241.08,250.23,0.69,35.0,19.92
+flight growth alone,2020-23,adp,48,20,0.42,65.85,74.35,0.73,16,11,168.11,202.72,0.81,6.0,12.32
+flight growth alone,2020-23,aena,48,15,0.31,143.16,149.64,0.6,16,8,399.83,431.3,0.62,2.0,19.43
+flight growth alone,2020-23,athens,48,22,0.46,85.33,85.73,0.67,16,12,207.05,235.71,0.75,5.0,19.25
+flight growth alone,2020-23,copenhagen,48,14,0.29,100.74,76.28,0.65,16,7,239.33,210.1,0.56,7.0,25.28
+flight growth alone,2020-23,fraport,48,14,0.29,53.86,39.54,0.67,16,7,119.24,103.97,0.69,7.0,12.47
+flight growth alone,2020-23,vienna,48,14,0.29,140.71,119.58,0.65,16,8,353.69,339.27,0.62,4.0,28.19
+flight growth alone,2020-23,zurich,48,11,0.23,88.51,81.59,0.6,16,8,205.75,227.59,0.69,4.0,22.53
+flight growth alone,2024 on before holdout,ALL,134,74,0.55,2.48,2.9,0.76,45,39,2.7,5.51,0.96,87.0,3.58
+flight growth alone,2024 on before holdout,adp,16,9,0.56,2.59,2.8,0.75,6,5,2.29,4.33,0.83,8.0,2.05
+flight growth alone,2024 on before holdout,aena,18,9,0.5,1.59,2.17,0.78,6,5,1.95,4.18,1.0,11.0,1.94
+flight growth alone,2024 on before holdout,athens,22,13,0.59,2.13,3.51,0.73,8,8,2.04,6.71,1.0,13.0,2.83
+flight growth alone,2024 on before holdout,copenhagen,17,7,0.41,5.36,3.72,0.71,6,6,4.38,6.9,1.0,8.0,4.94
+flight growth alone,2024 on before holdout,fraport,22,12,0.55,1.97,2.46,0.73,8,6,2.07,4.03,0.88,15.0,3.18
+flight growth alone,2024 on before holdout,vienna,21,14,0.67,2.03,2.87,0.81,7,6,2.94,6.06,1.0,18.0,4.95
+flight growth alone,2024 on before holdout,zurich,18,10,0.56,2.13,2.81,0.83,6,5,2.23,5.1,1.0,14.0,5.12
+flight growth alone,holdout,ALL,84,46,0.55,1.93,2.53,0.71,28,26,2.13,5.35,0.93,51.0,3.13
+flight growth alone,holdout,adp,12,7,0.58,1.55,1.83,0.83,4,4,0.95,3.25,1.0,6.0,2.28
+flight growth alone,holdout,aena,12,6,0.5,1.15,1.01,0.58,4,4,0.82,1.63,1.0,8.0,1.7
+flight growth alone,holdout,athens,12,7,0.58,1.69,2.8,1.0,4,4,2.04,5.68,1.0,7.0,2.61
+flight growth alone,holdout,copenhagen,12,9,0.75,1.96,3.34,0.75,4,4,1.71,6.04,1.0,9.0,3.8
+flight growth alone,holdout,fraport,12,6,0.5,3.18,4.18,0.75,4,4,2.87,9.05,1.0,5.0,2.81
+flight growth alone,holdout,vienna,12,6,0.5,1.71,2.44,0.58,4,4,1.71,5.29,1.0,8.0,3.86
+flight growth alone,holdout,zurich,12,5,0.42,2.28,2.09,0.5,4,3,3.05,4.66,0.75,8.0,4.87
+pooled ridge,all tested,ALL,701,389,0.55,16.36,44.21,0.75,234,188,41.88,127.84,0.88,347.0,11.42
+pooled ridge,all tested,adp,97,60,0.62,11.51,37.96,0.77,33,30,28.03,107.04,0.94,45.0,7.31
+pooled ridge,all tested,aena,99,53,0.54,18.09,73.5,0.77,33,27,48.78,217.18,0.91,42.0,10.57
+pooled ridge,all tested,athens,103,50,0.49,21.78,41.47,0.69,35,26,53.68,116.55,0.8,39.0,10.44
+pooled ridge,all tested,copenhagen,98,60,0.61,13.37,38.76,0.8,33,27,33.68,110.38,0.88,63.0,14.91
+pooled ridge,all tested,fraport,103,58,0.56,10.0,19.94,0.76,35,29,20.15,53.99,0.91,41.0,7.5
+pooled ridge,all tested,vienna,102,55,0.54,26.22,57.76,0.74,34,25,71.05,168.16,0.82,52.0,15.78
+pooled ridge,all tested,zurich,99,53,0.54,13.13,40.59,0.76,33,26,34.4,117.66,0.85,65.0,13.46
+pooled ridge,before holdout,ALL,617,361,0.59,18.09,49.89,0.76,206,167,46.71,144.09,0.87,309.0,12.55
+pooled ridge,before holdout,adp,85,56,0.66,12.66,43.07,0.79,29,26,31.61,120.62,0.93,40.0,8.02
+pooled ridge,before holdout,aena,87,50,0.57,20.26,83.5,0.8,29,25,54.71,246.23,0.93,38.0,11.8
+pooled ridge,before holdout,athens,91,45,0.49,24.26,46.56,0.69,31,25,59.18,130.32,0.84,34.0,11.47
+pooled ridge,before holdout,copenhagen,86,57,0.66,14.37,43.7,0.79,29,24,37.58,124.52,0.9,59.0,16.45
+pooled ridge,before holdout,fraport,91,55,0.6,10.6,22.02,0.77,31,26,21.8,59.75,0.9,38.0,8.12
+pooled ridge,before holdout,vienna,90,51,0.57,29.35,65.13,0.76,30,21,79.78,189.5,0.8,44.0,17.37
+pooled ridge,before holdout,zurich,87,47,0.54,14.63,45.9,0.72,29,23,38.47,132.81,0.86,56.0,14.65
+pooled ridge,outside 2020-23,ALL,365,162,0.44,3.36,2.49,0.71,122,85,4.0,4.88,0.83,200.0,3.6
+pooled ridge,outside 2020-23,adp,49,23,0.47,2.97,2.32,0.71,17,10,3.69,4.16,0.82,24.0,2.4
+pooled ridge,outside 2020-23,aena,51,21,0.41,2.91,1.83,0.65,17,10,3.4,3.55,0.76,22.0,2.23
+pooled ridge,outside 2020-23,athens,55,21,0.38,4.33,2.83,0.67,19,10,6.31,5.34,0.74,21.0,2.76
+pooled ridge,outside 2020-23,copenhagen,50,25,0.5,3.49,2.75,0.76,17,13,3.82,5.36,0.88,34.0,4.95
+pooled ridge,outside 2020-23,fraport,55,28,0.51,3.59,2.84,0.76,19,16,3.34,5.27,0.95,28.0,3.17
+pooled ridge,outside 2020-23,vienna,54,25,0.46,3.38,2.8,0.7,18,16,3.46,5.71,0.89,36.0,4.74
+pooled ridge,outside 2020-23,zurich,51,19,0.37,2.71,2.0,0.69,17,13,3.15,4.1,0.94,35.0,4.93
+pooled ridge,outside 2020-23 before holdout,ALL,281,134,0.48,3.27,2.48,0.71,94,67,3.99,4.74,0.83,162.0,3.73
+pooled ridge,outside 2020-23 before holdout,adp,37,19,0.51,2.83,2.48,0.73,13,7,4.16,4.35,0.77,19.0,2.44
+pooled ridge,outside 2020-23 before holdout,aena,39,18,0.46,3.08,2.08,0.69,13,6,4.18,3.95,0.69,18.0,2.4
+pooled ridge,outside 2020-23 before holdout,athens,43,16,0.37,4.7,2.84,0.67,15,8,6.81,5.25,0.67,16.0,2.8
+pooled ridge,outside 2020-23 before holdout,copenhagen,38,22,0.58,2.62,2.56,0.74,13,11,3.15,5.08,0.85,30.0,5.31
+pooled ridge,outside 2020-23 before holdout,fraport,43,25,0.58,3.07,2.46,0.79,15,13,2.83,4.25,0.93,25.0,3.27
+pooled ridge,outside 2020-23 before holdout,vienna,42,21,0.5,3.56,2.91,0.74,14,13,3.25,5.78,0.93,28.0,5.0
+pooled ridge,outside 2020-23 before holdout,zurich,39,13,0.33,2.84,1.98,0.59,13,9,3.57,3.93,0.92,26.0,4.94
+pooled ridge,2017-19,ALL,147,94,0.64,1.56,2.09,0.8,49,46,1.94,3.91,0.96,116.0,3.87
+pooled ridge,2017-19,adp,21,16,0.76,1.14,2.23,0.86,7,7,1.11,4.25,1.0,16.0,2.75
+pooled ridge,2017-19,aena,21,17,0.81,1.07,2.0,0.9,7,7,1.75,3.75,1.0,17.0,2.79
+pooled ridge,2017-19,athens,21,13,0.62,1.55,2.14,0.81,7,7,1.42,3.47,1.0,14.0,2.76
+pooled ridge,2017-19,copenhagen,21,11,0.52,1.52,1.62,0.67,7,6,1.48,3.03,0.86,19.0,5.61
+pooled ridge,2017-19,fraport,21,16,0.76,1.14,2.46,0.86,7,7,1.56,4.5,1.0,16.0,3.36
+pooled ridge,2017-19,vienna,21,13,0.62,3.0,2.94,0.86,7,6,4.04,5.49,0.86,16.0,5.05
+pooled ridge,2017-19,zurich,21,8,0.38,1.48,1.26,0.67,7,6,1.35,2.51,0.86,18.0,4.79
+pooled ridge,2020-23,ALL,336,227,0.68,30.48,89.53,0.8,112,97,75.75,250.23,0.92,147.0,19.92
+pooled ridge,2020-23,adp,48,37,0.77,20.23,74.35,0.83,16,16,51.66,202.72,1.0,21.0,12.32
+pooled ridge,2020-23,aena,48,32,0.67,34.23,149.64,0.9,16,14,91.89,431.3,0.94,20.0,19.43
+pooled ridge,2020-23,athens,48,29,0.6,41.78,85.73,0.71,16,13,104.06,235.71,0.81,18.0,19.25
+pooled ridge,2020-23,copenhagen,48,35,0.73,23.67,76.28,0.83,16,13,60.79,210.1,0.94,29.0,25.28
+pooled ridge,2020-23,fraport,48,30,0.62,17.34,39.54,0.75,16,14,35.03,103.97,0.94,13.0,12.47
+pooled ridge,2020-23,vienna,48,30,0.62,51.92,119.58,0.77,16,12,133.74,339.27,0.81,16.0,28.19
+pooled ridge,2020-23,zurich,48,34,0.71,24.21,81.59,0.83,16,15,54.22,227.59,1.0,30.0,22.53
+pooled ridge,2024 on before holdout,ALL,134,40,0.3,5.15,2.9,0.6,45,25,5.6,5.51,0.73,46.0,3.58
+pooled ridge,2024 on before holdout,adp,16,3,0.19,5.03,2.8,0.56,6,2,5.62,4.33,0.5,3.0,2.05
+pooled ridge,2024 on before holdout,aena,18,1,0.06,5.42,2.17,0.44,6,0,5.9,4.18,0.33,1.0,1.94
+pooled ridge,2024 on before holdout,athens,22,3,0.14,7.7,3.51,0.55,8,2,10.48,6.71,0.5,2.0,2.83
+pooled ridge,2024 on before holdout,copenhagen,17,11,0.65,3.99,3.72,0.82,6,5,4.2,6.9,0.83,11.0,4.94
+pooled ridge,2024 on before holdout,fraport,22,9,0.41,4.92,2.46,0.73,8,6,3.95,4.03,0.88,9.0,3.18
+pooled ridge,2024 on before holdout,vienna,21,8,0.38,4.11,2.87,0.62,7,7,2.47,6.06,1.0,12.0,4.95
+pooled ridge,2024 on before holdout,zurich,18,5,0.28,4.42,2.81,0.5,6,5,3.53,5.1,0.83,8.0,5.12
+pooled ridge,holdout,ALL,84,28,0.33,3.64,2.53,0.7,28,18,4.03,5.35,0.82,38.0,3.13
+pooled ridge,holdout,adp,12,4,0.33,3.42,1.83,0.67,4,2,1.98,3.25,0.5,5.0,2.28
+pooled ridge,holdout,aena,12,3,0.25,2.36,1.01,0.5,4,0,3.96,1.63,0.5,4.0,1.7
+pooled ridge,holdout,athens,12,5,0.42,3.02,2.8,0.67,4,2,4.41,5.68,1.0,5.0,2.61
+pooled ridge,holdout,copenhagen,12,3,0.25,6.21,3.34,0.83,4,2,4.68,6.04,1.0,4.0,3.8
+pooled ridge,holdout,fraport,12,3,0.25,5.46,4.18,0.67,4,3,6.12,9.05,1.0,3.0,2.81
+pooled ridge,holdout,vienna,12,4,0.33,2.76,2.44,0.58,4,2,4.54,5.29,0.75,8.0,3.86
+pooled ridge,holdout,zurich,12,6,0.5,2.28,2.09,1.0,4,4,1.79,4.66,1.0,9.0,4.87
+pooled ridge fitted without 2020-23,all tested,ALL,701,448,0.64,34.82,44.21,0.75,234,168,100.0,127.84,0.76,369.0,11.42
+pooled ridge fitted without 2020-23,all tested,adp,97,65,0.67,26.3,37.96,0.77,33,26,73.5,107.04,0.82,42.0,7.31
+pooled ridge fitted without 2020-23,all tested,aena,99,69,0.7,54.72,73.5,0.81,33,25,161.56,217.18,0.82,47.0,10.57
+pooled ridge fitted without 2020-23,all tested,athens,103,66,0.64,31.08,41.47,0.73,35,25,86.77,116.55,0.71,46.0,10.44
+pooled ridge fitted without 2020-23,all tested,copenhagen,98,56,0.57,31.78,38.76,0.68,33,22,90.12,110.38,0.73,61.0,14.91
+pooled ridge fitted without 2020-23,all tested,fraport,103,71,0.69,15.82,19.94,0.79,35,27,41.92,53.99,0.83,56.0,7.5
+pooled ridge fitted without 2020-23,all tested,vienna,102,64,0.63,51.16,57.76,0.74,34,25,147.41,168.16,0.76,55.0,15.78
+pooled ridge fitted without 2020-23,all tested,zurich,99,57,0.58,33.09,40.59,0.72,33,21,95.47,117.66,0.73,62.0,13.46
+pooled ridge fitted without 2020-23,before holdout,ALL,617,388,0.63,39.37,49.89,0.74,206,143,112.8,144.09,0.75,303.0,12.55
+pooled ridge fitted without 2020-23,before holdout,adp,85,58,0.68,29.81,43.07,0.78,29,23,82.84,120.62,0.83,34.0,8.02
+pooled ridge fitted without 2020-23,before holdout,aena,87,60,0.69,62.16,83.5,0.82,29,21,183.33,246.23,0.79,39.0,11.8
+pooled ridge fitted without 2020-23,before holdout,athens,91,56,0.62,35.0,46.56,0.69,31,22,97.38,130.32,0.71,37.0,11.47
+pooled ridge fitted without 2020-23,before holdout,copenhagen,86,48,0.56,35.96,43.7,0.67,29,19,102.06,124.52,0.72,51.0,16.45
+pooled ridge fitted without 2020-23,before holdout,fraport,91,61,0.67,17.72,22.02,0.77,31,23,46.96,59.75,0.81,46.0,8.12
+pooled ridge fitted without 2020-23,before holdout,vienna,90,56,0.62,57.8,65.13,0.74,30,21,166.43,189.5,0.73,45.0,17.37
+pooled ridge fitted without 2020-23,before holdout,zurich,87,49,0.56,37.46,45.9,0.69,29,17,107.98,132.81,0.69,51.0,14.65
+pooled ridge fitted without 2020-23,outside 2020-23,ALL,365,251,0.69,1.64,2.49,0.81,122,115,2.15,4.88,0.96,275.0,3.6
+pooled ridge fitted without 2020-23,outside 2020-23,adp,49,32,0.65,1.66,2.32,0.82,17,15,2.1,4.16,1.0,30.0,2.4
+pooled ridge fitted without 2020-23,outside 2020-23,aena,51,40,0.78,0.93,1.83,0.88,17,16,1.37,3.55,0.94,37.0,2.23
+pooled ridge fitted without 2020-23,outside 2020-23,athens,55,38,0.69,1.76,2.83,0.8,19,18,2.19,5.34,0.95,36.0,2.76
+pooled ridge fitted without 2020-23,outside 2020-23,copenhagen,50,30,0.6,1.92,2.75,0.72,17,16,2.16,5.36,0.94,43.0,4.95
+pooled ridge fitted without 2020-23,outside 2020-23,fraport,55,42,0.76,1.46,2.84,0.84,19,19,1.82,5.27,1.0,41.0,3.17
+pooled ridge fitted without 2020-23,outside 2020-23,vienna,54,36,0.67,2.24,2.8,0.78,18,17,2.66,5.71,0.94,44.0,4.74
+pooled ridge fitted without 2020-23,outside 2020-23,zurich,51,33,0.65,1.52,2.0,0.82,17,17,2.12,4.1,1.0,44.0,4.93
+pooled ridge fitted without 2020-23,outside 2020-23 before holdout,ALL,281,191,0.68,1.72,2.48,0.8,94,87,2.21,4.74,0.95,209.0,3.73
+pooled ridge fitted without 2020-23,outside 2020-23 before holdout,adp,37,25,0.68,1.73,2.48,0.84,13,11,2.21,4.35,1.0,22.0,2.44
+pooled ridge fitted without 2020-23,outside 2020-23 before holdout,aena,39,31,0.79,0.97,2.08,0.92,13,13,1.43,3.95,1.0,29.0,2.4
+pooled ridge fitted without 2020-23,outside 2020-23 before holdout,athens,43,28,0.65,1.86,2.84,0.74,15,14,2.16,5.25,0.93,27.0,2.8
+pooled ridge fitted without 2020-23,outside 2020-23 before holdout,copenhagen,38,22,0.58,1.96,2.56,0.71,13,11,2.34,5.08,0.85,33.0,5.31
+pooled ridge fitted without 2020-23,outside 2020-23 before holdout,fraport,43,32,0.74,1.47,2.46,0.81,15,14,1.84,4.25,0.93,31.0,3.27
+pooled ridge fitted without 2020-23,outside 2020-23 before holdout,vienna,42,28,0.67,2.48,2.91,0.81,14,13,2.96,5.78,0.93,34.0,5.0
+pooled ridge fitted without 2020-23,outside 2020-23 before holdout,zurich,39,25,0.64,1.53,1.98,0.79,13,13,1.93,3.93,1.0,33.0,4.94
+pooled ridge fitted without 2020-23,2017-19,ALL,147,94,0.64,1.56,2.09,0.8,49,46,1.94,3.91,0.96,116.0,3.87
+pooled ridge fitted without 2020-23,2017-19,adp,21,16,0.76,1.14,2.23,0.86,7,7,1.11,4.25,1.0,16.0,2.75
+pooled ridge fitted without 2020-23,2017-19,aena,21,17,0.81,1.07,2.0,0.9,7,7,1.75,3.75,1.0,17.0,2.79
+pooled ridge fitted without 2020-23,2017-19,athens,21,13,0.62,1.55,2.14,0.81,7,7,1.42,3.47,1.0,14.0,2.76
+pooled ridge fitted without 2020-23,2017-19,copenhagen,21,11,0.52,1.52,1.62,0.67,7,6,1.48,3.03,0.86,19.0,5.61
+pooled ridge fitted without 2020-23,2017-19,fraport,21,16,0.76,1.14,2.46,0.86,7,7,1.56,4.5,1.0,16.0,3.36
+pooled ridge fitted without 2020-23,2017-19,vienna,21,13,0.62,3.0,2.94,0.86,7,6,4.04,5.49,0.86,16.0,5.05
+pooled ridge fitted without 2020-23,2017-19,zurich,21,8,0.38,1.48,1.26,0.67,7,6,1.35,2.51,0.86,18.0,4.79
+pooled ridge fitted without 2020-23,2020-23,ALL,336,197,0.59,70.86,89.53,0.68,112,76,189.5,250.23,0.75,94.0,19.92
+pooled ridge fitted without 2020-23,2020-23,adp,48,33,0.69,51.45,74.35,0.73,16,12,141.7,202.72,0.81,12.0,12.32
+pooled ridge fitted without 2020-23,2020-23,aena,48,29,0.6,111.87,149.64,0.73,16,11,322.04,431.3,0.81,10.0,19.43
+pooled ridge fitted without 2020-23,2020-23,athens,48,28,0.58,64.68,85.73,0.65,16,11,167.97,235.71,0.69,10.0,19.25
+pooled ridge fitted without 2020-23,2020-23,copenhagen,48,26,0.54,62.88,76.28,0.65,16,10,153.45,210.1,0.69,18.0,25.28
+pooled ridge fitted without 2020-23,2020-23,fraport,48,29,0.6,32.27,39.54,0.73,16,10,81.43,103.97,0.75,15.0,12.47
+pooled ridge fitted without 2020-23,2020-23,vienna,48,28,0.58,106.21,119.58,0.69,16,10,288.25,339.27,0.69,11.0,28.19
+pooled ridge fitted without 2020-23,2020-23,zurich,48,24,0.5,66.64,81.59,0.6,16,9,177.31,227.59,0.62,18.0,22.53
+pooled ridge fitted without 2020-23,2024 on before holdout,ALL,134,97,0.72,1.9,2.9,0.81,45,41,2.55,5.51,0.96,93.0,3.58
+pooled ridge fitted without 2020-23,2024 on before holdout,adp,16,9,0.56,2.5,2.8,0.81,6,5,3.15,4.33,1.0,6.0,2.05
+pooled ridge fitted without 2020-23,2024 on before holdout,aena,18,14,0.78,0.86,2.17,0.94,6,6,1.23,4.18,1.0,12.0,1.94
+pooled ridge fitted without 2020-23,2024 on before holdout,athens,22,15,0.68,2.17,3.51,0.68,8,7,2.84,6.71,0.88,13.0,2.83
+pooled ridge fitted without 2020-23,2024 on before holdout,copenhagen,17,11,0.65,2.5,3.72,0.76,6,5,2.9,6.9,0.83,14.0,4.94
+pooled ridge fitted without 2020-23,2024 on before holdout,fraport,22,16,0.73,1.79,2.46,0.77,8,7,2.09,4.03,0.88,15.0,3.18
+pooled ridge fitted without 2020-23,2024 on before holdout,vienna,21,15,0.71,1.96,2.87,0.76,7,7,1.89,6.06,1.0,18.0,4.95
+pooled ridge fitted without 2020-23,2024 on before holdout,zurich,18,17,0.94,1.6,2.81,0.94,6,6,2.85,5.1,1.0,15.0,5.12
+pooled ridge fitted without 2020-23,holdout,ALL,84,60,0.71,1.39,2.53,0.82,28,28,1.98,5.35,1.0,66.0,3.13
+pooled ridge fitted without 2020-23,holdout,adp,12,7,0.58,1.45,1.83,0.75,4,4,1.27,3.25,1.0,8.0,2.28
+pooled ridge fitted without 2020-23,holdout,aena,12,9,0.75,0.8,1.01,0.75,4,3,0.9,1.63,0.75,8.0,1.7
+pooled ridge fitted without 2020-23,holdout,athens,12,10,0.83,1.39,2.8,1.0,4,4,2.28,5.68,1.0,9.0,2.61
+pooled ridge fitted without 2020-23,holdout,copenhagen,12,8,0.67,1.79,3.34,0.75,4,4,1.89,6.04,1.0,10.0,3.8
+pooled ridge fitted without 2020-23,holdout,fraport,12,10,0.83,1.43,4.18,0.92,4,4,2.18,9.05,1.0,10.0,2.81
+pooled ridge fitted without 2020-23,holdout,vienna,12,8,0.67,1.38,2.44,0.67,4,3,1.85,5.29,0.75,10.0,3.86
+pooled ridge fitted without 2020-23,holdout,zurich,12,8,0.67,1.47,2.09,0.92,4,4,2.72,4.66,1.0,11.0,4.87
+script-only: last month's flight growth x ratio trend,all tested,ALL,785,352,0.45,46.7,39.83,0.52,262,97,135.03,115.03,0.42,371.0,10.74
+script-only: last month's flight growth x ratio trend,all tested,adp,109,46,0.42,38.91,34.05,0.49,37,14,109.72,96.1,0.41,42.0,6.9
+script-only: last month's flight growth x ratio trend,all tested,aena,111,54,0.49,75.71,65.89,0.56,37,17,223.66,194.58,0.49,48.0,9.8
+script-only: last month's flight growth x ratio trend,all tested,athens,115,60,0.52,39.85,37.54,0.57,39,15,112.03,105.44,0.38,47.0,9.68
+script-only: last month's flight growth x ratio trend,all tested,copenhagen,110,52,0.47,43.16,34.78,0.55,37,13,123.52,99.08,0.43,59.0,13.97
+script-only: last month's flight growth x ratio trend,all tested,fraport,115,53,0.46,21.62,18.29,0.52,39,13,58.99,49.53,0.38,59.0,7.17
+script-only: last month's flight growth x ratio trend,all tested,vienna,114,41,0.36,65.58,52.05,0.42,38,13,188.61,151.42,0.37,57.0,14.89
+script-only: last month's flight growth x ratio trend,all tested,zurich,111,46,0.41,42.55,36.6,0.51,37,14,123.01,105.84,0.51,59.0,12.77
+script-only: last month's flight growth x ratio trend,before holdout,ALL,701,301,0.43,52.03,44.3,0.5,234,83,149.88,127.91,0.41,312.0,11.65
+script-only: last month's flight growth x ratio trend,before holdout,adp,97,38,0.39,43.56,38.03,0.46,33,12,122.21,107.04,0.39,34.0,7.47
+script-only: last month's flight growth x ratio trend,before holdout,aena,99,48,0.48,84.78,73.76,0.56,33,14,250.09,217.49,0.45,40.0,10.78
+script-only: last month's flight growth x ratio trend,before holdout,athens,103,50,0.49,44.24,41.59,0.53,35,12,124.21,116.54,0.34,38.0,10.51
+script-only: last month's flight growth x ratio trend,before holdout,copenhagen,98,43,0.44,48.12,38.63,0.53,33,10,137.88,110.26,0.39,51.0,15.22
+script-only: last month's flight growth x ratio trend,before holdout,fraport,103,47,0.46,23.7,19.94,0.51,35,11,64.66,54.12,0.37,51.0,7.68
+script-only: last month's flight growth x ratio trend,before holdout,vienna,102,35,0.34,73.01,57.89,0.41,34,11,209.79,168.35,0.35,48.0,16.19
+script-only: last month's flight growth x ratio trend,before holdout,zurich,99,40,0.4,47.44,40.78,0.52,33,11,137.35,117.85,0.48,50.0,13.73
+script-only: last month's flight growth x ratio trend,outside 2020-23,ALL,449,249,0.55,2.41,2.64,0.61,150,106,4.29,5.33,0.71,311.0,3.87
+script-only: last month's flight growth x ratio trend,outside 2020-23,adp,61,32,0.52,2.43,2.33,0.61,21,11,4.22,4.12,0.52,35.0,2.64
+script-only: last month's flight growth x ratio trend,outside 2020-23,aena,63,37,0.59,1.83,2.08,0.63,21,16,3.21,4.18,0.76,40.0,2.46
+script-only: last month's flight growth x ratio trend,outside 2020-23,athens,67,45,0.67,2.52,3.01,0.73,23,17,4.49,5.79,0.74,42.0,2.83
+script-only: last month's flight growth x ratio trend,outside 2020-23,copenhagen,62,37,0.6,2.14,2.65,0.68,21,17,3.51,5.24,0.81,50.0,5.22
+script-only: last month's flight growth x ratio trend,outside 2020-23,fraport,67,40,0.6,2.77,3.08,0.64,23,17,5.23,6.21,0.74,45.0,3.38
+script-only: last month's flight growth x ratio trend,outside 2020-23,vienna,66,27,0.41,3.02,2.95,0.45,22,11,5.2,6.12,0.5,49.0,5.22
+script-only: last month's flight growth x ratio trend,outside 2020-23,zurich,63,31,0.49,2.05,2.32,0.54,21,17,3.62,4.99,0.81,50.0,5.34
+script-only: last month's flight growth x ratio trend,outside 2020-23 before holdout,ALL,365,198,0.54,2.45,2.67,0.61,122,86,4.25,5.32,0.7,252.0,4.04
+script-only: last month's flight growth x ratio trend,outside 2020-23 before holdout,adp,49,24,0.49,2.69,2.45,0.59,17,10,4.39,4.26,0.59,27.0,2.72
+script-only: last month's flight growth x ratio trend,outside 2020-23 before holdout,aena,51,31,0.61,2.06,2.33,0.65,17,13,3.57,4.63,0.76,32.0,2.64
+script-only: last month's flight growth x ratio trend,outside 2020-23 before holdout,athens,55,35,0.64,2.59,3.06,0.69,19,14,4.39,5.8,0.74,33.0,2.88
+script-only: last month's flight growth x ratio trend,outside 2020-23 before holdout,copenhagen,50,28,0.56,2.01,2.48,0.66,17,14,3.02,4.96,0.82,42.0,5.56
+script-only: last month's flight growth x ratio trend,outside 2020-23 before holdout,fraport,55,34,0.62,2.55,2.84,0.65,19,15,4.56,5.61,0.79,37.0,3.5
+script-only: last month's flight growth x ratio trend,outside 2020-23 before holdout,vienna,54,21,0.39,3.15,3.06,0.44,18,9,5.07,6.24,0.5,40.0,5.52
+script-only: last month's flight growth x ratio trend,outside 2020-23 before holdout,zurich,51,25,0.49,2.03,2.37,0.55,17,13,3.64,5.07,0.76,41.0,5.45
+script-only: last month's flight growth x ratio trend,2017-19,ALL,231,121,0.52,2.35,2.53,0.61,77,53,4.14,5.16,0.69,167.0,4.3
+script-only: last month's flight growth x ratio trend,2017-19,adp,33,18,0.55,2.19,2.28,0.67,11,6,3.91,4.15,0.55,21.0,3.05
+script-only: last month's flight growth x ratio trend,2017-19,aena,33,18,0.55,2.21,2.42,0.58,11,8,3.88,4.85,0.73,22.0,3.02
+script-only: last month's flight growth x ratio trend,2017-19,athens,33,19,0.58,2.64,2.76,0.67,11,7,4.66,5.1,0.64,19.0,2.91
+script-only: last month's flight growth x ratio trend,2017-19,copenhagen,33,18,0.55,1.59,1.85,0.67,11,8,1.92,3.54,0.73,30.0,5.88
+script-only: last month's flight growth x ratio trend,2017-19,fraport,33,22,0.67,2.62,3.09,0.73,11,10,5.08,6.76,0.91,22.0,3.71
+script-only: last month's flight growth x ratio trend,2017-19,vienna,33,11,0.33,3.41,3.18,0.39,11,5,5.42,6.36,0.45,25.0,5.88
+script-only: last month's flight growth x ratio trend,2017-19,zurich,33,15,0.45,1.83,2.13,0.55,11,10,3.02,4.85,0.91,28.0,5.63
+script-only: last month's flight growth x ratio trend,2020-23,ALL,336,103,0.31,105.9,89.53,0.39,112,32,282.0,250.23,0.35,60.0,19.92
+script-only: last month's flight growth x ratio trend,2020-23,adp,48,14,0.29,85.27,74.35,0.33,16,4,227.73,202.72,0.31,7.0,12.32
+script-only: last month's flight growth x ratio trend,2020-23,aena,48,17,0.35,172.68,149.64,0.46,16,7,483.93,431.3,0.5,8.0,19.43
+script-only: last month's flight growth x ratio trend,2020-23,athens,48,15,0.31,91.96,85.73,0.35,16,4,244.39,235.71,0.25,5.0,19.25
+script-only: last month's flight growth x ratio trend,2020-23,copenhagen,48,15,0.31,96.15,76.28,0.4,16,4,245.29,210.1,0.38,9.0,25.28
+script-only: last month's flight growth x ratio trend,2020-23,fraport,48,13,0.27,47.93,39.54,0.35,16,4,119.74,103.97,0.31,14.0,12.47
+script-only: last month's flight growth x ratio trend,2020-23,vienna,48,14,0.29,151.59,119.58,0.38,16,5,405.39,339.27,0.38,8.0,28.19
+script-only: last month's flight growth x ratio trend,2020-23,zurich,48,15,0.31,95.69,81.59,0.48,16,3,254.48,227.59,0.25,9.0,22.53
+script-only: last month's flight growth x ratio trend,2024 on before holdout,ALL,134,77,0.57,2.61,2.9,0.6,45,29,4.55,5.51,0.64,85.0,3.58
+script-only: last month's flight growth x ratio trend,2024 on before holdout,adp,16,6,0.38,3.72,2.8,0.44,6,2,5.72,4.33,0.33,6.0,2.05
+script-only: last month's flight growth x ratio trend,2024 on before holdout,aena,18,13,0.72,1.77,2.17,0.78,6,5,3.14,4.18,0.83,10.0,1.94
+script-only: last month's flight growth x ratio trend,2024 on before holdout,athens,22,16,0.73,2.51,3.51,0.73,8,7,4.1,6.71,0.88,14.0,2.83
+script-only: last month's flight growth x ratio trend,2024 on before holdout,copenhagen,17,10,0.59,2.81,3.72,0.65,6,4,5.07,6.9,0.67,12.0,4.94
+script-only: last month's flight growth x ratio trend,2024 on before holdout,fraport,22,12,0.55,2.46,2.46,0.55,8,5,3.66,4.03,0.62,15.0,3.18
+script-only: last month's flight growth x ratio trend,2024 on before holdout,vienna,21,10,0.48,2.75,2.87,0.52,7,4,4.53,6.06,0.57,15.0,4.95
+script-only: last month's flight growth x ratio trend,2024 on before holdout,zurich,18,10,0.56,2.41,2.81,0.56,6,3,4.37,5.1,0.5,13.0,5.12
+script-only: last month's flight growth x ratio trend,holdout,ALL,84,51,0.61,2.22,2.53,0.64,28,22,4.46,5.35,0.79,59.0,3.13
+script-only: last month's flight growth x ratio trend,holdout,adp,12,8,0.67,1.39,1.83,0.67,4,4,1.82,3.25,1.0,8.0,2.28
+script-only: last month's flight growth x ratio trend,holdout,aena,12,6,0.5,0.88,1.01,0.58,4,3,1.09,1.63,0.75,8.0,1.7
+script-only: last month's flight growth x ratio trend,holdout,athens,12,10,0.83,2.22,2.8,0.92,4,4,4.48,5.68,1.0,9.0,2.61
+script-only: last month's flight growth x ratio trend,holdout,copenhagen,12,9,0.75,2.72,3.34,0.75,4,3,5.55,6.04,0.75,8.0,3.8
+script-only: last month's flight growth x ratio trend,holdout,fraport,12,6,0.5,3.76,4.18,0.58,4,3,7.7,9.05,0.75,8.0,2.81
+script-only: last month's flight growth x ratio trend,holdout,vienna,12,6,0.5,2.42,2.44,0.5,4,2,4.85,5.29,0.5,9.0,3.86
+script-only: last month's flight growth x ratio trend,holdout,zurich,12,6,0.5,2.15,2.09,0.5,4,4,3.51,4.66,1.0,9.0,4.87

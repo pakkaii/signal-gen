@@ -1,0 +1,253 @@
+operator,which,days_before,era,n,wins,avg_miss,avg_miss_simple,share_of_month_public
+adp,named,30,outside 2020-23 before holdout,49,25,3.18,2.45,0.52
+adp,named,30,holdout,12,7,2.17,1.83,0.52
+adp,named,30,outside 2020-23,61,32,2.98,2.33,0.52
+adp,challenger,30,outside 2020-23 before holdout,48,31,2.41,2.43,0.52
+adp,challenger,30,holdout,12,3,2.35,1.83,0.52
+adp,challenger,30,outside 2020-23,60,34,2.4,2.31,0.52
+aena,named,30,outside 2020-23 before holdout,51,19,3.11,2.33,0.39
+aena,named,30,holdout,12,4,2.27,1.01,0.39
+aena,named,30,outside 2020-23,63,23,2.95,2.08,0.39
+aena,challenger,30,outside 2020-23 before holdout,50,27,1.73,2.13,0.39
+aena,challenger,30,holdout,12,6,1.57,1.01,0.39
+aena,challenger,30,outside 2020-23,62,33,1.7,1.92,0.39
+athens,named,30,outside 2020-23 before holdout,55,26,3.95,3.06,0.19
+athens,named,30,holdout,12,4,2.56,2.8,0.17
+athens,named,30,outside 2020-23,67,30,3.7,3.01,0.19
+athens,challenger,30,outside 2020-23 before holdout,54,27,2.79,3.03,0.19
+athens,challenger,30,holdout,12,3,3.23,2.8,0.17
+athens,challenger,30,outside 2020-23,66,30,2.87,2.99,0.19
+copenhagen,named,30,outside 2020-23 before holdout,38,8,6.03,2.56,0.13
+copenhagen,named,30,holdout,12,3,12.32,3.34,0.13
+copenhagen,named,30,outside 2020-23,50,11,7.54,2.75,0.13
+copenhagen,challenger,30,outside 2020-23 before holdout,49,16,4.7,2.42,0.13
+copenhagen,challenger,30,holdout,12,6,4.4,3.34,0.13
+copenhagen,challenger,30,outside 2020-23,61,22,4.64,2.6,0.13
+fraport,named,30,outside 2020-23 before holdout,55,17,4.61,2.84,0.42
+fraport,named,30,holdout,12,2,4.45,4.18,0.41
+fraport,named,30,outside 2020-23,67,19,4.58,3.08,0.42
+fraport,challenger,30,outside 2020-23 before holdout,54,28,2.52,2.74,0.42
+fraport,challenger,30,holdout,12,9,2.03,4.18,0.41
+fraport,challenger,30,outside 2020-23,66,37,2.43,3.0,0.42
+vienna,named,30,outside 2020-23 before holdout,54,18,5.54,3.06,0.48
+vienna,named,30,holdout,12,3,4.78,2.44,0.48
+vienna,named,30,outside 2020-23,66,21,5.4,2.95,0.48
+vienna,challenger,30,outside 2020-23 before holdout,53,25,2.82,2.85,0.48
+vienna,challenger,30,holdout,12,7,1.46,2.44,0.48
+vienna,challenger,30,outside 2020-23,65,32,2.57,2.78,0.48
+zurich,named,30,outside 2020-23 before holdout,51,15,5.38,2.37,0.32
+zurich,named,30,holdout,12,5,3.9,2.09,0.32
+zurich,named,30,outside 2020-23,63,20,5.1,2.32,0.32
+zurich,challenger,30,outside 2020-23 before holdout,50,28,2.11,2.24,0.32
+zurich,challenger,30,holdout,12,6,2.29,2.09,0.32
+zurich,challenger,30,outside 2020-23,62,34,2.15,2.21,0.32
+adp,named,21,outside 2020-23 before holdout,49,24,2.85,2.45,0.81
+adp,named,21,holdout,12,6,2.33,1.83,0.81
+adp,named,21,outside 2020-23,61,30,2.74,2.33,0.81
+adp,challenger,21,outside 2020-23 before holdout,49,28,2.11,2.45,0.81
+adp,challenger,21,holdout,12,6,1.77,1.83,0.81
+adp,challenger,21,outside 2020-23,61,34,2.04,2.33,0.81
+aena,named,21,outside 2020-23 before holdout,51,19,2.66,2.33,0.68
+aena,named,21,holdout,12,4,1.91,1.01,0.68
+aena,named,21,outside 2020-23,63,23,2.51,2.08,0.68
+aena,challenger,21,outside 2020-23 before holdout,51,37,1.42,2.33,0.68
+aena,challenger,21,holdout,12,6,1.27,1.01,0.68
+aena,challenger,21,outside 2020-23,63,43,1.4,2.08,0.68
+athens,named,21,outside 2020-23 before holdout,55,30,3.04,3.06,0.48
+athens,named,21,holdout,12,5,3.07,2.8,0.47
+athens,named,21,outside 2020-23,67,35,3.04,3.01,0.48
+athens,challenger,21,outside 2020-23 before holdout,55,30,2.4,3.06,0.48
+athens,challenger,21,holdout,12,7,2.25,2.8,0.47
+athens,challenger,21,outside 2020-23,67,37,2.37,3.01,0.48
+copenhagen,named,21,outside 2020-23 before holdout,38,12,3.61,2.56,0.42
+copenhagen,named,21,holdout,12,3,4.81,3.34,0.42
+copenhagen,named,21,outside 2020-23,50,15,3.9,2.75,0.42
+copenhagen,challenger,21,outside 2020-23 before holdout,50,23,2.52,2.48,0.42
+copenhagen,challenger,21,holdout,12,10,1.38,3.34,0.42
+copenhagen,challenger,21,outside 2020-23,62,33,2.3,2.65,0.42
+fraport,named,21,outside 2020-23 before holdout,55,25,3.43,2.84,0.71
+fraport,named,21,holdout,12,4,3.29,4.18,0.7
+fraport,named,21,outside 2020-23,67,29,3.4,3.08,0.71
+fraport,challenger,21,outside 2020-23 before holdout,55,36,2.08,2.84,0.71
+fraport,challenger,21,holdout,12,10,1.66,4.18,0.7
+fraport,challenger,21,outside 2020-23,67,46,2.0,3.08,0.71
+vienna,named,21,outside 2020-23 before holdout,54,13,5.5,3.06,0.77
+vienna,named,21,holdout,12,6,3.32,2.44,0.77
+vienna,named,21,outside 2020-23,66,19,5.1,2.95,0.77
+vienna,challenger,21,outside 2020-23 before holdout,54,28,2.85,3.06,0.77
+vienna,challenger,21,holdout,12,8,1.72,2.44,0.77
+vienna,challenger,21,outside 2020-23,66,36,2.65,2.95,0.77
+zurich,named,21,outside 2020-23 before holdout,51,10,5.21,2.37,0.61
+zurich,named,21,holdout,12,4,4.82,2.09,0.61
+zurich,named,21,outside 2020-23,63,14,5.14,2.32,0.61
+zurich,challenger,21,outside 2020-23 before holdout,51,26,2.11,2.37,0.61
+zurich,challenger,21,holdout,12,8,1.53,2.09,0.61
+zurich,challenger,21,outside 2020-23,63,34,2.0,2.32,0.61
+adp,named,14,outside 2020-23 before holdout,49,24,2.72,2.45,1.0
+adp,named,14,holdout,12,6,2.28,1.83,1.0
+adp,named,14,outside 2020-23,61,30,2.64,2.33,1.0
+adp,challenger,14,outside 2020-23 before holdout,49,31,1.85,2.45,1.0
+adp,challenger,14,holdout,12,6,1.66,1.83,1.0
+adp,challenger,14,outside 2020-23,61,37,1.81,2.33,1.0
+aena,named,14,outside 2020-23 before holdout,51,20,2.63,2.33,0.9
+aena,named,14,holdout,12,4,1.89,1.01,0.9
+aena,named,14,outside 2020-23,63,24,2.49,2.08,0.9
+aena,challenger,14,outside 2020-23 before holdout,51,39,1.25,2.33,0.9
+aena,challenger,14,holdout,12,6,1.03,1.01,0.9
+aena,challenger,14,outside 2020-23,63,45,1.21,2.08,0.9
+athens,named,14,outside 2020-23 before holdout,55,27,2.93,3.06,0.71
+athens,named,14,holdout,12,5,2.87,2.8,0.7
+athens,named,14,outside 2020-23,67,32,2.92,3.01,0.71
+athens,challenger,14,outside 2020-23 before holdout,55,32,2.17,3.06,0.71
+athens,challenger,14,holdout,12,8,1.72,2.8,0.7
+athens,challenger,14,outside 2020-23,67,40,2.09,3.01,0.71
+copenhagen,named,14,outside 2020-23 before holdout,38,17,3.01,2.56,0.65
+copenhagen,named,14,holdout,12,4,5.67,3.34,0.65
+copenhagen,named,14,outside 2020-23,50,21,3.65,2.75,0.65
+copenhagen,challenger,14,outside 2020-23 before holdout,50,27,2.3,2.48,0.65
+copenhagen,challenger,14,holdout,12,10,1.57,3.34,0.65
+copenhagen,challenger,14,outside 2020-23,62,37,2.16,2.65,0.65
+fraport,named,14,outside 2020-23 before holdout,55,24,3.48,2.84,0.94
+fraport,named,14,holdout,12,5,2.78,4.18,0.93
+fraport,named,14,outside 2020-23,67,29,3.36,3.08,0.94
+fraport,challenger,14,outside 2020-23 before holdout,55,37,1.78,2.84,0.94
+fraport,challenger,14,holdout,12,9,1.49,4.18,0.93
+fraport,challenger,14,outside 2020-23,67,46,1.73,3.08,0.94
+vienna,named,14,outside 2020-23 before holdout,54,11,5.52,3.06,1.0
+vienna,named,14,holdout,12,4,3.81,2.44,1.0
+vienna,named,14,outside 2020-23,66,15,5.21,2.95,1.0
+vienna,challenger,14,outside 2020-23 before holdout,54,31,2.49,3.06,1.0
+vienna,challenger,14,holdout,12,10,1.25,2.44,1.0
+vienna,challenger,14,outside 2020-23,66,41,2.26,2.95,1.0
+zurich,named,14,outside 2020-23 before holdout,51,13,5.36,2.37,0.84
+zurich,named,14,holdout,12,4,4.9,2.09,0.84
+zurich,named,14,outside 2020-23,63,17,5.27,2.32,0.84
+zurich,challenger,14,outside 2020-23 before holdout,51,27,1.95,2.37,0.84
+zurich,challenger,14,holdout,12,6,1.58,2.09,0.84
+zurich,challenger,14,outside 2020-23,63,33,1.88,2.32,0.84
+adp,named,7,outside 2020-23 before holdout,49,24,2.72,2.45,1.0
+adp,named,7,holdout,12,6,2.28,1.83,1.0
+adp,named,7,outside 2020-23,61,30,2.64,2.33,1.0
+adp,challenger,7,outside 2020-23 before holdout,49,31,1.85,2.45,1.0
+adp,challenger,7,holdout,12,6,1.66,1.83,1.0
+adp,challenger,7,outside 2020-23,61,37,1.81,2.33,1.0
+aena,named,7,outside 2020-23 before holdout,51,20,2.64,2.33,1.0
+aena,named,7,holdout,12,5,1.7,1.01,1.0
+aena,named,7,outside 2020-23,63,25,2.46,2.08,1.0
+aena,challenger,7,outside 2020-23 before holdout,51,39,1.13,2.33,1.0
+aena,challenger,7,holdout,12,7,0.83,1.01,1.0
+aena,challenger,7,outside 2020-23,63,46,1.07,2.08,1.0
+athens,named,7,outside 2020-23 before holdout,55,26,2.92,3.06,0.94
+athens,named,7,holdout,12,6,3.05,2.8,0.93
+athens,named,7,outside 2020-23,67,32,2.94,3.01,0.94
+athens,challenger,7,outside 2020-23 before holdout,55,32,2.15,3.06,0.94
+athens,challenger,7,holdout,12,8,1.63,2.8,0.93
+athens,challenger,7,outside 2020-23,67,40,2.06,3.01,0.94
+copenhagen,named,7,outside 2020-23 before holdout,38,21,2.71,2.56,0.87
+copenhagen,named,7,holdout,12,3,5.98,3.34,0.87
+copenhagen,named,7,outside 2020-23,50,24,3.49,2.75,0.87
+copenhagen,challenger,7,outside 2020-23 before holdout,50,30,2.04,2.48,0.87
+copenhagen,challenger,7,holdout,12,8,1.86,3.34,0.87
+copenhagen,challenger,7,outside 2020-23,62,38,2.01,2.65,0.87
+fraport,named,7,outside 2020-23 before holdout,55,25,3.5,2.84,1.0
+fraport,named,7,holdout,12,5,2.81,4.18,1.0
+fraport,named,7,outside 2020-23,67,30,3.38,3.08,1.0
+fraport,challenger,7,outside 2020-23 before holdout,55,37,1.65,2.84,1.0
+fraport,challenger,7,holdout,12,9,1.52,4.18,1.0
+fraport,challenger,7,outside 2020-23,67,46,1.63,3.08,1.0
+vienna,named,7,outside 2020-23 before holdout,54,11,5.52,3.06,1.0
+vienna,named,7,holdout,12,4,3.86,2.44,1.0
+vienna,named,7,outside 2020-23,66,15,5.22,2.95,1.0
+vienna,challenger,7,outside 2020-23 before holdout,54,31,2.49,3.06,1.0
+vienna,challenger,7,holdout,12,10,1.21,2.44,1.0
+vienna,challenger,7,outside 2020-23,66,41,2.25,2.95,1.0
+zurich,named,7,outside 2020-23 before holdout,51,11,5.45,2.37,1.0
+zurich,named,7,holdout,12,4,4.87,2.09,1.0
+zurich,named,7,outside 2020-23,63,15,5.34,2.32,1.0
+zurich,challenger,7,outside 2020-23 before holdout,51,27,1.95,2.37,1.0
+zurich,challenger,7,holdout,12,8,1.52,2.09,1.0
+zurich,challenger,7,outside 2020-23,63,35,1.87,2.32,1.0
+adp,named,3,outside 2020-23 before holdout,49,24,2.72,2.45,1.0
+adp,named,3,holdout,12,6,2.28,1.83,1.0
+adp,named,3,outside 2020-23,61,30,2.64,2.33,1.0
+adp,challenger,3,outside 2020-23 before holdout,49,31,1.85,2.45,1.0
+adp,challenger,3,holdout,12,6,1.66,1.83,1.0
+adp,challenger,3,outside 2020-23,61,37,1.81,2.33,1.0
+aena,named,3,outside 2020-23 before holdout,51,20,2.64,2.33,1.0
+aena,named,3,holdout,12,5,1.7,1.01,1.0
+aena,named,3,outside 2020-23,63,25,2.46,2.08,1.0
+aena,challenger,3,outside 2020-23 before holdout,51,39,1.13,2.33,1.0
+aena,challenger,3,holdout,12,7,0.83,1.01,1.0
+aena,challenger,3,outside 2020-23,63,46,1.07,2.08,1.0
+athens,named,3,outside 2020-23 before holdout,55,26,2.88,3.06,1.0
+athens,named,3,holdout,12,5,2.61,2.8,1.0
+athens,named,3,outside 2020-23,67,31,2.83,3.01,1.0
+athens,challenger,3,outside 2020-23 before holdout,55,32,2.16,3.06,1.0
+athens,challenger,3,holdout,12,10,1.2,2.8,1.0
+athens,challenger,3,outside 2020-23,67,42,1.99,3.01,1.0
+copenhagen,named,3,outside 2020-23 before holdout,38,22,2.62,2.56,1.0
+copenhagen,named,3,holdout,12,3,6.21,3.34,1.0
+copenhagen,named,3,outside 2020-23,50,25,3.49,2.75,1.0
+copenhagen,challenger,3,outside 2020-23 before holdout,50,29,2.15,2.48,1.0
+copenhagen,challenger,3,holdout,12,8,1.82,3.34,1.0
+copenhagen,challenger,3,outside 2020-23,62,37,2.08,2.65,1.0
+fraport,named,3,outside 2020-23 before holdout,55,25,3.5,2.84,1.0
+fraport,named,3,holdout,12,5,2.81,4.18,1.0
+fraport,named,3,outside 2020-23,67,30,3.38,3.08,1.0
+fraport,challenger,3,outside 2020-23 before holdout,55,37,1.65,2.84,1.0
+fraport,challenger,3,holdout,12,9,1.52,4.18,1.0
+fraport,challenger,3,outside 2020-23,67,46,1.63,3.08,1.0
+vienna,named,3,outside 2020-23 before holdout,54,11,5.52,3.06,1.0
+vienna,named,3,holdout,12,4,3.86,2.44,1.0
+vienna,named,3,outside 2020-23,66,15,5.22,2.95,1.0
+vienna,challenger,3,outside 2020-23 before holdout,54,31,2.49,3.06,1.0
+vienna,challenger,3,holdout,12,10,1.21,2.44,1.0
+vienna,challenger,3,outside 2020-23,66,41,2.25,2.95,1.0
+zurich,named,3,outside 2020-23 before holdout,51,11,5.45,2.37,1.0
+zurich,named,3,holdout,12,4,4.87,2.09,1.0
+zurich,named,3,outside 2020-23,63,15,5.34,2.32,1.0
+zurich,challenger,3,outside 2020-23 before holdout,51,27,1.95,2.37,1.0
+zurich,challenger,3,holdout,12,8,1.52,2.09,1.0
+zurich,challenger,3,outside 2020-23,63,35,1.87,2.32,1.0
+adp,named,1,outside 2020-23 before holdout,49,24,2.72,2.45,1.0
+adp,named,1,holdout,12,6,2.28,1.83,1.0
+adp,named,1,outside 2020-23,61,30,2.64,2.33,1.0
+adp,challenger,1,outside 2020-23 before holdout,49,31,1.85,2.45,1.0
+adp,challenger,1,holdout,12,6,1.66,1.83,1.0
+adp,challenger,1,outside 2020-23,61,37,1.81,2.33,1.0
+aena,named,1,outside 2020-23 before holdout,51,20,2.64,2.33,1.0
+aena,named,1,holdout,12,5,1.7,1.01,1.0
+aena,named,1,outside 2020-23,63,25,2.46,2.08,1.0
+aena,challenger,1,outside 2020-23 before holdout,51,39,1.13,2.33,1.0
+aena,challenger,1,holdout,12,7,0.83,1.01,1.0
+aena,challenger,1,outside 2020-23,63,46,1.07,2.08,1.0
+athens,named,1,outside 2020-23 before holdout,55,26,2.88,3.06,1.0
+athens,named,1,holdout,12,5,2.61,2.8,1.0
+athens,named,1,outside 2020-23,67,31,2.83,3.01,1.0
+athens,challenger,1,outside 2020-23 before holdout,55,32,2.16,3.06,1.0
+athens,challenger,1,holdout,12,10,1.2,2.8,1.0
+athens,challenger,1,outside 2020-23,67,42,1.99,3.01,1.0
+copenhagen,named,1,outside 2020-23 before holdout,38,22,2.62,2.56,1.0
+copenhagen,named,1,holdout,12,3,6.21,3.34,1.0
+copenhagen,named,1,outside 2020-23,50,25,3.49,2.75,1.0
+copenhagen,challenger,1,outside 2020-23 before holdout,50,29,2.15,2.48,1.0
+copenhagen,challenger,1,holdout,12,8,1.82,3.34,1.0
+copenhagen,challenger,1,outside 2020-23,62,37,2.08,2.65,1.0
+fraport,named,1,outside 2020-23 before holdout,55,25,3.5,2.84,1.0
+fraport,named,1,holdout,12,5,2.81,4.18,1.0
+fraport,named,1,outside 2020-23,67,30,3.38,3.08,1.0
+fraport,challenger,1,outside 2020-23 before holdout,55,37,1.65,2.84,1.0
+fraport,challenger,1,holdout,12,9,1.52,4.18,1.0
+fraport,challenger,1,outside 2020-23,67,46,1.63,3.08,1.0
+vienna,named,1,outside 2020-23 before holdout,54,11,5.52,3.06,1.0
+vienna,named,1,holdout,12,4,3.86,2.44,1.0
+vienna,named,1,outside 2020-23,66,15,5.22,2.95,1.0
+vienna,challenger,1,outside 2020-23 before holdout,54,31,2.49,3.06,1.0
+vienna,challenger,1,holdout,12,10,1.21,2.44,1.0
+vienna,challenger,1,outside 2020-23,66,41,2.25,2.95,1.0
+zurich,named,1,outside 2020-23 before holdout,51,11,5.45,2.37,1.0
+zurich,named,1,holdout,12,4,4.87,2.09,1.0
+zurich,named,1,outside 2020-23,63,15,5.34,2.32,1.0
+zurich,challenger,1,outside 2020-23 before holdout,51,27,1.95,2.37,1.0
+zurich,challenger,1,holdout,12,8,1.52,2.09,1.0
+zurich,challenger,1,outside 2020-23,63,35,1.87,2.32,1.0

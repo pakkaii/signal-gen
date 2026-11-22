@@ -1,0 +1,13 @@
+company,part,actions,filing_delay_days_median,filing_delay_days_p90,dollar_share_filed_within_7_days,dollar_share_filed_within_30_days,days_until_90pct_of_dollars_filed,newest_action_date_visible,newest_filing_date_visible,days_from_newest_filing_to_download
+MMS,civilian,4521,0.0,0.0,0.995,0.998,0,2026-11-19,2026-11-19,3
+MMS,Defense,226,0.0,2.5,0.971,0.999,0,2026-07-21,2026-07-21,124
+GEO,civilian,3849,0.0,1.0,0.987,0.995,0,2026-11-19,2026-11-19,3
+CXW,civilian,1517,0.0,4.0,0.946,0.954,4,2026-11-05,2026-11-05,17
+BAH,civilian,26331,0.0,1.0,0.943,0.966,3,2026-11-19,2026-11-19,3
+BAH,Defense,33875,0.0,0.0,0.969,0.979,0,2026-08-05,2026-11-19,3
+LDOS,civilian,18841,0.0,1.0,0.981,0.99,0,2026-11-19,2026-11-19,3
+LDOS,Defense,70138,0.0,24.0,0.951,0.96,0,2026-08-20,2026-11-18,4
+CACI,civilian,13288,0.0,4.0,0.929,0.966,5,2026-11-19,2026-11-19,3
+CACI,Defense,27264,0.0,1.0,0.966,0.984,0,2026-08-19,2026-11-17,5
+VVX,civilian,770,0.0,34.30000000000007,0.95,0.958,1,2026-11-19,2026-11-19,3
+VVX,Defense,26327,0.0,0.0,0.957,0.98,0,2026-08-17,2026-10-29,24

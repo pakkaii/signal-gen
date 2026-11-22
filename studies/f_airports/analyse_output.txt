@@ -1,0 +1,323 @@
+Tested months per operator (before holdout / holdout / holdout window):
+  adp           97 / 12   2025-05 to 2026-04; outside 2020-23 before holdout: 49
+  aena          99 / 12   2025-07 to 2026-06; outside 2020-23 before holdout: 51
+  athens       103 / 12   2025-11 to 2026-10; outside 2020-23 before holdout: 55
+  copenhagen    98 / 12   2025-06 to 2026-05; outside 2020-23 before holdout: 50
+  fraport      103 / 12   2025-11 to 2026-10; outside 2020-23 before holdout: 55
+  vienna       102 / 12   2025-10 to 2026-09; outside 2020-23 before holdout: 54
+  zurich        99 / 12   2025-07 to 2026-06; outside 2020-23 before holdout: 51
+
+=== Do flights see the passengers? (full months; 'ratio' = passengers per flight) ===
+                                            0      1       2           3        4       5       6
+operator                                  adp   aena  athens  copenhagen  fraport  vienna  zurich
+months                                    109    111     115         110      115     114     111
+pax_per_flight_2017                     143.6  129.8   115.9       114.4    138.2   104.5   114.2
+pax_per_flight_2025                     152.8  138.5   120.4       125.4    136.7   127.1   121.0
+drift_pct                                 6.4    6.7     3.9         9.6     -1.1    21.6     6.0
+seasonal_swing_pct_2017_19               11.1   17.4    16.2        30.9     19.4    28.9    25.7
+ratio_move_month_to_month_pct             2.1    2.0     2.5         4.1      2.9     4.5     4.8
+ratio_yoy_change_typical_pts              1.7    1.3     1.3         2.3      1.7     2.3     1.8
+ratio_yoy_change_moves_per_month_pts     1.65   0.76    1.93         1.7     1.49     1.3    1.34
+passenger_growth_typical_pts              3.5    6.0     8.4         5.2      4.1     6.4     5.3
+passenger_growth_changes_per_month_pts    2.1   1.68    2.39        1.89     2.09    1.94    1.52
+corr_growth_outside_2020_23               0.6   0.89    0.83        0.83     0.85     0.9     0.7
+corr_changes_outside_2020_23             0.72   0.76    0.65        0.27     0.86    0.56    0.57
+corr_growth_all                          0.96   0.91    0.83        0.97     0.95    0.89    0.91
+Simple forecasts before the holdout, adp: outside 2020-23 {'same growth as last month': 2.45, 'same as a year ago': 3.81}; all months {'same growth as last month': 38.0, 'same as a year ago': 67.0} -> same growth as last month
+Simple forecasts before the holdout, aena: outside 2020-23 {'same growth as last month': 2.33, 'same as a year ago': 6.88}; all months {'same growth as last month': 73.8, 'same as a year ago': 113.1} -> same growth as last month
+Simple forecasts before the holdout, athens: outside 2020-23 {'same growth as last month': 3.06, 'same as a year ago': 9.21}; all months {'same growth as last month': 41.6, 'same as a year ago': 69.2} -> same growth as last month
+Simple forecasts before the holdout, copenhagen: outside 2020-23 {'same growth as last month': 2.48, 'same as a year ago': 5.25}; all months {'same growth as last month': 38.6, 'same as a year ago': 93.0} -> same growth as last month
+Simple forecasts before the holdout, fraport: outside 2020-23 {'same growth as last month': 2.84, 'same as a year ago': 4.94}; all months {'same growth as last month': 19.9, 'same as a year ago': 52.9} -> same growth as last month
+Simple forecasts before the holdout, vienna: outside 2020-23 {'same growth as last month': 3.06, 'same as a year ago': 9.24}; all months {'same growth as last month': 57.9, 'same as a year ago': 107.0} -> same growth as last month
+Simple forecasts before the holdout, zurich: outside 2020-23 {'same growth as last month': 2.37, 'same as a year ago': 5.21}; all months {'same growth as last month': 40.8, 'same as a year ago': 80.0} -> same growth as last month
+
+=== All operators: wins against the simple forecast / months, average miss, direction ===
+                                                      outside 2020-23 before holdout       before holdout             2017-19 2024 on before holdout           holdout     outside 2020-23           all tested
+simple: the harder one for each operator                            0/365 2.67 d0.00    0/701 44.30 d0.00    0/231 2.53 d0.00       0/134 2.90 d0.00   0/84 2.53 d0.00    0/449 2.64 d0.00    0/785 39.83 d0.00
+simple (the other one)                                             74/365 6.42 d0.58  113/701 83.05 d0.59   50/231 6.15 d0.58      24/134 6.88 d0.58  20/84 5.02 d0.54   94/449 6.16 d0.57  133/785 74.70 d0.58
+solo: flights x last month's ratio                                129/365 4.04 d0.63  400/701 11.65 d0.76   73/231 4.30 d0.62      56/134 3.58 d0.64  32/84 3.13 d0.64  161/449 3.87 d0.63  432/785 10.74 d0.74
+seasonal: flight growth x ratio trend                             226/365 1.92 d0.77  430/701 36.09 d0.74  146/231 1.81 d0.78      80/134 2.10 d0.76  58/84 1.40 d0.81  284/449 1.82 d0.78  488/785 32.37 d0.75
+flights x 12-month ratio                                          143/365 4.58 d0.70  323/701 16.91 d0.73   82/231 4.95 d0.70      61/134 3.93 d0.71  26/84 3.73 d0.65  169/449 4.42 d0.69  349/785 15.50 d0.72
+flight growth alone                                               167/365 2.82 d0.70  277/701 47.90 d0.68   93/231 3.01 d0.67      74/134 2.48 d0.76  46/84 1.93 d0.71  213/449 2.65 d0.70  323/785 42.98 d0.68
+pooled ridge                                                      134/281 3.27 d0.71  361/617 18.09 d0.76   94/147 1.56 d0.80      40/134 5.15 d0.60  28/84 3.64 d0.70  162/365 3.36 d0.71  389/701 16.36 d0.75
+pooled ridge fitted without 2020-23                               191/281 1.72 d0.80  388/617 39.37 d0.74   94/147 1.56 d0.80      97/134 1.90 d0.81  60/84 1.39 d0.82  251/365 1.64 d0.81  448/701 34.82 d0.75
+script-only: last month's flight growth x ratio trend             198/365 2.45 d0.61  301/701 52.03 d0.50  121/231 2.35 d0.61      77/134 2.61 d0.60  51/84 2.22 d0.64  249/449 2.41 d0.61  352/785 46.70 d0.52
+
+=== Aeroports de Paris (CDG + Orly): wins against the simple forecast / months, average miss, direction ===
+                                                      outside 2020-23 before holdout     before holdout           2017-19 2024 on before holdout          holdout   outside 2020-23          all tested
+simple: the harder one for each operator                             0/49 2.45 d0.00   0/97 38.03 d0.00   0/33 2.28 d0.00        0/16 2.80 d0.00  0/12 1.83 d0.00   0/61 2.33 d0.00   0/109 34.05 d0.00
+simple (the other one)                                              15/49 3.81 d0.55  23/97 67.05 d0.62  11/33 3.68 d0.58        4/16 4.08 d0.50  3/12 2.62 d0.58  18/61 3.57 d0.56  26/109 59.96 d0.61
+solo: flights x last month's ratio                                  24/49 2.72 d0.76   65/97 7.47 d0.86  13/33 3.05 d0.73       11/16 2.05 d0.81  6/12 2.28 d0.83  30/61 2.64 d0.77   71/109 6.90 d0.85
+seasonal: flight growth x ratio trend                               31/49 1.85 d0.84  62/97 27.61 d0.77  25/33 1.25 d0.88        6/16 3.10 d0.75  6/12 1.66 d0.67  37/61 1.81 d0.80  68/109 24.75 d0.76
+flights x 12-month ratio                                            30/49 2.45 d0.78  62/97 12.72 d0.81  17/33 2.98 d0.73       13/16 1.37 d0.88  5/12 2.41 d0.75  35/61 2.44 d0.77  67/109 11.59 d0.81
+flight growth alone                                                 18/49 2.94 d0.63  38/97 34.07 d0.68   9/33 3.11 d0.58        9/16 2.59 d0.75  7/12 1.55 d0.83  25/61 2.67 d0.67  45/109 30.49 d0.70
+pooled ridge                                                        19/37 2.83 d0.73  56/85 12.66 d0.79  16/21 1.14 d0.86        3/16 5.03 d0.56  4/12 3.42 d0.67  23/49 2.97 d0.71   60/97 11.51 d0.77
+pooled ridge fitted without 2020-23                                 25/37 1.73 d0.84  58/85 29.81 d0.78  16/21 1.14 d0.86        9/16 2.50 d0.81  7/12 1.45 d0.75  32/49 1.66 d0.82   65/97 26.30 d0.77
+script-only: last month's flight growth x ratio trend               24/49 2.69 d0.59  38/97 43.56 d0.46  18/33 2.19 d0.67        6/16 3.72 d0.44  8/12 1.39 d0.67  32/61 2.43 d0.61  46/109 38.91 d0.49
+
+=== Aena (Spanish network): wins against the simple forecast / months, average miss, direction ===
+                                                      outside 2020-23 before holdout      before holdout           2017-19 2024 on before holdout          holdout   outside 2020-23           all tested
+simple: the harder one for each operator                             0/51 2.33 d0.00    0/99 73.76 d0.00   0/33 2.42 d0.00        0/18 2.17 d0.00  0/12 1.01 d0.00   0/63 2.08 d0.00    0/111 65.89 d0.00
+simple (the other one)                                               5/51 6.88 d0.51  10/99 113.07 d0.54   5/33 6.19 d0.48        0/18 8.14 d0.56  0/12 3.84 d0.50   5/63 6.30 d0.51  10/111 101.26 d0.53
+solo: flights x last month's ratio                                  20/51 2.64 d0.69   60/99 10.78 d0.82  12/33 3.02 d0.67        8/18 1.94 d0.72  5/12 1.70 d0.67  25/63 2.46 d0.68    65/111 9.80 d0.80
+seasonal: flight growth x ratio trend                               39/51 1.13 d0.84   69/99 56.44 d0.82  25/33 1.30 d0.82       14/18 0.81 d0.89  7/12 0.83 d0.58  46/63 1.07 d0.79   76/111 50.43 d0.79
+flights x 12-month ratio                                            18/51 3.90 d0.67   42/99 18.54 d0.70  11/33 4.46 d0.70        7/18 2.86 d0.61  3/12 2.50 d0.67  21/63 3.63 d0.67   45/111 16.80 d0.69
+flight growth alone                                                 27/51 1.68 d0.73   42/99 70.28 d0.67  18/33 1.73 d0.70        9/18 1.59 d0.78  6/12 1.15 d0.58  33/63 1.58 d0.70   48/111 62.80 d0.66
+pooled ridge                                                        18/39 3.08 d0.69   50/87 20.26 d0.80  17/21 1.07 d0.90        1/18 5.42 d0.44  3/12 2.36 d0.50  21/51 2.91 d0.65    53/99 18.09 d0.77
+pooled ridge fitted without 2020-23                                 31/39 0.97 d0.92   60/87 62.16 d0.82  17/21 1.07 d0.90       14/18 0.86 d0.94  9/12 0.80 d0.75  40/51 0.93 d0.88    69/99 54.72 d0.81
+script-only: last month's flight growth x ratio trend               31/51 2.06 d0.65   48/99 84.78 d0.56  18/33 2.21 d0.58       13/18 1.77 d0.78  6/12 0.88 d0.58  37/63 1.83 d0.63   54/111 75.71 d0.56
+
+=== Athens International Airport: wins against the simple forecast / months, average miss, direction ===
+                                                      outside 2020-23 before holdout      before holdout           2017-19 2024 on before holdout           holdout   outside 2020-23          all tested
+simple: the harder one for each operator                             0/55 3.06 d0.00   0/103 41.59 d0.00   0/33 2.76 d0.00        0/22 3.51 d0.00   0/12 2.80 d0.00   0/67 3.01 d0.00   0/115 37.54 d0.00
+simple (the other one)                                               3/55 9.21 d0.56  10/103 69.18 d0.57   1/33 8.59 d0.58       2/22 10.14 d0.55   3/12 5.40 d0.67   6/67 8.53 d0.58  13/115 62.53 d0.58
+solo: flights x last month's ratio                                  26/55 2.88 d0.65  72/103 10.51 d0.81  15/33 2.91 d0.70       11/22 2.83 d0.59   5/12 2.61 d0.58  31/67 2.83 d0.64   77/115 9.68 d0.78
+seasonal: flight growth x ratio trend                               32/55 2.16 d0.71  60/103 31.53 d0.68  19/33 1.92 d0.73       13/22 2.53 d0.68  10/12 1.20 d1.00  42/67 1.99 d0.76  70/115 28.36 d0.71
+flights x 12-month ratio                                            29/55 3.64 d0.78  60/103 16.20 d0.79  18/33 3.64 d0.82       11/22 3.65 d0.73   6/12 3.62 d0.75  35/67 3.64 d0.78  66/115 14.89 d0.78
+flight growth alone                                                 31/55 2.44 d0.73  53/103 41.07 d0.70  18/33 2.64 d0.73       13/22 2.13 d0.73   7/12 1.69 d1.00  38/67 2.30 d0.78  60/115 36.96 d0.73
+pooled ridge                                                        16/43 4.70 d0.67   45/91 24.26 d0.69  13/21 1.55 d0.81        3/22 7.70 d0.55   5/12 3.02 d0.67  21/55 4.33 d0.67  50/103 21.78 d0.69
+pooled ridge fitted without 2020-23                                 28/43 1.86 d0.74   56/91 35.00 d0.69  13/21 1.55 d0.81       15/22 2.17 d0.68  10/12 1.39 d1.00  38/55 1.76 d0.80  66/103 31.08 d0.73
+script-only: last month's flight growth x ratio trend               35/55 2.59 d0.69  50/103 44.24 d0.53  19/33 2.64 d0.67       16/22 2.51 d0.73  10/12 2.22 d0.92  45/67 2.52 d0.73  60/115 39.85 d0.57
+
+=== Copenhagen Airports: wins against the simple forecast / months, average miss, direction ===
+                                                      outside 2020-23 before holdout     before holdout           2017-19 2024 on before holdout           holdout   outside 2020-23          all tested
+simple: the harder one for each operator                             0/50 2.48 d0.00   0/98 38.63 d0.00   0/33 1.85 d0.00        0/17 3.72 d0.00   0/12 3.34 d0.00   0/62 2.65 d0.00   0/110 34.78 d0.00
+simple (the other one)                                              15/50 5.25 d0.66  21/98 93.04 d0.63  13/33 2.61 d0.70       2/17 10.37 d0.59  2/12 10.22 d0.33  17/62 6.21 d0.60  23/110 84.01 d0.60
+solo: flights x last month's ratio                                  12/50 5.56 d0.58  45/98 15.22 d0.68   5/33 5.88 d0.52        7/17 4.94 d0.71   3/12 3.80 d0.67  15/62 5.22 d0.60  48/110 13.97 d0.68
+seasonal: flight growth x ratio trend                               29/50 2.15 d0.74  57/98 31.82 d0.72  19/33 1.98 d0.73       10/17 2.47 d0.76   8/12 1.82 d0.75  37/62 2.08 d0.74  65/110 28.55 d0.73
+flights x 12-month ratio                                            16/50 5.61 d0.64  40/98 20.56 d0.69   7/33 6.02 d0.55        9/17 4.80 d0.82   2/12 5.15 d0.58  18/62 5.52 d0.63  42/110 18.87 d0.68
+flight growth alone                                                 22/50 3.29 d0.74  36/98 51.02 d0.69  15/33 2.23 d0.76        7/17 5.36 d0.71   9/12 1.96 d0.75  31/62 3.03 d0.74  45/110 45.67 d0.70
+pooled ridge                                                        22/38 2.62 d0.74  57/86 14.37 d0.79  11/21 1.52 d0.67       11/17 3.99 d0.82   3/12 6.21 d0.83  25/50 3.49 d0.76   60/98 13.37 d0.80
+pooled ridge fitted without 2020-23                                 22/38 1.96 d0.71  48/86 35.96 d0.67  11/21 1.52 d0.67       11/17 2.50 d0.76   8/12 1.79 d0.75  30/50 1.92 d0.72   56/98 31.78 d0.68
+script-only: last month's flight growth x ratio trend               28/50 2.01 d0.66  43/98 48.12 d0.53  18/33 1.59 d0.67       10/17 2.81 d0.65   9/12 2.72 d0.75  37/62 2.14 d0.68  52/110 43.16 d0.55
+
+=== Fraport (Frankfurt): wins against the simple forecast / months, average miss, direction ===
+                                                      outside 2020-23 before holdout      before holdout           2017-19 2024 on before holdout           holdout   outside 2020-23          all tested
+simple: the harder one for each operator                             0/55 2.84 d0.00   0/103 19.94 d0.00   0/33 3.09 d0.00        0/22 2.46 d0.00   0/12 4.18 d0.00   0/67 3.08 d0.00   0/115 18.29 d0.00
+simple (the other one)                                              16/55 4.94 d0.55  19/103 52.91 d0.56   8/33 5.81 d0.52        8/22 3.65 d0.59   8/12 2.92 d0.83  24/67 4.58 d0.60  27/115 47.70 d0.59
+solo: flights x last month's ratio                                  25/55 3.50 d0.67   62/103 7.68 d0.74  16/33 3.71 d0.70        9/22 3.18 d0.64   5/12 2.81 d0.58  30/67 3.38 d0.66   67/115 7.17 d0.72
+seasonal: flight growth x ratio trend                               37/55 1.65 d0.85  66/103 16.51 d0.78  24/33 1.51 d0.88       13/22 1.86 d0.82   9/12 1.52 d0.92  46/67 1.63 d0.87  75/115 14.94 d0.79
+flights x 12-month ratio                                            17/55 5.08 d0.69  39/103 13.20 d0.69  11/33 5.29 d0.70        6/22 4.76 d0.68   6/12 3.92 d0.67  23/67 4.87 d0.69  45/115 12.23 d0.69
+flight growth alone                                                 31/55 1.96 d0.71  45/103 26.14 d0.69  19/33 1.95 d0.70       12/22 1.97 d0.73   6/12 3.18 d0.75  37/67 2.18 d0.72  51/115 23.75 d0.70
+pooled ridge                                                        25/43 3.07 d0.79   55/91 10.60 d0.77  16/21 1.14 d0.86        9/22 4.92 d0.73   3/12 5.46 d0.67  28/55 3.59 d0.76  58/103 10.00 d0.76
+pooled ridge fitted without 2020-23                                 32/43 1.47 d0.81   61/91 17.72 d0.77  16/21 1.14 d0.86       16/22 1.79 d0.77  10/12 1.43 d0.92  42/55 1.46 d0.84  71/103 15.82 d0.79
+script-only: last month's flight growth x ratio trend               34/55 2.55 d0.65  47/103 23.70 d0.51  22/33 2.62 d0.73       12/22 2.46 d0.55   6/12 3.76 d0.58  40/67 2.77 d0.64  53/115 21.62 d0.52
+
+=== Flughafen Wien (Vienna): wins against the simple forecast / months, average miss, direction ===
+                                                      outside 2020-23 before holdout       before holdout           2017-19 2024 on before holdout           holdout   outside 2020-23          all tested
+simple: the harder one for each operator                             0/54 3.06 d0.00    0/102 57.89 d0.00   0/33 3.18 d0.00        0/21 2.87 d0.00   0/12 2.44 d0.00   0/66 2.95 d0.00   0/114 52.05 d0.00
+simple (the other one)                                              11/54 9.24 d0.59  16/102 106.97 d0.61  5/33 11.82 d0.58        6/21 5.19 d0.62   3/12 4.28 d0.50  14/66 8.34 d0.58  19/114 96.16 d0.60
+solo: flights x last month's ratio                                  11/54 5.52 d0.46   47/102 16.19 d0.64   6/33 5.88 d0.42        5/21 4.95 d0.52   4/12 3.86 d0.67  15/66 5.22 d0.50  51/114 14.89 d0.64
+seasonal: flight growth x ratio trend                               31/54 2.49 d0.72   59/102 53.76 d0.69  20/33 2.69 d0.76       11/21 2.16 d0.67  10/12 1.21 d0.83  41/66 2.25 d0.74  69/114 48.23 d0.70
+flights x 12-month ratio                                            19/54 5.89 d0.69   42/102 21.97 d0.73  11/33 6.47 d0.79        8/21 4.98 d0.52   2/12 3.65 d0.67  21/66 5.48 d0.68  44/114 20.04 d0.72
+flight growth alone                                                 21/54 4.45 d0.70   35/102 68.57 d0.68   7/33 5.99 d0.64       14/21 2.03 d0.81   6/12 1.71 d0.58  27/66 3.95 d0.68  41/114 61.53 d0.67
+pooled ridge                                                        21/42 3.56 d0.74    51/90 29.35 d0.76  13/21 3.00 d0.86        8/21 4.11 d0.62   4/12 2.76 d0.58  25/54 3.38 d0.70  55/102 26.22 d0.74
+pooled ridge fitted without 2020-23                                 28/42 2.48 d0.81    56/90 57.80 d0.74  13/21 3.00 d0.86       15/21 1.96 d0.76   8/12 1.38 d0.67  36/54 2.24 d0.78  64/102 51.16 d0.74
+script-only: last month's flight growth x ratio trend               21/54 3.15 d0.44   35/102 73.01 d0.41  11/33 3.41 d0.39       10/21 2.75 d0.52   6/12 2.42 d0.50  27/66 3.02 d0.45  41/114 65.58 d0.42
+
+=== Flughafen Zuerich: wins against the simple forecast / months, average miss, direction ===
+                                                      outside 2020-23 before holdout     before holdout           2017-19 2024 on before holdout          holdout   outside 2020-23          all tested
+simple: the harder one for each operator                             0/51 2.37 d0.00   0/99 40.78 d0.00   0/33 2.13 d0.00        0/18 2.81 d0.00  0/12 2.09 d0.00   0/63 2.32 d0.00   0/111 36.60 d0.00
+simple (the other one)                                               9/51 5.21 d0.63  14/99 79.98 d0.60   7/33 4.38 d0.61        2/18 6.75 d0.67  1/12 5.85 d0.33  10/63 5.33 d0.57  15/111 71.97 d0.57
+solo: flights x last month's ratio                                  11/51 5.45 d0.61  49/99 13.73 d0.76   6/33 5.63 d0.64        5/18 5.12 d0.56  4/12 4.87 d0.50  15/63 5.34 d0.59  53/111 12.77 d0.73
+seasonal: flight growth x ratio trend                               27/51 1.95 d0.71  57/99 35.15 d0.74  14/33 1.99 d0.67       13/18 1.88 d0.78  8/12 1.52 d0.92  35/63 1.87 d0.75  65/111 31.52 d0.76
+flights x 12-month ratio                                            14/51 5.38 d0.69  38/99 15.17 d0.70   7/33 5.82 d0.64        7/18 4.59 d0.78  2/12 4.84 d0.50  16/63 5.28 d0.65  40/111 14.05 d0.68
+flight growth alone                                                 17/51 3.00 d0.67  28/99 44.46 d0.64   7/33 3.47 d0.58       10/18 2.13 d0.83  5/12 2.28 d0.50  22/63 2.86 d0.63  33/111 39.90 d0.62
+pooled ridge                                                        13/39 2.84 d0.59  47/87 14.63 d0.72   8/21 1.48 d0.67        5/18 4.42 d0.50  6/12 2.28 d1.00  19/51 2.71 d0.69   53/99 13.13 d0.76
+pooled ridge fitted without 2020-23                                 25/39 1.53 d0.79  49/87 37.46 d0.69   8/21 1.48 d0.67       17/18 1.60 d0.94  8/12 1.47 d0.92  33/51 1.52 d0.82   57/99 33.09 d0.72
+script-only: last month's flight growth x ratio trend               25/51 2.03 d0.55  40/99 47.44 d0.52  15/33 1.83 d0.55       10/18 2.41 d0.56  6/12 2.15 d0.50  31/63 2.05 d0.54  46/111 42.55 d0.51
+
+=== Naming (before the holdout): average miss, all months and outside 2020-23 ===
+  adp         solo: flights x last month's ratio         all    7.47  outside 2020-23  2.72  
+  adp         seasonal: flight growth x ratio trend      all   27.61  outside 2020-23  1.85  
+  adp         flights x 12-month ratio                   all   12.72  outside 2020-23  2.45  
+  adp         flight growth alone                        all   34.07  outside 2020-23  2.94  
+  adp         pooled ridge                               all   12.66  outside 2020-23  2.83  
+  adp         pooled ridge fitted without 2020-23        all   29.81  outside 2020-23  1.73  
+  -> adp: named solo: flights x last month's ratio
+  aena        solo: flights x last month's ratio         all   10.78  outside 2020-23  2.64  
+  aena        seasonal: flight growth x ratio trend      all   56.44  outside 2020-23  1.13  
+  aena        flights x 12-month ratio                   all   18.54  outside 2020-23  3.90  
+  aena        flight growth alone                        all   70.28  outside 2020-23  1.68  
+  aena        pooled ridge                               all   20.26  outside 2020-23  3.08  
+  aena        pooled ridge fitted without 2020-23        all   62.16  outside 2020-23  0.97  
+  -> aena: named solo: flights x last month's ratio
+  athens      solo: flights x last month's ratio         all   10.51  outside 2020-23  2.88  
+  athens      seasonal: flight growth x ratio trend      all   31.53  outside 2020-23  2.16  
+  athens      flights x 12-month ratio                   all   16.20  outside 2020-23  3.64  
+  athens      flight growth alone                        all   41.07  outside 2020-23  2.44  
+  athens      pooled ridge                               all   24.26  outside 2020-23  4.70  
+  athens      pooled ridge fitted without 2020-23        all   35.00  outside 2020-23  1.86  
+  -> athens: named solo: flights x last month's ratio
+  copenhagen  solo: flights x last month's ratio         all   15.22  outside 2020-23  5.56  
+  copenhagen  seasonal: flight growth x ratio trend      all   31.82  outside 2020-23  2.15  
+  copenhagen  flights x 12-month ratio                   all   20.56  outside 2020-23  5.61  
+  copenhagen  flight growth alone                        all   51.02  outside 2020-23  3.29  
+  copenhagen  pooled ridge                               all   14.37  outside 2020-23  2.62  beats solo by 5% on both
+  copenhagen  pooled ridge fitted without 2020-23        all   35.96  outside 2020-23  1.96  
+  -> copenhagen: named pooled ridge
+  fraport     solo: flights x last month's ratio         all    7.68  outside 2020-23  3.50  
+  fraport     seasonal: flight growth x ratio trend      all   16.51  outside 2020-23  1.65  
+  fraport     flights x 12-month ratio                   all   13.20  outside 2020-23  5.08  
+  fraport     flight growth alone                        all   26.14  outside 2020-23  1.96  
+  fraport     pooled ridge                               all   10.60  outside 2020-23  3.07  
+  fraport     pooled ridge fitted without 2020-23        all   17.72  outside 2020-23  1.47  
+  -> fraport: named solo: flights x last month's ratio
+  vienna      solo: flights x last month's ratio         all   16.19  outside 2020-23  5.52  
+  vienna      seasonal: flight growth x ratio trend      all   53.76  outside 2020-23  2.49  
+  vienna      flights x 12-month ratio                   all   21.97  outside 2020-23  5.89  
+  vienna      flight growth alone                        all   68.57  outside 2020-23  4.45  
+  vienna      pooled ridge                               all   29.35  outside 2020-23  3.56  
+  vienna      pooled ridge fitted without 2020-23        all   57.80  outside 2020-23  2.48  
+  -> vienna: named solo: flights x last month's ratio
+  zurich      solo: flights x last month's ratio         all   13.73  outside 2020-23  5.45  
+  zurich      seasonal: flight growth x ratio trend      all   35.15  outside 2020-23  1.95  
+  zurich      flights x 12-month ratio                   all   15.17  outside 2020-23  5.38  
+  zurich      flight growth alone                        all   44.46  outside 2020-23  3.00  
+  zurich      pooled ridge                               all   14.63  outside 2020-23  2.84  
+  zurich      pooled ridge fitted without 2020-23        all   37.46  outside 2020-23  1.53  
+  -> zurich: named solo: flights x last month's ratio
+Challenger declared before the holdout, for every operator, NOT counted under the rule: seasonal: flight growth x ratio trend
+  (it beat solo by far more than 5% outside 2020-23 at all seven operators; inside 2020-23 percentage growth ran to
+   thousands of percent and that view alone kept it from being named)
+
+=== Frozen choices (made on periods before the holdout) ===
+  target: year-on-year growth of monthly passengers
+  simple_forecast: {'adp': 'same growth as last month', 'aena': 'same growth as last month', 'athens': 'same growth as last month', 'copenhagen': 'same growth as last month', 'fraport': 'same growth as last month', 'vienna': 'same growth as last month', 'zurich': 'same growth as last month'}
+  named: {'adp': "solo: flights x last month's ratio", 'aena': "solo: flights x last month's ratio", 'athens': "solo: flights x last month's ratio", 'copenhagen': 'pooled ridge', 'fraport': "solo: flights x last month's ratio", 'vienna': "solo: flights x last month's ratio", 'zurich': "solo: flights x last month's ratio"}
+  script_only_forecaster: script-only: last month's flight growth x ratio trend
+  rule: solo unless another forecaster beats it by 5% of the miss on both views before the holdout
+  holdout: each operator's last 12 months
+  fitted_models: pooled ridge only (shrinkage chosen inside each training window)
+  ridge_inputs: ['x_flight_growth', 'x_ratio_trend', 'x_last_growth']
+  holdout shown in this run: True
+===
+
+=== Named, solo and script-only forecasters ===
+  operator       which  tested  wins  miss  miss_simple  ex_n  ex_wins  ex_miss  ex_miss_simple  ex_direction  ex_big_n  ex_big_wins  hold_n  hold_wins  hold_miss  hold_miss_simple  hold_direction  hold_wins_v_other_simple  hold_miss_other_simple            verdict
+       adp       named     109    71  6.90        34.05    61       30     2.64            2.33          0.77        21           15      12          6       2.28              1.83            0.83                        10                    2.62               skip
+       adp        solo     109    71  6.90        34.05    61       30     2.64            2.33          0.77        21           15      12          6       2.28              1.83            0.83                        10                    2.62               skip
+       adp  challenger     109    68 24.75        34.05    61       37     1.81            2.33          0.80        21           17      12          6       1.66              1.83            0.67                        11                    2.62 build with caution
+       adp script-only     109    46 38.91        34.05    61       32     2.43            2.33          0.61        21           11      12          8       1.39              1.83            0.67                         9                    2.62               skip
+      aena       named     111    65  9.80        65.89    63       25     2.46            2.08          0.68        21           14      12          5       1.70              1.01            0.67                        10                    3.84               skip
+      aena        solo     111    65  9.80        65.89    63       25     2.46            2.08          0.68        21           14      12          5       1.70              1.01            0.67                        10                    3.84               skip
+      aena  challenger     111    76 50.43        65.89    63       46     1.07            2.08          0.79        21           19      12          7       0.83              1.01            0.58                        12                    3.84 build with caution
+      aena script-only     111    54 75.71        65.89    63       37     1.83            2.08          0.63        21           16      12          6       0.88              1.01            0.58                        12                    3.84               skip
+    athens       named     115    77  9.68        37.54    67       31     2.83            3.01          0.64        23           18      12          5       2.61              2.80            0.58                        11                    5.40 build with caution
+    athens        solo     115    77  9.68        37.54    67       31     2.83            3.01          0.64        23           18      12          5       2.61              2.80            0.58                        11                    5.40 build with caution
+    athens  challenger     115    70 28.36        37.54    67       42     1.99            3.01          0.76        23           20      12         10       1.20              2.80            1.00                        11                    5.40 build with caution
+    athens script-only     115    60 39.85        37.54    67       45     2.52            3.01          0.73        23           17      12         10       2.22              2.80            0.92                        10                    5.40               skip
+copenhagen       named      98    60 13.37        38.76    50       25     3.49            2.75          0.76        17           13      12          3       6.21              3.34            0.83                        11                   10.22               skip
+copenhagen        solo     110    48 13.97        34.78    62       15     5.22            2.65          0.60        21           13      12          3       3.80              3.34            0.67                        11                   10.22               skip
+copenhagen  challenger     110    65 28.55        34.78    62       37     2.08            2.65          0.74        21           18      12          8       1.82              3.34            0.75                        12                   10.22 build with caution
+copenhagen script-only     110    52 43.16        34.78    62       37     2.14            2.65          0.68        21           17      12          9       2.72              3.34            0.75                        11                   10.22               skip
+   fraport       named     115    67  7.17        18.29    67       30     3.38            3.08          0.66        23           17      12          5       2.81              4.18            0.58                         4                    2.92               skip
+   fraport        solo     115    67  7.17        18.29    67       30     3.38            3.08          0.66        23           17      12          5       2.81              4.18            0.58                         4                    2.92               skip
+   fraport  challenger     115    75 14.94        18.29    67       46     1.63            3.08          0.87        23           23      12          9       1.52              4.18            0.92                         9                    2.92 build with caution
+   fraport script-only     115    53 21.62        18.29    67       40     2.77            3.08          0.64        23           17      12          6       3.76              4.18            0.58                         3                    2.92               skip
+    vienna       named     114    51 14.89        52.05    66       15     5.22            2.95          0.50        22            9      12          4       3.86              2.44            0.67                         9                    4.28               skip
+    vienna        solo     114    51 14.89        52.05    66       15     5.22            2.95          0.50        22            9      12          4       3.86              2.44            0.67                         9                    4.28               skip
+    vienna  challenger     114    69 48.23        52.05    66       41     2.25            2.95          0.74        22           18      12         10       1.21              2.44            0.83                        10                    4.28 build with caution
+    vienna script-only     114    41 65.58        52.05    66       27     3.02            2.95          0.45        22           11      12          6       2.42              2.44            0.50                         9                    4.28               skip
+    zurich       named     111    53 12.77        36.60    63       15     5.34            2.32          0.59        21            8      12          4       4.87              2.09            0.50                         6                    5.85               skip
+    zurich        solo     111    53 12.77        36.60    63       15     5.34            2.32          0.59        21            8      12          4       4.87              2.09            0.50                         6                    5.85               skip
+    zurich  challenger     111    65 31.52        36.60    63       35     1.87            2.32          0.75        21           19      12          8       1.52              2.09            0.92                        11                    5.85 build with caution
+    zurich script-only     111    46 42.55        36.60    63       31     2.05            2.32          0.54        21           17      12          6       2.15              2.09            0.50                        11                    5.85               skip
+Operators expected to clear the win-count bars by chance: 0.001 of 7
+
+=== Timeline by days before the release: average miss (simple = the simple forecast; share = part of the month countable) ===
+-- named, outside 2020-23 before holdout
+               1     3     7    14    21    30  simple  share_1  share_3  share_7  share_14  share_21  share_30
+operator                                                                                                       
+adp         2.72  2.72  2.72  2.72  2.85  3.18    2.45      1.0      1.0     1.00      1.00      0.81      0.52
+aena        2.64  2.64  2.64  2.63  2.66  3.11    2.33      1.0      1.0     1.00      0.90      0.68      0.39
+athens      2.88  2.88  2.92  2.93  3.04  3.95    3.06      1.0      1.0     0.94      0.71      0.48      0.19
+copenhagen  2.62  2.62  2.71  3.01  3.61  6.03    2.56      1.0      1.0     0.87      0.65      0.42      0.13
+fraport     3.50  3.50  3.50  3.48  3.43  4.61    2.84      1.0      1.0     1.00      0.94      0.71      0.42
+vienna      5.52  5.52  5.52  5.52  5.50  5.54    3.06      1.0      1.0     1.00      1.00      0.77      0.48
+zurich      5.45  5.45  5.45  5.36  5.21  5.38    2.37      1.0      1.0     1.00      0.84      0.61      0.32
+-- challenger, outside 2020-23 before holdout
+               1     3     7    14    21    30  simple  share_1  share_3  share_7  share_14  share_21  share_30
+operator                                                                                                       
+adp         1.85  1.85  1.85  1.85  2.11  2.41    2.45      1.0      1.0     1.00      1.00      0.81      0.52
+aena        1.13  1.13  1.13  1.25  1.42  1.73    2.33      1.0      1.0     1.00      0.90      0.68      0.39
+athens      2.16  2.16  2.15  2.17  2.40  2.79    3.06      1.0      1.0     0.94      0.71      0.48      0.19
+copenhagen  2.15  2.15  2.04  2.30  2.52  4.70    2.48      1.0      1.0     0.87      0.65      0.42      0.13
+fraport     1.65  1.65  1.65  1.78  2.08  2.52    2.84      1.0      1.0     1.00      0.94      0.71      0.42
+vienna      2.49  2.49  2.49  2.49  2.85  2.82    3.06      1.0      1.0     1.00      1.00      0.77      0.48
+zurich      1.95  1.95  1.95  1.95  2.11  2.11    2.37      1.0      1.0     1.00      0.84      0.61      0.32
+-- named, outside 2020-23
+               1     3     7    14    21    30  simple  share_1  share_3  share_7  share_14  share_21  share_30
+operator                                                                                                       
+adp         2.64  2.64  2.64  2.64  2.74  2.98    2.33      1.0      1.0     1.00      1.00      0.81      0.52
+aena        2.46  2.46  2.46  2.49  2.51  2.95    2.08      1.0      1.0     1.00      0.90      0.68      0.39
+athens      2.83  2.83  2.94  2.92  3.04  3.70    3.01      1.0      1.0     0.94      0.71      0.48      0.19
+copenhagen  3.49  3.49  3.49  3.65  3.90  7.54    2.75      1.0      1.0     0.87      0.65      0.42      0.13
+fraport     3.38  3.38  3.38  3.36  3.40  4.58    3.08      1.0      1.0     1.00      0.94      0.71      0.42
+vienna      5.22  5.22  5.22  5.21  5.10  5.40    2.95      1.0      1.0     1.00      1.00      0.77      0.48
+zurich      5.34  5.34  5.34  5.27  5.14  5.10    2.32      1.0      1.0     1.00      0.84      0.61      0.32
+-- challenger, outside 2020-23
+               1     3     7    14    21    30  simple  share_1  share_3  share_7  share_14  share_21  share_30
+operator                                                                                                       
+adp         1.81  1.81  1.81  1.81  2.04  2.40    2.33      1.0      1.0     1.00      1.00      0.81      0.52
+aena        1.07  1.07  1.07  1.21  1.40  1.70    2.08      1.0      1.0     1.00      0.90      0.68      0.39
+athens      1.99  1.99  2.06  2.09  2.37  2.87    3.01      1.0      1.0     0.94      0.71      0.48      0.19
+copenhagen  2.08  2.08  2.01  2.16  2.30  4.64    2.65      1.0      1.0     0.87      0.65      0.42      0.13
+fraport     1.63  1.63  1.63  1.73  2.00  2.43    3.08      1.0      1.0     1.00      0.94      0.71      0.42
+vienna      2.25  2.25  2.25  2.26  2.65  2.57    2.95      1.0      1.0     1.00      1.00      0.77      0.48
+zurich      1.87  1.87  1.87  1.88  2.00  2.15    2.32      1.0      1.0     1.00      0.84      0.61      0.32
+-- named, holdout
+               1     3     7    14    21     30  simple  share_1  share_3  share_7  share_14  share_21  share_30
+operator                                                                                                        
+adp         2.28  2.28  2.28  2.28  2.33   2.17    1.83      1.0      1.0     1.00      1.00      0.81      0.52
+aena        1.70  1.70  1.70  1.89  1.91   2.27    1.01      1.0      1.0     1.00      0.90      0.68      0.39
+athens      2.61  2.61  3.05  2.87  3.07   2.56    2.80      1.0      1.0     0.93      0.70      0.47      0.17
+copenhagen  6.21  6.21  5.98  5.67  4.81  12.32    3.34      1.0      1.0     0.87      0.65      0.42      0.13
+fraport     2.81  2.81  2.81  2.78  3.29   4.45    4.18      1.0      1.0     1.00      0.93      0.70      0.41
+vienna      3.86  3.86  3.86  3.81  3.32   4.78    2.44      1.0      1.0     1.00      1.00      0.77      0.48
+zurich      4.87  4.87  4.87  4.90  4.82   3.90    2.09      1.0      1.0     1.00      0.84      0.61      0.32
+-- challenger, holdout
+               1     3     7    14    21    30  simple  share_1  share_3  share_7  share_14  share_21  share_30
+operator                                                                                                       
+adp         1.66  1.66  1.66  1.66  1.77  2.35    1.83      1.0      1.0     1.00      1.00      0.81      0.52
+aena        0.83  0.83  0.83  1.03  1.27  1.57    1.01      1.0      1.0     1.00      0.90      0.68      0.39
+athens      1.20  1.20  1.63  1.72  2.25  3.23    2.80      1.0      1.0     0.93      0.70      0.47      0.17
+copenhagen  1.82  1.82  1.86  1.57  1.38  4.40    3.34      1.0      1.0     0.87      0.65      0.42      0.13
+fraport     1.52  1.52  1.52  1.49  1.66  2.03    4.18      1.0      1.0     1.00      0.93      0.70      0.41
+vienna      1.21  1.21  1.21  1.25  1.72  1.46    2.44      1.0      1.0     1.00      1.00      0.77      0.48
+zurich      1.52  1.52  1.52  1.58  1.53  2.29    2.09      1.0      1.0     1.00      0.84      0.61      0.32
+
+=== Quarterly read (the quarter one day before its third month is reported: two reported months plus the forecast), outside 2020-23 ===
+                       quarters  wins  miss  miss_simple
+which      operator                                     
+challenger adp               20    10  0.61         0.67
+           aena              21    17  0.23         0.41
+           athens            22    12  0.66         1.06
+           copenhagen        20     9  0.91         0.78
+           fraport           22    17  0.37         0.92
+           vienna            22    14  0.53         0.72
+           zurich            21    12  0.64         0.79
+named      adp               20     6  1.19         0.67
+           aena              21     6  0.72         0.41
+           athens            22    10  0.86         1.06
+           copenhagen        16     6  1.44         0.78
+           fraport           22     7  1.31         0.92
+           vienna            22     3  1.43         0.72
+           zurich            21     6  1.22         0.79
+-- holdout quarters only
+                       quarters  wins  miss  miss_simple
+which      operator                                     
+challenger adp                4     1  0.78         0.48
+           aena               4     3  0.28         0.45
+           athens             4     2  0.57         1.17
+           copenhagen         4     2  1.02         1.02
+           fraport            4     3  0.36         0.83
+           vienna             4     3  0.35         0.26
+           zurich             4     3  0.67         1.26
+named      adp                4     1  1.11         0.48
+           aena               4     2  0.48         0.45
+           athens             4     2  0.28         1.17
+           copenhagen         4     1  2.30         1.02
+           fraport            4     1  1.10         0.83
+           vienna             4     2  0.80         0.26
+           zurich             4     2  0.86         1.26
