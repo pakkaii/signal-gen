@@ -1,0 +1,795 @@
+Holdout shown: True | figures: 10 | primary: 6
+
+=== Does the signal see the company? Correlation of quarter-on-quarter changes (and year-on-year), periods before the holdout ===
+                                          n  d_avg  d_peak  d_surge  d_wiki  yoy_avg  yoy_peak  yoy_wiki  ratio_move_pct  figure_move_pct
+key                                                                                                                                      
+paradox|revenue_total                    38   0.78    0.79     0.69    0.68     0.53      0.54      0.57            25.9             30.0
+paradox|revenue_pc                       28   0.71    0.68     0.77    0.61     0.52      0.52      0.68            18.8             28.2
+paradox|revenue_steam                     6    NaN     NaN      NaN     NaN      NaN       NaN       NaN            43.2             56.3
+11bit|revenue_quarter                    37   0.86    0.88     0.77    0.62     0.83      0.84      0.79            26.5             38.8
+cdprojekt|red_segment_sales_of_products  33   0.71    0.80     0.90    0.80     0.87      0.89      0.63            50.7             47.9
+pearlabyss|black_desert_ip_revenue       24   0.52    0.48     0.26    0.15    -0.37     -0.12      0.21            10.9             11.8
+pearlabyss|crimson_desert_revenue         0    NaN     NaN      NaN     NaN      NaN       NaN       NaN             NaN              NaN
+krafton|pc_revenue_quarter               14   0.20    0.19     0.21   -0.19     0.54      0.56     -0.29            23.0             27.2
+ubisoft|pc_net_bookings_implied          36   0.41    0.42     0.59    0.56     0.32      0.35      0.40            40.3             36.3
+ubisoft|net_bookings                     42   0.49    0.51     0.75    0.59     0.52      0.57      0.43            47.8             53.6
+ratio_move_pct = typical quarterly change in revenue per average player; figure_move_pct = typical quarterly change in the figure itself.
+Inputs dropped for failing the 0.30 bar: {
+ "paradox|revenue_total": [],
+ "paradox|revenue_pc": [],
+ "paradox|revenue_steam": [
+  "d_avg",
+  "d_peak",
+  "d_surge",
+  "d_wiki"
+ ],
+ "11bit|revenue_quarter": [],
+ "cdprojekt|red_segment_sales_of_products": [],
+ "pearlabyss|black_desert_ip_revenue": [
+  "d_surge",
+  "d_wiki"
+ ],
+ "pearlabyss|crimson_desert_revenue": [
+  "d_avg",
+  "d_peak",
+  "d_surge",
+  "d_wiki"
+ ],
+ "krafton|pc_revenue_quarter": [
+  "d_avg",
+  "d_peak",
+  "d_surge",
+  "d_wiki"
+ ],
+ "ubisoft|pc_net_bookings_implied": [],
+ "ubisoft|net_bookings": []
+}
+
+=== Set A: no-fit forecasters, every quarter where all of them and all simple forecasts exist ===
+
+paradox|revenue_total   [cell: wins/periods, average miss % v hardest simple's miss %]
+                         all          ex2020_23            2024on        pre_holdout          holdout
+nf_avg_q   20/42 26.8 v 21.9   8/26 32.6 v 19.6  4/11 32.7 v 14.7  17/34 25.9 v 21.9  3/8 30.3 v 16.5
+nf_avg_y   24/42 19.3 v 21.9  15/26 17.1 v 19.6  6/11 14.0 v 14.7  19/34 20.1 v 21.9  5/8 15.7 v 16.5
+nf_avg_s   30/42 17.4 v 21.9  13/26 18.5 v 19.6  4/11 20.1 v 14.7  24/34 17.1 v 21.9  3/8 18.4 v 16.5
+nf_peak_q  22/42 22.2 v 21.9  10/26 25.6 v 19.6  5/11 23.2 v 14.7  18/34 22.7 v 21.9  4/8 20.3 v 16.5
+nf_peak_y  26/42 19.1 v 21.9  18/26 18.2 v 19.6  6/11 15.3 v 14.7  21/34 19.6 v 21.9  5/8 17.0 v 16.5
+nf_peak_s  30/42 16.0 v 21.9  14/26 16.2 v 19.6  5/11 15.1 v 14.7  22/34 16.9 v 21.9  4/8 12.2 v 16.5
+
+paradox|revenue_pc   [cell: wins/periods, average miss % v hardest simple's miss %]
+                         all          ex2020_23            2024on        pre_holdout          holdout
+nf_avg_q   14/32 29.6 v 23.1   4/16 37.1 v 16.3  3/11 37.9 v 14.6  10/24 27.6 v 24.4  2/8 35.7 v 15.8
+nf_avg_y   21/32 20.2 v 23.1  10/16 13.7 v 16.3  7/11 12.8 v 14.6  15/24 21.9 v 24.4  5/8 14.9 v 15.8
+nf_avg_s   18/32 19.8 v 23.1   6/16 20.6 v 16.3  4/11 20.9 v 14.6  18/24 19.5 v 24.4  3/8 20.7 v 15.8
+nf_peak_q  16/32 24.4 v 23.1   6/16 27.4 v 16.3  5/11 27.4 v 14.6  13/24 24.5 v 24.4  4/8 24.3 v 15.8
+nf_peak_y  25/32 19.0 v 23.1  12/16 14.1 v 16.3  8/11 13.0 v 14.6  16/24 20.0 v 24.4  5/8 16.1 v 15.8
+nf_peak_s  20/32 17.6 v 23.1   7/16 16.3 v 16.3  5/11 15.6 v 14.6  18/24 18.8 v 24.4  4/8 14.0 v 15.8
+
+paradox|revenue_steam   [cell: wins/periods, average miss % v hardest simple's miss %]
+                        all         ex2020_23            2024on      pre_holdout          holdout
+nf_avg_q   1/10 34.2 v 12.6  1/10 34.2 v 12.6  1/10 34.2 v 12.6  0/2 25.1 v 13.5  1/8 36.5 v 12.3
+nf_avg_y   7/10 10.7 v 12.6  7/10 10.7 v 12.6  7/10 10.7 v 12.6   2/2 7.0 v 13.5  5/8 11.6 v 12.3
+nf_avg_s   3/10 20.2 v 12.6  3/10 20.2 v 12.6  3/10 20.2 v 12.6  1/2 13.8 v 13.5  2/8 21.8 v 12.3
+nf_peak_q  3/10 24.0 v 12.6  3/10 24.0 v 12.6  3/10 24.0 v 12.6  1/2 19.8 v 13.5  2/8 25.1 v 12.3
+nf_peak_y  7/10 10.8 v 12.6  7/10 10.8 v 12.6  7/10 10.8 v 12.6   2/2 3.7 v 13.5  5/8 12.6 v 12.3
+nf_peak_s  5/10 14.5 v 12.6  5/10 14.5 v 12.6  5/10 14.5 v 12.6  1/2 11.7 v 13.5  4/8 15.2 v 12.3
+
+11bit|revenue_quarter   [cell: wins/periods, average miss % v hardest simple's miss %]
+                         all          ex2020_23            2024on        pre_holdout          holdout
+nf_avg_q   20/41 39.2 v 38.2  12/25 47.3 v 42.3  4/10 52.8 v 36.9  16/33 34.4 v 37.2  4/8 59.0 v 42.5
+nf_avg_y   21/41 34.1 v 38.2  12/25 34.7 v 42.3  5/10 26.2 v 36.9  17/33 35.7 v 37.2  4/8 27.8 v 42.5
+nf_avg_s   29/41 30.0 v 38.2  19/25 31.5 v 42.3  7/10 31.2 v 36.9  23/33 28.5 v 37.2  6/8 36.1 v 42.5
+nf_peak_q  25/41 33.9 v 38.2  15/25 38.5 v 42.3  5/10 49.6 v 36.9  21/33 28.7 v 37.2  4/8 55.2 v 42.5
+nf_peak_y  26/41 34.1 v 38.2  15/25 33.9 v 42.3  6/10 25.5 v 36.9  21/33 35.4 v 37.2  5/8 28.8 v 42.5
+nf_peak_s  26/41 28.6 v 38.2  16/25 30.3 v 42.3  5/10 33.7 v 36.9  22/33 25.9 v 37.2  4/8 39.7 v 42.5
+
+cdprojekt|red_segment_sales_of_products   [cell: wins/periods, average miss % v hardest simple's miss %]
+                         all          ex2020_23            2024on        pre_holdout          holdout
+nf_avg_q   15/37 52.4 v 53.3   8/21 37.0 v 30.9  6/10 23.0 v 28.6  10/29 60.3 v 58.5  4/8 23.7 v 21.7
+nf_avg_y   24/37 32.9 v 53.3  12/21 33.3 v 30.9  5/10 25.9 v 28.6  19/29 34.3 v 58.5  3/8 28.1 v 21.7
+nf_avg_s   20/37 33.4 v 53.3  11/21 29.3 v 30.9  7/10 20.6 v 28.6  15/29 37.4 v 58.5  5/8 18.7 v 21.7
+nf_peak_q  20/37 46.1 v 53.3   8/21 32.8 v 30.9  5/10 22.0 v 28.6  15/29 51.8 v 58.5  3/8 25.4 v 21.7
+nf_peak_y  25/37 28.7 v 53.3  12/21 29.2 v 30.9  5/10 22.7 v 28.6  21/29 29.8 v 58.5  3/8 24.8 v 21.7
+nf_peak_s  23/37 28.3 v 53.3  13/21 25.9 v 30.9  8/10 15.8 v 28.6  17/29 31.3 v 58.5  6/8 17.5 v 21.7
+
+pearlabyss|black_desert_ip_revenue   [cell: wins/periods, average miss % v hardest simple's miss %]
+                         all         ex2020_23            2024on        pre_holdout          holdout
+nf_avg_q   13/28 13.5 v 10.8  8/14 13.1 v 10.9  6/11 14.1 v 10.4  10/20 12.0 v 10.8  4/8 17.1 v 10.7
+nf_avg_y    6/28 30.3 v 10.8  6/14 17.5 v 10.9  5/11 18.1 v 10.4   5/20 33.5 v 10.8  2/8 22.4 v 10.7
+nf_avg_s   10/28 19.7 v 10.8  7/14 13.0 v 10.9  5/11 13.9 v 10.4   8/20 20.7 v 10.8  2/8 17.3 v 10.7
+nf_peak_q  13/28 16.1 v 10.8  7/14 16.2 v 10.9  6/11 11.8 v 10.4   9/20 16.9 v 10.8  4/8 14.0 v 10.7
+nf_peak_y   5/28 29.4 v 10.8  4/14 17.8 v 10.9  4/11 17.8 v 10.4   6/20 32.4 v 10.8  2/8 21.9 v 10.7
+nf_peak_s   8/28 19.1 v 10.8  5/14 14.0 v 10.9  4/11 11.4 v 10.4   7/20 21.1 v 10.8  2/8 14.0 v 10.7
+
+krafton|pc_revenue_quarter   [cell: wins/periods, average miss % v hardest simple's miss %]
+                         all         ex2020_23            2024on       pre_holdout          holdout
+nf_avg_q   10/18 26.1 v 24.3  5/11 32.9 v 26.7  5/11 32.9 v 26.7  7/10 18.8 v 23.0  3/8 35.3 v 25.6
+nf_avg_y   14/18 19.9 v 24.3  9/11 21.7 v 26.7  9/11 21.7 v 26.7  6/10 16.3 v 23.0  6/8 24.4 v 25.6
+nf_avg_s   11/18 20.9 v 24.3  5/11 23.3 v 26.7  5/11 23.3 v 26.7  8/10 17.1 v 23.0  2/8 25.7 v 25.6
+nf_peak_q  10/18 23.4 v 24.3  5/11 27.0 v 26.7  5/11 27.0 v 26.7  6/10 20.0 v 23.0  3/8 27.7 v 25.6
+nf_peak_y  13/18 17.8 v 24.3  8/11 18.0 v 26.7  8/11 18.0 v 26.7  7/10 14.2 v 23.0  5/8 22.4 v 25.6
+nf_peak_s  10/18 17.8 v 24.3  6/11 19.0 v 26.7  6/11 19.0 v 26.7  8/10 15.5 v 23.0  4/8 20.6 v 25.6
+
+ubisoft|pc_net_bookings_implied   [cell: wins/periods, average miss % v hardest simple's miss %]
+                         all          ex2020_23             2024on        pre_holdout          holdout
+nf_avg_q   15/40 59.6 v 35.6   7/24 71.4 v 29.7  4/11 100.0 v 34.9  12/32 52.7 v 35.3  3/8 87.3 v 37.0
+nf_avg_y   18/40 47.7 v 35.6  11/24 47.2 v 29.7   7/11 35.1 v 34.9  12/32 51.0 v 35.3  6/8 34.4 v 37.0
+nf_avg_s   18/40 48.7 v 35.6  11/24 52.7 v 29.7   4/11 66.5 v 34.9  15/32 47.8 v 35.3  3/8 52.1 v 37.0
+nf_peak_q  17/40 58.7 v 35.6   8/24 71.0 v 29.7   4/11 99.8 v 34.9  14/32 51.8 v 35.3  3/8 86.3 v 37.0
+nf_peak_y  17/40 47.0 v 35.6   9/24 49.0 v 29.7   5/11 36.2 v 34.9  13/32 49.8 v 35.3  4/8 36.2 v 37.0
+nf_peak_s  17/40 47.8 v 35.6  10/24 52.9 v 29.7   5/11 65.5 v 34.9  13/32 46.8 v 35.3  4/8 52.0 v 37.0
+
+ubisoft|net_bookings   [cell: wins/periods, average miss % v hardest simple's miss %]
+                         all          ex2020_23            2024on        pre_holdout          holdout
+nf_avg_q   13/47 65.5 v 34.5  10/32 71.0 v 39.0  4/11 53.7 v 39.6  11/39 69.2 v 33.7  2/8 47.7 v 38.3
+nf_avg_y   22/47 68.3 v 34.5  17/32 85.2 v 39.0  7/11 37.6 v 39.6  17/39 74.8 v 33.7  5/8 36.5 v 38.3
+nf_avg_s   15/47 70.0 v 34.5  12/32 84.9 v 39.0  6/11 43.5 v 39.6  11/39 77.4 v 33.7  4/8 33.9 v 38.3
+nf_peak_q  13/47 64.6 v 34.5  10/32 70.2 v 39.0  4/11 55.9 v 39.6  11/39 67.6 v 33.7  2/8 50.1 v 38.3
+nf_peak_y  20/47 67.3 v 34.5  14/32 84.1 v 39.0  5/11 38.9 v 39.6  17/39 73.2 v 33.7  3/8 38.8 v 38.3
+nf_peak_s  19/47 67.6 v 34.5  14/32 81.8 v 39.0  6/11 44.5 v 39.6  15/39 74.0 v 33.7  4/8 36.1 v 38.3
+
+Average miss % of each simple forecast (set A):
+                                    key set         era  n  level  growth  year_ago  avg4  calendar
+                  paradox|revenue_total   A         all 42   34.1    31.4      22.0  21.9      32.6
+                  paradox|revenue_total   A   ex2020_23 26   41.2    29.4      19.6  22.6      39.9
+                  paradox|revenue_total   A      2024on 11   41.3    27.6      14.7  24.5      30.8
+                  paradox|revenue_total   A pre_holdout 34   33.3    33.5      23.3  21.9      32.9
+                  paradox|revenue_total   A     holdout  8   37.4    22.6      16.5  21.9      31.2
+                     paradox|revenue_pc   A         all 32   35.8    35.1      23.1  24.2      30.0
+                     paradox|revenue_pc   A   ex2020_23 16   44.1    28.4      16.3  23.9      37.3
+                     paradox|revenue_pc   A      2024on 11   46.8    29.0      14.6  25.1      37.0
+                     paradox|revenue_pc   A pre_holdout 24   33.5    38.4      25.6  24.4      26.6
+                     paradox|revenue_pc   A     holdout  8   42.8    25.1      15.8  23.7      40.3
+                  paradox|revenue_steam   A         all 10   40.3    22.7      12.6  22.9      28.7
+                  paradox|revenue_steam   A   ex2020_23 10   40.3    22.7      12.6  22.9      28.7
+                  paradox|revenue_steam   A      2024on 10   40.3    22.7      12.6  22.9      28.7
+                  paradox|revenue_steam   A pre_holdout  2   27.1    31.2      13.5  15.1      27.1
+                  paradox|revenue_steam   A     holdout  8   43.6    20.6      12.3  24.8      29.1
+                  11bit|revenue_quarter   A         all 41   55.0   103.6      45.9  38.2      61.3
+                  11bit|revenue_quarter   A   ex2020_23 25   69.8   141.3      51.5  42.3      80.9
+                  11bit|revenue_quarter   A      2024on 10   51.4   105.2      40.3  36.9      77.3
+                  11bit|revenue_quarter   A pre_holdout 33   53.3    98.4      46.1  37.2      53.3
+                  11bit|revenue_quarter   A     holdout  8   62.0   125.1      45.5  42.5      94.4
+cdprojekt|red_segment_sales_of_products   A         all 37   70.0    96.9      53.3  54.6      78.2
+cdprojekt|red_segment_sales_of_products   A   ex2020_23 21   41.1    37.0      36.1  30.9      51.9
+cdprojekt|red_segment_sales_of_products   A      2024on 10   37.0    49.5      33.6  28.6      40.4
+cdprojekt|red_segment_sales_of_products   A pre_holdout 29   81.4   106.8      58.5  63.6      91.1
+cdprojekt|red_segment_sales_of_products   A     holdout  8   28.9    61.0      34.4  21.7      31.3
+     pearlabyss|black_desert_ip_revenue   A         all 28   12.2    16.7      14.6  10.8      13.0
+     pearlabyss|black_desert_ip_revenue   A   ex2020_23 14   14.8    22.2      12.3  10.9      15.1
+     pearlabyss|black_desert_ip_revenue   A      2024on 11   14.6    22.9      12.4  10.4      13.2
+     pearlabyss|black_desert_ip_revenue   A pre_holdout 20   10.8    13.5      15.3  10.8      12.3
+     pearlabyss|black_desert_ip_revenue   A     holdout  8   16.0    24.5      12.9  10.7      14.7
+             krafton|pc_revenue_quarter   A         all 18   33.2    38.8      25.4  24.3      38.1
+             krafton|pc_revenue_quarter   A   ex2020_23 11   39.5    45.3      31.7  26.7      43.0
+             krafton|pc_revenue_quarter   A      2024on 11   39.5    45.3      31.7  26.7      43.0
+             krafton|pc_revenue_quarter   A pre_holdout 10   25.3    25.6      23.0  23.3      32.2
+             krafton|pc_revenue_quarter   A     holdout  8   43.1    55.2      28.4  25.6      45.6
+        ubisoft|pc_net_bookings_implied   A         all 40   64.3    51.7      35.6  50.2      90.0
+        ubisoft|pc_net_bookings_implied   A   ex2020_23 24   82.1    55.2      29.7  55.0     121.2
+        ubisoft|pc_net_bookings_implied   A      2024on 11  114.7    81.6      34.9  72.4     174.1
+        ubisoft|pc_net_bookings_implied   A pre_holdout 32   54.8    49.6      35.3  48.1      89.3
+        ubisoft|pc_net_bookings_implied   A     holdout  8  102.2    59.8      37.0  58.3      92.7
+                   ubisoft|net_bookings   A         all 47   67.1    54.6      34.5  55.6      76.5
+                   ubisoft|net_bookings   A   ex2020_23 32   75.8    57.6      39.0  63.7      85.7
+                   ubisoft|net_bookings   A      2024on 11   68.5    59.1      39.6  48.5     109.2
+                   ubisoft|net_bookings   A pre_holdout 39   67.8    56.7      33.7  58.8      78.3
+                   ubisoft|net_bookings   A     holdout  8   63.3    44.2      38.3  39.7      67.6
+
+Pooled models: 214 rows, 9 inputs with Steam (d_avg, d_peak, d_surge, d_wiki, d_fx, rev, lag_dy, launch, launch_prev), 6 without
+Average model = ml_ridge and ml_boost (chosen on pooled rows before the holdout)
+=== Set B: fitted combinations and no-fit forecasters on the same quarters ===
+
+paradox|revenue_total (set B)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                  all         ex2020_23            2024on        pre_holdout          holdout
+nf_avg_q            14/31 24.9 v 20.7  4/15 33.0 v 15.3  4/11 32.7 v 14.7  11/23 23.0 v 21.7  3/8 30.3 v 16.5
+nf_avg_y            18/31 18.8 v 20.7  8/15 14.7 v 15.3  6/11 14.0 v 14.7  13/23 19.9 v 21.7  5/8 15.7 v 16.5
+nf_avg_s            17/31 17.4 v 20.7  5/15 19.4 v 15.3  4/11 20.1 v 14.7  17/23 17.0 v 21.7  3/8 18.4 v 16.5
+nf_peak_q           18/31 20.3 v 20.7  7/15 24.1 v 15.3  5/11 23.2 v 14.7  14/23 20.3 v 21.7  4/8 20.3 v 16.5
+nf_peak_y           20/31 18.4 v 20.7  9/15 16.1 v 15.3  6/11 15.3 v 14.7  13/23 18.9 v 21.7  5/8 17.0 v 16.5
+nf_peak_s           19/31 15.5 v 20.7  6/15 15.4 v 15.3  5/11 15.1 v 14.7  16/23 16.7 v 21.7  4/8 12.2 v 16.5
+c_players           17/31 19.5 v 20.7  6/15 23.1 v 15.3  5/11 21.3 v 14.7  12/23 18.8 v 21.7  4/8 21.7 v 16.5
+c_peak              18/31 16.8 v 20.7  7/15 17.6 v 15.3  5/11 15.6 v 14.7  15/23 18.0 v 21.7  4/8 13.2 v 16.5
+c_players_surge     17/31 18.7 v 20.7  6/15 21.0 v 15.3  5/11 18.9 v 14.7  13/23 19.0 v 21.7  4/8 17.8 v 16.5
+c_players_wiki      16/31 21.0 v 20.7  7/15 19.8 v 15.3  6/11 18.5 v 14.7  12/23 22.0 v 21.7  5/8 17.9 v 16.5
+c_players_fx        17/31 19.9 v 20.7  6/15 23.0 v 15.3  5/11 20.9 v 14.7  12/23 19.1 v 21.7  4/8 22.0 v 16.5
+c_players_rev       19/31 16.1 v 20.7  8/15 15.5 v 15.3  6/11 16.1 v 14.7  15/23 17.5 v 21.7  5/8 12.3 v 16.5
+c_players_2m        15/31 25.0 v 20.7  5/15 31.9 v 15.3  5/11 28.9 v 14.7  11/23 24.0 v 21.7  4/8 27.6 v 16.5
+w_drift             13/31 32.3 v 20.7  3/15 42.2 v 15.3  3/11 43.8 v 14.7  13/23 29.9 v 21.7  2/8 39.3 v 16.5
+w_wiki              12/31 25.9 v 20.7  6/15 25.2 v 15.3  5/11 23.8 v 14.7  12/23 27.5 v 21.7  4/8 21.2 v 16.5
+w_fx                13/31 32.4 v 20.7  3/15 41.8 v 15.3  3/11 43.3 v 14.7  13/23 30.2 v 21.7  2/8 38.9 v 16.5
+w_rev               14/31 25.3 v 20.7  4/15 26.5 v 15.3  1/11 32.8 v 14.7  13/23 24.7 v 21.7  1/8 26.9 v 16.5
+l_players           19/31 17.0 v 20.7  6/15 20.0 v 15.3  4/11 20.4 v 14.7  17/23 15.5 v 21.7  3/8 21.4 v 16.5
+l_players_surge     23/31 10.1 v 20.7  10/15 9.7 v 15.3   8/11 7.9 v 14.7  21/23 11.0 v 21.7   7/8 7.5 v 16.5
+l_players_surge_2m  21/31 13.7 v 20.7  8/15 12.3 v 15.3  7/11 10.4 v 14.7  17/23 14.8 v 21.7  6/8 10.3 v 16.5
+l_launch_only        5/31 36.9 v 20.7  3/15 31.6 v 15.3  3/11 30.7 v 14.7   3/23 39.9 v 21.7  2/8 28.3 v 16.5
+
+paradox|revenue_total (set M)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                  all         ex2020_23            2024on        pre_holdout          holdout
+ml_ridge            17/27 14.2 v 21.3  6/11 12.6 v 14.7  6/11 12.6 v 14.7  12/19 15.6 v 22.2  5/8 10.8 v 16.5
+ml_lasso            15/27 14.9 v 21.3  6/11 12.3 v 14.7  6/11 12.3 v 14.7  12/19 17.0 v 22.2   5/8 9.9 v 16.5
+ml_tree             11/27 26.6 v 21.3  3/11 23.3 v 14.7  3/11 23.3 v 14.7   7/19 28.6 v 22.2  2/8 21.8 v 16.5
+ml_forest           17/27 15.9 v 21.3  5/11 17.0 v 14.7  5/11 17.0 v 14.7  12/19 16.3 v 22.2  4/8 15.0 v 16.5
+ml_boost            17/27 13.1 v 21.3  6/11 13.5 v 14.7  6/11 13.5 v 14.7  13/19 13.2 v 22.2  5/8 12.8 v 16.5
+ml_ridge_nosteam    16/27 16.5 v 21.3  5/11 15.2 v 14.7  5/11 15.2 v 14.7  11/19 17.7 v 22.2  5/8 13.5 v 16.5
+ml_lasso_nosteam    16/27 17.4 v 21.3  5/11 15.5 v 14.7  5/11 15.5 v 14.7   8/19 19.0 v 22.2  5/8 13.7 v 16.5
+ml_tree_nosteam     15/27 22.4 v 21.3  4/11 25.1 v 14.7  4/11 25.1 v 14.7   9/19 21.7 v 22.2  3/8 24.1 v 16.5
+ml_forest_nosteam   17/27 16.3 v 21.3  5/11 17.1 v 14.7  5/11 17.1 v 14.7  12/19 16.1 v 22.2  4/8 16.7 v 16.5
+ml_boost_nosteam    20/27 14.2 v 21.3  6/11 17.5 v 14.7  6/11 17.5 v 14.7  15/19 12.8 v 22.2  5/8 17.5 v 16.5
+ml_average          17/27 13.1 v 21.3  5/11 12.9 v 14.7  5/11 12.9 v 14.7  13/19 13.7 v 22.2  4/8 11.6 v 16.5
+ml_average_nosteam  17/27 14.1 v 21.3  5/11 15.5 v 14.7  5/11 15.5 v 14.7  15/19 14.0 v 22.2  4/8 14.4 v 16.5
+
+11bit|revenue_quarter (set B)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                  all          ex2020_23            2024on        pre_holdout          holdout
+nf_avg_q            16/30 33.6 v 33.0   8/14 41.8 v 34.5  4/10 52.8 v 36.9  11/22 24.4 v 27.7  4/8 59.0 v 42.5
+nf_avg_y            16/30 30.0 v 33.0   7/14 26.2 v 34.5  5/10 26.2 v 36.9  10/22 30.7 v 27.7  4/8 27.8 v 42.5
+nf_avg_s            21/30 26.5 v 33.0  11/14 25.3 v 34.5  7/10 31.2 v 36.9  12/22 23.0 v 27.7  6/8 36.1 v 42.5
+nf_peak_q           19/30 32.5 v 33.0   9/14 39.2 v 34.5  5/10 49.6 v 36.9  11/22 24.3 v 27.7  4/8 55.2 v 42.5
+nf_peak_y           20/30 30.3 v 33.0   9/14 25.7 v 34.5  6/10 25.5 v 36.9  10/22 30.9 v 27.7  5/8 28.8 v 42.5
+nf_peak_s           19/30 26.8 v 33.0   9/14 27.7 v 34.5  5/10 33.7 v 36.9  11/22 22.0 v 27.7  4/8 39.7 v 42.5
+c_players           16/30 34.0 v 33.0   8/14 42.7 v 34.5  4/10 53.6 v 36.9  12/22 24.7 v 27.7  4/8 59.3 v 42.5
+c_peak              18/30 33.4 v 33.0   8/14 39.6 v 34.5  5/10 50.2 v 36.9  10/22 25.3 v 27.7  4/8 55.5 v 42.5
+c_players_surge     16/30 32.9 v 33.0   7/14 39.4 v 34.5  4/10 49.3 v 36.9  10/22 25.1 v 27.7  4/8 54.4 v 42.5
+c_players_wiki      16/30 34.5 v 33.0   8/14 44.0 v 34.5  4/10 55.2 v 36.9  12/22 24.7 v 27.7  4/8 61.5 v 42.5
+c_players_fx        14/30 38.8 v 33.0   7/14 43.9 v 34.5  4/10 54.2 v 36.9  10/22 30.7 v 27.7  4/8 61.0 v 42.5
+c_players_rev       18/30 26.9 v 33.0   9/14 28.1 v 34.5  5/10 35.7 v 36.9  14/22 22.0 v 27.7  4/8 40.4 v 42.5
+c_players_2m        15/30 41.0 v 33.0   7/14 49.3 v 34.5  4/10 60.6 v 36.9   8/22 31.3 v 27.7  4/8 67.7 v 42.5
+w_drift             15/30 39.9 v 33.0   6/14 46.2 v 34.5  3/10 55.0 v 36.9   9/22 30.4 v 27.7  2/8 65.9 v 42.5
+w_wiki              19/30 32.0 v 33.0  10/14 30.0 v 34.5  7/10 33.2 v 36.9   9/22 30.8 v 27.7  6/8 35.2 v 42.5
+w_fx                15/30 51.2 v 33.0   6/14 49.4 v 34.5  4/10 56.9 v 36.9   8/22 44.2 v 27.7  2/8 70.4 v 42.5
+w_rev               10/30 42.6 v 33.0   3/14 48.5 v 34.5  2/10 48.0 v 36.9   9/22 38.9 v 27.7  2/8 53.0 v 42.5
+l_players           17/30 30.0 v 33.0   7/14 27.5 v 34.5  5/10 31.3 v 36.9  11/22 29.6 v 27.7  5/8 31.1 v 42.5
+l_players_surge     16/30 32.4 v 33.0   8/14 26.4 v 34.5  5/10 30.4 v 36.9  10/22 33.0 v 27.7  5/8 30.7 v 42.5
+l_players_surge_2m  15/30 35.1 v 33.0   6/14 34.3 v 34.5  4/10 38.3 v 36.9   9/22 33.4 v 27.7  4/8 39.9 v 42.5
+l_launch_only        9/30 39.1 v 33.0   2/14 45.4 v 34.5  2/10 43.8 v 36.9   6/22 36.1 v 27.7  2/8 47.3 v 42.5
+
+11bit|revenue_quarter (set M)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                  all         ex2020_23            2024on        pre_holdout          holdout
+ml_ridge            17/26 27.2 v 33.7  6/10 32.3 v 36.9  6/10 32.3 v 36.9   7/18 23.3 v 28.2  5/8 35.8 v 42.5
+ml_lasso            17/26 26.0 v 33.7  6/10 30.7 v 36.9  6/10 30.7 v 36.9   7/18 22.7 v 28.2  5/8 33.6 v 42.5
+ml_tree             12/26 42.4 v 33.7  3/10 64.4 v 36.9  3/10 64.4 v 36.9   7/18 29.2 v 28.2  3/8 72.2 v 42.5
+ml_forest           16/26 28.9 v 33.7  7/10 35.5 v 36.9  7/10 35.5 v 36.9  10/18 23.0 v 28.2  5/8 42.1 v 42.5
+ml_boost            16/26 30.0 v 33.7  5/10 37.1 v 36.9  5/10 37.1 v 36.9   8/18 24.0 v 28.2  4/8 43.4 v 42.5
+ml_ridge_nosteam    16/26 26.7 v 33.7  6/10 31.1 v 36.9  6/10 31.1 v 36.9   8/18 23.7 v 28.2  5/8 33.5 v 42.5
+ml_lasso_nosteam    17/26 27.0 v 33.7  6/10 31.8 v 36.9  6/10 31.8 v 36.9   7/18 23.8 v 28.2  5/8 34.0 v 42.5
+ml_tree_nosteam     13/26 39.2 v 33.7  4/10 49.4 v 36.9  4/10 49.4 v 36.9   6/18 31.3 v 28.2  3/8 57.0 v 42.5
+ml_forest_nosteam   17/26 30.8 v 33.7  6/10 35.3 v 36.9  6/10 35.3 v 36.9   7/18 25.5 v 28.2  4/8 42.7 v 42.5
+ml_boost_nosteam    18/26 28.9 v 33.7  5/10 36.1 v 36.9  5/10 36.1 v 36.9   9/18 23.3 v 28.2  4/8 41.6 v 42.5
+ml_average          17/26 26.5 v 33.7  7/10 32.1 v 36.9  7/10 32.1 v 36.9   9/18 22.1 v 28.2  6/8 36.4 v 42.5
+ml_average_nosteam  19/26 25.6 v 33.7  7/10 29.5 v 36.9  7/10 29.5 v 36.9   8/18 22.0 v 28.2  6/8 33.8 v 42.5
+
+cdprojekt|red_segment_sales_of_products (set B)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                  all         ex2020_23            2024on        pre_holdout          holdout
+nf_avg_q            12/26 53.5 v 59.6  6/10 23.0 v 28.6  6/10 23.0 v 28.6   7/18 66.7 v 70.8  4/8 23.7 v 21.7
+nf_avg_y            19/26 29.9 v 59.6  5/10 25.9 v 28.6  5/10 25.9 v 28.6  14/18 30.7 v 70.8  3/8 28.1 v 21.7
+nf_avg_s            16/26 31.8 v 59.6  7/10 20.6 v 28.6  7/10 20.6 v 28.6  11/18 37.6 v 70.8  5/8 18.7 v 21.7
+nf_peak_q           16/26 47.6 v 59.6  5/10 22.0 v 28.6  5/10 22.0 v 28.6  11/18 57.4 v 70.8  3/8 25.4 v 21.7
+nf_peak_y           19/26 26.0 v 59.6  5/10 22.7 v 28.6  5/10 22.7 v 28.6  15/18 26.6 v 70.8  3/8 24.8 v 21.7
+nf_peak_s           19/26 25.5 v 59.6  8/10 15.8 v 28.6  8/10 15.8 v 28.6  13/18 29.0 v 70.8  6/8 17.5 v 21.7
+c_players           15/26 51.7 v 59.6  6/10 21.1 v 28.6  6/10 21.1 v 28.6   9/18 64.4 v 70.8  4/8 23.4 v 21.7
+c_peak              18/26 42.7 v 59.6  5/10 22.9 v 28.6  5/10 22.9 v 28.6  12/18 50.0 v 70.8  3/8 26.2 v 21.7
+c_players_surge     16/26 33.4 v 59.6  7/10 12.8 v 28.6  7/10 12.8 v 28.6  11/18 42.4 v 70.8  5/8 13.2 v 21.7
+c_players_wiki      16/26 33.2 v 59.6  6/10 20.0 v 28.6  6/10 20.0 v 28.6  12/18 38.5 v 70.8  4/8 21.3 v 21.7
+c_players_fx        14/26 52.1 v 59.6  5/10 20.8 v 28.6  5/10 20.8 v 28.6   8/18 64.8 v 70.8  3/8 23.8 v 21.7
+c_players_rev       16/26 43.7 v 59.6  7/10 21.1 v 28.6  7/10 21.1 v 28.6  11/18 53.7 v 70.8  5/8 21.1 v 21.7
+c_players_2m         5/26 89.6 v 59.6  4/10 56.0 v 28.6  4/10 56.0 v 28.6  2/18 114.2 v 70.8  3/8 34.4 v 21.7
+w_drift             10/26 90.7 v 59.6  3/10 39.9 v 28.6  3/10 39.9 v 28.6  7/18 117.6 v 70.8  2/8 30.3 v 21.7
+w_wiki              14/26 30.8 v 59.6  5/10 24.7 v 28.6  5/10 24.7 v 28.6  11/18 33.1 v 70.8  3/8 25.7 v 21.7
+w_fx                10/26 89.7 v 59.6  4/10 36.6 v 28.6  4/10 36.6 v 28.6  7/18 117.1 v 70.8  3/8 28.1 v 21.7
+w_rev               12/26 74.6 v 59.6  7/10 22.8 v 28.6  7/10 22.8 v 28.6  6/18 100.0 v 70.8  5/8 17.5 v 21.7
+l_players           12/26 71.5 v 59.6  4/10 42.3 v 28.6  4/10 42.3 v 28.6   7/18 86.1 v 70.8  3/8 38.7 v 21.7
+l_players_surge     14/26 35.4 v 59.6  4/10 25.8 v 28.6  4/10 25.8 v 28.6  10/18 42.1 v 70.8  3/8 20.3 v 21.7
+l_players_surge_2m  12/26 71.3 v 59.6  6/10 16.7 v 28.6  6/10 16.7 v 28.6   7/18 94.8 v 70.8  4/8 18.3 v 21.7
+l_launch_only       13/26 35.2 v 59.6  4/10 25.0 v 28.6  4/10 25.0 v 28.6  10/18 38.9 v 70.8  2/8 27.1 v 21.7
+
+cdprojekt|red_segment_sales_of_products (set M)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                  all         ex2020_23            2024on        pre_holdout          holdout
+ml_ridge            21/26 27.4 v 59.6  6/10 14.4 v 28.6  6/10 14.4 v 28.6  15/18 32.8 v 70.8  4/8 15.1 v 21.7
+ml_lasso            19/26 29.1 v 59.6  6/10 15.9 v 28.6  6/10 15.9 v 28.6  14/18 35.0 v 70.8  4/8 16.0 v 21.7
+ml_tree             13/26 62.4 v 59.6  3/10 34.9 v 28.6  3/10 34.9 v 28.6   9/18 81.5 v 70.8  2/8 19.5 v 21.7
+ml_forest           15/26 41.8 v 59.6  6/10 17.4 v 28.6  6/10 17.4 v 28.6  10/18 54.7 v 70.8  5/8 12.8 v 21.7
+ml_boost            16/26 41.8 v 59.6  6/10 18.4 v 28.6  6/10 18.4 v 28.6  12/18 54.1 v 70.8  5/8 14.2 v 21.7
+ml_ridge_nosteam    15/26 38.3 v 59.6  6/10 20.1 v 28.6  6/10 20.1 v 28.6  10/18 47.7 v 70.8  4/8 17.3 v 21.7
+ml_lasso_nosteam    14/26 38.0 v 59.6  6/10 19.7 v 28.6  6/10 19.7 v 28.6  10/18 47.0 v 70.8  4/8 17.8 v 21.7
+ml_tree_nosteam     14/26 66.9 v 59.6  3/10 35.5 v 28.6  3/10 35.5 v 28.6   9/18 87.6 v 70.8  2/8 20.4 v 21.7
+ml_forest_nosteam   13/26 49.3 v 59.6  7/10 20.2 v 28.6  7/10 20.2 v 28.6   9/18 65.6 v 70.8  6/8 12.7 v 21.7
+ml_boost_nosteam    13/26 51.3 v 59.6  7/10 23.2 v 28.6  7/10 23.2 v 28.6   9/18 66.6 v 70.8  6/8 16.9 v 21.7
+ml_average          20/26 33.3 v 59.6  7/10 15.9 v 28.6  7/10 15.9 v 28.6  13/18 41.8 v 70.8  5/8 14.1 v 21.7
+ml_average_nosteam  12/26 43.1 v 59.6  6/10 21.3 v 28.6  6/10 21.3 v 28.6   8/18 54.8 v 70.8  5/8 16.7 v 21.7
+
+pearlabyss|black_desert_ip_revenue (set B)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                  all         ex2020_23            2024on     pre_holdout          holdout
+nf_avg_q             8/17 13.4 v 10.0  6/11 14.1 v 10.4  6/11 14.1 v 10.4  4/9 10.2 v 9.4  4/8 17.1 v 10.7
+nf_avg_y             5/17 23.7 v 10.0  5/11 18.1 v 10.4  5/11 18.1 v 10.4  3/9 24.8 v 9.4  2/8 22.4 v 10.7
+nf_avg_s             6/17 16.8 v 10.0  5/11 13.9 v 10.4  5/11 13.9 v 10.4  4/9 16.4 v 9.4  2/8 17.3 v 10.7
+nf_peak_q            8/17 12.4 v 10.0  6/11 11.8 v 10.4  6/11 11.8 v 10.4  4/9 11.0 v 9.4  4/8 14.0 v 10.7
+nf_peak_y            5/17 23.2 v 10.0  4/11 17.8 v 10.4  4/11 17.8 v 10.4  3/9 24.4 v 9.4  2/8 21.9 v 10.7
+nf_peak_s            5/17 14.8 v 10.0  4/11 11.4 v 10.4  4/11 11.4 v 10.4  3/9 15.6 v 9.4  2/8 14.0 v 10.7
+c_players            6/17 12.6 v 10.0  3/11 14.2 v 10.4  3/11 14.2 v 10.4   4/9 8.8 v 9.4  2/8 16.9 v 10.7
+c_peak               5/17 12.6 v 10.0  3/11 13.6 v 10.4  3/11 13.6 v 10.4  3/9 10.2 v 9.4  2/8 15.2 v 10.7
+c_players_surge      6/17 12.6 v 10.0  3/11 14.2 v 10.4  3/11 14.2 v 10.4   4/9 8.8 v 9.4  2/8 16.9 v 10.7
+c_players_wiki       6/17 12.6 v 10.0  3/11 14.2 v 10.4  3/11 14.2 v 10.4   4/9 8.8 v 9.4  2/8 16.9 v 10.7
+c_players_fx         7/17 12.6 v 10.0  3/11 15.0 v 10.4  3/11 15.0 v 10.4   5/9 7.9 v 9.4  2/8 17.9 v 10.7
+c_players_rev        10/17 9.7 v 10.0  7/11 10.4 v 10.4  7/11 10.4 v 10.4   5/9 7.7 v 9.4  5/8 12.0 v 10.7
+c_players_2m         6/17 12.8 v 10.0  3/11 15.2 v 10.4  3/11 15.2 v 10.4   4/9 7.9 v 9.4  2/8 18.2 v 10.7
+w_drift              6/17 13.7 v 10.0  3/11 14.9 v 10.4  3/11 14.9 v 10.4  4/9 11.4 v 9.4  2/8 16.3 v 10.7
+w_wiki               6/17 13.7 v 10.0  3/11 14.9 v 10.4  3/11 14.9 v 10.4  4/9 11.4 v 9.4  2/8 16.3 v 10.7
+w_fx                 6/17 14.8 v 10.0  4/11 15.5 v 10.4  4/11 15.5 v 10.4  3/9 12.7 v 9.4  3/8 17.1 v 10.7
+w_rev               11/17 10.0 v 10.0  7/11 10.0 v 10.4  7/11 10.0 v 10.4   6/9 9.7 v 9.4  5/8 10.4 v 10.7
+l_players            2/17 23.8 v 10.0  2/11 22.2 v 10.4  2/11 22.2 v 10.4  0/9 28.7 v 9.4  2/8 18.4 v 10.7
+l_players_surge      4/17 19.7 v 10.0  4/11 18.7 v 10.4  4/11 18.7 v 10.4  1/9 21.1 v 9.4  3/8 18.1 v 10.7
+l_players_surge_2m   3/17 20.9 v 10.0  3/11 18.8 v 10.4  3/11 18.8 v 10.4  0/9 22.7 v 9.4  3/8 18.9 v 10.7
+l_launch_only        1/17 38.7 v 10.0  1/11 36.8 v 10.4  1/11 36.8 v 10.4  0/9 43.9 v 9.4  1/8 32.9 v 10.7
+
+pearlabyss|black_desert_ip_revenue (set M)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                 all         ex2020_23            2024on     pre_holdout          holdout
+ml_ridge            10/17 8.6 v 10.0  5/11 10.5 v 10.4  5/11 10.5 v 10.4   6/9 5.3 v 9.4  4/8 12.3 v 10.7
+ml_lasso             9/17 8.2 v 10.0   6/11 9.5 v 10.4   6/11 9.5 v 10.4   5/9 5.8 v 9.4  4/8 10.9 v 10.7
+ml_tree             2/17 20.6 v 10.0  2/11 19.2 v 10.4  2/11 19.2 v 10.4  1/9 21.7 v 9.4  1/8 19.3 v 10.7
+ml_forest           6/17 11.2 v 10.0  3/11 12.6 v 10.4  3/11 12.6 v 10.4   4/9 8.8 v 9.4  2/8 13.9 v 10.7
+ml_boost            10/17 9.4 v 10.0  6/11 10.3 v 10.4  6/11 10.3 v 10.4   5/9 7.9 v 9.4  5/8 11.1 v 10.7
+ml_ridge_nosteam     9/17 9.9 v 10.0  4/11 11.3 v 10.4  4/11 11.3 v 10.4   6/9 8.0 v 9.4  3/8 12.1 v 10.7
+ml_lasso_nosteam     9/17 9.9 v 10.0  6/11 10.7 v 10.4  6/11 10.7 v 10.4   4/9 8.6 v 9.4  5/8 11.3 v 10.7
+ml_tree_nosteam     4/17 22.1 v 10.0  4/11 21.5 v 10.4  4/11 21.5 v 10.4  1/9 21.6 v 9.4  3/8 22.6 v 10.7
+ml_forest_nosteam   6/17 10.5 v 10.0  4/11 11.4 v 10.4  4/11 11.4 v 10.4   3/9 9.1 v 9.4  3/8 12.2 v 10.7
+ml_boost_nosteam    7/17 11.6 v 10.0  4/11 12.7 v 10.4  4/11 12.7 v 10.4   4/9 9.9 v 9.4  3/8 13.5 v 10.7
+ml_average          10/17 8.7 v 10.0  6/11 10.2 v 10.4  6/11 10.2 v 10.4   5/9 6.2 v 9.4  5/8 11.4 v 10.7
+ml_average_nosteam  8/17 10.5 v 10.0  4/11 11.9 v 10.4  4/11 11.9 v 10.4   5/9 8.6 v 9.4  3/8 12.7 v 10.7
+
+krafton|pc_revenue_quarter (set B)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                all        ex2020_23           2024on          holdout
+nf_avg_q            3/7 36.7 v 28.4  3/7 36.7 v 28.4  3/7 36.7 v 28.4  3/7 36.7 v 28.4
+nf_avg_y            5/7 27.3 v 28.4  5/7 27.3 v 28.4  5/7 27.3 v 28.4  5/7 27.3 v 28.4
+nf_avg_s            2/7 27.7 v 28.4  2/7 27.7 v 28.4  2/7 27.7 v 28.4  2/7 27.7 v 28.4
+nf_peak_q           3/7 28.0 v 28.4  3/7 28.0 v 28.4  3/7 28.0 v 28.4  3/7 28.0 v 28.4
+nf_peak_y           5/7 24.4 v 28.4  5/7 24.4 v 28.4  5/7 24.4 v 28.4  5/7 24.4 v 28.4
+nf_peak_s           4/7 21.6 v 28.4  4/7 21.6 v 28.4  4/7 21.6 v 28.4  4/7 21.6 v 28.4
+c_players           3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4
+c_peak              3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4
+c_players_surge     3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4
+c_players_wiki      3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4
+c_players_fx        3/7 57.1 v 28.4  3/7 57.1 v 28.4  3/7 57.1 v 28.4  3/7 57.1 v 28.4
+c_players_rev       4/7 32.0 v 28.4  4/7 32.0 v 28.4  4/7 32.0 v 28.4  4/7 32.0 v 28.4
+c_players_2m        3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4
+w_drift             3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4
+w_wiki              3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4  3/7 50.9 v 28.4
+w_fx                3/7 57.1 v 28.4  3/7 57.1 v 28.4  3/7 57.1 v 28.4  3/7 57.1 v 28.4
+w_rev               4/7 32.0 v 28.4  4/7 32.0 v 28.4  4/7 32.0 v 28.4  4/7 32.0 v 28.4
+l_players           3/7 24.8 v 28.4  3/7 24.8 v 28.4  3/7 24.8 v 28.4  3/7 24.8 v 28.4
+l_players_surge     3/7 24.5 v 28.4  3/7 24.5 v 28.4  3/7 24.5 v 28.4  3/7 24.5 v 28.4
+l_players_surge_2m  3/7 26.2 v 28.4  3/7 26.2 v 28.4  3/7 26.2 v 28.4  3/7 26.2 v 28.4
+l_launch_only       3/7 37.3 v 28.4  3/7 37.3 v 28.4  3/7 37.3 v 28.4  3/7 37.3 v 28.4
+
+krafton|pc_revenue_quarter (set M)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                all        ex2020_23           2024on          holdout
+ml_ridge            3/7 37.1 v 28.4  3/7 37.1 v 28.4  3/7 37.1 v 28.4  3/7 37.1 v 28.4
+ml_lasso            2/7 38.1 v 28.4  2/7 38.1 v 28.4  2/7 38.1 v 28.4  2/7 38.1 v 28.4
+ml_tree             3/7 47.4 v 28.4  3/7 47.4 v 28.4  3/7 47.4 v 28.4  3/7 47.4 v 28.4
+ml_forest           3/7 37.1 v 28.4  3/7 37.1 v 28.4  3/7 37.1 v 28.4  3/7 37.1 v 28.4
+ml_boost            3/7 33.2 v 28.4  3/7 33.2 v 28.4  3/7 33.2 v 28.4  3/7 33.2 v 28.4
+ml_ridge_nosteam    3/7 35.7 v 28.4  3/7 35.7 v 28.4  3/7 35.7 v 28.4  3/7 35.7 v 28.4
+ml_lasso_nosteam    2/7 36.1 v 28.4  2/7 36.1 v 28.4  2/7 36.1 v 28.4  2/7 36.1 v 28.4
+ml_tree_nosteam     4/7 31.9 v 28.4  4/7 31.9 v 28.4  4/7 31.9 v 28.4  4/7 31.9 v 28.4
+ml_forest_nosteam   2/7 29.8 v 28.4  2/7 29.8 v 28.4  2/7 29.8 v 28.4  2/7 29.8 v 28.4
+ml_boost_nosteam    3/7 32.0 v 28.4  3/7 32.0 v 28.4  3/7 32.0 v 28.4  3/7 32.0 v 28.4
+ml_average          3/7 35.2 v 28.4  3/7 35.2 v 28.4  3/7 35.2 v 28.4  3/7 35.2 v 28.4
+ml_average_nosteam  3/7 33.9 v 28.4  3/7 33.9 v 28.4  3/7 33.9 v 28.4  3/7 33.9 v 28.4
+
+ubisoft|pc_net_bookings_implied (set B)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                  all          ex2020_23             2024on        pre_holdout           holdout
+nf_avg_q            12/29 64.2 v 39.1   4/13 91.6 v 32.4  4/11 100.0 v 34.9   9/21 55.4 v 39.9   3/8 87.3 v 37.0
+nf_avg_y            15/29 40.7 v 39.1   8/13 31.4 v 32.4   7/11 35.1 v 34.9   9/21 43.2 v 39.9   6/8 34.4 v 37.0
+nf_avg_s            12/29 51.2 v 39.1   5/13 61.8 v 32.4   4/11 66.5 v 34.9   9/21 50.8 v 39.9   3/8 52.1 v 37.0
+nf_peak_q           13/29 62.7 v 39.1   4/13 90.2 v 32.4   4/11 99.8 v 34.9  10/21 53.7 v 39.9   3/8 86.3 v 37.0
+nf_peak_y           14/29 39.7 v 39.1   6/13 34.2 v 32.4   5/11 36.2 v 34.9  10/21 41.0 v 39.9   4/8 36.2 v 37.0
+nf_peak_s           13/29 49.1 v 39.1   6/13 59.9 v 32.4   5/11 65.5 v 34.9   9/21 48.0 v 39.9   4/8 52.0 v 37.0
+c_players           13/29 64.7 v 39.1   4/13 96.0 v 32.4  4/11 105.9 v 34.9  10/21 54.3 v 39.9   3/8 91.8 v 37.0
+c_peak              12/29 63.1 v 39.1   4/13 93.5 v 32.4  4/11 104.2 v 34.9   9/21 53.0 v 39.9   3/8 89.5 v 37.0
+c_players_surge     12/29 53.7 v 39.1   4/13 68.6 v 32.4   4/11 73.7 v 34.9   9/21 51.0 v 39.9   3/8 60.8 v 37.0
+c_players_wiki      13/29 60.4 v 39.1   5/13 87.2 v 32.4   4/11 98.7 v 34.9  10/21 54.5 v 39.9   3/8 75.7 v 37.0
+c_players_fx        12/29 67.5 v 39.1   4/13 94.5 v 32.4  4/11 103.1 v 34.9   9/21 60.1 v 39.9   3/8 86.8 v 37.0
+c_players_rev       14/29 48.8 v 39.1   6/13 57.2 v 32.4   6/11 58.7 v 34.9   9/21 51.3 v 39.9   5/8 42.4 v 37.0
+c_players_2m        12/29 72.9 v 39.1  5/13 109.9 v 32.4  5/11 121.6 v 34.9   9/21 60.2 v 39.9  3/8 106.3 v 37.0
+w_drift             13/29 73.7 v 39.1  5/13 110.9 v 32.4  5/11 122.9 v 34.9  10/21 60.5 v 39.9  3/8 108.5 v 37.0
+w_wiki              13/29 60.0 v 39.1   5/13 88.2 v 32.4  4/11 100.1 v 34.9  10/21 54.2 v 39.9   3/8 75.3 v 37.0
+w_fx                11/29 79.6 v 39.1  5/13 110.1 v 32.4  5/11 120.6 v 34.9   8/21 70.1 v 39.9  3/8 104.4 v 37.0
+w_rev               13/29 56.5 v 39.1   7/13 74.3 v 32.4   6/11 77.5 v 34.9   8/21 55.5 v 39.9   5/8 59.0 v 37.0
+l_players           12/29 44.3 v 39.1   5/13 52.4 v 32.4   4/11 54.6 v 34.9   9/21 42.0 v 39.9   3/8 50.2 v 37.0
+l_players_surge     12/29 39.3 v 39.1   6/13 41.0 v 32.4   5/11 41.6 v 34.9   8/21 40.9 v 39.9   4/8 35.1 v 37.0
+l_players_surge_2m  11/29 42.9 v 39.1   4/13 49.5 v 32.4   4/11 49.9 v 34.9   8/21 42.9 v 39.9   3/8 43.0 v 37.0
+l_launch_only       13/29 38.1 v 39.1   6/13 39.5 v 32.4   5/11 38.3 v 34.9   9/21 39.2 v 39.9   4/8 35.0 v 37.0
+
+ubisoft|pc_net_bookings_implied (set M)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                  all         ex2020_23            2024on        pre_holdout          holdout
+ml_ridge            14/27 49.8 v 40.6  6/11 65.5 v 34.9  6/11 65.5 v 34.9   9/19 53.8 v 42.2  5/8 40.3 v 37.0
+ml_lasso            14/27 49.6 v 40.6  6/11 64.7 v 34.9  6/11 64.7 v 34.9   9/19 53.5 v 42.2  5/8 40.2 v 37.0
+ml_tree             12/27 56.2 v 40.6  4/11 68.6 v 34.9  4/11 68.6 v 34.9   9/19 54.6 v 42.2  3/8 60.1 v 37.0
+ml_forest           14/27 48.4 v 40.6  4/11 64.2 v 34.9  4/11 64.2 v 34.9  11/19 50.4 v 42.2  3/8 43.7 v 37.0
+ml_boost            14/27 49.2 v 40.6  5/11 64.5 v 34.9  5/11 64.5 v 34.9  10/19 50.9 v 42.2  4/8 45.3 v 37.0
+ml_ridge_nosteam    11/27 58.6 v 40.6  5/11 78.4 v 34.9  5/11 78.4 v 34.9   6/19 67.6 v 42.2  5/8 37.2 v 37.0
+ml_lasso_nosteam    11/27 58.3 v 40.6  5/11 78.8 v 34.9  5/11 78.8 v 34.9   6/19 67.3 v 42.2  5/8 36.8 v 37.0
+ml_tree_nosteam     12/27 51.4 v 40.6  5/11 65.0 v 34.9  5/11 65.0 v 34.9   8/19 49.4 v 42.2  4/8 56.1 v 37.0
+ml_forest_nosteam   12/27 50.8 v 40.6  4/11 69.9 v 34.9  4/11 69.9 v 34.9   9/19 53.7 v 42.2  3/8 43.9 v 37.0
+ml_boost_nosteam    10/27 53.8 v 40.6  4/11 71.6 v 34.9  4/11 71.6 v 34.9   7/19 56.5 v 42.2  3/8 47.3 v 37.0
+ml_average          13/27 49.5 v 40.6  5/11 65.0 v 34.9  5/11 65.0 v 34.9   9/19 52.3 v 42.2  4/8 42.8 v 37.0
+ml_average_nosteam  13/27 54.9 v 40.6  6/11 73.7 v 34.9  6/11 73.7 v 34.9   8/19 61.0 v 42.2  5/8 40.5 v 37.0
+
+ALL companies pooled (set B)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                   all          ex2020_23             2024on        pre_holdout            holdout
+nf_avg_q            65/140 39.4 v 35.8  31/70 41.6 v 28.6  27/60 43.8 v 27.0  44/93 37.9 v 39.2  21/47 42.5 v 29.2
+nf_avg_y            80/140 28.8 v 35.8  43/70 23.5 v 28.6  36/60 24.2 v 27.0  51/93 30.3 v 39.2  29/47 25.9 v 29.2
+nf_avg_s            69/140 29.5 v 35.8  34/70 28.6 v 28.6  29/60 30.3 v 27.0  47/93 30.0 v 39.2  22/47 28.4 v 29.2
+nf_peak_q           76/140 36.2 v 35.8  35/70 37.6 v 28.6  30/60 39.9 v 27.0  53/93 35.1 v 39.2  23/47 38.4 v 29.2
+nf_peak_y           80/140 27.7 v 35.8  40/70 23.4 v 28.6  33/60 23.6 v 27.0  54/93 28.7 v 39.2  26/47 25.5 v 29.2
+nf_peak_s           79/140 26.9 v 35.8  40/70 26.2 v 28.6  35/60 27.7 v 27.0  51/93 27.3 v 39.2  28/47 26.3 v 29.2
+c_players           72/140 38.7 v 35.8  32/70 41.7 v 28.6  27/60 44.3 v 27.0  51/93 36.1 v 39.2  21/47 43.8 v 29.2
+c_peak              74/140 35.9 v 35.8  33/70 39.6 v 28.6  27/60 42.6 v 27.0  53/93 33.1 v 39.2  21/47 41.6 v 29.2
+c_players_surge     70/140 32.6 v 35.8  30/70 34.3 v 28.6  26/60 35.9 v 27.0  50/93 31.2 v 39.2  20/47 35.3 v 29.2
+c_players_wiki      70/140 34.8 v 35.8  31/70 39.4 v 28.6  26/60 42.6 v 27.0  50/93 31.9 v 39.2  20/47 40.5 v 29.2
+c_players_fx        69/140 40.8 v 35.8  32/70 42.3 v 28.6  27/60 44.6 v 27.0  48/93 38.9 v 39.2  21/47 44.5 v 29.2
+c_players_rev       80/140 30.3 v 35.8  39/70 27.4 v 28.6  34/60 28.8 v 27.0  52/93 32.2 v 39.2  28/47 26.6 v 29.2
+c_players_2m        57/140 50.2 v 35.8  26/70 52.6 v 28.6  22/60 55.8 v 27.0  40/93 49.8 v 39.2  17/47 50.9 v 29.2
+w_drift             59/140 52.0 v 35.8  25/70 52.0 v 28.6  22/60 55.0 v 27.0  43/93 52.1 v 39.2  16/47 51.9 v 29.2
+w_wiki              63/140 34.9 v 35.8  29/70 38.7 v 28.6  24/60 41.0 v 27.0  44/93 33.8 v 39.2  19/47 37.1 v 29.2
+w_fx                53/140 55.9 v 35.8  22/70 52.7 v 28.6  20/60 55.1 v 27.0  39/93 57.6 v 39.2  14/47 52.6 v 29.2
+w_rev               70/140 43.1 v 35.8  36/70 37.2 v 28.6  29/60 37.6 v 27.0  45/93 48.1 v 39.2  25/47 33.2 v 29.2
+l_players           67/140 36.8 v 35.8  31/70 31.5 v 28.6  25/60 33.0 v 27.0  45/93 39.8 v 39.2  22/47 30.9 v 29.2
+l_players_surge     73/140 27.5 v 35.8  36/70 24.0 v 28.6  30/60 24.7 v 27.0  47/93 29.9 v 39.2  26/47 22.7 v 29.2
+l_players_surge_2m  68/140 36.5 v 35.8  34/70 26.7 v 28.6  30/60 26.7 v 27.0  43/93 41.8 v 39.2  25/47 26.1 v 29.2
+l_launch_only       47/140 37.5 v 35.8  24/70 36.3 v 28.6  21/60 35.2 v 27.0  31/93 39.0 v 39.2  16/47 34.6 v 29.2
+
+ALL companies pooled (set M)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                                   all          ex2020_23             2024on        pre_holdout            holdout
+nf_avg_q            61/130 40.3 v 35.7  27/60 43.8 v 27.0  27/60 43.8 v 27.0  40/83 39.0 v 39.4  21/47 42.5 v 29.2
+nf_avg_y            73/130 29.5 v 35.7  36/60 24.2 v 27.0  36/60 24.2 v 27.0  44/83 31.6 v 39.4  29/47 25.9 v 29.2
+nf_avg_s            64/130 30.3 v 35.7  29/60 30.3 v 27.0  29/60 30.3 v 27.0  42/83 31.4 v 39.4  22/47 28.4 v 29.2
+nf_peak_q           71/130 37.2 v 35.7  30/60 39.9 v 27.0  30/60 39.9 v 27.0  48/83 36.5 v 39.4  23/47 38.4 v 29.2
+nf_peak_y           73/130 28.0 v 35.7  33/60 23.6 v 27.0  33/60 23.6 v 27.0  47/83 29.5 v 39.4  26/47 25.5 v 29.2
+nf_peak_s           74/130 27.7 v 35.7  35/60 27.7 v 27.0  35/60 27.7 v 27.0  46/83 28.5 v 39.4  28/47 26.3 v 29.2
+c_players           67/130 39.7 v 35.7  27/60 44.3 v 27.0  27/60 44.3 v 27.0  46/83 37.3 v 39.4  21/47 43.8 v 29.2
+c_peak              68/130 37.1 v 35.7  27/60 42.6 v 27.0  27/60 42.6 v 27.0  47/83 34.5 v 39.4  21/47 41.6 v 29.2
+c_players_surge     66/130 33.2 v 35.7  26/60 35.9 v 27.0  26/60 35.9 v 27.0  46/83 32.0 v 39.4  20/47 35.3 v 29.2
+c_players_wiki      65/130 35.9 v 35.7  26/60 42.6 v 27.0  26/60 42.6 v 27.0  45/83 33.3 v 39.4  20/47 40.5 v 29.2
+c_players_fx        64/130 41.7 v 35.7  27/60 44.6 v 27.0  27/60 44.6 v 27.0  43/83 40.2 v 39.4  21/47 44.5 v 29.2
+c_players_rev       75/130 31.2 v 35.7  34/60 28.8 v 27.0  34/60 28.8 v 27.0  47/83 33.8 v 39.4  28/47 26.6 v 29.2
+c_players_2m        53/130 51.4 v 35.7  22/60 55.8 v 27.0  22/60 55.8 v 27.0  36/83 51.8 v 39.4  17/47 50.9 v 29.2
+w_drift             56/130 53.4 v 35.7  22/60 55.0 v 27.0  22/60 55.0 v 27.0  40/83 54.3 v 39.4  16/47 51.9 v 29.2
+w_wiki              58/130 35.7 v 35.7  24/60 41.0 v 27.0  24/60 41.0 v 27.0  39/83 34.9 v 39.4  19/47 37.1 v 29.2
+w_fx                51/130 57.3 v 35.7  20/60 55.1 v 27.0  20/60 55.1 v 27.0  37/83 60.0 v 39.4  14/47 52.6 v 29.2
+w_rev               63/130 43.7 v 35.7  29/60 37.6 v 27.0  29/60 37.6 v 27.0  38/83 49.7 v 39.4  25/47 33.2 v 29.2
+l_players           61/130 37.8 v 35.7  25/60 33.0 v 27.0  25/60 33.0 v 27.0  39/83 41.8 v 39.4  22/47 30.9 v 29.2
+l_players_surge     67/130 28.1 v 35.7  30/60 24.7 v 27.0  30/60 24.7 v 27.0  41/83 31.1 v 39.4  26/47 22.7 v 29.2
+l_players_surge_2m  64/130 37.3 v 35.7  30/60 26.7 v 27.0  30/60 26.7 v 27.0  39/83 43.7 v 39.4  25/47 26.1 v 29.2
+l_launch_only       44/130 37.1 v 35.7  21/60 35.2 v 27.0  21/60 35.2 v 27.0  28/83 38.6 v 39.4  16/47 34.6 v 29.2
+ml_ridge            79/130 27.3 v 35.7  33/60 28.4 v 27.0  33/60 28.4 v 27.0  53/83 28.6 v 39.4  26/47 25.0 v 29.2
+ml_lasso            75/130 27.6 v 35.7  33/60 28.1 v 27.0  33/60 28.1 v 27.0  49/83 29.3 v 39.4  26/47 24.5 v 29.2
+ml_tree             57/130 43.4 v 35.7  22/60 42.5 v 27.0  22/60 42.5 v 27.0  38/83 45.4 v 39.4  19/47 39.9 v 29.2
+ml_forest           70/130 31.0 v 35.7  26/60 30.3 v 27.0  26/60 30.3 v 27.0  49/83 33.1 v 39.4  21/47 27.2 v 29.2
+ml_boost            71/130 30.3 v 35.7  29/60 29.3 v 27.0  29/60 29.3 v 27.0  47/83 32.4 v 39.4  24/47 26.5 v 29.2
+ml_ridge_nosteam    68/130 31.8 v 35.7  29/60 31.9 v 27.0  29/60 31.9 v 27.0  42/83 35.9 v 39.4  26/47 24.7 v 29.2
+ml_lasso_nosteam    67/130 32.0 v 35.7  29/60 32.0 v 27.0  29/60 32.0 v 27.0  42/83 36.1 v 39.4  25/47 24.7 v 29.2
+ml_tree_nosteam     65/130 41.2 v 35.7  28/60 38.3 v 27.0  28/60 38.3 v 27.0  41/83 44.4 v 39.4  24/47 35.4 v 29.2
+ml_forest_nosteam   70/130 32.9 v 35.7  28/60 30.8 v 27.0  28/60 30.8 v 27.0  48/83 36.7 v 39.4  22/47 26.3 v 29.2
+ml_boost_nosteam    69/130 33.4 v 35.7  27/60 32.3 v 27.0  27/60 32.3 v 27.0  47/83 36.5 v 39.4  22/47 28.1 v 29.2
+ml_average          77/130 28.0 v 35.7  32/60 28.3 v 27.0  32/60 28.3 v 27.0  51/83 29.6 v 39.4  26/47 25.0 v 29.2
+ml_average_nosteam  71/130 31.3 v 35.7  29/60 31.0 v 27.0  29/60 31.0 v 27.0  47/83 34.8 v 39.4  24/47 25.1 v 29.2
+
+ALL six companies pooled (set A)   [cell: wins/periods, average miss % v hardest simple's miss %]
+                           all           ex2020_23             2024on         pre_holdout            holdout
+nf_avg_q    96/206 38.4 v 34.3  52/121 41.9 v 31.3  31/64 42.7 v 27.7  74/158 37.2 v 35.9  22/48 42.1 v 29.1
+nf_avg_y   112/206 31.7 v 34.3  71/121 30.0 v 31.3  40/64 23.4 v 27.7  82/158 33.7 v 35.9  30/48 25.5 v 29.1
+nf_avg_s   109/206 29.5 v 34.3  66/121 29.6 v 31.3  33/64 29.4 v 27.7  86/158 29.9 v 35.9  23/48 28.1 v 29.1
+nf_peak_q  108/206 35.2 v 34.3  57/121 37.6 v 31.3  34/64 39.0 v 27.7  84/158 34.3 v 35.9  24/48 38.1 v 29.1
+nf_peak_y  115/206 30.5 v 34.3  70/121 29.4 v 31.3  37/64 22.5 v 27.7  88/158 32.1 v 35.9  27/48 25.2 v 29.1
+nf_peak_s  118/206 27.5 v 34.3  70/121 28.1 v 31.3  39/64 26.8 v 27.7  89/158 27.9 v 35.9  29/48 26.0 v 29.1
+
+Combinations refitted without 2020 to 2023, scored outside those years (pooled rows):
+
+refit   [cell: wins/periods, average miss % v hardest simple's miss %]
+                              ex2020_23             2024on            holdout
+c_players_x           26/55 44.6 v 30.9  21/45 48.8 v 29.3  17/35 45.9 v 31.4
+c_peak_x              28/55 41.7 v 30.9  22/45 46.2 v 29.3  18/35 42.8 v 31.4
+c_players_surge_x     24/55 37.9 v 30.9  20/45 40.8 v 29.3  17/35 34.7 v 31.4
+c_players_wiki_x      29/55 42.0 v 30.9  24/45 46.7 v 29.3  18/35 42.4 v 31.4
+c_players_fx_x        26/55 43.4 v 30.9  21/45 46.8 v 29.3  16/35 44.0 v 31.4
+c_players_rev_x       27/55 31.0 v 30.9  22/45 33.7 v 29.3  20/35 27.8 v 31.4
+c_players_2m_x        22/55 64.1 v 30.9  18/45 70.8 v 29.3  15/35 56.4 v 31.4
+w_drift_x             21/55 58.4 v 30.9  18/45 63.9 v 29.3  13/35 57.7 v 31.4
+w_wiki_x              24/55 41.9 v 30.9  19/45 45.7 v 29.3  15/35 37.5 v 31.4
+w_fx_x                18/55 58.9 v 30.9  16/45 63.5 v 29.3  12/35 56.6 v 31.4
+w_rev_x               25/55 45.2 v 30.9  18/45 47.5 v 29.3  15/35 40.6 v 31.4
+l_players_x           27/55 30.9 v 30.9  21/45 32.7 v 29.3  17/35 30.4 v 31.4
+l_players_surge_x     33/55 27.9 v 30.9  27/45 29.7 v 29.3  23/35 21.8 v 31.4
+l_players_surge_2m_x  26/55 38.3 v 30.9  22/45 41.0 v 29.3  19/35 30.6 v 31.4
+l_launch_only_x       11/55 45.0 v 30.9   8/45 45.5 v 29.3   8/35 42.6 v 31.4
+
+=== Frozen choices (made on periods before the holdout) ===
+  target: reported figure per company (see panel.csv), quarter-on-quarter log change for fitted models
+  simple_forecasts: level, growth, year_ago, avg4, calendar (the hardest on the scored rows decides)
+  no_fit_candidates: nf_avg_q, nf_avg_y, nf_avg_s, nf_peak_q, nf_peak_y, nf_peak_s
+  combinations: {"c_players": ["d_avg"], "c_peak": ["d_peak"], "c_players_surge": ["d_avg", "d_surge"], "c_players_wiki": ["d_avg", "d_wiki"], "c_players_fx": ["d_avg", "d_fx"], "c_players_rev": ["d_avg", "rev"], "c_players_2m": ["d_avg_2m"], "w_drift": [], "w_wiki": ["d_wiki"], "w_fx": ["d_fx"], "w_rev": ["rev"]}
+  level_models: {"l_players": ["avg_fx"], "l_players_surge": ["avg_fx", "surge_fx"], "l_players_surge_2m": ["avg_2m_fx", "surge_2m_fx"], "l_launch_only": ["launch", "launch_prev"]}
+  pooled_models: ridge, lasso (shrinkage searched in training only); tree depth 2; forest 200x3; boosting 50x2 lr 0.05; with and without the Steam inputs
+  min_training: 12 quarters for combinations, 16 for pooled models
+  named: {
+ "paradox|revenue_total": {
+  "no_fit": "nf_peak_s",
+  "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+  "rank": {
+   "nf_avg_q": 1.39,
+   "nf_avg_y": 0.88,
+   "nf_avg_s": 0.83,
+   "nf_peak_q": 1.18,
+   "nf_peak_y": 0.9,
+   "nf_peak_s": 0.82
+  },
+  "fitted_challenger": "l_players_surge",
+  "challenger_counts": false,
+  "challenger_why": "beat the no-fit forecaster by at least 5% of the miss on both views before the holdout (quarters scored: 23 all, 7 outside 2020-23); fewer than 12 on a view, so information only"
+ },
+ "paradox|revenue_pc": {
+  "no_fit": "nf_peak_y",
+  "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+  "rank": {
+   "nf_avg_q": 1.7,
+   "nf_avg_y": 0.82,
+   "nf_avg_s": 1.0,
+   "nf_peak_q": 1.4,
+   "nf_peak_y": 0.76,
+   "nf_peak_s": 0.93
+  },
+  "fitted_challenger": null,
+  "challenger_counts": false,
+  "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+ },
+ "paradox|revenue_steam": {
+  "no_fit": "nf_avg_q",
+  "why": "fewer than 12 quarters before the holdout: default (solo signal)",
+  "rank": {
+   "nf_avg_q": 1.86,
+   "nf_avg_y": 0.52,
+   "nf_avg_s": 1.02,
+   "nf_peak_q": 1.47,
+   "nf_peak_y": 0.27,
+   "nf_peak_s": 0.87
+  },
+  "fitted_challenger": null,
+  "challenger_counts": false,
+  "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+ },
+ "11bit|revenue_quarter": {
+  "no_fit": "nf_peak_s",
+  "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+  "rank": {
+   "nf_avg_q": 0.96,
+   "nf_avg_y": 0.93,
+   "nf_avg_s": 0.73,
+   "nf_peak_q": 0.75,
+   "nf_peak_y": 0.9,
+   "nf_peak_s": 0.65
+  },
+  "fitted_challenger": null,
+  "challenger_counts": false,
+  "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+ },
+ "cdprojekt|red_segment_sales_of_products": {
+  "no_fit": "nf_peak_s",
+  "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+  "rank": {
+   "nf_avg_q": 1.53,
+   "nf_avg_y": 1.12,
+   "nf_avg_s": 1.12,
+   "nf_peak_q": 1.28,
+   "nf_peak_y": 0.97,
+   "nf_peak_s": 0.97
+  },
+  "fitted_challenger": null,
+  "challenger_counts": false,
+  "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+ },
+ "pearlabyss|black_desert_ip_revenue": {
+  "no_fit": "nf_avg_q",
+  "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+  "rank": {
+   "nf_avg_q": 0.91,
+   "nf_avg_y": 2.05,
+   "nf_avg_s": 1.28,
+   "nf_peak_q": 1.64,
+   "nf_peak_y": 2.05,
+   "nf_peak_s": 1.6
+  },
+  "fitted_challenger": "ml_ridge",
+  "challenger_counts": false,
+  "challenger_why": "beat the no-fit forecaster by at least 5% of the miss on both views before the holdout (quarters scored: 9 all, 3 outside 2020-23); fewer than 12 on a view, so information only"
+ },
+ "pearlabyss|crimson_desert_revenue": {
+  "no_fit": "nf_avg_q",
+  "why": "fewer than 12 quarters before the holdout: default (solo signal)",
+  "rank": {
+   "nf_avg_q": Infinity,
+   "nf_avg_y": Infinity,
+   "nf_avg_s": Infinity,
+   "nf_peak_q": Infinity,
+   "nf_peak_y": Infinity,
+   "nf_peak_s": Infinity
+  },
+  "fitted_challenger": null,
+  "challenger_counts": false,
+  "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+ },
+ "krafton|pc_revenue_quarter": {
+  "no_fit": "nf_avg_q",
+  "why": "fewer than 12 quarters before the holdout: default (solo signal)",
+  "rank": {
+   "nf_avg_q": 1.12,
+   "nf_avg_y": 0.75,
+   "nf_avg_s": 0.82,
+   "nf_peak_q": 1.11,
+   "nf_peak_y": 0.48,
+   "nf_peak_s": 0.73
+  },
+  "fitted_challenger": null,
+  "challenger_counts": false,
+  "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+ },
+ "ubisoft|pc_net_bookings_implied": {
+  "no_fit": "nf_peak_s",
+  "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+  "rank": {
+   "nf_avg_q": 1.97,
+   "nf_avg_y": 1.75,
+   "nf_avg_s": 1.7,
+   "nf_peak_q": 1.95,
+   "nf_peak_y": 1.77,
+   "nf_peak_s": 1.69
+  },
+  "fitted_challenger": "l_players_surge",
+  "challenger_counts": false,
+  "challenger_why": "beat the no-fit forecaster by at least 5% of the miss on both views before the holdout (quarters scored: 21 all, 5 outside 2020-23); fewer than 12 on a view, so information only"
+ },
+ "ubisoft|net_bookings": {
+  "no_fit": "nf_peak_q",
+  "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+  "rank": {
+   "nf_avg_q": 2.03,
+   "nf_avg_y": 2.4,
+   "nf_avg_s": 2.45,
+   "nf_peak_q": 1.98,
+   "nf_peak_y": 2.35,
+   "nf_peak_s": 2.34
+  },
+  "fitted_challenger": null,
+  "challenger_counts": false,
+  "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+ }
+}
+  holdout shown in this run: True
+===
+
+=== Named forecasters (frozen before the holdout) ===
+                                    key                                   role      forecaster                          all                    ex2020_23                      2024on                    holdout
+                  paradox|revenue_total                      no-fit, full lead       nf_peak_s     30/42 16.0 v 21.9 (avg4) 14/26 16.2 v 19.6 (year_ago) 5/11 15.1 v 14.7 (year_ago) 4/8 12.2 v 16.5 (year_ago)
+                  paradox|revenue_total         fitted pick (information only) l_players_surge 23/31 10.1 v 20.7 (year_ago)  10/15 9.7 v 15.3 (year_ago)  8/11 7.9 v 14.7 (year_ago)  7/8 7.5 v 16.5 (year_ago)
+                  paradox|revenue_total named no-fit on the fitted pick's rows       nf_peak_s 19/31 15.5 v 20.7 (year_ago)  6/15 15.4 v 15.3 (year_ago) 5/11 15.1 v 14.7 (year_ago) 4/8 12.2 v 16.5 (year_ago)
+                     paradox|revenue_pc                      no-fit, full lead       nf_peak_y 25/32 19.0 v 23.1 (year_ago) 12/16 14.1 v 16.3 (year_ago) 8/11 13.0 v 14.6 (year_ago) 5/8 16.1 v 15.8 (year_ago)
+                  paradox|revenue_steam                      no-fit, full lead        nf_avg_q  1/10 34.2 v 12.6 (year_ago)  1/10 34.2 v 12.6 (year_ago) 1/10 34.2 v 12.6 (year_ago) 1/8 36.5 v 12.3 (year_ago)
+                  11bit|revenue_quarter                      no-fit, full lead       nf_peak_s     26/41 28.6 v 38.2 (avg4)     16/25 30.3 v 42.3 (avg4)     5/10 33.7 v 36.9 (avg4)     4/8 39.7 v 42.5 (avg4)
+cdprojekt|red_segment_sales_of_products                      no-fit, full lead       nf_peak_s 23/37 28.3 v 53.3 (year_ago)     13/21 25.9 v 30.9 (avg4)     8/10 15.8 v 28.6 (avg4)     6/8 17.5 v 21.7 (avg4)
+     pearlabyss|black_desert_ip_revenue                      no-fit, full lead        nf_avg_q     13/28 13.5 v 10.8 (avg4)      8/14 13.1 v 10.9 (avg4)     6/11 14.1 v 10.4 (avg4)     4/8 17.1 v 10.7 (avg4)
+     pearlabyss|black_desert_ip_revenue         fitted pick (information only)        ml_ridge      10/17 8.6 v 10.0 (avg4)      5/11 10.5 v 10.4 (avg4)     5/11 10.5 v 10.4 (avg4)     4/8 12.3 v 10.7 (avg4)
+     pearlabyss|black_desert_ip_revenue named no-fit on the fitted pick's rows        nf_avg_q      8/17 13.4 v 10.0 (avg4)      6/11 14.1 v 10.4 (avg4)     6/11 14.1 v 10.4 (avg4)     4/8 17.1 v 10.7 (avg4)
+      pearlabyss|crimson_desert_revenue                      no-fit, full lead        nf_avg_q                            -                            -                           -                          -
+             krafton|pc_revenue_quarter                      no-fit, full lead        nf_avg_q     10/18 26.1 v 24.3 (avg4)      5/11 32.9 v 26.7 (avg4)     5/11 32.9 v 26.7 (avg4)     3/8 35.3 v 25.6 (avg4)
+        ubisoft|pc_net_bookings_implied                      no-fit, full lead       nf_peak_s 17/40 47.8 v 35.6 (year_ago) 10/24 52.9 v 29.7 (year_ago) 5/11 65.5 v 34.9 (year_ago) 4/8 52.0 v 37.0 (year_ago)
+        ubisoft|pc_net_bookings_implied         fitted pick (information only) l_players_surge 12/29 39.3 v 39.1 (year_ago)  6/13 41.0 v 32.4 (year_ago) 5/11 41.6 v 34.9 (year_ago) 4/8 35.1 v 37.0 (year_ago)
+        ubisoft|pc_net_bookings_implied named no-fit on the fitted pick's rows       nf_peak_s 13/29 49.1 v 39.1 (year_ago)  6/13 59.9 v 32.4 (year_ago) 5/11 65.5 v 34.9 (year_ago) 4/8 52.0 v 37.0 (year_ago)
+                   ubisoft|net_bookings                      no-fit, full lead       nf_peak_q 13/47 64.6 v 34.5 (year_ago) 10/32 70.2 v 39.0 (year_ago) 4/11 55.9 v 39.6 (year_ago) 2/8 50.1 v 38.3 (year_ago)
+                                    key      forecaster  all_dir all_big  ex2020_23_dir ex2020_23_big  2024on_dir 2024on_big  holdout_dir holdout_big
+                  paradox|revenue_total       nf_peak_s     0.79   12/14           0.65           8/9        0.55        3/4         0.50         2/3
+                  paradox|revenue_total l_players_surge     0.81   11/11           0.73           5/5        0.82        4/4         0.88         3/3
+                  paradox|revenue_total       nf_peak_s     0.65   11/11           0.47           4/5        0.55        3/4         0.50         2/3
+                     paradox|revenue_pc       nf_peak_y     0.78    8/11           0.75           3/6        0.73        2/4         0.62         1/3
+                  paradox|revenue_steam        nf_avg_q     0.50     1/4           0.50           1/4        0.50        1/4         0.38         1/3
+                  11bit|revenue_quarter       nf_peak_s     0.73   13/14           0.76           9/9        0.60        3/4         0.50         3/3
+cdprojekt|red_segment_sales_of_products       nf_peak_s     0.84   12/13           0.67           6/7        0.80        4/4         0.75         3/3
+     pearlabyss|black_desert_ip_revenue        nf_avg_q     0.64    8/10           0.71           4/5        0.64        3/4         0.62         2/3
+     pearlabyss|black_desert_ip_revenue        ml_ridge     0.65     5/6           0.55           3/4        0.55        3/4         0.62         2/3
+     pearlabyss|black_desert_ip_revenue        nf_avg_q     0.59     5/6           0.64           3/4        0.64        3/4         0.62         2/3
+      pearlabyss|crimson_desert_revenue        nf_avg_q      NaN     NaN            NaN           NaN         NaN        NaN          NaN         NaN
+             krafton|pc_revenue_quarter        nf_avg_q     0.72     5/6           0.73           3/4        0.73        3/4         0.62         2/3
+        ubisoft|pc_net_bookings_implied       nf_peak_s     0.72   12/14           0.79           6/8        0.73        4/4         0.75         3/3
+        ubisoft|pc_net_bookings_implied l_players_surge     0.66    8/10           0.77           5/5        0.73        4/4         0.75         3/3
+        ubisoft|pc_net_bookings_implied       nf_peak_s     0.69    9/10           0.77           4/5        0.73        4/4         0.75         3/3
+                   ubisoft|net_bookings       nf_peak_q     0.62    8/16           0.69          8/11        0.64        4/4         0.50         2/3
+
+=== With against without the Steam inputs (pooled rows, set M) ===
+                miss_with                                     miss_without                                    
+era                2024on   all ex2020_23 holdout pre_holdout       2024on   all ex2020_23 holdout pre_holdout
+with_steam                                                                                                    
+c_players            44.3  39.7      44.3    43.8        37.3         55.0  53.4      55.0    51.9        54.3
+c_players_fx         44.6  41.7      44.6    44.5        40.2         55.1  57.3      55.1    52.6        60.0
+c_players_rev        28.8  31.2      28.8    26.6        33.8         37.6  43.7      37.6    33.2        49.7
+c_players_wiki       42.6  35.9      42.6    40.5        33.3         41.0  35.7      41.0    37.1        34.9
+l_players_surge      24.7  28.1      24.7    22.7        31.1         35.2  37.1      35.2    34.6        38.6
+ml_average           28.3  28.0      28.3    25.0        29.6         31.0  31.3      31.0    25.1        34.8
+ml_boost             29.3  30.3      29.3    26.5        32.4         32.3  33.4      32.3    28.1        36.5
+ml_forest            30.3  31.0      30.3    27.2        33.1         30.8  32.9      30.8    26.3        36.7
+ml_lasso             28.1  27.6      28.1    24.5        29.3         32.0  32.0      32.0    24.7        36.1
+ml_ridge             28.4  27.3      28.4    25.0        28.6         31.9  31.8      31.9    24.7        35.9
+ml_tree              42.5  43.4      42.5    39.9        45.4         38.3  41.2      38.3    35.4        44.4
+
+Share of each pooled model's weight by input (average over all fits):
+             ridge  forest
+d_avg        0.098   0.115
+d_peak       0.185   0.187
+d_surge      0.125   0.232
+d_wiki       0.161   0.160
+d_fx         0.044   0.006
+rev          0.199   0.177
+lag_dy       0.073   0.120
+launch       0.099   0.004
+launch_prev  0.015   0.000
+
+=== Timeline: named no-fit forecaster using only the first 1, 2 or all 3 months ===
+era                                                            2024on                 all          ex2020_23          holdout        pre_holdout
+key                                     months_used                                                                                             
+11bit|revenue_quarter                   1            2/10 60.4 v 36.9   16/41 62.6 v 38.2   7/25 85.2 v 42.3  1/8 64.7 v 42.5  15/33 62.1 v 37.2
+                                        2            3/10 47.9 v 36.9   18/41 43.8 v 38.2   8/25 54.9 v 42.3  2/8 54.4 v 42.5  16/33 41.3 v 37.2
+                                        3            5/10 33.7 v 36.9   26/41 28.6 v 38.2  16/25 30.3 v 42.3  4/8 39.7 v 42.5  22/33 25.9 v 37.2
+cdprojekt|red_segment_sales_of_products 1            4/10 31.5 v 28.6  11/37 142.9 v 53.3   6/21 44.2 v 30.9  3/8 28.2 v 21.7  6/29 174.6 v 58.5
+                                        2            5/10 29.9 v 28.6  12/37 103.4 v 53.3   7/21 37.1 v 30.9  4/8 26.4 v 21.7  7/29 124.6 v 58.5
+                                        3            8/10 15.8 v 28.6   23/37 28.3 v 53.3  13/21 25.9 v 30.9  6/8 17.5 v 21.7  17/29 31.3 v 58.5
+krafton|pc_revenue_quarter              1            5/11 34.2 v 26.7    8/18 29.7 v 24.3   5/11 34.2 v 26.7  3/8 37.2 v 25.6   4/10 23.8 v 23.0
+                                        2            5/11 31.8 v 26.7    9/18 26.4 v 24.3   5/11 31.8 v 26.7  3/8 33.6 v 25.6   4/10 20.7 v 23.0
+                                        3            5/11 32.9 v 26.7   10/18 26.1 v 24.3   5/11 32.9 v 26.7  3/8 35.3 v 25.6   7/10 18.8 v 23.0
+paradox|revenue_pc                      1             8/11 9.1 v 14.6   18/32 26.7 v 23.1  10/16 16.9 v 16.3   6/8 9.7 v 15.8  12/24 32.4 v 24.4
+                                        2            8/11 11.4 v 14.6   23/32 22.3 v 23.1  11/16 14.1 v 16.3  6/8 14.4 v 15.8  14/24 25.0 v 24.4
+                                        3            8/11 13.0 v 14.6   25/32 19.0 v 23.1  12/16 14.1 v 16.3  5/8 16.1 v 15.8  16/24 20.0 v 24.4
+paradox|revenue_steam                   1            1/10 45.1 v 12.6    1/10 45.1 v 12.6   1/10 45.1 v 12.6  1/8 47.9 v 12.3    0/2 33.7 v 13.5
+                                        2            1/10 34.3 v 12.6    1/10 34.3 v 12.6   1/10 34.3 v 12.6  1/8 36.3 v 12.3    0/2 26.0 v 13.5
+                                        3            1/10 34.2 v 12.6    1/10 34.2 v 12.6   1/10 34.2 v 12.6  1/8 36.5 v 12.3    0/2 25.1 v 13.5
+paradox|revenue_total                   1            5/11 15.4 v 14.7   24/42 25.1 v 21.9  14/26 26.2 v 19.6  4/8 15.6 v 16.5  17/34 27.4 v 21.9
+                                        2            7/11 11.4 v 14.7   27/42 16.6 v 21.9  18/26 15.1 v 19.6  6/8 10.1 v 16.5  20/34 18.1 v 21.9
+                                        3            5/11 15.1 v 14.7   30/42 16.0 v 21.9  14/26 16.2 v 19.6  4/8 12.2 v 16.5  22/34 16.9 v 21.9
+pearlabyss|black_desert_ip_revenue      1            6/11 23.8 v 10.4   10/28 21.1 v 10.8   7/14 21.6 v 10.9  3/8 30.7 v 10.7   7/20 17.3 v 10.8
+                                        2            7/11 16.1 v 10.4   13/28 15.5 v 10.8   9/14 14.2 v 10.9  4/8 21.7 v 10.7   9/20 13.0 v 10.8
+                                        3            6/11 14.1 v 10.4   13/28 13.5 v 10.8   8/14 13.1 v 10.9  4/8 17.1 v 10.7  10/20 12.0 v 10.8
+ubisoft|net_bookings                    1            4/11 73.8 v 39.6  10/48 151.4 v 35.3  8/33 195.2 v 40.1  2/8 57.9 v 38.3  8/40 170.1 v 34.8
+                                        2            4/11 67.0 v 39.6   14/48 80.5 v 35.3  11/33 92.4 v 40.1  2/8 56.2 v 38.3  12/40 85.3 v 34.8
+                                        3            4/11 55.9 v 39.6   14/48 64.2 v 35.3  11/33 69.3 v 40.1  2/8 50.1 v 38.3  12/40 67.0 v 34.8
+ubisoft|pc_net_bookings_implied         1            5/11 75.0 v 34.9   19/40 52.8 v 35.6  11/24 61.4 v 29.7  4/8 53.2 v 37.0  15/32 52.7 v 35.3
+                                        2            5/11 73.0 v 34.9   18/40 53.2 v 35.6  11/24 61.6 v 29.7  4/8 56.9 v 37.0  14/32 52.2 v 35.3
+                                        3            5/11 65.5 v 34.9   17/40 47.8 v 35.6  10/24 52.9 v 29.7  4/8 52.0 v 37.0  13/32 46.8 v 35.3
+
+=== Lead in days: from the day the signal is complete to the day the figure is first public ===
+                                         quarters  lead3_min  lead3_median  lead3_max  lead2_median  lead3_min_2024on  lead3_median_2024on  early_disclosures
+key                                                                                                                                                          
+11bit|revenue_quarter                          43       39.0          54.0      117.0          85.0              44.0                 54.0                2.0
+cdprojekt|red_segment_sales_of_products        42       39.0          58.0      104.0          88.0              56.0                 57.5                1.0
+krafton|pc_revenue_quarter                     22       28.0          38.5       42.0          69.0              28.0                 37.0                NaN
+paradox|revenue_pc                             32       22.0          36.5       53.0          67.0              22.0                 28.0                NaN
+paradox|revenue_steam                          11       22.0          28.0       37.0          59.0              22.0                 28.0                NaN
+paradox|revenue_total                          43       22.0          40.0      146.0          71.0              22.0                 28.0                NaN
+pearlabyss|black_desert_ip_revenue             35       38.0          41.0       46.0          72.0              38.0                 41.0                NaN
+pearlabyss|crimson_desert_revenue               3       41.0          41.0       42.0          72.0              41.0                 41.0                NaN
+ubisoft|net_bookings                           54       -6.0          35.0       51.0          65.5              -6.0                 22.0                4.0
+ubisoft|pc_net_bookings_implied                45       -6.0          34.0       51.0          64.0              -6.0                 22.0                4.0
+Months of the quarter public: at quarter end all three (the monthly row appears after the month closes; exact delay unverified, the hourly feed is live); 14 days before the release also all three in every case where the release is more than 14 days after quarter end (322 of 330 quarters).
+
+=== Signed misses (forecast minus reported, %) of the named no-fit forecaster, latest quarters shown ===
+  paradox|revenue_total                      nf_peak_s  [2, 17, 17, 15, -27, 15, -2, 3]
+  paradox|revenue_pc                         nf_peak_y  [43, 15, 27, 7, -6, 12, -11, -8]
+  paradox|revenue_steam                      nf_avg_q  [-36, 61, -5, 10, -44, 92, -26, 18]
+  11bit|revenue_quarter                      nf_peak_s  [-67, -11, 88, -14, -36, -9, 50, 43]
+  cdprojekt|red_segment_sales_of_products    nf_peak_s  [8, -27, 34, 23, -26, 8, 2, -11]
+  pearlabyss|black_desert_ip_revenue         nf_avg_q  [-32, 53, -2, -9, 7, 28, 0, -4]
+  pearlabyss|crimson_desert_revenue          nf_avg_q  [105, -16]
+  krafton|pc_revenue_quarter                 nf_avg_q  [25, -25, 43, -42, 16, -15, -17, 99]
+  ubisoft|pc_net_bookings_implied            nf_peak_s  [105, -46, 101, 39, -5, -19, 86, 14]
+  ubisoft|net_bookings                       nf_peak_q  [17, -53, 186, -43, 33, 4, 37, -27]
+
+=== Ubisoft net bookings against the company's own quarter target (45 quarters) ===
+  target's own average miss 13.0% | nf_peak_q average miss 66.9% | forecaster on the right side of the target in 28 of 45
+  outside 2020 to 2023: target miss 13.0% | forecaster 76.6% | right side 20 of 31
+
+Versions tried: 6 no-fit, 15 combinations (+15 refits), 12 pooled models; 5 simple forecasts

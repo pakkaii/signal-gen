@@ -1,0 +1,157 @@
+{
+ "note": "written by the --no-holdout run on 22 Nov 2026; do not edit",
+ "sees_bar": 0.3,
+ "margin": 0.05,
+ "named": {
+  "paradox|revenue_total": {
+   "no_fit": "nf_peak_s",
+   "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+   "rank": {
+    "nf_avg_q": 1.39,
+    "nf_avg_y": 0.88,
+    "nf_avg_s": 0.83,
+    "nf_peak_q": 1.18,
+    "nf_peak_y": 0.9,
+    "nf_peak_s": 0.82
+   },
+   "fitted_challenger": "l_players_surge",
+   "challenger_counts": false,
+   "challenger_why": "beat the no-fit forecaster by at least 5% of the miss on both views before the holdout (quarters scored: 23 all, 7 outside 2020-23); fewer than 12 on a view, so information only"
+  },
+  "paradox|revenue_pc": {
+   "no_fit": "nf_peak_y",
+   "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+   "rank": {
+    "nf_avg_q": 1.7,
+    "nf_avg_y": 0.82,
+    "nf_avg_s": 1.0,
+    "nf_peak_q": 1.4,
+    "nf_peak_y": 0.76,
+    "nf_peak_s": 0.93
+   },
+   "fitted_challenger": null,
+   "challenger_counts": false,
+   "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+  },
+  "paradox|revenue_steam": {
+   "no_fit": "nf_avg_q",
+   "why": "fewer than 12 quarters before the holdout: default (solo signal)",
+   "rank": {
+    "nf_avg_q": 1.86,
+    "nf_avg_y": 0.52,
+    "nf_avg_s": 1.02,
+    "nf_peak_q": 1.47,
+    "nf_peak_y": 0.27,
+    "nf_peak_s": 0.87
+   },
+   "fitted_challenger": null,
+   "challenger_counts": false,
+   "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+  },
+  "11bit|revenue_quarter": {
+   "no_fit": "nf_peak_s",
+   "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+   "rank": {
+    "nf_avg_q": 0.96,
+    "nf_avg_y": 0.93,
+    "nf_avg_s": 0.73,
+    "nf_peak_q": 0.75,
+    "nf_peak_y": 0.9,
+    "nf_peak_s": 0.65
+   },
+   "fitted_challenger": null,
+   "challenger_counts": false,
+   "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+  },
+  "cdprojekt|red_segment_sales_of_products": {
+   "no_fit": "nf_peak_s",
+   "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+   "rank": {
+    "nf_avg_q": 1.53,
+    "nf_avg_y": 1.12,
+    "nf_avg_s": 1.12,
+    "nf_peak_q": 1.28,
+    "nf_peak_y": 0.97,
+    "nf_peak_s": 0.97
+   },
+   "fitted_challenger": null,
+   "challenger_counts": false,
+   "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+  },
+  "pearlabyss|black_desert_ip_revenue": {
+   "no_fit": "nf_avg_q",
+   "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+   "rank": {
+    "nf_avg_q": 0.91,
+    "nf_avg_y": 2.05,
+    "nf_avg_s": 1.28,
+    "nf_peak_q": 1.64,
+    "nf_peak_y": 2.05,
+    "nf_peak_s": 1.6
+   },
+   "fitted_challenger": "ml_ridge",
+   "challenger_counts": false,
+   "challenger_why": "beat the no-fit forecaster by at least 5% of the miss on both views before the holdout (quarters scored: 9 all, 3 outside 2020-23); fewer than 12 on a view, so information only"
+  },
+  "pearlabyss|crimson_desert_revenue": {
+   "no_fit": "nf_avg_q",
+   "why": "fewer than 12 quarters before the holdout: default (solo signal)",
+   "rank": {
+    "nf_avg_q": Infinity,
+    "nf_avg_y": Infinity,
+    "nf_avg_s": Infinity,
+    "nf_peak_q": Infinity,
+    "nf_peak_y": Infinity,
+    "nf_peak_s": Infinity
+   },
+   "fitted_challenger": null,
+   "challenger_counts": false,
+   "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+  },
+  "krafton|pc_revenue_quarter": {
+   "no_fit": "nf_avg_q",
+   "why": "fewer than 12 quarters before the holdout: default (solo signal)",
+   "rank": {
+    "nf_avg_q": 1.12,
+    "nf_avg_y": 0.75,
+    "nf_avg_s": 0.82,
+    "nf_peak_q": 1.11,
+    "nf_peak_y": 0.48,
+    "nf_peak_s": 0.73
+   },
+   "fitted_challenger": null,
+   "challenger_counts": false,
+   "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+  },
+  "ubisoft|pc_net_bookings_implied": {
+   "no_fit": "nf_peak_s",
+   "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+   "rank": {
+    "nf_avg_q": 1.97,
+    "nf_avg_y": 1.75,
+    "nf_avg_s": 1.7,
+    "nf_peak_q": 1.95,
+    "nf_peak_y": 1.77,
+    "nf_peak_s": 1.69
+   },
+   "fitted_challenger": "l_players_surge",
+   "challenger_counts": false,
+   "challenger_why": "beat the no-fit forecaster by at least 5% of the miss on both views before the holdout (quarters scored: 21 all, 5 outside 2020-23); fewer than 12 on a view, so information only"
+  },
+  "ubisoft|net_bookings": {
+   "no_fit": "nf_peak_q",
+   "why": "lowest miss relative to the hardest simple forecast, all and ex-2020-23 averaged",
+   "rank": {
+    "nf_avg_q": 2.03,
+    "nf_avg_y": 2.4,
+    "nf_avg_s": 2.45,
+    "nf_peak_q": 1.98,
+    "nf_peak_y": 2.35,
+    "nf_peak_s": 2.34
+   },
+   "fitted_challenger": null,
+   "challenger_counts": false,
+   "challenger_why": "no fitted model beat the no-fit forecaster by 5% on both views"
+  }
+ }
+}

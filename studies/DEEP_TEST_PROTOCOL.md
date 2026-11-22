@@ -244,6 +244,16 @@ See `REVIEW_OF_PASSES.md`: 11 of 17 passes were downgraded.
 - **Count 12 periods outside 2020 to 2023 strictly.** Eleven is "too few".
 - **A holdout scored a second time after data was added is not a holdout.** Say so and wait for new periods.
 
+### Rules added after the Steam player counts test and its review
+
+- **For a seasonal figure, the simple forecasts also include the average of the same period in the last two years.** It beat the named forecaster for two companies where "same quarter a year ago" did not.
+- **A figure used as last period's input must have been public on the forecast date.** Comparatives first printed in a later report do not count, and a forecast that needs last quarter's figure has its lead measured from the later of the signal date and that figure's release.
+- **Report the record before the holdout and outside 2020 to 2023 on its own.** If the forecaster lost there and won on the holdout, the "outside 2020 to 2023" result is the holdout counted twice: record caution and re-score after four more periods. Treat one giant launch quarter like a crisis year.
+- **When there are too few periods to choose a no-fit form, default by the kind of business, not to "last period's ratio",** and record "too few quarters", not "skip", if other forms are ahead.
+- **Peak counts jump on giveaways and free upgrades.** Give any live forecast as a range across the nearby versions (peak and average), and check the newest months for one-month spikes.
+- **Never print or open rows from the holdout before the choices are frozen.** Build checks must mask them.
+- **A scout may not make requests to a host whose terms are in question.** It reads the terms and robots file only, and the owner rules before any data request.
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:
