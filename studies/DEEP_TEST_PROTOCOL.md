@@ -209,6 +209,7 @@ Besides the average miss, report for every forecaster:
 - **Choose the harder simple forecast per company** in a family whose companies differ.
 - **Take a source's publication date from inside the file,** not from the web post that links to it.
 - **Budget wall-clock time separately for sources with a crawl delay.**
+- **One downloader at a time for a source with a crawl delay.** Start the download once, and confirm from the process list that no earlier copy is still running before starting another; a stop command or a timeout does not prove it ended. In the car registrations test several copies ran at once and the German statistics site received about twice the request rate its robots file asks for, for about 40 minutes.
 
 ## Outputs per idea
 

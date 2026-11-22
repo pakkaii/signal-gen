@@ -126,7 +126,7 @@ The forecast is as good as it gets once the second month is published, a median 
 
 - **Dutch RDW data, the planned starting point, was unreachable**, so the fleet-versus-new-registrations check was not done and Polestar fell below the 15% rule.
 - Two companies scored, not six; no pooled ridge; no country split weighted by sales mix (the mix is not published by country). The blend of Europe-wide and German months stands in for it.
-- German history was downloaded from April 2020 only (30 seconds a file); the catalogue goes back to 2004 and `get_data.py kba` continues where it stopped.
+- **German history: the results above use April 2020 onward, but `data/kba/` now holds January 2015 onward.** Several copies of the German download ran at the same time by mistake (background runs thought to have ended had not), and they finished after the analysis was frozen. Two consequences. First, for about 40 minutes KBA received up to four or five requests a minute instead of the two its robots file asks for; the script itself waits 30 seconds, so run only one copy. Second, rerunning `build_panel.py` will pick up the extra months and change the two German rows and the blend row for Volkswagen (adding 2016 to 2019 quarters); the Europe-wide forecasters, including the named ones, do not use German data. The reader for the 2015 to 2017 `.xls` files has not been tested, and a rerun of `analyse.py` without `--no-holdout` would score the holdout a second time.
 - Before the holdout the scoring was corrected three times: the simple forecast is chosen per company, not pooled; quarters with only German data are scored for the German forecasters; and the protocol's rule that no challenger is named with fewer than 12 quarters before the holdout was applied (the lag version would otherwise have been named for both).
 - Polestar's 8 quarters were typed from the SEC releases the script downloaded (`polestar_reported.csv`).
 
@@ -152,4 +152,6 @@ Direction right 92% of the time; all 9 of the biggest-move quarters won.
 **Verdict for Volkswagen: worth building,** with one caveat: only 11 quarters fall outside 2020 to 2023, one short of the 12 the rule asks for.
 
 With the longer history, the script's naming rule would now choose a blend that adds German registrations for the missing third month (18 of 25; 5 of 8 on the last eight, miss 2.3). It is not counted: the last eight quarters had already been seen when the rule picked it, and it did worse on them than the plain version.
+
+**German data in this update.** The rerun for this update read whatever German monthly files were in `data/kba/` at the time, which by then included months before April 2020 (see the note under "Deviations" on how they were downloaded). That affects only the "Germany alone" and blend rows, which are for information. The Volkswagen verdict rests on the Europe-wide figures and uses no German data.
 
