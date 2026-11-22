@@ -81,7 +81,7 @@ With the price pinned by the buyout, the forecast has little trading use.
 
 ---
 
-## 290. Neste (NESTE) — Porvoo refinery utilisation
+## 289. Neste (NESTE) — Porvoo refinery utilisation
 *Exposure: Medium. Lead: Useful (about 28 days).*
 *Sources: Digitraffic Marine (Finland); IMF PortWatch.*
 
@@ -104,7 +104,7 @@ Ship calls show deliveries, not processing, and the renewable plants are separat
 
 ---
 
-## 299. Orlen (PKN) — crude oil processed
+## 298. Orlen (PKN) — crude oil processed
 *Exposure: Weak. Lead: Short (about 15 days).*
 *Sources: Danish Maritime Authority AIS archive; IMF PortWatch.*
 
@@ -126,7 +126,7 @@ The Czech refineries are fed by pipeline, and storage tanks hide late cargoes, s
 
 ---
 
-## 316. UPM-Kymmene (UPM) — pulp and paper deliveries
+## 315. UPM-Kymmene (UPM) — pulp and paper deliveries
 *Exposure: Weak. Lead: Useful (about 27 days).*
 *Sources: Digitraffic Marine (Finland).*
 
@@ -150,7 +150,7 @@ The ports are shared with other forest companies, a call carries no tonnage, and
 
 # European gas storage
 
-## 251. Var Energi (VAR) — realised gas price
+## 250. Var Energi (VAR) — realised gas price
 *Exposure: Medium. Lead: Short (about 12 days).*
 *Sources: AGSI gas storage; Trading Economics commodities; ENTSOG Transparency Platform.*
 
@@ -172,7 +172,7 @@ Storage explains price moves; it does not replace the price.
 
 ---
 
-## 260. Yara (YAR) — European output cuts and gas cost
+## 259. Yara (YAR) — European output cuts and gas cost
 *Exposure: Weak. Lead: Useful (about 22 days).*
 *Sources: AGSI gas storage; Trading Economics commodities; World Bank Pink Sheet.*
 
@@ -264,7 +264,7 @@ The company reports its own exact count within nine days of month end, so this i
 
 ---
 
-## 255. Halliburton (HAL) — North America revenue
+## 254. Halliburton (HAL) — North America revenue
 *Exposure: Weak. Lead: Short (about 18 days).*
 *Sources: Baker Hughes rig count.*
 
@@ -288,7 +288,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 # Pests and diseases
 
-## 274. Deoleo (OLE) — sales and olive oil cost
+## 273. Deoleo (OLE) — sales and olive oil cost
 *Exposure: Medium. Lead: Useful (about 25 days for the price half; none for a detection).*
 *Sources: EPPO Global Database; EU Agri-food Data Portal; Copernicus Drought Observatories.*
 
@@ -309,7 +309,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 ---
 
-## 309. Dole plc (DOLE) — Fresh Fruit revenue
+## 308. Dole plc (DOLE) — Fresh Fruit revenue
 *Exposure: Weak. Lead: Useful (about 39 days for the price half; none for a detection).*
 *Sources: EPPO Global Database; World Bank Pink Sheet.*
 
@@ -456,7 +456,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 # Store openings and closures
 
-## 276. Starbucks (SBUX) — North America net new stores
+## 275. Starbucks (SBUX) — North America net new stores
 *Exposure: Medium. Lead: Useful (about 25 days).*
 *Sources: All The Places; Overpass Turbo.*
 
@@ -477,7 +477,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 ---
 
-## 286. Five Below (FIVE) — net new stores
+## 285. Five Below (FIVE) — net new stores
 *Exposure: Strong. Lead: Useful (about 25 days).*
 *Sources: All The Places; Foursquare Open Source Places.*
 
@@ -498,7 +498,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 ---
 
-## 289. H&M (HM B) — store count and net closures
+## 288. H&M (HM B) — store count and net closures
 *Exposure: Medium. Lead: Short (about 17 to 20 days).*
 *Sources: All The Places; Overpass Turbo.*
 
@@ -606,7 +606,7 @@ The closure programme has ended, so expect this to confirm guidance, not to chan
 
 # Store spacing and cannibalisation
 
-## 308. Casey's (CASY) — same-store fuel gallons and inside sales
+## 307. Casey's (CASY) — same-store fuel gallons and inside sales
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: Overpass Turbo; All The Places; EIA open data.*
 
@@ -627,7 +627,7 @@ The closure programme has ended, so expect this to confirm guidance, not to chan
 
 ---
 
-## 310. Dutch Bros (BROS) — same-shop sales growth
+## 309. Dutch Bros (BROS) — same-shop sales growth
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: All The Places; Overpass Turbo; QGIS.*
 
@@ -809,7 +809,7 @@ Wizz reports about 3 days after month end, so this is a running check, not a for
 
 ---
 
-## 256. Kempower (KEMPOWR) — quarterly order intake
+## 255. Kempower (KEMPOWR) — quarterly order intake
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: EU-EVs; Alternative Fueling Station Locator.*
 
@@ -832,7 +832,7 @@ Orders follow operators' spending plans, so registrations are background, not a 
 
 ---
 
-## 296. BMW (BMW) — quarterly battery-electric deliveries
+## 295. BMW (BMW) — quarterly battery-electric deliveries
 *Exposure: Weak. Lead: Short (about 9 to 12 days).*
 *Sources: EU-EVs; KBA new registrations (Germany); RDW open data (Netherlands).*
 
@@ -962,7 +962,7 @@ The company reports total deliveries the next morning, so this is an after-the-f
 
 ---
 
-## 275. SharkNinja (SN) — quarterly net sales
+## 274. SharkNinja (SN) — quarterly net sales
 *Exposure: Medium. Lead: Short (roughly 5 to 20 days, unverified).*
 *Sources: ImportYeti.*
 
@@ -982,7 +982,7 @@ The company reports total deliveries the next morning, so this is an after-the-f
 
 ---
 
-## 320. Floor & Decor (FND) — net sales and comparable store sales
+## 319. Floor & Decor (FND) — net sales and comparable store sales
 *Exposure: Medium. Lead: Short (roughly 5 to 20 days, unverified).*
 *Sources: ImportYeti; All The Places.*
 
@@ -1173,7 +1173,7 @@ The company reports total deliveries the next morning, so this is an after-the-f
 
 ---
 
-## 298. KION Group (KGX) — quarterly order intake
+## 297. KION Group (KGX) — quarterly order intake
 *Exposure: Weak. Lead: Short (about 20 days).*
 *Sources: German truck toll mileage index; VDMA; ifo Business Climate Index.*
 
@@ -1193,7 +1193,7 @@ The company reports total deliveries the next morning, so this is an after-the-f
 
 ---
 
-## 302. thyssenkrupp (TKA) — steel and materials shipments
+## 301. thyssenkrupp (TKA) — steel and materials shipments
 *Exposure: Weak. Lead: Useful (about 35 days).*
 *Sources: German truck toll mileage index; worldsteel data; NASA FIRMS.*
 
@@ -1262,7 +1262,7 @@ This explains past years and gives a running on or off check, not a forecast.
 
 ---
 
-## 252. voestalpine (VOE) — crude steel production
+## 251. voestalpine (VOE) — crude steel production
 *Exposure: Medium. Lead: Short (heat check only; emissions data gives none).*
 *Sources: European Industrial Emissions Portal; Climate TRACE; NASA FIRMS.*
 
@@ -1350,7 +1350,7 @@ This explains the past and gives a running on or off check, not a forecast.
 
 ---
 
-## 257. Sany Heavy Industry (600031) — China revenue
+## 256. Sany Heavy Industry (600031) — China revenue
 *Exposure: Weak. Lead: Short (about 10 to 20 days).*
 *Sources: Komatsu demand, orders and KOMTRAX; China NBS output data.*
 
@@ -1371,7 +1371,7 @@ This explains the past and gives a running on or off check, not a forecast.
 
 ---
 
-## 259. United Rentals (URI) — rental revenue and fleet productivity
+## 258. United Rentals (URI) — rental revenue and fleet productivity
 *Exposure: Weak. Lead: Little or none (about 1 to 11 days).*
 *Sources: Komatsu demand, orders and KOMTRAX; Census economic indicators.*
 
@@ -1437,7 +1437,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 ---
 
-## 261. Compass Group (CPG) — Business & Industry organic growth
+## 260. Compass Group (CPG) — Business & Industry organic growth
 *Exposure: Weak. Lead: Useful (about 14 to 48 days).*
 *Sources: Kastle Back to Work Barometer; MTA ridership (New York); TfL open data (London).*
 
@@ -1458,7 +1458,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 ---
 
-## 263. Sodexo (SW) — Business & Administrations organic growth
+## 262. Sodexo (SW) — Business & Administrations organic growth
 *Exposure: Weak. Lead: Useful (about 25 to 45 days).*
 *Sources: Kastle Back to Work Barometer; TfL open data (London).*
 

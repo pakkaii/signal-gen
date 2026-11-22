@@ -203,6 +203,13 @@ Besides the average miss, report for every forecaster:
 - **A segment of 15% of revenue or more is enough.** A signal may cover only one segment, product or region of the company. If that segment is at least 15% of revenue, the idea is fine; the figure forecast is the segment's own reported figure. Below 15%, drop it unless the segment drives the company's profit swings.
 - **Screen before deep-testing.** Every untested idea goes through the cheap screen in `studies/SCREEN.md` first; deep tests are run only on ideas that pass, in the order the screen gives.
 
+### Rules added after the car registrations test
+
+- **Check the company's pattern inside the period.** A part-period count is a fair sample only if the company sells evenly through the period. Where most deliveries land in the last month (Tesla), part-period data fails; say so at Stage 0.
+- **Choose the harder simple forecast per company** in a family whose companies differ.
+- **Take a source's publication date from inside the file,** not from the web post that links to it.
+- **Budget wall-clock time separately for sources with a crawl delay.**
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:

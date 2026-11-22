@@ -1,0 +1,40 @@
+                     first       last  months
+source series                                
+acea   bmw      2005-10-01 2026-09-01     175
+       renault  2005-10-01 2026-09-01     175
+       tesla    2022-02-01 2026-09-01      56
+       vw       2005-10-01 2026-09-01     175
+fin    bmw      2014-01-01 2026-10-01     154
+       bmw_bev  2014-01-01 2026-10-01     154
+       polestar 2014-01-01 2026-10-01     154
+       renault  2014-01-01 2026-10-01     154
+       vw       2014-01-01 2026-10-01     154
+kba    bmw      2020-04-01 2026-10-01      78
+       bmw_bev  2020-04-01 2026-10-01      78
+       polestar 2020-04-01 2026-10-01      78
+       renault  2020-04-01 2026-10-01      78
+       tesla    2020-04-01 2026-10-01      78
+       vw       2020-04-01 2026-10-01      78
+
+Days from month end to publication (recorded dates only):
+         count   min   50%   max
+source                         
+acea    493.0  11.0  17.0  55.0
+kba     456.0   5.0   6.0  11.0
+
+               first       last  quarters  estimated_dates
+company                                                  
+polestar 2024-12-31 2026-09-30         8                0
+tesla    2018-03-31 2026-09-30        35                0
+vw       2015-09-30 2026-09-30        33                8
+Days from quarter end to release: {'polestar': 9.0, 'tesla': 2.0, 'vw': 12.0}
+          growth  acea_f1  acea_f2  acea_growth  kba_growth  kba_f1  fin_growth  blend_growth  acea_lag_growth
+company                                                                                                       
+polestar       4        0        0            0           8       4           8             0                0
+tesla         31       14       14           15          22      21           0             0               15
+vw            26       14       11           18          16      12          33            16               18
+          acea_months  kba_months  fin_months
+company                                      
+polestar          NaN        2.88         3.0
+tesla            0.83        1.23         NaN
+vw               1.06        1.42         3.0

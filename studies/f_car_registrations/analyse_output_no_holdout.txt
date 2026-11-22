@@ -1,0 +1,107 @@
+Tested quarters 2020-12-31 to 2026-09-30 (23); holdout 2024-12-31 to 2026-09-30
+Rows per company with the solo forecast (before holdout / holdout): {'tesla': (13, 8), 'vw': (7, 7)}
+
+=== Do registrations see the company? (share = registrations / reported figure, full quarters) ===
+company             source  quarters  share_covered_median_pct  share_first_pct  share_last_pct  ratio_move_per_quarter_pct  typical_growth_size_pts  typical_change_in_growth_pts  n_growth  corr_yoy_growth  corr_change_in_growth
+  tesla Europe-wide (ACEA)        10                      19.4             10.3            17.5                        12.2                     40.3                          17.2         6             0.97                   0.84
+  tesla      Germany (KBA)        17                       3.5              2.0             1.9                        28.8                     40.3                          17.2        13             0.90                   0.89
+     vw Europe-wide (ACEA)        12                     102.6            106.7           103.7                         2.5                      5.0                           6.9         7             0.99                    NaN
+     vw      Germany (KBA)         9                      34.2             32.2            34.2                         5.3                      5.0                           6.9         5             0.91                    NaN
+     vw Finland (Traficom)        26                       0.8              0.8             0.5                         7.1                      5.0                           6.9        19             0.60                   0.41
+Simple forecasts before the holdout, tesla (average miss, points): {'same growth as last quarter': 22.4, 'same as a year ago': 42.2} -> same growth as last quarter
+Simple forecasts before the holdout, vw (average miss, points): {'same growth as last quarter': 21.9, 'same as a year ago': 12.2} -> same as a year ago
+
+=== Both companies: wins against the simple forecast / rows, average miss, direction ===
+                                                       before holdout outside 2020-23 before holdout
+simple: the harder one for each company              0/22 18.04 d0.00                 0/6 9.28 d0.00
+simple (the other one)                               5/22 37.89 d0.55                 2/6 7.99 d0.50
+solo: Europe-wide x last ratio                       5/13 72.92 d0.54                2/6 24.12 d0.33
+Europe-wide x 4-quarter ratio                       3/10 116.95 d0.40                2/6 22.75 d0.33
+Europe-wide growth, no ratio                        5/14 128.12 d0.57                2/6 19.34 d0.33
+Germany x last ratio                                 4/18 54.50 d0.44                1/6 24.54 d0.33
+Germany growth, no ratio                             8/19 72.78 d0.74                2/6 23.71 d0.50
+blend: Europe-wide + Germany for the missing month     4/6 4.09 d0.83                 1/3 2.86 d0.67
+lag: Europe-wide, months moved one earlier           7/14 21.32 d0.71                3/6 11.04 d0.50
+
+=== Tesla (total deliveries): wins against the simple forecast / rows, average miss, direction ===
+                                               before holdout outside 2020-23 before holdout
+simple: the harder one for each company      0/15 20.75 d0.00                0/3 14.33 d0.00
+simple (the other one)                       4/15 45.38 d0.67                 2/3 6.56 d1.00
+solo: Europe-wide x last ratio               0/6 150.81 d0.17                0/3 41.61 d0.00
+Europe-wide x 4-quarter ratio                0/6 191.78 d0.17                0/3 39.57 d0.00
+Europe-wide growth, no ratio                 0/7 251.15 d0.29                0/3 34.50 d0.00
+Germany x last ratio                         1/13 72.38 d0.31                0/3 42.85 d0.00
+Germany growth, no ratio                    4/13 102.56 d0.69                1/3 41.82 d0.33
+lag: Europe-wide, months moved one earlier    1/7 39.55 d0.57                1/3 17.88 d0.33
+
+=== Volkswagen Group (Western Europe deliveries): wins against the simple forecast / rows, average miss, direction ===
+                                                     before holdout outside 2020-23 before holdout
+simple: the harder one for each company             0/7 12.22 d0.00                 0/3 4.23 d0.00
+simple (the other one)                              1/7 21.86 d0.29                 0/3 9.41 d0.00
+solo: Europe-wide x last ratio                       5/7 6.16 d0.86                 2/3 6.64 d0.67
+Europe-wide x 4-quarter ratio                        3/4 4.71 d0.75                 2/3 5.93 d0.67
+Europe-wide growth, no ratio                         5/7 5.09 d0.86                 2/3 4.19 d0.67
+Germany x last ratio                                 3/5 8.04 d0.80                 1/3 6.23 d0.67
+Germany growth, no ratio                             4/6 8.25 d0.83                 1/3 5.59 d0.67
+blend: Europe-wide + Germany for the missing month   4/6 4.09 d0.83                 1/3 2.86 d0.67
+lag: Europe-wide, months moved one earlier           6/7 3.08 d0.86                 2/3 4.19 d0.67
+
+=== Against the solo forecast: wins / rows, average miss ===
+                                                       before holdout outside 2020-23 before holdout
+solo: Europe-wide x last ratio                       0/13 72.92 d0.00                0/6 24.12 d0.00
+Europe-wide x 4-quarter ratio                       6/10 116.95 d0.70                4/6 22.75 d0.67
+Europe-wide growth, no ratio                        6/13 137.14 d0.46                4/6 19.34 d0.67
+Germany x last ratio                                 6/11 37.78 d0.64                3/6 24.54 d0.50
+Germany growth, no ratio                             4/12 75.64 d0.50                3/6 23.71 d0.50
+blend: Europe-wide + Germany for the missing month     4/6 4.09 d0.83                 2/3 2.86 d0.67
+lag: Europe-wide, months moved one earlier          11/13 22.12 d0.92                5/6 11.04 d1.00
+  tesla  solo: Europe-wide x last ratio                       before holdout 150.81 (n=6)  outside 2020-23  41.61  
+  tesla  Europe-wide x 4-quarter ratio                        before holdout 191.78 (n=6)  outside 2020-23  39.57  
+  tesla  Europe-wide growth, no ratio                         before holdout 251.15 (n=7)  outside 2020-23  34.50  
+  tesla  Germany x last ratio                                 before holdout  72.38 (n=13)  outside 2020-23  42.85  
+  tesla  Germany growth, no ratio                             before holdout 102.56 (n=13)  outside 2020-23  41.82  
+  tesla  blend: Europe-wide + Germany for the missing month   before holdout    nan (n=0)  outside 2020-23    nan  
+  tesla  lag: Europe-wide, months moved one earlier           before holdout  39.55 (n=7)  outside 2020-23  17.88  beats the default by 5% on both
+  (tesla: only 6 quarters before the holdout, so the default is named; best challenger was lag: Europe-wide, months moved one earlier)
+  -> tesla: ratio moved 12.2% a quarter; default Europe-wide x 4-quarter ratio; named Europe-wide x 4-quarter ratio
+  vw     solo: Europe-wide x last ratio                       before holdout   6.16 (n=7)  outside 2020-23   6.64  
+  vw     Europe-wide x 4-quarter ratio                        before holdout   4.71 (n=4)  outside 2020-23   5.93  
+  vw     Europe-wide growth, no ratio                         before holdout   5.09 (n=7)  outside 2020-23   4.19  beats the default by 5% on both
+  vw     Germany x last ratio                                 before holdout   8.04 (n=5)  outside 2020-23   6.23  
+  vw     Germany growth, no ratio                             before holdout   8.25 (n=6)  outside 2020-23   5.59  
+  vw     blend: Europe-wide + Germany for the missing month   before holdout   4.09 (n=6)  outside 2020-23   2.86  
+  vw     lag: Europe-wide, months moved one earlier           before holdout   3.08 (n=7)  outside 2020-23   4.19  beats the default by 5% on both
+  (vw: only 7 quarters before the holdout, so the default is named; best challenger was lag: Europe-wide, months moved one earlier)
+  -> vw: ratio moved 2.5% a quarter; default solo: Europe-wide x last ratio; named solo: Europe-wide x last ratio
+
+=== Frozen choices (made on periods before the holdout) ===
+  target: year-on-year growth of quarterly deliveries
+  simple_forecast: {'tesla': 'same growth as last quarter', 'vw': 'same as a year ago'}
+  named: {'tesla': 'Europe-wide x 4-quarter ratio', 'vw': 'solo: Europe-wide x last ratio'}
+  rule: solo; 4-quarter ratio if the ratio moved over 5% a quarter; a challenger must beat it by 5% on both views and needs 12 quarters before the holdout
+  holdout: 2024-12-31 to 2026-09-30
+  fitted_models: none (all forecasters are formulas)
+  holdout shown in this run: False
+===
+
+=== Named forecasters and solo ===
+company which  tested  wins   miss  miss_simple  direction  big_n  big_wins  ex_n  ex_wins  ex_miss  ex_miss_simple  hold_n  hold_wins  hold_miss  hold_miss_simple  hold_direction  hold_wins_v_other_simple  hold_miss_other_simple  wins_v_solo  miss_solo  hold_wins_v_solo  hold_miss_solo verdict
+  tesla named       6     0 191.78        25.52       0.17      2         0     3        0    39.57           14.33       0          0        NaN               NaN             NaN                         0                     NaN            4     150.81                 0             NaN    skip
+  tesla  solo       6     0 150.81        25.52       0.17      2         0     3        0    41.61           14.33       0          0        NaN               NaN             NaN                         0                     NaN            0     150.81                 0             NaN    skip
+     vw named       7     5   6.16        12.22       0.86      3         3     3        2     6.64            4.23       0          0        NaN               NaN             NaN                         0                     NaN            0       6.16                 0             NaN    skip
+     vw  solo       7     5   6.16        12.22       0.86      3         3     3        2     6.64            4.23       0          0        NaN               NaN             NaN                         0                     NaN            0       6.16                 0             NaN    skip
+Companies expected to clear the win-count bars by chance: 0.00 of 0
+
+=== Timeline: named forecast by days before the release ===
+company  days_before            era  n  wins  avg_miss  avg_miss_simple  europe_months_public  germany_months_public
+  tesla           30 before holdout  6     1    229.11            25.52                  0.40                   0.93
+     vw           30 before holdout  7     5      7.13            12.22                  1.00                   1.70
+  tesla           14 before holdout  6     1    229.11            25.52                  0.40                   1.80
+     vw           14 before holdout  7     5      6.16            12.22                  2.00                   1.70
+  tesla            7 before holdout  6     0    191.78            25.52                  0.87                   1.80
+     vw            7 before holdout  7     5      6.16            12.22                  2.00                   1.70
+  tesla            1 before holdout  6     0    191.78            25.52                  0.87                   1.80
+     vw            1 before holdout  7     5      6.16            12.22                  2.00                   2.60
+tesla: days from the last public Europe-wide month to the release: median 11.0, Germany: 27.0; months public at release: Europe 2.0, Germany 2.0
+vw: days from the last public Europe-wide month to the release: median 21.0, Germany: 5.0; months public at release: Europe 2.0, Germany 3.0
+polestar: days from the last public Europe-wide month to the release: median nan, Germany: 2.5; months public at release: Europe nan, Germany 3.0

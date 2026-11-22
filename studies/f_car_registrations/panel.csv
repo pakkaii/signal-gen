@@ -1,0 +1,77 @@
+company,period_end,value,release_date,release_estimated,source_url,note
+polestar,2024-12-31,12256,2025-01-10,False,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1884082&type=6-K,"Retail sales Q4 2024, 6-K exhibit 99.1 filed 2025-01-10 (d901913dex991.htm)"
+polestar,2025-03-31,12304,2025-04-10,False,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1884082&type=6-K,"Estimated retail sales Q1 2025, 6-K exhibit 99.1 filed 2025-04-10 (tm2511945d1_ex99-1.htm)"
+polestar,2025-06-30,18049,2025-07-10,False,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1884082&type=6-K,"Estimated retail sales Q2 2025, 6-K exhibit 99.1 filed 2025-07-10 (tm2520298d1_ex99-1.htm)"
+polestar,2025-09-30,14192,2025-10-09,False,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1884082&type=6-K,"Estimated retail sales Q3 2025, 6-K exhibit 99.1 filed 2025-10-09 (tm2528288d1_ex99-1.htm)"
+polestar,2025-12-31,15608,2026-01-09,False,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1884082&type=6-K,"Estimated retail sales Q4 2025, 6-K exhibit 99.1 filed 2026-01-09 (tm262574d1_ex99-1.htm)"
+polestar,2026-03-31,13126,2026-04-09,False,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1884082&type=6-K,"Retail sales Q1 2026, 6-K exhibit 99.1 filed 2026-04-09 (tm2611431d1_99-1.htm)"
+polestar,2026-06-30,17296,2026-07-09,False,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1884082&type=6-K,"Estimated retail sales Q2 2026, 6-K exhibit 99.1 filed 2026-07-09 (tm2619817d1_ex99-1.htm)"
+polestar,2026-09-30,14371,2026-10-08,False,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1884082&type=6-K,"Estimated retail sales Q3 2026, 6-K exhibit 99.1 filed 2026-10-08 (tm2627195d1_ex99-1.htm)"
+tesla,2018-03-31,29980,2018-04-03,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459018007463/tsla-ex991_6.htm,"total deliveries, first release (sentence)"
+tesla,2018-06-30,40740,2018-07-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459018016465/tsla-ex991_6.htm,"total deliveries, first release (sentence)"
+tesla,2018-09-30,83500,2018-10-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459018023815/tsla-ex991_6.htm,"total deliveries, first release (sentence)"
+tesla,2018-12-31,90700,2019-01-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459019000013/tsla-ex991_6.htm,"total deliveries, first release (sentence)"
+tesla,2019-03-31,63000,2019-04-04,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459019010743/tsla-ex991_6.htm,"total deliveries, first release (sentence)"
+tesla,2019-06-30,95200,2019-07-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459019024414/tsla-ex991_14.htm,"total deliveries, first release (table)"
+tesla,2019-09-30,97000,2019-10-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459019036274/tsla-ex991_34.htm,"total deliveries, first release (table)"
+tesla,2019-12-31,112000,2020-01-03,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459020000161/tsla-ex991_24.htm,"total deliveries, first release (table)"
+tesla,2020-03-31,88400,2020-04-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459020014992/tsla-ex991_6.htm,"total deliveries, first release (table)"
+tesla,2020-06-30,90650,2020-07-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459020031568/tsla-ex991_24.htm,"total deliveries, first release (table)"
+tesla,2020-09-30,139300,2020-10-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459020045592/tsla-ex991_34.htm,"total deliveries, first release (table)"
+tesla,2020-12-31,180570,2021-01-04,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459021000008/tsla-ex991_7.htm,"total deliveries, first release (table)"
+tesla,2021-03-31,184800,2021-04-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459021017443/tsla-ex991_7.htm,"total deliveries, first release (table)"
+tesla,2021-06-30,201250,2021-07-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000095017021000423/tsla-20210702ex99_1.htm,"total deliveries, first release (table)"
+tesla,2021-09-30,241300,2021-10-04,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459021049874/tsla-ex991_6.htm,"total deliveries, first release (table)"
+tesla,2021-12-31,308600,2022-01-03,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459022000009/tsla-ex991_6.htm,"total deliveries, first release (table)"
+tesla,2022-03-31,310048,2022-04-04,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459022013264/tsla-ex991_6.htm,"total deliveries, first release (table)"
+tesla,2022-06-30,254695,2022-07-05,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459022025153/tsla-ex991_6.htm,"total deliveries, first release (table)"
+tesla,2022-09-30,343830,2022-10-03,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459022033053/tsla-ex991_6.htm,"total deliveries, first release (table)"
+tesla,2022-12-31,405278,2023-01-03,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459023000002/tsla-ex991_6.htm,"total deliveries, first release (table)"
+tesla,2023-03-31,422875,2023-04-03,False,https://www.sec.gov/Archives/edgar/data/1318605/000156459023005126/tsla-ex991_7.htm,"total deliveries, first release (table)"
+tesla,2023-06-30,466140,2023-07-03,False,https://www.sec.gov/Archives/edgar/data/1318605/000095017023031241/tsla-ex99_1.htm,"total deliveries, first release (table)"
+tesla,2023-09-30,435059,2023-10-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000095017023050938/tsla-ex99_1.htm,"total deliveries, first release (table)"
+tesla,2023-12-31,484507,2024-01-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000095017024000282/tsla-ex99_1.htm,"total deliveries, first release (table)"
+tesla,2024-03-31,386810,2024-04-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000095017024040274/tsla-ex99_1.htm,"total deliveries, first release (table)"
+tesla,2024-06-30,443956,2024-07-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000162828024030714/exhibit991.htm,"total deliveries, first release (table)"
+tesla,2024-09-30,462890,2024-10-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000162828024041816/ex991.htm,"total deliveries, first release (table)"
+tesla,2024-12-31,495570,2025-01-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000162828025000007/exhibit991.htm,"total deliveries, first release (table)"
+tesla,2025-03-31,336681,2025-04-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000162828025016070/exhibit9911.htm,"total deliveries, first release (table)"
+tesla,2025-06-30,384122,2025-07-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000162828025033842/exhibit99111.htm,"total deliveries, first release (table)"
+tesla,2025-09-30,497099,2025-10-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000162828025043530/exhibit991111.htm,"total deliveries, first release (table)"
+tesla,2025-12-31,418227,2026-01-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000162828026000016/exhibit9914.htm,"total deliveries, first release (table)"
+tesla,2026-03-31,358023,2026-04-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000162828026022956/exhibit9911111.htm,"total deliveries, first release (table)"
+tesla,2026-06-30,480126,2026-07-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000162828026046717/exhibit99111111.htm,"total deliveries, first release (table)"
+tesla,2026-09-30,486532,2026-10-02,False,https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/exhibit991111111.htm,"total deliveries, first release (table)"
+vw,2015-09-30,811500,2015-10-12,True,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-deliveries-rise-by-7-dot-1-percent-in-september-16540,Western Europe deliveries; prior-year column of a later release (release date estimated)
+vw,2015-12-31,807800,2016-01-08,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-9-dot-93-million-vehicles-in-2015-16397,Western Europe deliveries; first release
+vw,2016-03-31,901100,2016-04-12,True,https://www.volkswagen-group.com/en/press-releases/990900-vehicles-delivered-in-march-plus-2-dot-5-percent-16392,Western Europe deliveries; prior-year column of a later release (release date estimated)
+vw,2016-06-30,970300,2016-07-27,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-5-dot-12-million-vehicles-in-first-half-year-16539,Western Europe deliveries; first release
+vw,2016-09-30,828700,2016-10-14,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-deliveries-rise-by-7-dot-1-percent-in-september-16540,Western Europe deliveries; first release
+vw,2016-12-31,848400,2017-01-10,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-10-dot-3-million-vehicles-in-2016-16508,Western Europe deliveries; first release
+vw,2017-03-31,928300,2017-04-13,False,https://www.volkswagen-group.com/en/press-releases/990900-vehicles-delivered-in-march-plus-2-dot-5-percent-16392,Western Europe deliveries; first release
+vw,2017-06-30,977500,2017-07-12,True,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-52-million-vehicles-in-first-half-of-year-16355,Western Europe deliveries; first release
+vw,2017-09-30,828200,2017-10-12,True,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-deliveries-top-1-million-for-first-time-in-september-16407,Western Europe deliveries; first release
+vw,2017-12-31,849900,2018-01-17,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-deliveries-reach-all-time-high-16240,Western Europe deliveries; first release
+vw,2018-03-31,954400,2018-04-16,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-over-1-million-vehicles-in-march-16169,Western Europe deliveries; first release
+vw,2018-06-30,1061500,2018-07-17,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-deliveries-grow-71-percent-in-first-half-year-16712,Western Europe deliveries; first release
+vw,2018-09-30,802700,2018-10-12,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-deliveries-in-september-affected-by-wltp-changeover-as-expected-16582,Western Europe deliveries; first release
+vw,2018-12-31,764900,2019-01-11,False,https://www.volkswagen-group.com/en/press-releases/new-delivery-record-for-volkswagen-group-in-2018-16888,Western Europe deliveries; first release
+vw,2019-09-30,854500,2019-10-18,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-more-vehicles-in-september-16653,Western Europe deliveries; first release
+vw,2019-12-31,893100,2020-01-14,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-records-higher-deliveries-in-2019-16668,Western Europe deliveries; first release
+vw,2020-12-31,856600,2021-01-12,True,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-on-course-for-new-auto-deliveries-of-battery-electric-vehicles-doubled-in-2021-16808,Western Europe deliveries; prior-year column of a later release (release date estimated)
+vw,2021-12-31,590200,2022-01-12,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-on-course-for-new-auto-deliveries-of-battery-electric-vehicles-doubled-in-2021-16808,Western Europe deliveries; first release
+vw,2022-12-31,754300,2023-01-12,False,https://www.volkswagen-group.com/en/press-releases/transformation-progressing-volkswagen-group-delivers-26-percent-more-all-electric-vehicles-in-2022-17208,Western Europe deliveries; first release
+vw,2023-03-31,795400,2023-04-12,True,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-3-percent-more-vehicles-in-the-first-quarter-18318,Western Europe deliveries; prior-year column of a later release (release date estimated)
+vw,2023-06-30,847900,2023-07-12,True,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-deliveries-in-the-first-half-of-the-year-at-previous-years-level-18529,Western Europe deliveries; prior-year column of a later release (release date estimated)
+vw,2023-09-30,799300,2023-10-12,True,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-65-million-vehicles-by-september-18745,Western Europe deliveries; prior-year column of a later release (release date estimated)
+vw,2023-12-31,828400,2024-01-12,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-posts-solid-growth-in-deliveries-in-2023-and-strong-increase-in-all-electric-vehicles-18057,Western Europe deliveries; first release
+vw,2024-03-31,790100,2024-04-10,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-3-percent-more-vehicles-in-the-first-quarter-18318,Western Europe deliveries; first release
+vw,2024-06-30,890800,2024-07-10,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-deliveries-in-the-first-half-of-the-year-at-previous-years-level-18529,Western Europe deliveries; first release
+vw,2024-09-30,743600,2024-10-11,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-65-million-vehicles-by-september-18745,Western Europe deliveries; first release
+vw,2024-12-31,834000,2025-01-14,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-with-9-million-deliveries-after-strong-fourth-quarter-18965,Western Europe deliveries; first release
+vw,2025-03-31,814000,2025-04-09,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-doubles-all-electric-deliveries-in-europe-19162,Western Europe deliveries; first release
+vw,2025-06-30,884500,2025-07-09,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-around-50-percent-more-all-electric-vehicles-worldwide-19423,Western Europe deliveries; first release
+vw,2025-09-30,802800,2025-10-10,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-increases-global-deliveries-to-66-million-vehicles-by-the-end-of-september-19888,Western Europe deliveries; first release
+vw,2025-12-31,879800,2026-01-20,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-deliveries-remain-stable-in-2025-20095,Western Europe deliveries; first release
+vw,2026-06-30,900600,2026-07-10,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-41-million-vehicles-in-the-first-half-of-the-year-order-book-for-all-electric-vehicles-in-europe-rises-by-more-than-50-percent-20515,Western Europe deliveries; first release
+vw,2026-09-30,780000,2026-10-12,False,https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-6-million-vehicles-through-september-around-40-percent-of-the-order-book-in-europe-are-all-electric-models-20737,Western Europe deliveries; first release

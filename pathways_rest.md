@@ -1995,27 +1995,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 249. Tesla (TSLA) — quarterly vehicle deliveries
-*Exposure: Medium. Lead: Little or none (about 2 days for the full quarter; weekly running count).*
-
-**Data to collect.** Daily Dutch registrations of Tesla models from RDW open data (Netherlands), other European countries from EU-EVs, monthly German registrations from KBA new registrations (Germany), weekly Chinese insurance registrations relayed by CnEVPost, and Tesla's quarterly deliveries (486,532 in Q3 2026).
-
-**Build steps.**
-1. Download Tesla registrations by day from RDW open data (Netherlands).
-2. Copy by hand the unofficial weekly Chinese figures from CnEVPost and country totals from EU-EVs.
-3. Download the monthly German file.
-4. Build a running weekly total and compare with the same weeks a year earlier.
-5. Fit quarterly deliveries growth to the growth in that total.
-
-**First one-day test.** Plot the Dutch and German quarterly totals against deliveries for 20 quarters. The use is a running check during the quarter, not a forecast.
-
-**What would prove it wrong.** The running total at week ten gets the direction of year-on-year deliveries growth wrong in more than 40% of quarters.
-
-**Simple forecast to beat.** Deliveries equal the same quarter last year.
-
----
-
-## 250. Vail Resorts (MTN) — season-to-date skier visits
+## 249. Vail Resorts (MTN) — season-to-date skier visits
 *Exposure: Medium. Lead: Short (4 to 11 days).*
 
 **Data to collect.** Daily snowfall and temperature at Vail's North American resorts from Open-Meteo and Copernicus Climate Data Store, snow-cover images from NASA Worldview as a visual check, and the percent change in season-to-date skier visits from each ski season metrics release.
@@ -2035,7 +2015,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 265. 3i Group (III) — net new stores at Action
+## 264. 3i Group (III) — net new stores at Action
 *Exposure: Strong. Lead: Little or none (about 4 days).*
 
 **Data to collect.** The weekly count of Action stores from All The Places, which reads Action's own store finder, and the net new store figure in each of 3i's four reports a year.
@@ -2055,7 +2035,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 267. Formosa Petrochemical (6505) — monthly crude oil processed
+## 266. Formosa Petrochemical (6505) — monthly crude oil processed
 *Exposure: Strong. Lead: Little or none (about 5 days).*
 
 **Data to collect.** Hourly smokestack readings for its Mailiao complex from Taiwan stack monitoring open data, flare heat spots at the site from NASA FIRMS, and the company's monthly crude oil processed.
@@ -2075,7 +2055,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 272. China Steel (2002) — monthly steel shipments
+## 271. China Steel (2002) — monthly steel shipments
 *Exposure: Strong. Lead: Short (about 10 days).*
 
 **Data to collect.** Hourly smokestack readings for the blast furnaces (which melt ore into iron) and sinter plants (which prepare the ore) in Kaohsiung from Taiwan stack monitoring open data, heat spots from NASA FIRMS, and the parent company's monthly shipments (685,000 tonnes in October 2026).
@@ -2096,7 +2076,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 273. Nanjing Iron & Steel (600282) — quarterly steel output
+## 272. Nanjing Iron & Steel (600282) — quarterly steel output
 *Exposure: Strong. Lead: Useful (about 22 to 27 days).*
 
 **Data to collect.** Hourly smokestack readings for the furnaces and sinter lines (which prepare ore for the furnace) from IPE Blue Map enterprise map, the 2015 to 2018 readings in CIED industrial emissions database, heat spots from NASA FIRMS, and quarterly steel output.
@@ -2116,7 +2096,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 280. Nebius Group (NBIS) — quarterly revenue
+## 279. Nebius Group (NBIS) — quarterly revenue
 *Exposure: Weak. Lead: Long (about 43 days).*
 
 **Data to collect.** Hourly rental prices of the main AI chips from GetDeploying cloud GPU prices and Vast.ai pricing, with changedetection.io to alert you when either page changes, and Nebius's quarterly revenue.
@@ -2136,7 +2116,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 287. J D Wetherspoon (JDW) — like-for-like sales growth
+## 286. J D Wetherspoon (JDW) — like-for-like sales growth
 *Exposure: Strong. Lead: Little or none (about 3 days from the daily diner series).*
 
 **Data to collect.** The daily year-on-year change in seated diners in UK cities from OpenTable State of the Industry, footfall and card spending on eating out from ONS real-time indicators (UK), weather from Open-Meteo, and Wetherspoon's like-for-like sales growth (growth in pubs open in both periods).
@@ -2156,7 +2136,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 291. Reddit (RDDT) — daily active uniques
+## 290. Reddit (RDDT) — daily active uniques
 *Exposure: Medium. Lead: Useful (about 29 days).*
 
 **Data to collect.** The number of distinct accounts posting or commenting each day from Arctic Shift, and Reddit's quarterly daily active uniques (people who visit on an average day).
@@ -2176,7 +2156,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 297. BYD (1211) — monthly overseas sales
+## 296. BYD (1211) — monthly overseas sales
 *Exposure: Weak. Lead: Little or none (about 1 day against the company's figure).*
 
 **Data to collect.** BYD registrations from RDW open data (Netherlands), KBA new registrations (Germany) and EU-EVs, EU imports of Chinese electric cars from Eurostat Comext, monthly company figures relayed by CnEVPost, and BYD's monthly overseas sales (about 170,000 in October 2026).
@@ -2196,7 +2176,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 303. Galaxy Digital (GLXY) — data-centre leasing revenue
+## 302. Galaxy Digital (GLXY) — data-centre leasing revenue
 *Exposure: Weak. Lead: Useful (about 27 days).*
 
 **Data to collect.** The building timeline for the Helios campus in Texas from Epoch AI data centres, where it is listed as 'Coreweave Helios', satellite images from Copernicus Browser, and Galaxy's quarterly data-centre leasing revenue.
@@ -2216,7 +2196,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 305. Sao Martinho (SMTO3) — sugarcane crushed
+## 304. Sao Martinho (SMTO3) — sugarcane crushed
 *Exposure: Strong. Lead: Useful (about 40 days, plus a seasonal lead).*
 
 **Data to collect.** Greenness of the cane fields around its four mills from NASA GLAM, back to 2000, with USDA Crop Explorer as a visual check, rainfall from Open-Meteo, finer field images from NASA Harmonized Landsat Sentinel-2, and the cane crushed (milled) each quarter and each April to March season.
@@ -2236,7 +2216,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 307. CapitaLand Integrated Commercial Trust (C38U) — quarterly shopper traffic change
+## 306. CapitaLand Integrated Commercial Trust (C38U) — quarterly shopper traffic change
 *Exposure: Weak. Lead: Useful (about 29 days).*
 
 **Data to collect.** Live counts of free parking spaces at the trust's Singapore malls from LTA DataMall (Singapore) and data.gov.sg, and the quarterly change in shopper traffic and tenant sales the trust reports.
@@ -2256,7 +2236,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 318. Dino Polska (DNP) — store count and openings
+## 317. Dino Polska (DNP) — store count and openings
 *Exposure: Strong. Lead: Useful (about 37 days).*
 
 **Data to collect.** The weekly list of Dino stores from All The Places (an open project that already collects Dino's store finder), a cross-check count from Overpass Turbo (a query tool for the open street map), and the company's store count (3,283) and quarterly openings (108 in Q3 2026).
@@ -2276,7 +2256,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 319. Chipotle Mexican Grill (CMG) — comparable restaurant transactions
+## 318. Chipotle Mexican Grill (CMG) — comparable restaurant transactions
 *Exposure: Strong. Lead: Useful (about 28 days).*
 
 **Data to collect.** The live busyness bar against the usual level for that hour from Google Maps popular times at a fixed sample of about 100 restaurants, drawn from the All The Places list, with BestTime as a small cross-check, and Chipotle's quarterly comparable restaurant transactions (visits at restaurants open over a year).
@@ -2293,3 +2273,23 @@ These ideas have a pathway, but the first test is weaker than the others for the
 **What would prove it wrong.** After four logged quarters, the share above usual moves opposite to reported transactions in two or more.
 
 **Simple forecast to beat.** Transaction growth equals last quarter's, +0.8% in Q3 2026.
+
+---
+
+## 321. Tesla (TSLA) — quarterly vehicle deliveries
+*Exposure: Medium. Lead: Little or none (about 2 days for the full quarter; weekly running count).*
+
+**Data to collect.** Daily Dutch registrations of Tesla models from RDW open data (Netherlands), other European countries from EU-EVs, monthly German registrations from KBA new registrations (Germany), weekly Chinese insurance registrations relayed by CnEVPost, and Tesla's quarterly deliveries (486,532 in Q3 2026).
+
+**Build steps.**
+1. Download Tesla registrations by day from RDW open data (Netherlands).
+2. Copy by hand the unofficial weekly Chinese figures from CnEVPost and country totals from EU-EVs.
+3. Download the monthly German file.
+4. Build a running weekly total and compare with the same weeks a year earlier.
+5. Fit quarterly deliveries growth to the growth in that total.
+
+**First one-day test.** Plot the Dutch and German quarterly totals against deliveries for 20 quarters. The use is a running check during the quarter, not a forecast.
+
+**What would prove it wrong.** The running total at week ten gets the direction of year-on-year deliveries growth wrong in more than 40% of quarters.
+
+**Simple forecast to beat.** Deliveries equal the same quarter last year.
