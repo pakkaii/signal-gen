@@ -1,4 +1,5 @@
-"""Builds the two tables the test runs on, from the files in data/ (see get_data.py) and polestar_reported.csv.
+"""Builds the two tables the test runs on, from the files in data/ (see get_data.py) and the hand-typed or Quartr-read
+company files (polestar_reported.csv, vw_reported_extra.csv, bmw_reported.csv, renault_reported.csv).
 
 Run:  .venv/Scripts/python -I studies/f_car_registrations/build_panel.py
 
@@ -83,9 +84,22 @@ def main():
     vx = pd.read_csv(HERE / "vw_reported_extra.csv", parse_dates=["period_end", "release_date"]).rename(columns={"reported_value": "value"})
     vx["company"] = "vw"
     vx = vx[~vx.period_end.isin(v.period_end)][["company", "period_end", "value", "release_date", "source_url", "note"]]
-    panel = pd.concat([t, v, vx, po], ignore_index=True)
+    # BMW, Renault and four earlier Polestar quarters: read from the companies' reports through the owner's Quartr
+    # connection (make_reported_quartr.py writes the files). BMW is named "bmw_bev" so that it meets the German
+    # battery-electric registrations series of the same name; Renault uses only rows on today's scope (without Russia).
+    bm = pd.read_csv(HERE / "bmw_reported.csv", parse_dates=["period_end", "release_date"]).rename(columns={"reported_value": "value"})
+    bm["company"] = "bmw_bev"
+    rn = pd.read_csv(HERE / "renault_reported.csv", parse_dates=["period_end", "release_date"]).rename(columns={"reported_value": "value"})
+    rn = rn[rn.scope == "current"].drop(columns="scope")
+    rn["company"] = "renault"
+    panel = pd.concat([t, v, vx, po, bm, rn], ignore_index=True)
+    given = panel.release_estimated.astype(str).str.lower().eq("true") if "release_estimated" in panel else False
+    keep_date = given & panel.release_date.notna()             # an estimated date already written in the company's file
     panel["release_estimated"] = panel.release_date.isna() | ((panel.release_date - panel.period_end).dt.days > 60)
+    kept = panel.release_date.where(keep_date)
     panel.loc[panel.release_estimated, "release_date"] = panel.period_end + pd.Timedelta(days=12)
+    panel["release_estimated"] = panel.release_estimated | given
+    panel.loc[keep_date, "release_date"] = kept[keep_date]
     panel = panel[["company", "period_end", "value", "release_date", "release_estimated", "source_url", "note"]].sort_values(["company", "period_end"])
     panel.to_csv(HERE / "panel.csv", index=False)
     print("\n", panel.groupby("company").agg(first=("period_end", "min"), last=("period_end", "max"), quarters=("value", "size"),

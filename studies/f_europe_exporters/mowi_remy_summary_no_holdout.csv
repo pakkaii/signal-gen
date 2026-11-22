@@ -1,0 +1,37 @@
+company,forecaster,named,era,simple,n,wins,miss,miss_simple,direction_pct,big_n,big_wins,big_miss,big_miss_simple,wins_v_other_simple,miss_other_simple,wins_v_solo
+mowi,solo,False,before holdout,simple_zero,22,10,13.0,11.5,73,8,7,13.4,22.1,9,12.9,
+mowi,solo,False,"before holdout, outside 2020-23",simple_zero,6,4,10.8,11.7,83,2,2,14.9,22.5,1,9.3,
+mowi,solo,False,"before holdout, 2020-23",simple_zero,16,6,13.8,11.4,69,6,5,12.2,21.8,8,14.2,
+mowi,avg4,True,before holdout,simple_zero,22,10,10.9,11.5,64,8,8,8.0,22.1,9,12.9,14
+mowi,avg4,True,"before holdout, outside 2020-23",simple_zero,6,4,6.7,11.7,83,2,2,3.3,22.5,2,9.3,4
+mowi,avg4,True,"before holdout, 2020-23",simple_zero,16,6,12.4,11.4,56,6,5,12.4,21.8,7,14.2,10
+mowi,sig growth,False,before holdout,simple_zero,22,12,12.6,11.5,55,8,5,19.7,22.1,10,12.9,9
+mowi,sig growth,False,"before holdout, outside 2020-23",simple_zero,6,5,9.5,11.7,83,2,2,15.8,22.5,2,9.3,2
+mowi,sig growth,False,"before holdout, 2020-23",simple_zero,16,7,13.7,11.4,44,6,2,22.2,21.8,8,14.2,7
+mowi_norway,solo,True,before holdout,simple_zero,19,10,10.7,13.8,68,7,6,12.6,25.3,12,14.6,
+mowi_norway,solo,True,"before holdout, outside 2020-23",simple_zero,3,2,7.4,14.2,100,1,1,7.6,22.7,3,16.4,
+mowi_norway,solo,True,"before holdout, 2020-23",simple_zero,16,8,11.3,13.7,62,6,5,13.5,25.7,9,14.2,
+mowi_norway,avg4,False,before holdout,simple_zero,19,10,11.6,13.8,58,7,6,13.4,25.3,12,14.6,6
+mowi_norway,avg4,False,"before holdout, outside 2020-23",simple_zero,3,2,8.9,14.2,100,1,1,16.2,22.7,3,16.4,1
+mowi_norway,avg4,False,"before holdout, 2020-23",simple_zero,16,8,12.1,13.7,50,6,5,12.9,25.7,9,14.2,5
+mowi_norway,sig growth,False,before holdout,simple_zero,19,6,15.9,13.8,37,7,3,23.7,25.3,9,14.6,6
+mowi_norway,sig growth,False,"before holdout, outside 2020-23",simple_zero,3,2,9.3,14.2,100,1,1,16.9,22.7,3,16.4,1
+mowi_norway,sig growth,False,"before holdout, 2020-23",simple_zero,16,4,17.1,13.7,25,6,2,24.8,25.7,6,14.2,5
+remy,solo,False,before holdout,simple_zero,13,7,26.3,23.0,77,5,5,13.8,37.9,8,29.3,
+remy,solo,False,"before holdout, outside 2020-23",simple_zero,3,2,7.4,15.2,100,1,1,9.6,21.1,2,27.3,
+remy,solo,False,"before holdout, 2020-23",simple_zero,10,5,32.0,25.3,70,4,4,11.9,40.3,6,29.8,
+remy,avg4,True,before holdout,simple_zero,13,9,12.2,23.0,77,5,5,6.5,37.9,11,29.3,11
+remy,avg4,True,"before holdout, outside 2020-23",simple_zero,3,3,4.9,15.2,100,1,1,2.5,21.1,3,27.3,2
+remy,avg4,True,"before holdout, 2020-23",simple_zero,10,6,14.4,25.3,70,4,4,7.0,40.3,8,29.8,9
+remy,sig growth,False,before holdout,simple_zero,13,8,15.9,23.0,77,5,5,21.6,37.9,10,29.3,7
+remy,sig growth,False,"before holdout, outside 2020-23",simple_zero,3,1,16.4,15.2,67,1,1,7.6,21.1,3,27.3,1
+remy,sig growth,False,"before holdout, 2020-23",simple_zero,10,7,15.8,25.3,80,4,4,25.5,40.3,7,29.8,6
+remy,litres solo,False,before holdout,simple_zero,13,6,29.6,23.0,69,5,4,19.0,37.9,8,29.3,4
+remy,litres solo,False,"before holdout, outside 2020-23",simple_zero,3,2,12.5,15.2,100,1,1,10.8,21.1,2,27.3,1
+remy,litres solo,False,"before holdout, 2020-23",simple_zero,10,4,34.7,25.3,60,4,4,16.1,40.3,6,29.8,3
+remy,litres growth,False,before holdout,simple_zero,13,11,18.0,23.0,92,5,4,29.8,37.9,8,29.3,6
+remy,litres growth,False,"before holdout, outside 2020-23",simple_zero,3,3,13.8,15.2,100,1,1,20.4,21.1,2,27.3,1
+remy,litres growth,False,"before holdout, 2020-23",simple_zero,10,8,19.3,25.3,90,4,4,29.4,40.3,6,29.8,5
+remy,US+China+HK+Singapore solo,False,before holdout,simple_zero,13,7,26.8,23.0,77,5,5,13.6,37.9,8,29.3,5
+remy,US+China+HK+Singapore solo,False,"before holdout, outside 2020-23",simple_zero,3,2,9.9,15.2,100,1,1,8.8,21.1,2,27.3,1
+remy,US+China+HK+Singapore solo,False,"before holdout, 2020-23",simple_zero,10,5,31.8,25.3,70,4,4,11.8,40.3,6,29.8,4

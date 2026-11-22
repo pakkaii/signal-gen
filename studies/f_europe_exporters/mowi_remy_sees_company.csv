@@ -1,0 +1,7 @@
+company,view,quarters,ratio_median,ratio_first4,ratio_last4,ratio_move_q_pct,ratio_move_yoy_pct,corr_yoy,corr_qoq
+mowi,before holdout,27,0.457,0.408,0.517,12.0,13.5,0.15,0.8
+mowi,all,35,0.481,0.408,0.509,10.9,11.3,0.28,0.81
+mowi_norway,before holdout,24,0.272,0.242,0.307,9.4,13.8,0.09,0.89
+mowi_norway,all,32,0.286,0.242,0.315,6.6,11.3,0.26,0.89
+remy,before holdout,18,0.231,0.257,0.234,22.3,11.6,0.89,0.61
+remy,all,26,0.237,0.257,0.27,16.0,12.9,0.86,0.64

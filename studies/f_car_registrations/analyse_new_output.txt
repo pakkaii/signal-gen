@@ -1,0 +1,116 @@
+=== Do registrations see the company? (share = registrations / reported figure, full quarters) ===
+ company             source  quarters  share_median_pct  share_min_pct  share_first_pct  share_last_pct  ratio_move_per_quarter_pct  typical_change_in_growth_pts  typical_growth_size_pts  n_growth  corr_growth  corr_change_in_growth
+ bmw_bev      Germany (KBA)        23              16.9           10.3             38.3            21.8                        14.7                          24.3                     47.2        19         0.29                   0.64
+ renault Europe-wide (ACEA)        20              55.8           50.0             50.0            58.2                         2.8                           5.3                      3.6        16         0.93                   0.86
+ renault      Germany (KBA)        20               6.0            5.0              6.9             7.5                        12.3                           5.3                      3.6        16         0.37                   0.72
+polestar      Germany (KBA)        12               7.3            5.6              7.0             9.6                        21.5                          20.7                      9.9         8         0.22                   0.52
+
+=== Share of a quarter's registrations that falls in its third month (an even quarter gives about 33-38%) ===
+  acea  renault   median  39.2%   range  35.2 to  45.8   (23 quarters)
+  kba   renault   median  40.5%   range  25.8 to  48.8   (23 quarters)
+  kba   bmw_bev   median  37.3%   range  18.9 to  55.7   (23 quarters)
+  kba   polestar  median  44.7%   range  20.6 to  73.0   (23 quarters)
+  acea  tesla     median  57.5%   range  39.6 to  88.8   (18 quarters)
+  acea  vw        median  37.0%   range  31.1 to  44.1   (23 quarters)
+
+
+################ BMW Group (battery-electric deliveries) ################
+Tested quarters: 11 before the holdout (2022-03-31 to 2024-09-30), 8 in the holdout
+Simple forecasts before the holdout (average miss, points): {'same growth as last quarter': 25.7, 'same as a year ago': 76.5} -> same growth as last quarter
+                                               before holdout outside 2020-23 before holdout          holdout        all tested   outside 2020-23          2020-23
+simple (the other one)                       1/11 76.54 d0.82                1/3 20.09 d1.00  4/8 10.21 d0.50  5/19 48.61 d0.68  5/11 12.90 d0.64  0/8 97.70 d0.75
+solo: Germany battery-electric x last ratio  4/11 31.00 d0.73                0/3 31.08 d0.33  4/8 14.48 d0.75  8/19 24.04 d0.74  4/11 19.01 d0.64  4/8 30.97 d0.88
+Germany battery-electric x 4-quarter ratio   3/11 36.70 d0.73                0/3 22.65 d0.67  3/8 20.82 d0.62  6/19 30.01 d0.68  3/11 21.32 d0.64  3/8 41.97 d0.75
+Germany battery-electric growth, no ratio    3/11 51.56 d0.73                 2/3 9.40 d1.00  2/8 35.28 d0.62  5/19 44.70 d0.68  4/11 28.22 d0.73  1/8 67.37 d0.62
+  solo: Germany battery-electric x last ratio          before holdout  31.00  outside 2020-23  31.08  
+  Germany battery-electric x 4-quarter ratio           before holdout  36.70  outside 2020-23  22.65  
+  Germany battery-electric growth, no ratio            before holdout  51.56  outside 2020-23   9.40  
+  (only 11 quarters before the holdout, so the default is named; best challenger was Germany battery-electric x 4-quarter ratio)
+
+=== Frozen choices (made on periods before the holdout) ===
+  company: BMW Group (battery-electric deliveries)
+  target: year-on-year growth of the quarterly figure
+  simple_forecast: same growth as last quarter
+  ratio_move_per_quarter_pct: 14.7
+  named: Germany battery-electric x 4-quarter ratio
+  rule: solo; 4-quarter ratio if the ratio moved over 5% a quarter; a challenger needs 12 quarters before the holdout and 5% on both views
+  holdout: 2024-12-31 to 2026-09-30
+  fitted_models: none
+  holdout shown in this run: True
+===
+  days from the last input becoming public to the release (recorded release dates only): median 19.0, range 6 to 32, n=2; months public at release: median 2.5
+  days from the last input becoming public to the release (all tested): median 7.0, range 4 to 32, n=19; months public at release: median 3.0
+
+
+################ Renault Group (worldwide sales) ################
+Tested quarters: 8 before the holdout (2022-09-30 to 2024-09-30), 8 in the holdout
+Simple forecasts before the holdout (average miss, points): {'same growth as last quarter': 5.2, 'same as a year ago': 6.6} -> same growth as last quarter
+                                                     before holdout outside 2020-23 before holdout          holdout        all tested   outside 2020-23          2020-23
+simple (the other one)                               4/7 6.57 d1.00                 2/3 3.13 d1.00   8/8 4.03 d1.00  12/15 5.22 d1.00  10/11 3.79 d1.00   2/4 9.15 d1.00
+solo: Europe-wide x last ratio                       3/7 6.90 d0.43                 1/3 5.11 d0.33   6/8 4.27 d0.75   9/15 5.50 d0.60   7/11 4.50 d0.64   2/4 8.23 d0.50
+Europe-wide x 4-quarter ratio                        3/7 7.72 d0.43                 1/3 3.12 d0.33   5/8 4.29 d0.75   8/15 5.89 d0.60   6/11 3.97 d0.64  2/4 11.16 d0.50
+Europe-wide growth, no ratio                         3/7 9.12 d0.43                 2/3 1.44 d0.67   6/8 4.56 d0.88   9/15 6.69 d0.67   8/11 3.71 d0.82  1/4 14.88 d0.25
+blend: Europe-wide + Germany for the missing month   4/7 6.87 d0.71                 2/3 2.19 d0.67   4/8 7.07 d0.88   8/15 6.98 d0.80   6/11 5.74 d0.82  2/4 10.38 d0.75
+Germany x last ratio                                0/7 16.91 d0.43                0/3 15.44 d0.67  4/8 10.73 d0.88  4/15 13.61 d0.67  4/11 12.01 d0.82  0/4 18.01 d0.25
+Germany growth, no ratio                            1/7 13.25 d0.57                 1/3 9.90 d1.00  2/8 12.12 d0.75  3/15 12.65 d0.67  3/11 11.52 d0.82  0/4 15.76 d0.25
+  solo: Europe-wide x last ratio                       before holdout   6.45  outside 2020-23   5.11  
+  Europe-wide x 4-quarter ratio                        before holdout   6.91  outside 2020-23   3.12  
+  Europe-wide growth, no ratio                         before holdout   8.16  outside 2020-23   1.44  
+  blend: Europe-wide + Germany for the missing month   before holdout   6.20  outside 2020-23   2.19  
+  Germany x last ratio                                 before holdout  15.96  outside 2020-23  15.44  
+  Germany growth, no ratio                             before holdout  12.62  outside 2020-23   9.90  
+  (only 8 quarters before the holdout, so the default is named; best challenger was solo: Europe-wide x last ratio)
+
+=== Frozen choices (made on periods before the holdout) ===
+  company: Renault Group (worldwide sales)
+  target: year-on-year growth of the quarterly figure
+  simple_forecast: same growth as last quarter
+  ratio_move_per_quarter_pct: 2.8
+  named: solo: Europe-wide x last ratio
+  rule: solo; 4-quarter ratio if the ratio moved over 5% a quarter; a challenger needs 12 quarters before the holdout and 5% on both views
+  holdout: 2024-12-31 to 2026-09-30
+  fitted_models: none
+  holdout shown in this run: True
+===
+  days from the last input becoming public to the release (recorded release dates only): median 28.0, range 1 to 30, n=11; months public at release: median 2.0
+  days from the last input becoming public to the release (all tested): median 27.5, range 1 to 30, n=16; months public at release: median 2.0
+
+=== Named forecasters and solo ===
+company which                      simple  tested  wins  miss  miss_simple  direction  big_n  big_wins  ex_n  ex_wins  ex_miss  ex_miss_simple  hold_n  hold_wins  hold_miss  hold_miss_simple  hold_direction  hold_miss_other_simple            verdict
+bmw_bev named same growth as last quarter      19     6 30.01        21.01       0.68      7         5    11        3    21.32           13.98       8          3      20.82             14.60            0.62                   10.21               skip
+bmw_bev  solo same growth as last quarter      19     8 24.04        21.01       0.74      7         6    11        4    19.01           13.98       8          4      14.48             14.60            0.75                   10.21               skip
+renault named same growth as last quarter      15     9  5.50         6.07       0.60      5         4    11        7     4.50            5.86       8          6       4.27              6.87            0.75                    4.03 build with caution
+renault  solo same growth as last quarter      15     9  5.50         6.07       0.60      5         4    11        7     4.50            5.86       8          6       4.27              6.87            0.75                    4.03 build with caution
+company which                                  forecaster
+bmw_bev named  Germany battery-electric x 4-quarter ratio
+bmw_bev  solo solo: Germany battery-electric x last ratio
+renault named              solo: Europe-wide x last ratio
+renault  solo              solo: Europe-wide x last ratio
+Companies expected to clear the win-count bars by chance: 0.03 of 2
+
+=== Timeline: named forecast by days before the release ===
+company  days_before            era  n  wins  avg_miss  avg_miss_simple  europe_months_public  germany_months_public
+bmw_bev           30 before holdout 11     4     45.49            25.68                   NaN                   2.00
+bmw_bev           30        holdout  8     4     17.59            14.60                   NaN                   2.00
+bmw_bev           30     all tested 19     8     33.74            21.01                   NaN                   2.00
+bmw_bev           14 before holdout 11     4     45.49            25.68                   NaN                   2.00
+bmw_bev           14        holdout  8     4     17.59            14.60                   NaN                   2.00
+bmw_bev           14     all tested 19     8     33.74            21.01                   NaN                   2.00
+bmw_bev            7 before holdout 11     3     36.70            25.68                   NaN                   3.00
+bmw_bev            7        holdout  8     5     16.23            14.60                   NaN                   2.12
+bmw_bev            7     all tested 19     8     28.08            21.01                   NaN                   2.63
+bmw_bev            1 before holdout 11     3     36.70            25.68                   NaN                   3.00
+bmw_bev            1        holdout  8     3     20.82            14.60                   NaN                   2.88
+bmw_bev            1     all tested 19     6     30.01            21.01                   NaN                   2.95
+renault           30 before holdout  7     2     10.13             5.15                  1.50                   2.00
+renault           30        holdout  8     6      5.15             6.87                  1.50                   2.00
+renault           30     all tested 15     8      7.47             6.07                  1.50                   2.00
+renault           14 before holdout  7     2      6.97             5.15                  2.00                   2.50
+renault           14        holdout  8     6      4.35             6.87                  2.00                   2.50
+renault           14     all tested 15     8      5.57             6.07                  2.00                   2.50
+renault            7 before holdout  7     2      6.97             5.15                  2.00                   3.00
+renault            7        holdout  8     6      4.27             6.87                  2.12                   3.00
+renault            7     all tested 15     8      5.53             6.07                  2.06                   3.00
+renault            1 before holdout  7     3      6.90             5.15                  2.50                   3.00
+renault            1        holdout  8     6      4.27             6.87                  2.12                   3.00
+renault            1     all tested 15     9      5.50             6.07                  2.31                   3.00

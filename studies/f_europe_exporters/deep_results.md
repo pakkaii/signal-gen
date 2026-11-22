@@ -126,3 +126,41 @@ ASML's no-fit forecast (four-quarter average ratio; falling back to the latest t
 - Mowi's release date is the full report; Rémy's timing uses one observed release date.
 
 Scripts: `get_data.py` (signals), `get_reported.py` (ASML, Ferrari, Novo from SEC filings), `get_mowi.py`, `secutil.py`, `common.py`, `pdftext.py`, `build_panel.py`, `features.py`, `analyse.py` (`--no-holdout` hides the last eight quarters), `append_collector.py`, shared `studies/deep_helpers.py`. Outputs: `*_reported.csv` (one source URL per row), `panel.csv`, `customs_sub.csv`, `features.csv`, `timing.csv`, `summary.csv`, `verdicts.csv`, `sees_company.csv`, `forecasts.csv`, `timeline.csv`, `scope_changes.csv` (empty: no quarter was excluded; restated year-ago figures are taken from the same release), `analyse_output.txt`. Sources in the source list: Eurostat Comext, SEC EDGAR, UN Comtrade, RDW. Outside it: Statistics Norway, Statistics Denmark, Statistics Netherlands, the ECB's exchange rates, mowi.com.
+
+## Update: Mowi and Rémy Cointreau (22 November 2026)
+
+The two companies left untested now have their own figures. **The company figures came through the owner's Quartr connection** (the companies' own results slides, one page link per value in `mowi_reported.csv` and `remy_reported.csv`); every signal is still free public data already in `data/`. Nothing new was downloaded.
+
+- build with caution: **Mowi** (harvest volume, tonnes). Named forecaster (Norway's weekly export tonnes × the average of the last four ratios): 17/30 quarters won, miss 9.8 v 11.9 points; outside 2020 to 2023 11/14, 6.8 v 12.4; holdout 7/8, 6.9 v 12.9. Whole quarter public a median 42 days before the full report and, on an assumed date, about 17 before the trading update.
+- build with caution: **Rémy Cointreau** (Cognac division sales). Named forecaster (first two months of French cognac export value × the average of the last four ratios): 14/21, 11.2 v 19.4; outside 2020 to 2023 8/11, 8.3 v 14.0; holdout 5/8, 9.6 v 13.6. Two of three months are public a median 11 days before the sales release (minimum 6).
+
+**What was collected.** Mowi: total harvest for Q4 2018 and Q4 2022 to Q3 2026 (the 18 older news-post figures were kept and agree wherever re-read; yearly sums match the printed totals), plus Norway's harvest and "price achievement" (Mowi's price as a percentage of the market reference price) for Q4 2018 to Q3 2026. Rémy: 26 quarters, June 2020 to September 2026. Checks against the ideas list: Mowi 185,641 tonnes (listed as 186,000), Norway 133,788 (134,000), Rémy EUR 196.8m (same).
+
+**Does the signal see the company?** (before the holdout)
+
+| | Ratio (median; first four → last four) | Ratio moves per quarter | Growth correlation, year on year | Change correlation, quarter on quarter |
+|---|---|---|---|---|
+| Mowi total ÷ Norwegian export tonnes | 0.46; 0.41 → 0.52 | 12.0% | 0.15 | 0.80 |
+| Mowi Norway ÷ the same | 0.27; 0.24 → 0.31 | 9.4% | 0.09 | 0.89 |
+| Rémy Cognac sales ÷ French cognac export value | 0.23; 0.26 → 0.23 (range 0.18 to 0.41) | 22.3% (11.6% against the same quarter a year before) | 0.89 | 0.61 |
+
+No term is shared between the two sides. Mowi's share of Norway's exports drifts up and swings with the season, so the smoothed ratio was named for the total. Rémy's "share" is not a true market share: its sales are booked at its own distributors' prices and include France, while customs records the price to the importer. It averages about a quarter of export value and is far from steady, mostly by season; year on year the two move together (the 2021 to 2023 boom and bust).
+
+**Results** (wins against "same as a year ago", the harder simple forecast for both; miss v its miss)
+
+| Forecaster | All tested | Outside 2020-23 | Holdout (Q4 2024 to Q3 2026) |
+|---|---|---|---|
+| Mowi total: solo (last ratio) | 14/30, 12.2 v 11.9 | 8/14, 10.4 v 12.4 | 4/8, 10.2 v 12.9 |
+| **Mowi total: four-quarter ratio *(named)*** | 17/30, 9.8 | 11/14, 6.8 | 7/8, 6.9 |
+| Mowi total: signal growth on last year | 19/30, 11.3 | 12/14, 8.5 | 7/8, 7.7 |
+| Mowi Norway: solo *(named for this figure)* | 17/27, 10.1 v 14.8 | 9/11, 8.4 v 16.2 | 7/8, 8.8 v 17.0 |
+| Rémy: solo | 11/21, 20.5 v 19.4 | 6/11, 10.0 v 14.0 | 4/8, 10.9 v 13.6 |
+| **Rémy: four-quarter ratio *(named)*** | 14/21, 11.2 | 8/11, 8.3 | 5/8, 9.6 |
+| Rémy: litres, growth on last year | 15/21, 15.2 | 7/11, 11.4 | 4/8, 10.5 |
+
+- **Mowi:** right side of the simple forecast 73% of the time (8/8 on the holdout) and closer in all 10 biggest-move quarters (7.3 v 22.8). But it lost in 2020 to 2023 (6/16, 12.4 v 11.4), and four holdout quarters include Nova Sea (bought October 2025), which flatters any forecast against "same as a year ago". Without them: 13/26, 10.4 v 11.2; holdout 3/4, 8.1 v 9.7. Norway's own harvest is tracked better than the group total.
+- **Rémy:** right side 86% of the time, closer in 6 of 7 big-move quarters. Against "same growth as last quarter", which was harder on the holdout (miss 10.9), it won only 3/8. Litres and the US-plus-Asia split added nothing.
+
+**Limits.** Quartr lists no Mowi trading updates, so only the 19 October 2026 date is known; the 17-day lead assumes the same timing every quarter. Mowi's Norway figure for 2018 and all figures for 2015 to 2017 were not collected (budget). Rémy's releases before July 2021 and October 2021 are not in Quartr: five release dates are estimates (flagged), and ten comparison-year figures come from the following year's deck. Rémy has only 13 tested quarters before the holdout, 10 of them in 2020 to 2023. Its regional mix by division was not read, so no weighted destination split was run. Customs history is today's revised data.
+
+**Multiple testing:** 12 forecasters (Mowi 3, Mowi Norway 3, Rémy 6), no fitted models, one holdout run. ASML, Ferrari and Novo Nordisk are unchanged; `features.py` and `analyse.py` were not rerun. Scripts: `make_reported_quartr.py`, `analyse_mowi_remy.py` (`--no-holdout`); outputs `mowi_remy_summary.csv`, `mowi_remy_forecasts.csv`, `mowi_remy_sees_company.csv`, `analyse_mowi_remy_output*.txt`.

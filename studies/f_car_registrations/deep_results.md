@@ -155,3 +155,32 @@ With the longer history, the script's naming rule would now choose a blend that 
 
 **German data in this update.** The rerun for this update read whatever German monthly files were in `data/kba/` at the time, which by then included months before April 2020 (see the note under "Deviations" on how they were downloaded). That affects only the "Germany alone" and blend rows, which are for information. The Volkswagen verdict rests on the Europe-wide figures and uses no German data.
 
+
+## Update, 22 November 2026: BMW, Renault and Polestar
+
+The three companies whose own history a script could not read were read from their reports through the owner's Quartr connection (`bmw_reported.csv`, `renault_reported.csv`, four more rows in `polestar_reported.csv`; one document link per value; written by `make_reported_quartr.py`). No figure was estimated: each is printed, or is one printed running total minus another. The signals are unchanged and free (Europe-wide and German registrations). The test is in `analyse_new.py`, separate from `analyse.py`, so nothing changed for Volkswagen or Tesla (their rows in `panel.csv` and `features.csv` were checked to be identical).
+
+**Verdicts** (quarters won / tested and average miss against the simple forecast's, in points of growth):
+
+- **skip: BMW Group (battery-electric deliveries).** Named forecaster (German battery-electric registrations of BMW and MINI times the four-quarter ratio): 6/19, 30.0 v 21.0; outside 2020-23 3/11, 21.3 v 14.0; last eight quarters 3/8, 20.8 v 14.6. The plain version: 8/19, 24.0 v 21.0; last eight 4/8, 14.5 v 14.6. Direction right 68%, big moves 5 of 7.
+- **promising but too few quarters to trust: Renault Group (worldwide sales).** Europe-wide registrations times last quarter's ratio: 9/15, 5.5 v 6.1; outside 2020-23 7/11, 4.5 v 5.9; last eight 6/8, 4.3 v 6.9. Direction right 60%, big moves 4 of 5. The script's mechanical label is "build with caution"; it is marked down for the two reasons below.
+- **not testable: Polestar (retail sales).** German registrations cover 7% of sales (under the 15% rule), and only 8 quarters have a year-ago figure on the new definition, all inside the last eight.
+
+**What was read.** BMW: 27 quarters, Q1 2020 to Q3 2026. Renault: 20 quarters on today's scope, Q3 2021 to Q3 2026 (Q4 2021 missing), plus 6 older figures that include Russia and are not used. Polestar: Q4 2023 to Q3 2024 as restated. Checks against figures already held: BMW Q3 2026 110,257, Renault Q3 2026 497,799 and Polestar Q4 2024 12,256 (rebuilt by subtraction) all match exactly.
+
+**Does the signal see the company?**
+
+| Company, source | Share of the figure (median; lowest) | Ratio movement per quarter | Typical change in growth | Correlation of growth |
+|---|---|---|---|---|
+| BMW, Germany battery-electric (23 quarters) | 17%; 10% | 14.7% | 24 points | 0.29 |
+| Renault, Europe-wide (20) | 56%; 50% | 2.8% | 5.3 points | 0.93 |
+| Renault, Germany (20) | 6% | 12.3% | 5.3 | 0.37 |
+| Polestar, Germany (12) | 7% | 21.5% | 20.7 | 0.22 |
+
+- **BMW fails this check.** Germany is a sixth of BMW's electric deliveries and that share swings between 10% and 38% (German subsidies ended in December 2023 while sales elsewhere kept growing). Its registrations are also uneven inside a quarter (the third month is 19% to 56% of the quarter).
+- **Renault is seen well, but its growth is small.** The ratio moves 2.8% a quarter and Renault's sales typically grow or shrink by about 4%, so the noise is nearly as large as the thing being forecast. Renault's registrations are even through the quarter (third month 35% to 46%), so two months are a fair sample.
+- **Why Renault is marked down.** Before the last eight quarters the forecast lost (3/7, 6.9 v 5.2), then won 6/8: a record that flips is not counted under the protocol. And on the last eight quarters "same as a year ago" (4.0) was slightly closer than the forecast (4.3). Re-score after four more quarters.
+
+**Lead.** Renault: the forecast is as good as it gets once the second month of the Europe-wide table is out, a median 28 days before Renault's release. Renault publishes half-year and full-year sales in a separate release about 18 days after the period (17 January 2024 and 20 January 2026 are in its documents), before the third month of the table; the other dates are estimated. Whether Renault posts monthly sales files before the Europe-wide table appears is **unverified**; "no lead" does not apply either way, because two months of registrations are public before the quarter ends. BMW: German figures are out about 7 days before the usual release date, but in October 2025 BMW reported on day 7, before the German September file.
+
+**Limits.** 25 of BMW's 27 release dates and 7 of Renault's 20 are estimated. BMW's 2020 figures and two 2024 running totals (first quarter, nine months) come from the prior-year column of a later report (where both versions are known they differ by 10 cars). BMW's total deliveries and Europe split were not collected by quarter. Versions tried: 3 formulas for BMW, 6 for Renault, nothing fitted; the last eight quarters were scored once. The Dutch register was not retried: another study's downloader was still running, and the rule is one downloader at a time.

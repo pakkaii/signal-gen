@@ -1,0 +1,25 @@
+company,days_before,era,n,wins,avg_miss,avg_miss_simple,europe_months_public,germany_months_public
+bmw_bev,30,before holdout,11,4,45.49,25.68,,2.0
+bmw_bev,30,holdout,8,4,17.59,14.6,,2.0
+bmw_bev,30,all tested,19,8,33.74,21.01,,2.0
+bmw_bev,14,before holdout,11,4,45.49,25.68,,2.0
+bmw_bev,14,holdout,8,4,17.59,14.6,,2.0
+bmw_bev,14,all tested,19,8,33.74,21.01,,2.0
+bmw_bev,7,before holdout,11,3,36.7,25.68,,3.0
+bmw_bev,7,holdout,8,5,16.23,14.6,,2.12
+bmw_bev,7,all tested,19,8,28.08,21.01,,2.63
+bmw_bev,1,before holdout,11,3,36.7,25.68,,3.0
+bmw_bev,1,holdout,8,3,20.82,14.6,,2.88
+bmw_bev,1,all tested,19,6,30.01,21.01,,2.95
+renault,30,before holdout,7,2,10.13,5.15,1.5,2.0
+renault,30,holdout,8,6,5.15,6.87,1.5,2.0
+renault,30,all tested,15,8,7.47,6.07,1.5,2.0
+renault,14,before holdout,7,2,6.97,5.15,2.0,2.5
+renault,14,holdout,8,6,4.35,6.87,2.0,2.5
+renault,14,all tested,15,8,5.57,6.07,2.0,2.5
+renault,7,before holdout,7,2,6.97,5.15,2.0,3.0
+renault,7,holdout,8,6,4.27,6.87,2.12,3.0
+renault,7,all tested,15,8,5.53,6.07,2.06,3.0
+renault,1,before holdout,7,3,6.9,5.15,2.5,3.0
+renault,1,holdout,8,6,4.27,6.87,2.12,3.0
+renault,1,all tested,15,9,5.5,6.07,2.31,3.0

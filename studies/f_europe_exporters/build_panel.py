@@ -136,6 +136,10 @@ def main():
             print(co, ": no reported file; left out")
             continue
         r = pd.read_csv(f)
+        if "reported_value" in r.columns:        # files typed from Quartr pages (Mowi, Remy): same data, newer column names
+            r = r.rename(columns={"reported_value": "value"})
+            if "yearago_same_filing" not in r.columns:
+                r["yearago_same_filing"] = np.nan
         r["company"] = co
         r["yearago_first_print"] = r.value.shift(4).where(pd.to_datetime(r.period_end).diff(4).dt.days.between(360, 370))
         ya = r.yearago_same_filing.fillna(r.yearago_first_print)       # the year-ago figure as restated in the same release

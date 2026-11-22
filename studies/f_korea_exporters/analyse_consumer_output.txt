@@ -1,0 +1,128 @@
+Tested quarters 2023-03-31 to 2026-09-30; holdout 2024-12-31 to 2026-09-30
+
+=== Does customs see the company? (ratio = overseas sales / Korea's exports of the product, in won) ===
+                                         0                1        2                3
+company                                apr              apr  samyang          samyang
+quarters                               all  outside 2020-23      all  outside 2020-23
+n                                       15               11       19               11
+ratio_median                         0.047            0.075    0.722            0.788
+ratio_first                          0.019            0.026    0.536            0.726
+ratio_last                           0.148            0.148    0.926            0.926
+ratio_move_per_quarter_pct            17.0             20.8      7.6              6.4
+ratio_drift_per_quarter_pct           14.8             17.5      3.0              2.4
+ratio_change_over_a_year_pct_median   93.9            135.8     12.1              8.6
+company_growth_median_pct            176.7            186.2     43.0             38.0
+exports_growth_median_pct             21.4             21.4     26.0             25.1
+growth_change_per_quarter_pts         23.0             23.0     17.2             13.9
+corr_yoy_growth                      -0.22            -0.77     0.77              0.7
+corr_qoq_change                       0.15             0.26     0.52             0.43
+corr_change_in_yoy                   -0.18            -0.23     0.77             0.87
+
+--- Samyang Foods (overseas sales) ---
+Tested: 7 before the holdout, 8 in it. Simple forecasts before the holdout (average miss on 6 quarters): {'same growth as last quarter': 34.3, 'same as a year ago': 54.2} -> harder: same growth as last quarter
+era                    before holdout 2023 (inside 2020-23)      outside 2020-23            all tested             holdout
+forecaster                                                                                                                
+solo                5/6, 16.5 v 34.32    3/3, 15.91 v 41.72  7/11, 12.68 v 18.35  10/14, 13.37 v 23.36  5/8, 11.03 v 15.14
+avg4               5/6, 18.38 v 34.32    3/3, 15.74 v 41.72  8/11, 12.74 v 18.35  11/14, 13.38 v 23.36   6/8, 9.63 v 15.14
+drift              5/6, 19.78 v 34.32    3/3, 22.06 v 41.72   7/11, 13.0 v 18.35  10/14, 14.94 v 23.36   5/8, 11.3 v 15.14
+export growth      3/6, 30.85 v 34.32     2/3, 28.1 v 41.72  4/11, 20.31 v 18.35   6/14, 21.98 v 23.36  3/8, 15.32 v 15.14
+destination split                 NaN                   NaN   3/4, 10.69 v 16.71    3/4, 10.69 v 16.71  3/4, 10.69 v 16.71
+solo by script      5/6, 16.5 v 34.32    3/3, 15.91 v 41.72  7/11, 12.68 v 18.35  10/14, 13.37 v 23.36  5/8, 11.03 v 15.14
+Against solo on the same quarters (wins, miss v solo's):
+era                    before holdout 2023 (inside 2020-23)      outside 2020-23           all tested             holdout
+forecaster                                                                                                               
+avg4               3/7, 16.09 v 14.49     3/4, 12.4 v 12.55  4/11, 12.74 v 12.68  7/15, 12.65 v 12.64   4/8, 9.63 v 11.03
+drift               2/6, 19.78 v 16.5    0/3, 22.06 v 15.91   6/11, 13.0 v 12.68  6/14, 14.94 v 13.37   4/8, 11.3 v 11.03
+export growth      1/7, 26.56 v 14.49    1/4, 21.28 v 12.55  2/11, 20.31 v 12.68  3/15, 20.57 v 12.64  2/8, 15.32 v 11.03
+destination split                 NaN                   NaN    3/4, 10.69 v 12.7    3/4, 10.69 v 12.7   3/4, 10.69 v 12.7
+solo by script     0/7, 14.49 v 14.49    0/4, 12.55 v 12.55  0/11, 12.68 v 12.68  0/15, 12.64 v 12.64  0/8, 11.03 v 11.03
+Timeline, solo (average miss; months of the quarter public): {60: (13.8, 1.8), 30: (13.1, 2.8), 14: (12.6, 3.0), 3: (12.6, 3.0)}
+period_end  actual  last_growth  cust_yoy  ratio_last  ratio  solo  avg4  drift  export growth  destination split  solo by script  n_months  n_months_script  lead_hand  lead_script
+2023-03-31   18.85          NaN     19.69        0.52   0.53 16.41 21.21    NaN          19.69                NaN           16.41         3                3         30           17
+2023-06-30    3.58        18.85     20.59        0.53   0.54  1.67  3.51   1.49          20.59                NaN            1.67         3                3         27           14
+2023-09-30   78.25         3.58     30.21        0.54   0.66 46.29 40.18  40.84          30.21                NaN           46.29         3                3         30           17
+2023-12-31   43.04        78.25     23.79        0.66   0.60 56.90 33.96  69.72          23.79                NaN           56.90         3                3         30           17
+2024-03-31   82.99        43.04     34.27        0.60   0.73 51.95 47.42  57.54          34.27                NaN           51.95         3                3         30           17
+2024-06-30   74.88        82.99     38.11        0.73   0.69 84.75 61.14  99.62          38.11                NaN           84.75         3                3         30           17
+2024-09-30   42.19        74.88     26.87        0.69   0.74 31.84 28.41  39.85          26.87                NaN           31.84         3                3         30           17
+2024-12-31   68.61        42.19     40.64        0.74   0.72 72.90 60.81  77.90          40.64                NaN           72.90         3                3         30           17
+2025-03-31   46.71        68.61     35.09        0.72   0.79 34.49 33.84  40.73          35.09              45.78           34.49         3                3         30           17
+2025-06-30   32.55        46.71     22.30        0.79   0.74 40.32 30.79  43.24          22.30              26.07           40.32         3                3         30           17
+2025-09-30   49.75        32.55     26.04        0.74   0.88 26.66 27.42  29.24          26.04              32.80           26.66         3                3         30           17
+2025-12-31   36.16        49.75     18.11        0.88   0.83 43.90 28.14  50.24          18.11              17.77           43.90         3                3         30           17
+2026-03-31   37.97        36.16     25.10        0.83   0.87 32.21 28.80  36.99          25.10                NaN           32.21         3                3         28           15
+2026-06-30   46.72        37.97     35.04        0.87   0.81 57.66 50.86  61.57          35.04                NaN           57.66         3                3         30           17
+2026-09-30   29.44        46.72     23.00        0.81   0.93 13.03 18.46  15.39          23.00                NaN           13.03         3                3         22            9
+
+--- APR Corp (overseas revenue) ---
+Tested: 3 before the holdout, 8 in it. Simple forecasts before the holdout (average miss on 2 quarters): {'same growth as last quarter': 2.7, 'same as a year ago': 75.9} -> harder: same growth as last quarter
+era                   before holdout  2023 (inside 2020-23)       outside 2020-23            all tested              holdout
+forecaster                                                                                                                  
+solo               0/2, 23.82 v 2.73                    NaN   2/10, 41.42 v 25.42   2/10, 41.42 v 25.42   2/8, 45.83 v 31.09
+avg4               0/2, 33.28 v 2.73                    NaN   1/10, 90.24 v 25.42   1/10, 90.24 v 25.42  1/8, 104.49 v 31.09
+drift               0/2, 16.4 v 2.73                    NaN   5/10, 33.47 v 25.42   5/10, 33.47 v 25.42   5/8, 37.74 v 31.09
+export growth      0/2, 57.13 v 2.73                    NaN  0/10, 136.34 v 25.42  0/10, 136.34 v 25.42  0/8, 156.14 v 31.09
+destination split  0/2, 52.09 v 2.73                    NaN   0/7, 138.72 v 26.23   0/7, 138.72 v 26.23  0/5, 173.38 v 35.63
+solo by script     0/2, 23.82 v 2.73                    NaN   2/10, 42.28 v 25.42   2/10, 42.28 v 25.42    2/8, 46.9 v 31.09
+Against solo on the same quarters (wins, miss v solo's):
+era                    before holdout  2023 (inside 2020-23)       outside 2020-23            all tested              holdout
+forecaster                                                                                                                   
+avg4               0/3, 30.91 v 19.04                    NaN   0/11, 84.42 v 38.52   0/11, 84.42 v 38.52  0/8, 104.49 v 45.83
+drift               2/2, 16.4 v 23.82                    NaN   7/10, 33.47 v 41.42   7/10, 33.47 v 41.42   5/8, 37.74 v 45.83
+export growth      0/3, 53.95 v 19.04                    NaN  0/11, 128.27 v 38.52  0/11, 128.27 v 38.52  0/8, 156.14 v 45.83
+destination split  0/3, 50.03 v 19.04                    NaN   0/8, 127.12 v 50.34   0/8, 127.12 v 50.34  0/5, 173.38 v 69.11
+solo by script     0/3, 19.04 v 19.04                    NaN    0/11, 39.3 v 38.52    0/11, 39.3 v 38.52    0/8, 46.9 v 45.83
+Timeline, solo (average miss; months of the quarter public): {60: (52.6, 1.0), 30: (46.3, 2.0), 14: (38.5, 3.0), 3: (38.5, 3.0)}
+period_end  actual  last_growth  cust_yoy  ratio_last  ratio   solo   avg4  drift  export growth  destination split  solo by script  n_months  n_months_script  lead_hand  lead_script
+2024-03-31   73.49          NaN     25.90        0.03   0.03  82.99  47.31    NaN          25.90              27.56           82.99         3                3         17            4
+2024-06-30   73.30        73.49     16.45        0.03   0.03  66.16  52.49  80.03          16.45              22.80           66.16         3                3         16            3
+2024-09-30   78.58        73.30     21.18        0.03   0.03  38.09  32.83  52.52          21.18              24.90           38.09         3                3         22            9
+2024-12-31  134.94        78.58     34.13        0.03   0.05  71.52  41.36  88.99          34.13              37.98           71.52         3                3         26           13
+2025-03-31  186.19       134.94     21.39        0.05   0.06 124.26  58.99 158.00          21.39              20.23          124.26         3                3         23           10
+2025-06-30  230.29       186.19     17.48        0.06   0.07 165.58  85.78 229.09          17.48              15.19          165.58         3                3         22            9
+2025-09-30  209.12       230.29     16.55        0.07   0.09 153.37  83.32 228.08          16.55              14.51          153.37         3                3         22            9
+2025-12-31  203.84       209.12      5.40        0.09   0.14 104.09  52.82 160.45           5.40               9.59          104.09         3                3         20            7
+2026-03-31  178.99       203.84     21.84        0.14   0.14 175.21  83.36 258.61          21.84                NaN          175.21         3                3         22            9
+2026-06-30  176.68       178.99     42.72        0.14   0.15 162.79 109.72 223.27          42.72                NaN          162.79         3                3         21            8
+2026-09-30  133.25       176.68     44.67        0.15   0.15 129.87 102.06 171.24          44.67                NaN          145.23         3                2         15            2
+
+=== Frozen choices (made on periods before the holdout) ===
+  target: year-on-year growth of quarterly overseas sales, each company on its own
+  named_full_lead: solo (exports x last quarter's ratio) for both: fewer than 12 tested quarters before the holdout
+  holdout: 2024-12-31 to 2026-09-30
+  note: Samyang's holdout quarters from Q2 2025 were already scored once with solo in the first test, for information; any other forecaster on those quarters is not counted
+  versions: 6 forecasters x 2 companies, 2 simple forecasts
+  holdout shown in this run: True
+===
+
+=== Named forecaster (solo) ===
+                                                0                            1
+company                                   samyang                          apr
+named                                        solo                         solo
+simple_forecast       same growth as last quarter  same growth as last quarter
+tested                                         14                           10
+wins                                           10                            2
+miss                                        13.37                        41.42
+miss_simple                                 23.36                        25.42
+direction                                    0.79                          0.6
+big_n                                           5                            4
+big_wins                                        5                            1
+ex_n                                           11                           10
+ex_wins                                         7                            2
+ex_miss                                     12.68                        41.42
+ex_miss_simple                              18.35                        25.42
+hold_n                                          8                            8
+hold_wins                                       5                            2
+hold_miss                                   11.03                        45.83
+hold_miss_simple                            15.14                        31.09
+hold_direction                               0.75                         0.62
+hold_big_n                                      3                            3
+hold_big_wins                                   3                            0
+wins_v_other_simple                            15                           11
+miss_other_simple                           46.11                       152.61
+lead_hand_median                             30.0                         22.0
+lead_hand_min                                  22                           15
+lead_script_median                           17.0                          9.0
+lead_script_min                                 9                            2
+months_public_script                          3.0                         2.91
+verdict_by_rule                build with caution                         skip

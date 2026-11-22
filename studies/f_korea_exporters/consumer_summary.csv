@@ -1,0 +1,53 @@
+company,forecaster,era,n,wins,avg_miss,avg_miss_simple,direction,big_n,big_wins,n_v_solo,wins_v_solo,avg_miss_v_solo_rows,avg_miss_solo_same_rows
+samyang,solo,before holdout,6,5,16.5,34.32,0.83,2,2,7,0,14.49,14.49
+samyang,solo,2023 (inside 2020-23),3,3,15.91,41.72,1.0,1,1,4,0,12.55,12.55
+samyang,solo,outside 2020-23,11,7,12.68,18.35,0.73,4,4,11,0,12.68,12.68
+samyang,solo,all tested,14,10,13.37,23.36,0.79,5,5,15,0,12.64,12.64
+samyang,solo,holdout,8,5,11.03,15.14,0.75,3,3,8,0,11.03,11.03
+samyang,avg4,before holdout,6,5,18.38,34.32,1.0,2,2,7,3,16.09,14.49
+samyang,avg4,2023 (inside 2020-23),3,3,15.74,41.72,1.0,1,1,4,3,12.4,12.55
+samyang,avg4,outside 2020-23,11,8,12.74,18.35,0.82,4,4,11,4,12.74,12.68
+samyang,avg4,all tested,14,11,13.38,23.36,0.86,5,5,15,7,12.65,12.64
+samyang,avg4,holdout,8,6,9.63,15.14,0.75,3,3,8,4,9.63,11.03
+samyang,drift,before holdout,6,5,19.78,34.32,0.83,2,2,6,2,19.78,16.5
+samyang,drift,2023 (inside 2020-23),3,3,22.06,41.72,1.0,1,1,3,0,22.06,15.91
+samyang,drift,outside 2020-23,11,7,13.0,18.35,0.73,4,4,11,6,13.0,12.68
+samyang,drift,all tested,14,10,14.94,23.36,0.79,5,5,14,6,14.94,13.37
+samyang,drift,holdout,8,5,11.3,15.14,0.75,3,3,8,4,11.3,11.03
+samyang,export growth,before holdout,6,3,30.85,34.32,0.67,2,1,7,1,26.56,14.49
+samyang,export growth,2023 (inside 2020-23),3,2,28.1,41.72,0.67,1,1,4,1,21.28,12.55
+samyang,export growth,outside 2020-23,11,4,20.31,18.35,0.55,4,2,11,2,20.31,12.68
+samyang,export growth,all tested,14,6,21.98,23.36,0.57,5,3,15,3,20.57,12.64
+samyang,export growth,holdout,8,3,15.32,15.14,0.5,3,2,8,2,15.32,11.03
+samyang,destination split,outside 2020-23,4,3,10.69,16.71,1.0,2,2,4,3,10.69,12.7
+samyang,destination split,all tested,4,3,10.69,16.71,1.0,2,2,4,3,10.69,12.7
+samyang,destination split,holdout,4,3,10.69,16.71,1.0,2,2,4,3,10.69,12.7
+samyang,solo by script,before holdout,6,5,16.5,34.32,0.83,2,2,7,0,14.49,14.49
+samyang,solo by script,2023 (inside 2020-23),3,3,15.91,41.72,1.0,1,1,4,0,12.55,12.55
+samyang,solo by script,outside 2020-23,11,7,12.68,18.35,0.73,4,4,11,0,12.68,12.68
+samyang,solo by script,all tested,14,10,13.37,23.36,0.79,5,5,15,0,12.64,12.64
+samyang,solo by script,holdout,8,5,11.03,15.14,0.75,3,3,8,0,11.03,11.03
+apr,solo,before holdout,2,0,23.82,2.73,0.5,1,0,3,0,19.04,19.04
+apr,solo,outside 2020-23,10,2,41.42,25.42,0.6,4,1,11,0,38.52,38.52
+apr,solo,all tested,10,2,41.42,25.42,0.6,4,1,11,0,38.52,38.52
+apr,solo,holdout,8,2,45.83,31.09,0.62,3,0,8,0,45.83,45.83
+apr,avg4,before holdout,2,0,33.28,2.73,0.5,1,0,3,0,30.91,19.04
+apr,avg4,outside 2020-23,10,1,90.24,25.42,0.6,4,1,11,0,84.42,38.52
+apr,avg4,all tested,10,1,90.24,25.42,0.6,4,1,11,0,84.42,38.52
+apr,avg4,holdout,8,1,104.49,31.09,0.62,3,0,8,0,104.49,45.83
+apr,drift,before holdout,2,0,16.4,2.73,0.0,1,0,2,2,16.4,23.82
+apr,drift,outside 2020-23,10,5,33.47,25.42,0.6,4,4,10,7,33.47,41.42
+apr,drift,all tested,10,5,33.47,25.42,0.6,4,4,10,7,33.47,41.42
+apr,drift,holdout,8,5,37.74,31.09,0.75,3,3,8,5,37.74,45.83
+apr,export growth,before holdout,2,0,57.13,2.73,0.5,1,0,3,0,53.95,19.04
+apr,export growth,outside 2020-23,10,0,136.34,25.42,0.6,4,0,11,0,128.27,38.52
+apr,export growth,all tested,10,0,136.34,25.42,0.6,4,0,11,0,128.27,38.52
+apr,export growth,holdout,8,0,156.14,31.09,0.62,3,0,8,0,156.14,45.83
+apr,destination split,before holdout,2,0,52.09,2.73,0.5,1,0,3,0,50.03,19.04
+apr,destination split,outside 2020-23,7,0,138.72,26.23,0.43,3,0,8,0,127.12,50.34
+apr,destination split,all tested,7,0,138.72,26.23,0.43,3,0,8,0,127.12,50.34
+apr,destination split,holdout,5,0,173.38,35.63,0.4,2,0,5,0,173.38,69.11
+apr,solo by script,before holdout,2,0,23.82,2.73,0.5,1,0,3,0,19.04,19.04
+apr,solo by script,outside 2020-23,10,2,42.28,25.42,0.6,4,1,11,0,39.3,38.52
+apr,solo by script,all tested,10,2,42.28,25.42,0.6,4,1,11,0,39.3,38.52
+apr,solo by script,holdout,8,2,46.9,31.09,0.62,3,0,8,0,46.9,45.83

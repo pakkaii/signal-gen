@@ -1,8 +1,10 @@
 """Builds the monthly customs table and the company panel for the Korean exporters deep test.
 
 Run: .venv/Scripts/python -I studies/f_korea_exporters/build_panel.py
-Reads data/ (see get_data.py, get_skhynix.py, get_samyang.py) and samyang_overseas.csv.
-Writes customs_monthly.csv, skhynix_reported.csv, samsung_reported.csv, micron_reported.csv, panel.csv.
+Reads data/ (see get_data.py, get_skhynix.py, get_samyang.py), samyang_overseas.csv and apr_reported.csv
+(both written by write_reported_quartr.py).
+Writes customs_monthly.csv, skhynix_reported.csv, samsung_reported.csv, micron_reported.csv, panel.csv,
+and panel_consumer.csv (Samyang and APR with the history read through Quartr; used by analyse_consumer.py).
 
 Customs value by product, in dollars: UN Comtrade (Korea's own customs figures by HS code) for
 2013-01 to 2025-12. Comtrade has not loaded 2026, so 2026 months are the Bank of Korea export value
@@ -206,6 +208,36 @@ def micron():
     return m
 
 
+# ------------------------------------------------------------------ Samyang Foods and APR (figures read through Quartr)
+CONSUMER = {"samyang": ("Samyang Foods", "noodles", "samyang_overseas.csv"), "apr": ("APR Corp", "cosmetics", "apr_reported.csv")}
+
+
+def consumer(cm, qk):
+    """panel_consumer.csv: overseas sales by quarter against Korea's exports of the product, in won."""
+    rows = []
+    for co, (name, prod, fn) in CONSUMER.items():
+        d = pd.read_csv(HERE / fn)
+        d = pd.DataFrame({"company": co, "name": name, "product": prod, "period_end": pd.to_datetime(d.period_end),
+                          "value_krw_bn": d.reported_value / 1000.0, "total_sales_krw_bn": d.total_sales / 1000.0,
+                          "release_date": d.release_date, "release_estimated": d.release_estimated,
+                          "source_url": d.source_url, "note": d.note}).sort_values("period_end").reset_index(drop=True)
+        d["q"] = d.period_end.dt.to_period("Q").astype(str)
+        d["year_ago_krw_bn"] = d.period_end.map(dict(zip(d.period_end + pd.offsets.QuarterEnd(4), d.value_krw_bn)))
+        d["growth"] = (d.value_krw_bn / d.year_ago_krw_bn - 1) * 100
+        d["overseas_share_of_sales"] = d.value_krw_bn / d.total_sales_krw_bn
+        d["customs_krw_bn"] = d.q.map(qk[prod])
+        d["ratio"] = d.value_krw_bn / d.customs_krw_bn
+        d["days_to_release"] = (pd.to_datetime(d.release_date) - d.period_end).dt.days
+        rows.append(d)
+    out = pd.concat(rows, ignore_index=True)
+    cols = ["company", "name", "product", "period_end", "value_krw_bn", "total_sales_krw_bn", "overseas_share_of_sales", "year_ago_krw_bn",
+            "growth", "release_date", "release_estimated", "days_to_release", "customs_krw_bn", "ratio", "source_url", "note"]
+    out[cols].to_csv(HERE / "panel_consumer.csv", index=False)
+    print("\nConsumer panel (Samyang, APR):")
+    print(out.groupby("company").agg(first=("period_end", "min"), last=("period_end", "max"), quarters=("value_krw_bn", "count"),
+                                     with_growth=("growth", "count"), ratio_first=("ratio", "first"), ratio_last=("ratio", "last")).to_string())
+
+
 # ------------------------------------------------------------------ panel
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
@@ -219,9 +251,14 @@ def main():
     sk["company"], sk["year_ago_krw_bn"] = "skhynix", np.nan
     ss = samsung()
     ss["company"] = "samsung_mem"
+    # Samyang in this pooled panel stays exactly as in the first test (12 quarters from the company-site decks,
+    # kept in the first_test_* columns), so nothing changes for the chip makers. The longer history read
+    # through Quartr goes to panel_consumer.csv (see consumer() below).
     sy = pd.read_csv(HERE / "samyang_overseas.csv")
-    sy = pd.DataFrame({"company": "samyang", "period_end": sy.period_end, "value_krw_bn": sy.overseas_sales_krw_100m / 10.0,
-                       "year_ago_krw_bn": np.nan, "release_date": sy.deck_posted, "source_url": sy.source_url, "note": sy.note})
+    sy = sy[sy.first_test_value_krw_100m.notna()].reset_index(drop=True)
+    sy = pd.DataFrame({"company": "samyang", "period_end": sy.period_end, "value_krw_bn": sy.first_test_value_krw_100m / 10.0,
+                       "year_ago_krw_bn": np.nan, "release_date": sy.first_test_deck_posted, "source_url": sy.first_test_source_url,
+                       "note": sy.first_test_note})
     # Samyang: the overseas figure is in the news on the day of the preliminary results (about 45 days after
     # quarter end); the deck is posted later. Release = the earlier of deck date and quarter end + 45 days.
     pe = pd.to_datetime(sy.period_end)
@@ -253,6 +290,7 @@ def main():
             "customs_krw_bn", "customs_usd_m", "ratio", "scope", "source_url", "note"]
     p[cols].to_csv(HERE / "panel.csv", index=False)
     micron()
+    consumer(cm, qk)
     print("\nPanel:", len(p), "company-quarters")
     print(p.groupby("company").agg(first=("period_end", "min"), last=("period_end", "max"), n=("growth", "count"),
                                    days_to_release=("days_to_release", "median"), ratio_med=("ratio", "median")).to_string())

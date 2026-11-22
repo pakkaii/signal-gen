@@ -1,0 +1,146 @@
+<home>\Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+  fc.append(keep[["release", "value", "actual", "simple_zero", "simple_last", "n_public", "n_total"] + names].assign(company=co).round(2).reset_index())
+<home>\Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+  fc.append(keep[["release", "value", "actual", "simple_zero", "simple_last", "n_public", "n_total"] + names].assign(company=co).round(2).reset_index())
+
+==============================================================================================================
+mowi: 35 quarters of company figures 2018-03-31 to 2026-09-30; tested 30 (2019-06-30 to 2026-09-30); holdout 2024-12-31 to 2026-09-30; before the holdout 22 (6 outside 2020-23)
+Does the signal see the company?
+  [before holdout] 27 quarters; ratio median 0.457; first four 0.408 -> last four 0.517; min 0.369 max 0.594; moves per quarter (median) 12.0%; against the same quarter a year before 13.5%; growth correlation year on year 0.15; change correlation quarter on quarter 0.80
+  [all] 35 quarters; ratio median 0.481; first four 0.408 -> last four 0.509; min 0.369 max 0.594; moves per quarter (median) 10.9%; against the same quarter a year before 11.3%; growth correlation year on year 0.28; change correlation quarter on quarter 0.81
+Simple forecasts before the holdout, average miss: {'simple_zero': np.float64(11.5), 'simple_last': np.float64(12.9)} -> harder: simple_zero
+Cell: wins v simple / quarters, miss v simple's; direction %; big moves wins/n (miss v simple); | v the other simple forecast wins, its miss
+  solo                         before holdout                             10/22   13.0 v  11.5; dir  73%; big 7/8 (13.4 v 22.1) | 9/22, 12.9
+  solo                         before holdout, outside 2020-23             4/ 6   10.8 v  11.7; dir  83%; big 2/2 (14.9 v 22.5) | 1/6, 9.3
+  solo                         before holdout, 2020-23                     6/16   13.8 v  11.4; dir  69%; big 5/6 (12.2 v 21.8) | 8/16, 14.2
+  solo                         all tested                                 14/30   12.2 v  11.9; dir  77%; big 9/10 (12.4 v 22.8) | 13/30, 12.4
+  solo                         outside 2020-23                             8/14   10.4 v  12.4; dir  86%; big 5/5 (10.4 v 21.1) | 5/14, 10.3
+  solo                         holdout                                     4/ 8   10.2 v  12.9; dir  88%; big 3/3 (7.3 v 20.2) | 4/8, 11.1
+  solo                         holdout without Nova Sea quarters           1/ 4   13.3 v   9.7; dir  75%; big 1/2 (11.2 v 16.3) | 2/4, 12.7
+  solo                         all tested without Nova Sea quarters       11/26   13.0 v  11.2; dir  73%; big 7/9 (13.9 v 22.2) | 11/26, 12.9
+  solo                         outside 2020-23 without Nova Sea quarters   5/10   11.8 v  10.9; dir  80%; big 3/4 (13.1 v 19.4) | 3/10, 10.7
+  avg4                         before holdout                             10/22   10.9 v  11.5; dir  64%; big 8/8 (8.0 v 22.1) | 9/22, 12.9
+  avg4                         before holdout, outside 2020-23             4/ 6    6.7 v  11.7; dir  83%; big 2/2 (3.3 v 22.5) | 2/6, 9.3
+  avg4                         before holdout, 2020-23                     6/16   12.4 v  11.4; dir  56%; big 5/6 (12.4 v 21.8) | 7/16, 14.2
+  avg4                         all tested                                 17/30    9.8 v  11.9; dir  73%; big 10/10 (7.3 v 22.8) | 15/30, 12.4
+  avg4                         outside 2020-23                            11/14    6.8 v  12.4; dir  93%; big 5/5 (4.1 v 21.1) | 8/14, 10.3
+  avg4                         holdout                                     7/ 8    6.9 v  12.9; dir 100%; big 3/3 (4.6 v 20.2) | 6/8, 11.1
+  avg4                         holdout without Nova Sea quarters           3/ 4    8.1 v   9.7; dir 100%; big 2/2 (4.5 v 16.3) | 3/4, 12.7
+  avg4                         all tested without Nova Sea quarters       13/26   10.4 v  11.2; dir  69%; big 9/9 (7.6 v 22.2) | 12/26, 12.9
+  avg4                         outside 2020-23 without Nova Sea quarters   7/10    7.3 v  10.9; dir  90%; big 4/4 (3.9 v 19.4) | 5/10, 10.7
+  sig growth                   before holdout                             12/22   12.6 v  11.5; dir  55%; big 5/8 (19.7 v 22.1) | 10/22, 12.9
+  sig growth                   before holdout, outside 2020-23             5/ 6    9.5 v  11.7; dir  83%; big 2/2 (15.8 v 22.5) | 2/6, 9.3
+  sig growth                   before holdout, 2020-23                     7/16   13.7 v  11.4; dir  44%; big 2/6 (22.2 v 21.8) | 8/16, 14.2
+  sig growth                   all tested                                 19/30   11.3 v  11.9; dir  67%; big 7/10 (19.4 v 22.8) | 15/30, 12.4
+  sig growth                   outside 2020-23                            12/14    8.5 v  12.4; dir  93%; big 5/5 (14.6 v 21.1) | 7/14, 10.3
+  sig growth                   holdout                                     7/ 8    7.7 v  12.9; dir 100%; big 3/3 (13.8 v 20.2) | 5/8, 11.1
+  sig growth                   holdout without Nova Sea quarters           3/ 4    8.3 v   9.7; dir 100%; big 2/2 (12.6 v 16.3) | 3/4, 12.7
+  sig growth                   all tested without Nova Sea quarters       15/26   11.9 v  11.2; dir  62%; big 6/9 (19.8 v 22.2) | 13/26, 12.9
+  sig growth                   outside 2020-23 without Nova Sea quarters   8/10    9.0 v  10.9; dir  90%; big 4/4 (14.2 v 19.4) | 5/10, 10.7
+Ranking before the holdout (average miss on both views):
+             all  outside   avg
+avg4        10.9      6.7   8.8
+sig growth  12.6      9.5  11.0
+solo        13.0     10.8  11.9
+FROZEN CHOICES for mowi: target = reported figure growth on a year earlier; signal as of 3 days before the release; named forecaster = avg4 (no fitting, no settings); simple forecast = simple_zero; holdout = 2024-12-31 to 2026-09-30
+Readings public 3 days before the release: average 13.03 of 13.0. Days from the last reading used to the release: median 42, min 28. Days from the whole quarter's signal being public to the release: median 42, min 28
+Against a trading update assumed 19 days after quarter end (only the 19 Oct 2026 date is known): whole-quarter signal public a median 17 days before (min 13, max 19); quarters where it would be complete at least 1 day before: 30/30
+
+==============================================================================================================
+mowi_norway: 32 quarters of company figures 2018-12-31 to 2026-09-30; tested 27 (2020-03-31 to 2026-09-30); holdout 2024-12-31 to 2026-09-30; before the holdout 19 (3 outside 2020-23)
+Does the signal see the company?
+  [before holdout] 24 quarters; ratio median 0.272; first four 0.242 -> last four 0.307; min 0.224 max 0.340; moves per quarter (median) 9.4%; against the same quarter a year before 13.8%; growth correlation year on year 0.09; change correlation quarter on quarter 0.89
+  [all] 32 quarters; ratio median 0.286; first four 0.242 -> last four 0.315; min 0.224 max 0.347; moves per quarter (median) 6.6%; against the same quarter a year before 11.3%; growth correlation year on year 0.26; change correlation quarter on quarter 0.89
+Simple forecasts before the holdout, average miss: {'simple_zero': np.float64(13.8), 'simple_last': np.float64(14.6)} -> harder: simple_zero
+Cell: wins v simple / quarters, miss v simple's; direction %; big moves wins/n (miss v simple); | v the other simple forecast wins, its miss
+  solo                         before holdout                             10/19   10.7 v  13.8; dir  68%; big 6/7 (12.6 v 25.3) | 12/19, 14.6
+  solo                         before holdout, outside 2020-23             2/ 3    7.4 v  14.2; dir 100%; big 1/1 (7.6 v 22.7) | 3/3, 16.4
+  solo                         before holdout, 2020-23                     8/16   11.3 v  13.7; dir  62%; big 5/6 (13.5 v 25.7) | 9/16, 14.2
+  solo                         all tested                                 17/27   10.1 v  14.8; dir  78%; big 9/9 (9.9 v 26.4) | 19/27, 14.6
+  solo                         outside 2020-23                             9/11    8.4 v  16.2; dir 100%; big 4/4 (7.7 v 25.5) | 10/11, 15.2
+  solo                         holdout                                     7/ 8    8.8 v  17.0; dir 100%; big 3/3 (7.7 v 26.4) | 7/8, 14.7
+  solo                         holdout without Nova Sea quarters           3/ 4    9.8 v  11.0; dir 100%; big 2/2 (3.9 v 17.5) | 3/4, 16.8
+  solo                         all tested without Nova Sea quarters       13/23   10.5 v  13.3; dir  74%; big 7/8 (11.3 v 24.9) | 15/23, 14.9
+<home>\Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+  fc.append(keep[["release", "value", "actual", "simple_zero", "simple_last", "n_public", "n_total"] + names].assign(company=co).round(2).reset_index())
+  solo                         outside 2020-23 without Nova Sea quarters   5/ 7    8.8 v  12.4; dir 100%; big 3/3 (5.9 v 20.5) | 6/7, 16.6
+  avg4                         before holdout                             10/19   11.6 v  13.8; dir  58%; big 6/7 (13.4 v 25.3) | 12/19, 14.6
+  avg4                         before holdout, outside 2020-23             2/ 3    8.9 v  14.2; dir 100%; big 1/1 (16.2 v 22.7) | 3/3, 16.4
+  avg4                         before holdout, 2020-23                     8/16   12.1 v  13.7; dir  50%; big 5/6 (12.9 v 25.7) | 9/16, 14.2
+  avg4                         all tested                                 17/27   10.7 v  14.8; dir  70%; big 8/9 (13.1 v 26.4) | 18/27, 14.6
+  avg4                         outside 2020-23                             9/11    8.7 v  16.2; dir 100%; big 4/4 (11.0 v 25.5) | 9/11, 15.2
+  avg4                         holdout                                     7/ 8    8.6 v  17.0; dir 100%; big 3/3 (9.3 v 26.4) | 6/8, 14.7
+  avg4                         holdout without Nova Sea quarters           3/ 4    8.5 v  11.0; dir 100%; big 2/2 (8.8 v 17.5) | 3/4, 16.8
+  avg4                         all tested without Nova Sea quarters       13/23   11.0 v  13.3; dir  65%; big 7/8 (12.6 v 24.9) | 15/23, 14.9
+  avg4                         outside 2020-23 without Nova Sea quarters   5/ 7    8.7 v  12.4; dir 100%; big 3/3 (8.4 v 20.5) | 6/7, 16.6
+  sig growth                   before holdout                              6/19   15.9 v  13.8; dir  37%; big 3/7 (23.7 v 25.3) | 9/19, 14.6
+  sig growth                   before holdout, outside 2020-23             2/ 3    9.3 v  14.2; dir 100%; big 1/1 (16.9 v 22.7) | 3/3, 16.4
+  sig growth                   before holdout, 2020-23                     4/16   17.1 v  13.7; dir  25%; big 2/6 (24.8 v 25.7) | 6/16, 14.2
+  sig growth                   all tested                                 13/27   14.6 v  14.8; dir  52%; big 5/9 (22.5 v 26.4) | 13/27, 14.6
+  sig growth                   outside 2020-23                             9/11   11.0 v  16.2; dir  91%; big 4/4 (15.2 v 25.5) | 7/11, 15.2
+  sig growth                   holdout                                     7/ 8   11.7 v  17.0; dir  88%; big 3/3 (14.6 v 26.4) | 4/8, 14.7
+  sig growth                   holdout without Nova Sea quarters           3/ 4   10.0 v  11.0; dir  75%; big 2/2 (11.4 v 17.5) | 3/4, 16.8
+  sig growth                   all tested without Nova Sea quarters        9/23   14.8 v  13.3; dir  43%; big 4/8 (22.6 v 24.9) | 12/23, 14.9
+  sig growth                   outside 2020-23 without Nova Sea quarters   5/ 7    9.7 v  12.4; dir  86%; big 3/3 (12.2 v 20.5) | 6/7, 16.6
+Ranking before the holdout (average miss on both views):
+             all  outside   avg
+solo        10.7      7.4   9.0
+avg4        11.6      8.9  10.2
+sig growth  15.9      9.3  12.6
+FROZEN CHOICES for mowi_norway: target = reported figure growth on a year earlier; signal as of 3 days before the release; named forecaster = solo (no fitting, no settings); simple forecast = simple_zero; holdout = 2024-12-31 to 2026-09-30
+Readings public 3 days before the release: average 13.04 of 13.0. Days from the last reading used to the release: median 42, min 35. Days from the whole quarter's signal being public to the release: median 42, min 35
+Against a trading update assumed 19 days after quarter end (only the 19 Oct 2026 date is known): whole-quarter signal public a median 17 days before (min 13, max 19); quarters where it would be complete at least 1 day before: 27/27
+
+==============================================================================================================
+remy: 26 quarters of company figures 2020-06-30 to 2026-09-30; tested 21 (2021-09-30 to 2026-09-30); holdout 2024-12-31 to 2026-09-30; before the holdout 13 (3 outside 2020-23)
+Does the signal see the company?
+  [before holdout] 18 quarters; ratio median 0.231; first four 0.257 -> last four 0.234; min 0.175 max 0.405; moves per quarter (median) 22.3%; against the same quarter a year before 11.6%; growth correlation year on year 0.89; change correlation quarter on quarter 0.61
+  [all] 26 quarters; ratio median 0.237; first four 0.257 -> last four 0.270; min 0.175 max 0.405; moves per quarter (median) 16.0%; against the same quarter a year before 12.9%; growth correlation year on year 0.86; change correlation quarter on quarter 0.64
+Simple forecasts before the holdout, average miss: {'simple_zero': np.float64(23.0), 'simple_last': np.float64(29.3)} -> harder: simple_zero
+Cell: wins v simple / quarters, miss v simple's; direction %; big moves wins/n (miss v simple); | v the other simple forecast wins, its miss
+  solo                         before holdout                              7/13   26.3 v  23.0; dir  77%; big 5/5 (13.8 v 37.9) | 8/13, 29.3
+  solo                         before holdout, outside 2020-23             2/ 3    7.4 v  15.2; dir 100%; big 1/1 (9.6 v 21.1) | 2/3, 27.3
+  solo                         before holdout, 2020-23                     5/10   32.0 v  25.3; dir  70%; big 4/4 (11.9 v 40.3) | 6/10, 29.8
+  solo                         all tested                                 11/21   20.5 v  19.4; dir  81%; big 6/7 (16.3 v 34.9) | 11/21, 22.2
+  solo                         outside 2020-23                             6/11   10.0 v  14.0; dir  91%; big 3/4 (10.3 v 22.7) | 5/11, 15.3
+  solo                         holdout                                     4/ 8   10.9 v  13.6; dir  88%; big 2/3 (10.6 v 23.2) | 3/8, 10.9
+  avg4                         before holdout                              9/13   12.2 v  23.0; dir  77%; big 5/5 (6.5 v 37.9) | 11/13, 29.3
+  avg4                         before holdout, outside 2020-23             3/ 3    4.9 v  15.2; dir 100%; big 1/1 (2.5 v 21.1) | 3/3, 27.3
+  avg4                         before holdout, 2020-23                     6/10   14.4 v  25.3; dir  70%; big 4/4 (7.0 v 40.3) | 8/10, 29.8
+  avg4                         all tested                                 14/21   11.2 v  19.4; dir  86%; big 6/7 (10.8 v 34.9) | 14/21, 22.2
+  avg4                         outside 2020-23                             8/11    8.3 v  14.0; dir 100%; big 3/4 (9.6 v 22.7) | 6/11, 15.3
+  avg4                         holdout                                     5/ 8    9.6 v  13.6; dir 100%; big 2/3 (12.0 v 23.2) | 3/8, 10.9
+  sig growth                   before holdout                              8/13   15.9 v  23.0; dir  77%; big 5/5 (21.6 v 37.9) | 10/13, 29.3
+  sig growth                   before holdout, outside 2020-23             1/ 3   16.4 v  15.2; dir  67%; big 1/1 (7.6 v 21.1) | 3/3, 27.3
+  sig growth                   before holdout, 2020-23                     7/10   15.8 v  25.3; dir  80%; big 4/4 (25.5 v 40.3) | 7/10, 29.8
+  sig growth                   all tested                                 10/21   15.8 v  19.4; dir  71%; big 7/7 (16.8 v 34.9) | 13/21, 22.2
+  sig growth                   outside 2020-23                             3/11   15.7 v  14.0; dir  64%; big 2/4 (13.6 v 22.7) | 6/11, 15.3
+  sig growth                   holdout                                     2/ 8   15.5 v  13.6; dir  62%; big 1/3 (15.6 v 23.2) | 3/8, 10.9
+  litres solo                  before holdout                              6/13   29.6 v  23.0; dir  69%; big 4/5 (19.0 v 37.9) | 8/13, 29.3
+  litres solo                  before holdout, outside 2020-23             2/ 3   12.5 v  15.2; dir 100%; big 1/1 (10.8 v 21.1) | 2/3, 27.3
+  litres solo                  before holdout, 2020-23                     4/10   34.7 v  25.3; dir  60%; big 4/4 (16.1 v 40.3) | 6/10, 29.8
+  litres solo                  all tested                                  8/21   23.1 v  19.4; dir  67%; big 5/7 (19.1 v 34.9) | 12/21, 22.2
+  litres solo                  outside 2020-23                             4/11   12.6 v  14.0; dir  73%; big 3/4 (10.7 v 22.7) | 6/11, 15.3
+  litres solo                  holdout                                     2/ 8   12.6 v  13.6; dir  62%; big 2/3 (10.6 v 23.2) | 4/8, 10.9
+  litres growth                before holdout                             11/13   18.0 v  23.0; dir  92%; big 4/5 (29.8 v 37.9) | 8/13, 29.3
+  litres growth                before holdout, outside 2020-23             3/ 3   13.8 v  15.2; dir 100%; big 1/1 (20.4 v 21.1) | 2/3, 27.3
+  litres growth                before holdout, 2020-23                     8/10   19.3 v  25.3; dir  90%; big 4/4 (29.4 v 40.3) | 6/10, 29.8
+  litres growth                all tested                                 15/21   15.2 v  19.4; dir  81%; big 6/7 (24.7 v 34.9) | 13/21, 22.2
+  litres growth                outside 2020-23                             7/11   11.4 v  14.0; dir  73%; big 3/4 (16.7 v 22.7) | 7/11, 15.3
+  litres growth                holdout                                     4/ 8   10.5 v  13.6; dir  62%; big 2/3 (15.5 v 23.2) | 5/8, 10.9
+  US+China+HK+Singapore solo   before holdout                              7/13   26.8 v  23.0; dir  77%; big 5/5 (13.6 v 37.9) | 8/13, 29.3
+  US+China+HK+Singapore solo   before holdout, outside 2020-23             2/ 3    9.9 v  15.2; dir 100%; big 1/1 (8.8 v 21.1) | 2/3, 27.3
+  US+China+HK+Singapore solo   before holdout, 2020-23                     5/10   31.8 v  25.3; dir  70%; big 4/4 (11.8 v 40.3) | 6/10, 29.8
+  US+China+HK+Singapore solo   all tested                                 10/21   21.2 v  19.4; dir  81%; big 6/7 (17.4 v 34.9) | 11/21, 22.2
+  US+China+HK+Singapore solo   outside 2020-23                             5/11   11.6 v  14.0; dir  91%; big 3/4 (11.2 v 22.7) | 5/11, 15.3
+  US+China+HK+Singapore solo   holdout                                     3/ 8   12.3 v  13.6; dir  88%; big 2/3 (11.9 v 23.2) | 3/8, 10.9
+Ranking before the holdout (average miss on both views):
+                             all  outside   avg
+avg4                        12.2      4.9   8.5
+litres growth               18.0     13.8  15.9
+sig growth                  15.9     16.4  16.2
+solo                        26.3      7.4  16.9
+US+China+HK+Singapore solo  26.8      9.9  18.3
+litres solo                 29.6     12.5  21.0
+FROZEN CHOICES for remy: target = reported figure growth on a year earlier; signal as of 3 days before the release; named forecaster = avg4 (no fitting, no settings); simple forecast = simple_zero; holdout = 2024-12-31 to 2026-09-30
+Readings public 3 days before the release: average 2.00 of 3.0. Days from the last reading used to the release: median 11, min 6. Days from the whole quarter's signal being public to the release: median -20, min -25

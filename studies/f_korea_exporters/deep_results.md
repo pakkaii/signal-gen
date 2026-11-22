@@ -149,3 +149,22 @@ Every stage still beats the simple forecast (23 and 48 points); the forecast is 
 - Samyang's verdict is "not testable" rather than "too few quarters" (the label the rule in `verdicts.csv` prints), because its six quarters show nothing either way.
 
 Scripts: `get_data.py`, `get_skhynix.py`, `get_samyang.py`, `pdftext.py` (a small PDF text reader), `build_panel.py`, `features.py`, `analyse.py` (`--no-holdout` hides the last eight quarters), `append_collector.py`, shared `studies/deep_helpers.py`. Outputs: `panel.csv`, `customs_monthly.csv`, `features.csv`, `summary.csv`, `verdicts.csv`, `forecasts.csv`, `timeline.csv`, `sees_company.csv`, `source_checks.csv`, `scope_changes.csv`, `analyse_output.txt`. Sources outside the source list: Bank of Korea ECOS, company investor-relations sites, SEC EDGAR (Micron); UN Comtrade and Wikipedia pageviews are in the list.
+
+## Update: Samyang Foods and APR (22 November 2026)
+
+The two consumer exporters were "not testable" above because a script could not read their past figures. The owner asked for those figures to be read through the owner's Quartr connection (the companies' own reports and results decks; one page link per value in `samyang_overseas.csv` and `apr_reported.csv`). Every signal is still the free export count. Nothing changed for SK hynix or Samsung (`panel.csv` is byte-for-byte the same).
+
+**What was read.** Samyang: overseas and total sales for 19 quarters, Q1 2022 to Q3 2026 (Quartr holds nothing before the Q1 2023 report, so 2016 to 2021 are still missing). The 12 quarters of the first test agree to within KRW 0.04bn. APR: 15 quarters, Q1 2023 to Q3 2026, four of them from before its 2024 listing; Q3 2026 overseas is 93.5% of revenue. No figure is estimated; nine are the difference of two printed figures (said in each note).
+
+**Verdicts** (solo signal = exports this quarter × last quarter's ratio of sales to exports; named for both before the single holdout run, because neither has 12 tested quarters before it):
+
+- build with caution: Samyang Foods (overseas sales): closer than "same growth as last quarter" in 10 of 14 quarters, average miss 13.4 points of growth against 23.4; outside 2020 to 2023, 7 of 11 (12.7 v 18.4), short of the 70% bar; holdout 5 of 8 (11.0 v 15.1). Right side of the simple forecast 79% of the time; won all 5 big-move quarters. Lead 30 days by hand (minimum 22), 17 by script (minimum 9).
+- skip: APR Corp (overseas revenue): 2 of 10 quarters, miss 41.4 against 25.4; holdout 2 of 8 (45.8 v 31.1). Only 10 scored quarters, so this is a short record, but nothing in it is promising. Lead 22 days by hand, 9 by script.
+
+**Does customs see the company?** Samyang, yes but loosely: its overseas sales were 54% of Korea's noodle exports in early 2022 and 93% in Q3 2026 (up about 3% a quarter, as overseas sales arms add their mark-up), and the ratio moves 7.6% a quarter while growth itself changes 17 points a quarter. Quarterly changes correlate 0.52. APR, no: it went from 1.9% of Korea's cosmetics exports to 14.8% in three years, the ratio moves 17% a quarter, and its growth (about 180%) has nothing to do with the national line's (about 20%); the correlation is negative.
+
+**Other no-fit versions** (not counted; Samyang's last six quarters were already scored once with solo in the first test, 3 of 6): four-quarter average ratio, Samyang 11 of 14 (13.4), holdout 6 of 8 (9.6); drift-adjusted, Samyang 10 of 14 (14.9), APR 5 of 10 (33.5, still worse than simple); export growth applied to last year, Samyang 6 of 14, APR 0 of 10; destination split (to Q4 2025 only), Samyang 3 of 4, APR 0 of 7. Twelve versions in all, so the average-ratio result is a lead to re-score, not a finding.
+
+**Limits.** Samyang has 14 scored quarters, three of them before 2024. Release dates for 2022 and the fourth quarters are assumed at 45 days after quarter end. Customs months are taken as public on the 15th (by hand) or the 28th (Bank of Korea index, by script). Cosmetics to Japan and Europe were added from the same keyless source (`get_cosmetics_dest.py`); it has no 2026 destinations.
+
+Scripts: `write_reported_quartr.py`, `build_panel.py` (writes `panel_consumer.csv`), `analyse_consumer.py`. Outputs: `consumer_*.csv`, `analyse_consumer_output.txt`.

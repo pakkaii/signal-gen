@@ -1,0 +1,5 @@
+company,quarters,n,ratio_median,ratio_first,ratio_last,ratio_move_per_quarter_pct,ratio_drift_per_quarter_pct,ratio_change_over_a_year_pct_median,company_growth_median_pct,exports_growth_median_pct,growth_change_per_quarter_pts,corr_yoy_growth,corr_qoq_change,corr_change_in_yoy
+apr,all,15,0.047,0.019,0.148,17.0,14.8,93.9,176.7,21.4,23.0,-0.22,0.15,-0.18
+apr,outside 2020-23,11,0.075,0.026,0.148,20.8,17.5,135.8,186.2,21.4,23.0,-0.77,0.26,-0.23
+samyang,all,19,0.722,0.536,0.926,7.6,3.0,12.1,43.0,26.0,17.2,0.77,0.52,0.77
+samyang,outside 2020-23,11,0.788,0.726,0.926,6.4,2.4,8.6,38.0,25.1,13.9,0.7,0.43,0.87
