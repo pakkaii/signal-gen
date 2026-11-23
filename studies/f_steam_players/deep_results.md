@@ -106,5 +106,8 @@ Three reviewers tried to break this result (future data, source figures, verdict
 
 **The two live forecasts are inflated and should be read as ranges.** CD Projekt, due 24 November 2026: the PLN 345m forecast rests on a two-day jump in The Witcher 3's peak players when a free upgrade for existing owners was due on 29 September; on average players it is PLN 284m, so the range is about 275 to 345m. 11 bit, due 25 November 2026: the PLN 48.9m forecast rests on a one-month fifty-fold jump in the 2018 game Moonlighter in August (cause unconfirmed); the range is about 36 to 49m.
 
-**Not tested:** monthly review counts from the Steam store, the only free signal that follows sales and not activity. Valve's user agreement forbids "scripts, bots, macros" in wording aimed at accounts and gameplay; whether that covers reading a public store page without an account is the owner's call. The scouts made about 70 requests to the store before the tester stopped using it.
+## Review counts, tested 23 November 2026
 
+The owner approved reading the store's public review file by script on 22 November. The test and its own independent review are in `review_results.md`. In short: review counts follow revenue about as closely as player counts and forecast it no better, except for 11 bit since 2024, where they meet the bars by exactly one quarter on eight quarters already used above. No verdict changed. Reviews also showed that Moonlighter's August 2026 player jump was not sales.
+
+**Live forecasts, both signals together (forecasts, not reported figures):** CD Projekt, due 24 November 2026: about PLN 255m to 345m. 11 bit, due 25 November 2026: about PLN 30m to 49m, with the review-based versions at 30m to 40m.

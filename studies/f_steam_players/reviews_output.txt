@@ -1,0 +1,633 @@
+Holdout shown: True | figures: ['paradox|revenue_total', 'paradox|revenue_pc', 'paradox|revenue_steam', '11bit|revenue_quarter', 'cdprojekt|red_segment_sales_of_products', 'pearlabyss|black_desert_ip_revenue', 'pearlabyss|crimson_desert_revenue', 'krafton|pc_revenue_quarter', 'ubisoft|pc_net_bookings_implied', 'ubisoft|net_bookings']
+
+=== Does it see the company? Correlation of quarter-on-quarter changes in the reported figure with changes in each signal, quarters before the holdout ===
+                                         quarters  tot_all  pos_all  tot_base  pos_base  tot_all_s1  tot_all_s2   avg  peak  yoy_quarters  yoy_tot_all  yoy_pos_all  yoy_peak  ratio_move_pct  figure_move_pct
+key                                                                                                                                                                                                           
+paradox|revenue_total                          38     0.80     0.74      0.79      0.74        0.68       -0.31  0.78  0.79            35         0.64         0.62      0.54            21.2             30.0
+paradox|revenue_pc                             28     0.78     0.71      0.75      0.70        0.56       -0.47  0.71  0.68            25         0.59         0.56      0.52            23.0             28.2
+paradox|revenue_steam                           6     0.90     0.91      0.88      0.88        0.52       -0.89  0.96  0.98             3          NaN          NaN       NaN            20.4             56.3
+11bit|revenue_quarter                          37     0.84     0.84      0.84      0.84        0.50       -0.33  0.86  0.88            34         0.72         0.70      0.84            18.9             38.8
+cdprojekt|red_segment_sales_of_products        33     0.81     0.80      0.81      0.80        0.84        0.56  0.71  0.80            30         0.76         0.73      0.89            35.1             47.9
+pearlabyss|black_desert_ip_revenue             24    -0.16    -0.27     -0.16     -0.27       -0.21        0.03  0.52  0.48            21        -0.22        -0.08     -0.12            21.3             11.8
+pearlabyss|crimson_desert_revenue               0      NaN      NaN       NaN       NaN         NaN         NaN   NaN   NaN             0          NaN          NaN       NaN             NaN              NaN
+krafton|pc_revenue_quarter                     14     0.33     0.33      0.33      0.33        0.07       -0.17  0.20  0.19            11         0.27         0.20      0.56            30.3             27.2
+ubisoft|pc_net_bookings_implied                36     0.60     0.59      0.60      0.59        0.56        0.21  0.41  0.42            33         0.08         0.07      0.35            22.4             36.3
+ubisoft|net_bookings                           41     0.71     0.72      0.71      0.72        0.68        0.37  0.52  0.54            38         0.45         0.44      0.56            30.2             53.6
+tot_all_s1 / _s2 = the review window moved one / two months later (delay check): if these are higher than tot_all, reviews trail purchases by about that much.
+ratio_move_pct = typical quarterly change in revenue per review; figure_move_pct = typical quarterly change in the figure. Fewer than about 12 quarters: too few to judge.
+
+=== Frozen choices (made on periods before the holdout) ===
+  simple_forecasts: level, growth, year_ago, avg4, avg2y (the hardest on the scored rows decides)
+  candidates: rv_tot_all_s, rv_tot_all_y, rv_pos_all_s, rv_pos_all_y, rv_tot_base_s, rv_tot_base_y, rv_pos_base_s, rv_pos_base_y
+  scored_for_the_record: rv_tot_all_q, rv_pos_all_q, rv_tot_base_q, rv_pos_base_q
+  timing: full quarter (named), first two months, quarter plus one month
+  blend: average of the named review forecaster and the named player forecaster
+  named: {
+ "paradox|revenue_total": [
+  "rv_tot_all_y",
+  "lowest average miss on 15 quarters before the holdout and outside 2020 to 2023"
+ ],
+ "paradox|revenue_pc": [
+  "rv_tot_all_s",
+  "only 5 quarters before the holdout and outside 2020 to 2023 (12 needed): default by kind of business"
+ ],
+ "paradox|revenue_steam": [
+  "rv_tot_all_s",
+  "only 0 quarters before the holdout and outside 2020 to 2023 (12 needed): default by kind of business"
+ ],
+ "11bit|revenue_quarter": [
+  "rv_tot_base_s",
+  "lowest average miss on 14 quarters before the holdout and outside 2020 to 2023"
+ ],
+ "cdprojekt|red_segment_sales_of_products": [
+  "rv_tot_all_s",
+  "only 10 quarters before the holdout and outside 2020 to 2023 (12 needed): default by kind of business"
+ ],
+ "pearlabyss|black_desert_ip_revenue": [
+  "rv_tot_base_s",
+  "only 3 quarters before the holdout and outside 2020 to 2023 (12 needed): default by kind of business"
+ ],
+ "pearlabyss|crimson_desert_revenue": [
+  "rv_tot_base_s",
+  "only 0 quarters before the holdout and outside 2020 to 2023 (12 needed): default by kind of business"
+ ],
+ "krafton|pc_revenue_quarter": [
+  "rv_tot_base_s",
+  "only 3 quarters before the holdout and outside 2020 to 2023 (12 needed): default by kind of business"
+ ],
+ "ubisoft|pc_net_bookings_implied": [
+  "rv_tot_base_y",
+  "lowest average miss on 13 quarters before the holdout and outside 2020 to 2023"
+ ],
+ "ubisoft|net_bookings": [
+  "rv_tot_base_s",
+  "lowest average miss on 22 quarters before the holdout and outside 2020 to 2023"
+ ]
+}
+  holdout shown in this run: True
+===
+
+=== Set A: every review form, the player forecaster and the blend, on the same quarters ===
+cell: wins/quarters, average miss % v the hardest simple forecast's miss % (which one)
+
+paradox|revenue_total   named review forecaster: rv_tot_all_y | player forecaster: nf_peak_s
+view                                 all               outside 2020-23 before holdout, outside 2020-23                  2024 on               last eight
+forecaster                                                                                                                                              
+rv_tot_all_s   20/39 26.6 v 21.1 (avg2y)  10/23 34.5 v 18.4 (year_ago)     5/15 29.1 v 19.4 (year_ago)  3/11 35.6 v 8.7 (avg2y)  2/8 44.5 v 11.2 (avg2y)
+rv_tot_all_y   19/39 29.4 v 21.1 (avg2y)  13/23 31.3 v 18.4 (year_ago)     9/15 23.6 v 19.4 (year_ago)  3/11 37.8 v 8.7 (avg2y)  2/8 45.7 v 11.2 (avg2y)
+rv_pos_all_s   17/39 21.5 v 21.1 (avg2y)  11/23 25.4 v 18.4 (year_ago)     5/15 34.5 v 19.4 (year_ago)   3/11 8.5 v 8.7 (avg2y)   3/8 8.4 v 11.2 (avg2y)
+rv_pos_all_y   18/39 24.7 v 21.1 (avg2y)  11/23 20.8 v 18.4 (year_ago)     7/15 26.7 v 19.4 (year_ago)   3/11 9.2 v 8.7 (avg2y)   3/8 9.7 v 11.2 (avg2y)
+rv_tot_base_s  18/39 28.3 v 21.1 (avg2y)   9/23 36.4 v 18.4 (year_ago)     4/15 31.2 v 19.4 (year_ago)  3/11 36.5 v 8.7 (avg2y)  3/8 46.1 v 11.2 (avg2y)
+rv_tot_base_y  19/39 30.9 v 21.1 (avg2y)  10/23 33.6 v 18.4 (year_ago)     7/15 26.5 v 19.4 (year_ago)  2/11 38.5 v 8.7 (avg2y)  2/8 47.0 v 11.2 (avg2y)
+rv_pos_base_s  17/39 22.5 v 21.1 (avg2y)  11/23 26.2 v 18.4 (year_ago)     5/15 35.8 v 19.4 (year_ago)   4/11 8.2 v 8.7 (avg2y)   4/8 8.4 v 11.2 (avg2y)
+rv_pos_base_y  20/39 25.9 v 21.1 (avg2y)  12/23 22.1 v 18.4 (year_ago)     6/15 29.0 v 19.4 (year_ago)   4/11 8.9 v 8.7 (avg2y)   4/8 9.2 v 11.2 (avg2y)
+rv_tot_all_q   18/39 32.1 v 21.1 (avg2y)   8/23 43.0 v 18.4 (year_ago)     4/15 36.5 v 19.4 (year_ago)  2/11 44.9 v 8.7 (avg2y)  2/8 55.1 v 11.2 (avg2y)
+rv_pos_all_q   18/39 26.4 v 21.1 (avg2y)  10/23 31.8 v 18.4 (year_ago)     4/15 43.0 v 19.4 (year_ago)  4/11 12.6 v 8.7 (avg2y)  4/8 10.7 v 11.2 (avg2y)
+rv_tot_base_q  16/39 34.9 v 21.1 (avg2y)   7/23 45.4 v 18.4 (year_ago)     4/15 37.8 v 19.4 (year_ago)  3/11 47.4 v 8.7 (avg2y)  3/8 59.8 v 11.2 (avg2y)
+rv_pos_base_q  17/39 28.0 v 21.1 (avg2y)  10/23 33.3 v 18.4 (year_ago)     4/15 44.3 v 19.4 (year_ago)  3/11 13.7 v 8.7 (avg2y)  3/8 12.8 v 11.2 (avg2y)
+player         22/39 16.4 v 21.1 (avg2y)  11/23 16.8 v 18.4 (year_ago)     7/15 19.3 v 19.4 (year_ago)  3/11 15.1 v 8.7 (avg2y)  3/8 12.2 v 11.2 (avg2y)
+blend          22/39 19.1 v 21.1 (avg2y)  14/23 18.8 v 18.4 (year_ago)     9/15 16.6 v 19.4 (year_ago)  5/11 21.8 v 8.7 (avg2y)  5/8 22.8 v 11.2 (avg2y)
+  average miss % of each simple forecast on those rows:
+                                  n  miss_level  miss_growth  miss_year_ago  miss_avg4  miss_avg2y
+view                                                                                              
+all                              39        32.1         31.7           21.4       21.5        21.1
+outside 2020-23                  23        38.8         29.6           18.4       22.0        19.7
+before holdout, outside 2020-23  15        39.5         33.4           19.4       22.0        24.2
+2024 on                          11        41.3         27.6           14.7       24.5         8.7
+last eight                        8        37.4         22.6           16.5       21.9        11.2
+
+paradox|revenue_pc   named review forecaster: rv_tot_all_s | player forecaster: nf_peak_y
+view                                 all           outside 2020-23 before holdout, outside 2020-23                  2024 on              last eight
+forecaster                                                                                                                                         
+rv_tot_all_s    8/25 32.2 v 17.3 (avg2y)  3/13 45.3 v 10.4 (avg2y)      2/5 43.4 v 12.3 (year_ago)  3/11 37.5 v 7.5 (avg2y)  2/8 46.4 v 9.0 (avg2y)
+rv_tot_all_y    7/25 39.4 v 17.3 (avg2y)  1/13 47.7 v 10.4 (avg2y)      2/5 46.7 v 12.3 (year_ago)  1/11 39.3 v 7.5 (avg2y)  1/8 48.3 v 9.0 (avg2y)
+rv_pos_all_s    8/25 22.4 v 17.3 (avg2y)  3/13 24.6 v 10.4 (avg2y)      2/5 49.1 v 12.3 (year_ago)   3/11 9.1 v 7.5 (avg2y)   2/8 9.3 v 9.0 (avg2y)
+rv_pos_all_y   11/25 29.0 v 17.3 (avg2y)  5/13 24.6 v 10.4 (avg2y)      2/5 49.0 v 12.3 (year_ago)   5/11 8.8 v 7.5 (avg2y)   4/8 9.4 v 9.0 (avg2y)
+rv_tot_base_s   8/25 34.0 v 17.3 (avg2y)  3/13 47.8 v 10.4 (avg2y)      2/5 46.7 v 12.3 (year_ago)  3/11 38.8 v 7.5 (avg2y)  2/8 48.6 v 9.0 (avg2y)
+rv_tot_base_y   6/25 41.0 v 17.3 (avg2y)  1/13 50.6 v 10.4 (avg2y)      1/5 52.1 v 12.3 (year_ago)  1/11 40.1 v 7.5 (avg2y)  1/8 49.7 v 9.0 (avg2y)
+rv_pos_base_s   9/25 23.6 v 17.3 (avg2y)  4/13 26.1 v 10.4 (avg2y)      2/5 51.8 v 12.3 (year_ago)   4/11 9.3 v 7.5 (avg2y)  3/8 10.0 v 9.0 (avg2y)
+rv_pos_base_y   9/25 30.6 v 17.3 (avg2y)  4/13 26.4 v 10.4 (avg2y)      2/5 54.7 v 12.3 (year_ago)   4/11 8.9 v 7.5 (avg2y)   4/8 8.7 v 9.0 (avg2y)
+rv_tot_all_q   11/25 34.9 v 17.3 (avg2y)  4/13 49.7 v 10.4 (avg2y)      2/5 31.9 v 12.3 (year_ago)  3/11 50.0 v 7.5 (avg2y)  3/8 60.9 v 9.0 (avg2y)
+rv_pos_all_q   10/25 23.0 v 17.3 (avg2y)  3/13 22.9 v 10.4 (avg2y)      0/5 36.9 v 12.3 (year_ago)  2/11 16.0 v 7.5 (avg2y)  2/8 14.1 v 9.0 (avg2y)
+rv_tot_base_q  10/25 38.0 v 17.3 (avg2y)  3/13 52.1 v 10.4 (avg2y)      2/5 30.5 v 12.3 (year_ago)  2/11 52.5 v 7.5 (avg2y)  2/8 65.7 v 9.0 (avg2y)
+rv_pos_base_q   9/25 24.5 v 17.3 (avg2y)  2/13 24.4 v 10.4 (avg2y)      0/5 36.8 v 12.3 (year_ago)  2/11 17.4 v 7.5 (avg2y)  2/8 16.6 v 9.0 (avg2y)
+player         12/25 18.6 v 17.3 (avg2y)  5/13 12.2 v 10.4 (avg2y)       5/5 5.8 v 12.3 (year_ago)  3/11 13.0 v 7.5 (avg2y)  2/8 16.1 v 9.0 (avg2y)
+blend          13/25 20.5 v 17.3 (avg2y)  7/13 22.7 v 10.4 (avg2y)      2/5 19.1 v 12.3 (year_ago)  6/11 19.5 v 7.5 (avg2y)  4/8 25.0 v 9.0 (avg2y)
+  average miss % of each simple forecast on those rows:
+                                  n  miss_level  miss_growth  miss_year_ago  miss_avg4  miss_avg2y
+view                                                                                              
+all                              25        37.3         34.1           22.0       25.0        17.3
+outside 2020-23                  13        44.8         25.5           14.4       23.4        10.4
+before holdout, outside 2020-23   5        48.0         26.1           12.3       22.8        12.6
+2024 on                          11        46.8         29.0           14.6       25.1         7.5
+last eight                        8        42.8         25.1           15.8       23.7         9.0
+
+paradox|revenue_steam   named review forecaster: rv_tot_all_s | player forecaster: nf_avg_q
+view                               all          outside 2020-23                  2024 on               last eight
+forecaster                                                                                                       
+rv_tot_all_s   3/7 49.9 v 10.6 (avg2y)  3/7 49.9 v 10.6 (avg2y)  3/7 49.9 v 10.6 (avg2y)  3/7 49.9 v 10.6 (avg2y)
+rv_tot_all_y   1/7 52.2 v 10.6 (avg2y)  1/7 52.2 v 10.6 (avg2y)  1/7 52.2 v 10.6 (avg2y)  1/7 52.2 v 10.6 (avg2y)
+rv_pos_all_s    3/7 8.6 v 10.6 (avg2y)   3/7 8.6 v 10.6 (avg2y)   3/7 8.6 v 10.6 (avg2y)   3/7 8.6 v 10.6 (avg2y)
+rv_pos_all_y   3/7 10.6 v 10.6 (avg2y)  3/7 10.6 v 10.6 (avg2y)  3/7 10.6 v 10.6 (avg2y)  3/7 10.6 v 10.6 (avg2y)
+rv_tot_base_s  2/7 52.4 v 10.6 (avg2y)  2/7 52.4 v 10.6 (avg2y)  2/7 52.4 v 10.6 (avg2y)  2/7 52.4 v 10.6 (avg2y)
+rv_tot_base_y  2/7 53.2 v 10.6 (avg2y)  2/7 53.2 v 10.6 (avg2y)  2/7 53.2 v 10.6 (avg2y)  2/7 53.2 v 10.6 (avg2y)
+rv_pos_base_s   5/7 9.4 v 10.6 (avg2y)   5/7 9.4 v 10.6 (avg2y)   5/7 9.4 v 10.6 (avg2y)   5/7 9.4 v 10.6 (avg2y)
+rv_pos_base_y   3/7 9.2 v 10.6 (avg2y)   3/7 9.2 v 10.6 (avg2y)   3/7 9.2 v 10.6 (avg2y)   3/7 9.2 v 10.6 (avg2y)
+rv_tot_all_q   2/7 67.4 v 10.6 (avg2y)  2/7 67.4 v 10.6 (avg2y)  2/7 67.4 v 10.6 (avg2y)  2/7 67.4 v 10.6 (avg2y)
+rv_pos_all_q   3/7 13.8 v 10.6 (avg2y)  3/7 13.8 v 10.6 (avg2y)  3/7 13.8 v 10.6 (avg2y)  3/7 13.8 v 10.6 (avg2y)
+rv_tot_base_q  2/7 72.9 v 10.6 (avg2y)  2/7 72.9 v 10.6 (avg2y)  2/7 72.9 v 10.6 (avg2y)  2/7 72.9 v 10.6 (avg2y)
+rv_pos_base_q  3/7 16.8 v 10.6 (avg2y)  3/7 16.8 v 10.6 (avg2y)  3/7 16.8 v 10.6 (avg2y)  3/7 16.8 v 10.6 (avg2y)
+player         1/7 36.6 v 10.6 (avg2y)  1/7 36.6 v 10.6 (avg2y)  1/7 36.6 v 10.6 (avg2y)  1/7 36.6 v 10.6 (avg2y)
+blend          1/7 40.9 v 10.6 (avg2y)  1/7 40.9 v 10.6 (avg2y)  1/7 40.9 v 10.6 (avg2y)  1/7 40.9 v 10.6 (avg2y)
+  average miss % of each simple forecast on those rows:
+                 n  miss_level  miss_growth  miss_year_ago  miss_avg4  miss_avg2y
+view                                                                             
+all              7        44.0         19.1           12.0       25.3        10.6
+outside 2020-23  7        44.0         19.1           12.0       25.3        10.6
+2024 on          7        44.0         19.1           12.0       25.3        10.6
+last eight       7        44.0         19.1           12.0       25.3        10.6
+
+11bit|revenue_quarter   named review forecaster: rv_tot_base_s | player forecaster: nf_peak_s
+view                                all           outside 2020-23 before holdout, outside 2020-23                   2024 on               last eight
+forecaster                                                                                                                                          
+rv_tot_all_s   27/38 28.8 v 39.5 (avg4)  16/22 29.5 v 45.2 (avg4)        10/14 33.7 v 46.7 (avg4)  6/10 19.9 v 31.2 (avg2y)  5/8 22.1 v 35.3 (avg2y)
+rv_tot_all_y   17/38 39.3 v 39.5 (avg4)  11/22 37.5 v 45.2 (avg4)         7/14 47.1 v 46.7 (avg4)  8/10 20.3 v 31.2 (avg2y)  7/8 20.6 v 35.3 (avg2y)
+rv_pos_all_s   27/38 28.9 v 39.5 (avg4)  16/22 30.0 v 45.2 (avg4)        10/14 34.7 v 46.7 (avg4)  6/10 19.4 v 31.2 (avg2y)  5/8 21.8 v 35.3 (avg2y)
+rv_pos_all_y   16/38 40.0 v 39.5 (avg4)  10/22 38.2 v 45.2 (avg4)         6/14 47.7 v 46.7 (avg4)  8/10 21.0 v 31.2 (avg2y)  7/8 21.7 v 35.3 (avg2y)
+rv_tot_base_s  27/38 27.8 v 39.5 (avg4)  16/22 28.5 v 45.2 (avg4)        10/14 32.4 v 46.7 (avg4)  6/10 19.5 v 31.2 (avg2y)  5/8 21.5 v 35.3 (avg2y)
+rv_tot_base_y  16/38 39.0 v 39.5 (avg4)  10/22 36.9 v 45.2 (avg4)         6/14 46.0 v 46.7 (avg4)  8/10 20.9 v 31.2 (avg2y)  7/8 21.1 v 35.3 (avg2y)
+rv_pos_base_s  27/38 28.3 v 39.5 (avg4)  16/22 29.3 v 45.2 (avg4)        10/14 33.7 v 46.7 (avg4)  6/10 19.5 v 31.2 (avg2y)  5/8 21.7 v 35.3 (avg2y)
+rv_pos_base_y  16/38 39.7 v 39.5 (avg4)  10/22 37.6 v 45.2 (avg4)         6/14 46.6 v 46.7 (avg4)  8/10 21.4 v 31.2 (avg2y)  7/8 22.0 v 35.3 (avg2y)
+rv_tot_all_q   22/38 33.6 v 39.5 (avg4)  11/22 33.8 v 45.2 (avg4)         7/14 31.4 v 46.7 (avg4)  4/10 33.0 v 31.2 (avg2y)  3/8 38.2 v 35.3 (avg2y)
+rv_pos_all_q   22/38 34.8 v 39.5 (avg4)  11/22 36.3 v 45.2 (avg4)         7/14 34.7 v 46.7 (avg4)  3/10 33.7 v 31.2 (avg2y)  2/8 39.2 v 35.3 (avg2y)
+rv_tot_base_q  23/38 33.8 v 39.5 (avg4)  12/22 33.3 v 45.2 (avg4)         8/14 30.8 v 46.7 (avg4)  4/10 32.8 v 31.2 (avg2y)  3/8 37.9 v 35.3 (avg2y)
+rv_pos_base_q  23/38 34.9 v 39.5 (avg4)  12/22 35.8 v 45.2 (avg4)         8/14 34.1 v 46.7 (avg4)  3/10 33.4 v 31.2 (avg2y)  2/8 38.9 v 35.3 (avg2y)
+player         24/38 28.1 v 39.5 (avg4)  14/22 29.6 v 45.2 (avg4)        10/14 23.8 v 46.7 (avg4)  5/10 33.7 v 31.2 (avg2y)  4/8 39.7 v 35.3 (avg2y)
+blend          28/38 27.4 v 39.5 (avg4)  16/22 28.1 v 45.2 (avg4)        10/14 26.7 v 46.7 (avg4)  5/10 26.6 v 31.2 (avg2y)  4/8 30.6 v 35.3 (avg2y)
+  average miss % of each simple forecast on those rows:
+                                  n  miss_level  miss_growth  miss_year_ago  miss_avg4  miss_avg2y
+view                                                                                              
+all                              38        57.1        109.1           47.6       39.5        42.9
+outside 2020-23                  22        75.4        156.0           55.1       45.2        48.6
+before holdout, outside 2020-23  14        83.0        173.7           60.6       46.7        56.2
+2024 on                          10        51.4        105.2           40.3       36.9        31.2
+last eight                        8        62.0        125.1           45.5       42.5        35.3
+
+cdprojekt|red_segment_sales_of_products   named review forecaster: rv_tot_all_s | player forecaster: nf_peak_s
+view                                    all           outside 2020-23 before holdout, outside 2020-23                   2024 on              last eight
+forecaster                                                                                                                                             
+rv_tot_all_s   22/34 28.9 v 53.2 (year_ago)  11/18 23.7 v 31.0 (avg4)       3/10 28.5 v 15.4 (growth)  7/10 17.2 v 27.1 (avg2y)  5/8 17.7 v 21.7 (avg4)
+rv_tot_all_y   16/34 38.8 v 53.2 (year_ago)   8/18 34.6 v 31.0 (avg4)       3/10 41.0 v 15.4 (growth)  5/10 27.0 v 27.1 (avg2y)  3/8 26.7 v 21.7 (avg4)
+rv_pos_all_s   22/34 29.7 v 53.2 (year_ago)  11/18 25.0 v 31.0 (avg4)       3/10 30.6 v 15.4 (growth)  7/10 18.2 v 27.1 (avg2y)  5/8 17.9 v 21.7 (avg4)
+rv_pos_all_y   16/34 39.5 v 53.2 (year_ago)   8/18 34.7 v 31.0 (avg4)       3/10 40.8 v 15.4 (growth)  4/10 26.6 v 27.1 (avg2y)  3/8 27.2 v 21.7 (avg4)
+rv_tot_base_s  22/34 29.6 v 53.2 (year_ago)  11/18 24.4 v 31.0 (avg4)       3/10 29.3 v 15.4 (growth)  7/10 18.5 v 27.1 (avg2y)  5/8 18.4 v 21.7 (avg4)
+rv_tot_base_y  16/34 39.5 v 53.2 (year_ago)   8/18 35.3 v 31.0 (avg4)       3/10 41.5 v 15.4 (growth)  4/10 28.1 v 27.1 (avg2y)  3/8 27.6 v 21.7 (avg4)
+rv_pos_base_s  22/34 30.4 v 53.2 (year_ago)  11/18 25.7 v 31.0 (avg4)       3/10 31.4 v 15.4 (growth)  6/10 19.5 v 27.1 (avg2y)  5/8 18.6 v 21.7 (avg4)
+rv_pos_base_y  16/34 40.2 v 53.2 (year_ago)   8/18 35.5 v 31.0 (avg4)       3/10 41.2 v 15.4 (growth)  4/10 27.9 v 27.1 (avg2y)  3/8 28.3 v 21.7 (avg4)
+rv_tot_all_q   21/34 37.2 v 53.2 (year_ago)  10/18 29.0 v 31.0 (avg4)       4/10 33.5 v 15.4 (growth)  6/10 22.0 v 27.1 (avg2y)  4/8 23.4 v 21.7 (avg4)
+rv_pos_all_q   20/34 37.9 v 53.2 (year_ago)  10/18 29.9 v 31.0 (avg4)       4/10 35.0 v 15.4 (growth)  6/10 22.1 v 27.1 (avg2y)  4/8 23.4 v 21.7 (avg4)
+rv_tot_base_q  21/34 37.7 v 53.2 (year_ago)   9/18 29.6 v 31.0 (avg4)       4/10 34.3 v 15.4 (growth)  6/10 23.0 v 27.1 (avg2y)  4/8 23.6 v 21.7 (avg4)
+rv_pos_base_q  20/34 38.3 v 53.2 (year_ago)   9/18 30.4 v 31.0 (avg4)       4/10 35.9 v 15.4 (growth)  6/10 23.0 v 27.1 (avg2y)  4/8 23.6 v 21.7 (avg4)
+player         21/34 27.8 v 53.2 (year_ago)  11/18 24.5 v 31.0 (avg4)       3/10 30.2 v 15.4 (growth)  6/10 15.8 v 27.1 (avg2y)  6/8 17.5 v 21.7 (avg4)
+blend          23/34 25.4 v 53.2 (year_ago)  13/18 20.0 v 31.0 (avg4)       5/10 22.0 v 15.4 (growth)  7/10 16.3 v 27.1 (avg2y)  5/8 17.4 v 21.7 (avg4)
+  average miss % of each simple forecast on those rows:
+                                  n  miss_level  miss_growth  miss_year_ago  miss_avg4  miss_avg2y
+view                                                                                              
+all                              34        71.5        101.4           53.2       56.7        54.7
+outside 2020-23                  18        39.0         35.7           33.0       31.0        38.9
+before holdout, outside 2020-23  10        47.0         15.4           31.8       38.5        47.7
+2024 on                          10        37.0         49.5           33.6       28.6        27.1
+last eight                        8        28.9         61.0           34.4       21.7        27.9
+
+pearlabyss|black_desert_ip_revenue   named review forecaster: rv_tot_base_s | player forecaster: nf_avg_q
+view                                all           outside 2020-23 before holdout, outside 2020-23                   2024 on              last eight
+forecaster                                                                                                                                         
+rv_tot_base_s   6/25 28.5 v 10.5 (avg4)  3/11 17.1 v 10.0 (avg2y)           2/3 10.6 v 9.5 (avg4)  3/11 17.1 v 10.0 (avg2y)  2/8 19.6 v 7.8 (avg2y)
+rv_tot_base_y   9/25 45.3 v 10.5 (avg4)  3/11 22.6 v 10.0 (avg2y)            2/3 7.4 v 9.5 (avg4)  3/11 22.6 v 10.0 (avg2y)  1/8 28.3 v 7.8 (avg2y)
+rv_pos_base_s   6/25 31.4 v 10.5 (avg4)  3/11 19.3 v 10.0 (avg2y)           2/3 15.1 v 9.5 (avg4)  3/11 19.3 v 10.0 (avg2y)  2/8 20.9 v 7.8 (avg2y)
+rv_pos_base_y   6/25 51.8 v 10.5 (avg4)  2/11 25.2 v 10.0 (avg2y)           1/3 12.6 v 9.5 (avg4)  2/11 25.2 v 10.0 (avg2y)  1/8 29.9 v 7.8 (avg2y)
+rv_tot_base_q  10/25 18.3 v 10.5 (avg4)  5/11 18.4 v 10.0 (avg2y)           0/3 23.4 v 9.5 (avg4)  5/11 18.4 v 10.0 (avg2y)  4/8 16.5 v 7.8 (avg2y)
+rv_pos_base_q   8/25 20.6 v 10.5 (avg4)  5/11 20.9 v 10.0 (avg2y)           0/3 24.5 v 9.5 (avg4)  5/11 20.9 v 10.0 (avg2y)  4/8 19.5 v 7.8 (avg2y)
+player         11/25 13.9 v 10.5 (avg4)  6/11 14.1 v 10.0 (avg2y)            2/3 6.2 v 9.5 (avg4)  6/11 14.1 v 10.0 (avg2y)  4/8 17.1 v 7.8 (avg2y)
+blend           7/25 18.6 v 10.5 (avg4)  4/11 12.7 v 10.0 (avg2y)            1/3 7.1 v 9.5 (avg4)  4/11 12.7 v 10.0 (avg2y)  3/8 14.9 v 7.8 (avg2y)
+  average miss % of each simple forecast on those rows:
+                                  n  miss_level  miss_growth  miss_year_ago  miss_avg4  miss_avg2y
+view                                                                                              
+all                              25        11.8         16.3           14.9       10.5        16.4
+outside 2020-23                  11        14.6         22.9           12.4       10.4        10.0
+before holdout, outside 2020-23   3        10.8         18.7           11.2        9.5        15.6
+2024 on                          11        14.6         22.9           12.4       10.4        10.0
+last eight                        8        16.0         24.5           12.9       10.7         7.8
+
+krafton|pc_revenue_quarter   named review forecaster: rv_tot_base_s | player forecaster: nf_avg_q
+view                                all          outside 2020-23 before holdout, outside 2020-23                  2024 on              last eight
+forecaster                                                                                                                                       
+rv_tot_base_s   8/15 23.1 v 25.1 (avg4)  6/11 25.1 v 26.7 (avg4)        1/3 19.3 v 18.8 (growth)  6/11 25.1 v 26.7 (avg4)  3/8 27.3 v 25.6 (avg4)
+rv_tot_base_y   6/15 29.2 v 25.1 (avg4)  5/11 26.6 v 26.7 (avg4)        2/3 19.6 v 18.8 (growth)  5/11 26.6 v 26.7 (avg4)  3/8 29.2 v 25.6 (avg4)
+rv_pos_base_s  10/15 20.5 v 25.1 (avg4)  7/11 22.0 v 26.7 (avg4)        1/3 20.2 v 18.8 (growth)  7/11 22.0 v 26.7 (avg4)  4/8 22.8 v 25.6 (avg4)
+rv_pos_base_y   7/15 26.6 v 25.1 (avg4)  6/11 23.6 v 26.7 (avg4)        2/3 19.7 v 18.8 (growth)  6/11 23.6 v 26.7 (avg4)  4/8 25.0 v 25.6 (avg4)
+rv_tot_base_q   8/15 25.0 v 25.1 (avg4)  6/11 27.3 v 26.7 (avg4)        1/3 22.1 v 18.8 (growth)  6/11 27.3 v 26.7 (avg4)  3/8 29.2 v 25.6 (avg4)
+rv_pos_base_q  10/15 27.8 v 25.1 (avg4)  6/11 31.8 v 26.7 (avg4)        1/3 21.7 v 18.8 (growth)  6/11 31.8 v 26.7 (avg4)  3/8 35.6 v 25.6 (avg4)
+player          8/15 28.7 v 25.1 (avg4)  5/11 32.9 v 26.7 (avg4)        1/3 26.8 v 18.8 (growth)  5/11 32.9 v 26.7 (avg4)  3/8 35.3 v 25.6 (avg4)
+blend           9/15 21.6 v 25.1 (avg4)  5/11 25.1 v 26.7 (avg4)        1/3 21.2 v 18.8 (growth)  5/11 25.1 v 26.7 (avg4)  3/8 26.6 v 25.6 (avg4)
+  average miss % of each simple forecast on those rows:
+                                  n  miss_level  miss_growth  miss_year_ago  miss_avg4  miss_avg2y
+view                                                                                              
+all                              15        36.0         41.3           29.2       25.1        36.0
+outside 2020-23                  11        39.5         45.3           31.7       26.7        39.3
+before holdout, outside 2020-23   3        29.7         18.8           40.5       29.8        47.3
+2024 on                          11        39.5         45.3           31.7       26.7        39.3
+last eight                        8        43.1         55.2           28.4       25.6        36.3
+
+ubisoft|pc_net_bookings_implied   named review forecaster: rv_tot_base_y | player forecaster: nf_peak_s
+view                                 all               outside 2020-23 before holdout, outside 2020-23                   2024 on               last eight
+forecaster                                                                                                                                               
+rv_tot_base_s  12/37 55.3 v 36.1 (avg2y)   8/21 57.9 v 32.1 (year_ago)     5/13 66.6 v 29.1 (year_ago)  4/11 55.6 v 28.8 (avg2y)  4/8 43.8 v 29.2 (avg2y)
+rv_tot_base_y  16/37 62.4 v 36.1 (avg2y)  11/21 36.3 v 32.1 (year_ago)     5/13 40.0 v 29.1 (year_ago)  5/11 31.3 v 28.8 (avg2y)  5/8 30.3 v 29.2 (avg2y)
+rv_pos_base_s  12/37 57.9 v 36.1 (avg2y)   9/21 61.8 v 32.1 (year_ago)     4/13 74.2 v 29.1 (year_ago)  3/11 52.7 v 28.8 (avg2y)  3/8 41.7 v 29.2 (avg2y)
+rv_pos_base_y  16/37 68.5 v 36.1 (avg2y)   9/21 40.1 v 32.1 (year_ago)     3/13 47.0 v 29.1 (year_ago)  6/11 30.3 v 28.8 (avg2y)  6/8 28.9 v 29.2 (avg2y)
+rv_tot_base_q  19/37 51.2 v 36.1 (avg2y)  10/21 66.1 v 32.1 (year_ago)     7/13 62.1 v 29.1 (year_ago)  4/11 83.3 v 28.8 (avg2y)  2/8 72.4 v 29.2 (avg2y)
+rv_pos_base_q  19/37 51.8 v 36.1 (avg2y)  10/21 67.8 v 32.1 (year_ago)     7/13 66.6 v 29.1 (year_ago)  4/11 80.5 v 28.8 (avg2y)  2/8 69.9 v 29.2 (avg2y)
+player         13/37 48.3 v 36.1 (avg2y)   9/21 54.5 v 32.1 (year_ago)     5/13 56.0 v 29.1 (year_ago)  3/11 65.5 v 28.8 (avg2y)  2/8 52.0 v 29.2 (avg2y)
+blend          13/37 49.6 v 36.1 (avg2y)  11/21 40.7 v 32.1 (year_ago)     5/13 45.6 v 29.1 (year_ago)  4/11 41.0 v 28.8 (avg2y)  4/8 32.8 v 29.2 (avg2y)
+  average miss % of each simple forecast on those rows:
+                                  n  miss_level  miss_growth  miss_year_ago  miss_avg4  miss_avg2y
+view                                                                                              
+all                              37        62.5         54.0           37.5       51.1        36.1
+outside 2020-23                  21        81.5         59.9           32.1       57.4        32.4
+before holdout, outside 2020-23  13        68.8         60.1           29.1       56.9        34.3
+2024 on                          11       114.7         81.6           34.9       72.4        28.8
+last eight                        8       102.2         59.8           37.0       58.3        29.2
+
+ubisoft|net_bookings   named review forecaster: rv_tot_base_s | player forecaster: nf_peak_q
+view                                 all            outside 2020-23 before holdout, outside 2020-23                   2024 on                  last eight
+forecaster                                                                                                                                               
+rv_tot_base_s  15/45 56.9 v 33.1 (avg2y)  10/30 68.3 v 38.5 (avg2y)        8/22 81.1 v 37.1 (avg2y)  3/11 38.9 v 38.4 (avg2y)  4/8 33.4 v 38.3 (year_ago)
+rv_tot_base_y  15/45 65.2 v 33.1 (avg2y)  13/30 74.6 v 38.5 (avg2y)        8/22 89.0 v 37.1 (avg2y)  6/11 34.0 v 38.4 (avg2y)  5/8 35.1 v 38.3 (year_ago)
+rv_pos_base_s  18/45 57.0 v 33.1 (avg2y)  12/30 69.7 v 38.5 (avg2y)        9/22 83.1 v 37.1 (avg2y)  4/11 37.2 v 38.4 (avg2y)  4/8 32.6 v 38.3 (year_ago)
+rv_pos_base_y  17/45 68.5 v 33.1 (avg2y)  14/30 80.3 v 38.5 (avg2y)        9/22 97.5 v 37.1 (avg2y)  7/11 31.9 v 38.4 (avg2y)  5/8 33.0 v 38.3 (year_ago)
+rv_tot_base_q  18/45 49.4 v 33.1 (avg2y)  15/30 51.8 v 38.5 (avg2y)       13/22 54.3 v 37.1 (avg2y)  4/11 48.6 v 38.4 (avg2y)  3/8 44.8 v 38.3 (year_ago)
+rv_pos_base_q  19/45 48.5 v 33.1 (avg2y)  16/30 51.1 v 38.5 (avg2y)       14/22 53.6 v 37.1 (avg2y)  4/11 47.7 v 38.4 (avg2y)  3/8 44.3 v 38.3 (year_ago)
+player         14/45 60.0 v 33.1 (avg2y)  11/30 63.7 v 38.5 (avg2y)        8/22 68.7 v 37.1 (avg2y)  5/11 55.9 v 38.4 (avg2y)  2/8 50.1 v 38.3 (year_ago)
+blend          17/45 52.3 v 33.1 (avg2y)  12/30 58.6 v 38.5 (avg2y)       10/22 65.2 v 37.1 (avg2y)  4/11 43.8 v 38.4 (avg2y)  3/8 40.5 v 38.3 (year_ago)
+  average miss % of each simple forecast on those rows:
+                                  n  miss_level  miss_growth  miss_year_ago  miss_avg4  miss_avg2y
+view                                                                                              
+all                              45        59.8         53.9           34.9       54.0        33.1
+outside 2020-23                  30        65.4         56.8           39.9       61.8        38.5
+before holdout, outside 2020-23  22        66.2         61.3           40.5       69.9        37.1
+2024 on                          11        68.5         59.1           39.6       48.5        38.4
+last eight                        8        63.3         44.2           38.3       39.7        42.3
+
+=== Named forecasters: review, player, blend; wins against EACH simple forecast ===
+                                    key   role    forecaster                            view  n  wins  miss hardest_simple  miss_simple  wins_v_level  wins_v_growth  wins_v_year_ago  wins_v_avg4  wins_v_avg2y
+                  paradox|revenue_total review  rv_tot_all_y                             all 39    19  29.4          avg2y         21.1            25             29               21           21            19
+                  paradox|revenue_total review  rv_tot_all_y                 outside 2020-23 23    13  31.3       year_ago         18.4            17             18               13           13            11
+                  paradox|revenue_total review  rv_tot_all_y before holdout, outside 2020-23 15     9  23.6       year_ago         19.4            11             12                9            9             9
+                  paradox|revenue_total review  rv_tot_all_y                         2024 on 11     3  37.8          avg2y          8.7             8              9                6            6             3
+                  paradox|revenue_total review  rv_tot_all_y                      last eight  8     2  45.7          avg2y         11.2             6              6                4            4             2
+                  paradox|revenue_total player        player                             all 39    22  16.4          avg2y         21.1            29             27               24           28            22
+                  paradox|revenue_total player        player                 outside 2020-23 23    11  16.8       year_ago         18.4            20             14               11           17            12
+                  paradox|revenue_total player        player before holdout, outside 2020-23 15     7  19.3       year_ago         19.4            13              9                7            9             9
+                  paradox|revenue_total player        player                         2024 on 11     3  15.1          avg2y          8.7             9              7                5           11             3
+                  paradox|revenue_total player        player                      last eight  8     3  12.2          avg2y         11.2             7              5                4            8             3
+                  paradox|revenue_total  blend         blend                             all 39    22  19.1          avg2y         21.1            28             30               24           24            22
+                  paradox|revenue_total  blend         blend                 outside 2020-23 23    14  18.8       year_ago         18.4            17             18               14           15            13
+                  paradox|revenue_total  blend         blend before holdout, outside 2020-23 15     9  16.6       year_ago         19.4            11             11                9            9             8
+                  paradox|revenue_total  blend         blend                         2024 on 11     5  21.8          avg2y          8.7             8             10                6            8             5
+                  paradox|revenue_total  blend         blend                      last eight  8     5  22.8          avg2y         11.2             6              7                5            6             5
+                     paradox|revenue_pc review  rv_tot_all_s                             all 25     8  32.2          avg2y         17.3            17             18               15           14             8
+                     paradox|revenue_pc review  rv_tot_all_s                 outside 2020-23 13     3  45.3          avg2y         10.4             9              9                7            7             3
+                     paradox|revenue_pc review  rv_tot_all_s before holdout, outside 2020-23  5     2  43.4       year_ago         12.3             3              3                2            3             1
+                     paradox|revenue_pc review  rv_tot_all_s                         2024 on 11     3  37.5          avg2y          7.5             9              9                7            7             3
+                     paradox|revenue_pc review  rv_tot_all_s                      last eight  8     2  46.4          avg2y          9.0             6              6                5            4             2
+                     paradox|revenue_pc player        player                             all 25    12  18.6          avg2y         17.3            18             20               19           16            12
+                     paradox|revenue_pc player        player                 outside 2020-23 13     5  12.2          avg2y         10.4            11             10               10            9             5
+                     paradox|revenue_pc player        player before holdout, outside 2020-23  5     5   5.8       year_ago         12.3             5              4                5            4             3
+                     paradox|revenue_pc player        player                         2024 on 11     3  13.0          avg2y          7.5             9              9                8            8             3
+                     paradox|revenue_pc player        player                      last eight  8     2  16.1          avg2y          9.0             6              6                5            5             2
+                     paradox|revenue_pc  blend         blend                             all 25    13  20.5          avg2y         17.3            17             20               16           16            13
+                     paradox|revenue_pc  blend         blend                 outside 2020-23 13     7  22.7          avg2y         10.4            10              9                7            8             7
+                     paradox|revenue_pc  blend         blend before holdout, outside 2020-23  5     2  19.1       year_ago         12.3             4              3                2            3             3
+                     paradox|revenue_pc  blend         blend                         2024 on 11     6  19.5          avg2y          7.5             9              9                7            8             6
+                     paradox|revenue_pc  blend         blend                      last eight  8     4  25.0          avg2y          9.0             6              6                5            5             4
+                  paradox|revenue_steam review  rv_tot_all_s                             all  7     3  49.9          avg2y         10.6             5              5                4            4             3
+                  paradox|revenue_steam review  rv_tot_all_s                 outside 2020-23  7     3  49.9          avg2y         10.6             5              5                4            4             3
+                  paradox|revenue_steam review  rv_tot_all_s                         2024 on  7     3  49.9          avg2y         10.6             5              5                4            4             3
+                  paradox|revenue_steam review  rv_tot_all_s                      last eight  7     3  49.9          avg2y         10.6             5              5                4            4             3
+                  paradox|revenue_steam player        player                             all  7     1  36.6          avg2y         10.6             6              2                1            3             1
+                  paradox|revenue_steam player        player                 outside 2020-23  7     1  36.6          avg2y         10.6             6              2                1            3             1
+                  paradox|revenue_steam player        player                         2024 on  7     1  36.6          avg2y         10.6             6              2                1            3             1
+                  paradox|revenue_steam player        player                      last eight  7     1  36.6          avg2y         10.6             6              2                1            3             1
+                  paradox|revenue_steam  blend         blend                             all  7     1  40.9          avg2y         10.6             5              4                2            3             1
+                  paradox|revenue_steam  blend         blend                 outside 2020-23  7     1  40.9          avg2y         10.6             5              4                2            3             1
+                  paradox|revenue_steam  blend         blend                         2024 on  7     1  40.9          avg2y         10.6             5              4                2            3             1
+                  paradox|revenue_steam  blend         blend                      last eight  7     1  40.9          avg2y         10.6             5              4                2            3             1
+                  11bit|revenue_quarter review rv_tot_base_s                             all 38    27  27.8           avg4         39.5            28             31               27           27            23
+                  11bit|revenue_quarter review rv_tot_base_s                 outside 2020-23 22    16  28.5           avg4         45.2            18             17               17           16            15
+                  11bit|revenue_quarter review rv_tot_base_s before holdout, outside 2020-23 14    10  32.4           avg4         46.7            11             10               11           10            10
+                  11bit|revenue_quarter review rv_tot_base_s                         2024 on 10     6  19.5          avg2y         31.2             8              9                7            8             6
+                  11bit|revenue_quarter review rv_tot_base_s                      last eight  8     5  21.5          avg2y         35.3             7              7                6            6             5
+                  11bit|revenue_quarter player        player                             all 38    24  28.1           avg4         39.5            26             30               22           24            22
+                  11bit|revenue_quarter player        player                 outside 2020-23 22    14  29.6           avg4         45.2            18             19               17           14            15
+                  11bit|revenue_quarter player        player before holdout, outside 2020-23 14    10  23.8           avg4         46.7            12             13               11           10            11
+                  11bit|revenue_quarter player        player                         2024 on 10     5  33.7          avg2y         31.2             7              8                7            5             5
+                  11bit|revenue_quarter player        player                      last eight  8     4  39.7          avg2y         35.3             6              6                6            4             4
+                  11bit|revenue_quarter  blend         blend                             all 38    28  27.4           avg4         39.5            27             31               23           28            23
+                  11bit|revenue_quarter  blend         blend                 outside 2020-23 22    16  28.1           avg4         45.2            18             19               16           16            14
+                  11bit|revenue_quarter  blend         blend before holdout, outside 2020-23 14    10  26.7           avg4         46.7            11             12               10           10            10
+                  11bit|revenue_quarter  blend         blend                         2024 on 10     5  26.6          avg2y         31.2             8              9                7            8             5
+                  11bit|revenue_quarter  blend         blend                      last eight  8     4  30.6          avg2y         35.3             7              7                6            6             4
+cdprojekt|red_segment_sales_of_products review  rv_tot_all_s                             all 34    22  28.9       year_ago         53.2            25             23               22           24            24
+cdprojekt|red_segment_sales_of_products review  rv_tot_all_s                 outside 2020-23 18    11  23.7           avg4         31.0            12             10               12           11            11
+cdprojekt|red_segment_sales_of_products review  rv_tot_all_s before holdout, outside 2020-23 10     3  28.5         growth         15.4             6              3                6            6             6
+cdprojekt|red_segment_sales_of_products review  rv_tot_all_s                         2024 on 10     7  17.2          avg2y         27.1             7              7                8            7             7
+cdprojekt|red_segment_sales_of_products review  rv_tot_all_s                      last eight  8     5  17.7           avg4         21.7             6              7                6            5             5
+cdprojekt|red_segment_sales_of_products player        player                             all 34    21  27.8       year_ago         53.2            26             23               21           25            23
+cdprojekt|red_segment_sales_of_products player        player                 outside 2020-23 18    11  24.5           avg4         31.0            13              9               10           11            12
+cdprojekt|red_segment_sales_of_products player        player before holdout, outside 2020-23 10     3  30.2         growth         15.4             6              3                4            5             8
+cdprojekt|red_segment_sales_of_products player        player                         2024 on 10     6  15.8          avg2y         27.1             9              7                8            8             6
+cdprojekt|red_segment_sales_of_products player        player                      last eight  8     6  17.5           avg4         21.7             7              6                6            6             4
+cdprojekt|red_segment_sales_of_products  blend         blend                             all 34    23  25.4       year_ago         53.2            26             26               23           26            25
+cdprojekt|red_segment_sales_of_products  blend         blend                 outside 2020-23 18    13  20.0           avg4         31.0            13             12               12           13            13
+cdprojekt|red_segment_sales_of_products  blend         blend before holdout, outside 2020-23 10     5  22.0         growth         15.4             7              5                6            8             8
+cdprojekt|red_segment_sales_of_products  blend         blend                         2024 on 10     7  16.3          avg2y         27.1             8              7                8            7             7
+cdprojekt|red_segment_sales_of_products  blend         blend                      last eight  8     5  17.4           avg4         21.7             6              7                6            5             5
+     pearlabyss|black_desert_ip_revenue review rv_tot_base_s                             all 25     6  28.5           avg4         10.5             7              7                6            6             8
+     pearlabyss|black_desert_ip_revenue review rv_tot_base_s                 outside 2020-23 11     3  17.1          avg2y         10.0             5              5                2            4             3
+     pearlabyss|black_desert_ip_revenue review rv_tot_base_s before holdout, outside 2020-23  3     2  10.6           avg4          9.5             2              2                1            2             1
+     pearlabyss|black_desert_ip_revenue review rv_tot_base_s                         2024 on 11     3  17.1          avg2y         10.0             5              5                2            4             3
+     pearlabyss|black_desert_ip_revenue review rv_tot_base_s                      last eight  8     2  19.6          avg2y          7.8             3              3                1            2             2
+     pearlabyss|black_desert_ip_revenue player        player                             all 25    11  13.9           avg4         10.5            13             14               14           11            15
+     pearlabyss|black_desert_ip_revenue player        player                 outside 2020-23 11     6  14.1          avg2y         10.0             8              8                6            6             6
+     pearlabyss|black_desert_ip_revenue player        player before holdout, outside 2020-23  3     2   6.2           avg4          9.5             3              3                2            2             2
+     pearlabyss|black_desert_ip_revenue player        player                         2024 on 11     6  14.1          avg2y         10.0             8              8                6            6             6
+     pearlabyss|black_desert_ip_revenue player        player                      last eight  8     4  17.1          avg2y          7.8             5              5                4            4             4
+     pearlabyss|black_desert_ip_revenue  blend         blend                             all 25     7  18.6           avg4         10.5            11              9               11            7            12
+     pearlabyss|black_desert_ip_revenue  blend         blend                 outside 2020-23 11     4  12.7          avg2y         10.0             8              7                4            4             4
+     pearlabyss|black_desert_ip_revenue  blend         blend before holdout, outside 2020-23  3     1   7.1           avg4          9.5             3              2                1            1             1
+     pearlabyss|black_desert_ip_revenue  blend         blend                         2024 on 11     4  12.7          avg2y         10.0             8              7                4            4             4
+     pearlabyss|black_desert_ip_revenue  blend         blend                      last eight  8     3  14.9          avg2y          7.8             5              5                3            3             3
+             krafton|pc_revenue_quarter review rv_tot_base_s                             all 15     8  23.1           avg4         25.1            11              8                9            8            13
+             krafton|pc_revenue_quarter review rv_tot_base_s                 outside 2020-23 11     6  25.1           avg4         26.7             9              5                7            6            10
+             krafton|pc_revenue_quarter review rv_tot_base_s before holdout, outside 2020-23  3     1  19.3         growth         18.8             2              1                3            3             3
+             krafton|pc_revenue_quarter review rv_tot_base_s                         2024 on 11     6  25.1           avg4         26.7             9              5                7            6            10
+             krafton|pc_revenue_quarter review rv_tot_base_s                      last eight  8     3  27.3           avg4         25.6             7              4                4            3             7
+             krafton|pc_revenue_quarter player        player                             all 15     8  28.7           avg4         25.1            11              7                9            8            12
+             krafton|pc_revenue_quarter player        player                 outside 2020-23 11     5  32.9           avg4         26.7             8              4                6            5             9
+             krafton|pc_revenue_quarter player        player before holdout, outside 2020-23  3     1  26.8         growth         18.8             2              1                3            2             3
+             krafton|pc_revenue_quarter player        player                         2024 on 11     5  32.9           avg4         26.7             8              4                6            5             9
+             krafton|pc_revenue_quarter player        player                      last eight  8     3  35.3           avg4         25.6             6              3                3            3             6
+             krafton|pc_revenue_quarter  blend         blend                             all 15     9  21.6           avg4         25.1            13              8               11            9            14
+             krafton|pc_revenue_quarter  blend         blend                 outside 2020-23 11     5  25.1           avg4         26.7            10              5                7            5            10
+             krafton|pc_revenue_quarter  blend         blend before holdout, outside 2020-23  3     1  21.2         growth         18.8             3              1                3            2             3
+             krafton|pc_revenue_quarter  blend         blend                         2024 on 11     5  25.1           avg4         26.7            10              5                7            5            10
+             krafton|pc_revenue_quarter  blend         blend                      last eight  8     3  26.6           avg4         25.6             7              4                4            3             7
+        ubisoft|pc_net_bookings_implied review rv_tot_base_y                             all 37    16  62.4          avg2y         36.1            19             20               17           21            16
+        ubisoft|pc_net_bookings_implied review rv_tot_base_y                 outside 2020-23 21    11  36.3       year_ago         32.1            13             11               11           15            10
+        ubisoft|pc_net_bookings_implied review rv_tot_base_y before holdout, outside 2020-23 13     5  40.0       year_ago         29.1             7              5                5            9             5
+        ubisoft|pc_net_bookings_implied review rv_tot_base_y                         2024 on 11     5  31.3          avg2y         28.8             7              7                7            9             5
+        ubisoft|pc_net_bookings_implied review rv_tot_base_y                      last eight  8     5  30.3          avg2y         29.2             6              6                6            6             5
+        ubisoft|pc_net_bookings_implied player        player                             all 37    13  48.3          avg2y         36.1            16             18               16           22            13
+        ubisoft|pc_net_bookings_implied player        player                 outside 2020-23 21     9  54.5       year_ago         32.1            11             11                9           15             7
+        ubisoft|pc_net_bookings_implied player        player before holdout, outside 2020-23 13     5  56.0       year_ago         29.1             5              6                5            9             5
+        ubisoft|pc_net_bookings_implied player        player                         2024 on 11     3  65.5          avg2y         28.8             7              6                5            8             3
+        ubisoft|pc_net_bookings_implied player        player                      last eight  8     2  52.0          avg2y         29.2             6              5                4            6             2
+        ubisoft|pc_net_bookings_implied  blend         blend                             all 37    13  49.6          avg2y         36.1            19             18               19           23            13
+        ubisoft|pc_net_bookings_implied  blend         blend                 outside 2020-23 21    11  40.7       year_ago         32.1            12             10               11           15             8
+        ubisoft|pc_net_bookings_implied  blend         blend before holdout, outside 2020-23 13     5  45.6       year_ago         29.1             5              4                5            8             4
+        ubisoft|pc_net_bookings_implied  blend         blend                         2024 on 11     4  41.0          avg2y         28.8             8              7                7           10             4
+        ubisoft|pc_net_bookings_implied  blend         blend                      last eight  8     4  32.8          avg2y         29.2             7              6                6            7             4
+                   ubisoft|net_bookings review rv_tot_base_s                             all 45    15  56.9          avg2y         33.1            27             29               21           25            15
+                   ubisoft|net_bookings review rv_tot_base_s                 outside 2020-23 30    10  68.3          avg2y         38.5            17             17               15           18            10
+                   ubisoft|net_bookings review rv_tot_base_s before holdout, outside 2020-23 22     8  81.1          avg2y         37.1            12             12               11           13             8
+                   ubisoft|net_bookings review rv_tot_base_s                         2024 on 11     3  38.9          avg2y         38.4             6              8                6            8             3
+                   ubisoft|net_bookings review rv_tot_base_s                      last eight  8     4  33.4       year_ago         38.3             5              5                4            5             2
+                   ubisoft|net_bookings player        player                             all 45    14  60.0          avg2y         33.1            22             19               13           22            14
+                   ubisoft|net_bookings player        player                 outside 2020-23 30    11  63.7          avg2y         38.5            17             12               10           16            11
+                   ubisoft|net_bookings player        player before holdout, outside 2020-23 22     8  68.7          avg2y         37.1            11              8                8           12             8
+                   ubisoft|net_bookings player        player                         2024 on 11     5  55.9          avg2y         38.4             8              6                4            6             5
+                   ubisoft|net_bookings player        player                      last eight  8     2  50.1       year_ago         38.3             6              4                2            4             3
+                   ubisoft|net_bookings  blend         blend                             all 45    17  52.3          avg2y         33.1            29             28               16           28            17
+                   ubisoft|net_bookings  blend         blend                 outside 2020-23 30    12  58.6          avg2y         38.5            18             18               11           18            12
+                   ubisoft|net_bookings  blend         blend before holdout, outside 2020-23 22    10  65.2          avg2y         37.1            11             13                8           13            10
+                   ubisoft|net_bookings  blend         blend                         2024 on 11     4  43.8          avg2y         38.4            10              8                5            7             4
+                   ubisoft|net_bookings  blend         blend                      last eight  8     3  40.5       year_ago         38.3             7              5                3            5             2
+
+=== Timing of the named review forecaster: first two months / full quarter / quarter plus one month (same quarters) ===
+view                                                                        all               outside 2020-23 before holdout, outside 2020-23                   2024 on                  last eight
+key                                     timing                                                                                                                                                     
+11bit|revenue_quarter                   review         27/38 27.8 v 39.5 (avg4)      16/22 28.5 v 45.2 (avg4)        10/14 32.4 v 46.7 (avg4)  6/10 19.5 v 31.2 (avg2y)     5/8 21.5 v 35.3 (avg2y)
+                                        review_2m      22/38 45.7 v 39.5 (avg4)      11/22 56.0 v 45.2 (avg4)         6/14 64.0 v 46.7 (avg4)  5/10 37.3 v 31.2 (avg2y)     4/8 42.0 v 35.3 (avg2y)
+                                        review_qp      24/38 28.0 v 39.5 (avg4)      14/22 30.2 v 45.2 (avg4)         9/14 33.1 v 46.7 (avg4)  5/10 22.5 v 31.2 (avg2y)     4/8 25.1 v 35.3 (avg2y)
+cdprojekt|red_segment_sales_of_products review     22/34 28.9 v 53.2 (year_ago)      11/18 23.7 v 31.0 (avg4)       3/10 28.5 v 15.4 (growth)  7/10 17.2 v 27.1 (avg2y)      5/8 17.7 v 21.7 (avg4)
+                                        review_2m  15/34 78.1 v 53.2 (year_ago)      11/18 35.1 v 31.0 (avg4)       3/10 43.9 v 15.4 (growth)  4/10 25.1 v 27.1 (avg2y)      5/8 23.9 v 21.7 (avg4)
+                                        review_qp  21/34 27.9 v 53.2 (year_ago)      14/18 23.8 v 31.0 (avg4)       3/10 31.1 v 15.4 (growth)  7/10 14.6 v 27.1 (avg2y)      7/8 14.6 v 21.7 (avg4)
+krafton|pc_revenue_quarter              review          8/15 23.1 v 25.1 (avg4)       6/11 25.1 v 26.7 (avg4)        1/3 19.3 v 18.8 (growth)   6/11 25.1 v 26.7 (avg4)      3/8 27.3 v 25.6 (avg4)
+                                        review_2m       7/15 23.3 v 25.1 (avg4)       5/11 24.8 v 26.7 (avg4)        2/3 18.9 v 18.8 (growth)   5/11 24.8 v 26.7 (avg4)      2/8 27.0 v 25.6 (avg4)
+                                        review_qp       8/15 23.1 v 25.1 (avg4)       6/11 25.1 v 26.7 (avg4)        1/3 19.3 v 18.8 (growth)   6/11 25.1 v 26.7 (avg4)      3/8 27.3 v 25.6 (avg4)
+paradox|revenue_pc                      review         8/25 32.2 v 17.3 (avg2y)      3/13 45.3 v 10.4 (avg2y)      2/5 43.4 v 12.3 (year_ago)   3/11 37.5 v 7.5 (avg2y)      2/8 46.4 v 9.0 (avg2y)
+                                        review_2m      8/25 28.1 v 17.3 (avg2y)      3/13 31.2 v 10.4 (avg2y)      3/5 50.1 v 12.3 (year_ago)   3/11 15.9 v 7.5 (avg2y)      2/8 19.3 v 9.0 (avg2y)
+                                        review_qp      8/25 31.9 v 17.3 (avg2y)      3/13 45.1 v 10.4 (avg2y)      2/5 42.9 v 12.3 (year_ago)   3/11 37.5 v 7.5 (avg2y)      2/8 46.4 v 9.0 (avg2y)
+paradox|revenue_steam                   review          3/7 49.9 v 10.6 (avg2y)       3/7 49.9 v 10.6 (avg2y)                             NaN   3/7 49.9 v 10.6 (avg2y)     3/7 49.9 v 10.6 (avg2y)
+                                        review_2m       2/7 17.9 v 10.6 (avg2y)       2/7 17.9 v 10.6 (avg2y)                             NaN   2/7 17.9 v 10.6 (avg2y)     2/7 17.9 v 10.6 (avg2y)
+                                        review_qp       3/7 49.9 v 10.6 (avg2y)       3/7 49.9 v 10.6 (avg2y)                             NaN   3/7 49.9 v 10.6 (avg2y)     3/7 49.9 v 10.6 (avg2y)
+paradox|revenue_total                   review        19/39 29.4 v 21.1 (avg2y)  13/23 31.3 v 18.4 (year_ago)     9/15 23.6 v 19.4 (year_ago)   3/11 37.8 v 8.7 (avg2y)     2/8 45.7 v 11.2 (avg2y)
+                                        review_2m     15/39 30.8 v 21.1 (avg2y)  12/23 28.5 v 18.4 (year_ago)     9/15 30.5 v 19.4 (year_ago)   2/11 20.7 v 8.7 (avg2y)     2/8 24.9 v 11.2 (avg2y)
+                                        review_qp     19/39 30.4 v 21.1 (avg2y)  13/23 33.5 v 18.4 (year_ago)     9/15 27.1 v 19.4 (year_ago)   3/11 37.8 v 8.7 (avg2y)     2/8 45.7 v 11.2 (avg2y)
+pearlabyss|black_desert_ip_revenue      review          6/25 28.5 v 10.5 (avg4)      3/11 17.1 v 10.0 (avg2y)           2/3 10.6 v 9.5 (avg4)  3/11 17.1 v 10.0 (avg2y)      2/8 19.6 v 7.8 (avg2y)
+                                        review_2m       5/25 37.1 v 10.5 (avg4)      1/11 18.7 v 10.0 (avg2y)           1/3 13.4 v 9.5 (avg4)  1/11 18.7 v 10.0 (avg2y)      0/8 20.7 v 7.8 (avg2y)
+                                        review_qp       6/25 28.0 v 10.5 (avg4)      4/11 16.8 v 10.0 (avg2y)            2/3 9.8 v 9.5 (avg4)  4/11 16.8 v 10.0 (avg2y)      2/8 19.5 v 7.8 (avg2y)
+ubisoft|net_bookings                    review        15/45 56.9 v 33.1 (avg2y)     10/30 68.3 v 38.5 (avg2y)        8/22 81.1 v 37.1 (avg2y)  3/11 38.9 v 38.4 (avg2y)  4/8 33.4 v 38.3 (year_ago)
+                                        review_2m     14/45 82.5 v 33.1 (avg2y)    10/30 104.7 v 38.5 (avg2y)       7/22 129.9 v 37.1 (avg2y)  3/11 42.7 v 38.4 (avg2y)  4/8 35.3 v 38.3 (year_ago)
+                                        review_qp     16/45 57.6 v 33.1 (avg2y)     11/30 69.9 v 38.5 (avg2y)        8/22 83.3 v 37.1 (avg2y)  4/11 38.9 v 38.4 (avg2y)  4/8 32.9 v 38.3 (year_ago)
+ubisoft|pc_net_bookings_implied         review        16/37 62.4 v 36.1 (avg2y)  11/21 36.3 v 32.1 (year_ago)     5/13 40.0 v 29.1 (year_ago)  5/11 31.3 v 28.8 (avg2y)     5/8 30.3 v 29.2 (avg2y)
+                                        review_2m     18/37 62.2 v 36.1 (avg2y)  12/21 33.8 v 32.1 (year_ago)     6/13 39.6 v 29.1 (year_ago)  5/11 28.3 v 28.8 (avg2y)     5/8 24.4 v 29.2 (avg2y)
+                                        review_qp     17/37 64.2 v 36.1 (avg2y)  11/21 37.1 v 32.1 (year_ago)     5/13 41.3 v 29.1 (year_ago)  5/11 31.2 v 28.8 (avg2y)     5/8 30.2 v 29.2 (avg2y)
+key
+11bit|revenue_quarter                      35 of 43 quarters have the extra month
+cdprojekt|red_segment_sales_of_products    39 of 42 quarters have the extra month
+krafton|pc_revenue_quarter                  0 of 22 quarters have the extra month
+paradox|revenue_pc                         11 of 37 quarters have the extra month
+paradox|revenue_steam                       4 of 15 quarters have the extra month
+paradox|revenue_total                      14 of 47 quarters have the extra month
+pearlabyss|black_desert_ip_revenue          3 of 35 quarters have the extra month
+pearlabyss|crimson_desert_revenue            0 of 3 quarters have the extra month
+ubisoft|net_bookings                       10 of 54 quarters have the extra month
+ubisoft|pc_net_bookings_implied             9 of 45 quarters have the extra month
+
+=== Lead in days of the named review forecaster (from the later of the signal date and the release of the newest lagged figure it needs, to the first publication of the figure) ===
+                                         quarters  lead3_min  lead3_median  lead2_median  leadqp_median  leadqp_min set_by_lagged_figure  lead3_min_2024on  lead3_median_2024on
+key                                                                                                                                                                            
+11bit|revenue_quarter                          42       15.0          54.0          82.0           28.0        14.0                    4              29.0                 53.0
+cdprojekt|red_segment_sales_of_products        38       42.0          58.0          88.0           28.0        20.0                    3              56.0                 57.5
+krafton|pc_revenue_quarter                     19       28.0          38.0          69.0           38.0        28.0                    0              28.0                 37.0
+paradox|revenue_pc                             25       22.0          36.0          67.0           29.0        15.0                    0              22.0                 28.0
+paradox|revenue_steam                           7       22.0          28.0          59.0           28.0        22.0                    0              22.0                 28.0
+paradox|revenue_total                          39       22.0          37.0          68.0           31.0        14.0                    0              22.0                 28.0
+pearlabyss|black_desert_ip_revenue             31       38.0          41.0          72.0           41.0        14.0                    0              38.0                 41.0
+ubisoft|net_bookings                           47       -6.0          34.0          64.0           21.0        -6.0                    0              -6.0                 22.0
+ubisoft|pc_net_bookings_implied                41       -6.0          33.0          63.0           21.0        -6.0                    0              -6.0                 22.0
+date assumed for these reported quarters (first-publication date unknown): [['11bit|revenue_quarter', '2015-03-31'], ['11bit|revenue_quarter', '2015-06-30'], ['11bit|revenue_quarter', '2015-09-30'], ['krafton|pc_revenue_quarter', '2021-03-31']]
+
+=== Signed misses (forecast minus reported, %): last eleven scored quarters ===
+                                    key   role  quarters  too_high  too_low       from                                        misses
+                  paradox|revenue_total review        11         6        5 2024-03-31     +26 +23 -2 -17 +17 +4 -5 +28 -32 -11 +250
+                  paradox|revenue_total player        11         9        2 2024-03-31      +21 +12 +35 +2 +17 +17 +15 -27 +15 -2 +3
+                  paradox|revenue_total  blend        11         8        3 2024-03-31       +23 +17 +17 -8 +17 +10 +5 +1 -9 -6 +127
+                     paradox|revenue_pc review        11         4        7 2024-03-31        +27 -9 -5 -22 +50 -4 -5 +8 -4 -15 +262
+                     paradox|revenue_pc player        11         6        5 2024-03-31        -3 +10 -1 +43 +15 +27 +7 -6 +12 -11 -8
+                     paradox|revenue_pc  blend        11         8        2 2024-03-31       +12 +0 -3 +10 +32 +11 +1 +1 +4 -13 +127
+                  paradox|revenue_steam review         7         3        4 2025-03-31                      +49 -4 -5 +8 -3 -17 +263
+                  paradox|revenue_steam player         7         4        3 2025-03-31                    +61 -5 +10 -44 +92 -26 +18
+                  paradox|revenue_steam  blend         7         4        3 2025-03-31                    +55 -5 +2 -18 +44 -21 +140
+                  11bit|revenue_quarter review        11         4        6 2023-12-31       -6 +10 +13 -48 -4 +26 -18 -38 -4 +34 +0
+                  11bit|revenue_quarter player        11         5        6 2023-12-31     -23 +16 +3 -67 -11 +88 -14 -36 -9 +50 +43
+                  11bit|revenue_quarter  blend        11         5        6 2023-12-31      -15 +13 +8 -58 -8 +57 -16 -37 -6 +42 +21
+cdprojekt|red_segment_sales_of_products review        11         6        5 2023-12-31      -23 +12 +18 +29 -25 +23 +9 -25 +4 -3 -24
+cdprojekt|red_segment_sales_of_products player        11         7        4 2023-12-31        -9 +2 +16 +8 -27 +34 +23 -26 +8 +2 -11
+cdprojekt|red_segment_sales_of_products  blend        11         6        5 2023-12-31      -16 +7 +17 +19 -26 +29 +16 -26 +6 -1 -17
+     pearlabyss|black_desert_ip_revenue review        11         4        7 2024-03-31       -4 -25 -3 -39 -24 -27 -36 +10 +12 +3 +5
+     pearlabyss|black_desert_ip_revenue player        11         4        6 2024-03-31           -9 +4 -6 -32 +53 -2 -9 +7 +28 +0 -4
+     pearlabyss|black_desert_ip_revenue  blend        11         5        6 2024-03-31        -7 -10 -4 -36 +15 -15 -23 +9 +20 +2 +1
+      pearlabyss|crimson_desert_revenue review         0         0        0                                                         
+      pearlabyss|crimson_desert_revenue player         0         0        0                                                         
+      pearlabyss|crimson_desert_revenue  blend         0         0        0                                                         
+             krafton|pc_revenue_quarter review        11         3        8 2024-03-31     -20 -6 -33 -12 -22 +15 -35 -8 -19 +50 +57
+             krafton|pc_revenue_quarter player        11         5        6 2024-03-31   -17 +37 -27 +25 -25 +43 -42 +16 -15 -17 +99
+             krafton|pc_revenue_quarter  blend        11         6        5 2024-03-31     -18 +15 -30 +6 -24 +29 -38 +4 -17 +16 +78
+        ubisoft|pc_net_bookings_implied review        11         5        6 2024-03-31    -70 +17 -16 +109 +24 +14 -18 -33 +39 -4 -1
+        ubisoft|pc_net_bookings_implied player        11         7        4 2024-03-31 -62 +147 +96 +105 -46 +101 +39 -5 -19 +86 +14
+        ubisoft|pc_net_bookings_implied  blend        11         8        3 2024-03-31   -66 +82 +40 +107 -11 +57 +10 -19 +10 +41 +7
+                   ubisoft|net_bookings review        11         8        3 2024-03-31   -41 +73 +46 +55 -37 +50 -15 +45 +29 +26 +10
+                   ubisoft|net_bookings player        11         6        5 2024-03-31   -7 +178 -30 +17 -53 +186 -43 +33 +4 +37 -27
+                   ubisoft|net_bookings  blend        11         7        4 2024-03-31   -24 +126 +8 +36 -45 +118 -29 +39 +16 +31 -9
+
+=== Fitted change models (least squares, walk-forward, at least 12 training quarters): information only ===
+view                                                                     all            outside 2020-23 before holdout, outside 2020-23                    2024 on                last eight
+key                                     model                                                                                                                                               
+11bit|revenue_quarter                   f_both      17/30 32.0 v 33.0 (avg4)    7/14 36.5 v 34.5 (avg4)         1/6 20.3 v 19.4 (level)   3/10 43.4 v 31.2 (avg2y)   2/8 48.6 v 35.3 (avg2y)
+                                        f_neither   15/30 39.8 v 33.0 (avg4)    6/14 46.3 v 34.5 (avg4)         3/6 20.2 v 19.4 (level)   4/10 54.9 v 31.2 (avg2y)   3/8 65.8 v 35.3 (avg2y)
+                                        f_players   18/30 33.2 v 33.0 (avg4)    8/14 39.3 v 34.5 (avg4)         2/6 18.4 v 19.4 (level)   4/10 50.0 v 31.2 (avg2y)   3/8 55.0 v 35.3 (avg2y)
+                                        f_reviews   18/30 33.4 v 33.0 (avg4)    7/14 33.6 v 34.5 (avg4)         3/6 23.0 v 19.4 (level)   3/10 35.3 v 31.2 (avg2y)   2/8 41.6 v 35.3 (avg2y)
+cdprojekt|red_segment_sales_of_products f_both     17/29 33.3 v 52.4 (avg2y)   7/13 20.5 v 27.8 (avg2y)        1/5 13.7 v 12.3 (growth)   5/10 21.7 v 27.1 (avg2y)    3/8 24.8 v 21.7 (avg4)
+                                        f_neither  13/29 85.0 v 52.4 (avg2y)   6/13 38.9 v 27.8 (avg2y)        0/5 52.7 v 12.3 (growth)   5/10 39.9 v 27.1 (avg2y)    2/8 30.3 v 21.7 (avg4)
+                                        f_players  18/29 40.8 v 52.4 (avg2y)   8/13 23.4 v 27.8 (avg2y)        1/5 18.8 v 12.3 (growth)   6/10 22.9 v 27.1 (avg2y)    3/8 26.2 v 21.7 (avg4)
+                                        f_reviews  20/29 38.5 v 52.4 (avg2y)   7/13 23.9 v 27.8 (avg2y)        0/5 24.2 v 12.3 (growth)   6/10 22.4 v 27.1 (avg2y)    3/8 23.7 v 21.7 (avg4)
+krafton|pc_revenue_quarter              f_both        4/9 36.9 v 26.5 (avg4)     4/9 36.9 v 26.5 (avg4)        1/1 26.4 v 27.7 (growth)     4/9 36.9 v 26.5 (avg4)    3/8 38.2 v 25.6 (avg4)
+                                        f_neither     4/9 45.4 v 26.5 (avg4)     4/9 45.4 v 26.5 (avg4)        1/1 25.6 v 27.7 (growth)     4/9 45.4 v 26.5 (avg4)    3/8 47.9 v 25.6 (avg4)
+                                        f_players     4/9 37.2 v 26.5 (avg4)     4/9 37.2 v 26.5 (avg4)        1/1 25.2 v 27.7 (growth)     4/9 37.2 v 26.5 (avg4)    3/8 38.7 v 25.6 (avg4)
+                                        f_reviews     4/9 36.0 v 26.5 (avg4)     4/9 36.0 v 26.5 (avg4)        1/1 25.9 v 27.7 (growth)     4/9 36.0 v 26.5 (avg4)    3/8 37.3 v 25.6 (avg4)
+paradox|revenue_total                   f_both     18/31 16.1 v 18.3 (avg2y)   7/15 18.1 v 12.9 (avg2y)      4/7 15.9 v 13.8 (year_ago)    3/11 20.2 v 8.7 (avg2y)   3/8 20.1 v 11.2 (avg2y)
+                                        f_neither  10/31 31.9 v 18.3 (avg2y)   1/15 41.3 v 12.9 (avg2y)      1/7 44.3 v 13.8 (year_ago)    1/11 43.0 v 8.7 (avg2y)   1/8 38.7 v 11.2 (avg2y)
+                                        f_players  16/31 16.7 v 18.3 (avg2y)   5/15 17.3 v 12.9 (avg2y)      3/7 22.6 v 13.8 (year_ago)    3/11 15.2 v 8.7 (avg2y)   3/8 12.7 v 11.2 (avg2y)
+                                        f_reviews  15/31 24.7 v 18.3 (avg2y)   5/15 33.2 v 12.9 (avg2y)      3/7 24.1 v 13.8 (year_ago)    2/11 38.0 v 8.7 (avg2y)   2/8 41.2 v 11.2 (avg2y)
+pearlabyss|black_desert_ip_revenue      f_both        8/20 12.3 v 9.7 (avg4)   2/11 14.5 v 10.0 (avg2y)            1/3 9.5 v 9.5 (avg4)   2/11 14.5 v 10.0 (avg2y)    1/8 16.3 v 7.8 (avg2y)
+                                        f_neither     8/20 12.4 v 9.7 (avg4)   2/11 14.9 v 10.0 (avg2y)           1/3 10.9 v 9.5 (avg4)   2/11 14.9 v 10.0 (avg2y)    1/8 16.3 v 7.8 (avg2y)
+                                        f_players     7/20 11.1 v 9.7 (avg4)   2/11 13.6 v 10.0 (avg2y)            1/3 9.1 v 9.5 (avg4)   2/11 13.6 v 10.0 (avg2y)    1/8 15.2 v 7.8 (avg2y)
+                                        f_reviews     8/20 13.0 v 9.7 (avg4)   2/11 15.5 v 10.0 (avg2y)           1/3 11.5 v 9.5 (avg4)   2/11 15.5 v 10.0 (avg2y)    1/8 17.1 v 7.8 (avg2y)
+ubisoft|pc_net_bookings_implied         f_both     15/32 57.7 v 35.6 (avg2y)   5/16 83.5 v 30.3 (avg2y)      3/8 89.4 v 27.1 (year_ago)   4/11 90.2 v 28.8 (avg2y)   2/8 77.6 v 29.2 (avg2y)
+                                        f_neither  12/32 74.8 v 35.6 (avg2y)  5/16 106.1 v 30.3 (avg2y)     3/8 103.8 v 27.1 (year_ago)  4/11 122.9 v 28.8 (avg2y)  2/8 108.5 v 29.2 (avg2y)
+                                        f_players  14/32 63.7 v 35.6 (avg2y)   5/16 89.2 v 30.3 (avg2y)      2/8 88.9 v 27.1 (year_ago)  3/11 104.2 v 28.8 (avg2y)   2/8 89.5 v 29.2 (avg2y)
+                                        f_reviews  15/32 57.3 v 35.6 (avg2y)   5/16 83.3 v 30.3 (avg2y)      1/8 88.9 v 27.1 (year_ago)   4/11 90.1 v 28.8 (avg2y)   2/8 77.6 v 29.2 (avg2y)
+
+=== Bars for an edge (named review forecaster) ===
+                                    key all_ok outside_ok pre_outside_ok last8_ok  lead_min
+                  paradox|revenue_total  False      False          False    False      22.0
+                     paradox|revenue_pc  False      False          False    False      22.0
+                  paradox|revenue_steam  False      False           None    False      22.0
+                  11bit|revenue_quarter   True       True           True     True      15.0
+cdprojekt|red_segment_sales_of_products  False      False          False     True      42.0
+     pearlabyss|black_desert_ip_revenue  False      False          False    False      38.0
+      pearlabyss|crimson_desert_revenue   None       None           None     None       NaN
+             krafton|pc_revenue_quarter  False      False          False    False      28.0
+        ubisoft|pc_net_bookings_implied  False      False          False    False      -6.0
+                   ubisoft|net_bookings  False      False          False    False      -6.0
+
+=== LIVE FORECASTS for Q3 2026 (figures not yet reported). These are forecasts, not reported figures ===
+
+11bit|revenue_quarter, period 2026-09-30, results due 2026-11-25
+  named review forecaster rv_tot_base_s: 37600
+  range across the eight candidates, full quarter: 36575 to 54989
+  range across the eight candidates, full quarter and quarter-plus: 31613 to 54989
+    rv_tot_all_s                                      39569
+    rv_tot_all_s_qp                                   33824
+    rv_tot_all_s_2m                                   43478
+    rv_tot_all_y                                      54989
+    rv_tot_all_y_qp                                   50536
+    rv_tot_all_y_2m                                   53814
+    rv_pos_all_s                                      38285
+    rv_pos_all_s_qp                                   32790
+    rv_pos_all_s_2m                                   42193
+    rv_pos_all_y                                      52849
+    rv_pos_all_y_qp                                   48787
+    rv_pos_all_y_2m                                   52369
+    rv_tot_base_s                                     37600
+    rv_tot_base_s_qp                                  32423
+    rv_tot_base_s_2m                                  40075
+    rv_tot_base_y                                     51393
+    rv_tot_base_y_qp                                  47579
+    rv_tot_base_y_2m                                  49404
+    rv_pos_base_s                                     36575
+    rv_pos_base_s_qp                                  31613
+    rv_pos_base_s_2m                                  39400
+    rv_pos_base_y                                     49893
+    rv_pos_base_y_qp                                  46370
+    rv_pos_base_y_2m                                  48653
+    rv_tot_all_s_adj                                  30416
+    rv_pos_all_s_adj                                  29212
+    rv_tot_all_y_adj                                  42269
+    rv_pos_all_y_adj                                  40324
+    player nf_peak_s                                  48892
+    player nf_avg_s                                   41231
+    blend (named review + named player)               43246
+    simple level                                      25263
+    simple growth                                     28015
+    simple year_ago                                   44068
+    simple avg4                                       32214
+    simple avg2y                                      59983
+  review counts behind it (quarter, year-ago quarter): {'tot_all': (np.float64(12151.86), np.float64(9738.57)), 'pos_all': (np.float64(10122.43), np.float64(8440.57)), 'tot_base': (np.float64(11189.57), np.float64(9594.86)), 'pos_base': (np.float64(9453.14), np.float64(8349.57))} | spike-adjusted: 9340.86 7723.43
+
+cdprojekt|red_segment_sales_of_products, period 2026-09-30, results due 2026-11-24
+  named review forecaster rv_tot_all_s: 304675
+  range across the eight candidates, full quarter: 297589 to 334144
+  range across the eight candidates, full quarter and quarter-plus: 297589 to 396800
+    rv_tot_all_s                                     304675
+    rv_tot_all_s_qp                                  333728
+    rv_tot_all_s_2m                                  334293
+    rv_tot_all_y                                     330912
+    rv_tot_all_y_qp                                  392928
+    rv_tot_all_y_2m                                  311536
+    rv_pos_all_s                                     297589
+    rv_pos_all_s_qp                                  323222
+    rv_pos_all_s_2m                                  334971
+    rv_pos_all_y                                     323907
+    rv_pos_all_y_qp                                  381362
+    rv_pos_all_y_2m                                  313114
+    rv_tot_base_s                                    306261
+    rv_tot_base_s_qp                                 335772
+    rv_tot_base_s_2m                                 335181
+    rv_tot_base_y                                    334144
+    rv_tot_base_y_qp                                 396800
+    rv_tot_base_y_2m                                 313796
+    rv_pos_base_s                                    299095
+    rv_pos_base_s_qp                                 325027
+    rv_pos_base_s_2m                                 336124
+    rv_pos_base_y                                    327098
+    rv_pos_base_y_qp                                 384989
+    rv_pos_base_y_2m                                 315655
+    rv_tot_all_s_adj                                 304675
+    rv_pos_all_s_adj                                 297589
+    rv_tot_all_y_adj                                 330912
+    rv_pos_all_y_adj                                 323907
+    player nf_peak_s                                 345332
+    player nf_avg_s                                  284149
+    blend (named review + named player)              325003
+    simple level                                     236105
+    simple growth                                    431064
+    simple year_ago                                  288476
+    simple avg4                                      228068
+    simple avg2y                                     233691
+  review counts behind it (quarter, year-ago quarter): {'tot_all': (np.float64(59553.0), np.float64(51916.0)), 'pos_all': (np.float64(54495.0), np.float64(48534.0)), 'tot_base': (np.float64(58600.0), np.float64(50591.0)), 'pos_base': (np.float64(53686.0), np.float64(47347.0))} | spike-adjusted: 59553.0 54495.0
+
+Versions: 8 candidates + 4 for the record, x3 timings; 1 player forecaster and 1 blend per company; 4 fitted models (information only); 5 simple forecasts

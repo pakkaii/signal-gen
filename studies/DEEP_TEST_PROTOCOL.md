@@ -254,6 +254,14 @@ See `REVIEW_OF_PASSES.md`: 11 of 17 passes were downgraded.
 - **Never print or open rows from the holdout before the choices are frozen.** Build checks must mask them.
 - **A scout may not make requests to a host whose terms are in question.** It reads the terms and robots file only, and the owner rules before any data request.
 
+### Rules added after the Steam review counts test
+
+- **A holdout already scored for one signal of a family cannot confirm another signal of the same family.** A result that meets the bars on it is held at caution until four fresh periods are scored.
+- **Say how many periods the pass hangs on.** If one flipped period fails a bar, or the wins include launch periods the forecast itself missed by half, say so and hold at caution.
+- **Read every field of a downloaded file before designing around it.** Steam's review file marks periods of off-topic reviews; the test missed that field and its own spike rule missed a sevenfold rise in negative reviews.
+- **A count read today is not the count visible then.** Where a source can change old values (deleted reviews, changed votes), start saving snapshots, and test how much noise the result survives.
+- **After an interrupted download, check coverage against the list of items before any analysis.**
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:

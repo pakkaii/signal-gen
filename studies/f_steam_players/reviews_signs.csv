@@ -1,0 +1,31 @@
+key,role,quarters,too_high,too_low,from,misses
+paradox|revenue_total,review,11,6,5,2024-03-31,+26 +23 -2 -17 +17 +4 -5 +28 -32 -11 +250
+paradox|revenue_total,player,11,9,2,2024-03-31,+21 +12 +35 +2 +17 +17 +15 -27 +15 -2 +3
+paradox|revenue_total,blend,11,8,3,2024-03-31,+23 +17 +17 -8 +17 +10 +5 +1 -9 -6 +127
+paradox|revenue_pc,review,11,4,7,2024-03-31,+27 -9 -5 -22 +50 -4 -5 +8 -4 -15 +262
+paradox|revenue_pc,player,11,6,5,2024-03-31,-3 +10 -1 +43 +15 +27 +7 -6 +12 -11 -8
+paradox|revenue_pc,blend,11,8,2,2024-03-31,+12 +0 -3 +10 +32 +11 +1 +1 +4 -13 +127
+paradox|revenue_steam,review,7,3,4,2025-03-31,+49 -4 -5 +8 -3 -17 +263
+paradox|revenue_steam,player,7,4,3,2025-03-31,+61 -5 +10 -44 +92 -26 +18
+paradox|revenue_steam,blend,7,4,3,2025-03-31,+55 -5 +2 -18 +44 -21 +140
+11bit|revenue_quarter,review,11,4,6,2023-12-31,-6 +10 +13 -48 -4 +26 -18 -38 -4 +34 +0
+11bit|revenue_quarter,player,11,5,6,2023-12-31,-23 +16 +3 -67 -11 +88 -14 -36 -9 +50 +43
+11bit|revenue_quarter,blend,11,5,6,2023-12-31,-15 +13 +8 -58 -8 +57 -16 -37 -6 +42 +21
+cdprojekt|red_segment_sales_of_products,review,11,6,5,2023-12-31,-23 +12 +18 +29 -25 +23 +9 -25 +4 -3 -24
+cdprojekt|red_segment_sales_of_products,player,11,7,4,2023-12-31,-9 +2 +16 +8 -27 +34 +23 -26 +8 +2 -11
+cdprojekt|red_segment_sales_of_products,blend,11,6,5,2023-12-31,-16 +7 +17 +19 -26 +29 +16 -26 +6 -1 -17
+pearlabyss|black_desert_ip_revenue,review,11,4,7,2024-03-31,-4 -25 -3 -39 -24 -27 -36 +10 +12 +3 +5
+pearlabyss|black_desert_ip_revenue,player,11,4,6,2024-03-31,-9 +4 -6 -32 +53 -2 -9 +7 +28 +0 -4
+pearlabyss|black_desert_ip_revenue,blend,11,5,6,2024-03-31,-7 -10 -4 -36 +15 -15 -23 +9 +20 +2 +1
+pearlabyss|crimson_desert_revenue,review,0,0,0,,
+pearlabyss|crimson_desert_revenue,player,0,0,0,,
+pearlabyss|crimson_desert_revenue,blend,0,0,0,,
+krafton|pc_revenue_quarter,review,11,3,8,2024-03-31,-20 -6 -33 -12 -22 +15 -35 -8 -19 +50 +57
+krafton|pc_revenue_quarter,player,11,5,6,2024-03-31,-17 +37 -27 +25 -25 +43 -42 +16 -15 -17 +99
+krafton|pc_revenue_quarter,blend,11,6,5,2024-03-31,-18 +15 -30 +6 -24 +29 -38 +4 -17 +16 +78
+ubisoft|pc_net_bookings_implied,review,11,5,6,2024-03-31,-70 +17 -16 +109 +24 +14 -18 -33 +39 -4 -1
+ubisoft|pc_net_bookings_implied,player,11,7,4,2024-03-31,-62 +147 +96 +105 -46 +101 +39 -5 -19 +86 +14
+ubisoft|pc_net_bookings_implied,blend,11,8,3,2024-03-31,-66 +82 +40 +107 -11 +57 +10 -19 +10 +41 +7
+ubisoft|net_bookings,review,11,8,3,2024-03-31,-41 +73 +46 +55 -37 +50 -15 +45 +29 +26 +10
+ubisoft|net_bookings,player,11,6,5,2024-03-31,-7 +178 -30 +17 -53 +186 -43 +33 +4 +37 -27
+ubisoft|net_bookings,blend,11,7,4,2024-03-31,-24 +126 +8 +36 -45 +118 -29 +39 +16 +31 -9

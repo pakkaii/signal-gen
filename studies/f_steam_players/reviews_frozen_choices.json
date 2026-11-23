@@ -1,0 +1,152 @@
+{
+ "note": "written by analyse_reviews.py --no-holdout on 23 Nov 2026, with the last eight quarters blanked; do not edit. The last eight quarters had already been scored for the player forecasters, so they are not a clean holdout for this family.",
+ "rule": "lowest average miss before the holdout and outside 2020 to 2023 among the candidates, if at least 12 such quarters; else the default by kind of business",
+ "named": {
+  "paradox|revenue_total": {
+   "review_forecaster": "rv_tot_all_y",
+   "why": "lowest average miss on 15 quarters before the holdout and outside 2020 to 2023",
+   "quarters_used": 15,
+   "miss_by_candidate": {
+    "rv_tot_all_s": 29.1,
+    "rv_tot_all_y": 23.6,
+    "rv_pos_all_s": 34.5,
+    "rv_pos_all_y": 26.7,
+    "rv_tot_base_s": 31.2,
+    "rv_tot_base_y": 26.5,
+    "rv_pos_base_s": 35.8,
+    "rv_pos_base_y": 29.0
+   },
+   "hardest_simple_there": "year_ago 19.4",
+   "player_forecaster": "nf_peak_s",
+   "blend": "average of the two"
+  },
+  "paradox|revenue_pc": {
+   "review_forecaster": "rv_tot_all_s",
+   "why": "only 5 quarters before the holdout and outside 2020 to 2023 (12 needed): default by kind of business",
+   "quarters_used": 5,
+   "miss_by_candidate": {
+    "rv_tot_all_s": 43.4,
+    "rv_tot_all_y": 46.7,
+    "rv_pos_all_s": 49.1,
+    "rv_pos_all_y": 49.0,
+    "rv_tot_base_s": 46.7,
+    "rv_tot_base_y": 52.1,
+    "rv_pos_base_s": 51.8,
+    "rv_pos_base_y": 54.7
+   },
+   "hardest_simple_there": "year_ago 12.3",
+   "player_forecaster": "nf_peak_y",
+   "blend": "average of the two"
+  },
+  "paradox|revenue_steam": {
+   "review_forecaster": "rv_tot_all_s",
+   "why": "only 0 quarters before the holdout and outside 2020 to 2023 (12 needed): default by kind of business",
+   "quarters_used": 0,
+   "miss_by_candidate": {},
+   "hardest_simple_there": null,
+   "player_forecaster": "nf_avg_q",
+   "blend": "average of the two"
+  },
+  "11bit|revenue_quarter": {
+   "review_forecaster": "rv_tot_base_s",
+   "why": "lowest average miss on 14 quarters before the holdout and outside 2020 to 2023",
+   "quarters_used": 14,
+   "miss_by_candidate": {
+    "rv_tot_all_s": 33.7,
+    "rv_tot_all_y": 47.1,
+    "rv_pos_all_s": 34.7,
+    "rv_pos_all_y": 47.7,
+    "rv_tot_base_s": 32.4,
+    "rv_tot_base_y": 46.0,
+    "rv_pos_base_s": 33.7,
+    "rv_pos_base_y": 46.6
+   },
+   "hardest_simple_there": "avg4 46.7",
+   "player_forecaster": "nf_peak_s",
+   "blend": "average of the two"
+  },
+  "cdprojekt|red_segment_sales_of_products": {
+   "review_forecaster": "rv_tot_all_s",
+   "why": "only 10 quarters before the holdout and outside 2020 to 2023 (12 needed): default by kind of business",
+   "quarters_used": 10,
+   "miss_by_candidate": {
+    "rv_tot_all_s": 28.5,
+    "rv_tot_all_y": 41.0,
+    "rv_pos_all_s": 30.6,
+    "rv_pos_all_y": 40.8,
+    "rv_tot_base_s": 29.3,
+    "rv_tot_base_y": 41.5,
+    "rv_pos_base_s": 31.4,
+    "rv_pos_base_y": 41.2
+   },
+   "hardest_simple_there": "growth 15.4",
+   "player_forecaster": "nf_peak_s",
+   "blend": "average of the two"
+  },
+  "pearlabyss|black_desert_ip_revenue": {
+   "review_forecaster": "rv_tot_base_s",
+   "why": "only 3 quarters before the holdout and outside 2020 to 2023 (12 needed): default by kind of business",
+   "quarters_used": 3,
+   "miss_by_candidate": {
+    "rv_tot_base_s": 10.6,
+    "rv_tot_base_y": 7.4,
+    "rv_pos_base_s": 15.1,
+    "rv_pos_base_y": 12.6
+   },
+   "hardest_simple_there": "avg4 9.5",
+   "player_forecaster": "nf_avg_q",
+   "blend": "average of the two"
+  },
+  "pearlabyss|crimson_desert_revenue": {
+   "review_forecaster": "rv_tot_base_s",
+   "why": "only 0 quarters before the holdout and outside 2020 to 2023 (12 needed): default by kind of business",
+   "quarters_used": 0,
+   "miss_by_candidate": {},
+   "hardest_simple_there": null,
+   "player_forecaster": "nf_avg_q",
+   "blend": "average of the two"
+  },
+  "krafton|pc_revenue_quarter": {
+   "review_forecaster": "rv_tot_base_s",
+   "why": "only 3 quarters before the holdout and outside 2020 to 2023 (12 needed): default by kind of business",
+   "quarters_used": 3,
+   "miss_by_candidate": {
+    "rv_tot_base_s": 19.3,
+    "rv_tot_base_y": 19.6,
+    "rv_pos_base_s": 20.2,
+    "rv_pos_base_y": 19.7
+   },
+   "hardest_simple_there": "growth 18.8",
+   "player_forecaster": "nf_avg_q",
+   "blend": "average of the two"
+  },
+  "ubisoft|pc_net_bookings_implied": {
+   "review_forecaster": "rv_tot_base_y",
+   "why": "lowest average miss on 13 quarters before the holdout and outside 2020 to 2023",
+   "quarters_used": 13,
+   "miss_by_candidate": {
+    "rv_tot_base_s": 66.6,
+    "rv_tot_base_y": 40.0,
+    "rv_pos_base_s": 74.2,
+    "rv_pos_base_y": 47.0
+   },
+   "hardest_simple_there": "year_ago 29.1",
+   "player_forecaster": "nf_peak_s",
+   "blend": "average of the two"
+  },
+  "ubisoft|net_bookings": {
+   "review_forecaster": "rv_tot_base_s",
+   "why": "lowest average miss on 22 quarters before the holdout and outside 2020 to 2023",
+   "quarters_used": 22,
+   "miss_by_candidate": {
+    "rv_tot_base_s": 81.1,
+    "rv_tot_base_y": 89.0,
+    "rv_pos_base_s": 83.1,
+    "rv_pos_base_y": 97.5
+   },
+   "hardest_simple_there": "avg2y 37.1",
+   "player_forecaster": "nf_peak_q",
+   "blend": "average of the two"
+  }
+ }
+}

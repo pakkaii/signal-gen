@@ -273,3 +273,16 @@ TEST_RESULT.update({
     "Ubisoft": _SP + "skip. Steam sees too little of Ubisoft: most PC play is on its own launcher and it released nothing new on Steam from 2019 to late 2022. Peak players across 31 games lost clearly to 'same quarter a year ago' for PC net bookings: 17 of 40 (miss 47.8% against 35.6%), 10 of 24 outside 2020 to 2023 and 4 of the last 8. The company's own quarterly target misses by 13%; it also pre-announced the figure in 4 of the last 16 quarters.",
 })
 
+# Steam store review counts added to the same study (studies/f_steam_players/review_results.md), 23 Nov 2026,
+# after three independent reviews. Appended to the player-count text; no verdict changes.
+for _k, _v in {
+    "Paradox Interactive": " Review counts from the Steam store, tested 23 Nov 2026, did worse than players: 2 of the last 8 (miss 45.7% against 11.2%), because waves of negative reviews unrelated to sales inflate the count.",
+    "CD Projekt": " Review counts from the Steam store, tested 23 Nov 2026, gave the same record as players (5 of the last 8, 17.7% against 21.7%; 3 of 10 before those quarters) and add nothing.",
+    "11 bit studios": " Review counts from the Steam store, tested 23 Nov 2026, did better here than players since 2024: 27 of 38 (miss 27.8% against 39.5%), 16 of 22 outside 2020 to 2023 and 5 of the last 8 (21.5% against 35.3%). That meets the bars by exactly one quarter each, on eight quarters already used for the player test, and two wins are launch quarters the forecast under-called by half; held at caution until four fresh quarters are scored.",
+    "Pearl Abyss": " Review counts from the Steam store, tested 23 Nov 2026, do not follow Black Desert revenue at all (2 of the last 8, 19.6% against 7.8%).",
+    "Krafton": " Review counts from the Steam store, tested 23 Nov 2026, were level with the simple forecast (8 of 15, 23.1% against 25.1%; 3 of the last 8 with a larger miss); PUBG is free to play, so its reviews are not purchases.",
+    "Ubisoft": " Review counts from the Steam store, tested 23 Nov 2026, also lost on every view (last 8: 5 of 8 but a larger miss, 30.3% against 29.2%).",
+}.items():
+    assert "f_steam_players" in TEST_RESULT[_k]
+    TEST_RESULT[_k] += _v
+
