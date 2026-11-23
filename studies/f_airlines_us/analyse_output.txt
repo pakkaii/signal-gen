@@ -1,0 +1,299 @@
+
+=== Frozen choices (made on periods before the holdout) ===
+  target: reported flights, growth on the same quarter a year earlier (percent)
+  holdout: quarters ending 2024-12-31 or later
+  LUV: script=A_part (default by kind of business); collector=C_full; hardest simple=yearago (pre-holdout outside 2020-23, 7 quarters outside 2020-23) {'last': 4.86, 'lastgrowth': 3.73, 'yearago': 1.85, 'avg4': 2.46, 'avg2y': 3.42}
+  AAL: script=A_part (default by kind of business); collector=C_full; hardest simple=lastgrowth (pre-holdout outside 2020-23, 7 quarters outside 2020-23) {'last': 2.49, 'lastgrowth': 1.74, 'yearago': 3.06, 'avg4': 2.4, 'avg2y': 5.58}
+  SKYW: script=A_part (default by kind of business); collector=C_full; hardest simple=lastgrowth (pre-holdout outside 2020-23, 3 quarters outside 2020-23) {'last': 7.71, 'lastgrowth': 2.25, 'yearago': 8.75, 'avg4': 7.58, 'avg2y': 3.3}
+  JBLU: script=A_part (default by kind of business); collector=C_full; hardest simple=last (pre-holdout outside 2020-23, 3 quarters outside 2020-23) {'last': 3.1, 'lastgrowth': 3.12, 'yearago': 8.12, 'avg4': 5.13, 'avg2y': 5.11}
+  ALK: script=A_part (default by kind of business); collector=C_full; hardest simple=yearago (all pre-holdout, 2 quarters outside 2020-23) {'last': 10.97, 'lastgrowth': 7.54, 'yearago': 5.47, 'avg4': 6.02, 'avg2y': 5.82}
+  ULCC: script=A_part (default by kind of business); collector=C_full; hardest simple=lastgrowth (pre-holdout outside 2020-23, 3 quarters outside 2020-23) {'last': 9.23, 'lastgrowth': 9.1, 'yearago': 18.84, 'avg4': 10.84, 'avg2y': 24.18}
+  holdout shown in this run: True
+===
+
+First check, does the count see the company (outside 2020-23; ratio = reported / counted):
+company  quarters     ratio_first    ratio_latest  ratio_min  ratio_max  seasonal_swing_pct  ratio_moves_yoy_pts  ratio_yoy_bias_pts  reported_growth_abs_avg  reported_growth_sd  corr_growth
+    LUV        15 1.032 (2019-03) 1.023 (2026-09)      1.023      1.032                0.48                 0.14               -0.04                     2.18                3.11         1.00
+    AAL        15 1.210 (2019-03) 1.213 (2026-09)      1.179      1.249                2.71                 0.69               -0.41                     2.36                2.55         0.96
+   SKYW        11 1.043 (2024-03) 1.038 (2026-09)      1.037      1.052                0.59                 0.46                0.06                     9.05                6.84         1.00
+   JBLU        11 1.340 (2024-03) 1.336 (2026-09)      1.331      1.415                3.29                 2.43                1.00                     5.12                4.55         0.97
+    ALK         6 1.881 (2024-03) 1.600 (2026-09)      1.600      1.881                9.74                 5.10                0.88                     2.37                2.91         0.16
+   ULCC        11 1.080 (2024-03) 1.039 (2026-09)      1.038      1.080                2.64                 1.91               -1.58                    11.00               11.92         1.00
+
+Rows per company (scored = all five simple forecasts and A_part exist, not excluded):
+         rows  excluded  scored  scored_outside_2020_23
+company                                                
+AAL        31         0      31                      15
+ALK        16         5       7                       6
+JBLU       31         4      27                      11
+LUV        31         0      31                      15
+SKYW       31         4      27                      11
+ULCC       20         0      16                      11
+
+Each cell: wins/quarters, average miss v the hardest simple forecast's on the same rows (its name)
+
+--- Southwest (LUV)
+                                                  all              outside 2020-23 pre-holdout outside 2020-23                    2020-23                      2024 on                  holdout
+A_part                       25/31 3.12 v 9.28 (last)  11/15 0.94 v 2.18 (yearago)   6/7 0.82 v 1.85 (yearago)  12/16 5.16 v 13.11 (last)   8/11 1.22 v 2.75 (yearago)  7/8 1.05 v 2.08 (avg2y)
+A_trend                      23/29 3.23 v 9.49 (last)   8/13 1.13 v 2.38 (yearago)      5/5 1.23 v 2.16 (avg4)  12/16 4.94 v 13.11 (last)   8/11 1.25 v 2.75 (yearago)  7/8 1.07 v 2.08 (avg2y)
+L_last                       24/31 3.13 v 9.28 (last)   8/15 1.12 v 2.18 (yearago)   4/7 1.07 v 1.85 (yearago)  12/16 5.02 v 13.11 (last)   7/11 1.39 v 2.75 (yearago)  6/8 1.16 v 2.08 (avg2y)
+S_avg4                       25/31 3.12 v 9.28 (last)   9/15 1.01 v 2.18 (yearago)   5/7 0.84 v 1.85 (yearago)  12/16 5.09 v 13.11 (last)   7/11 1.29 v 2.75 (yearago)  6/8 1.16 v 2.08 (avg2y)
+G_l3                         23/30 5.35 v 9.38 (last)   7/14 1.90 v 2.34 (yearago)      3/6 2.55 v 1.98 (avg4)  11/16 8.37 v 13.11 (last)   5/11 2.29 v 2.75 (yearago)  5/8 1.41 v 2.08 (avg2y)
+C_full                       30/31 0.44 v 9.28 (last)  12/15 0.14 v 2.18 (yearago)   6/7 0.17 v 1.85 (yearago)  16/16 0.72 v 13.11 (last)   9/11 0.10 v 2.75 (yearago)  8/8 0.12 v 2.08 (avg2y)
+C_full_trend                 28/29 0.48 v 9.49 (last)  10/13 0.19 v 2.38 (yearago)      5/5 0.27 v 2.16 (avg4)  16/16 0.71 v 13.11 (last)   9/11 0.17 v 2.75 (yearago)  8/8 0.14 v 2.08 (avg2y)
+C_full_last                  30/31 0.31 v 9.28 (last)  12/15 0.29 v 2.18 (yearago)   5/7 0.37 v 1.85 (yearago)  16/16 0.32 v 13.11 (last)  10/11 0.29 v 2.75 (yearago)  8/8 0.23 v 2.08 (avg2y)
+C_m1                         23/31 2.41 v 9.28 (last)   8/15 1.14 v 2.18 (yearago)   3/7 1.46 v 1.85 (yearago)  12/16 3.60 v 13.11 (last)   7/11 1.36 v 2.75 (yearago)  7/8 0.86 v 2.08 (avg2y)
+C_m12                        26/31 2.86 v 9.28 (last)  12/15 0.43 v 2.18 (yearago)   6/7 0.46 v 1.85 (yearago)  12/16 5.14 v 13.11 (last)   9/11 0.51 v 2.75 (yearago)  8/8 0.40 v 2.08 (avg2y)
+C_day10                      23/31 5.16 v 9.28 (last)   5/15 2.48 v 2.18 (yearago)   2/7 2.36 v 1.85 (yearago)  12/16 7.67 v 13.11 (last)   4/11 2.87 v 2.75 (yearago)  4/8 2.59 v 2.08 (avg2y)
+C_day20                      22/31 3.11 v 9.28 (last)   7/15 1.56 v 2.18 (yearago)   3/7 2.14 v 1.85 (yearago)  11/16 4.55 v 13.11 (last)   6/11 1.57 v 2.75 (yearago)  8/8 1.06 v 2.08 (avg2y)
+ridge_with_flights     13/19 3.07 v 5.23 (lastgrowth)   8/11 1.40 v 2.75 (yearago)      3/3 1.78 v 2.73 (avg4)     5/8 5.36 v 6.36 (last)   8/11 1.40 v 2.75 (yearago)  6/8 1.25 v 2.08 (avg2y)
+ridge_without_flights   6/19 7.78 v 5.23 (lastgrowth)   0/11 8.31 v 2.75 (yearago)      0/3 9.25 v 2.73 (avg4)     4/8 7.06 v 6.36 (last)   0/11 8.31 v 2.75 (yearago)  0/8 7.96 v 2.08 (avg2y)
+guide_asm                  4/15 2.87 v 2.18 (yearago)   4/15 2.87 v 2.18 (yearago)   2/7 3.27 v 1.85 (yearago)                              2/11 3.25 v 2.75 (yearago)  5/8 2.52 v 2.08 (avg2y)
+last                          0/31 9.28 v 9.28 (last)   3/15 5.20 v 2.18 (yearago)   1/7 4.86 v 1.85 (yearago)  0/16 13.11 v 13.11 (last)   2/11 5.87 v 2.75 (yearago)  2/8 5.49 v 2.08 (avg2y)
+lastgrowth                  17/31 11.94 v 9.28 (last)   4/15 2.94 v 2.18 (yearago)   1/7 3.73 v 1.85 (yearago)  7/16 20.38 v 13.11 (last)   4/11 3.33 v 2.75 (yearago)  4/8 2.24 v 2.08 (avg2y)
+yearago                     13/31 16.49 v 9.28 (last)   0/15 2.18 v 2.18 (yearago)   0/7 1.85 v 1.85 (yearago)  1/16 29.91 v 13.11 (last)   0/11 2.75 v 2.75 (yearago)  5/8 2.47 v 2.08 (avg2y)
+avg4                        16/31 11.04 v 9.28 (last)   6/15 3.14 v 2.18 (yearago)   4/7 2.46 v 1.85 (yearago)  6/16 18.45 v 13.11 (last)   5/11 3.46 v 2.75 (yearago)  2/8 3.74 v 2.08 (avg2y)
+avg2y                       12/31 14.63 v 9.28 (last)   5/15 2.70 v 2.18 (yearago)   2/7 3.42 v 1.85 (yearago)  3/16 25.80 v 13.11 (last)   4/11 3.35 v 2.75 (yearago)  0/8 2.08 v 2.08 (avg2y)
+
+--- American (mainline) (AAL)
+                                             all                 outside 2020-23   pre-holdout outside 2020-23                     2020-23                        2024 on                    holdout
+A_part                  23/31 4.86 v 9.61 (last)  10/15 1.66 v 2.07 (lastgrowth)  5/7 1.01 v 1.74 (lastgrowth)   12/16 7.86 v 14.97 (last)  8/11 1.85 v 2.29 (lastgrowth)  3/8 2.22 v 1.74 (yearago)
+A_trend                18/29 4.83 v 10.15 (last)   8/13 1.66 v 2.13 (lastgrowth)  4/5 1.00 v 1.75 (lastgrowth)    8/16 7.40 v 14.97 (last)  6/11 1.80 v 2.29 (lastgrowth)  3/8 2.07 v 1.74 (yearago)
+L_last                  24/31 3.00 v 9.61 (last)   7/15 1.76 v 2.07 (lastgrowth)  3/7 1.28 v 1.74 (lastgrowth)   11/16 4.17 v 14.97 (last)  5/11 2.13 v 2.29 (lastgrowth)  2/8 2.19 v 1.74 (yearago)
+S_avg4                  22/31 3.23 v 9.61 (last)  10/15 1.64 v 2.07 (lastgrowth)  4/7 1.15 v 1.74 (lastgrowth)   12/16 4.72 v 14.97 (last)  8/11 1.85 v 2.29 (lastgrowth)  3/8 2.07 v 1.74 (yearago)
+G_l3                   17/30 10.86 v 9.91 (last)   8/14 1.88 v 2.22 (lastgrowth)  4/6 1.35 v 2.02 (lastgrowth)   6/16 18.72 v 14.97 (last)  6/11 1.96 v 2.29 (lastgrowth)  4/8 2.28 v 1.74 (yearago)
+C_full                  25/31 3.26 v 9.61 (last)  11/15 0.69 v 2.07 (lastgrowth)  5/7 0.81 v 1.74 (lastgrowth)   11/16 5.67 v 14.97 (last)  9/11 0.54 v 2.29 (lastgrowth)  7/8 0.58 v 1.74 (yearago)
+C_full_trend           21/29 3.91 v 10.15 (last)  10/13 0.74 v 2.13 (lastgrowth)  4/5 0.89 v 1.75 (lastgrowth)    9/16 6.49 v 14.97 (last)  9/11 0.70 v 2.29 (lastgrowth)  6/8 0.64 v 1.74 (yearago)
+C_full_last             27/31 2.33 v 9.61 (last)   9/15 1.24 v 2.07 (lastgrowth)  4/7 1.29 v 1.74 (lastgrowth)   14/16 3.36 v 14.97 (last)  7/11 1.29 v 2.29 (lastgrowth)  6/8 1.19 v 1.74 (yearago)
+C_m1                    23/31 6.09 v 9.61 (last)  11/15 1.57 v 2.07 (lastgrowth)  6/7 1.25 v 1.74 (lastgrowth)  12/16 10.33 v 14.97 (last)  8/11 1.80 v 2.29 (lastgrowth)  4/8 1.86 v 1.74 (yearago)
+C_m12                   24/31 4.55 v 9.61 (last)  11/15 0.88 v 2.07 (lastgrowth)  5/7 0.74 v 1.74 (lastgrowth)   11/16 7.99 v 14.97 (last)  9/11 0.79 v 2.29 (lastgrowth)  5/8 1.00 v 1.74 (yearago)
+C_day10                 19/31 7.89 v 9.61 (last)   6/15 2.38 v 2.07 (lastgrowth)  1/7 2.72 v 1.74 (lastgrowth)  10/16 13.06 v 14.97 (last)  5/11 2.16 v 2.29 (lastgrowth)  6/8 2.07 v 1.74 (yearago)
+C_day20                 18/31 6.87 v 9.61 (last)   8/15 2.00 v 2.07 (lastgrowth)  3/7 1.97 v 1.74 (lastgrowth)   9/16 11.43 v 14.97 (last)  7/11 2.04 v 2.29 (lastgrowth)  3/8 2.03 v 1.74 (yearago)
+ridge_with_flights      13/19 3.70 v 4.45 (last)   7/11 1.85 v 2.29 (lastgrowth)  2/3 1.11 v 2.06 (lastgrowth)      5/8 6.26 v 4.43 (last)  7/11 1.85 v 2.29 (lastgrowth)  3/8 2.13 v 1.74 (yearago)
+ridge_without_flights    5/19 6.97 v 4.45 (last)   0/11 6.20 v 2.29 (lastgrowth)  0/3 5.26 v 2.06 (lastgrowth)      2/8 8.03 v 4.43 (last)  0/11 6.20 v 2.29 (lastgrowth)  0/8 6.55 v 1.74 (yearago)
+guide_asm                                                                                                                                                                                           
+last                     0/31 9.61 v 9.61 (last)   5/15 3.90 v 2.07 (lastgrowth)  3/7 2.49 v 1.74 (lastgrowth)   0/16 14.97 v 14.97 (last)  4/11 4.46 v 2.29 (lastgrowth)  1/8 5.14 v 1.74 (yearago)
+lastgrowth             15/31 17.46 v 9.61 (last)   0/15 2.07 v 2.07 (lastgrowth)  0/7 1.74 v 1.74 (lastgrowth)   5/16 31.87 v 14.97 (last)  0/11 2.29 v 2.29 (lastgrowth)  3/8 2.37 v 1.74 (yearago)
+yearago                12/31 22.77 v 9.61 (last)   7/15 2.36 v 2.07 (lastgrowth)  3/7 3.06 v 1.74 (lastgrowth)   2/16 41.91 v 14.97 (last)  5/11 2.54 v 2.29 (lastgrowth)  0/8 1.74 v 1.74 (yearago)
+avg4                   11/31 14.27 v 9.61 (last)   5/15 2.98 v 2.07 (lastgrowth)  2/7 2.40 v 1.74 (lastgrowth)   2/16 24.85 v 14.97 (last)  4/11 3.46 v 2.29 (lastgrowth)  3/8 3.49 v 1.74 (yearago)
+avg2y                  10/31 18.77 v 9.61 (last)   5/15 3.65 v 2.07 (lastgrowth)  1/7 5.58 v 1.74 (lastgrowth)   2/16 32.95 v 14.97 (last)  4/11 4.07 v 2.29 (lastgrowth)  3/8 1.96 v 1.74 (yearago)
+
+--- SkyWest (SKYW)
+                                                  all                 outside 2020-23   pre-holdout outside 2020-23                     2020-23                         2024 on                        holdout
+A_part                      18/27 4.23 v 10.55 (last)   5/11 2.36 v 3.10 (lastgrowth)  2/3 2.89 v 2.25 (lastgrowth)   10/16 5.52 v 13.80 (last)   5/11 2.36 v 3.10 (lastgrowth)   3/8 2.16 v 3.42 (lastgrowth)
+A_trend                     19/27 4.67 v 10.55 (last)   7/11 2.28 v 3.10 (lastgrowth)  2/3 3.12 v 2.25 (lastgrowth)   11/16 6.32 v 13.80 (last)   7/11 2.28 v 3.10 (lastgrowth)   5/8 1.96 v 3.42 (lastgrowth)
+L_last                      19/27 4.26 v 10.55 (last)   7/11 2.11 v 3.10 (lastgrowth)  2/3 2.60 v 2.25 (lastgrowth)   11/16 5.74 v 13.80 (last)   7/11 2.11 v 3.10 (lastgrowth)   5/8 1.92 v 3.42 (lastgrowth)
+S_avg4                      19/27 4.23 v 10.55 (last)   6/11 2.28 v 3.10 (lastgrowth)  2/3 2.90 v 2.25 (lastgrowth)   11/16 5.58 v 13.80 (last)   6/11 2.28 v 3.10 (lastgrowth)   4/8 2.04 v 3.42 (lastgrowth)
+G_l3                       17/27 10.33 v 10.55 (last)   5/11 2.91 v 3.10 (lastgrowth)  1/3 3.17 v 2.25 (lastgrowth)   9/16 15.44 v 13.80 (last)   5/11 2.91 v 3.10 (lastgrowth)   4/8 2.81 v 3.42 (lastgrowth)
+C_full                      26/27 0.86 v 10.55 (last)  10/11 0.46 v 3.10 (lastgrowth)  2/3 0.28 v 2.25 (lastgrowth)   15/16 1.13 v 13.80 (last)  10/11 0.46 v 3.10 (lastgrowth)   8/8 0.53 v 3.42 (lastgrowth)
+C_full_trend                26/27 1.57 v 10.55 (last)  11/11 0.48 v 3.10 (lastgrowth)  3/3 0.25 v 2.25 (lastgrowth)   15/16 2.32 v 13.80 (last)  11/11 0.48 v 3.10 (lastgrowth)   8/8 0.57 v 3.42 (lastgrowth)
+C_full_last                 27/27 0.48 v 10.55 (last)  10/11 0.51 v 3.10 (lastgrowth)  2/3 0.55 v 2.25 (lastgrowth)   16/16 0.46 v 13.80 (last)  10/11 0.51 v 3.10 (lastgrowth)   8/8 0.50 v 3.42 (lastgrowth)
+C_m1                        20/27 5.09 v 10.55 (last)   7/11 2.09 v 3.10 (lastgrowth)  2/3 2.78 v 2.25 (lastgrowth)   11/16 7.15 v 13.80 (last)   7/11 2.09 v 3.10 (lastgrowth)   5/8 1.84 v 3.42 (lastgrowth)
+C_m12                       21/27 2.62 v 10.55 (last)   8/11 1.79 v 3.10 (lastgrowth)  2/3 1.74 v 2.25 (lastgrowth)   12/16 3.20 v 13.80 (last)   8/11 1.79 v 3.10 (lastgrowth)   6/8 1.81 v 3.42 (lastgrowth)
+C_day10                     18/27 7.79 v 10.55 (last)   4/11 3.32 v 3.10 (lastgrowth)  2/3 3.94 v 2.25 (lastgrowth)  11/16 10.87 v 13.80 (last)   4/11 3.32 v 3.10 (lastgrowth)   2/8 3.09 v 3.42 (lastgrowth)
+C_day20                     20/27 5.54 v 10.55 (last)   6/11 2.00 v 3.10 (lastgrowth)  2/3 2.38 v 2.25 (lastgrowth)   11/16 7.97 v 13.80 (last)   6/11 2.00 v 3.10 (lastgrowth)   4/8 1.85 v 3.42 (lastgrowth)
+ridge_with_flights     14/19 3.53 v 5.49 (lastgrowth)   7/11 2.27 v 3.10 (lastgrowth)  2/3 2.93 v 2.25 (lastgrowth)      5/8 5.27 v 5.97 (avg4)   7/11 2.27 v 3.10 (lastgrowth)   5/8 2.02 v 3.42 (lastgrowth)
+ridge_without_flights   6/19 8.29 v 5.49 (lastgrowth)   4/11 4.13 v 3.10 (lastgrowth)  2/3 2.34 v 2.25 (lastgrowth)     2/8 13.99 v 5.97 (avg4)   4/11 4.13 v 3.10 (lastgrowth)   2/8 4.81 v 3.42 (lastgrowth)
+guide_asm                                                                                                                                                                                                     
+last                        0/27 10.55 v 10.55 (last)   4/11 5.82 v 3.10 (lastgrowth)  0/3 7.71 v 2.25 (lastgrowth)   0/16 13.80 v 13.80 (last)   4/11 5.82 v 3.10 (lastgrowth)   4/8 5.11 v 3.42 (lastgrowth)
+lastgrowth                 13/27 18.19 v 10.55 (last)   0/11 3.10 v 3.10 (lastgrowth)  0/3 2.25 v 2.25 (lastgrowth)   6/16 28.57 v 13.80 (last)   0/11 3.10 v 3.10 (lastgrowth)   0/8 3.42 v 3.42 (lastgrowth)
+yearago                     6/27 20.27 v 10.55 (last)   2/11 9.05 v 3.10 (lastgrowth)  0/3 8.75 v 2.25 (lastgrowth)   2/16 27.99 v 13.80 (last)   2/11 9.05 v 3.10 (lastgrowth)   2/8 9.17 v 3.42 (lastgrowth)
+avg4                       13/27 12.30 v 10.55 (last)   1/11 7.24 v 3.10 (lastgrowth)  0/3 7.58 v 2.25 (lastgrowth)   9/16 15.78 v 13.80 (last)   1/11 7.24 v 3.10 (lastgrowth)   1/8 7.12 v 3.42 (lastgrowth)
+avg2y                       6/27 17.28 v 10.55 (last)  1/11 11.43 v 3.10 (lastgrowth)  1/3 3.30 v 2.25 (lastgrowth)   3/16 21.29 v 13.80 (last)  1/11 11.43 v 3.10 (lastgrowth)  0/8 14.48 v 3.42 (lastgrowth)
+
+--- JetBlue (JBLU)
+                                              all                outside 2020-23 pre-holdout outside 2020-23                     2020-23                        2024 on                       holdout
+A_part                  11/27 9.89 v 14.75 (last)  2/11 3.30 v 2.24 (lastgrowth)      0/3 5.74 v 3.10 (last)   5/16 14.42 v 22.23 (last)  2/11 3.30 v 2.24 (lastgrowth)  2/8 2.38 v 1.91 (lastgrowth)
+A_trend                 15/27 6.05 v 14.75 (last)  5/11 1.96 v 2.24 (lastgrowth)      2/3 2.86 v 3.10 (last)    8/16 8.86 v 22.23 (last)  5/11 1.96 v 2.24 (lastgrowth)  4/8 1.62 v 1.91 (lastgrowth)
+L_last                  13/27 9.64 v 14.75 (last)  4/11 2.37 v 2.24 (lastgrowth)      1/3 2.52 v 3.10 (last)   6/16 14.64 v 22.23 (last)  4/11 2.37 v 2.24 (lastgrowth)  2/8 2.31 v 1.91 (lastgrowth)
+S_avg4                  13/27 8.66 v 14.75 (last)  3/11 2.64 v 2.24 (lastgrowth)      1/3 3.81 v 3.10 (last)   7/16 12.80 v 22.23 (last)  3/11 2.64 v 2.24 (lastgrowth)  2/8 2.20 v 1.91 (lastgrowth)
+G_l3                   11/27 22.77 v 14.75 (last)  5/11 2.58 v 2.24 (lastgrowth)      1/3 3.96 v 3.10 (last)   4/16 36.65 v 22.23 (last)  5/11 2.58 v 2.24 (lastgrowth)  4/8 2.07 v 1.91 (lastgrowth)
+C_full                  13/27 7.47 v 14.75 (last)  6/11 2.43 v 2.24 (lastgrowth)      0/3 4.91 v 3.10 (last)   8/16 10.94 v 22.23 (last)  6/11 2.43 v 2.24 (lastgrowth)  5/8 1.50 v 1.91 (lastgrowth)
+C_full_trend            17/27 7.82 v 14.75 (last)  4/11 2.03 v 2.24 (lastgrowth)      2/3 1.81 v 3.10 (last)  10/16 11.80 v 22.23 (last)  4/11 2.03 v 2.24 (lastgrowth)  3/8 2.11 v 1.91 (lastgrowth)
+C_full_last             18/27 2.96 v 14.75 (last)  5/11 1.93 v 2.24 (lastgrowth)      2/3 1.64 v 3.10 (last)   11/16 3.67 v 22.23 (last)  5/11 1.93 v 2.24 (lastgrowth)  4/8 2.04 v 1.91 (lastgrowth)
+C_m1                   12/27 15.81 v 14.75 (last)  3/11 3.05 v 2.24 (lastgrowth)      1/3 5.19 v 3.10 (last)   5/16 24.59 v 22.23 (last)  3/11 3.05 v 2.24 (lastgrowth)  2/8 2.25 v 1.91 (lastgrowth)
+C_m12                   11/27 7.98 v 14.75 (last)  5/11 2.83 v 2.24 (lastgrowth)      0/3 4.78 v 3.10 (last)   6/16 11.52 v 22.23 (last)  5/11 2.83 v 2.24 (lastgrowth)  4/8 2.10 v 1.91 (lastgrowth)
+C_day10                13/27 17.46 v 14.75 (last)  5/11 4.55 v 2.24 (lastgrowth)      2/3 5.53 v 3.10 (last)   7/16 26.33 v 22.23 (last)  5/11 4.55 v 2.24 (lastgrowth)  3/8 4.18 v 1.91 (lastgrowth)
+C_day20                10/27 16.88 v 14.75 (last)  5/11 3.31 v 2.24 (lastgrowth)      1/3 5.80 v 3.10 (last)   3/16 26.22 v 22.23 (last)  5/11 3.31 v 2.24 (lastgrowth)  4/8 2.37 v 1.91 (lastgrowth)
+ridge_with_flights        6/19 7.55 v 3.54 (last)  2/11 3.82 v 2.24 (lastgrowth)      0/3 7.00 v 3.10 (last)     1/8 12.68 v 3.09 (last)  2/11 3.82 v 2.24 (lastgrowth)  2/8 2.63 v 1.91 (lastgrowth)
+ridge_without_flights    2/19 10.52 v 3.54 (last)  1/11 9.47 v 2.24 (lastgrowth)     0/3 14.63 v 3.10 (last)     1/8 11.97 v 3.09 (last)  1/11 9.47 v 2.24 (lastgrowth)  1/8 7.53 v 1.91 (lastgrowth)
+guide_asm                                                                                                                                                                                            
+last                    0/27 14.75 v 14.75 (last)  3/11 3.86 v 2.24 (lastgrowth)      0/3 3.10 v 3.10 (last)   0/16 22.23 v 22.23 (last)  3/11 3.86 v 2.24 (lastgrowth)  1/8 4.15 v 1.91 (lastgrowth)
+lastgrowth             11/27 38.78 v 14.75 (last)  0/11 2.24 v 2.24 (lastgrowth)      1/3 3.12 v 3.10 (last)   3/16 63.90 v 22.23 (last)  0/11 2.24 v 2.24 (lastgrowth)  0/8 1.91 v 1.91 (lastgrowth)
+yearago                 6/27 41.28 v 14.75 (last)  2/11 5.12 v 2.24 (lastgrowth)      0/3 8.12 v 3.10 (last)   2/16 66.14 v 22.23 (last)  2/11 5.12 v 2.24 (lastgrowth)  2/8 3.99 v 1.91 (lastgrowth)
+avg4                    5/27 25.32 v 14.75 (last)  3/11 4.31 v 2.24 (lastgrowth)      0/3 5.13 v 3.10 (last)   2/16 39.77 v 22.23 (last)  3/11 4.31 v 2.24 (lastgrowth)  3/8 4.00 v 1.91 (lastgrowth)
+avg2y                   4/27 27.52 v 14.75 (last)  2/11 6.01 v 2.24 (lastgrowth)      1/3 5.11 v 3.10 (last)   2/16 42.31 v 22.23 (last)  2/11 6.01 v 2.24 (lastgrowth)  1/8 6.34 v 1.91 (lastgrowth)
+
+--- Alaska Air Group (ALK)
+                                             all            outside 2020-23 pre-holdout outside 2020-23                  2020-23                    2024 on                     holdout
+A_part                 2/7 8.36 v 3.23 (yearago)  1/6 8.95 v 2.37 (yearago)  0/2 21.53 v 3.99 (yearago)   0/1 4.77 v 1.42 (avg4)  1/6 8.95 v 2.37 (yearago)   1/4 2.67 v 1.56 (yearago)
+A_trend                1/7 9.32 v 3.23 (yearago)  1/6 8.49 v 2.37 (yearago)  0/2 18.81 v 3.99 (yearago)  0/1 14.31 v 1.42 (avg4)  1/6 8.49 v 2.37 (yearago)   1/4 3.33 v 1.56 (yearago)
+L_last                 3/7 6.22 v 3.23 (yearago)  2/6 6.34 v 2.37 (yearago)  0/2 15.38 v 3.99 (yearago)   0/1 5.48 v 1.42 (avg4)  2/6 6.34 v 2.37 (yearago)   2/4 1.82 v 1.56 (yearago)
+S_avg4                 2/7 7.75 v 3.23 (yearago)  1/6 8.28 v 2.37 (yearago)  0/2 19.85 v 3.99 (yearago)   0/1 4.58 v 1.42 (avg4)  1/6 8.28 v 2.37 (yearago)   1/4 2.49 v 1.56 (yearago)
+G_l3                   3/7 5.76 v 3.23 (yearago)  2/6 6.71 v 2.37 (yearago)  0/2 12.00 v 3.99 (yearago)   1/1 0.06 v 1.42 (avg4)  2/6 6.71 v 2.37 (yearago)   2/4 4.06 v 1.56 (yearago)
+C_full                 3/7 5.00 v 3.23 (yearago)  2/6 5.10 v 2.37 (yearago)   1/2 8.00 v 3.99 (yearago)   0/1 4.39 v 1.42 (avg4)  2/6 5.10 v 2.37 (yearago)   1/4 3.65 v 1.56 (yearago)
+C_full_trend           2/7 6.21 v 3.23 (yearago)  2/6 4.91 v 2.37 (yearago)   1/2 7.54 v 3.99 (yearago)  0/1 13.96 v 1.42 (avg4)  2/6 4.91 v 2.37 (yearago)   1/4 3.60 v 1.56 (yearago)
+C_full_last            4/7 3.40 v 3.23 (yearago)  3/6 3.12 v 2.37 (yearago)   1/2 5.82 v 3.99 (yearago)   0/1 5.11 v 1.42 (avg4)  3/6 3.12 v 2.37 (yearago)   2/4 1.77 v 1.56 (yearago)
+C_m1                   1/7 7.92 v 3.23 (yearago)  0/6 8.44 v 2.37 (yearago)  0/2 16.53 v 3.99 (yearago)   0/1 4.77 v 1.42 (avg4)  0/6 8.44 v 2.37 (yearago)   0/4 4.40 v 1.56 (yearago)
+C_m12                  2/7 6.00 v 3.23 (yearago)  1/6 6.19 v 2.37 (yearago)  1/2 10.74 v 3.99 (yearago)   0/1 4.89 v 1.42 (avg4)  1/6 6.19 v 2.37 (yearago)   0/4 3.92 v 1.56 (yearago)
+C_day10                2/7 6.58 v 3.23 (yearago)  1/6 6.86 v 2.37 (yearago)  0/2 12.58 v 3.99 (yearago)   0/1 4.85 v 1.42 (avg4)  1/6 6.86 v 2.37 (yearago)   1/4 4.00 v 1.56 (yearago)
+C_day20                2/7 7.96 v 3.23 (yearago)  1/6 8.61 v 2.37 (yearago)  0/2 16.60 v 3.99 (yearago)   0/1 4.03 v 1.42 (avg4)  1/6 8.61 v 2.37 (yearago)   1/4 4.62 v 1.56 (yearago)
+ridge_with_flights     2/7 9.05 v 3.23 (yearago)  1/6 9.58 v 2.37 (yearago)  0/2 23.22 v 3.99 (yearago)   0/1 5.91 v 1.42 (avg4)  1/6 9.58 v 2.37 (yearago)   1/4 2.76 v 1.56 (yearago)
+ridge_without_flights  2/7 5.56 v 3.23 (yearago)  1/6 6.32 v 2.37 (yearago)   1/2 5.97 v 3.99 (yearago)   1/1 1.04 v 1.42 (avg4)  1/6 6.32 v 2.37 (yearago)   0/4 6.49 v 1.56 (yearago)
+guide_asm                                                                                                                                                                              
+last                   0/7 8.86 v 3.23 (yearago)  0/6 8.79 v 2.37 (yearago)  0/2 11.82 v 3.99 (yearago)   0/1 9.26 v 1.42 (avg4)  0/6 8.79 v 2.37 (yearago)   0/4 7.27 v 1.56 (yearago)
+lastgrowth             2/7 6.18 v 3.23 (yearago)  1/6 6.02 v 2.37 (yearago)   1/2 7.73 v 3.99 (yearago)   0/1 7.15 v 1.42 (avg4)  1/6 6.02 v 2.37 (yearago)   0/4 5.17 v 1.56 (yearago)
+yearago                0/7 3.23 v 3.23 (yearago)  0/6 2.37 v 2.37 (yearago)   0/2 3.99 v 3.99 (yearago)   0/1 8.42 v 1.42 (avg4)  0/6 2.37 v 2.37 (yearago)   0/4 1.56 v 1.56 (yearago)
+avg4                   2/7 5.10 v 3.23 (yearago)  1/6 5.71 v 2.37 (yearago)   0/2 8.32 v 3.99 (yearago)   0/1 1.42 v 1.42 (avg4)  1/6 5.71 v 2.37 (yearago)   1/4 4.41 v 1.56 (yearago)
+avg2y                  1/7 8.91 v 3.23 (yearago)  1/6 8.91 v 2.37 (yearago)   1/2 4.25 v 3.99 (yearago)   0/1 8.95 v 1.42 (avg4)  1/6 8.91 v 2.37 (yearago)  0/4 11.24 v 1.56 (yearago)
+
+--- Frontier (ULCC)
+                                            all           outside 2020-23    pre-holdout outside 2020-23                        2020-23                   2024 on                 holdout
+A_part                 10/16 3.57 v 5.48 (last)   7/11 3.87 v 5.63 (last)   2/3 5.86 v 9.10 (lastgrowth)   2/5 2.92 v 3.28 (lastgrowth)   7/11 3.87 v 5.63 (last)  5/8 3.13 v 4.28 (last)
+A_trend                 9/16 3.82 v 5.48 (last)   6/11 3.72 v 5.63 (last)   3/3 5.04 v 9.10 (lastgrowth)   2/5 4.02 v 3.28 (lastgrowth)   6/11 3.72 v 5.63 (last)  4/8 3.23 v 4.28 (last)
+L_last                 11/16 3.84 v 5.48 (last)   8/11 4.52 v 5.63 (last)   2/3 7.17 v 9.10 (lastgrowth)   3/5 2.34 v 3.28 (lastgrowth)   8/11 4.52 v 5.63 (last)  6/8 3.52 v 4.28 (last)
+S_avg4                 12/16 3.54 v 5.48 (last)   8/11 3.89 v 5.63 (last)   2/3 6.34 v 9.10 (lastgrowth)   2/5 2.77 v 3.28 (lastgrowth)   8/11 3.89 v 5.63 (last)  6/8 2.97 v 4.28 (last)
+G_l3                   11/16 4.66 v 5.48 (last)   7/11 5.50 v 5.63 (last)   2/3 7.29 v 9.10 (lastgrowth)   2/5 2.82 v 3.28 (lastgrowth)   7/11 5.50 v 5.63 (last)  5/8 4.83 v 4.28 (last)
+C_full                 13/16 1.72 v 5.48 (last)   9/11 1.91 v 5.63 (last)   3/3 2.55 v 9.10 (lastgrowth)   3/5 1.30 v 3.28 (lastgrowth)   9/11 1.91 v 5.63 (last)  7/8 1.66 v 4.28 (last)
+C_full_trend           11/16 1.97 v 5.48 (last)   8/11 1.49 v 5.63 (last)   3/3 2.13 v 9.10 (lastgrowth)   3/5 3.03 v 3.28 (lastgrowth)   8/11 1.49 v 5.63 (last)  6/8 1.25 v 4.28 (last)
+C_full_last            11/16 1.60 v 5.48 (last)   8/11 1.29 v 5.63 (last)   3/3 1.40 v 9.10 (lastgrowth)   3/5 2.28 v 3.28 (lastgrowth)   8/11 1.29 v 5.63 (last)  6/8 1.25 v 4.28 (last)
+C_m1                   11/16 4.46 v 5.48 (last)   7/11 4.96 v 5.63 (last)   2/3 7.02 v 9.10 (lastgrowth)   2/5 3.35 v 3.28 (lastgrowth)   7/11 4.96 v 5.63 (last)  5/8 4.19 v 4.28 (last)
+C_m12                  10/16 2.65 v 5.48 (last)   7/11 2.70 v 5.63 (last)   2/3 4.77 v 9.10 (lastgrowth)   2/5 2.53 v 3.28 (lastgrowth)   7/11 2.70 v 5.63 (last)  5/8 1.92 v 4.28 (last)
+C_day10                 5/16 7.36 v 5.48 (last)   4/11 8.08 v 5.63 (last)  1/3 10.28 v 9.10 (lastgrowth)   2/5 5.80 v 3.28 (lastgrowth)   4/11 8.08 v 5.63 (last)  2/8 7.25 v 4.28 (last)
+C_day20                 9/16 5.47 v 5.48 (last)   6/11 5.87 v 5.63 (last)   2/3 5.62 v 9.10 (lastgrowth)   2/5 4.59 v 3.28 (lastgrowth)   6/11 5.87 v 5.63 (last)  4/8 5.97 v 4.28 (last)
+ridge_with_flights     10/16 3.79 v 5.48 (last)   7/11 4.14 v 5.63 (last)   2/3 6.19 v 9.10 (lastgrowth)   2/5 3.04 v 3.28 (lastgrowth)   7/11 4.14 v 5.63 (last)  5/8 3.37 v 4.28 (last)
+ridge_without_flights   9/16 6.62 v 5.48 (last)   5/11 7.82 v 5.63 (last)   2/3 4.93 v 9.10 (lastgrowth)   2/5 3.98 v 3.28 (lastgrowth)   5/11 7.82 v 5.63 (last)  2/8 8.90 v 4.28 (last)
+guide_asm                                                                                                                                                                                
+last                    0/16 5.48 v 5.48 (last)   0/11 5.63 v 5.63 (last)   1/3 9.23 v 9.10 (lastgrowth)   1/5 5.16 v 3.28 (lastgrowth)   0/11 5.63 v 5.63 (last)  0/8 4.28 v 4.28 (last)
+lastgrowth              9/16 6.70 v 5.48 (last)   5/11 8.25 v 5.63 (last)   0/3 9.10 v 9.10 (lastgrowth)   0/5 3.28 v 3.28 (lastgrowth)   5/11 8.25 v 5.63 (last)  3/8 7.93 v 4.28 (last)
+yearago                3/16 11.35 v 5.48 (last)  3/11 11.00 v 5.63 (last)  0/3 18.84 v 9.10 (lastgrowth)  0/5 12.11 v 3.28 (lastgrowth)  3/11 11.00 v 5.63 (last)  3/8 8.06 v 4.28 (last)
+avg4                    4/16 7.59 v 5.48 (last)   4/11 6.93 v 5.63 (last)  1/3 10.84 v 9.10 (lastgrowth)   1/5 9.03 v 3.28 (lastgrowth)   4/11 6.93 v 5.63 (last)  2/8 5.46 v 4.28 (last)
+avg2y                  2/16 14.82 v 5.48 (last)  2/11 11.52 v 5.63 (last)  0/3 24.18 v 9.10 (lastgrowth)  0/5 22.08 v 3.28 (lastgrowth)  2/11 11.52 v 5.63 (last)  2/8 6.77 v 4.28 (last)
+
+--- All six companies pooled (POOL)
+                                               all                 outside 2020-23     pre-holdout outside 2020-23                     2020-23                         2024 on                         holdout
+A_part                  92/139 5.35 v 10.20 (last)  40/69 2.86 v 3.78 (lastgrowth)  16/25 3.97 v 3.89 (lastgrowth)   43/70 7.81 v 15.15 (last)  34/61 3.15 v 4.05 (lastgrowth)  24/44 2.23 v 3.72 (lastgrowth)
+A_trend                 88/135 4.81 v 10.39 (last)  40/65 2.69 v 3.89 (lastgrowth)  15/21 3.90 v 4.24 (lastgrowth)   42/70 6.78 v 15.15 (last)  36/61 2.82 v 4.05 (lastgrowth)  25/44 2.11 v 3.72 (lastgrowth)
+L_last                  97/139 4.82 v 10.20 (last)  40/69 2.61 v 3.78 (lastgrowth)  15/25 3.36 v 3.89 (lastgrowth)   44/70 7.00 v 15.15 (last)  35/61 2.88 v 4.05 (lastgrowth)  25/44 2.19 v 3.72 (lastgrowth)
+S_avg4                  97/139 4.72 v 10.20 (last)  41/69 2.70 v 3.78 (lastgrowth)  16/25 3.71 v 3.89 (lastgrowth)   47/70 6.71 v 15.15 (last)  35/61 2.97 v 4.05 (lastgrowth)  25/44 2.13 v 3.72 (lastgrowth)
+G_l3                   84/137 10.91 v 10.30 (last)  40/67 3.20 v 3.85 (lastgrowth)  14/23 3.94 v 4.09 (lastgrowth)  35/70 18.30 v 15.15 (last)  35/61 3.41 v 4.05 (lastgrowth)  26/44 2.81 v 3.72 (lastgrowth)
+C_full                 113/139 2.89 v 10.20 (last)  53/69 1.39 v 3.78 (lastgrowth)  19/25 1.85 v 3.89 (lastgrowth)   55/70 4.37 v 15.15 (last)  47/61 1.48 v 4.05 (lastgrowth)  34/44 1.13 v 3.72 (lastgrowth)
+C_full_trend           107/135 3.38 v 10.39 (last)  51/65 1.32 v 3.89 (lastgrowth)  17/21 1.59 v 4.24 (lastgrowth)   53/70 5.29 v 15.15 (last)  48/61 1.36 v 4.05 (lastgrowth)  34/44 1.19 v 3.72 (lastgrowth)
+C_full_last            120/139 1.61 v 10.20 (last)  53/69 1.20 v 3.78 (lastgrowth)  19/25 1.36 v 3.89 (lastgrowth)   61/70 2.02 v 15.15 (last)  47/61 1.27 v 4.05 (lastgrowth)  34/44 1.11 v 3.72 (lastgrowth)
+C_m1                    95/139 6.87 v 10.20 (last)  42/69 2.93 v 3.78 (lastgrowth)  17/25 3.88 v 3.89 (lastgrowth)  45/70 10.74 v 15.15 (last)  36/61 3.22 v 4.05 (lastgrowth)  25/44 2.40 v 3.72 (lastgrowth)
+C_m12                   98/139 4.32 v 10.20 (last)  48/69 1.99 v 3.78 (lastgrowth)  18/25 2.55 v 3.89 (lastgrowth)   45/70 6.62 v 15.15 (last)  42/61 2.16 v 4.05 (lastgrowth)  30/44 1.67 v 3.72 (lastgrowth)
+C_day10                 84/139 9.00 v 10.20 (last)  30/69 4.20 v 3.78 (lastgrowth)  11/25 4.80 v 3.89 (lastgrowth)  42/70 13.73 v 15.15 (last)  26/61 4.46 v 4.05 (lastgrowth)  19/44 3.85 v 3.72 (lastgrowth)
+C_day20                 85/139 7.61 v 10.20 (last)  38/69 3.30 v 3.78 (lastgrowth)  14/25 4.13 v 3.89 (lastgrowth)  38/70 11.85 v 15.15 (last)  34/61 3.51 v 4.05 (lastgrowth)  24/44 2.83 v 3.72 (lastgrowth)
+ridge_with_flights        61/99 4.68 v 5.45 (last)  34/61 3.37 v 4.05 (lastgrowth)   9/17 6.08 v 4.92 (lastgrowth)    19/38 6.78 v 5.40 (last)  34/61 3.37 v 4.05 (lastgrowth)  25/44 2.32 v 3.72 (lastgrowth)
+ridge_without_flights     37/99 7.90 v 5.45 (last)  14/61 7.10 v 4.05 (lastgrowth)   6/17 7.13 v 4.92 (lastgrowth)    14/38 9.19 v 5.40 (last)  14/61 7.10 v 4.05 (lastgrowth)   8/44 7.09 v 3.72 (lastgrowth)
+guide_asm               4/15 2.87 v 2.18 (yearago)      4/15 2.87 v 2.18 (yearago)       2/7 3.27 v 1.85 (yearago)                                  2/11 3.25 v 2.75 (yearago)         5/8 2.52 v 2.08 (avg2y)
+last                    0/139 10.20 v 10.20 (last)  25/69 5.18 v 3.78 (lastgrowth)  10/25 5.41 v 3.89 (lastgrowth)   0/70 15.15 v 15.15 (last)  23/61 5.49 v 4.05 (lastgrowth)  15/44 5.05 v 3.72 (lastgrowth)
+lastgrowth             70/139 18.70 v 10.20 (last)   0/69 3.78 v 3.78 (lastgrowth)   0/25 3.89 v 3.89 (lastgrowth)  26/70 33.42 v 15.15 (last)   0/61 4.05 v 4.05 (lastgrowth)   0/44 3.72 v 3.72 (lastgrowth)
+yearago                47/139 22.18 v 10.20 (last)  31/69 5.21 v 3.78 (lastgrowth)  10/25 5.98 v 3.89 (lastgrowth)   8/70 38.91 v 15.15 (last)  25/61 5.72 v 4.05 (lastgrowth)  21/44 4.77 v 3.72 (lastgrowth)
+avg4                   53/139 14.08 v 10.20 (last)  22/69 4.77 v 3.78 (lastgrowth)   7/25 4.85 v 3.89 (lastgrowth)  20/70 23.26 v 15.15 (last)  19/61 5.14 v 4.05 (lastgrowth)  15/44 4.73 v 3.72 (lastgrowth)
+avg2y                  38/139 18.30 v 10.20 (last)  24/69 6.77 v 3.78 (lastgrowth)   9/25 6.77 v 3.89 (lastgrowth)  11/70 29.67 v 15.15 (last)  20/61 7.44 v 4.05 (lastgrowth)  15/44 6.77 v 3.72 (lastgrowth)
+
+Timeline, outside 2020-23: average miss by days before the release
+days_before_release    1     3     14    30     60
+company forecaster                                
+AAL     A_part       1.66  1.60  1.67  2.12   2.03
+        C_qtd        0.83  0.83  0.83  0.85   1.06
+ALK     A_part       8.95  8.95  8.06  8.31   9.91
+        C_qtd        5.25  5.25  5.25  5.59   7.35
+JBLU    A_part       3.30  3.30  2.32  2.11   3.70
+        C_qtd        2.61  2.61  2.61  2.74   2.81
+LUV     A_part       0.94  1.01  1.23  2.83   3.30
+        C_qtd        0.29  0.29  0.29  0.33   0.60
+SKYW    A_part       2.36  2.36  2.53  3.00   4.77
+        C_qtd        0.50  0.50  0.50  0.52   1.61
+ULCC    A_part       3.87  4.14  4.63  8.65  10.75
+        C_qtd        2.10  2.10  2.10  2.20   3.11
+days_before_release    1     3     14     30     60
+company                                            
+AAL                  2.07  2.07  2.07  2.145  2.145
+ALK                  2.37  2.37  2.37  2.370  2.370
+JBLU                 2.24  2.24  2.24  2.240  2.240
+LUV                  2.18  2.18  2.18  2.260  2.260
+SKYW                 3.10  3.10  3.10  3.100  3.100
+ULCC                 5.63  5.63  5.63  5.630  5.630
+
+A_part by number of the quarter's months public before the release (all views pooled, outside 2020-23):
+  months public 0 {'n': 11, 'miss': 3.69, 'hardest': 'lastgrowth', 'wins': 4, 'miss_hardest': 2.63}
+  months public 1 {'n': 36, 'miss': 3.4, 'hardest': 'avg4', 'wins': 21, 'miss_hardest': 4.25}
+  months public 2 {'n': 22, 'miss': 1.57, 'hardest': 'lastgrowth', 'wins': 15, 'miss_hardest': 3.4}
+  months public 3 None
+   LUV months public 0 {'n': 2, 'miss': 2.6, 'hardest': 'lastgrowth', 'wins': 1, 'miss_hardest': 2.54}
+   LUV months public 1 {'n': 7, 'miss': 0.95, 'hardest': 'avg4', 'wins': 7, 'miss_hardest': 2.43}
+   LUV months public 2 {'n': 6, 'miss': 0.38, 'hardest': 'avg2y', 'wins': 5, 'miss_hardest': 0.87}
+   AAL months public 0 {'n': 2, 'miss': 3.78, 'hardest': 'avg2y', 'wins': 1, 'miss_hardest': 1.68}
+   AAL months public 1 {'n': 7, 'miss': 1.6, 'hardest': 'lastgrowth', 'wins': 5, 'miss_hardest': 1.87}
+   AAL months public 2 {'n': 6, 'miss': 1.01, 'hardest': 'lastgrowth', 'wins': 4, 'miss_hardest': 1.79}
+   SKYW months public 0 {'n': 2, 'miss': 2.78, 'hardest': 'lastgrowth', 'wins': 0, 'miss_hardest': 2.24}
+   SKYW months public 1 {'n': 6, 'miss': 2.92, 'hardest': 'lastgrowth', 'wins': 3, 'miss_hardest': 4.11}
+   SKYW months public 2 {'n': 3, 'miss': 0.94, 'hardest': 'lastgrowth', 'wins': 2, 'miss_hardest': 1.65}
+   JBLU months public 0 {'n': 2, 'miss': 1.58, 'hardest': 'lastgrowth', 'wins': 0, 'miss_hardest': 0.42}
+   JBLU months public 1 {'n': 7, 'miss': 4.21, 'hardest': 'lastgrowth', 'wins': 1, 'miss_hardest': 2.22}
+   JBLU months public 2 {'n': 2, 'miss': 1.83, 'hardest': 'avg2y', 'wins': 2, 'miss_hardest': 4.08}
+   ALK months public 0 {'n': 2, 'miss': 9.04, 'hardest': 'lastgrowth', 'wins': 1, 'miss_hardest': 4.51}
+   ALK months public 1 {'n': 3, 'miss': 10.48, 'hardest': 'yearago', 'wins': 0, 'miss_hardest': 1.59}
+   ALK months public 2 {'n': 1, 'miss': 4.21, 'hardest': 'yearago', 'wins': 0, 'miss_hardest': 0.43}
+   ULCC months public 0 {'n': 1, 'miss': 1.02, 'hardest': 'lastgrowth', 'wins': 1, 'miss_hardest': 2.24}
+   ULCC months public 1 {'n': 6, 'miss': 4.36, 'hardest': 'avg4', 'wins': 2, 'miss_hardest': 5.64}
+   ULCC months public 2 {'n': 4, 'miss': 3.86, 'hardest': 'last', 'wins': 2, 'miss_hardest': 4.86}
+
+Named forecasters:
+                                                                                             0                                                                   1                                                                     2                                                                   3                                                                     4                                                                   5                                                                     6                                                                    7                                                                     8                                                                     9                                                                    10                                                                  11
+company                                                                                     LUV                                                                 LUV                                                                   AAL                                                                 AAL                                                                  SKYW                                                                SKYW                                                                  JBLU                                                                 JBLU                                                                   ALK                                                                   ALK                                                                 ULCC                                                                ULCC
+kind                                                                                     script                                                           collector                                                                script                                                           collector                                                                script                                                           collector                                                                script                                                            collector                                                                script                                                             collector                                                               script                                                           collector
+named                                                                                    A_part                                                              C_full                                                                A_part                                                              C_full                                                                A_part                                                              C_full                                                                A_part                                                               C_full                                                                A_part                                                                C_full                                                               A_part                                                              C_full
+verdict                                                                          worth building                                                      worth building                                                                  skip                                                      worth building                               promising but too few quarters to trust                             promising but too few quarters to trust                                                                  skip                                                                 skip                                                                  skip                                                                  skip                              promising but too few quarters to trust                             promising but too few quarters to trust
+direction_vs_fixed_simple                                                                   0.8                                                                0.93                                                                  0.87                                                                0.93                                                                  0.73                                                                0.91                                                                  0.91                                                                 0.82                                                                  0.33                                                                  0.67                                                                 0.91                                                                 1.0
+big_moves                                                                                   5/5                                                                 5/5                                                                   4/5                                                                 5/5                                                                   3/4                                                                 4/4                                                                   3/4                                                                  3/4                                                                   0/2                                                                   2/2                                                                  4/4                                                                 4/4
+right_side_of_guidance                                                                    13/15                                                               15/15                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+all                                                                    25/31 3.12 v 9.28 (last)                                            30/31 0.44 v 9.28 (last)                                              23/31 4.86 v 9.61 (last)                                            25/31 3.26 v 9.61 (last)                                             18/27 4.23 v 10.55 (last)                                           26/27 0.86 v 10.55 (last)                                             11/27 9.89 v 14.75 (last)                                            13/27 7.47 v 14.75 (last)                                             2/7 8.36 v 3.23 (yearago)                                             3/7 5.00 v 3.23 (yearago)                                             10/16 3.57 v 5.48 (last)                                            13/16 1.72 v 5.48 (last)
+outside 2020-23                                                     11/15 0.94 v 2.18 (yearago)                                         12/15 0.14 v 2.18 (yearago)                                        10/15 1.66 v 2.07 (lastgrowth)                                      11/15 0.69 v 2.07 (lastgrowth)                                         5/11 2.36 v 3.10 (lastgrowth)                                      10/11 0.46 v 3.10 (lastgrowth)                                         2/11 3.30 v 2.24 (lastgrowth)                                        6/11 2.43 v 2.24 (lastgrowth)                                             1/6 8.95 v 2.37 (yearago)                                             2/6 5.10 v 2.37 (yearago)                                              7/11 3.87 v 5.63 (last)                                             9/11 1.91 v 5.63 (last)
+pre-holdout outside 2020-23                                           6/7 0.82 v 1.85 (yearago)                                           6/7 0.17 v 1.85 (yearago)                                          5/7 1.01 v 1.74 (lastgrowth)                                        5/7 0.81 v 1.74 (lastgrowth)                                          2/3 2.89 v 2.25 (lastgrowth)                                        2/3 0.28 v 2.25 (lastgrowth)                                                0/3 5.74 v 3.10 (last)                                               0/3 4.91 v 3.10 (last)                                            0/2 21.53 v 3.99 (yearago)                                             1/2 8.00 v 3.99 (yearago)                                         2/3 5.86 v 9.10 (lastgrowth)                                        3/3 2.55 v 9.10 (lastgrowth)
+2020-23                                                               12/16 5.16 v 13.11 (last)                                           16/16 0.72 v 13.11 (last)                                             12/16 7.86 v 14.97 (last)                                           11/16 5.67 v 14.97 (last)                                             10/16 5.52 v 13.80 (last)                                           15/16 1.13 v 13.80 (last)                                             5/16 14.42 v 22.23 (last)                                            8/16 10.94 v 22.23 (last)                                                0/1 4.77 v 1.42 (avg4)                                                0/1 4.39 v 1.42 (avg4)                                         2/5 2.92 v 3.28 (lastgrowth)                                        3/5 1.30 v 3.28 (lastgrowth)
+2024 on                                                              8/11 1.22 v 2.75 (yearago)                                          9/11 0.10 v 2.75 (yearago)                                         8/11 1.85 v 2.29 (lastgrowth)                                       9/11 0.54 v 2.29 (lastgrowth)                                         5/11 2.36 v 3.10 (lastgrowth)                                      10/11 0.46 v 3.10 (lastgrowth)                                         2/11 3.30 v 2.24 (lastgrowth)                                        6/11 2.43 v 2.24 (lastgrowth)                                             1/6 8.95 v 2.37 (yearago)                                             2/6 5.10 v 2.37 (yearago)                                              7/11 3.87 v 5.63 (last)                                             9/11 1.91 v 5.63 (last)
+holdout                                                                 7/8 1.05 v 2.08 (avg2y)                                             8/8 0.12 v 2.08 (avg2y)                                             3/8 2.22 v 1.74 (yearago)                                           7/8 0.58 v 1.74 (yearago)                                          3/8 2.16 v 3.42 (lastgrowth)                                        8/8 0.53 v 3.42 (lastgrowth)                                          2/8 2.38 v 1.91 (lastgrowth)                                         5/8 1.50 v 1.91 (lastgrowth)                                             1/4 2.67 v 1.56 (yearago)                                             1/4 3.65 v 1.56 (yearago)                                               5/8 3.13 v 4.28 (last)                                              7/8 1.66 v 4.28 (last)
+last_11_miss_signs                                                                  -++----+++-                                                         --+-++---++                                                           -+-++++-+++                                                         --++-+--+++                                                           +-+---+++++                                                         -+----+++++                                                           -----+--+-+                                                          ----+--++++                                                           ++++-----++                                                           ++++----+++                                                          --+-++-+--+                                                         ++++++---++
+wins_margin                  outside 2020-23: 0 wins above the 70% bar; holdout: 2 above 5 of 8  outside 2020-23: 1 wins above the 70% bar; holdout: 3 above 5 of 8  outside 2020-23: -1 wins above the 70% bar; holdout: -2 above 5 of 8  outside 2020-23: 0 wins above the 70% bar; holdout: 2 above 5 of 8  outside 2020-23: -3 wins above the 70% bar; holdout: -2 above 5 of 8  outside 2020-23: 2 wins above the 70% bar; holdout: 3 above 5 of 8  outside 2020-23: -6 wins above the 70% bar; holdout: -3 above 5 of 8  outside 2020-23: -2 wins above the 70% bar; holdout: 0 above 5 of 8  outside 2020-23: -4 wins above the 70% bar; holdout: -4 above 5 of 8  outside 2020-23: -3 wins above the 70% bar; holdout: -4 above 5 of 8  outside 2020-23: -1 wins above the 70% bar; holdout: 0 above 5 of 8  outside 2020-23: 1 wins above the 70% bar; holdout: 2 above 5 of 8
+months_public_counts                                                 {"0": 2, "1": 13, "2": 16}                                          {"0": 2, "1": 13, "2": 16}                                            {"0": 2, "1": 17, "2": 12}                                          {"0": 2, "1": 17, "2": 12}                                            {"0": 2, "1": 12, "2": 13}                                          {"0": 2, "1": 12, "2": 13}                                            {"0": 2, "1": 15, "2": 10}                                           {"0": 2, "1": 15, "2": 10}                                              {"0": 2, "1": 8, "2": 1}                                              {"0": 2, "1": 8, "2": 1}                                            {"0": 1, "1": 8, "2": 11}                                           {"0": 1, "1": 8, "2": 11}
+lead_days_script_median                                                                    13.0                                                                13.0                                                                  14.0                                                                14.0                                                                  15.0                                                                15.0                                                                  14.0                                                                 14.0                                                                  21.0                                                                  21.0                                                                 10.0                                                                10.0
+lead_days_script_min                                                                        1.0                                                                 1.0                                                                   1.0                                                                 1.0                                                                   1.0                                                                 1.0                                                                   1.0                                                                  1.0                                                                   2.0                                                                   2.0                                                                  1.0                                                                 1.0
+lead_days_script_max                                                                       48.0                                                                48.0                                                                  41.0                                                                41.0                                                                  48.0                                                                48.0                                                                  53.0                                                                 53.0                                                                  49.0                                                                  49.0                                                                 53.0                                                                53.0
+lead_days_collector_median                                                                 24.0                                                                24.0                                                                  22.0                                                                22.0                                                                  28.0                                                                28.0                                                                  27.0                                                                 27.0                                                                  19.0                                                                  19.0                                                                 31.5                                                                31.5
+
+Verdict reasons:
+  LUV script A_part: worth building | all bars met (subject to independent review)
+  LUV collector C_full: worth building | all bars met (subject to independent review)
+  AAL script A_part: skip | does not beat the hardest simple forecast on holdout
+  AAL collector C_full: worth building | all bars met (subject to independent review)
+  SKYW script A_part: promising but too few quarters to trust | 11 quarters outside 2020-23 (12 needed)
+  SKYW collector C_full: promising but too few quarters to trust | 11 quarters outside 2020-23 (12 needed)
+  JBLU script A_part: skip | 11 quarters outside 2020-23 (12 needed)
+  JBLU collector C_full: skip | 11 quarters outside 2020-23 (12 needed)
+  ALK script A_part: skip | 6 quarters outside 2020-23 (12 needed)
+  ALK collector C_full: skip | 6 quarters outside 2020-23 (12 needed)
+  ULCC script A_part: promising but too few quarters to trust | 11 quarters outside 2020-23 (12 needed)
+  ULCC collector C_full: promising but too few quarters to trust | 11 quarters outside 2020-23 (12 needed)
+
+LIVE FORECASTS (forecasts, not results) of the next unreported quarter; companies at caution or better: ['LUV']
+                                             0                   1                   2                   3                   4                   5
+company                                    LUV                 AAL                SKYW                JBLU                 ALK                ULCC
+quarter                             2026-12-31          2026-12-31          2026-12-31          2026-12-31          2026-12-31          2026-12-31
+year_ago_reported                     359032.0            295000.0            212495.0             76407.0            135000.0             51976.0
+months_used                 2026-07 to 2026-09  2026-07 to 2026-09  2026-07 to 2026-09  2026-07 to 2026-09  2026-07 to 2026-09  2026-07 to 2026-09
+latest three public months              359985              304518              216265               84670              141861               63268
+latest public month                     359296              309446              217536               88066              144279               62931
+three months x ratio trend              359595              301967              215523               82012              136998               62031
+range_low                               352475              296421              209339               80041              127940               59173
+range_high                              366806              314992              223719               90038              153338               66126
+range_low_growth_pct                      -1.8                 0.5                -1.5                 4.8                -5.2                13.8
+range_high_growth_pct                      2.2                 6.8                 5.3                17.8                13.6                27.2
+typical_miss_points                        1.9                1.88                2.91                2.58                6.71                 5.5
+simple_yearago                          359032              295000              212495               76407              135000               51976
+simple_last                             357374              304000              229595               82669              146000               59703
+simple_lastgrowth                       359456              300940              215584               79939              136875               61888
+
+Chance check: named script forecasters clearing 70% outside 2020-23 and 5 of 8 on the holdout: 1 of 6

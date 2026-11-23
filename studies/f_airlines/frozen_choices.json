@@ -1,0 +1,222 @@
+{
+ "Lufthansa | flights | airports": {
+  "named": "seasonal",
+  "hardest_simple": null,
+  "rows_before_holdout_outside_2020_23": 0,
+  "why": "too few periods before the holdout: default form for a seasonal ratio; hardest simple forecast decided on the scored periods"
+ },
+ "Lufthansa | flights | operator": {
+  "named": "seasonal",
+  "hardest_simple": null,
+  "rows_before_holdout_outside_2020_23": 0,
+  "why": "too few periods before the holdout: default form for a seasonal ratio; hardest simple forecast decided on the scored periods"
+ },
+ "Lufthansa | passengers_k | airports": {
+  "named": "seasonal",
+  "hardest_simple": null,
+  "rows_before_holdout_outside_2020_23": 0,
+  "why": "too few periods before the holdout: default form for a seasonal ratio; hardest simple forecast decided on the scored periods"
+ },
+ "Lufthansa | passengers_k | operator": {
+  "named": "seasonal",
+  "hardest_simple": null,
+  "rows_before_holdout_outside_2020_23": 0,
+  "why": "too few periods before the holdout: default form for a seasonal ratio; hardest simple forecast decided on the scored periods"
+ },
+ "Ryanair | guests_m | airports": {
+  "named": "seasonal",
+  "hardest_simple": "same_growth",
+  "simple_misses_before_holdout": {
+   "last": 7.86,
+   "same_growth": 1.87,
+   "year_ago": 7.53,
+   "avg4": 15.41,
+   "avg2y": 12.27
+  },
+  "rows_before_holdout_outside_2020_23": 56,
+  "why": "default form for a seasonal ratio",
+  "candidates_before_holdout": {
+   "seasonal": "24/56 2.14 v 1.87",
+   "growth_alone": "12/56 4.37 v 1.87",
+   "plain": "21/53 2.91 v 1.69",
+   "y2019": "8/17 2.72 v 1.73",
+   "smooth": "11/36 3.26 v 1.67"
+  }
+ },
+ "Ryanair | guests_m | operator": {
+  "named": "seasonal",
+  "hardest_simple": "same_growth",
+  "simple_misses_before_holdout": {
+   "last": 9.98,
+   "same_growth": 2.94,
+   "year_ago": 5.51,
+   "avg4": 19.22,
+   "avg2y": 10.4
+  },
+  "rows_before_holdout_outside_2020_23": 17,
+  "why": "default form for a seasonal ratio",
+  "candidates_before_holdout": {
+   "seasonal": "16/17 0.7 v 2.94",
+   "growth_alone": "15/17 0.73 v 2.94",
+   "plain": "13/17 1.13 v 2.94",
+   "y2019": "14/17 1.06 v 2.94",
+   "smooth": "10/13 1.39 v 3.1"
+  }
+ },
+ "Wizz Air | passengers_k | airports": {
+  "named": "seasonal",
+  "hardest_simple": "same_growth",
+  "simple_misses_before_holdout": {
+   "last": 6.25,
+   "same_growth": 2.64,
+   "year_ago": 6.04,
+   "avg4": 9.0,
+   "avg2y": 13.39
+  },
+  "rows_before_holdout_outside_2020_23": 22,
+  "why": "default form for a seasonal ratio",
+  "candidates_before_holdout": {
+   "seasonal": "8/22 3.5 v 2.64",
+   "growth_alone": "4/22 5.04 v 2.64",
+   "plain": "7/22 3.78 v 2.64",
+   "smooth": "8/22 4.15 v 2.64"
+  }
+ },
+ "Wizz Air | passengers_k | operator": {
+  "named": "growth_alone",
+  "hardest_simple": "same_growth",
+  "simple_misses_before_holdout": {
+   "last": 6.31,
+   "same_growth": 2.77,
+   "year_ago": 7.32,
+   "avg4": 8.75,
+   "avg2y": 14.28
+  },
+  "rows_before_holdout_outside_2020_23": 17,
+  "why": "challenger beat the default on 17 like-for-like periods before the holdout (1.48 v 1.83)",
+  "candidates_before_holdout": {
+   "seasonal": "8/17 1.83 v 2.77",
+   "growth_alone": "11/17 1.48 v 2.77",
+   "plain": "10/17 2.22 v 2.77",
+   "smooth": "6/13 2.23 v 2.01"
+  }
+ },
+ "Wizz Air | seats_k | airports": {
+  "named": "seasonal",
+  "hardest_simple": "same_growth",
+  "simple_misses_before_holdout": {
+   "last": 6.54,
+   "same_growth": 3.03,
+   "year_ago": 6.21,
+   "avg4": 7.4,
+   "avg2y": 12.36
+  },
+  "rows_before_holdout_outside_2020_23": 22,
+  "why": "default form for a seasonal ratio",
+  "candidates_before_holdout": {
+   "seasonal": "9/22 4.06 v 3.03",
+   "growth_alone": "6/22 6.18 v 3.03",
+   "plain": "8/22 4.29 v 3.03",
+   "smooth": "9/22 5.28 v 3.03"
+  }
+ },
+ "Wizz Air | seats_k | operator": {
+  "named": "plain",
+  "hardest_simple": "same_growth",
+  "simple_misses_before_holdout": {
+   "last": 7.24,
+   "same_growth": 3.48,
+   "year_ago": 7.63,
+   "avg4": 7.19,
+   "avg2y": 13.64
+  },
+  "rows_before_holdout_outside_2020_23": 17,
+  "why": "challenger beat the default on 17 like-for-like periods before the holdout (0.6 v 0.88)",
+  "candidates_before_holdout": {
+   "seasonal": "15/17 0.88 v 3.48",
+   "growth_alone": "12/17 1.47 v 3.48",
+   "plain": "16/17 0.6 v 3.48",
+   "smooth": "11/13 0.88 v 2.95"
+  }
+ },
+ "easyJet | passengers_k | airports": {
+  "named": "seasonal",
+  "hardest_simple": null,
+  "rows_before_holdout_outside_2020_23": 1,
+  "why": "too few periods before the holdout: default form for a seasonal ratio; hardest simple forecast decided on the scored periods"
+ },
+ "easyJet | passengers_k | operator": {
+  "named": "seasonal",
+  "hardest_simple": null,
+  "rows_before_holdout_outside_2020_23": 0,
+  "why": "too few periods before the holdout: default form for a seasonal ratio; hardest simple forecast decided on the scored periods"
+ },
+ "easyJet | passengers_k_month | airports": {
+  "named": "seasonal",
+  "hardest_simple": "year_ago",
+  "simple_misses_before_holdout": {
+   "year_ago": 5.42
+  },
+  "rows_before_holdout_outside_2020_23": 12,
+  "why": "default form for a seasonal ratio",
+  "candidates_before_holdout": {
+   "seasonal": "10/12 2.3 v 5.42",
+   "growth_alone": "10/12 3.1 v 5.42",
+   "plain": "1/1 3.02 v 5.85"
+  }
+ },
+ "easyJet | passengers_k_month | operator": {
+  "named": "seasonal",
+  "hardest_simple": "year_ago",
+  "simple_misses_before_holdout": {
+   "year_ago": 4.84,
+   "avg2y": 9.18
+  },
+  "rows_before_holdout_outside_2020_23": 7,
+  "why": "fewer than 12 scored periods before the holdout: default form kept",
+  "candidates_before_holdout": {
+   "seasonal": "6/7 1.74 v 4.84",
+   "growth_alone": "6/7 1.74 v 4.84"
+  }
+ },
+ "easyJet | seats_k | airports": {
+  "named": "seasonal",
+  "hardest_simple": null,
+  "rows_before_holdout_outside_2020_23": 1,
+  "why": "too few periods before the holdout: default form for a seasonal ratio; hardest simple forecast decided on the scored periods"
+ },
+ "easyJet | seats_k | operator": {
+  "named": "seasonal",
+  "hardest_simple": null,
+  "rows_before_holdout_outside_2020_23": 0,
+  "why": "too few periods before the holdout: default form for a seasonal ratio; hardest simple forecast decided on the scored periods"
+ },
+ "easyJet | seats_k_month | airports": {
+  "named": "seasonal",
+  "hardest_simple": "year_ago",
+  "simple_misses_before_holdout": {
+   "year_ago": 4.53
+  },
+  "rows_before_holdout_outside_2020_23": 12,
+  "why": "default form for a seasonal ratio",
+  "candidates_before_holdout": {
+   "seasonal": "10/12 1.52 v 4.53",
+   "growth_alone": "10/12 2.18 v 4.53",
+   "plain": "1/1 1.16 v 5.06"
+  }
+ },
+ "easyJet | seats_k_month | operator": {
+  "named": "seasonal",
+  "hardest_simple": "year_ago",
+  "simple_misses_before_holdout": {
+   "year_ago": 3.86,
+   "avg2y": 8.06
+  },
+  "rows_before_holdout_outside_2020_23": 7,
+  "why": "fewer than 12 scored periods before the holdout: default form kept",
+  "candidates_before_holdout": {
+   "seasonal": "7/7 0.61 v 3.86",
+   "growth_alone": "7/7 0.61 v 3.86"
+  }
+ }
+}

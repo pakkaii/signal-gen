@@ -1,0 +1,10 @@
+check,days_x_groups,identical_share,total_a,total_b,pct_diff_total,worst_group,worst_group_pct
+operator file: live_prev v jan26_cur,16952,0.961,6841676,6887407,-0.664,TUI Group,33.77
+operator file: jan26_prev v may24_cur,5950,0.999,2078306,2078307,-0.0,DHL Group,0.0
+operator file: live_cur v sep26_cur,13364,0.961,5472495,5510783,-0.695,TUI Group,33.28
+operator file: live_prev v sep26_prev,13364,0.961,5379488,5415075,-0.657,TUI Group,33.36
+operator file: live_y2019 v jan26_y2019,16952,0.981,6548459,6615726,-1.017,TUI Group,47.12
+operator file: jan26_y2019 v may24_y2019,10550,1.0,3887151,3887151,0.0,AEGEAN Group,0.0
+"daily Airports.xlsx v monthly airport csv, 2026 days",3648,1.0,2378182,2378182,0.0,EBBR,0.0
+"daily Airports.xlsx v monthly airport csv, 2025 days",3912,1.0,2563716,2563716,0.0,EBBR,0.0
+"daily Airports.xlsx v monthly airport csv, 2019 days",3912,0.144,2792844,2792855,-0.0,LHBP,0.0

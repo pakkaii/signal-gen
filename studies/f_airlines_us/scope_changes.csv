@@ -1,0 +1,21 @@
+company,period_end,action,reason
+ALK,2024-09-30,exclude,Hawaiian Airlines bought 18 September 2024: reported group departures include Hawaiian from that date but the year-ago base does not
+ALK,2024-12-31,exclude,Hawaiian in the reported figure but not in the year-ago base
+ALK,2025-03-31,exclude,Hawaiian in the reported figure but not in the year-ago base
+ALK,2025-06-30,exclude,Hawaiian in the reported figure but not in the year-ago base
+ALK,2025-09-30,exclude,Hawaiian in the reported quarter for the whole of it but in the year-ago base for 13 days only
+ALL,2020-03-31 to 2023-12-31,view,Shutdown and recovery years: reported on their own view and never excluded
+LUV,2022-12-31,note,Southwest's December 2022 scheduling breakdown (about 16700 flights cancelled); inside the 2020 to 2023 view
+LUV,2019-03-31 to 2019-12-31,note,Boeing 737 MAX grounded from 13 March 2019: flights were cut from the schedule; kept
+ALGT,all,not read,Allegiant: results releases not read (request cap); Sun Country joins the reported figure from May 2026
+SAVE,all,not read,Spirit: results releases not read (request cap); no results release since November 2024
+SKYW,2019-03-31,exclude,ExpressJet sold 22 January 2019: the year-ago figure first published (248127) includes ExpressJet; the comparable base (185478) was first printed in this quarter's own release
+SKYW,2019-06-30,exclude,ExpressJet in the first-published year-ago figure; comparable base first printed in this quarter's own release
+SKYW,2019-09-30,exclude,ExpressJet in the first-published year-ago figure; comparable base first printed in this quarter's own release
+SKYW,2019-12-31,exclude,ExpressJet in the first-published year-ago figure; comparable base first printed in this quarter's own release
+ALK,before 2022-12-31,note,Alaska's releases print no departures before the fourth quarter of 2022 (first figure 95.0 thousand; 2021-2022 comparatives from the releases a year later)
+LUV,2018-03-31 to 2018-12-31,note,Until January 2019 Southwest filed a monthly traffic report 5 to 10 days after each quarter that printed the quarter's trips flown itself (no lead then); the reports stopped after December 2018
+JBLU,2019-03-31,exclude,JetBlue filed a monthly traffic report about 11 days after every month until early 2020 that printed its own departures (March 2019 report read: quarter to date 89236 = the reported quarter); the company gave the figure first so there was nothing to forecast
+JBLU,2019-06-30,exclude,JetBlue filed a monthly traffic report about 11 days after every month until early 2020 that printed its own departures (March 2019 report read: quarter to date 89236 = the reported quarter); the company gave the figure first so there was nothing to forecast
+JBLU,2019-09-30,exclude,JetBlue filed a monthly traffic report about 11 days after every month until early 2020 that printed its own departures (March 2019 report read: quarter to date 89236 = the reported quarter); the company gave the figure first so there was nothing to forecast
+JBLU,2019-12-31,exclude,JetBlue filed a monthly traffic report about 11 days after every month until early 2020 that printed its own departures (March 2019 report read: quarter to date 89236 = the reported quarter); the company gave the figure first so there was nothing to forecast

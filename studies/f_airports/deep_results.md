@@ -141,3 +141,8 @@ The forecast is final the day after the month ends. **Lead by script: none** (th
 - While probing, the 98 MB Excel version of the Eurocontrol file was fetched once and discarded.
 
 Scripts: `get_data.py`, `operators.py`, `make_hand_csvs.py`, `build_panel.py`, `features.py`, `analyse.py` (`--no-holdout` hides the last 12 months), `append_collector.py`, shared `studies/deep_helpers.py` and the PDF reader in `studies/f_korea_exporters/pdftext.py`. Outputs: `panel.csv`, `flights_daily.csv`, `features.csv`, `summary.csv`, `verdicts.csv`, `timing.csv`, `sees_company.csv`, `timeline.csv`, `quarterly.csv`, `forecasts.csv`, `scope_changes.csv`, `airports_map.csv`, `eurostat_check.csv`, `release_dates.csv`, `eurocontrol_release_dates.csv`, `own_figures_check.csv`, `own_ytd_check.csv`, `analyse_output.txt`. Sources outside the source list: Eurostat (`avia_paoa`), the operators' own sites, the GitHub commit log of Eurocontrol's portal (publication dates).
+
+## Note added 23 November 2026, from the airlines test
+
+Eurocontrol also publishes a daily airport file (`https://www.eurocontrol.int/Economics/Download/Airports.xlsx`: departures plus arrivals per day at 59 airports, current year only, written the next morning). It matched the monthly airport file on all 7,560 airport-days compared and lists Athens, Copenhagen, Zurich, Vienna, Frankfurt, Paris, Madrid, Barcelona, Palma and Malaga. So the finding above, "by script today there is no lead", may no longer hold for those operators. It has not been re-tested, and weekend updates of the file are unverified. The file is on the collector list.
+

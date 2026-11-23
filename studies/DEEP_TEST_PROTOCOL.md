@@ -262,6 +262,18 @@ See `REVIEW_OF_PASSES.md`: 11 of 17 passes were downgraded.
 - **A count read today is not the count visible then.** Where a source can change old values (deleted reviews, changed votes), start saving snapshots, and test how much noise the result survives.
 - **After an interrupted download, check coverage against the list of items before any analysis.**
 
+### Rules added after the airlines test
+
+- **Measure the lead; do not compute it.** A lead needs the observed time the signal file was written against the time of the company's release, on weekdays, weekends and holidays. Where it rests on an assumption (for example "the file is updated every morning"), call the lead assumed and hold the result at caution until the file has been saved daily for at least two months.
+- **Score the company's own guidance or published schedule as one of the simple forecasts** wherever it gives a number for the figure. An airline's seats mostly follow a plan it has already announced.
+- **The holdout headline is against the simple forecast fixed before the holdout,** for each company on its own. Wins against a different simple forecast, or against one chosen for a whole pool, are reported as extra.
+- **No agent, tester included, makes data requests to a host whose terms are in question before the owner has ruled.** Stop, record the wording, and mark the company "not testable until ruled".
+- **Use the company's figure as first released,** not today's table, and date a comparative to the document it was read from.
+- **Before recording that data is missing, search every file on disk.** A second copy of a statement held the months the test called missing.
+- **Keep the first holdout output and do not edit the analysis script after freezing.** If a re-run is needed, save both outputs so a reviewer can compare them.
+- **At stage 0, list every file the publisher offers, not only the one named in the source list.** Eurocontrol's daily files were missed by the airports test.
+- **Test how much noise in the signal the result survives** for any result that meets the bars.
+
 ## Outputs per idea
 
 In `studies/c_<company>/`:

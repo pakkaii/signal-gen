@@ -1,0 +1,19 @@
+series,periods,first,last,ratio_first_year,ratio_last_year,seasonal_swing_pct,ratio_moves_period_to_period_pct,ratio_v_year_ago_avg_pct,ratio_v_year_ago_spread_pct,ratio_trend_changes_per_period_pts,figure_growth_avg_abs_pct,figure_growth_changes_per_period_pts,corr_growth,corr_changes,n_growth_pairs
+Lufthansa | flights | airports,11,2024Q1,2026Q3,0.674,0.6639,9.1,4.57,-1.24,1.38,1.38,3.07,2.31,0.92,0.8,7
+Lufthansa | flights | operator,11,2024Q1,2026Q3,1.0665,1.0836,0.7,0.34,0.91,0.55,0.4,3.07,2.31,0.99,0.98,7
+Lufthansa | passengers_k | airports,11,2024Q1,2026Q3,0.0888,0.0902,25.9,11.81,0.31,1.92,1.54,2.86,2.5,0.83,0.88,7
+Lufthansa | passengers_k | operator,11,2024Q1,2026Q3,0.1404,0.147,15.9,7.18,2.52,3.0,2.9,2.86,2.5,0.62,0.49,7
+Ryanair | guests_m | airports,79,2016-01,2026-10,0.0002,0.0003,21.5,3.04,4.05,3.79,1.7,7.65,1.68,0.29,0.44,55
+Ryanair | guests_m | operator,34,2024-01,2026-10,0.0002,0.0002,7.1,1.11,0.34,0.54,0.36,5.07,2.1,0.98,0.99,22
+Wizz Air | passengers_k | airports,34,2024-01,2026-10,0.1673,0.202,15.6,4.06,9.91,10.12,3.29,14.18,3.82,-0.41,0.45,22
+Wizz Air | passengers_k | operator,34,2024-01,2026-10,0.2043,0.2084,14.0,2.38,0.7,1.42,0.84,14.18,3.82,0.98,0.97,22
+Wizz Air | seats_k | airports,34,2024-01,2026-10,0.185,0.2219,16.8,4.69,10.0,10.55,3.31,14.33,3.82,-0.48,0.44,22
+Wizz Air | seats_k | operator,34,2024-01,2026-10,0.2254,0.229,1.4,0.48,0.75,0.93,0.59,14.33,3.82,0.99,0.99,22
+easyJet | passengers_k | airports,10,2024Q1,2026Q2,0.1398,0.1483,18.6,9.56,5.01,2.75,3.12,4.21,3.94,0.62,0.71,6
+easyJet | passengers_k | operator,10,2024Q1,2026Q2,0.1597,0.1599,4.7,2.1,0.69,0.92,0.95,4.21,3.94,0.99,0.99,6
+easyJet | passengers_k_month | airports,24,2024-04,2026-06,0.1461,0.148,34.3,4.83,3.96,3.09,2.42,2.94,2.22,0.54,0.19,12
+easyJet | passengers_k_month | operator,24,2024-04,2026-06,0.1612,0.1598,6.3,1.43,0.3,1.2,1.36,2.94,2.22,0.93,0.8,12
+easyJet | seats_k | airports,10,2024Q1,2026Q2,0.1562,0.1662,15.8,7.45,4.39,2.22,2.02,3.44,2.8,0.63,0.58,6
+easyJet | seats_k | operator,10,2024Q1,2026Q2,0.1786,0.1792,0.2,0.29,0.1,0.62,0.58,3.44,2.8,0.96,0.96,6
+easyJet | seats_k_month | airports,24,2024-04,2026-06,0.162,0.1659,30.0,4.57,3.73,2.68,1.8,2.54,2.02,0.55,0.5,12
+easyJet | seats_k_month | operator,24,2024-04,2026-06,0.1788,0.1792,0.9,0.25,0.09,0.58,0.33,2.54,2.02,0.99,0.98,12

@@ -1,0 +1,98 @@
+{
+ "LUV": {
+  "hardest_simple": "yearago",
+  "hardest_simple_chosen_on": "pre-holdout outside 2020-23",
+  "simple_misses": {
+   "last": 4.86,
+   "lastgrowth": 3.73,
+   "yearago": 1.85,
+   "avg4": 2.46,
+   "avg2y": 3.42
+  },
+  "pre_holdout_rows_outside_2020_23": 7,
+  "script": "A_part",
+  "script_why": "default by kind of business",
+  "collector": "C_full",
+  "collector_why": "default by kind of business"
+ },
+ "AAL": {
+  "hardest_simple": "lastgrowth",
+  "hardest_simple_chosen_on": "pre-holdout outside 2020-23",
+  "simple_misses": {
+   "last": 2.49,
+   "lastgrowth": 1.74,
+   "yearago": 3.06,
+   "avg4": 2.4,
+   "avg2y": 5.58
+  },
+  "pre_holdout_rows_outside_2020_23": 7,
+  "script": "A_part",
+  "script_why": "default by kind of business",
+  "collector": "C_full",
+  "collector_why": "default by kind of business"
+ },
+ "SKYW": {
+  "hardest_simple": "lastgrowth",
+  "hardest_simple_chosen_on": "pre-holdout outside 2020-23",
+  "simple_misses": {
+   "last": 7.71,
+   "lastgrowth": 2.25,
+   "yearago": 8.75,
+   "avg4": 7.58,
+   "avg2y": 3.3
+  },
+  "pre_holdout_rows_outside_2020_23": 3,
+  "script": "A_part",
+  "script_why": "default by kind of business",
+  "collector": "C_full",
+  "collector_why": "default by kind of business"
+ },
+ "JBLU": {
+  "hardest_simple": "last",
+  "hardest_simple_chosen_on": "pre-holdout outside 2020-23",
+  "simple_misses": {
+   "last": 3.1,
+   "lastgrowth": 3.12,
+   "yearago": 8.12,
+   "avg4": 5.13,
+   "avg2y": 5.11
+  },
+  "pre_holdout_rows_outside_2020_23": 3,
+  "script": "A_part",
+  "script_why": "default by kind of business",
+  "collector": "C_full",
+  "collector_why": "default by kind of business"
+ },
+ "ALK": {
+  "hardest_simple": "yearago",
+  "hardest_simple_chosen_on": "all pre-holdout",
+  "simple_misses": {
+   "last": 10.97,
+   "lastgrowth": 7.54,
+   "yearago": 5.47,
+   "avg4": 6.02,
+   "avg2y": 5.82
+  },
+  "pre_holdout_rows_outside_2020_23": 2,
+  "script": "A_part",
+  "script_why": "default by kind of business",
+  "collector": "C_full",
+  "collector_why": "default by kind of business"
+ },
+ "ULCC": {
+  "hardest_simple": "lastgrowth",
+  "hardest_simple_chosen_on": "pre-holdout outside 2020-23",
+  "simple_misses": {
+   "last": 9.23,
+   "lastgrowth": 9.1,
+   "yearago": 18.84,
+   "avg4": 10.84,
+   "avg2y": 24.18
+  },
+  "pre_holdout_rows_outside_2020_23": 3,
+  "script": "A_part",
+  "script_why": "default by kind of business",
+  "collector": "C_full",
+  "collector_why": "default by kind of business"
+ }
+}

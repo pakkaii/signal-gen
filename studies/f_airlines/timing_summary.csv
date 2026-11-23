@@ -1,0 +1,10 @@
+company,figure,dated_releases,release_day_min,release_day_median,release_day_max,lead_daily_file_min,lead_daily_file_median,lead_monthly_airport_file_median,share_14d,share_7d,share_3d,share_1d
+Lufthansa,flights,11,29,31.0,65,28,30.0,15.0,1.0,1.0,1.0,1.0
+Lufthansa,passengers_k,11,29,31.0,65,28,30.0,15.0,1.0,1.0,1.0,1.0
+Ryanair,guests_m,106,1,3.0,6,0,2.0,-13.0,0.61,0.84,0.97,1.0
+Wizz Air,passengers_k,49,2,3.0,5,1,2.0,-13.0,0.6,0.83,0.96,1.0
+Wizz Air,seats_k,49,2,3.0,5,1,2.0,-13.0,0.6,0.83,0.96,1.0
+easyJet,passengers_k,14,12,24.5,58,11,23.5,8.5,1.0,1.0,1.0,1.0
+easyJet,passengers_k_month,36,12,56.0,119,11,55.0,40.0,1.0,1.0,1.0,1.0
+easyJet,seats_k,14,12,24.5,58,11,23.5,8.5,1.0,1.0,1.0,1.0
+easyJet,seats_k_month,36,12,56.0,119,11,55.0,40.0,1.0,1.0,1.0,1.0

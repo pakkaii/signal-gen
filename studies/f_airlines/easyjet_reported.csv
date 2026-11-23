@@ -1,0 +1,54 @@
+period,freq,seats_thousand,passengers_thousand,first_document,first_release_date,read_from,note
+2021Q4,Q,15471,11891,not read,,2023_q1_fy23-q1-trading-update-final-1.pdf,comparative only (prior-year column)
+2022Q2,Q,24936,22001,not read,,2023_q3_Q323-Trading-Update-vFinal-v2.pdf,comparative only
+2022Q3,Q,26299,24271,not read,,2023_q4_FY23-Trading-Update-RNS-Final.pdf,comparative only
+2022Q4,Q,20159,17481,2023_q1_fy23-q1-trading-update-final-1.pdf,2023-01-25,2023_q1_fy23-q1-trading-update-final-1.pdf,
+2023Q2,Q,26177,23454,2023_q3_Q323-Trading-Update-vFinal-v2.pdf,2023-07-20,2023_q3_Q323-Trading-Update-vFinal-v2.pdf,
+2023Q3,Q,28591,26188,2023_q4_FY23-Trading-Update-RNS-Final.pdf,2023-10-12,2023_q4_FY23-Trading-Update-RNS-Final.pdf,pre-close trading update (12 October)
+2023Q4,Q,22994,19842,2024_q1_FY24-Q1-RNS-vf.pdf,2024-01-24,2024_q1_FY24-Q1-RNS-vf.pdf,
+2024Q1,Q,19325,16845,2024_q2_HY-RNS-Front-half-and-back-half-FINAL-002.pdf,2024-05-16,2025_q4_FY25-RNS.pdf,derived: FY24 total (100448; 89684) minus the other three quarters; half-year statement gives 42.3m and 36.7m for the half (rounded)
+2024Q2,Q,28122,25318,2024_q3_Q3-24-Trading-Update-vf.pdf,2024-07-24,2024_q3_Q3-24-Trading-Update-vf.pdf,
+2024Q3,Q,30007,27679,not read,2024-11-27,2025_q4_FY25-RNS.pdf,comparative only; first release (late 2024) not read; first release date set from 2024_q4_FY24-RNS-Combined-FINAL.pdf
+2024Q4,Q,24072,21236,2025_q1_FY25-Q1-RNS-vF.pdf,2025-01-22,2025_q1_FY25-Q1-RNS-vF.pdf,
+2025Q1,Q,20843,18235,2025_q2_HY25-RNS_combined.pdf,2025-05-22,2026_q2_1-HY26-Combined-RNS-FINAL.pdf,comparative (the 2025 half-year PDF does not parse); half-year total 44.9m agrees
+2025Q2,Q,28694,25883,2025_q3_FY25-Q3-RNS-FINAL.pdf,2025-07-17,2025_q3_FY25-Q3-RNS-FINAL.pdf,
+2025Q3,Q,30398,28082,2025_q4_FY25-RNS.pdf,2025-11-25,2025_q4_FY25-RNS.pdf,
+2025Q4,Q,25247,22713,2026_q1_FY26-Q1-RNS-vf.pdf,2026-01-29,2026_q1_FY26-Q1-RNS-vf.pdf,
+2026Q1,Q,21578,19313,2026_q2_1-HY26-Combined-RNS-FINAL.pdf,2026-05-21,2026_q2_1-HY26-Combined-RNS-FINAL.pdf,
+2026Q2,Q,28984,25771,2026_q3_FY26-Q3-RNS-vf.pdf,2026-07-23,2026_q3_FY26-Q3-RNS-vf.pdf,
+2022-10,M,8732,7505,2023_q1_fy23-q1-trading-update-final-1.pdf,2023-01-25,2023_q1_fy23-q1-trading-update-final-1.pdf,
+2022-11,M,5178,4543,2023_q1_fy23-q1-trading-update-final-1.pdf,2023-01-25,2023_q1_fy23-q1-trading-update-final-1.pdf,
+2022-12,M,6250,5433,2023_q1_fy23-q1-trading-update-final-1.pdf,2023-01-25,2023_q1_fy23-q1-trading-update-final-1.pdf,
+2023-04,M,8166,7295,2023_q3_Q323-Trading-Update-vFinal-v2.pdf,2023-07-20,2023_q3_Q323-Trading-Update-vFinal-v2.pdf,
+2023-05,M,9006,7985,2023_q3_Q323-Trading-Update-vFinal-v2.pdf,2023-07-20,2023_q3_Q323-Trading-Update-vFinal-v2.pdf,
+2023-06,M,9005,8174,2023_q3_Q323-Trading-Update-vFinal-v2.pdf,2023-07-20,2023_q3_Q323-Trading-Update-vFinal-v2.pdf,
+2023-07,M,9540,8831,2023_q4_FY23-Trading-Update-RNS-Final.pdf,2023-10-12,2023_q4_FY23-Trading-Update-RNS-Final.pdf,
+2023-08,M,9667,8945,2023_q4_FY23-Trading-Update-RNS-Final.pdf,2023-10-12,2023_q4_FY23-Trading-Update-RNS-Final.pdf,
+2023-09,M,9384,8412,2023_q4_FY23-Trading-Update-RNS-Final.pdf,2023-10-12,2023_q4_FY23-Trading-Update-RNS-Final.pdf,
+2023-10,M,9210,8066,2024_q1_FY24-Q1-RNS-vf.pdf,2024-01-24,2024_q1_FY24-Q1-RNS-vf.pdf,
+2023-11,M,6199,5324,2024_q1_FY24-Q1-RNS-vf.pdf,2024-01-24,2024_q1_FY24-Q1-RNS-vf.pdf,
+2023-12,M,7585,6452,2024_q1_FY24-Q1-RNS-vf.pdf,2024-01-24,2024_q1_FY24-Q1-RNS-vf.pdf,
+2024-04,M,8843,7849,2024_q3_Q3-24-Trading-Update-vf.pdf,2024-07-24,2024_q3_Q3-24-Trading-Update-vf.pdf,
+2024-05,M,9724,8717,2024_q3_Q3-24-Trading-Update-vf.pdf,2024-07-24,2024_q3_Q3-24-Trading-Update-vf.pdf,
+2024-06,M,9555,8752,2024_q3_Q3-24-Trading-Update-vf.pdf,2024-07-24,2024_q3_Q3-24-Trading-Update-vf.pdf,
+2024-10,M,9704,8554,2025_q1_FY25-Q1-RNS-vF.pdf,2025-01-22,2025_q1_FY25-Q1-RNS-vF.pdf,
+2024-11,M,6491,5796,2025_q1_FY25-Q1-RNS-vF.pdf,2025-01-22,2025_q1_FY25-Q1-RNS-vF.pdf,
+2024-12,M,7877,6886,2025_q1_FY25-Q1-RNS-vF.pdf,2025-01-22,2025_q1_FY25-Q1-RNS-vF.pdf,
+2025-04,M,9196,8220,2025_q3_FY25-Q3-RNS-FINAL.pdf,2025-07-17,2025_q3_FY25-Q3-RNS-FINAL.pdf,
+2025-05,M,9783,8724,2025_q3_FY25-Q3-RNS-FINAL.pdf,2025-07-17,2025_q3_FY25-Q3-RNS-FINAL.pdf,
+2025-06,M,9715,8939,2025_q3_FY25-Q3-RNS-FINAL.pdf,2025-07-17,2025_q3_FY25-Q3-RNS-FINAL.pdf,
+2025-07,M,10157,9471,2025_q4_FY25-RNS.pdf,2025-11-25,2025_q4_FY25-RNS.pdf,
+2025-08,M,10371,9702,2025_q4_FY25-RNS.pdf,2025-11-25,2025_q4_FY25-RNS.pdf,
+2025-09,M,9870,8909,2025_q4_FY25-RNS.pdf,2025-11-25,2025_q4_FY25-RNS.pdf,
+2025-10,M,9919,8944,2026_q1_FY26-Q1-RNS-vf.pdf,2026-01-29,2026_q1_FY26-Q1-RNS-vf.pdf,
+2025-11,M,6948,6281,2026_q1_FY26-Q1-RNS-vf.pdf,2026-01-29,2026_q1_FY26-Q1-RNS-vf.pdf,
+2025-12,M,8380,7488,2026_q1_FY26-Q1-RNS-vf.pdf,2026-01-29,2026_q1_FY26-Q1-RNS-vf.pdf,
+2026-01,M,5800,5136,2026_q2_1-HY26-Combined-RNS-FINAL.pdf,2026-05-21,2026_q2_1-HY26-Combined-RNS-FINAL.pdf,
+2026-02,M,7059,6378,2026_q2_1-HY26-Combined-RNS-FINAL.pdf,2026-05-21,2026_q2_1-HY26-Combined-RNS-FINAL.pdf,
+2026-03,M,8719,7799,2026_q2_1-HY26-Combined-RNS-FINAL.pdf,2026-05-21,2026_q2_1-HY26-Combined-RNS-FINAL.pdf,
+2026-04,M,9114,8087,2026_q3_FY26-Q3-RNS-vf.pdf,2026-07-23,2026_q3_FY26-Q3-RNS-vf.pdf,
+2026-05,M,9848,8767,2026_q3_FY26-Q3-RNS-vf.pdf,2026-07-23,2026_q3_FY26-Q3-RNS-vf.pdf,
+2026-06,M,10022,8917,2026_q3_FY26-Q3-RNS-vf.pdf,2026-07-23,2026_q3_FY26-Q3-RNS-vf.pdf,
+2024-07,M,10048,9380,2024_q4_FY24-RNS-Combined-FINAL.pdf,2024-11-27,2024_q4_FY24-RNS-Combined-FINAL.pdf,"read by script (easyjet_extract.py), second sitting"
+2024-08,M,10117,9457,2024_q4_FY24-RNS-Combined-FINAL.pdf,2024-11-27,2024_q4_FY24-RNS-Combined-FINAL.pdf,"read by script (easyjet_extract.py), second sitting"
+2024-09,M,9842,8842,2024_q4_FY24-RNS-Combined-FINAL.pdf,2024-11-27,2024_q4_FY24-RNS-Combined-FINAL.pdf,"read by script (easyjet_extract.py), second sitting"

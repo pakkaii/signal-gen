@@ -1,0 +1,674 @@
+company,forecaster,view,n,miss,hardest,wins,miss_hardest,fixed,wins_fixed,miss_fixed
+LUV,A_part,all,23,3.84,last,18,10.6,yearago,21.0,21.37
+LUV,A_part,outside 2020-23,7,0.82,yearago,6,1.85,yearago,6.0,1.85
+LUV,A_part,pre-holdout outside 2020-23,7,0.82,yearago,6,1.85,yearago,6.0,1.85
+LUV,A_part,2020-23,16,5.16,last,12,13.11,yearago,15.0,29.91
+LUV,A_part,2024 on,3,1.66,avg4,3,2.73,yearago,3.0,3.47
+LUV,A_trend,all,21,4.06,last,16,11.01,yearago,18.0,23.32
+LUV,A_trend,outside 2020-23,5,1.23,avg4,5,2.16,yearago,3.0,2.23
+LUV,A_trend,pre-holdout outside 2020-23,5,1.23,avg4,5,2.16,yearago,3.0,2.23
+LUV,A_trend,2020-23,16,4.94,last,12,13.11,yearago,15.0,29.91
+LUV,A_trend,2024 on,3,1.73,avg4,3,2.73,yearago,3.0,3.47
+LUV,L_last,all,23,3.82,last,17,10.6,yearago,19.0,21.37
+LUV,L_last,outside 2020-23,7,1.07,yearago,4,1.85,yearago,4.0,1.85
+LUV,L_last,pre-holdout outside 2020-23,7,1.07,yearago,4,1.85,yearago,4.0,1.85
+LUV,L_last,2020-23,16,5.02,last,12,13.11,yearago,15.0,29.91
+LUV,L_last,2024 on,3,2.0,avg4,3,2.73,yearago,3.0,3.47
+LUV,S_avg4,all,23,3.8,last,18,10.6,yearago,20.0,21.37
+LUV,S_avg4,outside 2020-23,7,0.84,yearago,5,1.85,yearago,5.0,1.85
+LUV,S_avg4,pre-holdout outside 2020-23,7,0.84,yearago,5,1.85,yearago,5.0,1.85
+LUV,S_avg4,2020-23,16,5.09,last,12,13.11,yearago,15.0,29.91
+LUV,S_avg4,2024 on,3,1.65,avg4,3,2.73,yearago,3.0,3.47
+LUV,G_l3,all,22,6.78,last,16,10.79,yearago,18.0,22.34
+LUV,G_l3,outside 2020-23,6,2.55,avg4,3,1.98,yearago,3.0,2.15
+LUV,G_l3,pre-holdout outside 2020-23,6,2.55,avg4,3,1.98,yearago,3.0,2.15
+LUV,G_l3,2020-23,16,8.37,last,11,13.11,yearago,15.0,29.91
+LUV,G_l3,2024 on,3,4.63,avg4,0,2.73,yearago,1.0,3.47
+LUV,C_full,all,23,0.55,last,22,10.6,yearago,22.0,21.37
+LUV,C_full,outside 2020-23,7,0.17,yearago,6,1.85,yearago,6.0,1.85
+LUV,C_full,pre-holdout outside 2020-23,7,0.17,yearago,6,1.85,yearago,6.0,1.85
+LUV,C_full,2020-23,16,0.72,last,16,13.11,yearago,16.0,29.91
+LUV,C_full,2024 on,3,0.06,avg4,3,2.73,yearago,3.0,3.47
+LUV,C_full_trend,all,21,0.6,last,20,11.01,yearago,20.0,23.32
+LUV,C_full_trend,outside 2020-23,5,0.27,avg4,5,2.16,yearago,4.0,2.23
+LUV,C_full_trend,pre-holdout outside 2020-23,5,0.27,avg4,5,2.16,yearago,4.0,2.23
+LUV,C_full_trend,2020-23,16,0.71,last,16,13.11,yearago,16.0,29.91
+LUV,C_full_trend,2024 on,3,0.24,avg4,3,2.73,yearago,3.0,3.47
+LUV,C_full_last,all,23,0.34,last,22,10.6,yearago,21.0,21.37
+LUV,C_full_last,outside 2020-23,7,0.37,yearago,5,1.85,yearago,5.0,1.85
+LUV,C_full_last,pre-holdout outside 2020-23,7,0.37,yearago,5,1.85,yearago,5.0,1.85
+LUV,C_full_last,2020-23,16,0.32,last,16,13.11,yearago,16.0,29.91
+LUV,C_full_last,2024 on,3,0.45,avg4,3,2.73,yearago,3.0,3.47
+LUV,C_m1,all,23,2.95,last,16,10.6,yearago,18.0,21.37
+LUV,C_m1,outside 2020-23,7,1.46,yearago,3,1.85,yearago,3.0,1.85
+LUV,C_m1,pre-holdout outside 2020-23,7,1.46,yearago,3,1.85,yearago,3.0,1.85
+LUV,C_m1,2020-23,16,3.6,last,12,13.11,yearago,15.0,29.91
+LUV,C_m1,2024 on,3,2.7,avg4,2,2.73,yearago,2.0,3.47
+LUV,C_m12,all,23,3.72,last,18,10.6,yearago,21.0,21.37
+LUV,C_m12,outside 2020-23,7,0.46,yearago,6,1.85,yearago,6.0,1.85
+LUV,C_m12,pre-holdout outside 2020-23,7,0.46,yearago,6,1.85,yearago,6.0,1.85
+LUV,C_m12,2020-23,16,5.14,last,12,13.11,yearago,15.0,29.91
+LUV,C_m12,2024 on,3,0.82,avg4,3,2.73,yearago,3.0,3.47
+LUV,C_day10,all,23,6.06,last,17,10.6,yearago,17.0,21.37
+LUV,C_day10,outside 2020-23,7,2.36,yearago,2,1.85,yearago,2.0,1.85
+LUV,C_day10,pre-holdout outside 2020-23,7,2.36,yearago,2,1.85,yearago,2.0,1.85
+LUV,C_day10,2020-23,16,7.67,last,12,13.11,yearago,15.0,29.91
+LUV,C_day10,2024 on,3,3.62,avg4,1,2.73,yearago,1.0,3.47
+LUV,C_day20,all,23,3.82,last,15,10.6,yearago,19.0,21.37
+LUV,C_day20,outside 2020-23,7,2.14,yearago,3,1.85,yearago,3.0,1.85
+LUV,C_day20,pre-holdout outside 2020-23,7,2.14,yearago,3,1.85,yearago,3.0,1.85
+LUV,C_day20,2020-23,16,4.55,last,11,13.11,yearago,16.0,29.91
+LUV,C_day20,2024 on,3,2.95,avg4,2,2.73,yearago,2.0,3.47
+LUV,ridge_with_flights,all,11,4.38,last,8,6.5,yearago,11.0,14.35
+LUV,ridge_with_flights,outside 2020-23,3,1.78,avg4,3,2.73,yearago,3.0,3.47
+LUV,ridge_with_flights,pre-holdout outside 2020-23,3,1.78,avg4,3,2.73,yearago,3.0,3.47
+LUV,ridge_with_flights,2020-23,8,5.36,last,5,6.36,yearago,8.0,18.44
+LUV,ridge_with_flights,2024 on,3,1.78,avg4,3,2.73,yearago,3.0,3.47
+LUV,ridge_without_flights,all,11,7.66,last,6,6.5,yearago,8.0,14.35
+LUV,ridge_without_flights,outside 2020-23,3,9.25,avg4,0,2.73,yearago,0.0,3.47
+LUV,ridge_without_flights,pre-holdout outside 2020-23,3,9.25,avg4,0,2.73,yearago,0.0,3.47
+LUV,ridge_without_flights,2020-23,8,7.06,last,4,6.36,yearago,8.0,18.44
+LUV,ridge_without_flights,2024 on,3,9.25,avg4,0,2.73,yearago,0.0,3.47
+LUV,guide_asm,all,7,3.27,yearago,2,1.85,yearago,2.0,1.85
+LUV,guide_asm,outside 2020-23,7,3.27,yearago,2,1.85,yearago,2.0,1.85
+LUV,guide_asm,pre-holdout outside 2020-23,7,3.27,yearago,2,1.85,yearago,2.0,1.85
+LUV,guide_asm,2024 on,3,5.2,avg4,0,2.73,yearago,0.0,3.47
+LUV,last,all,23,10.6,last,0,10.6,yearago,16.0,21.37
+LUV,last,outside 2020-23,7,4.86,yearago,1,1.85,yearago,1.0,1.85
+LUV,last,pre-holdout outside 2020-23,7,4.86,yearago,1,1.85,yearago,1.0,1.85
+LUV,last,2020-23,16,13.11,last,0,13.11,yearago,15.0,29.91
+LUV,last,2024 on,3,6.87,avg4,0,2.73,yearago,0.0,3.47
+LUV,lastgrowth,all,23,15.32,last,11,10.6,yearago,14.0,21.37
+LUV,lastgrowth,outside 2020-23,7,3.73,yearago,1,1.85,yearago,1.0,1.85
+LUV,lastgrowth,pre-holdout outside 2020-23,7,3.73,yearago,1,1.85,yearago,1.0,1.85
+LUV,lastgrowth,2020-23,16,20.38,last,7,13.11,yearago,13.0,29.91
+LUV,lastgrowth,2024 on,3,6.22,avg4,1,2.73,yearago,1.0,3.47
+LUV,yearago,all,23,21.37,last,7,10.6,yearago,0.0,21.37
+LUV,yearago,outside 2020-23,7,1.85,yearago,0,1.85,yearago,0.0,1.85
+LUV,yearago,pre-holdout outside 2020-23,7,1.85,yearago,0,1.85,yearago,0.0,1.85
+LUV,yearago,2020-23,16,29.91,last,1,13.11,yearago,0.0,29.91
+LUV,yearago,2024 on,3,3.47,avg4,0,2.73,yearago,0.0,3.47
+LUV,avg4,all,23,13.58,last,11,10.6,yearago,16.0,21.37
+LUV,avg4,outside 2020-23,7,2.46,yearago,4,1.85,yearago,4.0,1.85
+LUV,avg4,pre-holdout outside 2020-23,7,2.46,yearago,4,1.85,yearago,4.0,1.85
+LUV,avg4,2020-23,16,18.45,last,6,13.11,yearago,12.0,29.91
+LUV,avg4,2024 on,3,2.73,avg4,0,2.73,yearago,3.0,3.47
+LUV,avg2y,all,23,18.99,last,6,10.6,yearago,8.0,21.37
+LUV,avg2y,outside 2020-23,7,3.42,yearago,2,1.85,yearago,2.0,1.85
+LUV,avg2y,pre-holdout outside 2020-23,7,3.42,yearago,2,1.85,yearago,2.0,1.85
+LUV,avg2y,2020-23,16,25.8,last,3,13.11,yearago,6.0,29.91
+LUV,avg2y,2024 on,3,6.75,avg4,1,2.73,yearago,1.0,3.47
+AAL,A_part,all,23,5.78,last,17,11.17,lastgrowth,18.0,22.7
+AAL,A_part,outside 2020-23,7,1.01,lastgrowth,5,1.74,lastgrowth,5.0,1.74
+AAL,A_part,pre-holdout outside 2020-23,7,1.01,lastgrowth,5,1.74,lastgrowth,5.0,1.74
+AAL,A_part,2020-23,16,7.86,last,12,14.97,lastgrowth,13.0,31.87
+AAL,A_part,2024 on,3,0.86,lastgrowth,3,2.06,lastgrowth,3.0,2.06
+AAL,A_trend,all,21,5.88,last,12,12.06,lastgrowth,13.0,24.7
+AAL,A_trend,outside 2020-23,5,1.0,lastgrowth,4,1.75,lastgrowth,4.0,1.75
+AAL,A_trend,pre-holdout outside 2020-23,5,1.0,lastgrowth,4,1.75,lastgrowth,4.0,1.75
+AAL,A_trend,2020-23,16,7.4,last,8,14.97,lastgrowth,9.0,31.87
+AAL,A_trend,2024 on,3,1.09,lastgrowth,2,2.06,lastgrowth,2.0,2.06
+AAL,L_last,all,23,3.29,last,17,11.17,lastgrowth,16.0,22.7
+AAL,L_last,outside 2020-23,7,1.28,lastgrowth,3,1.74,lastgrowth,3.0,1.74
+AAL,L_last,pre-holdout outside 2020-23,7,1.28,lastgrowth,3,1.74,lastgrowth,3.0,1.74
+AAL,L_last,2020-23,16,4.17,last,11,14.97,lastgrowth,13.0,31.87
+AAL,L_last,2024 on,3,1.96,lastgrowth,1,2.06,lastgrowth,1.0,2.06
+AAL,S_avg4,all,23,3.63,last,17,11.17,lastgrowth,17.0,22.7
+AAL,S_avg4,outside 2020-23,7,1.15,lastgrowth,4,1.74,lastgrowth,4.0,1.74
+AAL,S_avg4,pre-holdout outside 2020-23,7,1.15,lastgrowth,4,1.74,lastgrowth,4.0,1.74
+AAL,S_avg4,2020-23,16,4.72,last,12,14.97,lastgrowth,13.0,31.87
+AAL,S_avg4,2024 on,3,1.27,lastgrowth,2,2.06,lastgrowth,2.0,2.06
+AAL,G_l3,all,22,13.98,last,11,11.64,lastgrowth,12.0,23.73
+AAL,G_l3,outside 2020-23,6,1.35,lastgrowth,4,2.02,lastgrowth,4.0,2.02
+AAL,G_l3,pre-holdout outside 2020-23,6,1.35,lastgrowth,4,2.02,lastgrowth,4.0,2.02
+AAL,G_l3,2020-23,16,18.72,last,6,14.97,lastgrowth,8.0,31.87
+AAL,G_l3,2024 on,3,1.11,lastgrowth,2,2.06,lastgrowth,2.0,2.06
+AAL,C_full,all,23,4.19,last,17,11.17,lastgrowth,19.0,22.7
+AAL,C_full,outside 2020-23,7,0.81,lastgrowth,5,1.74,lastgrowth,5.0,1.74
+AAL,C_full,pre-holdout outside 2020-23,7,0.81,lastgrowth,5,1.74,lastgrowth,5.0,1.74
+AAL,C_full,2020-23,16,5.67,last,11,14.97,lastgrowth,14.0,31.87
+AAL,C_full,2024 on,3,0.43,lastgrowth,3,2.06,lastgrowth,3.0,2.06
+AAL,C_full_trend,all,21,5.16,last,13,12.06,lastgrowth,16.0,24.7
+AAL,C_full_trend,outside 2020-23,5,0.89,lastgrowth,4,1.75,lastgrowth,4.0,1.75
+AAL,C_full_trend,pre-holdout outside 2020-23,5,0.89,lastgrowth,4,1.75,lastgrowth,4.0,1.75
+AAL,C_full_trend,2020-23,16,6.49,last,9,14.97,lastgrowth,12.0,31.87
+AAL,C_full_trend,2024 on,3,0.87,lastgrowth,3,2.06,lastgrowth,3.0,2.06
+AAL,C_full_last,all,23,2.73,last,19,11.17,lastgrowth,19.0,22.7
+AAL,C_full_last,outside 2020-23,7,1.29,lastgrowth,4,1.74,lastgrowth,4.0,1.74
+AAL,C_full_last,pre-holdout outside 2020-23,7,1.29,lastgrowth,4,1.74,lastgrowth,4.0,1.74
+AAL,C_full_last,2020-23,16,3.36,last,14,14.97,lastgrowth,15.0,31.87
+AAL,C_full_last,2024 on,3,1.57,lastgrowth,2,2.06,lastgrowth,2.0,2.06
+AAL,C_m1,all,23,7.56,last,16,11.17,lastgrowth,19.0,22.7
+AAL,C_m1,outside 2020-23,7,1.25,lastgrowth,6,1.74,lastgrowth,6.0,1.74
+AAL,C_m1,pre-holdout outside 2020-23,7,1.25,lastgrowth,6,1.74,lastgrowth,6.0,1.74
+AAL,C_m1,2020-23,16,10.33,last,12,14.97,lastgrowth,13.0,31.87
+AAL,C_m1,2024 on,3,1.65,lastgrowth,3,2.06,lastgrowth,3.0,2.06
+AAL,C_m12,all,23,5.78,last,17,11.17,lastgrowth,18.0,22.7
+AAL,C_m12,outside 2020-23,7,0.74,lastgrowth,5,1.74,lastgrowth,5.0,1.74
+AAL,C_m12,pre-holdout outside 2020-23,7,0.74,lastgrowth,5,1.74,lastgrowth,5.0,1.74
+AAL,C_m12,2020-23,16,7.99,last,11,14.97,lastgrowth,13.0,31.87
+AAL,C_m12,2024 on,3,0.22,lastgrowth,3,2.06,lastgrowth,3.0,2.06
+AAL,C_day10,all,23,9.91,last,12,11.17,lastgrowth,13.0,22.7
+AAL,C_day10,outside 2020-23,7,2.72,lastgrowth,1,1.74,lastgrowth,1.0,1.74
+AAL,C_day10,pre-holdout outside 2020-23,7,2.72,lastgrowth,1,1.74,lastgrowth,1.0,1.74
+AAL,C_day10,2020-23,16,13.06,last,10,14.97,lastgrowth,12.0,31.87
+AAL,C_day10,2024 on,3,2.39,lastgrowth,0,2.06,lastgrowth,0.0,2.06
+AAL,C_day20,all,23,8.55,last,12,11.17,lastgrowth,15.0,22.7
+AAL,C_day20,outside 2020-23,7,1.97,lastgrowth,3,1.74,lastgrowth,3.0,1.74
+AAL,C_day20,pre-holdout outside 2020-23,7,1.97,lastgrowth,3,1.74,lastgrowth,3.0,1.74
+AAL,C_day20,2020-23,16,11.43,last,9,14.97,lastgrowth,12.0,31.87
+AAL,C_day20,2024 on,3,2.06,lastgrowth,2,2.06,lastgrowth,2.0,2.06
+AAL,ridge_with_flights,all,11,4.85,last,7,3.95,lastgrowth,7.0,8.22
+AAL,ridge_with_flights,outside 2020-23,3,1.11,lastgrowth,2,2.06,lastgrowth,2.0,2.06
+AAL,ridge_with_flights,pre-holdout outside 2020-23,3,1.11,lastgrowth,2,2.06,lastgrowth,2.0,2.06
+AAL,ridge_with_flights,2020-23,8,6.26,last,5,4.43,lastgrowth,5.0,10.53
+AAL,ridge_with_flights,2024 on,3,1.11,lastgrowth,2,2.06,lastgrowth,2.0,2.06
+AAL,ridge_without_flights,all,11,7.28,last,3,3.95,lastgrowth,3.0,8.22
+AAL,ridge_without_flights,outside 2020-23,3,5.26,lastgrowth,0,2.06,lastgrowth,0.0,2.06
+AAL,ridge_without_flights,pre-holdout outside 2020-23,3,5.26,lastgrowth,0,2.06,lastgrowth,0.0,2.06
+AAL,ridge_without_flights,2020-23,8,8.03,last,2,4.43,lastgrowth,3.0,10.53
+AAL,ridge_without_flights,2024 on,3,5.26,lastgrowth,0,2.06,lastgrowth,0.0,2.06
+AAL,last,all,23,11.17,last,0,11.17,lastgrowth,14.0,22.7
+AAL,last,outside 2020-23,7,2.49,lastgrowth,3,1.74,lastgrowth,3.0,1.74
+AAL,last,pre-holdout outside 2020-23,7,2.49,lastgrowth,3,1.74,lastgrowth,3.0,1.74
+AAL,last,2020-23,16,14.97,last,0,14.97,lastgrowth,11.0,31.87
+AAL,last,2024 on,3,2.68,lastgrowth,2,2.06,lastgrowth,2.0,2.06
+AAL,lastgrowth,all,23,22.7,last,9,11.17,lastgrowth,0.0,22.7
+AAL,lastgrowth,outside 2020-23,7,1.74,lastgrowth,0,1.74,lastgrowth,0.0,1.74
+AAL,lastgrowth,pre-holdout outside 2020-23,7,1.74,lastgrowth,0,1.74,lastgrowth,0.0,1.74
+AAL,lastgrowth,2020-23,16,31.87,last,5,14.97,lastgrowth,0.0,31.87
+AAL,lastgrowth,2024 on,3,2.06,lastgrowth,0,2.06,lastgrowth,0.0,2.06
+AAL,yearago,all,23,30.08,last,5,11.17,lastgrowth,8.0,22.7
+AAL,yearago,outside 2020-23,7,3.06,lastgrowth,3,1.74,lastgrowth,3.0,1.74
+AAL,yearago,pre-holdout outside 2020-23,7,3.06,lastgrowth,3,1.74,lastgrowth,3.0,1.74
+AAL,yearago,2020-23,16,41.91,last,2,14.97,lastgrowth,5.0,31.87
+AAL,yearago,2024 on,3,4.68,lastgrowth,1,2.06,lastgrowth,1.0,2.06
+AAL,avg4,all,23,18.02,last,5,11.17,lastgrowth,8.0,22.7
+AAL,avg4,outside 2020-23,7,2.4,lastgrowth,2,1.74,lastgrowth,2.0,1.74
+AAL,avg4,pre-holdout outside 2020-23,7,2.4,lastgrowth,2,1.74,lastgrowth,2.0,1.74
+AAL,avg4,2020-23,16,24.85,last,2,14.97,lastgrowth,6.0,31.87
+AAL,avg4,2024 on,3,3.4,lastgrowth,1,2.06,lastgrowth,1.0,2.06
+AAL,avg2y,all,23,24.62,last,3,11.17,lastgrowth,4.0,22.7
+AAL,avg2y,outside 2020-23,7,5.58,lastgrowth,1,1.74,lastgrowth,1.0,1.74
+AAL,avg2y,pre-holdout outside 2020-23,7,5.58,lastgrowth,1,1.74,lastgrowth,1.0,1.74
+AAL,avg2y,2020-23,16,32.95,last,2,14.97,lastgrowth,3.0,31.87
+AAL,avg2y,2024 on,3,9.71,lastgrowth,0,2.06,lastgrowth,0.0,2.06
+SKYW,A_part,all,19,5.11,last,12,12.84,lastgrowth,16.0,24.41
+SKYW,A_part,outside 2020-23,3,2.89,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,A_part,pre-holdout outside 2020-23,3,2.89,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,A_part,2020-23,16,5.52,last,10,13.8,lastgrowth,14.0,28.57
+SKYW,A_part,2024 on,3,2.89,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,A_trend,all,19,5.81,last,13,12.84,lastgrowth,16.0,24.41
+SKYW,A_trend,outside 2020-23,3,3.12,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,A_trend,pre-holdout outside 2020-23,3,3.12,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,A_trend,2020-23,16,6.32,last,11,13.8,lastgrowth,14.0,28.57
+SKYW,A_trend,2024 on,3,3.12,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,L_last,all,19,5.24,last,13,12.84,lastgrowth,16.0,24.41
+SKYW,L_last,outside 2020-23,3,2.6,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,L_last,pre-holdout outside 2020-23,3,2.6,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,L_last,2020-23,16,5.74,last,11,13.8,lastgrowth,14.0,28.57
+SKYW,L_last,2024 on,3,2.6,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,S_avg4,all,19,5.16,last,13,12.84,lastgrowth,16.0,24.41
+SKYW,S_avg4,outside 2020-23,3,2.9,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,S_avg4,pre-holdout outside 2020-23,3,2.9,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,S_avg4,2020-23,16,5.58,last,11,13.8,lastgrowth,14.0,28.57
+SKYW,S_avg4,2024 on,3,2.9,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,G_l3,all,19,13.5,last,12,12.84,lastgrowth,14.0,24.41
+SKYW,G_l3,outside 2020-23,3,3.17,lastgrowth,1,2.25,lastgrowth,1.0,2.25
+SKYW,G_l3,pre-holdout outside 2020-23,3,3.17,lastgrowth,1,2.25,lastgrowth,1.0,2.25
+SKYW,G_l3,2020-23,16,15.44,last,9,13.8,lastgrowth,13.0,28.57
+SKYW,G_l3,2024 on,3,3.17,lastgrowth,1,2.25,lastgrowth,1.0,2.25
+SKYW,C_full,all,19,0.99,last,18,12.84,lastgrowth,17.0,24.41
+SKYW,C_full,outside 2020-23,3,0.28,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_full,pre-holdout outside 2020-23,3,0.28,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_full,2020-23,16,1.13,last,15,13.8,lastgrowth,15.0,28.57
+SKYW,C_full,2024 on,3,0.28,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_full_trend,all,19,2.0,last,18,12.84,lastgrowth,17.0,24.41
+SKYW,C_full_trend,outside 2020-23,3,0.25,lastgrowth,3,2.25,lastgrowth,3.0,2.25
+SKYW,C_full_trend,pre-holdout outside 2020-23,3,0.25,lastgrowth,3,2.25,lastgrowth,3.0,2.25
+SKYW,C_full_trend,2020-23,16,2.32,last,15,13.8,lastgrowth,14.0,28.57
+SKYW,C_full_trend,2024 on,3,0.25,lastgrowth,3,2.25,lastgrowth,3.0,2.25
+SKYW,C_full_last,all,19,0.48,last,19,12.84,lastgrowth,18.0,24.41
+SKYW,C_full_last,outside 2020-23,3,0.55,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_full_last,pre-holdout outside 2020-23,3,0.55,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_full_last,2020-23,16,0.46,last,16,13.8,lastgrowth,16.0,28.57
+SKYW,C_full_last,2024 on,3,0.55,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_m1,all,19,6.46,last,13,12.84,lastgrowth,17.0,24.41
+SKYW,C_m1,outside 2020-23,3,2.78,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_m1,pre-holdout outside 2020-23,3,2.78,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_m1,2020-23,16,7.15,last,11,13.8,lastgrowth,15.0,28.57
+SKYW,C_m1,2024 on,3,2.78,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_m12,all,19,2.97,last,15,12.84,lastgrowth,17.0,24.41
+SKYW,C_m12,outside 2020-23,3,1.74,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_m12,pre-holdout outside 2020-23,3,1.74,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_m12,2020-23,16,3.2,last,12,13.8,lastgrowth,15.0,28.57
+SKYW,C_m12,2024 on,3,1.74,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_day10,all,19,9.78,last,13,12.84,lastgrowth,16.0,24.41
+SKYW,C_day10,outside 2020-23,3,3.94,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_day10,pre-holdout outside 2020-23,3,3.94,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_day10,2020-23,16,10.87,last,11,13.8,lastgrowth,14.0,28.57
+SKYW,C_day10,2024 on,3,3.94,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_day20,all,19,7.09,last,14,12.84,lastgrowth,15.0,24.41
+SKYW,C_day20,outside 2020-23,3,2.38,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_day20,pre-holdout outside 2020-23,3,2.38,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,C_day20,2020-23,16,7.97,last,11,13.8,lastgrowth,13.0,28.57
+SKYW,C_day20,2024 on,3,2.38,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,ridge_with_flights,all,11,4.63,avg4,7,6.41,lastgrowth,9.0,7.0
+SKYW,ridge_with_flights,outside 2020-23,3,2.93,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,ridge_with_flights,pre-holdout outside 2020-23,3,2.93,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,ridge_with_flights,2020-23,8,5.27,avg4,5,5.97,lastgrowth,7.0,8.78
+SKYW,ridge_with_flights,2024 on,3,2.93,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,ridge_without_flights,all,11,10.82,avg4,4,6.41,lastgrowth,4.0,7.0
+SKYW,ridge_without_flights,outside 2020-23,3,2.34,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,ridge_without_flights,pre-holdout outside 2020-23,3,2.34,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,ridge_without_flights,2020-23,8,13.99,avg4,2,5.97,lastgrowth,2.0,8.78
+SKYW,ridge_without_flights,2024 on,3,2.34,lastgrowth,2,2.25,lastgrowth,2.0,2.25
+SKYW,last,all,19,12.84,last,0,12.84,lastgrowth,10.0,24.41
+SKYW,last,outside 2020-23,3,7.71,lastgrowth,0,2.25,lastgrowth,0.0,2.25
+SKYW,last,pre-holdout outside 2020-23,3,7.71,lastgrowth,0,2.25,lastgrowth,0.0,2.25
+SKYW,last,2020-23,16,13.8,last,0,13.8,lastgrowth,10.0,28.57
+SKYW,last,2024 on,3,7.71,lastgrowth,0,2.25,lastgrowth,0.0,2.25
+SKYW,lastgrowth,all,19,24.41,last,9,12.84,lastgrowth,0.0,24.41
+SKYW,lastgrowth,outside 2020-23,3,2.25,lastgrowth,0,2.25,lastgrowth,0.0,2.25
+SKYW,lastgrowth,pre-holdout outside 2020-23,3,2.25,lastgrowth,0,2.25,lastgrowth,0.0,2.25
+SKYW,lastgrowth,2020-23,16,28.57,last,6,13.8,lastgrowth,0.0,28.57
+SKYW,lastgrowth,2024 on,3,2.25,lastgrowth,0,2.25,lastgrowth,0.0,2.25
+SKYW,yearago,all,19,24.95,last,3,12.84,lastgrowth,7.0,24.41
+SKYW,yearago,outside 2020-23,3,8.75,lastgrowth,0,2.25,lastgrowth,0.0,2.25
+SKYW,yearago,pre-holdout outside 2020-23,3,8.75,lastgrowth,0,2.25,lastgrowth,0.0,2.25
+SKYW,yearago,2020-23,16,27.99,last,2,13.8,lastgrowth,7.0,28.57
+SKYW,yearago,2024 on,3,8.75,lastgrowth,0,2.25,lastgrowth,0.0,2.25
+SKYW,avg4,all,19,14.49,last,11,12.84,lastgrowth,13.0,24.41
+SKYW,avg4,outside 2020-23,3,7.58,lastgrowth,0,2.25,lastgrowth,0.0,2.25
+SKYW,avg4,pre-holdout outside 2020-23,3,7.58,lastgrowth,0,2.25,lastgrowth,0.0,2.25
+SKYW,avg4,2020-23,16,15.78,last,9,13.8,lastgrowth,13.0,28.57
+SKYW,avg4,2024 on,3,7.58,lastgrowth,0,2.25,lastgrowth,0.0,2.25
+SKYW,avg2y,all,19,18.45,last,5,12.84,lastgrowth,10.0,24.41
+SKYW,avg2y,outside 2020-23,3,3.3,lastgrowth,1,2.25,lastgrowth,1.0,2.25
+SKYW,avg2y,pre-holdout outside 2020-23,3,3.3,lastgrowth,1,2.25,lastgrowth,1.0,2.25
+SKYW,avg2y,2020-23,16,21.29,last,3,13.8,lastgrowth,9.0,28.57
+SKYW,avg2y,2024 on,3,3.3,lastgrowth,1,2.25,lastgrowth,1.0,2.25
+JBLU,A_part,all,19,13.05,last,5,19.21,last,5.0,19.21
+JBLU,A_part,outside 2020-23,3,5.74,last,0,3.1,last,0.0,3.1
+JBLU,A_part,pre-holdout outside 2020-23,3,5.74,last,0,3.1,last,0.0,3.1
+JBLU,A_part,2020-23,16,14.42,last,5,22.23,last,5.0,22.23
+JBLU,A_part,2024 on,3,5.74,last,0,3.1,last,0.0,3.1
+JBLU,A_trend,all,19,7.92,last,10,19.21,last,10.0,19.21
+JBLU,A_trend,outside 2020-23,3,2.86,last,2,3.1,last,2.0,3.1
+JBLU,A_trend,pre-holdout outside 2020-23,3,2.86,last,2,3.1,last,2.0,3.1
+JBLU,A_trend,2020-23,16,8.86,last,8,22.23,last,8.0,22.23
+JBLU,A_trend,2024 on,3,2.86,last,2,3.1,last,2.0,3.1
+JBLU,L_last,all,19,12.72,last,7,19.21,last,7.0,19.21
+JBLU,L_last,outside 2020-23,3,2.52,last,1,3.1,last,1.0,3.1
+JBLU,L_last,pre-holdout outside 2020-23,3,2.52,last,1,3.1,last,1.0,3.1
+JBLU,L_last,2020-23,16,14.64,last,6,22.23,last,6.0,22.23
+JBLU,L_last,2024 on,3,2.52,last,1,3.1,last,1.0,3.1
+JBLU,S_avg4,all,19,11.38,last,8,19.21,last,8.0,19.21
+JBLU,S_avg4,outside 2020-23,3,3.81,last,1,3.1,last,1.0,3.1
+JBLU,S_avg4,pre-holdout outside 2020-23,3,3.81,last,1,3.1,last,1.0,3.1
+JBLU,S_avg4,2020-23,16,12.8,last,7,22.23,last,7.0,22.23
+JBLU,S_avg4,2024 on,3,3.81,last,1,3.1,last,1.0,3.1
+JBLU,G_l3,all,19,31.49,last,5,19.21,last,5.0,19.21
+JBLU,G_l3,outside 2020-23,3,3.96,last,1,3.1,last,1.0,3.1
+JBLU,G_l3,pre-holdout outside 2020-23,3,3.96,last,1,3.1,last,1.0,3.1
+JBLU,G_l3,2020-23,16,36.65,last,4,22.23,last,4.0,22.23
+JBLU,G_l3,2024 on,3,3.96,last,1,3.1,last,1.0,3.1
+JBLU,C_full,all,19,9.99,last,8,19.21,last,8.0,19.21
+JBLU,C_full,outside 2020-23,3,4.91,last,0,3.1,last,0.0,3.1
+JBLU,C_full,pre-holdout outside 2020-23,3,4.91,last,0,3.1,last,0.0,3.1
+JBLU,C_full,2020-23,16,10.94,last,8,22.23,last,8.0,22.23
+JBLU,C_full,2024 on,3,4.91,last,0,3.1,last,0.0,3.1
+JBLU,C_full_trend,all,19,10.22,last,12,19.21,last,12.0,19.21
+JBLU,C_full_trend,outside 2020-23,3,1.81,last,2,3.1,last,2.0,3.1
+JBLU,C_full_trend,pre-holdout outside 2020-23,3,1.81,last,2,3.1,last,2.0,3.1
+JBLU,C_full_trend,2020-23,16,11.8,last,10,22.23,last,10.0,22.23
+JBLU,C_full_trend,2024 on,3,1.81,last,2,3.1,last,2.0,3.1
+JBLU,C_full_last,all,19,3.35,last,13,19.21,last,13.0,19.21
+JBLU,C_full_last,outside 2020-23,3,1.64,last,2,3.1,last,2.0,3.1
+JBLU,C_full_last,pre-holdout outside 2020-23,3,1.64,last,2,3.1,last,2.0,3.1
+JBLU,C_full_last,2020-23,16,3.67,last,11,22.23,last,11.0,22.23
+JBLU,C_full_last,2024 on,3,1.64,last,2,3.1,last,2.0,3.1
+JBLU,C_m1,all,19,21.52,last,6,19.21,last,6.0,19.21
+JBLU,C_m1,outside 2020-23,3,5.19,last,1,3.1,last,1.0,3.1
+JBLU,C_m1,pre-holdout outside 2020-23,3,5.19,last,1,3.1,last,1.0,3.1
+JBLU,C_m1,2020-23,16,24.59,last,5,22.23,last,5.0,22.23
+JBLU,C_m1,2024 on,3,5.19,last,1,3.1,last,1.0,3.1
+JBLU,C_m12,all,19,10.45,last,6,19.21,last,6.0,19.21
+JBLU,C_m12,outside 2020-23,3,4.78,last,0,3.1,last,0.0,3.1
+JBLU,C_m12,pre-holdout outside 2020-23,3,4.78,last,0,3.1,last,0.0,3.1
+JBLU,C_m12,2020-23,16,11.52,last,6,22.23,last,6.0,22.23
+JBLU,C_m12,2024 on,3,4.78,last,0,3.1,last,0.0,3.1
+JBLU,C_day10,all,19,23.05,last,9,19.21,last,9.0,19.21
+JBLU,C_day10,outside 2020-23,3,5.53,last,2,3.1,last,2.0,3.1
+JBLU,C_day10,pre-holdout outside 2020-23,3,5.53,last,2,3.1,last,2.0,3.1
+JBLU,C_day10,2020-23,16,26.33,last,7,22.23,last,7.0,22.23
+JBLU,C_day10,2024 on,3,5.53,last,2,3.1,last,2.0,3.1
+JBLU,C_day20,all,19,22.99,last,4,19.21,last,4.0,19.21
+JBLU,C_day20,outside 2020-23,3,5.8,last,1,3.1,last,1.0,3.1
+JBLU,C_day20,pre-holdout outside 2020-23,3,5.8,last,1,3.1,last,1.0,3.1
+JBLU,C_day20,2020-23,16,26.22,last,3,22.23,last,3.0,22.23
+JBLU,C_day20,2024 on,3,5.8,last,1,3.1,last,1.0,3.1
+JBLU,ridge_with_flights,all,11,11.13,last,1,3.09,last,1.0,3.09
+JBLU,ridge_with_flights,outside 2020-23,3,7.0,last,0,3.1,last,0.0,3.1
+JBLU,ridge_with_flights,pre-holdout outside 2020-23,3,7.0,last,0,3.1,last,0.0,3.1
+JBLU,ridge_with_flights,2020-23,8,12.68,last,1,3.09,last,1.0,3.09
+JBLU,ridge_with_flights,2024 on,3,7.0,last,0,3.1,last,0.0,3.1
+JBLU,ridge_without_flights,all,11,12.69,last,1,3.09,last,1.0,3.09
+JBLU,ridge_without_flights,outside 2020-23,3,14.63,last,0,3.1,last,0.0,3.1
+JBLU,ridge_without_flights,pre-holdout outside 2020-23,3,14.63,last,0,3.1,last,0.0,3.1
+JBLU,ridge_without_flights,2020-23,8,11.97,last,1,3.09,last,1.0,3.09
+JBLU,ridge_without_flights,2024 on,3,14.63,last,0,3.1,last,0.0,3.1
+JBLU,last,all,19,19.21,last,0,19.21,last,0.0,19.21
+JBLU,last,outside 2020-23,3,3.1,last,0,3.1,last,0.0,3.1
+JBLU,last,pre-holdout outside 2020-23,3,3.1,last,0,3.1,last,0.0,3.1
+JBLU,last,2020-23,16,22.23,last,0,22.23,last,0.0,22.23
+JBLU,last,2024 on,3,3.1,last,0,3.1,last,0.0,3.1
+JBLU,lastgrowth,all,19,54.3,last,4,19.21,last,4.0,19.21
+JBLU,lastgrowth,outside 2020-23,3,3.12,last,1,3.1,last,1.0,3.1
+JBLU,lastgrowth,pre-holdout outside 2020-23,3,3.12,last,1,3.1,last,1.0,3.1
+JBLU,lastgrowth,2020-23,16,63.9,last,3,22.23,last,3.0,22.23
+JBLU,lastgrowth,2024 on,3,3.12,last,1,3.1,last,1.0,3.1
+JBLU,yearago,all,19,56.98,last,2,19.21,last,2.0,19.21
+JBLU,yearago,outside 2020-23,3,8.12,last,0,3.1,last,0.0,3.1
+JBLU,yearago,pre-holdout outside 2020-23,3,8.12,last,0,3.1,last,0.0,3.1
+JBLU,yearago,2020-23,16,66.14,last,2,22.23,last,2.0,22.23
+JBLU,yearago,2024 on,3,8.12,last,0,3.1,last,0.0,3.1
+JBLU,avg4,all,19,34.3,last,2,19.21,last,2.0,19.21
+JBLU,avg4,outside 2020-23,3,5.13,last,0,3.1,last,0.0,3.1
+JBLU,avg4,pre-holdout outside 2020-23,3,5.13,last,0,3.1,last,0.0,3.1
+JBLU,avg4,2020-23,16,39.77,last,2,22.23,last,2.0,22.23
+JBLU,avg4,2024 on,3,5.13,last,0,3.1,last,0.0,3.1
+JBLU,avg2y,all,19,36.44,last,3,19.21,last,3.0,19.21
+JBLU,avg2y,outside 2020-23,3,5.11,last,1,3.1,last,1.0,3.1
+JBLU,avg2y,pre-holdout outside 2020-23,3,5.11,last,1,3.1,last,1.0,3.1
+JBLU,avg2y,2020-23,16,42.31,last,2,22.23,last,2.0,22.23
+JBLU,avg2y,2024 on,3,5.11,last,1,3.1,last,1.0,3.1
+ALK,A_part,all,3,15.94,yearago,1,5.47,yearago,1.0,5.47
+ALK,A_part,outside 2020-23,2,21.53,yearago,0,3.99,yearago,0.0,3.99
+ALK,A_part,pre-holdout outside 2020-23,2,21.53,yearago,0,3.99,yearago,0.0,3.99
+ALK,A_part,2020-23,1,4.77,avg4,0,1.42,yearago,1.0,8.42
+ALK,A_part,2024 on,2,21.53,yearago,0,3.99,yearago,0.0,3.99
+ALK,A_trend,all,3,17.31,yearago,0,5.47,yearago,0.0,5.47
+ALK,A_trend,outside 2020-23,2,18.81,yearago,0,3.99,yearago,0.0,3.99
+ALK,A_trend,pre-holdout outside 2020-23,2,18.81,yearago,0,3.99,yearago,0.0,3.99
+ALK,A_trend,2020-23,1,14.31,avg4,0,1.42,yearago,0.0,8.42
+ALK,A_trend,2024 on,2,18.81,yearago,0,3.99,yearago,0.0,3.99
+ALK,L_last,all,3,12.08,yearago,1,5.47,yearago,1.0,5.47
+ALK,L_last,outside 2020-23,2,15.38,yearago,0,3.99,yearago,0.0,3.99
+ALK,L_last,pre-holdout outside 2020-23,2,15.38,yearago,0,3.99,yearago,0.0,3.99
+ALK,L_last,2020-23,1,5.48,avg4,0,1.42,yearago,1.0,8.42
+ALK,L_last,2024 on,2,15.38,yearago,0,3.99,yearago,0.0,3.99
+ALK,S_avg4,all,3,14.76,yearago,1,5.47,yearago,1.0,5.47
+ALK,S_avg4,outside 2020-23,2,19.85,yearago,0,3.99,yearago,0.0,3.99
+ALK,S_avg4,pre-holdout outside 2020-23,2,19.85,yearago,0,3.99,yearago,0.0,3.99
+ALK,S_avg4,2020-23,1,4.58,avg4,0,1.42,yearago,1.0,8.42
+ALK,S_avg4,2024 on,2,19.85,yearago,0,3.99,yearago,0.0,3.99
+ALK,G_l3,all,3,8.02,yearago,1,5.47,yearago,1.0,5.47
+ALK,G_l3,outside 2020-23,2,12.0,yearago,0,3.99,yearago,0.0,3.99
+ALK,G_l3,pre-holdout outside 2020-23,2,12.0,yearago,0,3.99,yearago,0.0,3.99
+ALK,G_l3,2020-23,1,0.06,avg4,1,1.42,yearago,1.0,8.42
+ALK,G_l3,2024 on,2,12.0,yearago,0,3.99,yearago,0.0,3.99
+ALK,C_full,all,3,6.8,yearago,2,5.47,yearago,2.0,5.47
+ALK,C_full,outside 2020-23,2,8.0,yearago,1,3.99,yearago,1.0,3.99
+ALK,C_full,pre-holdout outside 2020-23,2,8.0,yearago,1,3.99,yearago,1.0,3.99
+ALK,C_full,2020-23,1,4.39,avg4,0,1.42,yearago,1.0,8.42
+ALK,C_full,2024 on,2,8.0,yearago,1,3.99,yearago,1.0,3.99
+ALK,C_full_trend,all,3,9.68,yearago,1,5.47,yearago,1.0,5.47
+ALK,C_full_trend,outside 2020-23,2,7.54,yearago,1,3.99,yearago,1.0,3.99
+ALK,C_full_trend,pre-holdout outside 2020-23,2,7.54,yearago,1,3.99,yearago,1.0,3.99
+ALK,C_full_trend,2020-23,1,13.96,avg4,0,1.42,yearago,0.0,8.42
+ALK,C_full_trend,2024 on,2,7.54,yearago,1,3.99,yearago,1.0,3.99
+ALK,C_full_last,all,3,5.58,yearago,2,5.47,yearago,2.0,5.47
+ALK,C_full_last,outside 2020-23,2,5.82,yearago,1,3.99,yearago,1.0,3.99
+ALK,C_full_last,pre-holdout outside 2020-23,2,5.82,yearago,1,3.99,yearago,1.0,3.99
+ALK,C_full_last,2020-23,1,5.11,avg4,0,1.42,yearago,1.0,8.42
+ALK,C_full_last,2024 on,2,5.82,yearago,1,3.99,yearago,1.0,3.99
+ALK,C_m1,all,3,12.61,yearago,1,5.47,yearago,1.0,5.47
+ALK,C_m1,outside 2020-23,2,16.53,yearago,0,3.99,yearago,0.0,3.99
+ALK,C_m1,pre-holdout outside 2020-23,2,16.53,yearago,0,3.99,yearago,0.0,3.99
+ALK,C_m1,2020-23,1,4.77,avg4,0,1.42,yearago,1.0,8.42
+ALK,C_m1,2024 on,2,16.53,yearago,0,3.99,yearago,0.0,3.99
+ALK,C_m12,all,3,8.79,yearago,2,5.47,yearago,2.0,5.47
+ALK,C_m12,outside 2020-23,2,10.74,yearago,1,3.99,yearago,1.0,3.99
+ALK,C_m12,pre-holdout outside 2020-23,2,10.74,yearago,1,3.99,yearago,1.0,3.99
+ALK,C_m12,2020-23,1,4.89,avg4,0,1.42,yearago,1.0,8.42
+ALK,C_m12,2024 on,2,10.74,yearago,1,3.99,yearago,1.0,3.99
+ALK,C_day10,all,3,10.01,yearago,1,5.47,yearago,1.0,5.47
+ALK,C_day10,outside 2020-23,2,12.58,yearago,0,3.99,yearago,0.0,3.99
+ALK,C_day10,pre-holdout outside 2020-23,2,12.58,yearago,0,3.99,yearago,0.0,3.99
+ALK,C_day10,2020-23,1,4.85,avg4,0,1.42,yearago,1.0,8.42
+ALK,C_day10,2024 on,2,12.58,yearago,0,3.99,yearago,0.0,3.99
+ALK,C_day20,all,3,12.41,yearago,1,5.47,yearago,1.0,5.47
+ALK,C_day20,outside 2020-23,2,16.6,yearago,0,3.99,yearago,0.0,3.99
+ALK,C_day20,pre-holdout outside 2020-23,2,16.6,yearago,0,3.99,yearago,0.0,3.99
+ALK,C_day20,2020-23,1,4.03,avg4,0,1.42,yearago,1.0,8.42
+ALK,C_day20,2024 on,2,16.6,yearago,0,3.99,yearago,0.0,3.99
+ALK,ridge_with_flights,all,3,17.45,yearago,1,5.47,yearago,1.0,5.47
+ALK,ridge_with_flights,outside 2020-23,2,23.22,yearago,0,3.99,yearago,0.0,3.99
+ALK,ridge_with_flights,pre-holdout outside 2020-23,2,23.22,yearago,0,3.99,yearago,0.0,3.99
+ALK,ridge_with_flights,2020-23,1,5.91,avg4,0,1.42,yearago,1.0,8.42
+ALK,ridge_with_flights,2024 on,2,23.22,yearago,0,3.99,yearago,0.0,3.99
+ALK,ridge_without_flights,all,3,4.33,yearago,2,5.47,yearago,2.0,5.47
+ALK,ridge_without_flights,outside 2020-23,2,5.97,yearago,1,3.99,yearago,1.0,3.99
+ALK,ridge_without_flights,pre-holdout outside 2020-23,2,5.97,yearago,1,3.99,yearago,1.0,3.99
+ALK,ridge_without_flights,2020-23,1,1.04,avg4,1,1.42,yearago,1.0,8.42
+ALK,ridge_without_flights,2024 on,2,5.97,yearago,1,3.99,yearago,1.0,3.99
+ALK,last,all,3,10.97,yearago,0,5.47,yearago,0.0,5.47
+ALK,last,outside 2020-23,2,11.82,yearago,0,3.99,yearago,0.0,3.99
+ALK,last,pre-holdout outside 2020-23,2,11.82,yearago,0,3.99,yearago,0.0,3.99
+ALK,last,2020-23,1,9.26,avg4,0,1.42,yearago,0.0,8.42
+ALK,last,2024 on,2,11.82,yearago,0,3.99,yearago,0.0,3.99
+ALK,lastgrowth,all,3,7.54,yearago,2,5.47,yearago,2.0,5.47
+ALK,lastgrowth,outside 2020-23,2,7.73,yearago,1,3.99,yearago,1.0,3.99
+ALK,lastgrowth,pre-holdout outside 2020-23,2,7.73,yearago,1,3.99,yearago,1.0,3.99
+ALK,lastgrowth,2020-23,1,7.15,avg4,0,1.42,yearago,1.0,8.42
+ALK,lastgrowth,2024 on,2,7.73,yearago,1,3.99,yearago,1.0,3.99
+ALK,yearago,all,3,5.47,yearago,0,5.47,yearago,0.0,5.47
+ALK,yearago,outside 2020-23,2,3.99,yearago,0,3.99,yearago,0.0,3.99
+ALK,yearago,pre-holdout outside 2020-23,2,3.99,yearago,0,3.99,yearago,0.0,3.99
+ALK,yearago,2020-23,1,8.42,avg4,0,1.42,yearago,0.0,8.42
+ALK,yearago,2024 on,2,3.99,yearago,0,3.99,yearago,0.0,3.99
+ALK,avg4,all,3,6.02,yearago,1,5.47,yearago,1.0,5.47
+ALK,avg4,outside 2020-23,2,8.32,yearago,0,3.99,yearago,0.0,3.99
+ALK,avg4,pre-holdout outside 2020-23,2,8.32,yearago,0,3.99,yearago,0.0,3.99
+ALK,avg4,2020-23,1,1.42,avg4,0,1.42,yearago,1.0,8.42
+ALK,avg4,2024 on,2,8.32,yearago,0,3.99,yearago,0.0,3.99
+ALK,avg2y,all,3,5.82,yearago,1,5.47,yearago,1.0,5.47
+ALK,avg2y,outside 2020-23,2,4.25,yearago,1,3.99,yearago,1.0,3.99
+ALK,avg2y,pre-holdout outside 2020-23,2,4.25,yearago,1,3.99,yearago,1.0,3.99
+ALK,avg2y,2020-23,1,8.95,avg4,0,1.42,yearago,0.0,8.42
+ALK,avg2y,2024 on,2,4.25,yearago,1,3.99,yearago,1.0,3.99
+ULCC,A_part,all,8,4.02,lastgrowth,4,5.46,lastgrowth,4.0,5.46
+ULCC,A_part,outside 2020-23,3,5.86,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,A_part,pre-holdout outside 2020-23,3,5.86,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,A_part,2020-23,5,2.92,lastgrowth,2,3.28,lastgrowth,2.0,3.28
+ULCC,A_part,2024 on,3,5.86,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,A_trend,all,8,4.4,lastgrowth,5,5.46,lastgrowth,5.0,5.46
+ULCC,A_trend,outside 2020-23,3,5.04,lastgrowth,3,9.1,lastgrowth,3.0,9.1
+ULCC,A_trend,pre-holdout outside 2020-23,3,5.04,lastgrowth,3,9.1,lastgrowth,3.0,9.1
+ULCC,A_trend,2020-23,5,4.02,lastgrowth,2,3.28,lastgrowth,2.0,3.28
+ULCC,A_trend,2024 on,3,5.04,lastgrowth,3,9.1,lastgrowth,3.0,9.1
+ULCC,L_last,all,8,4.15,lastgrowth,5,5.46,lastgrowth,5.0,5.46
+ULCC,L_last,outside 2020-23,3,7.17,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,L_last,pre-holdout outside 2020-23,3,7.17,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,L_last,2020-23,5,2.34,lastgrowth,3,3.28,lastgrowth,3.0,3.28
+ULCC,L_last,2024 on,3,7.17,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,S_avg4,all,8,4.11,lastgrowth,4,5.46,lastgrowth,4.0,5.46
+ULCC,S_avg4,outside 2020-23,3,6.34,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,S_avg4,pre-holdout outside 2020-23,3,6.34,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,S_avg4,2020-23,5,2.77,lastgrowth,2,3.28,lastgrowth,2.0,3.28
+ULCC,S_avg4,2024 on,3,6.34,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,G_l3,all,8,4.5,lastgrowth,4,5.46,lastgrowth,4.0,5.46
+ULCC,G_l3,outside 2020-23,3,7.29,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,G_l3,pre-holdout outside 2020-23,3,7.29,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,G_l3,2020-23,5,2.82,lastgrowth,2,3.28,lastgrowth,2.0,3.28
+ULCC,G_l3,2024 on,3,7.29,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,C_full,all,8,1.77,lastgrowth,6,5.46,lastgrowth,6.0,5.46
+ULCC,C_full,outside 2020-23,3,2.55,lastgrowth,3,9.1,lastgrowth,3.0,9.1
+ULCC,C_full,pre-holdout outside 2020-23,3,2.55,lastgrowth,3,9.1,lastgrowth,3.0,9.1
+ULCC,C_full,2020-23,5,1.3,lastgrowth,3,3.28,lastgrowth,3.0,3.28
+ULCC,C_full,2024 on,3,2.55,lastgrowth,3,9.1,lastgrowth,3.0,9.1
+ULCC,C_full_trend,all,8,2.69,lastgrowth,6,5.46,lastgrowth,6.0,5.46
+ULCC,C_full_trend,outside 2020-23,3,2.13,lastgrowth,3,9.1,lastgrowth,3.0,9.1
+ULCC,C_full_trend,pre-holdout outside 2020-23,3,2.13,lastgrowth,3,9.1,lastgrowth,3.0,9.1
+ULCC,C_full_trend,2020-23,5,3.03,lastgrowth,3,3.28,lastgrowth,3.0,3.28
+ULCC,C_full_trend,2024 on,3,2.13,lastgrowth,3,9.1,lastgrowth,3.0,9.1
+ULCC,C_full_last,all,8,1.95,lastgrowth,6,5.46,lastgrowth,6.0,5.46
+ULCC,C_full_last,outside 2020-23,3,1.4,lastgrowth,3,9.1,lastgrowth,3.0,9.1
+ULCC,C_full_last,pre-holdout outside 2020-23,3,1.4,lastgrowth,3,9.1,lastgrowth,3.0,9.1
+ULCC,C_full_last,2020-23,5,2.28,lastgrowth,3,3.28,lastgrowth,3.0,3.28
+ULCC,C_full_last,2024 on,3,1.4,lastgrowth,3,9.1,lastgrowth,3.0,9.1
+ULCC,C_m1,all,8,4.72,lastgrowth,4,5.46,lastgrowth,4.0,5.46
+ULCC,C_m1,outside 2020-23,3,7.02,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,C_m1,pre-holdout outside 2020-23,3,7.02,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,C_m1,2020-23,5,3.35,lastgrowth,2,3.28,lastgrowth,2.0,3.28
+ULCC,C_m1,2024 on,3,7.02,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,C_m12,all,8,3.37,lastgrowth,4,5.46,lastgrowth,4.0,5.46
+ULCC,C_m12,outside 2020-23,3,4.77,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,C_m12,pre-holdout outside 2020-23,3,4.77,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,C_m12,2020-23,5,2.53,lastgrowth,2,3.28,lastgrowth,2.0,3.28
+ULCC,C_m12,2024 on,3,4.77,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,C_day10,all,8,7.48,lastgrowth,3,5.46,lastgrowth,3.0,5.46
+ULCC,C_day10,outside 2020-23,3,10.28,lastgrowth,1,9.1,lastgrowth,1.0,9.1
+ULCC,C_day10,pre-holdout outside 2020-23,3,10.28,lastgrowth,1,9.1,lastgrowth,1.0,9.1
+ULCC,C_day10,2020-23,5,5.8,lastgrowth,2,3.28,lastgrowth,2.0,3.28
+ULCC,C_day10,2024 on,3,10.28,lastgrowth,1,9.1,lastgrowth,1.0,9.1
+ULCC,C_day20,all,8,4.98,lastgrowth,4,5.46,lastgrowth,4.0,5.46
+ULCC,C_day20,outside 2020-23,3,5.62,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,C_day20,pre-holdout outside 2020-23,3,5.62,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,C_day20,2020-23,5,4.59,lastgrowth,2,3.28,lastgrowth,2.0,3.28
+ULCC,C_day20,2024 on,3,5.62,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,ridge_with_flights,all,8,4.22,lastgrowth,4,5.46,lastgrowth,4.0,5.46
+ULCC,ridge_with_flights,outside 2020-23,3,6.19,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,ridge_with_flights,pre-holdout outside 2020-23,3,6.19,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,ridge_with_flights,2020-23,5,3.04,lastgrowth,2,3.28,lastgrowth,2.0,3.28
+ULCC,ridge_with_flights,2024 on,3,6.19,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,ridge_without_flights,all,8,4.34,lastgrowth,4,5.46,lastgrowth,4.0,5.46
+ULCC,ridge_without_flights,outside 2020-23,3,4.93,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,ridge_without_flights,pre-holdout outside 2020-23,3,4.93,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,ridge_without_flights,2020-23,5,3.98,lastgrowth,2,3.28,lastgrowth,2.0,3.28
+ULCC,ridge_without_flights,2024 on,3,4.93,lastgrowth,2,9.1,lastgrowth,2.0,9.1
+ULCC,last,all,8,6.69,lastgrowth,2,5.46,lastgrowth,2.0,5.46
+ULCC,last,outside 2020-23,3,9.23,lastgrowth,1,9.1,lastgrowth,1.0,9.1
+ULCC,last,pre-holdout outside 2020-23,3,9.23,lastgrowth,1,9.1,lastgrowth,1.0,9.1
+ULCC,last,2020-23,5,5.16,lastgrowth,1,3.28,lastgrowth,1.0,3.28
+ULCC,last,2024 on,3,9.23,lastgrowth,1,9.1,lastgrowth,1.0,9.1
+ULCC,lastgrowth,all,8,5.46,lastgrowth,0,5.46,lastgrowth,0.0,5.46
+ULCC,lastgrowth,outside 2020-23,3,9.1,lastgrowth,0,9.1,lastgrowth,0.0,9.1
+ULCC,lastgrowth,pre-holdout outside 2020-23,3,9.1,lastgrowth,0,9.1,lastgrowth,0.0,9.1
+ULCC,lastgrowth,2020-23,5,3.28,lastgrowth,0,3.28,lastgrowth,0.0,3.28
+ULCC,lastgrowth,2024 on,3,9.1,lastgrowth,0,9.1,lastgrowth,0.0,9.1
+ULCC,yearago,all,8,14.63,lastgrowth,0,5.46,lastgrowth,0.0,5.46
+ULCC,yearago,outside 2020-23,3,18.84,lastgrowth,0,9.1,lastgrowth,0.0,9.1
+ULCC,yearago,pre-holdout outside 2020-23,3,18.84,lastgrowth,0,9.1,lastgrowth,0.0,9.1
+ULCC,yearago,2020-23,5,12.11,lastgrowth,0,3.28,lastgrowth,0.0,3.28
+ULCC,yearago,2024 on,3,18.84,lastgrowth,0,9.1,lastgrowth,0.0,9.1
+ULCC,avg4,all,8,9.71,lastgrowth,2,5.46,lastgrowth,2.0,5.46
+ULCC,avg4,outside 2020-23,3,10.84,lastgrowth,1,9.1,lastgrowth,1.0,9.1
+ULCC,avg4,pre-holdout outside 2020-23,3,10.84,lastgrowth,1,9.1,lastgrowth,1.0,9.1
+ULCC,avg4,2020-23,5,9.03,lastgrowth,1,3.28,lastgrowth,1.0,3.28
+ULCC,avg4,2024 on,3,10.84,lastgrowth,1,9.1,lastgrowth,1.0,9.1
+ULCC,avg2y,all,8,22.87,lastgrowth,0,5.46,lastgrowth,0.0,5.46
+ULCC,avg2y,outside 2020-23,3,24.18,lastgrowth,0,9.1,lastgrowth,0.0,9.1
+ULCC,avg2y,pre-holdout outside 2020-23,3,24.18,lastgrowth,0,9.1,lastgrowth,0.0,9.1
+ULCC,avg2y,2020-23,5,22.08,lastgrowth,0,3.28,lastgrowth,0.0,3.28
+ULCC,avg2y,2024 on,3,24.18,lastgrowth,0,9.1,lastgrowth,0.0,9.1
+POOL,A_part,all,95,6.8,last,58,12.59,,,
+POOL,A_part,outside 2020-23,25,3.97,lastgrowth,16,3.89,,,
+POOL,A_part,pre-holdout outside 2020-23,25,3.97,lastgrowth,16,3.89,,,
+POOL,A_part,2020-23,70,7.81,last,43,15.15,,,
+POOL,A_part,2024 on,17,5.53,lastgrowth,10,4.92,,,
+POOL,A_trend,all,91,6.12,last,57,12.97,,,
+POOL,A_trend,outside 2020-23,21,3.9,lastgrowth,15,4.24,,,
+POOL,A_trend,pre-holdout outside 2020-23,21,3.9,lastgrowth,15,4.24,,,
+POOL,A_trend,2020-23,70,6.78,last,42,15.15,,,
+POOL,A_trend,2024 on,17,4.66,lastgrowth,11,4.92,,,
+POOL,L_last,all,95,6.04,last,61,12.59,,,
+POOL,L_last,outside 2020-23,25,3.36,lastgrowth,15,3.89,,,
+POOL,L_last,pre-holdout outside 2020-23,25,3.36,lastgrowth,15,3.89,,,
+POOL,L_last,2020-23,70,7.0,last,44,15.15,,,
+POOL,L_last,2024 on,17,4.68,lastgrowth,10,4.92,,,
+POOL,S_avg4,all,95,5.92,last,64,12.59,,,
+POOL,S_avg4,outside 2020-23,25,3.71,lastgrowth,16,3.89,,,
+POOL,S_avg4,pre-holdout outside 2020-23,25,3.71,lastgrowth,16,3.89,,,
+POOL,S_avg4,2020-23,70,6.71,last,47,15.15,,,
+POOL,S_avg4,2024 on,17,5.15,lastgrowth,10,4.92,,,
+POOL,G_l3,all,93,14.75,last,52,12.78,,,
+POOL,G_l3,outside 2020-23,23,3.94,lastgrowth,14,4.09,,,
+POOL,G_l3,pre-holdout outside 2020-23,23,3.94,lastgrowth,14,4.09,,,
+POOL,G_l3,2020-23,70,18.3,last,35,15.15,,,
+POOL,G_l3,2024 on,17,4.97,lastgrowth,9,4.92,,,
+POOL,C_full,all,95,3.71,last,73,12.59,,,
+POOL,C_full,outside 2020-23,25,1.85,lastgrowth,19,3.89,,,
+POOL,C_full,pre-holdout outside 2020-23,25,1.85,lastgrowth,19,3.89,,,
+POOL,C_full,2020-23,70,4.37,last,55,15.15,,,
+POOL,C_full,2024 on,17,2.4,lastgrowth,13,4.92,,,
+POOL,C_full_trend,all,91,4.44,last,69,12.97,,,
+POOL,C_full_trend,outside 2020-23,21,1.59,lastgrowth,17,4.24,,,
+POOL,C_full_trend,pre-holdout outside 2020-23,21,1.59,lastgrowth,17,4.24,,,
+POOL,C_full_trend,2020-23,70,5.29,last,53,15.15,,,
+POOL,C_full_trend,2024 on,17,1.82,lastgrowth,14,4.92,,,
+POOL,C_full_last,all,95,1.85,last,81,12.59,,,
+POOL,C_full_last,outside 2020-23,25,1.36,lastgrowth,19,3.89,,,
+POOL,C_full_last,pre-holdout outside 2020-23,25,1.36,lastgrowth,19,3.89,,,
+POOL,C_full_last,2020-23,70,2.02,last,61,15.15,,,
+POOL,C_full_last,2024 on,17,1.68,lastgrowth,13,4.92,,,
+POOL,C_m1,all,95,8.94,last,59,12.59,,,
+POOL,C_m1,outside 2020-23,25,3.88,lastgrowth,17,3.89,,,
+POOL,C_m1,pre-holdout outside 2020-23,25,3.88,lastgrowth,17,3.89,,,
+POOL,C_m1,2020-23,70,10.74,last,45,15.15,,,
+POOL,C_m1,2024 on,17,5.36,lastgrowth,11,4.92,,,
+POOL,C_m12,all,95,5.55,last,63,12.59,,,
+POOL,C_m12,outside 2020-23,25,2.55,lastgrowth,18,3.89,,,
+POOL,C_m12,pre-holdout outside 2020-23,25,2.55,lastgrowth,18,3.89,,,
+POOL,C_m12,2020-23,70,6.62,last,45,15.15,,,
+POOL,C_m12,2024 on,17,3.44,lastgrowth,12,4.92,,,
+POOL,C_day10,all,95,11.38,last,56,12.59,,,
+POOL,C_day10,outside 2020-23,25,4.8,lastgrowth,11,3.89,,,
+POOL,C_day10,pre-holdout outside 2020-23,25,4.8,lastgrowth,11,3.89,,,
+POOL,C_day10,2020-23,70,13.73,last,42,15.15,,,
+POOL,C_day10,2024 on,17,6.03,lastgrowth,7,4.92,,,
+POOL,C_day20,all,95,9.82,last,52,12.59,,,
+POOL,C_day20,outside 2020-23,25,4.13,lastgrowth,14,3.89,,,
+POOL,C_day20,pre-holdout outside 2020-23,25,4.13,lastgrowth,14,3.89,,,
+POOL,C_day20,2020-23,70,11.85,last,38,15.15,,,
+POOL,C_day20,2024 on,17,5.27,lastgrowth,10,4.92,,,
+POOL,ridge_with_flights,all,55,6.56,last,28,5.77,,,
+POOL,ridge_with_flights,outside 2020-23,17,6.08,lastgrowth,9,4.92,,,
+POOL,ridge_with_flights,pre-holdout outside 2020-23,17,6.08,lastgrowth,9,4.92,,,
+POOL,ridge_with_flights,2020-23,38,6.78,last,19,5.4,,,
+POOL,ridge_with_flights,2024 on,17,6.08,lastgrowth,9,4.92,,,
+POOL,ridge_without_flights,all,55,8.55,last,23,5.77,,,
+POOL,ridge_without_flights,outside 2020-23,17,7.13,lastgrowth,6,4.92,,,
+POOL,ridge_without_flights,pre-holdout outside 2020-23,17,7.13,lastgrowth,6,4.92,,,
+POOL,ridge_without_flights,2020-23,38,9.19,last,14,5.4,,,
+POOL,ridge_without_flights,2024 on,17,7.13,lastgrowth,6,4.92,,,
+POOL,guide_asm,all,7,3.27,yearago,2,1.85,,,
+POOL,guide_asm,outside 2020-23,7,3.27,yearago,2,1.85,,,
+POOL,guide_asm,pre-holdout outside 2020-23,7,3.27,yearago,2,1.85,,,
+POOL,guide_asm,2024 on,3,5.2,avg4,0,2.73,,,
+POOL,last,all,95,12.59,last,0,12.59,,,
+POOL,last,outside 2020-23,25,5.41,lastgrowth,10,3.89,,,
+POOL,last,pre-holdout outside 2020-23,25,5.41,lastgrowth,10,3.89,,,
+POOL,last,2020-23,70,15.15,last,0,15.15,,,
+POOL,last,2024 on,17,6.61,lastgrowth,8,4.92,,,
+POOL,lastgrowth,all,95,25.65,last,41,12.59,,,
+POOL,lastgrowth,outside 2020-23,25,3.89,lastgrowth,0,3.89,,,
+POOL,lastgrowth,pre-holdout outside 2020-23,25,3.89,lastgrowth,0,3.89,,,
+POOL,lastgrowth,2020-23,70,33.42,last,26,15.15,,,
+POOL,lastgrowth,2024 on,17,4.92,lastgrowth,0,4.92,,,
+POOL,yearago,all,95,30.25,last,20,12.59,,,
+POOL,yearago,outside 2020-23,25,5.98,lastgrowth,10,3.89,,,
+POOL,yearago,pre-holdout outside 2020-23,25,5.98,lastgrowth,10,3.89,,,
+POOL,yearago,2020-23,70,38.91,last,8,15.15,,,
+POOL,yearago,2024 on,17,8.21,lastgrowth,4,4.92,,,
+POOL,avg4,all,95,18.42,last,33,12.59,,,
+POOL,avg4,outside 2020-23,25,4.85,lastgrowth,7,3.89,,,
+POOL,avg4,pre-holdout outside 2020-23,25,4.85,lastgrowth,7,3.89,,,
+POOL,avg4,2020-23,70,23.26,last,20,15.15,,,
+POOL,avg4,2024 on,17,6.22,lastgrowth,4,4.92,,,
+POOL,avg2y,all,95,23.64,last,20,12.59,,,
+POOL,avg2y,outside 2020-23,25,6.77,lastgrowth,9,3.89,,,
+POOL,avg2y,pre-holdout outside 2020-23,25,6.77,lastgrowth,9,3.89,,,
+POOL,avg2y,2020-23,70,29.67,last,11,15.15,,,
+POOL,avg2y,2024 on,17,9.16,lastgrowth,5,4.92,,,
