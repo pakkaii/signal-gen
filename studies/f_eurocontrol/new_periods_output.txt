@@ -1,0 +1,21 @@
+['series', 'period', 'forecaster', 'forecast', 'actual', 'pct_error', 'holdout']
+Ryanair guests     never scored before: 39/47 11.88 v 25.24 (last, min 36) | of which outside 2020-23: 5/6 0.52 v 1.38 (growth, min 5) | 2022-23 only: 19/24 3.95 v 12.34 (last, min 18)
+   last 8 signed misses % [-0.06, 0.35, 0.45, -0.61, -0.08, 0.09, 0.16, -0.86] | newest: [['2026-11', 13.8, 13.68, 13.8, 13.94]]
+Wizz seats         never scored before: 46/46 2.87 v 63.00 (last, min 42) | of which outside 2020-23: 1/1 0.76 v 2.91 (growth, min 1) | 2022-23 only: 24/24 0.84 v 11.83 (last, min 20)
+   last 8 signed misses % [0.01, -0.65, -0.66, 0.59, 0.1, 0.02, 0.55, -0.76] | newest: [['2026-11', 6876.95, 6824.35, 5794.97, 7077.03]]
+Wizz passengers    never scored before: 28/50 21.16 v 66.12 (last, min 28) | of which outside 2020-23: 4/6 1.74 v 2.89 (yearago, min 4) | 2022-23 only: 11/24 11.38 v 10.43 (last, min 11)
+   last 8 signed misses % [0.74, -1.94, -1.41, -1.45, -1.56, -1.08, 0.11, 5.4] | newest: [['2026-11', 5772.08, 6083.92, 5254.27, 6296.3]]
+easyJet seats      never scored before: 7/7 0.59 v 5.20 (growth, min 7) | of which outside 2020-23: 3/4 0.38 v 2.12 (growth3, min 3) | 2022-23 only: 4/4 0.66 v 7.75 (growth, min 4)
+   last 8 signed misses % [0.18, 0.16, 0.46, 0.1, 0.57, 0.4, -1.16, -0.41] | newest: [['2026Q3', 31222, 31092.81, 30398.0, 30705.22]]
+easyJet passengers never scored before: 5/7 2.17 v 6.64 (growth, min 5) | of which outside 2020-23: 4/4 0.68 v 2.33 (growth3, min 3) | 2022-23 only: 3/4 3.17 v 10.43 (growth, min 3)
+   last 8 signed misses % [-1.31, 2.02, 0.63, 0.14, -1.24, 0.08, 2.58, -0.87] | newest: [['2026Q3', 28561, 28313.43, 28082.0, 27960.48]]
+Lufthansa flights  never scored before: - | of which outside 2020-23: - | 2022-23 only: -
+   last 8 signed misses % [1.15, 0.5, -0.67, -0.39, 0.18, 0.06] | newest: [['2026Q3', 285783.0, 285958.77, 293156.0, 275539.89]]
+
+Without the low-base rule added after the first run (3 days left out, all periods | outside 2020-23)
+Ryanair guests 65/79 13.84 v 19.43 (last, min 62) | 29/35 0.58 v 2.14 (growth, min 29)
+Wizz seats 82/82 2.30 v 38.72 (last, min 73) | 30/35 0.63 v 3.17 (growth, min 30)
+Wizz passengers 52/82 15.96 v 43.30 (last, min 48) | 26/35 1.46 v 3.29 (growth, min 26)
+easyJet seats 15/15 0.48 v 3.86 (growth, min 14) | 10/11 0.42 v 2.20 (growth3, min 10)
+easyJet passengers 11/15 1.56 v 4.87 (growth, min 11) | 9/11 0.98 v 2.72 (growth3, min 8)
+Lufthansa flights 5/6 0.49 v 2.37 (growth, min 5) | 5/6 0.49 v 2.37 (growth, min 5)

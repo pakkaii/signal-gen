@@ -1,5 +1,7 @@
 # Airports, deep test: do daily flight counts forecast the monthly passengers airport operators report?
 
+**Update, 16 December 2026.** The airports were tested again in [`../f_eurocontrol/results.md`](../f_eurocontrol/results.md), which replaces the verdicts below. The statement that a script has no daily count before the releases is wrong: Eurocontrol publishes a daily airport file each morning.
+
 Eighth test under version 2 of the protocol. An airport operator's main figure is passengers, published every month. Official daily counts of flights at each airport are free. This test asks whether those counts, complete or part-complete before the operator's own release, forecast the passenger figure. Seven listed operators were pooled: Aena and Athens International Airport (the two ideas under test), plus Fraport, Flughafen Wien, Flughafen Zürich, Copenhagen Airports and Aéroports de Paris.
 
 ## Verdicts

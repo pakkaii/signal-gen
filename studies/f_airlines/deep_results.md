@@ -1,5 +1,7 @@
 # European airlines, deep test: do Eurocontrol's daily flight counts by airline forecast what the airline reports?
 
+**Update, 16 December 2026.** This source was tested again in [`../f_eurocontrol/results.md`](../f_eurocontrol/results.md), which replaces the European verdicts below. Two statements here are wrong: the daily history goes back to January 2020, not October 2023, and the file does update at weekends and holidays.
+
 Tested 23 November 2026, in two sittings (the first was cut off; the second checked the files, fetched what was missing, re-froze the choices and scored the holdout). Four companies: Ryanair, Wizz Air, easyJet, Deutsche Lufthansa.
 
 The main find is a file the airports test did not know about. Eurocontrol (Europe's air traffic control agency) publishes **flights per day for 52 named airline groups**, free, no key, **each day the next morning**. An airline's flights are counted directly; no airport stand-in is needed.

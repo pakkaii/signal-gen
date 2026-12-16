@@ -1,0 +1,158 @@
+
+== Ryanair guests | form seasonal
+   0 left out    | all: 70/79 7.29 v 19.43 (last, min 64) | out 20-23: 31/35 0.52 v 2.14 (growth, min 31) | recent: 10/12 0.29 v 1.38 (growth, min 10)
+   1 left out    | all: 70/79 7.31 v 19.43 (last, min 64) | out 20-23: 30/35 0.61 v 2.14 (growth, min 30) | recent: 10/12 0.37 v 1.38 (growth, min 10)
+   2 left out    | all: 70/79 7.40 v 19.43 (last, min 64) | out 20-23: 30/35 0.59 v 2.14 (growth, min 30) | recent: 10/12 0.38 v 1.38 (growth, min 10)
+   3 left out    | all: 70/79 7.30 v 19.43 (last, min 63) | out 20-23: 29/35 0.58 v 2.14 (growth, min 29) | recent: 10/12 0.36 v 1.38 (growth, min 9)
+   5 left out    | all: 67/79 7.50 v 19.43 (last, min 61) | out 20-23: 27/35 0.65 v 2.14 (growth, min 27) | recent: 8/12 0.39 v 1.38 (growth, min 8)
+   7 left out    | all: 64/79 7.98 v 19.43 (last, min 59) | out 20-23: 26/35 0.99 v 2.14 (growth, min 26) | recent: 8/12 0.94 v 1.38 (growth, min 8)
+  10 left out    | all: 65/79 8.37 v 19.43 (last, min 59) | out 20-23: 25/35 0.82 v 2.14 (growth, min 25) | recent: 10/12 0.35 v 1.38 (growth, min 9)
+  15 left out    | all: 63/79 10.07 v 19.43 (last, min 56) | out 20-23: 24/35 1.01 v 2.14 (growth, min 24) | recent: 9/12 0.72 v 1.38 (growth, min 9)
+  20 left out    | all: 63/79 11.80 v 19.43 (last, min 51) | out 20-23: 21/35 1.42 v 2.14 (growth, min 21) | recent: 8/12 0.91 v 1.38 (growth, min 8)
+   1d before, lag1| all: 70/79 7.29 v 19.43 (last, min 64) | out 20-23: 31/35 0.52 v 2.14 (growth, min 31) | recent: 10/12 0.29 v 1.38 (growth, min 10) | median days missing 0
+   1d before, lag3| all: 70/79 7.39 v 19.43 (last, min 64) | out 20-23: 30/35 0.57 v 2.14 (growth, min 30) | recent: 10/12 0.33 v 1.38 (growth, min 10) | median days missing 1
+   2d before, lag1| all: 70/79 7.27 v 19.43 (last, min 64) | out 20-23: 30/35 0.54 v 2.14 (growth, min 30) | recent: 10/12 0.31 v 1.38 (growth, min 10) | median days missing 0
+   2d before, lag3| all: 70/79 7.46 v 19.43 (last, min 64) | out 20-23: 30/35 0.58 v 2.14 (growth, min 30) | recent: 10/12 0.36 v 1.38 (growth, min 10) | median days missing 2
+   3d before, lag1| all: 70/79 7.39 v 19.43 (last, min 64) | out 20-23: 30/35 0.57 v 2.14 (growth, min 30) | recent: 10/12 0.33 v 1.38 (growth, min 10) | median days missing 1
+   3d before, lag3| all: 70/79 7.57 v 19.43 (last, min 63) | out 20-23: 29/35 0.62 v 2.14 (growth, min 29) | recent: 10/12 0.44 v 1.38 (growth, min 9) | median days missing 3
+   5d before, lag1| all: 70/79 7.57 v 19.43 (last, min 63) | out 20-23: 29/35 0.62 v 2.14 (growth, min 29) | recent: 10/12 0.44 v 1.38 (growth, min 9) | median days missing 3
+   5d before, lag3| all: 70/79 7.71 v 19.43 (last, min 62) | out 20-23: 28/35 0.69 v 2.14 (growth, min 28) | recent: 9/12 0.40 v 1.38 (growth, min 9) | median days missing 5
+   7d before, lag1| all: 70/79 7.71 v 19.43 (last, min 62) | out 20-23: 28/35 0.69 v 2.14 (growth, min 28) | recent: 9/12 0.40 v 1.38 (growth, min 9) | median days missing 5
+   7d before, lag3| all: 67/79 7.83 v 19.43 (last, min 59) | out 20-23: 26/35 0.80 v 2.14 (growth, min 26) | recent: 9/12 0.42 v 1.38 (growth, min 9) | median days missing 7
+  10d before, lag1| all: 66/79 8.01 v 19.43 (last, min 58) | out 20-23: 24/35 0.90 v 2.14 (growth, min 24) | recent: 8/12 0.47 v 1.38 (growth, min 8) | median days missing 8
+  10d before, lag3| all: 65/79 8.37 v 19.43 (last, min 58) | out 20-23: 24/35 0.98 v 2.14 (growth, min 24) | recent: 8/12 0.61 v 1.38 (growth, min 8) | median days missing 10
+  14d before, lag1| all: 64/79 9.08 v 19.43 (last, min 57) | out 20-23: 24/35 0.97 v 2.14 (growth, min 24) | recent: 10/12 0.57 v 1.38 (growth, min 9) | median days missing 12
+  14d before, lag3| all: 63/79 9.64 v 19.43 (last, min 55) | out 20-23: 23/35 1.06 v 2.14 (growth, min 23) | recent: 8/12 0.67 v 1.38 (growth, min 8) | median days missing 14
+
+== Wizz seats | form plain
+   0 left out    | all: 82/82 1.44 v 38.72 (last, min 77) | out 20-23: 31/35 0.47 v 3.17 (growth, min 31) | recent: 11/12 0.39 v 3.44 (growth, min 10)
+   1 left out    | all: 82/82 1.56 v 38.72 (last, min 75) | out 20-23: 31/35 0.50 v 3.17 (growth, min 31) | recent: 11/12 0.40 v 3.44 (growth, min 11)
+   2 left out    | all: 82/82 1.70 v 38.72 (last, min 74) | out 20-23: 31/35 0.59 v 3.17 (growth, min 31) | recent: 11/12 0.53 v 3.44 (growth, min 11)
+   3 left out    | all: 82/82 1.89 v 38.72 (last, min 73) | out 20-23: 30/35 0.63 v 3.17 (growth, min 30) | recent: 11/12 0.56 v 3.44 (growth, min 11)
+   5 left out    | all: 81/82 2.24 v 38.72 (last, min 74) | out 20-23: 30/35 0.75 v 3.17 (growth, min 30) | recent: 11/12 0.80 v 3.44 (growth, min 11)
+   7 left out    | all: 80/82 2.97 v 38.72 (last, min 72) | out 20-23: 30/35 0.86 v 3.17 (growth, min 30) | recent: 11/12 0.91 v 3.44 (growth, min 11)
+  10 left out    | all: 78/82 3.99 v 38.72 (last, min 70) | out 20-23: 27/35 1.16 v 3.17 (growth, min 27) | recent: 10/12 1.20 v 3.44 (growth, min 10)
+  15 left out    | all: 76/82 7.38 v 38.72 (last, min 63) | out 20-23: 23/35 1.53 v 3.17 (growth, min 23) | recent: 8/12 1.84 v 3.44 (growth, min 8)
+  20 left out    | all: 69/82 10.52 v 38.72 (last, min 60) | out 20-23: 25/35 1.74 v 3.17 (growth, min 25) | recent: 7/12 2.72 v 3.44 (growth, min 7)
+   1d before, lag1| all: 82/82 1.44 v 38.72 (last, min 77) | out 20-23: 31/35 0.47 v 3.17 (growth, min 31) | recent: 11/12 0.39 v 3.44 (growth, min 10) | median days missing 0
+   1d before, lag3| all: 82/82 1.55 v 38.72 (last, min 76) | out 20-23: 31/35 0.51 v 3.17 (growth, min 31) | recent: 11/12 0.44 v 3.44 (growth, min 11) | median days missing 1
+   2d before, lag1| all: 82/82 1.52 v 38.72 (last, min 76) | out 20-23: 31/35 0.50 v 3.17 (growth, min 31) | recent: 11/12 0.41 v 3.44 (growth, min 11) | median days missing 0
+   2d before, lag3| all: 82/82 1.67 v 38.72 (last, min 75) | out 20-23: 31/35 0.59 v 3.17 (growth, min 31) | recent: 11/12 0.57 v 3.44 (growth, min 11) | median days missing 2
+   3d before, lag1| all: 82/82 1.55 v 38.72 (last, min 76) | out 20-23: 31/35 0.51 v 3.17 (growth, min 31) | recent: 11/12 0.44 v 3.44 (growth, min 11) | median days missing 1
+   3d before, lag3| all: 82/82 1.89 v 38.72 (last, min 74) | out 20-23: 31/35 0.64 v 3.17 (growth, min 31) | recent: 11/12 0.59 v 3.44 (growth, min 11) | median days missing 3
+   5d before, lag1| all: 82/82 1.89 v 38.72 (last, min 74) | out 20-23: 31/35 0.64 v 3.17 (growth, min 31) | recent: 11/12 0.59 v 3.44 (growth, min 11) | median days missing 3
+   5d before, lag3| all: 81/82 2.17 v 38.72 (last, min 73) | out 20-23: 30/35 0.76 v 3.17 (growth, min 30) | recent: 11/12 0.82 v 3.44 (growth, min 10) | median days missing 5
+   7d before, lag1| all: 81/82 2.17 v 38.72 (last, min 73) | out 20-23: 30/35 0.76 v 3.17 (growth, min 30) | recent: 11/12 0.82 v 3.44 (growth, min 10) | median days missing 5
+   7d before, lag3| all: 80/82 2.68 v 38.72 (last, min 72) | out 20-23: 29/35 0.87 v 3.17 (growth, min 29) | recent: 10/12 0.95 v 3.44 (growth, min 10) | median days missing 7
+  10d before, lag1| all: 80/82 3.02 v 38.72 (last, min 71) | out 20-23: 28/35 0.95 v 3.17 (growth, min 28) | recent: 10/12 1.01 v 3.44 (growth, min 10) | median days missing 8
+  10d before, lag3| all: 79/82 4.15 v 38.72 (last, min 68) | out 20-23: 25/35 1.17 v 3.17 (growth, min 25) | recent: 9/12 1.18 v 3.44 (growth, min 9) | median days missing 10
+  14d before, lag1| all: 78/82 5.01 v 38.72 (last, min 65) | out 20-23: 24/35 1.36 v 3.17 (growth, min 24) | recent: 8/12 1.50 v 3.44 (growth, min 8) | median days missing 12
+  14d before, lag3| all: 76/82 6.23 v 38.72 (last, min 65) | out 20-23: 25/35 1.41 v 3.17 (growth, min 25) | recent: 8/12 1.64 v 3.44 (growth, min 8) | median days missing 14
+
+== Wizz passengers | form growth_alone
+   0 left out    | all: 57/82 13.58 v 43.30 (last, min 51) | out 20-23: 26/35 1.43 v 3.29 (growth, min 26) | recent: 9/12 1.64 v 4.42 (growth, min 9)
+   1 left out    | all: 58/82 13.61 v 43.30 (last, min 52) | out 20-23: 27/35 1.40 v 3.29 (growth, min 27) | recent: 10/12 1.55 v 4.42 (growth, min 10)
+   2 left out    | all: 57/82 13.60 v 43.30 (last, min 52) | out 20-23: 27/35 1.37 v 3.29 (growth, min 27) | recent: 10/12 1.40 v 4.42 (growth, min 10)
+   3 left out    | all: 57/82 13.59 v 43.30 (last, min 51) | out 20-23: 26/35 1.46 v 3.29 (growth, min 26) | recent: 10/12 1.53 v 4.42 (growth, min 10)
+   5 left out    | all: 56/82 13.48 v 43.30 (last, min 53) | out 20-23: 27/35 1.60 v 3.29 (growth, min 27) | recent: 10/12 1.81 v 4.42 (growth, min 10)
+   7 left out    | all: 57/82 13.54 v 43.30 (last, min 52) | out 20-23: 26/35 1.75 v 3.29 (growth, min 26) | recent: 9/12 1.87 v 4.42 (growth, min 9)
+  10 left out    | all: 56/82 13.83 v 43.30 (last, min 52) | out 20-23: 24/35 1.93 v 3.29 (growth, min 24) | recent: 10/12 1.88 v 4.42 (growth, min 10)
+  15 left out    | all: 59/82 15.14 v 43.30 (last, min 56) | out 20-23: 27/35 2.18 v 3.29 (growth, min 26) | recent: 10/12 2.49 v 4.42 (growth, min 10)
+  20 left out    | all: 51/82 17.64 v 43.30 (last, min 50) | out 20-23: 24/35 2.37 v 3.29 (growth, min 24) | recent: 8/12 3.53 v 4.42 (growth, min 8)
+   1d before, lag1| all: 57/82 13.58 v 43.30 (last, min 51) | out 20-23: 26/35 1.43 v 3.29 (growth, min 26) | recent: 9/12 1.64 v 4.42 (growth, min 9) | median days missing 0
+   1d before, lag3| all: 58/82 13.49 v 43.30 (last, min 52) | out 20-23: 27/35 1.38 v 3.29 (growth, min 27) | recent: 10/12 1.52 v 4.42 (growth, min 10) | median days missing 1
+   2d before, lag1| all: 57/82 13.57 v 43.30 (last, min 52) | out 20-23: 27/35 1.40 v 3.29 (growth, min 27) | recent: 10/12 1.59 v 4.42 (growth, min 10) | median days missing 0
+   2d before, lag3| all: 57/82 13.43 v 43.30 (last, min 52) | out 20-23: 27/35 1.40 v 3.29 (growth, min 27) | recent: 10/12 1.50 v 4.42 (growth, min 10) | median days missing 2
+   3d before, lag1| all: 58/82 13.49 v 43.30 (last, min 52) | out 20-23: 27/35 1.38 v 3.29 (growth, min 27) | recent: 10/12 1.52 v 4.42 (growth, min 10) | median days missing 1
+   3d before, lag3| all: 57/82 13.50 v 43.30 (last, min 52) | out 20-23: 27/35 1.46 v 3.29 (growth, min 27) | recent: 10/12 1.56 v 4.42 (growth, min 10) | median days missing 3
+   5d before, lag1| all: 57/82 13.50 v 43.30 (last, min 52) | out 20-23: 27/35 1.46 v 3.29 (growth, min 27) | recent: 10/12 1.56 v 4.42 (growth, min 10) | median days missing 3
+   5d before, lag3| all: 58/82 13.73 v 43.30 (last, min 53) | out 20-23: 27/35 1.64 v 3.29 (growth, min 27) | recent: 9/12 1.89 v 4.42 (growth, min 9) | median days missing 5
+   7d before, lag1| all: 58/82 13.73 v 43.30 (last, min 53) | out 20-23: 27/35 1.64 v 3.29 (growth, min 27) | recent: 9/12 1.89 v 4.42 (growth, min 9) | median days missing 5
+   7d before, lag3| all: 57/82 13.80 v 43.30 (last, min 52) | out 20-23: 25/35 1.75 v 3.29 (growth, min 25) | recent: 9/12 1.88 v 4.42 (growth, min 9) | median days missing 7
+  10d before, lag1| all: 56/82 13.88 v 43.30 (last, min 51) | out 20-23: 24/35 1.78 v 3.29 (growth, min 24) | recent: 9/12 1.88 v 4.42 (growth, min 9) | median days missing 8
+  10d before, lag3| all: 55/82 13.98 v 43.30 (last, min 52) | out 20-23: 24/35 1.94 v 3.29 (growth, min 24) | recent: 10/12 1.90 v 4.42 (growth, min 10) | median days missing 10
+  14d before, lag1| all: 57/82 14.41 v 43.30 (last, min 52) | out 20-23: 24/35 2.13 v 3.29 (growth, min 24) | recent: 9/12 2.30 v 4.42 (growth, min 9) | median days missing 12
+  14d before, lag3| all: 57/82 14.88 v 43.30 (last, min 54) | out 20-23: 26/35 2.11 v 3.29 (growth, min 26) | recent: 9/12 2.38 v 4.42 (growth, min 9) | median days missing 14
+
+== easyJet seats | form seasonal
+   0 left out    | all: 15/15 0.41 v 3.86 (growth, min 14) | out 20-23: 9/11 0.39 v 2.20 (growth3, min 9) | recent: 7/8 0.43 v 2.02 (growth3, min 7)
+   3 left out    | all: 15/15 0.48 v 3.86 (growth, min 14) | out 20-23: 10/11 0.42 v 2.20 (growth3, min 10) | recent: 8/8 0.43 v 2.02 (growth3, min 7)
+   7 left out    | all: 14/15 0.83 v 3.86 (growth, min 14) | out 20-23: 8/11 0.60 v 2.20 (growth3, min 8) | recent: 6/8 0.70 v 2.02 (growth3, min 6)
+  15 left out    | all: 14/15 0.63 v 3.86 (growth, min 14) | out 20-23: 9/11 0.40 v 2.20 (growth3, min 9) | recent: 7/8 0.45 v 2.02 (growth3, min 7)
+  30 left out    | all: 14/15 1.32 v 3.86 (growth, min 14) | out 20-23: 8/11 0.89 v 2.20 (growth3, min 8) | recent: 6/8 0.82 v 2.02 (growth3, min 6)
+  45 left out    | all: 11/15 1.92 v 3.86 (growth, min 11) | out 20-23: 6/11 1.82 v 2.20 (growth3, min 6) | recent: 4/8 2.02 v 2.02 (growth3, min 4)
+  61 left out    | all: 7/15 4.27 v 3.86 (growth, min 7) | out 20-23: 6/11 2.60 v 2.20 (growth3, min 5) | recent: 4/8 2.82 v 2.02 (growth3, min 3)
+   3d before, lag1| all: 15/15 0.41 v 3.86 (growth, min 14) | out 20-23: 9/11 0.39 v 2.20 (growth3, min 9) | recent: 7/8 0.43 v 2.02 (growth3, min 7) | median days missing 0
+   3d before, lag3| all: 15/15 0.41 v 3.86 (growth, min 14) | out 20-23: 9/11 0.39 v 2.20 (growth3, min 9) | recent: 7/8 0.43 v 2.02 (growth3, min 7) | median days missing 0
+   7d before, lag1| all: 15/15 0.41 v 3.86 (growth, min 14) | out 20-23: 9/11 0.39 v 2.20 (growth3, min 9) | recent: 7/8 0.43 v 2.02 (growth3, min 7) | median days missing 0
+   7d before, lag3| all: 15/15 0.41 v 3.86 (growth, min 14) | out 20-23: 9/11 0.39 v 2.20 (growth3, min 9) | recent: 7/8 0.43 v 2.02 (growth3, min 7) | median days missing 0
+  14d before, lag1| all: 15/15 0.41 v 3.86 (growth, min 14) | out 20-23: 9/11 0.39 v 2.20 (growth3, min 9) | recent: 7/8 0.43 v 2.02 (growth3, min 7) | median days missing 0
+  14d before, lag3| all: 15/15 0.41 v 3.86 (growth, min 14) | out 20-23: 9/11 0.39 v 2.20 (growth3, min 9) | recent: 7/8 0.43 v 2.02 (growth3, min 7) | median days missing 0
+  21d before, lag1| all: 15/15 0.38 v 3.86 (growth, min 14) | out 20-23: 9/11 0.36 v 2.20 (growth3, min 9) | recent: 7/8 0.39 v 2.02 (growth3, min 7) | median days missing 0
+  21d before, lag3| all: 15/15 0.39 v 3.86 (growth, min 14) | out 20-23: 9/11 0.35 v 2.20 (growth3, min 9) | recent: 7/8 0.39 v 2.02 (growth3, min 7) | median days missing 0
+  30d before, lag1| all: 14/15 0.55 v 3.86 (growth, min 14) | out 20-23: 9/11 0.40 v 2.20 (growth3, min 9) | recent: 7/8 0.39 v 2.02 (growth3, min 7) | median days missing 6
+  30d before, lag3| all: 15/15 0.48 v 3.86 (growth, min 15) | out 20-23: 9/11 0.37 v 2.20 (growth3, min 9) | recent: 7/8 0.33 v 2.02 (growth3, min 7) | median days missing 8
+  45d before, lag1| all: 14/15 0.69 v 3.86 (growth, min 14) | out 20-23: 9/11 0.59 v 2.20 (growth3, min 9) | recent: 7/8 0.66 v 2.02 (growth3, min 7) | median days missing 21
+  45d before, lag3| all: 14/15 0.69 v 3.86 (growth, min 14) | out 20-23: 9/11 0.59 v 2.20 (growth3, min 9) | recent: 7/8 0.63 v 2.02 (growth3, min 7) | median days missing 23
+  60d before, lag1| all: 13/15 0.75 v 3.86 (growth, min 13) | out 20-23: 8/11 0.65 v 2.20 (growth3, min 8) | recent: 6/8 0.80 v 2.02 (growth3, min 6) | median days missing 36
+  60d before, lag3| all: 13/15 0.80 v 3.86 (growth, min 13) | out 20-23: 7/11 0.74 v 2.20 (growth3, min 7) | recent: 5/8 0.92 v 2.02 (growth3, min 5) | median days missing 38
+
+== easyJet passengers | form seasonal
+   0 left out    | all: 11/15 1.61 v 4.87 (growth, min 11) | out 20-23: 8/11 1.01 v 2.72 (growth3, min 8) | recent: 6/8 1.11 v 2.87 (growth3, min 6)
+   3 left out    | all: 11/15 1.56 v 4.87 (growth, min 11) | out 20-23: 9/11 0.98 v 2.72 (growth3, min 8) | recent: 6/8 1.11 v 2.87 (growth3, min 6)
+   7 left out    | all: 12/15 1.56 v 4.87 (growth, min 12) | out 20-23: 10/11 0.77 v 2.72 (growth3, min 9) | recent: 7/8 0.83 v 2.87 (growth3, min 7)
+  15 left out    | all: 11/15 1.78 v 4.87 (growth, min 11) | out 20-23: 9/11 1.12 v 2.72 (growth3, min 8) | recent: 6/8 1.25 v 2.87 (growth3, min 6)
+  30 left out    | all: 12/15 1.90 v 4.87 (growth, min 12) | out 20-23: 9/11 1.25 v 2.72 (growth3, min 8) | recent: 6/8 1.39 v 2.87 (growth3, min 6)
+  45 left out    | all: 11/15 2.42 v 4.87 (growth, min 11) | out 20-23: 7/11 1.54 v 2.72 (growth3, min 7) | recent: 6/8 1.48 v 2.87 (growth3, min 6)
+  61 left out    | all: 8/15 4.81 v 4.87 (growth, min 8) | out 20-23: 5/11 2.68 v 2.72 (growth3, min 5) | recent: 3/8 2.88 v 2.87 (growth3, min 3)
+   3d before, lag1| all: 11/15 1.61 v 4.87 (growth, min 11) | out 20-23: 8/11 1.01 v 2.72 (growth3, min 8) | recent: 6/8 1.11 v 2.87 (growth3, min 6) | median days missing 0
+   3d before, lag3| all: 11/15 1.61 v 4.87 (growth, min 11) | out 20-23: 8/11 1.01 v 2.72 (growth3, min 8) | recent: 6/8 1.11 v 2.87 (growth3, min 6) | median days missing 0
+   7d before, lag1| all: 11/15 1.61 v 4.87 (growth, min 11) | out 20-23: 8/11 1.01 v 2.72 (growth3, min 8) | recent: 6/8 1.11 v 2.87 (growth3, min 6) | median days missing 0
+   7d before, lag3| all: 11/15 1.61 v 4.87 (growth, min 11) | out 20-23: 8/11 1.01 v 2.72 (growth3, min 8) | recent: 6/8 1.11 v 2.87 (growth3, min 6) | median days missing 0
+  14d before, lag1| all: 11/15 1.61 v 4.87 (growth, min 11) | out 20-23: 8/11 1.01 v 2.72 (growth3, min 8) | recent: 6/8 1.11 v 2.87 (growth3, min 6) | median days missing 0
+  14d before, lag3| all: 11/15 1.61 v 4.87 (growth, min 11) | out 20-23: 8/11 1.01 v 2.72 (growth3, min 8) | recent: 6/8 1.11 v 2.87 (growth3, min 6) | median days missing 0
+  21d before, lag1| all: 11/15 1.60 v 4.87 (growth, min 11) | out 20-23: 8/11 0.98 v 2.72 (growth3, min 8) | recent: 6/8 1.07 v 2.87 (growth3, min 6) | median days missing 0
+  21d before, lag3| all: 11/15 1.59 v 4.87 (growth, min 11) | out 20-23: 8/11 0.97 v 2.72 (growth3, min 8) | recent: 6/8 1.06 v 2.87 (growth3, min 6) | median days missing 0
+  30d before, lag1| all: 12/15 1.56 v 4.87 (growth, min 12) | out 20-23: 9/11 0.90 v 2.72 (growth3, min 9) | recent: 6/8 1.02 v 2.87 (growth3, min 6) | median days missing 6
+  30d before, lag3| all: 12/15 1.49 v 4.87 (growth, min 12) | out 20-23: 9/11 0.93 v 2.72 (growth3, min 8) | recent: 6/8 1.09 v 2.87 (growth3, min 6) | median days missing 8
+  45d before, lag1| all: 11/15 1.69 v 4.87 (growth, min 11) | out 20-23: 9/11 1.18 v 2.72 (growth3, min 8) | recent: 6/8 1.41 v 2.87 (growth3, min 6) | median days missing 21
+  45d before, lag3| all: 11/15 1.62 v 4.87 (growth, min 11) | out 20-23: 9/11 1.11 v 2.72 (growth3, min 8) | recent: 6/8 1.34 v 2.87 (growth3, min 6) | median days missing 23
+  60d before, lag1| all: 12/15 1.66 v 4.87 (growth, min 12) | out 20-23: 9/11 0.95 v 2.72 (growth3, min 9) | recent: 6/8 1.02 v 2.87 (growth3, min 6) | median days missing 36
+  60d before, lag3| all: 12/15 1.67 v 4.87 (growth, min 12) | out 20-23: 9/11 0.92 v 2.72 (growth3, min 9) | recent: 6/8 0.96 v 2.87 (growth3, min 6) | median days missing 38
+
+== Lufthansa flights | form seasonal
+   0 left out    | all: 5/6 0.40 v 2.37 (growth, min 5) | out 20-23: 5/6 0.40 v 2.37 (growth, min 5) | recent: 5/6 0.40 v 2.37 (growth, min 5)
+   3 left out    | all: 5/6 0.49 v 2.37 (growth, min 5) | out 20-23: 5/6 0.49 v 2.37 (growth, min 5) | recent: 5/6 0.49 v 2.37 (growth, min 5)
+   7 left out    | all: 5/6 0.54 v 2.37 (growth, min 5) | out 20-23: 5/6 0.54 v 2.37 (growth, min 5) | recent: 5/6 0.54 v 2.37 (growth, min 5)
+  15 left out    | all: 5/6 0.56 v 2.37 (growth, min 5) | out 20-23: 5/6 0.56 v 2.37 (growth, min 5) | recent: 5/6 0.56 v 2.37 (growth, min 5)
+  30 left out    | all: 5/6 0.55 v 2.37 (growth, min 5) | out 20-23: 5/6 0.55 v 2.37 (growth, min 5) | recent: 5/6 0.55 v 2.37 (growth, min 5)
+  45 left out    | all: 4/6 1.35 v 2.37 (growth, min 4) | out 20-23: 4/6 1.35 v 2.37 (growth, min 4) | recent: 4/6 1.35 v 2.37 (growth, min 4)
+  61 left out    | all: 4/6 1.13 v 2.37 (growth, min 4) | out 20-23: 4/6 1.13 v 2.37 (growth, min 4) | recent: 4/6 1.13 v 2.37 (growth, min 4)
+   3d before, lag1| all: 5/6 0.40 v 2.37 (growth, min 5) | out 20-23: 5/6 0.40 v 2.37 (growth, min 5) | recent: 5/6 0.40 v 2.37 (growth, min 5) | median days missing 0
+   3d before, lag3| all: 5/6 0.40 v 2.37 (growth, min 5) | out 20-23: 5/6 0.40 v 2.37 (growth, min 5) | recent: 5/6 0.40 v 2.37 (growth, min 5) | median days missing 0
+   7d before, lag1| all: 5/6 0.40 v 2.37 (growth, min 5) | out 20-23: 5/6 0.40 v 2.37 (growth, min 5) | recent: 5/6 0.40 v 2.37 (growth, min 5) | median days missing 0
+   7d before, lag3| all: 5/6 0.40 v 2.37 (growth, min 5) | out 20-23: 5/6 0.40 v 2.37 (growth, min 5) | recent: 5/6 0.40 v 2.37 (growth, min 5) | median days missing 0
+  14d before, lag1| all: 5/6 0.40 v 2.37 (growth, min 5) | out 20-23: 5/6 0.40 v 2.37 (growth, min 5) | recent: 5/6 0.40 v 2.37 (growth, min 5) | median days missing 0
+  14d before, lag3| all: 5/6 0.40 v 2.37 (growth, min 5) | out 20-23: 5/6 0.40 v 2.37 (growth, min 5) | recent: 5/6 0.40 v 2.37 (growth, min 5) | median days missing 0
+  21d before, lag1| all: 5/6 0.40 v 2.37 (growth, min 5) | out 20-23: 5/6 0.40 v 2.37 (growth, min 5) | recent: 5/6 0.40 v 2.37 (growth, min 5) | median days missing 0
+  21d before, lag3| all: 5/6 0.40 v 2.37 (growth, min 5) | out 20-23: 5/6 0.40 v 2.37 (growth, min 5) | recent: 5/6 0.40 v 2.37 (growth, min 5) | median days missing 0
+  30d before, lag1| all: 5/6 0.39 v 2.37 (growth, min 5) | out 20-23: 5/6 0.39 v 2.37 (growth, min 5) | recent: 5/6 0.39 v 2.37 (growth, min 5) | median days missing 0
+  30d before, lag3| all: 5/6 0.39 v 2.37 (growth, min 5) | out 20-23: 5/6 0.39 v 2.37 (growth, min 5) | recent: 5/6 0.39 v 2.37 (growth, min 5) | median days missing 0
+  45d before, lag1| all: 5/6 0.49 v 2.37 (growth, min 5) | out 20-23: 5/6 0.49 v 2.37 (growth, min 5) | recent: 5/6 0.49 v 2.37 (growth, min 5) | median days missing 12
+  45d before, lag3| all: 5/6 0.45 v 2.37 (growth, min 5) | out 20-23: 5/6 0.45 v 2.37 (growth, min 5) | recent: 5/6 0.45 v 2.37 (growth, min 5) | median days missing 14
+  60d before, lag1| all: 5/6 0.61 v 2.37 (growth, min 5) | out 20-23: 5/6 0.61 v 2.37 (growth, min 5) | recent: 5/6 0.61 v 2.37 (growth, min 5) | median days missing 27
+  60d before, lag3| all: 4/6 0.59 v 2.37 (growth, min 4) | out 20-23: 4/6 0.59 v 2.37 (growth, min 4) | recent: 4/6 0.59 v 2.37 (growth, min 4) | median days missing 29
+
+NOISE (3 days left out, outside 2020-23): chance of still winning 70%
+Ryanair guests 0.001 1.0
+Ryanair guests 0.0025 0.965
+Ryanair guests 0.005 0.79
+Ryanair guests 0.01 0.215
+Wizz seats 0.001 1.0
+Wizz seats 0.0025 1.0
+Wizz seats 0.005 1.0
+Wizz seats 0.01 0.98
+Wizz passengers 0.001 1.0
+Wizz passengers 0.0025 0.995
+Wizz passengers 0.005 0.87
+Wizz passengers 0.01 0.715

@@ -1,0 +1,8 @@
+{"written": "2026-12-16, before any score below was computed",
+ "nowcast": "Flights for the period = days counted so far + for each missing day, the count 364 days earlier (same weekday) x growth of the last 14 counted days against the same weekdays a year earlier. No fit.",
+ "check_form": "growth to date on the same calendar dates (reported alongside, never chosen)",
+ "named_forms_kept_from_earlier_studies": {"Ryanair guests": "seasonal", "Wizz seats": "plain", "Wizz passengers": "growth_alone", "easyJet seats": "seasonal", "easyJet passengers": "seasonal", "Lufthansa flights": "seasonal", "airports passengers": "seasonal"},
+ "forms": {"seasonal": "figure a year ago x flight growth x average year-on-year drift in figure per flight over the last 3 reported months (1 reported quarter for quarterly)", "growth_alone": "figure a year ago x flight growth", "plain": "flights x last period's figure per flight"},
+ "days_left_out_monthly": [0,1,2,3,5,7,10,15,20], "days_left_out_quarterly": [0,3,7,15,30,45,61],
+ "headline_cutoff": "3 days left out (owner's rule: missing the last 1 to 3 days must not discount the source)",
+ "exposed": "The last 12 months / 8 quarters were already scored in November, so only periods reported after 23 November 2026 are unseen."}

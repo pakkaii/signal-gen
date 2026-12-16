@@ -1,0 +1,76 @@
+{'Ryanair': ['Ryanair Group'], 'Wizz Air': ['Wizz Air Group'], 'easyJet': ['easyJet Group'], 'Lufthansa': ['Austrian Airlines', 'Brussels Airlines', 'Eurowings Group', 'Lufthansa Airlines', 'SWISS Group']}
+
+FRESH Ryanair guests 2026-11 actual 13.8 {'S_last': np.float64(19.4), 'S_yearago': np.float64(13.8), 'S_growth': np.float64(13.944), 'S_avg4': np.float64(20.975), 'S_avg2y': np.float64(13.4)}
+    {0: np.float64(13.726), 1: np.float64(13.708), 2: np.float64(13.685), 3: np.float64(13.681), 5: np.float64(13.656), 7: np.float64(13.667), 10: np.float64(13.746), 15: np.float64(13.953), 20: np.float64(14.156)}
+
+FRESH Wizz seats 2026-11 actual 6876.948 {'S_last': np.float64(8361.193), 'S_yearago': np.float64(5794.968), 'S_growth': np.float64(7077.026), 'S_avg4': np.float64(8708.162), 'S_avg2y': np.float64(5543.104)}
+    {0: np.float64(6835.275), 1: np.float64(6831.058), 2: np.float64(6825.588), 3: np.float64(6824.345), 5: np.float64(6808.688), 7: np.float64(6829.391), 10: np.float64(6834.006), 15: np.float64(6856.188), 20: np.float64(6855.425)}
+
+FRESH Wizz passengers 2026-11 actual 5772.076 {'S_last': np.float64(7624.319), 'S_yearago': np.float64(5254.269), 'S_growth': np.float64(6296.304), 'S_avg4': np.float64(8115.476), 'S_avg2y': np.float64(5046.75)}
+    {0: np.float64(6093.666), 1: np.float64(6089.906), 2: np.float64(6085.03), 3: np.float64(6083.922), 5: np.float64(6069.963), 7: np.float64(6088.42), 10: np.float64(6092.534), 15: np.float64(6112.309), 20: np.float64(6111.629)}
+
+FRESH easyJet seats 2026Q3 actual 31222 {'S_last': np.float64(28984.0), 'S_yearago': np.float64(30398.0), 'S_growth': np.float64(30705.222), 'S_avg4': np.float64(26551.75), 'S_avg2y': np.float64(30202.5)}
+    {0: np.float64(31078.15), 3: np.float64(31092.812), 7: np.float64(31070.548), 15: np.float64(30953.702), 30: np.float64(31027.403), 45: np.float64(31006.278), 61: np.float64(31280.145)}
+
+FRESH easyJet passengers 2026Q3 actual 28561 {'S_last': np.float64(25771.0), 'S_yearago': np.float64(28082.0), 'S_growth': np.float64(27960.485), 'S_avg4': np.float64(23969.75), 'S_avg2y': np.float64(27880.5)}
+    {0: np.float64(28300.077), 3: np.float64(28313.428), 7: np.float64(28293.154), 15: np.float64(28186.753), 30: np.float64(28253.866), 45: np.float64(28234.629), 61: np.float64(28484.016)}
+
+== Ryanair guests seasonal
+   0 left out | 2020-23: 30/42 inf v 26.94 (last; min 30) | outside 2020-23: 31/35 0.49 v 2.11 (growth; min 31) | last 12m / 8q: 10/12 0.24 v 1.3 (growth; min 10)
+   1 left out | 2020-23: 31/42 inf v 26.94 (last; min 31) | outside 2020-23: 31/35 0.57 v 2.11 (growth; min 31) | last 12m / 8q: 10/12 0.33 v 1.3 (growth; min 10)
+   2 left out | 2020-23: 31/42 inf v 26.94 (last; min 31) | outside 2020-23: 31/35 0.55 v 2.11 (growth; min 31) | last 12m / 8q: 10/12 0.34 v 1.3 (growth; min 10)
+   3 left out | 2020-23: 31/42 inf v 26.94 (last; min 31) | outside 2020-23: 30/35 0.55 v 2.11 (growth; min 30) | last 12m / 8q: 10/12 0.31 v 1.3 (growth; min 10)
+   5 left out | 2020-23: 29/42 inf v 26.94 (last; min 29) | outside 2020-23: 28/35 0.63 v 2.11 (growth; min 28) | last 12m / 8q: 8/12 0.37 v 1.3 (growth; min 8)
+   7 left out | 2020-23: 27/42 inf v 26.94 (last; min 27) | outside 2020-23: 26/35 0.97 v 2.11 (growth; min 26) | last 12m / 8q: 8/12 0.92 v 1.3 (growth; min 8)
+  10 left out | 2020-23: 29/42 inf v 26.94 (last; min 29) | outside 2020-23: 26/35 0.81 v 2.11 (growth; min 26) | last 12m / 8q: 10/12 0.35 v 1.3 (growth; min 10)
+  15 left out | 2020-23: 25/42 inf v 26.94 (last; min 25) | outside 2020-23: 24/35 1.02 v 2.11 (growth; min 24) | last 12m / 8q: 9/12 0.69 v 1.3 (growth; min 9)
+  20 left out | 2020-23: 24/42 inf v 26.94 (last; min 24) | outside 2020-23: 21/35 1.45 v 2.11 (growth; min 21) | last 12m / 8q: 7/12 0.97 v 1.3 (growth; min 7)
+
+== Wizz seats plain
+   0 left out | 2020-23: 47/47 2.16 v 61.61 (last; min 46) | outside 2020-23: 31/35 0.47 v 3.17 (growth; min 31) | last 12m / 8q: 11/12 0.39 v 3.44 (growth; min 10)
+   1 left out | 2020-23: 47/47 2.67 v 61.61 (last; min 44) | outside 2020-23: 31/35 0.5 v 3.17 (growth; min 31) | last 12m / 8q: 11/12 0.4 v 3.44 (growth; min 11)
+   2 left out | 2020-23: 47/47 3.06 v 61.61 (last; min 43) | outside 2020-23: 31/35 0.59 v 3.17 (growth; min 31) | last 12m / 8q: 11/12 0.53 v 3.44 (growth; min 11)
+   3 left out | 2020-23: 47/47 3.54 v 61.61 (last; min 43) | outside 2020-23: 30/35 0.63 v 3.17 (growth; min 30) | last 12m / 8q: 11/12 0.56 v 3.44 (growth; min 11)
+   5 left out | 2020-23: 47/47 4.18 v 61.61 (last; min 43) | outside 2020-23: 30/35 0.75 v 3.17 (growth; min 30) | last 12m / 8q: 11/12 0.8 v 3.44 (growth; min 11)
+   7 left out | 2020-23: 46/47 5.02 v 61.61 (last; min 42) | outside 2020-23: 30/35 0.86 v 3.17 (growth; min 30) | last 12m / 8q: 11/12 0.91 v 3.44 (growth; min 11)
+  10 left out | 2020-23: 43/47 7.09 v 61.61 (last; min 41) | outside 2020-23: 27/35 1.16 v 3.17 (growth; min 27) | last 12m / 8q: 10/12 1.2 v 3.44 (growth; min 10)
+  15 left out | 2020-23: 42/47 12.48 v 61.61 (last; min 38) | outside 2020-23: 23/35 1.53 v 3.17 (growth; min 23) | last 12m / 8q: 8/12 1.84 v 3.44 (growth; min 8)
+  20 left out | 2020-23: 37/47 17.96 v 61.61 (last; min 34) | outside 2020-23: 25/35 1.74 v 3.17 (growth; min 25) | last 12m / 8q: 7/12 2.72 v 3.44 (growth; min 7)
+
+== Wizz passengers growth_alone
+   0 left out | 2020-23: 18/47 27.34 v 69.44 (last; min 18) | outside 2020-23: 26/35 1.43 v 3.29 (growth; min 26) | last 12m / 8q: 9/12 1.64 v 4.42 (growth; min 9)
+   1 left out | 2020-23: 19/47 27.16 v 69.44 (last; min 19) | outside 2020-23: 27/35 1.4 v 3.29 (growth; min 27) | last 12m / 8q: 10/12 1.55 v 4.42 (growth; min 10)
+   2 left out | 2020-23: 19/47 27.0 v 69.44 (last; min 19) | outside 2020-23: 27/35 1.37 v 3.29 (growth; min 27) | last 12m / 8q: 10/12 1.4 v 4.42 (growth; min 10)
+   3 left out | 2020-23: 19/47 26.76 v 69.44 (last; min 19) | outside 2020-23: 26/35 1.46 v 3.29 (growth; min 26) | last 12m / 8q: 10/12 1.53 v 4.42 (growth; min 10)
+   5 left out | 2020-23: 20/47 26.36 v 69.44 (last; min 20) | outside 2020-23: 27/35 1.6 v 3.29 (growth; min 27) | last 12m / 8q: 10/12 1.81 v 4.42 (growth; min 10)
+   7 left out | 2020-23: 19/47 26.84 v 69.44 (last; min 19) | outside 2020-23: 26/35 1.75 v 3.29 (growth; min 26) | last 12m / 8q: 9/12 1.87 v 4.42 (growth; min 9)
+  10 left out | 2020-23: 20/47 27.18 v 69.44 (last; min 20) | outside 2020-23: 24/35 1.93 v 3.29 (growth; min 24) | last 12m / 8q: 10/12 1.88 v 4.42 (growth; min 10)
+  15 left out | 2020-23: 21/47 29.06 v 69.44 (last; min 21) | outside 2020-23: 27/35 2.18 v 3.29 (growth; min 27) | last 12m / 8q: 10/12 2.49 v 4.42 (growth; min 10)
+  20 left out | 2020-23: 18/47 31.96 v 69.44 (last; min 18) | outside 2020-23: 24/35 2.37 v 3.29 (growth; min 24) | last 12m / 8q: 8/12 3.53 v 4.42 (growth; min 8)
+
+== easyJet seats seasonal
+   0 left out | 2020-23: 2/2 0.27 v 4.06 (growth; min 2) | outside 2020-23: 9/9 0.39 v 2.32 (growth; min 8) | last 12m / 8q: 8/8 0.43 v 2.31 (growth; min 7)
+   3 left out | 2020-23: 2/2 0.29 v 4.06 (growth; min 2) | outside 2020-23: 9/9 0.39 v 2.32 (growth; min 8) | last 12m / 8q: 8/8 0.43 v 2.31 (growth; min 7)
+   7 left out | 2020-23: 2/2 0.95 v 4.06 (growth; min 2) | outside 2020-23: 8/9 0.62 v 2.32 (growth; min 8) | last 12m / 8q: 7/8 0.7 v 2.31 (growth; min 7)
+  15 left out | 2020-23: 2/2 0.56 v 4.06 (growth; min 2) | outside 2020-23: 8/9 0.41 v 2.32 (growth; min 8) | last 12m / 8q: 7/8 0.45 v 2.31 (growth; min 7)
+  30 left out | 2020-23: 2/2 1.11 v 4.06 (growth; min 2) | outside 2020-23: 8/9 0.81 v 2.32 (growth; min 8) | last 12m / 8q: 7/8 0.82 v 2.31 (growth; min 7)
+  45 left out | 2020-23: 2/2 0.23 v 4.06 (growth; min 2) | outside 2020-23: 5/9 1.94 v 2.32 (growth; min 5) | last 12m / 8q: 4/8 2.02 v 2.31 (growth; min 4)
+  61 left out | 2020-23: 1/2 2.84 v 4.06 (growth; min 1) | outside 2020-23: 4/9 2.51 v 2.32 (growth; min 4) | last 12m / 8q: 3/8 2.82 v 2.31 (growth; min 3)
+
+== easyJet passengers seasonal
+   0 left out | 2020-23: 1/2 1.02 v 3.07 (growth; min 1) | outside 2020-23: 7/9 1.02 v 2.86 (growth; min 7) | last 12m / 8q: 6/8 1.11 v 2.95 (growth; min 6)
+   3 left out | 2020-23: 1/2 1.0 v 3.07 (growth; min 1) | outside 2020-23: 7/9 1.02 v 2.86 (growth; min 7) | last 12m / 8q: 6/8 1.11 v 2.95 (growth; min 6)
+   7 left out | 2020-23: 1/2 1.5 v 3.07 (growth; min 1) | outside 2020-23: 8/9 0.77 v 2.86 (growth; min 8) | last 12m / 8q: 7/8 0.83 v 2.95 (growth; min 7)
+  15 left out | 2020-23: 1/2 1.42 v 3.07 (growth; min 1) | outside 2020-23: 7/9 1.14 v 2.86 (growth; min 7) | last 12m / 8q: 6/8 1.25 v 2.95 (growth; min 6)
+  30 left out | 2020-23: 2/2 0.73 v 3.07 (growth; min 2) | outside 2020-23: 7/9 1.29 v 2.86 (growth; min 7) | last 12m / 8q: 6/8 1.39 v 2.95 (growth; min 6)
+  45 left out | 2020-23: 1/2 1.53 v 3.07 (growth; min 1) | outside 2020-23: 7/9 1.49 v 2.86 (growth; min 7) | last 12m / 8q: 6/8 1.48 v 2.95 (growth; min 6)
+  61 left out | 2020-23: 0/2 3.92 v 3.07 (growth; min 0) | outside 2020-23: 6/9 2.59 v 2.86 (growth; min 5) | last 12m / 8q: 5/8 2.88 v 2.95 (growth; min 4)
+
+== Lufthansa flights seasonal
+   0 left out | outside 2020-23: 5/6 0.4 v 2.37 (growth; min 5) | last 12m / 8q: 5/6 0.4 v 2.37 (growth; min 5)
+   3 left out | outside 2020-23: 5/6 0.49 v 2.37 (growth; min 5) | last 12m / 8q: 5/6 0.49 v 2.37 (growth; min 5)
+   7 left out | outside 2020-23: 5/6 0.54 v 2.37 (growth; min 5) | last 12m / 8q: 5/6 0.54 v 2.37 (growth; min 5)
+  15 left out | outside 2020-23: 5/6 0.56 v 2.37 (growth; min 5) | last 12m / 8q: 5/6 0.56 v 2.37 (growth; min 5)
+  30 left out | outside 2020-23: 5/6 0.55 v 2.37 (growth; min 5) | last 12m / 8q: 5/6 0.55 v 2.37 (growth; min 5)
+  45 left out | outside 2020-23: 4/6 1.35 v 2.37 (growth; min 4) | last 12m / 8q: 4/6 1.35 v 2.37 (growth; min 4)
+  61 left out | outside 2020-23: 4/6 1.13 v 2.37 (growth; min 4) | last 12m / 8q: 4/6 1.13 v 2.37 (growth; min 4)

@@ -2,9 +2,9 @@
 
 Can free, public data forecast a listed company's reported results before the company reports them?
 
-This repository holds 343 forecasting ideas built from a list of 578 free data sources, and the results of testing 145 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 17 companies and families. Every result first recorded as a pass was then reviewed independently, and 6 of 19 survived. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
+This repository holds 343 forecasting ideas built from a list of 578 free data sources, and the results of testing 147 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 17 companies and families. Every result first recorded as a pass was then reviewed independently, and 8 of 19 now stand: six survived the review, and two were lowered and then restored by a re-test. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
 
-Findings as of 22 November 2026. Nothing here is investment advice.
+Findings as of 16 December 2026. Nothing here is investment advice.
 
 ## Independent review, 22 November 2026
 
@@ -18,13 +18,14 @@ The rest of this page gives the reviewed verdicts. Where a table shows a result 
 
 ## Findings in brief
 
-- **Six ideas pass, and they are all the same kind of signal:** a public count of the company's own activity, booked as revenue at once, with a ratio to the reported figure that moves only a few percent a quarter.
+- **Eight ideas pass, and they are all the same kind of signal:** a public count of the company's own activity, closely tied to the reported figure, with a ratio to the reported figure that moves only a few percent a quarter.
   - Boeing's and Airbus's monthly deliveries by model, weighted by aircraft price, forecast their commercial aircraft revenue 15 to 20 days before results. Boeing won 39 of 47 quarters and Airbus 22 of 25, each against the harder simple forecast.
   - Korea's monthly chip exports times SK hynix's ratio to them last quarter forecast its revenue: 33 of 38 quarters against the hardest simple forecast found, and 8 of the last 8.
   - Scraped store counts forecast the openings later reported by Outback (13 of 14 quarters against "same quarter a year ago"), Fastned (11 of 13 against a four-quarter average) and B&M (10 of 13 against both).
+  - Eurocontrol's free daily flight counts forecast Ryanair's monthly guests (29 of 35 months from 2024 on, miss 0.58% against 2.14%) and Wizz Air's monthly seats (30 of 35, 0.63% against 3.17%), with the last three days of each month left out.
 - **Store counts work for 3 of 58 chains, not 11.** The first test compared only with "same openings as last quarter" and dropped quarters where the scraped count disagreed with the reported one, which is hindsight. Seven of the ten reviewed passes were downgraded. The other 48 chains were tested the same way and not reviewed; their verdicts can only be weaker than recorded.
 - **Four other first passes were downgraded.** Volkswagen has 11 quarters outside 2020 to 2023 where the rule needs 12. Sands China and Okuma lost their win rate against "same as last quarter". CEZ's own power plants post nuclear output every working day, so that signal has no lead.
-- **Many tested ideas cut the average miss without winning reliably.** 61 of the 145 tested are recorded as "caution": typically the signal is closer on average but beats the simple forecast in fewer than 70% of quarters, or only in the 2020 to 2023 swings.
+- **Many tested ideas cut the average miss without winning reliably.** 62 of the 147 tested are recorded as "caution": typically the signal is closer on average but beats the simple forecast in fewer than 70% of quarters, or only in the 2020 to 2023 swings.
 - **Market-wide signals were mostly weak.** Five of the six market studies found little or no link, and the sixth explained the price level but not its timing. In four, most of the link came from the 2020 to 2023 crisis years or from one disaster year.
 - **A signal that only confirms what a company already announced is worth nothing.** Neste's refinery shutdowns showed clearly in port traffic, but every one had been announced months earlier.
 - **Failed ideas are demoted.** A failed test subtracts 4 points from an idea's score and a "caution" result subtracts 1, so the ranking in `ideas.csv` reflects the evidence.
@@ -147,6 +148,7 @@ Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_
 | 15 | Cheniere | Caution | The US government's list of gas cargoes by terminal tracks Cheniere's volume almost exactly, but most of the gain over the simple forecast is knowing when new production units started, which is public. |
 | 16 | Six game companies, pooled, on Steam player counts (Paradox, CD Projekt, 11 bit studios, Pearl Abyss, Krafton, Ubisoft) | Caution for the three that sell paid PC games; skip or too few quarters for the rest | The number of people playing is activity, and a paid game's revenue is new copies sold, so plain player counts did little. CD Projekt was the best: 6 of the last 8 quarters (miss 17.5% against 21.7%), but it had lost before those quarters. Paradox and 11 bit showed no edge since 2024. Steam players did not forecast revenue for free-to-play games (Krafton, Pearl Abyss) or for Ubisoft, which sells mostly on its own launcher and consoles. Three independent reviewers reproduced every number and lowered three of the verdicts. Review counts from the Steam store, tested the next day as a stand-in for copies sold, carried the same information as player counts and changed no verdict. |
 | 17 | Airlines on flight counts: Ryanair, Wizz Air, easyJet and Lufthansa in Europe; Southwest and five peers in the US | Ryanair, Wizz Air and Southwest: caution; easyJet and Lufthansa: too few quarters | A count of an airline's own flights forecasts its flights, seats or trips almost exactly (misses of 0.1% to 0.7%), and whole-airport totals do not. What limits it is the lead. Ryanair and Wizz Air report two to five days after month end, so a free daily file from Europe's air traffic manager leaves about a day, and that day is assumed, not measured. The US file is exact but arrives 30 to 104 days late, so only part of a quarter is public before Southwest reports; from that part it won 11 of 15 quarters, exactly the bar. easyJet (23 days of lead) and Lufthansa (30 days) have too few quarters on file, and easyJet's own seat guidance is nearly as good. Ryanair and Wizz Air seats were first recorded as passes and lowered by the independent review. |
+| 18 | Eurocontrol's daily files again: the four European airlines and seven airport operators, with the last days of each period left out | Ryanair guests and Wizz Air seats: passed (confirmed on review); easyJet and Lufthansa: too few quarters; Athens, Aena, Fraport and Vienna: caution | Replaces the European verdicts in rows 12 and 17. The source turned out better than first recorded: its history goes back to 2020, it updates at weekends, and it has a daily airport file. Missing the last three days costs little: Ryanair won 29 of 35 months from 2024 on and Wizz Air seats 30 of 35. Wizz Air passengers stay at caution, because a flight count cannot see how full the planes are. Airports cut the miss but win under 70% of months. See [studies/f_eurocontrol/results.md](studies/f_eurocontrol/results.md). |
 
 **Rule change, 21 November 2026.** A signal no longer has to beat the company's own guidance to count. Companies miss their guidance, and the gap between results and guidance is what moves the share price. Cameco and Robert Half, first recorded as "no lead" because the company's guidance forecast better, are now "caution". "No lead" is kept for companies that publish the actual figure first. Version 2 of the deep-test protocol also requires alternative data (satellite, ship and flight tracking, web and app data, store scrapers) in every test, and pools similar companies so the models have enough data.
 
@@ -216,13 +218,13 @@ The failures fell into seven patterns. Each shows something to check before trus
 
 | Test verdict | Penalty | Ideas |
 |---|---|---|
-| Passed | 0 | 6 |
-| Caution | -1 | 61 |
+| Passed | 0 | 8 |
+| Caution | -1 | 62 |
 | Too few quarters to judge | 0 | 11 |
 | Not testable | 0 | 5 |
-| Failed | -4 | 59 |
+| Failed | -4 | 58 |
 | Failed: no lead | -4 | 3 |
-| Not tested | 0 | 198 |
+| Not tested | 0 | 196 |
 
 The penalty is worked out automatically from the `test result` column (see `test_verdict` in `build/build_ideas.py`). Ties are broken by the share score, then by name. The top untested ideas outrank the passed ones because they score higher on the five measures. A pass confirms an idea works; it does not add points.
 
@@ -281,4 +283,4 @@ Each market study has its own `get_data.py` and `analyse.py`. Downloaded data is
 - **Only the passes were reviewed.** The independent review covered the 17 results recorded as passes. Results recorded as caution or failed were not reviewed.
 - **Company figures for some tests came through a paid document service.** Volkswagen, Mowi, Rémy Cointreau, Samyang, BMW, Renault and APR had their own past reported figures read that way. Every signal is free.
 - **Openings are not revenue.** A good openings forecast matters most for chains whose growth comes mainly from new stores.
-- **Most ideas are untested.** 198 of the 343 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.
+- **Most ideas are untested.** 196 of the 343 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.

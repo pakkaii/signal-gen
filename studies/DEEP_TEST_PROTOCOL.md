@@ -197,6 +197,20 @@ Besides the average miss, report for every forecaster:
 - **Where revenue is booked on customer acceptance or delivery, not shipment,** test the half-year or yearly figure as well.
 - **Where a trading update gives the figure early, collect its dates first;** they set the lead.
 
+### Owner's rules, 16 December 2026
+
+- **Missing the last days of a period does not discount a source.** If the signal covers most of a month or quarter but its last one to three days are not public before the release, test the forecast on the days that are. A short or uncertain gap at the end is not by itself a reason for "no lead", "caution" or "skip".
+- **How to apply it:** make the forecast from the days public at fixed points before the release (for example with the last 1, 3, 5 and 10 days of the period left out), comparing the same days a year earlier, and report the record at each point. A result that holds with the last three or more days left out has a real lead even if the file is sometimes a few days late.
+- **Investegate may be read by script for Wizz Air's stock-exchange notices** (asked and allowed for Wizz Air; ask again for another company) (personal reference only: the pages are not republished, only the figures and dates are used).
+
+### Rules added after the Eurocontrol re-test (16 December 2026)
+
+- **Before writing that a source's history is lost, look for the publisher's yearly files.** Follow the links on its own pages for past years and try the same file name under each year. The same goes for sibling files: the daily airport file sat next to the daily airline file.
+- **Use the first-announced figure, and check it against the headline of the day.** A company's table of past figures is revised; Ryanair's differed from its own first announcements in five months.
+- **Derive missing quarters from year totals** before calling a history too short.
+- **Read file labels as text.** A year used as a label was read as a number and silently dropped a year of data. Count the rows behind every comparison period.
+- **If a rule is added after the first run, report every result with and without it.**
+
 ### Owner's rules, 22 November 2026
 
 - **Part of the period is enough.** A signal does not need the whole quarter before the company reports. If the first one or two months (or the first weeks) are public before the release, forecast the full figure from them. Late arrival of the last month is not a reason to fail or drop an idea; only "the company publishes the actual figure before any useful part of the signal exists" is.
@@ -264,7 +278,7 @@ See `REVIEW_OF_PASSES.md`: 11 of 17 passes were downgraded.
 
 ### Rules added after the airlines test
 
-- **Measure the lead; do not compute it.** A lead needs the observed time the signal file was written against the time of the company's release, on weekdays, weekends and holidays. Where it rests on an assumption (for example "the file is updated every morning"), call the lead assumed and hold the result at caution until the file has been saved daily for at least two months.
+- **Measure the lead; do not compute it.** A lead needs the observed time the signal file was written against the time of the company's release, on weekdays, weekends and holidays. Where it rests on an assumption (for example "the file is updated every morning"), call the lead assumed, and then either show that the result still holds with the last days left out (see the owner's rules of 16 December 2026) or save the file daily for two months to measure it.
 - **Score the company's own guidance or published schedule as one of the simple forecasts** wherever it gives a number for the figure. An airline's seats mostly follow a plan it has already announced.
 - **The holdout headline is against the simple forecast fixed before the holdout,** for each company on its own. Wins against a different simple forecast, or against one chosen for a whole pool, are reported as extra.
 - **No agent, tester included, makes data requests to a host whose terms are in question before the owner has ruled.** Stop, record the wording, and mark the company "not testable until ruled".

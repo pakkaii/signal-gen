@@ -1,0 +1,108 @@
+daily file v yearly performance file: mean % difference, days compared, first day
+{'athens': (np.float64(0.0), 2496, '2020-01-01'), 'fraport': (np.float64(0.0), 2496, '2020-01-01'), 'vienna': (np.float64(0.0), 2496, '2020-01-01'), 'zurich': (np.float64(0.0), 2496, '2020-01-01'), 'copenhagen': (np.float64(0.0), 2496, '2020-01-01'), 'adp': (np.float64(0.0), 2478, '2020-01-01'), 'aena': (np.float64(0.0), 1400, '2023-01-01')}
+months added since the November test: {'fraport': ['2026-11']}
+
+== athens last month 2026-10
+   0 days left out       all: 95/115 18.06 v 43.30 (last, min 73) | out 20-23: 45/67 1.83 v 2.55 (growth3, min 42) | 2024 on: 25/34 1.89 v 2.94 (growth3, min 23) | last 12: 10/12 1.14 v 2.65 (growth, min 10) | since Nov test: -
+   1 days left out       all: 95/115 18.09 v 43.30 (last, min 74) | out 20-23: 45/67 1.82 v 2.55 (growth3, min 42) | 2024 on: 25/34 1.84 v 2.94 (growth3, min 23) | last 12: 10/12 1.15 v 2.65 (growth, min 10) | since Nov test: -
+   2 days left out       all: 94/115 18.06 v 43.30 (last, min 73) | out 20-23: 43/67 1.91 v 2.55 (growth3, min 41) | 2024 on: 24/34 2.02 v 2.94 (growth3, min 23) | last 12: 8/12 1.52 v 2.65 (growth, min 8) | since Nov test: -
+   3 days left out       all: 94/115 18.11 v 43.30 (last, min 71) | out 20-23: 42/67 1.93 v 2.55 (growth3, min 39) | 2024 on: 23/34 2.07 v 2.94 (growth3, min 22) | last 12: 8/12 1.57 v 2.65 (growth, min 8) | since Nov test: -
+   5 days left out       all: 94/115 18.26 v 43.30 (last, min 74) | out 20-23: 40/67 1.88 v 2.55 (growth3, min 40) | 2024 on: 20/34 2.03 v 2.94 (growth3, min 20) | last 12: 9/12 1.52 v 2.65 (growth, min 7) | since Nov test: -
+   7 days left out       all: 98/115 18.68 v 43.30 (last, min 74) | out 20-23: 43/67 1.82 v 2.55 (growth3, min 43) | 2024 on: 22/34 1.96 v 2.94 (growth3, min 22) | last 12: 10/12 1.32 v 2.65 (growth, min 9) | since Nov test: -
+  10 days left out       all: 93/115 19.27 v 43.30 (last, min 73) | out 20-23: 39/67 2.01 v 2.55 (growth3, min 39) | 2024 on: 21/34 2.21 v 2.94 (growth3, min 21) | last 12: 10/12 1.71 v 2.65 (growth, min 9) | since Nov test: -
+  15 days left out       all: 93/115 20.58 v 43.30 (last, min 62) | out 20-23: 35/67 2.16 v 2.55 (growth3, min 35) | 2024 on: 19/34 2.49 v 2.94 (growth3, min 18) | last 12: 7/12 2.19 v 2.65 (growth, min 6) | since Nov test: -
+   1 days before release all: 95/115 18.06 v 43.30 (last, min 73) | out 20-23: 45/67 1.83 v 2.55 (growth3, min 42) | 2024 on: 25/34 1.89 v 2.94 (growth3, min 23) | last 12: 10/12 1.14 v 2.65 (growth, min 10) | since Nov test: -
+   3 days before release all: 95/115 18.06 v 43.30 (last, min 73) | out 20-23: 45/67 1.83 v 2.55 (growth3, min 42) | 2024 on: 25/34 1.89 v 2.94 (growth3, min 23) | last 12: 10/12 1.14 v 2.65 (growth, min 10) | since Nov test: -
+   5 days before release all: 95/115 18.06 v 43.30 (last, min 73) | out 20-23: 45/67 1.84 v 2.55 (growth3, min 42) | 2024 on: 25/34 1.90 v 2.94 (growth3, min 23) | last 12: 10/12 1.16 v 2.65 (growth, min 10) | since Nov test: -
+   7 days before release all: 94/115 18.07 v 43.30 (last, min 73) | out 20-23: 43/67 1.91 v 2.55 (growth3, min 41) | 2024 on: 24/34 2.04 v 2.94 (growth3, min 23) | last 12: 8/12 1.56 v 2.65 (growth, min 8) | since Nov test: -
+  10 days before release all: 94/115 18.26 v 43.30 (last, min 74) | out 20-23: 41/67 1.87 v 2.55 (growth3, min 41) | 2024 on: 21/34 2.02 v 2.94 (growth3, min 21) | last 12: 9/12 1.52 v 2.65 (growth, min 8) | since Nov test: -
+
+== fraport last month 2026-11
+   0 days left out       all: 86/107 9.70 v 21.83 (last, min 76) | out 20-23: 38/59 1.52 v 2.36 (growth3, min 38) | 2024 on: 23/35 1.64 v 2.62 (growth3, min 23) | last 12: 9/12 1.36 v 3.04 (avg2y, min 9) | since Nov test: 1/1 0.10 v 3.68 (avg2y, min 1)
+   1 days left out       all: 85/107 9.73 v 21.83 (last, min 73) | out 20-23: 36/59 1.57 v 2.36 (growth3, min 36) | 2024 on: 21/35 1.69 v 2.62 (growth3, min 21) | last 12: 9/12 1.29 v 3.04 (avg2y, min 9) | since Nov test: 1/1 0.10 v 3.68 (avg2y, min 1)
+   2 days left out       all: 85/107 9.78 v 21.83 (last, min 70) | out 20-23: 35/59 1.58 v 2.36 (growth3, min 35) | 2024 on: 20/35 1.72 v 2.62 (growth3, min 20) | last 12: 9/12 1.28 v 3.04 (avg2y, min 9) | since Nov test: 1/1 0.04 v 3.68 (avg2y, min 1)
+   3 days left out       all: 86/107 9.83 v 21.83 (last, min 70) | out 20-23: 35/59 1.61 v 2.36 (growth3, min 35) | 2024 on: 21/35 1.77 v 2.62 (growth3, min 20) | last 12: 10/12 1.30 v 3.04 (avg2y, min 9) | since Nov test: 1/1 0.07 v 3.68 (avg2y, min 1)
+   5 days left out       all: 85/107 9.91 v 21.83 (last, min 68) | out 20-23: 32/59 1.73 v 2.36 (growth3, min 32) | 2024 on: 18/35 1.94 v 2.62 (growth3, min 18) | last 12: 9/12 1.40 v 3.04 (avg2y, min 8) | since Nov test: 1/1 0.07 v 3.68 (avg2y, min 1)
+   7 days left out       all: 83/107 9.96 v 21.83 (last, min 70) | out 20-23: 33/59 1.81 v 2.36 (growth3, min 33) | 2024 on: 18/35 2.07 v 2.62 (growth3, min 18) | last 12: 7/12 1.63 v 3.04 (avg2y, min 7) | since Nov test: 1/1 0.01 v 3.68 (avg2y, min 1)
+  10 days left out       all: 82/107 10.49 v 21.83 (last, min 70) | out 20-23: 34/59 1.95 v 2.36 (growth3, min 34) | 2024 on: 19/35 2.27 v 2.62 (growth3, min 19) | last 12: 8/12 1.87 v 3.04 (avg2y, min 8) | since Nov test: 1/1 0.19 v 3.68 (avg2y, min 1)
+  15 days left out       all: 83/107 10.95 v 21.83 (last, min 71) | out 20-23: 36/59 1.88 v 2.36 (growth3, min 36) | 2024 on: 20/35 2.17 v 2.62 (growth3, min 20) | last 12: 7/12 1.72 v 3.04 (avg2y, min 7) | since Nov test: 1/1 0.02 v 3.68 (avg2y, min 1)
+   1 days before release all: 86/107 9.70 v 21.83 (last, min 76) | out 20-23: 38/59 1.52 v 2.36 (growth3, min 38) | 2024 on: 23/35 1.64 v 2.62 (growth3, min 23) | last 12: 9/12 1.36 v 3.04 (avg2y, min 9) | since Nov test: 1/1 0.10 v 3.68 (avg2y, min 1)
+   3 days before release all: 86/107 9.70 v 21.83 (last, min 76) | out 20-23: 38/59 1.52 v 2.36 (growth3, min 38) | 2024 on: 23/35 1.64 v 2.62 (growth3, min 23) | last 12: 9/12 1.36 v 3.04 (avg2y, min 9) | since Nov test: 1/1 0.10 v 3.68 (avg2y, min 1)
+   5 days before release all: 86/107 9.70 v 21.83 (last, min 76) | out 20-23: 38/59 1.52 v 2.36 (growth3, min 38) | 2024 on: 23/35 1.64 v 2.62 (growth3, min 23) | last 12: 9/12 1.36 v 3.04 (avg2y, min 9) | since Nov test: 1/1 0.10 v 3.68 (avg2y, min 1)
+   7 days before release all: 86/107 9.70 v 21.83 (last, min 76) | out 20-23: 38/59 1.52 v 2.36 (growth3, min 38) | 2024 on: 23/35 1.64 v 2.62 (growth3, min 23) | last 12: 9/12 1.36 v 3.04 (avg2y, min 9) | since Nov test: 1/1 0.10 v 3.68 (avg2y, min 1)
+  10 days before release all: 86/107 9.70 v 21.83 (last, min 76) | out 20-23: 38/59 1.52 v 2.36 (growth3, min 38) | 2024 on: 23/35 1.64 v 2.62 (growth3, min 23) | last 12: 9/12 1.36 v 3.04 (avg2y, min 9) | since Nov test: 1/1 0.10 v 3.68 (avg2y, min 1)
+
+== vienna last month 2026-09
+   0 days left out       all: 96/114 19.16 v 71.33 (last, min 72) | out 20-23: 41/66 2.10 v 2.74 (growth, min 41) | 2024 on: 21/33 1.78 v 2.64 (growth, min 21) | last 12: 10/12 1.25 v 2.54 (growth, min 10) | since Nov test: -
+   1 days left out       all: 96/114 19.20 v 71.33 (last, min 72) | out 20-23: 41/66 2.07 v 2.74 (growth, min 41) | 2024 on: 21/33 1.73 v 2.64 (growth, min 21) | last 12: 10/12 1.19 v 2.54 (growth, min 10) | since Nov test: -
+   2 days left out       all: 94/114 19.22 v 71.33 (last, min 69) | out 20-23: 39/66 2.15 v 2.74 (growth, min 39) | 2024 on: 20/33 1.79 v 2.64 (growth, min 20) | last 12: 9/12 1.32 v 2.54 (growth, min 9) | since Nov test: -
+   3 days left out       all: 93/114 19.22 v 71.33 (last, min 69) | out 20-23: 38/66 2.23 v 2.74 (growth, min 38) | 2024 on: 20/33 1.88 v 2.64 (growth, min 20) | last 12: 9/12 1.38 v 2.54 (growth, min 9) | since Nov test: -
+   5 days left out       all: 93/114 19.29 v 71.33 (last, min 68) | out 20-23: 37/66 2.30 v 2.74 (growth, min 37) | 2024 on: 19/33 1.98 v 2.64 (growth, min 19) | last 12: 9/12 1.60 v 2.54 (growth, min 9) | since Nov test: -
+   7 days left out       all: 94/114 19.24 v 71.33 (last, min 69) | out 20-23: 37/66 2.23 v 2.74 (growth, min 37) | 2024 on: 20/33 1.94 v 2.64 (growth, min 20) | last 12: 9/12 1.52 v 2.54 (growth, min 9) | since Nov test: -
+  10 days left out       all: 90/114 19.62 v 71.33 (last, min 64) | out 20-23: 34/66 2.40 v 2.74 (growth, min 34) | 2024 on: 18/33 2.15 v 2.64 (growth, min 18) | last 12: 8/12 1.83 v 2.54 (growth, min 8) | since Nov test: -
+  15 days left out       all: 90/114 20.35 v 71.33 (last, min 65) | out 20-23: 34/66 2.34 v 2.74 (growth, min 34) | 2024 on: 18/33 1.96 v 2.64 (growth, min 18) | last 12: 8/12 1.48 v 2.54 (growth, min 8) | since Nov test: -
+   1 days before release all: 96/114 19.16 v 71.33 (last, min 72) | out 20-23: 41/66 2.10 v 2.74 (growth, min 41) | 2024 on: 21/33 1.78 v 2.64 (growth, min 21) | last 12: 10/12 1.25 v 2.54 (growth, min 10) | since Nov test: -
+   3 days before release all: 96/114 19.16 v 71.33 (last, min 72) | out 20-23: 41/66 2.10 v 2.74 (growth, min 41) | 2024 on: 21/33 1.78 v 2.64 (growth, min 21) | last 12: 10/12 1.25 v 2.54 (growth, min 10) | since Nov test: -
+   5 days before release all: 96/114 19.16 v 71.33 (last, min 72) | out 20-23: 41/66 2.10 v 2.74 (growth, min 41) | 2024 on: 21/33 1.78 v 2.64 (growth, min 21) | last 12: 10/12 1.25 v 2.54 (growth, min 10) | since Nov test: -
+   7 days before release all: 96/114 19.16 v 71.33 (last, min 72) | out 20-23: 41/66 2.10 v 2.74 (growth, min 41) | 2024 on: 21/33 1.78 v 2.64 (growth, min 21) | last 12: 10/12 1.25 v 2.54 (growth, min 10) | since Nov test: -
+  10 days before release all: 96/114 19.16 v 71.33 (last, min 72) | out 20-23: 41/66 2.10 v 2.74 (growth, min 41) | 2024 on: 21/33 1.78 v 2.64 (growth, min 21) | last 12: 10/12 1.25 v 2.54 (growth, min 10) | since Nov test: -
+
+== zurich last month 2026-06
+   0 days left out       all: 86/111 14.36 v 47.44 (last, min 72) | out 20-23: 37/63 1.77 v 2.14 (growth3, min 35) | 2024 on: 22/30 1.64 v 2.38 (growth3, min 21) | last 12: 8/12 1.45 v 1.95 (growth3, min 8) | since Nov test: -
+   1 days left out       all: 86/111 14.41 v 47.44 (last, min 71) | out 20-23: 37/63 1.76 v 2.14 (growth3, min 34) | 2024 on: 22/30 1.63 v 2.38 (growth3, min 20) | last 12: 8/12 1.45 v 1.95 (growth3, min 7) | since Nov test: -
+   2 days left out       all: 88/111 14.43 v 47.44 (last, min 71) | out 20-23: 37/63 1.75 v 2.14 (growth3, min 34) | 2024 on: 22/30 1.62 v 2.38 (growth3, min 21) | last 12: 8/12 1.42 v 1.95 (growth3, min 7) | since Nov test: -
+   3 days left out       all: 87/111 14.40 v 47.44 (last, min 71) | out 20-23: 37/63 1.77 v 2.14 (growth3, min 35) | 2024 on: 22/30 1.67 v 2.38 (growth3, min 21) | last 12: 8/12 1.46 v 1.95 (growth3, min 7) | since Nov test: -
+   5 days left out       all: 87/111 14.49 v 47.44 (last, min 67) | out 20-23: 35/63 1.79 v 2.14 (growth3, min 33) | 2024 on: 21/30 1.70 v 2.38 (growth3, min 21) | last 12: 8/12 1.45 v 1.95 (growth3, min 7) | since Nov test: -
+   7 days left out       all: 87/111 14.34 v 47.44 (last, min 72) | out 20-23: 37/63 1.76 v 2.14 (growth3, min 36) | 2024 on: 21/30 1.71 v 2.38 (growth3, min 21) | last 12: 8/12 1.46 v 1.95 (growth3, min 8) | since Nov test: -
+  10 days left out       all: 87/111 14.86 v 47.44 (last, min 72) | out 20-23: 34/63 1.87 v 2.14 (growth3, min 34) | 2024 on: 20/30 1.80 v 2.38 (growth3, min 20) | last 12: 8/12 1.51 v 1.95 (growth3, min 7) | since Nov test: -
+  15 days left out       all: 86/111 15.21 v 47.44 (last, min 73) | out 20-23: 33/63 1.91 v 2.14 (growth3, min 33) | 2024 on: 18/30 2.05 v 2.38 (growth3, min 18) | last 12: 7/12 1.78 v 1.95 (growth3, min 7) | since Nov test: -
+   1 days before release all: 86/111 14.36 v 47.44 (last, min 72) | out 20-23: 37/63 1.77 v 2.14 (growth3, min 35) | 2024 on: 22/30 1.64 v 2.38 (growth3, min 21) | last 12: 8/12 1.45 v 1.95 (growth3, min 8) | since Nov test: -
+   3 days before release all: 86/111 14.36 v 47.44 (last, min 72) | out 20-23: 37/63 1.77 v 2.14 (growth3, min 35) | 2024 on: 22/30 1.64 v 2.38 (growth3, min 21) | last 12: 8/12 1.45 v 1.95 (growth3, min 8) | since Nov test: -
+   5 days before release all: 86/111 14.36 v 47.44 (last, min 72) | out 20-23: 37/63 1.77 v 2.14 (growth3, min 35) | 2024 on: 22/30 1.64 v 2.38 (growth3, min 21) | last 12: 8/12 1.45 v 1.95 (growth3, min 8) | since Nov test: -
+   7 days before release all: 86/111 14.36 v 47.44 (last, min 72) | out 20-23: 37/63 1.77 v 2.14 (growth3, min 35) | 2024 on: 22/30 1.64 v 2.38 (growth3, min 21) | last 12: 8/12 1.45 v 1.95 (growth3, min 8) | since Nov test: -
+  10 days before release all: 86/111 14.41 v 47.44 (last, min 71) | out 20-23: 37/63 1.76 v 2.14 (growth3, min 34) | 2024 on: 22/30 1.63 v 2.38 (growth3, min 20) | last 12: 8/12 1.45 v 1.95 (growth3, min 7) | since Nov test: -
+
+== copenhagen last month 2026-05
+   0 days left out       all: 87/110 12.41 v 44.23 (last, min 68) | out 20-23: 34/62 1.98 v 2.21 (growth3, min 34) | 2024 on: 17/29 2.01 v 2.60 (growth3, min 17) | last 12: 10/12 1.64 v 2.98 (growth3, min 8) | since Nov test: -
+   1 days left out       all: 89/110 12.45 v 44.23 (last, min 67) | out 20-23: 34/62 2.04 v 2.21 (growth3, min 34) | 2024 on: 19/29 2.04 v 2.60 (growth3, min 18) | last 12: 10/12 1.64 v 2.98 (growth3, min 8) | since Nov test: -
+   2 days left out       all: 90/110 12.41 v 44.23 (last, min 67) | out 20-23: 35/62 1.95 v 2.21 (growth3, min 35) | 2024 on: 19/29 1.96 v 2.60 (growth3, min 18) | last 12: 10/12 1.48 v 2.98 (growth3, min 8) | since Nov test: -
+   3 days left out       all: 88/110 12.41 v 44.23 (last, min 66) | out 20-23: 36/62 1.96 v 2.21 (growth3, min 36) | 2024 on: 18/29 2.02 v 2.60 (growth3, min 18) | last 12: 10/12 1.58 v 2.98 (growth3, min 8) | since Nov test: -
+   5 days left out       all: 87/110 12.49 v 44.23 (last, min 64) | out 20-23: 33/62 1.97 v 2.21 (growth3, min 33) | 2024 on: 17/29 2.04 v 2.60 (growth3, min 17) | last 12: 10/12 1.73 v 2.98 (growth3, min 8) | since Nov test: -
+   7 days left out       all: 87/110 12.64 v 44.23 (last, min 66) | out 20-23: 34/62 2.19 v 2.21 (growth3, min 34) | 2024 on: 17/29 2.09 v 2.60 (growth3, min 17) | last 12: 10/12 1.92 v 2.98 (growth3, min 8) | since Nov test: -
+  10 days left out       all: 87/110 13.26 v 44.23 (last, min 66) | out 20-23: 33/62 2.16 v 2.21 (growth3, min 33) | 2024 on: 17/29 2.08 v 2.60 (growth3, min 17) | last 12: 11/12 1.56 v 2.98 (growth3, min 9) | since Nov test: -
+  15 days left out       all: 82/110 14.24 v 44.23 (last, min 64) | out 20-23: 33/62 2.11 v 2.21 (growth3, min 33) | 2024 on: 16/29 2.09 v 2.60 (growth3, min 16) | last 12: 9/12 1.58 v 2.98 (growth3, min 8) | since Nov test: -
+   1 days before release all: 87/110 12.41 v 44.23 (last, min 68) | out 20-23: 34/62 1.98 v 2.21 (growth3, min 34) | 2024 on: 17/29 2.01 v 2.60 (growth3, min 17) | last 12: 10/12 1.64 v 2.98 (growth3, min 8) | since Nov test: -
+   3 days before release all: 87/110 12.41 v 44.23 (last, min 68) | out 20-23: 34/62 1.98 v 2.21 (growth3, min 34) | 2024 on: 17/29 2.01 v 2.60 (growth3, min 17) | last 12: 10/12 1.64 v 2.98 (growth3, min 8) | since Nov test: -
+   5 days before release all: 90/110 12.41 v 44.23 (last, min 67) | out 20-23: 35/62 1.95 v 2.21 (growth3, min 35) | 2024 on: 19/29 1.96 v 2.60 (growth3, min 18) | last 12: 10/12 1.48 v 2.98 (growth3, min 8) | since Nov test: -
+   7 days before release all: 86/110 12.43 v 44.23 (last, min 66) | out 20-23: 34/62 1.98 v 2.21 (growth3, min 34) | 2024 on: 16/29 2.07 v 2.60 (growth3, min 16) | last 12: 10/12 1.72 v 2.98 (growth3, min 8) | since Nov test: -
+  10 days before release all: 87/110 12.64 v 44.23 (last, min 66) | out 20-23: 34/62 2.19 v 2.21 (growth3, min 34) | 2024 on: 17/29 2.09 v 2.60 (growth3, min 17) | last 12: 10/12 1.92 v 2.98 (growth3, min 8) | since Nov test: -
+
+== adp last month 2026-04
+   0 days left out       all: 86/109 10.13 v 38.13 (last, min 72) | out 20-23: 32/61 1.75 v 1.89 (growth3, min 32) | 2024 on: 11/28 2.39 v 2.11 (growth3, min 11) | last 12: 4/12 1.61 v 1.52 (growth3, min 4) | since Nov test: -
+   1 days left out       all: 86/109 10.11 v 38.13 (last, min 71) | out 20-23: 30/61 1.74 v 1.89 (growth3, min 30) | 2024 on: 11/28 2.34 v 2.11 (growth3, min 11) | last 12: 4/12 1.58 v 1.52 (growth3, min 4) | since Nov test: -
+   2 days left out       all: 88/109 10.07 v 38.13 (last, min 71) | out 20-23: 29/61 1.72 v 1.89 (growth3, min 29) | 2024 on: 11/28 2.32 v 2.11 (growth3, min 11) | last 12: 4/12 1.61 v 1.52 (growth3, min 4) | since Nov test: -
+   3 days left out       all: 88/109 10.07 v 38.13 (last, min 71) | out 20-23: 31/61 1.72 v 1.89 (growth3, min 31) | 2024 on: 11/28 2.31 v 2.11 (growth3, min 11) | last 12: 4/12 1.62 v 1.52 (growth3, min 4) | since Nov test: -
+   5 days left out       all: 86/109 10.22 v 38.13 (last, min 69) | out 20-23: 31/61 1.74 v 1.89 (growth3, min 31) | 2024 on: 12/28 2.32 v 2.11 (growth3, min 12) | last 12: 5/12 1.63 v 1.52 (growth3, min 5) | since Nov test: -
+   7 days left out       all: 84/109 10.46 v 38.13 (last, min 70) | out 20-23: 29/61 1.94 v 1.89 (growth3, min 29) | 2024 on: 10/28 2.72 v 2.11 (growth3, min 10) | last 12: 4/12 1.77 v 1.52 (growth3, min 4) | since Nov test: -
+  10 days left out       all: 83/109 10.94 v 38.13 (last, min 69) | out 20-23: 28/61 1.89 v 1.89 (growth3, min 28) | 2024 on: 10/28 2.77 v 2.11 (growth3, min 10) | last 12: 4/12 1.78 v 1.52 (growth3, min 4) | since Nov test: -
+  15 days left out       all: 84/109 11.71 v 38.13 (last, min 66) | out 20-23: 31/61 2.18 v 1.89 (growth3, min 31) | 2024 on: 11/28 3.32 v 2.11 (growth3, min 11) | last 12: 4/12 2.09 v 1.52 (growth3, min 4) | since Nov test: -
+   1 days before release all: 86/109 10.13 v 38.13 (last, min 72) | out 20-23: 32/61 1.75 v 1.89 (growth3, min 32) | 2024 on: 11/28 2.39 v 2.11 (growth3, min 11) | last 12: 4/12 1.61 v 1.52 (growth3, min 4) | since Nov test: -
+   3 days before release all: 86/109 10.13 v 38.13 (last, min 72) | out 20-23: 32/61 1.75 v 1.89 (growth3, min 32) | 2024 on: 11/28 2.39 v 2.11 (growth3, min 11) | last 12: 4/12 1.61 v 1.52 (growth3, min 4) | since Nov test: -
+   5 days before release all: 86/109 10.13 v 38.13 (last, min 72) | out 20-23: 32/61 1.75 v 1.89 (growth3, min 32) | 2024 on: 11/28 2.39 v 2.11 (growth3, min 11) | last 12: 4/12 1.61 v 1.52 (growth3, min 4) | since Nov test: -
+   7 days before release all: 86/109 10.13 v 38.13 (last, min 72) | out 20-23: 32/61 1.75 v 1.89 (growth3, min 32) | 2024 on: 11/28 2.39 v 2.11 (growth3, min 11) | last 12: 4/12 1.61 v 1.52 (growth3, min 4) | since Nov test: -
+  10 days before release all: 86/109 10.13 v 38.13 (last, min 72) | out 20-23: 32/61 1.75 v 1.89 (growth3, min 32) | 2024 on: 11/28 2.39 v 2.11 (growth3, min 11) | last 12: 4/12 1.61 v 1.52 (growth3, min 4) | since Nov test: -
+
+== aena last month 2026-06
+   0 days left out       all: 91/111 14.47 v 73.55 (last, min 80) | out 20-23: 42/63 1.10 v 1.69 (growth3, min 42) | 2024 on: 18/30 1.00 v 1.44 (growth3, min 18) | last 12: 8/12 0.83 v 0.97 (growth, min 7) | since Nov test: -
+   1 days left out       all: 91/111 14.46 v 73.55 (last, min 81) | out 20-23: 42/63 1.08 v 1.69 (growth3, min 42) | 2024 on: 18/30 0.98 v 1.44 (growth3, min 18) | last 12: 9/12 0.77 v 0.97 (growth, min 8) | since Nov test: -
+   2 days left out       all: 89/111 14.55 v 73.55 (last, min 81) | out 20-23: 41/63 1.08 v 1.69 (growth3, min 41) | 2024 on: 18/30 0.99 v 1.44 (growth3, min 18) | last 12: 9/12 0.77 v 0.97 (growth, min 8) | since Nov test: -
+   3 days left out       all: 89/111 14.57 v 73.55 (last, min 79) | out 20-23: 43/63 1.08 v 1.69 (growth3, min 43) | 2024 on: 20/30 1.01 v 1.44 (growth3, min 20) | last 12: 8/12 0.81 v 0.97 (growth, min 8) | since Nov test: -
+   5 days left out       all: 90/111 14.69 v 73.55 (last, min 79) | out 20-23: 44/63 1.06 v 1.69 (growth3, min 44) | 2024 on: 20/30 0.99 v 1.44 (growth3, min 20) | last 12: 8/12 0.67 v 0.97 (growth, min 8) | since Nov test: -
+   7 days left out       all: 90/111 14.76 v 73.55 (last, min 82) | out 20-23: 43/63 1.10 v 1.69 (growth3, min 43) | 2024 on: 21/30 1.03 v 1.44 (growth3, min 21) | last 12: 8/12 0.82 v 0.97 (growth, min 8) | since Nov test: -
+  10 days left out       all: 90/111 15.36 v 73.55 (last, min 81) | out 20-23: 42/63 1.14 v 1.69 (growth3, min 42) | 2024 on: 18/30 1.05 v 1.44 (growth3, min 18) | last 12: 8/12 0.69 v 0.97 (growth, min 8) | since Nov test: -
+  15 days left out       all: 90/111 16.51 v 73.55 (last, min 78) | out 20-23: 42/63 1.29 v 1.69 (growth3, min 42) | 2024 on: 19/30 1.18 v 1.44 (growth3, min 19) | last 12: 10/12 0.70 v 0.97 (growth, min 9) | since Nov test: -
+   1 days before release all: 91/111 14.47 v 73.55 (last, min 80) | out 20-23: 42/63 1.10 v 1.69 (growth3, min 42) | 2024 on: 18/30 1.00 v 1.44 (growth3, min 18) | last 12: 8/12 0.83 v 0.97 (growth, min 7) | since Nov test: -
+   3 days before release all: 91/111 14.47 v 73.55 (last, min 80) | out 20-23: 42/63 1.10 v 1.69 (growth3, min 42) | 2024 on: 18/30 1.00 v 1.44 (growth3, min 18) | last 12: 8/12 0.83 v 0.97 (growth, min 7) | since Nov test: -
+   5 days before release all: 91/111 14.47 v 73.55 (last, min 80) | out 20-23: 42/63 1.10 v 1.69 (growth3, min 42) | 2024 on: 18/30 1.00 v 1.44 (growth3, min 18) | last 12: 8/12 0.83 v 0.97 (growth, min 7) | since Nov test: -
+   7 days before release all: 91/111 14.47 v 73.55 (last, min 80) | out 20-23: 42/63 1.10 v 1.69 (growth3, min 42) | 2024 on: 18/30 1.00 v 1.44 (growth3, min 18) | last 12: 8/12 0.83 v 0.97 (growth, min 7) | since Nov test: -
+  10 days before release all: 91/111 14.47 v 73.55 (last, min 80) | out 20-23: 42/63 1.10 v 1.69 (growth3, min 42) | 2024 on: 18/30 1.00 v 1.44 (growth3, min 18) | last 12: 8/12 0.83 v 0.97 (growth, min 7) | since Nov test: -
