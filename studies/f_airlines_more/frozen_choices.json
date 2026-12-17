@@ -1,0 +1,10 @@
+{"written": "2026-12-17, before any company figure for these airlines was parsed or scored",
+ "signal": "Eurocontrol daily flights by airline group (files saved 16 Dec 2026): Norwegian Group (Wideroe is a separate entry), Finnair, Icelandair Group",
+ "figure": {"Norwegian": "monthly passengers of Norwegian (without Wideroe)", "Finnair": "monthly passengers", "Icelandair": "monthly passengers, whole route network"},
+ "form": "seasonal for all three: figure a year ago x flight growth x average year-on-year drift in passengers per flight over the last 3 reported months. The other two forms are shown alongside but never chosen.",
+ "nowcast": "same code as f_eurocontrol (missing days = count 364 days earlier x growth of the last 14 counted days; low-base rule as in f_eurocontrol)",
+ "headline": "the day before the release with the file 3 days behind, and 3 days left out",
+ "bar": "win at least 70% against the hardest simple forecast over at least 12 months, also outside 2020-23, and 8 of the last 12 months, with a smaller average miss",
+ "icelandair_note": "counts start 2024-01, so the first scorable month is 2025-04 (needs 3 months of drift)",
+ "jet2": "reports flown passengers for half years only; counts start 2023-01: at most 5 half years, so the best possible verdict is too few periods",
+ "tui": "live file regroups TUI (a third fewer flights); growth must be taken from the same file's own previous-year column; quarterly customers, at most 11 quarters outside 2020-23"}

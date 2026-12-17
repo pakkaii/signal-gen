@@ -323,3 +323,40 @@ OVERRIDES.update({
     "Aena": {"main pitfall": "Bigger or fuller planes do not show up in a flight count, and the daily file covers four of the Spanish airports."},
     "Athens International Airport": {"main pitfall": "The airport publishes within a week, so the lead is about five days. Search interest is a relative index that shifts between downloads and has no proven link to passengers."},
 })
+
+# More European airlines on Eurocontrol's daily file (studies/f_airlines_more), 17 Dec 2026; verdicts after three independent reviews.
+# All three new rows are kept, including the two that failed, so that the list does not show only what worked.
+_AM = _ct("f_airlines_more")
+def _airline_row(company, ticker, figure, own, lead, share, months, pitfall, scores, link):
+    return R("Airlines", company, ticker, figure,
+             f"Eurocontrol's free daily count of {company}'s flights, added up through the month and compared with the same month a year earlier.",
+             "Eurocontrol performance data",
+             "Passengers a year ago, times the growth in flights, times the recent drift in passengers per flight (average of the last three reported months).",
+             own, lead, share, "Daily flights by airline group; see the notes in studies/f_airlines_more/results.md", months, "Daily", pitfall,
+             "Eurocontrol's notice allows copying in whole or part if its notice is kept, and no modifying without permission.", scores, link)
+NEW_ROWS += [
+    _airline_row("Icelandair", "ICEAIR, Nasdaq Iceland", "Monthly passengers (332,964 in November 2026)", "Monthly traffic release 6 to 8 days after month end.",
+                 "About 5 to 7 for the whole month", "Over 75%: passenger revenue was 84% of income in the first nine months of 2026", "20 months (flight counts start in January 2024)",
+                 "Passengers and revenue can move in opposite directions: in July to September 2026 passengers fell about 3% and passenger revenue rose 11%. The count includes domestic flights and possibly some cargo and charter flights.",
+                 (2, 4, 3, 4, 4), "https://mfn.se/a/icelandair-group ; see studies/f_airlines_more/reported.csv for the release behind each month"),
+    _airline_row("Finnair", "FIA1S, Nasdaq Helsinki", "Monthly passengers (987,100 in November 2026)", "Monthly traffic release 5 to 9 days after month end.",
+                 "About 4 to 7 for the whole month", "Share of revenue from passengers unverified", "79 months (35 outside 2020 to 2023)",
+                 "How full the planes are, and the mix of short and long flights, move more than the flight count does.",
+                 (2, 4, 5, 4, 4), "https://news.cision.com/finnair ; see studies/f_airlines_more/reported.csv for the release behind each month"),
+    _airline_row("Norwegian", "NAS, Oslo Bors", "Monthly passengers of Norwegian, without Wideroe (1,577,553 in November 2026)", "Monthly traffic release 4 to 9 days after month end, usually 5 or 6.",
+                 "About 4 or 5 for the whole month", "Share of revenue from passengers unverified", "73 months (33 outside 2020 to 2023)",
+                 "How full the planes are moves more than the flight count does.",
+                 (2, 4, 5, 4, 4), "https://media.uk.norwegian.com/ ; see studies/f_airlines_more/reported.csv for the release behind each month"),
+]
+TEST_RESULT.update({
+    "Icelandair": _AM + "build with caution. Eurocontrol's daily flight count, times passengers a year ago and the recent drift in passengers per flight, beat the hardest simple forecast of monthly passengers in 15 of 20 months the day before the release (miss 1.58% against 4.34%), and in 16 of 20 with the last three days left out (1.95%); 8 of the last 12 either way. It meets every bar, but only just: one more loss in the last twelve would fail it, only 20 months exist, the other two formulas fail, and since June 2026 it has won only 3 of 6 with a slightly larger miss than the simple forecast (2.78% against 2.62%). Three independent reviews reproduced it, found no use of future data, and found the link with flights real.",
+    "Finnair": _AM + "skip. Flight counts do not beat the simple forecast of monthly passengers: 17 of 35 months outside 2020 to 2023, miss 3.02% against 2.98% (3.14% against 3.08% after allowing for Finnair's own correction of its 2024 figures). The higher total, 51 of 79, comes from the crisis years.",
+    "Norwegian": _AM + "skip. Flight counts do not beat 'same growth as last month' for monthly passengers: 13 of 33 months outside 2020 to 2023, miss 2.65% against 2.71%, and 5 of the last 11. Two months of reports could not be read; they cannot change the verdict.",
+    "TUI": _AM + "promising but too few quarters to trust, and the edge is small. Growth in TUI Group's flights times customers a year ago missed quarterly tour-operator customers by 2.57% on average, against 3.43% for the hardest simple forecast, but won only 7 of 11 quarters against it and 6 of 11 against average growth over four quarters. The rule needs 12 quarters outside 2020 to 2023. The formula was not fixed in advance (the one fixed for the other airlines missed by 2.94%), five of the eleven figures are worked out from rounded numbers, and Eurocontrol regrouped TUI's airlines during 2026.",
+    "Jet2": _AM + "not testable yet. Jet2 reports flown passengers for half years only, and Eurocontrol's count of its flights starts in January 2023, so there are three year-on-year comparisons: flights up 13%, 7% and 6%, passengers up 11%, 6% and 9%. The passenger figures come from search results and are unverified.",
+})
+OVERRIDES.update({
+    "TUI": {"reported figure forecast": "Quarterly tour-operator customers (5.49 million in April to June 2026)",
+            "the signal in one sentence": "Eurocontrol's free daily count of TUI Group flights, compared with a year earlier inside the same file.",
+            "main pitfall": "TUI also buys seats on other airlines, and a growing share of its customers book flexible packages that may use them. Eurocontrol changed which airlines count as TUI during 2026."},
+})

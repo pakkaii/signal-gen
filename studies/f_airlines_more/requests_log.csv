@@ -1,0 +1,509 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-16T19:03:59+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/robots.txt,200,0,"Wed, 16 Dec 2026 19:04:02 GMT",
+2026-12-16T19:04:01+00:00,mfn.se,GET,https://mfn.se/robots.txt,200,257,,
+2026-12-16T19:04:02+00:00,storage.mfn.se,GET,https://storage.mfn.se/robots.txt,404,24,,
+2026-12-16T19:04:02+00:00,company.finnair.com,GET,https://company.finnair.com/robots.txt,403,383,,
+2026-12-16T19:04:04+00:00,investor.turkishairlines.com,GET,https://investor.turkishairlines.com/robots.txt,503,3000,,
+2026-12-16T19:04:18+00:00,www.pegasusinvestorrelations.com,GET,https://www.pegasusinvestorrelations.com/robots.txt,"ERR ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)",0,,
+2026-12-16T19:04:18+00:00,www.globenewswire.com,GET,https://www.globenewswire.com/robots.txt,403,387,,
+2026-12-16T19:04:19+00:00,live.euronext.com,GET,https://live.euronext.com/robots.txt,200,3382,"Wed, 16 Dec 2026 02:02:30 GMT",
+2026-12-16T19:04:19+00:00,www.jet2plc.com,GET,https://www.jet2plc.com/robots.txt,403,383,,
+2026-12-16T19:04:20+00:00,view.news.eu.nasdaq.com,GET,https://view.news.eu.nasdaq.com/robots.txt,404,0,,
+2026-12-16T19:04:21+00:00,about.aegeanair.com,GET,https://about.aegeanair.com/robots.txt,"ERR URLError(gaierror(11001, 'getaddrinfo failed'))",0,,
+2026-12-16T19:04:29+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/tag/traffic-figures,200,196934,,data/nor_tag.html
+2026-12-16T19:04:31+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group,200,226149,,data/ice_list.html
+2026-12-16T19:04:40+00:00,mfn.se,GET,https://mfn.se/a/finnair,200,108540,,data/fin_list.html
+2026-12-16T19:04:49+00:00,mfn.se,GET,https://mfn.se/a/norwegian-air-shuttle,200,102247,,data/nas_list.html
+2026-12-16T19:05:02+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-with-2-dot-8-million-passengers-in-october-3476266,200,56479,,data/nor/3476266.html
+2026-12-16T19:05:09+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/tag/traffic-figures?tags_tab=stories&page=2,200,196965,,data/nor/list2.html
+2026-12-16T19:05:10+00:00,storage.mfn.se,GET,https://storage.mfn.se/d7487adc-7fea-4d96-8504-373c72a341f3/11-traffic-data.pdf,200,437990,"Wed, 16 Dec 2026 17:09:01 GMT",data/ice/2026-11.pdf
+2026-12-16T19:05:12+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=100&offset=20,200,390089,,data/ice/list2.html
+2026-12-16T19:05:29+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/tag/traffic-figures?tags_tab=stories&page=1,200,196963,,data/nor/list1.html
+2026-12-16T19:05:30+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=0,200,141414,,data/ice/list_0.html
+2026-12-16T19:05:36+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/tag/traffic-figures?tags_tab=stories&page=2,429,3000,,
+2026-12-16T19:05:39+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=20,200,141449,,data/ice/list_20.html
+2026-12-16T19:05:43+00:00,news.cision.com,GET,https://news.cision.com/robots.txt,200,368,"Wed, 04 Oct 2023 21:10:49 GMT",
+2026-12-16T19:05:43+00:00,www.inderes.fi,GET,https://www.inderes.fi/robots.txt,403,3000,,
+2026-12-16T19:05:44+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/record-high-november-load-factor-for-both-norwegian-and-wideroee-3485865,200,57317,,data/nor/3485865.html
+2026-12-16T19:05:45+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/dbxtrthgzknbosrt0vy0nq",200,309165,,data/nor/3485865.pdf
+2026-12-16T19:05:48+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=40,200,147301,,data/ice/list_40.html
+2026-12-16T19:05:50+00:00,news.cision.com,GET,https://news.cision.com/finnair,200,83306,"Wed, 16 Dec 2026 19:05:53 GMT",data/fin/cision1.html
+2026-12-16T19:05:53+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/regnhsltlx3kf4lpv29mco",200,309576,,data/nor/3476266.pdf
+2026-12-16T19:05:54+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-with-2-dot-8-million-passengers-in-september-3470929,200,56509,,data/nor/3470929.html
+2026-12-16T19:05:57+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=60,200,142032,,data/ice/list_60.html
+2026-12-16T19:05:58+00:00,news.cision.com,GET,https://news.cision.com/finnair,200,83306,"Wed, 16 Dec 2026 19:05:53 GMT",data/fin/list1.html
+2026-12-16T19:06:02+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/yfrs8iqoxxvyqsffohvkde",200,312148,,data/nor/3470929.pdf
+2026-12-16T19:06:03+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-with-2-dot-9-million-passengers-in-august-3464859,200,56108,,data/nor/3464859.html
+2026-12-16T19:06:06+00:00,news.cision.com,GET,https://news.cision.com/finnair/?p=2,200,83336,"Wed, 16 Dec 2026 19:06:08 GMT",data/fin/list2.html
+2026-12-16T19:06:07+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=80,200,144536,,data/ice/list_80.html
+2026-12-16T19:06:11+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/7hheciyrr1bvnjkslp4irx",200,308060,,data/nor/3464859.pdf
+2026-12-16T19:06:11+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-with-3-dot-1-million-passengers-in-july-3460017,200,56202,,data/nor/3460017.html
+2026-12-16T19:06:13+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-november-2026,c4433825",200,52110,"Wed, 16 Dec 2026 19:06:16 GMT",data/fin/c4433825.html
+2026-12-16T19:06:16+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=100,200,152908,,data/ice/list_100.html
+2026-12-16T19:06:19+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/hncezvvdmaf7olympnarxa",200,308861,,data/nor/3460017.pdf
+2026-12-16T19:06:20+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-2-dot-8-million-passengers-in-june-3457636,200,55939,,data/nor/3457636.html
+2026-12-16T19:06:20+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-october-2026,c4420765",200,51569,"Wed, 16 Dec 2026 19:06:23 GMT",data/fin/c4420765.html
+2026-12-16T19:06:25+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=120,200,144749,,data/ice/list_120.html
+2026-12-16T19:06:27+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-august-2026,c4392997",200,52132,"Wed, 16 Dec 2026 19:06:30 GMT",data/fin/c4392997.html
+2026-12-16T19:06:28+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/kghzv756v2oy5txpetwno3",200,283755,,data/nor/3457636.pdf
+2026-12-16T19:06:28+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-2-dot-35-million-passengers-in-april-3446902,200,56491,,data/nor/3446902.html
+2026-12-16T19:06:34+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=140,200,143862,,data/ice/list_140.html
+2026-12-16T19:06:35+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-july-2026,c4380725",200,57217,"Wed, 16 Dec 2026 19:06:37 GMT",data/fin/c4380725.html
+2026-12-16T19:06:36+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/vvsovg2ihy2u42i4yxrmqu",200,181570,,data/nor/3446902.pdf
+2026-12-16T19:06:37+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-delivers-significantly-improved-first-quarter-results-3445349,200,57400,,data/nor/3445349.html
+2026-12-16T19:06:43+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=160,200,108029,,data/ice/list_160.html
+2026-12-16T19:06:46+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/xc0a6s1y542h40leezpe8j",200,3716482,,data/nor/3445349.pdf
+2026-12-16T19:06:47+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-2-dot-03-million-passengers-in-march-3442089,200,56022,,data/nor/3442089.html
+2026-12-16T19:06:52+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=180,200,84286,,data/ice/list_180.html
+2026-12-16T19:06:54+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/tak6lytcwksza3ocqw6239",200,181462,,data/nor/3442089.pdf
+2026-12-16T19:06:55+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-reports-strong-february-passenger-growth-and-load-factors-3435768,200,55638,,data/nor/3435768.html
+2026-12-16T19:07:01+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=200,200,84286,,data/ice/list_200.html
+2026-12-16T19:07:03+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/xd22eazp1sqn0szr919mr8",200,166358,,data/nor/3435768.pdf
+2026-12-16T19:07:03+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/group-delivers-record-results-for-2025-and-increases-dividend-3432481,200,58265,,data/nor/3432481.html
+2026-12-16T19:07:09+00:00,news.cision.com,GET,https://news.cision.com/bundles/js/newsroom?v=879btXMfoZdaBsSdBEB36ZkjNyjHcT-4XtlhQAPYXgQ1,200,23201,"Wed, 16 Dec 2026 19:07:12 GMT",data/fin/newsroom.js
+2026-12-16T19:07:10+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=220,200,84286,,data/ice/list_220.html
+2026-12-16T19:07:13+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/mvtacaenh1b7lt4okhy1a7",200,6988411,,data/nor/3432481.pdf
+2026-12-16T19:07:13+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/the-norwegian-group-with-1-dot-52-million-passengers-in-january-3430824,200,55348,,data/nor/3430824.html
+2026-12-16T19:07:17+00:00,news.cision.com,GET,https://news.cision.com/sitemapindex.aspx,200,93525,,data/fin/sitemapindex.xml
+2026-12-16T19:07:18+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=240,200,84286,,data/ice/list_240.html
+2026-12-16T19:07:21+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/3dl9kxszccsk0vmvd4idzp",200,224073,,data/nor/3430824.pdf
+2026-12-16T19:07:21+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-1-dot-75-million-passengers-in-december-3423691,200,55802,,data/nor/3423691.html
+2026-12-16T19:07:25+00:00,news.cision.com,GET,https://news.cision.com/finnair,200,83306,"Wed, 16 Dec 2026 19:07:27 GMT",data/fin/pg1.html
+2026-12-16T19:07:27+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=260,200,84286,,data/ice/list_260.html
+2026-12-16T19:07:29+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/5j6hpjy3oi7jcva317iuro",200,223486,,data/nor/3423691.pdf
+2026-12-16T19:07:30+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-with-1-dot-8-million-passengers-in-november-3419930,200,56573,,data/nor/3419930.html
+2026-12-16T19:07:32+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=2&firstPageHasOneLessItem=true,200,86961,"Wed, 16 Dec 2026 19:07:35 GMT",data/fin/pg2.html
+2026-12-16T19:07:35+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=280,200,84286,,data/ice/list_280.html
+2026-12-16T19:07:38+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/iwn7fy1cxgkh4hd01z8y4g",200,223423,,data/nor/3419930.pdf
+2026-12-16T19:07:38+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-with-2-dot-64-million-passengers-in-october-3414663,200,56301,,data/nor/3414663.html
+2026-12-16T19:07:40+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=3&firstPageHasOneLessItem=true,200,88083,"Wed, 16 Dec 2026 19:07:42 GMT",data/fin/pg3.html
+2026-12-16T19:07:44+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=300,200,84286,,data/ice/list_300.html
+2026-12-16T19:07:46+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/99nk07qi03akwwnetkkwut",200,222520,,data/nor/3414663.pdf
+2026-12-16T19:07:47+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-entered-autumn-with-2-dot-7-million-passengers-in-september-3408561,200,58242,,data/nor/3408561.html
+2026-12-16T19:07:48+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=4&firstPageHasOneLessItem=true,200,89776,"Wed, 16 Dec 2026 19:07:50 GMT",data/fin/pg4.html
+2026-12-16T19:07:53+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=320,200,84286,,data/ice/list_320.html
+2026-12-16T19:07:55+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/k7uj5up5gnfkf30ox7njwz",200,287192,,data/nor/3408561.pdf
+2026-12-16T19:07:55+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=5&firstPageHasOneLessItem=true,200,88367,"Wed, 16 Dec 2026 19:07:58 GMT",data/fin/pg5.html
+2026-12-16T19:07:56+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-ends-record-summer-with-2-dot-8-million-passengers-in-august-3402722,200,55932,,data/nor/3402722.html
+2026-12-16T19:08:02+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=340,200,84286,,data/ice/list_340.html
+2026-12-16T19:08:03+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=6&firstPageHasOneLessItem=true,200,89118,"Wed, 16 Dec 2026 19:08:05 GMT",data/fin/pg6.html
+2026-12-16T19:08:07+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/r59t8zya37sop8zhsn055l",200,539018,,data/nor/3402722.pdf
+2026-12-16T19:08:07+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-continued-record-summer-with-2-dot-9-million-passengers-in-july-3398351,200,56385,,data/nor/3398351.html
+2026-12-16T19:08:10+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=7&firstPageHasOneLessItem=true,200,88021,"Wed, 16 Dec 2026 19:08:13 GMT",data/fin/pg7.html
+2026-12-16T19:08:11+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=360,200,84286,,data/ice/list_360.html
+2026-12-16T19:08:15+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/xpie0hpe2jwi55opaylmi6",200,223052,,data/nor/3398351.pdf
+2026-12-16T19:08:16+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-announces-dividend-following-strong-second-quarter-3396416,200,56752,,data/nor/3396416.html
+2026-12-16T19:08:17+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=8&firstPageHasOneLessItem=true,200,90357,"Wed, 16 Dec 2026 19:08:20 GMT",data/fin/pg8.html
+2026-12-16T19:08:20+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group?limit=20&offset=380,200,84286,,data/ice/list_380.html
+2026-12-16T19:08:20+00:00,storage.mfn.se,GET,https://storage.mfn.se/d7487adc-7fea-4d96-8504-373c72a341f3/11-traffic-data.pdf,200,437990,"Wed, 16 Dec 2026 17:09:01 GMT",data/ice/d7487adc_11-traffic-data.pdf
+2026-12-16T19:08:24+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/flidvfk3aumkskygh0xam5",200,726369,,data/nor/3396416.pdf
+2026-12-16T19:08:25+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=9&firstPageHasOneLessItem=true,200,87913,"Wed, 16 Dec 2026 19:08:27 GMT",data/fin/pg9.html
+2026-12-16T19:08:25+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-reports-record-june-with-2-dot-8-million-passengers-3395606,200,55753,,data/nor/3395606.html
+2026-12-16T19:08:30+00:00,storage.mfn.se,GET,https://storage.mfn.se/a5e3d5ad-a689-4a1f-be2e-08fe5c652599/10-traffic-data.pdf,200,438549,"Wed, 16 Dec 2026 19:08:31 GMT",data/ice/a5e3d5ad_10-traffic-data.pdf
+2026-12-16T19:08:32+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=10&firstPageHasOneLessItem=true,200,88339,"Wed, 16 Dec 2026 19:08:35 GMT",data/fin/pg10.html
+2026-12-16T19:08:33+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/7ifoplghtjeuhlg6obytx7",200,218480,,data/nor/3395606.pdf
+2026-12-16T19:08:39+00:00,storage.mfn.se,GET,https://storage.mfn.se/48e7b3e8-7c8e-4b8c-a83e-12f914fb5a14/09-traffic-data.pdf,200,438182,"Wed, 16 Dec 2026 19:08:41 GMT",data/ice/48e7b3e8_09-traffic-data.pdf
+2026-12-16T19:08:40+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=11&firstPageHasOneLessItem=true,200,90135,"Wed, 16 Dec 2026 19:08:42 GMT",data/fin/pg11.html
+2026-12-16T19:08:47+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=12&firstPageHasOneLessItem=true,200,88281,"Wed, 16 Dec 2026 19:08:50 GMT",data/fin/pg12.html
+2026-12-16T19:08:49+00:00,storage.mfn.se,GET,https://storage.mfn.se/35d3ac61-6d6c-4850-ae18-d401be61ff53/08-traffic-data.pdf,200,590802,"Wed, 16 Dec 2026 19:08:50 GMT",data/ice/35d3ac61_08-traffic-data.pdf
+2026-12-16T19:08:54+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=13&firstPageHasOneLessItem=true,200,85216,"Wed, 16 Dec 2026 19:08:57 GMT",data/fin/pg13.html
+2026-12-16T19:08:56+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/tag/traffic-figures?after=1751608820849_3395606_Pressrelease&q=traffic-figures&site=uk&tag_slug=traffic-figures&tags_tab=stories,200,194538,,data/nor/cur2.html
+2026-12-16T19:08:56+00:00,storage.mfn.se,GET,https://storage.mfn.se/e57229fe-964a-46b0-a45f-aedd47a7a827/07-traffic-data.pdf,200,438438,"Tue, 15 Dec 2026 21:46:39 GMT",data/ice/e57229fe_07-traffic-data.pdf
+2026-12-16T19:09:02+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=14&firstPageHasOneLessItem=true,200,85463,"Wed, 16 Dec 2026 19:09:04 GMT",data/fin/pg14.html
+2026-12-16T19:09:06+00:00,storage.mfn.se,GET,https://storage.mfn.se/b1153a38-5187-4455-ae0f-926a6ee585a9/07-traffic-data.pdf,200,438438,"Wed, 16 Dec 2026 19:09:07 GMT",data/ice/b1153a38_07-traffic-data.pdf
+2026-12-16T19:09:09+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=15&firstPageHasOneLessItem=true,200,86619,"Wed, 16 Dec 2026 19:09:12 GMT",data/fin/pg15.html
+2026-12-16T19:09:15+00:00,storage.mfn.se,GET,https://storage.mfn.se/619bc635-0ba4-4d77-87d3-18fbac9380c0/06-traffic-data.pdf,200,589448,"Wed, 16 Dec 2026 19:09:17 GMT",data/ice/619bc635_06-traffic-data.pdf
+2026-12-16T19:09:16+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=16&firstPageHasOneLessItem=true,200,85186,"Wed, 16 Dec 2026 19:09:19 GMT",data/fin/pg16.html
+2026-12-16T19:09:24+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=17&firstPageHasOneLessItem=true,200,89252,"Wed, 16 Dec 2026 19:09:26 GMT",data/fin/pg17.html
+2026-12-16T19:09:25+00:00,storage.mfn.se,GET,https://storage.mfn.se/f796626a-5b98-4329-9efe-fdf3fdc10735/06-traffic-data.pdf,200,589448,"Wed, 16 Dec 2026 19:09:27 GMT",data/ice/f796626a_06-traffic-data.pdf
+2026-12-16T19:09:27+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/tag/traffic-figures?after=1696485637444_3277768_Pressrelease&q=traffic-figures&site=uk&tag_slug=traffic-figures&tags_tab=stories,200,193324,,data/nor/cur3.html
+2026-12-16T19:09:31+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=18&firstPageHasOneLessItem=true,200,85881,"Wed, 16 Dec 2026 19:09:34 GMT",data/fin/pg18.html
+2026-12-16T19:09:35+00:00,storage.mfn.se,GET,https://storage.mfn.se/bc779b60-2a80-4b91-891b-001ac960bac6/05-traffic-data.pdf,200,602882,"Wed, 16 Dec 2026 19:09:36 GMT",data/ice/bc779b60_05-traffic-data.pdf
+2026-12-16T19:09:38+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=19&firstPageHasOneLessItem=true,200,86822,"Wed, 16 Dec 2026 19:09:41 GMT",data/fin/pg19.html
+2026-12-16T19:09:44+00:00,storage.mfn.se,GET,https://storage.mfn.se/0999890c-0b52-44cd-a717-6f24727aa524/05-traffic-data.pdf,200,602882,"Wed, 16 Dec 2026 19:09:46 GMT",data/ice/0999890c_05-traffic-data.pdf
+2026-12-16T19:09:46+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=20&firstPageHasOneLessItem=true,200,87254,"Wed, 16 Dec 2026 19:09:48 GMT",data/fin/pg20.html
+2026-12-16T19:09:54+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=21&firstPageHasOneLessItem=true,200,87814,"Wed, 16 Dec 2026 19:09:56 GMT",data/fin/pg21.html
+2026-12-16T19:09:54+00:00,storage.mfn.se,GET,https://storage.mfn.se/c65bc9b7-20e5-4b0d-9931-66c7d0c5bb15/04-traffic-data.pdf,200,603140,"Wed, 16 Dec 2026 19:09:56 GMT",data/ice/c65bc9b7_04-traffic-data.pdf
+2026-12-16T19:09:57+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/tag/traffic-figures?after=1641452418183_3153845_Pressrelease&q=traffic-figures&site=uk&tag_slug=traffic-figures&tags_tab=stories,200,194098,,data/nor/cur4.html
+2026-12-16T19:10:01+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=22&firstPageHasOneLessItem=true,200,87885,"Wed, 16 Dec 2026 19:10:03 GMT",data/fin/pg22.html
+2026-12-16T19:10:04+00:00,storage.mfn.se,GET,https://storage.mfn.se/e13c9c0a-63f9-4910-ac42-1c80d745f1e7/04-traffic-data.pdf,200,603140,"Wed, 16 Dec 2026 19:10:05 GMT",data/ice/e13c9c0a_04-traffic-data.pdf
+2026-12-16T19:10:08+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=23&firstPageHasOneLessItem=true,200,89358,"Wed, 16 Dec 2026 19:10:11 GMT",data/fin/pg23.html
+2026-12-16T19:10:13+00:00,storage.mfn.se,GET,https://storage.mfn.se/a614571f-3f7f-444a-baef-eafe02130652/03-traffic-data.pdf,200,451535,"Wed, 16 Dec 2026 19:10:15 GMT",data/ice/a614571f_03-traffic-data.pdf
+2026-12-16T19:10:16+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=24&firstPageHasOneLessItem=true,200,89997,"Wed, 16 Dec 2026 19:10:18 GMT",data/fin/pg24.html
+2026-12-16T19:10:23+00:00,storage.mfn.se,GET,https://storage.mfn.se/c3c7d0b8-e41f-49d3-b2f9-fee84839bf59/03-traffic-data.pdf,200,451535,"Wed, 16 Dec 2026 19:10:24 GMT",data/ice/c3c7d0b8_03-traffic-data.pdf
+2026-12-16T19:10:23+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=25&firstPageHasOneLessItem=true,200,89694,"Wed, 16 Dec 2026 19:10:26 GMT",data/fin/pg25.html
+2026-12-16T19:10:28+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/tag/traffic-figures?after=1578380464403_2958094_Pressrelease&q=traffic-figures&site=uk&tag_slug=traffic-figures&tags_tab=stories,200,188151,,data/nor/cur5.html
+2026-12-16T19:10:31+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=26&firstPageHasOneLessItem=true,200,89959,"Wed, 16 Dec 2026 19:10:33 GMT",data/fin/pg26.html
+2026-12-16T19:10:32+00:00,storage.mfn.se,GET,https://storage.mfn.se/370001dc-4ee9-46bd-a47b-897fe4bd0a82/02-traffic-data.pdf,200,452713,"Wed, 16 Dec 2026 19:10:34 GMT",data/ice/370001dc_02-traffic-data.pdf
+2026-12-16T19:10:38+00:00,news.cision.com,GET,https://news.cision.com/finnair?pageIx=27&firstPageHasOneLessItem=true,200,87893,"Wed, 16 Dec 2026 19:10:41 GMT",data/fin/pg27.html
+2026-12-16T19:10:42+00:00,storage.mfn.se,GET,https://storage.mfn.se/4209e169-db68-4a64-afbd-0c812f0d86fe/02-traffic-data.pdf,200,452713,"Wed, 16 Dec 2026 19:10:43 GMT",data/ice/4209e169_02-traffic-data.pdf
+2026-12-16T19:10:46+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-june-2026,c4371478",200,56844,"Wed, 16 Dec 2026 19:10:48 GMT",data/fin/c4371478.html
+2026-12-16T19:10:49+00:00,storage.mfn.se,GET,https://storage.mfn.se/8ff784d4-8c3b-47f8-ae27-152e2f8b2aad/01-traffic-data.pdf,200,362267,"Tue, 15 Dec 2026 12:48:24 GMT",data/ice/8ff784d4_01-traffic-data.pdf
+2026-12-16T19:10:53+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-may-2026,c4358087",200,53071,"Wed, 16 Dec 2026 19:10:56 GMT",data/fin/c4358087.html
+2026-12-16T19:10:58+00:00,storage.mfn.se,GET,https://storage.mfn.se/fd996e22-2077-4e0e-8313-80c294379542/01-traffic-data.pdf,200,362267,"Wed, 16 Dec 2026 19:11:00 GMT",data/ice/fd996e22_01-traffic-data.pdf
+2026-12-16T19:10:59+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/tag/traffic-figures?after=1522994410432_2469988_Pressrelease&q=traffic-figures&site=uk&tag_slug=traffic-figures&tags_tab=stories,200,190745,,data/nor/cur6.html
+2026-12-16T19:11:00+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-april-2026,c4346087",200,55401,"Wed, 16 Dec 2026 19:11:03 GMT",data/fin/c4346087.html
+2026-12-16T19:11:08+00:00,storage.mfn.se,GET,https://storage.mfn.se/bff9b67d-71e1-41d2-92c8-e7e394bc013a/12-traffic-data.pdf,200,362913,"Wed, 16 Dec 2026 19:11:10 GMT",data/ice/bff9b67d_12-traffic-data.pdf
+2026-12-16T19:11:08+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-march-2026,c4332276",200,55619,"Wed, 16 Dec 2026 19:11:10 GMT",data/fin/c4332276.html
+2026-12-16T19:11:15+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-february-2026,c4316995",200,56941,"Wed, 16 Dec 2026 19:11:18 GMT",data/fin/c4316995.html
+2026-12-16T19:11:16+00:00,storage.mfn.se,GET,https://storage.mfn.se/802fe752-84f5-4f1b-8783-bfc03326387b/12-traffic-data.pdf,200,362913,"Wed, 16 Dec 2026 19:11:18 GMT",data/ice/802fe752_12-traffic-data.pdf
+2026-12-16T19:11:22+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-january-2026,c4302706",200,57103,"Wed, 16 Dec 2026 19:11:25 GMT",data/fin/c4302706.html
+2026-12-16T19:11:25+00:00,storage.mfn.se,GET,https://storage.mfn.se/42a14965-ad42-452b-bdae-4ac1ccde4f24/11-traffic-data.pdf,200,514573,"Wed, 16 Dec 2026 19:11:27 GMT",data/ice/42a14965_11-traffic-data.pdf
+2026-12-16T19:11:30+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-december-2025,c4289456",200,51299,"Wed, 16 Dec 2026 19:11:32 GMT",data/fin/c4289456.html
+2026-12-16T19:11:30+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/tag/traffic-figures?after=1415257200000_1079581_Pressrelease&q=traffic-figures&site=uk&tag_slug=traffic-figures&tags_tab=stories,200,195989,,data/nor/cur7.html
+2026-12-16T19:11:35+00:00,storage.mfn.se,GET,https://storage.mfn.se/4b5bfd1c-8826-4f27-903e-8437d1e0ad6f/11-traffic-data.pdf,200,514573,"Wed, 16 Dec 2026 19:11:37 GMT",data/ice/4b5bfd1c_11-traffic-data.pdf
+2026-12-16T19:11:37+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-november-2025,c4277604",200,52545,"Wed, 16 Dec 2026 19:11:40 GMT",data/fin/c4277604.html
+2026-12-16T19:11:44+00:00,storage.mfn.se,GET,https://storage.mfn.se/84b8a6d2-fe57-49ff-b81f-73eb04e26ebb/10-traffic-data.pdf,200,362550,"Wed, 16 Dec 2026 19:11:46 GMT",data/ice/84b8a6d2_10-traffic-data.pdf
+2026-12-16T19:11:44+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-october-2025,c4262879",200,51472,"Wed, 16 Dec 2026 19:11:47 GMT",data/fin/c4262879.html
+2026-12-16T19:11:52+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-september-2025,c4246367",200,51275,"Wed, 16 Dec 2026 19:11:54 GMT",data/fin/c4246367.html
+2026-12-16T19:11:54+00:00,storage.mfn.se,GET,https://storage.mfn.se/0fd64a6b-e57f-45aa-82c3-272cfdb155a6/10-traffic-data.pdf,200,362550,"Wed, 16 Dec 2026 19:11:56 GMT",data/ice/0fd64a6b_10-traffic-data.pdf
+2026-12-16T19:11:59+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-august-2025,c4230198",200,50949,"Wed, 16 Dec 2026 19:12:02 GMT",data/fin/c4230198.html
+2026-12-16T19:12:01+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/tag/traffic-figures?after=1360913400000_837313_Pressrelease&q=traffic-figures&site=uk&tag_slug=traffic-figures&tags_tab=stories,200,141588,,data/nor/cur8.html
+2026-12-16T19:12:03+00:00,storage.mfn.se,GET,https://storage.mfn.se/869be9c0-322e-46da-b8aa-b2bf2244c0a0/09-traffic-data.pdf,200,360173,"Wed, 16 Dec 2026 19:12:05 GMT",data/ice/869be9c0_09-traffic-data.pdf
+2026-12-16T19:12:06+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-july-2025,c4215159",200,51155,"Wed, 16 Dec 2026 19:12:09 GMT",data/fin/c4215159.html
+2026-12-16T19:12:13+00:00,storage.mfn.se,GET,https://storage.mfn.se/6def4ce9-f3ac-4b54-aa70-ce497b60862e/09-traffic-data.pdf,200,360173,"Wed, 16 Dec 2026 19:12:15 GMT",data/ice/6def4ce9_09-traffic-data.pdf
+2026-12-16T19:12:14+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-june-2025,c4204375",200,41548,"Wed, 16 Dec 2026 19:12:16 GMT",data/fin/c4204375.html
+2026-12-16T19:12:21+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-may-2025,c4159341",200,41496,"Wed, 16 Dec 2026 19:12:24 GMT",data/fin/c4159341.html
+2026-12-16T19:12:22+00:00,storage.mfn.se,GET,https://storage.mfn.se/b812142a-e8ec-4845-ba91-38c1e626cc41/08-traffic-data.pdf,200,355608,"Wed, 16 Dec 2026 19:12:24 GMT",data/ice/b812142a_08-traffic-data.pdf
+2026-12-16T19:12:28+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-april-2025,c4146166",200,50267,"Wed, 16 Dec 2026 19:12:31 GMT",data/fin/c4146166.html
+2026-12-16T19:12:32+00:00,storage.mfn.se,GET,https://storage.mfn.se/1b81f97d-813b-4118-84b2-df10c38c9ebe/08-traffic-data.pdf,200,355608,"Wed, 16 Dec 2026 19:12:33 GMT",data/ice/1b81f97d_08-traffic-data.pdf
+2026-12-16T19:12:32+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-2-dot-5-million-passengers-in-may-3390383,200,55685,,data/nor/3390383.html
+2026-12-16T19:12:33+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/0zko4d62tckko8it62ocj5",200,217754,,data/nor/3390383.pdf
+2026-12-16T19:12:36+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-march-2025,c4132279",200,50652,"Wed, 16 Dec 2026 19:12:38 GMT",data/fin/c4132279.html
+2026-12-16T19:12:41+00:00,storage.mfn.se,GET,https://storage.mfn.se/9ade8469-ae70-45a3-9ec0-ce93253dbce5/07-traffic-data.pdf,200,528086,"Wed, 16 Dec 2026 19:12:43 GMT",data/ice/9ade8469_07-traffic-data.pdf
+2026-12-16T19:12:43+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-february-2025,c4115163",200,50134,"Wed, 16 Dec 2026 19:12:45 GMT",data/fin/c4115163.html
+2026-12-16T19:12:50+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-january-2025,c4101474",200,41276,"Wed, 16 Dec 2026 19:12:53 GMT",data/fin/c4101474.html
+2026-12-16T19:12:51+00:00,storage.mfn.se,GET,https://storage.mfn.se/c4625fe3-54b9-4c8b-8dbe-41a9bd8f9e5d/07-traffic-data.pdf,200,528086,"Wed, 16 Dec 2026 19:12:52 GMT",data/ice/c4625fe3_07-traffic-data.pdf
+2026-12-16T19:12:58+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-december-2024,c4088763",200,50525,"Wed, 16 Dec 2026 19:13:00 GMT",data/fin/c4088763.html
+2026-12-16T19:13:00+00:00,storage.mfn.se,GET,https://storage.mfn.se/cc427df3-b6eb-4421-bf69-edf077707b3c/0625-traffic-data.pdf,200,315170,"Wed, 16 Dec 2026 19:13:02 GMT",data/ice/cc427df3_0625-traffic-data.pdf
+2026-12-16T19:13:03+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-2-dot-3-million-passengers-in-april-3384793,200,56135,,data/nor/3384793.html
+2026-12-16T19:13:04+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/13aiiqz2vg810xdigh657y",200,193282,,data/nor/3384793.pdf
+2026-12-16T19:13:05+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-november-2024,c4076190",200,50060,"Wed, 16 Dec 2026 19:13:07 GMT",data/fin/c4076190.html
+2026-12-16T19:13:09+00:00,storage.mfn.se,GET,https://storage.mfn.se/5ca60bdd-5c0e-49fc-9875-642ce02736cd/0625-traffic-data.pdf,200,315170,"Wed, 16 Dec 2026 19:13:11 GMT",data/ice/5ca60bdd_0625-traffic-data.pdf
+2026-12-16T19:13:12+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-october-2024,c4062578",200,39349,"Wed, 16 Dec 2026 19:13:15 GMT",data/fin/c4062578.html
+2026-12-16T19:13:19+00:00,storage.mfn.se,GET,https://storage.mfn.se/373880cc-f66a-499e-b064-94c8d5a97a05/05-traffic-data.pdf,200,317029,"Wed, 16 Dec 2026 19:13:21 GMT",data/ice/373880cc_05-traffic-data.pdf
+2026-12-16T19:13:20+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-september-2024,c4048092",200,51181,"Wed, 16 Dec 2026 19:13:22 GMT",data/fin/c4048092.html
+2026-12-16T19:13:27+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-august-2024,c4034059",200,51088,"Wed, 16 Dec 2026 19:13:30 GMT",data/fin/c4034059.html
+2026-12-16T19:13:28+00:00,storage.mfn.se,GET,https://storage.mfn.se/13f26b0f-c9d4-4d71-8cd3-d68921cf45d6/05-traffic-data.pdf,200,317029,"Wed, 16 Dec 2026 19:13:30 GMT",data/ice/13f26b0f_05-traffic-data.pdf
+2026-12-16T19:13:34+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-1-dot-9-million-passengers-in-march-3379449,200,56148,,data/nor/3379449.html
+2026-12-16T19:13:34+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-july-2024,c4022153",200,50416,"Wed, 16 Dec 2026 19:13:37 GMT",data/fin/c4022153.html
+2026-12-16T19:13:35+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/5mckcf1cqxjdfssu044mua",200,218391,,data/nor/3379449.pdf
+2026-12-16T19:13:37+00:00,storage.mfn.se,GET,https://storage.mfn.se/a8d63cc3-0848-4f96-9810-5ea71409e0a9/04-traffic-data.pdf,200,443455,"Wed, 16 Dec 2026 19:13:39 GMT",data/ice/a8d63cc3_04-traffic-data.pdf
+2026-12-16T19:13:42+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-june-2024,c4011729",200,50950,"Wed, 16 Dec 2026 19:13:44 GMT",data/fin/c4011729.html
+2026-12-16T19:13:46+00:00,storage.mfn.se,GET,https://storage.mfn.se/e771ee71-8339-449b-b3fb-2865c4589863/04-traffic-data.pdf,200,443455,"Wed, 16 Dec 2026 19:13:48 GMT",data/ice/e771ee71_04-traffic-data.pdf
+2026-12-16T19:13:49+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-may-2024,c3996236",200,50378,"Wed, 16 Dec 2026 19:13:52 GMT",data/fin/c3996236.html
+2026-12-16T19:13:55+00:00,storage.mfn.se,GET,https://storage.mfn.se/1ac0be94-44a9-49d6-ac36-e393ea8f5d96/03-traffic-data.pdf,200,499999,"Wed, 16 Dec 2026 19:13:57 GMT",data/ice/1ac0be94_03-traffic-data.pdf
+2026-12-16T19:13:56+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-april-2024,c3974545",200,38114,"Wed, 16 Dec 2026 19:13:59 GMT",data/fin/c3974545.html
+2026-12-16T19:14:04+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-updates-its-traffic-programme-for-winter-2024-and-summer-2025---adds-weekly-frequencies-to-j,c3961061",200,24453,"Wed, 16 Dec 2026 19:14:06 GMT",data/fin/c3961061.html
+2026-12-16T19:14:04+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-1-dot-6-million-passengers-in-february-3373731,200,55844,,data/nor/3373731.html
+2026-12-16T19:14:05+00:00,storage.mfn.se,GET,https://storage.mfn.se/b2198f9c-3e88-4e8a-a559-176c0326ae55/03-traffic-data.pdf,200,499999,"Wed, 16 Dec 2026 19:14:06 GMT",data/ice/b2198f9c_03-traffic-data.pdf
+2026-12-16T19:14:06+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/c1b590rd7p8teyxzy259s7",200,194864,,data/nor/3373731.pdf
+2026-12-16T19:14:11+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-march-2024,c3956909",200,43418,"Wed, 16 Dec 2026 19:14:14 GMT",data/fin/c3956909.html
+2026-12-16T19:14:14+00:00,storage.mfn.se,GET,https://storage.mfn.se/bb88ef45-8643-4b88-8cdb-57d65618b3b9/02-traffic-data.pdf,200,252161,"Wed, 16 Dec 2026 19:14:16 GMT",data/ice/bb88ef45_02-traffic-data.pdf
+2026-12-16T19:14:18+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-february-2024,c3942130",200,43594,"Wed, 16 Dec 2026 19:14:21 GMT",data/fin/c3942130.html
+2026-12-16T19:14:23+00:00,storage.mfn.se,GET,https://storage.mfn.se/3aad2616-0806-4fdb-8694-b38c0e06c773/02-traffic-data.pdf,200,252161,"Wed, 16 Dec 2026 19:14:25 GMT",data/ice/3aad2616_02-traffic-data.pdf
+2026-12-16T19:14:26+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-january-2024,c3923781",200,43608,"Wed, 16 Dec 2026 19:14:28 GMT",data/fin/c3923781.html
+2026-12-16T19:14:32+00:00,storage.mfn.se,GET,https://storage.mfn.se/4354a819-0d45-4dd7-8630-05dc3626ec78/1-traffic-data.pdf,200,247470,"Wed, 16 Dec 2026 19:14:34 GMT",data/ice/4354a819_1-traffic-data.pdf
+2026-12-16T19:14:33+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-prepares-for-air-traffic-disruptions-caused-by-political-strikes-in-finland--customers-can-r,c3912510",200,26162,"Wed, 16 Dec 2026 19:14:36 GMT",data/fin/c3912510.html
+2026-12-16T19:14:35+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-1-dot-8-million-passengers-in-december-3362488,200,57398,,data/nor/3362488.html
+2026-12-16T19:14:37+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/z3cn97dehfiyi4hy23zepq",200,219467,,data/nor/3362488.pdf
+2026-12-16T19:14:40+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-december-2023,c3904495",200,45051,"Wed, 16 Dec 2026 19:14:43 GMT",data/fin/c3904495.html
+2026-12-16T19:14:41+00:00,storage.mfn.se,GET,https://storage.mfn.se/73202c6b-e4c3-4806-8842-1ff92f77e34a/1-traffic-data.pdf,200,247470,"Wed, 16 Dec 2026 19:14:43 GMT",data/ice/73202c6b_1-traffic-data.pdf
+2026-12-16T19:14:48+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-november-2023,c3890279",200,44986,"Wed, 16 Dec 2026 19:14:50 GMT",data/fin/c3890279.html
+2026-12-16T19:14:48+00:00,storage.mfn.se,GET,https://storage.mfn.se/e81f7e92-74e2-4efa-967d-b8b7d8488b36/12-traffic-data.pdf,200,240911,"Tue, 15 Dec 2026 19:35:03 GMT",data/ice/e81f7e92_12-traffic-data.pdf
+2026-12-16T19:14:55+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-brings-back-flights-to-nagoya--updates-its-winter--24-traffic-programme,c3870629",200,24116,"Wed, 16 Dec 2026 19:14:58 GMT",data/fin/c3870629.html
+2026-12-16T19:14:56+00:00,storage.mfn.se,GET,https://storage.mfn.se/a0da56d5-cd70-44c7-9ff4-a7cc4b5b0c24/12-traffic-data.pdf,200,240911,"Wed, 16 Dec 2026 19:14:59 GMT",data/ice/a0da56d5_12-traffic-data.pdf
+2026-12-16T19:15:03+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-october-2023,c3890320",200,45284,"Wed, 16 Dec 2026 19:15:05 GMT",data/fin/c3890320.html
+2026-12-16T19:15:04+00:00,storage.mfn.se,GET,https://storage.mfn.se/47e33fd1-4ec1-4943-9bd1-f24ea4f69e6a/11-traffic-data.pdf,200,231626,"Wed, 16 Dec 2026 19:15:07 GMT",data/ice/47e33fd1_11-traffic-data.pdf
+2026-12-16T19:15:07+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-1-dot-9-million-passengers-in-november-3358623,200,57224,,data/nor/3358623.html
+2026-12-16T19:15:09+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/i2ms4kvqxtnqpt4w141pvu",200,190012,,data/nor/3358623.pdf
+2026-12-16T19:15:10+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-september-2023,c3848987",200,45180,"Wed, 16 Dec 2026 19:15:12 GMT",data/fin/c3848987.html
+2026-12-16T19:15:12+00:00,storage.mfn.se,GET,https://storage.mfn.se/b4acd481-e8b6-41f4-a2a3-52502c5d37b5/11-traffic-data.pdf,200,231626,"Wed, 16 Dec 2026 19:15:15 GMT",data/ice/b4acd481_11-traffic-data.pdf
+2026-12-16T19:15:17+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-august-2023,c3830368",200,45253,"Wed, 16 Dec 2026 19:15:20 GMT",data/fin/c3830368.html
+2026-12-16T19:15:21+00:00,storage.mfn.se,GET,https://storage.mfn.se/7b1ea634-66dc-4c71-853a-d5b8d32f5851/10-traffic-data.pdf,200,226838,"Wed, 16 Dec 2026 19:15:23 GMT",data/ice/7b1ea634_10-traffic-data.pdf
+2026-12-16T19:15:25+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-july-2023,c3814583",200,45272,"Wed, 16 Dec 2026 19:15:27 GMT",data/fin/c3814583.html
+2026-12-16T19:15:30+00:00,storage.mfn.se,GET,https://storage.mfn.se/0de6a76c-a5d4-44a5-b520-8de122e9d7dc/10-traffic-data.pdf,200,226838,"Wed, 16 Dec 2026 19:15:32 GMT",data/ice/0de6a76c_10-traffic-data.pdf
+2026-12-16T19:15:32+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-june-2023,c3801831",200,44475,"Wed, 16 Dec 2026 19:15:34 GMT",data/fin/c3801831.html
+2026-12-16T19:15:38+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-2-dot-6-million-passengers-in-october-3352979,200,55737,,data/nor/3352979.html
+2026-12-16T19:15:39+00:00,storage.mfn.se,GET,https://storage.mfn.se/f7eca264-fe69-46cc-a9c3-bf0b1e91acf2/09-traffic-data.pdf,200,227749,"Wed, 16 Dec 2026 19:15:41 GMT",data/ice/f7eca264_09-traffic-data.pdf
+2026-12-16T19:15:39+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/c9m9ggjv0x7pz2l81nfkdu",200,196815,,data/nor/3352979.pdf
+2026-12-16T19:15:40+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-may-2023,c3782204",200,47853,"Wed, 16 Dec 2026 19:15:42 GMT",data/fin/c3782204.html
+2026-12-16T19:15:47+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-april-2023,c3764406",200,48269,"Wed, 16 Dec 2026 19:15:50 GMT",data/fin/c3764406.html
+2026-12-16T19:15:48+00:00,storage.mfn.se,GET,https://storage.mfn.se/40a76396-86d7-4c3e-b0e4-3790b820456b/09-traffic-data.pdf,200,227749,"Wed, 16 Dec 2026 19:15:50 GMT",data/ice/40a76396_09-traffic-data.pdf
+2026-12-16T19:15:54+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-march-2023,c3748079",200,47746,"Wed, 16 Dec 2026 19:15:57 GMT",data/fin/c3748079.html
+2026-12-16T19:15:57+00:00,storage.mfn.se,GET,https://storage.mfn.se/7d6713d0-3426-48ea-8266-176f5ceaaa57/08-traffic-data.pdf,200,231116,"Wed, 16 Dec 2026 19:15:59 GMT",data/ice/7d6713d0_08-traffic-data.pdf
+2026-12-16T19:16:02+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-february-2023,c3728511",200,46963,"Wed, 16 Dec 2026 19:16:04 GMT",data/fin/c3728511.html
+2026-12-16T19:16:06+00:00,storage.mfn.se,GET,https://storage.mfn.se/cad2ed4c-710f-4398-83ab-b69fb7723e85/08-traffic-data.pdf,200,231116,"Wed, 16 Dec 2026 19:16:08 GMT",data/ice/cad2ed4c_08-traffic-data.pdf
+2026-12-16T19:16:09+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-2-dot-6-million-passengers-in-september-3346795,200,53590,,data/nor/3346795.html
+2026-12-16T19:16:09+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-january-2023,c3710042",200,47600,"Wed, 16 Dec 2026 19:16:12 GMT",data/fin/c3710042.html
+2026-12-16T19:16:10+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/a6vj7kpl4pvd7caewplum2",200,196793,,data/nor/3346795.pdf
+2026-12-16T19:16:15+00:00,storage.mfn.se,GET,https://storage.mfn.se/e33341e8-f1dc-4ea4-a812-61e7acb5963c/07-traffic-data.pdf,200,234812,"Wed, 16 Dec 2026 19:16:18 GMT",data/ice/e33341e8_07-traffic-data.pdf
+2026-12-16T19:16:16+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-december-2022,c3693518",200,46651,"Wed, 16 Dec 2026 19:16:19 GMT",data/fin/c3693518.html
+2026-12-16T19:16:24+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-november-2022,c3678570",200,46101,"Wed, 16 Dec 2026 19:16:26 GMT",data/fin/c3678570.html
+2026-12-16T19:16:25+00:00,storage.mfn.se,GET,https://storage.mfn.se/ca996bb3-91be-46c4-b4bf-bdaab3afde0a/07-traffic-data.pdf,200,234812,"Wed, 16 Dec 2026 19:16:27 GMT",data/ice/ca996bb3_07-traffic-data.pdf
+2026-12-16T19:16:31+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-october-2022,c3663058",200,45875,"Wed, 16 Dec 2026 19:16:34 GMT",data/fin/c3663058.html
+2026-12-16T19:16:34+00:00,storage.mfn.se,GET,https://storage.mfn.se/bed173ed-5995-446a-8e21-badc2e96e323/06-traffic-data.pdf,200,235735,"Wed, 16 Dec 2026 19:16:36 GMT",data/ice/bed173ed_06-traffic-data.pdf
+2026-12-16T19:16:38+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-september-2022,c3642801",200,46431,"Wed, 16 Dec 2026 19:16:41 GMT",data/fin/c3642801.html
+2026-12-16T19:16:39+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-2-dot-7-million-passengers-in-august-3340887,200,56199,,data/nor/3340887.html
+2026-12-16T19:16:41+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/ixd5mzwqliivao39yd1fko",200,183014,,data/nor/3340887.pdf
+2026-12-16T19:16:43+00:00,storage.mfn.se,GET,https://storage.mfn.se/050e59dc-6399-49ee-a7d1-c1e4ab19320b/06-traffic-data.pdf,200,235735,"Wed, 16 Dec 2026 19:16:45 GMT",data/ice/050e59dc_06-traffic-data.pdf
+2026-12-16T19:16:46+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-august-2022,c3626353",200,39320,"Wed, 16 Dec 2026 19:16:48 GMT",data/fin/c3626353.html
+2026-12-16T19:16:52+00:00,storage.mfn.se,GET,https://storage.mfn.se/faa9522f-c942-445a-a432-0f88c99acc1a/05-traffic-data.pdf,200,234782,"Wed, 16 Dec 2026 19:16:54 GMT",data/ice/faa9522f_05-traffic-data.pdf
+2026-12-16T19:16:53+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-july-2022,c3610607",200,46312,"Wed, 16 Dec 2026 19:16:56 GMT",data/fin/c3610607.html
+2026-12-16T19:17:00+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-june-2022,c3597182",200,46386,"Wed, 16 Dec 2026 19:17:03 GMT",data/fin/c3597182.html
+2026-12-16T19:17:02+00:00,storage.mfn.se,GET,https://storage.mfn.se/d172caa5-aba2-4476-8643-b4e63043a84b/05-traffic-data.pdf,200,234782,"Wed, 16 Dec 2026 19:17:04 GMT",data/ice/d172caa5_05-traffic-data.pdf
+2026-12-16T19:17:08+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-may-2022,c3580902",200,46536,"Wed, 16 Dec 2026 19:17:10 GMT",data/fin/c3580902.html
+2026-12-16T19:17:10+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-with-record-of-2-dot-85-million-passengers-in-july-3336294,200,56819,,data/nor/3336294.html
+2026-12-16T19:17:11+00:00,storage.mfn.se,GET,https://storage.mfn.se/bf9df106-a67d-4262-b747-4bde2276abc2/04-traffic-data.pdf,200,234391,"Wed, 16 Dec 2026 19:17:13 GMT",data/ice/bf9df106_04-traffic-data.pdf
+2026-12-16T19:17:12+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/4999sy0lk8qgcbzdlqv59n",200,196351,,data/nor/3336294.pdf
+2026-12-16T19:17:15+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-april-2022,c3560720",200,46540,"Wed, 16 Dec 2026 19:17:17 GMT",data/fin/c3560720.html
+2026-12-16T19:17:19+00:00,storage.mfn.se,GET,https://storage.mfn.se/79523775-92ff-4301-998e-9be63fce8fa4/04-traffic-data.pdf,200,234391,"Wed, 16 Dec 2026 19:17:21 GMT",data/ice/79523775_04-traffic-data.pdf
+2026-12-16T19:17:22+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-march-2022,c3540719",200,46844,"Wed, 16 Dec 2026 19:17:25 GMT",data/fin/c3540719.html
+2026-12-16T19:17:30+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-february-2022,c3520503",200,47466,"Wed, 16 Dec 2026 19:17:32 GMT",data/fin/c3520503.html
+2026-12-16T19:17:37+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-january-2022,c3500679",200,46552,"Wed, 16 Dec 2026 19:17:40 GMT",data/fin/c3500679.html
+2026-12-16T19:17:40+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-group-had-2-dot-6-million-passengers-in-june-and-provides-updated-profit-outlook-for-2024-3333488,200,59998,,data/nor/3333488.html
+2026-12-16T19:17:42+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/4e3iapia4xhdc08h85uq5v",200,180379,,data/nor/3333488.pdf
+2026-12-16T19:17:44+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-reduces-its-traffic-programme-in-february-as-increasing-sick-leaves-take-their-toll,c3484663",200,25678,"Wed, 16 Dec 2026 19:17:47 GMT",data/fin/c3484663.html
+2026-12-16T19:17:51+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-december-2021,c3481724",200,46504,"Wed, 16 Dec 2026 19:17:54 GMT",data/fin/c3481724.html
+2026-12-16T19:17:59+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-november-2021,c3466936",200,46169,"Wed, 16 Dec 2026 19:18:01 GMT",data/fin/c3466936.html
+2026-12-16T19:18:06+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-october-2021,c3447836",200,45370,"Wed, 16 Dec 2026 19:18:09 GMT",data/fin/c3447836.html
+2026-12-16T19:18:10+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/the-summer-programme-continues-for-norwegian-group-with-2-dot-5-million-passengers-in-may-3328154,200,56047,,data/nor/3328154.html
+2026-12-16T19:18:12+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/na3aca5j1vxarl40rrsxti",200,180165,,data/nor/3328154.pdf
+2026-12-16T19:18:13+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-september-2021,c3428578",200,45419,"Wed, 16 Dec 2026 19:18:16 GMT",data/fin/c3428578.html
+2026-12-16T19:18:21+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-august-2021,c3410937",200,41996,"Wed, 16 Dec 2026 19:18:23 GMT",data/fin/c3410937.html
+2026-12-16T19:18:28+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-july-2021,c3392400",200,42050,"Wed, 16 Dec 2026 19:18:31 GMT",data/fin/c3392400.html
+2026-12-16T19:18:35+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-june-2021,c3381204",200,42161,"Wed, 16 Dec 2026 19:18:38 GMT",data/fin/c3381204.html
+2026-12-16T19:18:41+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/the-norwegian-group-kicks-off-summer-programme-with-2-dot-2-million-passengers-in-april-3321370,200,57276,,data/nor/3321370.html
+2026-12-16T19:18:43+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/uddb9m3ywqhuks74kz05x3",200,165994,,data/nor/3321370.pdf
+2026-12-16T19:18:43+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-may-2021,c3362807",200,44123,"Wed, 16 Dec 2026 19:18:45 GMT",data/fin/c3362807.html
+2026-12-16T19:18:50+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-april-2021,c3340334",200,41989,"Wed, 16 Dec 2026 19:18:53 GMT",data/fin/c3340334.html
+2026-12-17T04:50:20+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/the-norwegian-group-had-1-dot-8-million-passengers-in-march-3314833,200,56657,,data/nor/3314833.html
+2026-12-17T04:50:21+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/sspqbkdg0lkqbxb0c7kf",200,219004,,data/nor/3314833.pdf
+2026-12-17T04:50:24+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-march-2021,c3320656",200,42985,"Thu, 17 Dec 2026 04:50:23 GMT",data/fin/c3320656.html
+2026-12-17T04:50:32+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-february-2021,c3300753",200,42803,"Thu, 17 Dec 2026 04:50:31 GMT",data/fin/c3300753.html
+2026-12-17T04:50:39+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-joins-forces-with-air-navigation-service-provider-fintraffic-ans-to-lower-co2-emissions,c3288439",200,27947,"Thu, 17 Dec 2026 04:50:38 GMT",data/fin/c3288439.html
+2026-12-17T04:50:46+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-january-2021,c3280061",200,44296,"Thu, 17 Dec 2026 04:50:46 GMT",data/fin/c3280061.html
+2026-12-17T04:50:51+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/the-norwegian-group-had-1-dot-5-million-passengers-in-february-3308302,200,55904,,data/nor/3308302.html
+2026-12-17T04:50:52+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/mqv6koqtl8yvllo8ehdw",200,195843,,data/nor/3308302.pdf
+2026-12-17T04:50:54+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-december-2020,c3264776",200,42874,"Thu, 17 Dec 2026 04:50:53 GMT",data/fin/c3264776.html
+2026-12-17T04:51:01+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-november-2020,c3251075",200,45695,"Thu, 17 Dec 2026 04:51:00 GMT",data/fin/c3251075.html
+2026-12-17T04:51:09+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-october-2020,c3232570",200,45618,"Thu, 17 Dec 2026 04:51:08 GMT",data/fin/c3232570.html
+2026-12-17T04:51:16+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-september-2020,c3211744",200,45219,"Thu, 17 Dec 2026 04:51:15 GMT",data/fin/c3211744.html
+2026-12-17T04:51:21+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/the-norwegian-group-had-1-dot-4-million-passengers-in-january-3301831,200,55035,,data/nor/3301831.html
+2026-12-17T04:51:22+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/dehls5zdapukbac1kbwu",200,194012,,data/nor/3301831.pdf
+2026-12-17T04:51:23+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-august-2020,c3190611",200,45527,"Thu, 17 Dec 2026 04:51:22 GMT",data/fin/c3190611.html
+2026-12-17T04:51:31+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-july-2020,c3165160",200,45363,"Thu, 17 Dec 2026 04:51:30 GMT",data/fin/c3165160.html
+2026-12-17T04:51:38+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-june-2020,c3149909",200,42243,"Thu, 17 Dec 2026 04:51:37 GMT",data/fin/c3149909.html
+2026-12-17T04:51:45+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-may-2020,c3128440",200,42261,"Thu, 17 Dec 2026 04:51:45 GMT",data/fin/c3128440.html
+2026-12-17T04:51:51+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-with-1-dot-3-million-passengers-in-december-3295548,200,54164,,data/nor/3295548.html
+2026-12-17T04:51:53+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-april-2020,c3105921",200,41852,"Thu, 17 Dec 2026 04:51:52 GMT",data/fin/c3105921.html
+2026-12-17T04:51:53+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/h8x0foikclgyooxmayg9",200,140016,,data/nor/3295548.pdf
+2026-12-17T04:52:00+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-march-2020,c3082977",200,41447,"Thu, 17 Dec 2026 04:51:59 GMT",data/fin/c3082977.html
+2026-12-17T04:52:07+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-adjusts-its-european-traffic-in-april-due-to-the-impacts-of-the-coronavirus,c3056155",200,26171,"Thu, 17 Dec 2026 04:52:07 GMT",data/fin/c3056155.html
+2026-12-17T04:52:15+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-february-2020,c3053618",200,46075,"Thu, 17 Dec 2026 04:52:14 GMT",data/fin/c3053618.html
+2026-12-17T04:52:22+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-adjusts-its-traffic-and-resourcing-due-to-the-impacts-of-the-coronavirus,c3052059",200,25546,"Thu, 17 Dec 2026 04:52:21 GMT",data/fin/c3052059.html
+2026-12-17T04:52:22+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-increased-both-load-factor-and-regularity-in-november-3291184,200,53918,,data/nor/3291184.html
+2026-12-17T04:52:24+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/sqy4m2m9v6p4aoizdtws",200,181042,,data/nor/3291184.pdf
+2026-12-17T04:52:29+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-january-2020,c3030066",200,45952,"Thu, 17 Dec 2026 04:52:28 GMT",data/fin/c3030066.html
+2026-12-17T04:52:37+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/finnair-traffic-performance-in-december-2019,c3002350",200,40760,"Thu, 17 Dec 2026 04:52:36 GMT",data/fin/c3002350.html
+2026-12-17T04:52:53+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-welcomed-more-than-2-million-passengers-in-october-3284036,200,54070,,data/nor/3284036.html
+2026-12-17T04:52:54+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/ivrfqwxigmmk4xgu1cll",200,139786,,data/nor/3284036.pdf
+2026-12-17T04:53:16+00:00,news.cision.com,GET,"https://news.cision.com/finnair/r/passenger-demand-increased-strongly--with-cargo-also-growing,c4405095",200,52910,"Thu, 17 Dec 2026 04:53:15 GMT",data/fin/c4405095.html
+2026-12-17T04:53:24+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-had-more-than-2-million-passengers-in-september-3277768,200,53299,,data/nor/3277768.html
+2026-12-17T04:53:25+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/mr4411un8sly6ljthgly",200,179776,,data/nor/3277768.pdf
+2026-12-17T04:53:54+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-welcomed-2-dot-1-million-passengers-in-august-3271223,200,54971,,data/nor/3271223.html
+2026-12-17T04:53:56+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/m2objvrq7v3rqikqgnuv",200,176718,,data/nor/3271223.pdf
+2026-12-17T04:54:07+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/robots.txt,200,485,,
+2026-12-17T04:54:08+00:00,www.jamessharp.co.uk,GET,https://www.jamessharp.co.uk/robots.txt,200,30,"Mon, 25 Apr 2022 10:49:46 GMT",
+2026-12-17T04:54:15+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/results-centre,404,3000,,
+2026-12-17T04:54:25+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/historically-strong-july-for-norwegian-3266191,200,53898,,data/nor/3266191.html
+2026-12-17T04:54:26+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/axc66ttmsvxwxdqav5t1",200,140095,,data/nor/3266191.pdf
+2026-12-17T04:54:26+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/sitemap.xml,200,1473087,,data/tui/sitemap.xml
+2026-12-17T04:54:34+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2024-05-15-fy24-q2h1-results-2024,200,197610,,data/tui/h1fy24.html
+2026-12-17T04:54:45+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2018-12-13-fy18-results-ended-30-september-2018,200,197862,,data/tui/2018-12-13-fy18-results-ended-30-september-2018.html
+2026-12-17T04:54:53+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F6a9c69307ac669aa8473a708832b5e1ab790d446.pdf,200,156555,"Tue, 18 Feb 2025 16:19:35 GMT",data/tui/2018-12-13-fy18-results-ended-30-september-2018_0.pdf
+2026-12-17T04:54:55+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/highest-number-of-passengers-so-far-this-year-for-norwegian-3263595,200,54731,,data/nor/3263595.html
+2026-12-17T04:54:56+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/fxiiqpm6lb06vabxfjt4",200,139356,,data/nor/3263595.pdf
+2026-12-17T04:55:01+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2019-02-12-fy19-q1-results-ended-31-december-2018,200,197898,,data/tui/2019-02-12-fy19-q1-results-ended-31-december-2018.html
+2026-12-17T04:55:09+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F76458bb4a747707381401f76aaeb9fa18ae4ecda.pdf,200,683120,"Tue, 18 Feb 2025 16:12:21 GMT",data/tui/2019-02-12-fy19-q1-results-ended-31-december-2018_0.pdf
+2026-12-17T04:55:18+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2019-05-15-fy19-h1-results-ended-31-march-2019,200,197834,,data/tui/2019-05-15-fy19-h1-results-ended-31-march-2019.html
+2026-12-17T04:55:26+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F721cd5d14b35f86349bc021c64fef7a1f4c33fb0.pdf,200,69748,"Wed, 19 Feb 2025 19:46:57 GMT",data/tui/2019-05-15-fy19-h1-results-ended-31-march-2019_0.pdf
+2026-12-17T04:55:26+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-meets-strong-demand-for-holiday-travels-in-may-3257414,200,53115,,data/nor/3257414.html
+2026-12-17T04:55:27+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/bcskyvuxbulqdxdyswoq",200,139429,,data/nor/3257414.pdf
+2026-12-17T04:55:34+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2019-08-13-fy19-q3-results-ended-30-june-2018,200,197828,,data/tui/2019-08-13-fy19-q3-results-ended-30-june-2018.html
+2026-12-17T04:55:42+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2Fd7270ee7d21714455101afea56a24dd40f5d8e8a.pdf,200,2771812,"Tue, 18 Feb 2025 15:57:59 GMT",data/tui/2019-08-13-fy19-q3-results-ended-30-june-2018_0.pdf
+2026-12-17T04:55:51+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2019-12-11-fy19-results-ended-30-september-2019,200,197868,,data/tui/2019-12-11-fy19-results-ended-30-september-2019.html
+2026-12-17T04:55:56+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-with-strong-start-to-summer-programme-3250774,200,54350,,data/nor/3250774.html
+2026-12-17T04:55:58+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/emlil8sgszs6dcn9g4dk",200,139217,,data/nor/3250774.pdf
+2026-12-17T04:55:59+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2Fe7095b7b5e0ce46ee7cd14947a756962d47f349a.pdf,200,206006,"Tue, 18 Feb 2025 15:48:31 GMT",data/tui/2019-12-11-fy19-results-ended-30-september-2019_0.pdf
+2026-12-17T04:56:07+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2020-02-11-fy20-q1-results-ended-31-december-2019,200,197898,,data/tui/2020-02-11-fy20-q1-results-ended-31-december-2019.html
+2026-12-17T04:56:16+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F22204cdceb3eb88bcdfafc21f9e60845738aa949.pdf,200,1950830,"Tue, 18 Feb 2025 15:38:05 GMT",data/tui/2020-02-11-fy20-q1-results-ended-31-december-2019_0.pdf
+2026-12-17T04:56:24+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2020-05-13-fy20-h1-results-ended-31-march-2020,200,197508,,data/tui/2020-05-13-fy20-h1-results-ended-31-march-2020.html
+2026-12-17T04:56:27+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-with-sound-traffic-figures-ahead-of-summer-programme-3245171,200,55257,,data/nor/3245171.html
+2026-12-17T04:56:29+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/getvfk4vuzgespfn67uk",200,175328,,data/nor/3245171.pdf
+2026-12-17T04:56:32+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F23811afa0c9c5192cd90ca8832856b05caf64eb0.pdf,200,267067,"Fri, 28 Feb 2025 06:50:21 GMT",data/tui/2020-05-13-fy20-h1-results-ended-31-march-2020_0.pdf
+2026-12-17T04:56:40+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2020-08-13-fy20-q3-results-ended-30-june-2020,200,197822,,data/tui/2020-08-13-fy20-q3-results-ended-30-june-2020.html
+2026-12-17T04:56:48+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F085544f9493c99d9b1a807f7ea8df8d509b15d85.pdf,200,347392,"Tue, 18 Feb 2025 15:30:25 GMT",data/tui/2020-08-13-fy20-q3-results-ended-30-june-2020_0.pdf
+2026-12-17T04:56:56+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2020-12-10-fy20-results-ended-30-september-2020,200,197862,,data/tui/2020-12-10-fy20-results-ended-30-september-2020.html
+2026-12-17T04:56:58+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-delivers-strong-traffic-figures-in-february-3237679,200,54271,,data/nor/3237679.html
+2026-12-17T04:57:00+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/har5xuqcf7gyb5uuqyk6",200,139946,,data/nor/3237679.pdf
+2026-12-17T04:57:04+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F304af3a3824d3f252aa11d54c6c2693793090b4d.pdf,200,155809,"Tue, 18 Feb 2025 15:23:53 GMT",data/tui/2020-12-10-fy20-results-ended-30-september-2020_0.pdf
+2026-12-17T04:57:13+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2021-02-09-fy21-q1-results-ended-31-december-2020,200,197896,,data/tui/2021-02-09-fy21-q1-results-ended-31-december-2020.html
+2026-12-17T04:57:21+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F2dcf0019f0efec9260568ffdebc3e7bc71aa07b2.pdf,200,177443,"Tue, 18 Feb 2025 15:17:58 GMT",data/tui/2021-02-09-fy21-q1-results-ended-31-december-2020_0.pdf
+2026-12-17T04:57:29+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-had-1-dot-3-million-passengers-in-december-domestic-christmas-travels-on-par-with-2019-3226260,200,55035,,data/nor/3226260.html
+2026-12-17T04:57:29+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2021-05-12-fy21-h1-results-2021,200,197238,,data/tui/2021-05-12-fy21-h1-results-2021.html
+2026-12-17T04:57:30+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/qriu6x3pvlwridkl6nji",200,177908,,data/nor/3226260.pdf
+2026-12-17T04:57:38+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F116231a463419aa219fd4e8ec30ca158fdb3fe61.pdf,200,2061691,"Tue, 18 Feb 2025 15:14:01 GMT",data/tui/2021-05-12-fy21-h1-results-2021_0.pdf
+2026-12-17T04:57:46+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2021-08-12-fy21-q3-results-2021,200,197570,,data/tui/2021-08-12-fy21-q3-results-2021.html
+2026-12-17T04:57:54+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F313446c0dabb5f5ca60ffb9cee68805bd7f38291.pdf,200,479226,"Tue, 18 Feb 2025 15:03:21 GMT",data/tui/2021-08-12-fy21-q3-results-2021_0.pdf
+2026-12-17T04:58:00+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-had-1-dot-4-million-passengers-in-november-solid-demand-for-air-travel-continues-3221888,200,55341,,data/nor/3221888.html
+2026-12-17T04:58:01+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/zr5kfvgdwybikhm7rtdt",200,140885,,data/nor/3221888.pdf
+2026-12-17T04:58:03+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2021-12-08-fy21-results-ended-30-september-2021,200,197860,,data/tui/2021-12-08-fy21-results-ended-30-september-2021.html
+2026-12-17T04:58:11+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2Fcb59e51783bc419c1f88986492a2573cb6c40e46.pdf,200,174180,"Tue, 18 Feb 2025 14:44:49 GMT",data/tui/2021-12-08-fy21-results-ended-30-september-2021_0.pdf
+2026-12-17T04:58:19+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2022-02-08-fy22-q1-results-2022,200,197572,,data/tui/2022-02-08-fy22-q1-results-2022.html
+2026-12-17T04:58:28+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F77c250b99510ee786cfd7a4fc223c6d5900daf8c.pdf,200,1251560,"Tue, 18 Feb 2025 14:38:55 GMT",data/tui/2022-02-08-fy22-q1-results-2022_0.pdf
+2026-12-17T04:58:30+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-had-19-million-passengers-in-october-strong-demand-for-autumn-holiday-travel-3215465,200,53987,,data/nor/3215465.html
+2026-12-17T04:58:32+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/bqlvcgnq2eiyym5tusoh",200,140931,,data/nor/3215465.pdf
+2026-12-17T04:58:36+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2022-05-11-fy22-h1-results-ended-31-march-2022,200,197840,,data/tui/2022-05-11-fy22-h1-results-ended-31-march-2022.html
+2026-12-17T04:58:44+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2Ffc990f63ff2e83a86a1e6ecdafd108d3075f6b8a.pdf,200,386303,"Fri, 28 Feb 2025 06:50:08 GMT",data/tui/2022-05-11-fy22-h1-results-ended-31-march-2022_0.pdf
+2026-12-17T04:58:53+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2022-08-10-fy22-q3-results-ended-30-june-2022,200,197828,,data/tui/2022-08-10-fy22-q3-results-ended-30-june-2022.html
+2026-12-17T04:59:01+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-carried-1-dot-9-million-passengers-in-september-corporate-travellers-returning-3209095,200,54132,,data/nor/3209095.html
+2026-12-17T04:59:01+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F59a60a3a4326460a5c2413fd56b84f7591f80d7b.pdf,200,744604,"Tue, 18 Feb 2025 14:26:04 GMT",data/tui/2022-08-10-fy22-q3-results-ended-30-june-2022_0.pdf
+2026-12-17T04:59:02+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/wvy12cpr4f4avpoopqzv",200,139442,,data/nor/3209095.pdf
+2026-12-17T04:59:09+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2022-09-20-fy22-q4-pre-close-trading-update,200,204775,,data/tui/2022-09-20-fy22-q4-pre-close-trading-update.html
+2026-12-17T04:59:18+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F4d7a85e685c448f41271dddea5712a08187d5922.pdf,200,142124,"Fri, 28 Feb 2025 06:50:07 GMT",data/tui/2022-09-20-fy22-q4-pre-close-trading-update_0.pdf
+2026-12-17T04:59:26+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2022-12-14-fy22-results-ended-30-september-2022,200,197524,,data/tui/2022-12-14-fy22-results-ended-30-september-2022.html
+2026-12-17T04:59:32+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-with-strong-passenger-growth-in-july-3196465,200,52250,,data/nor/3196465.html
+2026-12-17T04:59:33+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/plteabyerpggpdydi2br",200,168137,,data/nor/3196465.pdf
+2026-12-17T04:59:34+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2Fe869e1b758e0df82ab5190325c09a2fa87f70fa8.pdf,200,233394,"Tue, 18 Feb 2025 14:07:50 GMT",data/tui/2022-12-14-fy22-results-ended-30-september-2022_0.pdf
+2026-12-17T04:59:43+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2023-02-14-fy23-q1-results-2023,200,197574,,data/tui/2023-02-14-fy23-q1-results-2023.html
+2026-12-17T04:59:52+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F3110de4719712bd2f088cb40fe85fba8cc223248.pdf,200,2253042,"Tue, 18 Feb 2025 13:59:47 GMT",data/tui/2023-02-14-fy23-q1-results-2023_0.pdf
+2026-12-17T05:00:00+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2023-05-10-fy23-h1-results-ended-31-march-2023,200,197834,,data/tui/2023-05-10-fy23-h1-results-ended-31-march-2023.html
+2026-12-17T05:00:02+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/the-highest-number-of-passengers-since-the-outbreak-of-the-pandemic-3193669,200,53321,,data/nor/3193669.html
+2026-12-17T05:00:03+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/wk4xkziy9clwog7gfcsm",200,171286,,data/nor/3193669.pdf
+2026-12-17T05:00:09+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2Fb2f7280bffdea8b4150512656f39a7d6bc5ffb51.pdf,200,458389,"Fri, 28 Feb 2025 06:50:04 GMT",data/tui/2023-05-10-fy23-h1-results-ended-31-march-2023_0.pdf
+2026-12-17T05:00:17+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2023-08-09-fy23-q39m-results-2023,200,197614,,data/tui/2023-08-09-fy23-q39m-results-2023.html
+2026-12-17T05:00:25+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F3f8927539f106cb91525ea303fa80145fc16a6dc.pdf,200,947728,"Tue, 18 Feb 2025 13:49:46 GMT",data/tui/2023-08-09-fy23-q39m-results-2023_0.pdf
+2026-12-17T05:00:32+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/continued-passenger-growth-at-norwegian-3186945,200,52703,,data/nor/3186945.html
+2026-12-17T05:00:34+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2023-09-19-fy23-q4-pre-close-trading-update,200,207743,,data/tui/2023-09-19-fy23-q4-pre-close-trading-update.html
+2026-12-17T05:00:36+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/bi25evde5plgzf9pvjxc",200,136842,,data/nor/3186945.pdf
+2026-12-17T05:00:42+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F5383bbdd95394baa7d7f98b588bedf22b236bbd2.pdf,200,211316,"Fri, 28 Feb 2025 06:47:22 GMT",data/tui/2023-09-19-fy23-q4-pre-close-trading-update_0.pdf
+2026-12-17T05:00:50+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2023-12-06-fy23-full-year-results-ended-30-september-2023,200,198040,,data/tui/2023-12-06-fy23-full-year-results-ended-30-september-2023.html
+2026-12-17T05:00:59+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F859465a38e333d518a9b6c86a703f9fb5c4833a4.pdf,200,225023,"Tue, 18 Feb 2025 13:37:23 GMT",data/tui/2023-12-06-fy23-full-year-results-ended-30-september-2023_0.pdf
+2026-12-17T05:01:03+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/significant-increase-in-norwegians-passenger-figures-for-april-3179990,200,52205,,data/nor/3179990.html
+2026-12-17T05:01:04+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/xvqa3abp7ocpgnpdvobt",200,136765,,data/nor/3179990.pdf
+2026-12-17T05:01:07+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2024-02-13-fy24-q1-results-2024,200,197574,,data/tui/2024-02-13-fy24-q1-results-2024.html
+2026-12-17T05:01:16+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F5dedea07abd33d0c54aa971b90eef235e08c25a3.pdf,200,920509,"Tue, 18 Feb 2025 13:29:03 GMT",data/tui/2024-02-13-fy24-q1-results-2024_0.pdf
+2026-12-17T05:01:24+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2024-05-15-fy24-q2h1-results-2024,200,197610,,data/tui/2024-05-15-fy24-q2h1-results-2024.html
+2026-12-17T05:01:33+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F7e9b5b9e58438dd79c373c6a413a46da3dbfa091.pdf,200,261699,"Fri, 28 Feb 2025 06:49:59 GMT",data/tui/2024-05-15-fy24-q2h1-results-2024_0.pdf
+2026-12-17T05:01:34+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/940000-passengers-flew-with-norwegian-in-march-3173829,200,52067,,data/nor/3173829.html
+2026-12-17T05:01:35+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/urvaarkupmuvyqicer33",200,136668,,data/nor/3173829.pdf
+2026-12-17T05:01:41+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2024-08-14-fy24-q39m-results-2024,200,197756,,data/tui/2024-08-14-fy24-q39m-results-2024.html
+2026-12-17T05:01:50+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2Fdfb5bc34fe596c8d7d1a423163fce7407ed053f1.pdf,200,224543,"Fri, 28 Feb 2025 06:49:57 GMT",data/tui/2024-08-14-fy24-q39m-results-2024_0.pdf
+2026-12-17T05:01:58+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2024-12-11-fy24-full-year-results-ended-30-september-2024,200,197716,,data/tui/2024-12-11-fy24-full-year-results-ended-30-september-2024.html
+2026-12-17T05:02:05+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/640000-passengers-flew-with-norwegian-in-february-3166402,200,52576,,data/nor/3166402.html
+2026-12-17T05:02:06+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/rh77rdb8qpnwrzbpu0xx",200,98197,,data/nor/3166402.pdf
+2026-12-17T05:02:06+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F9bcba676f8fddda2955a8f457a04e269c0919bf6.pdf,200,343048,"Tue, 11 Feb 2025 19:22:21 GMT",data/tui/2024-12-11-fy24-full-year-results-ended-30-september-2024_0.pdf
+2026-12-17T05:02:15+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/2025-02-11-fy25-q1-results-2025,200,197574,,data/tui/2025-02-11-fy25-q1-results-2025.html
+2026-12-17T05:02:23+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F493182090d8c0b2ded9eb4128a4645206bef2b7b.pdf,200,235437,"Tue, 11 Feb 2025 15:44:31 GMT",data/tui/2025-02-11-fy25-q1-results-2025_0.pdf
+2026-12-17T05:02:31+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/fy25-full-year-results-ended-30-september-2025,200,197628,,data/tui/fy25-full-year-results-ended-30-september-2025.html
+2026-12-17T05:02:35+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/640000-passengers-flew-with-norwegian-in-january-3159761,200,51758,,data/nor/3159761.html
+2026-12-17T05:02:36+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/ofh9hd2mwuh0wi1jsgfy",200,98516,,data/nor/3159761.pdf
+2026-12-17T05:02:40+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2Fda241d2ff3ac25f159aa17659b2da26ae9af6bc2.pdf,200,288532,"Wed, 10 Dec 2025 06:22:11 GMT",data/tui/fy25-full-year-results-ended-30-september-2025_0.pdf
+2026-12-17T05:02:48+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/fy26-q1-results,200,197396,,data/tui/fy26-q1-results.html
+2026-12-17T05:02:56+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2Ff9daf00c1d9bfea3281a9eac894836f02b15b594.pdf,200,309239,"Tue, 10 Feb 2026 05:29:25 GMT",data/tui/fy26-q1-results_0.pdf
+2026-12-17T05:03:05+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/fy26-q2h1-results,200,197124,,data/tui/fy26-q2h1-results.html
+2026-12-17T05:03:05+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/930000-passengers-flew-with-norwegian-in-december-3153845,200,52683,,data/nor/3153845.html
+2026-12-17T05:03:07+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/rtpniilebs6kkpc1vcvr",200,97621,,data/nor/3153845.pdf
+2026-12-17T05:03:14+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F526a2aae3f546f23135401d818fbda917466bcae.pdf,200,571592,"Wed, 13 May 2026 04:39:56 GMT",data/tui/fy26-q2h1-results_0.pdf
+2026-12-17T05:03:22+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/fy26-q39m-results,200,197477,,data/tui/fy26-q39m-results.html
+2026-12-17T05:03:31+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F9d1364d7df1d5c32a2c24f016480149dc3b30aba.pdf,200,523874,"Wed, 12 Aug 2026 04:43:28 GMT",data/tui/fy26-q39m-results_0.pdf
+2026-12-17T05:03:36+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/over-a-million-passengers-travelled-with-norwegian-in-november-3148869,200,51618,,data/nor/3148869.html
+2026-12-17T05:03:37+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/dmcq13wqp7bjiuoycrnr",200,208704,,data/nor/3148869.pdf
+2026-12-17T05:03:39+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/fy26-results-ended-30-september-2026,200,197366,,data/tui/fy26-results-ended-30-september-2026.html
+2026-12-17T05:03:47+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2F0e932f2b6f47cb3ba42961dbfa74c1a9b55f1e32.pdf,200,287510,"Wed, 09 Dec 2026 05:30:34 GMT",data/tui/fy26-results-ended-30-september-2026_0.pdf
+2026-12-17T05:03:56+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/q2-delivering-improvement-adjusted-for-shift-of-easter-into-q3-fy-2025-underlying-ebit-guidance-reaffirmed,200,198865,,data/tui/q2-delivering-improvement-adjusted-for-shift-of-easter-into-.html
+2026-12-17T05:04:04+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2Fc8b8242e56a7201ab27822725b21677ad31cb1fc.pdf,200,264288,"Wed, 14 May 2025 04:48:43 GMT",data/tui/q2-delivering-improvement-adjusted-for-shift-of-easter-into-_0.pdf
+2026-12-17T05:04:06+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/1-dot-2-million-passengers-travelled-with-norwegian-in-october-3141635,200,52425,,data/nor/3141635.html
+2026-12-17T05:04:08+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/jgasdt6h2m31tt7xambs",200,209968,,data/nor/3141635.pdf
+2026-12-17T05:04:12+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/en/investors/financial-news/tui-delivers-best-ever-q3-result-driven-by-a-record-holiday-experiences-performance-fy-2025-underlying-ebit-guidance-raised-to-9-11,200,199473,,data/tui/tui-delivers-best-ever-q3-result-driven-by-a-record-holiday-.html
+2026-12-17T05:04:20+00:00,www.tuigroup.com,GET,https://www.tuigroup.com/api/download?url=https%3A%2F%2Fcdn.sanity.io%2Ffiles%2Fb6xulh2p%2Fproduction%2Fc097515cdf8b289b7fb3171c0b441ae21c250c96.pdf,200,274920,"Wed, 13 Aug 2025 04:33:51 GMT",data/tui/tui-delivers-best-ever-q3-result-driven-by-a-record-holiday-_0.pdf
+2026-12-17T05:04:37+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-passenger-numbers-show-continued-increase-as-demand-strengthens-3133778,200,49804,,data/nor/3133778.html
+2026-12-17T05:04:38+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/v8zfnmvqs2py3raplttj",200,209407,,data/nor/3133778.pdf
+2026-12-17T05:05:07+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-passenger-numbers-continue-to-increase-in-august-3126015,200,50056,,data/nor/3126015.html
+2026-12-17T05:05:09+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/f60qju3erffj0pyrfrl2",200,209045,,data/nor/3126015.pdf
+2026-12-17T05:05:38+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/july-traffic-results-increased-passenger-demand-3119717,200,53037,,data/nor/3119717.html
+2026-12-17T05:05:40+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/zvhbudskpchrwqsksdxh",200,209490,,data/nor/3119717.pdf
+2026-12-17T05:06:09+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/june-traffic-results-continued-positive-trend-in-passenger-demand-3114962,200,48882,,data/nor/3114962.html
+2026-12-17T05:06:10+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/r5rjbukad1g3v4p4jqvl",200,209546,,data/nor/3114962.pdf
+2026-12-17T05:06:40+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/traffic-results-for-may-show-signs-of-positive-trend-3105953,200,48767,,data/nor/3105953.html
+2026-12-17T05:06:41+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/bspgqq4prt8begqj7zqj",200,209475,,data/nor/3105953.pdf
+2026-12-17T05:07:11+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/travel-restrictions-continue-to-impact-operations-in-april-3097180,200,47976,,data/nor/3097180.html
+2026-12-17T05:07:12+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/gs5za9iywsk8al1bmuqh",200,208336,,data/nor/3097180.pdf
+2026-12-17T05:07:41+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/march-traffic-figures-continue-to-be-severely-impacted-3088893,200,48456,,data/nor/3088893.html
+2026-12-17T05:07:43+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/zcqpry2hwkqrvigt60nu",200,132842,,data/nor/3088893.pdf
+2026-12-17T05:08:12+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegians-february-traffic-figures-strongly-impacted-by-covid-19-3078543,200,48171,,data/nor/3078543.html
+2026-12-17T05:08:14+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/dvwp1b1nc6dmh8pawcxe",200,209797,,data/nor/3078543.pdf
+2026-12-17T05:08:43+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/covid-19-heavily-influences-norwegians-january-traffic-figures-3070318,200,48072,,data/nor/3070318.html
+2026-12-17T05:08:44+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/lkus3xujpwootzkz99zt",200,209665,,data/nor/3070318.pdf
+2026-12-17T05:09:13+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegians-traffic-figures-heavily-impacted-by-covid-19-3062994,200,50377,,data/nor/3062994.html
+2026-12-17T05:09:15+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/qpssqnf2qzbusl4tzcpk",200,214211,,data/nor/3062994.pdf
+2026-12-17T05:09:44+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/covid-19-continues-to-impact-norwegians-traffic-figures-3056387,200,49445,,data/nor/3056387.html
+2026-12-17T05:09:46+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/op319lswpk9ryk7bckjc",200,212962,,data/nor/3056387.pdf
+2026-12-17T05:10:05+00:00,www.eurocontrol.int,GET,https://www.eurocontrol.int/directory/airline-groups-lookup,500,67,,
+2026-12-17T05:10:15+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/covid-19-continues-to-heavily-impact-norwegians-traffic-figures-3048572,200,48662,,data/nor/3048572.html
+2026-12-17T05:10:16+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/wi6nqferunz9sarrixz6",200,213494,,data/nor/3048572.pdf
+2026-12-17T05:10:45+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/covid-19-heavily-impacts-norwegians-september-traffic-figures-3040440,200,48689,,data/nor/3040440.html
+2026-12-17T05:10:47+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/drkpbnqhxvrt3fjohjjl",200,213326,,data/nor/3040440.pdf
+2026-12-17T05:11:10+00:00,www.isavia.is,GET,https://www.isavia.is/en/corporate/about-isavia/reports-and-statistics,200,267439,,
+2026-12-17T05:11:11+00:00,www.ferdamalastofa.is,GET,https://www.ferdamalastofa.is/en/research-and-statistics/numbers-of-foreign-visitors,404,3000,,
+2026-12-17T05:11:16+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-august-2020-traffic-figures-heavily-influenced-by-travel-restrictions-and-drop-in-demand-3031945,200,50393,,data/nor/3031945.html
+2026-12-17T05:11:17+00:00,www.isavia.is,GET,https://www.isavia.is/robots.txt,200,24,"Fri, 13 Sep 2024 16:53:32 GMT",
+2026-12-17T05:11:17+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/rpexl25egsbzaskq81x6",200,213351,,data/nor/3031945.pdf
+2026-12-17T05:11:19+00:00,www.ferdamalastofa.is,GET,https://www.ferdamalastofa.is/robots.txt,200,213,"Thu, 12 Sep 2024 06:19:18 GMT",
+2026-12-17T05:11:30+00:00,www.kefairport.com,GET,https://www.kefairport.com/passenger-numbers,200,267439,,
+2026-12-17T05:11:31+00:00,www.ferdamalastofa.is,GET,https://www.ferdamalastofa.is/en,200,37975,,
+2026-12-17T05:11:39+00:00,www.ferdamalastofa.is,GET,https://www.ferdamalastofa.is/is/gogn/fjoldi-ferdamanna/heildarfjoldi-erlendra-ferdamanna,200,35462,,
+2026-12-17T05:11:47+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-march-traffic-figures-heavily-influenced-by-covid-19-measures-2988928,200,49463,,data/nor/2988928.html
+2026-12-17T05:11:48+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/jxcben00phddavcmwj4h",200,141020,,data/nor/2988928.pdf
+2026-12-17T05:11:58+00:00,www.ferdamalastofa.is,GET,https://www.ferdamalastofa.is/en/news/143-thousand-departures-of-foreign-passengers-in-november,200,23188,,
+2026-12-17T05:12:05+00:00,www.ferdamalastofa.is,GET,https://www.ferdamalastofa.is/en/news/203-thousand-departures-of-foreign-passengers-in-october,200,23173,,
+2026-12-17T05:12:13+00:00,www.ferdamalastofa.is,GET,https://www.ferdamalastofa.is/en/news/314-thousand-departures-of-foreign-passengers-in-august,200,23161,,
+2026-12-17T05:12:17+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-higher-unit-revenue-and-improved-punctuality-in-february-2979040,200,53755,,data/nor/2979040.html
+2026-12-17T05:12:19+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/gcijst15py9cu51old1q",200,137037,,data/nor/2979040.pdf
+2026-12-17T05:12:21+00:00,www.ferdamalastofa.is,GET,https://www.ferdamalastofa.is/en/news/293-thousand-departures-of-foreign-passengers-in-july,200,23147,,
+2026-12-17T05:12:29+00:00,www.ferdamalastofa.is,GET,https://www.ferdamalastofa.is/is/gogn/utgafur/birtingaraaetlun,200,32286,,
+2026-12-17T05:12:42+00:00,www.ferdamalastofa.is,GET,https://www.ferdamalastofa.is/is/gogn/birtingaraaetlun,200,59100,,
+2026-12-17T05:12:44+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group/icelandair-financial-results-q3-2026,200,86482,,
+2026-12-17T05:12:48+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-higher-unit-revenue-record-high-punctuality-and-higher-load-factor-2969596,200,50834,,data/nor/2969596.html
+2026-12-17T05:12:50+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/n8awiuigblzm3me5nh0p",200,135332,,data/nor/2969596.pdf
+2026-12-17T05:12:53+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group/icelandair-financial-results-q4-and-12m-2025,200,89600,,
+2026-12-17T05:13:02+00:00,mfn.se,GET,https://mfn.se/a/icelandair-group/icelandair-yield-increased-by-10-in-november,200,85239,,
+2026-12-17T05:13:19+00:00,storage.mfn.se,GET,https://storage.mfn.se/5b6eac52-beae-43ac-b520-cf8c2dc8d193/q3-2026-pressrelease.pdf,200,256882,"Thu, 17 Dec 2026 05:13:17 GMT",
+2026-12-17T05:13:19+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-higher-unit-revenue-better-on-time-performance-and-lower-co2-emissions-in-2019-unit-revenue-increase-by-21-percent-in-december-2958094,200,55412,,data/nor/2958094.html
+2026-12-17T05:13:20+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/h4rt2c9vmme0wylu3gry",200,65370,,data/nor/2958094.pdf
+2026-12-17T05:13:26+00:00,storage.mfn.se,GET,https://storage.mfn.se/62f22e20-3c21-419b-ad00-4afef2fb29ee/icelandair-group-hf-30-9-2026.pdf,200,1050363,"Tue, 15 Dec 2026 14:09:18 GMT",
+2026-12-17T05:13:49+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegians-unit-revenue-increased-by-18-percent-in-november-2950668,200,50673,,data/nor/2950668.html
+2026-12-17T05:13:51+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/chpu6oaggk84m1u2zfuu",200,477575,,data/nor/2950668.pdf
+2026-12-17T05:14:20+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-higher-load-factor-and-unit-revenue-in-october-2939957,200,48750,,data/nor/2939957.html
+2026-12-17T05:14:21+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/lizddylxzkdjeztmtfxz",200,65248,,data/nor/2939957.pdf
+2026-12-17T05:14:51+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-increased-passenger-traffic-and-higher-revenues-in-september-2927875,200,49255,,data/nor/2927875.html
+2026-12-17T05:14:52+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/s7rllgt0hmukjwmwha6t",200,69391,,data/nor/2927875.pdf
+2026-12-17T05:15:21+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-increased-unit-revenue-and-higher-load-factor-in-august-2914491,200,50165,,data/nor/2914491.html
+2026-12-17T05:15:23+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/y6bdzu99grie9vjvozrd",200,374447,,data/nor/2914491.pdf
+2026-12-17T05:15:52+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-higher-load-factor-in-july-2903444,200,49530,,data/nor/2903444.html
+2026-12-17T05:15:54+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/cdydubpyyrfjiqv5yesh",200,476664,,data/nor/2903444.pdf
+2026-12-17T05:16:23+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-improved-unit-revenue-and-higher-load-factor-in-june-2893927,200,50389,,data/nor/2893927.html
+2026-12-17T05:16:24+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/o1iq2xepeiqht1kt6t1l",200,64881,,data/nor/2893927.pdf
+2026-12-17T05:16:54+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-improved-unit-revenue-and-on-time-performance-in-may-2883195,200,48371,,data/nor/2883195.html
+2026-12-17T05:16:55+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/iuuwx8mvgjo0iq3uiof4",200,64726,,data/nor/2883195.pdf
+2026-12-17T05:17:24+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-passenger-growth-and-improved-on-time-performance-in-april-2869458,200,52080,,data/nor/2869458.html
+2026-12-17T05:17:25+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/lxqpqnmmw9cwvpuuvaz2",200,65518,,data/nor/2869458.pdf
+2026-12-17T05:17:55+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-passenger-growth-and-higher-punctuality-in-february-2845646,200,48422,,data/nor/2845646.html
+2026-12-17T05:17:56+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/vcx7knqlwbxnztbcykpz",200,64965,,data/nor/2845646.pdf
+2026-12-17T05:18:25+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-13-percent-passenger-growth-in-january-2833026,200,47561,,data/nor/2833026.html
+2026-12-17T05:18:26+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/fwxec2rrg0z1rkpdpzkz",200,64795,,data/nor/2833026.pdf
+2026-12-17T05:18:56+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-record-high-year-end-traffic-figures-carried-over-37-million-passengers-in-2018-2820619,200,53858,,data/nor/2820619.html
+2026-12-17T05:18:57+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/jr7kfawxrq4uakdpmvxw",200,66736,,data/nor/2820619.pdf
+2026-12-17T05:19:26+00:00,media.uk.norwegian.com,GET,https://media.uk.norwegian.com/pressreleases/norwegian-reports-strong-passenger-growth-in-november-2810527,200,49480,,data/nor/2810527.html
+2026-12-17T05:19:28+00:00,mnd-assets.mynewsdesk.com,GET,"https://mnd-assets.mynewsdesk.com/image/upload/f_pdf,fl_attachment/nublx1jr4z4vnmnli2eb",200,64635,,data/nor/2810527.pdf
