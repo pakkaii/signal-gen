@@ -234,7 +234,7 @@ The penalty is worked out automatically from the `test result` column (see `test
 | Path | What it is |
 |---|---|
 | `ideas.csv` | All 346 ideas, ranked, with scores, flags, test verdict and test result |
-| `studies/daily_sources/` | The combined list of 293 free sources that update daily (links, uses, terms, how to collect each), and the script that saves 15 of them |
+| `studies/daily_sources/` | The combined list of 293 free sources that update daily (links, uses, terms, how to collect each), and the script that saves 16 of them |
 | `rejected.csv` | Ideas set aside, with the reason and whether they came back |
 | `pathways.md`, `pathways_batch2.md`, `pathways_batch3.md`, `pathways_batch4.md`, `pathways_rest.md` | Short build plans for the ideas |
 | `market_studies.md` | The six market studies as designed |

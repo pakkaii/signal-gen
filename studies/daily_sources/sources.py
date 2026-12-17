@@ -158,6 +158,8 @@ def month_back(n):
 SOURCES = {
     # --- every day: the old values disappear
     'norway_cars': dict(every=1, check=js(lambda x: len(x['data']['personbiler']['brands']) > 5), urls=lambda: [('ofv_export', 'https://ofv.no/api/statistikk/export.json')]),
+    # Apple: the owner decided on 17 Dec 2026 to save this one chart once a day (the feed is made for programs; Apple's general website terms forbid robots). Nothing else from Apple.
+    'apple_app_chart': dict(every=1, check=js(lambda x: len(x['feed']['results']) >= 50 and x['feed'].get('updated') and all(a.get('id') and a.get('name') for a in x['feed']['results'])), urls=lambda: [('us_top_free_100', 'https://rss.marketingtools.apple.com/api/v2/us/apps/top-free/100/apps.json')]),
     'eurocontrol_airlines': dict(every=1, check=workbook, keep=airline_rows, ext='csv', urls=lambda: [('last60days', 'https://www.eurocontrol.int/Economics/Download/Aircraft_Operators.xlsx')]),
     'hong_kong_flights': dict(every=1, many=True, check=js(lambda x: isinstance(x, list) and len(x) > 0), check_item=hk_check, urls=hk_days),
     'steam_prices': dict(every=1, many=True, check=js(lambda x: 'price' in x and x.get('name')), urls=lambda: [(a, f'https://steamspy.com/api.php?request=appdetails&appid={a}') for a in steam_apps()]),

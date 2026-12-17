@@ -6,8 +6,8 @@ Every free source we know of that is updated daily or faster (a few weekly or mo
 
 | Group | Sources | Meaning |
 |---|---|---|
-| Saved by our script | 15 | Old values disappear or get rewritten, scripts are not barred, and no account is needed |
-| Waiting for your decision | 2 | Useful, but the site's terms leave script use unclear |
+| Saved by our script | 16 | Old values disappear or get rewritten, scripts are not barred, and no account is needed |
+| Waiting for your decision | 1 | Useful, but the site's terms leave script use unclear |
 | Download any time | 54 | The source keeps its own history, so there is nothing to lose by waiting |
 | Needs a free account from you | 30 | You would have to sign up; we never sign up for you |
 | By hand only | 99 | The site refuses or forbids scripts, its rules are unclear, or it is not worth a script |
@@ -33,14 +33,15 @@ Every free source we know of that is updated daily or faster (a few weekly or mo
 | [Steam Charts](https://steamcharts.com/) | How many people were playing each Steam game at once: hourly for the last month, daily peaks for about 60 days before that, monthly further back. | Paradox Interactive (Caution): Quarterly revenue; 11 bit studios (Caution): Quarterly revenue; CD Projekt (Caution): Quarterly revenue; Krafton (Too few quarters) … | every week |
 | [SteamSpy](https://steamspy.com/) | Steam game facts: current price and discount, review counts, yesterday's peak players, and a very wide guess at the number of owners. | suggestion: Paradox Interactive, 11 bit studios and CD Projekt, quarterly revenue (price cuts and discount depth alongside player numbers) | every day |
 | [NYC restaurant inspection results](https://a816-health.nyc.gov/ABCEatsRestaurants/) | Every active New York City restaurant with its inspections, including places that have applied for a permit but are not yet inspected. | Shake Shack: quarterly new openings (New York City only). suggestion: openings at other chains on the ideas list with New York sites (Cava, Wingstop, Starbucks) | every week |
+| [Apple RSS top-charts feed (and Google Play top charts)](https://rss.marketingtools.apple.com/) | The 100 most downloaded free iPhone apps in a country today, in order. | Duolingo: daily users and paid subscribers (Not tested); Spotify: monthly users and subscribers (Not tested). Restaurant and shop chains: suggestion only, as almost none … | every day |
 | [Eurostat Comext monthly exports (dataset DS-045409, keyless SDMX API)](https://ec.europa.eu/eurostat/comext/newxtweb/) | What each EU country exported each month, by product and buyer, for example cognac from France. | Remy Cointreau: cognac sales (Caution); Mowi (Caution); ASML (Failed); Ferrari (Failed); Novo Nordisk (Not testable) | every week |
 | [Statistics Norway table 03024, weekly salmon exports (keyless API)](https://www.ssb.no/en/statbank/table/03024) | Tonnes of Norwegian farmed salmon exported each week and the average price per kg. | Mowi: harvest volume and price achieved (Caution); suggestion: SalMar, Leroy | every week |
 | [US Department of Energy, Natural Gas Imports and Exports Monthly: 'U.S. LNG …](https://www.energy.gov/hgeo/listings/natural-gas-imports-and-exports-monthly-reports) | Every cargo of liquefied gas shipped from the US since 2016: terminal, ship, date and volume. | Cheniere Energy: cargoes exported (Caution); Venture Global: cargoes exported (Not tested) | weekdays, 15th to 28th |
 | [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/) | Every hot spot (fires, furnaces, gas flares) seen from space in the last 24 hours, with position, time and heat strength. | What we save covers US refineries only: refinery use at US refiners. Other plants (steelworks, smelters) need a list of plant positions first | every 3 days |
 
-**Credits.** OFV (Norway cars, CC BY 4.0, https://ofv.no/statistikk). EUROCONTROL (may be copied in whole or part with its notice, which the saver keeps beside the tables; may not be modified without permission). RDW. NASA FIRMS. Epoch AI (CC BY 4.0). Statistics Norway (CC BY 4.0). Eurostat. kworb.net, with numbers from Spotify. steamcharts.com. SteamSpy. The Tranco list. NYC Open Data. Airport Authority Hong Kong and DATA.GOV.HK. Taiwan Stock Exchange. US Department of Energy.
+**Credits.** OFV (Norway cars, CC BY 4.0, https://ofv.no/statistikk). EUROCONTROL (may be copied in whole or part with its notice, which the saver keeps beside the tables; may not be modified without permission). RDW. NASA FIRMS. Epoch AI (CC BY 4.0). Statistics Norway (CC BY 4.0). Eurostat. kworb.net, with numbers from Spotify. steamcharts.com. SteamSpy. The Tranco list. NYC Open Data. Airport Authority Hong Kong and DATA.GOV.HK. Taiwan Stock Exchange. US Department of Energy. Apple (app chart).
 
-**Limits to remember.** The Tranco list includes rankings licensed for non-commercial use only. No licence was found for the New York or Taiwan files, and steamcharts.com states no terms at all. Keep the saved data for your own use.
+**Limits to remember.** The Tranco list includes rankings licensed for non-commercial use only. No licence was found for the New York or Taiwan files, and steamcharts.com states no terms at all. Apple's general website terms forbid robots; saving its one chart file a day is the owner's decision. Keep the saved data for your own use.
 
 ### Using the saver
 
@@ -52,14 +53,13 @@ Every free source we know of that is updated daily or faster (a few weekly or mo
 
 It asks one site at a time with 7 seconds between requests, says it is a script, and checks each answer before saving it. If a site refuses, nothing more is asked of that site for the day; after three days of refusals in a row the site is switched off and the saver says so. A source with failures is taken up again the next day, asking only for what is missing. `test_saver.py` checks all this with made-up answers. A normal day takes about 15 minutes, mostly the Steam games.
 
-**If it misses days.** Most weekly sources lose nothing. Hong Kong flights fill themselves in from the last 90 days. Norway cars and Steam prices lose the missed day for good.
+**If it misses days.** Most weekly sources lose nothing. Hong Kong flights fill themselves in from the last 90 days. Norway cars, Steam prices and Apple's app chart lose the missed day for good.
 
 ## Waiting for your decision
 
 | Source | What it shows | What it could forecast | What is undecided |
 |---|---|---|---|
 | [IMF PortWatch](https://portwatch.imf.org/) | Ships arriving each day, and estimated tonnes loaded and unloaded, at about 1,650 ports, plus daily ship passages through about 28 narrow sea routes such as Suez and … | Westports Holdings (not tested): Quarterly container throughput; Rio Tinto (Caution): Quarterly Pilbara iron ore shipments; Whitehaven Coal (not tested): Quarterly … | Credit 'Sources: UN Global Platform; IMF PortWatch'. The data points to the general IMF terms: data may be downloaded and reused with credit, but commercial reuse and bulk downloading by automated technology need IMF permission |
-| [Apple RSS top-charts feed (and Google Play top charts)](https://rss.marketingtools.apple.com/) | The 100 most downloaded free iPhone apps in a country today, in order. | Duolingo: daily users and paid subscribers (Not tested); Spotify: monthly users and subscribers (Not tested). Restaurant and shop chains: suggestion only, as almost none … | No terms on the feed generator page, only an Apple copyright line. Apple's general website terms forbid robots and copying on Apple sites; this feed is made for programs to read. Private use, one request a day. |
 
 ## Download any time
 

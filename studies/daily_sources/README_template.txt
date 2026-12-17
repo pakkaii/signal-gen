@@ -22,9 +22,9 @@ Every free source we know of that is updated daily or faster (a few weekly or mo
 
 {T_SAVED}
 
-**Credits.** OFV (Norway cars, CC BY 4.0, https://ofv.no/statistikk). EUROCONTROL (may be copied in whole or part with its notice, which the saver keeps beside the tables; may not be modified without permission). RDW. NASA FIRMS. Epoch AI (CC BY 4.0). Statistics Norway (CC BY 4.0). Eurostat. kworb.net, with numbers from Spotify. steamcharts.com. SteamSpy. The Tranco list. NYC Open Data. Airport Authority Hong Kong and DATA.GOV.HK. Taiwan Stock Exchange. US Department of Energy.
+**Credits.** OFV (Norway cars, CC BY 4.0, https://ofv.no/statistikk). EUROCONTROL (may be copied in whole or part with its notice, which the saver keeps beside the tables; may not be modified without permission). RDW. NASA FIRMS. Epoch AI (CC BY 4.0). Statistics Norway (CC BY 4.0). Eurostat. kworb.net, with numbers from Spotify. steamcharts.com. SteamSpy. The Tranco list. NYC Open Data. Airport Authority Hong Kong and DATA.GOV.HK. Taiwan Stock Exchange. US Department of Energy. Apple (app chart).
 
-**Limits to remember.** The Tranco list includes rankings licensed for non-commercial use only. No licence was found for the New York or Taiwan files, and steamcharts.com states no terms at all. Keep the saved data for your own use.
+**Limits to remember.** The Tranco list includes rankings licensed for non-commercial use only. No licence was found for the New York or Taiwan files, and steamcharts.com states no terms at all. Apple's general website terms forbid robots; saving its one chart file a day is the owner's decision. Keep the saved data for your own use.
 
 ### Using the saver
 
@@ -36,7 +36,7 @@ Every free source we know of that is updated daily or faster (a few weekly or mo
 
 It asks one site at a time with 7 seconds between requests, says it is a script, and checks each answer before saving it. If a site refuses, nothing more is asked of that site for the day; after three days of refusals in a row the site is switched off and the saver says so. A source with failures is taken up again the next day, asking only for what is missing. `test_saver.py` checks all this with made-up answers. A normal day takes about 15 minutes, mostly the Steam games.
 
-**If it misses days.** Most weekly sources lose nothing. Hong Kong flights fill themselves in from the last 90 days. Norway cars and Steam prices lose the missed day for good.
+**If it misses days.** Most weekly sources lose nothing. Hong Kong flights fill themselves in from the last 90 days. Norway cars, Steam prices and Apple's app chart lose the missed day for good.
 
 ## Waiting for your decision
 
