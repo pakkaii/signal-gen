@@ -1,0 +1,491 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-18T06:01:53+00:00,factpages.sodir.no,GET,https://factpages.sodir.no/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:01:54+00:00,www.sodir.no,GET,https://www.sodir.no/robots.txt,200,966,,
+2026-12-18T06:02:04+00:00,mempool.space,GET,https://mempool.space/robots.txt,200,3115,"Sat, 05 Dec 2026 18:24:10 GMT",
+2026-12-18T06:02:15+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pool/marapool,200,582,,
+2026-12-18T06:02:23+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pool/marapool/blocks,200,178272,,data/notes/digital_own_marapool_blocks_latest.json
+2026-12-18T06:02:29+00:00,factpages.sodir.no,GET,https://factpages.sodir.no/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:02:31+00:00,www.michigan.gov,GET,https://www.michigan.gov/robots.txt,403,382,,
+2026-12-18T06:02:31+00:00,massgaming.com,GET,https://massgaming.com/robots.txt,200,272,"Thu, 16 Nov 2017 21:10:04 GMT",
+2026-12-18T06:02:32+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/robots.txt,200,2141,"Tue, 08 Dec 2026 10:16:24 GMT",
+2026-12-18T06:02:32+00:00,igb.illinois.gov,GET,https://igb.illinois.gov/robots.txt,200,2026,"Mon, 28 Sep 2026 15:16:20 GMT",
+2026-12-18T06:02:32+00:00,gamingcontrolboard.pa.gov,GET,https://gamingcontrolboard.pa.gov/robots.txt,200,2005,"Thu, 01 Jan 1970 00:00:00 GMT",
+2026-12-18T06:02:32+00:00,casinocontrol.ohio.gov,GET,https://casinocontrol.ohio.gov/robots.txt,404,3000,"Mon, 07 Aug 2023 17:34:13 GMT",
+2026-12-18T06:02:32+00:00,www.in.gov,GET,https://www.in.gov/robots.txt,200,57,"Mon, 31 Aug 2026 18:03:56 GMT",
+2026-12-18T06:02:32+00:00,www.nj.gov,GET,https://www.nj.gov/robots.txt,200,377,"Wed, 17 Jun 2026 16:23:26 GMT",
+2026-12-18T06:02:38+00:00,ir.mara.com,GET,https://ir.mara.com/robots.txt,200,79,,
+2026-12-18T06:02:39+00:00,igb.illinois.gov,GET,https://igb.illinois.gov/robots.txt,200,2026,"Mon, 28 Sep 2026 15:16:20 GMT",data/notes/robots_igb.txt
+2026-12-18T06:02:40+00:00,gamingcontrolboard.pa.gov,GET,https://gamingcontrolboard.pa.gov/robots.txt,200,2005,"Thu, 01 Jan 1970 00:00:00 GMT",data/notes/robots_pgcb.txt
+2026-12-18T06:02:44+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/robots.txt,404,54,,
+2026-12-18T06:02:45+00:00,bmrs.elexon.co.uk,GET,https://bmrs.elexon.co.uk/robots.txt,200,114,"Thu, 10 Dec 2026 11:12:37 GMT",
+2026-12-18T06:02:47+00:00,ir.mara.com,GET,https://ir.mara.com/news-events/press-releases/detail/1406/mara-announces-bitcoin-production-and-mining-operation-updates-for-july-2025,200,41208,,data/notes/digital_own_mara_jul2025.html
+2026-12-18T06:02:52+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610?from=2016-03-01T00:00Z&to=2016-03-01T02:00Z&bmUnit=T_DRAXX-1&format=json,400,512,,
+2026-12-18T06:02:55+00:00,gamingcontrolboard.pa.gov,GET,https://gamingcontrolboard.pa.gov/sites/default/files/2026-07/FY25-26%20Monthly%20Sports%20Wagering%20Report%20Summary.pdf,200,173340,"Fri, 17 Jul 2026 13:48:59 GMT",data/notes/pa_sw_fy2526.pdf
+2026-12-18T06:02:57+00:00,factpages.sodir.no,GET,https://factpages.sodir.no/en/field/TableView/Production/Saleable/Monthly,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:03:00+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?from=2016-03-01T00:00Z&to=2016-03-02T00:00Z&bmUnit=T_DRAXX-1,400,284,,
+2026-12-18T06:03:01+00:00,www.sodir.no,GET,https://www.sodir.no/4aea6d/globalassets/1-sodir/om-oss/informasjonstjenester/karttjenester/factpages_dataservice.pdf,200,112528,"Thu, 11 Dec 2025 07:24:05 GMT",data/notes/sodir_dataservice.pdf
+2026-12-18T06:03:02+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/blocks/timestamp/1751328000,200,130,,
+2026-12-18T06:03:07+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2016-03-01&settlementDateTo=2016-03-31&bmUnit=T_DRAXX-1,200,2,,
+2026-12-18T06:03:11+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/blocks/timestamp/1754006400,200,130,,
+2026-12-18T06:03:14+00:00,www.cn.ca,GET,https://www.cn.ca/robots.txt,429,3000,,
+2026-12-18T06:03:15+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2024-03-01&settlementDateTo=2024-03-02&bmUnit=T_DRAXX-1,200,12318,,
+2026-12-18T06:03:22+00:00,www.cn.ca,GET,https://www.cn.ca/en/investors/key-weekly-metrics/,429,3000,,
+2026-12-18T06:03:22+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pool/marapool/blocks/908029,200,200486,,data/notes/digital_own_mara_p1.json
+2026-12-18T06:03:22+00:00,factmaps.sodir.no,GET,https://factmaps.sodir.no/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:03:24+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2019-03-01&settlementDateTo=2019-03-02&bmUnit=T_DRAXX-1,200,12241,,
+2026-12-18T06:03:25+00:00,coap.gaming.ny.gov,GET,https://coap.gaming.ny.gov/robots.txt,404,315,,
+2026-12-18T06:03:25+00:00,investor.cpkcr.com,GET,https://investor.cpkcr.com/robots.txt,200,261,,
+2026-12-18T06:03:26+00:00,www.sec.gov,GET,https://www.sec.gov/robots.txt,403,1924,,
+2026-12-18T06:03:26+00:00,www.eia.gov,GET,https://www.eia.gov/robots.txt,200,718,"Wed, 22 Oct 2025 10:21:59 GMT",
+2026-12-18T06:03:27+00:00,neo.ne.gov,GET,https://neo.ne.gov/robots.txt,200,2141,"Mon, 30 Nov 2026 00:48:25 GMT",
+2026-12-18T06:03:27+00:00,www.extension.iastate.edu,GET,https://www.extension.iastate.edu/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
+2026-12-18T06:03:27+00:00,thedocs.worldbank.org,GET,https://thedocs.worldbank.org/robots.txt,404,3000,"Thu, 26 Nov 2026 13:39:31 GMT",
+2026-12-18T06:03:30+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pool/marapool/blocks/905819,200,200928,,data/notes/digital_own_mara_p2.json
+2026-12-18T06:03:32+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2017-01-10&settlementDateTo=2017-01-10&bmUnit=T_DRAXX-2,200,2,,
+2026-12-18T06:03:33+00:00,investor.cpkcr.com,GET,https://investor.cpkcr.com/key-metrics/,200,93531,,data/notes/transport_infra_cpkc_km.html
+2026-12-18T06:03:33+00:00,coap.gaming.ny.gov,GET,https://coap.gaming.ny.gov/pdf/Mobile/Weekly%20Mobile%20Sports%20Wagering%20Report%20FanDuel.pdf,404,315,,
+2026-12-18T06:03:37+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/revenue-reports,200,43617,"Thu, 17 Dec 2026 11:52:19 GMT",data/notes/ny_revenue_reports.html
+2026-12-18T06:03:39+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pool/marapool/blocks/903632,200,201270,,data/notes/digital_own_mara_p3.json
+2026-12-18T06:03:41+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2018-01-10&settlementDateTo=2018-01-10&bmUnit=T_DRAXX-2,200,2,,
+2026-12-18T06:03:42+00:00,knowthefactsmmj.com,GET,https://knowthefactsmmj.com/robots.txt,200,171,,
+2026-12-18T06:03:42+00:00,data.gov.my,GET,https://data.gov.my/robots.txt,200,114,"Thu, 10 Dec 2026 11:41:25 GMT",
+2026-12-18T06:03:42+00:00,data.gov.il,GET,https://data.gov.il/robots.txt,200,81,,
+2026-12-18T06:03:43+00:00,www.sodir.no,GET,https://www.sodir.no/en/whats-new/news/production-figures/2025/production-figures-september-2025/,403,3000,,
+2026-12-18T06:03:43+00:00,s21.q4cdn.com,GET,https://s21.q4cdn.com/robots.txt,403,1439,,
+2026-12-18T06:03:44+00:00,www.marktstammdatenregister.de,GET,https://www.marktstammdatenregister.de/robots.txt,200,6432,"Mon, 07 Dec 2026 14:42:56 GMT",
+2026-12-18T06:03:45+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/draftkings-sport-book-weekly-report-excel,200,133356,"Thu, 17 Dec 2026 19:10:35 GMT",data/notes/ny_dk_weekly.bin
+2026-12-18T06:03:45+00:00,www.odmd.org.tr,GET,https://www.odmd.org.tr/robots.txt,404,1245,,
+2026-12-18T06:03:48+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2018-07-10&settlementDateTo=2018-07-10&bmUnit=T_DRAXX-2,200,2,,
+2026-12-18T06:03:52+00:00,s21.q4cdn.com,GET,https://s21.q4cdn.com/736796105/files/doc_downloads/2023/05/CPKC-Weekly-RTMs-and-Carloads-2023.xlsx,200,641537,"Mon, 15 May 2023 15:45:52 GMT",data/notes/transport_infra_cpkc_weekly.xlsx
+2026-12-18T06:03:56+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2018-11-10&settlementDateTo=2018-11-10&bmUnit=T_DRAXX-2,200,2,,
+2026-12-18T06:03:58+00:00,knowthefactsmmj.com,GET,https://knowthefactsmmj.com/about/weekly-updates/,200,123213,,data/notes/hr_ommu_weekly.html
+2026-12-18T06:04:02+00:00,ir.mara.com,GET,https://ir.mara.com/news-events/press-releases?page=0,200,43994,,data/notes/digital_own_mara_pr0.html
+2026-12-18T06:04:04+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/PN/stream?from=2015-03-01T00:00Z&to=2015-03-01T03:00Z&bmUnit=T_DRAXX-2,200,2,,
+2026-12-18T06:04:07+00:00,knowthefactsmmj.com,GET,https://knowthefactsmmj.com/wp-content/uploads/ommu_updates/2026/121126OMMUUpdate.pdf,200,232878,"Fri, 11 Dec 2026 21:27:57 GMT",data/notes/hr_ommu_121126.pdf
+2026-12-18T06:04:10+00:00,www.extension.iastate.edu,GET,https://www.extension.iastate.edu/agdm/energy/html/d1-10.html,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
+2026-12-18T06:04:10+00:00,ir.mara.com,GET,https://ir.mara.com/news-events/press-releases?page=1,200,43994,,data/notes/digital_own_mara_pr1.html
+2026-12-18T06:04:12+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/PN/stream?from=2024-03-01T00:00Z&to=2024-03-01T01:00Z&bmUnit=T_DRAXX-2,200,866,,
+2026-12-18T06:04:19+00:00,ir.mara.com,GET,https://ir.mara.com/news-events/press-releases?page=2,200,45009,,data/notes/digital_own_mara_pr2.html
+2026-12-18T06:04:20+00:00,gamingcontrolboard.pa.gov,GET,https://gamingcontrolboard.pa.gov/news-and-transparency/revenue,200,95898,"Thu, 17 Dec 2026 14:14:02 GMT",data/notes/pgcb_revenue.html
+2026-12-18T06:04:20+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/PN/stream?from=2019-01-02T00:00Z&to=2019-01-02T01:00Z&bmUnit=T_DRAXX-2,200,866,,
+2026-12-18T06:04:23+00:00,esmis.nal.usda.gov,GET,https://esmis.nal.usda.gov/robots.txt,200,2220,"Mon, 20 Jul 2026 16:30:21 GMT",
+2026-12-18T06:04:24+00:00,datos.gob.ar,GET,https://datos.gob.ar/robots.txt,200,122,"Fri, 18 Dec 2026 06:04:25 GMT",
+2026-12-18T06:04:28+00:00,gamingcontrolboard.pa.gov,GET,https://gamingcontrolboard.pa.gov/sites/default/files/2026-12/Gaming_Revenue_Monthly_Slots_FY20262027.xlsx,200,87276,"Thu, 17 Dec 2026 14:05:45 GMT",data/notes/pa_slots_fy2627.xlsx
+2026-12-18T06:04:28+00:00,investor.cpkcr.com,GET,https://investor.cpkcr.com/feed/ContentAsset.svc/GetContentAssetList?assetType=Weekly%20Metrics%20-%20Download&year=-1&excludeSelection=1&pageSize=-1&languageId=1,200,1822,,
+2026-12-18T06:04:29+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/PN/stream?from=2016-06-02T00:00Z&to=2016-06-02T01:00Z&bmUnit=T_DRAXX-2,200,865,,
+2026-12-18T06:04:34+00:00,s21.q4cdn.com,GET,https://s21.q4cdn.com/736796105/files/doc_downloads/2026/12/14/CPKC-Weekly-Volumes-2026.xlsx,200,826397,"Mon, 14 Dec 2026 14:37:48 GMT",data/notes/transport_infra_cpkc_vol2026.xlsx
+2026-12-18T06:04:37+00:00,gamingcontrolboard.pa.gov,GET,https://gamingcontrolboard.pa.gov/sites/default/files/2026-12/FY26-27%20Monthly%20Interactive%20Gaming%20Report%20Summary.xlsx,200,246124,"Thu, 17 Dec 2026 14:04:22 GMT",data/notes/pa_igaming_fy2627.xlsx
+2026-12-18T06:04:37+00:00,knowthefactsmmj.com,GET,https://knowthefactsmmj.com/2025/01/03/archived-ommu-updates/,200,123130,,data/notes/hr_ommu_archive.html
+2026-12-18T06:04:38+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/PN/stream?from=2018-06-02T00:00Z&to=2018-06-02T01:00Z&bmUnit=T_DRAXX-2,200,865,,
+2026-12-18T06:04:39+00:00,www.ers.usda.gov,GET,https://www.ers.usda.gov/robots.txt,200,728,"Mon, 07 Dec 2026 12:45:07 GMT",
+2026-12-18T06:04:39+00:00,ir.mara.com,GET,https://ir.mara.com/news-events/press-releases/rss,200,7445,,data/notes/digital_own_mara_rss.xml
+2026-12-18T06:04:46+00:00,api-comexstat.mdic.gov.br,GET,https://api-comexstat.mdic.gov.br/robots.txt,200,181,"Mon, 09 Nov 2026 20:31:23 GMT",
+2026-12-18T06:04:47+00:00,www.bcentral.cl,GET,https://www.bcentral.cl/robots.txt,200,212,,
+2026-12-18T06:04:48+00:00,knowthefactsmmj.com,GET,https://knowthefactsmmj.com/2019/12/21/2019-ommu-updates/,200,128711,,data/notes/hr_ommu_2019.html
+2026-12-18T06:04:48+00:00,www.ers.usda.gov,GET,https://www.ers.usda.gov/data-products/us-bioenergy-statistics,200,36514,,data/notes/ers_bioenergy.html
+2026-12-18T06:04:50+00:00,si3.bcentral.cl,GET,https://si3.bcentral.cl/robots.txt,200,4987,"Wed, 15 Jun 2022 14:15:52 GMT",
+2026-12-18T06:04:52+00:00,datos.gob.ar,GET,https://datos.gob.ar/api/3/action/package_show?id=energia-produccion-petroleo-gas-por-pozo-capitulo-iv,200,57018,,data/notes/oil_gas_mines_ar_capiv_pkg.json
+2026-12-18T06:04:54+00:00,ir.mara.com,GET,https://ir.mara.com/news-events/press-releases/detail/1430/mara-announces-third-quarter-2026-results,200,31666,,data/notes/digital_own_mara_q3_2026.html
+2026-12-18T06:04:56+00:00,knowthefactsmmj.com,GET,https://knowthefactsmmj.com/wp-content/uploads/ommu_updates/2019/062819-Update.pdf,200,208261,"Wed, 07 Aug 2019 17:06:20 GMT",data/notes/hr_ommu_062819.pdf
+2026-12-18T06:04:58+00:00,www.stb.gov,GET,https://www.stb.gov/robots.txt,200,233,,
+2026-12-18T06:05:01+00:00,www.ers.usda.gov,GET,https://www.ers.usda.gov/media/6478/us-bioenergy-statistics.csv?v=98386,200,3185969,,data/notes/ers_bioenergy.csv
+2026-12-18T06:05:04+00:00,www.aduana.cl,GET,https://www.aduana.cl/robots.txt,200,89,"Fri, 14 Jun 2019 15:07:47 GMT",
+2026-12-18T06:05:07+00:00,announcements.asx.com.au,GET,https://announcements.asx.com.au/robots.txt,404,3000,"Fri, 16 Feb 2024 22:17:52 GMT",
+2026-12-18T06:05:07+00:00,www.nemweb.com.au,GET,https://www.nemweb.com.au/robots.txt,403,3000,,
+2026-12-18T06:05:11+00:00,wvlottery.com,GET,https://wvlottery.com/robots.txt,403,919,,
+2026-12-18T06:05:11+00:00,lgcb.dps.louisiana.gov,GET,https://lgcb.dps.louisiana.gov/robots.txt,403,3000,,
+2026-12-18T06:05:12+00:00,www.ohiolottery.com,GET,https://www.ohiolottery.com/robots.txt,403,3000,,
+2026-12-18T06:05:12+00:00,irgc.iowa.gov,GET,https://irgc.iowa.gov/robots.txt,200,2183,"Fri, 18 Dec 2026 00:43:12 GMT",
+2026-12-18T06:05:12+00:00,api.exchange.coinbase.com,GET,https://api.exchange.coinbase.com/robots.txt,401,27,,
+2026-12-18T06:05:12+00:00,www.maine.gov,GET,https://www.maine.gov/robots.txt,403,919,,
+2026-12-18T06:05:12+00:00,www.aduana.cl,GET,https://www.aduana.cl/exportacion-por-codigo-arancelario/aduana/2018-12-14/095532.html,200,46187,,data/notes/trade_aduana_codigo.html
+2026-12-18T06:05:12+00:00,www.kslottery.com,GET,https://www.kslottery.com/robots.txt,403,919,,
+2026-12-18T06:05:13+00:00,www.thelott.com,GET,https://www.thelott.com/robots.txt,403,3000,,
+2026-12-18T06:05:13+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/0001754195/000175419526000087/exhibit991trlvearningsrele.htm,403,3000,,
+2026-12-18T06:05:14+00:00,www.stb.gov,GET,https://www.stb.gov/reports-data/rail-service-data/,200,1856406,,data/notes/transport_infra_stb_rsd.html
+2026-12-18T06:05:14+00:00,data.opennem.org.au,GET,https://data.opennem.org.au/robots.txt,403,3000,,
+2026-12-18T06:05:15+00:00,api.openelectricity.org.au,GET,https://api.openelectricity.org.au/robots.txt,200,26,"Mon, 02 Nov 2026 18:25:39 GMT",
+2026-12-18T06:05:19+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/robots.txt,404,1850,,
+2026-12-18T06:05:20+00:00,api.exchange.coinbase.com,GET,https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2019-01-01T00:00:00Z&end=2019-03-31T00:00:00Z,200,5123,,data/notes/digital_own_cb_btc_2019q1.json
+2026-12-18T06:05:21+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_monto_0111_2026.xlsx,200,542141,"Fri, 04 Dec 2026 14:44:26 GMT",data/notes/trade_cl_expo_monto_2026.xlsx
+2026-12-18T06:05:21+00:00,www.stb.gov,HEAD,https://www.stb.gov/wp-content/uploads/STB-1145-UP.csv,200,0,"Thu, 28 Aug 2025 15:21:52 GMT",
+2026-12-18T06:05:22+00:00,datos.energia.gob.ar,GET,http://datos.energia.gob.ar/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:05:28+00:00,www.stb.gov,HEAD,https://www.stb.gov/wp-content/uploads/files/rsir/All%20Class%201%20Railroads/EP724%20Consolidated%20Data%20through%202026-12-16.xlsx,200,0,"Thu, 17 Dec 2026 14:05:15 GMT",
+2026-12-18T06:05:32+00:00,www.mgc.dps.mo.gov,GET,https://www.mgc.dps.mo.gov/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:05:35+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD,200,218483,,data/notes/power_emi_genmd.html
+2026-12-18T06:05:35+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_peso_0111_2026.xlsx,200,498598,"Fri, 04 Dec 2026 14:44:34 GMT",data/notes/trade_cl_expo_peso_2026.xlsx
+2026-12-18T06:05:36+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/All%20Class%201%20Railroads/EP724%20Consolidated%20Data%20through%202026-12-16.xlsx,200,7903796,"Thu, 17 Dec 2026 14:05:15 GMT",data/notes/transport_infra_ep724.xlsx
+2026-12-18T06:05:40+00:00,docs.cdp.coinbase.com,GET,https://docs.cdp.coinbase.com/robots.txt,200,177,"Fri, 18 Dec 2026 06:05:41 GMT",
+2026-12-18T06:05:43+00:00,data.gov.my,GET,https://data.gov.my/data-catalogue/registration_transactions_car,200,108070,,data/notes/hr_datagovmy_car.html
+2026-12-18T06:05:44+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_peso_0112_2025.xlsx,200,535895,"Wed, 14 Jan 2026 15:30:37 GMT",data/notes/trade_cl_expo_peso_2025.xlsx
+2026-12-18T06:05:48+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/robots.txt,404,281,,
+2026-12-18T06:05:48+00:00,docs.cdp.coinbase.com,GET,https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles,200,455760,"Fri, 18 Dec 2026 05:59:54 GMT",data/notes/digital_own_cb_candles_doc.html
+2026-12-18T06:05:50+00:00,datos.energia.gob.ar,HEAD,http://datos.energia.gob.ar/dataset/c846e79c-026c-4040-897f-1ad3543b407c/resource/fb7a47a0-cba9-4667-a004-6f6c1c346c23/download/produccin-de-pozos-de-gas-y-petrleo-2026.csv,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:05:53+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_monto_0112_2025.xlsx,200,581971,"Wed, 14 Jan 2026 15:30:27 GMT",data/notes/trade_cl_expo_monto_2025.xlsx
+2026-12-18T06:05:54+00:00,npp.gov.in,GET,https://npp.gov.in/robots.txt,404,0,,
+2026-12-18T06:05:55+00:00,cea.nic.in,GET,https://cea.nic.in/robots.txt,200,23,"Fri, 06 Nov 2026 13:25:40 GMT",
+2026-12-18T06:05:55+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_preview.parquet,200,6193,"Wed, 09 Dec 2026 16:07:16 GMT",data/notes/hr_my_cars_preview.parquet
+2026-12-18T06:05:59+00:00,stablecoins.llama.fi,GET,https://stablecoins.llama.fi/robots.txt,404,149,,
+2026-12-18T06:06:03+00:00,storage.data.gov.my,HEAD,https://storage.data.gov.my/transportation/cars_2026.csv,200,0,"Wed, 09 Dec 2026 16:07:16 GMT",
+2026-12-18T06:06:07+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/30-09-2016/dgr2-2016-09-30.pdf,404,0,,
+2026-12-18T06:06:08+00:00,stablecoins.llama.fi,GET,https://stablecoins.llama.fi/stablecoin/2,200,24282084,"Fri, 18 Dec 2026 05:44:28 GMT",data/notes/digital_own_usdc_llama.json
+2026-12-18T06:06:11+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2026.csv,200,45430213,"Wed, 09 Dec 2026 16:07:16 GMT",data/notes/hr_my_cars_2026.csv
+2026-12-18T06:06:14+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/30-09-2026/dgr2-2026-09-30.xls,200,0,"Thu, 01 Oct 2026 11:40:32 GMT",
+2026-12-18T06:06:16+00:00,defillama.com,GET,https://defillama.com/robots.txt,200,129,"Thu, 17 Dec 2026 22:45:51 GMT",
+2026-12-18T06:06:18+00:00,datos.energia.gob.ar,GET,https://datos.energia.gob.ar/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:06:22+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/30-09-2017/dgr2-2017-09-30.xls,404,0,,
+2026-12-18T06:06:23+00:00,www.dmr.nd.gov,GET,https://www.dmr.nd.gov/robots.txt,404,3000,,
+2026-12-18T06:06:29+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/30-09-2018/dgr2-2018-09-30.xls,200,0,"Tue, 09 Oct 2018 07:57:40 GMT",
+2026-12-18T06:06:31+00:00,www.dmr.nd.gov,GET,https://www.dmr.nd.gov/oilgas/mprindex.asp,200,51857,,data/notes/oil_gas_mines_nd_mprindex.html
+2026-12-18T06:06:36+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/30-09-2019/dgr2-2019-09-30.xls,200,0,"Thu, 03 Oct 2019 11:42:36 GMT",
+2026-12-18T06:06:37+00:00,www.hydro.com,GET,https://www.hydro.com/robots.txt,200,217,,
+2026-12-18T06:06:38+00:00,www.hongkongairport.com,GET,https://www.hongkongairport.com/robots.txt,200,532,"Fri, 26 Aug 2022 07:20:42 GMT",
+2026-12-18T06:06:41+00:00,www.npci.org.in,GET,https://www.npci.org.in/robots.txt,403,385,,
+2026-12-18T06:06:43+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/31-12-2017/dgr2-2017-12-31.xls,404,0,,
+2026-12-18T06:06:45+00:00,www.hongkongairport.com,GET,https://www.hongkongairport.com/iwov-resources/misc/opendata/Flight_Information_DataSpec_en.pdf,200,356344,"Thu, 27 Jun 2019 03:03:17 GMT",data/notes/transport_infra_hkia_spec.pdf
+2026-12-18T06:06:45+00:00,www.hydro.com,GET,https://www.hydro.com/en/investors/analytical-information/quarterly-guiding,404,3000,,
+2026-12-18T06:06:49+00:00,www.dmr.nd.gov,GET,https://www.dmr.nd.gov/oilgas/mpr/2026_09.xlsx,200,3321229,"Mon, 16 Nov 2026 14:46:00 GMT",data/notes/oil_gas_mines_nd_2026_09.xlsx
+2026-12-18T06:06:51+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/31-03-2018/dgr2-2018-03-31.xls,200,0,"Tue, 03 Apr 2018 09:07:26 GMT",
+2026-12-18T06:06:51+00:00,igb.illinois.gov,GET,https://igb.illinois.gov/sports-wagering/sports-reports.html,200,76770,"Fri, 18 Dec 2026 05:15:27 GMT",data/notes/il_sw.html
+2026-12-18T06:06:51+00:00,www.mdgaming.com,GET,https://www.mdgaming.com/robots.txt,200,33,"Tue, 28 May 2024 11:59:40 GMT",data/notes/robots_md.txt
+2026-12-18T06:06:51+00:00,massgaming.com,GET,https://massgaming.com/about/revenue/,200,89509,"Fri, 18 Dec 2026 06:06:52 GMT",data/notes/ma_rev.html
+2026-12-18T06:06:52+00:00,casinocontrol.ohio.gov,GET,https://casinocontrol.ohio.gov/about/revenue,404,3000,"Mon, 07 Aug 2023 17:34:13 GMT",
+2026-12-18T06:06:54+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/robots.txt,200,2141,"Tue, 08 Dec 2026 10:16:24 GMT",
+2026-12-18T06:06:55+00:00,api-comexstat.mdic.gov.br,GET,https://api-comexstat.mdic.gov.br/cities?filter=%7B%22flow%22%3A%22export%22%2C%22monthDetail%22%3Atrue%2C%22period%22%3A%7B%22from%22%3A%222025-01%22%2C%22to%22%3A%222026-11%22%7D%2C%22filters%22%3A%5B%7B%22filter%22%3A%22heading%22%2C%22values%22%3A%5B%228802%22%5D%7D%5D%2C%22details%22%3A%5B%22city%22%2C%22heading%22%5D%2C%22metrics%22%3A%5B%22metricFOB%22%2C%22metricKG%22%5D%7D,200,10856,,data/notes/trade_br_8802_city.json
+2026-12-18T06:06:57+00:00,www.hongkongairport.com,GET,https://www.hongkongairport.com/flightinfo-rest/rest/flights/past?date=2026-12-16&arrival=false&cargo=false&lang=en,200,89586,,data/notes/transport_infra_hkia_dep_20261216.json
+2026-12-18T06:06:58+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/30-06-2018/dgr2-2018-06-30.xls,200,0,"Fri, 06 Jul 2018 05:52:39 GMT",
+2026-12-18T06:06:59+00:00,hydro.com,GET,https://hydro.com/en/investors/analytical-information/quarterly-guiding,404,3000,,
+2026-12-18T06:07:01+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/robots.txt,200,2141,"Tue, 08 Dec 2026 10:16:24 GMT",
+2026-12-18T06:07:04+00:00,www.hongkongairport.com,GET,https://www.hongkongairport.com/flightinfo-rest/rest/flights/past?date=2026-06-01&arrival=false&cargo=false&lang=en,400,158,,
+2026-12-18T06:07:05+00:00,npp.gov.in,GET,https://npp.gov.in/public-reports/cea/daily/dgr/30-09-2026/dgr2-2026-09-30.xls,200,387072,"Thu, 01 Oct 2026 11:40:32 GMT",data/notes/power_dgr2_2026-09-30.xls
+2026-12-18T06:07:10+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/revenue-reports,200,43617,"Thu, 17 Dec 2026 11:52:19 GMT",data/notes/digital_own_nygaming_rev.html
+2026-12-18T06:07:15+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/FanDuel-Cat.-3-Sports-Wagering-Revenue-Report-October-2026.pdf,200,124879,"Fri, 20 Nov 2026 16:45:07 GMT",data/notes/gambling_ma_fanduel_2026_10.pdf
+2026-12-18T06:07:16+00:00,dam.assets.ohio.gov,GET,https://dam.assets.ohio.gov/robots.txt,200,204,"Thu, 12 Nov 2026 11:37:22 GMT",
+2026-12-18T06:07:21+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/statewide-sports-wagering-weekly-report-excel,200,677324,"Thu, 17 Dec 2026 19:25:05 GMT",data/notes/digital_own_ny_weekly.xlsx
+2026-12-18T06:07:21+00:00,news.cathaypacific.com,GET,https://news.cathaypacific.com/robots.txt,200,111,,
+2026-12-18T06:07:23+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/Revenue-Plainridge-Park-Casino-October-2026.pdf,200,161918,"Fri, 20 Nov 2026 16:45:32 GMT",data/notes/gambling_ma_plainridge_2026_10.pdf
+2026-12-18T06:07:23+00:00,dam.assets.ohio.gov,GET,https://dam.assets.ohio.gov/image/upload/v1769793091/casinocontrol.ohio.gov/revenue-reports/2025/2025_Ohio_Casino_Monthly_Revenue_Report12.pdf,200,150131,"Fri, 30 Jan 2026 17:13:30 GMT",data/notes/gambling_oh_casino_2025_12.pdf
+2026-12-18T06:07:28+00:00,announcements.asx.com.au,GET,https://announcements.asx.com.au/robots.txt,404,3000,"Fri, 16 Feb 2024 22:17:52 GMT",
+2026-12-18T06:07:28+00:00,www.santos.com,GET,https://www.santos.com/robots.txt,200,112,,
+2026-12-18T06:07:28+00:00,www.woodside.com,GET,https://www.woodside.com/robots.txt,200,98,"Tue, 03 Nov 2026 22:17:52 GMT",
+2026-12-18T06:07:29+00:00,balanca.economia.gov.br,GET,https://balanca.economia.gov.br/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:07:31+00:00,dam.assets.ohio.gov,GET,https://dam.assets.ohio.gov/image/upload/v1769793329/casinocontrol.ohio.gov/revenue-reports/2025/Sports/2025_Sports_Gaming_Revenue_Report12.pdf,200,312005,"Fri, 30 Jan 2026 17:15:33 GMT",data/notes/gambling_oh_sports_2025_12.pdf
+2026-12-18T06:07:31+00:00,news.cathaypacific.com,GET,https://news.cathaypacific.com/the-cathay-group-releases-traffic-figures-for-may-2026-1g45wr,200,298688,,data/notes/transport_infra_cx_may2026.html
+2026-12-18T06:07:38+00:00,api.data.gov.hk,GET,https://api.data.gov.hk/robots.txt,403,42,,
+2026-12-18T06:07:40+00:00,www.woodside.com,GET,https://www.woodside.com/investors/reports-investor-briefings,200,126445,"Thu, 17 Dec 2026 12:17:51 GMT",data/notes/woodside_reports.html
+2026-12-18T06:07:43+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/sports-wagering,200,40898,"Thu, 17 Dec 2026 12:06:53 GMT",data/notes/digital_own_ny_sw.html
+2026-12-18T06:07:47+00:00,www.gob.pe,GET,https://www.gob.pe/robots.txt,200,525,"Mon, 14 Dec 2026 20:40:48 GMT",
+2026-12-18T06:07:48+00:00,www.in.gov,GET,https://www.in.gov/igc/files/reports/2026/2026-08-Revenue.pdf,200,249607,"Tue, 13 Oct 2026 04:34:57 GMT",data/notes/gambling_in_2026_08.pdf
+2026-12-18T06:07:48+00:00,api.data.gov.hk,GET,https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=https%3A%2F%2Fwww.hongkongairport.com%2Fflightinfo-rest%2Frest%2Fflights%2Fpast%3Fdate%3D2025-01-01%26arrival%3Dfalse%26cargo%3Dfalse%26lang%3Den&start=20240101&end=20261217,200,104,,
+2026-12-18T06:07:54+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/financialandstatisticalinfo.html,404,3000,,
+2026-12-18T06:07:56+00:00,www.gob.pe,GET,https://www.gob.pe/institucion/minem/informes-publicaciones/5472883-produccion-minera,200,40951,"Thu, 17 Dec 2026 20:29:58 GMT",data/notes/oil_gas_mines_minem_prod.html
+2026-12-18T06:07:57+00:00,balanca.economia.gov.br,HEAD,https://balanca.economia.gov.br/balanca/bd/comexstat-bd/mun/EXP_2026_MUN.csv,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:07:57+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/draftkings-sport-book-weekly-report-excel,200,133356,"Thu, 17 Dec 2026 19:10:35 GMT",data/notes/digital_own_ny_dk_weekly.xlsx
+2026-12-18T06:08:00+00:00,erpc.gov.in,GET,https://erpc.gov.in/robots.txt,403,986,,
+2026-12-18T06:08:03+00:00,api-comexstat.mdic.gov.br,GET,https://api-comexstat.mdic.gov.br/docs,200,18501,,data/notes/trade_br_api_docs.html
+2026-12-18T06:08:06+00:00,cdn.www.gob.pe,GET,https://cdn.www.gob.pe/uploads/document/file/9679417/5472883-ene-oct-2026.zip?v=1797539398,200,477822,"Thu, 17 Dec 2026 20:29:58 GMT",data/notes/oil_gas_mines_minem_2026/raw.zip
+2026-12-18T06:08:06+00:00,dados.antt.gov.br,GET,https://dados.antt.gov.br/robots.txt,200,247,,
+2026-12-18T06:08:07+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf,200,372049,"Tue, 17 Nov 2026 18:29:38 GMT",data/notes/gambling_nj_pr_2026_10.pdf
+2026-12-18T06:08:07+00:00,gamingcontrolboard.pa.gov,GET,https://gamingcontrolboard.pa.gov/robots.txt,200,2005,"Thu, 01 Jan 1970 00:00:00 GMT",
+2026-12-18T06:08:07+00:00,erpc.gov.in,GET,https://erpc.gov.in/wp-content/uploads/2024/11/REA-Godda-October-2024.pdf,403,986,,
+2026-12-18T06:08:13+00:00,www.adanipower.com,GET,https://www.adanipower.com/robots.txt,200,154,,
+2026-12-18T06:08:14+00:00,www.adani.com,GET,https://www.adani.com/robots.txt,200,120,,
+2026-12-18T06:08:15+00:00,dados.antt.gov.br,GET,https://dados.antt.gov.br/api/3/action/package_show?id=438a5184-09db-49a3-88c8-0bad418b4409,200,247,,data/notes/transport_infra_antt_siade.json
+2026-12-18T06:08:15+00:00,api-comexstat.mdic.gov.br,GET,https://api-comexstat.mdic.gov.br/docs/doc.yaml,200,51619,,data/notes/trade_br_doc.yaml
+2026-12-18T06:08:16+00:00,www.nj.gov,GET,https://www.nj.gov/robots.txt,200,377,"Wed, 17 Jun 2026 16:23:26 GMT",
+2026-12-18T06:08:38+00:00,api.exchange.coinbase.com,GET,https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2025-07-01T00:00:00Z&end=2025-09-30T23:59:59Z,200,5963,,data/notes/digital_own_cb_BTC-USD_2025q3.json
+2026-12-18T06:08:42+00:00,data.gov.au,GET,https://data.gov.au/robots.txt,200,2376,"Thu, 17 Dec 2026 21:23:08 GMT",
+2026-12-18T06:08:46+00:00,api.exchange.coinbase.com,GET,https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=86400&start=2025-07-01T00:00:00Z&end=2025-09-30T23:59:59Z,200,5443,,data/notes/digital_own_cb_ETH-USD_2025q3.json
+2026-12-18T06:08:49+00:00,rga.lis.virginia.gov,GET,https://rga.lis.virginia.gov/robots.txt,404,0,,
+2026-12-18T06:08:50+00:00,data.gov.au,GET,https://data.gov.au/data/api/3/action/package_show?id=5facd2f4-0f5c-4637-ab17-36cdc1c0747b,200,9832,,data/notes/transport_infra_nsw_tvc.json
+2026-12-18T06:08:51+00:00,www.adani.com,GET,https://www.adani.com/newsroom/media-releases/adani-power-announces-q2-fy26-results,"ERR IncompleteRead(523039 bytes read, 818706 more expected)",0,,
+2026-12-18T06:08:51+00:00,www.gob.pe,GET,https://www.gob.pe/institucion/minem/informes-publicaciones/8031856-boletin-estadistico-minero-febrero-2026,200,32650,"Thu, 11 Jun 2026 14:18:17 GMT",data/notes/oil_gas_mines_8031856-boletin-estadistico-minero-febre.html
+2026-12-18T06:08:55+00:00,www.fenabrave.org.br,GET,https://www.fenabrave.org.br/robots.txt,404,3000,,
+2026-12-18T06:08:55+00:00,api.exchange.coinbase.com,GET,https://api.exchange.coinbase.com/products/SOL-USD/candles?granularity=86400&start=2025-07-01T00:00:00Z&end=2025-09-30T23:59:59Z,200,5226,,data/notes/digital_own_cb_SOL-USD_2025q3.json
+2026-12-18T06:08:57+00:00,rga.lis.virginia.gov,GET,https://rga.lis.virginia.gov/Published/2025/RD629,200,23626,,data/notes/gambling_va_rd629.html
+2026-12-18T06:09:01+00:00,www.gob.pe,GET,https://www.gob.pe/institucion/minem/colecciones/12125-estadisticas-mineras,200,140997,,data/notes/oil_gas_mines_12125-estadisticas-mineras.html
+2026-12-18T06:09:03+00:00,www.fenabrave.org.br,GET,https://www.fenabrave.org.br/portal/conteudo/emplacamentos,200,38238,,data/notes/hr_fenabrave.html
+2026-12-18T06:09:04+00:00,api.exchange.coinbase.com,GET,https://api.exchange.coinbase.com/products/XRP-USD/candles?granularity=86400&start=2025-07-01T00:00:00Z&end=2025-09-30T23:59:59Z,200,5177,,data/notes/digital_own_cb_XRP-USD_2025q3.json
+2026-12-18T06:09:11+00:00,www.fenabrave.org.br,GET,http://www.fenabrave.org.br/portal/files/2026_11_02.pdf,404,315,,
+2026-12-18T06:09:12+00:00,api.exchange.coinbase.com,GET,https://api.exchange.coinbase.com/products/DOGE-USD/candles?granularity=86400&start=2025-07-01T00:00:00Z&end=2025-09-30T23:59:59Z,200,5170,,data/notes/digital_own_cb_DOGE-USD_2025q3.json
+2026-12-18T06:09:21+00:00,api.exchange.coinbase.com,GET,https://api.exchange.coinbase.com/products/USDT-USD/candles?granularity=86400&start=2025-07-01T00:00:00Z&end=2025-09-30T23:59:59Z,200,5142,,data/notes/digital_own_cb_USDT-USD_2025q3.json
+2026-12-18T06:09:28+00:00,www.adani.com,GET,https://www.adani.com/newsroom/media-releases/adani-power-announces-q2-fy26-results,"ERR IncompleteRead(654111 bytes read, 687634 more expected)",0,,
+2026-12-18T06:09:30+00:00,api.exchange.coinbase.com,GET,https://api.exchange.coinbase.com/products/BTC-USDC/candles?granularity=86400&start=2025-07-01T00:00:00Z&end=2025-09-30T23:59:59Z,200,3589,,data/notes/digital_own_cb_BTC-USDC_2025q3.json
+2026-12-18T06:09:31+00:00,www.fenabrave.org.br,GET,https://www.fenabrave.org.br/portal/files/2026_11_02.pdf,200,2986128,"Thu, 03 Dec 2026 20:52:52 GMT",data/notes/hr_fenabrave_2026_11.pdf
+2026-12-18T06:09:32+00:00,www.eia.gov,GET,https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls,200,454144,"Wed, 16 Dec 2026 15:57:28 GMT",data/notes/eia_brent_daily.xls
+2026-12-18T06:09:33+00:00,www.hydro.com,GET,https://www.hydro.com/en/global/investors/analytical-information/quarterly-guiding/,200,96469,,data/notes/hydro_guiding.html
+2026-12-18T06:09:34+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/robots.txt,200,973,"Fri, 11 Dec 2026 19:10:17 GMT",
+2026-12-18T06:09:38+00:00,api.exchange.coinbase.com,GET,https://api.exchange.coinbase.com/products/ETH-USDC/candles?granularity=86400&start=2025-07-01T00:00:00Z&end=2025-09-30T23:59:59Z,200,3221,,data/notes/digital_own_cb_ETH-USDC_2025q3.json
+2026-12-18T06:09:41+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/statistic.html,200,46686,,data/notes/transport_infra_aot_stat.html
+2026-12-18T06:09:49+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2018-12-15&settlementDateTo=2018-12-15&bmUnit=T_HOWAO-1,200,2,,
+2026-12-18T06:09:52+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/statistic10.html,200,46656,,data/notes/transport_infra_aot_stat10.html
+2026-12-18T06:09:55+00:00,data.gov.il,GET,https://data.gov.il/dataset/private-and-commercial-vehicles,403,919,,
+2026-12-18T06:09:57+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2019-01-02&settlementDateTo=2019-01-02&bmUnit=T_HOWAO-1,200,2,,
+2026-12-18T06:10:05+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2018-12-15&settlementDateTo=2018-12-15&bmUnit=T_WLNYO-3,200,2,,
+2026-12-18T06:10:08+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/misc/statistic/2023/20240116-aot-traffic-fiscal-2024-12m.pdf,200,75782,"Thu, 22 Feb 2024 02:49:16 GMT",data/notes/transport_infra_aot_fy24_dec23.pdf
+2026-12-18T06:10:13+00:00,portal.sw.nat.gov.tw,GET,https://portal.sw.nat.gov.tw/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:10:13+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2019-01-02&settlementDateTo=2019-01-02&bmUnit=T_WLNYO-3,200,2,,
+2026-12-18T06:10:15+00:00,data.gov.tw,GET,https://data.gov.tw/en/datasets/6053,200,472569,,data/notes/trade_tw_6053.html
+2026-12-18T06:10:20+00:00,vahan.parivahan.gov.in,GET,https://vahan.parivahan.gov.in/robots.txt,"ERR URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",0,,
+2026-12-18T06:10:22+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/reference/bmunits/all,200,2203607,,data/notes/power_elexon_bmunits.json
+2026-12-18T06:10:25+00:00,www.mdgaming.com,GET,https://www.mdgaming.com/wp-content/uploads/2026/06/May-2026-Casino-Revenue-Worksheets-1-V2.pdf,200,178820,"Mon, 29 Jun 2026 11:09:33 GMT",data/notes/gambling_md_2026_05.pdf
+2026-12-18T06:10:25+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/empire-city-casino-weekly-report-excel,200,455168,"Tue, 15 Dec 2026 15:26:43 GMT",data/notes/gambling_ny_empire_weekly.xlsx
+2026-12-18T06:10:30+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2019-01-20&settlementDateTo=2019-01-20&bmUnit=T_DRAXX-2,200,2,,
+2026-12-18T06:10:38+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2019-02-10&settlementDateTo=2019-02-10&bmUnit=T_DRAXX-2,200,252,,
+2026-12-18T06:10:51+00:00,api.energy-charts.info,GET,https://api.energy-charts.info/robots.txt,404,22,,
+2026-12-18T06:10:53+00:00,www.e-stat.go.jp,GET,https://www.e-stat.go.jp/robots.txt,200,2027,"Mon, 18 Aug 2025 10:54:15 GMT",
+2026-12-18T06:10:54+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/robots.txt,200,72,"Fri, 18 Dec 2026 01:00:02 GMT",
+2026-12-18T06:10:59+00:00,api.energy-charts.info,GET,https://api.energy-charts.info/openapi.json,200,83840,,data/notes/power_energycharts_openapi.json
+2026-12-18T06:11:01+00:00,www.e-stat.go.jp,GET,https://www.e-stat.go.jp/robots.txt,200,2027,"Mon, 18 Aug 2025 10:54:15 GMT",
+2026-12-18T06:11:07+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/toukei/srch/indexe.htm,200,17646,"Sat, 13 Nov 2021 06:32:07 GMT",data/notes/trade_jp_srch.html
+2026-12-18T06:11:11+00:00,datos.energia.gob.ar,GET,http://datos.energia.gob.ar/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:11:13+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000100885/us-gaap/Revenues.json,200,38501,,data/notes/transport_infra_up_rev.json
+2026-12-18T06:11:14+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/toukei/info/tsdl_e.htm,200,30339,"Tue, 28 Nov 2023 23:38:30 GMT",data/notes/trade_jp_tsdl.html
+2026-12-18T06:11:21+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000100885/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,14659,,data/notes/transport_infra_up_rev2.json
+2026-12-18T06:11:26+00:00,www.e-stat.go.jp,GET,https://www.e-stat.go.jp/en/stat-search/files?page=1&layout=datalist&toukei=00350300&tstat=000001013141&cycle=1&tclass1=000001013183&tclass2=000001013184&tclass3val=0&metadata=1&data=1,200,160667,,data/notes/trade_jp_estat_list.html
+2026-12-18T06:11:28+00:00,www.sse.com,GET,https://www.sse.com/robots.txt,200,133,"Fri, 18 Dec 2026 06:11:28 GMT",
+2026-12-18T06:11:32+00:00,fred.stlouisfed.org,GET,https://fred.stlouisfed.org/robots.txt,ERR TimeoutError('The read operation timed out'),0,,
+2026-12-18T06:11:34+00:00,sse.com,GET,https://sse.com/media/wtepzhkh/q1-2425_trading-statement-final.pdf,200,153790,"Thu, 30 Jan 2025 12:14:57 GMT",data/notes/power_sse_q1_2425.pdf
+2026-12-18T06:11:37+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000016875/us-gaap/Revenues.json,200,32937,,data/notes/transport_infra_cpkc_rev.json
+2026-12-18T06:11:39+00:00,www.e-stat.go.jp,GET,https://www.e-stat.go.jp/en/stat-search/files?page=1&layout=datalist&data=1&metadata=1&cycle=1&toukei=00350300&tstat=000001013141&tclass1=000001013183&tclass2=000001013184&tclass3val=0&year=20260&month=24101210&result_back=1,200,107326,,data/notes/trade_jp_estat_2026oct.html
+2026-12-18T06:11:47+00:00,www.dmr.nd.gov,GET,https://www.dmr.nd.gov/oilgas/mpr/2026_07.xlsx,200,3306982,"Mon, 21 Sep 2026 21:19:31 GMT",data/notes/oil_gas_mines_nd_2026_07.xlsx
+2026-12-18T06:11:53+00:00,www.e-stat.go.jp,GET,https://www.e-stat.go.jp/en/stat-search/file-download?statInfId=000040532734&fileKind=1,200,1119168,,data/notes/trade_jp_exp_commodity_2026oct.csv
+2026-12-18T06:11:56+00:00,www.dmr.nd.gov,GET,https://www.dmr.nd.gov/oilgas/mpr/2026_08.xlsx,200,3312509,"Fri, 16 Oct 2026 16:06:00 GMT",data/notes/oil_gas_mines_nd_2026_08.xlsx
+2026-12-18T06:11:58+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pools/1y,200,6838,,data/notes/digital_own_pools_1y.json
+2026-12-18T06:11:58+00:00,market.sec.or.th,GET,https://market.sec.or.th/robots.txt,403,3000,,
+2026-12-18T06:12:02+00:00,fred.stlouisfed.org,GET,https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPU1017,ERR RemoteDisconnected('Remote end closed connection without response'),0,,
+2026-12-18T06:12:05+00:00,www.dmr.nd.gov,GET,https://www.dmr.nd.gov/oilgas/mpr/2026_04.xlsx,200,3271477,"Mon, 22 Jun 2026 12:28:27 GMT",data/notes/oil_gas_mines_nd_2026_04.xlsx
+2026-12-18T06:12:06+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/transport.html,200,40738,,data/notes/transport_infra_aot_transport.html
+2026-12-18T06:12:14+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/highlights.html,200,46250,,data/notes/transport_infra_aot_highlights.html
+2026-12-18T06:12:15+00:00,www.dmr.nd.gov,GET,https://www.dmr.nd.gov/oilgas/mpr/2026_05.xlsx,200,3290653,"Thu, 16 Jul 2026 13:37:00 GMT",data/notes/oil_gas_mines_nd_2026_05.xlsx
+2026-12-18T06:12:21+00:00,www.bursamalaysia.com,GET,https://www.bursamalaysia.com/robots.txt,403,3000,,
+2026-12-18T06:12:21+00:00,api.census.gov,GET,https://api.census.gov/robots.txt,200,246,,
+2026-12-18T06:12:24+00:00,www.dmr.nd.gov,GET,https://www.dmr.nd.gov/oilgas/mpr/2026_06.xlsx,200,3296675,"Mon, 17 Aug 2026 19:43:00 GMT",data/notes/oil_gas_mines_nd_2026_06.xlsx
+2026-12-18T06:12:28+00:00,maltairport.com,GET,https://maltairport.com/robots.txt,200,125,,
+2026-12-18T06:12:29+00:00,cdn.borzamalta.com.mt,GET,https://cdn.borzamalta.com.mt/robots.txt,404,1245,,
+2026-12-18T06:12:30+00:00,api.census.gov,GET,"https://api.census.gov/data/timeseries/intltrade/imports/hs?get=GEN_VAL_MO,GEN_QY1_MO,UNIT_QY1,I_COMMODITY_SDESC&COMM_LVL=HS10&I_COMMODITY=2203*&CTY_CODE=2010&time=from+2026-01",200,8764,"Thu, 10 Dec 2026 16:06:32 GMT",
+2026-12-18T06:12:33+00:00,www.dmr.nd.gov,GET,https://www.dmr.nd.gov/oilgas/mpr/2025_07.xlsx,200,3215300,"Thu, 25 Sep 2025 19:31:13 GMT",data/notes/oil_gas_mines_nd_2025_07.xlsx
+2026-12-18T06:12:34+00:00,www.bauto.com.my,GET,https://www.bauto.com.my/robots.txt,404,355,,
+2026-12-18T06:12:34+00:00,www.klsescreener.com,GET,https://www.klsescreener.com/robots.txt,200,100,"Mon, 03 Jul 2023 11:54:10 GMT",
+2026-12-18T06:12:37+00:00,cdn.borzamalta.com.mt,GET,https://cdn.borzamalta.com.mt/download/announcements/MIA493.pdf,200,333502,"Tue, 11 Aug 2026 05:34:25 GMT",data/notes/transport_infra_mia493.pdf
+2026-12-18T06:12:41+00:00,www.bauto.com.my,GET,https://www.bauto.com.my/,200,82054,,data/notes/hr_bauto_home.html
+2026-12-18T06:12:41+00:00,www.stats.govt.nz,GET,https://www.stats.govt.nz/robots.txt,200,115,"Wed, 02 Dec 2026 23:45:05 GMT",
+2026-12-18T06:12:42+00:00,www.dmr.nd.gov,GET,https://www.dmr.nd.gov/oilgas/mpr/2025_08.xlsx,200,3227611,"Fri, 24 Oct 2025 13:36:54 GMT",data/notes/oil_gas_mines_nd_2025_08.xlsx
+2026-12-18T06:12:42+00:00,www150.statcan.gc.ca,GET,https://www150.statcan.gc.ca/robots.txt,200,1862,"Mon, 16 Jun 2025 18:51:27 GMT",
+2026-12-18T06:12:48+00:00,www.bauto.com.my,GET,https://www.bauto.com.my/investor.php?check=bursa,200,126691,,data/notes/hr_bauto_bursa.html
+2026-12-18T06:12:51+00:00,www.dmr.nd.gov,GET,https://www.dmr.nd.gov/oilgas/mpr/2025_09.xlsx,200,3231966,"Mon, 24 Nov 2025 13:57:38 GMT",data/notes/oil_gas_mines_nd_2025_09.xlsx
+2026-12-18T06:12:51+00:00,dados.ons.org.br,GET,https://dados.ons.org.br/robots.txt,200,322,,
+2026-12-18T06:12:52+00:00,www.nrc.gov,GET,https://www.nrc.gov/robots.txt,403,373,,
+2026-12-18T06:12:54+00:00,www.santos.com,GET,https://www.santos.com/news/2026-second-quarter-report/,200,61003,,data/notes/combos_santos_2q26.html
+2026-12-18T06:12:56+00:00,www.stats.govt.nz,GET,https://www.stats.govt.nz/large-datasets/csv-files-for-download/overseas-merchandise-trade-datasets/,200,79945,,data/notes/trade_nz_omt.html
+
+2026-12-18T06:13:00+00:00,dados.ons.org.br,GET,https://dados.ons.org.br/dataset/geracao-usina-2,200,388955,,data/notes/power_ons_geracao_usina.html
+2026-12-18T06:13:11+00:00,www.santos.com,GET,https://www.santos.com/news/2026-third-quarter-report/,200,63177,,data/notes/combos_santos_3q26.html
+2026-12-18T06:13:11+00:00,ons-aws-prod-opendata.s3.amazonaws.com,HEAD,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/geracao_usina_2_ho/GERACAO_USINA-2_2026_12.csv,200,0,"Thu, 17 Dec 2026 22:04:42 GMT",
+2026-12-18T06:13:12+00:00,investors.trulieve.com,GET,https://investors.trulieve.com/robots.txt,200,32442,"Fri, 18 Dec 2026 06:13:13 GMT",
+2026-12-18T06:13:18+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001754195/us-gaap/Revenues.json,404,330,,
+2026-12-18T06:13:20+00:00,www.santos.com,GET,https://www.santos.com/wp-content/uploads/2026/10/2026-Santos-Third-Quarter-Report_Data-Tables.xlsx,200,159072,"Thu, 22 Oct 2026 01:55:05 GMT",data/notes/combos_santos_3q26_tables.xlsx
+2026-12-18T06:13:23+00:00,www.stats.govt.nz,GET,https://www.stats.govt.nz/assets/Large-datasets/OMT-datasets/OMT-datasets-November-2026/Exports/Nov_2026_Exports_HS10.csv,200,1102762,"Thu, 17 Dec 2026 21:45:23 GMT",data/notes/trade_nz_nov2026_exp.csv
+2026-12-18T06:13:23+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/geracao_usina_2_ho/GERACAO_USINA-2_2026_12.csv,200,34958614,"Thu, 17 Dec 2026 22:04:42 GMT",data/notes/power_ons_2026_12.csv
+2026-12-18T06:13:26+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001754195/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,12737,,data/notes/hr_trul_RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-12-18T06:13:36+00:00,investors.robinhood.com,GET,https://investors.robinhood.com/robots.txt,403,389,,
+2026-12-18T06:13:37+00:00,investor.circle.com,GET,https://investor.circle.com/robots.txt,200,262,,
+2026-12-18T06:13:37+00:00,investor.coinbase.com,GET,https://investor.coinbase.com/robots.txt,200,264,,
+2026-12-18T06:13:40+00:00,ri.eneva.com.br,GET,https://ri.eneva.com.br/robots.txt,200,480,,
+2026-12-18T06:13:47+00:00,www.aduana.cl,GET,https://www.aduana.cl/base-de-datos-operaciones-de-salida/aduana/2024-11-12/153724.html,200,42694,,data/notes/trade_aduana_salida.html
+2026-12-18T06:13:56+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20241112/20241112153724/tablas_de_codigos_v2_0.xlsx,200,78340,"Tue, 08 Sep 2026 13:31:01 GMT",data/notes/trade_aduana_tablas.xlsx
+2026-12-18T06:14:10+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/robots.txt,200,348,"Fri, 01 Mar 2024 09:42:14 GMT",
+2026-12-18T06:14:11+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_peso_0112_2024.xlsx,200,530342,"Tue, 07 Jan 2025 12:04:48 GMT",data/notes/trade_cl_expo_peso_2024.xlsx
+2026-12-18T06:14:20+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_monto_0112_2024.xlsx,200,576500,"Tue, 07 Jan 2025 12:04:23 GMT",data/notes/trade_cl_expo_monto_2024.xlsx
+2026-12-18T06:14:27+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expomensualapeso2016.xlsx,404,1217,,
+2026-12-18T06:14:29+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001848416/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,9619,,data/notes/hr_vrno_rev.json
+2026-12-18T06:14:37+00:00,fred.stlouisfed.org,GET,https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPU1017,ERR RemoteDisconnected('Remote end closed connection without response'),0,,
+2026-12-18T06:14:39+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/HKEX-Monthly-Market-Highlights?sc_lang=en,200,412100,,data/notes/digital_own_hkex_mmh.html
+2026-12-18T06:14:39+00:00,knowthefactsmmj.com,GET,https://knowthefactsmmj.com/wp-content/uploads/ommu_updates/2022/072222-OMMU-Update.pdf,200,239006,"Fri, 22 Jul 2022 17:35:33 GMT",data/notes/hr_ommu_072222.pdf
+2026-12-18T06:14:45+00:00,www.admie.gr,GET,https://www.admie.gr/robots.txt,200,2141,"Mon, 31 Aug 2026 08:33:13 GMT",
+2026-12-18T06:14:46+00:00,api.mziq.com,GET,https://api.mziq.com/robots.txt,404,268,,
+2026-12-18T06:14:55+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Securities-Statistics-Archive/Trading_Value_Volume_And_Number_Of_Deals?sc_lang=en,200,244671,,data/notes/digital_own_hkex_tv.html
+2026-12-18T06:14:58+00:00,api.bls.gov,GET,https://api.bls.gov/publicAPI/v1/timeseries/data/WPU1017,200,3887,,data/notes/combos_bls_WPU1017.json
+2026-12-18T06:15:02+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000921738.json,200,155270,,data/notes/chk_gam_penn_sub.json
+2026-12-18T06:15:09+00:00,npp.gov.in,GET,https://npp.gov.in/public-reports/cea/daily/dgr/30-06-2026/dgr2-2026-06-30.xls,200,391168,"Wed, 01 Jul 2026 12:09:14 GMT",data/notes/power_dgr2_2026-06-30.xls
+2026-12-18T06:15:09+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/stat/smstat/mthbull/rpt_data_statistics_archive_trading_data.json,200,1337,"Tue, 01 Dec 2026 15:31:57 GMT",data/notes/digital_own_hkex_tv.json
+2026-12-18T06:15:10+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000789570.json,200,157854,,data/notes/chk_gam_mgm_sub.json
+2026-12-18T06:15:13+00:00,factpages.sodir.no,GET,https://factpages.sodir.no/,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:15:16+00:00,ec.europa.eu,GET,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx?format=JSON&lang=EN&geo=EU27_2020&coicop=CP0733&unit=I15&sinceTimePeriod=2015-01,200,9910,,data/notes/combos_hicp_airfare_eu.json
+2026-12-18T06:15:20+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/921738/000092173826000026/index.json,403,3000,,
+2026-12-18T06:15:23+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/stat/smstat/mthbull/rpt_data_statistics_archive_trading_data_2025_2029.json,200,241706,"Tue, 01 Dec 2026 15:31:49 GMT",data/notes/digital_own_hkex_td_2025.json
+2026-12-18T06:15:27+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/789570/000119312526037093/index.json,403,3000,,
+2026-12-18T06:15:30+00:00,data.ssb.no,GET,https://data.ssb.no/robots.txt,200,177107,,
+2026-12-18T06:15:31+00:00,www.ssb.no,GET,https://www.ssb.no/robots.txt,200,39,,
+2026-12-18T06:15:34+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/789570/000078957026000106/index.json,403,3000,,
+2026-12-18T06:15:34+00:00,servapibi.xm.com.co,GET,https://servapibi.xm.com.co/robots.txt,"ERR URLError(gaierror(11002, 'getaddrinfo failed'))",0,,
+2026-12-18T06:15:37+00:00,www.pama.org.pk,GET,https://www.pama.org.pk/robots.txt,200,112,,
+2026-12-18T06:15:41+00:00,data.ssb.no,GET,https://data.ssb.no/api/pxwebapi/v2/tables/08801/metadata?lang=en,200,2414231,,data/notes/trade_no_08801_meta.json
+2026-12-18T06:15:50+00:00,pama.org.pk,GET,https://pama.org.pk/wp-sitemap-posts-page-1.xml,200,3088,,data/notes/hr_pama_sitemap.xml
+2026-12-18T06:15:50+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001883685/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,4591,,data/notes/chk_gam_dk_rev.json
+2026-12-18T06:15:52+00:00,data.ssb.no,GET,https://data.ssb.no/api/pxwebapi/v2/tables?lang=en&query=commodity%20number&pageSize=50,200,10445,,data/notes/trade_no_tables.json
+2026-12-18T06:15:52+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/blocks/timestamp/1782864000,200,130,,
+2026-12-18T06:15:56+00:00,www.energy.gov,GET,https://www.energy.gov/robots.txt,200,2141,"Fri, 11 Dec 2026 00:07:09 GMT",
+2026-12-18T06:15:56+00:00,api.bls.gov,GET,https://api.bls.gov/robots.txt,200,26,,
+2026-12-18T06:15:56+00:00,hudbayminerals.com,GET,https://hudbayminerals.com/robots.txt,200,261,,
+2026-12-18T06:15:56+00:00,nucor.com,GET,https://nucor.com/robots.txt,200,169,"Thu, 30 Jul 2026 16:21:04 GMT",
+2026-12-18T06:15:57+00:00,www.admie.gr,GET,https://www.admie.gr/robots.txt,200,2141,"Mon, 31 Aug 2026 08:33:13 GMT",data/notes/power_admie_robots.txt
+2026-12-18T06:15:57+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001793659/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,12295,,data/notes/chk_gam_rsi_rev.json
+2026-12-18T06:15:58+00:00,pama.org.pk,GET,https://pama.org.pk/monthly-production-sales-of-vehicles/,200,131106,,data/notes/hr_pama_monthly.html
+2026-12-18T06:16:01+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/blocks/timestamp/1790812800,200,130,,
+2026-12-18T06:16:03+00:00,data.ssb.no,GET,https://data.ssb.no/api/pxwebapi/v2/tables/11008/metadata?lang=en,200,2420531,,data/notes/trade_no_11008_meta.json
+2026-12-18T06:16:05+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001635327.json,200,105705,,data/notes/chk_gam_flut_sub.json
+2026-12-18T06:16:05+00:00,www.admie.gr,GET,https://www.admie.gr/getOperationMarketFilewRange?dateStart=2016-03-01&dateEnd=2016-03-02&FileCategory=SystemRealizationSCADA,200,1487,"Fri, 18 Dec 2026 06:16:06 GMT",
+2026-12-18T06:16:06+00:00,pama.org.pk,GET,https://pama.org.pk/wp-content/uploads/2026/12/Production-Sales-November-2026.pdf,200,271587,"Sat, 12 Dec 2026 08:56:56 GMT",data/notes/hr_pama_nov2026.pdf
+2026-12-18T06:16:12+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000277948/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,21347,,data/notes/transport_chk_CIK0000277948_rev.json
+2026-12-18T06:16:13+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pool/marapool/blocks/969370,200,185397,,data/notes/digital_own_mara_q3_p1.json
+2026-12-18T06:16:13+00:00,www.admie.gr,GET,https://www.admie.gr/getOperationMarketFilewRange?dateStart=2026-12-15&dateEnd=2026-12-15&FileCategory=SystemRealizationSCADA,200,750,"Fri, 18 Dec 2026 06:16:14 GMT",
+2026-12-18T06:16:19+00:00,data.ssb.no,GET,"https://data.ssb.no/api/pxwebapi/v2/tables/11008/data?lang=en&valueCodes[Varekoder]=47020000_1988,38040000_1988,29124100_1988&valueCodes[ImpEks]=2&valueCodes[Land]=00&valueCodes[ContentsCode]=Verdi,Mengde1&valueCodes[Tid]=from(2012M01)&outputFormat=csv",200,10841,,data/notes/trade_no_borregaard.csv
+2026-12-18T06:16:20+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000702165/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,21177,,data/notes/transport_chk_CIK0000702165_rev.json
+2026-12-18T06:16:21+00:00,dps.psx.com.pk,GET,https://dps.psx.com.pk/robots.txt,404,3000,,
+2026-12-18T06:16:22+00:00,www.toyota-indus.com,GET,https://www.toyota-indus.com/robots.txt,200,91,"Thu, 30 Jan 2025 13:12:55 GMT",
+2026-12-18T06:16:22+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pool/marapool/blocks/967484,200,185529,,data/notes/digital_own_mara_q3_p2.json
+2026-12-18T06:16:22+00:00,www.admie.gr,GET,https://www.admie.gr/sites/default/files/attached-files/type-file/2026/12/20261215_SystemRealizationSCADA_01.xls,200,171008,"Wed, 16 Dec 2026 04:05:09 GMT",data/notes/power_admie_20261215.xls
+2026-12-18T06:16:27+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001883685.json,200,142230,,data/notes/chk_gam_dk_sub.json
+2026-12-18T06:16:29+00:00,dps.psx.com.pk,GET,https://dps.psx.com.pk/company/INDU,200,67246,,data/notes/hr_psx_indu.html
+2026-12-18T06:16:30+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pool/marapool/blocks/965518,200,184656,,data/notes/digital_own_mara_q3_p3.json
+2026-12-18T06:16:35+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001793659.json,200,110029,,data/notes/chk_gam_rsi_sub.json
+2026-12-18T06:16:39+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pool/marapool/blocks/963702,200,183029,,data/notes/digital_own_mara_q3_p4.json
+2026-12-18T06:16:46+00:00,pama.org.pk,GET,https://pama.org.pk/wp-content/uploads/2026/08/five-years-12.xlsx,200,1153301,"Tue, 11 Aug 2026 10:56:29 GMT",data/notes/hr_pama_5y.xlsx
+2026-12-18T06:16:47+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pool/marapool/blocks/961552,200,183586,,data/notes/digital_own_mara_q3_p5.json
+2026-12-18T06:16:55+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pool/marapool/blocks/959365,200,183082,,data/notes/digital_own_mara_q3_p6.json
+2026-12-18T06:17:04+00:00,mempool.space,GET,https://mempool.space/api/v1/mining/pool/marapool/blocks/957116,200,182362,,data/notes/digital_own_mara_q3_p7.json
+2026-12-18T06:17:25+00:00,dados.ons.org.br,GET,https://dados.ons.org.br/dataset/restricao_coff_eolica_usi,200,310972,,data/notes/power_ons_coff_eol.html
+2026-12-18T06:17:29+00:00,www.voltalia.com,GET,https://www.voltalia.com/robots.txt,403,382,,
+2026-12-18T06:17:30+00:00,live.euronext.com,GET,https://live.euronext.com/robots.txt,200,3382,"Fri, 18 Dec 2026 02:03:07 GMT",
+2026-12-18T06:17:31+00:00,dps.psx.com.pk,GET,https://dps.psx.com.pk/company/MTL,200,69040,,data/notes/hr_psx_mtl.html
+2026-12-18T06:17:38+00:00,live.euronext.com,GET,https://live.euronext.com/robots.txt,200,3382,"Fri, 18 Dec 2026 02:03:07 GMT",data/notes/power_euronext_robots.txt
+2026-12-18T06:17:40+00:00,www3.stats.govt.nz,GET,https://www3.stats.govt.nz/robots.txt,404,1245,,
+2026-12-18T06:17:42+00:00,voltalia.gcs-web.com,GET,https://voltalia.gcs-web.com/robots.txt,403,390,,
+2026-12-18T06:17:46+00:00,www.info-financiere.gouv.fr,GET,https://www.info-financiere.gouv.fr/robots.txt,200,853,,
+2026-12-18T06:17:49+00:00,investors.pennentertainment.com,GET,https://investors.pennentertainment.com/robots.txt,403,399,,
+2026-12-18T06:17:50+00:00,investors.mgmresorts.com,GET,https://investors.mgmresorts.com/robots.txt,200,436949,"Fri, 18 Dec 2026 06:17:51 GMT",data/notes/chk_gam_mgm_ir_robots.txt
+2026-12-18T06:17:51+00:00,www3.stats.govt.nz,GET,https://www3.stats.govt.nz/HS10_by_Country/2025_Exports_HS10.zip,200,2446942,"Tue, 15 Sep 2026 21:00:21 GMT",data/notes/trade_nz_2025_exp.zip
+2026-12-18T06:17:54+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2026-12-10&settlementDateTo=2026-12-10&bmUnit=T_HOWAO-1,200,269,,data/notes/power_b1610_howao1_2026-12-10.json
+2026-12-18T06:18:02+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2026-12-13&settlementDateTo=2026-12-13&bmUnit=T_HOWAO-1,200,2,,data/notes/power_b1610_howao1_2026-12-13.json
+2026-12-18T06:18:05+00:00,alfred.stlouisfed.org,GET,https://alfred.stlouisfed.org/robots.txt,ERR TimeoutError('The read operation timed out'),0,,
+2026-12-18T06:18:06+00:00,www3.stats.govt.nz,GET,https://www3.stats.govt.nz/HS10_by_Country/2024_Exports_HS10.zip,200,2392407,"Tue, 15 Sep 2026 20:59:45 GMT",data/notes/trade_nz_2024_exp.zip
+2026-12-18T06:18:10+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2026-11-20&settlementDateTo=2026-11-20&bmUnit=T_HOWAO-1,200,269,,data/notes/power_b1610_howao1_2026-11-20.json
+2026-12-18T06:18:15+00:00,www.hydro.com,GET,https://www.hydro.com/en/global/investors/reports-and-presentations/quarterly-reports/,200,207741,,data/notes/combos_hydro_qr.html
+2026-12-18T06:18:17+00:00,www3.stats.govt.nz,GET,https://www3.stats.govt.nz/HS10_by_Country/2019_Exports_HS10.zip,200,2398934,"Tue, 16 Sep 2025 04:38:34 GMT",data/notes/trade_nz_2019_exp.zip
+2026-12-18T06:18:18+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2026-12-05&settlementDateTo=2026-12-05&bmUnit=T_HOWAO-1,200,270,,data/notes/power_b1610_howao1_2026-12-05.json
+2026-12-18T06:18:25+00:00,data.gov.hk,GET,https://data.gov.hk/robots.txt,404,2505,,
+2026-12-18T06:18:26+00:00,opendata.stb.gov,GET,https://opendata.stb.gov/robots.txt,200,750,,
+2026-12-18T06:18:26+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2026-11-20&settlementDateTo=2026-11-20&bmUnit=T_DRAXX-1,200,270,,data/notes/power_b1610_draxx1_2026-11-20.json
+2026-12-18T06:18:28+00:00,www3.stats.govt.nz,GET,https://www3.stats.govt.nz/HS10_by_Country/2018_Exports_HS10.zip,200,2415068,"Tue, 16 Sep 2025 04:35:28 GMT",data/notes/trade_nz_2018_exp.zip
+2026-12-18T06:18:34+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2024-03-01&settlementDateTo=2024-03-01&bmUnit=T_HOWAO-1,200,251,,data/notes/power_b1610_howao1_2024-03-01.json
+2026-12-18T06:18:34+00:00,opendata.stb.gov,GET,https://opendata.stb.gov/robots.txt,200,750,,
+2026-12-18T06:18:34+00:00,data.gov.hk,GET,https://data.gov.hk/en-data/api/3/action/package_show?id=aahk-team1-flight-info,200,2624,,data/notes/transport_chk_hk_pkg.json
+2026-12-18T06:18:42+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2026-12-10&settlementDateTo=2026-12-11&bmUnit=T_HOWAO-1,200,12950,,data/notes/power_b1610_howao1_2026-12-10b.json
+2026-12-18T06:18:44+00:00,cdn.www.gob.pe,GET,https://cdn.www.gob.pe/uploads/document/file/7850353/5472883-2025%282%29.zip?v=1795705382,200,494274,"Thu, 26 Nov 2026 15:03:02 GMT",data/notes/ogm_chk_minem_2025.zip
+2026-12-18T06:18:49+00:00,api.data.gov.hk,GET,https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=https%3A%2F%2Fwww.hongkongairport.com%2Fflightinfo-rest%2Frest%2Fflights%2Fpast%3Fdate%3D2025-01-01%26lang%3Den%26cargo%3Dfalse%26arrival%3Dfalse&start=20240101&end=20261217,200,104,,
+2026-12-18T06:19:02+00:00,www.greencoat-ukwind.com,GET,https://www.greencoat-ukwind.com/robots.txt,200,558,"Wed, 04 Jun 2025 13:51:44 GMT",
+2026-12-18T06:19:11+00:00,www.greencoat-ukwind.com,GET,https://www.greencoat-ukwind.com/application/files/2817/6958/3687/Greencoat_UK_Wind_Factsheet_Q4_2025_FINAL.pdf,200,379031,"Wed, 28 Jan 2026 07:01:27 GMT",data/notes/power_ukw_factsheet_q4_2025.pdf
+2026-12-18T06:19:11+00:00,www.stats.govt.nz,GET,https://www.stats.govt.nz/assets/Large-datasets/OMT-datasets/OMT-datasets-August-2026/Exports/Apr_2026_Exports_HS10.csv,200,976798,"Thu, 17 Sep 2026 22:45:25 GMT",data/notes/trade_nz_Apr_2026.csv
+2026-12-18T06:19:19+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/transport_archive.html,200,190614,,data/notes/transport_chk_aot_archive.html
+2026-12-18T06:19:22+00:00,www.ppcgroup.com,GET,https://www.ppcgroup.com/robots.txt,403,880,,
+2026-12-18T06:19:22+00:00,www.stats.govt.nz,GET,https://www.stats.govt.nz/assets/Large-datasets/OMT-datasets/OMT-datasets-August-2026/Exports/May_2026_Exports_HS10.csv,200,1046927,"Thu, 17 Sep 2026 22:45:35 GMT",data/notes/trade_nz_May_2026.csv
+2026-12-18T06:19:23+00:00,www.airportthai.co.th,GET,https://www.airportthai.co.th/robots.txt,200,179,,
+2026-12-18T06:19:29+00:00,www.athexgroup.gr,GET,https://www.athexgroup.gr/robots.txt,200,5128,,
+2026-12-18T06:19:33+00:00,www.stats.govt.nz,GET,https://www.stats.govt.nz/assets/Large-datasets/OMT-datasets/OMT-datasets-September-2026/Exports/Jun_2026_Exports_HS10.csv,200,1038956,"Sun, 18 Oct 2026 21:45:28 GMT",data/notes/trade_nz_Jun_2026.csv
+2026-12-18T06:19:37+00:00,www.athexgroup.gr,GET,https://www.athexgroup.gr/robots.txt,200,5128,,data/notes/power_athex_robots.txt
+2026-12-18T06:19:43+00:00,www.stats.govt.nz,GET,https://www.stats.govt.nz/assets/Large-datasets/OMT-datasets/OMT-datasets-October-2026/Jul_2026_Exports_HS10.csv,200,1092480,"Wed, 18 Nov 2026 21:45:17 GMT",data/notes/trade_nz_Jul_2026.csv
+2026-12-18T06:19:45+00:00,www.airportthai.co.th,GET,https://www.airportthai.co.th/ats_report/,200,219391,,data/notes/transport_chk_aot_ats.html
+2026-12-18T06:19:54+00:00,www.stats.govt.nz,GET,https://www.stats.govt.nz/assets/Large-datasets/OMT-datasets/OMT-datasets-November-2026/Exports/Aug_2026_Exports_HS10.csv,200,1068900,"Thu, 17 Dec 2026 21:45:21 GMT",data/notes/trade_nz_Aug_2026.csv
+2026-12-18T06:19:56+00:00,www.airportthai.co.th,GET,https://www.airportthai.co.th/en/air-transport-statistic/,200,171910,,data/notes/transport_chk_aot_ats2.html
+2026-12-18T06:19:56+00:00,cdn.www.gob.pe,GET,https://cdn.www.gob.pe/uploads/document/file/9852171/8031856-bem-febrero-2026-excel-de-anexos.xlsx?v=1776888864,200,327594,"Wed, 22 Apr 2026 20:14:24 GMT",data/notes/ogm_chk_bem_feb26_anexos.xlsx
+2026-12-18T06:19:58+00:00,dados.ons.org.br,GET,https://dados.ons.org.br/dataset/cvu-usitermica,200,120049,,data/notes/power_ons_cvu.html
+2026-12-18T06:20:06+00:00,www.stats.govt.nz,GET,https://www.stats.govt.nz/assets/Large-datasets/OMT-datasets/OMT-datasets-November-2026/Exports/Sep_2026_Exports_HS10.csv,200,1100543,"Thu, 17 Dec 2026 21:45:26 GMT",data/notes/trade_nz_Sep_2026.csv
+2026-12-18T06:20:14+00:00,cdn.borzamalta.com.mt,GET,https://cdn.borzamalta.com.mt/download/announcements/MIA200.pdf,200,400018,"Sat, 16 May 2015 21:52:35 GMT",data/notes/transport_chk_mia200.pdf
+2026-12-18T06:20:20+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/geracao_usina_2_ho/GERACAO_USINA-2_2025_07.csv,200,69039918,"Sun, 31 Aug 2025 22:15:13 GMT",data/notes/power_ons_2025_07.csv
+2026-12-18T06:20:24+00:00,cdn.borzamalta.com.mt,GET,https://cdn.borzamalta.com.mt/download/announcements/MIA300.pdf,200,772371,"Fri, 05 Apr 2019 12:45:05 GMT",data/notes/transport_chk_mia300.pdf
+2026-12-18T06:20:34+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/geracao_usina_2_ho/GERACAO_USINA-2_2025_08.csv,200,69011679,"Tue, 30 Sep 2025 22:13:12 GMT",data/notes/power_ons_2025_08.csv
+2026-12-18T06:20:36+00:00,storage.data.gov.my,HEAD,https://storage.data.gov.my/transportation/cars_2015.parquet,200,0,"Wed, 09 Dec 2026 16:07:15 GMT",
+2026-12-18T06:20:42+00:00,cdn.borzamalta.com.mt,GET,https://cdn.borzamalta.com.mt/download/announcements/MIA492.pdf,200,346194,"Mon, 10 Aug 2026 15:02:34 GMT",data/notes/transport_chk_mia492.pdf
+2026-12-18T06:20:43+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2019.parquet,200,508607,"Wed, 09 Dec 2026 16:07:15 GMT",data/notes/chk_my_cars_2019.parquet
+2026-12-18T06:20:46+00:00,factpages.sodir.no,GET,https://factpages.sodir.no/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:20:46+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/geracao_usina_2_ho/GERACAO_USINA-2_2025_09.csv,200,64419532,"Fri, 31 Oct 2025 22:14:14 GMT",data/notes/power_ons_2025_09.csv
+2026-12-18T06:20:50+00:00,cdn.borzamalta.com.mt,GET,https://cdn.borzamalta.com.mt/download/announcements/MIA491.pdf,200,285085,"Mon, 03 Aug 2026 14:00:21 GMT",data/notes/transport_chk_mia491.pdf
+2026-12-18T06:20:54+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2019.csv,200,35408668,"Wed, 09 Dec 2026 16:07:15 GMT",data/notes/chk_my_cars_2019.csv
+2026-12-18T06:20:57+00:00,www5.statcan.gc.ca,GET,https://www5.statcan.gc.ca/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-18T06:21:01+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/News/News-Release/2026/261106news?sc_lang=en,200,818392,"Fri, 06 Nov 2026 03:52:56 GMT",data/notes/digital_own_chk_hkex_q3_2026.html
+2026-12-18T06:21:01+00:00,cdn.borzamalta.com.mt,GET,https://cdn.borzamalta.com.mt/download/announcements/MIA490.pdf,200,1701203,"Thu, 30 Jul 2026 15:16:52 GMT",data/notes/transport_chk_mia490.pdf
+2026-12-18T06:21:09+00:00,www150.statcan.gc.ca,HEAD,https://www150.statcan.gc.ca/n1/pub/71-607-x/2021004/zip/CIMT-CICM_Tot_Exp_2026.zip,200,0,"Tue, 08 Dec 2026 13:30:40 GMT",
+2026-12-18T06:21:11+00:00,cdn.borzamalta.com.mt,GET,https://cdn.borzamalta.com.mt/download/announcements/MIA489.pdf,200,247620,"Thu, 23 Jul 2026 13:30:53 GMT",data/notes/transport_chk_mia489.pdf
+2026-12-18T06:21:12+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2025-07-01&settlementDateTo=2025-08-01&bmUnit=T_HOWAO-1,200,373389,,data/notes/power_b1610_howao1_2025-07.json
+2026-12-18T06:21:16+00:00,www150.statcan.gc.ca,HEAD,https://www150.statcan.gc.ca/n1/pub/71-607-x/2021004/zip/CIMT-CICM_Tot_Exp_2025.zip,200,0,"Wed, 04 Nov 2026 13:30:56 GMT",
+2026-12-18T06:21:19+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2025.csv,200,50236241,"Wed, 09 Dec 2026 16:07:16 GMT",data/notes/chk_my_cars_2025.csv
+2026-12-18T06:21:20+00:00,cdn.borzamalta.com.mt,GET,https://cdn.borzamalta.com.mt/download/announcements/MIA488.pdf,200,370705,"Fri, 10 Jul 2026 05:43:51 GMT",data/notes/transport_chk_mia488.pdf
+2026-12-18T06:21:21+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2025-07-01&settlementDateTo=2025-10-01&bmUnit=T_HOWAO-1&bmUnit=T_HOWAO-2&bmUnit=T_HOWAO-3&bmUnit=T_HOWBO-1&bmUnit=T_HOWBO-2&bmUnit=T_HOWBO-3,200,6725710,,data/notes/power_b1610_hornsea_2025q3.json
+2026-12-18T06:21:31+00:00,cdn.borzamalta.com.mt,GET,https://cdn.borzamalta.com.mt/download/announcements/MIA487.pdf,200,376517,"Tue, 30 Jun 2026 16:50:59 GMT",data/notes/transport_chk_mia487.pdf
+2026-12-18T06:21:32+00:00,data.elexon.co.uk,GET,https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream?settlementDateFrom=2025-07-01&settlementDateTo=2025-10-01&bmUnit=T_WLNYW-1&bmUnit=T_WLNYO-2&bmUnit=T_WLNYO-3&bmUnit=T_WLNYO-4&bmUnit=T_WDNSO-1&bmUnit=T_WDNSO-2&bmUnit=T_RCBKO-1&bmUnit=T_RCBKO-2&bmUnit=T_BRBEO-1&bmUnit=E_BURBO&bmUnit=T_WTMSO-1&bmUnit=T_BOWLW-1&bmUnit=T_GNFSW-1&bmUnit=T_GNFSW-2&bmUnit=T_LNCSW-1&bmUnit=T_LNCSW-2&bmUnit=T_LARYW-1&bmUnit=T_LARYW-2&bmUnit=T_LARYW-3&bmUnit=T_LARYW-4&bmUnit=T_HOWCO-5&bmUnit=T_HOWCO-6&bmUnit=T_HOWCO-7&bmUnit=T_HOWCO-8,200,22371501,,data/notes/power_b1610_orsted_other_2025q3.json
+2026-12-18T06:21:41+00:00,www150.statcan.gc.ca,GET,https://www150.statcan.gc.ca/n1/pub/71-607-x/2021004/zip/CIMT-CICM_Tot_Exp_2026.zip,200,16386445,"Tue, 08 Dec 2026 13:30:40 GMT",data/notes/trade_ca_totexp_2026.zip
+2026-12-18T06:21:49+00:00,up.gcs-web.com,GET,https://up.gcs-web.com/robots.txt,403,384,,
+2026-12-18T06:21:58+00:00,www.stb.gov,GET,https://www.stb.gov/reports-data/rail-service-data/,200,1856400,,
+2026-12-18T06:22:07+00:00,www.bauto.com.my,GET,https://www.bauto.com.my/images/quarterlyreports/BAuto_Qtr2_2020.pdf,200,122995,"Mon, 28 Aug 2023 14:31:00 GMT",data/notes/chk_BAuto_Qtr2_2020.pdf
+2026-12-18T06:22:15+00:00,www.bauto.com.my,GET,https://www.bauto.com.my/images/quarterlyreports/BAuto_Qtr4_2026.pdf,200,547016,"Fri, 12 Jun 2026 02:18:57 GMT",data/notes/chk_BAuto_Qtr4_2026.pdf
+2026-12-18T06:22:22+00:00,www.bauto.com.my,GET,https://www.bauto.com.my/images/quarterlyreports/BAuto_Qtr3_2026.pdf,200,528552,"Fri, 13 Mar 2026 00:32:18 GMT",data/notes/chk_BAuto_Qtr3_2026.pdf
+2026-12-18T06:22:35+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2018.csv,200,35856981,"Wed, 09 Dec 2026 16:07:15 GMT",data/notes/chk_my_cars_2018.csv
+2026-12-18T06:22:54+00:00,www.hydro.com,GET,https://www.hydro.com/en/global/media/news/2026/hydros-third-quarter-2026-solid-results-and-strong-performance/,200,134479,,data/notes/chk_hydro_q326.html
+2026-12-18T06:23:03+00:00,www.hydro.com,GET,https://www.hydro.com/en/global/media/news/2018/third-quarter-2018-results-up-on-realized-prices-higher-costs/,200,142607,,data/notes/chk_hydro_q318.html
+2026-12-18T06:23:10+00:00,www.sunat.gob.pe,GET,https://www.sunat.gob.pe/robots.txt,404,3000,,
+2026-12-18T06:23:14+00:00,www.hydro.com,GET,https://www.hydro.com/globalassets/06-investors/reports-and-presentations/quarterly-reports/2026/q3u7ns/third-quarter-report-2026.pdf?v=63928353999,200,3129705,"Fri, 23 Oct 2026 12:06:39 GMT",data/notes/chk_hydro_q326.pdf
+2026-12-18T06:23:18+00:00,www.sunat.gob.pe,GET,https://www.sunat.gob.pe/estadisticasestudios/exportaciones.html,200,14687,"Tue, 31 Mar 2026 16:01:09 GMT",data/notes/trade_pe_sunat_exp.html
+2026-12-18T06:23:26+00:00,www.hydro.com,GET,https://www.hydro.com/globalassets/06-investors/reports-and-presentations/quarterly-reports/2026/q3u7ns/nhy-presentation-q3-2026.pdf?v=63928349657,200,5298422,"Fri, 23 Oct 2026 10:54:17 GMT",data/notes/chk_hydro_q326_pres.pdf
+2026-12-18T06:23:28+00:00,www.sunat.gob.pe,GET,https://www.sunat.gob.pe/estadisticasestudios/nota_tributaria/cdro_G13.xlsx,200,78411,"Tue, 24 Nov 2026 14:40:53 GMT",data/notes/trade_pe_G13.xlsx
+2026-12-18T06:23:51+00:00,s23.q4cdn.com,GET,https://s23.q4cdn.com/robots.txt,403,1439,,
+2026-12-18T06:24:03+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/1322422/000106299325014376/exhibit99-2.htm,403,3000,,
+2026-12-18T06:24:32+00:00,www150.statcan.gc.ca,HEAD,https://www150.statcan.gc.ca/n1/pub/71-607-x/2021004/zip/CIMT-CICM_Tot_Exp_2019.zip,200,0,"Tue, 08 Feb 2022 13:30:34 GMT",
+2026-12-18T06:24:39+00:00,www150.statcan.gc.ca,HEAD,https://www150.statcan.gc.ca/n1/pub/71-607-x/2021004/zip/CIMT-CICM_Tot_Exp_2014.zip,200,0,"Tue, 05 Oct 2021 13:05:33 GMT",
+2026-12-18T06:25:06+00:00,www150.statcan.gc.ca,GET,https://www150.statcan.gc.ca/n1/pub/71-607-x/2021004/zip/CIMT-CICM_Tot_Exp_2019.zip,200,16784706,"Tue, 08 Feb 2022 13:30:34 GMT",data/notes/trade_ca_totexp_2019.zip
+2026-12-18T06:26:45+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/31-12-2019/dgr2-2019-12-31.xls,200,0,"Fri, 03 Jan 2020 07:21:08 GMT",
+2026-12-18T06:26:53+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/31-03-2019/dgr2-2019-03-31.xls,200,0,"Mon, 01 Apr 2019 10:04:08 GMT",
+2026-12-18T06:27:00+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/31-12-2018/dgr2-2018-12-31.xls,200,0,"Thu, 03 Jan 2019 10:35:59 GMT",
+2026-12-18T06:27:07+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/31-03-2024/dgr2-2024-03-31.xls,200,0,"Tue, 02 Apr 2024 09:50:35 GMT",
+2026-12-18T06:27:14+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/31-12-2024/dgr2-2024-12-31.xls,200,0,"Fri, 03 Jan 2025 05:39:33 GMT",
+2026-12-18T06:27:22+00:00,npp.gov.in,HEAD,https://npp.gov.in/public-reports/cea/daily/dgr/31-12-2023/dgr2-2023-12-31.xls,200,0,"Mon, 01 Jan 2024 12:42:24 GMT",
+2026-12-18T06:27:40+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/6c663f3b-ae5a-4692-81d3-ab23ee84c1de/102cb822-5795-ec2d-55e3-02fcb9a072b5?origin=2,200,982712,,data/notes/power_chk_eneva_mziq1.pdf
+2026-12-18T06:28:22+00:00,filings.xbrl.org,GET,https://filings.xbrl.org/robots.txt,200,215,"Sun, 06 Dec 2026 21:21:30 GMT",
+2026-12-18T06:28:23+00:00,via.ritzau.dk,GET,https://via.ritzau.dk/robots.txt,200,102,,
+2026-12-18T06:28:48+00:00,filings.xbrl.org,GET,https://filings.xbrl.org/W9NG6WMZIYEU8VEDOG48/2025-09-30/ESEF/DK/0/W9NG6WMZIYEU8VEDOG48-2025-09-30-en/reports/W9NG6WMZIYEU8VEDOG48-2025-09-30-en.xhtml,200,5323635,"Tue, 18 Nov 2025 10:53:27 GMT",data/notes/power_chk_orsted_9m25.xhtml
+2026-12-18T06:29:02+00:00,filings.xbrl.org,GET,https://filings.xbrl.org/api/entities/W9NG6WMZIYEU8VEDOG48/filings?page%5Bsize%5D=100,200,25578,,data/notes/power_chk_orsted_xbrl_filings.json
+2026-12-18T06:29:19+00:00,filings.xbrl.org,GET,https://filings.xbrl.org/W9NG6WMZIYEU8VEDOG48/2021-03-31/ESEF/DK/0/W9NG6WMZIYEU8VEDOG48-2021-03-31_en/reports/W9NG6WMZIYEU8VEDOG48-2021-03-31_en.xhtml,200,5524928,"Thu, 05 Jan 2023 17:37:56 GMT",data/notes/power_chk_orsted_q121.xhtml
+2026-12-18T06:29:55+00:00,connect.adani.com,GET,https://connect.adani.com/media/2025/oct25/power/,200,146649,"Thu, 30 Oct 2025 08:52:58 GMT",data/notes/power_chk_adani_connect.html
+2026-12-18T06:30:03+00:00,connect.adani.com,GET,https://connect.adani.com/robots.txt,404,153,,
+2026-12-18T06:31:33+00:00,www150.statcan.gc.ca,GET,https://www150.statcan.gc.ca/n1/pub/71-607-x/2021004/zip/CIMT-CICM_Tot_Exp_2025.zip,200,19302269,"Wed, 04 Nov 2026 13:30:56 GMT",data/notes/trade_ca_totexp_2025.zip
+2026-12-18T06:32:01+00:00,www150.statcan.gc.ca,GET,https://www150.statcan.gc.ca/n1/pub/71-607-x/2021004/zip/CIMT-CICM_Tot_Exp_2024.zip,200,18697296,"Thu, 19 Feb 2026 13:31:20 GMT",data/notes/trade_ca_totexp_2024.zip
+2026-12-18T06:33:08+00:00,ri.embraer.com.br,GET,https://ri.embraer.com.br/robots.txt,200,455,"Fri, 18 Dec 2026 06:33:09 GMT",
+2026-12-18T06:33:08+00:00,ir.sqm.com,GET,https://ir.sqm.com/robots.txt,403,376,,
+2026-12-18T06:33:09+00:00,www.aduana.cl,GET,https://www.aduana.cl/robots.txt,200,89,"Fri, 14 Jun 2019 15:07:47 GMT",
+2026-12-18T06:33:47+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_monto_2022_2025.xlsx,200,342385,"Tue, 31 Mar 2026 13:31:50 GMT",data/notes/chk_cl_monto_2022_2025.xlsx
+2026-12-18T06:41:11+00:00,www.eia.gov,GET,https://www.eia.gov/robots.txt,200,718,"Wed, 22 Oct 2025 10:21:59 GMT",
+2026-12-18T06:41:11+00:00,www.bankofcanada.ca,GET,https://www.bankofcanada.ca/robots.txt,403,385,,
+2026-12-18T06:41:12+00:00,api.hkma.gov.hk,GET,https://api.hkma.gov.hk/robots.txt,404,48,,
+2026-12-18T06:41:13+00:00,pgcb.gov.bd,GET,https://pgcb.gov.bd/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
+2026-12-18T06:41:24+00:00,www.eia.gov,GET,https://www.eia.gov/dnav/pet/hist_xls/EMD_EPD2D_PTE_NUS_DPGw.xls,200,118272,"Tue, 15 Dec 2026 13:10:59 GMT",data/notes/comb_eia_diesel_w.xls
+2026-12-18T06:41:32+00:00,www.eia.gov,GET,https://www.eia.gov/dnav/pet/hist_xls/EMD_EPD2D_PTE_NUS_DPGm.xls,200,48128,"Tue, 15 Dec 2026 13:10:59 GMT",data/notes/comb_eia_diesel_m.xls
+2026-12-18T06:41:32+00:00,api.hkma.gov.hk,GET,https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity?pagesize=3,200,4613,,
+2026-12-18T06:41:33+00:00,pgcb.gov.bd,GET,http://pgcb.gov.bd/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
+2026-12-18T06:41:33+00:00,www.federalreserve.gov,GET,https://www.federalreserve.gov/robots.txt,404,3000,,
+2026-12-18T06:41:43+00:00,www.federalreserve.gov,GET,https://www.federalreserve.gov/releases/h10/hist/dat00_ca.htm,200,1137572,"Mon, 14 Dec 2026 21:15:05 GMT",data/notes/comb_h10_cad.htm
+2026-12-18T06:41:43+00:00,grid-india.in,GET,https://grid-india.in/robots.txt,"ERR URLError(ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",0,,
+2026-12-18T06:42:15+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000100885.json,200,3648879,,data/notes/comb_unp_facts.json
+2026-12-18T06:42:56+00:00,bpdb.gov.bd,GET,https://bpdb.gov.bd/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
+2026-12-18T06:42:57+00:00,erp.pgcb.gov.bd,GET,https://erp.pgcb.gov.bd/robots.txt,403,199,,
+2026-12-18T06:43:20+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Historical-Daily?sc_lang=en,200,252239,,data/notes/comb_hkex_connect_daily.html
+2026-12-18T06:43:57+00:00,www.hydro.com,GET,https://www.hydro.com/en/global/investors/reports-and-presentations/quarterly-reports/previous-reports/,200,127355,,data/notes/comb_hydro_prev.html
+2026-12-18T06:43:59+00:00,hudbayminerals.com,GET,https://hudbayminerals.com/robots.txt,200,261,,
+2026-12-18T06:44:08+00:00,www.hydro.com,HEAD,https://www.hydro.com/globalassets/06-investors/reports-and-presentations/reports/2017.zip?v=63809827495,200,0,"Fri, 20 Jan 2023 16:04:55 GMT",
+2026-12-18T06:44:15+00:00,www.hydro.com,GET,https://www.hydro.com/globalassets/06-investors/reports-and-presentations/reports/2017.zip?v=63809827495,200,18972239,"Fri, 20 Jan 2023 16:04:55 GMT",data/notes/comb_hydro_2017.zip
+2026-12-18T06:45:00+00:00,www.hydro.com,GET,https://www.hydro.com/en/global/media/news/2026/hydros-second-quarter-2026-operational-strength-delivering-solid-results/,200,133055,,data/notes/comb_hydro_q226.html
+2026-12-18T06:45:08+00:00,www.hydro.com,GET,https://www.hydro.com/globalassets/06-investors/reports-and-presentations/quarterly-reports/2026/q2k9pev/nhy-presentation-q2-2026.pdf?v=63920293084,200,4977130,"Wed, 22 Jul 2026 04:58:04 GMT",data/notes/comb_hydro_q226_pres.pdf
+2026-12-18T06:46:18+00:00,api.hkma.gov.hk,GET,https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=2&sortorder=asc,200,394,,
+2026-12-18T06:46:25+00:00,api.hkma.gov.hk,GET,https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=2&from=2015-01-01&to=2015-01-31,200,394,,
+2026-12-18T06:46:33+00:00,api.hkma.gov.hk,GET,https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=1&offset=2600,200,253,,
+2026-12-18T07:39:46+00:00,www.hydro.com,GET,https://www.hydro.com/en/global/media/news/2026/hydros-first-quarter-2026-strong-results-reflect-solid-operational-performance/,200,133334,,data/notes/comb_hydro_q126.html
+2026-12-18T07:39:55+00:00,www.hydro.com,GET,https://www.hydro.com/globalassets/06-investors/reports-and-presentations/quarterly-reports/2026/q1a0n5lk/nhy-presentation-q1-2026.pdf?v=63913081556,200,2484791,"Wed, 29 Apr 2026 17:45:56 GMT",data/notes/comb_hydro_q126_pres.pdf
