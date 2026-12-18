@@ -1,0 +1,19 @@
+kind,form,view,n,wins_v_hardest,of,miss,hardest,hardest_miss,v_plain
+FY,ratio,all,19,11,19,8.35,S_last,11.45,"(7, 19, np.float64(5.47))"
+FY,ratio,outside 2020-23,15,8,15,9.19,S_last,10.86,"(5, 15, np.float64(5.96))"
+FY,ratio,last 8,8,5,8,5.97,S_last,10.71,"(4, 8, np.float64(3.76))"
+FY,plain,all,20,15,19,5.57,S_last,11.45,
+FY,plain,outside 2020-23,16,11,15,6.05,S_last,10.86,
+FY,plain,last 8,8,8,8,3.76,S_last,10.71,
+FY,mtm_fitted,all,14,13,14,1.26,S_last,11.75,"(10, 14, np.float64(4.17))"
+FY,mtm_fitted,outside 2020-23,10,10,10,1.48,S_last,10.99,"(7, 10, np.float64(4.39))"
+FY,mtm_fitted,last 8,8,7,8,1.03,S_last,10.71,"(6, 8, np.float64(3.76))"
+H1,ratio,all,9,7,9,5.92,S_last,13.81,"(3, 9, np.float64(4.15))"
+H1,ratio,outside 2020-23,5,5,5,4.28,S_last,11.04,"(3, 5, np.float64(4.25))"
+H1,ratio,last 8,8,6,8,5.54,S_last,14.37,"(3, 8, np.float64(4.09))"
+H1,plain,all,10,7,9,4.14,S_last,13.81,
+H1,plain,outside 2020-23,6,4,5,4.22,S_last,11.04,
+H1,plain,last 8,8,6,8,4.09,S_last,14.37,
+H1,mtm_fitted,all,4,4,4,1.9,S_last,10.65,"(3, 4, np.float64(4.31))"
+H1,mtm_fitted,outside 2020-23,3,3,3,1.9,S_last,13.04,"(3, 3, np.float64(5.41))"
+H1,mtm_fitted,last 8,4,4,4,1.9,S_last,10.65,"(3, 4, np.float64(4.31))"

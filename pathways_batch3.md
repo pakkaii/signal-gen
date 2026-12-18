@@ -96,28 +96,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 44. Antofagasta (ANTO) — realised copper price
-*Exposure: Strong. Lead: Short (13 to 15 days).*
-*Sources: LME warehouse stock reports; Trading Economics commodities; World Bank Pink Sheet.*
-
-**Data to collect.** Monthly average copper prices from the World Bank Pink Sheet, the quarter-end price read by hand from Trading Economics, the direction of warehouse stocks read by hand from the LME page, and the realised price from the company's reports (USD 6.19 a pound in the first half of 2026).
-
-**Build steps.**
-1. Copy monthly copper prices from 2015 and average by half year and quarter.
-2. Record the price on the last day of each period.
-3. Take the realised price from each half-year and full-year report.
-4. Fit realised price to the period average plus a share of the gap between the period-end price and the average.
-5. Check whether the quarterly production report also states it.
-
-**First one-day test.** Compare the period average with the realised price for the last ten half years.
-
-**What would prove it wrong.** The gap between realised and average price is not explained by the period-end price.
-
-**Simple forecast to beat.** Realised price equals the period's average market price.
-
----
-
-## 48. Saudi Aramco (2222) — crude production
+## 47. Saudi Aramco (2222) — crude production
 *Exposure: Strong. Lead: Short (0 to 20 days).*
 *Sources: JODI Oil; OPEC Monthly Oil Market Report.*
 
@@ -138,7 +117,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 59. Crocs (CROX) — quarterly revenue
+## 58. Crocs (CROX) — quarterly revenue
 *Exposure: Medium. Lead: Useful (about 29 days).*
 *Sources: TikTok Creative Center top ads; Google Trends; Pinterest Trends.*
 
@@ -156,6 +135,27 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 **What would prove it wrong.** Search and revenue growth point the same way in fewer than 60% of quarters.
 
 **Simple forecast to beat.** The middle of the company's own guidance for the quarter.
+
+---
+
+## 79. Antofagasta (ANTO) — realised copper price
+*Exposure: Strong. Lead: Short (13 to 15 days).*
+*Sources: LME warehouse stock reports; Trading Economics commodities; World Bank Pink Sheet.*
+
+**Data to collect.** Monthly average copper prices from the World Bank Pink Sheet, the quarter-end price read by hand from Trading Economics, the direction of warehouse stocks read by hand from the LME page, and the realised price from the company's reports (USD 6.19 a pound in the first half of 2026).
+
+**Build steps.**
+1. Copy monthly copper prices from 2015 and average by half year and quarter.
+2. Record the price on the last day of each period.
+3. Take the realised price from each half-year and full-year report.
+4. Fit realised price to the period average plus a share of the gap between the period-end price and the average.
+5. Check whether the quarterly production report also states it.
+
+**First one-day test.** Compare the period average with the realised price for the last ten half years.
+
+**What would prove it wrong.** The gap between realised and average price is not explained by the period-end price.
+
+**Simple forecast to beat.** Realised price equals the period's average market price.
 
 ---
 
