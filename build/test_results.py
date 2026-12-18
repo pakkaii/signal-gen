@@ -411,3 +411,8 @@ TEST_RESULT.update({
 OVERRIDES.update({
     "Suburban Propane Partners": {"the signal in one sentence": "NOAA's daily heating degree days weighted by homes heating with propane, summed over each heating quarter, against a year earlier."},
 })
+
+# Recruit Holdings (studies/c_recruit), 18 Dec 2026: not testable, no scoring run.
+TEST_RESULT.update({
+    "Recruit Holdings": _ct("c_recruit") + "not testable yet. Recruit gives HR Technology revenue in US dollars only on its new segment layout from April 2024 (10 quarters, now including its Japanese job sites); the older series is in yen on the old layout. Indeed's job-postings index starts in February 2020. Neither gives 12 comparable quarters outside 2020 to 2023. In the quarter to September 2026 US revenue rose about 36% while US postings were close to flat, so price per posting would have to be part of any signal. Retest from the quarter to March 2027.",
+})
