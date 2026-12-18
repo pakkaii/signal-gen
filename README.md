@@ -2,7 +2,7 @@
 
 Can free, public data forecast a listed company's reported results before the company reports them?
 
-This repository holds 346 forecasting ideas built from a list of 578 free data sources, and the results of testing 153 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 19 companies and families. Every result first recorded as a pass was then reviewed independently, and 8 of 19 now stand: six survived the review, and two were lowered and then restored by a re-test. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
+This repository holds 346 forecasting ideas built from a list of 578 free data sources, and the results of testing 154 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 20 companies and families. Every result first recorded as a pass was then reviewed independently, and 8 of 19 now stand: six survived the review, and two were lowered and then restored by a re-test. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
 
 Findings as of 18 December 2026. Nothing here is investment advice.
 
@@ -151,6 +151,7 @@ Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_
 | 18 | Eurocontrol's daily files again: the four European airlines and seven airport operators, with the last days of each period left out | Ryanair guests and Wizz Air seats: passed (confirmed on review); easyJet and Lufthansa: too few quarters; Athens, Aena, Fraport and Vienna: caution | Replaces the European verdicts in rows 12 and 17. The source turned out better than first recorded: its history goes back to 2020, it updates at weekends, and it has a daily airport file. Missing the last three days costs little: Ryanair won 29 of 35 months from 2024 on and Wizz Air seats 30 of 35. Wizz Air passengers stay at caution, because a flight count cannot see how full the planes are. Airports cut the miss but win under 70% of months. See [studies/f_eurocontrol/results.md](studies/f_eurocontrol/results.md). |
 | 19 | More airlines on Eurocontrol's daily file: Icelandair, Finnair, Norwegian, TUI, Jet2 | Icelandair: caution; TUI: too few quarters; Jet2: not testable yet; Finnair and Norwegian: failed | Counting flights works when an airline fills its planes about equally well every month. Icelandair meets every bar, but only just, and its edge has nearly gone since June 2026. At Finnair and Norwegian how full the planes are moves more than the number of flights, and "same growth as last month" is as good. See [studies/f_airlines_more/results.md](studies/f_airlines_more/results.md). |
 | 20 | Verbund on Austria's hydropower output (Energy-Charts) | Caution | Austria's output misses Verbund's quarterly hydropower by about 5%, against 12% to 14% for simple forecasts, and is known 5 to 11 weeks before results. It wins 31 of 40 quarters, but only about 60 to 70% in years with normal water; the margin comes from droughts and floods. See [studies/c_verbund/results.md](studies/c_verbund/results.md). |
+| 21 | Hexcel on Airbus and Boeing deliveries | Failed | Deliveries won 5 of 30 quarters, missing by three times as much as a simple forecast. Hexcel ships material months before aircraft are delivered, and its customers' stock changes swamp the link. See [studies/c_hexcel/results.md](studies/c_hexcel/results.md). |
 
 **Rule change, 21 November 2026.** A signal no longer has to beat the company's own guidance to count. Companies miss their guidance, and the gap between results and guidance is what moves the share price. Cameco and Robert Half, first recorded as "no lead" because the company's guidance forecast better, are now "caution". "No lead" is kept for companies that publish the actual figure first. Version 2 of the deep-test protocol also requires alternative data (satellite, ship and flight tracking, web and app data, store scrapers) in every test, and pools similar companies so the models have enough data.
 
@@ -224,9 +225,9 @@ The failures fell into seven patterns. Each shows something to check before trus
 | Caution | -1 | 64 |
 | Too few quarters to judge | 0 | 12 |
 | Not testable | 0 | 6 |
-| Failed | -4 | 60 |
+| Failed | -4 | 61 |
 | Failed: no lead | -4 | 3 |
-| Not tested | 0 | 193 |
+| Not tested | 0 | 192 |
 
 The penalty is worked out automatically from the `test result` column (see `test_verdict` in `build/build_ideas.py`). Ties are broken by the share score, then by name. The top untested ideas outrank the passed ones because they score higher on the five measures. A pass confirms an idea works; it does not add points.
 
@@ -286,4 +287,4 @@ Each market study has its own `get_data.py` and `analyse.py`. Downloaded data is
 - **Only the passes were reviewed.** The independent review covered the 17 results recorded as passes. Results recorded as caution or failed were not reviewed.
 - **Company figures for some tests came through a paid document service.** Volkswagen, Mowi, Rémy Cointreau, Samyang, BMW, Renault and APR had their own past reported figures read that way. Every signal is free.
 - **Openings are not revenue.** A good openings forecast matters most for chains whose growth comes mainly from new stores.
-- **Most ideas are untested.** 193 of the 346 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.
+- **Most ideas are untested.** 192 of the 346 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.

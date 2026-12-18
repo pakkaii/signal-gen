@@ -370,3 +370,8 @@ OVERRIDES.update({
                 "the signal in one sentence": "Austria's hydropower output from Energy-Charts, summed over the quarter and compared with a year earlier.",
                 "main pitfall": "In years with normal water the forecast beats simple forecasts only about 60 to 70% of the time; price moves as much of the result as volume does."},
 })
+
+# Hexcel on Airbus and Boeing deliveries (studies/c_hexcel), 18 Dec 2026. A clear failure, not independently reviewed.
+TEST_RESULT.update({
+    "Hexcel": _ct("c_hexcel") + "skip. Airbus A350 and A320-family and Boeing 787 deliveries, weighted by rough material content per aircraft, forecast Hexcel's quarterly commercial aerospace sales in only 5 of 30 quarters against the hardest simple forecast (miss 40.5% against 11.2%), 3 of 14 outside 2020 to 2023 (15.8% against 5.8%) and 2 of the last 8. Hexcel ships material months before aircraft are delivered and its customers' stock changes swamp the link: outside 2020 to 2023, delivery growth in the same quarter has no correlation with Hexcel's sales growth (-0.09). Production rates, not deliveries, would be the signal to try.",
+})
