@@ -1,0 +1,65 @@
+quarter  published  actual    ons ratio_from  last_ratio  S_last  S_yearago
+ 2016Q3 2016-11-11  3225.0 3355.1                    NaN     NaN        NaN
+ 2016Q4 2017-08-04  2952.0 3112.4     2017Q1      2869.4  3225.0        NaN
+ 2017Q1 2017-05-10  1181.0 1281.0     2016Q3      1231.4     NaN        NaN
+ 2017Q2 2017-08-04  1223.0 1329.8     2017Q1      1226.0  1181.0        NaN
+ 2017Q3 2017-11-09  3572.9 3806.5     2017Q2      3500.8  1223.0     3225.0
+ 2017Q4 2018-03-14  4050.0 4324.4     2017Q3      4058.9  3572.9     2952.0
+ 2018Q1 2018-05-10  1375.0 1478.8     2017Q4      1385.0  4050.0     1181.0
+ 2018Q2 2018-08-08  1296.0 1401.8     2018Q1      1303.3  1375.0     1223.0
+ 2018Q3 2018-11-08  4065.0 4340.7     2018Q2      4013.2  1296.0     3572.9
+ 2018Q4 2019-03-20  1746.0 1864.8     2018Q3      1746.4  4065.0     4050.0
+ 2019Q1 2019-05-08   611.0  669.0     2018Q4       626.4  1746.0     1375.0
+ 2019Q2 2019-08-14   627.0  679.4     2019Q1       620.4   611.0     1296.0
+ 2019Q3 2019-11-05  3129.0 3324.1     2019Q2      3067.9   627.0     4065.0
+ 2019Q4 2020-03-23  4021.0 4286.5     2019Q3      4034.9  3129.0     1746.0
+ 2020Q1 2020-05-15  2323.0 2481.2     2019Q4      2327.5  4021.0      611.0
+ 2020Q2 2020-08-11   347.0  366.2     2020Q1       342.8  2323.0      627.0
+ 2020Q3 2020-11-12  1004.0 1064.0     2020Q2      1008.3   347.0     3129.0
+ 2020Q4 2021-03-10  3825.0 4068.5     2020Q3      3839.2  1004.0     4021.0
+ 2021Q1 2021-05-12  1986.0 2115.1     2020Q4      1988.5  3825.0     2323.0
+ 2021Q2 2021-08-05  2297.0 2450.6     2021Q1      2301.1  1986.0      347.0
+ 2021Q3 2021-11-04  4015.0 4275.0     2021Q2      4006.9  2297.0     1004.0
+ 2021Q4 2022-03-21  3218.0 3446.1     2021Q3      3236.5  4015.0     3825.0
+ 2022Q1 2022-05-12    32.0   27.4     2021Q4        25.6  3218.0     1986.0
+ 2022Q2 2022-08-11   866.0  928.0     2022Q1      1084.5    32.0     2297.0
+ 2022Q3 2022-11-10  1708.0 1810.5     2022Q2      1689.5   866.0     4015.0
+ 2022Q4 2023-02-23  1710.0 1808.7     2022Q3      1706.3  1708.0     3218.0
+ 2023Q1 2023-04-26   567.0  598.2     2022Q4       565.5  1710.0       32.0
+ 2023Q2 2023-07-31  1344.0 1419.3     2023Q1      1345.4   567.0      866.0
+ 2023Q3 2023-10-25  1332.0 1405.0     2023Q2      1330.4  1344.0     1708.0
+ 2023Q4 2024-01-29  1798.0 1910.2     2023Q3      1811.0  1332.0     1710.0
+ 2024Q1 2024-04-25  1173.0 1225.8     2023Q4      1153.8  1798.0      567.0
+ 2024Q2 2024-07-29   452.0  482.3     2024Q1       461.5  1173.0     1344.0
+ 2024Q3 2024-10-30  3524.0 3729.3     2024Q2      3495.2   452.0     1332.0
+ 2024Q4 2025-01-16  3559.0 3859.2     2024Q3      3646.8  3524.0     1798.0
+ 2025Q1 2025-04-17   801.0  822.7     2024Q4       758.7  3559.0     1173.0
+ 2025Q2 2025-07-15  1454.0 1526.8     2025Q1      1486.5   801.0      452.0
+ 2025Q3 2025-10-15  3535.0 3747.7     2025Q2      3569.1  1454.0     3524.0
+ 2025Q4 2026-01-16  5577.0 5905.3     2025Q3      5570.1  3535.0     3559.0
+ 2026Q1 2026-04-16  3390.0 3583.1     2025Q4      3383.9  5577.0      801.0
+ 2026Q2 2026-07-16  2107.0 2136.5     2026Q1      2021.3  3390.0     1454.0
+ 2026Q3 2026-10-19  2105.0 2217.2     2026Q2      2186.6  2107.0     3535.0
+
+Hardest simple forecast, fixed on 25 quarters before the last 8: S_avg4 (50.87%)
+last_ratio     all                              36/37 v S_avg4; miss 2.31% v 53.46%
+last_ratio     outside 2020-23                  21/21 v S_avg4; miss 1.64% v 60.79%
+      every simple (wins, of, miss): {'S_last': (21, 23, np.float64(51.15)), 'S_yearago': (20, 21, np.float64(49.79)), 'S_growth': (20, 21, np.float64(73.24)), 'S_avg4': (21, 21, np.float64(60.79)), 'S_avg2y': (17, 17, np.float64(57.17)), 'S_growth3': (18, 18, np.float64(58.05)), 'S_season': (18, 18, np.float64(45.54)), 'S_cap_last': (22, 23, np.float64(51.46)), 'S_cap_yearago': (21, 21, np.float64(50.98))}
+last_ratio     outside, before the last 8       13/13 v S_avg4; miss 1.17% v 64.22%
+last_ratio     last 8                           8/8 v S_avg4; miss 2.4% v 55.23%
+      every simple (wins, of, miss): {'S_last': (6, 8, np.float64(45.86)), 'S_yearago': (7, 8, np.float64(47.08)), 'S_growth': (7, 8, np.float64(63.38)), 'S_avg4': (8, 8, np.float64(55.23)), 'S_avg2y': (8, 8, np.float64(46.77)), 'S_growth3': (8, 8, np.float64(58.81)), 'S_season': (8, 8, np.float64(39.21)), 'S_cap_last': (7, 8, np.float64(46.74)), 'S_cap_yearago': (8, 8, np.float64(50.18))}
+last_ratio     last 8, not seen before freezing 5/5 v S_avg4; miss 2.1% v 51.34%
+plain_ons      all                              34/37 v S_avg4; miss 6.44% v 53.46%
+plain_ons      outside 2020-23                  21/21 v S_avg4; miss 6.23% v 60.79%
+      every simple (wins, of, miss): {'S_last': (18, 23, np.float64(51.15)), 'S_yearago': (19, 21, np.float64(49.79)), 'S_growth': (21, 21, np.float64(73.24)), 'S_avg4': (21, 21, np.float64(60.79)), 'S_avg2y': (17, 17, np.float64(57.17)), 'S_growth3': (16, 18, np.float64(58.05)), 'S_season': (17, 18, np.float64(45.54)), 'S_cap_last': (19, 23, np.float64(51.46)), 'S_cap_yearago': (20, 21, np.float64(50.98))}
+plain_ons      outside, before the last 8       13/13 v S_avg4; miss 6.95% v 64.22%
+plain_ons      last 8                           8/8 v S_avg4; miss 5.06% v 55.23%
+      every simple (wins, of, miss): {'S_last': (6, 8, np.float64(45.86)), 'S_yearago': (7, 8, np.float64(47.08)), 'S_growth': (8, 8, np.float64(63.38)), 'S_avg4': (8, 8, np.float64(55.23)), 'S_avg2y': (8, 8, np.float64(46.77)), 'S_growth3': (7, 8, np.float64(58.81)), 'S_season': (8, 8, np.float64(39.21)), 'S_cap_last': (7, 8, np.float64(46.74)), 'S_cap_yearago': (8, 8, np.float64(50.18))}
+plain_ons      last 8, not seen before freezing 5/5 v S_avg4; miss 4.66% v 51.34%
+yearago_ratio  all                              36/37 v S_avg4; miss 2.18% v 53.46%
+yearago_ratio  outside 2020-23                  21/21 v S_avg4; miss 1.2% v 60.79%
+      every simple (wins, of, miss): {'S_last': (19, 21, np.float64(55.42)), 'S_yearago': (21, 21, np.float64(49.79)), 'S_growth': (20, 21, np.float64(73.24)), 'S_avg4': (21, 21, np.float64(60.79)), 'S_avg2y': (17, 17, np.float64(57.17)), 'S_growth3': (18, 18, np.float64(58.05)), 'S_season': (18, 18, np.float64(45.54)), 'S_cap_last': (21, 21, np.float64(55.75)), 'S_cap_yearago': (21, 21, np.float64(50.98))}
+yearago_ratio  outside, before the last 8       13/13 v S_avg4; miss 0.79% v 64.22%
+yearago_ratio  last 8                           8/8 v S_avg4; miss 1.86% v 55.23%
+      every simple (wins, of, miss): {'S_last': (6, 8, np.float64(45.86)), 'S_yearago': (8, 8, np.float64(47.08)), 'S_growth': (7, 8, np.float64(63.38)), 'S_avg4': (8, 8, np.float64(55.23)), 'S_avg2y': (8, 8, np.float64(46.77)), 'S_growth3': (8, 8, np.float64(58.81)), 'S_season': (8, 8, np.float64(39.21)), 'S_cap_last': (8, 8, np.float64(46.74)), 'S_cap_yearago': (8, 8, np.float64(50.18))}
+yearago_ratio  last 8, not seen before freezing 5/5 v S_avg4; miss 2.19% v 51.34%

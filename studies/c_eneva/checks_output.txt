@@ -1,0 +1,20 @@
+1. Last days left out (partial sum x days in quarter / days used; the ratio quarter built the same way):
+    0 days left out: outside 20/20 (miss 1.71% v 61.59%), last 8 8/8 (miss 2.4%)
+    1 days left out: outside 20/20 (miss 1.91% v 61.59%), last 8 8/8 (miss 2.44%)
+    3 days left out: outside 20/20 (miss 4.11% v 61.59%), last 8 8/8 (miss 3.17%)
+    5 days left out: outside 19/20 (miss 7.19% v 61.59%), last 8 8/8 (miss 5.15%)
+    7 days left out: outside 19/20 (miss 9.37% v 61.59%), last 8 8/8 (miss 7.1%)
+   15 days left out: outside 18/20 (miss 17.12% v 61.59%), last 8 8/8 (miss 12.81%)
+2. Noise in the quarterly ONS sum (each quarter scaled by 1 + e; the ratio quarter has its own draw):
+   spread 2%: bars met in 100% of draws
+   spread 5%: bars met in 100% of draws
+   spread 10%: bars met in 100% of draws
+   spread 20%: bars met in 98% of draws
+3. Alternatives:
+   2016 headlines as printed (3,357 and 3,114 GWh, unlabelled): outside 20/20 (miss 1.71% v 61.49%), last 8 8/8 (miss 2.4%)
+   gross basis (plant sums; 2016 has no gross, so 2017 on): outside 19/19 (miss 0.57% v 63.27%), last 8 8/8 (miss 0.75%)
+   from 2017 only: outside 20/20 (miss 1.71% v 61.59%), last 8 8/8 (miss 2.4%)
+4. Misses of the last 8 quarters (%): 2024Q4 +2.5, 2025Q1 -5.3, 2025Q2 +2.2, 2025Q3 +1.0, 2025Q4 -0.1, 2026Q1 -0.2, 2026Q2 -4.1, 2026Q3 +3.9
+   largest misses outside 2020-23: 2025Q1 -5.3, 2017Q1 +4.3, 2026Q2 -4.1, 2026Q3 +3.9, 2016Q4 -2.8
+   lead in days (first document date - quarter end - 1 day for ONS): 2016Q3 41, 2016Q4 215, 2017Q1 39, 2017Q2 34, 2017Q3 164, 2017Q4 72, 2018Q1 39, 2018Q2 38, 2018Q3 38, 2018Q4 78, 2019Q1 37, 2019Q2 44, 2019Q3 35, 2019Q4 82, 2020Q1 44, 2020Q2 41, 2020Q3 42, 2020Q4 68, 2021Q1 41, 2021Q2 35, 2021Q3 34, 2021Q4 79, 2022Q1 41, 2022Q2 41, 2022Q3 40, 2022Q4 53, 2023Q1 25, 2023Q2 30, 2023Q3 24, 2023Q4 28, 2024Q1 24, 2024Q2 28, 2024Q3 29, 2024Q4 15, 2025Q1 16, 2025Q2 14, 2025Q3 14, 2025Q4 15, 2026Q1 15, 2026Q2 15, 2026Q3 18
+   ratio reported/ONS by quarter: 2016Q3 0.961, 2016Q4 0.948, 2017Q1 0.922, 2017Q2 0.920, 2017Q3 0.939, 2017Q4 0.937, 2018Q1 0.930, 2018Q2 0.925, 2018Q3 0.936, 2018Q4 0.936, 2019Q1 0.913, 2019Q2 0.923, 2019Q3 0.941, 2019Q4 0.938, 2020Q1 0.936, 2020Q2 0.948, 2020Q3 0.944, 2020Q4 0.940, 2021Q1 0.939, 2021Q2 0.937, 2021Q3 0.939, 2021Q4 0.934, 2022Q1 1.169, 2022Q2 0.933, 2022Q3 0.943, 2022Q4 0.945, 2023Q1 0.948, 2023Q2 0.947, 2023Q3 0.948, 2023Q4 0.941, 2024Q1 0.957, 2024Q2 0.937, 2024Q3 0.945, 2024Q4 0.922, 2025Q1 0.974, 2025Q2 0.952, 2025Q3 0.943, 2025Q4 0.944, 2026Q1 0.946, 2026Q2 0.986, 2026Q3 0.949

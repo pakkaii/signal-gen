@@ -437,3 +437,24 @@ NEW_ROWS += [
 TEST_RESULT.update({
     "Adani Power": _ct("c_adani_power") + "build with caution, close to worth building. Adani's own plants in the government's free daily generation report, times last quarter's ratio of units sold to that sum, forecast quarterly units sold in 26 of 29 quarters against the average of the last four quarters (miss 1.9% against 14.4%), 11 of 14 outside 2020 to 2023 (2.0% against 9.2%) and 16 of 17 against 'same as last quarter', and 6 of 8 of the last 8, about three weeks before results. Held at caution because three of the last eight quarters were seen before the method was fixed, the pass against the four-quarter average rests on two quarters, and whether the half-owned Muthiara plant is in units sold is unverified (one timing fails the bars). Three independent reviewers agreed. Re-score after the results of late January, April and July 2027; a forward forecast is saved from the 31 December 2026 file.",
 })
+
+# Eneva on ONS per-plant generation (studies/c_eneva), 19 Dec 2026; new idea 2 of the 18 Dec idea run.
+# Verdict after three independent reviews (future data, source figures, verdict against the rules).
+NEW_ROWS += [
+    R("Thermal power generation", "Eneva", "ENEV3, B3 (Brazil)",
+      "Quarterly thermal net generation (2,105 GWh in July to September 2026)",
+      "Brazil's grid operator's free hourly output of each of Eneva's gas and coal plants, summed over the quarter, times last quarter's ratio of reported generation to that sum.",
+      "ONS hourly generation by plant (Brazil)",
+      "The grid operator meters the same plants Eneva reports, gross; last quarter's ratio carries the gap to net output. Brazil's thermal plants run only when the operator calls on them, so the figure swings by tens of percent and simple forecasts miss by about half.",
+      "Operational release 14 to 19 days after quarter end since late 2022 (19 Oct 2026 for July to September 2026); before that, results 5 to 12 weeks after. No earlier notice gives generation.",
+      "About 11 to 15 (data one day behind; result holds with the last 3 to 15 days left out)",
+      "Over 75%: the figure is the company's whole thermal generation, the core of its power business",
+      "Plant data from 2000; Eneva's generation totals from 2016Q3", "37 (21 outside 2020 to 2023)", "Daily",
+      "Each monthly file is rewritten until the end of the next month, so release-day values are unverified; new plants' test output and later restatements give occasional 4 to 5% misses.",
+      "Open data under CC-BY: credit ONS and say what was changed.",
+      (4, 5, 4, 5, 4),
+      "https://dados.ons.org.br/dataset/geracao-usina-2 ; https://ri.eneva.com.br/informacoes-financeiras/central-de-resultados/ ; see studies/c_eneva/reported.csv for the document behind each quarter"),
+]
+TEST_RESULT.update({
+    "Eneva": _ct("c_eneva") + "build with caution, close to worth building. Brazil's grid operator's free hourly output of Eneva's own thermal plants, times last quarter's ratio of reported to that sum, forecast quarterly thermal generation in 36 of 37 quarters against the average of the last four quarters (miss 2.3% against 53%), 21 of 21 outside 2020 to 2023 (1.6% against 61%) and 8 of the last 8, with 5 of 5 on the quarters not seen before freezing, 11 to 15 days before the operational release. Held at caution because three of the last eight quarters were seen before the method was fixed, the release-day versions of the monthly files are unverified (they are rewritten for a month), and the dataset dates from May 2024. Three independent reviewers agreed. A forward forecast for October to December 2026 is to be saved in early January 2027.",
+})
