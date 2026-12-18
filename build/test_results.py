@@ -416,3 +416,24 @@ OVERRIDES.update({
 TEST_RESULT.update({
     "Recruit Holdings": _ct("c_recruit") + "not testable yet. Recruit gives HR Technology revenue in US dollars only on its new segment layout from April 2024 (10 quarters, now including its Japanese job sites); the older series is in yen on the old layout. Indeed's job-postings index starts in February 2020. Neither gives 12 comparable quarters outside 2020 to 2023. In the quarter to September 2026 US revenue rose about 36% while US postings were close to flat, so price per posting would have to be part of any signal. Retest from the quarter to March 2027.",
 })
+
+# Adani Power on the CEA daily generation report (studies/c_adani_power), 19 Dec 2026; new idea 1 of the 18 Dec idea run.
+# Verdict after three independent reviews (future data, source figures, verdict against the rules).
+NEW_ROWS += [
+    R("Coal power generation", "Adani Power", "ADANIPOWER, NSE (also BSE)",
+      "Quarterly units sold (26.4 billion units in July to September 2026)",
+      "The Central Electricity Authority's free daily generation report, summed over Adani Power's own plants for the quarter, times last quarter's ratio of units sold to that sum.",
+      "Central Electricity Authority daily generation report (npp.gov.in)",
+      "Units sold are what Adani's plants generate less what they use themselves, so the plant-by-plant generation in the report moves almost one for one with sales; last quarter's ratio absorbs the plants the report does not show (chiefly Godda, which exports to Bangladesh).",
+      "Results and presentation 24 to 45 days after quarter end (26 January 2026 for October to December 2025). No earlier volume announcement found on the investor page.",
+      "About 21 to 40 (the quarter-end file is up the day after the quarter ends; measured)",
+      "Over 75%: units sold drive power sales, nearly all of revenue",
+      "Report files from 2018 (earlier years exist, not downloaded)", "33 (17 outside 2020 to 2023)", "Daily",
+      "Plants Adani buys must be added on the right date, and whether its half-owned Muthiara plant is in units sold is unverified; the ratio has drifted up from 0.93 to 1.16 since 2023.",
+      "None found: Indian government data published free on the National Power Portal.",
+      (3, 5, 4, 5, 4),
+      "https://npp.gov.in/publishedReports ; https://www.adanipower.com/investors/investor-downloads ; see studies/c_adani_power/reported.csv for the document behind each quarter"),
+]
+TEST_RESULT.update({
+    "Adani Power": _ct("c_adani_power") + "build with caution, close to worth building. Adani's own plants in the government's free daily generation report, times last quarter's ratio of units sold to that sum, forecast quarterly units sold in 26 of 29 quarters against the average of the last four quarters (miss 1.9% against 14.4%), 11 of 14 outside 2020 to 2023 (2.0% against 9.2%) and 16 of 17 against 'same as last quarter', and 6 of 8 of the last 8, about three weeks before results. Held at caution because three of the last eight quarters were seen before the method was fixed, the pass against the four-quarter average rests on two quarters, and whether the half-owned Muthiara plant is in units sold is unverified (one timing fails the bars). Three independent reviewers agreed. Re-score after the results of late January, April and July 2027; a forward forecast is saved from the 31 December 2026 file.",
+})

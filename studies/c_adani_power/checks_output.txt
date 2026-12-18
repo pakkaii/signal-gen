@@ -1,0 +1,15 @@
+1. With the capacity-aware simple forecasts added (wins, of, average miss %):
+   all              hardest S_cap_last: 29/32, miss 1.92% v 13.94%; fewest wins v any 23
+      {'S_last': (29, 32, np.float64(14.81)), 'S_yearago': (26, 29, np.float64(17.58)), 'S_growth': (29, 31, np.float64(23.2)), 'S_avg4': (26, 29, np.float64(14.38)), 'S_avg2y': (25, 26, np.float64(20.3)), 'S_growth3': (23, 26, np.float64(16.79)), 'S_season': (23, 26, np.float64(14.45)), 'S_cap_yearago': (27, 29, np.float64(17.6)), 'S_cap_last': (29, 32, np.float64(13.94))}
+   outside 2020-23  hardest S_avg4: 11/14, miss 1.84% v 9.23%; fewest wins v any 11
+      {'S_last': (16, 17, np.float64(10.14)), 'S_yearago': (11, 14, np.float64(14.56)), 'S_growth': (16, 16, np.float64(15.78)), 'S_avg4': (11, 14, np.float64(9.23)), 'S_avg2y': (11, 11, np.float64(21.51)), 'S_growth3': (10, 11, np.float64(11.28)), 'S_season': (9, 11, np.float64(7.36)), 'S_cap_yearago': (13, 14, np.float64(13.37)), 'S_cap_last': (16, 17, np.float64(9.51))}
+   last 8           hardest S_season: 6/8, miss 1.92% v 5.69%; fewest wins v any 5
+      {'S_last': (7, 8, np.float64(7.09)), 'S_yearago': (5, 8, np.float64(7.71)), 'S_growth': (8, 8, np.float64(10.81)), 'S_avg4': (6, 8, np.float64(6.41)), 'S_avg2y': (8, 8, np.float64(16.84)), 'S_growth3': (7, 8, np.float64(8.86)), 'S_season': (6, 8, np.float64(5.69)), 'S_cap_yearago': (7, 8, np.float64(6.48)), 'S_cap_last': (7, 8, np.float64(7.11))}
+2. Outside 2020-23, before the last 8: 5/6 v S_avg4, miss 1.77% v 12.98%; fewest wins v any simple 8 of 9
+3. Noise in the station sum (each quarter scaled by 1 + e, e normal with this spread; the ratio quarter gets its own draw):
+   spread 1%: bars still met in 99% of draws
+   spread 2%: bars still met in 84% of draws
+   spread 3%: bars still met in 61% of draws
+   spread 5%: bars still met in 26% of draws
+4. Misses of the last 8 quarters (%): 2024Q4 -0.2, 2025Q1 +1.5, 2025Q2 -4.6, 2025Q3 +0.3, 2025Q4 -1.5, 2026Q1 +3.2, 2026Q2 -1.5, 2026Q3 -2.5
+   quarters outside 2020-23 where the margin over S_avg4 is under 2 points: ['2025Q3', '2026Q3']
