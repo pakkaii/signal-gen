@@ -375,3 +375,8 @@ OVERRIDES.update({
 TEST_RESULT.update({
     "Hexcel": _ct("c_hexcel") + "skip. Airbus A350 and A320-family and Boeing 787 deliveries, weighted by rough material content per aircraft, forecast Hexcel's quarterly commercial aerospace sales in only 5 of 30 quarters against the hardest simple forecast (miss 40.5% against 11.2%), 3 of 14 outside 2020 to 2023 (15.8% against 5.8%) and 2 of the last 8. Hexcel ships material months before aircraft are delivered and its customers' stock changes swamp the link: outside 2020 to 2023, delivery growth in the same quarter has no correlation with Hexcel's sales growth (-0.09). Production rates, not deliveries, would be the signal to try.",
 })
+
+# Suburban Propane on NOAA propane-weighted heating degree days (studies/c_suburban_propane), 18 Dec 2026. Not a pass; not independently reviewed.
+TEST_RESULT.update({
+    "Suburban Propane Partners": _ct("c_suburban_propane") + "build with caution, weakly. NOAA's free daily heating degree days, weighted by homes heating with propane, fitted to Suburban's retail gallons in the two heating quarters on earlier winters only, cut the average miss (5.4% against 8.3%) but won only 15 of 26 winters against the hardest simple forecast, 9 of 18 outside 2020 to 2023, and 2 of the last 8, where it missed by more (5.8% against 4.7%). The fit learned a 3%-a-year volume decline from 2009 to 2016 that has since eased, so it now forecasts too low. Weather is known about 40 days before results and Suburban publishes no earlier volume figure. NOAA's degree-day files are not in the original source list.",
+})

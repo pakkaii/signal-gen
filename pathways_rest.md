@@ -40,27 +40,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 13. Suburban Propane (SPH) — retail propane gallons sold
-*Exposure: Strong. Lead: Long (about 40 to 47 days).*
-
-**Data to collect.** Daily temperatures across the eastern and western US from Copernicus Climate Data Store (with Open-Meteo for a quick trial), propane prices from EIA open data, and the company's retail gallons sold each quarter.
-
-**Build steps.**
-1. Open a free Copernicus Climate Data Store account and request daily temperatures; requests queue, so start early.
-2. Turn temperatures into heating degree days (a count of how cold it was, the standard measure of heating need) for each region and fiscal quarter.
-3. Guess regional weights, since the customer map is not public, and combine into one number.
-4. Fit gallons sold to that number, with the propane price as a second input.
-5. Use Open-Meteo only for testing; it is free for non-commercial use only.
-
-**First one-day test.** Plot heating degree days against gallons sold for the last ten winter quarters.
-
-**What would prove it wrong.** Weather explains less than half the variation in winter-quarter gallons.
-
-**Simple forecast to beat.** Gallons equal the same quarter last year.
-
----
-
-## 18. Carvana (CVNA) — retail units sold
+## 17. Carvana (CVNA) — retail units sold
 *Exposure: Strong. Lead: Useful (about 28 days).*
 
 **Data to collect.** Search interest in 'Carvana' from Google Trends, the daily popularity rank of Carvana's website from the Tranco list, monthly visits from Similarweb, and Carvana's retail units sold each quarter.
@@ -80,7 +60,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 19. Genting Singapore (G13) — quarterly revenue
+## 18. Genting Singapore (G13) — quarterly revenue
 *Exposure: Strong. Lead: Short (about 10 days).*
 
 **Data to collect.** Monthly visitor arrivals to Singapore from SingStat Table Builder, monthly passenger movements from Changi Airport traffic statistics, and Genting Singapore's quarterly revenue.
@@ -100,7 +80,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 20. Hims & Hers Health (HIMS) — subscribers and revenue
+## 19. Hims & Hers Health (HIMS) — subscribers and revenue
 *Exposure: Strong. Lead: Useful (about 40 days).*
 
 **Data to collect.** Search interest in the brand and its main treatments from Google Trends, daily views of the company's page from Wikipedia Pageviews Analysis, the site's daily popularity rank from the Tranco list, and the company's subscribers and revenue each quarter.
@@ -120,7 +100,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 22. Mid-America Apartment (MAA) — new-lease and blended lease rate growth
+## 21. Mid-America Apartment (MAA) — new-lease and blended lease rate growth
 *Exposure: Strong. Lead: Short (about 13 days).*
 
 **Data to collect.** Monthly asking rents by city from Zillow Research data, and MAA's new-lease and blended lease rate growth each quarter (blended mixes new tenants and renewals), plus its count of flats in each city.
@@ -140,7 +120,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 26. Sands China (1928) — quarterly net revenues
+## 25. Sands China (1928) — quarterly net revenues
 *Exposure: Strong. Lead: Short (about 20 days).*
 
 **Data to collect.** Monthly Macau gross gaming revenue (casino winnings before costs) from Macau monthly gaming statistics, back to 2010, and Sands China's quarterly total net revenues in US dollars.
@@ -160,7 +140,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 30. Recruit Holdings (6098) — HR Technology segment revenue
+## 29. Recruit Holdings (6098) — HR Technology segment revenue
 *Exposure: Medium. Lead: Useful (about 40 days).*
 
 **Data to collect.** The daily index of US job postings on Indeed from Indeed Hiring Lab data, and Recruit's quarterly HR Technology segment revenue (the Indeed and Glassdoor job sites).
@@ -180,7 +160,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 32. Wyndham Hotels (WH) — US RevPAR
+## 31. Wyndham Hotels (WH) — US RevPAR
 *Exposure: Medium. Lead: Short (about 8 days).*
 
 **Data to collect.** The monthly consumer price index for hotel and motel stays from BLS data (also charted on FRED), the national pump price from AAA gas prices, monthly road traffic from FHWA Traffic Volume Trends, and Wyndham's US RevPAR (revenue per available room) each quarter.
@@ -200,7 +180,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 34. American Airlines (AAL) — average fuel price per gallon
+## 33. American Airlines (AAL) — average fuel price per gallon
 *Exposure: Weak. Lead: Useful (about 22 days).*
 
 **Data to collect.** The daily US Gulf Coast jet fuel price from EIA open data, the weekly price shown on IATA Jet Fuel Price Monitor and the fuel cost figures in Airlines for America data as cross-checks, and American's reported average fuel price per gallon each quarter.
@@ -220,7 +200,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 42. NIO (NIO) — monthly vehicle deliveries
+## 41. NIO (NIO) — monthly vehicle deliveries
 *Exposure: Strong. Lead: Little or none (about 1 day).*
 
 **Data to collect.** Weekly Chinese insurance registrations (a car must be insured before it is driven away) of NIO-group cars from CnEVPost, and NIO's monthly deliveries.
@@ -237,6 +217,26 @@ These ideas have a pathway, but the first test is weaker than the others for the
 **What would prove it wrong.** The summed registrations miss reported deliveries by more than a tenth in most of the last 12 months.
 
 **Simple forecast to beat.** Deliveries equal last month's.
+
+---
+
+## 44. Suburban Propane (SPH) — retail propane gallons sold
+*Exposure: Strong. Lead: Long (about 40 to 47 days).*
+
+**Data to collect.** Daily temperatures across the eastern and western US from Copernicus Climate Data Store (with Open-Meteo for a quick trial), propane prices from EIA open data, and the company's retail gallons sold each quarter.
+
+**Build steps.**
+1. Open a free Copernicus Climate Data Store account and request daily temperatures; requests queue, so start early.
+2. Turn temperatures into heating degree days (a count of how cold it was, the standard measure of heating need) for each region and fiscal quarter.
+3. Guess regional weights, since the customer map is not public, and combine into one number.
+4. Fit gallons sold to that number, with the propane price as a second input.
+5. Use Open-Meteo only for testing; it is free for non-commercial use only.
+
+**First one-day test.** Plot heating degree days against gallons sold for the last ten winter quarters.
+
+**What would prove it wrong.** Weather explains less than half the variation in winter-quarter gallons.
+
+**Simple forecast to beat.** Gallons equal the same quarter last year.
 
 ---
 
