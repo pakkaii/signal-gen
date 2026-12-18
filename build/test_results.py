@@ -360,3 +360,13 @@ OVERRIDES.update({
             "the signal in one sentence": "Eurocontrol's free daily count of TUI Group flights, compared with a year earlier inside the same file.",
             "main pitfall": "TUI also buys seats on other airlines, and a growing share of its customers book flexible packages that may use them. Eurocontrol changed which airlines count as TUI during 2026."},
 })
+
+# Verbund on Energy-Charts' Austrian hydropower output (studies/c_verbund), 18 Dec 2026; verdict after three independent reviews.
+TEST_RESULT.update({
+    "Verbund": _ct("c_verbund") + "build with caution. Austria's hydropower output from Energy-Charts, times Verbund's output a year earlier and the recent drift between the two, missed Verbund's quarterly hydropower generation by 4.9% on average against 12.4% for the hardest of nine simple forecasts, winning 31 of 40 quarters and 6 of the last 8, with the whole quarter known 36 to 79 days before results. Held at caution: outside 2020 to 2023 it won 18 of 24 against the hardest but 16 of 24 against 'average of the last four quarters', and before the 2025-26 drought only 10 of 17; most of the margin comes from very dry or wet quarters. Verbund publishes no hydro figure before results. Energy-Charts' history is today's revised version, and its 2015 data is incomplete.",
+})
+OVERRIDES.update({
+    "Verbund": {"sources used": "Energy-Charts", "reported figure forecast": "Quarterly hydropower generation (4,793 GWh in July to September 2026)",
+                "the signal in one sentence": "Austria's hydropower output from Energy-Charts, summed over the quarter and compared with a year earlier.",
+                "main pitfall": "In years with normal water the forecast beats simple forecasts only about 60 to 70% of the time; price moves as much of the result as volume does."},
+})

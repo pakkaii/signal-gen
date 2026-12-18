@@ -170,6 +170,8 @@ SOURCES = {
     'eurocontrol_airports': dict(every=7, check=airports, ext='xlsx', urls=lambda: [('Airports', 'https://www.eurocontrol.int/Economics/Download/Airports.xlsx')]),
     'eurocontrol_airport_file': dict(every=7, check=text('APT_ICAO'), ext='csv', urls=airport_file),
     'steam_players': dict(every=7, many=True, check=js(lambda x: len(x) > 10), urls=lambda: [(a, f'https://steamcharts.com/app/{a}/chart-data.json') for a in steam_apps()]),
+    # Verbund test (studies/c_verbund): Austria's power output by type, last 35 days, so later revisions of Energy-Charts' history can be seen
+    'austria_power': dict(every=7, check=js(lambda x: any(p['name'] == 'Hydro Run-of-River' for p in x['production_types']) and len(x['unix_seconds']) > 2000), urls=lambda: [('last35days', f'https://api.energy-charts.info/public_power?country=at&start={ago(35)}&end={ago(0)}')]),
     'netherlands_cars': dict(every=7, check=js(lambda x: len(x) > 200), urls=lambda: [('new_cars_60days', 'https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=datum_eerste_toelating_dt%2Cmerk%2Ccount(kenteken)'
         f'&%24where=voertuigsoort%3D%27Personenauto%27%20AND%20datum_eerste_toelating_dt%3E%3D%27{ago(60)}%27%20AND%20datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland&%24group=datum_eerste_toelating_dt%2Cmerk&%24limit=50000')]),
     'spotify_artists': dict(every=7, check=text('<table', 'Streams'), ext='html', urls=lambda: [('kworb_artists', 'https://kworb.net/spotify/artists.html')]),

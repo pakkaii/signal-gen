@@ -160,27 +160,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 28. Verbund (VER) — hydropower generation and hydro coefficient
-*Exposure: Strong. Lead: Useful (30 to 43 days).*
-
-**Data to collect.** Austria's run-of-river hydro generation (power from river plants without large reservoirs), hourly from 2015, from the ENTSO-E Transparency Platform, with Energy-Charts as a visual cross-check, and Verbund's quarterly hydropower generation in GWh and hydro coefficient (river-plant output divided by its long-run average, where 1.0 is a normal year).
-
-**Build steps.**
-1. Request the free ENTSO-E Transparency Platform token by email.
-2. Download hourly Austrian run-of-river generation from 2015 and sum by quarter.
-3. Divide each quarter by the average of the same quarter in earlier years.
-4. Fit Verbund's reported coefficient to that ratio.
-5. Multiply the forecast coefficient by normal output to get GWh.
-
-**First one-day test.** Read eight quarterly totals off Energy-Charts and compare the ratio with the reported coefficient.
-
-**What would prove it wrong.** The ratio and the reported coefficient differ by more than 0.05 in most quarters, which would point to Verbund's plants on the German side of the Inn or to other owners.
-
-**Simple forecast to beat.** The hydro coefficient equals 1.0.
-
----
-
-## 31. Hexcel (HXL) — quarterly commercial aerospace sales
+## 30. Hexcel (HXL) — quarterly commercial aerospace sales
 *Exposure: Medium. Lead: Short (about 13 days).*
 
 **Data to collect.** Monthly deliveries of the A350 and A320 family from Airbus orders and deliveries, monthly 787 deliveries from Boeing orders and deliveries, and Hexcel's quarterly commercial aerospace sales.
@@ -200,7 +180,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 32. Recruit Holdings (6098) — HR Technology segment revenue
+## 31. Recruit Holdings (6098) — HR Technology segment revenue
 *Exposure: Medium. Lead: Useful (about 40 days).*
 
 **Data to collect.** The daily index of US job postings on Indeed from Indeed Hiring Lab data, and Recruit's quarterly HR Technology segment revenue (the Indeed and Glassdoor job sites).
@@ -220,7 +200,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 34. Wyndham Hotels (WH) — US RevPAR
+## 33. Wyndham Hotels (WH) — US RevPAR
 *Exposure: Medium. Lead: Short (about 8 days).*
 
 **Data to collect.** The monthly consumer price index for hotel and motel stays from BLS data (also charted on FRED), the national pump price from AAA gas prices, monthly road traffic from FHWA Traffic Volume Trends, and Wyndham's US RevPAR (revenue per available room) each quarter.
@@ -240,7 +220,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 36. American Airlines (AAL) — average fuel price per gallon
+## 35. American Airlines (AAL) — average fuel price per gallon
 *Exposure: Weak. Lead: Useful (about 22 days).*
 
 **Data to collect.** The daily US Gulf Coast jet fuel price from EIA open data, the weekly price shown on IATA Jet Fuel Price Monitor and the fuel cost figures in Airlines for America data as cross-checks, and American's reported average fuel price per gallon each quarter.
@@ -260,7 +240,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 44. NIO (NIO) — monthly vehicle deliveries
+## 43. NIO (NIO) — monthly vehicle deliveries
 *Exposure: Strong. Lead: Little or none (about 1 day).*
 
 **Data to collect.** Weekly Chinese insurance registrations (a car must be insured before it is driven away) of NIO-group cars from CnEVPost, and NIO's monthly deliveries.
@@ -280,7 +260,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 47. ZIM (ZIM) — average freight rate per TEU and revenue
+## 46. ZIM (ZIM) — average freight rate per TEU and revenue
 *Exposure: Strong. Lead: Long (about 49 days).*
 
 **Data to collect.** Weekly headline spot rates (prices for immediate shipment) from Freightos Baltic Index and Drewry World Container Index, ship fuel prices from Ship & Bunker prices, and ZIM's average freight rate per TEU (a 20-foot container) and revenue each quarter.
@@ -300,7 +280,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 49. Compass (COMP) — quarterly total transactions
+## 48. Compass (COMP) — quarterly total transactions
 *Exposure: Strong. Lead: Short (about 15 to 20 days).*
 
 **Data to collect.** Homes sold by metro area (a city and its suburbs) from Redfin Data Center, the matching sales counts from Zillow Research data as a second reading, and Compass's quarterly total transactions.
@@ -321,7 +301,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 50. Komatsu (6301) — equipment segment sales
+## 49. Komatsu (6301) — equipment segment sales
 *Exposure: Strong. Lead: Short (about 9 days).*
 
 **Data to collect.** Average monthly working hours of Komatsu machines by region from Komatsu demand, orders and KOMTRAX, and quarterly sales of the construction, mining and utility equipment segment, parts and service in particular.
@@ -341,7 +321,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 51. PACCAR (PCAR) — quarterly truck deliveries
+## 50. PACCAR (PCAR) — quarterly truck deliveries
 *Exposure: Strong. Lead: Long (about 27 days; orders point one to two quarters ahead).*
 
 **Data to collect.** Preliminary monthly North American heavy-truck orders from the ACT Research press archive, PACCAR's quarterly deliveries (40,100 in Q3 2026, of which 23,800 in the US and Canada), and its own guide for each next quarter.
@@ -361,7 +341,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 53. Subaru (7270) — quarterly consolidated unit sales and revenue
+## 52. Subaru (7270) — quarterly consolidated unit sales and revenue
 *Exposure: Strong. Lead: Little or none (about 1 day).*
 
 **Data to collect.** Monthly US sales by model from GoodCarBadCar, and Subaru's quarterly consolidated unit sales and revenue.
@@ -381,7 +361,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 54. Suzano (SUZB3) — quarterly pulp sales volume
+## 53. Suzano (SUZB3) — quarterly pulp sales volume
 *Exposure: Strong. Lead: Useful (about 25 to 35 days).*
 
 **Data to collect.** Monthly export tonnes of wood pulp (the fibre paper is made from) by Brazilian state from Comex Stat (Brazil), and Suzano's quarterly pulp sales volume in tonnes.
@@ -399,6 +379,26 @@ These ideas have a pathway, but the first test is weaker than the others for the
 **What would prove it wrong.** Over about 30 quarters, the fitted forecast misses by more than "equals last quarter" in over 40% of them.
 
 **Simple forecast to beat.** Volume equals last quarter's.
+
+---
+
+## 54. Verbund (VER) — hydropower generation and hydro coefficient
+*Exposure: Strong. Lead: Useful (30 to 43 days).*
+
+**Data to collect.** Austria's run-of-river hydro generation (power from river plants without large reservoirs), hourly from 2015, from the ENTSO-E Transparency Platform, with Energy-Charts as a visual cross-check, and Verbund's quarterly hydropower generation in GWh and hydro coefficient (river-plant output divided by its long-run average, where 1.0 is a normal year).
+
+**Build steps.**
+1. Request the free ENTSO-E Transparency Platform token by email.
+2. Download hourly Austrian run-of-river generation from 2015 and sum by quarter.
+3. Divide each quarter by the average of the same quarter in earlier years.
+4. Fit Verbund's reported coefficient to that ratio.
+5. Multiply the forecast coefficient by normal output to get GWh.
+
+**First one-day test.** Read eight quarterly totals off Energy-Charts and compare the ratio with the reported coefficient.
+
+**What would prove it wrong.** The ratio and the reported coefficient differ by more than 0.05 in most quarters, which would point to Verbund's plants on the German side of the Inn or to other owners.
+
+**Simple forecast to beat.** The hydro coefficient equals 1.0.
 
 ---
 

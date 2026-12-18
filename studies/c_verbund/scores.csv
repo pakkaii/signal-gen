@@ -1,0 +1,26 @@
+signal,cut,form,view,n,wins_v_hardest,of,miss,hardest,hardest_miss,min_wins
+all Austrian hydro (chosen),full,seasonal,all,40,31,40,4.89,S_season,12.39,30
+all Austrian hydro (chosen),full,seasonal,outside 2020-23,24,18,24,5.95,S_anomaly,13.7,16
+all Austrian hydro (chosen),full,seasonal,from 2017Q4,36,30,36,3.69,S_season,12.65,28
+all Austrian hydro (chosen),full,seasonal,"outside 2020-23, before 2025",17,10,17,6.3,S_season,11.41,10
+all Austrian hydro (chosen),full,seasonal,last 8,8,6,8,4.64,S_anomaly,14.29,6
+all Austrian hydro (chosen),full,growth_alone,all,43,34,42,6.21,S_anomaly,12.19,32
+all Austrian hydro (chosen),full,growth_alone,outside 2020-23,27,21,26,7.83,S_anomaly,12.98,16
+all Austrian hydro (chosen),full,growth_alone,from 2017Q4,36,29,36,3.42,S_season,12.65,29
+all Austrian hydro (chosen),full,growth_alone,"outside 2020-23, before 2025",20,14,20,9.18,S_normal,10.24,11
+all Austrian hydro (chosen),full,growth_alone,last 8,8,7,8,4.11,S_anomaly,14.29,5
+all Austrian hydro (chosen),two,seasonal,all,40,24,40,9.49,S_season,12.39,24
+all Austrian hydro (chosen),two,seasonal,outside 2020-23,24,15,24,11.01,S_anomaly,13.7,12
+all Austrian hydro (chosen),two,seasonal,from 2017Q4,36,23,36,8.46,S_season,12.65,22
+all Austrian hydro (chosen),two,seasonal,"outside 2020-23, before 2025",17,6,17,12.54,S_season,11.41,6
+all Austrian hydro (chosen),two,seasonal,last 8,8,5,8,8.78,S_anomaly,14.29,5
+run-of-river only (shown),full,seasonal,all,40,28,40,7.12,S_season,12.39,28
+run-of-river only (shown),full,seasonal,outside 2020-23,24,18,24,8.59,S_anomaly,13.7,15
+run-of-river only (shown),full,seasonal,from 2017Q4,36,26,36,6.03,S_season,12.65,26
+run-of-river only (shown),full,seasonal,"outside 2020-23, before 2025",17,9,17,8.31,S_season,11.41,9
+run-of-river only (shown),full,seasonal,last 8,8,5,8,9.03,S_anomaly,14.29,5
+run-of-river only (shown),two,seasonal,all,40,22,40,11.7,S_season,12.39,21
+run-of-river only (shown),two,seasonal,outside 2020-23,24,12,24,13.35,S_anomaly,13.7,11
+run-of-river only (shown),two,seasonal,from 2017Q4,36,22,36,10.48,S_season,12.65,20
+run-of-river only (shown),two,seasonal,"outside 2020-23, before 2025",17,6,17,14.3,S_season,11.41,6
+run-of-river only (shown),two,seasonal,last 8,8,4,8,11.69,S_anomaly,14.29,4

@@ -34,7 +34,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 29. CTS Eventim (EVD) — ticketing revenue
+## 28. CTS Eventim (EVD) — ticketing revenue
 *Exposure: Medium. Lead: Long (about 42 days).*
 *Sources: Google Trends; Tranco list.*
 
@@ -55,7 +55,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 30. CarMax (KMX) — used unit sales and profit per car
+## 29. CarMax (KMX) — used unit sales and profit per car
 *Exposure: Medium. Lead: Useful (about 21 days).*
 *Sources: Manheim Used Vehicle Value Index; CarGurus price trends.*
 
@@ -75,7 +75,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 35. Alphabet (GOOGL) — Google Search and other revenue
+## 34. Alphabet (GOOGL) — Google Search and other revenue
 *Exposure: Weak. Lead: Useful (about 28 days).*
 *Sources: StatCounter Global Stats.*
 
@@ -96,7 +96,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 48. Antofagasta (ANTO) — realised copper price
+## 47. Antofagasta (ANTO) — realised copper price
 *Exposure: Strong. Lead: Short (13 to 15 days).*
 *Sources: LME warehouse stock reports; Trading Economics commodities; World Bank Pink Sheet.*
 
@@ -117,7 +117,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 52. Saudi Aramco (2222) — crude production
+## 51. Saudi Aramco (2222) — crude production
 *Exposure: Strong. Lead: Short (0 to 20 days).*
 *Sources: JODI Oil; OPEC Monthly Oil Market Report.*
 
