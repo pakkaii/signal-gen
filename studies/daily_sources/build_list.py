@@ -28,6 +28,13 @@ def whole(t):
         if len(c)>=20 and c in t: t=t.replace(c,full)
     return t
 a['what_it_could_forecast']=a.what_it_could_forecast.map(whole)
+V={r['company']:r['test verdict'] for r in ideas.to_dict('records')}          # current verdicts, so labels never go stale
+LBL={'Not tested':'not tested'}
+def relabel(t):
+    for c,v in sorted(V.items(),key=lambda kv:-len(kv[0])):
+        t=re.sub(re.escape(c)+r' \((?:not tested|Not tested|Caution|Failed|Too few quarters|Passed|Not testable|Failed: no lead)\)',lambda m:f'{c} ({LBL.get(v,v)})',t)
+    return t
+a['what_it_could_forecast']=a.what_it_could_forecast.map(relabel)
 a.loc[a.id=='S044','what_it_could_forecast']='Ryanair: monthly passengers (Passed); Wizz Air: monthly seats flown (Passed) and passengers (Caution); airport passengers at Athens, Aena, Fraport and Vienna (Caution); easyJet and Lufthansa (Too few quarters)'
 a.loc[a.id=='S003','what_it_could_forecast']='What we save covers US refineries only: refinery use at US refiners. Other plants (steelworks, smelters) need a list of plant positions first'
 a.loc[a.id=='S044','terms']="The notice inside each workbook: may be copied in whole or in part if EUROCONTROL's copyright notice and disclaimer are included; the information may not be modified without written permission. An earlier note of ours also said 'not for commercial purposes'; that wording was not found on 17 Dec 2026 (unverified). The robots file allows the addresses."
