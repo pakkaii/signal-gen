@@ -1,0 +1,16 @@
+1. Against Hydro's own booking (the price at which it had already sold part of the quarter, published with the previous results):
+    outside 31/41 (miss 0.78% v 1.96%), last 8 7/8 (miss 0.63% v 3.03%)
+    before the last 8, outside 2020-23: 24/33 (miss 0.82% v 1.71%)
+    booking mix (booked share at the booked price, the rest at the form): outside 38/41 (miss 1.0% v 1.96%), last 8 8/8 (miss 1.89% v 3.03%)
+    smallest winning margins over the booking outside 2020-23 (points): 2024Q3 0.02, 2015Q2 0.07, 2014Q1 0.09, 2025Q1 0.16, 2019Q4 0.17, 2013Q1 0.30, 2013Q3 0.51, 2017Q4 0.58, 2025Q2 0.79, 2017Q1 0.93, 2017Q3 1.03, 2014Q2 1.21, 2016Q2 1.25, 2017Q2 1.37, 2013Q2 1.45, 2018Q
+2. Noise:
+   monthly price error 0.5%: bars met v S_growth in 100%, v the booking in 84% of draws
+   monthly price error 1.0%: bars met v S_growth in 100%, v the booking in 45% of draws
+   monthly price error 2.0%: bars met v S_growth in 99%, v the booking in 7% of draws
+3. Nearby versions:
+   2-month lag (0.5 m-3, m-2, m-1, 0.5 m0): v S_growth outside 30/40 (miss 1.49% v 4.03%), last 8 5/8 (miss 1.8% v 4.02%); v booking outside 27/41 (miss 1.46% v 1.96%), last 8 6/8 (miss 1.8% v 3.03%)
+   1-month lag (0.5 m-1, m0, m+1, 0.5 m+2; needs the 3rd month: shorter lead): v S_growth outside 26/40 (miss 2.2% v 4.03%), last 8 5/8 (miss 2.55% v 4.02%); v booking outside 18/41 (miss 2.3% v 1.96%), last 8 5/8 (miss 2.55% v 3.03%)
+   2022Q2 hedge set to zero (Hydro bought back that quarter's volumes): outside 37/40 (miss 0.74% v 4.03%), last 8 8/8 (miss 0.63% v 4.02%)
+4. Misses of the last 8 (%): 2024Q4 +0.95, 2025Q1 -0.31, 2025Q2 -1.92, 2025Q3 +0.05, 2025Q4 +0.05, 2026Q1 +0.21, 2026Q2 +1.05, 2026Q3 -0.47
+   since 2024, mean miss -0.02%
+   lead from the forecast date to the results (days): median 51 range 44 to 93

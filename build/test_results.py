@@ -458,3 +458,24 @@ NEW_ROWS += [
 TEST_RESULT.update({
     "Eneva": _ct("c_eneva") + "build with caution, close to worth building. Brazil's grid operator's free hourly output of Eneva's own thermal plants, times last quarter's ratio of reported to that sum, forecast quarterly thermal generation in 36 of 37 quarters against the average of the last four quarters (miss 2.3% against 53%), 21 of 21 outside 2020 to 2023 (1.6% against 61%) and 8 of the last 8, with 5 of 5 on the quarters not seen before freezing, 11 to 15 days before the operational release. Held at caution because three of the last eight quarters were seen before the method was fixed, the release-day versions of the monthly files are unverified (they are rewritten for a month), and the dataset dates from May 2024. Three independent reviewers agreed. A forward forecast for October to December 2026 is to be saved in early January 2027.",
 })
+
+# Norsk Hydro on the World Bank aluminium price (studies/c_norsk_hydro), 19 Dec 2026; new idea 3 of the 18 Dec idea run.
+# Verdict after three independent reviews (future data, source figures, verdict against the rules).
+NEW_ROWS += [
+    R("Aluminium", "Norsk Hydro", "NHY, Oslo Bors",
+      "Quarterly realised LME aluminium price (USD 3,240 per tonne in July to September 2026)",
+      "The World Bank's free monthly aluminium price, delayed 1.5 months as Hydro says its realised price lags the market, less the effect of the strategic hedges Hydro discloses (tonnes and price).",
+      "World Bank Pink Sheet",
+      "Hydro sells its metal at the market price of about 1.5 to 2 months earlier, apart from the share it has fixed in advance through hedges, so the delayed market price, adjusted for the hedges, should equal its realised price.",
+      "With each set of results Hydro states the price at which it has already sold 50 to 85% of the next quarter (its booking), about 5 weeks before this forecast can be made; results come 3 to 7 weeks after the quarter.",
+      "About 44 to 93 (median 51; assumed, the World Bank's publication day not measured)",
+      "50 to 75%: the realised price sets the revenue of the Aluminium Metal business with volume, one of Hydro's largest; it is a price, not a volume",
+      "World Bank prices from 1960; Hydro's figure from 2012 here", "59 (41 outside 2020 to 2023)", "Monthly",
+      "The method is Hydro's own published recipe and its booking already covers most of the quarter; against the booking the edge is narrow and depends on the exact delay chosen.",
+      "None: World Bank data is free with attribution.",
+      (5, 3, 5, 5, 5),
+      "https://www.worldbank.org/en/research/commodity-markets ; https://www.hydro.com/en/global/investors/reports-and-presentations/quarterly-reports/ ; see studies/c_norsk_hydro/reported.csv for the document behind each quarter"),
+]
+TEST_RESULT.update({
+    "Norsk Hydro": _ct("c_norsk_hydro") + "build with caution. The World Bank's free monthly aluminium price, delayed 1.5 months as Hydro says, less the effect of Hydro's disclosed strategic hedges, forecast its quarterly realised LME price far better than forecasts from its own past figures (37 of 40 quarters outside 2020 to 2023, miss 0.74% against 4.03%; 8 of the last 8). But against Hydro's own booking (the price at which it had already sold most of the quarter, published five weeks earlier), which the rules count as a simple forecast, it won 31 of 41 outside 2020 to 2023 (0.78% against 1.96%) and 7 of the last 8, with 24 of 33 before the last 8, so the pass hangs on one quarter; the delay and hedge term were chosen after seeing some quarters, and a 1.75-month delay fails. Three independent reviewers agreed. It is Hydro's own published recipe, so not a market edge.",
+})

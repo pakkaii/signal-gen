@@ -1,0 +1,16 @@
+form,view,hardest,n,wins,of,miss,hard_miss
+form,all,S_growth,59,53,56,0.94,5.33
+form,outside 2020-23,S_growth,43,37,40,0.74,4.03
+form,"outside, before the last 8",S_growth,35,29,32,0.77,4.03
+form,last 8,S_growth,8,8,8,0.63,4.02
+form,"last 8, not seen before freezing",S_growth,4,4,4,0.81,3.28
+lagged,all,S_growth,59,48,56,1.58,5.33
+lagged,outside 2020-23,S_growth,43,33,40,1.12,4.03
+lagged,"outside, before the last 8",S_growth,35,28,32,0.85,4.03
+lagged,last 8,S_growth,8,5,8,2.21,4.02
+lagged,"last 8, not seen before freezing",S_growth,4,3,4,1.58,3.28
+plain_avg,all,S_growth,59,32,56,4.02,5.33
+plain_avg,outside 2020-23,S_growth,43,22,40,3.3,4.03
+plain_avg,"outside, before the last 8",S_growth,35,20,32,2.87,4.03
+plain_avg,last 8,S_growth,8,2,8,5.01,4.02
+plain_avg,"last 8, not seen before freezing",S_growth,4,1,4,4.62,3.28
