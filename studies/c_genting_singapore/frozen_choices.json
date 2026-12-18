@@ -1,0 +1,10 @@
+{"written": "2026-12-18, before any Genting Singapore revenue figure was collected. Seen beforehand: only Q3 2026 revenue in the ideas list (S$566.1m).",
+ "figure": "Genting Singapore's group revenue for each calendar quarter (S$ m), as first announced. Quarters reported only inside a half year or full year are the difference of two first-announced totals.",
+ "release_date": "the date of the company's business update or results announcement.",
+ "signal": "International visitor arrivals to Singapore by air, total (data.gov.sg dataset d_d51bb6d1c330bf86d65de412a1daf86a, Singapore Department of Statistics), summed over the calendar quarter.",
+ "signal_shown_alongside": "air plus land arrivals (land excludes Malaysians arriving by land); arrivals from mainland China alone (never chosen).",
+ "public_dates": "each month's arrivals taken as public 31 days after the month ends (seen for September 2026 in the Far East Hospitality study; earlier months unverified). A quarter's forecast uses only months public the day before Genting's release; months not yet public are filled with the same month a year earlier x the year-on-year growth of the months that are public.",
+ "form": "seasonal: revenue a year earlier x arrivals growth on the same quarter a year earlier x average drift over the last 3 quarters announced before the release (drift = revenue growth / arrivals growth). growth_alone shown alongside, never chosen.",
+ "simple_forecasts": "same as last quarter; same quarter a year ago; same growth as last quarter; average of last 4 quarters; average of the same quarter 1 and 2 years ago; same quarter a year ago x average growth of last 3 quarters; last-4 average x average seasonal share. Only figures announced before the release.",
+ "bar": "at least 70% wins against the hardest simple forecast (smallest average miss) over at least 12 quarters, also outside 2020 to 2023; at least 5 of the last 8; smaller average miss; fewest wins against any simple forecast also reported.",
+ "known_limits": "Arrivals cover the whole city; high-roller casino play can swing revenue by luck; arrivals history is today's version."}

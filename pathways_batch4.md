@@ -11,7 +11,7 @@ These 72 ideas come from the notes you sent on 20 November 2026. They are groupe
 
 # Cruise tracking
 
-## 153. Viking (VIK) — occupancy and revenue in low-water quarters
+## 152. Viking (VIK) — occupancy and revenue in low-water quarters
 *Exposure: Medium. Lead: Long (about 48 days).*
 *Sources: CruiseMapper; PEGELONLINE river levels.*
 
@@ -59,7 +59,7 @@ The tracker cannot see occupancy or prices, so it cannot estimate revenue.
 
 # Baltic and North Sea shipping
 
-## 139. HHLA (HHLA) — container throughput
+## 138. HHLA (HHLA) — container throughput
 *Exposure: Medium. Lead: Useful (about 35 days).*
 *Sources: IMF PortWatch; Danish Maritime Authority AIS archive; Kiel Trade Indicator.*
 
@@ -219,7 +219,7 @@ Rough was reported empty in 2026 and may close without government support, so th
 
 # Rig count
 
-## 142. Liberty Energy (LBRT) — quarterly revenue
+## 141. Liberty Energy (LBRT) — quarterly revenue
 *Exposure: Medium. Lead: Short (about 19 days).*
 *Sources: Baker Hughes rig count; EIA open data.*
 
@@ -242,7 +242,7 @@ The count is drilling rigs, not fracturing crews, so it is a rough guide at best
 
 ---
 
-## 159. Patterson-UTI (PTEN) — average rigs operating
+## 158. Patterson-UTI (PTEN) — average rigs operating
 *Exposure: Weak. Lead: Little or none (1 to 5 days).*
 *Sources: Baker Hughes rig count.*
 
@@ -371,7 +371,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 # Crop conditions
 
-## 90. Adecoagro (AGRO) — sugarcane crushed
+## 89. Adecoagro (AGRO) — sugarcane crushed
 *Exposure: Medium. Lead: Useful (about 35 days).*
 *Sources: USDA Crop Explorer; NASA GLAM; NOAA ENSO Diagnostic Discussion.*
 
@@ -673,7 +673,7 @@ The company clusters shops on purpose and gives no figure for the drag, so read 
 
 # Flight data
 
-## 98. JetBlue (JBLU) — quarterly unit revenue and capacity
+## 97. JetBlue (JBLU) — quarterly unit revenue and capacity
 *Exposure: Medium. Lead: Useful (about 25 days).*
 *Sources: TSA passenger volumes; BLS data; adsb.lol.*
 
@@ -696,7 +696,7 @@ One national total cannot show JetBlue's own routes, so treat this as a market c
 
 ---
 
-## 118. Athens Airport (AIA) — monthly passengers
+## 117. Athens Airport (AIA) — monthly passengers
 *Exposure: Strong. Lead: Little or none (under 7 days).*
 *Sources: Eurocontrol performance data; adsb.lol; Google Trends.*
 
@@ -718,7 +718,7 @@ The airport reports about 6 days after month end, so the flight count is a runni
 
 ---
 
-## 178. Lufthansa (LHA) — quarterly flights and passengers
+## 177. Lufthansa (LHA) — quarterly flights and passengers
 *Exposure: Strong. Lead: Useful (about 30 days).*
 *Sources: adsb.lol; Eurocontrol performance data; OpenSky Network.*
 
@@ -741,7 +741,7 @@ The count reads volume only: flights fell 3% in Q3 2026 while revenue rose 9%.
 
 ---
 
-## 179. Flughafen Wien (FLU) — monthly passengers and movements
+## 178. Flughafen Wien (FLU) — monthly passengers and movements
 *Exposure: Strong. Lead: Short (about 12 to 19 days).*
 *Sources: Eurocontrol performance data; adsb.lol.*
 
@@ -879,7 +879,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 # Shipment records
 
-## 123. Lovesac (LOVE) — quarterly net sales
+## 122. Lovesac (LOVE) — quarterly net sales
 *Exposure: Strong. Lead: Short (roughly 10 to 25 days, unverified).*
 *Sources: ImportYeti.*
 
@@ -899,7 +899,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 ---
 
-## 130. YETI (YETI) — quarterly net sales
+## 129. YETI (YETI) — quarterly net sales
 *Exposure: Strong. Lead: Short (roughly 10 to 25 days, unverified).*
 *Sources: ImportYeti.*
 
@@ -1049,7 +1049,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 # Rail traffic
 
-## 134. CSX (CSX) — quarterly volume and intermodal
+## 133. CSX (CSX) — quarterly volume and intermodal
 *Exposure: Medium. Lead: Little or none (the company posts its own weekly carloads).*
 *Sources: AAR rail traffic; Port of Los Angeles container statistics.*
 
@@ -1069,7 +1069,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 ---
 
-## 152. Union Pacific (UNP) — quarterly carloads by commodity
+## 151. Union Pacific (UNP) — quarterly carloads by commodity
 *Exposure: Medium. Lead: Little or none (the company posts its own weekly carloads).*
 *Sources: AAR rail traffic.*
 
@@ -1089,7 +1089,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 ---
 
-## 156. Greenbrier (GBX) — railcar orders and deliveries
+## 155. Greenbrier (GBX) — railcar orders and deliveries
 *Exposure: Weak. Lead: Short (10 to 20 days when orders are announced early; about 50 before results).*
 *Sources: AAR rail traffic.*
 
@@ -1153,7 +1153,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 # German truck mileage
 
-## 164. DHL Group (DHL) — German parcel and freight volumes
+## 163. DHL Group (DHL) — German parcel and freight volumes
 *Exposure: Weak. Lead: Useful (about 27 days).*
 *Sources: German truck toll mileage index; Dashboard Deutschland.*
 
@@ -1287,7 +1287,7 @@ This explains the past and gives a running on or off check, not a forecast.
 
 # Machine working hours
 
-## 137. Epiroc (EPI A) — orders received
+## 136. Epiroc (EPI A) — orders received
 *Exposure: Medium. Lead: Short (about 8 to 18 days).*
 *Sources: Komatsu demand, orders and KOMTRAX.*
 
@@ -1308,7 +1308,7 @@ This explains the past and gives a running on or off check, not a forecast.
 
 ---
 
-## 157. Kubota (6326) — North American machinery revenue
+## 156. Kubota (6326) — North American machinery revenue
 *Exposure: Weak. Lead: Useful (about 20 to 30 days).*
 *Sources: Komatsu demand, orders and KOMTRAX; AEM market data.*
 
@@ -1395,7 +1395,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 # Office attendance
 
-## 150. SL Green (SLG) — Manhattan occupancy and leasing
+## 149. SL Green (SLG) — Manhattan occupancy and leasing
 *Exposure: Medium. Lead: Short (about 14 days).*
 *Sources: Kastle Back to Work Barometer; MTA ridership (New York).*
 
@@ -1416,7 +1416,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 ---
 
-## 163. Aramark (ARMK) — US business dining growth
+## 162. Aramark (ARMK) — US business dining growth
 *Exposure: Weak. Lead: Useful (about 38 days).*
 *Sources: Kastle Back to Work Barometer.*
 
@@ -1481,7 +1481,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 # Job postings
 
-## 89. AMN Healthcare (AMN) — nurse and allied staffing revenue
+## 88. AMN Healthcare (AMN) — nurse and allied staffing revenue
 *Exposure: Medium. Lead: Useful (about 29 days).*
 *Sources: Indeed Hiring Lab data; BLS data.*
 
@@ -1502,7 +1502,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 ---
 
-## 107. ZipRecruiter (ZIP) — revenue and paid employers
+## 106. ZipRecruiter (ZIP) — revenue and paid employers
 *Exposure: Medium. Lead: Useful (about 33 days).*
 *Sources: Indeed Hiring Lab data; Revelio Labs public labor statistics.*
 
@@ -1524,7 +1524,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 ---
 
-## 148. Randstad (RAND) — revenue growth by country
+## 147. Randstad (RAND) — revenue growth by country
 *Exposure: Medium. Lead: Short (about 14 days).*
 *Sources: Indeed Hiring Lab data; Cedefop Skills-OVATE.*
 
@@ -1545,7 +1545,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 ---
 
-## 149. SEEK (SEK) — Australian job ad volumes and revenue
+## 148. SEEK (SEK) — Australian job ad volumes and revenue
 *Exposure: Medium. Lead: Short (about 13 days).*
 *Sources: Indeed Hiring Lab data.*
 

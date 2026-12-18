@@ -380,3 +380,8 @@ TEST_RESULT.update({
 TEST_RESULT.update({
     "Suburban Propane Partners": _ct("c_suburban_propane") + "build with caution, weakly. NOAA's free daily heating degree days, weighted by homes heating with propane, fitted to Suburban's retail gallons in the two heating quarters on earlier winters only, cut the average miss (5.4% against 8.3%) but won only 15 of 26 winters against the hardest simple forecast, 9 of 18 outside 2020 to 2023, and 2 of the last 8, where it missed by more (5.8% against 4.7%). The fit learned a 3%-a-year volume decline from 2009 to 2016 that has since eased, so it now forecasts too low. Weather is known about 40 days before results and Suburban publishes no earlier volume figure. NOAA's degree-day files are not in the original source list.",
 })
+
+# Genting Singapore on Singapore visitor arrivals (studies/c_genting_singapore), 18 Dec 2026. Not a pass; not independently reviewed.
+TEST_RESULT.update({
+    "Genting Singapore": _ct("c_genting_singapore") + "skip. Singapore's monthly visitor arrivals by air, times revenue a year earlier and the recent drift between the two, forecast Genting Singapore's quarterly revenue in only 3 of 11 quarters from 2024 against the hardest simple forecast (miss 14.1% against 8.4%) and 2 of the last 8. Arrivals grew a steady 0 to 15% a year while revenue swung from -20% to +62% with high-roller volume and win rate. Air plus land arrivals and arrivals from China did as badly. Company figures were read through the owner's Quartr connection (from 2021 only); the signal is free.",
+})

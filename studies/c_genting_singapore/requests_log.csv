@@ -1,0 +1,12 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-18T02:46:59+00:00,data.gov.sg,GET,https://data.gov.sg/api/action/package_search?q=visitor%20arrivals&rows=20,404,2,,
+2026-12-18T02:46:59+00:00,www.gentingsingapore.com,GET,https://www.gentingsingapore.com/robots.txt,200,74,,
+2026-12-18T02:47:02+00:00,api-production.data.gov.sg,GET,https://api-production.data.gov.sg/v2/public/api/datasets?query=visitor%20arrivals,200,7308,,
+2026-12-18T02:47:02+00:00,gentingsingapore.com,GET,https://gentingsingapore.com/sitemap.xml,403,3000,,
+2026-12-18T02:47:09+00:00,api-production.data.gov.sg,GET,https://api-production.data.gov.sg/v2/public/api/datasets?page=1,200,7308,,
+2026-12-18T02:47:27+00:00,data.gov.sg,GET,https://data.gov.sg/api/action/datastore_search?resource_id=d_d51bb6d1c330bf86d65de412a1daf86a&limit=1000,200,145100,"Fri, 18 Dec 2026 02:47:27 GMT",data/arrivals_air.json
+2026-12-18T02:47:35+00:00,data.gov.sg,GET,https://data.gov.sg/api/action/datastore_search?resource_id=d_52c69f33b24be7c6da27652fd2e0d308&limit=1000,200,133351,"Fri, 18 Dec 2026 02:47:35 GMT",data/arrivals_land.json
+2026-12-18T02:47:41+00:00,www.gentingsingapore.com,GET,https://www.gentingsingapore.com/,403,3000,,
+2026-12-18T02:47:48+00:00,www.sgx.com,GET,https://www.sgx.com/robots.txt,200,63,"Sat, 05 Dec 2026 03:51:34 GMT",
+2026-12-18T02:47:48+00:00,api.sgx.com,GET,https://api.sgx.com/robots.txt,403,23,,
+2026-12-18T02:47:48+00:00,links.sgx.com,GET,https://links.sgx.com/robots.txt,200,2822,,
