@@ -41,3 +41,5 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-18T04:47:05+00:00,www.antofagasta.co.uk,GET,https://www.antofagasta.co.uk/investors/news/?year=2009&page=2,200,253105,,data/news_2009_2.html
 2026-12-18T05:12:05+00:00,www.worldbank.org,GET,https://www.worldbank.org/en/research/commodity-markets,200,56556,"Thu, 10 Dec 2026 10:09:19 GMT",data/wb_page.html
 2026-12-18T05:12:05+00:00,thedocs.worldbank.org,GET,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx,200,588632,"Wed, 02 Dec 2026 20:08:47 GMT",data/CMO-Historical-Data-Monthly.xlsx
+2026-12-18T05:29:50+00:00,www.worldbank.org,GET,https://www.worldbank.org/en/research/commodity-markets,200,56556,"Thu, 10 Dec 2026 10:09:19 GMT",
+2026-12-18T05:29:50+00:00,thedocs.worldbank.org,GET,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx,200,588632,"Wed, 02 Dec 2026 20:08:47 GMT",data/CMO-Historical-Data-Monthly.xlsx
