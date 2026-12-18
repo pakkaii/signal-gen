@@ -1,0 +1,163 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-18T02:51:08+00:00,files.zillowstatic.com,GET,https://files.zillowstatic.com/robots.txt,200,109,"Tue, 14 Nov 2023 00:58:01 GMT",
+2026-12-18T02:51:09+00:00,www.zillow.com,GET,https://www.zillow.com/research/data/,200,366679,,data/zillow_data_page.html
+2026-12-18T02:51:18+00:00,www.zillow.com,GET,https://www.zillow.com/robots.txt,200,19203,"Thu, 29 Oct 2026 00:06:15 GMT",
+2026-12-18T02:51:29+00:00,files.zillowstatic.com,GET,https://files.zillowstatic.com/research/public_csvs/zori/Metro_zori_uc_sfrcondomfr_sm_month.csv,200,1093949,"Wed, 16 Dec 2026 02:16:42 GMT",data/zori_metro.csv
+2026-12-18T02:51:29+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000912595.json,200,159816,,data/submissions.json
+2026-12-18T02:51:37+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000119312526436173/,200,13559,,
+2026-12-18T02:51:44+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000119312526436173/maa-ex99_1.htm,200,1365090,"Wed, 28 Oct 2026 20:16:03 GMT",data/pr_2026-10-28.htm
+2026-12-18T02:52:09+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000912595-submissions-001.json,200,243256,,data/CIK0000912595-submissions-001.json
+2026-12-18T02:52:09+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259510000008/,200,11596,,
+2026-12-18T02:52:16+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259510000008/ex99-1.htm,200,413201,"Thu, 19 Oct 2017 20:56:44 GMT",data/pr_2010-02-04.htm
+2026-12-18T02:52:24+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259510000033/,200,11601,,
+2026-12-18T02:52:31+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420410041639/,200,11634,,
+2026-12-18T02:52:38+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420410041639/v192434_ex99-1.htm,200,524228,"Thu, 19 Oct 2017 21:05:26 GMT",data/pr_2010-08-05.htm
+2026-12-18T02:52:46+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420410057673/,200,11634,,
+2026-12-18T02:52:53+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420410057673/v200835_ex99-1.htm,200,428641,"Thu, 19 Oct 2017 21:05:26 GMT",data/pr_2010-11-04.htm
+2026-12-18T02:53:01+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420411005739/,200,11633,,
+2026-12-18T02:53:08+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420411005739/v209781_ex99-1.htm,200,210947,"Thu, 19 Oct 2017 21:05:31 GMT",data/pr_2011-02-03.htm
+2026-12-18T02:53:16+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420411026447/,200,11634,,
+2026-12-18T02:53:23+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420411026447/v220853_ex99-1.htm,200,135198,"Thu, 19 Oct 2017 21:05:44 GMT",data/pr_2011-05-05.htm
+2026-12-18T02:53:30+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420411044063/,200,11634,,
+2026-12-18T02:53:38+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420411044063/v230630_ex99-1.htm,200,199820,"Thu, 19 Oct 2017 21:05:53 GMT",data/pr_2011-08-05.htm
+2026-12-18T02:53:45+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420411061158/,200,11634,,
+2026-12-18T02:53:53+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420411061158/v238866_ex99-1.htm,200,338409,"Thu, 19 Oct 2017 21:06:04 GMT",data/pr_2011-11-03.htm
+2026-12-18T02:54:00+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420412005528/,200,11633,,
+2026-12-18T02:54:07+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420412005528/v300961_ex99-1.htm,200,330355,"Thu, 19 Oct 2017 21:06:19 GMT",data/pr_2012-02-02.htm
+2026-12-18T02:54:15+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420412025879/,200,11633,,
+2026-12-18T02:54:22+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420412025879/v311656_ex99-1.htm,200,321732,"Thu, 19 Oct 2017 21:06:38 GMT",data/pr_2012-05-03.htm
+2026-12-18T02:54:29+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420412042586/,200,11633,,
+2026-12-18T02:54:37+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420412042586/v320049_ex99-1.htm,200,301908,"Thu, 19 Oct 2017 21:06:44 GMT",data/pr_2012-08-02.htm
+2026-12-18T02:54:44+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420412058926/,200,11633,,
+2026-12-18T02:54:52+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420412058926/v327009_ex99-1.htm,200,409253,"Thu, 19 Oct 2017 21:06:49 GMT",data/pr_2012-11-01.htm
+2026-12-18T02:54:59+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420413006442/,200,11633,,
+2026-12-18T02:55:06+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420413006442/v333737_ex99-1.htm,200,290158,"Thu, 19 Oct 2017 21:06:54 GMT",data/pr_2013-02-06.htm
+2026-12-18T02:55:14+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420413025722/,200,11633,,
+2026-12-18T02:55:21+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420413025722/v343377_ex99-1.htm,200,246225,"Thu, 19 Oct 2017 21:07:00 GMT",data/pr_2013-05-01.htm
+2026-12-18T02:55:28+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420413042214/,200,11633,,
+2026-12-18T02:55:36+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420413042214/v351276_ex99-1.htm,200,333659,"Thu, 19 Oct 2017 21:07:01 GMT",data/pr_2013-07-31.htm
+2026-12-18T02:55:43+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420413059224/,200,11634,,
+2026-12-18T02:55:51+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420413059224/v359511_ex99-1.htm,200,304719,"Thu, 19 Oct 2017 21:07:02 GMT",data/pr_2013-11-06.htm
+2026-12-18T02:55:58+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420414006149/,200,11633,,
+2026-12-18T02:56:05+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000114420414006149/v367218_ex99-1.htm,200,344275,"Thu, 19 Oct 2017 21:07:07 GMT",data/pr_2014-02-05.htm
+2026-12-18T02:56:13+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259514000009/,200,11845,,
+2026-12-18T02:56:20+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259514000017/,200,11843,,
+2026-12-18T02:56:28+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259514000024/,200,11841,,
+2026-12-18T02:56:35+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259515000003/,200,11843,,
+2026-12-18T02:56:42+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259515000011/,200,11875,,
+2026-12-18T02:56:50+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259515000018/,200,11867,,
+2026-12-18T02:56:57+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259515000023/,200,11867,,
+2026-12-18T02:57:04+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259516000029/,200,11869,,
+2026-12-18T02:57:12+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259516000034/,200,11841,,
+2026-12-18T02:57:19+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259516000044/,200,11841,,
+2026-12-18T02:57:28+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259516000050/,200,11841,,
+2026-12-18T02:57:35+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259517000003/,200,11847,,
+2026-12-18T02:57:42+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259517000007/,200,11847,,
+2026-12-18T02:57:50+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259517000014/,200,11851,,
+2026-12-18T02:57:57+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259517000019/,200,11851,,
+2026-12-18T02:58:04+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259518000003/,200,11847,,
+2026-12-18T02:58:12+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259518000038/,200,11845,,
+2026-12-18T02:58:19+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259518000054/,200,11845,,
+2026-12-18T02:58:26+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259519000005/,200,11855,,
+2026-12-18T02:58:34+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259519000022/,200,11869,,
+2026-12-18T02:58:41+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459019027489/,200,11864,,
+2026-12-18T02:58:48+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459019027489/maa-ex991_7.htm,200,1300773,"Wed, 31 Jul 2019 20:16:01 GMT",data/pr_2019-07-31.htm
+2026-12-18T02:58:56+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459019038817/,200,14478,,
+2026-12-18T02:59:03+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459019038817/maa-ex991_7.htm,200,1323211,"Wed, 30 Oct 2019 20:37:48 GMT",data/pr_2019-10-30.htm
+2026-12-18T02:59:10+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459020002462/,200,14478,,
+2026-12-18T02:59:18+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459020002462/maa-ex991_7.htm,200,1337052,"Wed, 29 Jan 2020 21:20:23 GMT",data/pr_2020-01-29.htm
+2026-12-18T02:59:25+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459020021970/,200,14478,,
+2026-12-18T02:59:33+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459020021970/maa-ex991_6.htm,200,1000239,"Wed, 06 May 2020 20:26:49 GMT",data/pr_2020-05-06.htm
+2026-12-18T02:59:41+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459020034296/,200,14479,,
+2026-12-18T02:59:49+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459020034296/maa-ex991_6.htm,200,1418241,"Wed, 29 Jul 2020 20:25:38 GMT",data/pr_2020-07-29.htm
+2026-12-18T02:59:56+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459020048350/,200,14479,,
+2026-12-18T03:00:03+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459020048350/maa-ex991_7.htm,200,1423007,"Wed, 28 Oct 2020 20:18:33 GMT",data/pr_2020-10-28.htm
+2026-12-18T03:00:11+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459021004090/,200,14479,,
+2026-12-18T03:00:18+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459021004090/maa-ex991_6.htm,200,1451744,"Wed, 03 Feb 2021 21:52:31 GMT",data/pr_2021-02-03.htm
+2026-12-18T03:00:26+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459021021368/,200,14478,,
+2026-12-18T03:00:33+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459021021368/maa-ex991_6.htm,200,1035892,"Wed, 28 Apr 2021 20:18:56 GMT",data/pr_2021-04-28.htm
+2026-12-18T03:00:40+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459021038630/,200,14479,,
+2026-12-18T03:00:48+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000156459021038630/maa-ex991_6.htm,200,1475852,"Wed, 28 Jul 2021 20:18:30 GMT",data/pr_2021-07-28.htm
+2026-12-18T03:00:55+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017021002375/,200,14455,,
+2026-12-18T03:01:03+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017021002375/maa-ex99_1.htm,200,1401972,"Wed, 27 Oct 2021 20:19:02 GMT",data/pr_2021-10-27.htm
+2026-12-18T03:01:10+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017022000683/,200,14455,,
+2026-12-18T03:01:17+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017022000683/maa-ex99_1.htm,200,1385938,"Wed, 02 Feb 2022 21:24:50 GMT",data/pr_2022-02-02.htm
+2026-12-18T03:01:25+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017022006380/,200,14455,,
+2026-12-18T03:01:32+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017022006380/maa-ex99_1.htm,200,1222161,"Wed, 27 Apr 2022 20:20:15 GMT",data/pr_2022-04-27.htm
+2026-12-18T03:01:42+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017022013215/,200,14452,,
+2026-12-18T03:01:49+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017022013215/maa-ex99_1.htm,200,1707944,"Wed, 27 Jul 2022 20:17:01 GMT",data/pr_2022-07-27.htm
+2026-12-18T03:01:57+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017022020176/,200,14455,,
+2026-12-18T03:02:04+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017022020176/maa-ex99_1.htm,200,1828459,"Wed, 26 Oct 2022 20:21:11 GMT",data/pr_2022-10-26.htm
+2026-12-18T03:02:12+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017023001608/,200,14455,,
+2026-12-18T03:02:20+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017023001608/maa-ex99_1.htm,200,1703737,"Wed, 01 Feb 2023 21:18:26 GMT",data/pr_2023-02-01.htm
+2026-12-18T03:02:27+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017023014824/,200,14455,,
+2026-12-18T03:02:34+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017023014824/maa-ex99_1.htm,200,1263963,"Wed, 26 Apr 2023 20:18:50 GMT",data/pr_2023-04-26.htm
+2026-12-18T03:02:43+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017023034730/,200,14454,,
+2026-12-18T03:02:51+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017023034730/maa-ex99_1.htm,200,1718712,"Wed, 26 Jul 2023 20:18:42 GMT",data/pr_2023-07-26.htm
+2026-12-18T03:02:58+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017023055196/,200,14455,,
+2026-12-18T03:03:05+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017023055196/maa-ex99_1.htm,200,1455022,"Wed, 25 Oct 2023 20:18:34 GMT",data/pr_2023-10-25.htm
+2026-12-18T03:03:13+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017024012216/,200,13783,,
+2026-12-18T03:03:20+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017024012216/maa-ex99_1.htm,200,1142732,"Wed, 07 Feb 2024 21:17:34 GMT",data/pr_2024-02-07.htm
+2026-12-18T03:03:27+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017024051311/,200,13782,,
+2026-12-18T03:03:35+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017024051311/maa-ex99_1.htm,200,844909,"Wed, 01 May 2024 20:23:13 GMT",data/pr_2024-05-01.htm
+2026-12-18T03:03:42+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017024088601/,200,13783,,
+2026-12-18T03:03:50+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017024088601/maa-ex99_1.htm,200,1142479,"Wed, 31 Jul 2024 20:17:21 GMT",data/pr_2024-07-31.htm
+2026-12-18T03:03:58+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017024119008/,200,13783,,
+2026-12-18T03:04:05+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017024119008/maa-ex99_1.htm,200,1177494,"Wed, 30 Oct 2024 20:16:43 GMT",data/pr_2024-10-30.htm
+2026-12-18T03:04:13+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017025014487/,200,13784,,
+2026-12-18T03:04:20+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017025014487/maa-ex99_1.htm,200,1411435,"Wed, 05 Feb 2025 21:15:57 GMT",data/pr_2025-02-05.htm
+2026-12-18T03:04:27+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017025061071/,200,13783,,
+2026-12-18T03:04:35+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017025061071/maa-ex99_1.htm,200,1001662,"Wed, 30 Apr 2025 20:15:34 GMT",data/pr_2025-04-30.htm
+2026-12-18T03:04:42+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017025100254/,200,13559,,
+2026-12-18T03:04:49+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000095017025100254/maa-ex99_1.htm,200,1364857,"Wed, 30 Jul 2025 20:15:36 GMT",data/pr_2025-07-30.htm
+2026-12-18T03:04:57+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000119312525256342/,200,13559,,
+2026-12-18T03:05:04+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000119312525256342/maa-ex99_1.htm,200,1372789,"Wed, 29 Oct 2025 20:16:05 GMT",data/pr_2025-10-29.htm
+2026-12-18T03:05:11+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000119312526037610/,200,13559,,
+2026-12-18T03:05:18+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000119312526037610/maa-ex99_1.htm,200,1386770,"Wed, 04 Feb 2026 21:16:03 GMT",data/pr_2026-02-04.htm
+2026-12-18T03:05:26+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000119312526191620/,200,13559,,
+2026-12-18T03:05:33+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000119312526191620/maa-ex99_1.htm,200,1034859,"Wed, 29 Apr 2026 20:16:08 GMT",data/pr_2026-04-29.htm
+2026-12-18T03:05:40+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000119312526323756/,200,13560,,
+2026-12-18T03:05:48+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000119312526323756/maa-ex99_1.htm,200,1384960,"Wed, 29 Jul 2026 20:16:05 GMT",data/pr_2026-07-29.htm
+2026-12-18T03:05:58+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259519000022/,200,11869,,
+2026-12-18T03:06:08+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259519000022/a1q19exh992.htm,200,1311258,"Wed, 01 May 2019 20:32:27 GMT",data/supp_2019q1.htm
+2026-12-18T03:06:15+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259510000033/,200,11601,,
+2026-12-18T03:06:22+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259514000009/,200,11845,,
+2026-12-18T03:06:29+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259514000009/a1q14exh991.htm,200,388159,"Thu, 19 Oct 2017 20:58:48 GMT",data/pr_2014-04-30.htm
+2026-12-18T03:06:37+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259514000017/,200,11843,,
+2026-12-18T03:06:44+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259514000017/a2q14exh991.htm,200,554490,"Thu, 19 Oct 2017 20:59:02 GMT",data/pr_2014-07-30.htm
+2026-12-18T03:06:52+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259514000024/,200,11841,,
+2026-12-18T03:07:00+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259514000024/a3q14exh991.htm,200,545926,"Thu, 19 Oct 2017 20:59:14 GMT",data/pr_2014-10-29.htm
+2026-12-18T03:07:07+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259515000003/,200,11843,,
+2026-12-18T03:07:14+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259515000003/a4q14exh991.htm,200,547628,"Thu, 19 Oct 2017 20:59:26 GMT",data/pr_2015-02-04.htm
+2026-12-18T03:07:21+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259515000011/,200,11875,,
+2026-12-18T03:07:28+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259515000011/a1q15exh991.htm,200,388533,"Thu, 19 Oct 2017 20:59:48 GMT",data/pr_2015-04-29.htm
+2026-12-18T03:07:36+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259515000018/,200,11867,,
+2026-12-18T03:07:43+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259515000018/a2q15exh991.htm,200,564376,"Thu, 19 Oct 2017 21:00:01 GMT",data/pr_2015-07-29.htm
+2026-12-18T03:07:50+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259515000023/,200,11867,,
+2026-12-18T03:07:57+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259515000023/a3q15exh991.htm,200,553589,"Thu, 19 Oct 2017 21:00:12 GMT",data/pr_2015-10-28.htm
+2026-12-18T03:08:05+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259516000029/,200,11869,,
+2026-12-18T03:08:12+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259516000029/a4q15exh991.htm,200,564462,"Thu, 19 Oct 2017 21:00:24 GMT",data/pr_2016-02-03.htm
+2026-12-18T03:08:20+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259516000034/,200,11841,,
+2026-12-18T03:08:27+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259516000034/a1q16exh991.htm,200,478620,"Thu, 19 Oct 2017 21:00:43 GMT",data/pr_2016-05-04.htm
+2026-12-18T03:08:34+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259516000044/,200,11841,,
+2026-12-18T03:08:42+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259516000044/a2q16exh991.htm,200,743262,"Thu, 19 Oct 2017 21:00:55 GMT",data/pr_2016-07-27.htm
+2026-12-18T03:08:49+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259516000050/,200,11841,,
+2026-12-18T03:08:57+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259516000050/a3q16exh991.htm,200,737578,"Thu, 19 Oct 2017 21:01:07 GMT",data/pr_2016-10-27.htm
+2026-12-18T03:09:04+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259517000003/,200,11847,,
+2026-12-18T03:09:11+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259517000003/a4q16exh991.htm,200,749072,"Thu, 19 Oct 2017 21:01:20 GMT",data/pr_2017-02-01.htm
+2026-12-18T03:09:18+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259517000007/,200,11847,,
+2026-12-18T03:09:25+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259517000007/a1q17exh991.htm,200,525605,"Thu, 19 Oct 2017 21:01:43 GMT",data/pr_2017-04-26.htm
+2026-12-18T03:09:33+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259517000014/,200,11851,,
+2026-12-18T03:09:40+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259517000014/a2q17exh991.htm,200,745576,"Thu, 19 Oct 2017 21:01:57 GMT",data/pr_2017-07-26.htm
+2026-12-18T03:09:48+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259517000019/,200,11851,,
+2026-12-18T03:09:55+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259517000019/a3q17exh991.htm,200,745564,"Wed, 25 Oct 2017 20:23:31 GMT",data/pr_2017-10-25.htm
+2026-12-18T03:10:02+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259518000003/,200,11847,,
+2026-12-18T03:10:10+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259518000003/a4q17exh991.htm,200,692248,"Wed, 31 Jan 2018 21:37:20 GMT",data/pr_2018-01-31.htm
+2026-12-18T03:10:17+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259518000038/,200,11845,,
+2026-12-18T03:10:25+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259518000038/a2q18exh991.htm,200,627059,"Wed, 01 Aug 2018 20:28:04 GMT",data/pr_2018-08-01.htm
+2026-12-18T03:10:32+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259518000054/,200,11845,,
+2026-12-18T03:10:39+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259518000054/a3q18exh991.htm,200,618361,"Wed, 31 Oct 2018 20:34:42 GMT",data/pr_2018-10-31.htm
+2026-12-18T03:10:47+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259519000005/,200,11855,,
+2026-12-18T03:10:54+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259519000005/a4q18exh991.htm,200,613103,"Wed, 30 Jan 2019 21:36:36 GMT",data/pr_2019-01-30.htm
+2026-12-18T03:11:01+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259519000022/,200,11869,,
+2026-12-18T03:11:08+00:00,www.sec.gov,GET,https://www.sec.gov/Archives/edgar/data/912595/000091259519000022/a1q19exh991.htm,200,439553,"Wed, 01 May 2019 20:32:27 GMT",data/pr_2019-05-01.htm

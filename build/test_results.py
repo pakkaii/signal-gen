@@ -385,3 +385,8 @@ TEST_RESULT.update({
 TEST_RESULT.update({
     "Genting Singapore": _ct("c_genting_singapore") + "skip. Singapore's monthly visitor arrivals by air, times revenue a year earlier and the recent drift between the two, forecast Genting Singapore's quarterly revenue in only 3 of 11 quarters from 2024 against the hardest simple forecast (miss 14.1% against 8.4%) and 2 of the last 8. Arrivals grew a steady 0 to 15% a year while revenue swung from -20% to +62% with high-roller volume and win rate. Air plus land arrivals and arrivals from China did as badly. Company figures were read through the owner's Quartr connection (from 2021 only); the signal is free.",
 })
+
+# MAA on Zillow asking rents (studies/c_maa), 18 Dec 2026. Not a pass; not independently reviewed.
+TEST_RESULT.update({
+    "Mid-America Apartment Communities": _ct("c_maa") + "skip. Zillow's free rent index for MAA's 12 largest Sunbelt cities, fitted on earlier quarters, forecast MAA's blended lease rate growth in 14 of 26 quarters overall (miss 1.23 against 1.85 points), all of the edge from the 2021-22 rent boom; outside 2020 to 2023 it won 2 of 11 (0.84 against 0.51 points) and none of the last 8. MAA's blended figure dips every fourth quarter and half of it is renewals, which asking rents do not see; MAA also reports the next month's pricing in each release.",
+})
