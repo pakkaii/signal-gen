@@ -264,7 +264,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 124. Shake Shack (SHAK) — new Shack openings
+## 123. Shake Shack (SHAK) — new Shack openings
 *Exposure: Strong. Lead: Useful (30 to 36 days).*
 *Sources: All The Places; NYC restaurant inspection results.*
 
@@ -287,7 +287,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 127. Wingstop (WING) — net new restaurants
+## 126. Wingstop (WING) — net new restaurants
 *Exposure: Strong. Lead: Useful (25 to 32 days).*
 *Sources: All The Places; Wisconsin franchise search.*
 
@@ -308,7 +308,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 131. Avolta (AVOL) — organic growth in airport retail
+## 130. Avolta (AVOL) — organic growth in airport retail
 *Exposure: Medium. Lead: Useful (about 28 days).*
 *Sources: TSA passenger volumes; Eurocontrol performance data; IATA economics reports.*
 
@@ -329,7 +329,7 @@ New York City is about 26 sites, so the city file is only a cross-check.
 
 ---
 
-## 134. Dexcom (DXCM) — quarterly revenue
+## 133. Dexcom (DXCM) — quarterly revenue
 *Exposure: Medium. Lead: Little or none (0 days).*
 *Sources: openFDA.*
 
@@ -352,7 +352,7 @@ Because a quarter's reports are not complete until Dexcom has reported, this is 
 
 ---
 
-## 142. Lyft (LYFT) — rides and active riders
+## 141. Lyft (LYFT) — rides and active riders
 *Exposure: Medium. Lead: Useful (about 35 days).*
 *Sources: Google Trends; Apple RSS feed generator.*
 
@@ -373,7 +373,7 @@ Because a quarter's reports are not complete until Dexcom has reported, this is 
 
 ---
 
-## 149. Texas Instruments (TXN) — quarterly revenue
+## 148. Texas Instruments (TXN) — quarterly revenue
 *Exposure: Medium. Lead: Little or none (the industry figure arrives 13 days after the company reports).*
 *Sources: WSTS; SIA global sales report; ESIA.*
 
@@ -395,7 +395,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 152. Alstom (ALO) — order intake
+## 151. Alstom (ALO) — order intake
 *Exposure: Weak. Lead: Short (19 to 48 days on paper).*
 *Sources: TED.*
 
@@ -416,7 +416,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 153. Delta Air Lines (DAL) — domestic passenger revenue
+## 152. Delta Air Lines (DAL) — domestic passenger revenue
 *Exposure: Weak. Lead: Short (about 8 days).*
 *Sources: TSA passenger volumes; BLS data.*
 
@@ -437,7 +437,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 156. On Holding (ONON) — quarterly net sales
+## 155. On Holding (ONON) — quarterly net sales
 *Exposure: Weak. Lead: Long (about 41 days).*
 *Sources: StockX; Google Trends.*
 
@@ -458,7 +458,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 158. SD Guthrie (SDG) — palm fruit production
+## 157. SD Guthrie (SDG) — palm fruit production
 *Exposure: Weak. Lead: Long (over 70 days).*
 *Sources: NOAA ENSO Diagnostic Discussion; Open-Meteo; World Bank Pink Sheet.*
 
@@ -479,7 +479,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 159. Vistra (VST) — Texas generation and power price
+## 158. Vistra (VST) — Texas generation and power price
 *Exposure: Weak. Lead: Useful (about 35 days).*
 *Sources: GridStatus; EIA open data.*
 
@@ -500,7 +500,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 160. Warner Music (WMG) — recorded music streaming revenue
+## 159. Warner Music (WMG) — recorded music streaming revenue
 *Exposure: Weak. Lead: Long (about 50 days).*
 *Sources: Spotify Charts; Kworb.*
 
@@ -521,7 +521,7 @@ Because the company reports first, this is an after-the-fact explanation of the 
 
 ---
 
-## 163. Ferrovial (FER) — US managed-lanes traffic and tolls
+## 162. Ferrovial (FER) — US managed-lanes traffic and tolls
 *Exposure: Weak. Lead: Little or none (0 days).*
 *Sources: FHWA Traffic Volume Trends.*
 
@@ -543,7 +543,7 @@ The traffic report runs about two months behind and the company reports at 27 da
 
 ---
 
-## 164. Ford Motor (F) — quarterly warranty cost
+## 163. Ford Motor (F) — quarterly warranty cost
 *Exposure: Weak. Lead: Useful (about 28 days).*
 *Sources: NHTSA datasets and APIs.*
 
@@ -564,7 +564,7 @@ The traffic report runs about two months behind and the company reports at 27 da
 
 ---
 
-## 165. Square Enix (9684) — HD games net sales
+## 164. Square Enix (9684) — HD games net sales
 *Exposure: Weak. Lead: Long (about 42 days).*
 *Sources: Famitsu sales (via Gematsu); Steam Charts.*
 
@@ -585,7 +585,7 @@ The traffic report runs about two months behind and the company reports at 27 da
 
 ---
 
-## 199. Persimmon (PSN) — completions and average selling price
+## 198. Persimmon (PSN) — completions and average selling price
 *Exposure: Medium. Lead: Little or none (0 days).*
 *Sources: UK Price Paid Data; Rightmove House Price Index (UK).*
 
@@ -607,7 +607,7 @@ New-build sales register months late and the file does not name the builder, so 
 
 ---
 
-## 200. Remy Cointreau (RCO) — Cognac division sales
+## 199. Remy Cointreau (RCO) — Cognac division sales
 *Exposure: Medium. Lead: Little or none for the last month; the first two months come ahead.*
 *Sources: Eurostat Comext.*
 
@@ -629,7 +629,7 @@ Use it as a running check: the full quarter's data arrives after the company's r
 
 ---
 
-## 204. Apple (AAPL) — quarterly iPhone revenue
+## 203. Apple (AAPL) — quarterly iPhone revenue
 *Exposure: Weak. Lead: Useful (about 23 days).*
 *Sources: Taiwan MOPS; IDC smartphone market share; Counterpoint Research.*
 
@@ -650,7 +650,7 @@ Use it as a running check: the full quarter's data arrives after the company's r
 
 ---
 
-## 205. Auto Trader Group (AUTO) — half-year revenue and revenue per retailer
+## 204. Auto Trader Group (AUTO) — half-year revenue and revenue per retailer
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: Auto Trader Retail Price Index (UK); SMMT car registrations (UK).*
 
@@ -671,7 +671,7 @@ Use it as a running check: the full quarter's data arrives after the company's r
 
 ---
 
-## 207. ChargePoint (CHPT) — ports under management
+## 206. ChargePoint (CHPT) — ports under management
 *Exposure: Weak. Lead: Useful (about 33 days).*
 *Sources: Alternative Fueling Station Locator.*
 
@@ -692,7 +692,7 @@ Use it as a running check: the full quarter's data arrives after the company's r
 
 ---
 
-## 208. Cognizant (CTSH) — revenue and headcount
+## 207. Cognizant (CTSH) — revenue and headcount
 *Exposure: Weak. Lead: Little or none (0 days).*
 *Sources: US foreign labor disclosure data.*
 
@@ -715,7 +715,7 @@ Applications are not hires and the files arrive around or after the earnings rel
 
 ---
 
-## 209. Douglas (DOU) — store sales and like-for-like
+## 208. Douglas (DOU) — store sales and like-for-like
 *Exposure: Weak. Lead: Long (about 43 days).*
 *Sources: hystreet.*
 
@@ -736,7 +736,7 @@ Applications are not hires and the files arrive around or after the earnings rel
 
 ---
 
-## 211. Melia Hotels (MEL) — RevPAR in Spain
+## 210. Melia Hotels (MEL) — RevPAR in Spain
 *Exposure: Weak. Lead: Short (up to about 30 days, from search only).*
 *Sources: Eurocontrol performance data; Google Trends.*
 
@@ -757,7 +757,7 @@ Applications are not hires and the files arrive around or after the earnings rel
 
 ---
 
-## 212. Netflix (NFLX) — quarterly revenue
+## 211. Netflix (NFLX) — quarterly revenue
 *Exposure: Weak. Lead: Short (about 14 days).*
 *Sources: Netflix Top 10; Nielsen The Gauge.*
 
@@ -777,7 +777,7 @@ Applications are not hires and the files arrive around or after the earnings rel
 
 ---
 
-## 213. Novo Nordisk (NVO) — US obesity and diabetes sales
+## 212. Novo Nordisk (NVO) — US obesity and diabetes sales
 *Exposure: Weak. Lead: Little or none for the last month; the first two months come ahead.*
 *Sources: Eurostat Comext.*
 
@@ -799,7 +799,7 @@ Use it as a running check, not a forecast: September data arrives after the repo
 
 ---
 
-## 214. Renault Group (RNO) — quarterly sales volumes
+## 213. Renault Group (RNO) — quarterly sales volumes
 *Exposure: Weak. Lead: Short (about 25 days for two countries, about 5 for Europe).*
 *Sources: ACEA figures; KBA new registrations (Germany); RDW open data (Netherlands).*
 
@@ -820,7 +820,7 @@ Use it as a running check, not a forecast: September data arrives after the repo
 
 ---
 
-## 215. Safran (SAF) — LEAP engine deliveries
+## 214. Safran (SAF) — LEAP engine deliveries
 *Exposure: Weak. Lead: Little or none.*
 *Sources: Airbus orders and deliveries; Boeing orders and deliveries.*
 
@@ -843,7 +843,7 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 216. Southern Copper (SCCO) — smelted and refined copper
+## 215. Southern Copper (SCCO) — smelted and refined copper
 *Exposure: Weak. Lead: Short (15 to 20 days).*
 *Sources: Sentinel-5P pollution maps; NASA FIRMS.*
 
@@ -864,7 +864,7 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 219. NetEase (NTES) — quarterly games revenue
+## 218. NetEase (NTES) — quarterly games revenue
 *Exposure: Weak. Lead: Long (about 50 days).*
 *Sources: Steam Charts; SullyGnome.*
 
@@ -885,7 +885,7 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 220. Sega Sammy (6460) — full-game unit sales
+## 219. Sega Sammy (6460) — full-game unit sales
 *Exposure: Weak. Lead: Useful (about 37 days).*
 *Sources: Steam Charts; Famitsu sales (via Gematsu).*
 
@@ -906,7 +906,7 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 239. Vinh Son - Song Hinh (VSH) — electricity output
+## 238. Vinh Son - Song Hinh (VSH) — electricity output
 *Exposure: Strong. Lead: Useful (about 25 days).*
 *Sources: Copernicus Data Space APIs; Open-Meteo.*
 
@@ -927,7 +927,7 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 242. Compagnie des Alpes (CDA) — leisure parks sales and skier-days
+## 241. Compagnie des Alpes (CDA) — leisure parks sales and skier-days
 *Exposure: Medium. Lead: Useful (about 27 days).*
 *Sources: Queue-Times; Open-Meteo.*
 
@@ -948,7 +948,7 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 244. DraftKings (DKNG) — monthly unique payers and revenue
+## 243. DraftKings (DKNG) — monthly unique payers and revenue
 *Exposure: Medium. Lead: Useful (about 36 days).*
 *Sources: Apple RSS feed generator; Google Trends.*
 
@@ -969,7 +969,7 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 246. Kuehne+Nagel (KNIN) — air tonnes and sea containers
+## 245. Kuehne+Nagel (KNIN) — air tonnes and sea containers
 *Exposure: Medium. Lead: Short (about 15 days).*
 *Sources: WorldACD trends; IATA economics reports; Drewry World Container Index.*
 
@@ -990,7 +990,7 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 251. Becle (CUERVO) — US and Canada net sales and volume
+## 250. Becle (CUERVO) — US and Canada net sales and volume
 *Exposure: Weak. Lead: Little or none for the last month; the first two months come ahead.*
 *Sources: USITC DataWeb; USA Trade Online.*
 
@@ -1012,7 +1012,7 @@ Use it as a running check: the last month's data arrives after the release, whic
 
 ---
 
-## 252. Dixon Technologies (DIXON) — mobile segment revenue
+## 251. Dixon Technologies (DIXON) — mobile segment revenue
 *Exposure: Weak. Lead: Little or none (0 days).*
 *Sources: Tradestat India.*
 
@@ -1034,7 +1034,7 @@ The data is about two months behind and Dixon reports about 30 days after quarte
 
 ---
 
-## 255. Mowi (MOWI) — harvest volumes and price
+## 254. Mowi (MOWI) — harvest volumes and price
 *Exposure: Weak. Lead: Little or none (the trading update comes first).*
 *Sources: Eurostat Comext.*
 
@@ -1057,7 +1057,7 @@ This is an after-the-fact explanation, not a forecast: the trading update is out
 
 ---
 
-## 257. Disney (DIS) — domestic parks revenue and guests
+## 256. Disney (DIS) — domestic parks revenue and guests
 *Exposure: Weak. Lead: Long (about 45 days).*
 *Sources: Queue-Times.*
 
@@ -1078,7 +1078,7 @@ This is an after-the-fact explanation, not a forecast: the trading update is out
 
 ---
 
-## 261. HYBE (352820) — recorded music and concert revenue
+## 260. HYBE (352820) — recorded music and concert revenue
 *Exposure: Weak. Lead: Useful (about 34 days).*
 *Sources: YouTube Charts; Kworb; Spotify Charts.*
 
@@ -1099,7 +1099,7 @@ This is an after-the-fact explanation, not a forecast: the trading update is out
 
 ---
 
-## 263. Vicinity Centres (VCX) — quarterly retail sales growth
+## 262. Vicinity Centres (VCX) — quarterly retail sales growth
 *Exposure: Weak. Lead: Useful (about 28 days).*
 *Sources: Melbourne Pedestrian Counting System.*
 
@@ -1119,7 +1119,7 @@ This is an after-the-fact explanation, not a forecast: the trading update is out
 
 ---
 
-## 270. ASML (ASML) — net system sales by region
+## 269. ASML (ASML) — net system sales by region
 *Exposure: Strong. Lead: Little or none (ASML reports first).*
 *Sources: Eurostat Comext.*
 
@@ -1141,7 +1141,7 @@ This is an after-the-fact explanation, not a forecast: the release comes about 1
 
 ---
 
-## 277. Austevoll Seafood (AUSS) — fish landed in Peru and Chile
+## 276. Austevoll Seafood (AUSS) — fish landed in Peru and Chile
 *Exposure: Weak. Lead: Useful (about 38 days).*
 *Sources: Global Fishing Watch.*
 
@@ -1162,7 +1162,7 @@ This is an after-the-fact explanation, not a forecast: the release comes about 1
 
 ---
 
-## 278. CPKC (CP) — carloads and revenue ton miles
+## 277. CPKC (CP) — carloads and revenue ton miles
 *Exposure: Weak. Lead: Little or none (0 days).*
 *Sources: BTS border crossing data; AAR rail traffic.*
 
@@ -1184,7 +1184,7 @@ The company's weekly numbers come first, so the use is an after-the-fact explana
 
 ---
 
-## 279. GoPro (GPRO) — camera units and revenue
+## 278. GoPro (GPRO) — camera units and revenue
 *Exposure: Weak. Lead: Short (10 to 20 days).*
 *Sources: ImportYeti; FCC ID search; USPTO trademark search.*
 
@@ -1206,7 +1206,7 @@ Note the pending merger with Starman Optical: the shares may stop trading.
 
 ---
 
-## 281. Nexity (NXI) — homes reserved
+## 280. Nexity (NXI) — homes reserved
 *Exposure: Weak. Lead: Little or none (0 days).*
 *Sources: DVF property sales (France).*
 
@@ -1229,7 +1229,7 @@ The record is published twice a year and about six months behind, while Nexity r
 
 ---
 
-## 283. Watches of Switzerland (WOSG) — revenue
+## 282. Watches of Switzerland (WOSG) — revenue
 *Exposure: Weak. Lead: Short (about 9 days).*
 *Sources: WatchCharts; Google Trends.*
 
@@ -1249,7 +1249,7 @@ The record is published twice a year and about six months behind, while Nexity r
 
 ---
 
-## 284. Darden Restaurants (DRI) — fine dining same-restaurant sales
+## 283. Darden Restaurants (DRI) — fine dining same-restaurant sales
 *Exposure: Weak. Lead: Useful (about 25 days).*
 *Sources: OpenTable State of the Industry.*
 
@@ -1271,7 +1271,7 @@ Fine Dining is about 9.5% of total sales, so this says little about the whole co
 
 ---
 
-## 285. Hermes (RMS) — leather goods and saddlery sales
+## 284. Hermes (RMS) — leather goods and saddlery sales
 *Exposure: Weak. Lead: Little or none (data is one to two years late).*
 *Sources: CITES Trade Database.*
 
@@ -1293,7 +1293,7 @@ This is an after-the-fact explanation, not a forecast: the quarterly figure (abo
 
 ---
 
-## 286. Microsoft (MSFT) — Azure revenue growth
+## 285. Microsoft (MSFT) — Azure revenue growth
 *Exposure: Weak. Lead: Useful (about 28 days).*
 *Sources: OpenRouter rankings; Ramp AI Index.*
 

@@ -390,3 +390,8 @@ TEST_RESULT.update({
 TEST_RESULT.update({
     "Mid-America Apartment Communities": _ct("c_maa") + "skip. Zillow's free rent index for MAA's 12 largest Sunbelt cities, fitted on earlier quarters, forecast MAA's blended lease rate growth in 14 of 26 quarters overall (miss 1.23 against 1.85 points), all of the edge from the 2021-22 rent boom; outside 2020 to 2023 it won 2 of 11 (0.84 against 0.51 points) and none of the last 8. MAA's blended figure dips every fourth quarter and half of it is renewals, which asking rents do not see; MAA also reports the next month's pricing in each release.",
 })
+
+# Orsted on national offshore wind output (studies/c_orsted), 18 Dec 2026. Not a pass; not independently reviewed.
+TEST_RESULT.update({
+    "Orsted": _ct("c_orsted") + "skip. Offshore wind output in Denmark, Germany and the Netherlands from Energy-Charts, times Orsted's generation a year earlier and the recent drift between the two, forecast Orsted's quarterly offshore generation in only 1 of 11 quarters from 2024 against the hardest simple forecast (miss 14.4% against 5.5%) and none of the last 8. National output grows with every company's new farms, while Orsted's jumps with its own openings and stake sales. Clean free UK offshore data stops in 2022 (Elexon's series is flawed), so the UK could not be scored properly. Company figures were read through the owner's Quartr connection; the signal is free. A count of Orsted's own farms (Elexon publishes output per British wind farm) was not tested.",
+})

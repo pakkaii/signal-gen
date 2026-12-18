@@ -1,0 +1,13 @@
+signal,form,view,n,wins_v_hardest,of,miss,hardest,hardest_miss,min_wins
+"UK+DK+DE+NL (chosen; UK from Elexon, flawed)",seasonal,all,10,4,10,24.37,S_season,7.0,3
+"UK+DK+DE+NL (chosen; UK from Elexon, flawed)",seasonal,outside 2020-23,8,2,8,28.93,S_season,6.82,2
+"UK+DK+DE+NL (chosen; UK from Elexon, flawed)",seasonal,last 8,8,2,8,28.93,S_season,6.82,2
+"UK+DK+DE+NL (chosen; UK from Elexon, flawed)",growth_alone,all,19,4,16,17.95,S_season,6.37,4
+"UK+DK+DE+NL (chosen; UK from Elexon, flawed)",growth_alone,outside 2020-23,12,2,10,24.17,S_season,5.66,2
+"UK+DK+DE+NL (chosen; UK from Elexon, flawed)",growth_alone,last 8,8,2,8,26.8,S_season,6.57,1
+DK+DE+NL (clean data),seasonal,all,17,4,17,11.5,S_season,6.07,4
+DK+DE+NL (clean data),seasonal,outside 2020-23,11,1,11,14.43,S_season,5.45,1
+DK+DE+NL (clean data),seasonal,last 8,8,0,8,16.43,S_growth,5.16,0
+"UK only (Elexon, flawed)",seasonal,all,10,3,10,115.19,S_season,7.0,1
+"UK only (Elexon, flawed)",seasonal,outside 2020-23,8,1,8,142.87,S_season,6.82,0
+"UK only (Elexon, flawed)",seasonal,last 8,8,1,8,142.87,S_season,6.82,0
