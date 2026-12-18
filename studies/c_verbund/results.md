@@ -37,3 +37,8 @@ Hydropower is most of Verbund's own output. The 2025 annual report says a 1% cha
 
 ## Files
 `frozen_choices.json`; `get_data.py` (Energy-Charts and press releases); `get_reports.py` (Verbund's 52 reports, from its own publication list); `parse.py` -> `reported.csv`, `reported_running_totals.csv`; `score.py` -> `quarters.csv`, `scores.csv`. Downloaded files stay out of the repository.
+
+## Corrections after the 18 December 2026 audit
+- **Why caution, precisely.** The result meets every written bar. It is held at caution under two written protocol rules: the record before the last 8 quarters fell short (10 of 17 outside 2020 to 2023 before 2025: 'record caution and re-score after four more periods'), and against the near-equal 'last four quarters x seasonal share' forecast it wins 16 of 24. 'Leaving out almost any one quarter' overstated it: leaving out one quarter changes the hardest forecast in 7 of 24 cases.
+- Two of the nine simple forecasts (seasonal share, anomaly) were added after the first review; against the seven fixed in advance the results are 31 of 40, 19 of 24 and 6 of 8.
+- Verbund reports 24 to 79 days after quarter end (half-year results come sooner). The growth correlation is 0.98 from 2017, 0.86 including 2016, which the 2015 data gap distorts.

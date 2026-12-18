@@ -39,3 +39,8 @@ Flown passengers are published for half years only, and flight counts start in J
 
 ## Files
 `frozen_choices.json`, `get_data.py`, `get_fin.py`, `get_nor2.py`, `get_tui.py` (downloads), `parse.py` -> `reported.csv`, `check_figures.py`, `score.py` -> `scores.csv` and `forecasts_*.csv`, `tui.py` -> `tui_quarters.csv`. Downloaded releases stay out of the repository.
+
+## Corrections after the 18 December 2026 audit
+- **TUI changed from promising but too few quarters to not testable.** No form was fixed for TUI before scoring. The form fixed for the other airlines wins 5 of 11 quarters (2.94% against 3.43%); flight growth alone (7 of 11, 2.57%) was picked after the fact. Seven simple forecasts were scored, not six.
+- **Icelandair stays build with caution** under the written protocol rule that one flipped period failing a bar holds a result at caution (8 of the last 12 becomes 7 of 12).
+- Norwegian January 2025 is scored, taken from the year-ago column of the January 2026 release; only May 2026 is missing among recent months.

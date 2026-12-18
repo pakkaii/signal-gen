@@ -9,6 +9,7 @@ if s != 200: sys.exit(f'World Bank page answered {s}; nothing saved')
 L = re.findall(r'https?://[^"\s]+CMO-Historical-Data-Monthly\.xlsx', b.decode('utf-8', 'replace'))
 if not L: sys.exit('no monthly prices link on the World Bank page; nothing saved')
 s, h, b = net.fetch(L[0], H/'data/CMO-Historical-Data-Monthly.xlsx', refresh=True)
+if s == 200: (H/f"data/CMO-Historical-Data-Monthly_{dt.date.today()}.xlsx").write_bytes(b)      # dated copy kept
 if s != 200: sys.exit(f'monthly prices file answered {s}; nothing saved')
 upd = str(pd.read_excel(H/'data/CMO-Historical-Data-Monthly.xlsx', 'Monthly Prices', header=None).iloc[3, 0])
 P = score.copper(); dec = pd.Period('2026-12', 'M')
@@ -16,7 +17,7 @@ if dec not in P.index: sys.exit(f'December 2026 copper price not in the file yet
 r = pd.read_csv(H/'reported.csv'); r = r[r.kind == 'FY'].copy(); r['y'] = r.period.astype(int)
 yr = lambda y: [pd.Period(f'{y}-{m:02d}', 'M') for m in range(1, 13)]
 avg = lambda y: P.reindex(yr(y)).mean(); chg = lambda y: P[pd.Period(f'{y}-12', 'M')]-P[pd.Period(f'{y-1}-12', 'M')]
-past = [(chg(y), v-avg(y)) for y, v in zip(r.y, r.realised) if y >= 2007]
+past = [(chg(y), v-avg(y)) for y, v in zip(r.y, r.realised)]          # every earlier year, as in score.py
 b1, b0 = np.polyfit(*zip(*past), 1); a26 = avg(2026); last = r[r.y == 2025].realised.iloc[0]
 out = pd.DataFrame([dict(saved_utc=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M'), world_bank_file=upd, period='FY 2026',
                          copper_avg_c_lb=round(a26, 1), dec_to_dec_change_c_lb=round(chg(2026), 1), years_fitted=len(past), fitted_share=round(b1, 3), fitted_constant=round(b0, 1),

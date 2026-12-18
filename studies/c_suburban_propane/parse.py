@@ -9,12 +9,16 @@ for p in sorted(glob.glob(str(H/'data/pr_*.htm'))):
     t = t.replace('’', "'")
     ends = re.findall(r'(?i)(?:three|thirteen|fourteen) months ended ([A-Z][a-z]+ \d{1,2}, \d{4})', t) + re.findall(r'(?i)quarter ended ([A-Z][a-z]+ \d{1,2}, \d{4})', t)
     m = re.search(r'(?i)Retail propane gallons sold (?:in|for) the (first|second|third|fourth) quarter of (?:fiscal )?(\d{4})(.{0,260})', t)
+    if not m:     # other wording: 'sold of 63.2 million gallons in the fourth quarter of fiscal 2017' / 'sold were 60.8 million gallons for the fourth quarter of fiscal 2019'
+        m2 = re.search(r'(?i)Retail propane gallons sold (?:of|were) ([\d.]+) million gallons (?:in|for) the (first|second|third|fourth) quarter of (?:fiscal )?(\d{4})(.{0,200})', t)
+        if m2:
+            m = re.search(r'(?i)(first|second|third|fourth) quarter of (?:fiscal )?(\d{4})(.{0,260})', f"{m2.group(2)} quarter of fiscal {m2.group(3)} of {m2.group(1)} million gallons {m2.group(4)}")
     if not m:
         m4 = re.search(r'(?i)Retail propane gallons sold (?:in|for) (?:fiscal )?(\d{4})', t); bad.append((date, 'fiscal year release' if m4 else t[:0])); continue
     q, fy, rest = QN[m.group(1).lower()], int(m.group(2)), m.group(3)
     mv = re.search(r'(?:\bto|\bof|\bwere) ([\d.]+) million', rest)          # 'to 83.2 million', 'of 118.6 million gallons', 'were 169.7 million', 'amounted to 54.6 million'
     v = float(mv.group(1)) if mv else None
-    pc = re.search(r'([\d.]+)%', rest); seg = rest[:pc.start()] if pc else rest
+    pc = None if re.search(r'(?i)(in line with|\bflat\b|unchanged)', rest[:120]) else re.search(r'([\d.]+)%', rest); seg = rest[:pc.start()] if pc else rest
     if pc: ch = float(pc.group(1))*(-1 if re.search(r'(?i)decrease|lower|declin|down', seg+rest[pc.end():pc.end()+12]) else 1)
     elif re.search(r'(?i)\bflat\b|in line with|unchanged', rest): ch = 0.0
     else: ch = None

@@ -1,8 +1,8 @@
-<home>\Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+<home>/Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
   fc.append(keep[["release", "value", "actual", "simple_zero", "simple_last", "n_public", "n_total"] + names].assign(company=co).round(2).reset_index())
-<home>\Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+<home>/Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
   fc.append(keep[["release", "value", "actual", "simple_zero", "simple_last", "n_public", "n_total"] + names].assign(company=co).round(2).reset_index())
-<home>\Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+<home>/Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
   fc.append(keep[["release", "value", "actual", "simple_zero", "simple_last", "n_public", "n_total"] + names].assign(company=co).round(2).reset_index())
 
 ==============================================================================================================

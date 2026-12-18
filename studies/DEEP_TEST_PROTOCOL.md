@@ -305,3 +305,12 @@ For each idea, `DEEP_TEST_LOG.md` records the wall-clock time, the agent's token
 - Ideas are taken in rank order from `deep_test_plan.csv`, two per batch.
 - Ideas whose sources cannot be scripted are not skipped silently: their plan row says what the owner would need to download by hand.
 - Ideas that already failed their solo test are still deep-tested, but after the untested, passed and caution ideas of the same rank band. A failed solo signal can still be useful inside a combination.
+
+### Rules added after the checkpoint audit (18 December 2026)
+Six independent auditors re-checked the tests of 17 and 18 December. They found no use of future data and no misread company figure that changed a result, but four rules were being applied by habit rather than written down:
+- **Caution versus skip.** A form under the 70% bar is recorded as "build with caution" only if, outside 2020 to 2023, its average miss is at least 10% smaller than the hardest simple forecast's and it wins at least half the periods. Otherwise it is "skip". (This matches the earlier skips of Vale, D.R. Horton, Landstar and Norwegian.)
+- **The newest published figure is always a simple forecast.** For a yearly figure, that includes the same year's first-half figure if it was published before the release; for any figure, the latest figure of any period length out before the release.
+- **If the signal fixed in advance cannot be built cleanly, the verdict is "not testable",** even if a substitute signal chosen afterwards points one way. Report the substitute as a side check. Likewise, a company with no form fixed before scoring is "not testable" for that test.
+- **"Outside 2020 to 2023" is cut by the calendar date of the period's end.** Fiscal-year labels must be translated first.
+- For the record before the holdout, fix the hardest simple forecast on the periods before it, and report the hindsight pick beside it. Compare average misses on the periods where every compared forecast exists. (Rescoring every December study both ways changed no verdict.)
+- Drop or scale up any period whose signal readings are under 75% complete.

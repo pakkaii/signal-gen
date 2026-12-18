@@ -138,28 +138,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 79. Antofagasta (ANTO) — realised copper price
-*Exposure: Strong. Lead: Short (13 to 15 days).*
-*Sources: LME warehouse stock reports; Trading Economics commodities; World Bank Pink Sheet.*
-
-**Data to collect.** Monthly average copper prices from the World Bank Pink Sheet, the quarter-end price read by hand from Trading Economics, the direction of warehouse stocks read by hand from the LME page, and the realised price from the company's reports (USD 6.19 a pound in the first half of 2026).
-
-**Build steps.**
-1. Copy monthly copper prices from 2015 and average by half year and quarter.
-2. Record the price on the last day of each period.
-3. Take the realised price from each half-year and full-year report.
-4. Fit realised price to the period average plus a share of the gap between the period-end price and the average.
-5. Check whether the quarterly production report also states it.
-
-**First one-day test.** Compare the period average with the realised price for the last ten half years.
-
-**What would prove it wrong.** The gap between realised and average price is not explained by the period-end price.
-
-**Simple forecast to beat.** Realised price equals the period's average market price.
-
----
-
-## 98. Royal Caribbean (RCL) — customer deposits and net yield
+## 97. Royal Caribbean (RCL) — customer deposits and net yield
 *Exposure: Medium. Lead: Useful (about 27 days).*
 *Sources: Google Trends; CruiseMapper.*
 
@@ -180,7 +159,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 100. SoFi Technologies (SOFI) — members and products added
+## 99. SoFi Technologies (SOFI) — members and products added
 *Exposure: Medium. Lead: Short (about 12 days).*
 *Sources: CFPB Consumer Complaint Database.*
 
@@ -201,7 +180,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 101. Vertu Motors (VTU) — like-for-like vehicle volumes
+## 100. Vertu Motors (VTU) — like-for-like vehicle volumes
 *Exposure: Medium. Lead: Short (about 40 days on paper, less in practice).*
 *Sources: SMMT car registrations (UK); Auto Trader Retail Price Index (UK).*
 
@@ -222,7 +201,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 106. IMAX (IMAX) — IMAX global box office
+## 105. IMAX (IMAX) — IMAX global box office
 *Exposure: Weak. Lead: Useful (about 36 days).*
 *Sources: The Numbers; Box Office Mojo.*
 
@@ -243,7 +222,7 @@ Melco Resorts, ASML, Antofagasta, Saudi Aramco, Shake Shack, Wingstop and Vinh S
 
 ---
 
-## 109. OUTFRONT Media (OUT) — transit advertising revenue
+## 108. OUTFRONT Media (OUT) — transit advertising revenue
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: MTA ridership (New York).*
 
@@ -906,7 +885,28 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 238. Vinh Son - Song Hinh (VSH) — electricity output
+## 231. Antofagasta (ANTO) — realised copper price
+*Exposure: Strong. Lead: Short (13 to 15 days).*
+*Sources: LME warehouse stock reports; Trading Economics commodities; World Bank Pink Sheet.*
+
+**Data to collect.** Monthly average copper prices from the World Bank Pink Sheet, the quarter-end price read by hand from Trading Economics, the direction of warehouse stocks read by hand from the LME page, and the realised price from the company's reports (USD 6.19 a pound in the first half of 2026).
+
+**Build steps.**
+1. Copy monthly copper prices from 2015 and average by half year and quarter.
+2. Record the price on the last day of each period.
+3. Take the realised price from each half-year and full-year report.
+4. Fit realised price to the period average plus a share of the gap between the period-end price and the average.
+5. Check whether the quarterly production report also states it.
+
+**First one-day test.** Compare the period average with the realised price for the last ten half years.
+
+**What would prove it wrong.** The gap between realised and average price is not explained by the period-end price.
+
+**Simple forecast to beat.** Realised price equals the period's average market price.
+
+---
+
+## 239. Vinh Son - Song Hinh (VSH) — electricity output
 *Exposure: Strong. Lead: Useful (about 25 days).*
 *Sources: Copernicus Data Space APIs; Open-Meteo.*
 
@@ -927,7 +927,7 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 241. Compagnie des Alpes (CDA) — leisure parks sales and skier-days
+## 242. Compagnie des Alpes (CDA) — leisure parks sales and skier-days
 *Exposure: Medium. Lead: Useful (about 27 days).*
 *Sources: Queue-Times; Open-Meteo.*
 
@@ -948,7 +948,7 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 243. DraftKings (DKNG) — monthly unique payers and revenue
+## 244. DraftKings (DKNG) — monthly unique payers and revenue
 *Exposure: Medium. Lead: Useful (about 36 days).*
 *Sources: Apple RSS feed generator; Google Trends.*
 
@@ -969,7 +969,7 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 245. Kuehne+Nagel (KNIN) — air tonnes and sea containers
+## 246. Kuehne+Nagel (KNIN) — air tonnes and sea containers
 *Exposure: Medium. Lead: Short (about 15 days).*
 *Sources: WorldACD trends; IATA economics reports; Drewry World Container Index.*
 
@@ -990,7 +990,7 @@ Engines ship months before the aircraft, so this is a running check, not a forec
 
 ---
 
-## 250. Becle (CUERVO) — US and Canada net sales and volume
+## 251. Becle (CUERVO) — US and Canada net sales and volume
 *Exposure: Weak. Lead: Little or none for the last month; the first two months come ahead.*
 *Sources: USITC DataWeb; USA Trade Online.*
 
@@ -1012,7 +1012,7 @@ Use it as a running check: the last month's data arrives after the release, whic
 
 ---
 
-## 251. Dixon Technologies (DIXON) — mobile segment revenue
+## 252. Dixon Technologies (DIXON) — mobile segment revenue
 *Exposure: Weak. Lead: Little or none (0 days).*
 *Sources: Tradestat India.*
 
@@ -1034,7 +1034,7 @@ The data is about two months behind and Dixon reports about 30 days after quarte
 
 ---
 
-## 254. Mowi (MOWI) — harvest volumes and price
+## 255. Mowi (MOWI) — harvest volumes and price
 *Exposure: Weak. Lead: Little or none (the trading update comes first).*
 *Sources: Eurostat Comext.*
 
@@ -1057,7 +1057,7 @@ This is an after-the-fact explanation, not a forecast: the trading update is out
 
 ---
 
-## 256. Disney (DIS) — domestic parks revenue and guests
+## 257. Disney (DIS) — domestic parks revenue and guests
 *Exposure: Weak. Lead: Long (about 45 days).*
 *Sources: Queue-Times.*
 
@@ -1078,7 +1078,7 @@ This is an after-the-fact explanation, not a forecast: the trading update is out
 
 ---
 
-## 260. HYBE (352820) — recorded music and concert revenue
+## 261. HYBE (352820) — recorded music and concert revenue
 *Exposure: Weak. Lead: Useful (about 34 days).*
 *Sources: YouTube Charts; Kworb; Spotify Charts.*
 
@@ -1099,7 +1099,7 @@ This is an after-the-fact explanation, not a forecast: the trading update is out
 
 ---
 
-## 262. Vicinity Centres (VCX) — quarterly retail sales growth
+## 263. Vicinity Centres (VCX) — quarterly retail sales growth
 *Exposure: Weak. Lead: Useful (about 28 days).*
 *Sources: Melbourne Pedestrian Counting System.*
 
@@ -1119,7 +1119,7 @@ This is an after-the-fact explanation, not a forecast: the trading update is out
 
 ---
 
-## 269. ASML (ASML) — net system sales by region
+## 270. ASML (ASML) — net system sales by region
 *Exposure: Strong. Lead: Little or none (ASML reports first).*
 *Sources: Eurostat Comext.*
 
@@ -1141,7 +1141,7 @@ This is an after-the-fact explanation, not a forecast: the release comes about 1
 
 ---
 
-## 276. Austevoll Seafood (AUSS) — fish landed in Peru and Chile
+## 277. Austevoll Seafood (AUSS) — fish landed in Peru and Chile
 *Exposure: Weak. Lead: Useful (about 38 days).*
 *Sources: Global Fishing Watch.*
 
@@ -1162,7 +1162,7 @@ This is an after-the-fact explanation, not a forecast: the release comes about 1
 
 ---
 
-## 277. CPKC (CP) — carloads and revenue ton miles
+## 278. CPKC (CP) — carloads and revenue ton miles
 *Exposure: Weak. Lead: Little or none (0 days).*
 *Sources: BTS border crossing data; AAR rail traffic.*
 
@@ -1184,7 +1184,7 @@ The company's weekly numbers come first, so the use is an after-the-fact explana
 
 ---
 
-## 278. GoPro (GPRO) — camera units and revenue
+## 279. GoPro (GPRO) — camera units and revenue
 *Exposure: Weak. Lead: Short (10 to 20 days).*
 *Sources: ImportYeti; FCC ID search; USPTO trademark search.*
 
@@ -1206,7 +1206,7 @@ Note the pending merger with Starman Optical: the shares may stop trading.
 
 ---
 
-## 280. Nexity (NXI) — homes reserved
+## 281. Nexity (NXI) — homes reserved
 *Exposure: Weak. Lead: Little or none (0 days).*
 *Sources: DVF property sales (France).*
 
@@ -1229,7 +1229,7 @@ The record is published twice a year and about six months behind, while Nexity r
 
 ---
 
-## 282. Watches of Switzerland (WOSG) — revenue
+## 283. Watches of Switzerland (WOSG) — revenue
 *Exposure: Weak. Lead: Short (about 9 days).*
 *Sources: WatchCharts; Google Trends.*
 
@@ -1249,7 +1249,7 @@ The record is published twice a year and about six months behind, while Nexity r
 
 ---
 
-## 283. Darden Restaurants (DRI) — fine dining same-restaurant sales
+## 284. Darden Restaurants (DRI) — fine dining same-restaurant sales
 *Exposure: Weak. Lead: Useful (about 25 days).*
 *Sources: OpenTable State of the Industry.*
 
@@ -1271,7 +1271,7 @@ Fine Dining is about 9.5% of total sales, so this says little about the whole co
 
 ---
 
-## 284. Hermes (RMS) — leather goods and saddlery sales
+## 285. Hermes (RMS) — leather goods and saddlery sales
 *Exposure: Weak. Lead: Little or none (data is one to two years late).*
 *Sources: CITES Trade Database.*
 
@@ -1293,7 +1293,7 @@ This is an after-the-fact explanation, not a forecast: the quarterly figure (abo
 
 ---
 
-## 285. Microsoft (MSFT) — Azure revenue growth
+## 286. Microsoft (MSFT) — Azure revenue growth
 *Exposure: Weak. Lead: Useful (about 28 days).*
 *Sources: OpenRouter rankings; Ramp AI Index.*
 

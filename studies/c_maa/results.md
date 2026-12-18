@@ -20,3 +20,7 @@ Method fixed before MAA's history was read (`frozen_choices.json`): MAA's blende
 **Data and limits.** MAA's figures were read from 53 of its results releases on SEC EDGAR, 2014 to 2026; the measure is reported from 2018 (under the name "combined" until 2021, "effective blended" from 2025, net of concessions). The Q4 2018 figure was never given at the time and is left out. Zillow's index (all homes, smoothed, metro) was downloaded once; its history is today's revised version and its terms ask for credit to Zillow. The 12 cities are MAA's largest markets from memory (unverified), equal-weighted. Not independently reviewed, as it does not pass.
 
 **Files.** `frozen_choices.json`, `get_data.py`, `reported.csv` (each figure with its release), `score.py` -> `quarters.csv`, `scores.csv`. Rent data from Zillow (credit: Zillow Group, Zillow Observed Rent Index).
+
+## Corrections after the 18 December 2026 audit
+- Why skip and not caution: the smaller overall miss comes entirely from 2021-22; outside 2020 to 2023 and in the last 8 quarters it misses by more. Only 11 quarters fall outside 2020 to 2023.
+- MAA's figures were typed by hand from the saved releases (66 releases, 2010 to 2026; the measure exists from 2018). The new-lease side output named in frozen_choices.json was not produced.

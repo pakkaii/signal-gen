@@ -17,3 +17,6 @@ Method fixed before the company's figures were collected (`frozen_choices.json`)
 **Data.** Arrivals: Singapore Department of Statistics on data.gov.sg (air, dataset d_d51bb6d1c330bf86d65de412a1daf86a; land d_52c69f33b24be7c6da27652fd2e0d308). Each month taken as public 31 days after it ends (unverified before 2026). Company figures: Genting's own quarterly business updates and half-year and full-year results, read through the owner's Quartr connection with the owner's approval of 18 December 2026, because Genting's website and the exchange's announcement list refused our script. Half-year totals match the sum of the quarters, so nothing was restated. Quartr holds Genting's reports from 2021 only. Not independently reviewed, as it does not pass.
 
 **Files.** `frozen_choices.json`, `reported.csv` (each figure with its document), `score.py` -> `quarters.csv`, `scores.csv`.
+
+## Corrections after the 18 December 2026 audit
+- Air arrivals grew between -9% and +44% a year from 2024, mostly 0% to 15% (not 'a steady 0% to 15%'). Q2 and Q4 values were checked against the half-year and full-year totals. Only 11 quarters fall outside 2020 to 2023; the skip rests on how clearly it loses.

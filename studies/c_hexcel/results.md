@@ -22,3 +22,6 @@ A better signal would track production, not delivery: Airbus's and Boeing's anno
 **Checks.** Hexcel's figures were read from its own results releases (52 filings on SEC EDGAR, 2014 to 2026). The figures for 2017 to 2026 were never restated a year later; 2016 was restated in 2017, before the test window. Airbus's split by aircraft family starts in mid-2017, so scoring starts in 2019. Airbus's public date for the quarter's deliveries is assumed to be 10 days after quarter end (seen as 8 to 9 days in 2026; earlier years unverified). Because the failure is large and plain, this test was not given an independent review.
 
 **Files.** `frozen_choices.json`, `get_data.py` (SEC EDGAR, 7 seconds apart), `parse.py` -> `reported.csv`, `score.py` -> `quarters.csv`, `scores.csv`. Delivery counts come from `../c_airbus` and `../c_boeing`.
+
+## Corrections after the 18 December 2026 audit
+- No Hexcel year was restated: the reader took 'were 0.9% lower' as an increase, which produced false 'differs' lines for 2017. The verdict is unchanged.

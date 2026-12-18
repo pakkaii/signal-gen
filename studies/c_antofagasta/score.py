@@ -12,11 +12,11 @@ def copper():
     return s.dropna()/22.0462                                        # dollars a tonne -> cents a pound
 
 
-SIMPLE = ['S_last', 'S_last2', 'S_avg2', 'S_growth']
+SIMPLE = ['S_last', 'S_last2', 'S_avg2', 'S_growth', 'S_latest']      # S_latest added at the 18 Dec 2026 checkpoint: the newest figure of either kind
 
 
 def build(kind):
-    P = copper(); r = pd.read_csv(H/'reported.csv', parse_dates=['release_date']); r = r[r.kind == kind].sort_values('period').reset_index(drop=True)
+    P = copper(); allr = pd.read_csv(H/'reported.csv', parse_dates=['release_date']); r = allr[allr.kind == kind].sort_values('period').reset_index(drop=True)
     months = lambda per: [pd.Period(f'{per[:4]}-{m:02d}', 'M') for m in (range(1, 13) if kind == 'FY' else range(1, 7))]
     out = []
     for i, x in r.iterrows():
@@ -30,6 +30,8 @@ def build(kind):
             if len(past) >= 6:
                 b = np.polyfit(*zip(*past), 1); row['mtm_fitted'] = avg+b[1]+b[0]*(last-prevlast)
         if len(known): row['S_last'] = known.realised.iloc[-1]
+        newest = allr[allr.release_date < x.release_date].sort_values('release_date')
+        if len(newest): row['S_latest'] = newest.realised.iloc[-1]
         if len(known) >= 2: row['S_last2'] = known.realised.iloc[-2]; row['S_avg2'] = known.realised.iloc[-2:].mean(); row['S_growth'] = known.realised.iloc[-1]**2/known.realised.iloc[-2]
         out.append(row)
     return pd.DataFrame(out)

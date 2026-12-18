@@ -1,6 +1,6 @@
-<home>\Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+<home>/Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
   fc.append(keep[["release", "value", "actual", "simple_zero", "simple_last", "n_public", "n_total"] + names].assign(company=co).round(2).reset_index())
-<home>\Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+<home>/Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
   fc.append(keep[["release", "value", "actual", "simple_zero", "simple_last", "n_public", "n_total"] + names].assign(company=co).round(2).reset_index())
 
 ==============================================================================================================
@@ -61,7 +61,7 @@ Cell: wins v simple / quarters, miss v simple's; direction %; big moves wins/n (
   solo                         holdout                                     7/ 8    8.8 v  17.0; dir 100%; big 3/3 (7.7 v 26.4) | 7/8, 14.7
   solo                         holdout without Nova Sea quarters           3/ 4    9.8 v  11.0; dir 100%; big 2/2 (3.9 v 17.5) | 3/4, 16.8
   solo                         all tested without Nova Sea quarters       13/23   10.5 v  13.3; dir  74%; big 7/8 (11.3 v 24.9) | 15/23, 14.9
-<home>\Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+<home>/Desktop\Fun Projects\Signal Generator\studies\f_europe_exporters\analyse_mowi_remy.py:181: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
   fc.append(keep[["release", "value", "actual", "simple_zero", "simple_last", "n_public", "n_total"] + names].assign(company=co).round(2).reset_index())
   solo                         outside 2020-23 without Nova Sea quarters   5/ 7    8.8 v  12.4; dir 100%; big 3/3 (5.9 v 20.5) | 6/7, 16.6
   avg4                         before holdout                             10/19   11.6 v  13.8; dir  58%; big 6/7 (13.4 v 25.3) | 12/19, 14.6

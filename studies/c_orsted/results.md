@@ -20,3 +20,9 @@ Method fixed before Orsted's figures were read (`frozen_choices.json`): Orsted's
 - Company figures were read through the owner's Quartr connection with the owner's approval of 18 December 2026, because Orsted's website refuses scripts. Not independently reviewed, as it does not pass.
 
 **Files.** `frozen_choices.json` (with the recorded data change), `get_data.py` (Energy-Charts), `get_elexon.py` (Elexon), `reported.csv`, `score.py` -> `quarters.csv`, `scores.csv`.
+
+## Corrections after the 18 December 2026 audit
+- **Verdict changed from skip to not testable.** The signal fixed in advance (UK, Denmark, Germany and the Netherlands) could not be built cleanly: Energy-Charts stops splitting UK wind in 2022 and Elexon's GB series is broken, and only 8 quarters from 2024 could be scored. The three-country result (1 of 11, 14.4% against 5.5%) is a side check chosen after the fact; it points the same way but cannot decide the verdict.
+- Denmark 2021 was not simply missing: the edge hours of the neighbouring yearly files were counted as two tiny 2021 quarters. Quarters with under 75% of the usual readings are now dropped; the from-2024 numbers do not change.
+- 'In 2025 the three countries' output fell 10% to 20%' holds for early 2025 only. Rounded 2019 to 2021 figures are scored in the all-quarters view, not used only as bases.
+- The idea in the ideas list (wind speed at Orsted's farm sites) and a count of Orsted's own farms remain untested.

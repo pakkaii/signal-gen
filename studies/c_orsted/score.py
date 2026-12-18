@@ -28,7 +28,9 @@ def offshore(c):
     step = s.index.to_series().diff().shift(-1).dt.total_seconds().div(3600).clip(upper=1).fillna(0.25)
     e = (s.fillna(0)*step/1000); e.index = e.index.tz_convert(None)
     gap = s.isna().groupby(s.index.tz_convert(None).to_period('Q')).mean()
-    return e.groupby(e.index.to_period('Q')).sum(), gap
+    q = e.groupby(e.index.to_period('Q')).sum(); n = s.notna().groupby(s.index.tz_convert(None).to_period('Q')).sum()
+    keep = n >= 0.75*n.median()                        # added at the 18 Dec 2026 checkpoint: drop quarters with few readings (e.g. the edge hours of a missing year)
+    return q[keep[keep].index.intersection(q.index)], gap
 
 
 SIMPLE = ['S_last', 'S_yearago', 'S_growth', 'S_avg4', 'S_avg2y', 'S_growth3', 'S_season']
