@@ -28,7 +28,7 @@ Both changes push the reported figure above an ownership-weighted count. Orsted'
 - *Lead.* Elexon's first settlement run for a day is published within about a week. Orsted reports about five weeks after the quarter, so the lead is about four weeks (assumed from Elexon's settlement timetable, not measured). Today's values are the final runs; the earlier runs may differ slightly.
 - *Data.* Every unit has full half-hourly coverage in every quarter. The fixed rule drops a quarter if any operating unit is under 75% complete; none was.
 
-**Next step.** Save forecasts for October to December 2026, at the accounting share and with the ratio form, before Orsted's annual report (about early February 2027), and score them then. Repeat for 2027. Hornsea 3 must be added from its first power, at 50% after the Apollo sale of December 2025.
+**Next step.** `forecast_live.py 2026Q4` saves forecasts for October to December 2026 (accounting share, ratio form and the fixed form) before Orsted's annual report (about early February 2027); a scheduled run on 12 January 2027 saves them to `live_forecasts.csv`, to be scored when the report is out. Repeat for 2027. Hornsea 3 must be added from its first power, at 50% after the Apollo sale of December 2025.
 
 **Data.**
 - Elexon BMRS dataset B1610, through Elexon's Insights API, keyless. The owner allowed its use on 19 December 2026; its licence page could not be read behind a Cloudflare check. Contains BMRS data © Elexon Limited copyright and database right.
