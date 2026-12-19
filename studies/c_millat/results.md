@@ -45,4 +45,4 @@
 
 ## Next step
 
-Forward test of October to December 2026. PAMA's December figure should appear around 10 to 15 January 2027 and Millat's half-year results around mid-to-late February 2027. Saving PAMA's quarter-end PDFs on the day they appear would also measure the lead. Three clean quarters forward (December 2026, March and June 2027) would settle whether it is worth building.
+Forward test of October to December 2026: `forecast_live.py` is scheduled for 21 January 2027. It saves PAMA's December PDF with its posting time and appends the forecast to `live_forecasts.csv`. A dry run on October to December 2025 reproduced the scored forecast exactly (18,778.8 PKR m). PAMA's December figure should appear around 10 to 15 January 2027 and Millat's half-year results around mid-to-late February 2027. Saving PAMA's quarter-end PDFs on the day they appear would also measure the lead. Three clean quarters forward (December 2026, March and June 2027) would settle whether it is worth building.
