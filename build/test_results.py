@@ -499,3 +499,24 @@ NEW_ROWS += [
 TEST_RESULT.update({
     "US railroads panel: Union Pacific, CSX, Norfolk Southern (revenue)": _ct("c_rail_panel") + "build with caution for all three. Each railroad's own weekly carloads times last quarter's revenue per car, with a diesel fuel-surcharge term, roughly halved the miss of 'same as last quarter' on quarterly revenue outside 2020 to 2023 (Union Pacific 1.64% against 2.64%, CSX 1.13% against 2.90%, Norfolk Southern 1.08% against 2.66%) but won only 14, 16 and 16 of 22 quarters, and 7, 6 and 6 of the last 8. Every quarter was seen before the method was written, and the planned unseen 2015-2017 test is impossible: the railroads' weekly filings before March 2017 have no carloads. Needs a forward test from 2026Q4.",
 })
+
+# MARA on its own mining pool's on-chain blocks (studies/c_mara), 19 Dec 2026; new idea 5 of the 18 Dec idea run.
+# Verdict after three independent reviews (future data, source figures, verdict against the rules).
+NEW_ROWS += [
+    R("Bitcoin mining", "MARA Holdings", "MARA, Nasdaq",
+      "Bitcoin produced (monthly to September 2025, 736 BTC that month; quarterly since, 2,247 BTC in July to September 2026)",
+      "The rewards of the blocks found by MARA's own mining pool, counted on the public bitcoin blockchain through the free mempool.space explorer, times last period's ratio of bitcoin produced to those rewards.",
+      "mempool.space mining API",
+      "MARA mines mostly through its own pool, so the pool's block rewards are most of what it produces; last period's ratio carries its joint ventures and the hashrate it points elsewhere.",
+      "Monthly production release 0.5 to 5.5 days after month end until September 2025; since then only the quarterly letter, about six weeks after the quarter.",
+      "Monthly about 0.5 to 5 (measured); quarterly about 40 to 55",
+      "Over 75%: bitcoin produced drove nearly all revenue until late 2026",
+      "Blocks from May 2021", "21 months outside 2020 to 2023 (monthly figure discontinued)", "Real time",
+      "MARA stopped monthly releases after September 2025, so the monthly result cannot be extended; the quarterly version has too few quarters yet.",
+      "mempool.space's terms disclaim warranty and set no limits on use.",
+      (2, 5, 3, 5, 5),
+      "https://mempool.space/api/v1/mining/pool/marapool/blocks ; https://ir.mara.com/news-events/press-releases ; see studies/c_mara/reported.csv for the release behind each month"),
+]
+TEST_RESULT.update({
+    "MARA Holdings": _ct("c_mara") + "build with caution, close to worth building. The rewards of blocks found by MARA's own mining pool, counted on the public blockchain, times last month's ratio of bitcoin produced to them, forecast its monthly bitcoin produced in 20 of 21 months from January 2024 to September 2025 against 'same as last month' (miss 1.47% against 15.45%), 12 of 13 before the last 8 and 8 of the last 8, with 6 of 6 on the months not seen before freezing; still 17 of 21 with the last 3 days of each month left out. The lead is 12 to 132 hours. Held at caution because two of the last eight months had been seen before the method was fixed; it cannot be lifted on the monthly figure, which MARA stopped publishing after September 2025. Three independent reviewers agreed. Next: a forward test on the quarterly figure.",
+})
