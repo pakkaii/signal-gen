@@ -16,7 +16,7 @@ DATA = HERE / "data"
 LOG = HERE / "requests_log.csv"
 LOCKDIR = pathlib.Path(os.environ.get("TEMP", str(DATA))) / "signal_generator_locks"
 UA = "research-script/1.0"
-GAP = {"corporate.easyjet.com": 11, "www.sec.gov": 7, "data.sec.gov": 7}
+GAP = {"investor.cpkcr.com": 11, "s21.q4cdn.com": 11, "corporate.easyjet.com": 11, "www.sec.gov": 7, "data.sec.gov": 7}
 DEFAULT_GAP = 7
 
 

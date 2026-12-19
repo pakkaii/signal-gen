@@ -155,6 +155,30 @@ def month_back(n):
     m = today().year*12+today().month-1-n; return f'{m//12}-{m%12+1:02d}'
 
 
+CPKC_FEED = 'https://investor.cpkcr.com/feed/ContentAsset.svc/GetContentAssetList?assetType={}&year=-1&excludeSelection=1&pageSize=-1&languageId=1'
+
+
+def cpkc_items(b):
+    j = json.loads(b)
+    return j.get('GetContentAssetListResult', j) if isinstance(j, dict) else j
+
+
+def cpkc_volumes():
+    """CPKC test (studies/c_cpkc): each new weekly volumes workbook, once (it is rewritten every Monday, so old weeks' first prints are lost).
+    The owner allowed s21.q4cdn.com for CPKC's files on 19 Dec 2026 (its robots.txt answered 403); investor.cpkcr.com asks for 10 s between requests."""
+    s, _, b = net.fetch(CPKC_FEED.format('Weekly%20Metrics%20-%20Download'))
+    if s != 200:
+        raise ValueError(f'download list answered {s}')
+    for a in cpkc_items(b):
+        u = a.get('FilePath', '')
+        if 'Weekly-Volumes' in u and u.startswith('https://s21.q4cdn.com/736796105/'):
+            m = re.search(r'/(\d{4})/(\d{2})/(\d{2})/', u); name = 'weekly_volumes_posted_' + ('-'.join(m.groups()) if m else 'unknown')
+            if not saved('cpkc_volumes', name):
+                yield name, u
+            return
+    raise ValueError('no weekly volumes file in the download list')
+
+
 SOURCES = {
     # --- every day: the old values disappear
     'norway_cars': dict(every=1, check=js(lambda x: len(x['data']['personbiler']['brands']) > 5), urls=lambda: [('ofv_export', 'https://ofv.no/api/statistikk/export.json')]),
@@ -163,6 +187,10 @@ SOURCES = {
     'eurocontrol_airlines': dict(every=1, check=workbook, keep=airline_rows, ext='csv', urls=lambda: [('last60days', 'https://www.eurocontrol.int/Economics/Download/Aircraft_Operators.xlsx')]),
     'hong_kong_flights': dict(every=1, many=True, check=js(lambda x: isinstance(x, list) and len(x) > 0), check_item=hk_check, urls=hk_days),
     'steam_prices': dict(every=1, many=True, check=js(lambda x: 'price' in x and x.get('name')), urls=lambda: [(a, f'https://steamspy.com/api.php?request=appdetails&appid={a}') for a in steam_apps()]),
+    # CPKC test: the weekly revenue ton-miles as posted (the site's own feed keeps every week) and each new weekly workbook
+    'cpkc_miles': dict(every=1, check=lambda b: '' if len(cpkc_items(b)) > 400 and all(a.get('Type') == 'Weekly Metrics - Miles' for a in cpkc_items(b)) else 'unexpected feed',
+                       urls=lambda: [('weekly_miles_feed', CPKC_FEED.format('Weekly%20Metrics%20-%20Miles'))]),
+    'cpkc_volumes': dict(every=1, check=workbook, ext='xlsx', urls=cpkc_volumes),
     # --- every three days
     'us_refinery_heat': dict(every=3, check=text('latitude,longitude', 'acq_date'), keep=near_refinery, ext='csv', urls=lambda: [(n, f'https://firms.modaps.eosdis.nasa.gov/data/active_fire/{f}') for n, f in (
         ('noaa20', 'noaa-20-viirs-c2/csv/J1_VIIRS_C2_USA_contiguous_and_Hawaii_7d.csv'), ('noaa21', 'noaa-21-viirs-c2/csv/J2_VIIRS_C2_USA_contiguous_and_Hawaii_7d.csv'))]),

@@ -1,0 +1,69 @@
+FX share 0.5; drop last week: False
+hardest simple forecast fixed on 15 quarters (2016Q2-2019Q4): S_last S_last 5.72%, S_yearago 7.41%, S_growth 8.58%, S_avg4 5.79%, S_avg2y 8.94%
+quarters with no lead (company figure out before the forecast date): ['2018Q3']
+
+== form
+  UNSEEN CP all 2016Q2-2022Q4    19/27 v S_last (ignoring lead 20); miss 3.68% v 6.24%; no-lead 1
+      every simple (wins, of, miss): {'S_last': (19, 27, np.float64(6.24)), 'S_yearago': (21, 27, np.float64(7.89)), 'S_growth': (21, 27, np.float64(9.72)), 'S_avg4': (20, 27, np.float64(6.42)), 'S_avg2y': (21, 27, np.float64(8.47)), 'base': (12, 27, np.float64(2.5))}
+  UNSEEN CP outside 2020-23      10/15 v S_last (ignoring lead 11); miss 4.74% v 5.72%; no-lead 1
+      every simple (wins, of, miss): {'S_last': (10, 15, np.float64(5.72)), 'S_yearago': (11, 15, np.float64(7.41)), 'S_growth': (10, 15, np.float64(8.58)), 'S_avg4': (11, 15, np.float64(5.79)), 'S_avg2y': (12, 15, np.float64(8.94)), 'base': (4, 15, np.float64(1.91))}
+  UNSEEN CP 2020-22              9/12 v S_last (ignoring lead 9); miss 2.35% v 6.9%; no-lead 0
+      every simple (wins, of, miss): {'S_last': (9, 12, np.float64(6.9)), 'S_yearago': (10, 12, np.float64(8.49)), 'S_growth': (11, 12, np.float64(11.14)), 'S_avg4': (9, 12, np.float64(7.21)), 'S_avg2y': (9, 12, np.float64(7.87)), 'base': (8, 12, np.float64(3.23))}
+  SEEN CPKC all 2023Q4-2026Q3    10/12 v S_last (ignoring lead 10); miss 1.58% v 5.16%; no-lead 0
+      every simple (wins, of, miss): {'S_last': (10, 12, np.float64(5.16)), 'S_yearago': (6, 9, np.float64(5.5)), 'S_growth': (10, 11, np.float64(9.62)), 'S_avg4': (6, 9, np.float64(4.2)), 'S_avg2y': (3, 5, np.float64(7.29)), 'base': (9, 12, np.float64(2.59))}
+  SEEN CPKC outside 2020-23      9/11 v S_last (ignoring lead 9); miss 1.53% v 4.57%; no-lead 0
+      every simple (wins, of, miss): {'S_last': (9, 11, np.float64(4.57)), 'S_yearago': (6, 9, np.float64(5.5)), 'S_growth': (10, 11, np.float64(9.62)), 'S_avg4': (6, 9, np.float64(4.2)), 'S_avg2y': (3, 5, np.float64(7.29)), 'base': (9, 11, np.float64(2.66))}
+  last 8 (2024Q4-2026Q3)         6/8 v S_last (ignoring lead 6); miss 1.75% v 4.9%; no-lead 0
+      every simple (wins, of, miss): {'S_last': (6, 8, np.float64(4.9)), 'S_yearago': (5, 8, np.float64(5.45)), 'S_growth': (7, 8, np.float64(8.95)), 'S_avg4': (6, 8, np.float64(4.69)), 'S_avg2y': (3, 5, np.float64(7.29)), 'base': (7, 8, np.float64(3.22))}
+
+== form_noFX
+  UNSEEN CP all 2016Q2-2022Q4    18/27 v S_last (ignoring lead 19); miss 3.54% v 6.24%; no-lead 1
+  UNSEEN CP outside 2020-23      9/15 v S_last (ignoring lead 10); miss 4.27% v 5.72%; no-lead 1
+  UNSEEN CP 2020-22              9/12 v S_last (ignoring lead 9); miss 2.62% v 6.9%; no-lead 0
+  SEEN CPKC all 2023Q4-2026Q3    11/12 v S_last (ignoring lead 11); miss 1.97% v 5.16%; no-lead 0
+  SEEN CPKC outside 2020-23      10/11 v S_last (ignoring lead 10); miss 2.03% v 4.57%; no-lead 0
+  last 8 (2024Q4-2026Q3)         7/8 v S_last (ignoring lead 7); miss 2.43% v 4.9%; no-lead 0
+
+== form_nofuel
+  UNSEEN CP all 2016Q2-2022Q4    20/27 v S_last (ignoring lead 21); miss 2.33% v 6.24%; no-lead 1
+  UNSEEN CP outside 2020-23      10/15 v S_last (ignoring lead 11); miss 1.6% v 5.72%; no-lead 1
+  UNSEEN CP 2020-22              10/12 v S_last (ignoring lead 10); miss 3.25% v 6.9%; no-lead 0
+  SEEN CPKC all 2023Q4-2026Q3    10/12 v S_last (ignoring lead 10); miss 1.92% v 5.16%; no-lead 0
+  SEEN CPKC outside 2020-23      9/11 v S_last (ignoring lead 9); miss 1.99% v 4.57%; no-lead 0
+  last 8 (2024Q4-2026Q3)         6/8 v S_last (ignoring lead 6); miss 2.48% v 4.9%; no-lead 0
+
+== base
+  UNSEEN CP all 2016Q2-2022Q4    21/27 v S_last (ignoring lead 22); miss 2.5% v 6.24%; no-lead 1
+  UNSEEN CP outside 2020-23      12/15 v S_last (ignoring lead 13); miss 1.91% v 5.72%; no-lead 1
+  UNSEEN CP 2020-22              9/12 v S_last (ignoring lead 9); miss 3.23% v 6.9%; no-lead 0
+  SEEN CPKC all 2023Q4-2026Q3    10/12 v S_last (ignoring lead 10); miss 2.59% v 5.16%; no-lead 0
+  SEEN CPKC outside 2020-23      9/11 v S_last (ignoring lead 9); miss 2.66% v 4.57%; no-lead 0
+  last 8 (2024Q4-2026Q3)         6/8 v S_last (ignoring lead 6); miss 3.22% v 4.9%; no-lead 0
+Traceback (most recent call last):
+  File "<project folder>\studies\c_cpkc\score.py", line 182, in <module>
+    x[c + '%'] = ((x[c] - x.actual) / x.actual * 100).round(2)
+                   ~~~~~^~~~~~~~~~
+  File "<project folder>\.venv\Lib\site-packages\pandas\core\ops\common.py", line 140, in new_method
+    return method(self, other)
+           ^^^^^^^^^^^^^^^^^^^
+  File "<project folder>\.venv\Lib\site-packages\pandas\core\arraylike.py", line 219, in __sub__
+    return self._arith_method(other, operator.sub)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project folder>\.venv\Lib\site-packages\pandas\core\frame.py", line 10135, in _arith_method
+    self, other = self._align_for_op(other, axis, flex=True, level=None)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project folder>\.venv\Lib\site-packages\pandas\core\frame.py", line 10469, in _align_for_op
+    left, right = left.align(
+                  ^^^^^^^^^^^
+  File "<project folder>\.venv\Lib\site-packages\pandas\core\generic.py", line 10194, in align
+    left, _right, join_index = self._align_series(
+                               ^^^^^^^^^^^^^^^^^^^
+  File "<project folder>\.venv\Lib\site-packages\pandas\core\generic.py", line 10317, in _align_series
+    fdata = fdata.reindex_indexer(join_index, lidx, axis=bm_axis)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project folder>\.venv\Lib\site-packages\pandas\core\internals\managers.py", line 858, in reindex_indexer
+    self.axes[axis]._validate_can_reindex(indexer)
+  File "<project folder>\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 4337, in _validate_can_reindex
+    raise ValueError("cannot reindex on an axis with duplicate labels")
+ValueError: cannot reindex on an axis with duplicate labels
+(File paths in the traceback at the end of this file were replaced by <project folder> before committing; nothing else was changed.)

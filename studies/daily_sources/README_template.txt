@@ -24,7 +24,7 @@ Every free source we know of that is updated daily or faster (a few weekly or mo
 
 **Credits.** OFV (Norway cars, CC BY 4.0, https://ofv.no/statistikk). EUROCONTROL (may be copied in whole or part with its notice, which the saver keeps beside the tables; may not be modified without permission). RDW. NASA FIRMS. Epoch AI (CC BY 4.0). Statistics Norway (CC BY 4.0). Eurostat. kworb.net, with numbers from Spotify. steamcharts.com. SteamSpy. The Tranco list. NYC Open Data. Airport Authority Hong Kong and DATA.GOV.HK. Taiwan Stock Exchange. US Department of Energy. Apple (app chart).
 
-**Limits to remember.** The Tranco list includes rankings licensed for non-commercial use only. No licence was found for the New York or Taiwan files, and steamcharts.com states no terms at all. Apple's general website terms forbid robots; saving its one chart file a day is the owner's decision. Keep the saved data for your own use.
+**Limits to remember.** The Tranco list includes rankings licensed for non-commercial use only. No licence was found for the New York or Taiwan files, and steamcharts.com states no terms at all. Apple's general website terms forbid robots; saving its one chart file a day is the owner's decision. CPKC's weekly files sit on s21.q4cdn.com, whose robots.txt answered 403; saving them is the owner's decision of 19 December 2026, for CPKC's files only. Keep the saved data for your own use.
 
 ### Using the saver
 

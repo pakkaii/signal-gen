@@ -580,3 +580,23 @@ NEW_ROWS += [
 TEST_RESULT.update({
     "Millat Tractors": _ct("c_millat") + "build with caution, close to worth building (three independent reviewers agreed). PAMA's monthly count of Millat's own tractor sales, times last year's sales per tractor and last quarter's change in it, beat the average of the same quarter 1 and 2 years ago in 50 of 53 quarters outside 2020 to 2023 (miss 5.9% against 36.0%), 44 of 45 before the last 8 and 6 of the last 8 (3 of 3 not seen before freezing). Held at caution because 5 of the last 8 quarters were seen before the method was fixed, one last-8 win hangs on a merger restatement (5 of 8 on the printed quarter), and PAMA's posting date is assumed (the 10th; every count holds to the 20th). A forward test of October to December 2026 is set up.",
 })
+
+# Canadian Pacific Kansas City on its own weekly revenue ton-miles (studies/c_cpkc), 19 Dec 2026; new idea 9 of the 18 Dec idea run. Not a pass; checked by two independent reviewers.
+NEW_ROWS += [
+    R("Land transport & footfall", "Canadian Pacific Kansas City (weekly ton-miles)", "CP, NYSE and TSX",
+      "Quarterly total revenue, CAD (Q3 2026: C$4,219m)",
+      "The railway's own weekly revenue ton-miles added up over the quarter, times last quarter's revenue per ton-mile, with a diesel fuel-surcharge term and a US dollar term.",
+      "CPKC investor site weekly key metrics",
+      "Revenue ton-miles count the freight carried and how far, which is what the railway charges for; freight is about 97% of revenue.",
+      "Results about 3 to 4 weeks after each quarter; the weekly figure is posted every Monday for the week to Saturday.",
+      "7 to 28 days (median 15 before the 2023 merger, 22 after); posting time measured once, otherwise assumed Monday",
+      "About 97%: freight revenue",
+      "Weekly CP ton-miles from 2016 (2016 from an archived page), combined CPKC from 2022; revenue in SEC XBRL from 2014", "39 scored (15 unseen outside 2020 to 2023)", "Weekly",
+      "The fuel term's fixed $2.00 blows up when diesel nears $2; the merger changed the basis in 2023; CP once pre-announced a quarter's revenue at an investor day.",
+      "Company investor site (robots allow, 10 s crawl delay); file host s21.q4cdn.com allowed by the owner for CPKC's files on 19 Dec 2026 though its robots.txt answered 403.",
+      (2, 4, 4, 4, 5),
+      "https://investor.cpkcr.com/key-metrics/ ; see studies/c_cpkc/weekly.csv and revenue.csv for each figure's source"),
+]
+TEST_RESULT.update({
+    "Canadian Pacific Kansas City (weekly ton-miles)": _ct("c_cpkc") + "build with caution. The railway's own weekly ton-miles times last quarter's revenue per ton-mile, with a fuel and a US dollar term, beat 'same as last quarter' in 10 of 15 unseen quarters of Canadian Pacific alone in 2016 to 2019 (miss 4.74% against 5.72%), one short of the 70% bar; in Q3 2018 CP had pre-announced revenue within 0.1% before the weekly figures were complete. One quarter (Q3 2016) missed by 37% because the fuel term's fixed $2.00 blows up when diesel is near $2; the plain ton-mile ratio, a side form that cannot decide, won 12 of 15 (1.91%). After the 2023 merger the method won 9 of 11 (1.53% against 4.57%) and 6 of the last 8, but those quarters were seen when it was chosen. A forward test of October to December 2026 is set up, with the weekly files now saved daily.",
+})
