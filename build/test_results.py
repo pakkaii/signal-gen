@@ -560,3 +560,23 @@ NEW_ROWS += [
 TEST_RESULT.update({
     "Malta International Airport": _ct("c_malta_airport") + "skip. Last year's revenue for the same half, scaled by the airport's own passenger growth and by the last half's change in revenue per passenger, won 8 of 16 halves outside 2020 to 2023 against 'same half a year ago times the last half's growth' (miss 3.55% against 3.68%), 5 of the last 8. Passengers alone, without the revenue-per-passenger adjustment, did better (10 of 16, miss 2.78%), but that side form cannot decide the verdict; it is under forward test from July to December 2026. Before 2019 the exchange notices gave no half-year revenue; it was read from archived interim reports.",
 })
+
+# Millat Tractors on PAMA's monthly count of its tractor sales (studies/c_millat), 19 Dec 2026; new idea 8 of the 18 Dec idea run. Reviewed by three independent reviewers.
+NEW_ROWS += [
+    R("Autos & machinery", "Millat Tractors", "MTL, Pakistan Stock Exchange",
+      "Quarterly net sales (Jul-Sep 2026: PKR 10.9bn against 7.5bn a year earlier)",
+      "PAMA's monthly count of Millat's own Massey Ferguson tractor sales, times last year's sales per tractor for the quarter, adjusted by last quarter's change in sales per tractor.",
+      "PAMA monthly production and sales of vehicles",
+      "PAMA's number is Millat's own factory dispatches; tractors are 85 to 96% of its sales and units swing far more than price.",
+      "Quarterly reports 3 to 4 weeks after September and March quarters, about 7 weeks after December, about 11 weeks after June; no monthly company disclosure found.",
+      "About 2 weeks for September and March quarters (assumed PAMA posting on the 10th; unmeasured), about 5 weeks for December, about 2 months for June",
+      "85 to 96%: tractors are nearly all its sales",
+      "Monthly units from July 2007; quarterly reports from 2007 on the company site", "69 scored (53 outside 2020 to 2023)", "Monthly",
+      "PAMA's posting dates are not shown and are unmeasured for past months; the yearly workbook may hold revised figures; a 2024 merger and export sales change sales per tractor.",
+      "PAMA: robots allow it, no stated limits found (unverified). Millat's reports on its own site, robots allow all.",
+      (3, 5, 5, 4, 4),
+      "https://pama.org.pk/monthly-production-sales-of-vehicles/ ; see studies/c_millat/reported.csv and units_monthly.csv for each figure's source"),
+]
+TEST_RESULT.update({
+    "Millat Tractors": _ct("c_millat") + "build with caution, close to worth building (three independent reviewers agreed). PAMA's monthly count of Millat's own tractor sales, times last year's sales per tractor and last quarter's change in it, beat the average of the same quarter 1 and 2 years ago in 50 of 53 quarters outside 2020 to 2023 (miss 5.9% against 36.0%), 44 of 45 before the last 8 and 6 of the last 8 (3 of 3 not seen before freezing). Held at caution because 5 of the last 8 quarters were seen before the method was fixed, one last-8 win hangs on a merger restatement (5 of 8 on the printed quarter), and PAMA's posting date is assumed (the 10th; every count holds to the 20th). A forward test of October to December 2026 would settle it.",
+})

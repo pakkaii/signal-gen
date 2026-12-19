@@ -1,0 +1,39 @@
+===== as scored
+Hardest simple forecast, fixed on 61 quarters before the last 8: S_avg2y (37.11%)
+form     all                          65/69 v S_avg2y; miss 6.27% v 36.81%
+form     outside 2020-23              50/53 v S_avg2y; miss 5.88% v 35.96%
+form     outside, before the last 8   44/45 v S_avg2y; miss 5.03% v 36.2%
+form     last 8                       6/8 v S_avg2y; miss 10.65% v 34.57%
+form     last 8 not seen              3/3 v S_avg2y; miss 11.15% v 45.87%
+form     outside, not seen            47/48 v S_avg2y; miss 5.41% v 36.81%
+===== PAMA posting on the 20th
+Hardest simple forecast, fixed on 61 quarters before the last 8: S_avg2y (37.11%)
+form     all                          65/69 v S_avg2y; miss 6.27% v 36.81%
+form     outside 2020-23              50/53 v S_avg2y; miss 5.88% v 35.96%
+form     outside, before the last 8   44/45 v S_avg2y; miss 5.03% v 36.2%
+form     last 8                       6/8 v S_avg2y; miss 10.65% v 34.57%
+form     last 8 not seen              3/3 v S_avg2y; miss 11.15% v 45.87%
+form     outside, not seen            47/48 v S_avg2y; miss 5.41% v 36.81%
+quarters with lead under 1 day at the 20th: ['2023Q1']
+===== H1 FY2025 split by the printed Q2 column
+Hardest simple forecast, fixed on 61 quarters before the last 8: S_avg2y (37.11%)
+form     all                          64/69 v S_avg2y; miss 6.29% v 36.8%
+form     outside 2020-23              49/53 v S_avg2y; miss 5.91% v 35.94%
+form     outside, before the last 8   44/45 v S_avg2y; miss 5.03% v 36.2%
+form     last 8                       5/8 v S_avg2y; miss 10.87% v 34.43%
+form     last 8 not seen              2/3 v S_avg2y; miss 11.77% v 45.65%
+form     outside, not seen            46/48 v S_avg2y; miss 5.45% v 36.79%
+
+Last 8 quarters, signed misses (%):
+quarter  lead_days   actual  form%  form_d1%  S_avg2y%  S_yearago%  S_last%
+ 2024Q4         39 19668.20   22.4      16.0     -22.5        21.7    -60.2
+ 2025Q1         14 12492.40   -9.9       4.5      67.3        99.2     57.4
+ 2025Q2         66 12123.00   -1.1       3.3      47.7        80.9      3.0
+ 2025Q3         16  7545.65  -14.9     -12.0      89.4         3.7     60.7
+ 2025Q4         37 20891.30  -10.1     -20.9       4.4        -5.9    -63.9
+ 2026Q1         17 17129.10   -1.5     -22.1       9.1       -27.1     22.0
+ 2026Q2         67 18189.10   21.8      -5.1      -6.4       -33.4     -5.8
+ 2026Q3         11 10922.50   -3.4      -8.3     -29.6       -30.9     66.5
+
+Outside 2020-23: quarters with the form missing by more than 15%: ['2009Q3', '2011Q3', '2024Q2', '2024Q4', '2026Q2']
+lead days by quarter end month (median): {'1': 14.5, '2': 60.0, '3': 14.5, '4': 37.0}
