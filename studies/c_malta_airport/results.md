@@ -52,4 +52,4 @@ Neither change involved looking at scores.
 
 ## Next step
 
-None for the fixed form. The passengers-only side form could be forward tested cheaply. The first test would be 2026H2: forecast after MIA's December 2026 traffic notice (mid-January 2027), checked against the full-year results (late February 2027).
+None for the fixed form. The passengers-only side form is under forward test. `forecast_live.py` saves the 2026H2 forecast once MIA's December 2026 traffic notice is out. It is scheduled to run on 20 January 2027 and is checked against the full-year results (late February 2027). A dry run on December 2025 reproduced the scored 2025H2 figures exactly (form_d1 €88.59m, form €88.53m).
