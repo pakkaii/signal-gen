@@ -1,0 +1,66 @@
+===== as scored (build A)
+Hardest simple forecast, fixed on 15 halves before the last 8: S_growth (27.66%)
+form     all                          12/24 v S_growth; miss 17.66% v 23.22%; v guidance (3, 7, np.float64(5.42))
+form     outside 2020-23              8/16 v S_growth; miss 3.55% v 3.68%; v guidance (3, 5, np.float64(5.74))
+form     outside, H1                  5/8 v S_growth; miss 3.15% v 4.08%; v guidance (0, 0, nan)
+form     outside, H2                  3/8 v S_growth; miss 3.94% v 3.28%; v guidance (3, 5, np.float64(5.74))
+form     outside, before the last 8   5/11 v S_growth; miss 3.32% v 3.05%; v guidance (2, 3, np.float64(6.42))
+form     last 8                       5/8 v S_growth; miss 9.91% v 17.36%; v guidance (1, 4, np.float64(4.67))
+form     last 8 not seen              4/7 v S_growth; miss 10.86% v 19.05%; v guidance (1, 4, np.float64(4.67))
+form_d1  all                          15/24 v S_growth; miss 12.8% v 23.22%; v guidance (4, 7, np.float64(5.42))
+form_d1  outside 2020-23              10/16 v S_growth; miss 2.78% v 3.68%; v guidance (4, 5, np.float64(5.74))
+form_d1  outside, H1                  6/8 v S_growth; miss 2.23% v 4.08%; v guidance (0, 0, nan)
+form_d1  outside, H2                  4/8 v S_growth; miss 3.33% v 3.28%; v guidance (4, 5, np.float64(5.74))
+form_d1  outside, before the last 8   7/11 v S_growth; miss 3.01% v 3.05%; v guidance (3, 3, np.float64(6.42))
+form_d1  last 8                       5/8 v S_growth; miss 3.85% v 17.36%; v guidance (1, 4, np.float64(4.67))
+form_d1  last 8 not seen              4/7 v S_growth; miss 4.29% v 19.05%; v guidance (1, 4, np.float64(4.67))
+===== passengers from build B
+Hardest simple forecast, fixed on 15 halves before the last 8: S_growth (27.66%)
+form     all                          12/24 v S_growth; miss 17.67% v 23.22%; v guidance (3, 7, np.float64(5.42))
+form     outside 2020-23              8/16 v S_growth; miss 3.55% v 3.68%; v guidance (3, 5, np.float64(5.74))
+form     outside, H1                  5/8 v S_growth; miss 3.15% v 4.08%; v guidance (0, 0, nan)
+form     outside, H2                  3/8 v S_growth; miss 3.95% v 3.28%; v guidance (3, 5, np.float64(5.74))
+form     outside, before the last 8   5/11 v S_growth; miss 3.32% v 3.05%; v guidance (2, 3, np.float64(6.42))
+form     last 8                       5/8 v S_growth; miss 9.91% v 17.36%; v guidance (1, 4, np.float64(4.67))
+form     last 8 not seen              4/7 v S_growth; miss 10.86% v 19.05%; v guidance (1, 4, np.float64(4.67))
+form_d1  all                          15/24 v S_growth; miss 12.8% v 23.22%; v guidance (4, 7, np.float64(5.42))
+form_d1  outside 2020-23              10/16 v S_growth; miss 2.78% v 3.68%; v guidance (4, 5, np.float64(5.74))
+form_d1  outside, H1                  6/8 v S_growth; miss 2.23% v 4.08%; v guidance (0, 0, nan)
+form_d1  outside, H2                  4/8 v S_growth; miss 3.33% v 3.28%; v guidance (4, 5, np.float64(5.74))
+form_d1  outside, before the last 8   7/11 v S_growth; miss 3.01% v 3.05%; v guidance (3, 3, np.float64(6.42))
+form_d1  last 8                       5/8 v S_growth; miss 3.85% v 17.36%; v guidance (1, 4, np.float64(4.67))
+form_d1  last 8 not seen              4/7 v S_growth; miss 4.29% v 19.05%; v guidance (1, 4, np.float64(4.67))
+===== exact first prints only (no comparatives, no implied passengers)
+Hardest simple forecast, fixed on 3 halves before the last 8: S_last (35.70%)
+form     all                          5/10 v S_last; miss 33.96% v 20.45%; v guidance (1, 4, np.float64(4.67))
+form     outside 2020-23              3/4 v S_last; miss 4.25% v 11.51%; v guidance (1, 2, np.float64(4.73))
+form     outside, H1                  1/2 v S_last; miss 4.63% v 6.27%; v guidance (0, 0, nan)
+form     outside, H2                  2/2 v S_last; miss 3.86% v 16.75%; v guidance (1, 2, np.float64(4.73))
+form     last 8                       4/8 v S_last; miss 13.93% v 13.02%; v guidance (1, 4, np.float64(4.67))
+form     last 8 not seen              4/8 v S_last; miss 13.93% v 13.02%; v guidance (1, 4, np.float64(4.67))
+form_d1  all                          11/14 v S_last; miss 19.57% v 19.83%; v guidance (3, 6, np.float64(5.09))
+form_d1  outside 2020-23              7/7 v S_last; miss 2.55% v 15.12%; v guidance (3, 4, np.float64(5.34))
+form_d1  outside, H1                  2/2 v S_last; miss 0.73% v 6.27%; v guidance (0, 0, nan)
+form_d1  outside, H2                  5/5 v S_last; miss 3.27% v 18.65%; v guidance (3, 4, np.float64(5.34))
+form_d1  outside, before the last 8   3/3 v S_last; miss 2.41% v 19.92%; v guidance (2, 2, np.float64(5.94))
+form_d1  last 8                       7/8 v S_last; miss 15.82% v 13.02%; v guidance (1, 4, np.float64(4.67))
+form_d1  last 8 not seen              7/8 v S_last; miss 15.82% v 13.02%; v guidance (1, 4, np.float64(4.67))
+
+Per-half signed misses outside 2020-23 (percent of reported revenue):
+  half  lead_days  actual  form_miss%  form_d1_miss%  S_growth_miss%  guidance_miss%
+2014H2         32 36.2311        1.33          -2.13            3.49             NaN
+2015H1          5 29.8775        2.54           0.35            1.19             NaN
+2015H2         36 37.0885        5.40           5.76            4.02             NaN
+2016H1         34 31.4140       -1.19           4.51           -2.64             NaN
+2016H2         41 41.6510       -6.18          -1.96           -6.37             NaN
+2017H1         13 36.6561        5.69           3.62           -3.76             NaN
+2017H2         39 45.7129        2.45           6.16            6.32           -7.37
+2018H1         15 40.8660       -1.75           4.30           -1.55             NaN
+2018H2         33 51.3260       -5.42          -1.36           -0.71           -4.27
+2019H1         15 44.5690       -1.52          -2.86            2.95             NaN
+2019H2         48 55.6640        3.06           0.11            0.56           -7.60
+2024H1         22 64.4000        3.87          -1.40            9.36             NaN
+2024H2         38 78.5000       -3.71          -5.06            1.78           -2.42
+2025H1         25 71.8840        5.40           0.07            5.67             NaN
+2025H2         41 85.1160        4.01           4.08            2.94           -7.05
+2026H1         19 82.5070       -3.23           0.72           -5.53             NaN

@@ -540,3 +540,23 @@ NEW_ROWS += [
 TEST_RESULT.update({
     "Orsted (UK wind farms, metered output)": _ct("c_orsted_farms") + "skip for the method fixed in advance; the corrected count is under forward test. Elexon's metered output of Orsted's British wind farms, weighted by Orsted's ownership share, matched its UK generation within about 1% until 2024 but ran about 22% low from December 2024, when Orsted began counting several farms at its accounting share rather than its ownership share: 2 of 11 quarters outside 2020 to 2023 against the hardest simple forecast (miss 15.1% against 7.6%), 1 of the last 8. Weighted by Orsted's own accounting share (chosen after reading its definition) it missed by 0.8% and won 9 of 11 and 8 of the last 8, but that side form cannot decide the verdict. Forecasts for October to December 2026 are to be saved before the annual report.",
 })
+
+# Malta International Airport on its own monthly passenger notices (studies/c_malta_airport), 19 Dec 2026; new idea 7 of the 18 Dec idea run. Not a pass; not independently reviewed.
+NEW_ROWS += [
+    R("Airports", "Malta International Airport", "MIA, Malta Stock Exchange",
+      "Half-year revenue (H1 2026: EUR 82.5m, up 14.8%), with the second half as full year minus first half",
+      "The airport's own monthly passenger announcements on the Malta Stock Exchange, added up over the half, times last year's revenue for the same half.",
+      "Malta Stock Exchange company announcements",
+      "Malta's only airport earns from passengers both directly (charges) and through shops, parking and property, so revenue should move with passengers.",
+      "Interim results in late July or early August, full-year results in late February; full-year revenue guidance (a floor) in January and July.",
+      "5 to 48 days, about 30 on average (the June and December traffic notices come out about 10 days after the month)",
+      "100%: all of the company's revenue",
+      "Monthly passengers from 2010; half-year revenue from 2013 (before 2019 only in interim reports on the company's website)", "24 scored (16 outside 2020 to 2023)", "Monthly",
+      "Revenue per passenger moves unevenly from half to half; some months are printed only as a growth rate; MIA's guidance is a floor it beats every year.",
+      "Public exchange announcements; no stated limits found (unverified). Interim reports before 2019 from Wayback Machine copies of maltairport.com.",
+      (3, 3, 4, 4, 4),
+      "https://cdn.borzamalta.com.mt/download/announcements/MIA488.pdf ; see studies/c_malta_airport/halves.csv and halfpax.csv for the source of each figure"),
+]
+TEST_RESULT.update({
+    "Malta International Airport": _ct("c_malta_airport") + "skip. Last year's revenue for the same half, scaled by the airport's own passenger growth and by the last half's change in revenue per passenger, won 8 of 16 halves outside 2020 to 2023 against 'same half a year ago times the last half's growth' (miss 3.55% against 3.68%), 5 of the last 8. Passengers alone, without the revenue-per-passenger adjustment, did better (10 of 16, miss 2.78%), but that side form cannot decide the verdict. Before 2019 the exchange notices gave no half-year revenue; it was read from archived interim reports.",
+})
