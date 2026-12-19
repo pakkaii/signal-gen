@@ -1,0 +1,36 @@
+
+UP: hardest simple forecast fixed on 30 quarters 2017Q2-2024Q3: S_last (5.83%)
+  form     all              25/38 v S_last; miss 3.52% v 5.24%; v base (22, 38, np.float64(3.89))
+  form     outside 2020-23  14/22 v S_last; miss 1.64% v 2.64%; v base (14, 22, np.float64(1.89))
+      every simple (wins, of, miss): {'S_last': (14, 22, np.float64(2.64)), 'S_yearago': (19, 22, np.float64(5.39)), 'S_growth': (16, 22, np.float64(3.06)), 'S_avg4': (16, 22, np.float64(3.89)), 'S_avg2y': (17, 22, np.float64(5.18)), 'S_growth3': (18, 22, np.float64(4.4)), 'S_season': (14, 22, np.float64(3.77)), 'base': (14, 22, np.float64(1.89))}
+  form     last 8           7/8 v S_last; miss 0.92% v 3.04%; v base (5, 8, np.float64(1.46))
+  form_T0  all              24/38 v S_last; miss 3.5% v 5.24%; v base (25, 38, np.float64(3.89))
+  form_T0  outside 2020-23  13/22 v S_last; miss 1.72% v 2.64%; v base (14, 22, np.float64(1.89))
+  form_T0  last 8           6/8 v S_last; miss 1.24% v 3.04%; v base (5, 8, np.float64(1.46))
+  base     all              25/38 v S_last; miss 3.89% v 5.24%
+  base     outside 2020-23  15/22 v S_last; miss 1.89% v 2.64%
+  base     last 8           7/8 v S_last; miss 1.46% v 3.04%
+
+CSX: hardest simple forecast fixed on 26 quarters 2017Q2-2024Q3: S_last (4.25%)
+  form     all              28/37 v S_last; miss 1.51% v 4.23%; v base (26, 37, np.float64(2.35))
+  form     outside 2020-23  16/22 v S_last; miss 1.13% v 2.9%; v base (16, 22, np.float64(1.79))
+      every simple (wins, of, miss): {'S_last': (16, 22, np.float64(2.9)), 'S_yearago': (17, 22, np.float64(4.65)), 'S_growth': (17, 22, np.float64(4.84)), 'S_avg4': (18, 22, np.float64(3.58)), 'S_avg2y': (18, 22, np.float64(4.44)), 'S_growth3': (22, 22, np.float64(5.87)), 'S_season': (17, 22, np.float64(3.77)), 'base': (16, 22, np.float64(1.79))}
+  form     last 8           6/8 v S_last; miss 0.86% v 3.35%; v base (5, 8, np.float64(1.67))
+  form_T0  all              25/37 v S_last; miss 1.79% v 4.23%; v base (28, 37, np.float64(2.35))
+  form_T0  outside 2020-23  15/22 v S_last; miss 1.49% v 2.9%; v base (16, 22, np.float64(1.79))
+  form_T0  last 8           6/8 v S_last; miss 1.17% v 3.35%; v base (5, 8, np.float64(1.67))
+  base     all              24/37 v S_last; miss 2.35% v 4.23%
+  base     outside 2020-23  15/22 v S_last; miss 1.79% v 2.9%
+  base     last 8           7/8 v S_last; miss 1.67% v 3.35%
+
+NS: hardest simple forecast fixed on 30 quarters 2017Q2-2024Q3: S_last (4.03%)
+  form     all              26/38 v S_last; miss 1.58% v 3.87%; v base (24, 38, np.float64(2.17))
+  form     outside 2020-23  16/22 v S_last; miss 1.08% v 2.66%; v base (12, 22, np.float64(1.41))
+      every simple (wins, of, miss): {'S_last': (16, 22, np.float64(2.66)), 'S_yearago': (19, 22, np.float64(4.82)), 'S_growth': (16, 22, np.float64(3.99)), 'S_avg4': (17, 22, np.float64(3.68)), 'S_avg2y': (20, 22, np.float64(5.27)), 'S_growth3': (18, 22, np.float64(4.21)), 'S_season': (17, 22, np.float64(3.06)), 'base': (12, 22, np.float64(1.41))}
+  form     last 8           6/8 v S_last; miss 0.76% v 3.28%; v base (4, 8, np.float64(1.58))
+  form_T0  all              24/38 v S_last; miss 1.71% v 3.87%; v base (27, 38, np.float64(2.17))
+  form_T0  outside 2020-23  15/22 v S_last; miss 1.15% v 2.66%; v base (14, 22, np.float64(1.41))
+  form_T0  last 8           6/8 v S_last; miss 1.14% v 3.28%; v base (6, 8, np.float64(1.58))
+  base     all              25/38 v S_last; miss 2.17% v 3.87%
+  base     outside 2020-23  16/22 v S_last; miss 1.41% v 2.66%
+  base     last 8           6/8 v S_last; miss 1.58% v 3.28%

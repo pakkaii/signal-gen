@@ -479,3 +479,23 @@ NEW_ROWS += [
 TEST_RESULT.update({
     "Norsk Hydro": _ct("c_norsk_hydro") + "build with caution. The World Bank's free monthly aluminium price, delayed 1.5 months as Hydro says, less the effect of Hydro's disclosed strategic hedges, forecast its quarterly realised LME price far better than forecasts from its own past figures (37 of 40 quarters outside 2020 to 2023, miss 0.74% against 4.03%; 8 of the last 8). But against Hydro's own booking (the price at which it had already sold most of the quarter, published five weeks earlier), which the rules count as a simple forecast, it won 31 of 41 outside 2020 to 2023 (0.78% against 1.96%) and 7 of the last 8, with 24 of 33 before the last 8, so the pass hangs on one quarter; the delay and hedge term were chosen after seeing some quarters, and a 1.75-month delay fails. Three independent reviewers agreed. It is Hydro's own published recipe, so not a market edge.",
 })
+
+# US railroads panel on STB weekly carloads (studies/c_rail_panel), 19 Dec 2026; new idea 4 of the 18 Dec idea run. Not a pass; not independently reviewed.
+NEW_ROWS += [
+    R("Railroads", "US railroads panel: Union Pacific, CSX, Norfolk Southern (revenue)", "UNP (NYSE), CSX (Nasdaq), NSC (NYSE)",
+      "Quarterly total operating revenue (Union Pacific USD 7,197m in July to September 2026)",
+      "Each railroad's own weekly carloads filed with the US rail regulator, averaged over the quarter, times last quarter's revenue per car, with a diesel fuel-surcharge term.",
+      "STB rail service data (EP 724); EIA open data; SEC EDGAR APIs",
+      "Revenue is roughly cars moved times revenue per car; the fuel surcharge follows the diesel price with about a two-month delay.",
+      "Results about three weeks after quarter end; weekly volumes are also published within days elsewhere.",
+      "About 10 to 15 (assumed)",
+      "Over 75%: carloads cover every freight business, about 93 to 95% of revenue",
+      "Carloads from March 2017", "38 per railroad (22 outside 2020 to 2023)", "Weekly",
+      "The form was written after seeing 2017 to 2026 and no earlier carload record exists; it wins only 64 to 73% of quarters.",
+      "None: US government data.",
+      (2, 5, 4, 5, 4),
+      "https://www.stb.gov/reports-data/rail-service-data/ ; see studies/c_rail_panel/revenue.csv for the filing behind each quarter"),
+]
+TEST_RESULT.update({
+    "US railroads panel: Union Pacific, CSX, Norfolk Southern (revenue)": _ct("c_rail_panel") + "build with caution for all three. Each railroad's own weekly carloads times last quarter's revenue per car, with a diesel fuel-surcharge term, roughly halved the miss of 'same as last quarter' on quarterly revenue outside 2020 to 2023 (Union Pacific 1.64% against 2.64%, CSX 1.13% against 2.90%, Norfolk Southern 1.08% against 2.66%) but won only 14, 16 and 16 of 22 quarters, and 7, 6 and 6 of the last 8. Every quarter was seen before the method was written, and the planned unseen 2015-2017 test is impossible: the railroads' weekly filings before March 2017 have no carloads. Needs a forward test from 2026Q4.",
+})

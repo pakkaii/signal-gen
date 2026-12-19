@@ -1,0 +1,82 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-19T05:26:05+00:00,www.stb.gov,GET,https://www.stb.gov/robots.txt,200,233,,
+2026-12-19T05:26:17+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000100885/us-gaap/Revenues.json,200,38501,,data/sec/UP_Revenues.json
+2026-12-19T05:26:24+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000100885/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,14659,,data/sec/UP_RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-12-19T05:26:32+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000277948/us-gaap/Revenues.json,200,6554,,data/sec/CSX_Revenues.json
+2026-12-19T05:26:39+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000277948/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,21347,,data/sec/CSX_RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-12-19T05:26:46+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000702165/us-gaap/Revenues.json,200,26877,,data/sec/NS_Revenues.json
+2026-12-19T05:26:54+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000702165/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,21177,,data/sec/NS_RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-12-19T05:26:54+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2014-10-22.xlsx,200,33910,"Thu, 11 Jan 2024 09:41:44 GMT",data/weekly/csx_data_2014-10-22.xlsx
+2026-12-19T05:27:02+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2014-11-05.xlsx,200,34278,"Thu, 11 Jan 2024 09:41:46 GMT",data/weekly/csx_data_2014-11-05.xlsx
+2026-12-19T05:27:10+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2014-11-12.xlsx,200,32858,"Thu, 11 Jan 2024 09:41:48 GMT",data/weekly/csx_data_2014-11-12.xlsx
+2026-12-19T05:27:17+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2014-11-19.xlsx,200,34154,"Thu, 11 Jan 2024 09:41:49 GMT",data/weekly/csx_data_2014-11-19.xlsx
+2026-12-19T05:27:25+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2014-11-26.xlsx,200,32626,"Thu, 11 Jan 2024 09:41:50 GMT",data/weekly/csx_data_2014-11-26.xlsx
+2026-12-19T05:27:33+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2014-12-10.xlsx,200,34387,"Thu, 11 Jan 2024 09:41:51 GMT",data/weekly/csx_data_2014-12-10.xlsx
+2026-12-19T05:27:40+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2014-12-17.xlsx,200,34580,"Thu, 11 Jan 2024 09:41:53 GMT",data/weekly/csx_data_2014-12-17.xlsx
+2026-12-19T05:27:48+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2014-12-23.xlsx,200,34506,"Thu, 11 Jan 2024 09:41:54 GMT",data/weekly/csx_data_2014-12-23.xlsx
+2026-12-19T05:27:56+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2014-12-31.xlsx,200,34493,"Thu, 11 Jan 2024 09:41:55 GMT",data/weekly/csx_data_2014-12-31.xlsx
+2026-12-19T05:28:04+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-01-07.xlsx,200,34515,"Thu, 11 Jan 2024 09:41:56 GMT",data/weekly/csx_data_2015-01-07.xlsx
+2026-12-19T05:28:11+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-01-14.xlsx,200,34511,"Thu, 11 Jan 2024 09:41:57 GMT",data/weekly/csx_data_2015-01-14.xlsx
+2026-12-19T05:28:19+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-01-21.xlsx,200,34443,"Thu, 11 Jan 2024 09:41:59 GMT",data/weekly/csx_data_2015-01-21.xlsx
+2026-12-19T05:28:26+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-01-28.xlsx,200,34340,"Thu, 11 Jan 2024 09:42:00 GMT",data/weekly/csx_data_2015-01-28.xlsx
+2026-12-19T05:28:35+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-02-04.xlsx,200,32465,"Thu, 11 Jan 2024 09:42:01 GMT",data/weekly/csx_data_2015-02-04.xlsx
+2026-12-19T05:28:42+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-02-11.xlsx,200,32493,"Thu, 11 Jan 2024 09:42:02 GMT",data/weekly/csx_data_2015-02-11.xlsx
+2026-12-19T05:28:50+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-02-18.xlsx,200,34303,"Thu, 11 Jan 2024 09:42:04 GMT",data/weekly/csx_data_2015-02-18.xlsx
+2026-12-19T05:28:57+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-03-04.xlsx,200,34327,"Thu, 11 Jan 2024 09:42:06 GMT",data/weekly/csx_data_2015-03-04.xlsx
+2026-12-19T05:29:05+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-03-11.xlsx,200,34328,"Thu, 11 Jan 2024 09:42:07 GMT",data/weekly/csx_data_2015-03-11.xlsx
+2026-12-19T05:29:14+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-03-18.xlsx,200,32551,"Thu, 11 Jan 2024 09:42:08 GMT",data/weekly/csx_data_2015-03-18.xlsx
+2026-12-19T05:29:21+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-03-25.xls,404,0,,
+2026-12-19T05:29:28+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-04-01.xlsx,200,30021,"Thu, 11 Jan 2024 09:42:10 GMT",data/weekly/csx_data_2015-04-01.xlsx
+2026-12-19T05:29:36+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-04-08.xlsx,200,34293,"Thu, 11 Jan 2024 09:42:12 GMT",data/weekly/csx_data_2015-04-08.xlsx
+2026-12-19T05:29:44+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-04-15.xlsx,200,34266,"Thu, 11 Jan 2024 09:42:13 GMT",data/weekly/csx_data_2015-04-15.xlsx
+2026-12-19T05:29:51+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-04-22.xlsx,200,34270,"Thu, 11 Jan 2024 09:42:14 GMT",data/weekly/csx_data_2015-04-22.xlsx
+2026-12-19T05:29:59+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-04-29.xlsx,200,29988,"Thu, 11 Jan 2024 09:42:15 GMT",data/weekly/csx_data_2015-04-29.xlsx
+2026-12-19T05:30:07+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-05-06.xlsx,200,34278,"Thu, 11 Jan 2024 09:42:17 GMT",data/weekly/csx_data_2015-05-06.xlsx
+2026-12-19T05:30:15+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-05-13.xlsx,200,34302,"Thu, 11 Jan 2024 09:42:18 GMT",data/weekly/csx_data_2015-05-13.xlsx
+2026-12-19T05:30:22+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-05-20.xlsx,200,34317,"Thu, 11 Jan 2024 09:42:19 GMT",data/weekly/csx_data_2015-05-20.xlsx
+2026-12-19T05:30:30+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-05-27.xlsx,200,34297,"Thu, 11 Jan 2024 09:42:20 GMT",data/weekly/csx_data_2015-05-27.xlsx
+2026-12-19T05:30:38+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-06-03.xlsx,200,31444,"Thu, 11 Jan 2024 09:42:21 GMT",data/weekly/csx_data_2015-06-03.xlsx
+2026-12-19T05:30:46+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-06-10.xlsx,200,31506,"Thu, 11 Jan 2024 09:42:23 GMT",data/weekly/csx_data_2015-06-10.xlsx
+2026-12-19T05:30:53+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-06-17.xlsx,200,31500,"Thu, 11 Jan 2024 09:42:24 GMT",data/weekly/csx_data_2015-06-17.xlsx
+2026-12-19T05:31:01+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-06-24.xlsx,200,31509,"Thu, 11 Jan 2024 09:42:25 GMT",data/weekly/csx_data_2015-06-24.xlsx
+2026-12-19T05:31:09+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-07-01.xlsx,200,31524,"Thu, 11 Jan 2024 09:42:26 GMT",data/weekly/csx_data_2015-07-01.xlsx
+2026-12-19T05:31:17+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-07-08.xlsx,200,31476,"Thu, 11 Jan 2024 09:42:27 GMT",data/weekly/csx_data_2015-07-08.xlsx
+2026-12-19T05:31:25+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-07-15.xlsx,200,29947,"Thu, 11 Jan 2024 09:42:29 GMT",data/weekly/csx_data_2015-07-15.xlsx
+2026-12-19T05:31:32+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-07-22.xlsx,200,29927,"Thu, 11 Jan 2024 09:42:30 GMT",data/weekly/csx_data_2015-07-22.xlsx
+2026-12-19T05:31:40+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-07-29.xlsx,200,31441,"Thu, 11 Jan 2024 09:42:31 GMT",data/weekly/csx_data_2015-07-29.xlsx
+2026-12-19T05:31:48+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-08-05.xlsx,200,31498,"Thu, 11 Jan 2024 09:42:32 GMT",data/weekly/csx_data_2015-08-05.xlsx
+2026-12-19T05:31:55+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-08-12.xlsx,200,31483,"Thu, 11 Jan 2024 09:42:34 GMT",data/weekly/csx_data_2015-08-12.xlsx
+2026-12-19T05:32:03+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-08-19.xlsx,200,31464,"Thu, 11 Jan 2024 09:42:35 GMT",data/weekly/csx_data_2015-08-19.xlsx
+2026-12-19T05:32:10+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-08-26.xlsx,200,31463,"Thu, 11 Jan 2024 09:42:36 GMT",data/weekly/csx_data_2015-08-26.xlsx
+2026-12-19T05:32:18+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-09-02.xlsx,200,31431,"Thu, 11 Jan 2024 09:42:38 GMT",data/weekly/csx_data_2015-09-02.xlsx
+2026-12-19T05:32:26+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-09-09.xlsx,200,31473,"Thu, 11 Jan 2024 09:42:39 GMT",data/weekly/csx_data_2015-09-09.xlsx
+2026-12-19T05:32:33+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-09-16.xlsx,200,31447,"Thu, 11 Jan 2024 09:42:39 GMT",data/weekly/csx_data_2015-09-16.xlsx
+2026-12-19T05:32:41+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-09-23.xlsx,200,31479,"Thu, 11 Jan 2024 09:42:41 GMT",data/weekly/csx_data_2015-09-23.xlsx
+2026-12-19T05:32:48+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-09-30.xlsx,200,31460,"Thu, 11 Jan 2024 09:42:43 GMT",data/weekly/csx_data_2015-09-30.xlsx
+2026-12-19T05:32:56+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-10-07.xlsx,200,31461,"Thu, 11 Jan 2024 09:42:44 GMT",data/weekly/csx_data_2015-10-07.xlsx
+2026-12-19T05:33:04+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-10-14.xlsx,200,31521,"Thu, 11 Jan 2024 09:42:45 GMT",data/weekly/csx_data_2015-10-14.xlsx
+2026-12-19T05:33:13+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-10-21.xlsx,200,31600,"Thu, 11 Jan 2024 09:42:47 GMT",data/weekly/csx_data_2015-10-21.xlsx
+2026-12-19T05:33:20+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-10-28.xlsx,200,31488,"Thu, 11 Jan 2024 09:42:48 GMT",data/weekly/csx_data_2015-10-28.xlsx
+2026-12-19T05:33:28+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-11-04.xlsx,200,31439,"Thu, 11 Jan 2024 09:42:48 GMT",data/weekly/csx_data_2015-11-04.xlsx
+2026-12-19T05:33:35+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-11-12.xlsx,200,31469,"Thu, 11 Jan 2024 09:42:50 GMT",data/weekly/csx_data_2015-11-12.xlsx
+2026-12-19T05:33:43+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-11-18.xlsx,200,31509,"Thu, 11 Jan 2024 09:42:52 GMT",data/weekly/csx_data_2015-11-18.xlsx
+2026-12-19T05:33:51+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-11-25.xlsx,200,31481,"Thu, 11 Jan 2024 09:42:53 GMT",data/weekly/csx_data_2015-11-25.xlsx
+2026-12-19T05:33:59+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-12-02.xlsx,200,31456,"Thu, 11 Jan 2024 09:42:54 GMT",data/weekly/csx_data_2015-12-02.xlsx
+2026-12-19T05:34:06+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-12-09.xlsx,200,31446,"Thu, 11 Jan 2024 09:42:55 GMT",data/weekly/csx_data_2015-12-09.xlsx
+2026-12-19T05:34:14+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-12-16.xlsx,200,31466,"Thu, 11 Jan 2024 09:42:56 GMT",data/weekly/csx_data_2015-12-16.xlsx
+2026-12-19T05:34:21+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-12-22.xlsx,200,31493,"Thu, 11 Jan 2024 09:42:57 GMT",data/weekly/csx_data_2015-12-22.xlsx
+2026-12-19T05:34:29+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2015-12-29.xlsx,200,31475,"Thu, 11 Jan 2024 09:42:59 GMT",data/weekly/csx_data_2015-12-29.xlsx
+2026-12-19T05:34:36+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2016-01-06.xlsx,200,31482,"Thu, 11 Jan 2024 09:43:00 GMT",data/weekly/csx_data_2016-01-06.xlsx
+2026-12-19T05:34:44+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2016-01-13.xlsx,200,31455,"Thu, 11 Jan 2024 09:43:01 GMT",data/weekly/csx_data_2016-01-13.xlsx
+2026-12-19T05:34:52+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2016-01-20.xlsx,200,31440,"Thu, 11 Jan 2024 09:43:02 GMT",data/weekly/csx_data_2016-01-20.xlsx
+2026-12-19T05:34:59+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2016-01-27.xlsx,200,31447,"Thu, 11 Jan 2024 09:43:03 GMT",data/weekly/csx_data_2016-01-27.xlsx
+2026-12-19T05:35:07+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2016-02-03.xlsx,200,31459,"Thu, 11 Jan 2024 09:43:05 GMT",data/weekly/csx_data_2016-02-03.xlsx
+2026-12-19T05:35:15+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2016-02-10.xlsx,200,31454,"Thu, 11 Jan 2024 09:43:06 GMT",data/weekly/csx_data_2016-02-10.xlsx
+2026-12-19T05:35:23+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2016-02-17.xlsx,200,31501,"Thu, 11 Jan 2024 09:43:07 GMT",data/weekly/csx_data_2016-02-17.xlsx
+2026-12-19T05:35:30+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2016-02-24.xlsx,200,31466,"Thu, 11 Jan 2024 09:43:08 GMT",data/weekly/csx_data_2016-02-24.xlsx
+2026-12-19T05:35:38+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2016-03-02.xlsx,200,31454,"Thu, 11 Jan 2024 09:43:10 GMT",data/weekly/csx_data_2016-03-02.xlsx
+2026-12-19T05:35:45+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2016-03-09.xlsx,200,31450,"Thu, 11 Jan 2024 09:43:11 GMT",data/weekly/csx_data_2016-03-09.xlsx
+2026-12-19T05:35:53+00:00,www.stb.gov,GET,https://www.stb.gov/wp-content/uploads/files/rsir/CSX/csx_data_2016-03-16.xlsx,200,29917,"Thu, 11 Jan 2024 09:43:12 GMT",data/weekly/csx_data_2016-03-16.xlsx
+2026-12-19T05:36:36+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000100885/us-gaap/SalesRevenueNet.json,404,337,,
+2026-12-19T05:36:43+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000277948/us-gaap/SalesRevenueNet.json,200,22895,,data/sec/CSX_SalesRevenueNet.json
+2026-12-19T05:36:51+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000702165/us-gaap/SalesRevenueNet.json,404,337,,
