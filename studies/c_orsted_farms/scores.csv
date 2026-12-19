@@ -1,0 +1,17 @@
+form,view,hardest,n,wins,of,miss,hard_miss
+form,all,S_avg2y,29,11,21,8.81,12.12
+form,outside 2020-23,S_avg2y,14,2,11,15.13,7.58
+form,last 8,S_avg2y,8,1,8,20.52,9.73
+form,last 8 not seen,S_avg2y,7,1,7,20.19,10.65
+ratio_form,all,S_avg2y,29,16,21,2.96,12.12
+ratio_form,outside 2020-23,S_avg2y,14,8,11,3.14,7.58
+ratio_form,last 8,S_avg2y,8,7,8,3.94,9.73
+ratio_form,last 8 not seen,S_avg2y,7,6,7,4.36,10.65
+count_100,all,S_avg2y,29,0,21,112.49,12.12
+count_100,outside 2020-23,S_avg2y,14,0,11,115.82,7.58
+count_100,last 8,S_avg2y,8,0,8,112.57,9.73
+count_100,last 8 not seen,S_avg2y,7,0,7,112.65,10.65
+reporting_basis,all,S_avg2y,29,18,21,1.29,12.12
+reporting_basis,outside 2020-23,S_avg2y,14,9,11,0.79,7.58
+reporting_basis,last 8,S_avg2y,8,8,8,0.8,9.73
+reporting_basis,last 8 not seen,S_avg2y,7,7,7,0.79,10.65

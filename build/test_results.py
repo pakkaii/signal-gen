@@ -520,3 +520,23 @@ NEW_ROWS += [
 TEST_RESULT.update({
     "MARA Holdings": _ct("c_mara") + "build with caution, close to worth building. The rewards of blocks found by MARA's own mining pool, counted on the public blockchain, times last month's ratio of bitcoin produced to them, forecast its monthly bitcoin produced in 20 of 21 months from January 2024 to September 2025 against 'same as last month' (miss 1.47% against 15.45%), 12 of 13 before the last 8 and 8 of the last 8, with 6 of 6 on the months not seen before freezing; still 17 of 21 with the last 3 days of each month left out. The lead is 12 to 132 hours. Held at caution because two of the last eight months had been seen before the method was fixed; it cannot be lifted on the monthly figure, which MARA stopped publishing after September 2025. Three independent reviewers agreed. Next: a forward test on the quarterly figure.",
 })
+
+# Orsted on Elexon per-farm metered output (studies/c_orsted_farms), 19 Dec 2026; new idea 6 of the 18 Dec idea run. Not a pass; not independently reviewed.
+NEW_ROWS += [
+    R("Offshore wind", "Orsted (UK wind farms, metered output)", "ORSTED, Nasdaq Copenhagen",
+      "Quarterly offshore power generation in the United Kingdom (2,220 GWh in July to September 2026)",
+      "Elexon's free half-hourly metered output of each of Orsted's British offshore wind farms, summed over the quarter and weighted by Orsted's share in each farm.",
+      "Elexon BMRS (Insights API)",
+      "Orsted's UK figure is the output of its British farms counted at its share, so the metered output of those farms, weighted the same way, should match it almost exactly.",
+      "Interim and annual reports about five weeks after the quarter; no earlier UK generation figure.",
+      "About 28 (data about a week after each day; assumed)",
+      "50 to 75%: the UK is about 55 to 60% of Orsted's offshore generation, the core of its main business",
+      "Metered unit data from February 2019", "29 (14 outside 2020 to 2023)", "Daily",
+      "Orsted counts some farms at its accounting share, not its ownership share (from December 2024), so the weights must follow its reporting basis.",
+      "Elexon's BMRS Data Licence; the owner allowed use.",
+      (4, 4, 4, 4, 3),
+      "https://data.elexon.co.uk/bmrs/api/v1/datasets/B1610/stream ; see studies/c_orsted_farms/stakes.csv and reported.csv for the reports behind each share and quarter"),
+]
+TEST_RESULT.update({
+    "Orsted (UK wind farms, metered output)": _ct("c_orsted_farms") + "skip for the method fixed in advance; the corrected count is under forward test. Elexon's metered output of Orsted's British wind farms, weighted by Orsted's ownership share, matched its UK generation within about 1% until 2024 but ran about 22% low from December 2024, when Orsted began counting several farms at its accounting share rather than its ownership share: 2 of 11 quarters outside 2020 to 2023 against the hardest simple forecast (miss 15.1% against 7.6%), 1 of the last 8. Weighted by Orsted's own accounting share (chosen after reading its definition) it missed by 0.8% and won 9 of 11 and 8 of the last 8, but that side form cannot decide the verdict. Forecasts for October to December 2026 are to be saved before the annual report.",
+})
