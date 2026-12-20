@@ -600,3 +600,23 @@ NEW_ROWS += [
 TEST_RESULT.update({
     "Canadian Pacific Kansas City (weekly ton-miles)": _ct("c_cpkc") + "build with caution. The railway's own weekly ton-miles times last quarter's revenue per ton-mile, with a fuel and a US dollar term, beat 'same as last quarter' in 10 of 15 unseen quarters of Canadian Pacific alone in 2016 to 2019 (miss 4.74% against 5.72%), one short of the 70% bar; in Q3 2018 CP had pre-announced revenue within 0.1% before the weekly figures were complete. One quarter (Q3 2016) missed by 37% because the fuel term's fixed $2.00 blows up when diesel is near $2; the plain ton-mile ratio, a side form that cannot decide, won 12 of 15 (1.91%). After the 2023 merger the method won 9 of 11 (1.53% against 4.57%) and 6 of the last 8, but those quarters were seen when it was chosen. A forward test of October to December 2026 is set up, with the weekly files now saved daily. An additive fuel term (1 + 0.05 x the change in diesel), fixed on 20 Dec 2026 after this result, would have won 11 of 15 (1.60%), but that is hindsight; both forms are now in the forward test.",
 })
+
+# Indus Motor on PAMA's monthly count of its Toyota sales (studies/c_indus), 20 Dec 2026; new idea 10 of the 18 Dec idea run. Checked by two independent reviewers.
+NEW_ROWS += [
+    R("Autos & machinery", "Indus Motor Company", "INDU, Pakistan Stock Exchange",
+      "Quarterly net sales (Jul-Sep 2026: PKR 74.0bn)",
+      "PAMA's monthly count of Indus's own locally assembled Toyotas (cars, plus Fortuner and pickups weighted 2.2), times last year's sales per weighted unit for the quarter, adjusted by last quarter's change in sales per unit.",
+      "PAMA monthly production and sales of vehicles",
+      "PAMA's number is Indus's own factory dispatches of locally built Toyotas; imported cars and parts (3.5 to 12% of sales) are not counted.",
+      "Quarterly reports 2.5 to 9 weeks after each quarter; no monthly company disclosure found.",
+      "About 2 weeks for September and March quarters (assumed PAMA posting on the 10th; counts hold to the 20th), about 5 to 7 weeks for December and June",
+      "88 to 96%: locally assembled vehicles; the rest is imported cars and parts",
+      "Monthly units from July 2007; quarterly reports from 2013 on the company site (six reports of fiscal 2019 and 2020 missing)", "39 scored (26 outside 2020 to 2023)", "Monthly",
+      "The pass rests on one quarter won by 0.46 points; the 2.2 weight is a judgement and 2.4 fails; PAMA's posting dates are unmeasured; sales per car swings with taxes, duties and the rupee.",
+      "PAMA: robots allow it, no stated limits found (unverified). Indus's reports on its own site, robots allow it, no terms page found. The PSX data portal forbids robots in its terms and is not used.",
+      (3, 5, 4, 4, 4),
+      "https://pama.org.pk/monthly-production-sales-of-vehicles/ ; see studies/c_indus/reported.csv and units_monthly.csv for each figure's source"),
+]
+TEST_RESULT.update({
+    "Indus Motor Company": _ct("c_indus") + "build with caution. PAMA's monthly count of Indus's own Toyotas (cars plus 2.2 x Fortuner and pickups), times last year's sales per weighted unit and last quarter's change in it, beat 'same as last quarter' in 19 of 26 quarters outside 2020 to 2023 (miss 7.4% against 14.4%), 14 of 18 before the last 8 and 5 of the last 8 (2 of 3 not seen before freezing). On the numbers it just meets the bar, but one quarter won by 0.46 points carries it: if it flips, 18 of 26 and 4 of 8. A weight of 2.4 instead of 2.2 fails, and so does a PAMA posting day later than the 20th. Two 2018 quarters recovered after review give 20 of 28. Imported cars and parts, 3.5 to 12% of sales, are invisible to PAMA. A forward test of October to December 2026 is ready.",
+})

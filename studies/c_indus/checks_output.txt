@@ -1,0 +1,140 @@
+1. Per quarter (percent error; + means too high; win = smaller miss than S_last and a lead)
+quarter  published  lead_days  actual   car  imv    drift  form%  form_d1%  form_w1%  S_last%  S_yearago%   win  seen
+ 2014Q4 2015-02-20         40 21820.4 12183  838 1.053920   -0.1      -5.2       6.7    -20.8       -46.2  True False
+ 2015Q1 2015-04-29         18 29076.3 15509 1749 1.054470   -0.7      -5.8      -7.1    -25.0       -35.6  True False
+ 2015Q2 2015-08-28         48 28342.5 15160 1642 1.061370   -0.9      -6.6       4.3      2.6       -56.6  True False
+ 2015Q3 2015-10-29         18 24857.6 13512 1255 1.070490    5.8      -1.1       3.8     14.0       -30.5  True False
+ 2015Q4 2016-02-25         45 26476.3 14169 1545 1.011560    4.4       3.2      -4.4     -6.1       -17.6  True False
+ 2016Q1 2016-04-22         11 28346.2 15663 1360 0.968782   -4.2      -1.1       1.7     -6.6         2.6  True False
+ 2016Q2 2016-08-25         45 29078.5 14108 2365 1.011570    1.4       0.3      -5.6     -2.5        -2.5  True False
+ 2016Q3 2016-10-27         16 25751.9 12655 1730 0.997356   -2.6      -2.4      -1.6     12.9        -3.5  True False
+ 2016Q4 2017-02-24         44 25647.8 13113 1008 1.024150   -7.7      -9.9      -1.3      0.4         3.2 False False
+ 2017Q1 2017-04-24         13 32943.6 14926 2312 1.110080    2.5      -7.7      -6.1    -22.1       -14.0  True False
+ 2017Q2 2017-08-24         44 27928.4 11982 2185 1.083360   -1.9      -9.5       2.8     18.0         4.1  True False
+ 2017Q3 2017-10-27         16 31219.7 12765 2322 1.104720   -1.1     -10.4      -3.4    -10.5       -17.5  True False
+ 2017Q4 2018-02-23         43 32098.7 12560 2487 1.116530    4.9      -6.0      -1.6     -2.7       -20.1 False False
+ 2018Q1 2018-04-27         16 36869.1 12919 3374 1.064060   -3.4      -9.2      -0.8    -12.9       -10.6  True False
+ 2018Q2 2018-08-28         48 40020.0 13168 3473 1.101040   -4.8     -13.5      -2.9     -7.9       -30.2  True False
+ 2020Q4 2021-02-25         45 45450.9 11649 2775 0.945897   -8.9      -3.6     -11.4    -24.8       -51.5  True False
+ 2021Q1 2021-04-28         17 51513.9 13703 2828 1.037840   -0.8      -4.4       1.7    -11.8       -35.8  True False
+ 2021Q2 2021-08-26         46 48002.0 11675 2891 1.046240    6.9       2.2       6.9      7.3       -78.5  True False
+ 2021Q3 2021-10-25         14 65552.0 13836 4810 0.978560  -12.4     -10.5     -18.5    -26.8       -47.8  True False
+ 2021Q4 2022-02-24         44 69632.6 15290 4136 1.116810    0.1     -10.3       5.9     -5.9       -34.7  True False
+ 2022Q1 2022-04-25         14 68222.7 14569 3926 1.115240   -1.9     -12.1      -3.9      2.1       -24.5  True False
+ 2022Q2 2022-08-29         49 72098.4 12833 5133 1.137080    1.3     -10.9      -2.8     -5.4       -33.4  True False
+ 2022Q3 2022-10-26         15 37248.7  6415 2453 1.122820   -4.4     -14.9       1.9     93.6        76.0  True False
+ 2022Q4 2023-02-10         30 49584.8  5650 3789 1.174700   -5.4     -19.5     -18.5    -24.9        40.4  True False
+ 2023Q1 2023-04-20          9 48199.2  3929 3356 1.241780  -14.3     -31.0     -18.3      2.9        41.5 False False
+ 2023Q2 2023-08-25         45 42677.9  2844 2668 1.449330  -11.6     -39.0      -7.0     12.9        68.9  True False
+ 2023Q3 2023-10-26         15 32670.6  3236 1275 1.638920   -4.4     -41.7      11.9     30.6        14.0  True False
+ 2023Q4 2024-02-21         41 18239.8  2043  644 1.714930   15.3     -32.7      33.4     79.1       171.8  True False
+ 2024Q1 2024-04-26         15 47321.8  5451 1054 1.486990    4.0     -30.0      17.5    -61.5         1.9  True False
+ 2024Q2 2024-08-30         50 54248.7  5577 1492 1.429420   14.3     -20.0      10.9    -12.8       -21.3 False False
+ 2024Q3 2024-10-26         15 41602.6  4554 1606 1.250200   31.4       5.1       6.3     30.4       -21.5 False False
+ 2024Q4 2025-02-27         47 43276.1  5079 1302 0.951203   -8.0      -3.2      -6.7     -3.9       -57.9 False False
+ 2025Q1 2025-04-25         14 60653.1  6347 2730 1.033410   28.2      24.0       8.8    -28.6       -22.0  True False
+ 2025Q2 2025-08-28         48 69604.9  9232 2543 0.806174    5.2      30.4      19.2    -12.9       -22.1  True False
+ 2025Q3 2025-10-27         16 61737.9  7626 2263 0.766677  -19.5       5.0     -16.7     12.7       -32.6 False  True
+ 2025Q4 2026-02-19         39 57458.1  9094 1580 0.952140   13.5      19.2      16.5      7.4       -24.7 False  True
+ 2026Q1 2026-04-24         13 72782.0 10325 2425 0.839025  -11.4       5.6      -7.1    -21.1       -16.7  True  True
+ 2026Q2 2026-08-29         49 66776.8  8786 2547 0.946568   -4.2       1.2     -14.3      9.0         4.2  True  True
+ 2026Q3 2026-10-27         16 74015.0 10925 2335 0.988518    5.1       6.3      11.5     -9.8       -16.6  True  True
+
+2. PAMA posting day. Frozen: assumed the 10th of the next month (forecast date the 11th). One measured posting: November 2026 on 12 December (studies/c_millat). Forecast date = posting day + 1; a quarter with no lead is a loss.
+  posted on the 10th: {'outside': (19, 26, np.float64(7.35), np.float64(14.43)), 'before L8': (14, 18, np.float64(5.34), np.float64(14.99)), 'last 8': (5, 8, np.float64(11.87), np.float64(13.17))}  quarters with no lead (outside 2020-23): []
+  posted on the 12th: {'outside': (19, 26, np.float64(7.35), np.float64(14.43)), 'before L8': (14, 18, np.float64(5.34), np.float64(14.99)), 'last 8': (5, 8, np.float64(11.87), np.float64(13.17))}  quarters with no lead (outside 2020-23): []
+  posted on the 15th: {'outside': (19, 26, np.float64(7.35), np.float64(14.43)), 'before L8': (14, 18, np.float64(5.34), np.float64(14.99)), 'last 8': (5, 8, np.float64(11.87), np.float64(13.17))}  quarters with no lead (outside 2020-23): []
+  posted on the 20th: {'outside': (19, 26, np.float64(7.35), np.float64(14.43)), 'before L8': (14, 18, np.float64(5.34), np.float64(14.99)), 'last 8': (5, 8, np.float64(11.87), np.float64(13.17))}  quarters with no lead (outside 2020-23): []
+  posted on the 25th: {'outside': (14, 26, np.float64(7.35), np.float64(14.43)), 'before L8': (11, 18, np.float64(5.34), np.float64(14.99)), 'last 8': (3, 8, np.float64(11.87), np.float64(13.17))}  quarters with no lead (outside 2020-23): ['2016Q1', '2017Q1', '2024Q1', '2024Q3', '2025Q1', '2026Q1']
+  other quarters published between the 11th and the 21st (a later posting day would add them as inputs): none
+
+3. Weight on the Fortuner/IMV line (frozen 2.2; side checks only)
+  w=1.0: {'outside': (17, 26, np.float64(7.29), np.float64(14.43)), 'before L8': (15, 18, np.float64(4.93), np.float64(14.99)), 'last 8': (2, 8, np.float64(12.59), np.float64(13.17))}
+  w=1.6: {'outside': (22, 26, np.float64(6.74), np.float64(14.43)), 'before L8': (17, 18, np.float64(4.34), np.float64(14.99)), 'last 8': (5, 8, np.float64(12.14), np.float64(13.17))}
+  w=2.2: {'outside': (19, 26, np.float64(7.35), np.float64(14.43)), 'before L8': (14, 18, np.float64(5.34), np.float64(14.99)), 'last 8': (5, 8, np.float64(11.87), np.float64(13.17))}
+  w=3.0: {'outside': (14, 26, np.float64(9.31), np.float64(14.43)), 'before L8': (10, 18, np.float64(8.12), np.float64(14.99)), 'last 8': (4, 8, np.float64(12.0), np.float64(13.17))}
+
+4. Noise on monthly units (each month x (1 + e), e normal with sd 2/5/10%), 300 trials; share of trials where the outside-2020-23 count stays at least 70%, the miss stays at least 10% smaller, and the last 8 stays at least 5 of 8
+  sd 2%: median wins 19/26; >=70% in 51%; miss 10% smaller in 100%; last 8 >=5 in 59%
+  sd 5%: median wins 18/26; >=70% in 26%; miss 10% smaller in 100%; last 8 >=5 in 49%
+  sd 10%: median wins 15/26; >=70% in 7%; miss 10% smaller in 87%; last 8 >=5 in 39%
+
+5. How many quarters the result hangs on (outside 2020-23): wins by margin (S_last miss - form miss, points), smallest first
+quarter  margin
+ 2016Q4   -7.34
+ 2025Q3   -6.74
+ 2025Q4   -6.03
+ 2024Q4   -4.09
+ 2017Q4   -2.19
+ 2024Q2   -1.57
+ 2024Q3   -1.04
+ 2025Q1    0.46
+ 2016Q2    1.09
+ 2015Q4    1.70
+  19/26 is 73%: losing one more win gives 18/26 = 69%, under the bar. Wins within 1 point: 1
+
+6. Company unit counts (directors' reviews: CKD + CBU vehicles sold, cumulative) against PAMA (car + IMV, local assembly only)
+  fy period  company  pama  diff_pct
+2014     9M    27031 26727       1.1
+2014     FY    34470 33997       1.4
+2014     H1    15400 15179       1.5
+2014     Q1     8537  8419       1.4
+2015     9M    40425 40141       0.7
+2015     FY    57387 56943       0.8
+2015     H1    23081 22883       0.9
+2015     Q1     9975  9862       1.1
+2016     9M    48004 47504       1.1
+2016     FY    64584 63977       0.9
+2016     H1    30896 30481       1.4
+2016     Q1    14948 14767       1.2
+2017     9M    46216 45744       1.0
+2017     FY    60586 59911       1.1
+2017     H1    28833 28506       1.1
+2017     Q1    14542 14385       1.1
+2018     9M    47103 46427       1.5
+2018     FY    64000 63068       1.5
+2018     H1    30651 30134       1.7
+2018     Q1    15354 15087       1.8
+2019     H1    33087 32631       1.4
+2020     H1    14453 14175       2.0
+2021     9M    42988 42670       0.7
+2021     FY    57731 57236       0.9
+2021     H1    26362 26139       0.9
+2021     Q1    11809 11715       0.8
+2022     9M    57367 56567       1.4
+2022     FY    75611 74533       1.4
+2022     H1    38632 38072       1.5
+2022     Q1    18855 18646       1.1
+2023     9M    26055 25592       1.8
+2023     FY    31602 31104       1.6
+2023     H1    18672 18307       2.0
+2023     Q1     8994  8868       1.4
+2024     9M    13922 13703       1.6
+2024     FY    21063 20772       1.4
+2024     H1     7324  7198       1.8
+2024     Q1     4583  4511       1.6
+2025     9M    21890 21618       1.3
+2025     FY    33757 33393       1.1
+2025     H1    12749 12541       1.7
+2025     Q1     6292  6160       2.1
+2026     9M    33572 33313       0.8
+2026     FY    45035 44646       0.9
+2026     H1    20754 20563       0.9
+2026     Q1     9976  9889       0.9
+2027     Q1    13380 13260       0.9
+
+7. The last 8 (all against S_last)
+quarter    drift  form%  form_d1%  S_last%   win  seen
+ 2024Q4 0.951203   -8.0      -3.2     -3.9 False False
+ 2025Q1 1.033410   28.2      24.0    -28.6  True False
+ 2025Q2 0.806174    5.2      30.4    -12.9  True False
+ 2025Q3 0.766677  -19.5       5.0     12.7 False  True
+ 2025Q4 0.952140   13.5      19.2      7.4 False  True
+ 2026Q1 0.839025  -11.4       5.6    -21.1  True  True
+ 2026Q2 0.946568   -4.2       1.2      9.0  True  True
+ 2026Q3 0.988518    5.1       6.3     -9.8  True  True
+
+8. Pooled with Millat Tractors (information only; each company against its own hardest simple forecast, outside 2020-23)
+  Millat 50/53, Indus 19/26, pooled 69/79 (87%)
+
+9. Seen quarters (2025Q3-2026Q3) left out: outside 2020-23 not seen 16 of 21
