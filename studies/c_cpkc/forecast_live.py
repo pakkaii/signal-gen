@@ -6,7 +6,9 @@
   python forecast_live.py 2026Q3 --dry      the same from this study's own data files, printed only (check: must equal quarters.csv)
 
 Revenue for the quarter before comes from revenue.csv (refresh it with revenue.py if a new quarter has been filed since).
-The quarter is scored when its results are out (CPKC's Q4 2026 results: late January 2027)."""
+The quarter is scored when its results are out (CPKC's Q4 2026 results: late January 2027).
+Also writes form_add, the second form frozen in frozen_choices_addendum.json (fuel term 1 + 0.05 x (D_q - D_{q-1})),
+so the forward test scores both. form stays the method of record."""
 import sys, re, csv, pathlib, datetime as dt
 import numpy as np, pandas as pd, openpyxl, xlrd
 H = pathlib.Path(__file__).resolve().parent
@@ -97,11 +99,12 @@ def main():
     base = r * A[q - 1] / r1
     fuel = 1 + 0.10 * ((Dq(q) - 2.0) / (Dq(q - 1) - 2.0) - 1)
     fxt = 1 + 0.5 * (fx_q / fx_p - 1)
+    fuel_add = 1 + 0.05 * (Dq(q) - Dq(q - 1))
     K = {k: v for k, v in A.items() if k >= pd.Period('2023Q3', 'Q')}
     row = dict(run_utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), quarter=str(q), volumes_file=vol.name,
                newest_week_ending=last.isoformat(), rtm_q=round(r, 1), cover_q=round(cov, 3), rtm_prev=round(r1, 1), cover_prev=round(cov1, 3),
                D_q=round(Dq(q), 4), D_prev=round(Dq(q - 1), 4), FX_q=round(fx_q, 5), fx_days=n_fx, fx_last_day=fx_last, FX_prev=round(fx_p, 5),
-               rev_prev=A[q - 1], form=round(base * fuel * fxt, 1), form_noFX=round(base * fuel, 1), form_nofuel=round(base * fxt, 1), base=round(base, 1),
+               rev_prev=A[q - 1], form=round(base * fuel * fxt, 1), form_add=round(base * fuel_add * fxt, 1), form_noFX=round(base * fuel, 1), form_nofuel=round(base * fxt, 1), base=round(base, 1),
                S_last=A[q - 1], S_yearago=K.get(q - 4, ''), S_growth=round(K[q - 1] ** 2 / K[q - 2], 1) if q - 2 in K else '',
                S_avg4=round(np.mean([K[q - i] for i in range(1, 5)]), 1) if all(q - i in K for i in range(1, 5)) else '',
                S_avg2y=round((K[q - 4] + K[q - 8]) / 2, 1) if q - 8 in K else '')

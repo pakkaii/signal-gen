@@ -85,16 +85,48 @@ These are forecasts of a reported figure, not investment advice.
 - *Weekly figures:* the weekly ton-miles add up to within about 1% of the quarterly totals in the releases, before and after the merger (slightly above them, which the ratio cancels).
 - *Q3 2018:* it is a loss either way (see above).
 
+## Second form: additive fuel term (20 December 2026)
+
+**Why.** The first form's fuel term divides by (last quarter's diesel − $2.00). When last quarter's diesel is close to $2, that number is tiny, so a small rise in diesel looks huge. In Q3 2016, diesel went from $2.08 to $2.38 and the term added 37.6% to revenue. The owner asked for a sturdier version. It is fixed in `frozen_choices_addendum.json`, committed (a22b72b, 16:02:01) before it was scored on any quarter. The file's own "written" field says 16:05; that is wrong by about three minutes, and the commit time is the true one.
+
+**The second form (form_add).** Everything is the same as the first form except the fuel term:
+- **fuel term = 1 + 0.05 × (diesel now − diesel last quarter)**, in US dollars per gallon.
+- It moves revenue by a fixed 5% per dollar of diesel change, so it cannot blow up or flip sign.
+- **Where 0.05 comes from:** the first form's own assumptions (a fuel surcharge of about 10% of revenue, above a $2.00 base), taken at $4.00 diesel: 0.10 / (4.00 − 2.00). It was not fitted; the seen quarters would have favoured 0.03 to 0.04. The $4.00 anchor is a new choice, not part of frozen_choices.json, and the 10% share is unverified.
+
+**These past scores are hindsight.** The new term was designed after seeing the first form fail in 2016. So the scores below are a side form only. They cannot change the verdict, which stays **build with caution** on the first form. The second form's real test is the forward test.
+
+| Against 'same as last quarter' | First form | Second form (additive) | No fuel term | Plain ton-mile ratio |
+|---|---|---|---|---|
+| Unseen: CP alone 2016Q2-2019Q4 | 10 of 15, 4.74% | **11 of 15, 1.60%** | 10 of 15, 1.60% | 12 of 15, 1.91% |
+| Unseen: CP alone 2020-22 | 9 of 12, 2.35% | 10 of 12, 2.49% | 10 of 12, 3.25% | 9 of 12, 3.23% |
+| Seen: CPKC 2024Q1-2026Q3 | 9 of 11, 1.53% | 8 of 11, 1.71% | 9 of 11, 1.99% | 9 of 11, 2.66% |
+| Last 8 (all seen) | 6 of 8, 1.75% | 5 of 8, 1.95% | 6 of 8, 2.48% | 6 of 8, 3.22% |
+
+'Same as last quarter' missed by 5.72%, 6.90%, 4.57% and 4.90% in these four rows. Against the near-tie, the average of the last four quarters, the second form wins 13 of 15 on the unseen quarters.
+
+**What this shows.**
+- **The blow-up was the main problem.** On 2016-2019 the second form misses 1.60% against the first form's 4.74%. Even without Q3 2016, the first form misses 2.40% against 1.62%: its fuel term is too steep whenever diesel is near $2.
+- **On 2016-2019 the fuel term adds almost nothing.** The second form's miss equals the no-fuel form's (1.60% against 1.60%). Its one extra win over the no-fuel form is Q1 2017, won by only 0.29 points (1.83% against 2.12%).
+- **It helps when diesel moves a lot.** In 2020-22 (the pandemic fall, then the 2022 jump), the fuel term cuts the miss from 3.25% to 2.49%. In Q2 2026, diesel rose by about $1.06 and the plain ratio missed by −6.7%; the second form missed by −1.4% and the first form by −0.3%.
+- **Numerically, 11 of 15 (73%) on unseen quarters meets the 70% bar.** It does not count as a pass, for three reasons: the form was chosen in hindsight; the 11th win is one narrow quarter; and side forms cannot decide.
+- **The constant is not critical.** Any c from 0.025 to 0.12 gives 11 of 15 on the unseen quarters; 0 to 0.02 gives 10 of 15 (`sweep_additive_output.txt`).
+
+**Forward test.** `forecast_live.py` now writes both forms (columns `form` and `form_add`) for every new quarter, from Q4 2026. The first form stays the method of record. The second form needs its own forward record before it can earn a verdict.
+
+**Review.** Two independent reviewers recomputed every number from `quarters.csv` with their own scripts and checked the file times against the commit. They found the freeze came before scoring, no use of future data, and the live script computing form_add exactly as frozen. Its 2026Q3 dry run gives 4285.1, the same as the scored value, and the first form is unchanged at 4258.7. Their points (the unsaved sweep, the 2017Q1 margin, the wrong "written" time, the $4.00 anchor) are in this section.
+
 ## Next step
 
 - **Forward test.** The daily saver (studies/daily_sources, sources cpkc_miles and cpkc_volumes) now saves the weekly ton-miles feed and each new weekly workbook, so first prints are kept.
   - `forecast_live.py 2026Q4 --fetch` writes the October to December 2026 forecast once the week ending 2 January 2027 is posted (Monday 4 January).
   - CPKC reports in late January 2027.
-- **Question for the owner:** the fuel term's fixed $2.00 is unstable whenever diesel nears $2. Should a later test replace it with a form that cannot blow up (for example the plain ton-mile ratio, which did best on the unseen quarters)? That would be a new method, needing its own forward test.
+- **Fuel term:** the owner chose to forward-test an additive fuel term beside the first form (see the section above).
 
 **Files.**
 - `frozen_choices.json`, `net.py`
 - `revenue.py` → `revenue.csv`
 - `score.py` → `weekly.csv`, `quarters.csv`, `scores.csv`, `score_first_run.txt` (the script stopped with an error after writing its outputs, while printing a last table; the table is in the checks)
 - `checks.py` → `checks_output.txt`
-- `forecast_live.py`
+- `forecast_live.py` (writes both forms)
+- `frozen_choices_addendum.json`, `score_additive.py` → `quarters_additive.csv`, `scores_additive.csv`, `score_additive_output.txt`; `sweep_additive.py` → `sweep_additive_output.txt`

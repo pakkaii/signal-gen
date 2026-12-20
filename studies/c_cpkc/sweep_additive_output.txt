@@ -1,0 +1,27 @@
+1. Constant c in 1 + c x (D_q - D_{q-1}) (frozen: 0.05), against S_last: wins/quarters, average miss
+  c=0      unseen CP outside 2020-23:   10/15 1.60%  unseen CP 2020-22:   10/12 3.25%  seen CPKC outside 2020-23:    9/11 1.99%  last 8:     6/8 2.48%
+  c=0.01   unseen CP outside 2020-23:   10/15 1.56%  unseen CP 2020-22:   10/12 3.08%  seen CPKC outside 2020-23:    9/11 1.78%  last 8:     6/8 2.27%
+  c=0.02   unseen CP outside 2020-23:   10/15 1.56%  unseen CP 2020-22:   10/12 2.93%  seen CPKC outside 2020-23:    9/11 1.63%  last 8:     6/8 2.10%
+  c=0.025  unseen CP outside 2020-23:   11/15 1.57%  unseen CP 2020-22:   10/12 2.86%  seen CPKC outside 2020-23:    9/11 1.65%  last 8:     6/8 2.08%
+  c=0.03   unseen CP outside 2020-23:   11/15 1.58%  unseen CP 2020-22:   10/12 2.78%  seen CPKC outside 2020-23:    9/11 1.66%  last 8:     6/8 2.05%
+  c=0.04   unseen CP outside 2020-23:   11/15 1.59%  unseen CP 2020-22:   10/12 2.64%  seen CPKC outside 2020-23:    9/11 1.69%  last 8:     6/8 2.00%
+  c=0.05   unseen CP outside 2020-23:   11/15 1.60%  unseen CP 2020-22:   10/12 2.49%  seen CPKC outside 2020-23:    8/11 1.71%  last 8:     5/8 1.95%
+  c=0.06   unseen CP outside 2020-23:   11/15 1.64%  unseen CP 2020-22:   10/12 2.48%  seen CPKC outside 2020-23:    8/11 1.74%  last 8:     5/8 1.90%
+  c=0.07   unseen CP outside 2020-23:   11/15 1.68%  unseen CP 2020-22:   10/12 2.64%  seen CPKC outside 2020-23:    8/11 1.88%  last 8:     5/8 2.01%
+  c=0.08   unseen CP outside 2020-23:   11/15 1.73%  unseen CP 2020-22:   10/12 2.79%  seen CPKC outside 2020-23:    7/11 2.09%  last 8:     5/8 2.21%
+  c=0.1    unseen CP outside 2020-23:   11/15 1.89%  unseen CP 2020-22:    9/12 3.16%  seen CPKC outside 2020-23:    7/11 2.50%  last 8:     5/8 2.60%
+  c=0.12   unseen CP outside 2020-23:   11/15 2.08%  unseen CP 2020-22:    8/12 3.55%  seen CPKC outside 2020-23:    7/11 2.92%  last 8:     5/8 3.00%
+  c=0.15   unseen CP outside 2020-23:   10/15 2.38%  unseen CP 2020-22:    8/12 4.27%  seen CPKC outside 2020-23:    8/11 3.54%  last 8:     6/8 3.59%
+  c=0.2    unseen CP outside 2020-23:   10/15 2.87%  unseen CP 2020-22:    7/12 5.82%  seen CPKC outside 2020-23:    6/11 4.58%  last 8:     5/8 4.58%
+
+2. Unseen quarters where form_add and the no-fuel form differ in winning:
+quarter  form_add%  form_nofuel%  S_last%
+ 2017Q1       1.83          2.37     2.12
+   form_add wins closest to the line (margin = S_last miss - form_add miss, points):
+quarter  form_add%  S_last%  margin
+ 2017Q1       1.83     2.12    0.29
+ 2017Q3       2.18     3.01    0.83
+ 2018Q1       1.06     3.07    2.01
+ 2018Q4       3.03     5.38    2.35
+
+3. Unseen outside 2020-23 without 2016Q3: first form 10/14 2.40%, form_add 10/14 1.62%, no fuel 9/14 1.70%, S_last 5.65%
