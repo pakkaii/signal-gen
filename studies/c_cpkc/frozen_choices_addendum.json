@@ -1,0 +1,9 @@
+{
+ "written": "2026-12-20 16:05 (+08:00), after the first test (results.md) and before this form was scored on any quarter. The owner asked for a second, sturdier fuel term after the first form's fuel term blew up in Q3 2016 (diesel just above the 2.00 base). Everything in frozen_choices.json stays as it was; the first form remains the method of record for the verdict.",
+ "why": "The first form's fuel term 1 + 0.10 x ((D_q - 2.00) / (D_{q-1} - 2.00) - 1) divides by (D_{q-1} - 2.00), so it explodes when last quarter's diesel is near 2.00 and flips sign below it (Q3 2016: +37.6% on revenue). The additive term below changes revenue by a fixed share per dollar of diesel change and cannot explode.",
+ "form_add": "Rev_q = RTM_q x (Rev_{q-1} / RTM_{q-1}) x [1 + 0.05 x (D_q - D_{q-1})] x [1 + 0.5 x (FX_q / FX_{q-1} - 1)]. D, FX, RTM, coverage, forecast date and every other rule exactly as in frozen_choices.json. No fit.",
+ "constant": "c = 0.05 per USD per gallon, not fitted: it is the first form's own assumptions (fuel surcharge about 10% of revenue, proportional to diesel above about 2.00 USD) taken at about 4.00 USD diesel, i.e. 0.10 / (4.00 - 2.00). Unverified against CP's or CPKC's filings.",
+ "status_of_past_scores": "Scoring form_add on 2016Q2-2026Q3 is hindsight: the term was designed after seeing that the first form failed on 2016Q3 and that the base ratio did better on 2016-2019. Those past scores are shown as a side form only and cannot change the verdict.",
+ "forward_test": "form_add is written down beside the first form for every new quarter from 2026Q4 (forecast_live.py, column form_add), scored against the same hardest simple forecast (S_last) and S_avg4 when results are out. Its own verdict needs its own forward record by the protocol's bar; until then it is a candidate only.",
+ "hardest_simple": "S_last, as fixed in the first test (S_avg4 a near-tie, shown beside it)."
+}
