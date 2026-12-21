@@ -1,0 +1,13 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-21T14:44:05+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/,200,40289,"Mon, 21 Dec 2026 11:54:09 GMT",data/probe/ny_home.html
+2026-12-21T14:44:07+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/,200,791,,data/probe/nj_ge.html
+2026-12-21T14:44:08+00:00,casinocontrol.ohio.gov,GET,https://casinocontrol.ohio.gov/,404,3000,"Mon, 07 Aug 2023 17:34:13 GMT",
+2026-12-21T14:44:09+00:00,massgaming.com,GET,https://massgaming.com/,200,87195,"Mon, 21 Dec 2026 14:40:39 GMT",data/probe/ma_home.html
+2026-12-21T14:44:10+00:00,www.flutter.com,GET,https://www.flutter.com/robots.txt,200,82,,data/probe/flutter_robots.txt
+2026-12-21T14:44:21+00:00,www.flutter.com,GET,https://www.flutter.com/,200,208052,,data/probe/flutter_home.html
+2026-12-21T14:44:30+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/disclaimer,200,21756,"Sun, 20 Dec 2026 16:45:07 GMT",data/probe/ny_disclaimer.html
+2026-12-21T14:44:32+00:00,www.flutter.com,GET,https://www.flutter.com/terms-of-use/,200,139210,,data/probe/flutter_terms.html
+2026-12-21T14:44:32+00:00,www.nj.gov,GET,https://www.nj.gov/nj/legal/,404,3000,,
+2026-12-21T14:44:43+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/index.html,404,3000,,
+2026-12-21T14:44:44+00:00,ohio.gov,GET,https://ohio.gov/,404,3000,"Fri, 12 Apr 2024 16:59:15 GMT",
+2026-12-21T14:45:03+00:00,www.nj.gov,GET,https://www.nj.gov/nj/legal.shtml,200,24996,,data/probe/nj_legal.html
