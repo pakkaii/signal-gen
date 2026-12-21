@@ -16,7 +16,7 @@ DATA = HERE / "data"
 LOG = HERE / "requests_log.csv"
 LOCKDIR = pathlib.Path(os.environ.get("TEMP", str(DATA))) / "signal_generator_locks"
 UA = "research-script/1.0"
-GAP = {"corporate.easyjet.com": 11, "www.sec.gov": 7, "data.sec.gov": 7, "dados.ons.org.br": 11, "ons-aws-prod-opendata.s3.amazonaws.com": 11}
+GAP = {"www.hkex.com.hk": 10, "www.hkexnews.hk": 10, "www1.hkexnews.hk": 10, "api.hkma.gov.hk": 10, "www.hkma.gov.hk": 10, "apidocs.hkma.gov.hk": 10, "corporate.easyjet.com": 11, "www.sec.gov": 7, "data.sec.gov": 7, "dados.ons.org.br": 11, "ons-aws-prod-opendata.s3.amazonaws.com": 11}
 DEFAULT_GAP = 7
 
 

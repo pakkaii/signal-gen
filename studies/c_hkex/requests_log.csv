@@ -2,3 +2,10 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-21T13:15:19+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/robots.txt,200,348,"Fri, 01 Mar 2024 09:42:14 GMT",data/probe/robots.txt
 2026-12-21T13:15:29+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/,200,336397,,data/probe/home.html
 2026-12-21T13:15:40+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/Global/Exchange/Terms-of-Use?sc_lang=en,200,381238,,data/probe/terms.html
+2026-12-21T13:32:11+00:00,api.hkma.gov.hk,GET,https://api.hkma.gov.hk/robots.txt,404,48,,
+2026-12-21T13:32:12+00:00,apidocs.hkma.gov.hk,GET,https://apidocs.hkma.gov.hk/robots.txt,200,33718,"Tue, 27 Oct 2026 11:38:21 GMT",
+2026-12-21T13:32:22+00:00,apidocs.hkma.gov.hk,GET,https://apidocs.hkma.gov.hk/documentation/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity/,200,32495,"Mon, 30 Nov 2026 06:28:59 GMT",data/probe/hkma_doc.html
+2026-12-21T13:32:33+00:00,apidocs.hkma.gov.hk,GET,https://apidocs.hkma.gov.hk/,200,14826,"Mon, 30 Nov 2026 06:51:55 GMT",data/probe/hkma_apidocs.html
+2026-12-21T13:32:39+00:00,www.hkma.gov.hk,GET,https://www.hkma.gov.hk/eng/other-information/terms-and-conditions/,404,3000,,
+2026-12-21T13:32:56+00:00,www.hkma.gov.hk,GET,https://www.hkma.gov.hk/eng/other-information/terms-and-conditions.shtml,200,90054,,data/probe/hkma_terms.html
+2026-12-21T13:33:09+00:00,api.hkma.gov.hk,GET,https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=3&sortby=end_of_day&sortorder=asc,200,522,,
