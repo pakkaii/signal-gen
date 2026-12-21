@@ -1,0 +1,61 @@
+DKNG: hardest simple forecast S_growth (fixed on 7 quarters): S_last 11.67%, S_yearago 34.67%, S_growth 9.71%, S_avg2y 48.51%
+quarter  lead_days                               components    drift  drift_n  form%  form_d1%  S_growth%  S_last%
+ 2023Q1          9                                NY_sports 1.000000        0  -15.8     -15.8       -2.1     11.1
+ 2023Q2          9                                NY_sports 1.000000        1   24.6      24.6       -1.7    -12.0
+ 2023Q3          8                                NY_sports 0.995297        2    2.0       2.4       19.3     10.8
+ 2023Q4         21                                NY_sports 0.976106        3   -2.1       0.3        9.3    -35.8
+ 2024Q1          7                                NY_sports 0.986682        4  -10.8      -9.6       -5.7      4.8
+ 2024Q2          7                      MA_sports;NY_sports 0.986682        4   -0.5       0.8       20.9      6.4
+ 2024Q3         14                      MA_sports;NY_sports 0.994477        4   -7.3      -6.8       -9.0      0.8
+ 2024Q4         20                      MA_sports;NY_sports 1.035209        4   -6.6      -9.7       22.6    -21.3
+ 2025Q1         14 MA_sports;NJ_igaming;NJ_sports;NY_sports 1.089389        4    1.8      -6.5       -5.6     -1.1
+ 2025Q2         13 MA_sports;NJ_igaming;NJ_sports;NY_sports 1.071419        4   -2.5      -9.0      -12.4     -6.9
+ 2025Q3         13 MA_sports;NJ_igaming;NJ_sports;NY_sports 1.086100        4   12.5       3.6       31.1     32.2
+ 2025Q4         19 MA_sports;NJ_igaming;NJ_sports;NY_sports 1.084358        4   -2.1      -9.7      -26.9    -42.5
+ 2026Q1         13 MA_sports;NJ_igaming;NJ_sports;NY_sports 1.084358        4   -2.9     -10.4       22.2     20.8
+ 2026Q2         13 MA_sports;NJ_igaming;NJ_sports;NY_sports 1.103362        4    4.4      -5.4       22.5     14.1
+ 2026Q3         12 MA_sports;NJ_igaming;NJ_sports;NY_sports 1.082165        4   -4.9     -12.1      -17.9      8.6
+RSI: hardest simple forecast S_growth (fixed on 7 quarters): S_last 5.15%, S_yearago 19.22%, S_growth 3.90%, S_avg2y 25.75%
+quarter  lead_days                     components    drift  drift_n  form%  form_d1%  S_growth%  S_last%
+ 2023Q1          8                      NY_sports 1.000000        0   46.0      46.0        5.4      2.0
+ 2023Q2          8                      NY_sports 1.000000        1   -0.0      -0.0        4.8     -1.6
+ 2023Q3          7                      NY_sports 0.842590        2   29.3      53.5        0.0     -2.8
+ 2023Q4         41                      NY_sports 0.685158        3    5.5      54.0       -2.0    -12.4
+ 2024Q1          6                      NY_sports 0.668309        4  -39.2      -9.1      -12.6    -10.8
+ 2024Q2          6                      NY_sports 0.825741        4   -4.3      15.8        0.3     -1.3
+ 2024Q3          5                      NY_sports 0.757335        4  -39.5     -20.1       -2.3     -5.1
+ 2024Q4         32                      NY_sports 0.981416        4  -36.5     -35.3        4.2     -8.7
+ 2025Q1          5 NJ_igaming;NJ_sports;NY_sports 1.175929        4    7.3      -8.8        8.6     -3.1
+ 2025Q2          5 NJ_igaming;NJ_sports;NY_sports 1.174260        4    8.7      -7.5       -1.2     -2.5
+ 2025Q3          4 NJ_igaming;NJ_sports;NY_sports 1.174260        4   17.4      -0.1        2.0     -3.1
+ 2025Q4         23 NJ_igaming;NJ_sports;NY_sports 1.088409        4    0.9      -7.3       -6.3    -14.5
+ 2026Q1          3 NJ_igaming;NJ_sports;NY_sports 1.079741        4    0.9      -6.6       -9.4    -12.3
+ 2026Q2          4 NJ_igaming;NJ_sports;NY_sports 1.074714        4   -6.8     -13.3       -3.5     -5.9
+ 2026Q3          3 NJ_igaming;NJ_sports;NY_sports 1.074714        4   -9.2     -15.5        5.3      2.1
+form     DKNG    all from 2023                12/15; miss 6.72% v 15.28%; no lead 0
+form     DKNG    outside 2020-23 (2024 on)    10/11; miss 5.12% v 17.89%; no lead 0
+form     DKNG    last 8 per company           8/8; miss 4.71% v 20.15%; no lead 0
+form     RSI     all from 2023                4/15; miss 16.76% v 4.53%; no lead 0
+form     RSI     outside 2020-23 (2024 on)    3/11; miss 15.51% v 5.08%; no lead 0
+form     RSI     last 8 per company           3/8; miss 10.94% v 5.09%; no lead 0
+form     pooled  all from 2023                16/30; miss 11.74% v 9.91%; no lead 0
+form     pooled  outside 2020-23 (2024 on)    13/22; miss 10.31% v 11.48%; no lead 0
+form     pooled  last 8 per company           11/16; miss 7.82% v 12.62%; no lead 0
+form_d1  DKNG    all from 2023                11/15; miss 8.45% v 15.28%; no lead 0
+form_d1  DKNG    outside 2020-23 (2024 on)    9/11; miss 7.6% v 17.89%; no lead 0
+form_d1  DKNG    last 8 per company           7/8; miss 8.3% v 20.15%; no lead 0
+form_d1  RSI     all from 2023                4/15; miss 19.52% v 4.53%; no lead 0
+form_d1  RSI     outside 2020-23 (2024 on)    3/11; miss 12.66% v 5.08%; no lead 0
+form_d1  RSI     last 8 per company           2/8; miss 11.78% v 5.09%; no lead 0
+form_d1  pooled  all from 2023                15/30; miss 13.98% v 9.91%; no lead 0
+form_d1  pooled  outside 2020-23 (2024 on)    12/22; miss 10.13% v 11.48%; no lead 0
+form_d1  pooled  last 8 per company           9/16; miss 10.04% v 12.62%; no lead 0
+form_NY  DKNG    all from 2023                11/15; miss 9.26% v 15.28%; no lead 0
+form_NY  DKNG    outside 2020-23 (2024 on)    9/11; miss 8.59% v 17.89%; no lead 0
+form_NY  DKNG    last 8 per company           8/8; miss 7.46% v 20.15%; no lead 0
+form_NY  RSI     all from 2023                2/15; miss 19.99% v 4.53%; no lead 0
+form_NY  RSI     outside 2020-23 (2024 on)    1/11; miss 19.92% v 5.08%; no lead 0
+form_NY  RSI     last 8 per company           1/8; miss 17.0% v 5.09%; no lead 0
+form_NY  pooled  all from 2023                13/30; miss 14.63% v 9.91%; no lead 0
+form_NY  pooled  outside 2020-23 (2024 on)    10/22; miss 14.25% v 11.48%; no lead 0
+form_NY  pooled  last 8 per company           9/16; miss 12.23% v 12.62%; no lead 0

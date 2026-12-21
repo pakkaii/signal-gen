@@ -1,0 +1,57 @@
+company,quarter,revenue,published,date_basis,first_filed,form,tag
+DKNG,2019Q2,57.39,2020-08-13,filing date less 1 day,2020-08-14,10-Q,Revenues
+DKNG,2019Q3,67.014,2020-11-12,filing date less 1 day,2020-11-13,10-Q,Revenues
+DKNG,2020Q1,88.542,2021-05-06,filing date less 1 day,2021-05-07,10-Q,Revenues
+DKNG,2020Q2,70.931,2020-08-14,8-K 2.02,2020-08-14,10-Q,Revenues
+DKNG,2020Q3,132.836,2020-11-13,8-K 2.02,2020-11-13,10-Q,Revenues
+DKNG,2020Q4,322.223,2021-02-26,8-K 2.02,2023-02-17,10-K,RevenueFromContractWithCustomerIncludingAssessedTax (year less nine months)
+DKNG,2021Q1,312.276,2021-05-07,8-K 2.02,2021-05-07,10-Q,Revenues
+DKNG,2021Q2,297.605,2021-08-06,8-K 2.02,2022-08-05,10-Q,RevenueFromContractWithCustomerIncludingAssessedTax
+DKNG,2021Q3,212.819,2021-11-05,8-K 2.02,2022-11-04,10-Q,RevenueFromContractWithCustomerIncludingAssessedTax
+DKNG,2021Q4,473.325,2022-02-18,8-K 2.02,2023-02-17,10-K,RevenueFromContractWithCustomerIncludingAssessedTax (year less nine months)
+DKNG,2022Q1,417.205,2022-05-06,8-K 2.02,2022-05-06,10-Q,RevenueFromContractWithCustomerIncludingAssessedTax
+DKNG,2022Q2,466.185,2022-08-05,8-K 2.02,2022-08-05,10-Q,RevenueFromContractWithCustomerIncludingAssessedTax
+DKNG,2022Q3,501.938,2022-11-04,8-K 2.02,2022-11-04,10-Q,RevenueFromContractWithCustomerIncludingAssessedTax
+DKNG,2022Q4,855.133,2023-02-16,8-K 2.02,2023-02-17,10-K,RevenueFromContractWithCustomerIncludingAssessedTax (year less nine months)
+DKNG,2023Q1,769.652,2023-05-04,8-K 2.02,2023-05-05,10-Q,RevenueFromContractWithCustomerIncludingAssessedTax
+DKNG,2023Q2,874.927,2023-08-03,8-K 2.02,2023-08-04,10-Q,RevenueFromContractWithCustomerIncludingAssessedTax
+DKNG,2023Q3,789.957,2023-11-02,8-K 2.02,2023-11-03,10-Q,RevenueFromContractWithCustomerIncludingAssessedTax
+DKNG,2023Q4,1230.857,2024-02-15,8-K 2.02,2024-02-16,10-K,RevenueFromContractWithCustomerIncludingAssessedTax (year less nine months)
+DKNG,2024Q1,1174.996,2024-05-02,8-K 2.02,2024-05-03,10-Q,RevenueFromContractWithCustomerIncludingAssessedTax
+DKNG,2024Q2,1104.441,2024-08-01,8-K 2.02,2024-08-02,10-Q,RevenueFromContractWithCustomerIncludingAssessedTax
+DKNG,2024Q3,1095.49,2024-11-08,8-K 2.02,2024-11-08,10-Q,RevenueFromContractWithCustomerIncludingAssessedTax
+DKNG,2024Q4,1392.772,2025-02-14,8-K 2.02,2025-02-14,10-K,RevenueFromContractWithCustomerExcludingAssessedTax (year less nine months)
+DKNG,2025Q1,1408.806,2025-05-09,8-K 2.02,2025-05-09,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+DKNG,2025Q2,1512.507,2025-08-07,8-K 2.02,2025-08-07,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+DKNG,2025Q3,1144.019,2025-11-07,8-K 2.02,2025-11-07,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+DKNG,2025Q4,1989.193,2026-02-13,8-K 2.02,2026-02-13,10-K,RevenueFromContractWithCustomerExcludingAssessedTax (year less nine months)
+DKNG,2026Q1,1646.076,2026-05-08,8-K 2.02,2026-05-08,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+DKNG,2026Q2,1443.235,2026-08-07,8-K 2.02,2026-08-07,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+DKNG,2026Q3,1329.063,2026-11-06,8-K 2.02,2026-11-06,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2020Q1,35.177,2021-05-13,filing date less 1 day,2021-05-14,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2020Q2,65.038,2021-08-12,filing date less 1 day,2021-08-13,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2020Q3,78.237,2021-11-11,filing date less 1 day,2021-11-12,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2020Q4,100.048,2021-03-10,8-K 2.02,2021-11-12,10-K,RevenueFromContractWithCustomerExcludingAssessedTax (year less nine months)
+RSI,2021Q1,111.82,2021-05-13,8-K 2.02,2021-05-14,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2021Q2,122.8,2021-08-12,8-K 2.02,2021-08-13,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2021Q3,122.92,2021-11-10,8-K 2.02,2021-11-12,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2021Q4,130.565,2022-03-02,8-K 2.02,2022-03-07,10-K,RevenueFromContractWithCustomerExcludingAssessedTax (year less nine months)
+RSI,2022Q1,134.938,2022-05-04,8-K 2.02,2022-05-06,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2022Q2,143.736,2022-08-04,8-K 2.02,2022-08-05,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2022Q3,148.004,2022-11-02,8-K 2.02,2022-11-03,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2022Q4,165.534,2023-03-01,8-K 2.02,2023-03-02,10-K,RevenueFromContractWithCustomerExcludingAssessedTax (year less nine months)
+RSI,2023Q1,162.361,2023-05-03,8-K 2.02,2023-05-04,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2023Q2,165.062,2023-08-02,8-K 2.02,2023-08-03,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2023Q3,169.887,2023-11-01,8-K 2.02,2023-11-02,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2023Q4,193.851,2024-03-06,8-K 2.02,2024-03-07,10-K,RevenueFromContractWithCustomerExcludingAssessedTax (year less nine months)
+RSI,2024Q1,217.428,2024-05-01,8-K 2.02,2024-05-02,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2024Q2,220.379,2024-07-31,8-K 2.02,2024-08-01,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2024Q3,232.109,2024-10-30,8-K 2.02,2024-10-31,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2024Q4,254.167,2025-02-26,8-K 2.02,2025-02-28,10-K,RevenueFromContractWithCustomerExcludingAssessedTax (year less nine months)
+RSI,2025Q1,262.407,2025-04-30,8-K 2.02,2025-05-01,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2025Q2,269.217,2025-07-30,8-K 2.02,2025-07-31,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2025Q3,277.911,2025-10-29,8-K 2.02,2025-10-30,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2025Q4,324.893,2026-02-17,8-K 2.02,2026-02-18,10-K,RevenueFromContractWithCustomerExcludingAssessedTax (year less nine months)
+RSI,2026Q1,370.361,2026-04-28,8-K 2.02,2026-04-29,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2026Q2,393.776,2026-07-29,8-K 2.02,2026-07-30,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax
+RSI,2026Q3,385.851,2026-10-28,8-K 2.02,2026-10-29,10-Q,RevenueFromContractWithCustomerExcludingAssessedTax

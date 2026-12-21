@@ -11,3 +11,128 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-21T14:44:43+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/index.html,404,3000,,
 2026-12-21T14:44:44+00:00,ohio.gov,GET,https://ohio.gov/,404,3000,"Fri, 12 Apr 2024 16:59:15 GMT",
 2026-12-21T14:45:03+00:00,www.nj.gov,GET,https://www.nj.gov/nj/legal.shtml,200,24996,,data/probe/nj_legal.html
+2026-12-21T14:46:05+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/revenue-reports,200,43617,"Mon, 21 Dec 2026 11:56:13 GMT",data/probe/ny_revenue_reports.html
+2026-12-21T14:46:06+00:00,massgaming.com,GET,https://massgaming.com/about/revenue/,200,89509,"Mon, 21 Dec 2026 14:46:09 GMT",data/probe/ma_revenue.html
+2026-12-21T14:46:21+00:00,massgaming.com,GET,https://massgaming.com/regulations/revenue/revenue-report-archives/,200,90231,"Mon, 21 Dec 2026 14:46:23 GMT",data/probe/ma_archives.html
+2026-12-21T14:46:35+00:00,dam.assets.ohio.gov,GET,https://dam.assets.ohio.gov/image/upload/casinocontrol.ohio.gov/revenue-reports/2024/Sports/2024_Sports_Gaming_Revenue_Report12.pdf,404,0,,
+2026-12-21T14:47:16+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/draftkings-sport-book-weekly-report-excel,200,133356,"Thu, 17 Dec 2026 19:10:35 GMT",data/ny/draftkings-sport-book-weekly.xlsx
+2026-12-21T14:47:27+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/rush-street-interactive-weekly-report-excel,200,133367,"Thu, 17 Dec 2026 19:19:58 GMT",data/ny/rush-street-interactive-weekly.xlsx
+2026-12-21T14:47:30+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2022/January2022.pdf,200,421690,"Thu, 17 Feb 2022 14:13:34 GMT",data/nj/2022-01_January2022.pdf
+2026-12-21T14:47:42+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2022/February2022.pdf,200,410135,"Wed, 16 Mar 2022 17:48:38 GMT",data/nj/2022-02_February2022.pdf
+2026-12-21T14:47:54+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2022/March2022.pdf,200,432925,"Mon, 18 Apr 2022 17:51:53 GMT",data/nj/2022-03_March2022.pdf
+2026-12-21T14:48:06+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2022/April2022.pdf,200,408971,"Mon, 16 May 2022 17:54:52 GMT",data/nj/2022-04_April2022.pdf
+2026-12-21T14:48:19+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2022/May2022.pdf,200,409986,"Thu, 16 Jun 2022 17:47:12 GMT",data/nj/2022-05_May2022.pdf
+2026-12-21T14:48:30+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2022/June2022.pdf,200,416763,"Fri, 15 Jul 2022 17:04:04 GMT",data/nj/2022-06_June2022.pdf
+2026-12-21T14:48:42+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2022/July2022.pdf,200,415175,"Tue, 16 Aug 2022 17:46:05 GMT",data/nj/2022-07_July2022.pdf
+2026-12-21T14:48:54+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2022/August2022.pdf,200,418771,"Fri, 16 Sep 2022 17:44:32 GMT",data/nj/2022-08_August2022.pdf
+2026-12-21T14:49:06+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2022/September2022.pdf,200,414002,"Mon, 17 Oct 2022 17:49:33 GMT",data/nj/2022-09_September2022.pdf
+2026-12-21T14:49:18+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2022/October2022.pdf,200,413380,"Thu, 17 Nov 2022 18:47:17 GMT",data/nj/2022-10_October2022.pdf
+2026-12-21T14:49:32+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2022/November2022.pdf,200,408240,"Fri, 16 Dec 2022 18:48:11 GMT",data/nj/2022-11_November2022.pdf
+2026-12-21T14:49:44+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2022/December2022.pdf,200,399360,"Tue, 17 Jan 2023 18:49:51 GMT",data/nj/2022-12_December2022.pdf
+2026-12-21T14:49:55+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2023/January2023.pdf,200,371504,"Thu, 16 Feb 2023 18:56:55 GMT",data/nj/2023-01_January2023.pdf
+2026-12-21T14:50:08+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2023/February2023.pdf,200,432967,"Thu, 16 Mar 2023 17:46:27 GMT",data/nj/2023-02_February2023.pdf
+2026-12-21T14:50:20+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2023/March2023.pdf,200,407209,"Fri, 14 Apr 2023 17:52:55 GMT",data/nj/2023-03_March2023.pdf
+2026-12-21T14:50:31+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2023/April2023.pdf,200,407487,"Tue, 16 May 2023 17:53:17 GMT",data/nj/2023-04_April2023.pdf
+2026-12-21T14:50:42+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2023/May2023.pdf,200,408447,"Mon, 19 Jun 2023 17:55:28 GMT",data/nj/2023-05_May2023.pdf
+2026-12-21T14:50:54+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2023/June2023.pdf,200,404903,"Fri, 14 Jul 2023 17:50:21 GMT",data/nj/2023-06_June2023.pdf
+2026-12-21T14:51:05+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2023/July2023.pdf,200,393546,"Wed, 16 Aug 2023 17:50:22 GMT",data/nj/2023-07_July2023.pdf
+2026-12-21T14:51:17+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2023/August2023.pdf,200,406236,"Fri, 15 Sep 2023 17:50:36 GMT",data/nj/2023-08_August2023.pdf
+2026-12-21T14:51:29+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2023/September2023.pdf,200,463854,"Mon, 16 Oct 2023 17:51:30 GMT",data/nj/2023-09_September2023.pdf
+2026-12-21T14:51:41+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2023/October2023.pdf,200,422273,"Fri, 17 Nov 2023 18:48:45 GMT",data/nj/2023-10_October2023.pdf
+2026-12-21T14:51:52+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2023/November2023.pdf,200,417763,"Fri, 15 Dec 2023 18:52:46 GMT",data/nj/2023-11_November2023.pdf
+2026-12-21T14:52:07+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2023/December2023.pdf,200,454240,"Mon, 25 Mar 2024 17:51:32 GMT",data/nj/2023-12_December2023.pdf
+2026-12-21T14:52:19+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/January2024.pdf,200,396496,"Mon, 25 Mar 2024 17:51:32 GMT",data/nj/2024-01_January2024.pdf
+2026-12-21T14:52:31+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/February2024.pdf,200,406424,"Fri, 15 Mar 2024 17:52:08 GMT",data/nj/2024-02_February2024.pdf
+2026-12-21T14:52:46+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/March2024.pdf,200,390811,"Tue, 16 Apr 2024 17:50:20 GMT",data/nj/2024-03_March2024.pdf
+2026-12-21T14:52:58+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/April2024.pdf,200,404346,"Thu, 16 May 2024 17:48:16 GMT",data/nj/2024-04_April2024.pdf
+2026-12-21T14:53:09+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/May2024.pdf,200,409817,"Fri, 14 Jun 2024 16:00:33 GMT",data/nj/2024-05_May2024.pdf
+2026-12-21T14:53:22+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/June2024.pdf,200,914888,"Tue, 16 Jul 2024 16:00:20 GMT",data/nj/2024-06_June2024.pdf
+2026-12-21T14:53:35+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/July2024.pdf,200,948002,"Fri, 16 Aug 2024 16:00:17 GMT",data/nj/2024-07_July2024.pdf
+2026-12-21T14:53:46+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/August2024.pdf,200,403659,"Tue, 17 Sep 2024 15:35:26 GMT",data/nj/2024-08_August2024.pdf
+2026-12-21T14:53:58+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/September2024.pdf,200,392102,"Thu, 17 Oct 2024 16:00:27 GMT",data/nj/2024-09_September2024.pdf
+2026-12-21T14:54:09+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/October2024.pdf,200,399357,"Wed, 20 Nov 2024 15:51:27 GMT",data/nj/2024-10_October2024.pdf
+2026-12-21T14:54:21+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/November2024.pdf,200,404279,"Mon, 16 Dec 2024 17:02:04 GMT",data/nj/2024-11_November2024.pdf
+2026-12-21T14:54:32+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2024/December2024.pdf,200,390493,"Thu, 16 Jan 2025 17:00:29 GMT",data/nj/2024-12_December2024.pdf
+2026-12-21T14:54:44+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/January2025.pdf,200,357374,"Fri, 14 Feb 2025 17:00:15 GMT",data/nj/2025-01_January2025.pdf
+2026-12-21T14:54:55+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/February2025.pdf,200,338436,"Fri, 14 Mar 2025 16:00:19 GMT",data/nj/2025-02_February2025.pdf
+2026-12-21T14:55:07+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/March2025.pdf,200,338590,"Wed, 16 Apr 2025 16:00:55 GMT",data/nj/2025-03_March2025.pdf
+2026-12-21T14:55:19+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/April2025.pdf,200,342529,"Fri, 16 May 2025 17:12:08 GMT",data/nj/2025-04_April2025.pdf
+2026-12-21T14:55:30+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/May2025.pdf,200,338711,"Mon, 16 Jun 2025 16:01:40 GMT",data/nj/2025-05_May2025.pdf
+2026-12-21T14:55:42+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/June2025.pdf,200,410024,"Wed, 16 Jul 2025 17:07:09 GMT",data/nj/2025-06_June2025.pdf
+2026-12-21T14:55:54+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/July2025.pdf,200,338118,"Fri, 15 Aug 2025 16:00:32 GMT",data/nj/2025-07_July2025.pdf
+2026-12-21T14:56:05+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/August2025.pdf,200,341293,"Tue, 16 Sep 2025 17:15:29 GMT",data/nj/2025-08_August2025.pdf
+2026-12-21T14:56:17+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/September2025.pdf,200,338216,"Fri, 17 Oct 2025 17:13:49 GMT",data/nj/2025-09_September2025.pdf
+2026-12-21T14:56:28+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/October2025.pdf,200,314539,"Mon, 17 Nov 2025 17:01:06 GMT",data/nj/2025-10_October2025.pdf
+2026-12-21T14:56:40+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/November2025.pdf,200,311814,"Tue, 16 Dec 2025 18:21:25 GMT",data/nj/2025-11_November2025.pdf
+2026-12-21T14:56:52+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2025/December2025.pdf,200,323873,"Tue, 17 Feb 2026 13:52:46 GMT",data/nj/2025-12_December2025.pdf
+2026-12-21T14:57:04+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/January2026.pdf,200,440472,"Tue, 17 Feb 2026 17:01:16 GMT",data/nj/2026-01_January2026.pdf
+2026-12-21T14:57:15+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/February2026.pdf,200,357709,"Tue, 17 Mar 2026 13:12:40 GMT",data/nj/2026-02_February2026.pdf
+2026-12-21T14:57:26+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/March2026.pdf,200,313064,"Thu, 16 Apr 2026 16:00:24 GMT",data/nj/2026-03_March2026.pdf
+2026-12-21T14:57:38+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/April2026.pdf,200,388161,"Fri, 15 May 2026 16:00:45 GMT",data/nj/2026-04_April2026.pdf
+2026-12-21T14:57:50+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/May2026.pdf,200,319383,"Tue, 16 Jun 2026 17:48:54 GMT",data/nj/2026-05_May2026.pdf
+2026-12-21T14:58:01+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/June2026.pdf,200,389364,"Thu, 16 Jul 2026 17:52:14 GMT",data/nj/2026-06_June2026.pdf
+2026-12-21T14:58:13+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/July2026.pdf,200,438552,"Fri, 14 Aug 2026 16:01:25 GMT",data/nj/2026-07_July2026.pdf
+2026-12-21T14:58:25+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/August2026.pdf,200,453527,"Tue, 22 Sep 2026 14:17:21 GMT",data/nj/2026-08_August2026.pdf
+2026-12-21T14:58:36+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/September2026.pdf,200,437525,"Mon, 19 Oct 2026 17:45:53 GMT",data/nj/2026-09_September2026.pdf
+2026-12-21T14:58:48+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/October2026.pdf,200,372049,"Tue, 17 Nov 2026 18:29:38 GMT",data/nj/2026-10_October2026.pdf
+2026-12-21T14:58:59+00:00,www.nj.gov,GET,https://www.nj.gov/oag/ge/docs/Financials/PressRelease2026/November2026.pdf,200,370559,"Wed, 16 Dec 2026 18:29:20 GMT",data/nj/2026-11_November2026.pdf
+2026-12-21T14:59:00+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/June-2023-Revenue-Report-Final-Copy.pdf,200,3030743,"Mon, 17 Jul 2023 20:14:26 GMT",data/ma/June-2023-Revenue-Report-Final-Copy.pdf
+2026-12-21T14:59:11+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-April-2024-Revenue-Report.pdf,200,4872040,"Wed, 15 May 2024 19:36:58 GMT",data/ma/MGC-April-2024-Revenue-Report.pdf
+2026-12-21T14:59:22+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-August-2023-Revenue-Report.pdf,200,6315759,"Fri, 15 Sep 2023 15:35:06 GMT",data/ma/MGC-August-2023-Revenue-Report.pdf
+2026-12-21T14:59:32+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-January-Revenue-Report-Final-Copy.pdf,200,3439166,"Thu, 15 Feb 2024 18:13:27 GMT",data/ma/MGC-January-Revenue-Report-Final-Copy.pdf
+2026-12-21T14:59:43+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-July-2023-Revenue-Report.pdf,200,2845659,"Tue, 15 Aug 2023 15:11:16 GMT",data/ma/MGC-July-2023-Revenue-Report.pdf
+2026-12-21T14:59:53+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-June-2024-Revenue-Report.pdf,200,4076664,"Mon, 15 Jul 2024 15:34:12 GMT",data/ma/MGC-June-2024-Revenue-Report.pdf
+2026-12-21T15:00:04+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-March-2024-Revenue-Report.pdf,200,4851821,"Tue, 16 Apr 2024 14:19:17 GMT",data/ma/MGC-March-2024-Revenue-Report.pdf
+2026-12-21T15:00:14+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-May-2024-Revenue-Report.pdf,200,4217321,"Mon, 17 Jun 2024 15:47:23 GMT",data/ma/MGC-May-2024-Revenue-Report.pdf
+2026-12-21T15:00:25+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-November-2023-Revenue-Report-Revised.pdf,200,4226436,"Mon, 18 Dec 2023 21:40:15 GMT",data/ma/MGC-November-2023-Revenue-Report-Revised.pdf
+2026-12-21T15:00:35+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-October-2024-Revenue-Report.pdf,200,364039,"Wed, 20 Nov 2024 18:52:55 GMT",data/ma/MGC-October-2024-Revenue-Report.pdf
+2026-12-21T15:00:45+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-October-Revenue-Report.pdf,200,4277830,"Mon, 27 Nov 2023 15:45:13 GMT",data/ma/MGC-October-Revenue-Report.pdf
+2026-12-21T15:00:55+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-April-2025.pdf,200,337073,"Tue, 20 May 2025 16:08:47 GMT",data/ma/MGC-Revenue-Report-April-2025.pdf
+2026-12-21T15:01:06+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-April-2026.pdf,200,321890,"Wed, 20 May 2026 17:06:06 GMT",data/ma/MGC-Revenue-Report-April-2026.pdf
+2026-12-21T15:01:16+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-August-2024.pdf,200,1456122,"Mon, 16 Sep 2024 17:12:45 GMT",data/ma/MGC-Revenue-Report-August-2024.pdf
+2026-12-21T15:01:26+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-August-2025.pdf,200,335895,"Mon, 22 Sep 2025 17:09:15 GMT",data/ma/MGC-Revenue-Report-August-2025.pdf
+2026-12-21T15:01:37+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-August-2026.pdf,200,321142,"Mon, 21 Sep 2026 17:36:55 GMT",data/ma/MGC-Revenue-Report-August-2026.pdf
+2026-12-21T15:01:47+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-December-2024.pdf,200,377268,"Wed, 22 Jan 2025 22:20:59 GMT",data/ma/MGC-Revenue-Report-December-2024.pdf
+2026-12-21T15:01:57+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-December-2025.pdf,200,335033,"Tue, 20 Jan 2026 18:29:19 GMT",data/ma/MGC-Revenue-Report-December-2025.pdf
+2026-12-21T15:02:08+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-February-2024.pdf,200,4153056,"Thu, 14 Mar 2024 00:01:26 GMT",data/ma/MGC-Revenue-Report-February-2024.pdf
+2026-12-21T15:02:18+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-February-2025.pdf,200,361667,"Thu, 20 Mar 2025 16:28:37 GMT",data/ma/MGC-Revenue-Report-February-2025.pdf
+2026-12-21T15:02:29+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-February-2026.pdf,200,320252,"Fri, 20 Mar 2026 15:33:07 GMT",data/ma/MGC-Revenue-Report-February-2026.pdf
+2026-12-21T15:02:40+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-January-2025.pdf,200,364696,"Thu, 20 Feb 2025 20:28:16 GMT",data/ma/MGC-Revenue-Report-January-2025.pdf
+2026-12-21T15:02:50+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-January-2026.pdf,200,323883,"Fri, 20 Feb 2026 16:01:14 GMT",data/ma/MGC-Revenue-Report-January-2026.pdf
+2026-12-21T15:03:00+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-July-2024.pdf,200,3451341,"Thu, 15 Aug 2024 13:38:03 GMT",data/ma/MGC-Revenue-Report-July-2024.pdf
+2026-12-21T15:03:11+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-July-2025.pdf,200,337963,"Wed, 20 Aug 2025 15:01:48 GMT",data/ma/MGC-Revenue-Report-July-2025.pdf
+2026-12-21T15:03:21+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-July-2026.pdf,200,738628,"Thu, 20 Aug 2026 18:44:06 GMT",data/ma/MGC-Revenue-Report-July-2026.pdf
+2026-12-21T15:03:32+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-June-2025.pdf,200,335560,"Mon, 21 Jul 2025 17:40:36 GMT",data/ma/MGC-Revenue-Report-June-2025.pdf
+2026-12-21T15:03:42+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-June-2026.pdf,200,318112,"Thu, 23 Jul 2026 19:38:02 GMT",data/ma/MGC-Revenue-Report-June-2026.pdf
+2026-12-21T15:03:52+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-March-2025.pdf,200,360282,"Tue, 22 Apr 2025 15:54:23 GMT",data/ma/MGC-Revenue-Report-March-2025.pdf
+2026-12-21T15:04:03+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-March-2026.pdf,200,320659,"Tue, 21 Apr 2026 17:10:12 GMT",data/ma/MGC-Revenue-Report-March-2026.pdf
+2026-12-21T15:04:13+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-May-2025.pdf,200,334701,"Fri, 20 Jun 2025 17:48:14 GMT",data/ma/MGC-Revenue-Report-May-2025.pdf
+2026-12-21T15:04:23+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-May-2026.pdf,200,322100,"Mon, 22 Jun 2026 18:49:06 GMT",data/ma/MGC-Revenue-Report-May-2026.pdf
+2026-12-21T15:04:33+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-November-2024.pdf,200,365800,"Fri, 20 Dec 2024 16:24:49 GMT",data/ma/MGC-Revenue-Report-November-2024.pdf
+2026-12-21T15:04:44+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-November-2025.pdf,200,320614,"Mon, 22 Dec 2025 18:05:14 GMT",data/ma/MGC-Revenue-Report-November-2025.pdf
+2026-12-21T15:04:54+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-October-2025.pdf,200,339128,"Thu, 20 Nov 2025 17:31:29 GMT",data/ma/MGC-Revenue-Report-October-2025.pdf
+2026-12-21T15:05:04+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-October-2026.pdf,200,324016,"Fri, 20 Nov 2026 17:24:01 GMT",data/ma/MGC-Revenue-Report-October-2026.pdf
+2026-12-21T15:05:14+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-September-2025.pdf,200,341034,"Mon, 20 Oct 2025 16:02:46 GMT",data/ma/MGC-Revenue-Report-September-2025.pdf
+2026-12-21T15:05:24+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-Revenue-Report-September-2026.pdf,200,323341,"Tue, 20 Oct 2026 17:14:50 GMT",data/ma/MGC-Revenue-Report-September-2026.pdf
+2026-12-21T15:05:35+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-September-2023-Revenue-Report.pdf,200,4190443,"Mon, 16 Oct 2023 15:36:41 GMT",data/ma/MGC-September-2023-Revenue-Report.pdf
+2026-12-21T15:05:46+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/MGC-September-2024-Revenue-Report.pdf,200,1465700,"Tue, 15 Oct 2024 17:41:08 GMT",data/ma/MGC-September-2024-Revenue-Report.pdf
+2026-12-21T15:05:47+00:00,dam.assets.ohio.gov,GET,https://dam.assets.ohio.gov/image/upload/casinocontrol.ohio.gov/revenue-reports/Full%20Year%20Revenue%20Reports/December_2023_Sports_Gaming_Revenue_Report.pdf,200,453057,"Fri, 31 May 2024 15:56:56 GMT",data/oh/December_2023_Sports_Gaming_Revenue_Report.pdf
+2026-12-21T15:05:57+00:00,dam.assets.ohio.gov,GET,https://dam.assets.ohio.gov/image/upload/v1732715535/casinocontrol.ohio.gov/revenue-reports/2024/2024_Sports_Gaming_Revenue_Report.pdf.pdf,200,335091,"Fri, 31 Jan 2025 20:10:39 GMT",data/oh/2024_Sports_Gaming_Revenue_Report.pdf.pdf
+2026-12-21T15:06:08+00:00,dam.assets.ohio.gov,GET,https://dam.assets.ohio.gov/image/upload/v1769793329/casinocontrol.ohio.gov/revenue-reports/2025/Sports/2025_Sports_Gaming_Revenue_Report12.pdf,200,312005,"Fri, 30 Jan 2026 17:15:33 GMT",data/oh/2025_Sports_Gaming_Revenue_Report12.pdf
+2026-12-21T15:06:18+00:00,dam.assets.ohio.gov,GET,https://dam.assets.ohio.gov/image/upload/casinocontrol.ohio.gov/revenue-reports/2026/Sports/2026_Sports_Gaming_Revenue_Report10.pdf,200,277982,"Mon, 30 Nov 2026 17:54:01 GMT",data/oh/2026_Sports_Gaming_Revenue_Report10.pdf
+2026-12-21T15:06:28+00:00,dam.assets.ohio.gov,GET,https://dam.assets.ohio.gov/image/upload/casinocontrol.ohio.gov/revenue-reports/2026/Sports/2026_Sports_Gaming_Revenue_Report09.pdf,200,268004,"Fri, 30 Oct 2026 15:49:54 GMT",data/oh/2026_Sports_Gaming_Revenue_Report09.pdf
+2026-12-21T15:06:29+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001883685/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,4591,,data/sec/dkng_new_RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-12-21T15:06:36+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001883685/us-gaap/Revenues.json,404,330,,
+2026-12-21T15:06:44+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001883685.json,200,142230,,data/sec/dkng_new_submissions.json
+2026-12-21T15:06:51+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001772757/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,404,373,,
+2026-12-21T15:06:58+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001772757/us-gaap/Revenues.json,200,1997,,data/sec/dkng_old_Revenues.json
+2026-12-21T15:07:05+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001772757.json,200,103565,,data/sec/dkng_old_submissions.json
+2026-12-21T15:07:13+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001793659/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,12295,,data/sec/rsi_RevenueFromContractWithCustomerExcludingAssessedTax.json
+2026-12-21T15:07:20+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001793659/us-gaap/Revenues.json,404,350,,
+2026-12-21T15:07:27+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001793659.json,200,110029,,data/sec/rsi_submissions.json
+2026-12-21T15:08:00+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001883685.json,200,960908,,data/sec/dkng_new_companyfacts.json
+2026-12-21T15:28:12+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/February-Rev-Report.pdf,200,617350,"Tue, 14 Mar 2023 22:11:36 GMT",data/ma/2023_February-Rev-Report.pdf
+2026-12-21T15:28:22+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/March-Rev-Report.pdf,200,670771,"Mon, 24 Apr 2023 20:09:29 GMT",data/ma/2023_March-Rev-Report.pdf
+2026-12-21T15:28:32+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/April-Rev-Report-Final.pdf,200,2215252,"Mon, 15 May 2023 18:07:38 GMT",data/ma/2023_April-Rev-Report-Final.pdf
+2026-12-21T15:28:43+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/May-Rev-Report-Final-Version.pdf,200,1958350,"Thu, 15 Jun 2023 13:44:17 GMT",data/ma/2023_May-Rev-Report-Final-Version.pdf
+2026-12-21T15:28:53+00:00,massgaming.com,GET,https://massgaming.com/wp-content/uploads/December-Revenue-Report-Final.pdf,200,3424398,"Tue, 16 Jan 2024 17:15:01 GMT",data/ma/2023_December-Revenue-Report-Final.pdf

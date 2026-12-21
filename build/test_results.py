@@ -640,3 +640,23 @@ NEW_ROWS += [
 TEST_RESULT.update({
     "Hong Kong Exchanges and Clearing": _ct("c_hkex") + "skip. HKEX's own daily turnover times last quarter's fees, plus margin-fund income scaled by HIBOR, plus other lines from a year earlier, beat 'same as last quarter' in 8 of 15 quarters outside 2020 to 2023 with a miss only 6% smaller (7.0% against 7.4%), 2 of 7 before the last 8 and 4 of 11 on quarters not seen before freezing; 6 of the last 8 (4 seen). Few quarters can be scored because HKEX's quarterly reports before 2020 rarely print margin-fund income. Side forms did better (turnover only: 24 of 37, miss 30% smaller), but they cannot decide. Access rests on HKEX's written permission, reported by the owner.",
 })
+
+# DraftKings and Rush Street on state gaming revenue by operator (studies/c_draftkings), 21 Dec 2026; new idea 12 of the 18 Dec idea run. Checked by two independent reviewers.
+NEW_ROWS += [
+    R("Casinos & gambling", "DraftKings (state gaming revenue by operator)", "DKNG, Nasdaq",
+      "Quarterly revenue (Q3 2026: $1,329.1m)",
+      "DraftKings' own gross gaming revenue in New York (weekly), New Jersey (online casino and sports by brand) and Massachusetts, growth on a year earlier over the states with data in both quarters, applied to last year's revenue and adjusted by the recent ratio of revenue growth to state growth.",
+      "US state online gaming revenue by operator (NY, NJ, MA, OH)",
+      "State figures are DraftKings' own takings; the covered states are about 40% of its revenue from 2024 (New York alone 16% in 2023).",
+      "Results 32 to 45 days after each quarter; New Jersey posts about 15 days and Massachusetts about 20 days after the month.",
+      "About 1 to 3 weeks (assumed forecast date 25 days after quarter end; Ohio posts later and is left out)",
+      "About 40% (New York, New Jersey, Massachusetts) from 2024",
+      "New York weekly from January 2022; New Jersey by brand from 2024 (in 2025 releases); Massachusetts from March 2023", "11 scored outside 2020 to 2023", "Weekly and monthly",
+      "Only 11 quarters, all seen before freezing; uncovered states, Jackpocket lottery and promotions move the ratio; New Jersey brand data starts in 2024.",
+      "State regulators' sites: no rule against scripts found (New York, New Jersey); no terms page (Massachusetts, Ohio). FanDuel left out: Flutter's site forbids copying and SEC documents need personal contact details.",
+      (3, 4, 2, 4, 3),
+      "https://gaming.ny.gov/revenue-reports ; https://www.nj.gov/oag/ge/ ; https://massgaming.com/regulations/revenue/ ; see studies/c_draftkings"),
+]
+TEST_RESULT.update({
+    "DraftKings (state gaming revenue by operator)": _ct("c_draftkings") + "promising but too few quarters to trust. DraftKings' own gross gaming revenue in New York, New Jersey and Massachusetts, as growth on a year earlier applied to last year's revenue with a recent-ratio adjustment, beat the hardest simple forecast in 10 of the 11 quarters from 2024 (miss 5.1% against 17.9%) and 8 of the last 8; against 'same as last quarter' 8 of 11. All 11 were seen before freezing and the edge before the last 8 was small (4 of 7), so it is held at caution until more quarters arrive. Rush Street Interactive was left out by the 15% coverage rule (5 to 15% of its revenue) and also did badly (3 of 11). FanDuel could not be included: Flutter's US revenue is not scriptable within its terms. Ohio posts too late for the forecast date and was left out.",
+})
