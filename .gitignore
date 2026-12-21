@@ -21,3 +21,7 @@ studies/store_counts/data/history.json
 studies/store_counts/data/panel.csv
 
 # Kept: studies/store_counts/data/reported_*.csv, summary.csv, comparison.csv, series_*.csv
+
+# HKEX daily turnover and HIBOR series: research use under the owner-reported HKEX permission, not republished (rebuilt by signals.py)
+studies/c_hkex/turnover_daily.csv
+studies/c_hkex/hibor_daily.csv

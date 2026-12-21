@@ -1,0 +1,6 @@
+year,period,field,value,file,evidence
+2012,H1,nii_corporate_funds,160,ltn20120808087.pdf,"note 2 segment table: Corporate Items net investment income 160, Group 392 (Corporate Items central income is 'mainly net investment income of the Corporate Funds'); found by the review, missed by both extractions"
+2012,H1,M_mc,232,ltn20120808087.pdf,"frozen rule: M = total net investment income 392 less Corporate Funds 160"
+2012,9M,nii_corporate_funds,258,ltn20121107103.pdf,"segment table: Corporate Items net investment income 258, Group 613; found by the review"
+2012,9M,M_mc,355,ltn20121107103.pdf,"frozen rule: M = total net investment income 613 less Corporate Funds 258"
+2015,Q1,M_mc,144,ltn20150513170.pdf,"Clearing segment net investment income 144 (Margin Funds and Clearing House Funds); printed, left blank by the extractions"

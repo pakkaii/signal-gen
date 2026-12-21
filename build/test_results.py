@@ -621,22 +621,22 @@ TEST_RESULT.update({
     "Indus Motor Company": _ct("c_indus") + "build with caution. PAMA's monthly count of Indus's own Toyotas (cars plus 2.2 x Fortuner and pickups), times last year's sales per weighted unit and last quarter's change in it, beat 'same as last quarter' in 19 of 26 quarters outside 2020 to 2023 (miss 7.4% against 14.4%), 14 of 18 before the last 8 and 5 of the last 8 (2 of 3 not seen before freezing). On the numbers it just meets the bar, but one quarter won by 0.46 points carries it: if it flips, 18 of 26 and 4 of 8. A weight of 2.4 instead of 2.2 fails, and so does a PAMA posting day later than the 20th. Two 2018 quarters recovered after review give 20 of 28. Imported cars and parts, 3.5 to 12% of sales, are invisible to PAMA. A forward test of October to December 2026 is ready.",
 })
 
-# Hong Kong Exchanges and Clearing on its own turnover (studies/c_hkex), 21 Dec 2026; new idea 11 of the 18 Dec idea run. Stopped at the terms check.
+# Hong Kong Exchanges and Clearing on its own turnover (studies/c_hkex), 21 Dec 2026; new idea 11 of the 18 Dec idea run. HKEX's terms forbid scripts without written permission; the owner reported that permission on 21 Dec 2026. Checked by two independent reviewers.
 NEW_ROWS += [
     R("Exchanges & brokers", "Hong Kong Exchanges and Clearing", "0388, Hong Kong (HKEX)",
       "Quarterly core business revenue (Q3 2026: HK$7,467m)",
-      "HKEX's own daily cash turnover and Stock Connect turnover times last quarter's fee lines, plus margin-fund income scaled by 3-month HIBOR, plus other lines from a year earlier.",
+      "HKEX's own daily cash turnover times last quarter's trading and clearing fees, plus margin and clearing-house fund income scaled by 3-month HIBOR, plus other lines from a year earlier.",
       "HKEX statistics archive and Monthly Market Highlights",
-      "Trading and clearing fees are charged on each trade's value, but in Q3 2026 core revenue was flat while turnover fell 11%.",
-      "Quarterly results about 5 to 8 weeks after each quarter; HKEX publishes its turnover daily.",
-      "About 37 to 55 days",
-      "About half: cash-market fees; the rest is Connect, derivatives, LME, listing fees and investment income",
-      "Daily turnover from 1986 on HKEX's site", "None (not testable by script)", "Daily",
-      "HKEX's terms of use forbid robots, scrapers and any programmatic access to its website and information without written permission.",
-      "HKEX website terms of use (read 21 Dec 2026) forbid robots, scrapers, programmatic access and data mining; not usable by script.",
-      (4, 4, 5, 1, 2),
-      "https://www.hkex.com.hk/Global/Exchange/Terms-of-Use ; see studies/c_hkex/results.md"),
+      "Trading and clearing fees are charged on each trade's value, but they moved only about 0.65% per 1% of turnover, and listing fees, derivatives and LME are not tracked.",
+      "Quarterly results about 3 to 8 weeks after each quarter; HKEX publishes its turnover daily.",
+      "16 to 61 days (median 39; assumed forecast date 3 days after quarter end)",
+      "About half: trading and clearing fees; the rest is interest income, listing, data, LME and other fees",
+      "Daily turnover from 1986; results announcements from 2007 on HKEXnews", "15 scored outside 2020 to 2023 (many quarters lack the interest line)", "Daily",
+      "HKEX's terms forbid scripts without written permission (owner-reported permission); most quarterly reports before 2020 do not print margin-fund income, so few quarters can be scored.",
+      "HKEX website terms forbid robots and programmatic access without written permission; the owner reported HKEX's permission for this research on 21 Dec 2026. HKMA data: non-commercial use with credit.",
+      (4, 4, 3, 2, 2),
+      "https://www.hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/Securities-Statistics-Archive ; see studies/c_hkex/reported.csv"),
 ]
 TEST_RESULT.update({
-    "Hong Kong Exchanges and Clearing": _ct("c_hkex") + "not testable by script. HKEX's website terms of use, read before any data was downloaded, forbid robots, scrapers, 'programmatic, scripted or other mechanical means' of access, and text or data mining without its written permission. The daily turnover files, the market highlights and the results PDFs are all on that site, so neither the signal nor the company figure can be collected within its terms.",
+    "Hong Kong Exchanges and Clearing": _ct("c_hkex") + "skip. HKEX's own daily turnover times last quarter's fees, plus margin-fund income scaled by HIBOR, plus other lines from a year earlier, beat 'same as last quarter' in 8 of 15 quarters outside 2020 to 2023 with a miss only 6% smaller (7.0% against 7.4%), 2 of 7 before the last 8 and 4 of 11 on quarters not seen before freezing; 6 of the last 8 (4 seen). Few quarters can be scored because HKEX's quarterly reports before 2020 rarely print margin-fund income. Side forms did better (turnover only: 24 of 37, miss 30% smaller), but they cannot decide. Access rests on HKEX's written permission, reported by the owner.",
 })

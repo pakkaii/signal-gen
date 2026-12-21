@@ -81,7 +81,7 @@ With the price pinned by the buyout, the forecast has little trading use.
 
 ---
 
-## 302. Neste (NESTE) — Porvoo refinery utilisation
+## 301. Neste (NESTE) — Porvoo refinery utilisation
 *Exposure: Medium. Lead: Useful (about 28 days).*
 *Sources: Digitraffic Marine (Finland); IMF PortWatch.*
 
@@ -104,7 +104,7 @@ Ship calls show deliveries, not processing, and the renewable plants are separat
 
 ---
 
-## 310. Orlen (PKN) — crude oil processed
+## 309. Orlen (PKN) — crude oil processed
 *Exposure: Weak. Lead: Short (about 15 days).*
 *Sources: Danish Maritime Authority AIS archive; IMF PortWatch.*
 
@@ -126,7 +126,7 @@ The Czech refineries are fed by pipeline, and storage tanks hide late cargoes, s
 
 ---
 
-## 327. UPM-Kymmene (UPM) — pulp and paper deliveries
+## 326. UPM-Kymmene (UPM) — pulp and paper deliveries
 *Exposure: Weak. Lead: Useful (about 27 days).*
 *Sources: Digitraffic Marine (Finland).*
 
@@ -150,7 +150,7 @@ The ports are shared with other forest companies, a call carries no tonnage, and
 
 # European gas storage
 
-## 259. Var Energi (VAR) — realised gas price
+## 258. Var Energi (VAR) — realised gas price
 *Exposure: Medium. Lead: Short (about 12 days).*
 *Sources: AGSI gas storage; Trading Economics commodities; ENTSOG Transparency Platform.*
 
@@ -172,7 +172,7 @@ Storage explains price moves; it does not replace the price.
 
 ---
 
-## 269. Yara (YAR) — European output cuts and gas cost
+## 268. Yara (YAR) — European output cuts and gas cost
 *Exposure: Weak. Lead: Useful (about 22 days).*
 *Sources: AGSI gas storage; Trading Economics commodities; World Bank Pink Sheet.*
 
@@ -264,7 +264,7 @@ The company reports its own exact count within nine days of month end, so this i
 
 ---
 
-## 263. Halliburton (HAL) — North America revenue
+## 262. Halliburton (HAL) — North America revenue
 *Exposure: Weak. Lead: Short (about 18 days).*
 *Sources: Baker Hughes rig count.*
 
@@ -288,7 +288,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 # Pests and diseases
 
-## 283. Deoleo (OLE) — sales and olive oil cost
+## 282. Deoleo (OLE) — sales and olive oil cost
 *Exposure: Medium. Lead: Useful (about 25 days for the price half; none for a detection).*
 *Sources: EPPO Global Database; EU Agri-food Data Portal; Copernicus Drought Observatories.*
 
@@ -309,7 +309,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 ---
 
-## 320. Dole plc (DOLE) — Fresh Fruit revenue
+## 319. Dole plc (DOLE) — Fresh Fruit revenue
 *Exposure: Weak. Lead: Useful (about 39 days for the price half; none for a detection).*
 *Sources: EPPO Global Database; World Bank Pink Sheet.*
 
@@ -392,7 +392,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 ---
 
-## 214. Bunge Global (BG) — soybeans processed
+## 213. Bunge Global (BG) — soybeans processed
 *Exposure: Weak. Lead: Short (about 17 to 19 days).*
 *Sources: USDA Crop Explorer; USDA WASDE; USDA Export Sales.*
 
@@ -413,7 +413,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 ---
 
-## 225. The Andersons (ANDE) — Agribusiness results
+## 224. The Andersons (ANDE) — Agribusiness results
 *Exposure: Weak. Lead: Useful (about 33 days).*
 *Sources: USDA Crop Explorer; USDA NASS Quick Stats; US Drought Monitor.*
 
@@ -433,7 +433,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 ---
 
-## 247. SLC Agricola (SLCE3) — crop yields
+## 246. SLC Agricola (SLCE3) — crop yields
 *Exposure: Strong. Lead: Short (about 14 days at best).*
 *Sources: USDA Crop Explorer; NASA GLAM; Open-Meteo.*
 
@@ -456,7 +456,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 # Store openings and closures
 
-## 287. Starbucks (SBUX) — North America net new stores
+## 286. Starbucks (SBUX) — North America net new stores
 *Exposure: Medium. Lead: Useful (about 25 days).*
 *Sources: All The Places; Overpass Turbo.*
 
@@ -477,7 +477,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 ---
 
-## 298. Five Below (FIVE) — net new stores
+## 297. Five Below (FIVE) — net new stores
 *Exposure: Strong. Lead: Useful (about 25 days).*
 *Sources: All The Places; Foursquare Open Source Places.*
 
@@ -498,7 +498,7 @@ The count covers the whole market and drilling only; the Q3 2026 fall came from 
 
 ---
 
-## 301. H&M (HM B) — store count and net closures
+## 300. H&M (HM B) — store count and net closures
 *Exposure: Medium. Lead: Short (about 17 to 20 days).*
 *Sources: All The Places; Overpass Turbo.*
 
@@ -606,7 +606,7 @@ The closure programme has ended, so expect this to confirm guidance, not to chan
 
 # Store spacing and cannibalisation
 
-## 319. Casey's (CASY) — same-store fuel gallons and inside sales
+## 318. Casey's (CASY) — same-store fuel gallons and inside sales
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: Overpass Turbo; All The Places; EIA open data.*
 
@@ -627,7 +627,7 @@ The closure programme has ended, so expect this to confirm guidance, not to chan
 
 ---
 
-## 321. Dutch Bros (BROS) — same-shop sales growth
+## 320. Dutch Bros (BROS) — same-shop sales growth
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: All The Places; Overpass Turbo; QGIS.*
 
@@ -764,7 +764,7 @@ The release date for 2026 months is unverified, so log it each month.
 
 ---
 
-## 251. Wizz Air (WIZZ) — monthly passengers and seats
+## 250. Wizz Air (WIZZ) — monthly passengers and seats
 *Exposure: Strong. Lead: Little or none (about 3 days).*
 *Sources: adsb.lol; Eurocontrol performance data; OurAirports data.*
 
@@ -788,7 +788,7 @@ Wizz reports about 3 days after month end, so this is a running check, not a for
 
 # Electric-vehicle registrations
 
-## 200. Fastned (FAST) — quarterly energy sold and sessions
+## 199. Fastned (FAST) — quarterly energy sold and sessions
 *Exposure: Medium. Lead: Short (about 15 days).*
 *Sources: RDW open data (Netherlands); EU-EVs.*
 
@@ -809,7 +809,7 @@ Wizz reports about 3 days after month end, so this is a running check, not a for
 
 ---
 
-## 264. Kempower (KEMPOWR) — quarterly order intake
+## 263. Kempower (KEMPOWR) — quarterly order intake
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: EU-EVs; Alternative Fueling Station Locator.*
 
@@ -920,7 +920,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 ---
 
-## 205. Mattel (MAT) — quarterly net sales
+## 204. Mattel (MAT) — quarterly net sales
 *Exposure: Medium. Lead: Short (roughly 5 to 20 days, unverified).*
 *Sources: ImportYeti; Google Trends.*
 
@@ -941,7 +941,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 ---
 
-## 250. Vita Coco (COCO) — net sales and coconut water volume
+## 249. Vita Coco (COCO) — net sales and coconut water volume
 *Exposure: Strong. Lead: Little or none (the company reports at 22 days).*
 *Sources: ImportYeti; USITC DataWeb.*
 
@@ -962,7 +962,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 ---
 
-## 286. SharkNinja (SN) — quarterly net sales
+## 285. SharkNinja (SN) — quarterly net sales
 *Exposure: Medium. Lead: Short (roughly 5 to 20 days, unverified).*
 *Sources: ImportYeti.*
 
@@ -1109,7 +1109,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 ---
 
-## 198. Core Natural Resources (CNR) — quarterly coal sales tons
+## 197. Core Natural Resources (CNR) — quarterly coal sales tons
 *Exposure: Medium. Lead: Useful (about 30 days).*
 *Sources: AAR rail traffic; EIA open data.*
 
@@ -1130,7 +1130,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 ---
 
-## 204. Knight-Swift (KNX) — truckload revenue per mile and volumes
+## 203. Knight-Swift (KNX) — truckload revenue per mile and volumes
 *Exposure: Medium. Lead: Short (about 14 to 20 days).*
 *Sources: AAR rail traffic; DAT Trendlines; Cass Freight Index.*
 
@@ -1173,7 +1173,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 ---
 
-## 309. KION Group (KGX) — quarterly order intake
+## 308. KION Group (KGX) — quarterly order intake
 *Exposure: Weak. Lead: Short (about 20 days).*
 *Sources: German truck toll mileage index; VDMA; ifo Business Climate Index.*
 
@@ -1193,7 +1193,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 ---
 
-## 313. thyssenkrupp (TKA) — steel and materials shipments
+## 312. thyssenkrupp (TKA) — steel and materials shipments
 *Exposure: Weak. Lead: Useful (about 35 days).*
 *Sources: German truck toll mileage index; worldsteel data; NASA FIRMS.*
 
@@ -1216,7 +1216,7 @@ The tracker names no sources, and electric cars are only 20% of BMW's deliveries
 
 # European plant emissions
 
-## 202. Heidelberg Materials (HEI) — European cement volumes
+## 201. Heidelberg Materials (HEI) — European cement volumes
 *Exposure: Medium. Lead: Little or none.*
 *Sources: European Industrial Emissions Portal; Climate TRACE.*
 
@@ -1239,7 +1239,7 @@ This is an after-the-fact explanation of which plants ran harder, not a forecast
 
 ---
 
-## 257. Salzgitter (SZG) — crude steel production
+## 256. Salzgitter (SZG) — crude steel production
 *Exposure: Medium. Lead: Short (heat check only; emissions data gives none).*
 *Sources: European Industrial Emissions Portal; Climate TRACE; NASA FIRMS.*
 
@@ -1262,7 +1262,7 @@ This explains past years and gives a running on or off check, not a forecast.
 
 ---
 
-## 260. voestalpine (VOE) — crude steel production
+## 259. voestalpine (VOE) — crude steel production
 *Exposure: Medium. Lead: Short (heat check only; emissions data gives none).*
 *Sources: European Industrial Emissions Portal; Climate TRACE; NASA FIRMS.*
 
@@ -1329,7 +1329,7 @@ This explains the past and gives a running on or off check, not a forecast.
 
 ---
 
-## 218. Hitachi Construction Machinery (6305) — revenue by region
+## 217. Hitachi Construction Machinery (6305) — revenue by region
 *Exposure: Weak. Lead: Short (about 9 to 19 days).*
 *Sources: Komatsu demand, orders and KOMTRAX.*
 
@@ -1350,7 +1350,7 @@ This explains the past and gives a running on or off check, not a forecast.
 
 ---
 
-## 266. Sany Heavy Industry (600031) — China revenue
+## 265. Sany Heavy Industry (600031) — China revenue
 *Exposure: Weak. Lead: Short (about 10 to 20 days).*
 *Sources: Komatsu demand, orders and KOMTRAX; China NBS output data.*
 
@@ -1371,7 +1371,7 @@ This explains the past and gives a running on or off check, not a forecast.
 
 ---
 
-## 268. United Rentals (URI) — rental revenue and fleet productivity
+## 267. United Rentals (URI) — rental revenue and fleet productivity
 *Exposure: Weak. Lead: Little or none (about 1 to 11 days).*
 *Sources: Komatsu demand, orders and KOMTRAX; Census economic indicators.*
 
@@ -1437,7 +1437,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 ---
 
-## 270. Compass Group (CPG) — Business & Industry organic growth
+## 269. Compass Group (CPG) — Business & Industry organic growth
 *Exposure: Weak. Lead: Useful (about 14 to 48 days).*
 *Sources: Kastle Back to Work Barometer; MTA ridership (New York); TfL open data (London).*
 
@@ -1458,7 +1458,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 ---
 
-## 272. Sodexo (SW) — Business & Administrations organic growth
+## 271. Sodexo (SW) — Business & Administrations organic growth
 *Exposure: Weak. Lead: Useful (about 25 to 45 days).*
 *Sources: Kastle Back to Work Barometer; TfL open data (London).*
 
@@ -1566,7 +1566,7 @@ The company reports 21 days after quarter end, about when the last month's hours
 
 ---
 
-## 201. Hays (HAS) — net fees by region
+## 200. Hays (HAS) — net fees by region
 *Exposure: Medium. Lead: Little or none (about 5 days).*
 *Sources: Indeed Hiring Lab data.*
 

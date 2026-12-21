@@ -1,0 +1,161 @@
+1. OFFICIAL: core business revenue (current definition), M = Margin + Clearing House Funds NII, quarters from 2010Q1 with a figure
+
+  hardest simple forecast: S_last (fixed on 18 quarters, all years): {'S_last': np.float64(8.67), 'S_yearago': np.float64(11.04), 'S_growth': np.float64(9.27), 'S_avg2y': np.float64(11.12)}
+  form:
+     outside 2020-23          8/15 miss 6.97% v 7.38% (6% smaller)
+     outside, before last 8   2/7 miss 9.22% v 5.61% (-64% smaller)
+     last 8                   6/8 miss 4.99% v 8.93% (44% smaller)
+     all                      17/29 miss 6.36% v 8.38% (24% smaller)
+     outside, not seen        4/11 miss 8.52% v 7.32% (-16% smaller)
+     outside, no LME 2013     8/13 miss 6.74% v 7.86% (14% smaller)
+  form_noH:
+     outside 2020-23          9/15 miss 6.97% v 7.38% (6% smaller)
+     outside, before last 8   3/7 miss 9.17% v 5.61% (-63% smaller)
+     last 8                   6/8 miss 5.04% v 8.93% (44% smaller)
+     all                      21/29 miss 5.46% v 8.38% (35% smaller)
+     outside, not seen        5/11 miss 8.58% v 7.32% (-17% smaller)
+     outside, no LME 2013     9/13 miss 6.74% v 7.86% (14% smaller)
+  form_Olast:
+     outside 2020-23          16/21 miss 5.28% v 8.72% (39% smaller)
+     outside, before last 8   10/13 miss 5.43% v 8.59% (37% smaller)
+     last 8                   6/8 miss 5.04% v 8.93% (44% smaller)
+     all                      27/37 miss 4.93% v 9.19% (46% smaller)
+     outside, not seen        12/17 miss 5.78% v 8.99% (36% smaller)
+     outside, no LME 2013     13/17 miss 5.06% v 8.76% (42% smaller)
+  form_turnover_only:
+     outside 2020-23          24/37 miss 5.76% v 8.18% (30% smaller)
+     outside, before last 8   18/29 miss 6.0% v 7.97% (25% smaller)
+     last 8                   6/8 miss 4.89% v 8.93% (45% smaller)
+     all                      36/53 miss 5.3% v 8.67% (39% smaller)
+     outside, not seen        20/33 miss 6.15% v 8.26% (26% smaller)
+     outside, no LME 2013     21/33 miss 5.71% v 8.14% (30% smaller)
+  scored quarters outside 2020-23: ['2013Q3', '2013Q4', '2014Q4', '2015Q3', '2024Q1', '2024Q2', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q3', '2025Q4', '2026Q1', '2026Q2', '2026Q3']
+  form against S_last: 8/15, miss 6.97% v 7.38%
+  form against S_yearago: 13/15, miss 6.97% v 18.01%
+  form against S_growth: 6/13, miss 5.38% v 10.85%
+  form against S_avg2y: 13/13, miss 6.74% v 22.34%
+
+2. Seen quarters. Frozen set 2025Q3, 2026Q1-Q3; the scout's year-to-date view of the Q3 2026 release could also expose 2025Q1-Q2:
+  outside, not seen (wider set): 4/9 miss 8.55% v 7.88% (-9% smaller)
+  per seen quarter (form %, S_last %): [('2025Q1', 6.7, -4.7), ('2025Q2', -10.0, -4.9), ('2025Q3', 0.4, -11.3), ('2026Q1', -9.6, -13.3), ('2026Q2', 0.4, -1.3), ('2026Q3', -0.5, 4.3)]
+
+3. Per quarter, outside 2020-23 (margin = S_last miss - form miss, points)
+quarter  lead_days  form%  S_last%  margin  seen
+ 2013Q3         34   -9.8      7.1   -2.68 False
+ 2013Q4         54   -7.1     -1.5   -5.63 False
+ 2014Q4         61   -8.6     -9.4    0.82 False
+ 2015Q3         39  -24.8      7.0  -17.76 False
+ 2024Q1         21   -4.3     -3.0   -1.23 False
+ 2024Q2         49    5.8     -7.5    1.66 False
+ 2024Q3         20    4.2      3.7   -0.46 False
+ 2024Q4         55    6.2    -19.4   13.21 False
+ 2025Q1         27    6.7     -4.7   -1.94 False
+ 2025Q2         48  -10.0     -4.9   -5.15 False
+ 2025Q3         33    0.4    -11.3   10.90  True
+ 2025Q4         54   -6.3     12.3    6.01 False
+ 2026Q1         26   -9.6    -13.3    3.68  True
+ 2026Q2         47    0.4     -1.3    0.97  True
+ 2026Q3         34   -0.5      4.3    3.84  True
+
+4. Side views (cannot decide)
+4a. Total revenue and other income, M = total NII (the basis of the first run, before the corrections):
+  hardest simple forecast: S_last (fixed on 20 quarters, outside 2020-23): {'S_last': np.float64(6.51), 'S_yearago': np.float64(11.95), 'S_growth': np.float64(12.55), 'S_avg2y': np.float64(10.84)}
+  form:
+     outside 2020-23          14/28 miss 6.18% v 6.93% (11% smaller)
+     outside, before last 8   8/20 miss 6.06% v 6.51% (7% smaller)
+     last 8                   6/8 miss 6.48% v 7.96% (19% smaller)
+     all                      22/40 miss 6.55% v 7.52% (13% smaller)
+     outside, not seen        10/24 miss 6.44% v 6.85% (6% smaller)
+     outside, no LME 2013     13/24 miss 6.04% v 6.99% (14% smaller)
+  form_noH:
+     outside 2020-23          15/28 miss 5.63% v 6.93% (19% smaller)
+     outside, before last 8   9/20 miss 5.44% v 6.51% (16% smaller)
+     last 8                   6/8 miss 6.1% v 7.96% (23% smaller)
+     all                      25/40 miss 5.75% v 7.52% (24% smaller)
+     outside, not seen        11/24 miss 5.92% v 6.85% (14% smaller)
+     outside, no LME 2013     14/24 miss 5.42% v 6.99% (22% smaller)
+  form_Olast:
+     outside 2020-23          15/28 miss 6.17% v 6.93% (11% smaller)
+     outside, before last 8   9/20 miss 6.04% v 6.51% (7% smaller)
+     last 8                   6/8 miss 6.49% v 7.96% (18% smaller)
+     all                      25/43 miss 6.41% v 7.69% (17% smaller)
+     outside, not seen        12/24 miss 6.35% v 6.85% (7% smaller)
+     outside, no LME 2013     13/24 miss 6.37% v 6.99% (9% smaller)
+  form_turnover_only:
+     outside 2020-23          24/51 miss 6.41% v 7.77% (18% smaller)
+     outside, before last 8   20/43 miss 6.46% v 7.74% (17% smaller)
+     last 8                   4/8 miss 6.11% v 7.96% (23% smaller)
+     all                      35/67 miss 6.6% v 8.06% (18% smaller)
+     outside, not seen        21/47 miss 6.59% v 7.8% (16% smaller)
+     outside, no LME 2013     22/47 miss 6.53% v 7.88% (17% smaller)
+4b. Total basis, M = total NII where printed, else the combined investment-and-sundry line (sundry is a few HK$m):
+  hardest simple forecast: S_last (fixed on 43 quarters, outside 2020-23): {'S_last': np.float64(7.74), 'S_yearago': np.float64(13.84), 'S_growth': np.float64(12.49), 'S_avg2y': np.float64(14.06)}
+  form:
+     outside 2020-23          29/51 miss 6.23% v 7.77% (20% smaller)
+     outside, before last 8   23/43 miss 6.18% v 7.74% (20% smaller)
+     last 8                   6/8 miss 6.48% v 7.96% (19% smaller)
+     all                      38/67 miss 6.85% v 8.06% (15% smaller)
+     outside, not seen        25/47 miss 6.36% v 7.8% (18% smaller)
+     outside, no LME 2013     28/47 miss 6.16% v 7.88% (22% smaller)
+  form_noH:
+     outside 2020-23          31/51 miss 5.97% v 7.77% (23% smaller)
+     outside, before last 8   25/43 miss 5.95% v 7.74% (23% smaller)
+     last 8                   6/8 miss 6.1% v 7.96% (23% smaller)
+     all                      42/67 miss 6.3% v 8.06% (22% smaller)
+     outside, not seen        27/47 miss 6.15% v 7.8% (21% smaller)
+     outside, no LME 2013     30/47 miss 5.89% v 7.88% (25% smaller)
+  form_Olast:
+     outside 2020-23          27/51 miss 6.43% v 7.77% (17% smaller)
+     outside, before last 8   21/43 miss 6.42% v 7.74% (17% smaller)
+     last 8                   6/8 miss 6.49% v 7.96% (18% smaller)
+     all                      37/67 miss 6.73% v 8.06% (17% smaller)
+     outside, not seen        24/47 miss 6.54% v 7.8% (16% smaller)
+     outside, no LME 2013     25/47 miss 6.55% v 7.88% (17% smaller)
+  form_turnover_only:
+     outside 2020-23          24/51 miss 6.41% v 7.77% (18% smaller)
+     outside, before last 8   20/43 miss 6.46% v 7.74% (17% smaller)
+     last 8                   4/8 miss 6.11% v 7.96% (23% smaller)
+     all                      35/67 miss 6.6% v 8.06% (18% smaller)
+     outside, not seen        21/47 miss 6.59% v 7.8% (16% smaller)
+     outside, no LME 2013     22/47 miss 6.53% v 7.88% (17% smaller)
+4c. Core basis, M = Margin + Clearing House Funds NII where printed, else (total NII or combined line) - Corporate Funds NII:
+  hardest simple forecast: S_last (fixed on 19 quarters, outside 2020-23): {'S_last': np.float64(7.47), 'S_yearago': np.float64(11.99), 'S_growth': np.float64(10.99), 'S_avg2y': np.float64(12.96)}
+  form:
+     outside 2020-23          21/32 miss 5.65% v 7.43% (24% smaller)
+     outside, before last 8   15/24 miss 5.87% v 6.93% (15% smaller)
+     last 8                   6/8 miss 4.99% v 8.93% (44% smaller)
+     all                      32/48 miss 5.5% v 8.22% (33% smaller)
+     outside, not seen        17/28 miss 6.07% v 7.41% (18% smaller)
+     outside, no LME 2013     21/30 miss 5.47% v 7.64% (28% smaller)
+  form_noH:
+     outside 2020-23          20/32 miss 6.09% v 7.43% (18% smaller)
+     outside, before last 8   14/24 miss 6.44% v 6.93% (7% smaller)
+     last 8                   6/8 miss 5.04% v 8.93% (44% smaller)
+     all                      34/48 miss 5.27% v 8.22% (36% smaller)
+     outside, not seen        16/28 miss 6.59% v 7.41% (11% smaller)
+     outside, no LME 2013     20/30 miss 5.93% v 7.64% (22% smaller)
+  form_Olast:
+     outside 2020-23          24/37 miss 5.68% v 8.18% (31% smaller)
+     outside, before last 8   18/29 miss 5.85% v 7.97% (27% smaller)
+     last 8                   6/8 miss 5.04% v 8.93% (44% smaller)
+     all                      35/53 miss 5.31% v 8.67% (39% smaller)
+     outside, not seen        20/33 miss 5.98% v 8.26% (28% smaller)
+     outside, no LME 2013     21/33 miss 5.61% v 8.14% (31% smaller)
+  form_turnover_only:
+     outside 2020-23          24/37 miss 5.76% v 8.18% (30% smaller)
+     outside, before last 8   18/29 miss 6.0% v 7.97% (25% smaller)
+     last 8                   6/8 miss 4.89% v 8.93% (45% smaller)
+     all                      36/53 miss 5.3% v 8.67% (39% smaller)
+     outside, not seen        20/33 miss 6.15% v 8.26% (26% smaller)
+     outside, no LME 2013     21/33 miss 5.71% v 8.14% (30% smaller)
+
+5. By era (official)
+  2010Q1-2015Q4: 1/4, miss 12.58% v 6.26%
+  2016Q1-2019Q4: no scored quarters
+  2020Q1-2023Q4: 9/14, miss 5.71% v 9.45%
+  2024Q1-2026Q4: 7/11, miss 4.93% v 7.79%
+
+6. Cash turnover against the fee lines A (quarter-on-quarter change, %), all quarters from 2010
+  correlation 0.95, slope 0.65 (1.0 = one-for-one), n=54 (consecutive quarters only where both exist)
+
+7. Lead (results date - forecast date, assumed forecast date = quarter end + 3 days), scored quarters: min 16 median 39

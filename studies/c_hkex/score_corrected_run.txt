@@ -1,0 +1,109 @@
+percent misses (+ = too high)
+quarter  published  lead_days   actual  form  form_turnover_only  S_last  S_yearago  T_days
+ 2008Q1 2008-05-14         41 2236.410   NaN                 NaN     NaN        NaN      60
+ 2008Q2 2008-08-13         41 1894.521   NaN                 3.3    18.0        NaN      61
+ 2008Q3 2008-11-12         40 1663.753   NaN                 4.5    13.9        NaN      62
+ 2008Q4 2009-03-04         60 1671.350   NaN               -12.1    -0.5        NaN      62
+ 2009Q1 2009-05-13         40 1308.566  13.6                17.4    27.7       70.9      60
+ 2009Q2 2009-08-12         40 1896.685   3.0                -6.2   -31.0       -0.1      61
+ 2009Q3 2009-11-11         39 1766.188  -5.7                 6.8     7.4       -5.8      65
+ 2009Q4 2010-03-04         60 1760.030  -8.8                -2.8     0.3       -5.0      63
+ 2010Q1 2010-05-12         39      NaN   NaN                 NaN     NaN        NaN      61
+ 2010Q2 2010-08-11         39      NaN   NaN                 NaN     NaN        NaN      60
+ 2010Q3 2010-11-10         38      NaN   NaN                 NaN     NaN        NaN      64
+ 2010Q4 2011-03-02         58      NaN   NaN                 NaN     NaN        NaN      64
+ 2011Q1 2011-05-11         38      NaN   NaN                 NaN     NaN        NaN      62
+ 2011Q2 2011-08-10         38      NaN   NaN                 NaN     NaN        NaN      59
+ 2011Q3 2011-11-11         39      NaN   NaN                 NaN     NaN        NaN      63
+ 2011Q4 2012-02-29         57      NaN   NaN                 NaN     NaN        NaN      62
+ 2012Q1 2012-05-07         34      NaN   NaN                 NaN     NaN        NaN      61
+ 2012Q2 2012-08-08         36      NaN   NaN                 NaN     NaN        NaN      61
+ 2012Q3 2012-11-07         35 1595.000   NaN                 NaN     NaN        NaN      64
+ 2012Q4 2013-02-27         55 1693.000   NaN                 2.0    -5.8        NaN      61
+ 2013Q1 2013-05-08         35 2091.000   NaN                -5.2   -19.0        NaN      59
+ 2013Q2 2013-08-15         43 2236.000   NaN               -15.5    -6.5        NaN      60
+ 2013Q3 2013-11-06         34 2088.000  -9.8                 2.7     7.1      -23.6      63
+ 2013Q4 2014-02-26         54 2120.000  -7.1                 1.3    -1.5      -20.1      62
+ 2014Q1 2014-05-08         35      NaN   NaN                 NaN     NaN        NaN      61
+ 2014Q2 2014-08-06         34      NaN   NaN                 NaN     NaN        NaN      60
+ 2014Q3 2014-11-05         33 2443.000   NaN                 NaN     NaN      -14.5      64
+ 2014Q4 2015-03-05         61 2697.000  -8.6                -3.8    -9.4      -21.4      62
+ 2015Q1 2015-05-13         40 2750.000   NaN                 1.5    -1.9        NaN      61
+ 2015Q2 2015-08-12         40 4029.000   NaN                 8.2   -31.7        NaN      60
+ 2015Q3 2015-11-11         39 3764.000 -24.8               -18.6     7.0      -35.1      63
+ 2015Q4 2016-03-02         59 2758.000   NaN                13.3    36.5       -2.2      63
+ 2016Q1 2016-05-11         38 2687.000   NaN                -0.7     2.6        2.3      59
+ 2016Q2 2016-08-10         38 2861.000   NaN               -12.1    -6.1       40.8      62
+ 2016Q3 2016-11-02         30 2761.000   NaN                10.3     3.6       36.3      63
+ 2016Q4 2017-02-27         55 2658.000   NaN                -1.7     3.9        3.8      61
+ 2017Q1 2017-05-10         37 2826.000   NaN                 4.3    -5.9       -4.9      62
+ 2017Q2 2017-08-09         37 2949.000   NaN                -4.6    -4.2       -3.0      59
+ 2017Q3 2017-11-08         36 3273.000   NaN                 5.8    -9.9      -15.6      64
+ 2017Q4 2018-02-28         56 3342.000   NaN                 3.8    -2.1      -20.5      61
+ 2018Q1 2018-05-09         36 4063.000   NaN                 1.2   -17.7      -30.4      61
+ 2018Q2 2018-08-08         36 3958.000   NaN               -16.7     2.7      -25.5      60
+ 2018Q3 2018-11-07         35 3947.000   NaN                -5.4     0.3      -17.1      63
+ 2018Q4 2019-02-27         55 3692.000   NaN                 1.8     6.9       -9.5      62
+ 2019Q1 2019-05-08         35 3778.000   NaN                 6.2    -2.3        7.5      60
+ 2019Q2 2019-08-14         42 4055.000   NaN               -11.3    -6.8       -2.4      59
+ 2019Q3 2019-11-06         34 3751.000   NaN                 1.8     8.1        5.2      65
+ 2019Q4 2020-02-26         54 3494.000   NaN                 4.6     7.4        5.7      62
+ 2020Q1 2020-05-07         34 4429.000   NaN                 4.7   -21.1      -14.7      62
+ 2020Q2 2020-08-19         47 4287.000   NaN                -2.5     3.3       -5.4      60
+ 2020Q3 2020-11-11         39 4977.000  -6.1                 3.0   -13.9      -24.6      65
+ 2020Q4 2021-02-24         52 4549.000  -3.4                 5.1     9.4      -23.2      61
+ 2021Q1 2021-04-28         25 5691.000   3.3                 9.4   -20.1      -22.2      61
+ 2021Q2 2021-08-11         39 4716.000 -11.7                -7.3    20.7       -9.1      60
+ 2021Q3 2021-10-27         24 5238.000  -5.7                -0.9   -10.0       -5.0      64
+ 2021Q4 2022-02-24         52 4458.000  -5.7                -2.9    17.5        2.0      62
+ 2022Q1 2022-04-27         24 4764.000   6.7                 2.0    -6.4       19.5      61
+ 2022Q2 2022-08-17         45 4514.000   5.1                -4.5     5.5        4.5      59
+ 2022Q3 2022-10-19         16 4324.000   7.3                -7.1     4.4       21.1      64
+ 2022Q4 2023-02-23         51 4772.000  12.4                 4.3    -9.4       -6.6      62
+ 2023Q1 2023-04-26         23 5004.000  -5.9                -5.3    -4.6       -4.8      61
+ 2023Q2 2023-08-16         44 4725.000   1.2                -7.1     5.9       -4.5      59
+ 2023Q3 2023-10-20         17 4696.000   5.1                 0.9     0.6       -7.9      62
+ 2023Q4 2024-02-29         57 4516.000  -0.3                -0.9     4.0        5.7      61
+ 2024Q1 2024-04-24         21 4657.000  -4.3                 1.6    -3.0        7.5      61
+ 2024Q2 2024-08-21         49 5033.000   5.8                 3.1    -7.5       -6.1      60
+ 2024Q3 2024-10-23         20 4852.000   4.2                 5.3     3.7       -3.2      63
+ 2024Q4 2025-02-27         55 6017.000   6.2                 5.6   -19.4      -24.9      62
+ 2025Q1 2025-04-30         27 6315.000   6.7                10.5    -4.7      -26.3      60
+ 2025Q2 2025-08-20         48 6639.000 -10.0                -6.2    -4.9      -24.2      60
+ 2025Q3 2025-11-05         33 7484.000   0.4                 4.7   -11.3      -35.2      65
+ 2025Q4 2026-02-26         54 6665.000  -6.3                -6.4    12.3       -9.7      61
+ 2026Q1 2026-04-29         26 7685.000  -9.6                -3.0   -13.3      -17.8      60
+ 2026Q2 2026-08-19         47 7789.000   0.4                 0.6    -1.3      -14.8      59
+ 2026Q3 2026-11-06         34 7467.000  -0.5                 2.0     4.3        0.2      65
+
+Hardest simple forecast, fixed on 19 quarters before the last 8 (all): S_last
+  all simple on those quarters: {'S_last': np.float64(8.67), 'S_yearago': np.float64(11.04), 'S_growth': np.float64(9.27), 'S_avg2y': np.float64(11.12)}
+form               all                            20/35 v S_last; miss 6.53% v 9.38%; no lead 0
+form               outside 2020-23                11/21 v S_last; miss 7.14% v 9.33%; no lead 0
+      every simple: {'S_last': (11, 21, np.float64(9.33)), 'S_yearago': (15, 21, np.float64(18.53)), 'S_growth': (7, 18, np.float64(11.82)), 'S_avg2y': (13, 14, np.float64(22.34))}
+form               outside, before the last 8     5/13 v S_last; miss 8.7% v 9.61%; no lead 0
+form               before the last 8 (all years)  14/27 v S_last; miss 7.02% v 9.52%; no lead 0
+form               last 8                         6/8 v S_last; miss 4.99% v 8.93%; no lead 0
+form               last 8 not seen                2/4 v S_last; miss 7.28% v 10.31%; no lead 0
+form               outside, without LME 2013      11/19 v S_last; miss 6.98% v 9.92%; no lead 0
+form_turnover_only all                            41/62 v S_last; miss 5.57% v 9.3%; no lead 0
+form_turnover_only outside 2020-23                29/46 v S_last; miss 6.05% v 9.12%; no lead 0
+form_turnover_only outside, before the last 8     23/38 v S_last; miss 6.31% v 9.17%; no lead 0
+form_turnover_only before the last 8 (all years)  35/54 v S_last; miss 5.67% v 9.36%; no lead 0
+form_turnover_only last 8                         6/8 v S_last; miss 4.89% v 8.93%; no lead 0
+form_turnover_only last 8 not seen                2/4 v S_last; miss 7.18% v 10.31%; no lead 0
+form_turnover_only outside, without LME 2013      26/42 v S_last; miss 6.04% v 9.18%; no lead 0
+form_noH           all                            24/35 v S_last; miss 6.02% v 9.38%; no lead 0
+form_noH           outside 2020-23                12/21 v S_last; miss 7.63% v 9.33%; no lead 0
+form_noH           outside, before the last 8     6/13 v S_last; miss 9.51% v 9.61%; no lead 0
+form_noH           before the last 8 (all years)  18/27 v S_last; miss 6.34% v 9.52%; no lead 0
+form_noH           last 8                         6/8 v S_last; miss 5.04% v 8.93%; no lead 0
+form_noH           last 8 not seen                2/4 v S_last; miss 7.54% v 10.31%; no lead 0
+form_noH           outside, without LME 2013      12/19 v S_last; miss 7.53% v 9.92%; no lead 0
+form_Olast         all                            32/46 v S_last; miss 5.06% v 9.97%; no lead 0
+form_Olast         outside 2020-23                21/30 v S_last; miss 5.4% v 10.07%; no lead 0
+form_Olast         outside, before the last 8     15/22 v S_last; miss 5.54% v 10.52%; no lead 0
+form_Olast         before the last 8 (all years)  26/38 v S_last; miss 5.06% v 10.2%; no lead 0
+form_Olast         last 8                         6/8 v S_last; miss 5.04% v 8.93%; no lead 0
+form_Olast         last 8 not seen                2/4 v S_last; miss 6.92% v 10.31%; no lead 0
+form_Olast         outside, without LME 2013      18/26 v S_last; miss 5.26% v 10.33%; no lead 0
