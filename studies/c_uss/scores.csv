@@ -1,0 +1,331 @@
+against,view,forecast,wins,of,miss,rival
+bar,outside 2020-23,form,25,31,0.923702,2.80763
+bar,outside 2020-23,year-ago fees,15,31,2.27508,2.80763
+bar,outside 2020-23,sales x sold only,18,31,2.16385,2.80763
+bar,outside 2020-23,two months only,21,31,1.8282,2.80763
+bar,outside 2020-23,plan_raised,2,8,4.19662,1.91083
+bar,last 8,form,7,8,1.02719,2.53979
+bar,last 8,year-ago fees,4,8,2.38532,2.53979
+bar,last 8,sales x sold only,5,8,2.14145,2.53979
+bar,last 8,two months only,6,8,1.85318,2.53979
+bar,last 8,plan_raised,2,2,0.676776,2.57089
+bar,"outside, before last 8",form,18,23,0.887705,2.90079
+bar,"outside, before last 8",year-ago fees,11,23,2.23673,2.90079
+bar,"outside, before last 8",sales x sold only,13,23,2.17164,2.90079
+bar,"outside, before last 8",two months only,15,23,1.81951,2.90079
+bar,"outside, before last 8",plan_raised,0,6,5.36991,1.69081
+bar,"outside, not seen",form,16,20,0.855426,3.07128
+bar,"outside, not seen",year-ago fees,11,20,2.1347,3.07128
+bar,"outside, not seen",sales x sold only,12,20,2.06863,3.07128
+bar,"outside, not seen",two months only,13,20,1.82998,3.07128
+bar,"outside, not seen",plan_raised,0,5,5.87173,1.75204
+bar,"last 8, not seen",form,0,0,,
+bar,"last 8, not seen",year-ago fees,0,0,,
+bar,"last 8, not seen",sales x sold only,0,0,,
+bar,"last 8, not seen",two months only,0,0,,
+bar,"last 8, not seen",plan_raised,0,0,,
+bar,all,form,38,47,0.785469,3.87323
+bar,all,year-ago fees,25,47,2.19662,3.87323
+bar,all,sales x sold only,29,47,2.2598,3.87323
+bar,all,two months only,32,47,1.90561,3.87323
+bar,all,plan_raised,2,12,6.7399,2.08376
+bar,2020-23,form,13,16,0.517643,5.93785
+bar,2020-23,year-ago fees,10,16,2.04463,5.93785
+bar,2020-23,sales x sold only,11,16,2.44571,5.93785
+bar,2020-23,two months only,11,16,2.05559,5.93785
+bar,2020-23,plan_raised,0,4,11.8265,2.4296
+bar,2015-2019 (unseen),form,16,20,0.855426,3.07128
+bar,2015-2019 (unseen),year-ago fees,11,20,2.1347,3.07128
+bar,2015-2019 (unseen),sales x sold only,12,20,2.06863,3.07128
+bar,2015-2019 (unseen),two months only,13,20,1.82998,3.07128
+bar,2015-2019 (unseen),plan_raised,0,5,5.87173,1.75204
+bar,"outside, without 2017Q3-Q4",form,23,29,0.956242,2.60076
+bar,"outside, without 2017Q3-Q4",year-ago fees,13,29,2.36165,2.60076
+bar,"outside, without 2017Q3-Q4",sales x sold only,16,29,2.26506,2.60076
+bar,"outside, without 2017Q3-Q4",two months only,19,29,1.8816,2.60076
+bar,"outside, without 2017Q3-Q4",plan_raised,2,8,4.19662,1.91083
+bar,"outside, Jan-Mar only",form,6,8,0.678923,1.91083
+bar,"outside, Jan-Mar only",year-ago fees,3,8,2.23981,1.91083
+bar,"outside, Jan-Mar only",sales x sold only,3,8,2.85096,1.91083
+bar,"outside, Jan-Mar only",two months only,6,8,1.78404,1.91083
+bar,"outside, Jan-Mar only",plan_raised,2,8,4.19662,1.91083
+bar,"outside, Apr-Jun only",form,6,8,1.40771,2.66545
+bar,"outside, Apr-Jun only",year-ago fees,4,8,2.18421,2.66545
+bar,"outside, Apr-Jun only",sales x sold only,3,8,3.01582,2.66545
+bar,"outside, Apr-Jun only",two months only,7,8,1.84015,2.66545
+bar,"outside, Apr-Jun only",plan_raised,0,0,,
+S_growth,outside 2020-23,form,25,31,0.923702,2.80763
+S_growth,outside 2020-23,year-ago fees,15,31,2.27508,2.80763
+S_growth,outside 2020-23,sales x sold only,18,31,2.16385,2.80763
+S_growth,outside 2020-23,two months only,21,31,1.8282,2.80763
+S_growth,outside 2020-23,plan_raised,2,8,4.19662,1.91083
+S_growth,last 8,form,7,8,1.02719,2.53979
+S_growth,last 8,year-ago fees,4,8,2.38532,2.53979
+S_growth,last 8,sales x sold only,5,8,2.14145,2.53979
+S_growth,last 8,two months only,6,8,1.85318,2.53979
+S_growth,last 8,plan_raised,2,2,0.676776,2.57089
+S_growth,"outside, before last 8",form,18,23,0.887705,2.90079
+S_growth,"outside, before last 8",year-ago fees,11,23,2.23673,2.90079
+S_growth,"outside, before last 8",sales x sold only,13,23,2.17164,2.90079
+S_growth,"outside, before last 8",two months only,15,23,1.81951,2.90079
+S_growth,"outside, before last 8",plan_raised,0,6,5.36991,1.69081
+S_growth,"outside, not seen",form,16,20,0.855426,3.07128
+S_growth,"outside, not seen",year-ago fees,11,20,2.1347,3.07128
+S_growth,"outside, not seen",sales x sold only,12,20,2.06863,3.07128
+S_growth,"outside, not seen",two months only,13,20,1.82998,3.07128
+S_growth,"outside, not seen",plan_raised,0,5,5.87173,1.75204
+S_growth,"last 8, not seen",form,0,0,,
+S_growth,"last 8, not seen",year-ago fees,0,0,,
+S_growth,"last 8, not seen",sales x sold only,0,0,,
+S_growth,"last 8, not seen",two months only,0,0,,
+S_growth,"last 8, not seen",plan_raised,0,0,,
+S_growth,all,form,38,47,0.785469,3.87323
+S_growth,all,year-ago fees,25,47,2.19662,3.87323
+S_growth,all,sales x sold only,29,47,2.2598,3.87323
+S_growth,all,two months only,32,47,1.90561,3.87323
+S_growth,all,plan_raised,2,12,6.7399,2.08376
+S_growth,2020-23,form,13,16,0.517643,5.93785
+S_growth,2020-23,year-ago fees,10,16,2.04463,5.93785
+S_growth,2020-23,sales x sold only,11,16,2.44571,5.93785
+S_growth,2020-23,two months only,11,16,2.05559,5.93785
+S_growth,2020-23,plan_raised,0,4,11.8265,2.4296
+S_growth,2015-2019 (unseen),form,16,20,0.855426,3.07128
+S_growth,2015-2019 (unseen),year-ago fees,11,20,2.1347,3.07128
+S_growth,2015-2019 (unseen),sales x sold only,12,20,2.06863,3.07128
+S_growth,2015-2019 (unseen),two months only,13,20,1.82998,3.07128
+S_growth,2015-2019 (unseen),plan_raised,0,5,5.87173,1.75204
+S_growth,"outside, without 2017Q3-Q4",form,23,29,0.956242,2.60076
+S_growth,"outside, without 2017Q3-Q4",year-ago fees,13,29,2.36165,2.60076
+S_growth,"outside, without 2017Q3-Q4",sales x sold only,16,29,2.26506,2.60076
+S_growth,"outside, without 2017Q3-Q4",two months only,19,29,1.8816,2.60076
+S_growth,"outside, without 2017Q3-Q4",plan_raised,2,8,4.19662,1.91083
+S_growth,"outside, Jan-Mar only",form,6,8,0.678923,1.91083
+S_growth,"outside, Jan-Mar only",year-ago fees,3,8,2.23981,1.91083
+S_growth,"outside, Jan-Mar only",sales x sold only,3,8,2.85096,1.91083
+S_growth,"outside, Jan-Mar only",two months only,6,8,1.78404,1.91083
+S_growth,"outside, Jan-Mar only",plan_raised,2,8,4.19662,1.91083
+S_growth,"outside, Apr-Jun only",form,6,8,1.40771,2.66545
+S_growth,"outside, Apr-Jun only",year-ago fees,4,8,2.18421,2.66545
+S_growth,"outside, Apr-Jun only",sales x sold only,3,8,3.01582,2.66545
+S_growth,"outside, Apr-Jun only",two months only,7,8,1.84015,2.66545
+S_growth,"outside, Apr-Jun only",plan_raised,0,0,,
+S_guid,outside 2020-23,form,7,8,0.678923,4.42193
+S_guid,outside 2020-23,year-ago fees,6,8,2.23981,4.42193
+S_guid,outside 2020-23,sales x sold only,5,8,2.85096,4.42193
+S_guid,outside 2020-23,two months only,6,8,1.78404,4.42193
+S_guid,outside 2020-23,plan_raised,4,8,4.19662,4.42193
+S_guid,last 8,form,2,2,0.328388,7.93188
+S_guid,last 8,year-ago fees,2,2,2.16783,7.93188
+S_guid,last 8,sales x sold only,2,2,2.14486,7.93188
+S_guid,last 8,two months only,2,2,1.52975,7.93188
+S_guid,last 8,plan_raised,2,2,0.676776,7.93188
+S_guid,"outside, before last 8",form,5,6,0.795769,3.25194
+S_guid,"outside, before last 8",year-ago fees,4,6,2.2638,3.25194
+S_guid,"outside, before last 8",sales x sold only,3,6,3.08632,3.25194
+S_guid,"outside, before last 8",two months only,4,6,1.8688,3.25194
+S_guid,"outside, before last 8",plan_raised,2,6,5.36991,3.25194
+S_guid,"outside, not seen",form,4,5,0.845379,2.55762
+S_guid,"outside, not seen",year-ago fees,3,5,2.28648,2.55762
+S_guid,"outside, not seen",sales x sold only,2,5,2.86472,2.55762
+S_guid,"outside, not seen",two months only,3,5,2.13052,2.55762
+S_guid,"outside, not seen",plan_raised,1,5,5.87173,2.55762
+S_guid,"last 8, not seen",form,0,0,,
+S_guid,"last 8, not seen",year-ago fees,0,0,,
+S_guid,"last 8, not seen",sales x sold only,0,0,,
+S_guid,"last 8, not seen",two months only,0,0,,
+S_guid,"last 8, not seen",plan_raised,0,0,,
+S_guid,all,form,11,12,0.632821,7.03355
+S_guid,all,year-ago fees,10,12,2.07961,7.03355
+S_guid,all,sales x sold only,9,12,2.29395,7.03355
+S_guid,all,two months only,10,12,2.08221,7.03355
+S_guid,all,plan_raised,6,12,6.7399,7.03355
+S_guid,2020-23,form,4,4,0.540616,12.2568
+S_guid,2020-23,year-ago fees,4,4,1.75922,12.2568
+S_guid,2020-23,sales x sold only,4,4,1.17993,12.2568
+S_guid,2020-23,two months only,4,4,2.67856,12.2568
+S_guid,2020-23,plan_raised,2,4,11.8265,12.2568
+S_guid,2015-2019 (unseen),form,4,5,0.845379,2.55762
+S_guid,2015-2019 (unseen),year-ago fees,3,5,2.28648,2.55762
+S_guid,2015-2019 (unseen),sales x sold only,2,5,2.86472,2.55762
+S_guid,2015-2019 (unseen),two months only,3,5,2.13052,2.55762
+S_guid,2015-2019 (unseen),plan_raised,1,5,5.87173,2.55762
+S_guid,"outside, without 2017Q3-Q4",form,7,8,0.678923,4.42193
+S_guid,"outside, without 2017Q3-Q4",year-ago fees,6,8,2.23981,4.42193
+S_guid,"outside, without 2017Q3-Q4",sales x sold only,5,8,2.85096,4.42193
+S_guid,"outside, without 2017Q3-Q4",two months only,6,8,1.78404,4.42193
+S_guid,"outside, without 2017Q3-Q4",plan_raised,4,8,4.19662,4.42193
+S_guid,"outside, Jan-Mar only",form,7,8,0.678923,4.42193
+S_guid,"outside, Jan-Mar only",year-ago fees,6,8,2.23981,4.42193
+S_guid,"outside, Jan-Mar only",sales x sold only,5,8,2.85096,4.42193
+S_guid,"outside, Jan-Mar only",two months only,6,8,1.78404,4.42193
+S_guid,"outside, Jan-Mar only",plan_raised,4,8,4.19662,4.42193
+S_guid,"outside, Apr-Jun only",form,0,0,,
+S_guid,"outside, Apr-Jun only",year-ago fees,0,0,,
+S_guid,"outside, Apr-Jun only",sales x sold only,0,0,,
+S_guid,"outside, Apr-Jun only",two months only,0,0,,
+S_guid,"outside, Apr-Jun only",plan_raised,0,0,,
+S_last,outside 2020-23,form,27,31,0.923702,5.79423
+S_last,outside 2020-23,year-ago fees,26,31,2.27508,5.79423
+S_last,outside 2020-23,sales x sold only,26,31,2.16385,5.79423
+S_last,outside 2020-23,two months only,26,31,1.8282,5.79423
+S_last,outside 2020-23,plan_raised,7,8,4.19662,8.59196
+S_last,last 8,form,6,8,1.02719,3.76884
+S_last,last 8,year-ago fees,6,8,2.38532,3.76884
+S_last,last 8,sales x sold only,5,8,2.14145,3.76884
+S_last,last 8,two months only,6,8,1.85318,3.76884
+S_last,last 8,plan_raised,2,2,0.676776,5.28791
+S_last,"outside, before last 8",form,21,23,0.887705,6.49871
+S_last,"outside, before last 8",year-ago fees,20,23,2.23673,6.49871
+S_last,"outside, before last 8",sales x sold only,21,23,2.17164,6.49871
+S_last,"outside, before last 8",two months only,20,23,1.81951,6.49871
+S_last,"outside, before last 8",plan_raised,5,6,5.36991,9.6933
+S_last,"outside, not seen",form,19,20,0.855426,6.84952
+S_last,"outside, not seen",year-ago fees,19,20,2.1347,6.84952
+S_last,"outside, not seen",sales x sold only,19,20,2.06863,6.84952
+S_last,"outside, not seen",two months only,19,20,1.82998,6.84952
+S_last,"outside, not seen",plan_raised,4,5,5.87173,9.90745
+S_last,"last 8, not seen",form,0,0,,
+S_last,"last 8, not seen",year-ago fees,0,0,,
+S_last,"last 8, not seen",sales x sold only,0,0,,
+S_last,"last 8, not seen",two months only,0,0,,
+S_last,"last 8, not seen",plan_raised,0,0,,
+S_last,all,form,43,47,0.785469,5.8432
+S_last,all,year-ago fees,38,47,2.19662,5.8432
+S_last,all,sales x sold only,41,47,2.2598,5.8432
+S_last,all,two months only,41,47,1.90561,5.8432
+S_last,all,plan_raised,9,12,6.7399,8.29167
+S_last,2020-23,form,16,16,0.517643,5.93808
+S_last,2020-23,year-ago fees,12,16,2.04463,5.93808
+S_last,2020-23,sales x sold only,15,16,2.44571,5.93808
+S_last,2020-23,two months only,15,16,2.05559,5.93808
+S_last,2020-23,plan_raised,2,4,11.8265,7.6911
+S_last,2015-2019 (unseen),form,19,20,0.855426,6.84952
+S_last,2015-2019 (unseen),year-ago fees,19,20,2.1347,6.84952
+S_last,2015-2019 (unseen),sales x sold only,19,20,2.06863,6.84952
+S_last,2015-2019 (unseen),two months only,19,20,1.82998,6.84952
+S_last,2015-2019 (unseen),plan_raised,4,5,5.87173,9.90745
+S_last,"outside, without 2017Q3-Q4",form,25,29,0.956242,5.57778
+S_last,"outside, without 2017Q3-Q4",year-ago fees,24,29,2.36165,5.57778
+S_last,"outside, without 2017Q3-Q4",sales x sold only,24,29,2.26506,5.57778
+S_last,"outside, without 2017Q3-Q4",two months only,24,29,1.8816,5.57778
+S_last,"outside, without 2017Q3-Q4",plan_raised,7,8,4.19662,8.59196
+S_last,"outside, Jan-Mar only",form,8,8,0.678923,8.59196
+S_last,"outside, Jan-Mar only",year-ago fees,8,8,2.23981,8.59196
+S_last,"outside, Jan-Mar only",sales x sold only,8,8,2.85096,8.59196
+S_last,"outside, Jan-Mar only",two months only,8,8,1.78404,8.59196
+S_last,"outside, Jan-Mar only",plan_raised,7,8,4.19662,8.59196
+S_last,"outside, Apr-Jun only",form,6,8,1.40771,4.69362
+S_last,"outside, Apr-Jun only",year-ago fees,6,8,2.18421,4.69362
+S_last,"outside, Apr-Jun only",sales x sold only,5,8,3.01582,4.69362
+S_last,"outside, Apr-Jun only",two months only,6,8,1.84015,4.69362
+S_last,"outside, Apr-Jun only",plan_raised,0,0,,
+S_yearago,outside 2020-23,form,29,31,0.923702,6.39432
+S_yearago,outside 2020-23,year-ago fees,23,31,2.27508,6.39432
+S_yearago,outside 2020-23,sales x sold only,23,31,2.16385,6.39432
+S_yearago,outside 2020-23,two months only,24,31,1.8282,6.39432
+S_yearago,outside 2020-23,plan_raised,5,8,4.19662,5.67146
+S_yearago,last 8,form,8,8,1.02719,9.05665
+S_yearago,last 8,year-ago fees,8,8,2.38532,9.05665
+S_yearago,last 8,sales x sold only,8,8,2.14145,9.05665
+S_yearago,last 8,two months only,8,8,1.85318,9.05665
+S_yearago,last 8,plan_raised,2,2,0.676776,7.71895
+S_yearago,"outside, before last 8",form,21,23,0.887705,5.46829
+S_yearago,"outside, before last 8",year-ago fees,15,23,2.23673,5.46829
+S_yearago,"outside, before last 8",sales x sold only,15,23,2.17164,5.46829
+S_yearago,"outside, before last 8",two months only,16,23,1.81951,5.46829
+S_yearago,"outside, before last 8",plan_raised,3,6,5.36991,4.98897
+S_yearago,"outside, not seen",form,18,20,0.855426,5.24482
+S_yearago,"outside, not seen",year-ago fees,12,20,2.1347,5.24482
+S_yearago,"outside, not seen",sales x sold only,12,20,2.06863,5.24482
+S_yearago,"outside, not seen",two months only,13,20,1.82998,5.24482
+S_yearago,"outside, not seen",plan_raised,2,5,5.87173,4.83444
+S_yearago,"last 8, not seen",form,0,0,,
+S_yearago,"last 8, not seen",year-ago fees,0,0,,
+S_yearago,"last 8, not seen",sales x sold only,0,0,,
+S_yearago,"last 8, not seen",two months only,0,0,,
+S_yearago,"last 8, not seen",plan_raised,0,0,,
+S_yearago,all,form,45,47,0.785469,6.7102
+S_yearago,all,year-ago fees,38,47,2.19662,6.7102
+S_yearago,all,sales x sold only,38,47,2.2598,6.7102
+S_yearago,all,two months only,38,47,1.90561,6.7102
+S_yearago,all,plan_raised,6,12,6.7399,5.66785
+S_yearago,2020-23,form,16,16,0.517643,7.32221
+S_yearago,2020-23,year-ago fees,15,16,2.04463,7.32221
+S_yearago,2020-23,sales x sold only,15,16,2.44571,7.32221
+S_yearago,2020-23,two months only,14,16,2.05559,7.32221
+S_yearago,2020-23,plan_raised,1,4,11.8265,5.66063
+S_yearago,2015-2019 (unseen),form,18,20,0.855426,5.24482
+S_yearago,2015-2019 (unseen),year-ago fees,12,20,2.1347,5.24482
+S_yearago,2015-2019 (unseen),sales x sold only,12,20,2.06863,5.24482
+S_yearago,2015-2019 (unseen),two months only,13,20,1.82998,5.24482
+S_yearago,2015-2019 (unseen),plan_raised,2,5,5.87173,4.83444
+S_yearago,"outside, without 2017Q3-Q4",form,27,29,0.956242,6.00365
+S_yearago,"outside, without 2017Q3-Q4",year-ago fees,21,29,2.36165,6.00365
+S_yearago,"outside, without 2017Q3-Q4",sales x sold only,21,29,2.26506,6.00365
+S_yearago,"outside, without 2017Q3-Q4",two months only,22,29,1.8816,6.00365
+S_yearago,"outside, without 2017Q3-Q4",plan_raised,5,8,4.19662,5.67146
+S_yearago,"outside, Jan-Mar only",form,7,8,0.678923,5.67146
+S_yearago,"outside, Jan-Mar only",year-ago fees,6,8,2.23981,5.67146
+S_yearago,"outside, Jan-Mar only",sales x sold only,5,8,2.85096,5.67146
+S_yearago,"outside, Jan-Mar only",two months only,6,8,1.78404,5.67146
+S_yearago,"outside, Jan-Mar only",plan_raised,5,8,4.19662,5.67146
+S_yearago,"outside, Apr-Jun only",form,7,8,1.40771,6.81318
+S_yearago,"outside, Apr-Jun only",year-ago fees,6,8,2.18421,6.81318
+S_yearago,"outside, Apr-Jun only",sales x sold only,6,8,3.01582,6.81318
+S_yearago,"outside, Apr-Jun only",two months only,6,8,1.84015,6.81318
+S_yearago,"outside, Apr-Jun only",plan_raised,0,0,,
+S_avg2y,outside 2020-23,form,30,31,0.923702,9.22222
+S_avg2y,outside 2020-23,year-ago fees,29,31,2.27508,9.22222
+S_avg2y,outside 2020-23,sales x sold only,29,31,2.16385,9.22222
+S_avg2y,outside 2020-23,two months only,29,31,1.8282,9.22222
+S_avg2y,outside 2020-23,plan_raised,6,8,4.19662,8.77991
+S_avg2y,last 8,form,8,8,1.02719,12.7696
+S_avg2y,last 8,year-ago fees,8,8,2.38532,12.7696
+S_avg2y,last 8,sales x sold only,8,8,2.14145,12.7696
+S_avg2y,last 8,two months only,8,8,1.85318,12.7696
+S_avg2y,last 8,plan_raised,2,2,0.676776,10.6927
+S_avg2y,"outside, before last 8",form,22,23,0.887705,7.98836
+S_avg2y,"outside, before last 8",year-ago fees,21,23,2.23673,7.98836
+S_avg2y,"outside, before last 8",sales x sold only,21,23,2.17164,7.98836
+S_avg2y,"outside, before last 8",two months only,21,23,1.81951,7.98836
+S_avg2y,"outside, before last 8",plan_raised,4,6,5.36991,8.14232
+S_avg2y,"outside, not seen",form,19,20,0.855426,7.50856
+S_avg2y,"outside, not seen",year-ago fees,18,20,2.1347,7.50856
+S_avg2y,"outside, not seen",sales x sold only,18,20,2.06863,7.50856
+S_avg2y,"outside, not seen",two months only,18,20,1.82998,7.50856
+S_avg2y,"outside, not seen",plan_raised,3,5,5.87173,7.75472
+S_avg2y,"last 8, not seen",form,0,0,,
+S_avg2y,"last 8, not seen",year-ago fees,0,0,,
+S_avg2y,"last 8, not seen",sales x sold only,0,0,,
+S_avg2y,"last 8, not seen",two months only,0,0,,
+S_avg2y,"last 8, not seen",plan_raised,0,0,,
+S_avg2y,all,form,46,47,0.785469,8.62498
+S_avg2y,all,year-ago fees,43,47,2.19662,8.62498
+S_avg2y,all,sales x sold only,41,47,2.2598,8.62498
+S_avg2y,all,two months only,41,47,1.90561,8.62498
+S_avg2y,all,plan_raised,7,12,6.7399,7.59162
+S_avg2y,2020-23,form,16,16,0.517643,7.46781
+S_avg2y,2020-23,year-ago fees,14,16,2.04463,7.46781
+S_avg2y,2020-23,sales x sold only,12,16,2.44571,7.46781
+S_avg2y,2020-23,two months only,12,16,2.05559,7.46781
+S_avg2y,2020-23,plan_raised,1,4,11.8265,5.21502
+S_avg2y,2015-2019 (unseen),form,19,20,0.855426,7.50856
+S_avg2y,2015-2019 (unseen),year-ago fees,18,20,2.1347,7.50856
+S_avg2y,2015-2019 (unseen),sales x sold only,18,20,2.06863,7.50856
+S_avg2y,2015-2019 (unseen),two months only,18,20,1.82998,7.50856
+S_avg2y,2015-2019 (unseen),plan_raised,3,5,5.87173,7.75472
+S_avg2y,"outside, without 2017Q3-Q4",form,28,29,0.956242,9.05985
+S_avg2y,"outside, without 2017Q3-Q4",year-ago fees,27,29,2.36165,9.05985
+S_avg2y,"outside, without 2017Q3-Q4",sales x sold only,27,29,2.26506,9.05985
+S_avg2y,"outside, without 2017Q3-Q4",two months only,27,29,1.8816,9.05985
+S_avg2y,"outside, without 2017Q3-Q4",plan_raised,6,8,4.19662,8.77991
+S_avg2y,"outside, Jan-Mar only",form,8,8,0.678923,8.77991
+S_avg2y,"outside, Jan-Mar only",year-ago fees,8,8,2.23981,8.77991
+S_avg2y,"outside, Jan-Mar only",sales x sold only,8,8,2.85096,8.77991
+S_avg2y,"outside, Jan-Mar only",two months only,8,8,1.78404,8.77991
+S_avg2y,"outside, Jan-Mar only",plan_raised,6,8,4.19662,8.77991
+S_avg2y,"outside, Apr-Jun only",form,8,8,1.40771,10.1145
+S_avg2y,"outside, Apr-Jun only",year-ago fees,8,8,2.18421,10.1145
+S_avg2y,"outside, Apr-Jun only",sales x sold only,8,8,3.01582,10.1145
+S_avg2y,"outside, Apr-Jun only",two months only,8,8,1.84015,10.1145
+S_avg2y,"outside, Apr-Jun only",plan_raised,0,0,,
