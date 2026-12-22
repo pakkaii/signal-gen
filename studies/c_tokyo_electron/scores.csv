@@ -1,0 +1,25 @@
+form,view,hardest,wins,of,miss,hard_miss,no_lead,bar
+form,main: all (2022Q2-2026Q3),S_avg2y,13,18,9.84,18.29,0,pass
+form,main: outside 2020-23,S_avg2y,8,11,8.98,16.53,0,pass
+form,"main: outside, before the last 8",S_avg2y,1,3,9.26,8.33,0,skip
+form,main: last 8,S_avg2y,7,8,8.88,19.61,0,pass
+form,main: last 8 not partly seen,S_avg2y,5,6,7.72,16.04,0,pass
+form,"main: outside, not partly seen",S_avg2y,6,9,8.24,13.47,0,caution
+form,acceptance era: all (2015Q1-2021Q1),S_avg2y,15,21,11.57,20.93,0,pass
+form,acceptance era: outside 2020-23,S_avg2y,14,16,11.64,23.97,0,pass
+form_3m,main: all (2022Q2-2026Q3),S_avg2y,13,18,9.34,18.29,n/a (information only),pass
+form_3m,main: outside 2020-23,S_avg2y,8,11,8.46,16.53,n/a (information only),pass
+form_3m,"main: outside, before the last 8",S_avg2y,1,3,6.86,8.33,n/a (information only),skip
+form_3m,main: last 8,S_avg2y,7,8,9.07,19.61,n/a (information only),pass
+form_3m,main: last 8 not partly seen,S_avg2y,5,6,8.61,16.04,n/a (information only),pass
+form_3m,"main: outside, not partly seen",S_avg2y,6,9,8.02,13.47,n/a (information only),caution
+form_3m,acceptance era: all (2015Q1-2021Q1),S_avg2y,15,21,12.88,20.93,n/a (information only),pass
+form_3m,acceptance era: outside 2020-23,S_avg2y,14,16,12.83,23.97,n/a (information only),pass
+form_lastq,main: all (2022Q2-2026Q3),S_avg2y,9,18,19.01,18.29,0,skip
+form_lastq,main: outside 2020-23,S_avg2y,6,11,14.15,16.53,0,caution
+form_lastq,"main: outside, before the last 8",S_avg2y,1,3,10.72,8.33,0,skip
+form_lastq,main: last 8,S_avg2y,5,8,15.43,19.61,0,caution
+form_lastq,main: last 8 not partly seen,S_avg2y,3,6,17.93,16.04,0,skip
+form_lastq,"main: outside, not partly seen",S_avg2y,4,9,15.52,13.47,0,skip
+form_lastq,acceptance era: all (2015Q1-2021Q1),S_avg2y,13,21,16.87,20.93,0,caution
+form_lastq,acceptance era: outside 2020-23,S_avg2y,11,16,18.24,23.97,0,caution

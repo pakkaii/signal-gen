@@ -1,0 +1,83 @@
+Longest preliminary posting delay on file: 17 days after month end (used only where no date is known).
+quarter results_date forecast_date fd_source  lead_days              month_sources  actual  form%  S_last%  S_yearago%  S_growth%  S_avg2y%
+ 2018Q2   2018-07-25    2018-07-10    posted         15         final/final/prelim    61.9    NaN      NaN         NaN        NaN       NaN
+ 2018Q3   2018-10-29    2018-10-17   assumed         12 final/final/final stand-in    45.7   27.2     35.4        19.0       17.5       NaN
+ 2018Q4   2019-01-31    2025-11-05   capture      -2470          final/final/final    43.2   23.9      5.8        41.7       19.0       NaN
+ 2019Q1   2019-04-24    2019-04-10    posted         14         final/final/prelim    43.2    0.5      0.0        35.2       -4.6       NaN
+ 2019Q2   2019-07-29    2019-07-17   assumed         12 final/final/final stand-in    38.0    9.2     13.7        62.9       20.5      63.9
+ 2019Q3   2019-10-28    2025-09-09   capture      -2143          final/final/final    29.7   -0.2     27.9        53.9       -5.5      68.5
+ 2019Q4   2020-01-29    2020-01-17   assumed         12 final/final/final stand-in    34.1  -19.3    -12.9        26.7      -17.7      53.1
+ 2020Q1   2020-04-24    2023-11-03   capture      -1288          final/final/final    36.3  -23.4     -6.1        19.0       -6.1      39.9
+ 2020Q2   2020-07-28    2020-07-17   assumed         11 final/final/final stand-in    32.9  -36.2     10.3        15.5       -2.9      51.8
+ 2020Q3   2020-10-29    2020-10-26   capture          3         final/final/prelim    32.2  -29.1      2.2        -7.8      -20.1      17.1
+ 2020Q4   2021-01-27    2021-01-13    posted         14         final/final/prelim    48.3  -26.8    -33.3       -29.4      -23.5     -20.0
+ 2021Q1   2021-04-27    2021-04-12    posted         15         final/final/prelim    66.7  -25.6    -27.6       -45.6      -22.9     -40.4
+ 2021Q2   2021-07-29    2021-07-12    posted         17         final/final/prelim    72.9   -1.8     -8.5       -54.9      -17.1     -51.4
+ 2021Q3   2021-10-27    2021-10-11    posted         16         final/final/prelim    74.7  -21.2     -2.4       -56.9       -4.5     -58.6
+ 2021Q4   2022-01-26    2022-01-13    posted         13         final/final/prelim    70.7    9.8      5.7       -31.7       58.5     -41.7
+ 2022Q1   2022-04-26    2022-04-11    posted         15         final/final/prelim    72.6   27.9     -2.6        -8.1       34.5     -29.1
+ 2022Q2   2022-07-27    2022-07-12   capture         15         final/final/prelim    67.1   32.4      8.2         8.6       18.3     -21.2
+ 2022Q3   2022-10-27    2022-10-12    posted         15         final/final/prelim    53.0   50.4     26.6        40.9       29.7       0.8
+ 2022Q4   2023-01-27    2023-01-16    posted         11         final/final/prelim    38.0   78.3     39.5        86.1       32.0      56.6
+ 2023Q1   2023-04-26    2023-04-11    posted         15         final/final/prelim    35.3   80.9      7.6       105.7       10.5      97.3
+ 2023Q2   2023-07-28    2023-07-11    posted         17         final/final/prelim    39.3   37.7    -10.2        70.7      -17.0      78.1
+ 2023Q3   2023-10-31    2023-10-11    posted         20         final/final/prelim    42.8    3.9     -8.2        23.8      -27.5      49.2
+ 2023Q4   2024-01-26    2024-01-15    posted         11         final/final/prelim    35.4   -8.5     20.9         7.3      -13.3      53.5
+ 2024Q1   2024-04-24    2024-04-09    posted         15         final/final/prelim    44.9  -28.0    -21.2       -21.4      -26.8      20.2
+ 2024Q2   2024-07-29    2024-07-09    posted         20         final/final/prelim    54.8  -27.3    -18.1       -28.3       -8.8      -2.9
+ 2024Q3   2024-10-25    2024-10-09    posted         16         final/final/prelim    49.4  -14.1     10.9       -13.4       20.8      -3.0
+ 2024Q4   2025-01-27    2025-01-15    posted         12         final/final/prelim    47.3  -19.2      4.4       -25.2      -13.6     -22.4
+ 2025Q1   2025-04-23    2025-04-09    posted         14         final/final/prelim    50.7   -5.4     -6.7       -11.4       18.3     -20.9
+ 2025Q2   2025-07-25    2025-07-18   capture          7         final/final/prelim    55.0    3.0     -7.8        -0.4       12.5     -14.5
+ 2025Q3   2025-10-31    2025-10-17   assumed         14 final/final/final stand-in    48.8    9.0     12.7         1.2        1.6      -5.5
+ 2025Q4   2026-01-26    2026-01-14    posted         12         final/final/prelim    54.7   -1.5    -10.8       -13.5      -14.6     -24.4
+ 2026Q1   2026-04-24    2026-04-09    posted         15         final/final/prelim    71.1  -10.1    -23.1       -28.7      -17.5     -32.8
+ 2026Q2   2026-07-31    2026-07-09    posted         22         final/final/prelim    90.2  -11.4    -21.2       -39.0      -14.5     -39.1
+ 2026Q3   2026-10-23    2026-10-09   capture         14         final/final/prelim   112.2  -31.1    -19.6       -56.5      -28.7     -56.2
+
+Scored quarters: 33 (2018Q3 to 2026Q3); not scored: 2018Q2; flagged (final stood in): 2018Q3, 2019Q2, 2019Q4, 2020Q2, 2025Q3; no lead: 2018Q4, 2019Q3, 2020Q1
+Hardest simple forecast: S_last, fixed on 22 quarters (all years: 2019Q2, 2019Q3, 2019Q4, 2020Q1, 2020Q2, 2020Q3, 2020Q4, 2021Q1, 2021Q2, 2021Q3, 2021Q4, 2022Q1, 2022Q2, 2022Q3, 2022Q4, 2023Q1, 2023Q2, 2023Q3, 2023Q4, 2024Q1, 2024Q2, 2024Q3): S_last 14.75%, S_yearago 37.21%, S_growth 19.93%, S_avg2y 41.74%
+form          all                          13/33 v S_last; miss 22.25% v 14.31%; no lead 3
+form          outside 2020-23              8/17 v S_last; miss 14.14% v 14.84%; no lead 2
+      every simple (wins, of, simple miss): {'S_last': (8, 17, np.float64(14.84)), 'S_yearago': (10, 17, np.float64(28.14)), 'S_growth': (8, 17, np.float64(15.44)), 'S_avg2y': (9, 14, np.float64(30.54))}
+form          outside, before the last 8   2/9 v S_last; miss 16.63% v 16.21%; no lead 2
+form          last 8                       6/8 v S_last; miss 11.34% v 13.29%; no lead 0
+form          last 8 not seen              2/3 v S_last; miss 9.21% v 6.32%; no lead 0
+form          outside, not seen            4/12 v S_last; miss 14.77% v 13.74%; no lead 2
+form          outside, not flagged         5/13 v S_last; miss 13.52% v 13.65%; no lead 2
+form          era 2018-19                  2/6 v S_last; miss 13.37% v 15.96%; no lead 2
+form          era 2020-23                  5/16 v S_last; miss 30.86% v 13.74%; no lead 1
+form          era 2024-26                  6/11 v S_last; miss 14.56% v 14.22%; no lead 0
+form_2of3     all                          12/33 v S_last; miss 24.02% v 14.31%; no lead 1
+form_2of3     outside 2020-23              8/17 v S_last; miss 15.56% v 14.84%; no lead 1
+form_2of3     outside, before the last 8   3/9 v S_last; miss 18.55% v 16.21%; no lead 1
+form_2of3     last 8                       5/8 v S_last; miss 12.18% v 13.29%; no lead 0
+form_2of3     last 8 not seen              1/3 v S_last; miss 11.17% v 6.32%; no lead 0
+form_2of3     outside, not seen            4/12 v S_last; miss 16.71% v 13.74%; no lead 1
+form_2of3     outside, not flagged         5/13 v S_last; miss 14.85% v 13.65%; no lead 1
+form_2of3     era 2018-19                  3/6 v S_last; miss 15.91% v 15.96%; no lead 1
+form_2of3     era 2020-23                  4/16 v S_last; miss 33.02% v 13.74%; no lead 0
+form_2of3     era 2024-26                  5/11 v S_last; miss 15.36% v 14.22%; no lead 0
+form_a_lastq  all                          20/33 v S_last; miss 12.85% v 14.31%; no lead 3
+form_a_lastq  outside 2020-23              12/17 v S_last; miss 11.34% v 14.84%; no lead 2
+form_a_lastq  outside, before the last 8   5/9 v S_last; miss 13.4% v 16.21%; no lead 2
+form_a_lastq  last 8                       7/8 v S_last; miss 9.01% v 13.29%; no lead 0
+form_a_lastq  last 8 not seen              2/3 v S_last; miss 7.98% v 6.32%; no lead 0
+form_a_lastq  outside, not seen            7/12 v S_last; miss 12.05% v 13.74%; no lead 2
+form_a_lastq  outside, not flagged         9/13 v S_last; miss 9.99% v 13.65%; no lead 2
+form_a_lastq  era 2018-19                  2/6 v S_last; miss 13.59% v 15.96%; no lead 2
+form_a_lastq  era 2020-23                  8/16 v S_last; miss 14.47% v 13.74%; no lead 1
+form_a_lastq  era 2024-26                  10/11 v S_last; miss 10.11% v 14.22%; no lead 0
+form_b_fa_rm  all                          5/33 v S_last; miss 24.21% v 12.92%; no lead 3
+form_b_fa_rm  outside 2020-23              3/17 v S_last; miss 19.39% v 12.04%; no lead 2
+form_b_fa_rm  outside, before the last 8   1/9 v S_last; miss 22.55% v 13.78%; no lead 2
+form_b_fa_rm  last 8                       2/8 v S_last; miss 15.82% v 10.08%; no lead 0
+form_b_fa_rm  last 8 not seen              0/3 v S_last; miss 16.65% v 2.69%; no lead 0
+form_b_fa_rm  outside, not seen            1/12 v S_last; miss 21.08% v 11.01%; no lead 2
+form_b_fa_rm  outside, not flagged         3/13 v S_last; miss 18.87% v 11.34%; no lead 2
+form_b_fa_rm  era 2018-19                  0/6 v S_last; miss 24.93% v 14.49%; no lead 2
+form_b_fa_rm  era 2020-23                  2/16 v S_last; miss 29.33% v 13.85%; no lead 1
+form_b_fa_rm  era 2024-26                  3/11 v S_last; miss 16.36% v 10.71%; no lead 0
+
+Lead (form): 30 of 33 quarters positive; median 14 days, range -2470 to 22; with a posted date only: median 15 days (21 quarters)
+Frozen verdict (bar applied mechanically): skip

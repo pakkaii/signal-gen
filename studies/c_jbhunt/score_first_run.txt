@@ -1,0 +1,110 @@
+quarter  weeks  lead_days  actual  form%  form_a_lastq%  form_b_bnsf%  S_last%  S_yearago%  S_growth%  S_avg2y%
+ 2018Q2     13          8  520341    2.4           -1.7          -0.7     -4.7        -3.7        2.3      -6.1
+ 2018Q3     13          7  519974    2.5           -0.2          -1.1      0.1        -0.7        3.1      -3.3
+ 2018Q4     13          9  512935    2.3           -0.0          -0.6      1.4         0.5        1.3      -1.8
+ 2019Q1     13          7  459924    5.6            7.7           1.7     11.5         7.8        7.2       4.6
+ 2019Q2     13          7  480938    3.3           -3.9           2.5     -4.4         8.2        0.4       6.2
+ 2019Q3     13          7  517409   -1.7           -5.1           1.1     -7.0         0.5       -7.1       0.1
+ 2019Q4     13          9  520898   -5.9           -4.2          -4.5     -0.7        -1.5       -2.0      -1.3
+ 2020Q1     13          6  491290  -11.0            1.8         -11.9      6.0        -6.4       -4.9      -2.7
+ 2020Q2     13          8  473486  -10.0           -2.7          -7.9      3.8         1.6        8.5       5.7
+ 2020Q3     13          8  529709   -3.9            1.3          -3.4    -10.6        -2.3       -3.8      -2.1
+ 2020Q4     13         11  524906    9.3            9.0          11.8      0.9        -0.8        1.6      -1.5
+ 2021Q1     13          7  478285   14.1            6.2          19.2      9.7         2.7        3.5      -0.6
+ 2021Q2     13         11  499682   17.2           -0.0          19.1     -4.3        -5.2       -7.8      -4.5
+ 2021Q3     13          7  497603    9.8           -5.1          11.0      0.4         6.5       12.3       5.2
+ 2021Q4     14         10  509264   -4.5           -5.2          -6.8     -2.3         3.1       -3.2       2.7
+ 2022Q1     12         10  510736  -11.4           -1.4         -14.0     -0.3        -6.4       -9.1      -5.1
+ 2022Q2     13         11  539024  -10.3            1.2         -12.9     -5.2        -7.3       -1.0      -9.7
+ 2022Q3     14         10  515178   -5.2            0.3          -9.0      4.6        -3.4        4.2      -0.3
+ 2022Q4     13         10  503340   -3.2           -3.2          -6.7      2.4         1.2        4.8       2.7
+ 2023Q1     13          9  486091   -5.3           -3.6         -11.4      3.5         5.1        3.8       1.7
+ 2023Q2     13         10  501681   -4.8            1.7          -9.1     -3.1         7.4        2.3       3.5
+ 2023Q3     13          9  521221   -4.2            0.9          -6.3     -3.7        -1.2       -8.0      -2.8
+ 2023Q4     13         10  535987    0.2            1.2           2.0     -2.8        -6.1       -5.0      -5.5
+ 2024Q1     13          8  485166   14.5           10.1          23.3     10.5         0.2        6.7       2.7
+ 2024Q2     13          8  497446   12.1           -0.4          19.1     -2.5         0.9        0.7       4.6
+ 2024Q3     13          7  547988    5.5           -5.0          13.1     -9.2        -4.9       -5.7      -5.4
+ 2024Q4     13          8  560132    4.2            0.0          11.9     -2.2        -4.3        0.6      -7.2
+ 2025Q1     13          7  521821   -0.8            4.8           2.9      7.3        -7.0       -2.8      -6.9
+ 2025Q2     13          7  525161   -2.2           -1.8          -3.9     -0.6        -5.3        1.9      -4.9
+ 2025Q3     13          7  539907    4.6            1.6           4.7     -2.7         1.5        7.2      -1.0
+ 2025Q4     13          7  551302    0.0           -4.4          -2.4     -2.1         1.6        0.1      -0.6
+ 2026Q1     13          7  536852   -0.5            4.3          -0.6      2.7        -2.8       -4.3      -6.2
+ 2026Q2     13          7  578072   -2.1           -3.4          -1.7     -7.1        -9.2       -6.5     -11.6
+ 2026Q3     13          7  585582   -3.8           -0.1          -3.8     -1.3        -7.8        1.5      -7.1
+
+Hardest simple forecast: S_yearago, fixed on 10 quarters (outside 2020-23: 2018Q2, 2018Q3, 2018Q4, 2019Q1, 2019Q2, 2019Q3, 2019Q4, 2024Q1, 2024Q2, 2024Q3): S_last 5.19%, S_yearago 2.89%, S_growth 3.64%, S_avg2y 3.63%
+Side form (c), revenue: hardest simple on revenue S_growth, fixed on 10 quarters: S_last 7.38%, S_yearago 6.23%, S_growth 3.55%, S_avg2y 11.97%
+k=0 form          all                          12/34 v S_yearago; miss 5.84% v 3.97%; no lead 0
+k=0 form          outside 2020-23              10/18 v S_yearago; miss 4.11% v 3.8%; no lead 0
+      every simple: {'S_last': (9, 18, np.float64(4.33)), 'S_yearago': (10, 18, np.float64(3.8)), 'S_growth': (9, 18, np.float64(3.41)), 'S_avg2y': (10, 18, np.float64(4.54))}
+k=0 form          outside, before the last 8   3/10 v S_yearago; miss 5.57% v 2.89%; no lead 0
+k=0 form          last 8                       7/8 v S_yearago; miss 2.28% v 4.93%; no lead 0
+k=0 form          last 8 without 2026Q3        6/7 v S_yearago; miss 2.07% v 4.52%; no lead 0
+k=0 form          outside, without 2026Q3      9/17 v S_yearago; miss 4.13% v 3.56%; no lead 0
+k=0 form          2018-19                      3/7 v S_yearago; miss 3.38% v 3.28%; no lead 0
+k=0 form          2020-23                      2/16 v S_yearago; miss 7.78% v 4.16%; no lead 0
+k=0 form          2024-26                      7/11 v S_yearago; miss 4.57% v 4.13%; no lead 0
+k=0 form_a_lastq  all                          22/34 v S_yearago; miss 3.05% v 3.97%; no lead 0
+k=0 form_a_lastq  outside 2020-23              11/18 v S_yearago; miss 3.26% v 3.8%; no lead 0
+k=0 form_a_lastq  outside, before the last 8   6/10 v S_yearago; miss 3.83% v 2.89%; no lead 0
+k=0 form_a_lastq  last 8                       5/8 v S_yearago; miss 2.54% v 4.93%; no lead 0
+k=0 form_a_lastq  last 8 without 2026Q3        4/7 v S_yearago; miss 2.89% v 4.52%; no lead 0
+k=0 form_a_lastq  outside, without 2026Q3      10/17 v S_yearago; miss 3.44% v 3.56%; no lead 0
+k=0 form_a_lastq  2018-19                      5/7 v S_yearago; miss 3.25% v 3.28%; no lead 0
+k=0 form_a_lastq  2020-23                      11/16 v S_yearago; miss 2.81% v 4.16%; no lead 0
+k=0 form_a_lastq  2024-26                      6/11 v S_yearago; miss 3.26% v 4.13%; no lead 0
+k=0 form_b_bnsf   all                          9/34 v S_yearago; miss 7.71% v 3.97%; no lead 0
+k=0 form_b_bnsf   outside 2020-23              8/18 v S_yearago; miss 5.53% v 3.8%; no lead 0
+k=0 form_b_bnsf   outside, before the last 8   3/10 v S_yearago; miss 6.77% v 2.89%; no lead 0
+k=0 form_b_bnsf   last 8                       5/8 v S_yearago; miss 3.99% v 4.93%; no lead 0
+k=0 form_b_bnsf   last 8 without 2026Q3        4/7 v S_yearago; miss 4.02% v 4.52%; no lead 0
+k=0 form_b_bnsf   outside, without 2026Q3      7/17 v S_yearago; miss 5.64% v 3.56%; no lead 0
+k=0 form_b_bnsf   2018-19                      3/7 v S_yearago; miss 1.73% v 3.28%; no lead 0
+k=0 form_b_bnsf   2020-23                      1/16 v S_yearago; miss 10.16% v 4.16%; no lead 0
+k=0 form_b_bnsf   2024-26                      5/11 v S_yearago; miss 7.96% v 4.13%; no lead 0
+k=0 form_c_rev    all                          11/34 v S_growth; miss 10.8% v 6.34%; no lead 0
+k=0 form_c_rev    outside 2020-23              5/18 v S_growth; miss 8.12% v 4.17%; no lead 0
+k=0 form_c_rev    outside, before the last 8   1/10 v S_growth; miss 10.13% v 3.55%; no lead 0
+k=0 form_c_rev    last 8                       4/8 v S_growth; miss 5.62% v 4.95%; no lead 0
+k=0 form_c_rev    last 8 without 2026Q3        4/7 v S_growth; miss 4.54% v 5.45%; no lead 0
+k=0 form_c_rev    outside, without 2026Q3      5/17 v S_growth; miss 7.83% v 4.33%; no lead 0
+k=0 form_c_rev    2018-19                      1/7 v S_growth; miss 6.69% v 3.34%; no lead 0
+k=0 form_c_rev    2020-23                      6/16 v S_growth; miss 13.81% v 8.77%; no lead 0
+k=0 form_c_rev    2024-26                      4/11 v S_growth; miss 9.04% v 4.7%; no lead 0
+k=1 form          all                          13/34 v S_yearago; miss 5.82% v 3.97%; no lead 0
+k=1 form          outside 2020-23              10/18 v S_yearago; miss 4.02% v 3.8%; no lead 0
+k=1 form          outside, before the last 8   3/10 v S_yearago; miss 5.42% v 2.89%; no lead 0
+k=1 form          last 8                       7/8 v S_yearago; miss 2.28% v 4.93%; no lead 0
+k=1 form          last 8 without 2026Q3        6/7 v S_yearago; miss 2.08% v 4.52%; no lead 0
+k=1 form          outside, without 2026Q3      9/17 v S_yearago; miss 4.05% v 3.56%; no lead 0
+k=1 form          2018-19                      3/7 v S_yearago; miss 3.06% v 3.28%; no lead 0
+k=1 form          2020-23                      3/16 v S_yearago; miss 7.84% v 4.16%; no lead 0
+k=1 form          2024-26                      7/11 v S_yearago; miss 4.64% v 4.13%; no lead 0
+k=2 form          all                          13/34 v S_yearago; miss 5.73% v 3.97%; no lead 0
+k=2 form          outside 2020-23              10/18 v S_yearago; miss 4.0% v 3.8%; no lead 0
+k=2 form          outside, before the last 8   3/10 v S_yearago; miss 5.42% v 2.89%; no lead 0
+k=2 form          last 8                       7/8 v S_yearago; miss 2.24% v 4.93%; no lead 0
+k=2 form          last 8 without 2026Q3        6/7 v S_yearago; miss 2.04% v 4.52%; no lead 0
+k=2 form          outside, without 2026Q3      9/17 v S_yearago; miss 4.03% v 3.56%; no lead 0
+k=2 form          2018-19                      3/7 v S_yearago; miss 3.01% v 3.28%; no lead 0
+k=2 form          2020-23                      3/16 v S_yearago; miss 7.66% v 4.16%; no lead 0
+k=2 form          2024-26                      7/11 v S_yearago; miss 4.64% v 4.13%; no lead 0
+k=4 form          all                          13/34 v S_yearago; miss 5.73% v 3.97%; no lead 0
+k=4 form          outside 2020-23              10/18 v S_yearago; miss 3.92% v 3.8%; no lead 0
+k=4 form          outside, before the last 8   3/10 v S_yearago; miss 5.24% v 2.89%; no lead 0
+k=4 form          last 8                       7/8 v S_yearago; miss 2.27% v 4.93%; no lead 0
+k=4 form          last 8 without 2026Q3        6/7 v S_yearago; miss 2.09% v 4.52%; no lead 0
+k=4 form          outside, without 2026Q3      9/17 v S_yearago; miss 3.94% v 3.56%; no lead 0
+k=4 form          2018-19                      3/7 v S_yearago; miss 2.97% v 3.28%; no lead 0
+k=4 form          2020-23                      3/16 v S_yearago; miss 7.76% v 4.16%; no lead 0
+k=4 form          2024-26                      7/11 v S_yearago; miss 4.52% v 4.13%; no lead 0
+
+Bar (main form, all weeks):
+  outside 2020-23: 10/18 = 56% (need >= 70% of >= 12), miss 4.11% v 3.8% -> not met
+  last 8: 7/8 (need >= 5), miss 2.28% v 4.93% -> met
+  before the last 8, outside 2020-23: 3/10, miss 5.57% v 2.89%
+  lead: min 6 median 8 days (assumed posting by quarter end + 8)
+  caution test (outside 2020-23): miss -8% smaller (need >= 10%), wins 10/18 (need >= half)
+  2026Q3 (seen) is a win for the form

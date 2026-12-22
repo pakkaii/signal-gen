@@ -1,0 +1,38 @@
+Hardest simple forecast (frozen rule): S_last
+
+A. Strictly unseen, outside 2020-23 (no 2017Q2-2019Q4 glimpse, none of the 5 seen quarters)
+   quarters: 2024Q1, 2024Q2, 2024Q3, 2024Q4, 2025Q1, 2025Q2
+   frozen form v S_last: 2/6 miss 16.18% v 11.52%; won: 2025Q1, 2025Q2
+
+B. Side form (a), last quarter's ratio, v S_last
+   outside 2020-23              12/17 miss 11.34% v 14.84% (71% won)
+   all                          20/33 miss 12.85% v 14.31% (61% won)
+   outside, not seen            7/12 miss 12.05% v 13.74% (58% won)
+   era 2018-19                  2/6 miss 13.59% v 15.96% (33% won)
+   outside, before the last 8   5/9 miss 13.4% v 16.21% (56% won)
+   last 8                       7/8 miss 9.01% v 13.29% (88% won)
+
+C. Flagged quarters (third month's preliminary report lost; final report stood in)
+   flagged scored quarters: 2018Q3, 2019Q2, 2019Q4, 2020Q2, 2025Q3
+   wins outside 2020-23: 8 (2018Q3, 2019Q2, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2); of these flagged: 3 (2018Q3, 2019Q2, 2025Q3)
+   JMTBA total, final v preliminary, months with both (93, 2014-10 to 2026-09): mean absolute revision 0.15%, median 0.02%, largest 3.10%, mean signed +0.10%
+   same, months inside the 33 scored quarters (69): mean absolute 0.16%, largest 3.10%
+
+D. How the forecast date is known, outside 2020-23 (17 scored quarters)
+   posted    9: 2019Q1 (lead 14), 2024Q1 (lead 15), 2024Q2 (lead 20), 2024Q3 (lead 16), 2024Q4 (lead 12), 2025Q1 (lead 14), 2025Q4 (lead 12), 2026Q1 (lead 15), 2026Q2 (lead 22)
+   assumed   4: 2018Q3 (lead 12), 2019Q2 (lead 12), 2019Q4 (lead 12), 2025Q3 (lead 14)
+   capture   4: 2018Q4 (lead -2470), 2019Q3 (lead -2143), 2025Q2 (lead 7), 2026Q3 (lead 14)
+   assumed (lost copies): 4; archive copy saved years later (no lead): 2018Q4, 2019Q3; archive copy saved within weeks: 2025Q2, 2026Q3
+
+E. Lead on announced posting dates (fd_source posted), all scored quarters
+   21 quarters: 11 to 22 days, median 15; archive copies saved within weeks: 4 quarters, 3 to 15 days
+
+F. Hindsight: simple forecasts on the outside-2020-23 quarters before the last 8 where all four exist
+   6 quarters (2019Q2, 2019Q3, 2019Q4, 2024Q1, 2024Q2, 2024Q3): S_last 17.45%, S_yearago 34.41%, S_growth 16.68%, S_avg2y 35.28%
+   hardest there: S_growth. Frozen form v S_growth, outside 2020-23: 8/17 miss 14.14% v 15.44% (8.4% smaller miss); caution needs >= 10% smaller and >= half won -> skip
+
+G. 2-year seasonal average (S_avg2y), outside 2020-23
+   14 quarters: frozen form miss 13.49% v S_avg2y 30.54%; form wins 9
+
+H. jmtba_monthly.csv (Okuma study), January rows: does total_cum repeat the previous December's total_cum?
+   January rows with a previous December on file: 12; repeat it: 12. (This study sums the monthly "total" column only, never total_cum.)

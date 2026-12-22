@@ -1,0 +1,113 @@
+quarter               view  lead_days  actual  form%  form_3m%  form_lastq%  S_last%  S_yearago%  S_growth%  S_avg2y%  guidance_implied%
+ 2015Q1     acceptance era         27  181829   20.5      25.4        -14.9    -24.6        20.6        NaN       NaN                NaN
+ 2015Q2     acceptance era         28  155762    6.8      17.5          8.6     16.7        -2.8      -19.4       NaN                NaN
+ 2015Q3     acceptance era         27  185189   17.4      11.7         -4.4    -15.9       -22.8      -20.5       NaN               -1.3
+ 2015Q4     acceptance era         29  158771   -8.6     -12.7          3.4     16.6       -13.7       11.8       NaN                NaN
+ 2016Q1     acceptance era         26  164226    2.0       9.3         -5.1     -3.3        10.7       28.3      22.1               -2.4
+ 2016Q2     acceptance era         29  147976   33.1      27.7         41.9     11.0         5.3       -4.9       3.8                NaN
+ 2016Q3     acceptance era         28  204746   15.3      16.0        -17.2    -27.7        -9.6      -14.1     -19.9              -11.1
+ 2016Q4     acceptance era         31  186365   11.0      19.5         -0.4      9.9       -14.8       -5.8     -20.6                NaN
+ 2017Q1     acceptance era         28  260632    7.9      -1.7         -7.8    -28.5       -37.0      -26.0     -33.6              -14.5
+ 2017Q2     acceptance era         27  236396  -20.4     -18.0          4.7     10.3       -37.4       -0.7     -35.8                NaN
+ 2017Q3     acceptance era         31  280580  -19.6     -17.4        -16.4    -15.7       -27.0       16.6     -30.5              -13.2
+ 2017Q4     acceptance era         30  257774    2.5      -4.8         27.0      8.8       -27.7       -0.9     -33.1                NaN
+ 2018Q1     acceptance era         25  355978  -17.1     -16.2        -25.4    -27.6       -26.8        1.3     -40.3               -0.2
+ 2018Q2     acceptance era         26  295569   -3.6      -9.8         21.8     20.4       -20.0        9.2     -35.0                NaN
+ 2018Q3     acceptance era         31  395465  -12.1     -15.6        -23.8    -25.3       -29.1      -11.3     -38.6               -0.3
+ 2018Q4     acceptance era         31  268170  -13.1     -17.7         25.5     47.5        -3.9       35.5     -17.2                NaN
+ 2019Q1     acceptance era         26  319036   -3.6      -1.8        -17.3    -15.9        11.6       16.1      -3.4                0.6
+ 2019Q2     acceptance era         26  216421    5.5      16.0         33.3     47.4        36.6       22.4      22.9                NaN
+ 2019Q3     acceptance era         31  292021    9.2      12.0        -21.1    -25.9        35.4       -0.8      15.8               -6.3
+ 2019Q4     acceptance era         30  295454  -10.2      -1.9          3.2     -1.2        -9.2      -33.0     -11.0                NaN
+ 2020Q1     acceptance era         30  323390   -7.9     -10.5        -15.1     -8.6        -1.3        8.7       4.4               -5.3
+ 2020Q2     acceptance era         28  314823  -30.7     -32.7          0.3      2.7       -31.3      -30.3     -18.7                NaN
+ 2020Q3     acceptance era         29  353337   -6.9      -5.9          5.9    -10.9       -17.4       20.2      -2.7              -13.6
+ 2020Q4     acceptance era         28  291725    5.5       7.7         17.0     21.1         1.3       22.5      -3.4                NaN
+ 2021Q1     acceptance era         30  439217   -5.7      -8.4        -24.1    -33.6       -26.4      -27.3     -26.9               -8.9
+ 2021Q2 mixed (not scored)         47  452049    5.3       0.5         12.0     -2.8       -30.4       -5.4     -41.2                NaN
+ 2021Q3 mixed (not scored)         43  480465   -2.9      -4.4         -2.3     -5.9       -26.5        5.6     -32.8               -6.8
+ 2021Q4 mixed (not scored)         41  506474  -16.5     -22.6          0.5     -5.1       -42.4      -21.7     -42.0                NaN
+ 2022Q1 mixed (not scored)         42  564817   -7.5      -0.2        -15.9    -10.3       -22.2       35.0     -32.5               -9.5
+ 2022Q2               main         39  473654    9.7      13.2         32.7     19.2        -4.6       22.7     -19.0                NaN
+ 2022Q3               main         41  709243  -11.9     -11.8        -21.5    -33.2       -32.3      -29.0     -41.2              -11.7
+ 2022Q4               main         40  467832   19.7      19.1         36.5     51.6         8.3       59.8     -14.7                NaN
+ 2023Q1               main         41  558296   -7.1      -0.9        -34.7    -16.2         1.2       -6.6     -10.1               -7.0
+ 2023Q2               main         41  391746    2.0       1.1         45.8     42.5        20.9       19.5      18.2                NaN
+ 2023Q3               main         41  427826   14.1      23.3        -12.1     -8.4        65.8       37.1      39.0               -6.9
+ 2023Q4               main         40  463662  -13.8      -5.6          3.1     -7.7         0.9      -39.1       5.1                NaN
+ 2024Q1               main         40  547293   18.3      15.4        -10.4    -15.3         2.0        1.1       2.6               -0.1
+ 2024Q2               main         39  555071   -4.0      -3.6         18.3     -1.4       -29.4      -30.8     -22.0                NaN
+ 2024Q3               main         43  566555    5.5       1.6         -3.4     -2.0       -24.5        7.0       0.3               -3.8
+ 2024Q4               main         37  654540   -2.7     -10.6         -4.9    -13.4       -29.2       -6.2     -28.8                NaN
+ 2025Q1               main         30  655402   -5.0      -4.7        -12.6     -0.1       -16.5       17.9     -15.7               -4.8
+ 2025Q2               main         31  549586   -1.3      -1.3         23.0     19.3         1.0       20.9     -13.9                NaN
+ 2025Q3               main         31  630082  -11.5     -12.0        -13.4    -12.8       -10.1      -11.0     -21.1               -4.7
+ 2025Q4               main         37  552047   12.6      14.2         21.0     14.1        18.6       31.9       1.3                NaN
+ 2026Q1               main         30  711818  -13.2      -8.9        -32.7    -22.4        -7.9      -22.3     -15.5               -4.7
+ 2026Q2               main         30  732388  -19.3     -16.4         14.4     -2.8       -25.0      -18.5     -24.6                NaN
+ 2026Q3               main         30  935067   -5.4      -4.5          1.6    -21.7       -32.6      -10.2     -36.0               -5.1
+
+Hardest simple forecast: S_avg2y, fixed on 10 main-view quarters before the last 8 (2022Q2-2024Q3): S_last 19.77%, S_yearago 18.98%, S_growth 25.28%, S_avg2y 17.23%
+Last 8 (main view): 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+form       main: all (2022Q2-2026Q3)              13/18 v S_avg2y; miss 9.84% v 18.29%; no lead 0; bar pass
+      every simple: {'S_last': (11, 18, np.float64(16.91)), 'S_yearago': (10, 18, np.float64(18.36)), 'S_growth': (14, 18, np.float64(21.76)), 'S_avg2y': (13, 18, np.float64(18.29))}
+form       main: outside 2020-23                  8/11 v S_avg2y; miss 8.98% v 16.53%; no lead 0; bar pass
+      every simple: {'S_last': (6, 11, np.float64(11.4)), 'S_yearago': (7, 11, np.float64(17.88)), 'S_growth': (8, 11, np.float64(16.16)), 'S_avg2y': (8, 11, np.float64(16.53))}
+form       main: outside, before the last 8       1/3 v S_avg2y; miss 9.26% v 8.33%; no lead 0; bar skip
+form       main: last 8                           7/8 v S_avg2y; miss 8.88% v 19.61%; no lead 0; bar pass
+form       main: last 8 not partly seen           5/6 v S_avg2y; miss 7.72% v 16.04%; no lead 0; bar pass
+form       main: outside, not partly seen         6/9 v S_avg2y; miss 8.24% v 13.47%; no lead 0; bar caution
+form       acceptance era: all (2015Q1-2021Q1)    15/21 v S_avg2y; miss 11.57% v 20.93%; no lead 0; bar pass
+form       acceptance era: outside 2020-23        14/16 v S_avg2y; miss 11.64% v 23.97%; no lead 0; bar pass
+      every simple: {'S_last': (14, 20, np.float64(20.02)), 'S_yearago': (15, 20, np.float64(20.1)), 'S_growth': (10, 19, np.float64(14.67)), 'S_avg2y': (14, 16, np.float64(23.97))}
+form_3m    main: all (2022Q2-2026Q3)              13/18 v S_avg2y; miss 9.34% v 18.29%; no lead n/a (information only); bar pass
+form_3m    main: outside 2020-23                  8/11 v S_avg2y; miss 8.46% v 16.53%; no lead n/a (information only); bar pass
+form_3m    main: outside, before the last 8       1/3 v S_avg2y; miss 6.86% v 8.33%; no lead n/a (information only); bar skip
+form_3m    main: last 8                           7/8 v S_avg2y; miss 9.07% v 19.61%; no lead n/a (information only); bar pass
+form_3m    main: last 8 not partly seen           5/6 v S_avg2y; miss 8.61% v 16.04%; no lead n/a (information only); bar pass
+form_3m    main: outside, not partly seen         6/9 v S_avg2y; miss 8.02% v 13.47%; no lead n/a (information only); bar caution
+form_3m    acceptance era: all (2015Q1-2021Q1)    15/21 v S_avg2y; miss 12.88% v 20.93%; no lead n/a (information only); bar pass
+form_3m    acceptance era: outside 2020-23        14/16 v S_avg2y; miss 12.83% v 23.97%; no lead n/a (information only); bar pass
+form_lastq main: all (2022Q2-2026Q3)              9/18 v S_avg2y; miss 19.01% v 18.29%; no lead 0; bar skip
+form_lastq main: outside 2020-23                  6/11 v S_avg2y; miss 14.15% v 16.53%; no lead 0; bar caution
+form_lastq main: outside, before the last 8       1/3 v S_avg2y; miss 10.72% v 8.33%; no lead 0; bar skip
+form_lastq main: last 8                           5/8 v S_avg2y; miss 15.43% v 19.61%; no lead 0; bar caution
+form_lastq main: last 8 not partly seen           3/6 v S_avg2y; miss 17.93% v 16.04%; no lead 0; bar skip
+form_lastq main: outside, not partly seen         4/9 v S_avg2y; miss 15.52% v 13.47%; no lead 0; bar skip
+form_lastq acceptance era: all (2015Q1-2021Q1)    13/21 v S_avg2y; miss 16.87% v 20.93%; no lead 0; bar caution
+form_lastq acceptance era: outside 2020-23        11/16 v S_avg2y; miss 18.24% v 23.97%; no lead 0; bar caution
+
+Guidance (information only): Jul-Sep and Jan-Mar quarters with a half-year or full-year forecast out before the forecast date
+  main: form on the right side of the implied guidance figure in 3 of 9; average miss form 10.23% v guidance 5.42%
+quarter  actual  guidance_implied                  guidance_source     form  form_miss%  guidance_miss%  right_side
+ 2022Q3  709243          626346.0 H1 forecast 1100000 (2022-08-08) 625025.0       -12.0           -12.0       False
+ 2023Q1  558296          519271.0 FY forecast 2170000 (2023-02-09) 518433.0        -7.0            -7.0       False
+ 2023Q3  427826          398254.0  H1 forecast 790000 (2023-08-10) 488334.0        14.0            -7.0        True
+ 2024Q1  547293          546766.0 FY forecast 1830000 (2024-02-09) 647371.0        18.0            -0.0        True
+ 2024Q3  566555          544929.0 H1 forecast 1100000 (2024-08-08) 597676.0         6.0            -4.0        True
+ 2025Q1  655402          623834.0 FY forecast 2400000 (2025-02-06) 622319.0        -5.0            -5.0       False
+ 2025Q3  630082          600414.0 H1 forecast 1150000 (2025-07-31) 557826.0       -12.0            -5.0       False
+ 2026Q1  711818          678285.0 FY forecast 2410000 (2026-02-06) 617664.0       -13.0            -5.0       False
+ 2026Q3  935067          887612.0 H1 forecast 1620000 (2026-07-30) 884757.0        -5.0            -5.0       False
+  acceptance era: form on the right side of the implied guidance figure in 8 of 12; average miss form 10.40% v guidance 6.47%
+quarter  actual  guidance_implied                  guidance_source     form  form_miss%  guidance_miss%  right_side
+ 2015Q3  185189          182738.0  H1 forecast 338500 (2015-07-28) 217465.0        17.0            -1.0        True
+ 2016Q1  164226          160278.0  FY forecast 660000 (2016-01-29) 167436.0         2.0            -2.0        True
+ 2016Q3  204746          182024.0  H1 forecast 330000 (2016-07-29) 236055.0        15.0           -11.0        True
+ 2017Q1  260632          222913.0  FY forecast 762000 (2017-01-31) 281261.0         8.0           -14.0        True
+ 2017Q3  280580          243604.0  H1 forecast 480000 (2017-07-27) 225509.0       -20.0           -13.0       False
+ 2018Q1  355978          355250.0 FY forecast 1130000 (2018-01-30) 295151.0       -17.0            -0.0       False
+ 2018Q3  395465          394431.0  H1 forecast 690000 (2018-07-26) 347743.0       -12.0            -0.0       False
+ 2019Q1  319036          320796.0 FY forecast 1280000 (2019-01-31) 307438.0        -4.0             1.0        True
+ 2019Q3  292021          273579.0  H1 forecast 490000 (2019-07-26) 318877.0         9.0            -6.0        True
+ 2020Q1  323390          306104.0 FY forecast 1110000 (2020-01-30) 297934.0        -8.0            -5.0       False
+ 2020Q3  353337          305177.0  H1 forecast 620000 (2020-07-28) 328856.0        -7.0           -14.0        True
+ 2021Q1  439217          400115.0 FY forecast 1360000 (2021-01-28) 413981.0        -6.0            -9.0        True
+
+Frozen bar (main view, outside 2020-23 is the deciding record):
+  outside 2020-23: 8/11 (73%), miss 8.98% v 16.53% -> pass; quarters 11 (12 needed)
+  with 2020-23 (all main): 13/18, miss 9.84% v 18.29% -> pass
+  last 8: 7/8, miss 8.88% v 19.61% (5 of 8 and a smaller miss needed)
+  without the partly seen 2026Q2-Q3: outside 6/9 miss 8.24% v 13.47% -> caution; last 8 unseen 5/6
+  lead (main view): min 30, median 39 days
+  mechanical reading of the frozen bar: promising but too few quarters to trust (the record would otherwise read "pass")

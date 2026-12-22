@@ -1,0 +1,17 @@
+1. Lead, main form (results date minus assumed forecast date, quarter end + 8 days), 34 scored quarters
+   median 8 days, min 6, max 11
+
+2. Outside 2020-23 without 2024Q1 and 2024Q2 (dropping them is hindsight; shown only to count what the skip hangs on)
+   10/16 = 62% v S_yearago; miss 2.96% v 4.21%; miss 30% smaller (caution needs >= 10% and at least half won; pass needs >= 70%)
+   with them (as scored): 10/18; miss 4.11% v 3.8%; miss -8% smaller
+
+3. Last 8 (2024Q4-2026Q3) against S_last (same as last quarter)
+   2024Q4-2026Q3: 4/8 won; form miss 2.28% v S_last 3.26%
+
+4. CSX containers originated per week, every week in the STB file
+   508 weeks (2017-03-24 to 2026-12-11): median 45,448; without the two odd weeks (2017-06-30, 2020-09-18): median 45,484
+
+5. Versions tried
+   score.py: 7 forecast versions = 4 forms with all weeks (form, form_a_lastq, form_b_bnsf, form_c_rev) + main form with the last 1, 2, 4 weeks left out; each scored in up to 9 views (subsets of quarters)
+   checks.py: 1 more forecast version (main form with the two odd CSX weeks dropped (checks.py section 6)); plus 3 later posting dates (+3, +7, +14 days) for the main form, which change only the lead
+   total forecast versions: 8 (1 frozen main form counts; the rest are side forms and views)

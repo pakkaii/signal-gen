@@ -1,0 +1,52 @@
+Hardest simple forecast fixed by score.py: S_avg2y. Last 8: 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+A. Deciding record: guidance-implied figure where TEL gave one (Jul-Sep and Jan-Mar), S_avg2y elsewhere
+   outside 2020-23 (2024Q1-2026Q3)                4/11; miss 8.98% v 10.35%; bar skip
+   all main quarters (2022Q2-2026Q3)              6/18; miss 9.84% v 10.91%; bar skip
+   last 8 (2024Q4-2026Q3)                         3/8; miss 8.88% v 10.98%; bar skip
+   outside, before the last 8 (2024Q1-Q3)         1/3; miss 9.26% v 8.65%; bar skip
+   "Win over both" (guided quarters: must beat guidance and S_avg2y; bar miss = the smaller of the two):
+   outside 2020-23 (2024Q1-2026Q3)                4/11; miss 8.98% v 10.03%; bar skip
+   all main quarters (2022Q2-2026Q3)              6/18; miss 9.84% v 10.72%; bar skip
+   last 8 (2024Q4-2026Q3)                         3/8; miss 8.88% v 10.98%; bar skip
+   outside, before the last 8 (2024Q1-Q3)         1/3; miss 9.26% v 7.50%; bar skip
+   form v guidance alone, guided main quarters    0/9; miss 10.23% v 5.42%; bar skip
+     guided quarters: 2022Q3, 2023Q1, 2023Q3, 2024Q1, 2024Q3, 2025Q1, 2025Q3, 2026Q1, 2026Q3
+   unguided quarters outside 2020-23, v S_avg2y   4/5; miss 7.98% v 18.12%; bar pass
+     form wins in: 2024Q2, 2024Q4, 2025Q2, 2026Q2 | losses in: 2025Q4
+   outside 2020-23, quarters the form wins on the deciding record: 2024Q2, 2024Q4, 2025Q2, 2026Q2
+
+B. Without the partly seen quarters 2025Q2 to 2026Q3 (the scout saw H1 FY26 and FY26 net sales and Jan-Oct 2026 exports)
+   outside 2020-23, unseen (2024Q1-2025Q1), v S_avg2y 3/5; miss 7.11% v 13.90%; bar caution
+   last 8, unseen (2024Q4-2025Q1), v S_avg2y      2/2; miss 3.87% v 22.25%; bar pass
+   all main, unseen (2022Q2-2025Q1), v S_avg2y    8/12; miss 9.49% v 18.07%; bar caution
+   outside 2020-23, unseen, guidance counted      2/5; miss 7.11% v 11.92%; bar skip
+   last 8, unseen, guidance counted               1/2; miss 3.87% v 16.83%; bar caution
+   all main, unseen, guidance counted             4/12; miss 9.49% v 11.85%; bar skip
+
+C. Hardest simple forecast: protocol rule "rank before the holdout on both views (all quarters and outside 2020-23), averaged"
+   S_last     before the last 8: all 10 quarters 19.77%, outside 2020-23 (3) 6.24%, average 13.00%
+   S_yearago  before the last 8: all 10 quarters 18.98%, outside 2020-23 (3) 18.64%, average 18.81%
+   S_growth   before the last 8: all 10 quarters 25.28%, outside 2020-23 (3) 12.97%, average 19.12%
+   S_avg2y    before the last 8: all 10 quarters 17.23%, outside 2020-23 (3) 8.33%, average 12.78%
+   hindsight pick outside 2020-23 = S_last: form v S_last 6/11; miss 8.98% v 11.40%; bar caution
+
+D. Noise test: X_q x (1+e) and X_(q-4) x (1-e) (form x (1+e)/(1-e)), and the reverse; outside 2020-23
+   e=1% up  : guidance counted 6/11 (miss 8.38% v 10.35%); v S_avg2y 8/11 (miss 8.38% v 16.53%)
+   e=1% down: guidance counted 5/11 (miss 9.70% v 10.35%); v S_avg2y 8/11 (miss 9.70% v 16.53%)
+   e=2% up  : guidance counted 6/11 (miss 8.23% v 10.35%); v S_avg2y 8/11 (miss 8.23% v 16.53%)
+   e=2% down: guidance counted 5/11 (miss 10.41% v 10.35%); v S_avg2y 7/11 (miss 10.41% v 16.53%)
+   e=3% up  : guidance counted 6/11 (miss 8.80% v 10.35%); v S_avg2y 8/11 (miss 8.80% v 16.53%)
+   e=3% down: guidance counted 5/11 (miss 11.23% v 10.35%); v S_avg2y 7/11 (miss 11.23% v 16.53%)
+
+E. Frozen-exemption reading (S_avg2y alone; side view only), with 2026Q4 (unguided) added as a win or a loss
+   2026Q4 a win: 9/12 (75%); 70% of 12 needs 9
+   2026Q4 a loss: 8/12 (67%); 70% of 12 needs 9
+   of which before the last 8 (2024Q1-Q3)         1/3; miss 9.26% v 8.33%; bar skip
+
+F. Slide spot checks: "Cross-check" notes in extraction/tokyo_electron_B.csv against reported.csv (slide in billion yen, one decimal)
+   21 quarters with a slide cross-check; agree within 0.1 billion yen: 21
+   2017Q1, 2017Q2, 2017Q3, 2017Q4, 2018Q1, 2021Q1, 2021Q2, 2021Q3, 2021Q4, 2022Q1, 2024Q1, 2024Q2, 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q2, 2026Q3
+
+G. Count of TEL quarters in reported.csv (for the Data line in results.md)
+   51 quarters (2014Q1 to 2026Q3) from 50 Quartr documents
