@@ -29,7 +29,7 @@ Against the other simple forecasts it also won at least 35 of 42 outside 2020 to
 ## How it was collected
 
 - **Revenue and deliveries come from Embraer's quarterly earnings releases**, read through the owner's Quartr connection. Two independent readings agree on every figure for 63 quarters (2011 to 2026).
-- **Embraer's own delivery releases**, published 3 to 22 days after each quarter, could not be read by script: embraer.com's terms forbid copying or downloading its content.
+- **Embraer's own delivery releases**, published 2 to 52 days after each quarter, could not be read by script: embraer.com's terms forbid copying or downloading its content.
   - The counts were therefore taken from the earnings release.
   - A reviewer checked 8 quarters (2012 to 2026) against press coverage of the delivery releases: same counts and model splits every time.
 - **From late 2024 the releases give only E1 and E2 counts.** E1 is now only the E175 (confirmed by press for 5 quarters), so the weights still apply exactly. One release (Q1 2026) contradicts itself; the text, confirmed by later releases and the delivery release, is used.
@@ -40,10 +40,10 @@ Against the other simple forecasts it also won at least 35 of 42 outside 2020 to
 - **2018 segment break.** In 2018 Embraer moved aircraft services out of Commercial Aviation into a new segment. The 2018 forecasts therefore compare against a 2017 base that included services, and missed by 21% to 36%. Without 2018: 30 of 39 (77%), miss 4.8% against 14.7%.
 - **Weights.** The result holds for any weight from 1.0 to 1.6 (33 to 36 of 43). It fails at 2.0.
 - **Margins.** No win is within 2 points, so two wins could flip and 70% would still be met.
-- **Lead.** The delivery releases came 10 to 22 days after the quarter in 2012 to 2025, and about 3 days in 2026. Results come 3 to 12 weeks after the quarter.
+- **Lead (corrected 22 Dec 2026, after the business-jet test looked up the dates).** An earlier version said the delivery releases came 10 to 22 days after the quarter. They came 2 to 52 days after it, and 16 were later than day 22 (2018Q4 to 2020Q1, 2020Q4, 2021Q1, 2021Q4 to 2023Q4). With the true dates no quarter loses its lead and no win changes: still 33 of 43. Dates and links: `../c_embraer_exec/extraction/`. Results come 3 to 12 weeks after the quarter.
   - Every count is unchanged if the release came as late as day 22.
   - At day 25 it is 32 of 43, still a pass.
-  - The lead was at least about 10 days.
+  - The shortest lead was 2 days (early 2021); outside 2020 to 2023 it was 8.
 - **Noise.**
   - Moving a jet between the two weight groups in half the quarters changes nothing (100% of trials keep every bar).
   - Adding or removing a jet in half the quarters keeps the bar outside 2020 to 2023, but not always the 5-of-8: the bar outside 2020 to 2023 held in 92% of 1,000 trials and before the last 8 in 99%, but the last 8 kept 5 of 8 in only 69%.
