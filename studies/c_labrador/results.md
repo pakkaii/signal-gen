@@ -74,3 +74,7 @@ The benchmark is "same as last quarter", the best simple forecast here. A **win*
 ## Files
 
 `frozen_choices.json`; `extraction/` (figures with sources); `fx_wb.py`, `vale_prices.py`, `vale_windows.py`, `vale_prices_table.py` (seven blank Vale dates were then filled in by hand before scoring, see the notes in the file); `score.py` and `../trio_score.py`; `score_first_run.txt`; `periods.csv`, `scores.csv`, `second_line/`; `review.py`, `review.md`.
+
+## Forward test (set up 23 December 2026, before the quarter ended)
+
+[forecast_live.py](forecast_live.py) uses the frozen method unchanged and reproduces all 28 scored quarters on both lines (`--check`). It saves the Vale version and the World Bank version in one row. Tonnes and prices are typed in from free search results and must each be confirmed a second way. A run is scheduled for 15 February 2027, after Vale's results (about 11 February, unconfirmed). The benchmark is last quarter's revenue, C$40.57m; last year's figure is 39.58m. Labrador should report around 10 March 2027 (unconfirmed).

@@ -1,4 +1,4 @@
-"""Shared by the live forecasts of USS, Genmab and Embraer's business jets (set up 22 December 2026).
+"""Shared by the live forecasts of USS, Genmab, Embraer's business jets, Atlas Honda and Labrador (set up 22 and 23 December 2026).
 Each forecast_live.py works out the frozen form on its own, and `--check` compares it with every quarter already scored in periods.csv."""
 import csv, sys
 import numpy as np, pandas as pd

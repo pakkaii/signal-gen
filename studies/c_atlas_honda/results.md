@@ -62,3 +62,7 @@ The benchmark is last year's figure for the same quarter x the latest yearly gro
 ## Files
 
 `frozen_choices.json`; `extraction/` (figures with sources, monthly counts); `get_data.py`, `units.py`; `score.py` and `../trio_score.py`; `score_first_run.txt`; `periods.csv`, `scores.csv`; `review.py`, `review.md`.
+
+## Forward test (set up 23 December 2026, before the quarter ended)
+
+[forecast_live.py](forecast_live.py) uses the frozen method unchanged and reproduces all 45 scored quarters (`--check`). It finds the motorcycle row in PAMA's PDF by matching the earlier months, checks the printed total, and never overwrites a saved row. A run is scheduled for 21 January 2027, just after the Millat run that saves the same PDF. The benchmark is last year's quarter x latest growth, PKR 93,114m; last year's figure is 73,236m. Atlas Honda reported on 29 January last year.
