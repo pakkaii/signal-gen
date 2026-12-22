@@ -1,0 +1,8 @@
+{
+ "written": "2026-12-22, after American's BTS table and reported fuel prices were read, BEFORE any forecast was computed or scored.",
+ "why": "The BTS fuel page says of its newest month: 'data are preliminary. Individual carrier information is not available for this time period.' On 22 Dec 2026 the all-airline total runs to October 2026 and American's own row stops at September. A search-engine copy of the same page from when April 2026 was newest gave that note for January - April 2026. So airline-level months are published a quarter at a time, after American reports: the frozen form's months 1 and 2 for American are not public on the forecast date. This is an availability finding, not a performance one.",
+ "main_form": "I_m = BTS all-carrier fuel cost / gallons for month m (public about the 5th of the second month after). Q_est = average of I1, I2 and I3_est = I2 + (D3 - D2), weighted by American's BTS gallons in the same three months a year earlier. Forecast = Q_est + S, S = average over the last 4 quarters (at least 1) reported on disk of (American's reported price - all-carrier quarter average weighted the same way with that quarter's own year-earlier gallons). No fitted number.",
+ "original_form": "still computed and shown as 'if American's own months were public' (no lead, never decides).",
+ "side_forms": "(a) month 1 of the all-carrier price only, months 2 and 3 moved by diesel; (b) last quarter's reported price + change in quarterly average diesel; (c) all three American BTS months + S (no lead); (d) S from last quarter only. Never chosen.",
+ "everything_else": "forecast date, simple forecasts, guidance rule, periods, bar: unchanged from frozen_choices.json."
+}
