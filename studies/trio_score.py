@@ -17,7 +17,7 @@ def report(P, sides, seen, extra, here):
     hm = {s: round(miss(pre, s).mean(), 2) for s in S}; HARD = min(hm, key=hm.get)
     print(f'{len(P)} quarters scored, {P.quarter.iloc[0]} to {P.quarter.iloc[-1]}; {P.out.sum()} outside 2020-23')
     print(f'hardest simple forecast ({len(pre)} quarters {where}): {HARD}', hm)
-    g = P[P.out & P.S_guid.notna()]; use = False
+    g = P[P.out & P.S_guid.notna() & P[HARD].notna()]; use = False   # same quarters for both (fixed after the Genmab review; first runs kept)
     if len(g):
         a, b = miss(g, 'S_guid').mean(), miss(g, HARD).mean(); use = bool(a < b)
         print(f'guided quarters outside 2020-23: {len(g)}; guidance miss {a:.2f}, {HARD} {b:.2f} -> bar there is', 'guidance' if use else HARD)
