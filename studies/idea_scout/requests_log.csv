@@ -489,3 +489,37 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-18T06:46:33+00:00,api.hkma.gov.hk,GET,https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/er-ir/hk-interbank-ir-daily?segment=hibor.fixing&pagesize=1&offset=2600,200,253,,
 2026-12-18T07:39:46+00:00,www.hydro.com,GET,https://www.hydro.com/en/global/media/news/2026/hydros-first-quarter-2026-strong-results-reflect-solid-operational-performance/,200,133334,,data/notes/comb_hydro_q126.html
 2026-12-18T07:39:55+00:00,www.hydro.com,GET,https://www.hydro.com/globalassets/06-investors/reports-and-presentations/quarterly-reports/2026/q1a0n5lk/nhy-presentation-q1-2026.pdf?v=63913081556,200,2484791,"Wed, 29 Apr 2026 17:45:56 GMT",data/notes/comb_hydro_q126_pres.pdf
+2026-12-22T09:01:32+00:00,global.toyota,GET,https://global.toyota/robots.txt,404,3000,"Tue, 22 Jan 2019 05:38:13 GMT",
+2026-12-22T09:01:33+00:00,www.jama.or.jp,GET,https://www.jama.or.jp/robots.txt,404,3000,"Wed, 26 Feb 2025 06:18:48 GMT",
+2026-12-22T09:01:53+00:00,mops.twse.com.tw,GET,https://mops.twse.com.tw/robots.txt,404,431,,
+2026-12-22T09:01:53+00:00,emops.twse.com.tw,GET,https://emops.twse.com.tw/robots.txt,200,57,"Tue, 22 Apr 2014 02:21:31 GMT",data/scout1222/nvidia/robots_emops.twse.com.tw.txt
+2026-12-22T09:01:54+00:00,www.twse.com.tw,GET,https://www.twse.com.tw/robots.txt,200,237,"Thu, 02 Jul 2026 02:26:11 GMT",data/scout1222/nvidia/robots_www.twse.com.tw.txt
+2026-12-22T09:01:55+00:00,openapi.twse.com.tw,GET,https://openapi.twse.com.tw/robots.txt,404,146,,
+2026-12-22T09:01:56+00:00,investor.tsmc.com,GET,https://investor.tsmc.com/robots.txt,200,486,"Mon, 12 Oct 2026 07:01:41 GMT",data/scout1222/nvidia/robots_investor.tsmc.com.txt
+2026-12-22T09:02:02+00:00,www.seaj.or.jp,GET,https://www.seaj.or.jp/robots.txt,200,102,"Mon, 06 Apr 2020 01:09:14 GMT",data/scout1222/tokyo_electron/seaj_robots.txt
+2026-12-22T09:02:02+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/robots.txt,200,72,"Tue, 22 Dec 2026 01:00:02 GMT",data/scout1222/tokyo_electron/customs_robots.txt
+2026-12-22T09:02:03+00:00,www.e-stat.go.jp,GET,https://www.e-stat.go.jp/robots.txt,200,2027,"Mon, 18 Aug 2025 10:54:15 GMT",data/scout1222/tokyo_electron/estat_robots.txt
+2026-12-22T09:02:15+00:00,www.seaj.or.jp,GET,https://www.seaj.or.jp/english/,200,15564,"Fri, 18 Dec 2026 06:40:11 GMT",data/scout1222/tokyo_electron/seaj_en_top.html
+2026-12-22T09:02:21+00:00,global.toyota,GET,https://global.toyota/en/company/profile/production-sales-figures/,200,8078,,data/scout1222/denso/toyota_psf_index.html
+2026-12-22T09:02:25+00:00,www.aar.org,GET,https://www.aar.org/robots.txt,200,172,"Fri, 10 Nov 2023 10:17:53 GMT",data/scout1222/jbhunt/robots_www.aar.org.txt
+2026-12-22T09:02:25+00:00,www.seaj.or.jp,GET,https://www.seaj.or.jp/,200,25995,"Mon, 14 Dec 2026 07:42:09 GMT",data/scout1222/tokyo_electron/seaj_jp_top.html
+2026-12-22T09:02:26+00:00,www.bnsf.com,GET,https://www.bnsf.com/robots.txt,200,27,"Tue, 17 Nov 2026 22:58:10 GMT",data/scout1222/jbhunt/robots_www.bnsf.com.txt
+2026-12-22T09:02:27+00:00,www.up.com,GET,https://www.up.com/robots.txt,200,926,,data/scout1222/jbhunt/robots_www.up.com.txt
+2026-12-22T09:02:28+00:00,opendata.stb.gov,GET,https://opendata.stb.gov/robots.txt,200,750,,data/scout1222/jbhunt/robots_opendata.stb.gov.txt
+2026-12-22T09:02:36+00:00,www.seaj.or.jp,GET,https://www.seaj.or.jp/english/news/,200,58917,"Fri, 18 Dec 2026 06:40:12 GMT",data/scout1222/tokyo_electron/seaj_en_news.html
+2026-12-22T09:02:39+00:00,global.toyota,GET,https://global.toyota/en/company/profile/production-sales-figures/202610.html,200,14092,,data/scout1222/denso/toyota_202610.html
+2026-12-22T09:02:50+00:00,global.toyota,GET,https://global.toyota/pages/global_toyota/company/profile/production-sales-figures/production_sales_figures_202610.xlsx,200,232407,"Thu, 26 Nov 2026 05:33:07 GMT",data/scout1222/denso/production_sales_figures_202610.xlsx
+2026-12-22T09:02:51+00:00,www.seaj.or.jp,GET,https://www.seaj.or.jp/sitemap.html,200,17588,"Wed, 22 Apr 2026 01:48:23 GMT",data/scout1222/tokyo_electron/seaj_jp_sitemap.html
+2026-12-22T09:02:56+00:00,www.subaru.co.jp,GET,https://www.subaru.co.jp/news-en/2026_08_28_141402,403,419,,
+2026-12-22T09:03:00+00:00,global.toyota,HEAD,https://global.toyota/en/company/profile/production-sales-figures/202301.html,200,0,,
+2026-12-22T09:03:02+00:00,www.seaj.or.jp,GET,https://www.seaj.or.jp/english/statistics/index.html,200,14545,,data/scout1222/tokyo_electron/seaj_en_stats_index.html
+2026-12-22T09:03:10+00:00,global.toyota,HEAD,https://global.toyota/en/company/profile/production-sales-figures/202101.html,200,0,,
+2026-12-22T09:03:21+00:00,global.toyota,HEAD,https://global.toyota/en/company/profile/production-sales-figures/201901.html,200,0,,
+2026-12-22T09:03:28+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/copyright_e.htm,200,10966,"Mon, 17 Mar 2025 10:31:52 GMT",data/scout1222/tokyo_electron/customs_copyright_e.html
+2026-12-22T09:03:29+00:00,www.e-stat.go.jp,GET,https://www.e-stat.go.jp/en/terms-of-use,200,89746,,data/scout1222/tokyo_electron/estat_terms_en.html
+2026-12-22T09:03:31+00:00,global.toyota,HEAD,https://global.toyota/en/company/profile/production-sales-figures/201704.html,404,0,"Tue, 22 Jan 2019 05:38:13 GMT",
+2026-12-22T09:03:41+00:00,global.toyota,HEAD,https://global.toyota/en/company/profile/production-sales-figures/201501.html,404,0,"Tue, 22 Jan 2019 05:38:13 GMT",
+2026-12-22T09:05:27+00:00,global.toyota,GET,https://global.toyota/en/company/profile/production-sales-figures/201901.html,200,25275,,data/scout1222/denso/toyota_201901.html
+2026-12-22T09:05:37+00:00,global.toyota,GET,https://global.toyota/en/company/profile/production-sales-figures/202012.html,200,41386,,data/scout1222/denso/toyota_202012.html
+2026-12-22T09:05:48+00:00,global.toyota,GET,https://global.toyota/en/company/profile/production-sales-figures/202212.html,200,44298,,data/scout1222/denso/toyota_202212.html
+2026-12-22T09:06:01+00:00,www.denso.com,GET,https://www.denso.com/robots.txt,403,381,,
