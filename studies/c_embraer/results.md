@@ -66,3 +66,11 @@ Against the other simple forecasts it also won at least 35 of 42 outside 2020 to
 - `build_reported.py` → `reported.csv`;
 - `score.py` → `periods.csv`, `scores.csv`, `score_first_run.txt` (first run, not edited);
 - `checks.py` → `checks_output.txt`.
+
+## Forward test (set up 22 Dec 2026, before October-December 2026 ended)
+
+The frozen method is unchanged. [forecast_live.py](forecast_live.py) takes the quarter's delivery counts typed in by hand from Embraer's delivery release (embraer.com's terms forbid scripted copying): `forecast_live.py 2026Q4 --e1 N --e2 N --posted YYYY-MM-DD --source "..."`. It refuses to save before the quarter ends, after the quarter's results are in reported.csv, or over a row already saved, and appends to `live_forecasts.csv`.
+
+For 2026Q4 the forecast will be (E1 + 1.4 x E2) x 974 / 39.2, US$m; "same quarter a year ago" (the hardest simple forecast) is 974. Dry runs with the counts already in reported.csv reproduce the scored forecasts: 2025Q4 986.0 (actual 974), 2026Q1 285.8 (293), 2026Q2 602.1 (625), 2026Q3 647.4 (696).
+
+A one-off scheduled run on 23 Jan 2027 looks for press coverage of the delivery release and prepares the command; the owner checks the counts against Embraer's release and saves it. Embraer's Q4 results are expected late February or early March 2027.
