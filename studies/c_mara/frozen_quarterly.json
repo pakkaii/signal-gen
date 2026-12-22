@@ -1,0 +1,9 @@
+{
+ "written": "2026-12-22, during October-December 2026 (the quarter is not over), for a forward test on MARA's quarterly figure; MARA stopped monthly releases after September 2025. Seen: everything in this study up to now, including the quarterly letters for Q4 2025 to Q3 2026 (read through Quartr with the owner's standing permission) and MARA Pool's blocks to 19 December 2026.",
+ "figure": "MARA's quarterly 'BTC Produced' as first published in its quarterly shareholder letter (ir.mara.com; a copy is furnished on Form 8-K), dated to the letter. Blocks won from the same letter are recorded to check the match with the pool count (Q4 2025 to Q3 2026: 595, 653, 700, 644, equal to MARA Pool's blocks).",
+ "signal": "MARA Pool's block rewards (subsidy plus fees, mempool.space extras.reward) for blocks with timestamps in the quarter (UTC), as in the monthly test.",
+ "form": "Produced_q = PoolRewards_q x (Produced_{q-1} / PoolRewards_{q-1}), the last published quarter's ratio (Q3 2026: 2,247 / 2,025.66 = 1.109). No fit.",
+ "simple_forecasts": "S_last (last quarter), S_yearago (same quarter a year ago), S_growth (year ago x last quarter's year-on-year growth), S_avg4 (average of the last 4 quarters). Quarters before Q4 2025 are the sums of the monthly first prints.",
+ "forecast_date": "the first run after all the quarter's blocks are on chain (from 1 January 2027); the forecast is saved with the run time and the newest block used. The letter is expected about 8 weeks after the quarter end.",
+ "verdict": "Each new quarter is one forward-test period. The monthly verdict (build with caution, close to worth building) is not changed by one quarter; a quarterly verdict needs at least 12 quarters, so these results are recorded as they come."
+}
