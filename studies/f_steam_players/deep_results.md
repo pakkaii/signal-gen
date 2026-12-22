@@ -111,3 +111,12 @@ Three reviewers tried to break this result (future data, source figures, verdict
 The owner approved reading the store's public review file by script on 22 November. The test and its own independent review are in `review_results.md`. In short: review counts follow revenue about as closely as player counts and forecast it no better, except for 11 bit since 2024, where they meet the bars by exactly one quarter on eight quarters already used above. No verdict changed. Reviews also showed that Moonlighter's August 2026 player jump was not sales.
 
 **Live forecasts, both signals together (forecasts, not reported figures):** CD Projekt, due 24 November 2026: about PLN 255m to 345m. 11 bit, due 25 November 2026: about PLN 30m to 49m, with the review-based versions at 30m to 40m.
+
+## The two live forecasts, scored 23 December 2026: both lost
+
+| Company | Forecast | Average of the last 4 quarters | Reported | Our miss | Its miss |
+|---|---|---|---|---|---|
+| CD Projekt, sales of products, Jul to Sep 2026 | PLN 345m | 228m | 203m | 70% | 12% |
+| 11 bit studios, revenue, Jul to Sep 2026 | PLN 48.9m | 32.2m | 35.0m | 40% | 8% |
+
+Both forecasts had been flagged as inflated by one-off jumps in player numbers: a free Witcher 3 upgrade and an unexplained August spike in Moonlighter. CD Projekt's figure also fell below the whole range given (255m to 345m); 11 bit's was inside its range (30m to 49m). Player counts rose without the sales to match. One quarter does not change the verdicts (caution). Details: [scoreboard](../scoreboard/SCOREBOARD.md).

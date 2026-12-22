@@ -35,8 +35,8 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 
 | Company | Figure | Period | Ours | To beat | Reported | Our miss | Its miss | Result | Results due |
 |---|---|---|---|---|---|---|---|---|---|
-| CD Projekt | sales of products, PLN thousand | 2026Q3 | 345,332 | 228,068 (average of the last 4 quarters) |  |  |  | awaiting results, overdue | about 2026-11-24 |
-| 11 bit studios | revenue, PLN thousand | 2026Q3 | 48,892 | 32,214 (average of the last 4 quarters) |  |  |  | awaiting results, overdue | about 2026-11-25 |
+| CD Projekt | sales of products, PLN thousand | 2026Q3 | 345,332 | 228,068 (average of the last 4 quarters) | 202,756 | 70.3% | 12.5% | **lost** | 2026-11-24 |
+| 11 bit studios | revenue, PLN thousand | 2026Q3 | 48,892 | 32,214 (average of the last 4 quarters) | 35,022 | 39.6% | 8.0% | **lost** | 2026-11-25 |
 | Ryanair | guests (saved 16 December), m | 2026-12 | 14.09 | 14.50 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
 | Wizz Air | passengers (saved late December), thousand | 2026-12 |  |  (same growth as last month) |  |  |  | not saved yet | about 2027-01-05 |
 | Wizz Air | passengers (saved 16 December), thousand | 2026-12 | 6,582 | 6,424 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
@@ -54,3 +54,8 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | Labrador Iron Ore Royalty | revenue (World Bank price), C$ m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-03-10 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
+
+## Sources for the reported figures
+
+- **cd-projekt** (2026-11-24): Q3 2026 consolidated statements, page 7, sales of products: https://web.quartr.com/m/documents/3668771; nine months 623,796 less half-year 421,040 = 202,756
+- **11-bit** (2026-11-25): Q3 2026 report, page 6, revenue: https://web.quartr.com/m/documents/3670102; PLN 35.0m in the results slides, page 4: https://web.quartr.com/m/documents/4251643

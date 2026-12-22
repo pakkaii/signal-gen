@@ -76,3 +76,15 @@ New Jersey and Massachusetts post about 15 and 19 to 22 days after the month (se
   - `build_ggr.py` → `ggr_quarterly.csv`;
   - `score.py` → `periods.csv`, `scores.csv`, `score_first_run.txt`, `score_corrected_run.txt`;
   - `checks.py`.
+
+## Added 23 December 2026: the company's own guidance
+
+This study left out DraftKings' yearly revenue guidance, although our rules count guidance as a simple forecast. In November it pins down October to December: the middle of the range less the nine months already reported.
+
+| Quarter | Guidance for the year | Implied quarter | Reported | Guidance's miss | Our miss |
+|---|---|---|---|---|---|
+| Oct to Dec 2023 | US$3.67 to 3.72 billion | $1,260m | $1,231m | 2.4% | 2.1% |
+| Oct to Dec 2024 | US$4.85 to 4.95 billion | $1,525m | $1,393m | 9.5% | 6.6% |
+| Oct to Dec 2025 | US$5.9 to 6.1 billion | $1,935m | $1,989m | 2.7% | 2.1% |
+
+Our method was closer all three times, twice only narrowly, so the verdict does not change. For October to December 2026 guidance (US$6.35 to 6.55 billion) implies $2,032m. The live forecast must beat both that and the fixed benchmark. Sources: DraftKings' third-quarter releases of 2023, 2024 and 2026 read through Quartr; the 2025 range from press copies of its release found by web search.

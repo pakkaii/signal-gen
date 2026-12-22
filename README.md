@@ -30,6 +30,10 @@ The rest of this page gives the reviewed verdicts. Where a table shows a result 
 - **A signal that only confirms what a company already announced is worth nothing.** Neste's refinery shutdowns showed clearly in port traffic, but every one had been announced months earlier.
 - **Failed ideas are demoted.** A failed test subtracts 4 points from an idea's score and a "caution" result subtracts 1, so the ranking in `ideas.csv` reflects the evidence.
 
+## Live forecasts
+
+Forecasts for October to December 2026 are being saved before 18 lines of company results come out, each against a benchmark fixed in advance. The results are collected in [studies/scoreboard/SCOREBOARD.md](studies/scoreboard/SCOREBOARD.md); the [rules](studies/scoreboard/RULES.md) were fixed on 23 December 2026. Two earlier live forecasts, for the game makers CD Projekt and 11 bit studios, both lost.
+
 ## What we did
 
 1. **Gathered ideas.** We started from a list of 593 free data sources in 20 categories (`open-signal-sources.csv`). Each idea pairs one or more sources with one listed company and one figure that company reports.

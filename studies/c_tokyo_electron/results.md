@@ -83,3 +83,5 @@ Two reviewers found, and this version changed:
 `frozen_choices.json`, `scout_note.md`, `extraction/`, `build_reported.py`, `get_data.py`, `score.py` → `score_first_run.txt` (only run), `checks.py`, `checks2.py` (also writes `extraction/slide_spot_checks.csv`), `forecast_live.py`.
 
 Credit: Ministry of Finance, Trade Statistics of Japan, via e-Stat.
+
+A run is scheduled for 5 January 2027; Tokyo Electron should report about 5 February (unconfirmed). The result goes on the [scoreboard](../scoreboard/SCOREBOARD.md) but is not counted in its joint test.
