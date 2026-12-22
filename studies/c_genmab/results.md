@@ -51,7 +51,7 @@ The first run showed 20 of 22 (miss 1.8% against 10.4%). The reviewer found that
 
 ## Where it goes wrong
 
-- **January resets.** The contract fixes a new exchange rate each year, so the first quarter can jump: 9.0% too high in 2020 and 9.9% in 2023.
+- **January resets.** The contract fixes a new exchange rate each year, which may be why two first quarters missed badly: 9.0% too high in 2020 and 9.9% in 2023 (cause not tested).
 - **Deductions change.** In 2024Q2 the forecast was 6.4% too low. The share Genmab pays towards the injected version's technology had fallen after European patents expired in March 2024, a likely but unproven cause.
 - **J&J overpaid** in some countries and corrected it in January 2024, so 2023Q4 mixes two bases. Using the corrected basis changes no win.
 
