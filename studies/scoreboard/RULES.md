@@ -1,0 +1,25 @@
+# Scoreboard rules
+
+Fixed on 23 December 2026, before any October to December 2026 result was out. Changes are allowed only for periods not yet reported, and must be listed at the bottom with a date.
+
+1. **Only early forecasts count.** The forecast must be saved on a day before the company reports. If a period was saved twice, the first row counts.
+2. **The reported figure is the first one the company prints,** on the study's own definition, confirmed a second way. Later restatements are ignored.
+3. **A win** means our forecast was strictly closer than the benchmark. Where the company's own guidance gives a number for the period, we must beat that too. A tie is a loss.
+4. **The benchmark is fixed now,** in [registry.csv](registry.csv). It is the hardest simple forecast each study named. Nothing easier or harder is picked afterwards.
+5. **Void** only if the company stops printing the figure on that definition. The reason is written down before the figure is compared.
+6. **One result never changes a verdict.** A verdict is looked at again after four fresh periods, or three where the study said so earlier (Adani Power, Genmab).
+   - **Up** to worth building: at least 70% of the fresh periods won, a smaller average miss on them, and the whole record, old and new, meets every bar in the [protocol](../DEEP_TEST_PROTOCOL.md) even if one won period is flipped.
+   - **Down** one step: fewer than half won, or an average miss no smaller than the benchmark's, or the whole record no longer meets the bar for its present verdict.
+   - **Otherwise** it stays.
+   - Second lines (role `second`) never move a verdict.
+7. **All main lines together.** The first live period of each main line forms one joint test.
+   - **Pass:** at least 70% won, and a result that good would come from coin flips at most 5% of the time. With all 18 lines that means 13 wins.
+   - **Fail:** fewer than half won. Anything between is inconclusive.
+   - A forecast that was never saved is left out and named.
+   - The coin-flip figure is too kind: some lines are related (three Pakistani vehicle makers, two Embraer lines, four airlines), so luck could do this somewhat more often.
+8. **Main lines** (`main`) are the ones each study said it would watch, where the verdict is caution or better, or too few quarters. Each airline has one main line. Studies recorded as skip are shown but not counted.
+9. **CD Projekt and 11 bit** are shown but not counted in the joint test: their results were already out when these rules were written.
+
+## Changes
+
+None.

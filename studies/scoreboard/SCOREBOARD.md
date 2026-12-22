@@ -1,0 +1,56 @@
+# Live forecast scoreboard
+
+Built 2026-12-23 by `scoreboard.py`; do not edit by hand. How a win is counted: [RULES.md](RULES.md). These are forecasts of reported figures, not investment advice.
+
+No main forecast has been scored yet.
+
+## Main forecasts (18)
+
+These count toward the joint test and, over time, toward each verdict.
+
+| Company | Figure | Period | Ours | To beat | Reported | Our miss | Its miss | Result | Results due |
+|---|---|---|---|---|---|---|---|---|---|
+| Ryanair | guests (saved late December), m | 2026-12 |  |  (same growth as last month) |  |  |  | not saved yet | about 2027-01-05 |
+| Wizz Air | seats (saved late December), thousand | 2026-12 |  |  (same growth as last month) |  |  |  | not saved yet | about 2027-01-05 |
+| Eneva | thermal generation, net, GWh | 2026Q4 |  |  (average of the last 4 quarters) |  |  |  | not saved yet | about 2027-01-18 |
+| Adani Power | units sold, billion units | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-01-22 |
+| Canadian Pacific Kansas City | total revenue, C$ m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-01-27 |
+| easyJet | seats flown (saved late December), thousand | 2026Q4 |  |  (average growth of the last 3 quarters) |  |  |  | not saved yet | about 2027-01-28 |
+| Atlas Honda | net sales, PKR m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-01-29 |
+| USS | auction segment sales, yen m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-02-09 |
+| Genmab | Darzalex royalties, US$ m | 2026Q4 |  |  (guidance less nine months) |  |  |  | not saved yet | about 2027-02-10 |
+| DraftKings | revenue, US$ m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-02-12 |
+| Antofagasta | realised copper price (year-end adjustment), US cents/lb | FY 2026 |  |  (plain average copper price) |  |  |  | not saved yet | about 2027-02-16 |
+| Millat Tractors | net sales, PKR m | 2026Q4 |  |  (average of the same quarter 1 and 2 years ago) |  |  |  | not saved yet | about 2027-02-17 |
+| Indus Motor | net sales, PKR m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-02-19 |
+| MARA | bitcoin produced, BTC | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-02-26 |
+| Lufthansa group | flights (saved late December), flights | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-05 |
+| Labrador Iron Ore Royalty | revenue (Vale prices), C$ m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-03-10 |
+| Embraer | commercial jet revenue, US$ m | 2026Q4 |  |  (same quarter a year ago) |  |  |  | not saved yet | about 2027-03-11 |
+| Embraer | business jet revenue, US$ m | 2026Q4 |  |  (average of the same quarter 1 and 2 years ago) |  |  |  | not saved yet | about 2027-03-11 |
+
+## Other forecasts
+
+Second versions, studies recorded as skip, and early copies. They never move a verdict.
+
+| Company | Figure | Period | Ours | To beat | Reported | Our miss | Its miss | Result | Results due |
+|---|---|---|---|---|---|---|---|---|---|
+| CD Projekt | sales of products, PLN thousand | 2026Q3 | 345,332 | 228,068 (average of the last 4 quarters) |  |  |  | awaiting results, overdue | about 2026-11-24 |
+| 11 bit studios | revenue, PLN thousand | 2026Q3 | 48,892 | 32,214 (average of the last 4 quarters) |  |  |  | awaiting results, overdue | about 2026-11-25 |
+| Ryanair | guests (saved 16 December), m | 2026-12 | 14.09 | 14.50 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
+| Wizz Air | passengers (saved late December), thousand | 2026-12 |  |  (same growth as last month) |  |  |  | not saved yet | about 2027-01-05 |
+| Wizz Air | passengers (saved 16 December), thousand | 2026-12 | 6,582 | 6,424 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
+| Wizz Air | seats (saved 16 December), thousand | 2026-12 | 7,835 | 8,082 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
+| Canadian Pacific Kansas City | total revenue (second fuel term), C$ m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-01-27 |
+| easyJet | passengers (saved late December), thousand | 2026Q4 |  |  (average growth of the last 3 quarters) |  |  |  | not saved yet | about 2027-01-28 |
+| easyJet | passengers (saved 16 December), thousand | 2026Q4 | 22,752 | 23,257 (average growth of the last 3 quarters) |  |  |  | awaiting results | about 2027-01-28 |
+| easyJet | seats flown (saved 16 December), thousand | 2026Q4 | 25,540 | 25,857 (average growth of the last 3 quarters) |  |  |  | awaiting results | about 2027-01-28 |
+| Orsted | UK offshore generation (accounting share), GWh | 2026Q4 |  |  (average of the same quarter 1 and 2 years ago) |  |  |  | not saved yet | about 2027-02-05 |
+| Orsted | UK offshore generation (fixed method), GWh | 2026Q4 |  |  (average of the same quarter 1 and 2 years ago) |  |  |  | not saved yet | about 2027-02-05 |
+| Tokyo Electron | net sales, yen m | 2026Q4 |  |  (average of the same quarter 1 and 2 years ago) |  |  |  | not saved yet | about 2027-02-05 |
+| Antofagasta | realised copper price (fixed method), US cents/lb | FY 2026 |  |  (plain average copper price) |  |  |  | not saved yet | about 2027-02-16 |
+| Malta International Airport | July to December revenue (passengers only), EUR m | 2026H2 |  |  (a year ago x last half's growth) |  |  |  | not saved yet | about 2027-02-26 |
+| Lufthansa group | flights (saved 16 December), flights | 2026Q4 | 225,683 | 232,667 (a year ago x latest growth) |  |  |  | awaiting results | about 2027-03-05 |
+| Labrador Iron Ore Royalty | revenue (World Bank price), C$ m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-03-10 |
+
+Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
