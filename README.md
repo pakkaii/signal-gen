@@ -2,7 +2,7 @@
 
 Can free, public data forecast a listed company's reported results before the company reports them?
 
-This repository holds 359 forecasting ideas built from a list of 589 free data sources, and the results of testing 176 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 25 companies and families. Every result first recorded as a pass was then reviewed independently, and 8 of 19 now stand: six survived the review, and two were lowered and then restored by a re-test. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
+This repository holds 359 forecasting ideas built from a list of 589 free data sources, and the results of testing 177 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 26 companies and families. Every result first recorded as a pass was then reviewed independently, and 8 of 19 now stand: six survived the review, and two were lowered and then restored by a re-test. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
 
 Findings as of 19 December 2026. Nothing here is investment advice.
 
@@ -25,7 +25,7 @@ The rest of this page gives the reviewed verdicts. Where a table shows a result 
   - Eurocontrol's free daily flight counts forecast Ryanair's monthly guests (29 of 35 months from 2024 on, miss 0.58% against 2.14%) and Wizz Air's monthly seats (30 of 35, 0.63% against 3.17%), with the last three days of each month left out.
 - **Store counts work for 3 of 58 chains, not 11.** The first test compared only with "same openings as last quarter" and dropped quarters where the scraped count disagreed with the reported one, which is hindsight. Seven of the ten reviewed passes were downgraded. The other 48 chains were tested the same way and not reviewed; their verdicts can only be weaker than recorded.
 - **Four other first passes were downgraded.** Volkswagen has 11 quarters outside 2020 to 2023 where the rule needs 12. Sands China and Okuma lost their win rate against "same as last quarter". CEZ's own power plants post nuclear output every working day, so that signal has no lead.
-- **Many tested ideas cut the average miss without winning reliably.** 74 of the 176 tested are recorded as "caution": typically the signal is closer on average but beats the simple forecast in fewer than 70% of quarters, or only in the 2020 to 2023 swings.
+- **Many tested ideas cut the average miss without winning reliably.** 75 of the 177 tested are recorded as "caution": typically the signal is closer on average but beats the simple forecast in fewer than 70% of quarters, or only in the 2020 to 2023 swings.
 - **Market-wide signals were mostly weak.** Five of the six market studies found little or no link, and the sixth explained the price level but not its timing. In four, most of the link came from the 2020 to 2023 crisis years or from one disaster year.
 - **A signal that only confirms what a company already announced is worth nothing.** Neste's refinery shutdowns showed clearly in port traffic, but every one had been announced months earlier.
 - **Failed ideas are demoted.** A failed test subtracts 4 points from an idea's score and a "caution" result subtracts 1, so the ranking in `ideas.csv` reflects the evidence.
@@ -173,6 +173,7 @@ Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_
 | 40 | Fanuc on Japan's monthly machine tool orders (JMTBA) | Skip | Industry orders times last year's ratio of Fanuc's FA orders to them beat 'same as last quarter' in only 8 of 17 quarters outside 2020 to 2023 (miss 14.1% against 14.8%); Fanuc's share of the industry swings between 9% and 21%. See [studies/c_fanuc/results.md](studies/c_fanuc/results.md). |
 | 41 | J.B. Hunt on weekly rail container counts (STB) | Skip | Containers loaded by BNSF, Norfolk Southern and CSX, times last year's loads per container, beat 'same quarter a year ago' in 10 of 18 quarters outside 2020 to 2023 (miss 4.1% against 3.8%), though 7 of the last 8. See [studies/c_jbhunt/results.md](studies/c_jbhunt/results.md). |
 | 42 | Tokyo Electron on Japan's exports of chip-making machines (customs, e-Stat) | Skip | Tokyo Electron's own half-year and full-year forecasts beat the export forecast in all 9 quarters they cover; with them counted, 4 of 11 wins outside 2020 to 2023. Against the seasonal average alone, 8 of 11, but only 11 quarters since its 2021 accounting change. See [studies/c_tokyo_electron/results.md](studies/c_tokyo_electron/results.md). |
+| 43 | American Airlines' fuel price per gallon on all-airline fuel data (BTS) and diesel | Caution | The industry's fuel price plus American's usual gap beat the benchmark (the company's own guidance where given, else last quarter's price) in 12 of 18 quarters outside 2020 to 2023 (miss 1.9% against 2.6%). It adds almost nothing when American gives guidance; the gain comes from 2025, when none was found. One input was late in 5 quarters. See [studies/c_american_airlines/results.md](studies/c_american_airlines/results.md). |
 | Audit | Checkpoint audit of the tests of 17 and 18 December by six independent auditors | Orsted and TUI changed to not testable; Antofagasta to failed; Suburban numbers corrected | No use of future data and no misread company figure that changed a result. Four habits were written into the protocol as rules (caution versus skip; newest published figure as a simple forecast; not testable when the fixed signal cannot be built; calendar cut for 2020 to 2023). See [studies/CHECKPOINT_2026-12-18.md](studies/CHECKPOINT_2026-12-18.md). |
 
 **Rule change, 21 November 2026.** A signal no longer has to beat the company's own guidance to count. Companies miss their guidance, and the gap between results and guidance is what moves the share price. Cameco and Robert Half, first recorded as "no lead" because the company's guidance forecast better, are now "caution". "No lead" is kept for companies that publish the actual figure first. Version 2 of the deep-test protocol also requires alternative data (satellite, ship and flight tracking, web and app data, store scrapers) in every test, and pools similar companies so the models have enough data.
@@ -244,12 +245,12 @@ The failures fell into seven patterns. Each shows something to check before trus
 | Test verdict | Penalty | Ideas |
 |---|---|---|
 | Passed | 0 | 8 |
-| Caution | -1 | 74 |
+| Caution | -1 | 75 |
 | Too few quarters to judge | 0 | 12 |
 | Not testable | 0 | 9 |
 | Failed | -4 | 70 |
 | Failed: no lead | -4 | 3 |
-| Not tested | 0 | 183 |
+| Not tested | 0 | 182 |
 
 The penalty is worked out automatically from the `test result` column (see `test_verdict` in `build/build_ideas.py`). Ties are broken by the share score, then by name. The top untested ideas outrank the passed ones because they score higher on the five measures. A pass confirms an idea works; it does not add points.
 

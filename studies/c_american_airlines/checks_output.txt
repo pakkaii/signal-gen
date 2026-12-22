@@ -1,0 +1,13 @@
+1 margin (bar miss - our miss, points), outside 2020-23:
+   {'2018Q2': 0.33, '2018Q3': 0.5, '2018Q4': 1.98, '2019Q1': 0.78, '2019Q2': -0.64, '2019Q3': 1.66, '2019Q4': -0.23, '2024Q1': 0.18, '2024Q2': -1.33, '2024Q3': 4.34, '2024Q4': 0.61, '2025Q1': 3.62, '2025Q2': 5.51, '2025Q3': 3.14, '2025Q4': -1.28, '2026Q1': -8.83, '2026Q2': -0.32, '2026Q3': 1.47}
+   wins by under 0.5 pt: 2  losses by under 0.5 pt: 2
+2 guidance only / no-guidance quarters, outside: 9/14  1.86 v 1.89 | 3/4  2.10 v 4.85
+3 without 2018Q3 and 2019Q4 (guidance seen only in search excerpts): 11/16  2.02 v 2.73
+4 signed miss: outside mean 0.8  too high 13 of 18 | last 8 mean 0.89 too high 5
+5 without 2026 (price spike): 11/15  1.52 v 2.80 | 2018-19: 5/7  1.20 v 1.82 | 2024-26: 7/11  2.36 v 3.01
+6 American minus industry, cents a gallon: 2018-19 0.6 to 8.7 | 2024-26 3.1 to 20.1; mean yearly: {2018: 5.9, 2019: 5.8, 2020: 0.7, 2021: 7.0, 2022: 15.9, 2023: 11.4, 2024: 5.4, 2025: 5.5, 2026: 13.7}
+7 month-3 estimate from diesel v industry actual: mean abs error 5.1% (outside), worst {Period('2026Q1', 'Q-DEC'): 23.6, Period('2020Q2', 'Q-DEC'): 17.6, Period('2022Q1', 'Q-DEC'): 14.2, Period('2026Q3', 'Q-DEC'): 13.9}
+8 noise 0.5% on the forecast: wins of 18, 5th/50th/95th pct [10. 12. 13.]
+9 guidance before each win by age: days from guidance to forecast date, outside: {'2018Q2': 73, '2018Q3': 74, '2018Q4': 75, '2019Q1': 74, '2019Q2': 73, '2019Q3': 75, '2019Q4': 76, '2024Q1': 27, '2024Q2': 41, '2024Q3': 75, '2024Q4': 76, '2026Q1': 22, '2026Q2': 76, '2026Q3': 77}
+10 size: average miss outside = 4.9 cents a gallon (bar 6.3); on about 1.1bn gallons a quarter = $54m v $69m
+11 days to American's own post-quarter update, when one was found: [3, 1, 2, 1, 2, 1, 5, 5, 4, 3, 4, 4, 3, 4, 4] last such quarter 2023Q1
