@@ -1,0 +1,57 @@
+1. Without the 2018 segment break (2018Q1-Q4 use 2017 revenue printed with services as the year-ago base)
+   {'outside 2020-23': '30/39 miss 4.79% v 14.7%', 'before last 8': '25/31 miss 4.74% v 15.2%', 'last 8': '5/8 miss 4.97% v 12.77%'}
+   2018 quarters: [('2018Q1', 35.5, 67.6), ('2018Q2', 21.0, 43.8), ('2018Q3', 25.9, 121.4), ('2018Q4', 32.7, -4.6)]
+
+2. Weight on the larger E-Jets (frozen 1.4; side checks only)
+  w=1.0: {'outside 2020-23': '33/43 miss 7.73% v 18.85%', 'before last 8': '28/35 miss 8.79% v 20.24%', 'last 8': '5/8 miss 3.08% v 12.77%'}
+  w=1.2: {'outside 2020-23': '36/43 miss 7.03% v 18.85%', 'before last 8': '31/35 miss 7.69% v 20.24%', 'last 8': '5/8 miss 4.13% v 12.77%'}
+  w=1.4: {'outside 2020-23': '33/43 miss 7.02% v 18.85%', 'before last 8': '28/35 miss 7.49% v 20.24%', 'last 8': '5/8 miss 4.97% v 12.77%'}
+  w=1.6: {'outside 2020-23': '33/43 miss 7.86% v 18.85%', 'before last 8': '27/35 miss 8.37% v 20.24%', 'last 8': '6/8 miss 5.66% v 12.77%'}
+  w=2.0: {'outside 2020-23': '28/43 miss 10.26% v 18.85%', 'before last 8': '24/35 miss 10.99% v 20.24%', 'last 8': '4/8 miss 7.03% v 12.77%'}
+
+3. Bias: average signed miss of the form (+ = too high), by era
+  2012Q1-2015Q4: mean -3.7%, too low in 11 of 16
+  2016Q1-2019Q4: mean +8.7%, too low in 6 of 16
+  2020Q1-2023Q4: mean +0.2%, too low in 7 of 16
+  2024Q1-2026Q4: mean -3.8%, too low in 8 of 11
+
+4. Margins outside 2020-23 (year-ago miss - form miss, points), closest first
+quarter  margin
+ 2025Q4    -0.5
+ 2025Q2    -1.6
+ 2015Q3     2.3
+ 2016Q2     2.4
+ 2012Q3    -2.8
+ 2014Q3    -3.0
+ 2014Q1    -3.3
+ 2015Q2     3.5
+ 2019Q3    -4.0
+ 2026Q2     4.0
+  33/43 = 77%: wins can drop to 31/43 (72%) and still meet 70%; within 2 points: 0 wins
+
+5. Last 8 (seen: 2025Q3, 2026Q3)
+quarter  deliveries  form%  count_form%  year_ago%
+ 2024Q4          31   -7.3         -5.1      -23.4
+ 2025Q1           7   -5.2         -0.6       -0.6
+ 2025Q2          19   -5.7         -4.1       -4.1
+ 2025Q3          20   -7.2         -4.3      -23.4
+ 2025Q4          32    1.2          4.0        0.7
+ 2026Q1          10   -2.5         -1.5      -31.1
+ 2026Q2          20   -3.7         -2.8       -7.7
+ 2026Q3          22   -7.0         -2.3      -11.2
+
+6. Lead (results date - assumed delivery release, quarter end + 3 days): min 20 median 34 days. The delivery release itself could not be read (embraer.com terms forbid downloads); the scout measured 2 Oct 2026 for Q3 2026.
+
+7. Delivery release day (the review found the separate releases came 10-22 days after the quarter in 2012-2025, about 3 days in 2026):
+  day 3: {'outside 2020-23': '33/43 miss 7.02% v 18.85%', 'before last 8': '28/35 miss 7.49% v 20.24%', 'last 8': '5/8 miss 4.97% v 12.77%'}  no lead (outside 2020-23): 0
+  day 10: {'outside 2020-23': '33/43 miss 7.02% v 18.85%', 'before last 8': '28/35 miss 7.49% v 20.24%', 'last 8': '5/8 miss 4.97% v 12.77%'}  no lead (outside 2020-23): 0
+  day 15: {'outside 2020-23': '33/43 miss 7.02% v 18.85%', 'before last 8': '28/35 miss 7.49% v 20.24%', 'last 8': '5/8 miss 4.97% v 12.77%'}  no lead (outside 2020-23): 0
+  day 22: {'outside 2020-23': '33/43 miss 7.02% v 18.85%', 'before last 8': '28/35 miss 7.49% v 20.24%', 'last 8': '5/8 miss 4.97% v 12.77%'}  no lead (outside 2020-23): 0
+  day 25: {'outside 2020-23': '32/43 miss 7.02% v 18.85%', 'before last 8': '27/35 miss 7.49% v 20.24%', 'last 8': '5/8 miss 4.97% v 12.77%'}  no lead (outside 2020-23): 2
+  day 30: {'outside 2020-23': '21/43 miss 7.02% v 18.85%', 'before last 8': '16/35 miss 7.49% v 20.24%', 'last 8': '5/8 miss 4.97% v 12.77%'}  no lead (outside 2020-23): 15
+
+8. Noise: one jet moved between the E1 (weight 1) and E2 (weight 1.4) groups, up or down, in a random half of quarters; 1000 trials
+  outside bar held in 100% of trials; before-last-8 bar in 100%; last 8 at least 5 of 8 in 100%
+
+9. Noise, harsher (as in the review): one jet added to or removed from one group (E1 or E2, at random) in a random half of quarters; 1000 trials
+  outside bar held in 92% of trials; before-last-8 bar in 99%; last 8 at least 5 of 8 in 69%

@@ -660,3 +660,23 @@ NEW_ROWS += [
 TEST_RESULT.update({
     "DraftKings (state gaming revenue by operator)": _ct("c_draftkings") + "promising but too few quarters to trust. DraftKings' own gross gaming revenue in New York, New Jersey and Massachusetts, as growth on a year earlier applied to last year's revenue with a recent-ratio adjustment, beat the hardest simple forecast in 10 of the 11 quarters from 2024 (miss 5.1% against 17.9%) and 8 of the last 8; against 'same as last quarter' 8 of 11. All 11 were seen before freezing and the edge before the last 8 was small (4 of 7), so it is held at caution until more quarters arrive. Rush Street Interactive was left out by the 15% coverage rule (5 to 15% of its revenue) and also did badly (3 of 11). FanDuel could not be included: Flutter's US revenue is not scriptable within its terms. Ohio posts too late for the forecast date and was left out.",
 })
+
+# Embraer on its own quarterly commercial jet deliveries (studies/c_embraer), 22 Dec 2026; new idea 13 of the 18 Dec idea run. Company figures and delivery counts read through Quartr (owner's standing permission). Checked by two independent reviewers.
+NEW_ROWS += [
+    R("Aerospace & defence", "Embraer", "EMBJ, NYSE; EMBJ3, B3",
+      "Quarterly Commercial Aviation segment revenue (Q3 2026: US$696m)",
+      "Embraer's own commercial jet deliveries in the quarter, weighted by size (E170/E175 x 1, larger E-Jets and E2s x 1.4), at last year's revenue per weighted jet for the same quarter.",
+      "Embraer quarterly deliveries",
+      "Commercial Aviation revenue is mostly jets delivered; the count is the company's own, out weeks before results.",
+      "Delivery release 3 to 22 days after the quarter; results 3 to 12 weeks after the quarter.",
+      "About 10 days to 11 weeks (delivery release dates from press coverage; assumed for most quarters)",
+      "About 30% of Embraer's revenue (the Commercial Aviation segment)",
+      "Earnings releases from 2011 (deliveries by model to 2024Q3, then E1/E2)", "59 scored (43 outside 2020 to 2023)", "Quarterly",
+      "Last 8 exactly 5 of 8 (3 of 6 unseen); 2018 segment change; recent forecasts run low; embraer.com cannot be scripted.",
+      "embraer.com terms forbid copying or downloading; figures read through Quartr with the owner's permission. A live forward test needs the two delivery numbers entered by hand.",
+      (4, 3, 5, 2, 4),
+      "https://ri.embraer.com.br/en/ ; see studies/c_embraer/reported.csv (Quartr page link per figure)"),
+]
+TEST_RESULT.update({
+    "Embraer": _ct("c_embraer") + "build with caution, close to worth building (two independent reviewers). Embraer's own commercial jet deliveries, weighted by size, at last year's revenue per weighted jet beat 'same quarter a year ago' in 33 of 43 quarters outside 2020 to 2023 (miss 7.0% against 18.9%) and 28 of 35 before the last 8; without the 2018 segment change, 30 of 39. Held below worth building because the last 8 are exactly 5 of 8 (3 of 6 unseen, any flipped win fails that bar) and recent forecasts run low (7 of the last 8). Delivery counts and revenue were read from the earnings releases through Quartr; embraer.com's terms forbid scripted downloads, so a forward test needs the delivery counts entered by hand.",
+})
