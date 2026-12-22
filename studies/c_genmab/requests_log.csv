@@ -1,0 +1,6 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-22T14:36:08+00:00,www.genmab.com,GET,https://www.genmab.com/robots.txt,200,233,,
+2026-12-22T14:37:40+00:00,www.genmab.com,GET,https://www.genmab.com/sitemap.xml,200,293,"Tue, 22 Dec 2026 14:37:40 GMT",data/site/sitemap.xml
+2026-12-22T14:37:50+00:00,www.genmab.com,GET,https://www.genmab.com/,200,153801,,data/site/home.html
+2026-12-22T14:38:00+00:00,www.genmab.com,GET,https://www.genmab.com/sitemap-view-1.xml,200,16546,"Tue, 22 Dec 2026 14:38:01 GMT",data/site/sitemap1.xml
+2026-12-22T14:38:37+00:00,www.genmab.com,GET,https://www.genmab.com/terms-of-use,200,153809,,data/site/terms.html

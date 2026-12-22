@@ -1,18 +1,20 @@
-"""Embraer Executive Aviation revenue from its own business-jet deliveries: frozen_choices.json. Run once; output kept in score_first_run.txt."""
+"""Embraer Executive Aviation revenue from its own business-jet deliveries: frozen_choices.json + frozen_amendment.json. Run once; output kept in score_first_run.txt."""
 import pathlib, sys
 H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H.parent))
 import numpy as np, pandas as pd
 from trio_score import report, simple, load, getter
 X = H / "extraction"; Q = lambda s: pd.Period(s, "Q"); D = lambda n: pd.Timedelta(days=n)
-R = load(X / 'exec_reported.csv'); G = pd.read_csv(X / 'exec_guidance.csv'); G['given_on'] = pd.to_datetime(G.given_on)
+R = load(X / 'exec_reported.csv'); R.loc[Q('2022Q2'), 'results_date'] = pd.Timestamp('2022-08-04')
+DD = pd.read_csv(X / 'delivery_dates.csv'); DD = dict(zip(pd.PeriodIndex(DD.quarter, freq='Q'), pd.to_datetime(DD.delivery_release_date)))
+G = pd.read_csv(X / 'exec_guidance.csv'); G['given_on'] = pd.to_datetime(G.given_on)
 WT = {'form': lambda k: 4.0 if k <= Q('2014Q4') else 2.5, 'w2.5 throughout': lambda k: 2.5, 'w2.0': lambda k: 2.0, 'w3.0': lambda k: 3.0, 'plain count': lambda k: 1.0}
 
 
-def build(day=22, start='2012Q1'):
+def build(day=22, start='2012Q1', dated=True):
     rows = []
     for q in pd.period_range(start, '2026Q3', freq='Q'):
         if q not in R.index: continue
-        fd = q.end_time.normalize() + D(day); g = getter(R, fd); rev = lambda k: g('exec_revenue_usd_m', k)
+        fd = DD[q] if dated and q in DD else q.end_time.normalize() + D(day); g = getter(R, fd); rev = lambda k: g('exec_revenue_usd_m', k)
         n = lambda k, w: R.light_jets.get(k, np.nan) + w * R.larger_jets.get(k, np.nan)
         r = dict(quarter=str(q), results_date=R.results_date[q], forecast_date=fd, actual=R.exec_revenue_usd_m[q], light=R.light_jets[q], larger=R.larger_jets[q])
         for f, w in WT.items(): r[f] = rev(q - 4) * n(q, w(q)) / n(q - 4, w(q - 4))

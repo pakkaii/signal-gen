@@ -1,0 +1,8 @@
+{
+ "written": "2026-12-22, after collection and before any forecast was scored.",
+ "why": "The collector found that Embraer's delivery release came later than 22 days after quarter end in 16 of 30 quarters looked up (26 to 52 days, 2018Q4 to 2023Q4). The frozen forecast date assumed 22 days everywhere.",
+ "change_1": "Forecast date = the actual date of the delivery release where found (extraction/delivery_dates.csv, 30 quarters); quarter end + 22 days elsewhere. Lead is measured from it. The form, weights, rivals and bars are unchanged.",
+ "change_2": "2022Q2: results date set to 2022-08-04, the original release (Quartr holds only the reissue of 14 Nov 2022), as in the commercial-jet test.",
+ "follows_from_change_1": "For 2018Q4 the latest guidance public on the forecast date (11 Feb 2019) is the notice of 16 Jan 2019 (about US$1,100m), given after the year had ended. It is used, because the rule says the latest public figure. The result with the last ordinary range (1,350-1,500) is shown in the checks.",
+ "seen_note": "The collector's report showed yearly segment totals for 2010, 2017, 2024 and 2025 and quarterly revenue for 2017 and 2018. No forecast had been worked out."
+}
