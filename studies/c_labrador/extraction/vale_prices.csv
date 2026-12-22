@@ -1,0 +1,40 @@
+quarter,price_date,pellet_usd,fines_usd,pellet_usd_prev,fines_usd_prev,doc_type,source_file,first_printed,note
+2017Q1,2017-04-27,115.96,75.78,92.27,69.40,results,2017-04-27_0001104659-17-026579.htm,yes,
+2017Q2,2017-07-27,106.7,51.3,116.0,75.8,results,2017-07-27_0001104659-17-047202.htm,yes,Price table is a picture; values from the text. The 3Q17 release prints 106.68 and 51.35.
+2017Q3,2017-10-26,109.71,67.17,106.68,51.35,results,2017-10-26_0001104659-17-063846.htm,yes,
+2017Q4,2018-02-28,104.71,63.10,109.71,67.17,results,2018-02-28_0001104659-18-013024.htm,yes,
+2018Q1,2018-04-26,120.78,66.41,104.71,63.10,results,2018-04-26_0001104659-18-026869.htm,yes,
+2018Q2,2018-10-25,114.7,62.7,120.8,,results,2018-10-25_0001104659-18-063757.htm,yes,"Pellets 114.7 (previous 120.8) were in the 2Q18 release of 2018-07-26 (2018-07-26_0001104659-18-047195.htm). Its fines price is only in a picture: the text gives a fall of US$ 3.7/t, i.e. 66.4 - 3.7 = 62.7. Fines are first printed as text in the 3Q18 release, so that later date is used."
+2018Q3,2018-10-25,114.2,67.0,114.7,62.7,results,2018-10-25_0001104659-18-063757.htm,yes,
+2018Q4,2019-03-28,120.1,68.4,114.2,67.0,results,2019-03-28_0001104659-19-018066.htm,yes,"Release filed late, 87 days after quarter end."
+2019Q1,2019-05-10,135.9,81.1,120.1,68.4,results,2019-05-10_0001104659-19-028354.htm,yes,
+2019Q2,2019-08-01,147.1,94.6,135.9,81.1,results,2019-08-01_0001104659-19-043163.htm,yes,
+2019Q3,2019-10-25,144.1,89.2,147.1,94.6,results,2019-10-25_0001104659-19-056220.htm,yes,
+2019Q4,2020-02-21,125.7,83.5,144.1,89.2,results,2020-02-21_0001104659-20-023553.htm,yes,
+2020Q1,2020-04-29,116.55,83.80,,,results,2020-07-06_0001104659-20-080930.htm,no,"DATE = the day of Vale's full results for the quarter (Quartr event list; SEC filing index for 2024Q4 and 2025Q2), filled in before scoring; a production report may have printed the prices earlier. 1Q20 results release not on disk. Values from a later 1Q20 financial review filed 2020-07-06 (116.55 and 83.80), same as the 2Q20 release's comparative (116.6 and 83.8). Quarter's financial statements were filed 2020-04-29."
+2020Q2,2020-07-30,129.4,88.9,116.6,83.8,results,2020-07-30_0001104659-20-088151.htm,yes,
+2020Q3,2020-10-29,141.2,112.1,129.4,88.9,results,2020-10-29_0001104659-20-119161.htm,yes,
+2020Q4,2021-02-26,152.6,130.7,141.2,112.1,results,2021-02-26_0001104659-21-028608.htm,yes,
+2021Q1,2021-04-27,192.6,155.5,152.6,130.7,results,2021-04-27_0001104659-21-055305.htm,yes,"Annex of the same release misprints the 4Q20 pellet price as 206.0; its main table and the 4Q20 release say 152.6. Fines restated to 157.2 in the 1Q22 release (apparently because the Midwestern System, being sold, was taken out)."
+2021Q2,2021-07-29,254.7,182.8,192.6,,results,2021-07-29_0001104659-21-097233.htm,yes,"Values from the text. Previous fines price not printed, only the rise of US$ 27.3/t (182.8 - 27.3 = 155.5, as first printed for 1Q21)."
+2021Q3,2021-10-29,249.9,126.7,254.7,182.8,results,2021-10-29_0001104659-21-131409.htm,yes,"Fines restated to 127.2 in the 3Q22 release (apparently because the Midwestern System, being sold, was taken out)."
+2021Q4,2022-02-25,182.6,107.2,,,results,2022-05-02_0001292814-22-002044.htm,no,"DATE = the day of Vale's full results for the quarter (Quartr event list; SEC filing index for 2024Q4 and 2025Q2), filled in before scoring; a production report may have printed the prices earlier. 4Q21 results release not on disk; the 4Q21 production report has no prices. Values are the comparative in the 1Q22 release filed 2022-05-02, apparently without the Midwestern System, so fines may differ slightly from first print. Year's financial statements were filed 2022-02-25."
+2022Q1,2022-05-02,194.6,141.4,182.6,107.2,results,2022-05-02_0001292814-22-002044.htm,yes,From here fines apparently exclude the Midwestern System (being sold); previous quarter printed on the same basis.
+2022Q2,2022-07-29,201.3,113.3,,,results,2022-10-28_0001292814-22-004178.htm,no,"DATE = the day of Vale's full results for the quarter (Quartr event list; SEC filing index for 2024Q4 and 2025Q2), filled in before scoring; a production report may have printed the prices earlier. 2Q22 results release not on disk. Values are the comparative in the 3Q22 release filed 2022-10-28. Quarter's financial statements were filed 2022-07-28."
+2022Q3,2022-10-28,194.3,92.6,201.3,113.3,results,2022-10-28_0001292814-22-004178.htm,yes,
+2022Q4,2023-02-17,165.6,95.6,,,production,2024-01-29_0001292814-24-000242.htm,no,"DATE = the day of Vale's full results for the quarter (Quartr event list; SEC filing index for 2024Q4 and 2025Q2), filled in before scoring; a production report may have printed the prices earlier. 4Q22 results release not on disk; the 4Q22 production report has no prices. Values are the year-ago column of the 4Q23 production report filed 2024-01-29. Year's financial statements were filed 2023-02-16."
+2023Q1,2023-04-27,162.5,108.6,,,results,2023-06-07_0001292814-23-002571.htm,no,"DATE = the day of Vale's full results for the quarter (Quartr event list; SEC filing index for 2024Q4 and 2025Q2), filled in before scoring; a production report may have printed the prices earlier. 1Q23 production report and results release not on disk. Values from a 1Q23 financial review filed 2023-06-07, same as the comparative in the 2Q23 production report. Quarter's financial statements were filed 2023-04-27."
+2023Q2,2023-07-19,160.4,98.5,162.5,108.6,production,2023-07-19_0001292814-23-003105.htm,yes,First production report on disk that prints prices.
+2023Q3,2023-10-27,161.2,105.1,160.4,98.5,results,2023-10-27_0001292814-23-004329.htm,no,"3Q23 production report (filed 2023-10-18 as page images, not on disk) probably printed these first; the date given is the results release, so it is on the late side."
+2023Q4,2024-01-29,163.4,118.3,161.2,105.1,production,2024-01-29_0001292814-24-000242.htm,yes,
+2024Q1,2024-04-17,171.9,100.7,163.4,118.3,production,2024-04-17_0001292814-24-001407.htm,yes,
+2024Q2,2024-07-17,157.2,98.2,171.9,100.7,production,2024-07-17_0001292814-24-002767.htm,yes,
+2024Q3,2024-10-16,148.2,90.6,157.2,98.2,production,2024-10-16_0001292814-24-003767.htm,yes,
+2024Q4,2025-02-20,143.0,93.0,,,production,2025-04-16_0001292814-25-001494.htm,no,"DATE = the day of Vale's full results for the quarter (Quartr event list; SEC filing index for 2024Q4 and 2025Q2), filled in before scoring; a production report may have printed the prices earlier. 4Q24 production report (filed 2025-01-28 as page images) and results release not on disk. Values are the comparative in the 1Q25 production report filed 2025-04-16. Year's financial statements were filed 2025-02-20."
+2025Q1,2025-04-16,140.8,90.8,143.0,93.0,production,2025-04-16_0001292814-25-001494.htm,yes,
+2025Q2,2025-08-01,134.1,85.1,140.8,90.8,results,2025-09-15_0001292814-25-003297.htm,no,"DATE = the day of Vale's full results for the quarter (Quartr event list; SEC filing index for 2024Q4 and 2025Q2), filled in before scoring; a production report may have printed the prices earlier. 2Q25 production report (filed 2025-07-23 as page images) not on disk. Values from the 2Q25 results release in a text copy filed 2025-09-15. Quarter's financial statements were filed 2025-08-01."
+2025Q3,2025-10-22,130.8,94.4,134.1,85.1,production,2025-10-22_0001292814-25-003583.htm,yes,
+2025Q4,2026-01-27,131.4,95.4,130.8,94.4,production,2026-01-27_0001292814-26-000189.htm,yes,
+2026Q1,2026-04-17,133.8,95.8,131.4,95.4,production,2026-04-17_0001292814-26-002376.htm,yes,
+2026Q2,2026-07-22,137.0,95.0,133.8,95.8,production,2026-07-22_0001292814-26-003838.htm,yes,
+2026Q3,2026-10-30,134.0,85.1,137.0,95.0,results,2026-10-30_0001292814-26-005058.htm,yes,No separate production report this quarter: it was merged into the results release.

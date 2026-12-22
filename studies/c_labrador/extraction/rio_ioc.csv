@@ -1,0 +1,34 @@
+quarter,rio_date,pellets_kt,concentrate_kt,pellets_kt_prev,concentrate_kt_prev,basis,first_printed,source_url,page,note
+2018Q3,2018-10-16,2825,2590,,,100%,later print,https://web.quartr.com/m/documents/105363,24,"figures from the 16 Oct 2019 review; release date of this quarter's own review confirmed by web search text; own review's search text gives total sales 5.4 Mt, matching 5415; previous quarter not in that table"
+2018Q4,2019-01-18,2581,2653,2825,2590,100%,later print,https://web.quartr.com/m/documents/105363,24,figures from the 16 Oct 2019 review; release date of this quarter's own review confirmed by web search text; full-year 2018 total sales 15049 in Rio's January 2020 review; 20-F search text gives 15.0 Mt
+2019Q1,2019-04-16,2684,878,2581,2653,100%,later print,https://web.quartr.com/m/documents/105363,24,figures from the 16 Oct 2019 review; release date of this quarter's own review confirmed by web search text; own review's split not found in search text
+2019Q2,2019-07-16,2424,2239,2684,878,100%,later print,https://web.quartr.com/m/documents/105363,24,figures from the 16 Oct 2019 review; release date of this quarter's own review confirmed by web search text; own review's split not found in search text
+2019Q3,2019-10-16,2093,2427,2424,2239,100%,yes,https://web.quartr.com/m/documents/105363,24,table row label 'Sales'
+2019Q4,2020-01-17,2406,2083,2093,2427,100%,yes,https://web.quartr.com/m/documents/1831507,21,table row label 'Shipments'; same table prints IOC total sales equal to IOC total shipments
+2020Q1,2020-04-17,3013,1713,2406,2083,100%,yes,https://web.quartr.com/m/documents/105808,26,table row label 'Shipments'; same table prints IOC total sales equal to IOC total shipments
+2020Q2,2020-07-17,2248,2402,3013,1713,100%,yes,https://web.quartr.com/m/documents/106098,23,table row label 'Shipments'
+2020Q3,2020-10-16,2347,2307,2248,2402,100%,yes,https://web.quartr.com/m/documents/106378,24,table row label 'Shipments'
+2020Q4,2021-01-19,2620,1970,2347,2307,100%,yes,https://web.quartr.com/m/documents/107228,28,table row label 'Shipments'
+2021Q1,2021-04-20,2515,1735,2620,1970,100%,yes,https://web.quartr.com/m/documents/1878484,26,table row label 'Shipments'
+2021Q2,2021-07-16,2220,1785,2515,1735,100%,yes,https://web.quartr.com/m/documents/110003,27,table row label 'Shipments'
+2021Q3,2021-10-15,2340,1795,2220,1785,100%,yes,https://web.quartr.com/m/documents/113044,28,table row label 'Shipments'
+2021Q4,2022-01-18,2914,1684,2340,1795,100%,yes,https://web.quartr.com/m/documents/116271,28,table row label 'Shipments'
+2022Q1,2022-04-20,2405,1022,2914,1684,100%,yes,https://web.quartr.com/m/documents/1877916,29,table row label 'Shipments'
+2022Q2,2022-07-15,2527,1845,2405,1022,100%,yes,https://web.quartr.com/m/documents/124214,29,table row label 'Shipments'
+2022Q3,2022-10-18,2457,2241,2527,1845,100%,yes,https://web.quartr.com/m/documents/135641,27,table row label 'Shipments'
+2022Q4,2023-01-17,1764,1999,2457,2241,100%,yes,https://web.quartr.com/m/documents/128779,30,table row label 'Shipments'
+2023Q1,2023-04-20,1947,1676,1764,1999,100%,yes,https://web.quartr.com/m/documents/153107,26,table row label 'Shipments'; Quartr event time 2023-04-19 06:00 UTC is the day before the printed date
+2023Q2,2023-07-19,2302,2124,1947,1676,100%,yes,https://web.quartr.com/m/documents/193434,30,table row label 'Shipments'
+2023Q3,2023-10-17,1815,2098,2302,2124,100%,yes,https://web.quartr.com/m/documents/245540,28,table row label 'Shipments'; Quartr event time 2023-10-16 20:00 UTC is the day before the printed date
+2023Q4,2024-01-16,2331,2037,1815,2098,100%,yes,https://web.quartr.com/m/documents/304325,30,table row label 'Shipments'; Quartr event time 2024-01-15 21:00 UTC is the day before the printed date
+2024Q1,2024-04-17,2542,1978,2331,2037,100%,yes,https://web.quartr.com/m/documents/353180,27,table row label 'Shipments'; Quartr event time 2024-04-16 22:00 UTC is the day before the printed date
+2024Q2,2024-07-16,2449,1678,2542,1978,100%,yes,https://web.quartr.com/m/documents/401574,29,table row label 'Shipments'; Quartr event time 2024-07-15 22:30 UTC is the day before the printed date
+2024Q3,2024-10-16,1971,2090,2449,1678,100%,yes,https://web.quartr.com/m/documents/496735,28,table row label 'Shipments'; Quartr event time 2024-10-15 20:00 UTC is the day before the printed date
+2024Q4,2025-01-16,2310,1942,1971,2090,100%,yes,https://web.quartr.com/m/documents/1820300,26,table row label 'Shipments'
+2025Q1,2025-04-16,2308,1100,2310,1942,100%,later print,https://web.quartr.com/m/documents/2012737,32,"figures from the 16 Jul 2025 review: the 16 Apr 2025 review (Quartr document 1895226) has no tables and points to an Excel file on Rio's site; the newswire text on Rio's April release (web search text) gives 2.31 Mt pellets and 1.10 Mt concentrate, the same to rounding; Quartr event time 2025-04-15 22:30 UTC is the day before the printed date"
+2025Q2,2025-07-16,2353,2173,2308,1100,100%,yes,https://web.quartr.com/m/documents/2012737,32,table row label 'Shipments'; Quartr event time 2025-07-15 22:30 UTC is the day before the printed date
+2025Q3,2025-10-14,2225,1799,2353,2173,100%,yes,https://web.quartr.com/m/documents/2180442,32,table row label 'Shipments'; Quartr event time 2025-10-13 21:30 UTC is the day before the printed date
+2025Q4,2026-01-21,2343,1425,2225,1799,100%,yes,https://web.quartr.com/m/documents/2634146,33,table row label 'Shipments'; Quartr event time 2026-01-20 22:00 UTC is the day before the printed date
+2026Q1,2026-04-21,2143,1151,2343,1425,100%,yes,https://web.quartr.com/m/documents/3247518,32,table row label 'Shipments'; Quartr event time 2026-04-20 22:30 UTC is the day before the printed date
+2026Q2,2026-07-15,2049,1112,2143,1151,100%,yes,https://web.quartr.com/m/documents/3830666,33,table row label 'Shipments'
+2026Q3,2026-10-14,2614,1168,2049,1112,100%,yes,https://web.quartr.com/m/documents/4243819,32,table row label 'Shipments'
