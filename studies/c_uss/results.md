@@ -67,3 +67,7 @@ Everything is from USS's own site, www.ussnet.co.jp, by a plain script at 10-sec
 ## Files
 
 `frozen_choices.json`; `extraction/` (figures with links, plans, monthly counts, notes); `get_data.py` and the other collection scripts; `score.py` and `../trio_score.py`; `score_first_run.txt`; `periods.csv`, `scores.csv`; `review1.py`, `review1.md`.
+
+## Forward test (set up 22 December 2026, before the quarter ended)
+
+[forecast_live.py](forecast_live.py) uses the frozen method unchanged and reproduces all 47 scored quarters (`--check`). It reads USS's monthly page once, stops if last quarter's counts on the page have changed or December is missing, and never overwrites a saved row. A run is scheduled for 12 January 2027. The benchmark is last year's quarter x latest growth; "same as a year ago" is JPY 22,321m. USS should report around 9 February 2027 (unconfirmed).

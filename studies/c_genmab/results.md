@@ -66,3 +66,7 @@ Genmab's and J&J's reports were read through the owner's Quartr connection. J&J'
 ## Files
 
 `frozen_choices.json`; `extraction/` (figures with a link each, and notes); `score.py` and `../trio_score.py`; `score_first_run.txt`; `score_corrected.txt`; `periods.csv`; `scores.csv`; `review1.py`, `review1.md`.
+
+## Forward test (set up 22 December 2026, before the quarter ended)
+
+[forecast_live.py](forecast_live.py) uses the frozen method unchanged and reproduces all 42 scored quarters (`--check`). Darzalex sales for the quarter are typed in, exact to the million, from Genmab's own sales notice as reprinted online, and must be confirmed a second way. A run is scheduled for 27 January 2027, the day after Johnson & Johnson is due to report. The benchmark is Genmab's guidance less nine months, US$773m. Genmab should report around 10 February 2027 (unconfirmed).

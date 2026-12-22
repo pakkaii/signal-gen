@@ -71,3 +71,7 @@ Revenue, deliveries and guidance come from Embraer's quarterly releases, read th
 ## Files
 
 `frozen_choices.json`, `frozen_amendment.json`; `extraction/` (figures with links, delivery dates, notes); `score.py` and `../trio_score.py`; `score_first_run.txt`; `periods.csv`, `scores.csv`; `review1.py`, `review1.md`.
+
+## Forward test (set up 22 December 2026, before the quarter ended)
+
+[forecast_live.py](forecast_live.py) uses the frozen method unchanged and reproduces all 59 scored quarters (`--check`). The two delivery counts are typed in by hand from Embraer's release, because its site forbids scripted copying. A run on 23 January 2027 looks for press coverage and prepares the command; the owner checks the counts and confirms before anything is saved. The benchmark is the average of the last two fourth quarters, US$688m; last year's figure is 750. Results are expected in late February or early March 2027.
