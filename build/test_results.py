@@ -740,3 +740,37 @@ TEST_RESULT.update({
     "Genmab": _ct("c_genmab") + "build with caution, close to worth building (one independent reviewer). Johnson & Johnson's Darzalex sales put through the contract's royalty steps, times last quarter's ratio, beat the benchmark (year ago times latest growth; Genmab's own guidance in October to December) in 20 of 23 quarters outside 2020 to 2023 (miss 1.9% against 10.7%) and 7 of the last 8, 14 to 29 days before Genmab reports. Held one step lower because six of the last 8 quarters had been seen before the test. It is arithmetic on public numbers. The first run showed 20 of 22; the review corrected how the benchmark was chosen.",
     "Embraer (business jets)": _ct("c_embraer_exec") + "build with caution (one independent reviewer). Embraer's business jet deliveries, weighted by size, at last year's revenue per weighted jet beat the benchmark (average of the same quarter in the last two years; Embraer's own guidance in October to December 2012 to 2018) in 31 of 43 quarters outside 2020 to 2023 (72%, miss 11.9% against 27.0%) and 7 of the last 8. The pass hangs on one quarter: 30 would fail, three wins are by under a point, and three reasonable readings of the data give 30. Since 2024 it won 9 of 11. Same mechanism as the commercial jet test, so not independent evidence.",
 })
+
+# Atlas Honda and Labrador Iron Ore Royalty, tested side by side (studies/c_atlas_honda, c_labrador), 23 Dec 2026; ideas 4 and 5 of the 22 Dec idea run. Each checked by one independent reviewer.
+NEW_ROWS += [
+    R("Autos & machinery", "Atlas Honda", "ATLH, Pakistan Stock Exchange",
+      "Quarterly net sales (PKR 80,171m in July to September 2026)",
+      "PAMA's monthly count of the company's own motorcycle sales, times last quarter's sales per motorcycle.",
+      "PAMA monthly production and sales of vehicles",
+      "The company makes every Honda motorcycle in the count, and about nine tenths of its sales are motorcycles; units swing more than price.",
+      "The board approves the accounts about 30 days after the quarter; no earlier sales figure found.",
+      "11 to 19 days, usually 17 (assumes PAMA posts on the 12th; measured once)",
+      "About 90% of sales (the rest is mainly spare parts, 9 to 10% in 2016 to 2019)",
+      "Monthly counts from July 2007; sales from 2014", "45 scored (29 outside 2020 to 2023)", "Monthly",
+      "Price rises are missed for a quarter: 11% too low in January to March 2019, and too low in all nine quarters from late 2021 to 2023. PAMA's posting dates and first prints are unmeasured.",
+      "PAMA: robots allow it, no stated limits found (unverified). Atlas Honda's own site: robots allow its reports, disclaimer does not forbid scripts.",
+      (3, 5, 5, 4, 5),
+      "https://pama.org.pk/monthly-production-sales-of-vehicles/ ; see studies/c_atlas_honda/extraction/atlas_reported.csv for the report behind each quarter"),
+    R("Iron ore royalties", "Labrador Iron Ore Royalty", "LIF, Toronto Stock Exchange",
+      "Quarterly revenue (C$40.6m in July to September 2026)",
+      "Three crossed: the mine's pellet and concentrate tonnes sold (Rio Tinto), Vale's realised pellet and fines prices, and the US/Canadian dollar rate, moved forward from last quarter's revenue.",
+      "Rio Tinto quarterly operations review; Vale production and sales report; World Bank Pink Sheet",
+      "Labrador is paid 7% of what the mine sells plus 10 cents a tonne, so tonnes times price times the dollar should move its revenue one for one.",
+      "Labrador repeats Rio Tinto's tonnes on the same day but not its revenue; results follow 5 to 10 weeks after the quarter.",
+      "3 to 43, usually about 14 (Vale's price); at least 13 with the World Bank's price",
+      "About 99% of revenue",
+      "Tonnes by product from 2018; Vale prices from 2014; revenue from 2017 here", "28 scored (14 outside 2020 to 2023)", "Quarterly",
+      "Few quarters. Misses of 19% and 34% when Labrador's price per tonne jumped without explanation in late 2024. Vale's price is not this mine's price; since 2024 tonnes alone do as well.",
+      "Labrador's own site forbids copying, so its figures were read through Quartr with the owner's permission and from search text. Rio Tinto asks for acknowledgement.",
+      (3, 5, 3, 3, 3),
+      "https://www.riotinto.com/en/news/releases/2026/rio-tinto-releases-third-quarter-2026-production-results ; see studies/c_labrador/extraction/ for the document behind each figure"),
+]
+TEST_RESULT.update({
+    "Atlas Honda": _ct("c_atlas_honda") + "build with caution, close to worth building (one independent reviewer). PAMA's monthly count of the company's motorcycles, times last quarter's sales per motorcycle, beat 'same quarter a year ago times latest growth' in 22 of 29 quarters outside 2020 to 2023 (miss 1.5% against 5.7%) and 6 of the last 8, usually 17 days before results. It meets every bar but one with nothing to spare (4 of the 5 unseen quarters in the last 8, 4 needed), and our protocol holds such results at caution. It misses price rises for a quarter.",
+    "Labrador Iron Ore Royalty": _ct("c_labrador") + "build with caution (one independent reviewer). The mine's tonnes from Rio Tinto, times Vale's prices, times the US/Canadian dollar, beat 'same as last quarter' in 13 of 14 quarters outside 2020 to 2023 (miss 8.6% against 16.5%) and all of the last 8. Held at caution because the idea scout had already seen Labrador's revenue for every quarter since 2023, leaving 3 unseen quarters, of which it won 2. Two misses were 19% and 34%. The World Bank's iron ore price in place of Vale's did about as well (12 of 14) and is available earlier.",
+})
