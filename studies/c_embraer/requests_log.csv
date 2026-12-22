@@ -1,0 +1,12 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-22T06:19:31+00:00,ri.embraer.com.br,GET,https://ri.embraer.com.br/robots.txt,200,455,"Tue, 22 Dec 2026 06:19:33 GMT",data/probe/ri_robots.txt
+2026-12-22T06:19:43+00:00,ri.embraer.com.br,GET,https://ri.embraer.com.br/en/,200,69287,,data/probe/ri_home.html
+2026-12-22T06:19:54+00:00,ri.embraer.com.br,GET,https://ri.embraer.com.br/sitemap_index.xml,200,1737,,data/probe/ri_sitemap.xml
+2026-12-22T06:19:56+00:00,embraer.com,GET,https://embraer.com/robots.txt,200,76,"Fri, 27 Nov 2026 13:02:17 GMT",data/probe/emb_robots.txt
+2026-12-22T06:20:06+00:00,ri.embraer.com.br,GET,https://ri.embraer.com.br/post-sitemap.xml,200,1283,,data/probe/ri_post-sitemap.xml
+2026-12-22T06:20:17+00:00,ri.embraer.com.br,GET,https://ri.embraer.com.br/posts-sitemap.xml,200,1529,,data/probe/ri_posts-sitemap.xml
+2026-12-22T06:20:22+00:00,embraer.com,GET,https://embraer.com/sitemap.xml,200,2421912,,data/probe/emb_sitemap.xml
+2026-12-22T06:21:31+00:00,www.embraer.com,GET,https://www.embraer.com/eca/orders-deliveries/en/,200,171324,,data/probe/orders_deliveries.html
+2026-12-22T06:21:42+00:00,www.embraer.com,GET,https://www.embraer.com/media/rjanbbat/2025q4_embraer_orderbook.xlsx,200,21869,"Mon, 16 Mar 2026 20:14:12 GMT",data/probe/orderbook_2025q4.xlsx
+2026-12-22T06:21:55+00:00,www.embraer.com,GET,https://www.embraer.com/media-center/en/?mediatype=NEWS,200,190196,,data/probe/media_news.html
+2026-12-22T06:23:08+00:00,www.embraer.com,GET,https://www.embraer.com/terms-of-use/en/,200,136091,,data/probe/terms.html
