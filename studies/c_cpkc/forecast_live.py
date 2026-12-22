@@ -78,7 +78,11 @@ def main():
         vol = vols[-1]
         eia, h10 = D / 'live' / f'eia_diesel_m_{dt.date.today()}.xls', D / 'live' / f'h10_ca_{dt.date.today()}.htm'
         if fetch:
-            for u, p in ((EIA, eia), (H10, h10)):
+            # EIA refuses scripts since 22 Dec 2026. The fuel term needs only months up to the quarter's first month (two-month delay),
+            # so the monthly file already on disk is used whenever it covers them (published values, same file).
+            disk = D / 'comb_eia_diesel_m.xls'; have = disk.exists() and np.isfinite([diesel(disk)(q), diesel(disk)(q - 1)]).all()
+            if have: eia = disk; print('diesel: using the file on disk,', disk.name)
+            for u, p in (((H10, h10),) if have else ((EIA, eia), (H10, h10))):
                 s, _, _ = net.fetch(u, p)
                 if s != 200:
                     sys.exit(f'{u} answered {s}; not retried')
