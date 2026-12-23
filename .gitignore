@@ -36,3 +36,7 @@ studies/c_mexico_airports/passengers.csv
 studies/c_china_coal/volumes.csv
 studies/c_china_coal/prices.csv
 studies/c_china_coal/prices_used.csv
+
+# Hong Kong trio: volume tables taken from HKEXnews documents stay local (HKEX terms)
+studies/c_hk_trio/volumes.csv
+studies/c_hk_trio/yields.csv
