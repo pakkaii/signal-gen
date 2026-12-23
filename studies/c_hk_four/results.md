@@ -74,3 +74,7 @@ Before scoring we caught one error of our own: Cathay's cargo traffic for early 
 ## Sources
 
 - Notices, results and alerts: [HKEXnews](https://www.hkexnews.hk/). The site's terms forbid scripts without permission. The owner reports written permission from HKEX for academic research (21 December 2026), which we have not seen. Volume and fare tables are not republished.
+
+## Live forecasts
+
+Forecasts of October to December 2026 will be saved before the results by `forecast_live.py`: Geely on 7 January 2027, Air China and China Eastern on 18 January. Rehearsed on October to December 2025 and July to September 2026, the script gave the same forecasts as the study. All three are on the [scoreboard](../scoreboard/SCOREBOARD.md). Geely is shown against both rivals: "same as last quarter", which counts, and "a year ago times latest growth", which has been the tougher one lately.

@@ -32,7 +32,7 @@ The rest of this page gives the reviewed verdicts. Where a table shows a result 
 
 ## Live forecasts
 
-Forecasts for October to December 2026 are being saved before 18 lines of company results come out, each against a benchmark fixed in advance. The results are collected in [studies/scoreboard/SCOREBOARD.md](studies/scoreboard/SCOREBOARD.md); the [rules](studies/scoreboard/RULES.md) were fixed on 23 December 2026. Two earlier live forecasts, for the game makers CD Projekt and 11 bit studios, both lost.
+Forecasts for October to December 2026 are being saved before 24 main lines of company results come out, each against a benchmark fixed in advance. The results are collected in [studies/scoreboard/SCOREBOARD.md](studies/scoreboard/SCOREBOARD.md); the [rules](studies/scoreboard/RULES.md) were fixed on 23 December 2026. Two earlier live forecasts, for the game makers CD Projekt and 11 bit studios, both lost.
 
 ## What we did
 

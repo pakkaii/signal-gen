@@ -1,10 +1,10 @@
 # Live forecast scoreboard
 
-Built 2026-12-23 by `scoreboard.py`; do not edit by hand. How a win is counted: [RULES.md](RULES.md). These are forecasts of reported figures, not investment advice.
+Built 2026-12-24 by `scoreboard.py`; do not edit by hand. How a win is counted: [RULES.md](RULES.md). These are forecasts of reported figures, not investment advice.
 
 No main forecast has been scored yet.
 
-## Main forecasts (21)
+## Main forecasts (24)
 
 These count toward the joint test and, over time, toward each verdict.
 
@@ -31,6 +31,9 @@ These count toward the joint test and, over time, toward each verdict.
 | Embraer | business jet revenue, US$ m | 2026Q4 |  |  (average of the same quarter 1 and 2 years ago) |  |  |  | not saved yet | about 2027-03-11 |
 | BYD | group revenue, RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-27 |
 | China Southern Airlines | group revenue, RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-30 |
+| Geely Automobile | group revenue, RMB m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-03-18 |
+| Air China | group revenue, RMB m | 2026Q4 |  |  (same quarter a year ago) |  |  |  | not saved yet | about 2027-03-26 |
+| China Eastern Airlines | group revenue, RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-30 |
 
 ## Other forecasts
 
@@ -55,6 +58,7 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | Malta International Airport | July to December revenue (passengers only), EUR m | 2026H2 |  |  (a year ago x last half's growth) |  |  |  | not saved yet | about 2027-02-26 |
 | Lufthansa group | flights (saved 16 December), flights | 2026Q4 | 225,683 | 232,667 (a year ago x latest growth) |  |  |  | awaiting results | about 2027-03-05 |
 | Labrador Iron Ore Royalty | revenue (World Bank price), C$ m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-03-10 |
+| Geely Automobile | group revenue (against the growth forecast), RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-18 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 
