@@ -1,0 +1,331 @@
+against,view,forecast,wins,of,miss,rival
+bar,outside 2020-23,form,33,47,5.01206,10.4395
+bar,outside 2020-23,with_price,31,47,5.41369,10.4395
+bar,outside 2020-23,tonnes_only,30,47,5.47513,10.4395
+bar,outside 2020-23,yearago_x_V,25,47,8.9053,10.4395
+bar,outside 2020-23,yearago_x_V_err,33,46,5.44555,10.4009
+bar,last 8,form,7,8,9.90106,14.4335
+bar,last 8,with_price,6,8,9.53506,14.4335
+bar,last 8,tonnes_only,5,8,9.57047,14.4335
+bar,last 8,yearago_x_V,5,8,8.38468,14.4335
+bar,last 8,yearago_x_V_err,8,8,7.33342,14.4335
+bar,"outside, before last 8",form,26,39,4.00919,9.62017
+bar,"outside, before last 8",with_price,25,39,4.56828,9.62017
+bar,"outside, before last 8",tonnes_only,25,39,4.63506,9.62017
+bar,"outside, before last 8",yearago_x_V,20,39,9.0121,9.62017
+bar,"outside, before last 8",yearago_x_V_err,25,38,5.0481,9.55192
+bar,"outside, not seen",form,33,47,5.01206,10.4395
+bar,"outside, not seen",with_price,31,47,5.41369,10.4395
+bar,"outside, not seen",tonnes_only,30,47,5.47513,10.4395
+bar,"outside, not seen",yearago_x_V,25,47,8.9053,10.4395
+bar,"outside, not seen",yearago_x_V_err,33,46,5.44555,10.4009
+bar,"last 8, not seen",form,7,8,9.90106,14.4335
+bar,"last 8, not seen",with_price,6,8,9.53506,14.4335
+bar,"last 8, not seen",tonnes_only,5,8,9.57047,14.4335
+bar,"last 8, not seen",yearago_x_V,5,8,8.38468,14.4335
+bar,"last 8, not seen",yearago_x_V_err,8,8,7.33342,14.4335
+bar,all,form,40,63,5.40903,9.77444
+bar,all,with_price,40,63,5.38718,9.77444
+bar,all,tonnes_only,39,63,5.67131,9.77444
+bar,all,yearago_x_V,32,63,9.66753,9.77444
+bar,all,yearago_x_V_err,40,62,6.03304,9.7351
+bar,2020-23,form,7,16,6.57512,7.82094
+bar,2020-23,with_price,9,16,5.3093,7.82094
+bar,2020-23,tonnes_only,9,16,6.24757,7.82094
+bar,2020-23,yearago_x_V,7,16,11.9066,7.82094
+bar,2020-23,yearago_x_V_err,7,16,7.72209,7.82094
+bar,"outside, no 2026Q1-Q2",form,32,45,4.1681,9.88029
+bar,"outside, no 2026Q1-Q2",with_price,30,45,4.57115,9.88029
+bar,"outside, no 2026Q1-Q2",tonnes_only,29,45,4.74087,9.88029
+bar,"outside, no 2026Q1-Q2",yearago_x_V,24,45,8.7928,9.88029
+bar,"outside, no 2026Q1-Q2",yearago_x_V_err,31,44,5.19495,9.82726
+bar,"outside, no 2026",form,31,44,4.16282,9.60294
+bar,"outside, no 2026",with_price,29,44,4.57895,9.60294
+bar,"outside, no 2026",tonnes_only,28,44,4.6388,9.60294
+bar,"outside, no 2026",yearago_x_V,23,44,8.93174,9.60294
+bar,"outside, no 2026",yearago_x_V_err,30,43,4.87038,9.54223
+bar,"outside, 2016 on",form,21,27,5.37665,10.9677
+bar,"outside, 2016 on",with_price,19,27,6.04618,10.9677
+bar,"outside, 2016 on",tonnes_only,17,27,6.13245,10.9677
+bar,"outside, 2016 on",yearago_x_V,13,27,9.18486,10.9677
+bar,"outside, 2016 on",yearago_x_V_err,21,27,5.96654,10.9677
+bar,"outside, 2011-15",form,12,20,4.51986,9.72636
+bar,"outside, 2011-15",with_price,12,20,4.55982,9.72636
+bar,"outside, 2011-15",tonnes_only,13,20,4.58775,9.72636
+bar,"outside, 2011-15",yearago_x_V,12,20,8.5279,9.72636
+bar,"outside, 2011-15",yearago_x_V_err,12,19,4.70519,9.59545
+S_growth,outside 2020-23,form,33,47,5.01206,10.4395
+S_growth,outside 2020-23,with_price,31,47,5.41369,10.4395
+S_growth,outside 2020-23,tonnes_only,30,47,5.47513,10.4395
+S_growth,outside 2020-23,yearago_x_V,25,47,8.9053,10.4395
+S_growth,outside 2020-23,yearago_x_V_err,33,46,5.44555,10.4009
+S_growth,last 8,form,7,8,9.90106,14.4335
+S_growth,last 8,with_price,6,8,9.53506,14.4335
+S_growth,last 8,tonnes_only,5,8,9.57047,14.4335
+S_growth,last 8,yearago_x_V,5,8,8.38468,14.4335
+S_growth,last 8,yearago_x_V_err,8,8,7.33342,14.4335
+S_growth,"outside, before last 8",form,26,39,4.00919,9.62017
+S_growth,"outside, before last 8",with_price,25,39,4.56828,9.62017
+S_growth,"outside, before last 8",tonnes_only,25,39,4.63506,9.62017
+S_growth,"outside, before last 8",yearago_x_V,20,39,9.0121,9.62017
+S_growth,"outside, before last 8",yearago_x_V_err,25,38,5.0481,9.55192
+S_growth,"outside, not seen",form,33,47,5.01206,10.4395
+S_growth,"outside, not seen",with_price,31,47,5.41369,10.4395
+S_growth,"outside, not seen",tonnes_only,30,47,5.47513,10.4395
+S_growth,"outside, not seen",yearago_x_V,25,47,8.9053,10.4395
+S_growth,"outside, not seen",yearago_x_V_err,33,46,5.44555,10.4009
+S_growth,"last 8, not seen",form,7,8,9.90106,14.4335
+S_growth,"last 8, not seen",with_price,6,8,9.53506,14.4335
+S_growth,"last 8, not seen",tonnes_only,5,8,9.57047,14.4335
+S_growth,"last 8, not seen",yearago_x_V,5,8,8.38468,14.4335
+S_growth,"last 8, not seen",yearago_x_V_err,8,8,7.33342,14.4335
+S_growth,all,form,40,63,5.40903,9.77444
+S_growth,all,with_price,40,63,5.38718,9.77444
+S_growth,all,tonnes_only,39,63,5.67131,9.77444
+S_growth,all,yearago_x_V,32,63,9.66753,9.77444
+S_growth,all,yearago_x_V_err,40,62,6.03304,9.7351
+S_growth,2020-23,form,7,16,6.57512,7.82094
+S_growth,2020-23,with_price,9,16,5.3093,7.82094
+S_growth,2020-23,tonnes_only,9,16,6.24757,7.82094
+S_growth,2020-23,yearago_x_V,7,16,11.9066,7.82094
+S_growth,2020-23,yearago_x_V_err,7,16,7.72209,7.82094
+S_growth,"outside, no 2026Q1-Q2",form,32,45,4.1681,9.88029
+S_growth,"outside, no 2026Q1-Q2",with_price,30,45,4.57115,9.88029
+S_growth,"outside, no 2026Q1-Q2",tonnes_only,29,45,4.74087,9.88029
+S_growth,"outside, no 2026Q1-Q2",yearago_x_V,24,45,8.7928,9.88029
+S_growth,"outside, no 2026Q1-Q2",yearago_x_V_err,31,44,5.19495,9.82726
+S_growth,"outside, no 2026",form,31,44,4.16282,9.60294
+S_growth,"outside, no 2026",with_price,29,44,4.57895,9.60294
+S_growth,"outside, no 2026",tonnes_only,28,44,4.6388,9.60294
+S_growth,"outside, no 2026",yearago_x_V,23,44,8.93174,9.60294
+S_growth,"outside, no 2026",yearago_x_V_err,30,43,4.87038,9.54223
+S_growth,"outside, 2016 on",form,21,27,5.37665,10.9677
+S_growth,"outside, 2016 on",with_price,19,27,6.04618,10.9677
+S_growth,"outside, 2016 on",tonnes_only,17,27,6.13245,10.9677
+S_growth,"outside, 2016 on",yearago_x_V,13,27,9.18486,10.9677
+S_growth,"outside, 2016 on",yearago_x_V_err,21,27,5.96654,10.9677
+S_growth,"outside, 2011-15",form,12,20,4.51986,9.72636
+S_growth,"outside, 2011-15",with_price,12,20,4.55982,9.72636
+S_growth,"outside, 2011-15",tonnes_only,13,20,4.58775,9.72636
+S_growth,"outside, 2011-15",yearago_x_V,12,20,8.5279,9.72636
+S_growth,"outside, 2011-15",yearago_x_V_err,12,19,4.70519,9.59545
+S_guid,outside 2020-23,form,8,9,7.20131,33.5155
+S_guid,outside 2020-23,with_price,8,9,7.06027,33.5155
+S_guid,outside 2020-23,tonnes_only,8,9,4.77602,33.5155
+S_guid,outside 2020-23,yearago_x_V,8,9,10.4798,33.5155
+S_guid,outside 2020-23,yearago_x_V_err,8,9,8.83093,33.5155
+S_guid,last 8,form,2,2,6.16834,20.2961
+S_guid,last 8,with_price,2,2,6.36322,20.2961
+S_guid,last 8,tonnes_only,2,2,3.05286,20.2961
+S_guid,last 8,yearago_x_V,2,2,4.50189,20.2961
+S_guid,last 8,yearago_x_V_err,2,2,4.80051,20.2961
+S_guid,"outside, before last 8",form,6,7,7.49644,37.2924
+S_guid,"outside, before last 8",with_price,6,7,7.25943,37.2924
+S_guid,"outside, before last 8",tonnes_only,6,7,5.26834,37.2924
+S_guid,"outside, before last 8",yearago_x_V,6,7,12.1878,37.2924
+S_guid,"outside, before last 8",yearago_x_V_err,6,7,9.98248,37.2924
+S_guid,"outside, not seen",form,8,9,7.20131,33.5155
+S_guid,"outside, not seen",with_price,8,9,7.06027,33.5155
+S_guid,"outside, not seen",tonnes_only,8,9,4.77602,33.5155
+S_guid,"outside, not seen",yearago_x_V,8,9,10.4798,33.5155
+S_guid,"outside, not seen",yearago_x_V_err,8,9,8.83093,33.5155
+S_guid,"last 8, not seen",form,2,2,6.16834,20.2961
+S_guid,"last 8, not seen",with_price,2,2,6.36322,20.2961
+S_guid,"last 8, not seen",tonnes_only,2,2,3.05286,20.2961
+S_guid,"last 8, not seen",yearago_x_V,2,2,4.50189,20.2961
+S_guid,"last 8, not seen",yearago_x_V_err,2,2,4.80051,20.2961
+S_guid,all,form,12,13,7.68627,36.621
+S_guid,all,with_price,11,13,7.36823,36.621
+S_guid,all,tonnes_only,12,13,5.24117,36.621
+S_guid,all,yearago_x_V,11,13,11.0406,36.621
+S_guid,all,yearago_x_V_err,12,13,7.73243,36.621
+S_guid,2020-23,form,4,4,8.77745,43.6083
+S_guid,2020-23,with_price,3,4,8.06113,43.6083
+S_guid,2020-23,tonnes_only,4,4,6.28776,43.6083
+S_guid,2020-23,yearago_x_V,3,4,12.3023,43.6083
+S_guid,2020-23,yearago_x_V_err,4,4,5.2608,43.6083
+S_guid,"outside, no 2026Q1-Q2",form,8,9,7.20131,33.5155
+S_guid,"outside, no 2026Q1-Q2",with_price,8,9,7.06027,33.5155
+S_guid,"outside, no 2026Q1-Q2",tonnes_only,8,9,4.77602,33.5155
+S_guid,"outside, no 2026Q1-Q2",yearago_x_V,8,9,10.4798,33.5155
+S_guid,"outside, no 2026Q1-Q2",yearago_x_V_err,8,9,8.83093,33.5155
+S_guid,"outside, no 2026",form,8,9,7.20131,33.5155
+S_guid,"outside, no 2026",with_price,8,9,7.06027,33.5155
+S_guid,"outside, no 2026",tonnes_only,8,9,4.77602,33.5155
+S_guid,"outside, no 2026",yearago_x_V,8,9,10.4798,33.5155
+S_guid,"outside, no 2026",yearago_x_V_err,8,9,8.83093,33.5155
+S_guid,"outside, 2016 on",form,6,6,7.75641,30.28
+S_guid,"outside, 2016 on",with_price,6,6,7.57345,30.28
+S_guid,"outside, 2016 on",tonnes_only,6,6,4.57418,30.28
+S_guid,"outside, 2016 on",yearago_x_V,6,6,7.30103,30.28
+S_guid,"outside, 2016 on",yearago_x_V_err,6,6,8.33961,30.28
+S_guid,"outside, 2011-15",form,2,3,6.09112,39.9865
+S_guid,"outside, 2011-15",with_price,2,3,6.03392,39.9865
+S_guid,"outside, 2011-15",tonnes_only,2,3,5.17969,39.9865
+S_guid,"outside, 2011-15",yearago_x_V,2,3,16.8374,39.9865
+S_guid,"outside, 2011-15",yearago_x_V_err,2,3,9.81357,39.9865
+S_last,outside 2020-23,form,36,47,5.01206,10.8743
+S_last,outside 2020-23,with_price,33,47,5.41369,10.8743
+S_last,outside 2020-23,tonnes_only,36,47,5.47513,10.8743
+S_last,outside 2020-23,yearago_x_V,29,47,8.9053,10.8743
+S_last,outside 2020-23,yearago_x_V_err,30,46,5.44555,10.8658
+S_last,last 8,form,4,8,9.90106,13.7362
+S_last,last 8,with_price,5,8,9.53506,13.7362
+S_last,last 8,tonnes_only,7,8,9.57047,13.7362
+S_last,last 8,yearago_x_V,5,8,8.38468,13.7362
+S_last,last 8,yearago_x_V_err,5,8,7.33342,13.7362
+S_last,"outside, before last 8",form,32,39,4.00919,10.2873
+S_last,"outside, before last 8",with_price,28,39,4.56828,10.2873
+S_last,"outside, before last 8",tonnes_only,29,39,4.63506,10.2873
+S_last,"outside, before last 8",yearago_x_V,24,39,9.0121,10.2873
+S_last,"outside, before last 8",yearago_x_V_err,25,38,5.0481,10.2615
+S_last,"outside, not seen",form,36,47,5.01206,10.8743
+S_last,"outside, not seen",with_price,33,47,5.41369,10.8743
+S_last,"outside, not seen",tonnes_only,36,47,5.47513,10.8743
+S_last,"outside, not seen",yearago_x_V,29,47,8.9053,10.8743
+S_last,"outside, not seen",yearago_x_V_err,30,46,5.44555,10.8658
+S_last,"last 8, not seen",form,4,8,9.90106,13.7362
+S_last,"last 8, not seen",with_price,5,8,9.53506,13.7362
+S_last,"last 8, not seen",tonnes_only,7,8,9.57047,13.7362
+S_last,"last 8, not seen",yearago_x_V,5,8,8.38468,13.7362
+S_last,"last 8, not seen",yearago_x_V_err,5,8,7.33342,13.7362
+S_last,all,form,45,63,5.40903,10.5194
+S_last,all,with_price,45,63,5.38718,10.5194
+S_last,all,tonnes_only,46,63,5.67131,10.5194
+S_last,all,yearago_x_V,34,63,9.66753,10.5194
+S_last,all,yearago_x_V_err,41,62,6.03304,10.5073
+S_last,2020-23,form,9,16,6.57512,9.4766
+S_last,2020-23,with_price,12,16,5.3093,9.4766
+S_last,2020-23,tonnes_only,10,16,6.24757,9.4766
+S_last,2020-23,yearago_x_V,5,16,11.9066,9.4766
+S_last,2020-23,yearago_x_V_err,11,16,7.72209,9.4766
+S_last,"outside, no 2026Q1-Q2",form,35,45,4.1681,10.0918
+S_last,"outside, no 2026Q1-Q2",with_price,31,45,4.57115,10.0918
+S_last,"outside, no 2026Q1-Q2",tonnes_only,34,45,4.74087,10.0918
+S_last,"outside, no 2026Q1-Q2",yearago_x_V,27,45,8.7928,10.0918
+S_last,"outside, no 2026Q1-Q2",yearago_x_V_err,28,44,5.19495,10.0651
+S_last,"outside, no 2026",form,34,44,4.16282,10.0603
+S_last,"outside, no 2026",with_price,30,44,4.57895,10.0603
+S_last,"outside, no 2026",tonnes_only,33,44,4.6388,10.0603
+S_last,"outside, no 2026",yearago_x_V,26,44,8.93174,10.0603
+S_last,"outside, no 2026",yearago_x_V_err,28,43,4.87038,10.0322
+S_last,"outside, 2016 on",form,20,27,5.37665,9.16767
+S_last,"outside, 2016 on",with_price,17,27,6.04618,9.16767
+S_last,"outside, 2016 on",tonnes_only,21,27,6.13245,9.16767
+S_last,"outside, 2016 on",yearago_x_V,15,27,9.18486,9.16767
+S_last,"outside, 2016 on",yearago_x_V_err,16,27,5.96654,9.16767
+S_last,"outside, 2011-15",form,16,20,4.51986,13.1784
+S_last,"outside, 2011-15",with_price,16,20,4.55982,13.1784
+S_last,"outside, 2011-15",tonnes_only,15,20,4.58775,13.1784
+S_last,"outside, 2011-15",yearago_x_V,14,20,8.5279,13.1784
+S_last,"outside, 2011-15",yearago_x_V_err,14,19,4.70519,13.279
+S_yearago,outside 2020-23,form,41,47,5.01206,17.4513
+S_yearago,outside 2020-23,with_price,38,47,5.41369,17.4513
+S_yearago,outside 2020-23,tonnes_only,37,47,5.47513,17.4513
+S_yearago,outside 2020-23,yearago_x_V,35,47,8.9053,17.4513
+S_yearago,outside 2020-23,yearago_x_V_err,36,46,5.44555,17.1616
+S_yearago,last 8,form,6,8,9.90106,17.6847
+S_yearago,last 8,with_price,6,8,9.53506,17.6847
+S_yearago,last 8,tonnes_only,6,8,9.57047,17.6847
+S_yearago,last 8,yearago_x_V,6,8,8.38468,17.6847
+S_yearago,last 8,yearago_x_V_err,7,8,7.33342,17.6847
+S_yearago,"outside, before last 8",form,35,39,4.00919,17.4034
+S_yearago,"outside, before last 8",with_price,32,39,4.56828,17.4034
+S_yearago,"outside, before last 8",tonnes_only,31,39,4.63506,17.4034
+S_yearago,"outside, before last 8",yearago_x_V,29,39,9.0121,17.4034
+S_yearago,"outside, before last 8",yearago_x_V_err,29,38,5.0481,17.0515
+S_yearago,"outside, not seen",form,41,47,5.01206,17.4513
+S_yearago,"outside, not seen",with_price,38,47,5.41369,17.4513
+S_yearago,"outside, not seen",tonnes_only,37,47,5.47513,17.4513
+S_yearago,"outside, not seen",yearago_x_V,35,47,8.9053,17.4513
+S_yearago,"outside, not seen",yearago_x_V_err,36,46,5.44555,17.1616
+S_yearago,"last 8, not seen",form,6,8,9.90106,17.6847
+S_yearago,"last 8, not seen",with_price,6,8,9.53506,17.6847
+S_yearago,"last 8, not seen",tonnes_only,6,8,9.57047,17.6847
+S_yearago,"last 8, not seen",yearago_x_V,6,8,8.38468,17.6847
+S_yearago,"last 8, not seen",yearago_x_V_err,7,8,7.33342,17.6847
+S_yearago,all,form,51,63,5.40903,16.1376
+S_yearago,all,with_price,51,63,5.38718,16.1376
+S_yearago,all,tonnes_only,46,63,5.67131,16.1376
+S_yearago,all,yearago_x_V,44,63,9.66753,16.1376
+S_yearago,all,yearago_x_V_err,45,62,6.03304,15.9015
+S_yearago,2020-23,form,10,16,6.57512,12.2789
+S_yearago,2020-23,with_price,13,16,5.3093,12.2789
+S_yearago,2020-23,tonnes_only,9,16,6.24757,12.2789
+S_yearago,2020-23,yearago_x_V,9,16,11.9066,12.2789
+S_yearago,2020-23,yearago_x_V_err,9,16,7.72209,12.2789
+S_yearago,"outside, no 2026Q1-Q2",form,40,45,4.1681,17.2593
+S_yearago,"outside, no 2026Q1-Q2",with_price,37,45,4.57115,17.2593
+S_yearago,"outside, no 2026Q1-Q2",tonnes_only,36,45,4.74087,17.2593
+S_yearago,"outside, no 2026Q1-Q2",yearago_x_V,34,45,8.7928,17.2593
+S_yearago,"outside, no 2026Q1-Q2",yearago_x_V_err,34,44,5.19495,16.9521
+S_yearago,"outside, no 2026",form,39,44,4.16282,16.9773
+S_yearago,"outside, no 2026",with_price,36,44,4.57895,16.9773
+S_yearago,"outside, no 2026",tonnes_only,35,44,4.6388,16.9773
+S_yearago,"outside, no 2026",yearago_x_V,33,44,8.93174,16.9773
+S_yearago,"outside, no 2026",yearago_x_V_err,33,43,4.87038,16.6564
+S_yearago,"outside, 2016 on",form,23,27,5.37665,13.5148
+S_yearago,"outside, 2016 on",with_price,20,27,6.04618,13.5148
+S_yearago,"outside, 2016 on",tonnes_only,20,27,6.13245,13.5148
+S_yearago,"outside, 2016 on",yearago_x_V,18,27,9.18486,13.5148
+S_yearago,"outside, 2016 on",yearago_x_V_err,20,27,5.96654,13.5148
+S_yearago,"outside, 2011-15",form,18,20,4.51986,22.7655
+S_yearago,"outside, 2011-15",with_price,18,20,4.55982,22.7655
+S_yearago,"outside, 2011-15",tonnes_only,17,20,4.58775,22.7655
+S_yearago,"outside, 2011-15",yearago_x_V,17,20,8.5279,22.7655
+S_yearago,"outside, 2011-15",yearago_x_V_err,16,19,4.70519,22.344
+S_avg2y,outside 2020-23,form,39,47,5.01206,22.2365
+S_avg2y,outside 2020-23,with_price,40,47,5.41369,22.2365
+S_avg2y,outside 2020-23,tonnes_only,40,47,5.47513,22.2365
+S_avg2y,outside 2020-23,yearago_x_V,40,47,8.9053,22.2365
+S_avg2y,outside 2020-23,yearago_x_V_err,40,46,5.44555,21.9213
+S_avg2y,last 8,form,6,8,9.90106,18.3581
+S_avg2y,last 8,with_price,6,8,9.53506,18.3581
+S_avg2y,last 8,tonnes_only,7,8,9.57047,18.3581
+S_avg2y,last 8,yearago_x_V,8,8,8.38468,18.3581
+S_avg2y,last 8,yearago_x_V_err,8,8,7.33342,18.3581
+S_avg2y,"outside, before last 8",form,33,39,4.00919,23.0321
+S_avg2y,"outside, before last 8",with_price,34,39,4.56828,23.0321
+S_avg2y,"outside, before last 8",tonnes_only,33,39,4.63506,23.0321
+S_avg2y,"outside, before last 8",yearago_x_V,32,39,9.0121,23.0321
+S_avg2y,"outside, before last 8",yearago_x_V_err,32,38,5.0481,22.6715
+S_avg2y,"outside, not seen",form,39,47,5.01206,22.2365
+S_avg2y,"outside, not seen",with_price,40,47,5.41369,22.2365
+S_avg2y,"outside, not seen",tonnes_only,40,47,5.47513,22.2365
+S_avg2y,"outside, not seen",yearago_x_V,40,47,8.9053,22.2365
+S_avg2y,"outside, not seen",yearago_x_V_err,40,46,5.44555,21.9213
+S_avg2y,"last 8, not seen",form,6,8,9.90106,18.3581
+S_avg2y,"last 8, not seen",with_price,6,8,9.53506,18.3581
+S_avg2y,"last 8, not seen",tonnes_only,7,8,9.57047,18.3581
+S_avg2y,"last 8, not seen",yearago_x_V,8,8,8.38468,18.3581
+S_avg2y,"last 8, not seen",yearago_x_V_err,8,8,7.33342,18.3581
+S_avg2y,all,form,52,63,5.40903,20.5788
+S_avg2y,all,with_price,55,63,5.38718,20.5788
+S_avg2y,all,tonnes_only,54,63,5.67131,20.5788
+S_avg2y,all,yearago_x_V,51,63,9.66753,20.5788
+S_avg2y,all,yearago_x_V_err,53,62,6.03304,20.3182
+S_avg2y,2020-23,form,13,16,6.57512,15.7093
+S_avg2y,2020-23,with_price,15,16,5.3093,15.7093
+S_avg2y,2020-23,tonnes_only,14,16,6.24757,15.7093
+S_avg2y,2020-23,yearago_x_V,11,16,11.9066,15.7093
+S_avg2y,2020-23,yearago_x_V_err,13,16,7.72209,15.7093
+S_avg2y,"outside, no 2026Q1-Q2",form,38,45,4.1681,22.1346
+S_avg2y,"outside, no 2026Q1-Q2",with_price,39,45,4.57115,22.1346
+S_avg2y,"outside, no 2026Q1-Q2",tonnes_only,39,45,4.74087,22.1346
+S_avg2y,"outside, no 2026Q1-Q2",yearago_x_V,38,45,8.7928,22.1346
+S_avg2y,"outside, no 2026Q1-Q2",yearago_x_V_err,38,44,5.19495,21.8028
+S_avg2y,"outside, no 2026",form,37,44,4.16282,22.0783
+S_avg2y,"outside, no 2026",with_price,38,44,4.57895,22.0783
+S_avg2y,"outside, no 2026",tonnes_only,38,44,4.6388,22.0783
+S_avg2y,"outside, no 2026",yearago_x_V,37,44,8.93174,22.0783
+S_avg2y,"outside, no 2026",yearago_x_V_err,37,43,4.87038,21.7374
+S_avg2y,"outside, 2016 on",form,20,27,5.37665,17.1441
+S_avg2y,"outside, 2016 on",with_price,21,27,6.04618,17.1441
+S_avg2y,"outside, 2016 on",tonnes_only,22,27,6.13245,17.1441
+S_avg2y,"outside, 2016 on",yearago_x_V,21,27,9.18486,17.1441
+S_avg2y,"outside, 2016 on",yearago_x_V_err,22,27,5.96654,17.1441
+S_avg2y,"outside, 2011-15",form,19,20,4.51986,29.1113
+S_avg2y,"outside, 2011-15",with_price,19,20,4.55982,29.1113
+S_avg2y,"outside, 2011-15",tonnes_only,18,20,4.58775,29.1113
+S_avg2y,"outside, 2011-15",yearago_x_V,19,20,8.5279,29.1113
+S_avg2y,"outside, 2011-15",yearago_x_V_err,18,19,4.70519,28.7101

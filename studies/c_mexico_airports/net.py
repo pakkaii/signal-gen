@@ -48,7 +48,7 @@ def fetch(url, dest=None, head=False, refresh=False, post=None):
         wait = gap - (time.time() - last)
         if wait > 0:
             time.sleep(wait)
-        req = urllib.request.Request(url, headers={"User-Agent": UA, **({"Content-Type": "application/json"} if post is not None else {})},
+        req = urllib.request.Request(url, headers={"User-Agent": UA, **({"Content-Type": "application/x-www-form-urlencoded"} if post is not None else {})},
                                      data=post, method="HEAD" if head else ("POST" if post is not None else "GET"))
         status, hdr, body = None, {}, b""
         try:

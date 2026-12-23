@@ -1,0 +1,134 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-23T07:44:52+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/robots.txt,200,24,"Wed, 01 Nov 2017 12:00:26 GMT",
+2026-12-23T07:45:03+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/foruse/,200,8436,,data/foruse.html
+2026-12-23T07:45:33+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/,200,7236,,data/news.html
+2026-12-23T07:46:03+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/,200,10032,,data/irlib.html
+2026-12-23T07:46:33+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/data/,200,11922,,data/data.html
+2026-12-23T07:46:43+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/,200,104571,,data/fr.html
+2026-12-23T07:46:54+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialpresentation/,200,13602,,data/fp.html
+2026-12-23T07:47:24+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/parts/script/newslist.js,200,1009,"Tue, 29 Mar 2022 07:47:05 GMT",data/newslist.js
+2026-12-23T07:47:54+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/data/excel/data_16-25.xlsx,200,66659,"Thu, 29 Jan 2026 01:20:44 GMT",data/data_16-25.xlsx
+2026-12-23T07:48:24+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/data/excel/data_latest.xlsx,200,34990,"Fri, 27 Nov 2026 01:48:18 GMT",data/data_latest.xlsx
+2026-12-23T07:48:54+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/release.xml,200,244303,"Thu, 10 Dec 2026 05:25:22 GMT",data/release.xml
+2026-12-23T07:49:25+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_reference_1q.pdf,200,55580,"Wed, 21 Sep 2022 06:54:03 GMT",data/fin/ref_2016_1q.pdf
+2026-12-23T07:49:55+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2019/financial_reference_1q.pdf,200,90005,"Wed, 21 Sep 2022 06:54:08 GMT",data/fin/ref_2019_1q.pdf
+2026-12-23T07:50:25+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2026/financial_reference_1q.pdf,200,103137,"Wed, 05 Aug 2026 04:23:07 GMT",data/fin/ref_2026_1q.pdf
+2026-12-23T07:51:06+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2017/0728.html,200,12612,,data/m2017.html
+2026-12-23T07:51:33+00:00,www.ecb.europa.eu,GET,https://www.ecb.europa.eu/robots.txt,200,1141,"Thu, 18 Jun 2020 10:57:19 GMT",
+2026-12-23T07:51:44+00:00,www.ecb.europa.eu,GET,https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip,200,645595,"Tue, 22 Dec 2026 14:56:22 GMT",data/eurofxref-hist.zip
+2026-12-23T07:52:03+00:00,www.ecb.europa.eu,GET,https://www.ecb.europa.eu/robots.txt,200,1141,"Thu, 18 Jun 2020 10:57:19 GMT",
+2026-12-23T07:52:55+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2014/financial_reference.pdf,200,112617,"Wed, 21 Sep 2022 06:54:01 GMT",data/fin/2014_financial_reference.pdf
+2026-12-23T07:53:25+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2014/financial_reference_1q.pdf,200,85399,"Wed, 21 Sep 2022 06:54:01 GMT",data/fin/2014_financial_reference_1q.pdf
+2026-12-23T07:53:56+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2014/financial_reference_2q.pdf,200,91142,"Wed, 21 Sep 2022 06:54:01 GMT",data/fin/2014_financial_reference_2q.pdf
+2026-12-23T07:54:26+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2014/financial_reference_3q.pdf,200,112802,"Wed, 21 Sep 2022 06:54:01 GMT",data/fin/2014_financial_reference_3q.pdf
+2026-12-23T07:54:56+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2014/financial_revision_01.pdf,200,39450,"Wed, 21 Sep 2022 06:54:01 GMT",data/fin/2014_financial_revision_01.pdf
+2026-12-23T07:55:26+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2014/financial_revision_02.pdf,200,20263,"Wed, 21 Sep 2022 06:54:02 GMT",data/fin/2014_financial_revision_02.pdf
+2026-12-23T07:55:51+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2015/financial_reference.pdf,200,109037,"Wed, 21 Sep 2022 06:54:02 GMT",data/fin/2015_financial_reference.pdf
+2026-12-23T07:56:22+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2015/financial_reference_1q.pdf,200,101061,"Wed, 21 Sep 2022 06:54:02 GMT",data/fin/2015_financial_reference_1q.pdf
+2026-12-23T07:56:52+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2015/financial_reference_2q.pdf,200,91755,"Wed, 21 Sep 2022 06:54:03 GMT",data/fin/2015_financial_reference_2q.pdf
+2026-12-23T07:57:22+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2015/financial_reference_3q.pdf,200,88197,"Wed, 21 Sep 2022 06:54:03 GMT",data/fin/2015_financial_reference_3q.pdf
+2026-12-23T07:57:52+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2015/financial_revision_2q.pdf,200,113041,"Wed, 21 Sep 2022 06:54:03 GMT",data/fin/2015_financial_revision_2q.pdf
+2026-12-23T07:58:22+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_reference.pdf,200,107030,"Wed, 21 Sep 2022 06:54:03 GMT",data/fin/2016_financial_reference.pdf
+2026-12-23T07:58:52+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_reference_1q.pdf,200,55580,"Wed, 21 Sep 2022 06:54:03 GMT",data/fin/2016_financial_reference_1q.pdf
+2026-12-23T07:59:22+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_reference_2q.pdf,200,65383,"Wed, 21 Sep 2022 06:54:04 GMT",data/fin/2016_financial_reference_2q.pdf
+2026-12-23T07:59:53+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_reference_3q.pdf,200,59978,"Wed, 21 Sep 2022 06:54:04 GMT",data/fin/2016_financial_reference_3q.pdf
+2026-12-23T08:00:23+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_revision_01.pdf,200,63707,"Wed, 21 Sep 2022 06:54:04 GMT",data/fin/2016_financial_revision_01.pdf
+2026-12-23T08:00:53+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_revision_02.pdf,200,56349,"Wed, 21 Sep 2022 06:54:04 GMT",data/fin/2016_financial_revision_02.pdf
+2026-12-23T08:01:23+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_revision_03.pdf,200,53069,"Wed, 21 Sep 2022 06:54:04 GMT",data/fin/2016_financial_revision_03.pdf
+2026-12-23T08:02:33+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_revision_2q.pdf,504,280,,
+2026-12-23T08:03:04+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2017/financial_reference.pdf,200,33273,"Wed, 21 Sep 2022 06:54:05 GMT",data/fin/2017_financial_reference.pdf
+2026-12-23T08:03:34+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2017/financial_reference_1q.pdf,200,101123,"Wed, 21 Sep 2022 06:54:05 GMT",data/fin/2017_financial_reference_1q.pdf
+2026-12-23T08:04:04+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2017/financial_reference_2q.pdf,200,67125,"Wed, 21 Sep 2022 06:54:05 GMT",data/fin/2017_financial_reference_2q.pdf
+2026-12-23T08:04:34+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2017/financial_reference_3q.pdf,200,96327,"Wed, 21 Sep 2022 06:54:05 GMT",data/fin/2017_financial_reference_3q.pdf
+2026-12-23T08:04:59+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2017/financial_revision.pdf,200,48818,"Wed, 21 Sep 2022 06:54:05 GMT",data/fin/2017_financial_revision.pdf
+2026-12-23T08:05:29+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2017/financial_revision_2q.pdf,200,108903,"Wed, 21 Sep 2022 06:54:05 GMT",data/fin/2017_financial_revision_2q.pdf
+2026-12-23T08:06:00+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2018/financial_reference.pdf,200,84066,"Wed, 21 Sep 2022 06:54:06 GMT",data/fin/2018_financial_reference.pdf
+2026-12-23T08:06:30+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2018/financial_reference_1q.pdf,200,54281,"Wed, 21 Sep 2022 06:54:06 GMT",data/fin/2018_financial_reference_1q.pdf
+2026-12-23T08:07:00+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2018/financial_reference_2q.pdf,200,65847,"Wed, 21 Sep 2022 06:54:06 GMT",data/fin/2018_financial_reference_2q.pdf
+2026-12-23T08:07:30+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2018/financial_reference_3q.pdf,200,66980,"Wed, 21 Sep 2022 06:54:07 GMT",data/fin/2018_financial_reference_3q.pdf
+2026-12-23T08:08:00+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2018/financial_revision_2q.pdf,200,99996,"Wed, 21 Sep 2022 06:54:07 GMT",data/fin/2018_financial_revision_2q.pdf
+2026-12-23T08:08:30+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2019/financial_reference.pdf,200,142029,"Wed, 21 Sep 2022 06:54:07 GMT",data/fin/2019_financial_reference.pdf
+2026-12-23T08:09:01+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2019/financial_reference_1q.pdf,200,90005,"Wed, 21 Sep 2022 06:54:08 GMT",data/fin/2019_financial_reference_1q.pdf
+2026-12-23T08:09:31+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2019/financial_reference_2q.pdf,200,119581,"Wed, 21 Sep 2022 06:54:08 GMT",data/fin/2019_financial_reference_2q.pdf
+2026-12-23T08:10:01+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2019/financial_reference_3q.pdf,200,90295,"Wed, 21 Sep 2022 06:54:08 GMT",data/fin/2019_financial_reference_3q.pdf
+2026-12-23T08:10:26+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2019/financial_revision.pdf,200,132021,"Wed, 21 Sep 2022 06:54:08 GMT",data/fin/2019_financial_revision.pdf
+2026-12-23T08:10:56+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2020/financial_reference.pdf,200,72263,"Wed, 21 Sep 2022 06:54:09 GMT",data/fin/2020_financial_reference.pdf
+2026-12-23T08:11:27+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2020/financial_reference_1q.pdf,200,50883,"Wed, 21 Sep 2022 06:54:09 GMT",data/fin/2020_financial_reference_1q.pdf
+2026-12-23T08:11:57+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2020/financial_reference_2q.pdf,200,99278,"Wed, 21 Sep 2022 06:54:09 GMT",data/fin/2020_financial_reference_2q.pdf
+2026-12-23T08:12:27+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2020/financial_reference_3q.pdf,200,88344,"Wed, 21 Sep 2022 06:54:09 GMT",data/fin/2020_financial_reference_3q.pdf
+2026-12-23T08:12:57+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2020/financial_revision.pdf,200,104369,"Wed, 21 Sep 2022 06:54:09 GMT",data/fin/2020_financial_revision.pdf
+2026-12-23T08:13:27+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2020/financial_revision_2q_01.pdf,200,152024,"Wed, 21 Sep 2022 06:54:09 GMT",data/fin/2020_financial_revision_2q_01.pdf
+2026-12-23T08:13:57+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2020/financial_revision_2q_02.pdf,200,77468,"Wed, 21 Sep 2022 06:54:09 GMT",data/fin/2020_financial_revision_2q_02.pdf
+2026-12-23T08:14:27+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2021/financial_reference.pdf,200,286273,"Wed, 21 Sep 2022 06:54:10 GMT",data/fin/2021_financial_reference.pdf
+2026-12-23T08:14:58+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2021/financial_reference_1q.pdf,200,60841,"Wed, 21 Sep 2022 06:54:10 GMT",data/fin/2021_financial_reference_1q.pdf
+2026-12-23T08:15:28+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2021/financial_reference_2q.pdf,200,169362,"Wed, 21 Sep 2022 06:54:10 GMT",data/fin/2021_financial_reference_2q.pdf
+2026-12-23T08:15:58+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2021/financial_reference_3q.pdf,200,93962,"Wed, 21 Sep 2022 06:54:10 GMT",data/fin/2021_financial_reference_3q.pdf
+2026-12-23T08:16:28+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2021/financial_revision.pdf,200,48787,"Wed, 21 Sep 2022 06:54:10 GMT",data/fin/2021_financial_revision.pdf
+2026-12-23T08:16:58+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2021/financial_revision_1q.pdf,200,35032,"Wed, 21 Sep 2022 06:54:11 GMT",data/fin/2021_financial_revision_1q.pdf
+2026-12-23T08:17:29+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2021/financial_revision_2q_01.pdf,200,31418,"Wed, 21 Sep 2022 06:54:11 GMT",data/fin/2021_financial_revision_2q_01.pdf
+2026-12-23T08:17:59+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2021/financial_revision_2q_02.pdf,200,74657,"Wed, 21 Sep 2022 06:54:11 GMT",data/fin/2021_financial_revision_2q_02.pdf
+2026-12-23T08:18:29+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2021/financial_revision_2q_03.pdf,200,19649,"Wed, 21 Sep 2022 06:54:11 GMT",data/fin/2021_financial_revision_2q_03.pdf
+2026-12-23T08:18:59+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2022/financial_reference.pdf,200,159768,"Mon, 15 May 2023 06:02:40 GMT",data/fin/2022_financial_reference.pdf
+2026-12-23T08:19:30+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2022/financial_reference_1q.pdf,200,116661,"Wed, 21 Sep 2022 06:54:12 GMT",data/fin/2022_financial_reference_1q.pdf
+2026-12-23T08:20:00+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2022/financial_reference_2q.pdf,200,119965,"Tue, 08 Nov 2022 06:04:13 GMT",data/fin/2022_financial_reference_2q.pdf
+2026-12-23T08:20:30+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2022/financial_reference_3q.pdf,200,119361,"Tue, 07 Feb 2023 06:03:13 GMT",data/fin/2022_financial_reference_3q.pdf
+2026-12-23T08:20:55+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2022/financial_revision_01.pdf,200,49476,"Mon, 15 May 2023 06:02:40 GMT",data/fin/2022_financial_revision_01.pdf
+2026-12-23T08:21:25+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2022/financial_revision_02.pdf,200,49146,"Mon, 15 May 2023 06:02:41 GMT",data/fin/2022_financial_revision_02.pdf
+2026-12-23T08:21:55+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2022/financial_revision_03.pdf,200,46843,"Mon, 15 May 2023 06:02:41 GMT",data/fin/2022_financial_revision_03.pdf
+2026-12-23T08:22:26+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2022/financial_revision_2q_01.pdf,200,105409,"Tue, 08 Nov 2022 06:04:13 GMT",data/fin/2022_financial_revision_2q_01.pdf
+2026-12-23T08:22:56+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2022/financial_revision_2q_02.pdf,200,63918,"Tue, 08 Nov 2022 06:04:13 GMT",data/fin/2022_financial_revision_2q_02.pdf
+2026-12-23T08:23:26+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2023/financial_reference.pdf,200,185685,"Mon, 13 May 2024 04:04:00 GMT",data/fin/2023_financial_reference.pdf
+2026-12-23T08:23:56+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2023/financial_reference_1q.pdf,200,115931,"Fri, 04 Aug 2023 06:04:51 GMT",data/fin/2023_financial_reference_1q.pdf
+2026-12-23T08:24:26+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2023/financial_reference_2q.pdf,200,113027,"Tue, 07 Nov 2023 06:06:28 GMT",data/fin/2023_financial_reference_2q.pdf
+2026-12-23T08:24:56+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2023/financial_reference_3q.pdf,200,112420,"Wed, 07 Feb 2024 06:01:26 GMT",data/fin/2023_financial_reference_3q.pdf
+2026-12-23T08:25:27+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2023/financial_revision.pdf,200,50228,"Mon, 13 May 2024 04:05:06 GMT",data/fin/2023_financial_revision.pdf
+2026-12-23T08:25:57+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2023/financial_revision_2q.pdf,200,54612,"Tue, 07 Nov 2023 06:06:28 GMT",data/fin/2023_financial_revision_2q.pdf
+2026-12-23T08:26:27+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2023/financial_revision_3q.pdf,200,164966,"Wed, 07 Feb 2024 06:01:26 GMT",data/fin/2023_financial_revision_3q.pdf
+2026-12-23T08:26:57+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2024/financial_reference.pdf,200,154521,"Mon, 12 May 2025 04:21:22 GMT",data/fin/2024_financial_reference.pdf
+2026-12-23T08:27:27+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2024/financial_reference_1q.pdf,200,104256,"Thu, 06 Feb 2025 04:22:31 GMT",data/fin/2024_financial_reference_1q.pdf
+2026-12-23T08:27:57+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2024/financial_reference_2q.pdf,200,115533,"Thu, 06 Feb 2025 04:23:14 GMT",data/fin/2024_financial_reference_2q.pdf
+2026-12-23T08:28:27+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2024/financial_reference_3q.pdf,200,115625,"Thu, 06 Feb 2025 04:24:16 GMT",data/fin/2024_financial_reference_3q.pdf
+2026-12-23T08:28:58+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2024/financial_revision.pdf,200,132571,"Mon, 12 May 2025 04:22:36 GMT",data/fin/2024_financial_revision.pdf
+2026-12-23T08:29:28+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2024/financial_revision_2q.pdf,200,135597,"Fri, 08 Nov 2024 04:54:49 GMT",data/fin/2024_financial_revision_2q.pdf
+2026-12-23T08:29:58+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2025/financial_reference.pdf,200,359113,"Thu, 14 May 2026 05:54:46 GMT",data/fin/2025_financial_reference.pdf
+2026-12-23T08:30:28+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2025/financial_reference_1q.pdf,200,82353,"Tue, 05 Aug 2025 03:49:43 GMT",data/fin/2025_financial_reference_1q.pdf
+2026-12-23T08:30:59+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2025/financial_reference_2q.pdf,200,63236,"Thu, 06 Nov 2025 02:56:17 GMT",data/fin/2025_financial_reference_2q.pdf
+2026-12-23T08:31:29+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2025/financial_reference_3q.pdf,200,114056,"Thu, 05 Feb 2026 03:37:53 GMT",data/fin/2025_financial_reference_3q.pdf
+2026-12-23T08:31:59+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2025/financial_revision_3q.pdf,200,209128,"Thu, 05 Feb 2026 03:39:24 GMT",data/fin/2025_financial_revision_3q.pdf
+2026-12-23T08:32:29+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2026/financial_reference_1q.pdf,200,103137,"Wed, 05 Aug 2026 04:23:07 GMT",data/fin/2026_financial_reference_1q.pdf
+2026-12-23T08:32:59+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2026/financial_reference_2q.pdf,200,113591,"Tue, 10 Nov 2026 03:29:01 GMT",data/fin/2026_financial_reference_2q.pdf
+2026-12-23T08:33:29+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2015/financial_summary.pdf,200,520299,"Wed, 21 Sep 2022 06:54:03 GMT",data/fin/2015_financial_summary.pdf
+2026-12-23T08:34:00+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2015/financial_summary_1q.pdf,200,283579,"Wed, 21 Sep 2022 06:54:03 GMT",data/fin/2015_financial_summary_1q.pdf
+2026-12-23T08:34:30+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2015/financial_summary_2q.pdf,200,293611,"Wed, 21 Sep 2022 06:54:03 GMT",data/fin/2015_financial_summary_2q.pdf
+2026-12-23T08:35:00+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2015/financial_summary_3q.pdf,200,290722,"Wed, 21 Sep 2022 06:54:03 GMT",data/fin/2015_financial_summary_3q.pdf
+2026-12-23T08:35:30+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_summary.pdf,200,495012,"Wed, 21 Sep 2022 06:54:04 GMT",data/fin/2016_financial_summary.pdf
+2026-12-23T08:36:00+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_summary_1q.pdf,200,149244,"Wed, 21 Sep 2022 06:54:04 GMT",data/fin/2016_financial_summary_1q.pdf
+2026-12-23T08:36:30+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_summary_2q.pdf,200,290507,"Wed, 21 Sep 2022 06:54:04 GMT",data/fin/2016_financial_summary_2q.pdf
+2026-12-23T08:37:01+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/ir/library/financialresults/pdf/2016/financial_summary_3q.pdf,200,371904,"Wed, 21 Sep 2022 06:54:05 GMT",data/fin/2016_financial_summary_3q.pdf
+2026-12-23T08:37:31+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2026/1029.html,200,25364,,data/notices/2026-10-29.html
+2026-12-23T08:38:01+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2026/0730.html,200,25314,,data/notices/2026-07-30.html
+2026-12-23T08:38:26+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2026/0427a.html,200,24730,,data/notices/2026-04-27.html
+2026-12-23T08:38:56+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2026/0129.html,200,25276,,data/notices/2026-01-29.html
+2026-12-23T08:39:26+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2025/1027.html,200,24931,,data/notices/2025-10-27.html
+2026-12-23T08:39:57+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2025/0730a.html,200,24748,,data/notices/2025-07-30.html
+2026-12-23T08:40:27+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2025/0424a.html,200,24734,,data/notices/2025-04-24.html
+2026-12-23T08:40:57+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2025/0130a.html,200,24841,,data/notices/2025-01-30.html
+2026-12-23T08:41:27+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2024/1030a.html,200,24826,,data/notices/2024-10-30.html
+2026-12-23T08:41:57+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2024/0730.html,200,24851,,data/notices/2024-07-30.html
+2026-12-23T08:42:27+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2024/0425.html,200,24917,,data/notices/2024-04-25.html
+2026-12-23T08:42:58+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2024/0130.html,200,24895,,data/notices/2024-01-30.html
+2026-12-23T08:43:28+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2023/1030.html,200,24549,,data/notices/2023-10-30.html
+2026-12-23T08:43:58+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2023/0728.html,200,24620,,data/notices/2023-07-28.html
+2026-12-23T08:44:28+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2023/0427.html,200,24695,,data/notices/2023-04-27.html
+2026-12-23T08:44:58+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2023/0130a.html,200,24745,,data/notices/2023-01-30.html
+2026-12-23T08:45:28+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2022/1028.html,200,24485,,data/notices/2022-10-28.html
+2026-12-23T08:45:59+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2022/0728.html,200,24706,,data/notices/2022-07-28.html
+2026-12-23T08:46:29+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2022/0427.html,200,24624,,data/notices/2022-04-27.html
+2026-12-23T08:46:59+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2022/0128.html,200,24810,,data/notices/2022-01-28.html
+2026-12-23T08:47:29+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2021/1028.html,200,20694,,data/notices/2021-10-28.html
+2026-12-23T08:47:59+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2021/0729.html,200,16216,,data/notices/2021-07-29.html
+2026-12-23T08:48:29+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2021/0428.html,200,21333,,data/notices/2021-04-28.html
+2026-12-23T08:48:59+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2021/0128.html,200,20718,,data/notices/2021-01-28.html
+2026-12-23T08:49:30+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2020/1029.html,200,21559,,data/notices/2020-10-29.html
+2026-12-23T08:50:00+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2020/0730.html,200,14551,,data/notices/2020-07-30.html
+2026-12-23T08:50:30+00:00,www.globalsuzuki.com,GET,https://www.globalsuzuki.com/globalnews/2020/0428.html,200,21517,,data/notices/2020-04-28.html

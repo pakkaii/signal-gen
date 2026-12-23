@@ -78,6 +78,7 @@ VERDICTS = [  # (start of the line, verdict, penalty); checked in this order
     ("worth building", "Passed", 0),
     ("build with caution", "Caution", -1),
     ("promising but too few quarters", "Too few quarters", 0),
+    ("too few quarters", "Too few quarters", 0),
     ("not testable", "Not testable", 0),
     ("no lead", "Failed: no lead", -4),
     ("skip", "Failed", -4),

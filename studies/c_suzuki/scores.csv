@@ -1,0 +1,301 @@
+against,view,forecast,wins,of,miss,rival
+bar,outside 2020-23,form,15,26,3.4657,6.72299
+bar,outside 2020-23,no_currency,16,26,3.96983,6.72299
+bar,outside 2020-23,india_only,13,26,4.46889,6.72299
+bar,outside 2020-23,no_split,18,26,4.17547,6.72299
+bar,outside 2020-23,rest_last_quarter,17,26,3.33437,6.72299
+bar,last 8,form,5,8,3.97487,6.40521
+bar,last 8,no_currency,5,8,4.09242,6.40521
+bar,last 8,india_only,4,8,4.4945,6.40521
+bar,last 8,no_split,6,8,4.64841,6.40521
+bar,last 8,rest_last_quarter,6,8,3.89843,6.40521
+bar,"outside, before last 8",form,10,18,3.2394,6.86423
+bar,"outside, before last 8",no_currency,11,18,3.91535,6.86423
+bar,"outside, before last 8",india_only,9,18,4.45751,6.86423
+bar,"outside, before last 8",no_split,12,18,3.96527,6.86423
+bar,"outside, before last 8",rest_last_quarter,11,18,3.08367,6.86423
+bar,"outside, not seen",form,9,16,3.2735,6.47174
+bar,"outside, not seen",no_currency,10,16,3.67582,6.47174
+bar,"outside, not seen",india_only,8,16,4.5744,6.47174
+bar,"outside, not seen",no_split,11,16,3.65246,6.47174
+bar,"outside, not seen",rest_last_quarter,10,16,3.07094,6.47174
+bar,"last 8, not seen",form,0,0,,
+bar,"last 8, not seen",no_currency,0,0,,
+bar,"last 8, not seen",india_only,0,0,,
+bar,"last 8, not seen",no_split,0,0,,
+bar,"last 8, not seen",rest_last_quarter,0,0,,
+bar,all,form,28,42,5.30579,13.0024
+bar,all,no_currency,28,42,5.9146,13.0024
+bar,all,india_only,24,42,6.91935,13.0024
+bar,all,no_split,27,42,7.23696,13.0024
+bar,all,rest_last_quarter,30,42,4.99672,13.0024
+bar,2020-23,form,13,16,8.29594,23.2064
+bar,2020-23,no_currency,12,16,9.07484,23.2064
+bar,2020-23,india_only,11,16,10.9013,23.2064
+bar,2020-23,no_split,9,16,12.2119,23.2064
+bar,2020-23,rest_last_quarter,13,16,7.69805,23.2064
+bar,"outside, without 2024Q2 (IFRS)",form,15,25,3.44728,6.86986
+bar,"outside, without 2024Q2 (IFRS)",no_currency,16,25,3.85852,6.86986
+bar,"outside, without 2024Q2 (IFRS)",india_only,13,25,4.48139,6.86986
+bar,"outside, without 2024Q2 (IFRS)",no_split,18,25,4.06694,6.86986
+bar,"outside, without 2024Q2 (IFRS)",rest_last_quarter,17,25,3.33183,6.86986
+bar,2016Q2-2019Q4,form,8,15,3.4774,5.99611
+bar,2016Q2-2019Q4,no_currency,9,15,3.87864,5.99611
+bar,2016Q2-2019Q4,india_only,7,15,4.70837,5.99611
+bar,2016Q2-2019Q4,no_split,10,15,3.88197,5.99611
+bar,2016Q2-2019Q4,rest_last_quarter,9,15,3.25261,5.99611
+bar,2024 on,form,7,11,3.44973,7.7142
+bar,2024 on,no_currency,7,11,4.09418,7.7142
+bar,2024 on,india_only,6,11,4.14233,7.7142
+bar,2024 on,no_split,8,11,4.57569,7.7142
+bar,2024 on,rest_last_quarter,8,11,3.44585,7.7142
+S_growth,outside 2020-23,form,15,26,3.4657,6.72299
+S_growth,outside 2020-23,no_currency,16,26,3.96983,6.72299
+S_growth,outside 2020-23,india_only,13,26,4.46889,6.72299
+S_growth,outside 2020-23,no_split,18,26,4.17547,6.72299
+S_growth,outside 2020-23,rest_last_quarter,17,26,3.33437,6.72299
+S_growth,last 8,form,5,8,3.97487,6.40521
+S_growth,last 8,no_currency,5,8,4.09242,6.40521
+S_growth,last 8,india_only,4,8,4.4945,6.40521
+S_growth,last 8,no_split,6,8,4.64841,6.40521
+S_growth,last 8,rest_last_quarter,6,8,3.89843,6.40521
+S_growth,"outside, before last 8",form,10,18,3.2394,6.86423
+S_growth,"outside, before last 8",no_currency,11,18,3.91535,6.86423
+S_growth,"outside, before last 8",india_only,9,18,4.45751,6.86423
+S_growth,"outside, before last 8",no_split,12,18,3.96527,6.86423
+S_growth,"outside, before last 8",rest_last_quarter,11,18,3.08367,6.86423
+S_growth,"outside, not seen",form,9,16,3.2735,6.47174
+S_growth,"outside, not seen",no_currency,10,16,3.67582,6.47174
+S_growth,"outside, not seen",india_only,8,16,4.5744,6.47174
+S_growth,"outside, not seen",no_split,11,16,3.65246,6.47174
+S_growth,"outside, not seen",rest_last_quarter,10,16,3.07094,6.47174
+S_growth,"last 8, not seen",form,0,0,,
+S_growth,"last 8, not seen",no_currency,0,0,,
+S_growth,"last 8, not seen",india_only,0,0,,
+S_growth,"last 8, not seen",no_split,0,0,,
+S_growth,"last 8, not seen",rest_last_quarter,0,0,,
+S_growth,all,form,28,42,5.30579,13.0024
+S_growth,all,no_currency,28,42,5.9146,13.0024
+S_growth,all,india_only,24,42,6.91935,13.0024
+S_growth,all,no_split,27,42,7.23696,13.0024
+S_growth,all,rest_last_quarter,30,42,4.99672,13.0024
+S_growth,2020-23,form,13,16,8.29594,23.2064
+S_growth,2020-23,no_currency,12,16,9.07484,23.2064
+S_growth,2020-23,india_only,11,16,10.9013,23.2064
+S_growth,2020-23,no_split,9,16,12.2119,23.2064
+S_growth,2020-23,rest_last_quarter,13,16,7.69805,23.2064
+S_growth,"outside, without 2024Q2 (IFRS)",form,15,25,3.44728,6.86986
+S_growth,"outside, without 2024Q2 (IFRS)",no_currency,16,25,3.85852,6.86986
+S_growth,"outside, without 2024Q2 (IFRS)",india_only,13,25,4.48139,6.86986
+S_growth,"outside, without 2024Q2 (IFRS)",no_split,18,25,4.06694,6.86986
+S_growth,"outside, without 2024Q2 (IFRS)",rest_last_quarter,17,25,3.33183,6.86986
+S_growth,2016Q2-2019Q4,form,8,15,3.4774,5.99611
+S_growth,2016Q2-2019Q4,no_currency,9,15,3.87864,5.99611
+S_growth,2016Q2-2019Q4,india_only,7,15,4.70837,5.99611
+S_growth,2016Q2-2019Q4,no_split,10,15,3.88197,5.99611
+S_growth,2016Q2-2019Q4,rest_last_quarter,9,15,3.25261,5.99611
+S_growth,2024 on,form,7,11,3.44973,7.7142
+S_growth,2024 on,no_currency,7,11,4.09418,7.7142
+S_growth,2024 on,india_only,6,11,4.14233,7.7142
+S_growth,2024 on,no_split,8,11,4.57569,7.7142
+S_growth,2024 on,rest_last_quarter,8,11,3.44585,7.7142
+S_guid,outside 2020-23,form,7,8,2.70316,9.83471
+S_guid,outside 2020-23,no_currency,7,8,3.50012,9.83471
+S_guid,outside 2020-23,india_only,7,8,4.12716,9.83471
+S_guid,outside 2020-23,no_split,7,8,3.66574,9.83471
+S_guid,outside 2020-23,rest_last_quarter,7,8,2.25885,9.83471
+S_guid,last 8,form,2,2,2.35705,6.67863
+S_guid,last 8,no_currency,2,2,2.95722,6.67863
+S_guid,last 8,india_only,2,2,3.76046,6.67863
+S_guid,last 8,no_split,2,2,3.5227,6.67863
+S_guid,last 8,rest_last_quarter,2,2,2.2216,6.67863
+S_guid,"outside, before last 8",form,5,6,2.81853,10.8867
+S_guid,"outside, before last 8",no_currency,5,6,3.68108,10.8867
+S_guid,"outside, before last 8",india_only,5,6,4.2494,10.8867
+S_guid,"outside, before last 8",no_split,5,6,3.71342,10.8867
+S_guid,"outside, before last 8",rest_last_quarter,5,6,2.27126,10.8867
+S_guid,"outside, not seen",form,5,6,2.81853,10.8867
+S_guid,"outside, not seen",no_currency,5,6,3.68108,10.8867
+S_guid,"outside, not seen",india_only,5,6,4.2494,10.8867
+S_guid,"outside, not seen",no_split,5,6,3.71342,10.8867
+S_guid,"outside, not seen",rest_last_quarter,5,6,2.27126,10.8867
+S_guid,"last 8, not seen",form,0,0,,
+S_guid,"last 8, not seen",no_currency,0,0,,
+S_guid,"last 8, not seen",india_only,0,0,,
+S_guid,"last 8, not seen",no_split,0,0,,
+S_guid,"last 8, not seen",rest_last_quarter,0,0,,
+S_guid,all,form,10,12,3.32687,10.5215
+S_guid,all,no_currency,10,12,4.24915,10.5215
+S_guid,all,india_only,10,12,4.65353,10.5215
+S_guid,all,no_split,10,12,4.55772,10.5215
+S_guid,all,rest_last_quarter,10,12,2.8852,10.5215
+S_guid,2020-23,form,3,4,4.57428,11.8952
+S_guid,2020-23,no_currency,3,4,5.74723,11.8952
+S_guid,2020-23,india_only,3,4,5.70626,11.8952
+S_guid,2020-23,no_split,3,4,6.34167,11.8952
+S_guid,2020-23,rest_last_quarter,3,4,4.13791,11.8952
+S_guid,"outside, without 2024Q2 (IFRS)",form,7,8,2.70316,9.83471
+S_guid,"outside, without 2024Q2 (IFRS)",no_currency,7,8,3.50012,9.83471
+S_guid,"outside, without 2024Q2 (IFRS)",india_only,7,8,4.12716,9.83471
+S_guid,"outside, without 2024Q2 (IFRS)",no_split,7,8,3.66574,9.83471
+S_guid,"outside, without 2024Q2 (IFRS)",rest_last_quarter,7,8,2.25885,9.83471
+S_guid,2016Q2-2019Q4,form,4,5,3.33926,10.7809
+S_guid,2016Q2-2019Q4,no_currency,4,5,4.2906,10.7809
+S_guid,2016Q2-2019Q4,india_only,4,5,4.58632,10.7809
+S_guid,2016Q2-2019Q4,no_split,4,5,4.41412,10.7809
+S_guid,2016Q2-2019Q4,rest_last_quarter,4,5,2.65633,10.7809
+S_guid,2024 on,form,3,3,1.643,8.25777
+S_guid,2024 on,no_currency,3,3,2.18265,8.25777
+S_guid,2024 on,india_only,3,3,3.36191,8.25777
+S_guid,2024 on,no_split,3,3,2.41843,8.25777
+S_guid,2024 on,rest_last_quarter,3,3,1.59636,8.25777
+S_last,outside 2020-23,form,19,26,3.4657,7.17314
+S_last,outside 2020-23,no_currency,16,26,3.96983,7.17314
+S_last,outside 2020-23,india_only,17,26,4.46889,7.17314
+S_last,outside 2020-23,no_split,17,26,4.17547,7.17314
+S_last,outside 2020-23,rest_last_quarter,20,26,3.33437,7.17314
+S_last,last 8,form,5,8,3.97487,5.91076
+S_last,last 8,no_currency,5,8,4.09242,5.91076
+S_last,last 8,india_only,5,8,4.4945,5.91076
+S_last,last 8,no_split,5,8,4.64841,5.91076
+S_last,last 8,rest_last_quarter,5,8,3.89843,5.91076
+S_last,"outside, before last 8",form,14,18,3.2394,7.7342
+S_last,"outside, before last 8",no_currency,11,18,3.91535,7.7342
+S_last,"outside, before last 8",india_only,12,18,4.45751,7.7342
+S_last,"outside, before last 8",no_split,12,18,3.96527,7.7342
+S_last,"outside, before last 8",rest_last_quarter,15,18,3.08367,7.7342
+S_last,"outside, not seen",form,12,16,3.2735,8.135
+S_last,"outside, not seen",no_currency,11,16,3.67582,8.135
+S_last,"outside, not seen",india_only,10,16,4.5744,8.135
+S_last,"outside, not seen",no_split,12,16,3.65246,8.135
+S_last,"outside, not seen",rest_last_quarter,13,16,3.07094,8.135
+S_last,"last 8, not seen",form,0,0,,
+S_last,"last 8, not seen",no_currency,0,0,,
+S_last,"last 8, not seen",india_only,0,0,,
+S_last,"last 8, not seen",no_split,0,0,,
+S_last,"last 8, not seen",rest_last_quarter,0,0,,
+S_last,all,form,29,42,5.30579,10.3109
+S_last,all,no_currency,26,42,5.9146,10.3109
+S_last,all,india_only,26,42,6.91935,10.3109
+S_last,all,no_split,27,42,7.23696,10.3109
+S_last,all,rest_last_quarter,31,42,4.99672,10.3109
+S_last,2020-23,form,10,16,8.29594,15.4096
+S_last,2020-23,no_currency,10,16,9.07484,15.4096
+S_last,2020-23,india_only,9,16,10.9013,15.4096
+S_last,2020-23,no_split,10,16,12.2119,15.4096
+S_last,2020-23,rest_last_quarter,11,16,7.69805,15.4096
+S_last,"outside, without 2024Q2 (IFRS)",form,18,25,3.44728,7.27016
+S_last,"outside, without 2024Q2 (IFRS)",no_currency,16,25,3.85852,7.27016
+S_last,"outside, without 2024Q2 (IFRS)",india_only,16,25,4.48139,7.27016
+S_last,"outside, without 2024Q2 (IFRS)",no_split,17,25,4.06694,7.27016
+S_last,"outside, without 2024Q2 (IFRS)",rest_last_quarter,19,25,3.33183,7.27016
+S_last,2016Q2-2019Q4,form,11,15,3.4774,7.61324
+S_last,2016Q2-2019Q4,no_currency,10,15,3.87864,7.61324
+S_last,2016Q2-2019Q4,india_only,9,15,4.70837,7.61324
+S_last,2016Q2-2019Q4,no_split,11,15,3.88197,7.61324
+S_last,2016Q2-2019Q4,rest_last_quarter,12,15,3.25261,7.61324
+S_last,2024 on,form,8,11,3.44973,6.57301
+S_last,2024 on,no_currency,6,11,4.09418,6.57301
+S_last,2024 on,india_only,8,11,4.14233,6.57301
+S_last,2024 on,no_split,6,11,4.57569,6.57301
+S_last,2024 on,rest_last_quarter,8,11,3.44585,6.57301
+S_yearago,outside 2020-23,form,18,26,3.4657,9.45072
+S_yearago,outside 2020-23,no_currency,19,26,3.96983,9.45072
+S_yearago,outside 2020-23,india_only,18,26,4.46889,9.45072
+S_yearago,outside 2020-23,no_split,20,26,4.17547,9.45072
+S_yearago,outside 2020-23,rest_last_quarter,19,26,3.33437,9.45072
+S_yearago,last 8,form,6,8,3.97487,9.92017
+S_yearago,last 8,no_currency,7,8,4.09242,9.92017
+S_yearago,last 8,india_only,6,8,4.4945,9.92017
+S_yearago,last 8,no_split,7,8,4.64841,9.92017
+S_yearago,last 8,rest_last_quarter,6,8,3.89843,9.92017
+S_yearago,"outside, before last 8",form,12,18,3.2394,9.24208
+S_yearago,"outside, before last 8",no_currency,12,18,3.91535,9.24208
+S_yearago,"outside, before last 8",india_only,12,18,4.45751,9.24208
+S_yearago,"outside, before last 8",no_split,13,18,3.96527,9.24208
+S_yearago,"outside, before last 8",rest_last_quarter,13,18,3.08367,9.24208
+S_yearago,"outside, not seen",form,10,16,3.2735,9.14354
+S_yearago,"outside, not seen",no_currency,11,16,3.67582,9.14354
+S_yearago,"outside, not seen",india_only,10,16,4.5744,9.14354
+S_yearago,"outside, not seen",no_split,12,16,3.65246,9.14354
+S_yearago,"outside, not seen",rest_last_quarter,11,16,3.07094,9.14354
+S_yearago,"last 8, not seen",form,0,0,,
+S_yearago,"last 8, not seen",no_currency,0,0,,
+S_yearago,"last 8, not seen",india_only,0,0,,
+S_yearago,"last 8, not seen",no_split,0,0,,
+S_yearago,"last 8, not seen",rest_last_quarter,0,0,,
+S_yearago,all,form,30,42,5.30579,13.7225
+S_yearago,all,no_currency,32,42,5.9146,13.7225
+S_yearago,all,india_only,30,42,6.91935,13.7225
+S_yearago,all,no_split,33,42,7.23696,13.7225
+S_yearago,all,rest_last_quarter,32,42,4.99672,13.7225
+S_yearago,2020-23,form,12,16,8.29594,20.6641
+S_yearago,2020-23,no_currency,13,16,9.07484,20.6641
+S_yearago,2020-23,india_only,12,16,10.9013,20.6641
+S_yearago,2020-23,no_split,13,16,12.2119,20.6641
+S_yearago,2020-23,rest_last_quarter,13,16,7.69805,20.6641
+S_yearago,"outside, without 2024Q2 (IFRS)",form,17,25,3.44728,9.14626
+S_yearago,"outside, without 2024Q2 (IFRS)",no_currency,18,25,3.85852,9.14626
+S_yearago,"outside, without 2024Q2 (IFRS)",india_only,17,25,4.48139,9.14626
+S_yearago,"outside, without 2024Q2 (IFRS)",no_split,19,25,4.06694,9.14626
+S_yearago,"outside, without 2024Q2 (IFRS)",rest_last_quarter,18,25,3.33183,9.14626
+S_yearago,2016Q2-2019Q4,form,9,15,3.4774,8.45191
+S_yearago,2016Q2-2019Q4,no_currency,10,15,3.87864,8.45191
+S_yearago,2016Q2-2019Q4,india_only,9,15,4.70837,8.45191
+S_yearago,2016Q2-2019Q4,no_split,11,15,3.88197,8.45191
+S_yearago,2016Q2-2019Q4,rest_last_quarter,10,15,3.25261,8.45191
+S_yearago,2024 on,form,9,11,3.44973,10.8127
+S_yearago,2024 on,no_currency,9,11,4.09418,10.8127
+S_yearago,2024 on,india_only,9,11,4.14233,10.8127
+S_yearago,2024 on,no_split,9,11,4.57569,10.8127
+S_yearago,2024 on,rest_last_quarter,9,11,3.44585,10.8127
+S_avg2y,outside 2020-23,form,22,26,3.4657,11.1807
+S_avg2y,outside 2020-23,no_currency,22,26,3.96983,11.1807
+S_avg2y,outside 2020-23,india_only,19,26,4.46889,11.1807
+S_avg2y,outside 2020-23,no_split,21,26,4.17547,11.1807
+S_avg2y,outside 2020-23,rest_last_quarter,21,26,3.33437,11.1807
+S_avg2y,last 8,form,8,8,3.97487,12.3686
+S_avg2y,last 8,no_currency,8,8,4.09242,12.3686
+S_avg2y,last 8,india_only,7,8,4.4945,12.3686
+S_avg2y,last 8,no_split,8,8,4.64841,12.3686
+S_avg2y,last 8,rest_last_quarter,8,8,3.89843,12.3686
+S_avg2y,"outside, before last 8",form,14,18,3.2394,10.6528
+S_avg2y,"outside, before last 8",no_currency,14,18,3.91535,10.6528
+S_avg2y,"outside, before last 8",india_only,12,18,4.45751,10.6528
+S_avg2y,"outside, before last 8",no_split,13,18,3.96527,10.6528
+S_avg2y,"outside, before last 8",rest_last_quarter,13,18,3.08367,10.6528
+S_avg2y,"outside, not seen",form,12,16,3.2735,9.96828
+S_avg2y,"outside, not seen",no_currency,12,16,3.67582,9.96828
+S_avg2y,"outside, not seen",india_only,10,16,4.5744,9.96828
+S_avg2y,"outside, not seen",no_split,11,16,3.65246,9.96828
+S_avg2y,"outside, not seen",rest_last_quarter,11,16,3.07094,9.96828
+S_avg2y,"last 8, not seen",form,0,0,,
+S_avg2y,"last 8, not seen",no_currency,0,0,,
+S_avg2y,"last 8, not seen",india_only,0,0,,
+S_avg2y,"last 8, not seen",no_split,0,0,,
+S_avg2y,"last 8, not seen",rest_last_quarter,0,0,,
+S_avg2y,all,form,35,42,5.30579,15.5841
+S_avg2y,all,no_currency,35,42,5.9146,15.5841
+S_avg2y,all,india_only,32,42,6.91935,15.5841
+S_avg2y,all,no_split,34,42,7.23696,15.5841
+S_avg2y,all,rest_last_quarter,35,42,4.99672,15.5841
+S_avg2y,2020-23,form,13,16,8.29594,22.7396
+S_avg2y,2020-23,no_currency,13,16,9.07484,22.7396
+S_avg2y,2020-23,india_only,13,16,10.9013,22.7396
+S_avg2y,2020-23,no_split,13,16,12.2119,22.7396
+S_avg2y,2020-23,rest_last_quarter,14,16,7.69805,22.7396
+S_avg2y,"outside, without 2024Q2 (IFRS)",form,21,25,3.44728,10.7458
+S_avg2y,"outside, without 2024Q2 (IFRS)",no_currency,21,25,3.85852,10.7458
+S_avg2y,"outside, without 2024Q2 (IFRS)",india_only,18,25,4.48139,10.7458
+S_avg2y,"outside, without 2024Q2 (IFRS)",no_split,20,25,4.06694,10.7458
+S_avg2y,"outside, without 2024Q2 (IFRS)",rest_last_quarter,20,25,3.33183,10.7458
+S_avg2y,2016Q2-2019Q4,form,11,15,3.4774,8.81923
+S_avg2y,2016Q2-2019Q4,no_currency,11,15,3.87864,8.81923
+S_avg2y,2016Q2-2019Q4,india_only,9,15,4.70837,8.81923
+S_avg2y,2016Q2-2019Q4,no_split,10,15,3.88197,8.81923
+S_avg2y,2016Q2-2019Q4,rest_last_quarter,10,15,3.25261,8.81923
+S_avg2y,2024 on,form,11,11,3.44973,14.401
+S_avg2y,2024 on,no_currency,11,11,4.09418,14.401
+S_avg2y,2024 on,india_only,10,11,4.14233,14.401
+S_avg2y,2024 on,no_split,11,11,4.57569,14.401
+S_avg2y,2024 on,rest_last_quarter,11,11,3.44585,14.401

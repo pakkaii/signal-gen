@@ -32,3 +32,7 @@ studies/c_suzuki/split.csv
 
 # Mexican airports: site terms allow personal use only; their tables stay local
 studies/c_mexico_airports/passengers.csv
+# company figures taken from HKEXnews documents: kept local (HKEX terms), rebuilt by the scripts
+studies/c_china_coal/volumes.csv
+studies/c_china_coal/prices.csv
+studies/c_china_coal/prices_used.csv
