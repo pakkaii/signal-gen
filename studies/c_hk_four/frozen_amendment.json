@@ -1,0 +1,7 @@
+{
+ "written": "23 December 2026, after reading Geely's and Cathay's volume notices and before opening any results document, revenue figure or fare.",
+ "geely_livan": "Geely's notices show a second 50% joint-venture brand inside the printed total: Livan, from January 2022 (its own note says the total includes Lynk & Co and Livan 'on a 100% consolidated basis' and so does not match revenue). The frozen rule is that N counts only vehicles sold by companies whose sales are inside group revenue, so Livan is left out in the same way as Lynk & Co. It only touches 2022 and 2023, which are outside the main count; the notices stop counting Livan from January 2024.",
+ "geely_lynk": "From 2018 to 2021 the notices print Lynk & Co by month only, so all monthly notices from December 2017 to June 2021 are read for that one line. Lynk & Co enters N from January to March 2025: the notice of 1 April 2025 says it is now a subsidiary.",
+ "geely_first_half": "January to June 2010 can be scored: vehicles in January to June 2009 follow from the percentage printed in the notice of 9 July 2010.",
+ "reading_fault": "One text extractor drops the digit 1 in three old Geely notices. Figures from documents before 2014 are read with a second extractor (pdftotext) and checked against printed percentages or by eye."
+}
