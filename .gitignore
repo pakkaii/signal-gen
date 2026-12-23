@@ -29,3 +29,6 @@ studies/c_hkex/hibor_daily.csv
 # Suzuki: site terms allow personal use only; its tables stay local (rebuilt by get_data.py)
 studies/c_suzuki/units.csv
 studies/c_suzuki/split.csv
+
+# Mexican airports: site terms allow personal use only; their tables stay local
+studies/c_mexico_airports/passengers.csv
