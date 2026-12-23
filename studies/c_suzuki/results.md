@@ -55,7 +55,7 @@ The simple forecast to beat is "same quarter a year ago times latest growth". A 
 ## Checks
 
 - **Independent reviewer:** rebuilt with separate code and matched every forecast. Checked the revenue splits, results dates, yearly forecasts and all 130 months of counts.
-- **Counts against the notices printed at the time:** being compared for the last month of each quarter. From December 2020 to September 2026, 65 of 72 counts are identical and the rest differ by 0.06% at most. Earlier notices are still to be checked.
+- **Counts against the notices printed at the time** (`check_notices.py`): the last month of all 43 quarters from March 2016. Of 129 counts, 117 are identical and 10 differ by 0.06% at most. Two were revised later by more: overseas production in March 2017 (up 0.9%) and exports in September 2020 (up 2.0%). Scoring with the figures first printed gives the same 15 of 26.
 
 ## Sources
 
