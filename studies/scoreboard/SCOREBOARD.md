@@ -4,7 +4,7 @@ Built 2026-12-23 by `scoreboard.py`; do not edit by hand. How a win is counted: 
 
 No main forecast has been scored yet.
 
-## Main forecasts (18)
+## Main forecasts (21)
 
 These count toward the joint test and, over time, toward each verdict.
 
@@ -17,6 +17,7 @@ These count toward the joint test and, over time, toward each verdict.
 | Canadian Pacific Kansas City | total revenue, C$ m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-01-27 |
 | easyJet | seats flown (saved late December), thousand | 2026Q4 |  |  (average growth of the last 3 quarters) |  |  |  | not saved yet | about 2027-01-28 |
 | Atlas Honda | net sales, PKR m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-01-29 |
+| Great Wall Motor | group revenue, RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-01-30 |
 | USS | auction segment sales, yen m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-02-09 |
 | Genmab | Darzalex royalties, US$ m | 2026Q4 |  |  (guidance less nine months) |  |  |  | not saved yet | about 2027-02-10 |
 | DraftKings | revenue, US$ m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-02-12 |
@@ -28,6 +29,8 @@ These count toward the joint test and, over time, toward each verdict.
 | Labrador Iron Ore Royalty | revenue (Vale prices), C$ m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-03-10 |
 | Embraer | commercial jet revenue, US$ m | 2026Q4 |  |  (same quarter a year ago) |  |  |  | not saved yet | about 2027-03-11 |
 | Embraer | business jet revenue, US$ m | 2026Q4 |  |  (average of the same quarter 1 and 2 years ago) |  |  |  | not saved yet | about 2027-03-11 |
+| BYD | group revenue, RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-27 |
+| China Southern Airlines | group revenue, RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-30 |
 
 ## Other forecasts
 

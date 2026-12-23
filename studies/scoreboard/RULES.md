@@ -22,4 +22,4 @@ Fixed on 23 December 2026, before any October to December 2026 result was out. C
 
 ## Changes
 
-None.
+- **23 December 2026, before any October to December 2026 result was out:** three main lines added: Great Wall Motor, BYD and China Southern Airlines (group revenue, October to December 2026; tested the same day in `c_hk_trio`). The joint test in rule 7 now has 21 lines, so a pass needs 15 wins instead of 13. The percentages and every other rule are unchanged. Three related lines (two Chinese carmakers with the same buyers, one airline) add to the caution about luck in rule 7.

@@ -63,6 +63,10 @@ An independent reviewer rebuilt all three forecasts with separate code, and ever
 
 The reviewer corrected two dates. A Great Wall alert of 12 January 2017 gave a range for 2016 revenue, and a BYD alert of 30 January 2023 gave a floor for 2022. Both results dates were moved earlier. No win or verdict changed. First outputs are kept (`out_*_first.txt`).
 
+## Forward test
+
+Forecasts of October to December 2026 will be saved before the results by `forecast_live.py`: Great Wall and BYD on 7 January 2027, China Southern on 18 January. Rehearsed on July to September 2026, the script gave the same three forecasts as the test. Results are scored on the [scoreboard](../scoreboard/SCOREBOARD.md). One result does not change a verdict.
+
 ## Sources
 
 - Notices, results and alerts: [HKEXnews](https://www.hkexnews.hk/). The site's terms forbid scripts without permission. The owner reports written permission from HKEX for academic research (21 December 2026), which we have not seen. Volume and fare tables are not republished.
