@@ -70,7 +70,7 @@ One lost win puts it under 70%. The reviewer tried the reasonable alternatives:
 - Rebuilt both forecasts with separate code: every quarter matches.
 - Searched every volume, price and revenue figure in its source document, and read every miss over 10% by eye: no scored number is wrong.
 - Every input was public on its forecast date.
-- **Our own check after the review:** we read all 59 profit alerts and similar announcements since 2011. Seven print revenue. Six of those were already our results dates, and the seventh (China Coal's for 2011) falls in a gap we do not score. None gave revenue away before a forecast date.
+- **Our own check after the review:** we read all 59 profit alerts and similar announcements since 2011. Eight print revenue. Six of those were already our results dates; the other two (Shenhua's for 2010, China Coal's for 2011) concern quarters we do not score. None gave revenue away before a forecast date.
 
 ## Sources
 
