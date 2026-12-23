@@ -1,0 +1,26 @@
+{
+ "written": "23 December 2026, before any lift or forecast below was computed.",
+ "question": "Owner's idea: when a new game (or show) in a series comes out, do more people buy the older games, and does that help forecast the company's sales?",
+ "already_seen": "Life-to-date review totals, first months and last-12-month averages of all 95 games; that Subnautica, several old Ubisoft games, The Witcher 3 and Moonlighter jumped in 2026; all earlier results of the Steam player and review tests, including the last eight quarters. No month-by-month reviews around the listed launches were looked at.",
+ "data": "On disk only: ../f_steam_players/reviews_monthly.csv, positive reviews ('up') of the games themselves (kind = base), a rough stand-in for copies bought; players_monthly.csv for comparison; reviews_forecasts.csv for the reported figures and simple forecasts.",
+ "part_A_lift": {
+  "events": "events.csv, listed from the series in apps.csv. Main class: sequel. Other classes are reported, not judged.",
+  "older_titles_kept": "at least 13 months of reviews before the event and at least 10 positive reviews a month on average in the base period; an event with none is dropped and named",
+  "base": "average month from 12 to 4 months before the launch month",
+  "windows": {"run-up": [-3, -1], "launch": [0, 2], "after": [3, 5]},
+  "lift": "log(older titles' average month in the window / base) minus the median of the same number for control games. Controls: every other game at least 24 months old, at least 10 positive reviews a month in the base, no event of its own series within 6 months. This removes Steam-wide sales and growth.",
+  "chance_check": "2,000 draws: each event moved to a random month at least 13 months after its older titles' first review and at least 9 months from any event of its series; share of draws whose median launch lift is at least the real one",
+  "size": "extra positive reviews of the older titles in the launch window / all positive reviews of the company's games in it. Generous, because older games are cheaper than new ones.",
+  "real_if": "12 or more sequel events, median launch lift of at least 25%, at least 70% of events above zero, chance at most 5%",
+  "matters_if": "the size is at least 5% in at least half of the sequel events"
+ },
+ "part_B_forecast": {
+  "why": "Older-game reviews are already inside the earlier review forecaster, but every review counted the same. A buyer of a new game pays full price and a buyer of an old one a deep discount, so revenue per review jumps at each launch. Weighting by age is how launches and older-game lift enter one forecast.",
+  "signal": "sum over the company's games of positive reviews in the quarter x weight by months since first release: 0 to 2 months 1.0; 3 to 11 0.7; 12 to 35 0.4; 36 or more 0.2. A judgement about typical discounts, not fitted. First release = events.csv month for Ubisoft games that reached Steam late, else first review month.",
+  "form": "signal x average of (reported / signal) over the last four quarters",
+  "companies": "CD Projekt (sales of products), 11 bit (revenue), Paradox (total revenue), Ubisoft (PC net bookings). Krafton and Pearl Abyss left out: money comes mostly from in-game spending.",
+  "compared_with": "the hardest of the simple forecasts (last quarter, same growth, year ago, last-four average, two-year average) fixed on quarters before the last 8; and the same form without weights",
+  "sensitivity": "flatter weights 1, 0.8, 0.6, 0.4 and steeper 1, 0.5, 0.25, 0.1; never chosen",
+  "bar": "protocol bar: at least 70% won outside 2020 to 2023 over at least 12 quarters, at least 5 of the last 8, smaller miss. Because the last eight were already used for this family, a pass is held at caution until four fresh quarters. Caution needs a miss at least 10% smaller and at least half won outside 2020 to 2023."
+ }
+}
