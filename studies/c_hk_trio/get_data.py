@@ -1,5 +1,5 @@
 """Downloads from HKEXnews (owner-reported permission of 21 Dec 2026), one request at a time, 10 s apart, stop at any refusal.
-Needs data/list_<co>.json (HKEXnews title search, ids 2406, 2696, 6871). Order: quarter-end monthly notices, results documents, profit alerts, first months of a quarter (BYD and Great Wall 2013, 2018 only)."""
+Needs data/list_<co>.json (HKEXnews title search, ids 2406, 2696, 6871). Order: quarter-end monthly notices, results documents, profit alerts."""
 import json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import net

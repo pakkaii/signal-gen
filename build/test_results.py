@@ -865,3 +865,47 @@ TEST_RESULT.update({
     "GAP (Mexican airports)": _ct("c_mexico_airports") + "too few quarters (one independent reviewer). Won 7 of 11 quarters outside 2020 to 2023 (miss 4.3% against 7.0%) and 5 of the last 8; 12 quarters are needed, and caution is the best it can reach. " + _air,
     "ASUR (Mexican airports)": _ct("c_mexico_airports") + "too few quarters (one independent reviewer), and losing so far. Won 3 of 11 quarters outside 2020 to 2023 (miss 6.5% against 5.3%) and 2 of the last 8. " + _air,
 })
+
+# Great Wall Motor, China Southern and BYD, tested side by side (studies/c_hk_trio), 23 Dec 2026. One independent reviewer.
+_HK = "HKEXnews terms forbid scripts without permission; the owner reports permission from HKEX for academic research. Volume tables are not republished."
+_HKU = "https://www.hkexnews.hk/ ; see studies/c_hk_trio/results.md"
+NEW_ROWS += [
+    R("Autos & machinery", "Great Wall Motor", "2333, Hong Kong Exchange; 601633, Shanghai",
+      "Quarterly group revenue (RMB 57,767m in July to September 2026)",
+      "Great Wall's own monthly count of vehicles sold: last quarter's revenue times the change in vehicles sold.",
+      "HKEXnews (Hong Kong)",
+      "Vehicles are most of what it sells, so the count should move revenue about one for one.",
+      "Vehicle counts are its own notice, 1 to 11 days after quarter end; revenue follows with preliminary data, a profit alert or the results.",
+      "4 to 86 days, usually about 17 (measured)",
+      "Most of revenue (vehicles; exact share not measured)",
+      "Monthly counts from May 2013; revenue from 2011 here", "52 scored (36 outside 2020 to 2023)", "Monthly",
+      "Meets every bar but with exactly 5 of the last 8. Prices and model mix are ignored (17% too high in July to September 2018).",
+      _HK, (3, 4, 4, 3, 5), _HKU),
+    R("Airlines", "China Southern Airlines", "1055, Hong Kong Exchange; 600029, Shanghai",
+      "Quarterly group revenue (RMB 52,533m in July to September 2026)",
+      "Its own monthly passenger and cargo traffic, weighted by last year's average fares, on the same quarter a year ago, with last quarter's change in fares carried on.",
+      "HKEXnews (Hong Kong); World Bank Pink Sheet",
+      "Passenger and cargo traffic earn almost all of its revenue, so traffic at known fares should move revenue.",
+      "Traffic is its own notice, about two weeks after quarter end; revenue follows with the results.",
+      "11 to 75 days, usually about 30 (measured)",
+      "About 95% of revenue (traffic revenue, 2025)",
+      "Monthly traffic from January 2016; revenue from 2014 here", "42 scored (26 outside 2020 to 2023)", "Monthly",
+      "Fare changes are assumed to carry on; 13% too high in July to September 2026. The edge has faded in the last 8 quarters.",
+      _HK, (4, 5, 4, 3, 4), _HKU),
+    R("Electric cars", "BYD (group revenue)", "1211, Hong Kong Exchange; 002594, Shenzhen",
+      "Quarterly group revenue (RMB 221,488m in July to September 2026)",
+      "BYD's own monthly count of vehicles sold, applied to the car share of last quarter's revenue; the rest is held level.",
+      "HKEXnews (Hong Kong)",
+      "Cars are about four fifths of revenue, so the count should move most of it.",
+      "Vehicle counts are its own notice, 1 to 10 days after quarter end; revenue follows with the results.",
+      "19 to 85 days, usually about 29 (measured)",
+      "About 80% of revenue (cars and batteries, first half of 2026)",
+      "Monthly counts from January 2018; revenue from 2016 here", "34 scored (18 outside 2020 to 2023)", "Monthly",
+      "Price cuts and model mix are ignored (17% too high in January to March 2025). Only 18 quarters outside 2020 to 2023.",
+      _HK, (4, 4, 3, 3, 5), _HKU),
+]
+TEST_RESULT.update({
+    "Great Wall Motor": _ct("c_hk_trio") + "build with caution, close to worth building (one independent reviewer). Its own monthly vehicle counts beat 'same quarter a year ago times latest growth' in 27 of 36 quarters outside 2020 to 2023 (75%, miss 4.8% against 12.2%) and 5 of the last 8, usually 17 days before revenue. It meets every bar, but one fewer win in the last 8 would fail it, and a rule fixed in advance holds such a pass at caution.",
+    "China Southern Airlines": _ct("c_hk_trio") + "build with caution (one independent reviewer). Its own monthly traffic at last year's fares beat 'same quarter a year ago times latest growth' in 18 of 26 quarters outside 2020 to 2023 (69%, miss 2.7% against 6.9%) and 5 of the last 8, but in the last 8 its average miss was the larger one (5.0% against 4.8%). A fuel-price line changed almost nothing.",
+    "BYD (group revenue)": _ct("c_hk_trio") + "build with caution (one independent reviewer). Its own monthly vehicle counts on the car share of revenue beat 'same quarter a year ago times latest growth' in 11 of 18 quarters outside 2020 to 2023 (61%, miss 6.2% against 10.8%) and 5 of the last 8.",
+})
