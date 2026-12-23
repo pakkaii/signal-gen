@@ -34,6 +34,10 @@ The rest of this page gives the reviewed verdicts. Where a table shows a result 
 
 Forecasts for October to December 2026 are being saved before 24 main lines of company results come out, each against a benchmark fixed in advance. The results are collected in [studies/scoreboard/SCOREBOARD.md](studies/scoreboard/SCOREBOARD.md); the [rules](studies/scoreboard/RULES.md) were fixed on 23 December 2026. Two earlier live forecasts, for the game makers CD Projekt and 11 bit studios, both lost.
 
+## Ideas waiting to be tested
+
+A further 239 untested ideas, most mixing several signals, are in [studies/idea_scout/STOCKPILE_2026-12-24.md](studies/idea_scout/STOCKPILE_2026-12-24.md), with a suggested order. They are not counted in `ideas.csv` until they are tested.
+
 ## What we did
 
 1. **Gathered ideas.** We started from a list of 595 free data sources in 20 categories (`open-signal-sources.csv`). Each idea pairs one or more sources with one listed company and one figure that company reports.
