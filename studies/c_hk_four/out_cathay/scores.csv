@@ -1,0 +1,163 @@
+against,view,forecast,wins,of,miss,rival
+bar,outside 2020-23,form,8,19,5.76743,6.8445
+bar,outside 2020-23,F_seq,13,19,4.24891,6.8445
+bar,outside 2020-23,F_yago,6,19,7.35918,6.8445
+bar,last 8,form,3,8,28.1193,21.0905
+bar,last 8,F_seq,6,8,13.8869,21.0905
+bar,last 8,F_yago,2,8,20.4733,21.0905
+bar,"outside, before last 8",form,6,14,4.46601,5.13741
+bar,"outside, before last 8",F_seq,9,14,3.69241,5.13741
+bar,"outside, before last 8",F_yago,5,14,6.53124,5.13741
+bar,"outside, not seen",form,8,19,5.76743,6.8445
+bar,"outside, not seen",F_seq,13,19,4.24891,6.8445
+bar,"outside, not seen",F_yago,6,19,7.35918,6.8445
+bar,"last 8, not seen",form,3,8,28.1193,21.0905
+bar,"last 8, not seen",F_seq,6,8,13.8869,21.0905
+bar,"last 8, not seen",F_yago,2,8,20.4733,21.0905
+bar,all,form,14,27,14.5789,18.3003
+bar,all,F_seq,20,27,9.91379,18.3003
+bar,all,F_yago,10,27,15.1101,18.3003
+bar,2020-23,form,6,8,35.5063,45.5078
+bar,2020-23,F_seq,7,8,23.3679,45.5078
+bar,2020-23,F_yago,4,8,33.5186,45.5078
+bar,2024 on,form,2,5,9.41139,11.6244
+bar,2024 on,F_seq,4,5,5.8071,11.6244
+bar,2024 on,F_yago,1,5,9.67742,11.6244
+bar,before 2020,form,6,14,4.46601,5.13741
+bar,before 2020,F_seq,9,14,3.69241,5.13741
+bar,before 2020,F_yago,5,14,6.53124,5.13741
+S_growth,outside 2020-23,form,8,19,5.76743,6.8445
+S_growth,outside 2020-23,F_seq,13,19,4.24891,6.8445
+S_growth,outside 2020-23,F_yago,6,19,7.35918,6.8445
+S_growth,last 8,form,3,8,28.1193,21.0905
+S_growth,last 8,F_seq,6,8,13.8869,21.0905
+S_growth,last 8,F_yago,2,8,20.4733,21.0905
+S_growth,"outside, before last 8",form,6,14,4.46601,5.13741
+S_growth,"outside, before last 8",F_seq,9,14,3.69241,5.13741
+S_growth,"outside, before last 8",F_yago,5,14,6.53124,5.13741
+S_growth,"outside, not seen",form,8,19,5.76743,6.8445
+S_growth,"outside, not seen",F_seq,13,19,4.24891,6.8445
+S_growth,"outside, not seen",F_yago,6,19,7.35918,6.8445
+S_growth,"last 8, not seen",form,3,8,28.1193,21.0905
+S_growth,"last 8, not seen",F_seq,6,8,13.8869,21.0905
+S_growth,"last 8, not seen",F_yago,2,8,20.4733,21.0905
+S_growth,all,form,14,27,14.5789,18.3003
+S_growth,all,F_seq,20,27,9.91379,18.3003
+S_growth,all,F_yago,10,27,15.1101,18.3003
+S_growth,2020-23,form,6,8,35.5063,45.5078
+S_growth,2020-23,F_seq,7,8,23.3679,45.5078
+S_growth,2020-23,F_yago,4,8,33.5186,45.5078
+S_growth,2024 on,form,2,5,9.41139,11.6244
+S_growth,2024 on,F_seq,4,5,5.8071,11.6244
+S_growth,2024 on,F_yago,1,5,9.67742,11.6244
+S_growth,before 2020,form,6,14,4.46601,5.13741
+S_growth,before 2020,F_seq,9,14,3.69241,5.13741
+S_growth,before 2020,F_yago,5,14,6.53124,5.13741
+S_guid,outside 2020-23,form,0,0,,
+S_guid,outside 2020-23,F_seq,0,0,,
+S_guid,outside 2020-23,F_yago,0,0,,
+S_guid,last 8,form,0,0,,
+S_guid,last 8,F_seq,0,0,,
+S_guid,last 8,F_yago,0,0,,
+S_guid,"outside, before last 8",form,0,0,,
+S_guid,"outside, before last 8",F_seq,0,0,,
+S_guid,"outside, before last 8",F_yago,0,0,,
+S_guid,"outside, not seen",form,0,0,,
+S_guid,"outside, not seen",F_seq,0,0,,
+S_guid,"outside, not seen",F_yago,0,0,,
+S_guid,"last 8, not seen",form,0,0,,
+S_guid,"last 8, not seen",F_seq,0,0,,
+S_guid,"last 8, not seen",F_yago,0,0,,
+S_guid,all,form,0,0,,
+S_guid,all,F_seq,0,0,,
+S_guid,all,F_yago,0,0,,
+S_guid,2020-23,form,0,0,,
+S_guid,2020-23,F_seq,0,0,,
+S_guid,2020-23,F_yago,0,0,,
+S_guid,2024 on,form,0,0,,
+S_guid,2024 on,F_seq,0,0,,
+S_guid,2024 on,F_yago,0,0,,
+S_guid,before 2020,form,0,0,,
+S_guid,before 2020,F_seq,0,0,,
+S_guid,before 2020,F_yago,0,0,,
+S_last,outside 2020-23,form,11,19,5.76743,6.16282
+S_last,outside 2020-23,F_seq,13,19,4.24891,6.16282
+S_last,outside 2020-23,F_yago,9,19,7.35918,6.16282
+S_last,last 8,form,2,8,28.1193,14.6079
+S_last,last 8,F_seq,5,8,13.8869,14.6079
+S_last,last 8,F_yago,3,8,20.4733,14.6079
+S_last,"outside, before last 8",form,9,14,4.46601,5.92478
+S_last,"outside, before last 8",F_seq,10,14,3.69241,5.92478
+S_last,"outside, before last 8",F_yago,7,14,6.53124,5.92478
+S_last,"outside, not seen",form,11,19,5.76743,6.16282
+S_last,"outside, not seen",F_seq,13,19,4.24891,6.16282
+S_last,"outside, not seen",F_yago,9,19,7.35918,6.16282
+S_last,"last 8, not seen",form,2,8,28.1193,14.6079
+S_last,"last 8, not seen",F_seq,5,8,13.8869,14.6079
+S_last,"last 8, not seen",F_yago,3,8,20.4733,14.6079
+S_last,all,form,16,27,14.5789,17.222
+S_last,all,F_seq,20,27,9.91379,17.222
+S_last,all,F_yago,13,27,15.1101,17.222
+S_last,2020-23,form,5,8,35.5063,43.4876
+S_last,2020-23,F_seq,7,8,23.3679,43.4876
+S_last,2020-23,F_yago,4,8,33.5186,43.4876
+S_last,2024 on,form,2,5,9.41139,6.82933
+S_last,2024 on,F_seq,3,5,5.8071,6.82933
+S_last,2024 on,F_yago,2,5,9.67742,6.82933
+S_last,before 2020,form,9,14,4.46601,5.92478
+S_last,before 2020,F_seq,10,14,3.69241,5.92478
+S_last,before 2020,F_yago,7,14,6.53124,5.92478
+S_yearago,outside 2020-23,form,13,19,5.76743,7.62343
+S_yearago,outside 2020-23,F_seq,15,19,4.24891,7.62343
+S_yearago,outside 2020-23,F_yago,10,19,7.35918,7.62343
+S_yearago,last 8,form,5,8,28.1193,20.3075
+S_yearago,last 8,F_seq,6,8,13.8869,20.3075
+S_yearago,last 8,F_yago,4,8,20.4733,20.3075
+S_yearago,"outside, before last 8",form,9,14,4.46601,6.03361
+S_yearago,"outside, before last 8",F_seq,11,14,3.69241,6.03361
+S_yearago,"outside, before last 8",F_yago,7,14,6.53124,6.03361
+S_yearago,"outside, not seen",form,13,19,5.76743,7.62343
+S_yearago,"outside, not seen",F_seq,15,19,4.24891,7.62343
+S_yearago,"outside, not seen",F_yago,10,19,7.35918,7.62343
+S_yearago,"last 8, not seen",form,5,8,28.1193,20.3075
+S_yearago,"last 8, not seen",F_seq,6,8,13.8869,20.3075
+S_yearago,"last 8, not seen",F_yago,4,8,20.4733,20.3075
+S_yearago,all,form,18,27,14.5789,23.7796
+S_yearago,all,F_seq,21,27,9.91379,23.7796
+S_yearago,all,F_yago,15,27,15.1101,23.7796
+S_yearago,2020-23,form,5,8,35.5063,62.1503
+S_yearago,2020-23,F_seq,6,8,23.3679,62.1503
+S_yearago,2020-23,F_yago,5,8,33.5186,62.1503
+S_yearago,2024 on,form,4,5,9.41139,12.0749
+S_yearago,2024 on,F_seq,4,5,5.8071,12.0749
+S_yearago,2024 on,F_yago,3,5,9.67742,12.0749
+S_yearago,before 2020,form,9,14,4.46601,6.03361
+S_yearago,before 2020,F_seq,11,14,3.69241,6.03361
+S_yearago,before 2020,F_yago,7,14,6.53124,6.03361
+S_avg2y,outside 2020-23,form,12,19,5.76743,10.8026
+S_avg2y,outside 2020-23,F_seq,17,19,4.24891,10.8026
+S_avg2y,outside 2020-23,F_yago,12,19,7.35918,10.8026
+S_avg2y,last 8,form,6,8,28.1193,29.8136
+S_avg2y,last 8,F_seq,7,8,13.8869,29.8136
+S_avg2y,last 8,F_yago,7,8,20.4733,29.8136
+S_avg2y,"outside, before last 8",form,7,14,4.46601,6.48114
+S_avg2y,"outside, before last 8",F_seq,12,14,3.69241,6.48114
+S_avg2y,"outside, before last 8",F_yago,7,14,6.53124,6.48114
+S_avg2y,"outside, not seen",form,12,19,5.76743,10.8026
+S_avg2y,"outside, not seen",F_seq,17,19,4.24891,10.8026
+S_avg2y,"outside, not seen",F_yago,12,19,7.35918,10.8026
+S_avg2y,"last 8, not seen",form,6,8,28.1193,29.8136
+S_avg2y,"last 8, not seen",F_seq,7,8,13.8869,29.8136
+S_avg2y,"last 8, not seen",F_yago,7,8,20.4733,29.8136
+S_avg2y,all,form,17,27,14.5789,29.8798
+S_avg2y,all,F_seq,23,27,9.91379,29.8798
+S_avg2y,all,F_yago,18,27,15.1101,29.8798
+S_avg2y,2020-23,form,5,8,35.5063,75.1879
+S_avg2y,2020-23,F_seq,6,8,23.3679,75.1879
+S_avg2y,2020-23,F_yago,6,8,33.5186,75.1879
+S_avg2y,2024 on,form,5,5,9.41139,22.9028
+S_avg2y,2024 on,F_seq,5,5,5.8071,22.9028
+S_avg2y,2024 on,F_yago,5,5,9.67742,22.9028
+S_avg2y,before 2020,form,7,14,4.46601,6.48114
+S_avg2y,before 2020,F_seq,12,14,3.69241,6.48114
+S_avg2y,before 2020,F_yago,7,14,6.53124,6.48114
