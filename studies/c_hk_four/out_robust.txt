@@ -1,0 +1,40 @@
+
+geely: hardest on the 30 scored periods outside 2020-23: S_last | on the last 8: S_growth
+  S_last     outside 25/30   5.77 v 12.41 | last 8 7/8   7.14 v 11.78
+  S_yearago  outside 28/30   5.77 v 22.78 | last 8 8/8   7.14 v 22.56
+  S_growth   outside 22/30   5.77 v 15.93 | last 8 3/8   7.14 v  6.43
+  S_avg2y    outside 29/30   5.77 v 27.95 | last 8 8/8   7.14 v 31.26
+  all forecasts shifted (outside, last 8): {'-3%': [20, 5], '-2%': [21, 5], '-1%': [22, 5], '+1%': [26, 7], '+2%': [26, 7], '+3%': [23, 7]}
+  random error of 1% (one standard deviation) added: both win bars still met in 100% of 2,000 runs
+  random error of 2% (one standard deviation) added: both win bars still met in 99% of 2,000 runs
+  random error of 3% (one standard deviation) added: both win bars still met in 93% of 2,000 runs
+
+eastern: hardest on the 26 scored periods outside 2020-23: S_growth | on the last 8: S_growth
+  S_last     outside 22/26   3.43 v 13.60 | last 8 6/8   5.59 v 12.29
+  S_yearago  outside 23/26   3.43 v  7.63 | last 8 6/8   5.59 v  6.86
+  S_growth   outside 16/26   3.43 v  7.37 | last 8 3/8   5.59 v  3.90
+  S_avg2y    outside 25/26   3.43 v 14.52 | last 8 7/8   5.59 v 14.64
+  all forecasts shifted (outside, last 8): {'-3%': [17, 4], '-2%': [20, 4], '-1%': [22, 5], '+1%': [22, 6], '+2%': [21, 6], '+3%': [18, 5]}
+  random error of 1% (one standard deviation) added: both win bars still met in 95% of 2,000 runs
+  random error of 2% (one standard deviation) added: both win bars still met in 75% of 2,000 runs
+  random error of 3% (one standard deviation) added: both win bars still met in 50% of 2,000 runs
+
+airchina: hardest on the 26 scored periods outside 2020-23: S_yearago | on the last 8: S_growth
+  S_last     outside 19/26   5.07 v 10.16 | last 8 5/8   4.74 v 10.84
+  S_yearago  outside 17/26   5.07 v  7.33 | last 8 5/8   4.74 v  5.42
+  S_growth   outside 13/26   5.07 v  9.57 | last 8 5/8   4.74 v  3.87
+  S_avg2y    outside 21/26   5.07 v 14.08 | last 8 6/8   4.74 v 13.53
+  all forecasts shifted (outside, last 8): {'-3%': [16, 4], '-2%': [17, 4], '-1%': [18, 4], '+1%': [17, 5], '+2%': [18, 5], '+3%': [18, 5]}
+  random error of 1% (one standard deviation) added: both win bars still met in 8% of 2,000 runs
+  random error of 2% (one standard deviation) added: both win bars still met in 8% of 2,000 runs
+  random error of 3% (one standard deviation) added: both win bars still met in 4% of 2,000 runs
+
+cathay: hardest on the 19 scored periods outside 2020-23: S_last | on the last 8: S_last
+  S_last     outside 11/19   5.77 v  6.16 | last 8 2/8  28.12 v 14.61
+  S_yearago  outside 13/19   5.77 v  7.62 | last 8 5/8  28.12 v 20.31
+  S_growth   outside  8/19   5.77 v  6.84 | last 8 3/8  28.12 v 21.09
+  S_avg2y    outside 12/19   5.77 v 10.80 | last 8 6/8  28.12 v 29.81
+  all forecasts shifted (outside, last 8): {'-3%': [10, 4], '-2%': [11, 3], '-1%': [11, 3], '+1%': [10, 4], '+2%': [11, 4], '+3%': [10, 4]}
+  random error of 1% (one standard deviation) added: both win bars still met in 0% of 2,000 runs
+  random error of 2% (one standard deviation) added: both win bars still met in 0% of 2,000 runs
+  random error of 3% (one standard deviation) added: both win bars still met in 0% of 2,000 runs

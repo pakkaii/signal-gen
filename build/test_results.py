@@ -909,3 +909,48 @@ TEST_RESULT.update({
     "China Southern Airlines": _ct("c_hk_trio") + "build with caution (one independent reviewer). Its own monthly traffic at last year's fares beat 'same quarter a year ago times latest growth' in 18 of 26 quarters outside 2020 to 2023 (69%, miss 2.7% against 6.9%) and 5 of the last 8, but in the last 8 its average miss was the larger one (5.0% against 4.8%). A fuel-price line changed almost nothing.",
     "BYD (group revenue)": _ct("c_hk_trio") + "build with caution (one independent reviewer). Its own monthly vehicle counts on the car share of revenue beat 'same quarter a year ago times latest growth' in 11 of 18 quarters outside 2020 to 2023 (61%, miss 6.2% against 10.8%) and 5 of the last 8.",
 })
+
+# Geely, China Eastern, Air China and Cathay Pacific, tested side by side (studies/c_hk_four), 23 Dec 2026. One independent reviewer.
+_HKF = "https://www.hkexnews.hk/ ; see studies/c_hk_four/results.md"
+_AIR = "Passenger and cargo traffic earn almost all of its revenue, so traffic at known fares should move revenue."
+_AIRS = "Its own monthly passenger and cargo traffic, weighted by last year's average fares, on the same period a year ago, with last period's change in fares carried on."
+NEW_ROWS += [
+    R("Autos & machinery", "Geely Automobile", "0175, Hong Kong Exchange",
+      "Quarterly group revenue (RMB 98,964m in July to September 2026)",
+      "Geely's own monthly count of vehicles sold, without its joint-venture brands: last period's revenue times the change in vehicles sold.",
+      "HKEXnews (Hong Kong)",
+      "Vehicles are about nine tenths of what it sells, so the count should move revenue about one for one.",
+      "Vehicle counts are its own notice, usually within 10 days of period end; revenue follows with the results.",
+      "28 to 84 days, usually about 47 (measured)",
+      "About 90% of revenue (vehicles and related services, 2025)",
+      "Year-to-date counts from December 2009; revenue from 2008 here", "38 scored (30 outside 2020 to 2023); half-years to 2023, quarters since", "Monthly",
+      "Prices and model mix are ignored (18% too high in January to March 2025). In the last 8 periods it did no better than 'a year ago times latest growth'.",
+      _HK, (4, 5, 4, 3, 5), _HKF),
+    R("Airlines", "China Eastern Airlines", "0670, Hong Kong Exchange; 600115, Shanghai",
+      "Quarterly group revenue (RMB 42,832m in July to September 2026)", _AIRS, "HKEXnews (Hong Kong)", _AIR,
+      "Traffic is its own notice, about two weeks after quarter end; revenue follows with the results.",
+      "9 to 76 days, usually about 29 (measured)", "About 96% of revenue (traffic revenue, 2025)",
+      "Monthly traffic from January 2016; revenue from 2014 here", "42 scored (26 outside 2020 to 2023)", "Monthly",
+      "Fare changes are assumed to carry on; 11% too high in July to September 2026. Shares its market with Air China and China Southern.",
+      _HK, (4, 5, 4, 3, 4), _HKF),
+    R("Airlines", "Air China", "0753, Hong Kong Exchange; 601111, Shanghai",
+      "Quarterly group revenue (RMB 51,695m in July to September 2026)", _AIRS, "HKEXnews (Hong Kong)", _AIR,
+      "Traffic is its own notice, about two weeks after quarter end; revenue follows with the results.",
+      "4 to 76 days, usually about 30 (measured)", "About 95% of revenue (traffic revenue, 2025)",
+      "Monthly traffic from January 2016; revenue from 2014 here", "42 scored (26 outside 2020 to 2023)", "Monthly",
+      "Fare changes are assumed to carry on; 14% too high in July to September 2026. Dropped its freight airline in 2019 and added Shandong Airlines in 2023.",
+      _HK, (4, 5, 4, 3, 4), _HKF),
+    R("Airlines", "Cathay Pacific Airways", "0293, Hong Kong Exchange",
+      "Half-year group revenue (HK$68,061m in January to June 2026)", _AIRS, "HKEXnews (Hong Kong)", _AIR,
+      "Traffic is its own notice, about three weeks after the half-year ends; revenue follows with the results.",
+      "14 to 62 days, usually about 36 (measured)", "About 91% of revenue (passenger and cargo services of the group, 2025)",
+      "Monthly traffic from December 2012; revenue from 2010 here", "27 half-years scored (19 outside 2020 to 2023)", "Monthly",
+      "Group revenue includes HK Express and Air Hong Kong, which are not in the traffic used. Fares moved the other way too often.",
+      _HK, (4, 5, 3, 3, 4), _HKF),
+]
+TEST_RESULT.update({
+    "Geely Automobile": _ct("c_hk_four") + "worth building (one independent reviewer). Its own vehicle counts beat 'same as last period' in 25 of 30 periods outside 2020 to 2023 (83%, miss 5.8% against 12.4%) and 7 of the last 8, usually 47 days before revenue. Warning: against 'a year ago times latest growth' it wins 22 of 30 overall but only 3 of the last 8.",
+    "China Eastern Airlines": _ct("c_hk_four") + "build with caution (one independent reviewer). It beat 'same quarter a year ago', the rival its frozen rule picked, in 23 of 26 quarters outside 2020 to 2023 and 6 of the last 8. But that pick hung on one quarter of 2024; against 'a year ago times latest growth', harder on the scored quarters, it won 16 of 26 (62%, miss 3.4% against 7.4%) and 3 of the last 8.",
+    "Air China": _ct("c_hk_four") + "build with caution (one independent reviewer). Its own monthly traffic at last year's fares beat 'same quarter a year ago' in 17 of 26 quarters outside 2020 to 2023 (65%, miss 5.1% against 7.3%) and 5 of the last 8.",
+    "Cathay Pacific Airways": _ct("c_hk_four") + "skip (one independent reviewer). Its own monthly traffic at last year's fares beat 'a year ago times latest growth' in only 8 of 19 half-years outside 2020 to 2023 (miss 5.8% against 6.8%) and 3 of the last 8.",
+})
