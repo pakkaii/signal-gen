@@ -1,0 +1,42 @@
+sequel    Anomaly 2                         reviews    n/a  players    n/a  run-up    n/a
+sequel    Assassin's Creed Unity            reviews    n/a  players    n/a  run-up    n/a
+sequel    The Witcher 3                     reviews    n/a  players    n/a  run-up    n/a
+sequel    Assassin's Creed Syndicate        reviews    n/a  players    n/a  run-up    n/a
+sequel    Far Cry Primal                    reviews    n/a  players    n/a  run-up    n/a
+sequel    Watch Dogs 2                      reviews   +10%  players   +48%  run-up   -29%
+sequel    Assassin's Creed Origins          reviews   +25%  players   +26%  run-up   +57%
+sequel    Far Cry 5                         reviews   +91%  players   +41%  run-up   +19%
+sequel    Assassin's Creed Odyssey          reviews   -41%  players   -17%  run-up   +13%
+sequel    Far Cry New Dawn                  reviews   +39%  players   -13%  run-up    -8%
+sequel    The Division 2                    reviews   -18%  players   -60%  run-up   +52%
+sequel    Ghost Recon Breakpoint            reviews   -44%  players   -57%  run-up   -12%
+sequel    Crusader Kings III                reviews   -42%  players   -33%  run-up   -29%
+sequel    Watch Dogs: Legion                reviews   -17%  players   -11%  run-up   +45%
+sequel    Assassin's Creed Valhalla         reviews    +6%  players    -1%  run-up   +25%
+sequel    Far Cry 6                         reviews   -17%  players   -12%  run-up   +41%
+sequel    Victoria 3                        reviews   +26%  players   -11%  run-up   +16%
+sequel    Age of Wonders 4                  reviews    -2%  players    -1%  run-up    +1%
+sequel    Assassin's Creed Mirage           reviews    -4%  players    -2%  run-up   +17%
+sequel    Cities: Skylines II               reviews   -31%  players   -33%  run-up    -4%
+sequel    Frostpunk 2                       reviews  +133%  players   +71%  run-up   +60%
+sequel    Assassin's Creed Shadows          reviews   +23%  players   +12%  run-up   +48%
+sequel    Europa Universalis V              reviews   -40%  players   -44%  run-up   -14%
+sequel    Anno 117                          reviews   -30%  players   -14%  run-up   +37%
+sequel    Moonlighter 2 (early access)      reviews    +4%  players   +19%  run-up   +15%
+sequel    Subnautica 2 (early access)       reviews  +207%  players  +177%  run-up   +58%
+spin-off  Thronebreaker                     reviews   +18%  players   -11%  run-up   -16%
+spin-off  Surviving the Aftermath           reviews   -21%  players    -8%  run-up   -15%
+spin-off  Surviving Mars: Relaunched        reviews   -11%  players   -24%  run-up   +36%
+expansion The Witcher 3 free upgrade        reviews   +70%  players   +69%  run-up   +16%
+expansion Witcher 3: Blood and Wine         reviews    n/a  players    n/a  run-up    n/a
+expansion Cyberpunk: Phantom Liberty        reviews   +74%  players  +156%  run-up   -33%
+show      The Witcher season 1              reviews   +99%  players  +144%  run-up   +12%
+show      The Witcher season 2              reviews   +21%  players   +47%  run-up   +11%
+show      The Witcher season 3              reviews   -32%  players   -25%  run-up   -41%
+show      The Witcher season 4              reviews    -2%  players    -1%  run-up    -6%
+show      Cyberpunk: Edgerunners            reviews  +168%  players  +283%  run-up   -41%
+largest difference from lift.py: 0.05 points
+sequels, reviews at launch: 21 events, median -2%, above zero 10
+sequels, players at launch: 21 events, median -11%, above zero 7
+sequels, reviews in the 3 months before: 21 events, median +17%, above zero 15
+run-up chance check: real +17%, placebo median +2%, share at least as large 0.015

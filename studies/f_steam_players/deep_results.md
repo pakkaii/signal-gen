@@ -120,3 +120,7 @@ The owner approved reading the store's public review file by script on 22 Novemb
 | 11 bit studios, revenue, Jul to Sep 2026 | PLN 48.9m | 32.2m | 35.0m | 40% | 8% |
 
 Both forecasts had been flagged as inflated by one-off jumps in player numbers: a free Witcher 3 upgrade and an unexplained August spike in Moonlighter. CD Projekt's figure also fell below the whole range given (255m to 345m); 11 bit's was inside its range (30m to 49m). Player counts rose without the sales to match. One quarter does not change the verdicts (caution). Details: [scoreboard](../scoreboard/SCOREBOARD.md).
+
+## New launches and older games, 23 December 2026
+
+Whether a new game lifts sales of the older ones, and whether weighting reviews by the game's age helps, was tested in [f_launch_lift](../f_launch_lift/results.md). Not as a rule, and no verdict changed.

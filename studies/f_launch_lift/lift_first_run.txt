@@ -1,0 +1,55 @@
+                           event                   cls    company    month  run-up_lift_pct  launch_lift_pct  base_month  launch_month  controls_pct  n_controls  extra_month  size_pct  after_lift_pct  players_raw_pct
+0                      Anomaly 2                sequel      11bit  2013-05              NaN              NaN         NaN           NaN           NaN         NaN          NaN       NaN             NaN              NaN
+1         Assassin's Creed Unity                sequel    ubisoft  2014-11              NaN              NaN         NaN           NaN           NaN         NaN          NaN       NaN             NaN              NaN
+2                  The Witcher 3                sequel  cdprojekt  2015-05              NaN              NaN       831.1        1161.0           NaN         2.0          NaN       NaN             NaN            168.0
+3     Assassin's Creed Syndicate                sequel    ubisoft  2015-11              NaN              NaN       250.4         347.0           NaN         3.0          NaN       NaN             NaN             -0.5
+4                 Far Cry Primal                sequel    ubisoft  2016-03              NaN              NaN       195.2         169.3           NaN         3.0          NaN       NaN             NaN            -15.0
+5                   Watch Dogs 2                sequel    ubisoft  2016-11            -28.7              9.8       154.2         401.3         137.0         7.0         35.9       0.3            11.3             55.7
+6       Assassin's Creed Origins                sequel    ubisoft  2017-10             56.8             25.5       614.6        1069.3          38.7        10.0        217.0       0.9            11.8             34.0
+7                      Far Cry 5                sequel    ubisoft  2018-03             18.8             91.0       335.0         413.7         -35.3        12.0        197.1       1.2            -4.0             50.0
+8       Assassin's Creed Odyssey                sequel    ubisoft  2018-10             13.4            -41.1       658.2         616.3          59.1        10.0       -430.7      -1.9            16.4            -12.3
+9               Far Cry New Dawn                sequel    ubisoft  2019-02             -8.4             39.1       290.1         329.0         -18.5        13.0         92.4       0.7           -47.2            -14.2
+10                The Division 2                sequel    ubisoft  2019-03             51.8            -18.4       626.0         245.0         -52.0        16.0        -55.2      -0.6           -64.9            -62.2
+11        Ghost Recon Breakpoint                sequel    ubisoft  2019-10            -11.7            -44.0       512.1         677.3         136.4        23.0       -533.2      -0.9           -35.5            -63.0
+12            Crusader Kings III                sequel    paradox  2020-09            -28.8            -41.8      1620.6         711.3         -24.6        26.0       -510.1      -2.8           -64.3            -39.2
+13            Watch Dogs: Legion                sequel    ubisoft  2020-10             45.3            -17.2      1228.9         826.0         -18.8        26.0       -171.3      -0.5             1.1            -19.8
+14     Assassin's Creed Valhalla                sequel    ubisoft  2020-11             24.5              6.5      6825.8        6175.0         -15.0        27.0        376.3       0.9            12.8             -5.3
+15                     Far Cry 6                sequel    ubisoft  2021-10             40.9            -16.8      3696.4        2912.3          -5.3        34.0       -587.4      -2.1            -1.1            -20.2
+16                    Victoria 3                sequel    paradox  2022-10             16.1             25.7       203.6         215.0         -16.0        40.0         44.0       0.3           -28.9            -21.3
+17              Age of Wonders 4                sequel    paradox  2023-05              1.1             -2.4        24.2          23.7           0.1        35.0         -0.6      -0.0           -40.7              0.8
+18       Assassin's Creed Mirage                sequel    ubisoft  2023-10             17.2             -3.7      3654.8        3564.3           1.3        35.0       -137.4      -0.5            -9.8             -3.9
+19           Cities: Skylines II                sequel    paradox  2023-10             -4.3            -31.0      2273.3        1588.7           1.3        35.0       -713.8      -4.2           -48.6            -34.7
+20                   Frostpunk 2                sequel      11bit  2024-09             60.3            132.5       973.4        1739.7         -23.1        43.0        991.5      16.4            32.9             50.8
+21      Assassin's Creed Shadows                sequel    ubisoft  2025-03             48.1             23.4      3586.7        3973.3         -10.2        49.0        752.7       2.4             5.3             13.1
+22          Europa Universalis V                sequel    paradox  2025-11            -14.2            -39.9       494.0         305.7           2.9        51.0       -202.6      -1.4           -40.3            -45.7
+23                      Anno 117                sequel    ubisoft  2025-11             36.6            -29.6       580.2         420.0           2.9        51.0       -177.0      -0.6           -36.6            -17.2
+24  Moonlighter 2 (early access)                sequel      11bit  2025-11             15.5              3.9       129.8         138.7           2.9        51.0          5.1       0.1           -24.1             15.5
+25   Subnautica 2 (early access)                sequel    krafton  2026-05             57.7            206.8      3561.2        9098.0         -16.7        58.0       6133.0      11.4           -26.3            162.7
+26                 Thronebreaker  spin-off or remaster  cdprojekt  2018-11            -15.7             17.7      5690.2        9648.3          44.1        12.0       1451.0      14.1           -14.9             -5.1
+27       Surviving the Aftermath  spin-off or remaster    paradox  2020-10            -15.2            -20.8       397.8         255.7         -18.8        26.0        -67.2      -0.4            -0.6            -17.7
+28    Surviving Mars: Relaunched  spin-off or remaster    paradox  2025-11             35.9            -11.4        89.6          81.7           2.9        51.0        -10.5      -0.1           -60.5            -26.7
+29    The Witcher 3 free upgrade  expansion or upgrade  cdprojekt  2022-12             16.3             70.1      8747.9       13193.7         -11.3        40.0       5438.1      24.7           -32.5             59.9
+30     Witcher 3: Blood and Wine  expansion or upgrade  cdprojekt  2016-05              NaN              NaN       786.2         810.3           NaN         3.0          NaN       NaN             NaN            -21.6
+31    Cyberpunk: Phantom Liberty  expansion or upgrade  cdprojekt  2023-09            -32.9             74.3      8816.7       14918.7          -2.9        35.0       6357.6      28.9            26.3            141.3
+32          The Witcher season 1                  show  cdprojekt  2019-12             11.7             98.5      5091.8       25541.7         152.7        23.0      12675.2      49.0            38.9            165.2
+33          The Witcher season 2                  show  cdprojekt  2021-12             11.3             20.8     12211.0       13690.7          -7.2        34.0       2352.9      11.0           -22.1             52.5
+34          The Witcher season 3                  show  cdprojekt  2023-06            -40.8            -32.4      9042.0        6127.7           0.3        35.0      -2940.7     -23.8           -24.7            -24.8
+35          The Witcher season 4                  show  cdprojekt  2025-10             -6.0             -2.1      5708.6        5486.0          -1.9        52.0       -115.3      -0.8            -1.5             -4.8
+36        Cyberpunk: Edgerunners                  show  cdprojekt  2022-09            -40.7            168.2      6754.4       13357.7         -26.3        39.0       8376.7      38.6            48.1            211.6
+
+dropped older titles:                          event                         dropped
+0                    Anomaly 2          Anomaly: Warzone Earth
+1       Assassin's Creed Unity  Assassin's Creed IV Black Flag
+3   Assassin's Creed Syndicate          Assassin's Creed Unity
+8     Assassin's Creed Odyssey        Assassin's Creed Origins
+9             Far Cry New Dawn                       Far Cry 5
+18     Assassin's Creed Mirage       Assassin's Creed Valhalla
+30   Witcher 3: Blood and Wine        The Witcher 3: Wild Hunt
+
+SEQUELS 21: median lift run-up 17%, launch -2%, after -24%; above zero 10; size median 0.0%, at least 5% in 2
+events with fewer than 5 placebo months: []
+chance: real median -2.4% on 21 events; placebo median 2.6%, 95th 15.8%; share at least as large 0.7965
+expansion or upgrade: 2 events, median launch lift 72%, above zero 2
+sequel: 21 events, median launch lift -2%, above zero 10
+show: 5 events, median launch lift 21%, above zero 3
+spin-off or remaster: 3 events, median launch lift -11%, above zero 1
