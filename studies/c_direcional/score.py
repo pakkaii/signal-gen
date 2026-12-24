@@ -7,7 +7,9 @@ T.S.append('S_backlog'); OUT = H / 'out'; OUT.mkdir(exist_ok=True); nan = np.nan
 def table(name, dates): d = pd.read_csv(H / name, parse_dates=dates); d.index = pd.PeriodIndex(d.quarter, freq='Q'); assert d.index.is_unique; return d
 # revenue.csv: quarter, public, re, sv, gross, net (R$ thousand, first printed). balance.csv: quarter, public, b (R$ thousand). sales.csv: quarter, date, s (R$ thousand, company's share)
 R, B, N = table('revenue.csv', ['public']), table('balance.csv', ['public']), table('sales.csv', ['date'])
-assert ((R.re + R.sv - R.gross).abs() <= 1500).all(), R[(R.re + R.sv - R.gross).abs() > 1500]
+assert not ((R.re + R.sv - R.gross).abs() > 1500).any()
+# frozen_amendment.json: net terms wherever gross is no longer printed
+R['ren'] = R.re_net.where(R.re_net.notna(), R.re * R.net / R.gross); R['svn'] = R.net - R.ren
 rows = []
 for p in pd.period_range('2015Q1', '2026Q3', freq='Q'):
     fd = N.date[p]
@@ -16,12 +18,13 @@ for p in pd.period_range('2015Q1', '2026Q3', freq='Q'):
     s = lambda k: float(N.s[k]) if k in N.index and N.date[k] <= fd else nan
     assert R.public[p] > fd and R.public[p - 1] <= fd, p
     L = [p - i for i in (1, 2, 3, 4)]
-    pace = sum(r('re', k) for k in L) / sum(b(k - 1) + s(k) for k in L); ng = sum(r('net', k) for k in L) / sum(r('gross', k) for k in L)
-    pace0 = sum(r('re', k) for k in L) / sum(b(k - 1) for k in L); l = p - 1; base = b(l) + s(p); last = b(p - 2) + s(l)
+    G = all(pd.notna(r('gross', k)) for k in L); re_, sv_ = ('re', 'sv') if G else ('ren', 'svn')
+    pace = sum(r(re_, k) for k in L) / sum(b(k - 1) + s(k) for k in L); ng = sum(r('net', k) for k in L) / sum(r('gross', k) for k in L) if G else 1.0
+    pace0 = sum(r(re_, k) for k in L) / sum(b(k - 1) for k in L); l = p - 1; ng1 = r('net', l) / r('gross', l) if G else 1.0; base = b(l) + s(p); last = b(p - 2) + s(l)
     sim = T.simple(lambda k: r('net', k), p); sim['S_backlog'] = r('net', l) / b(p - 2) * b(l)
-    rows.append(dict(quarter=str(p), results_date=R.public[p], forecast_date=fd, actual=float(R.net[p]), form=(pace * base + r('sv', l)) * ng,
-                     F_lastpace=(r('re', l) / last * base + r('sv', l)) * r('net', l) / r('gross', l), F_nosplit=r('net', l) * base / last,
-                     F_openonly=(pace0 * b(l) + r('sv', l)) * ng, **sim, S_guid=nan))
+    rows.append(dict(quarter=str(p), results_date=R.public[p], forecast_date=fd, actual=float(R.net[p]), form=(pace * base + r(sv_, l)) * ng,
+                     F_lastpace=(r(re_, l) / last * base + r(sv_, l)) * ng1, F_nosplit=r('net', l) * base / last,
+                     F_openonly=(pace0 * b(l) + r(sv_, l)) * ng, **sim, S_guid=nan))
 P = pd.DataFrame(rows); print('not scored:', list(P[P.form.isna()].quarter))
 Q = lambda d: d.quarter
 extra = {'2015 to 2017': lambda d: Q(d) < '2018', '2018 and 2019': lambda d: Q(d).between('2018', '2019Q4'), '2024 on': lambda d: Q(d) >= '2024', 'outside, no 2018': lambda d: d.out & (Q(d).str[:4] != '2018'),
