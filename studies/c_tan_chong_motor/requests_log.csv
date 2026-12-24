@@ -36,3 +36,64 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-24T10:26:45+00:00,theedgemalaysia.com,GET,https://theedgemalaysia.com/terms,404,3000,,
 2026-12-24T10:26:55+00:00,theedgemalaysia.com,GET,https://theedgemalaysia.com/terms-and-conditions,404,3000,,
 2026-12-24T10:27:05+00:00,theedgemalaysia.com,GET,https://theedgemalaysia.com/terms-of-use,200,170752,"Thu, 24 Dec 2026 10:27:06 GMT",
+2026-12-24T10:28:33+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2011.parquet,200,636706,"Wed, 09 Dec 2026 16:07:15 GMT",data/cars_2011.parquet
+2026-12-24T10:28:43+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2012.parquet,200,673334,"Wed, 09 Dec 2026 16:07:15 GMT",data/cars_2012.parquet
+2026-12-24T10:28:53+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2013.parquet,200,712501,"Wed, 09 Dec 2026 16:07:15 GMT",data/cars_2013.parquet
+2026-12-24T10:29:03+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2014.parquet,200,745564,"Wed, 09 Dec 2026 16:07:35 GMT",data/cars_2014.parquet
+2026-12-24T10:29:13+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2015.parquet,200,659790,"Wed, 09 Dec 2026 16:07:15 GMT",data/cars_2015.parquet
+2026-12-24T10:29:24+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2016.parquet,200,544942,"Wed, 09 Dec 2026 16:07:15 GMT",data/cars_2016.parquet
+2026-12-24T10:29:34+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2017.parquet,200,511191,"Wed, 09 Dec 2026 16:07:16 GMT",data/cars_2017.parquet
+2026-12-24T10:29:44+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2020.parquet,200,435565,"Wed, 09 Dec 2026 16:07:15 GMT",data/cars_2020.parquet
+2026-12-24T10:29:54+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2021.parquet,200,423764,"Wed, 09 Dec 2026 16:07:15 GMT",data/cars_2021.parquet
+2026-12-24T10:30:04+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2022.parquet,200,577130,"Wed, 09 Dec 2026 16:07:15 GMT",data/cars_2022.parquet
+2026-12-24T10:30:14+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2023.parquet,200,650139,"Wed, 09 Dec 2026 16:07:16 GMT",data/cars_2023.parquet
+2026-12-24T10:30:24+00:00,storage.data.gov.my,GET,https://storage.data.gov.my/transportation/cars_2024.parquet,200,647873,"Wed, 09 Dec 2026 16:07:15 GMT",data/cars_2024.parquet
+2026-12-24T10:30:32+00:00,www.freemalaysiatoday.com,GET,https://www.freemalaysiatoday.com/robots.txt,200,4876,"Wed, 16 Dec 2026 16:46:08 GMT",
+2026-12-24T10:30:32+00:00,www.publicinvestbank.com.my,GET,https://www.publicinvestbank.com.my/robots.txt,"ERR URLError(gaierror(11001, 'getaddrinfo failed'))",0,,
+2026-12-24T10:30:32+00:00,www.businesstoday.com.my,GET,https://www.businesstoday.com.my/robots.txt,200,3315,,
+2026-12-24T10:30:32+00:00,www.moomoo.com,GET,https://www.moomoo.com/robots.txt,200,191,"Thu, 24 Dec 2026 08:28:11 GMT",
+2026-12-24T10:30:32+00:00,www.maybank-ke.com,GET,https://www.maybank-ke.com/robots.txt,"ERR URLError(gaierror(11001, 'getaddrinfo failed'))",0,,
+2026-12-24T10:30:32+00:00,www.kenanga.com.my,GET,https://www.kenanga.com.my/robots.txt,403,199,,
+2026-12-24T10:30:32+00:00,www.hlebroking.com,GET,https://www.hlebroking.com/robots.txt,567,3000,,
+2026-12-24T10:30:32+00:00,www.midf.com.my,GET,https://www.midf.com.my/robots.txt,404,3000,,
+2026-12-24T10:30:32+00:00,www.bursamarketplace.com,GET,https://www.bursamarketplace.com/robots.txt,200,292,,
+2026-12-24T10:30:33+00:00,newsfile.moomoo.com,GET,https://newsfile.moomoo.com/robots.txt,404,432,,
+2026-12-24T10:30:42+00:00,www.freemalaysiatoday.com,GET,https://www.freemalaysiatoday.com/,200,602611,,
+2026-12-24T10:30:42+00:00,www.businesstoday.com.my,GET,https://www.businesstoday.com.my/,200,596786,"Thu, 24 Dec 2026 09:27:45 GMT",
+2026-12-24T10:30:43+00:00,www.midf.com.my,GET,https://www.midf.com.my/,200,72654,,
+2026-12-24T10:30:44+00:00,www.kenanga.com.my,GET,https://www.kenanga.com.my/,200,135475,,
+2026-12-24T10:30:55+00:00,www.midf.com.my,GET,https://www.midf.com.my/,200,72654,,
+2026-12-24T10:30:55+00:00,klse.i3investor.com,GET,https://klse.i3investor.com/robots.txt,200,2917,,
+2026-12-24T10:31:05+00:00,klse.i3investor.com,GET,https://klse.i3investor.com/,200,310088,,
+2026-12-24T10:31:06+00:00,www.moomoo.com,GET,https://www.moomoo.com/us/support/topic3_430,200,534181,,
+2026-12-24T10:31:17+00:00,www.moomoo.com,GET,https://www.moomoo.com/,200,598704,,
+2026-12-24T10:31:31+00:00,www.midf.com.my,GET,https://www.midf.com.my/privacy-security-notices,200,47492,,
+2026-12-24T10:31:41+00:00,www.midf.com.my,GET,https://www.midf.com.my/research-reports,200,51876,,
+2026-12-24T10:31:51+00:00,www.midf.com.my,GET,https://www.midf.com.my/privacy-security-notices,200,47492,,
+2026-12-24T10:32:01+00:00,www.midf.com.my,GET,https://www.midf.com.my/disclaimer,200,47809,,
+2026-12-24T10:32:11+00:00,www.midf.com.my,GET,https://www.midf.com.my/robots.txt,404,3000,,
+2026-12-24T10:32:21+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?industry=53,200,56958,,
+2026-12-24T10:32:31+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?industry=53,200,56958,,data/midf_reports.html
+2026-12-24T10:32:42+00:00,www.midf.com.my,GET,https://www.midf.com.my/search?key=Tan%20Chong,200,42790,,data/midf_search0.html
+2026-12-24T10:33:01+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2014&term_node_tid_depth=81,200,52934,,data/midf_list/81_2014_0.html
+2026-12-24T10:33:11+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2015&term_node_tid_depth=81,200,52934,,data/midf_list/81_2015_0.html
+2026-12-24T10:33:22+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2016&term_node_tid_depth=81,200,52934,,data/midf_list/81_2016_0.html
+2026-12-24T10:33:32+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2017&term_node_tid_depth=81,200,52934,,data/midf_list/81_2017_0.html
+2026-12-24T10:33:42+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2018&term_node_tid_depth=81,200,52934,,data/midf_list/81_2018_0.html
+2026-12-24T10:33:52+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2019&term_node_tid_depth=81,200,52934,,data/midf_list/81_2019_0.html
+2026-12-24T10:34:03+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2020&term_node_tid_depth=81,200,52934,,data/midf_list/81_2020_0.html
+2026-12-24T10:34:13+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2021&term_node_tid_depth=81,200,52934,,data/midf_list/81_2021_0.html
+2026-12-24T10:34:23+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2022&term_node_tid_depth=81,200,57518,,data/midf_list/81_2022_0.html
+2026-12-24T10:34:34+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2022&term_node_tid_depth=81&page=1,200,56328,,data/midf_list/81_2022_1.html
+2026-12-24T10:34:44+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2023&term_node_tid_depth=81,200,57456,,data/midf_list/81_2023_0.html
+2026-12-24T10:34:54+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2023&term_node_tid_depth=81&page=1,200,57591,,data/midf_list/81_2023_1.html
+2026-12-24T10:35:05+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2023&term_node_tid_depth=81&page=2,200,54984,,data/midf_list/81_2023_2.html
+2026-12-24T10:35:15+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2024&term_node_tid_depth=81,200,57471,,data/midf_list/81_2024_0.html
+2026-12-24T10:35:26+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2024&term_node_tid_depth=81&page=1,200,54856,,data/midf_list/81_2024_1.html
+2026-12-24T10:35:36+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2025&term_node_tid_depth=81,200,57430,,data/midf_list/81_2025_0.html
+2026-12-24T10:35:46+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2025&term_node_tid_depth=81&page=1,200,57487,,data/midf_list/81_2025_1.html
+2026-12-24T10:35:57+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2025&term_node_tid_depth=81&page=2,200,54948,,data/midf_list/81_2025_2.html
+2026-12-24T10:36:07+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2026&term_node_tid_depth=81,200,57483,,data/midf_list/81_2026_0.html
+2026-12-24T10:36:17+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2026&term_node_tid_depth=81&page=1,200,57209,,data/midf_list/81_2026_1.html
+2026-12-24T10:36:27+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2015&term_node_tid_depth=All,200,57361,,data/midf_list/All_2015_0.html
+2026-12-24T10:36:38+00:00,www.midf.com.my,GET,https://www.midf.com.my/reports?field_date_year_value=2018&term_node_tid_depth=All,200,57527,,data/midf_list/All_2018_0.html
