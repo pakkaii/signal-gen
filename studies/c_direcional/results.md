@@ -29,7 +29,7 @@ Fixed in `frozen_choices.json` before any revenue table was typed. Nothing is fi
 
 ## Why it failed
 
-The share booked does not hold still. It was about 17% to 29% in 2015, up to 44% in 2020 and about 22% now. A four-quarter average lags behind each turn. Until 2016 services (building for the government) were also 40% to 70% of revenue, and the formula only carries them forward.
+The share booked does not hold still. It was about 17% to 29% in 2015, up to 44% in 2020 and about 22% now. A four-quarter average lags behind each turn. Until 2016 services (building for the government) were also about 40% to 76% of revenue, and the formula only carries them forward.
 
 ## The other versions
 
@@ -74,7 +74,7 @@ Not tested. The rule was to go on only if this test gave a reason and it was che
 ## Checks
 
 - Homes plus services equals gross revenue in all 47 quarters that print it.
-- Each report's figures for earlier quarters match the first print, bar one difference of 2 thousand reais.
+- Each report's figures for earlier quarters match the first print, bar three rounding differences of 1 or 2 thousand reais. First prints are used.
 - Two forecasts worked out by a second route match the scorer.
 
 ## Sources
