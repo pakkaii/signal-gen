@@ -1,0 +1,16 @@
+S_last wins 19 of 31 | gain 1.64 points | redraws with no gain 0.029 | redraws where the miss is not 10% smaller 0.144
+   one quarter out, form miss / rival miss: lowest (np.float64(0.7552223613164547), '2015Q4', 19, np.float64(6.05), np.float64(8.01)) highest (np.float64(0.8207868297822193), '2024Q2', 18, np.float64(6.27), np.float64(7.64))
+   largest gains [('2016Q1', np.float64(9.8)), ('2024Q2', np.float64(9.7)), ('2025Q2', np.float64(8.7)), ('2024Q3', np.float64(7.7))] largest losses [('2019Q2', np.float64(-4.6)), ('2024Q4', np.float64(-5.6)), ('2019Q1', np.float64(-6.0)), ('2015Q4', np.float64(-8.1))]
+   without the two best quarters: 6.07 v 7.14 17 of 29
+S_growth wins 18 of 31 | gain 1.45 points | redraws with no gain 0.11 | redraws where the miss is not 10% smaller 0.272
+   one quarter out, form miss / rival miss: lowest (np.float64(0.7549516383787414), '2015Q2', 18, np.float64(5.62), np.float64(7.44)) highest (np.float64(0.8801713416416796), '2019Q4', 17, np.float64(6.17), np.float64(7.01))
+   largest gains [('2019Q4', np.float64(19.7)), ('2015Q3', np.float64(19.2)), ('2017Q1', np.float64(11.3)), ('2017Q4', np.float64(9.1))] largest losses [('2017Q2', np.float64(-6.9)), ('2024Q4', np.float64(-7.4)), ('2015Q4', np.float64(-7.5)), ('2015Q2', np.float64(-9.9))]
+   without the two best quarters: 6.31 v 6.52 16 of 29
+average miss with its sign: before the last 8 -2.3 last 8 -2.0 | too low in 20 of 31
+guided counted quarters, form v S_growth: 5 of 8 4.19 4.4
+2026Q3 by hand 2877.27 scorer 2877.27
+2015Q3 by hand 1179.91 scorer 1179.9
+second route: forecasts that differ 0 of 94
+share booked per quarter: {'2015Q1': 0.225, '2015Q2': 0.284, '2015Q3': 0.292, '2015Q4': 0.311, '2016Q1': 0.277, '2016Q2': 0.313, '2016Q3': 0.326, '2016Q4': 0.334, '2017Q1': 0.326, '2017Q2': 0.352, '2017Q3': 0.368, '2017Q4': 0.378, '2018Q1': 0.337, '2018Q2': 0.358, '2018Q3': 0.377, '2018Q4': 0.401, '2019Q1': 0.431, '2019Q2': 0.467, '2019Q3': 0.483, '2019Q4': 0.462, '2020Q1': 0.454, '2020Q2': 0.448, '2020Q3': 0.435, '2020Q4': 0.41, '2021Q1': 0.381, '2021Q2': 0.416, '2021Q3': 0.447, '2021Q4': 0.487, '2022Q1': 0.478, '2022Q2': 0.476, '2022Q3': 0.52, '2022Q4': 0.519, '2023Q1': 0.502, '2023Q2': 0.465, '2023Q3': 0.461, '2023Q4': 0.422, '2024Q1': 0.398, '2024Q2': 0.392, '2024Q3': 0.385, '2024Q4': 0.348, '2025Q1': 0.346, '2025Q2': 0.364, '2025Q3': 0.384, '2025Q4': 0.395, '2026Q1': 0.381, '2026Q2': 0.391, '2026Q3': 0.463}
+2025Q3 with the 2025Q2 sales as later restated: 2523 v 2513
+2025Q4 with the 2025Q3 sales as restated in that same notice: 2755 v 2715 actual 2791
