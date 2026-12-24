@@ -1,0 +1,34 @@
+{
+ "written": "24 December 2026, before any count was taken from the registration files and before any quarterly revenue table was looked for.",
+ "company": "Tan Chong Motor Holdings (4405, Bursa Malaysia). Not Tan Chong International (0693, Hong Kong).",
+ "seen": "From the idea search: revenue RM457.3m in 2026Q3, down 13.8% on a year earlier; car business about RM1.3bn of RM1.39bn in January to September 2026; Nissan registrations 28,034 in 2018, 20,544 in 2019, 6,099 in 2025. No forecast was tried on them. Maker and model names in the 2018, 2019, 2025 and 2026 files were listed, without counts.",
+ "access": {
+  "company_site": "www.tanchonggroup.com and investor.tanchonggroup.com: robots files allow scripts, but the terms of use say text and images on the site 'shall not be modified, copied, distributed'. Earlier studies treated such wording as a bar (Embraer, Flutter, Genmab). No report was opened; the question goes to the owner.",
+  "exchange": "bursamalaysia.com answered 403 to its robots file on 18 December 2026. Not opened.",
+  "quartr": "Does not carry the company.",
+  "press": "Terms of The Edge, The Star, KLSE Screener and Paul Tan bar copying or scripts; the New Straits Times robots file refuses AI use. Bernama's terms allow saving extracts for personal use, so its stories may be read for reported figures.",
+  "consequence": "Definitions could not be checked in the company's own reports. The choices below stand whichever permitted source supplies the figures."
+ },
+ "figure": "Group revenue of the quarter (RM million), the 'Revenue' line for the individual quarter in the quarterly report to the exchange, as first printed. Fourth quarter by subtraction only if not printed.",
+ "signal": "Cars registered in Malaysia by date, maker and model, data.gov.my (CC BY 4.0), summed over the calendar quarter.",
+ "brands": "Nissan (whole period), Renault, Infiniti and TQ Wuling (all years in which the file has them). From general knowledge and a web search, unverified in the company's reports. Left out: Foton, trucks and buses, Subaru (Tan Chong International), GAC and MG (other sellers in Malaysia).",
+ "weights": {
+  "note": "Rough price relative to a Nissan Almera of about RM80,000. Set from general knowledge, no price list opened, never changed. A Nissan model not listed is taken as a private or used import and not counted.",
+  "Nissan": {"Almera": 1.0, "Latio": 0.9, "Sentra": 1.0, "Sunny": 1.0, "Grand Livina": 1.1, "Livina": 1.1, "X-Gear": 1.1, "Sylphy": 1.45, "Teana": 1.8, "Serena": 1.7, "X-Trail": 1.75, "Navara": 1.3, "Frontier": 1.1, "Urvan": 1.2, "NV200": 1.0, "Vanette": 0.8, "Juke": 1.4, "Kicks": 1.4, "Murano": 2.8, "370Z": 3.8, "Leaf": 2.2},
+  "Renault": 2.0, "Infiniti": 3.0, "TQ Wuling": 1.0
+ },
+ "form": "W = weighted registrations of the quarter. forecast = revenue[p-1] x (0.75 x W[p] / W[p-1] + 0.25). 0.75 is a fixed guess of the share of revenue that moves with new cars registered in Malaysia; the other quarter (service and parts, hire purchase, Vietnam and other countries, assembly for others) is held at last quarter's level. The split by country could not be read, so it is a guess and not taken from results. Nothing fitted.",
+ "side_forms": {
+  "F_plain": "revenue[p-1] x W[p] / W[p-1] (share 1)",
+  "F_units": "main form with every counted car weighing 1",
+  "F_yago": "revenue[p-4] x (0.75 x W[p] / W[p-4] + 0.25). Uses the signal, so a side form and not a simple forecast."
+ },
+ "forecast_date": "Quarter end + 10 days (files of November 2026 were stamped 10 December). Older publication dates are not recorded, so this is assumed. Also run: quarter end + 30 days, and two months only (first two months of the quarter against the first two months of the comparison quarter, forecast date 10 days after the second month).",
+ "vintage": "The files are today's copy. Late or corrected registrations may have been added or removed since; the page describes cleaning before publication. What was visible at the time cannot be recovered.",
+ "simple_forecasts": "Last quarter; same quarter a year ago; year ago x last quarter's yearly growth; average of the same quarter one and two years ago. Any company target that pins the quarter's revenue is added.",
+ "hardest_simple": "As studies/trio_score.py does: smallest average miss before the last 8 and outside 2020 to 2023; if another is harder on the scored quarters outside 2020 to 2023 the verdict must hold against it too.",
+ "periods": "2014Q1 to 2026Q3 (51 quarters, 35 outside 2020 to 2023). Revenue needed from 2012Q1. A later start must be proved by missing documents.",
+ "known_breaks": "Shown without: the tax holiday (2018Q2, 2018Q3, 2018Q4); the start of the goods and services tax (2015Q1, 2015Q2); the sales tax waiver (2020Q2 to 2022Q3, all inside 2020 to 2023). Scored in the main count.",
+ "bar": "At least 70% won against the hardest simple forecast over at least 12 quarters outside 2020 to 2023, at least 5 of the last 8, a smaller miss, a real lead: worth building. Caution if the miss is at least 10% smaller and at least half are won. Else skip. If one fewer win fails the bar: 'caution, close to worth building'. Fewer than 12: 'too few'.",
+ "not_testable": "If no permitted source gives first-printed revenue for at least 12 quarters outside 2020 to 2023 with the last quarter and year-ago figure each needs, the verdict is 'not testable until the owner rules on the company's terms', and no partial score is offered as a result. The signal table and scorer are finished so that the figures can be dropped in."
+}
