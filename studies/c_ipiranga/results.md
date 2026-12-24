@@ -7,7 +7,7 @@
 | Quarters | Won | Our miss | Hardest simple forecast | Its miss |
 |---|---|---|---|---|
 | **Counted: Jan-Mar 2024 to Jul-Sep 2026** | **9 of 11** | **1.7%** | national litres x prices | **2.7%** |
-| Last 8 | 6 of 8 | 1.9% | the same | 3.2% |
+| Last 8 | 6 of 8 | 2.0% | the same | 3.2% |
 | Counted, figures not seen beforehand | 5 of 7 | 1.4% | the same | 1.9% |
 | Counted, without two quarters ANP warned about | 7 of 9 | 1.7% | the same | 2.7% |
 | Apr 2021 to Dec 2023 (never counted) | 7 of 11 | 2.4% | the same | 3.5% |
@@ -40,7 +40,7 @@ Fixed in `frozen_choices.json`, with the scorer, before the revenue table. Nothi
 
 ## Were the litres public in time?
 
-- **If ANP keeps its timetable** (preview by the 25th), the lead is 11 to 38 days, usually 13 to 19.
+- **If ANP keeps its timetable** (preview by the 25th), the lead is 11 to 38 days, usually 11 to 19.
 - **Shown by dated page copies, for seven quarters:** 1 to 30 days, usually 8. The copies show the update date, not the file. On those seven: 6 of 7, 2.0% against 3.6%.
 - **2024 rests on the printed timetable.** National litres are dated before results for January-March and October-December, and probably April-June. Nothing was found for July-September.
 - **The last month is essential.** Without it the formula misses by 3.3% and loses to the full national forecast (3 of 11). With it missing from both, 5 of 11.
