@@ -1,0 +1,83 @@
+miss in % of the reported figure, + = forecast too high
+quarter  reported  released    lead         FORMULA    last_quarter        year_ago year_ago_growth    diesel_price last_volume_new national_litres   a_volume_only b_year_ago_rati  c_vibra_litres
+2021Q2     23864  2021-08-12   18           -3.28          -16.84          -48.25          -42.63           -8.05           -7.18           -5.84          -13.46           -7.17           -6.23
+2021Q3     26614  2021-11-04   10            0.32          -10.33          -37.00           21.74           -5.32           -4.72            5.52           -6.38            8.37            8.75
+2021Q4     29060  2022-02-24   30            0.24           -8.42          -34.22            4.41            3.63            2.92            0.70          -11.51            1.19           -0.48
+2022Q1     28670  2022-05-11   16            1.80            1.36          -30.78            5.23           11.82            7.02           -0.32           -3.44            1.87           -2.81
+2022Q2     33706  2022-08-04   10            0.51          -14.94          -29.20            2.29            1.33           -3.56           -1.59          -10.77            3.91            0.07
+2022Q3     35999  2022-11-10   16           -8.17           -6.37          -26.07            4.42           -3.12          -14.39           -7.35            0.13           -8.46           -3.01
+2022Q4     32963  2023-02-15   21           -0.02            9.21          -11.84           19.25           -0.29           -0.21           -1.40           10.08           -0.26           -4.84
+2023Q1     27693  2023-05-04    9            5.63           19.03            3.53           17.43           11.35           16.56           10.68            7.87            3.77            9.42
+2023Q2     26585  2023-08-09   15            0.68            4.17           26.79           22.47           -8.17           -1.55            2.62            6.49            0.17           -4.50
+2023Q3     29523  2023-11-08   14           -2.27           -9.95           21.94           -3.83           -7.51           -7.20           -2.00           -5.04            6.42           -4.26
+2023Q4     30573  2024-02-28   34            2.95           -3.43            7.82          -11.58            5.78            1.18            0.03           -0.19            2.97           -3.09
+2024Q1     27693  2024-05-08   13           -1.78           10.40            0.00           -7.25            7.23            8.72            2.40            0.76           -7.01           -0.97
+2024Q2     29431  2024-08-07   13            0.44           -5.91           -9.67           -9.67           -5.98           -4.26            0.79           -1.66           -0.24           -0.09
+2024Q3     32115  2024-11-13   19           -0.59           -8.36           -8.07            1.77           -7.25           -5.88           -1.55           -3.61            1.72           -0.95
+2024Q4     32097  2025-02-26   32           -1.62            0.06           -4.75            3.61            0.81            0.71           -0.17           -1.65           -4.44           -3.47
+2025Q1     30234  2025-05-07   12            2.74            6.16           -8.40           -3.84           11.19           10.69            4.85           -1.55            4.60            2.17
+2025Q2     30296  2025-08-13   19            0.90           -0.20           -2.86            6.06           -3.24           -2.07            0.82            2.46            0.46            2.63
+2025Q3     32975  2025-11-12   18           -2.10           -8.12           -2.61            0.25           -9.60           -9.50           -3.82           -1.09           -1.51           -2.75
+2025Q4     34128  2026-03-04   38            1.42           -3.38           -5.95           -3.43           -3.19           -3.03           -3.03            1.21            3.09           -0.45
+2026Q1     33110  2026-05-06   11            1.46            3.07           -8.69           -2.91            9.31            8.43            3.00           -4.23           -1.25           -0.94
+2026Q2     37462  2026-08-12   18           -2.83          -11.62          -19.13          -11.44           -1.55           -5.39           -4.77           -8.98           -3.70           -0.16
+2026Q3     40205  2026-11-11   17           -2.54           -6.82          -17.98            1.42          -10.99          -10.45           -4.94            1.68           -0.45           -5.36
+
+== counted quarters and the sets fixed beforehand (hardest rival picked again on each set)
+A counted, 1Q24-3Q26: FORMULA v national_litres_price: won 9 of 11 (82%), miss 1.68 v 2.74
+   with the Vibra study's rivals only: FORMULA v year_ago_growth: won 9 of 11 (82%), miss 1.68 v 4.70
+   average miss: FORMULA 1.68, last_quarter 5.83, year_ago 8.01, year_ago_growth 4.70, diesel_price 6.39, last_volume_new_price 6.28, national_litres_price 2.74, a_volume_only 2.63, b_year_ago_ratio 2.59, c_vibra_litres 1.81
+last 8: FORMULA v national_litres_price: won 6 of 8 (75%), miss 1.95 v 3.18
+   with the Vibra study's rivals only: FORMULA v year_ago_growth: won 6 of 8 (75%), miss 1.95 v 4.12
+   average miss: FORMULA 1.95, last_quarter 4.93, year_ago 8.80, year_ago_growth 4.12, diesel_price 6.23, last_volume_new_price 6.28, national_litres_price 3.18, a_volume_only 2.86, b_year_ago_ratio 2.44, c_vibra_litres 2.24
+A without figures seen before: FORMULA v national_litres_price: won 5 of 7 (71%), miss 1.36 v 1.95
+   with the Vibra study's rivals only: FORMULA v last_quarter: won 5 of 7 (71%), miss 1.36 v 4.92
+   average miss: FORMULA 1.36, last_quarter 4.92, year_ago 5.67, year_ago_growth 5.09, diesel_price 5.55, last_volume_new_price 5.05, national_litres_price 1.95, a_volume_only 1.84, b_year_ago_ratio 3.08, c_vibra_litres 1.53
+A without the two quarters under the regulator's warning: FORMULA v national_litres_price: won 7 of 9 (78%), miss 1.73 v 2.68
+   with the Vibra study's rivals only: FORMULA v year_ago_growth: won 7 of 9 (78%), miss 1.73 v 5.03
+   average miss: FORMULA 1.73, last_quarter 6.41, year_ago 8.16, year_ago_growth 5.03, diesel_price 6.43, last_volume_new_price 6.41, national_litres_price 2.68, a_volume_only 2.61, b_year_ago_ratio 2.68, c_vibra_litres 2.06
+C 2021-2023, information only: FORMULA v national_litres_price: won 7 of 11 (64%), miss 2.35 v 3.46
+   with the Vibra study's rivals only: FORMULA v diesel_price: won 10 of 11 (91%), miss 2.35 v 6.03
+   average miss: FORMULA 2.35, last_quarter 9.46, year_ago 25.22, year_ago_growth 14.11, diesel_price 6.03, last_volume_new_price 6.05, national_litres_price 3.46, a_volume_only 6.85, b_year_ago_ratio 4.05, c_vibra_litres 4.31
+all: FORMULA v national_litres_price: won 16 of 22 (73%), miss 2.01 v 3.10
+   with the Vibra study's rivals only: FORMULA v last_volume_new_price: won 20 of 22 (91%), miss 2.01 v 6.16
+   average miss: FORMULA 2.01, last_quarter 7.64, year_ago 16.62, year_ago_growth 9.40, diesel_price 6.21, last_volume_new_price 6.16, national_litres_price 3.10, a_volume_only 4.74, b_year_ago_ratio 3.32, c_vibra_litres 3.06
+
+last 8 against the rival picked on A: FORMULA v national_litres_price: won 6 of 8 (75%), miss 1.95 v 3.18
+
+== each rival on A
+A: FORMULA v last_quarter: won 9 of 11 (82%), miss 1.68 v 5.83
+A: FORMULA v year_ago: won 10 of 11 (91%), miss 1.68 v 8.01
+A: FORMULA v year_ago_growth: won 9 of 11 (82%), miss 1.68 v 4.70
+A: FORMULA v diesel_price: won 9 of 11 (82%), miss 1.68 v 6.39
+A: FORMULA v last_volume_new_price: won 10 of 11 (91%), miss 1.68 v 6.28
+A: FORMULA v national_litres_price: won 9 of 11 (82%), miss 1.68 v 2.74
+
+== side versions on A
+A: a_volume_only v national_litres_price: won 5 of 11 (45%), miss 2.63 v 2.74
+A: b_year_ago_ratio v national_litres_price: won 7 of 11 (64%), miss 2.59 v 2.74
+A: c_vibra_litres v national_litres_price: won 8 of 11 (73%), miss 1.81 v 2.74
+formula against a_volume_only directly: won 6 of 11
+formula against c_vibra_litres directly: won 5 of 11
+direction against last quarter right: 11 of 11 | mean signed miss -0.41 | lead days 11 to 38
+
+== robustness fixed beforehand, on A
+last month of both quarters missing: FORMULA v national_litres_price: won 3 of 11 (27%), miss 3.26 v 2.74
+fuel oil left out: FORMULA v national_litres_price: won 9 of 11 (82%), miss 1.68 v 2.74
+pump prices less R$0.60 a litre: FORMULA v national_litres_price: won 10 of 11 (91%), miss 1.77 v 2.74
+4Q23 as printed again in 1Q24 (loyalty app moved into Ipiranga): FORMULA v national_litres_price: won 9 of 11 (82%), miss 1.65 v 2.77
+without 2024Q1: FORMULA v national_litres_price: won 8 of 10 (80%), miss 1.67 v 2.78
+without 2024Q2: FORMULA v national_litres_price: won 8 of 10 (80%), miss 1.80 v 2.94
+without 2024Q3: FORMULA v national_litres_price: won 8 of 10 (80%), miss 1.78 v 2.86
+without 2024Q4: FORMULA v national_litres_price: won 9 of 10 (90%), miss 1.68 v 3.00
+without 2025Q1: FORMULA v national_litres_price: won 8 of 10 (80%), miss 1.57 v 2.53
+without 2025Q2: FORMULA v national_litres_price: won 9 of 10 (90%), miss 1.75 v 2.93
+without 2025Q3: FORMULA v national_litres_price: won 8 of 10 (80%), miss 1.63 v 2.63
+without 2025Q4: FORMULA v national_litres_price: won 8 of 10 (80%), miss 1.70 v 2.71
+without 2026Q1: FORMULA v national_litres_price: won 8 of 10 (80%), miss 1.70 v 2.72
+without 2026Q2: FORMULA v national_litres_price: won 8 of 10 (80%), miss 1.56 v 2.54
+without 2026Q3: FORMULA v national_litres_price: won 8 of 10 (80%), miss 1.59 v 2.52
+
+== separate evidence from Vibra?
+Vibra's formula misses rebuilt: {'2024Q1': -0.65, '2024Q2': -1.1, '2024Q3': -1.53, '2024Q4': 0.44, '2025Q1': -1.27, '2025Q2': 0.07, '2025Q3': 0.54, '2025Q4': -0.55, '2026Q1': 0.18, '2026Q2': -2.71, '2026Q3': 1.59}
+correlation over 11 quarters: revenue growth of the two 0.87; formula misses -0.12; signed 'last quarter' misses 0.85
