@@ -29,7 +29,7 @@ Fixed in `frozen_choices.json` before any revenue table was typed. Nothing is fi
 
 ## Does it back the hint from Direcional?
 
-Yes, but modestly. There, this version was only a side version: miss 9.6% against 11.5%, 17 of 31 won. Fixed in advance here, it gave the same picture: a smaller miss, just over half won.
+Only partly. MRV has no services line and prints revenue after taxes, so two of Direcional's side versions become the same formula here. One looked good there (miss 9.6% against 11.5%, 17 of 31 won); the other would have been a skip (10.6% against 11.5%, 15 of 31). Both builders were also scored on the same 31 quarters, so this is a second company, not a second period (see `review.md`).
 
 | Version (three tried, first decides) | Miss | Won against hardest rival |
 |---|---|---|
@@ -57,7 +57,7 @@ MRV gave yearly revenue ranges covering 8 counted quarters (2024 and 2025). Spre
 - **Other lines.** Sensia is inside homes. Urba (lots, about 1%) is inside until 2020. Luggo (rentals) is outside from 2020 on.
 - **Early notice.** One for every quarter scored, at MRV's share. Net sales are printed from April to June 2016. For the five quarters before that, gross sales were cut by the previous quarter's cancellation rate.
 - **Joint ventures** are in the sales but not in revenue or the balance.
-- **Unusual sales.** Two block sales to São Paulo city (2023 and 2024) stay in. So does a late-2019 sale of rental blocks to a fund, because the notice gave no amount.
+- **Unusual sales.** Two block sales to São Paulo city (2023 and 2024) stay in. So does a late-2019 sale of rental blocks to a fund, by mistake: the notice does print the amount (83 million reais, page 2), so the fixed rule says to take it out. That would give 6.0% against 7.6%, still 18 of 31. The table above keeps the first score.
 
 ## Weak points
 
@@ -65,7 +65,7 @@ MRV gave yearly revenue ranges covering 8 counted quarters (2024 and 2025). Spre
 - **Read by eye.** Most tables are pictures. Where MRV's later data file has the same figure, it agrees, bar gaps with a known cause (scope or restatement).
 - **Four uncounted figures were worked out**: two revenues by subtraction, two balances from a printed margin (`frozen_amendment.json`).
 - **Figures seen.** Homes revenue for six quarters (2024 and later) was in view before the rules were fixed. Without them it wins 13 of 25, 6.7% against 8.0%.
-- **Not compared with analysts' forecasts.** This verdict needs an independent review before anything is built.
+- **Not compared with analysts' forecasts.** The independent review is in `review.md`.
 
 ## Checks
 
