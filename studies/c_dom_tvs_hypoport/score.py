@@ -43,7 +43,8 @@ else:
     for p in span:
         l, y, z = p - 1, p - 4, p - 5
         if p not in V.index or l not in V.index: continue
-        fd = V.date[p]; r = lambda k: rv(k, fd); g = lambda c: V[c][p] / (V[c + '_last'][p] if pd.notna(V[c + '_last'][p]) else V[c][l]); m = V.mort; assert R.report_date[l] <= fd, p
+        fd = V.date[p]; r = lambda k: rv(k, fd); q = lambda c: V[c][p] / (V[c + '_last'][p] if pd.notna(V[c + '_last'][p]) else V[c][l]); assert R.report_date[l] <= fd, p
+        g = lambda c: q(c) if pd.notna(q(c)) else q('total'); four = [k for k in (p, l, y, z) if k in V.index]; m = V.mort if V.mort[four].notna().all() else V.total      # frozen_amendment.json, hypo_missing_mortgage_volume
         rows.append(row(p, fd, r(l) + R.seg[l] * (g('mort') - 1), F_total=r(l) + R.seg[l] * (g('total') - 1), F_whole=r(l) * g('mort'), F_yago=r(y) * m[p] / m[y] * (r(l) / r(z)) / (m[l] / m[z]) if z in V.index and y in V.index else nan))
     sides = ['F_total', 'F_whole', 'F_yago']; extra = {'outside, no 2018-19': lambda d: d.out & ~d.quarter.str[:4].isin(['2018', '2019'])}
 P = pd.DataFrame(rows); print('not scored:', [str(q) for q in span if str(q) not in set(P.quarter)])
