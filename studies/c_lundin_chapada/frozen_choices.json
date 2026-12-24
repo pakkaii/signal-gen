@@ -1,0 +1,36 @@
+{
+ "written": "25 December 2026, before any reported Chapada revenue was read into a table and before any forecast was compared with a figure. Seen before freezing: monthly exports of Alto Horizonte, Lundin's news releases on output, guidance and the 2020 stoppage, and one or two revenue values already quoted in the idea's row (Q3 2026 268.2m, Q1 2026 199.1m, Q1 2025 114.6m, in millions of dollars).",
+ "figure": "Revenue of the Chapada mine in the quarter, US dollars, as first printed in Lundin Mining's quarterly management report (revenue by mine).",
+ "quarters": {
+  "first_reported_by_Lundin": "2019Q3 (owned from 5 July 2019)",
+  "warm_up": "2019Q3 cannot be forecast: no earlier Lundin figure exists. It is only used as the first 'last quarter'.",
+  "forecast": "2019Q4 to 2026Q3, 28 quarters",
+  "outside_2020_to_2023": "2019Q4 and 2024Q1 to 2026Q3 = 12 quarters, the bare minimum. Rivals that need a year-ago figure exist for only 11 of them.",
+  "excluded": "none. The mill stoppage (27 September to 20 December 2020) falls in 2020 to 2023 and is kept there."
+ },
+ "yamana_quarters": "Decided before any scoring: NOT counted, neither in the main test nor as a side view. No permitted source a script can read was found: the US regulator's documents are barred in this project; s28.q4cdn.com (Yamana's file host) needs the owner's ruling; yamana.com has an expired certificate, so its robots file could not be read; capedge.com says document links are not served directly. If the owner later supplies the reports, those quarters would be a side view only, because the previous owner had other copper streams, sales contracts and an advance copper sale, and printed early output notices.",
+ "signal": "Brazil's exports under heading 2603 (copper ore and concentrate) of the town Alto Horizonte - GO, dollars (FOB) and kilograms, by month, from the trade ministry's public service. Today's version only; older versions were not kept anywhere, so later corrections may be inside it.",
+ "main_formula": "D4: export dollars of the quarter x (sum of Chapada revenue / sum of export dollars) over the last four quarters already reported (fewer at the start; Lundin quarters only, from 2019Q3).",
+ "side_versions": {
+  "T4": "export tonnes x average copper price of the quarter x (sum of revenue / sum of tonnes x price) over the last four quarters. Safe against later corrections of customs dollar values.",
+  "D4R": "as D4, but with repricing. Value of a quarter = each month's dollars restated to the copper price of the quarter's last month, plus 0.75 x last quarter's dollars (restated the same way) x (average price of this quarter / price of last quarter's last month - 1). 0.75 is an assumed copper share of the concentrate's value, not fitted.",
+  "DG": "last quarter's revenue x growth in export dollars from last quarter."
+ },
+ "simple_forecasts": {
+  "L": "last quarter's revenue",
+  "Y": "revenue a year ago",
+  "YG": "a year ago x latest growth (last quarter / same quarter a year before it)",
+  "P": "last quarter's revenue x change in the average copper price",
+  "PM": "last quarter's payable copper tonnes and gold ounces sold, at this quarter's average prices: last quarter's revenue x (t x Cu + oz x Au now) / (same at last quarter's prices)",
+  "PR": "last quarter's tonnes x copper price, with repricing: the D4R value with export dollars replaced by constant tonnes, scaled to last quarter's revenue",
+  "A4P": "usual tonnes at this quarter's price: average price of the quarter x (sum of revenue / sum of prices) over the last four quarters",
+  "G": "company guidance: (midpoint of the latest yearly copper guidance for the mine in print - output already reported for the year) / quarters left x average copper price x (sum of revenue / sum of output x price) over the last four quarters. For October to December the output printed in the January notice is used instead, which favours this rival."
+ },
+ "hardest_simple_forecast": "The one with the smallest average miss on the quarters outside 2020 to 2023. It is chosen after the fact, which works against our formula. If a rival that exists for only 11 quarters is the hardest on those 11, the formula is judged against it too and the verdict is 'too few quarters'.",
+ "miss": "absolute (forecast / reported - 1)",
+ "prices": "World Bank monthly averages, copper and gold (Pink Sheet, saved file updated 2 December 2026). A month's average is printed in the first days of the next month.",
+ "in_print_on_time": "Town exports: the ministry's 2019 schedule says full monthly data follow within 10 days of the press conference on the first working day; we count day 15 after the quarter ends. Results come from about day 25 (first quarters: late April or later). Last quarter's report is always out by then.",
+ "missing_months": "A month with no row for the town is a real zero if other Brazilian towns have rows for the same month (checked in cover.py: they always do). No filling in.",
+ "verdict": "Brief TEST_BRIEF_R4.md: at least 12 quarters outside 2020 to 2023, at least 70% won, at least 5 of the last 8, smaller average miss = worth building. Average miss at least 10% smaller and at least half won = build with caution. Otherwise skip. Under 12 = too few quarters.",
+ "last_8": "2024Q4 to 2026Q3"
+}

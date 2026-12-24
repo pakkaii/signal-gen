@@ -1,0 +1,36 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-24T17:52:00+00:00,capedge.com,GET,https://capedge.com/robots.txt,404,1283,"Mon, 21 Dec 2026 09:52:34 GMT",
+2026-12-24T17:52:01+00:00,lundinmining.com,GET,https://lundinmining.com/robots.txt,404,208,,
+2026-12-24T17:52:03+00:00,panamericansilver.com,GET,https://panamericansilver.com/robots.txt,200,175,,
+2026-12-24T17:52:10+00:00,capedge.com,GET,https://capedge.com/,404,1283,"Mon, 21 Dec 2026 09:52:34 GMT",
+2026-12-24T17:52:13+00:00,lundinmining.com,GET,https://lundinmining.com/,200,59833,,
+2026-12-24T17:52:24+00:00,lundinmining.com,GET,https://lundinmining.com/,200,59833,,
+2026-12-24T17:52:29+00:00,capedge.com,GET,https://capedge.com/,404,1283,"Mon, 21 Dec 2026 09:52:34 GMT",
+2026-12-24T17:52:36+00:00,lundinmining.com,GET,https://lundinmining.com/disclaimer-privacy/,200,85351,,
+2026-12-24T17:52:56+00:00,lundinmining.com,GET,https://lundinmining.com/news/,200,200045,,
+2026-12-24T17:53:07+00:00,lundinmining.com,GET,https://lundinmining.com/investors/financial-reports/,200,66941,,
+2026-12-24T17:53:13+00:00,www.yamana.com,GET,https://www.yamana.com/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)'))",0,,
+2026-12-24T17:53:19+00:00,lundinmining.com,GET,https://lundinmining.com/investors/financial-reports/,200,66941,,
+2026-12-24T17:53:30+00:00,lundinmining.com,GET,https://lundinmining.com/investors/,200,58887,,
+2026-12-24T17:53:45+00:00,lundinmining.com,GET,https://lundinmining.com/news/,200,200045,,
+2026-12-24T17:54:04+00:00,lundinmining.com,GET,https://lundinmining.com/news/,200,200045,,data/news_index.html
+2026-12-24T17:54:15+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-announces-2019-production-guidance-achieved-at-all-operations,200,83712,,data/news/lundin-mining-announces-2019-production-guidance-achieved-at-all-operations.html
+2026-12-24T17:54:27+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-announces-2020-production-guidance-achieved-for-all-metals-fourth-quarter-and-full-year-2020-results-to-be-released-february-18-2021,200,84096,,data/news/lundin-mining-announces-2020-production-guidance-achieved-for-all-metals-fourth-quarter-and-full-year-2020-res.html
+2026-12-24T17:54:38+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-announces-2021-production-guidance-achieved-for-all-metals-fourth-quarter-and-full-year-2021-results-to-be-released-february-17-2022,200,85381,,data/news/lundin-mining-announces-2021-production-guidance-achieved-for-all-metals-fourth-quarter-and-full-year-2021-res.html
+2026-12-24T17:54:50+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-announces-2022-production-results--provides-2023-guidance,200,116488,,data/news/lundin-mining-announces-2022-production-results--provides-2023-guidance.html
+2026-12-24T17:55:02+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-provides-2024-guidance--announces-2023-production-results,200,141170,,data/news/lundin-mining-provides-2024-guidance--announces-2023-production-results.html
+2026-12-24T17:55:13+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-announces-record-production-results-for-2024-and-provides-2025-guidance,200,131169,,data/news/lundin-mining-announces-record-production-results-for-2024-and-provides-2025-guidance.html
+2026-12-24T17:55:25+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-announces-2025-production-results-and-2026-guidance,200,162617,,data/news/lundin-mining-announces-2025-production-results-and-2026-guidance.html
+2026-12-24T17:55:36+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-pre-announces-certain-items-impacting-the-third-quarter-2023-results,200,63466,,data/news/lundin-mining-pre-announces-certain-items-impacting-the-third-quarter-2023-results.html
+2026-12-24T17:55:48+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-pre-announces-items-impacting-the-third-quarter-2024-results,200,65043,,data/news/lundin-mining-pre-announces-items-impacting-the-third-quarter-2024-results.html
+2026-12-24T17:55:59+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-pre-announces-items-impacting-the-third-quarter-2025-results,200,62008,,data/news/lundin-mining-pre-announces-items-impacting-the-third-quarter-2025-results.html
+2026-12-24T17:56:11+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-pre-announces-items-impacting-the-third-quarter-2026-results,200,62149,,data/news/lundin-mining-pre-announces-items-impacting-the-third-quarter-2026-results.html
+2026-12-24T17:56:22+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-pre-announces-items-impacting-the-fourth-quarter-and-full-year-2024-results,200,65462,,data/news/lundin-mining-pre-announces-items-impacting-the-fourth-quarter-and-full-year-2024-results.html
+2026-12-24T17:56:34+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-pre-announces-items-impacting-the-fourth-quarter-and-full-year-2025-results,200,64808,,data/news/lundin-mining-pre-announces-items-impacting-the-fourth-quarter-and-full-year-2025-results.html
+2026-12-24T17:56:45+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-announces-interruption-of-processing-activities-at-chapada-mine,200,61251,,data/news/lundin-mining-announces-interruption-of-processing-activities-at-chapada-mine.html
+2026-12-24T17:56:57+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-announces-resumption-of-full-production-rates-at-chapada-mine,200,60483,,data/news/lundin-mining-announces-resumption-of-full-production-rates-at-chapada-mine.html
+2026-12-24T17:57:08+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-provides-update-on-chapada-operations,200,61663,,data/news/lundin-mining-provides-update-on-chapada-operations.html
+2026-12-24T17:57:20+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-provides-operational-outlook--shareholder-returns-update,200,108438,,data/news/lundin-mining-provides-operational-outlook--shareholder-returns-update.html
+2026-12-24T17:57:31+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-provides-operational-outlook--shareholder-returns-update-20251003,200,105298,,data/news/lundin-mining-provides-operational-outlook--shareholder-returns-update-20251003.html
+2026-12-24T17:57:43+00:00,lundinmining.com,GET,https://lundinmining.com/news/lundin-mining-announces-closing-of-acquisition-of-the-chapada-copper-mine,200,57666,,data/news/lundin-mining-announces-closing-of-acquisition-of-the-chapada-copper-mine.html
+2026-12-24T17:57:58+00:00,lundinmining.com,GET,https://lundinmining.com/_resources/financials/q32019_-interim_fs_-_combined.pdf,200,2115340,"Thu, 19 Feb 2026 16:09:45 GMT",data/q3_2019.pdf
