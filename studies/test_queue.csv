@@ -86,3 +86,6 @@ order,company,rank_when_queued,figure,signal,why it can be tested,status,verdict
 81,MRV,follow-up of Direcional,Quarterly homes revenue in Brazil,Unbooked sales + early sales notice x last quarter's share,own notices and reports,done,Caution (18 of 31),studies/c_mrv,2026-12-25
 82,Endeavour Silver,idea stockpile round 1,Quarterly revenue,Ounces sold x metal prices,early releases not opened,done,Not testable (evidence outside our access rules),studies/c_endeavour_silver,2026-12-25
 83,Matsui Securities,idea stockpile round 1,Quarterly operating revenue,Own monthly trading and loans,site needs permission,done,Not testable without permission,studies/c_matsui,2026-12-25
+84,Ipiranga (Ultrapar),idea stockpile round 1,Quarterly fuel revenue,Own litres x prices,ANP files (owner-reported permission),done,Too few quarters (9 of 11; 12 needed),studies/c_ipiranga,2026-12-25
+85,Guangzhou Automobile,idea stockpile round 1,Quarterly revenue,Own-brand cars sold,HKEXnews notices,done,Caution (22 of 36; 3 of last 8),studies/c_gac,2026-12-25
+86,China Longyuan Power,idea stockpile round 1,Quarterly revenue,Own power output by type,HKEXnews notices,done,Weak caution (26 of 40; 3 of last 8),studies/c_longyuan,2026-12-25

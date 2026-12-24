@@ -25,7 +25,7 @@ Order chosen by hand: a company's own count, a price or tariff that is public, e
 | 9 | **Yamato**, Japanese parcels, quarterly delivery revenue | Own monthly parcels, three kinds x price rises | 24 to 34 days | Revenue is nearly flat, and the company forecasts parcels and price itself |
 | 10 | **Renova**, Japanese renewable power, quarterly revenue | Own monthly power sold plant by plant x each plant's legal price | 15 to 20 days | It also publishes planned output, a rival to beat |
 
-**Update, 25 December: three have been tried. Vibra Energia (rank 4): too few quarters, won all 11 that count. Matsui Securities (12) and Endeavour Silver (15): not testable without the companies' permission.**
+**Update, 25 December: six have been tried. Guangzhou Automobile (rank 1): caution. China Longyuan Power (2): weak caution. Ipiranga (3): too few quarters, won 9 of 11. Vibra Energia (rank 4): too few quarters, won all 11 that count. Matsui Securities (12) and Endeavour Silver (15): not testable without the companies' permission.**
 
 **Suggested first run, side by side: 1, 2 and 3.** For GAC, Longyuan and Datang I confirmed that the volume notices are on HKEXnews in both 2015 and 2026 (Datang's were quarterly in 2015). Chow Tai Fook's are there too.
 
