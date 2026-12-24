@@ -1,0 +1,35 @@
+{
+ "written": "2026-12-25, before any Kinross figure was put in a table and before any forecast was computed",
+ "seen_beforehand": "Export kilos, dollars and implied purity by month; a few Paracatu output, cost and guidance numbers met while finding out which documents exist (July to September 2016 table; full-year remarks 2022 to 2025; guidance 2023 to 2026). No metal sales figure for Paracatu was read except the 2024 and 2025 totals for all Brazil in a search result. Nothing was compared with exports.",
+ "figure": "Metal sales of the Paracatu mine, US$ millions, per quarter, as first printed in the quarterly management discussion (MD&A). October to December = full year less the first nine months, each as first printed.",
+ "scored_quarters": "2018Q1 to 2026Q3 (35). Verdict on the 19 outside 2020 to 2023.",
+ "warm_up_2017": "The 2017 reports are not on Quartr. 2017 quarters are taken from the year-ago columns of the 2018 reports and used only as inputs (and as a separate row, never in the verdict). The originals were public in 2017; that they equal the year-ago columns is checked for ounces only, against Kinross's 2017 news releases.",
+ "main_formula": "Dollars of gold (heading 7108) exported from the town of Paracatu in the quarter's three months x (sum of reported metal sales over the last four reported quarters / sum of the same quarters' export dollars).",
+ "why_this_form": "Dollars, not kilos: the kilos are raw bars whose implied purity drifts from about 0.85 to 0.66. A four-quarter ratio, not last quarter's: the protocol names it when shipping dates make a one-quarter ratio jump.",
+ "side_versions": {
+  "S1_last_ratio": "Same, with last quarter's ratio only (the formula in the idea list).",
+  "S2_half_month_lag": "Exports counted half a month later: half of the month before the quarter + months 1 and 2 + half of month 3, with its own four-quarter ratio. Reason: control passes when the customer accepts the metal, after shipping.",
+  "S3_ratio_one": "Export dollars taken as they are."
+ },
+ "timeline_check": "Months 1 and 2 only x four-quarter ratio of sales to months 1 and 2. For information on lead, never for the verdict.",
+ "rivals": {
+  "R1_last_quarter": "last quarter's metal sales",
+  "R2_year_ago": "same quarter a year ago",
+  "R3_year_ago_growth": "a year ago x last quarter's growth on its own year ago (first possible for 2018Q2)",
+  "R4_last_oz_x_price": "last quarter's ounces sold x this quarter's average gold price",
+  "R5_year_ago_oz_x_price": "ounces sold a year ago x this quarter's average gold price",
+  "R6_avg4_oz_x_price": "average ounces sold in the last four quarters x this quarter's average gold price",
+  "R7_last_produced_x_price": "last quarter's ounces produced x this quarter's average gold price",
+  "R8_guidance_quarter_x_price": "the February output guidance for Brazil (Paracatu is Kinross's only mine there) / 4 x price; 2023 on",
+  "R9_guidance_rest_x_price": "(February guidance - ounces produced so far this year) / quarters left x price; 2023 on"
+ },
+ "hardest_rival": "Lowest average miss outside 2020 to 2023 among R1 to R7, ranked on the quarters all of them have. The formula must meet the bar against it on all its quarters. R8 and R9 exist for 11 counted quarters only (2024 on); the better of the two must also be beaten there (smaller average miss and at least half won), or the verdict drops one step.",
+ "bar": "Worth building: at least 12 quarters outside 2020 to 2023, at least 70% won, at least 5 of the last 8, smaller average miss, real lead. Caution: average miss at least 10% smaller and at least half won. Otherwise skip.",
+ "miss": "absolute value of forecast / reported - 1; a win is a strictly smaller miss.",
+ "in_print_on_time": "Trade data: assumed public on the 8th of the next month at the latest. The service's own stamp shows October 2026 on 6 November and November 2026 on 4 December; the ministry says the system is updated the same day as the monthly press conference. Gold price: World Bank monthly average, out in the first days of the next month. Kinross's previous quarter: always out. Every Kinross release in the sample is on or after the 27th of the month after the quarter.",
+ "revisions": "The ministry reprocesses the whole current year each month and fixes a year for good early in the next one. Only today's version is held, so the test cannot show what was visible on each forecast day.",
+ "missing_data": "None expected: exports exist for all 143 months. A missing Kinross figure is left out, not estimated.",
+ "exclusions": "None. No purchase, sale or accounting change of the mine is known in the sample. The 2017 drought stop falls in the warm-up only; results are also shown without 2018, whose ratios lean on it.",
+ "side_view_ounces": "Ounces sold, 2016Q1 to 2026Q3, first printed in Kinross's releases: export dollars / average gold price x four-quarter ratio of ounces sold to that, against last quarter, a year ago, four-quarter average, last quarter's output, and guidance. Not for the verdict.",
+ "versions_planned": 5
+}
