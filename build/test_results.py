@@ -1157,7 +1157,7 @@ NEW_ROWS += [
       "Nearly all of revenue until 2024; fuels only from 2025",
       "Company figures from 2018; proof that the litres were public in time from 2020", "31 scored (11 counted outside 2020 to 2023)", "Monthly",
       "Close to a sum anyone can do. Fuel tax changes break the ratio, as in 2022 and 2023.",
-      "The regulator's site terms allow non-profit copying with credit, but a 2021 document forbids automatic collection without permission: needs a ruling.",
+      "The regulator's site terms allow non-profit copying with credit, but a 2021 document forbids automatic collection without permission. The owner reports permission (25 December 2026).",
       (3, 5, 2, 2, 4),
       "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-abertos-movimentacao-de-derivados-de-petroleo ; see studies/c_vibra/results.md"),
     R("Home building", "MRV", "MRVE3, B3 (Brazil)",
