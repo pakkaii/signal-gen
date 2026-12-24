@@ -1,0 +1,29 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-24T06:09:20+00:00,www.hypoport.de,GET,https://www.hypoport.de/presse/,200,532348,"Thu, 24 Dec 2026 02:22:17 GMT",data/hypo_press.html
+2026-12-24T06:09:20+00:00,inwestor.domd.pl,GET,https://inwestor.domd.pl/pl/wydarzenia-korporacyjne,200,491501,,data/dom_events.html
+2026-12-24T06:09:21+00:00,www.tvsmotor.com,GET,https://www.tvsmotor.com/media/press-release,200,2228036,,data/tvs_press.html
+2026-12-24T06:09:28+00:00,www.hypoport.de,GET,https://www.hypoport.de/investor-relations/finanzkennzahlen/,200,203637,"Thu, 24 Dec 2026 02:24:20 GMT",data/hypo_ir.html
+2026-12-24T06:09:30+00:00,inwestor.domd.pl,GET,https://inwestor.domd.pl/pl/raporty-biezace,200,681187,,data/dom_current.html
+2026-12-24T06:09:36+00:00,www.hypoport.de,GET,https://www.hypoport.de/investor-relations/,200,212579,"Thu, 24 Dec 2026 02:24:32 GMT",data/hypo_reports.html
+2026-12-24T06:09:38+00:00,inwestor.domd.pl,GET,https://inwestor.domd.pl/pl/raporty-kwartalne,200,93425,,data/dom_quarterly.html
+2026-12-24T06:09:46+00:00,inwestor.domd.pl,GET,https://inwestor.domd.pl/pl/raporty-polroczne,200,161471,,data/dom_half.html
+2026-12-24T06:09:54+00:00,inwestor.domd.pl,GET,https://inwestor.domd.pl/pl/raporty-roczne,200,163702,,data/dom_annual.html
+2026-12-24T06:10:02+00:00,inwestor.domd.pl,GET,https://inwestor.domd.pl/pl/prezentacje,200,34994,,data/dom_slides.html
+2026-12-24T06:10:09+00:00,inwestor.domd.pl,GET,https://inwestor.domd.pl/pl/podstawowe-dane-finansowe,200,36239,,data/dom_figures.html
+2026-12-24T06:12:22+00:00,www.tvsmotor.com,GET,https://www.tvsmotor.com/Media/Press-Release/tvs-motor-company-posts-11percent-sales-growth-in-june-2016,200,250100,,data/peek/tvs_2016-06.html
+2026-12-24T06:12:23+00:00,inwestor.domd.pl,GET,https://inwestor.domd.pl/pl/file/Wstepna_informacja_o_wynikach_za_Q1_2015%5B1%5D.pdf,200,435918,,data/peek/dom_2015Q1.pdf
+2026-12-24T06:12:29+00:00,www.tvsmotor.com,GET,https://www.tvsmotor.com/Media/Press-Release/tvs-motor-company-registers-sales-of-266582-units-in-november-2019,200,250469,,data/peek/tvs_2019-11.html
+2026-12-24T06:12:31+00:00,inwestor.domd.pl,GET,https://inwestor.domd.pl/pl/file/Wstpna%20informacja%20o%20wynikach%20za%20Q3%202018.pdf,200,340778,,data/peek/dom_2018Q3.pdf
+2026-12-24T06:12:36+00:00,www.tvsmotor.com,GET,https://www.tvsmotor.com/Media/Press-Release/tvs-motor-company-sales-grows-30-percent-november-2025,200,252153,,data/peek/tvs_2025-11.html
+2026-12-24T06:12:39+00:00,inwestor.domd.pl,GET,https://inwestor.domd.pl/pl/file/Wstpna%20informacja%20o%20wynikach%20za%20Q3%202021.pdf,200,199508,,data/peek/dom_2021Q3.pdf
+2026-12-24T06:12:43+00:00,www.tvsmotor.com,GET,https://www.tvsmotor.com/Media/Press-Release/TVS-Motor-Company-Registers-Sales-Of-242%2C012-Units-In-December-2022,200,252652,,data/peek/tvs_2022-12.html
+2026-12-24T06:12:47+00:00,inwestor.domd.pl,GET,https://inwestor.domd.pl/pl/file/Podstawowe%20dane%20finansowe%20%202018-2026%203Q.xlsx,200,879317,,data/peek/dom_figures.xlsx
+2026-12-24T06:13:07+00:00,www.hypoport.de,GET,https://www.hypoport.de/wp-content/uploads/2015/10/20130716_PM_EUROPACE_Transaktionsvolumen_HJ1.pdf,200,104082,"Tue, 11 Feb 2025 13:30:00 GMT",data/peek/hypo_20130716_PM_EUROPACE.pdf
+2026-12-24T06:13:15+00:00,www.hypoport.de,GET,https://www.hypoport.de/wp-content/uploads/2016/04/20160415_PM_Transaktionsvolumen-EUROPACE-Q1-2016.pdf,200,109149,"Tue, 11 Feb 2025 13:34:06 GMT",data/peek/hypo_20160415_PM_Trans.pdf
+2026-12-24T06:13:23+00:00,www.hypoport.de,GET,https://www.hypoport.de/wp-content/uploads/2019/10/20191007-PM-Hypoport-Transaktionsvolumen-Europace-Q3-2019.pdf,200,251228,"Tue, 11 Feb 2025 13:35:04 GMT",data/peek/hypo_20191007.pdf
+2026-12-24T06:13:31+00:00,www.hypoport.de,GET,https://www.hypoport.de/wp-content/uploads/2023/07/20230719-PM-Hypoport-Operative-Kennziffern-Q2-2023.pdf,200,211324,"Tue, 11 Feb 2025 13:38:20 GMT",data/peek/hypo_20230719.pdf
+2026-12-24T06:13:39+00:00,www.hypoport.de,GET,https://www.hypoport.de/wp-content/uploads/2016/04/20160415_Hypoport-Ad-Hoc-Umsatz-Gewinnerwartung-Q1-2016.pdf,200,91006,"Tue, 11 Feb 2025 13:34:05 GMT",data/peek/hypo_20160415_Hypoport-Ad.pdf
+2026-12-24T06:13:47+00:00,www.hypoport.de,GET,https://www.hypoport.de/wp-content/uploads/2024/10/20241029-Hypoport-Insiderinformation-gemaess-Artikel-17-MAR-vorlaeufige-Ergebnisse-Q3-2024.pdf,200,31870,"Tue, 11 Feb 2025 13:39:19 GMT",data/peek/hypo_20241029.pdf
+2026-12-24T06:13:55+00:00,www.hypoport.de,GET,https://www.hypoport.de/wp-content/uploads/2016/05/20160502_PM_Hypoport_AG_Gesch%C3%A4ftszahlen_Q1_2016.pdf,200,94308,"Tue, 11 Feb 2025 13:34:07 GMT",data/peek/hypo_20160502_PM.pdf
+2026-12-24T06:14:03+00:00,www.hypoport.de,GET,https://www.hypoport.de/wp-content/uploads/2019/05/20190513-PM-Hypoport-Q1-Ergebnis-2019-2.pdf,200,379944,"Tue, 11 Feb 2025 13:34:59 GMT",data/peek/hypo_20190513.pdf
+2026-12-24T06:14:11+00:00,www.hypoport.de,GET,https://www.hypoport.de/wp-content/uploads/2024/05/20240506-PM-Hypoport-Q1-Ergebnisse-2024.pdf,200,199205,"Tue, 11 Feb 2025 13:39:05 GMT",data/peek/hypo_20240506.pdf

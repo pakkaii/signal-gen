@@ -1,0 +1,33 @@
+{
+ "written": "24 December 2026, after reading lists of document titles and dates and a few notices with every digit masked; before any table of volumes, prices or revenue was collected.",
+ "companies": "Dom Development (DOM, Warsaw, 'dom'), TVS Motor (TVSMOTOR, India, 'tvs'), Hypoport (HYQ, Frankfurt, 'hypo'). Three separate tests, each with its own verdict.",
+ "seen": "From the idea search: Dom revenue PLN 961.0m in 2026Q3 and 599.9m in 2026Q2, revenue per flat about PLN 743,200 in 2026Q3 and 716,800 a year earlier, about 1,250 flats handed over in 2026Q3. TVS revenue Rs 17,103 crore in 2026Q3; from web addresses Rs 3,934 and 1,432 crore in 2021Q2 and 2020Q2, growth 19.3% in the year to March 2019 and 44% in 2026Q3. Hypoport revenue EUR 160.2m and mortgage segment 124.9m in 2026Q3, Europace volume 19.04bn. No forecast was tried on any of them.",
+ "access": "Companies' own sites by the shared polite fetcher, one request at a time per host, 7 s apart. Quartr only for a company's own past figures where the site's document cannot be read. ECB rates and the National Bank of Poland's housing price file for the outside terms.",
+ "dom": {
+  "figure": "Group revenue of the quarter (PLN m) as first printed. Q1 and Q3 reports print the quarter; Q2 = half-year less Q1; Q4 = year less nine months, unless the quarter itself is printed.",
+  "signal": "Flats handed over in the quarter (H), from the company's own early notice; and the average transaction price per square metre of new flats in Warsaw (N) from the National Bank of Poland's quarterly file.",
+  "form": "forecast = H[p] x (sum of revenue of the last 4 reported quarters / sum of flats handed over in those 4) x N[p-6] / average of N[p-7], N[p-8], N[p-9], N[p-10]. Flats are paid at the price of the day they were sold, taken as six quarters before handover (the middle of the idea's four to eight). Nothing fitted.",
+  "side_forms": "(a) the same without the price term; (b) H[p] x last quarter's revenue per flat; (c) H[p] x year-ago revenue per flat x last quarter's yearly change in revenue per flat.",
+  "forecast_date": "Date of the notice. H is the group total as printed, including any flats handed to institutional buyers if the notice adds them to the total."
+ },
+ "tvs": {
+  "figure": "Standalone revenue of the quarter (Rs crore), net of excise duty, as first printed in the company's results release. A quarter whose own release is missing is taken from the year-ago figure in the next year's release, and flagged.",
+  "signal": "The company's own monthly releases: domestic two-wheelers, electric two-wheelers, two-wheeler exports, three-wheelers; and the average rupee-dollar rate of the quarter (ECB cross rate).",
+  "form": "W = (domestic two-wheelers - electric) x 1.0 + electric x 1.8 + two-wheeler exports x 1.0 x (rupees per dollar of the quarter / rupees per dollar of the quarter before) + three-wheelers x 2.2. forecast = revenue[p-1] x W[p] / W[p-1], where W[p-1] uses its own exchange rate ratio of 1. Electric counts as zero until the releases first print it. The weights are rough dealer prices relative to a petrol two-wheeler of about Rs 60,000, set from general knowledge and never changed.",
+  "side_forms": "(a) all units counted alike; (b) without the currency term; (c) year-ago revenue x W/W year ago x last quarter's yearly change in revenue per W.",
+  "forecast_date": "Date of the release for the quarter's last month."
+ },
+ "hypo": {
+  "figure": "Group revenue of the quarter (EUR m) as first printed in the results release; Q2 to Q4 by subtraction where only the year to date is printed.",
+  "event": "The company publishes an expected revenue figure in a stock-exchange notice, usually one to two weeks after its volumes and before the results. The first document that prints revenue for the period, even rounded, is the event. A quarter in which it came on or before the day of the volumes has no lead and counts as lost.",
+  "signal": "Volume of private mortgage finance on the Europace platform in the quarter (V), from the company's own early volume release.",
+  "form": "forecast = revenue[p-1] + segment revenue[p-1] x (V[p] / V[p-1] - 1). Segment revenue is that of the segments paid on this volume, as printed in the newest results: Finanzdienstleister + Privatkunden (to 2017), Kreditplattform + Privatkunden (2018 to 2023), Real Estate & Mortgage Platforms (from 2024). The rest of the group is held flat. If V[p-1] is restated in the newest release, the restated figure is used. Nothing fitted.",
+  "side_forms": "(a) total Europace volume instead of mortgages; (b) whole group revenue moved with the volume; (c) year-ago revenue x V/V year ago x last quarter's yearly change in revenue per volume.",
+  "forecast_date": "Date of the volume release."
+ },
+ "simple_forecasts": "Last quarter; same quarter a year ago; year ago x last quarter's yearly growth; average of the same quarter one and two years ago; only figures public on the forecast date. Where the company has printed a yearly revenue target (a number, a range's midpoint, or 'at least'), target less nine months reported is added for the last quarter. Searched for before scoring.",
+ "hardest_simple": "As studies/trio_score.py does: smallest average miss on quarters before the last 8 and outside 2020 to 2023. If a different simple forecast is harder on the scored quarters outside 2020 to 2023, the verdict must also hold against that one, else it is lowered.",
+ "periods": "dom and tvs: calendar quarters 2015Q1 to 2026Q3. hypo: 2014Q1 to 2026Q3. A later start must be proved by missing documents.",
+ "bar": "Each on its own: at least 70% won over at least 12 quarters outside 2020 to 2023, at least 5 of the last 8, a smaller miss, a real lead: worth building. Caution if the miss is at least 10% smaller and at least half are won. Else skip. If one fewer win fails the bar: 'caution, close to worth building'. Hypoport: even a pass is marked 'short lead' if the median lead is under 5 days.",
+ "also_shown": "2015 to 2019 and 2024 on apart; dom without 2017Q2 to 2018Q1 (purchase of Euro Styl); tvs without 2017Q2 to 2017Q4 (new sales tax) and from 2025Q3 (tax cut); hypo without 2018 and 2019 (many purchases)."
+}
