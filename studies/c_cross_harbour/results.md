@@ -1,6 +1,6 @@
 # Cross-Harbour: driving school fees from the government's count of driving tests (24 December 2026)
 
-**Draft, not yet independently reviewed.**
+Checked by one independent reviewer, who rebuilt every forecast with separate code and agreed with the verdict ([review.md](review.md)). They call it a borderline caution. Sentences they found wrong are corrected here.
 
 **Question.** The Cross-Harbour (Holdings) (0032, Hong Kong) owns 70% of the Hong Kong School of Motoring and counts all of its fees as revenue. The Transport Department publishes how many driving tests are held at that school each month. Does that count give the half-year's course fees before the results?
 
@@ -15,7 +15,7 @@
 | Last 8 outside 2020 to 2023 | 5 of 8 | 3.4% | 6.0% |
 | 2020 to 2023, shown apart | 3 of 8 | 13.7% | 13.1% |
 
-- **The count does follow the business.** Yearly growth in tests and in fees move together (correlation 0.7), and we won five of the six halves in which fees moved most.
+- **The count does follow the business.** Yearly growth in tests and in fees move together (correlation 0.7). We won five of the six halves in which fees moved most, but those halves were picked after seeing the results.
 - **It is too rough for a figure this steady.** Fees usually move 5% or 6% in a half, and fees per test move 7%.
 - **It has done well since 2024,** but five half-years cannot show a real change.
 
@@ -44,9 +44,11 @@ The first three were fixed in advance. The rest were tried after the score, so t
 | Fees per test from the last half only | 9 of 17 | 4.4% |
 | One month less of tests | 10 of 17 | 4.3% |
 | Combined tests count 1, not 2 | 11 of 17 | 5.0% |
+| Bus and lorry tests count 1, not 2 | 9 of 17 | 4.7% |
+| New Kwun Tong school left out | 8 of 17 | 5.2% |
 | No tests: average of the last two halves | 9 of 17 | 7.1% |
 
-- **No version reaches 12 wins.** Some would earn caution, so the exact verdict depends on small choices. The June half of 2017 was lost by 0.07 points; winning it would have made this caution.
+- **No version reaches 12 wins.** Some would earn caution, so the exact verdict depends on small choices. The June half of 2017 was lost by 0.07 points; winning it would have made this caution. That is HK$127 thousand, or a test count 0.07% higher, and the count comes from today's file.
 - **Learner licences do not work at all.** They cover every school and move far more than fees.
 - **Motorcycle weights from 0 to 1** all give 8 of 17.
 
@@ -75,7 +77,7 @@ Not as a forecast now. It costs almost nothing to follow: one open file, updated
 - The June halves of 2012 to 2015 were read from page images; each adds up to the printed total of its row.
 - In the tests file, conducted tests equal passes plus fails for every type (combined tests also have "one part passed").
 - One slip in a company document: the 2019 results text says HK$456.7m, its table HK$454.7m. We used the table.
-- First output: `out_first.txt`. Later checks: `out_robust.txt`.
+- First output: `out_first.txt`. It is a repeat of the first run, made about 30 seconds later with the same committed scorer and inputs. Later checks: `out_robust.txt`.
 
 ## Sources
 

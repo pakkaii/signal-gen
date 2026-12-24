@@ -1,6 +1,6 @@
 # Hydro One: transmission revenue from Ontario's peak electricity demand (24 December 2026)
 
-**Draft, not yet independently reviewed.**
+Checked by one independent reviewer, who rebuilt every forecast with separate code and agreed with the verdict ([review.md](review.md)). Sentences they found wrong are corrected here.
 
 **Question.** Hydro One owns most of Ontario's high-voltage lines. It is paid an approved rate for each month's peak demand. Both the rate and the hourly demand are public. Do they give the quarter's transmission revenue before the results?
 
@@ -27,9 +27,9 @@ Fixed in `frozen_choices.json` before the demand files or any revenue table was 
 
 - **Figure:** the "Transmission" line under "Revenues", as first printed. The "net of purchased power" version of this line is identical, so the definition is safe.
 - **Peak:** the highest hour of Ontario demand in each month.
-- **Rate:** the Hydro One group's approved yearly revenue divided by the yearly peaks of all Ontario transmitters, from the Ontario Energy Board's orders. A rate is used only from the day it was public.
+- **Rate:** the Hydro One group's approved yearly revenue divided by the yearly peaks of all Ontario transmitters, from the Ontario Energy Board's orders. A rate is used only from the day it was public, with one unproved case: a C$10.6m refund in the 2018 rate is used from December 2017, but the only copy we hold that prints it is from October 2018. Using it only from then changes no win (4.2% against 5.8%).
 - **Forecast:** same quarter last year x the change in (rate x peak), three days after the quarter ends.
-- **Back-dated revenue:** amounts belonging to earlier quarters are taken out of last year's figure if the company printed them. This applied once, to 2017Q3.
+- **Back-dated revenue:** amounts belonging to earlier quarters are taken out of last year's figure if the company printed them. This applied once, to 2017Q3. The company printed one total, C$55m for three quarters. We split it by quarter ourselves, after reading the figures. The split wins one quarter, 2018Q3; without it the score is 13 of 23, still caution.
 
 **Checks before scoring.** Revenue adds up to the printed year in all 11 years, 2015 to 2025. Our average monthly peak equals the one Hydro One prints in 43 of 45 quarters, and is within 3 MW in the other two. So later revisions of the demand files do not matter against the company's own figure.
 
@@ -60,7 +60,8 @@ Fixed in `frozen_choices.json` before the demand files or any revenue table was 
 | Without our three best quarters (chosen after the score) | 11 of 20 | 4.2% / 4.8% | |
 
 - **One win is a hair's breadth:** 2018Q1, C$385.1m against C$384.7m, both far from the actual C$421m.
-- **The verdict stays "caution" in every pre-set test.** None reaches 70%.
+- **The verdict stays "caution" in every pre-set test.** None reaches 70%. Two fewer wins would still be caution; three fewer would be skip.
+- **The added rival decides the wins.** Against the four usual simple forecasts we win 16 of 23, one short of a pass. The fifth, with the public rate change, was fixed beforehand and is fair.
 - **Three quarters carry much of the gain:** 2019Q2, 2019Q3 and 2025Q1.
 
 ## Side forms (fixed beforehand, not the verdict)
@@ -86,8 +87,9 @@ Fixed in `frozen_choices.json` before the demand files or any revenue table was 
 
 - **The lead is assumed, not measured.** The demand file is now rewritten daily. What it held three days after past quarters is not kept.
 - **Only 23 quarters count.** The 2015 rate order could not be reached, so scoring starts in 2017.
-- **Not fully blind.** Before scoring we knew 2025Q3 and 2026Q3. While typing in the figures the writer also worked out in the head that 2018Q1 would come out too low. The main formula was not changed.
+- **Not fully blind.** Before the formula was fixed we knew 2025Q3, 2026Q3, 2016Q3, the 2024 and 2025 totals and the C$55m catch-up. All figures had been read before the amendment was written. While typing them in the writer also worked out in the head that 2018Q1 would come out too low. The main formula was not changed.
 - **Peak demand is a stand-in.** Part of the charge follows customers' own peaks, and the line includes export and other income.
+- **No copy is held of the pages for 2017Q2 to 2018Q4 revenue.** They were read online on Quartr, so the reviewer could not check them. They cover 7 scored quarters and 5 of the 14 wins.
 - **2017Q2 and 2017Q3 revenue** come from the next year's reports, because the company's own files are gone from its site. Earlier restatement is unlikely (the year adds up) but unverified. The exact 2016Q3 results day is also unverified and changes nothing.
 - **2018Q4 was later cut from C$410m to C$342m** after a tax ruling. We use the first print.
 - **A slip in `frozen_amendment.json`:** it says every rate number came out before the previous results or after the forecast date. The June 2019 one came in between, but took effect inside the quarter being forecast (May), so no result changes.
