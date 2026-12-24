@@ -1,0 +1,105 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-24T18:26:22+00:00,ri.mrv.com.br,GET,https://ri.mrv.com.br/robots.txt,200,72,"Thu, 24 Dec 2026 18:26:24 GMT",data/robots.txt
+2026-12-24T18:26:34+00:00,ri.mrv.com.br,GET,https://ri.mrv.com.br/,200,22724,,data/home.html
+2026-12-24T18:26:46+00:00,ri.mrv.com.br,GET,https://ri.mrv.com.br/sitemap-index.xml,200,343,"Tue, 17 Nov 2026 18:56:36 GMT",data/sitemap.xml
+2026-12-24T18:26:57+00:00,ri.mrv.com.br,GET,https://ri.mrv.com.br/sitemap-0.xml,200,14795,"Tue, 17 Nov 2026 18:56:36 GMT",data/sitemap-0.xml
+2026-12-24T18:27:09+00:00,ri.mrv.com.br,GET,https://ri.mrv.com.br/sitemap-documents.xml,200,2527,"Tue, 17 Nov 2026 18:56:36 GMT",data/sitemap-documents.xml
+2026-12-24T18:27:17+00:00,api.solutions-ir.com,GET,https://api.solutions-ir.com/robots.txt,503,190,,
+2026-12-24T18:27:22+00:00,ri.mrv.com.br,GET,https://ri.mrv.com.br/pt/documentos/previa-operacional-3t26,200,147139,"Fri, 23 Oct 2026 21:30:00 GMT",data/doc_previa.html
+2026-12-24T18:27:30+00:00,d169uzu5o4xu1k.cloudfront.net,GET,https://d169uzu5o4xu1k.cloudfront.net/robots.txt,200,26,"Mon, 14 Dec 2026 20:01:11 GMT",
+2026-12-24T18:27:32+00:00,api.solutions-ir.com,GET,https://api.solutions-ir.com/robots.txt,503,190,,
+2026-12-24T18:28:08+00:00,api.mziq.com,GET,https://api.mziq.com/robots.txt,404,268,,
+2026-12-24T18:28:09+00:00,apicatalog.mziq.com,GET,https://apicatalog.mziq.com/robots.txt,404,268,,
+2026-12-24T18:28:11+00:00,filemanager-cdn.mziq.com,GET,https://filemanager-cdn.mziq.com/robots.txt,404,13,"Fri, 06 Mar 2026 23:46:02 GMT",
+2026-12-24T18:28:21+00:00,apicatalog.mziq.com,POST,https://apicatalog.mziq.com/filemanager/company/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/filter/categories/meta,200,272341,,data/catalogue_pt_BR.json
+2026-12-24T18:28:34+00:00,apicatalog.mziq.com,POST,https://apicatalog.mziq.com/filemanager/company/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/filter/categories/meta,200,272279,,data/catalogue_en_US.json
+2026-12-24T18:28:52+00:00,ri.mrv.com.br,GET,https://ri.mrv.com.br/_astro/mrv.C59QMmvM.js,200,15456,"Tue, 17 Nov 2026 18:56:35 GMT",data/mrv.js
+2026-12-24T18:28:53+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/b446942a-ecc3-48c0-a7a5-632aa6bc3f3a?origin=2,200,580964,,data/pdf/2013Q1_previa.pdf
+2026-12-24T18:29:08+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/f57dd955-2918-4ad3-a1ab-38ff40430c62?origin=2,200,1464541,,data/pdf/2013Q1_release.pdf
+2026-12-24T18:29:21+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/1d6f69d2-3b2b-487c-93ab-6bc651a4fa70?origin=2,200,760463,,data/pdf/2013Q2_previa.pdf
+2026-12-24T18:29:36+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/1c3c35a9-4524-43b5-8157-0d55cd6329c9?origin=2,200,2102470,,data/pdf/2013Q2_release.pdf
+2026-12-24T18:29:48+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/a9994547-97eb-47ba-9791-074a61bfefe4?origin=2,200,616874,,data/pdf/2013Q3_previa.pdf
+2026-12-24T18:30:05+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/a1406a08-a345-4187-9073-1993393665cd?origin=2,200,1835346,,data/pdf/2013Q3_release.pdf
+2026-12-24T18:30:18+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/566b645c-0d2d-416f-b8eb-63b857251c11?origin=2,200,636798,,data/pdf/2013Q4_previa.pdf
+2026-12-24T18:30:32+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/0d152609-9115-48d9-ae03-8335932a96c9?origin=2,200,1764613,,data/pdf/2013Q4_release.pdf
+2026-12-24T18:30:44+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/bf115bef-6783-4d41-a27d-7674999f943f?origin=2,200,508090,,data/pdf/2014Q1_previa.pdf
+2026-12-24T18:30:57+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/36c70f53-970f-4672-b238-50395e88574d?origin=2,200,2743433,,data/pdf/2014Q1_release.pdf
+2026-12-24T18:31:09+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/6bf0acd2-f4a0-4149-a481-79d8d04a56fc?origin=2,200,611611,,data/pdf/2014Q2_previa.pdf
+2026-12-24T18:31:22+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/1f6df1d2-50af-4548-803a-6774df675fac?origin=2,200,1626434,,data/pdf/2014Q2_release.pdf
+2026-12-24T18:31:35+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/e550856c-3dd8-44b5-b2ed-5c714901efdd?origin=2,200,481342,,data/pdf/2014Q3_previa.pdf
+2026-12-24T18:31:52+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/67ac5ad6-5588-465d-8a55-ee8f7de4daec?origin=2,200,1355290,,data/pdf/2014Q3_release.pdf
+2026-12-24T18:32:04+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/a6d03f83-7891-45dd-8b7a-8a7cb13378e0?origin=2,200,387979,,data/pdf/2014Q4_previa.pdf
+2026-12-24T18:32:18+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/a4e0f741-4dc0-4407-bf28-939a40f9f79a?origin=2,200,1290094,,data/pdf/2014Q4_release.pdf
+2026-12-24T18:32:30+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/3c21de76-078a-405c-ae63-77ed9757cadb?origin=2,200,381085,,data/pdf/2015Q1_previa.pdf
+2026-12-24T18:32:43+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/bb0b1d3f-7b6b-4817-811a-70864276da60?origin=2,200,1342321,,data/pdf/2015Q1_release.pdf
+2026-12-24T18:32:56+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/8235c776-5818-4fe1-9a48-4ff3b5cac301?origin=2,200,615512,,data/pdf/2015Q2_previa.pdf
+2026-12-24T18:33:10+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/a1b027b2-ae95-447f-9a4e-74e57b7a0ab6?origin=2,200,1531826,,data/pdf/2015Q2_release.pdf
+2026-12-24T18:33:22+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/7e8544e0-3287-4a02-9bdb-ff2704f31865?origin=2,200,512891,,data/pdf/2015Q3_previa.pdf
+2026-12-24T18:33:36+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/8cf191a9-94d1-4590-b049-c1bc8a1b0c4a?origin=2,200,1595675,,data/pdf/2015Q3_release.pdf
+2026-12-24T18:33:47+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/6b5fb210-ed79-4f5a-8d3c-5bae56b7012e?origin=2,200,238350,,data/pdf/2015Q4_previa.pdf
+2026-12-24T18:34:02+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/f94e975e-5f20-4f27-bddd-ff4c6de81e25?origin=2,200,1813542,,data/pdf/2015Q4_release.pdf
+2026-12-24T18:34:14+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/71606d62-2d9f-40e9-a6d2-049e839077e6?origin=2,200,417392,,data/pdf/2016Q1_previa.pdf
+2026-12-24T18:34:28+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/50603811-ec2e-43a0-9358-b37c5a590256?origin=2,200,2005231,,data/pdf/2016Q1_release.pdf
+2026-12-24T18:34:42+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/c042dcb7-f7be-4905-b725-5cce8afa7ad8?origin=2,200,436783,,data/pdf/2016Q2_previa.pdf
+2026-12-24T18:34:55+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/27d2a580-14c6-417a-b2f0-4101c26159b4?origin=2,200,2094339,,data/pdf/2016Q2_release.pdf
+2026-12-24T18:35:07+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/2d0ed6d0-46ca-4d97-a222-a382b05ad04b?origin=2,200,428579,,data/pdf/2016Q3_previa.pdf
+2026-12-24T18:35:19+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/ace846c8-6ef7-4454-8bb4-bf2a2fb3b323?origin=2,200,1651415,,data/pdf/2016Q3_release.pdf
+2026-12-24T18:35:32+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/a9c42693-d0bf-4a32-9298-c11f40457264?origin=2,200,745673,,data/pdf/2016Q4_previa.pdf
+2026-12-24T18:35:44+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/55b8e8d0-a161-4d12-b55c-0496f6f77bdd?origin=2,200,2460916,,data/pdf/2016Q4_release.pdf
+2026-12-24T18:35:58+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/0473c529-827f-46b4-820a-4e974c39b11a?origin=2,200,555187,,data/pdf/2017Q1_previa.pdf
+2026-12-24T18:36:14+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/4c2c42c0-af42-4b2d-96e6-bca10afc6224?origin=2,200,1653231,,data/pdf/2017Q1_release.pdf
+2026-12-24T18:36:27+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/2e56f788-b499-4341-ba0e-80e1e16ad06a?origin=2,200,452990,,data/pdf/2017Q2_previa.pdf
+2026-12-24T18:36:43+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/55b4affa-b672-454f-abdf-6b8e2009aba8?origin=2,200,2161758,,data/pdf/2017Q2_release.pdf
+2026-12-24T18:36:56+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/609b9486-7706-428f-b8ce-8fe5c8aac67d?origin=2,200,834085,,data/pdf/2017Q3_previa.pdf
+2026-12-24T18:37:10+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/2d1d419f-e333-4231-b152-d994f1ad901e?origin=2,200,2368712,,data/pdf/2017Q3_release.pdf
+2026-12-24T18:37:22+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/32f65116-4f05-4bbe-a0ce-27bc6f9c2b22?origin=2,200,712548,,data/pdf/2017Q4_previa.pdf
+2026-12-24T18:37:34+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/2aeb1462-45d2-41c3-a042-8968c19eef2c?origin=2,200,2119388,,data/pdf/2017Q4_release.pdf
+2026-12-24T18:37:46+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/3ccb2ddc-42bf-46c7-801f-edc7ec6e13aa?origin=2,200,566911,,data/pdf/2018Q1_previa.pdf
+2026-12-24T18:37:59+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/0890c865-bdc4-41a2-a18e-5371be461388?origin=2,200,1776221,,data/pdf/2018Q1_release.pdf
+2026-12-24T18:38:12+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/b407d968-e5bd-44f3-84ef-98793da05000?origin=2,200,582124,,data/pdf/2018Q2_previa.pdf
+2026-12-24T18:38:27+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/1c78ce1e-c649-4bbf-a4a1-522ccb9c781a?origin=2,200,1907595,,data/pdf/2018Q2_release.pdf
+2026-12-24T18:38:40+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/4185cf47-5bb4-40b9-a8c9-39c7513b314c?origin=2,200,592709,,data/pdf/2018Q3_previa.pdf
+2026-12-24T18:38:56+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/25c155d1-98f1-49b7-8aa8-06ed46a0ea02?origin=2,200,2073904,,data/pdf/2018Q3_release.pdf
+2026-12-24T18:39:09+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/22712822-29bc-4912-8fc9-be17867ab77b?origin=2,200,719741,,data/pdf/2018Q4_previa.pdf
+2026-12-24T18:39:23+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/e833d698-1173-47b6-ab96-aa335381ced8?origin=2,200,1584326,,data/pdf/2018Q4_release.pdf
+2026-12-24T18:39:35+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/f28a9d9d-eef8-48b9-ab6c-81919d2bc2ea?origin=2,200,303664,,data/pdf/2019Q1_previa.pdf
+2026-12-24T18:39:49+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/f5809e95-f356-4678-aab2-fe9b0f8350c3?origin=2,200,970741,,data/pdf/2019Q1_release.pdf
+2026-12-24T18:40:03+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/cdadc38e-37c5-4053-9f39-beb6c50a5a15?origin=2,200,1245753,,data/pdf/2019Q2_previa.pdf
+2026-12-24T18:40:18+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/7065fb03-68e4-4e2e-800d-bd678751f9e2?origin=2,200,1966899,,data/pdf/2019Q2_release.pdf
+2026-12-24T18:40:37+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/4d94ab00-fc10-4924-93e7-e4a3e01cf8d9?origin=2,200,1401078,,data/pdf/2019Q3_previa.pdf
+2026-12-24T18:41:03+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/51969151-50e2-4b3e-81ae-6f85b97dbcd2?origin=2,200,10850631,,data/pdf/2019Q3_release.pdf
+2026-12-24T18:41:15+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/49c6bda7-d61a-4f6d-b60e-d748d8b2c05b?origin=2,200,884100,,data/pdf/2019Q4_previa.pdf
+2026-12-24T18:41:27+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/cef7f2ab-e05e-4798-8290-3197a973d476?origin=2,200,993170,,data/pdf/2019Q4_release.pdf
+2026-12-24T18:41:39+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/4bdeda94-e083-b435-6d28-80b4cef2a0f2?origin=2,200,1620743,,data/pdf/2024Q1_previa.pdf
+2026-12-24T18:41:55+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/6631c98f-5fe9-c655-3e7d-7c34c6f60f9a?origin=2,200,16083383,,data/pdf/2024Q1_release.pdf
+2026-12-24T18:42:12+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/665871f5-dc2e-01b9-c21b-a1fb144de5f6?origin=2,200,15734563,,data/pdf/2024Q2_previa.pdf
+2026-12-24T18:42:38+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/c444e23e-4361-a1da-0546-ae5d6b97d5cf?origin=2,200,31866784,,data/pdf/2024Q2_release.pdf
+2026-12-24T18:42:55+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/33a8faf0-4706-3e9f-1967-84f500f197a4?origin=2,200,18148501,,data/pdf/2024Q3_previa.pdf
+2026-12-24T18:43:15+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/8b6d66d5-0eb9-e510-93d6-568797309258?origin=2,200,22858938,,data/pdf/2024Q3_release.pdf
+2026-12-24T18:43:31+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/a3a59cb5-79b4-374c-ff35-0ddd439890a7?origin=2,200,18662707,,data/pdf/2024Q4_previa.pdf
+2026-12-24T18:43:49+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/096ce72c-acee-e7cd-8269-99ece36b32e6?origin=2,200,33645236,,data/pdf/2024Q4_release.pdf
+2026-12-24T18:44:04+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/ad9f8b97-8240-7288-de51-9c2124538952?origin=2,200,5517935,,data/pdf/2025Q1_previa.pdf
+2026-12-24T18:44:21+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/c008c4b2-2224-05b5-34ab-5bbbe504b4a2?origin=2,200,15351601,,data/pdf/2025Q1_release.pdf
+2026-12-24T18:44:34+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/16a3d126-e5d0-6bd0-f645-1c67c36cc0cd?origin=2,200,4784759,,data/pdf/2025Q2_previa.pdf
+2026-12-24T18:44:53+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/3a839820-5b70-0698-61b7-2c0246da9a63?origin=2,200,21811894,,data/pdf/2025Q2_release.pdf
+2026-12-24T18:45:08+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/2c084655-23f7-7c55-5ac7-f4b2ed930448?origin=2,200,13945985,,data/pdf/2025Q3_previa.pdf
+2026-12-24T18:45:25+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/c81cfbab-9444-9de9-7353-50df6247ae25?origin=2,200,22869373,,data/pdf/2025Q3_release.pdf
+2026-12-24T18:45:40+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/973c5bb9-c24b-dbca-0ace-f676a130764d?origin=2,200,14895399,,data/pdf/2025Q4_previa.pdf
+2026-12-24T18:45:56+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/dd43b0e8-444c-aa3d-35a4-02c19d1f3f5c?origin=2,200,19181825,,data/pdf/2025Q4_release.pdf
+2026-12-24T18:46:09+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/9d9c8de1-c30a-0260-a69f-5c1c06219644?origin=2,200,2751377,,data/pdf/2026Q1_previa.pdf
+2026-12-24T18:46:24+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/0a167014-2095-0880-88c6-4a91685f9828?origin=2,200,18653142,,data/pdf/2026Q1_release.pdf
+2026-12-24T18:46:36+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/3a29858c-5749-33a3-4041-f84bb73c0d53?origin=2,200,1265234,,data/pdf/2026Q2_previa.pdf
+2026-12-24T18:46:49+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/abfbc3bc-6aa1-9834-d2cf-5122eaac9188?origin=2,200,5083888,,data/pdf/2026Q2_release.pdf
+2026-12-24T18:46:51+00:00,filemanager-cdn.mziq.com,GET,https://filemanager-cdn.mziq.com/published/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/c41cb50d-8c2e-48f9-a2ed-887aff455ed9,200,1567771,"Fri, 09 Oct 2026 13:58:13 GMT",data/pdf/2026Q3_previa.pdf
+2026-12-24T18:47:01+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/916bd11b-c20e-4dc0-aac4-4a5b2245c64f?origin=2,200,1665782,,data/pdf_en/2016Q1_release.pdf
+2026-12-24T18:47:14+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/ff627dea-8d12-4faa-bc29-7aea75badf9f?origin=2,200,784204,,data/pdf/2020Q1_previa.pdf
+2026-12-24T18:47:30+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/7c8895e2-4f14-460d-9f1a-8be056738d34?origin=2,200,2376113,,data/pdf/2020Q1_release.pdf
+2026-12-24T18:47:43+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/ef42fb36-4bef-4446-a1b0-6685386e6748?origin=2,200,832086,,data/pdf/2020Q2_previa.pdf
+2026-12-24T18:47:56+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/a8044995-f129-4907-8340-6781de34bdfa?origin=2,200,1487221,,data/pdf/2020Q2_release.pdf
+2026-12-24T18:48:10+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/80f6a265-ff55-49f7-8994-ec232ca983b6?origin=2,200,1582382,,data/pdf/2020Q3_previa.pdf
+2026-12-24T18:48:23+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/b95e5f07-4b27-4dcf-99af-21f2b5ac9e1e?origin=2,200,2146096,,data/pdf/2020Q3_release.pdf
+2026-12-24T18:48:35+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/c706c4ea-de98-9f74-cd31-5bd3290bee60?origin=2,200,835596,,data/pdf/2020Q4_previa.pdf
+2026-12-24T18:48:47+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/b5b3c2d2-6ffa-35b4-b284-32cb74793617?origin=2,200,2646820,,data/pdf/2020Q4_release.pdf
+2026-12-24T18:48:59+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/e016d216-7f1b-0778-3719-757c8c146eda?origin=2,200,921258,,data/pdf/2021Q1_previa.pdf
+2026-12-24T18:49:12+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/eaa9bbd3-b8aa-822a-d9ad-227f438ea0a2?origin=2,200,1621891,,data/pdf/2021Q1_release.pdf
+2026-12-24T18:49:24+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/4b56353d-d5d9-435f-bf63-dcbf0a6c25d5/b4e6e735-fa3d-eeaf-b645-2f8df1929875?origin=2,200,925863,,data/pdf/2021Q2_previa.pdf

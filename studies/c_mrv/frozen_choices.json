@@ -1,0 +1,30 @@
+{
+ "written": "25 December 2026, after reading the file lists, the layout of notices and results, and the wording of the texts (numbers masked). No revenue table has been typed; no forecast, ratio or miss has been worked out.",
+ "company": "MRV Engenharia e Participacoes (MRV&Co, MRVE3, Sao Paulo), Brazilian home builder. Quartr company 19894.",
+ "why": "Fresh test of the version that looked better on Direcional (last quarter's share booked). The owner fixed the deciding form before this test began. It will not be changed after a score.",
+ "seen": "Read unmasked while looking for guidance and layout: homes net revenue of 2024Q1, 2025Q1 to 2025Q4 and 2026Q1, the unbooked balances of 2025Q1, 2025Q4 and 2026Q1, some year totals (2024: 8.5, 2025: 10.1 billion), and the sales of several notices. Nothing was worked out from them. The other quarters' revenue has not been seen.",
+ "figure": "Net operating revenue of the Brazilian homes business (R$ million), as first printed in the results release. To 2019Q4: the group's 'receita operacional liquida total' (the group was then Brazil only; the lots arm Urba is inside and small). From 2020Q1: the release's separate table for MRV without the US arm (AHS, later Resia), bought on 31 January 2020; it is printed separately from the very first quarter. When the release narrows this to 'MRV Incorporacao' (MRV + Sensia, without Urba and Luggo), that line is used from then on; the change falls inside 2020 to 2023 and is dated in revenue.csv.",
+ "first_notice": "Operating previews exist for every quarter from 2007Q4 on the company's file list; every one opened from 2013Q1 prints its date. So the notice is in time for every quarter scored. A quarter whose notice date cannot be confirmed as before the results is not scored.",
+ "net_sales_in_notice": "At the company's share (%MRV), net of land swaps. The notice prints NET sales (after cancellations) from 2016Q2. The notices of 2015Q1 to 2016Q1 print only gross sales. For those five quarters: S = gross sales in the notice x (1 - last quarter's cancellations / gross sales, as printed in the results release already out). Once a quarter's results are out, its first printed net sales are used when it is the 'last quarter'.",
+ "periods": "2015Q1 to 2026Q3, 47 quarters. Counted: outside 2020 to 2023, 31 quarters.",
+ "excluded": "None. Also shown without 2018 (new revenue rules, IFRS 9 and 15, on 1 January 2018; revenue is still booked as buildings rise) and without 2019Q4 (four rental blocks sold to a property fund, the notice does not print the amount).",
+ "inputs": {
+  "R": "the figure",
+  "B": "Receita bruta de vendas a apropriar (sales signed but not yet booked), end of quarter, same table and same scope as R, controlled projects only.",
+  "S": "Net sales of the quarter, above; same scope of business as R. If a notice prints the amount of a block sale to a fund, land or a whole company inside it, that amount is left out (as for Direcional)."
+ },
+ "form": "MAIN, last quarter's share: R[p] = R[p-1] / (B[p-2] + S[p-1]) x (B[p-1] + S[p]). Direcional's form adds last quarter's other revenue and takes off taxes; MRV prints the homes business already net of taxes and with no separate line of other revenue, so both steps fall away. Nothing is fitted.",
+ "timing": "Revenue is booked as a building rises, from the day the flat is sold: a sale of a half-built flat books half at once. Sale and revenue therefore start in the same quarter. From 2014 to 2019 the company moved to counting a sale only when the bank loan is signed.",
+ "side_forms": {
+  "F_4q": "the same with the share of the last four quarters together (sum of R over sum of B + S)",
+  "F_openonly": "four quarters' R over opening balances, times the new opening balance: no notice used"
+ },
+ "forecast_date": "Date printed in the operating preview.",
+ "event_date": "Date printed in the results release.",
+ "simple_forecasts": "S_last (last quarter), S_yearago, S_growth (year ago x last quarter's yearly growth), S_avg2y (average of the same quarter one and two years ago), S_backlog (last quarter's revenue / its opening balance x the new opening balance), S_guid (company guidance, below). All first-printed and out on the forecast date.",
+ "guidance": "Yearly net revenue for the homes business: 2023 6.6 to 7.2 and 2024 7.5 to 8 billion (Investor Day, 7 February 2023); 2024 8 to 8.5 and 2025 9 to 9.5 (Investor Day, 15 March 2024); 2025 9.5 to 10.5 (with the 2024Q4 results, February 2025). None found for 2015 to 2022; 2026 not found so far (searched the 2026 documents). S_guid = (middle of the newest range in print on the forecast date - the year's quarters already reported) / quarters left. Blank where no range was in print.",
+ "hardest_simple": "The simple forecast with the smallest average miss over all counted quarters. Guidance covers only some: on those quarters it is compared with that rival on the same quarters, and where it is better it is the bar there. The house scorer also picks a rival from before the last 8 quarters; the form must clear the bar against both, else the lower verdict stands.",
+ "bar": "At least 70% won outside 2020 to 2023 over at least 12 quarters, at least 5 of the last 8, a smaller average miss, a real lead: worth building. Miss at least 10% smaller and at least half won: caution. Else skip. Side forms never rescue the verdict.",
+ "missing_data": "A figure that cannot be read in a document opened here stays blank and its quarter is not scored. No number is taken from a search summary.",
+ "sources": "Company file service (api.mziq.com, the same one Direcional uses; no robots file, error 404), list from apicatalog.mziq.com. ri.mrv.com.br allows everything and no terms page was found on it; its newer file server (a cloudfront.net address) forbids robots and its data service answered 503, so neither is used. Quartr for the company's own releases."
+}
