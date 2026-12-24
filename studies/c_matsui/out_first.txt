@@ -1,0 +1,57 @@
+signed miss, % (blank: inputs not available)
+quarter   revenue       MAIN        S1        S2        S3        R1        R2        R3        R4        R5  stand_in     trend
+2022Q2       7252                                                2.5       3.1     -10.0                          -0.2      -3.8
+2022Q3       7668                                               -5.4       2.2      -0.8                          -3.7      -3.5
+2022Q4       8037                                               -4.6      -2.1      -4.3                          -3.5       0.4
+2023Q1       8114                                               -0.9      -8.4      -6.4                          -1.5       2.2
+2023Q2       9472                                              -14.3     -23.4     -16.4                          -6.2      -4.8
+2023Q3       9615                                               -1.5     -20.2       4.2                          -0.4       6.6
+2023Q4       9812                                               -2.0     -18.1       2.7                          -0.9      -0.5
+2024Q1      11308                                              -13.2     -28.2     -12.4                          -2.3      -1.5
+2024Q2       9895                                               14.3      -4.3      33.4                           5.4       8.3
+2024Q3      10390                                               -4.8     -15.0      -4.4                           1.9       6.6
+2024Q4       9413                                               10.4      -6.1      10.4                           1.1      -0.9
+2025Q1       9506                                               -1.0       8.7      15.8                          -3.6      -4.7
+2025Q2      11407                                              -16.7     -13.3     -20.2                          -3.4      -0.1
+2025Q3      12432                                               -8.2     -16.4      -3.7                          -5.1      -1.6
+2025Q4      13454                                               -7.6     -30.0     -16.3                          -2.4       3.0
+2026Q1      15367                                              -12.4     -38.1     -11.6                          -4.8      -2.6
+2026Q2      17299                                              -11.2     -34.1       6.6                          -6.3      -1.4
+2026Q3      16750                                                3.3     -25.8      12.6                          -3.6       4.0
+
+counted (outside 2020 to 2023): 11 quarters
+  R1        average miss  9.37%   largest  16.7%   n=11
+  R2        average miss 20.01%   largest  38.1%   n=11
+  R3        average miss 13.40%   largest  33.4%   n=11
+  stand_in  average miss  3.64%   largest   6.3%   n=11
+  trend     average miss  3.16%   largest   8.3%   n=11
+
+last 8: 8 quarters
+  R1        average miss  8.84%   largest  16.7%   n=8
+  R2        average miss 21.57%   largest  38.1%   n=8
+  R3        average miss 12.15%   largest  20.2%   n=8
+  stand_in  average miss  3.79%   largest   6.3%   n=8
+  trend     average miss  2.29%   largest   4.7%   n=8
+
+counted, without April to June 2024 (accounting change): 10 quarters
+  R1        average miss  8.88%   largest  16.7%   n=10
+  R2        average miss 21.58%   largest  38.1%   n=10
+  R3        average miss 11.40%   largest  20.2%   n=10
+  stand_in  average miss  3.46%   largest   6.3%   n=10
+  trend     average miss  2.65%   largest   6.6%   n=10
+
+from January 2025: 7 quarters
+  R1        average miss  8.63%   largest  16.7%   n=7
+  R2        average miss 23.78%   largest  38.1%   n=7
+  R3        average miss 12.39%   largest  20.2%   n=7
+  stand_in  average miss  4.18%   largest   6.3%   n=7
+  trend     average miss  2.48%   largest   4.7%   n=7
+
+2022 and 2023 (not counted): 7 quarters
+  R1        average miss  4.47%   largest  14.3%   n=7
+  R2        average miss 11.09%   largest  23.4%   n=7
+  R3        average miss  6.39%   largest  16.4%   n=7
+  stand_in  average miss  2.32%   largest   6.2%   n=7
+  trend     average miss  3.11%   largest   6.6%   n=7
+
+MAIN not scored: no monthly.csv (waiting for a ruling on the site's policy).
