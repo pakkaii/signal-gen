@@ -1,0 +1,10 @@
+{
+ "1": {"when": "25 December 2026, after the reported figures were collected, before the first score",
+  "what": "Accounting change found. From April to June 2024 the company nets currency swap points paid to customers, which lowers revenue (January to March 2024: 11,308 before, 10,336 after). The older quarters from April 2023 were reprinted on the new basis in the deck of 29 July 2024.",
+  "rule": "From July to September 2024 on, last-quarter and year-ago inputs use the reprinted figures, because they were public by then. For April to June 2024 no reprinted input was public, so the first print is used and the quarter is shown with and without."},
+ "2": {"when": "same time",
+  "what": "One more line for information, thought of after reading the figures: stand_in_trend = commission and currency revenue as printed in the results + last quarter's remainder x its latest quarterly growth. It shows whether a plain trend on the unprinted part would do the idea's job.",
+  "rule": "Not a rival for the verdict, not a forecast."},
+ "3": {"when": "same time",
+  "what": "The commission, interest and currency columns are read from the results decks. Currency revenue comes from later decks' charts for some quarters, so it is not always the first print. Customers' trading value and average margin loans are also printed in those decks; they were seen while reading but are not recorded or used, because they are the signal side."}
+}

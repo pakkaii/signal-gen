@@ -17,8 +17,19 @@ def num(x):
 R = {r["quarter"]: r for r in rows}
 
 
+FC = [None]     # the quarter being forecast: reprinted inputs are used once they were public (amendment 1)
+
+
+def cell(q, c):
+    if q not in R:
+        return None
+    if FC[0] and FC[0] != q and R[q].get(c + "_restated") and R[q]["restated_date"] <= R[back(FC[0], 1)]["release_date"]:
+        return num(R[q][c + "_restated"])
+    return num(R[q][c])
+
+
 def rev(q):
-    return num(R[q]["revenue"]) if q in R else None
+    return cell(q, "revenue")
 
 
 def back(q, n):
@@ -58,7 +69,7 @@ def on_time(q):
 
 
 def line(q, c):
-    return num(R[q][c]) if q in R else None
+    return cell(q, c)
 
 
 def formula(q, lag=1, use_days=True):
@@ -103,11 +114,26 @@ def stand_in(q):
     return None if None in v else v[0] + v[1] + v[2] - v[3] - v[4]
 
 
+def stand_in_trend(q):
+    def rest(x):
+        v = [rev(x), line(x, "commission"), line(x, "fx")]
+        return None if None in v else v[0] - v[1] - v[2]
+    a, b = rest(back(q, 1)), rest(back(q, 2))
+    v = [line(q, "commission"), line(q, "fx"), a, b]
+    return None if None in v else v[0] + v[1] + a * a / b
+
+
 F = {"MAIN": formula, "S1": lambda q: formula(q, 1, False), "S2": lambda q: printed(q, True),
      "S3": lambda q: formula(q, 4), "R1": lambda q: rev(back(q, 1)), "R2": lambda q: rev(back(q, 4)),
-     "R3": growth, "R4": ratio, "R5": lambda q: printed(q, False), "stand_in": stand_in}
+     "R3": growth, "R4": ratio, "R5": lambda q: printed(q, False), "stand_in": stand_in, "trend": stand_in_trend}
 qs = [r["quarter"] for r in rows if r["first_print"] == "yes"]
-miss = {q: {k: (None if f(q) is None else f(q) / rev(q) - 1) for k, f in F.items()} for q in qs}
+miss = {}
+for q in qs:
+    FC[0] = q
+    real = num(R[q]["revenue"])
+    fc = {k: f(q) for k, f in F.items()}
+    miss[q] = {k: None if v is None else v / real - 1 for k, v in fc.items()}
+FC[0] = None
 
 print("signed miss, % (blank: inputs not available)")
 print("quarter   revenue " + "".join(f"{k:>10}" for k in F))
@@ -116,6 +142,7 @@ for q in qs:
 
 counted = [q for q in qs if not "2020" <= q[:4] <= "2023"]
 sets = {"counted (outside 2020 to 2023)": counted, "last 8": counted[-8:],
+        "counted, without April to June 2024 (accounting change)": [q for q in counted if q != "2024Q2"],
         "from January 2025": [q for q in counted if q >= "2025"],
         "2022 and 2023 (not counted)": [q for q in qs if q not in counted]}
 for name, s in sets.items():
