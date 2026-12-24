@@ -76,7 +76,7 @@ Items fixed beforehand (`fragility.py`):
 | No jet fuel or fuel oil | 10 of 11 | 1.6% |
 | Pump prices less R$0.60 a litre | 11 of 11 | 0.8% |
 | 2019 with the litres as saved in 2022 | 4 of 4 | 0.7% |
-| Any one quarter dropped | 10 of 10 | 0.8% to 1.1% |
+| Any one quarter dropped (hardest rival picked again) | 9 or 10 of 10 | 0.8% to 1.1% |
 
 **The odd quarter** is April to June 2026, when revenue jumped 20%. It is our worst miss (2.7%). Without it our miss is 0.8% against 4.6%.
 
