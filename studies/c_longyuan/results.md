@@ -67,7 +67,7 @@ Every notice and every results paper carries a date and time on HKEXnews. All ar
 | July to September | 14, 19.5, 23 |
 | October to December | 63, 74, 81 |
 
-**Early news:** two profit warnings (January 2022 and 2023) give profit, not revenue. The yearly papers I searched (2018, 2024, 2025) plan new capacity, not revenue. So there is no company guidance to beat. Filings were otherwise checked by title only.
+**Early news:** two profit pre-announcements (January 2022, a rise; January 2023, a fall) give profit, not revenue. The yearly papers I searched (2018, 2024, 2025) plan new capacity, not revenue. So there is no company guidance to beat. Filings were otherwise checked by title only.
 
 ## Main doubt
 
