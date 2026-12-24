@@ -4,7 +4,7 @@ Built 2026-12-24 by `scoreboard.py`; do not edit by hand. How a win is counted: 
 
 No main forecast has been scored yet.
 
-## Main forecasts (26)
+## Main forecasts (27)
 
 These count toward the joint test and, over time, toward each verdict.
 
@@ -36,6 +36,7 @@ These count toward the joint test and, over time, toward each verdict.
 | China Eastern Airlines | group revenue, RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-30 |
 | TVS Motor | parent-company revenue, Rs crore | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-01-28 |
 | Dom Development | group revenue, PLN m | 2026Q4 |  |  (same quarter a year ago) |  |  |  | not saved yet | about 2027-03-18 |
+| Pakistan State Oil | petroleum segment sales, Rs m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-02-17 |
 
 ## Other forecasts
 
@@ -63,6 +64,7 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | Geely Automobile | group revenue (against the growth forecast), RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-18 |
 | Dom Development | group revenue (our forecast without flat prices), PLN m | 2026Q4 |  |  (same quarter a year ago) |  |  |  | not saved yet | about 2027-03-18 |
 | Dom Development | group revenue (against a year ago x growth in flats), PLN m | 2026Q4 |  |  (a year ago x growth in flats, price trend added) |  |  |  | not saved yet | about 2027-03-18 |
+| Pakistan State Oil | petroleum segment sales (against last quarter x pump price change), Rs m | 2026Q4 |  |  (last quarter x change in pump prices) |  |  |  | not saved yet | about 2027-02-17 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 

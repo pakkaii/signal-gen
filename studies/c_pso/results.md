@@ -97,6 +97,8 @@ The score holds up in every test. The last line is the one that matters: too few
 
 October to December 2026 can be forecast in early January 2027, when December's tonnes are printed. If the two mid-2024 quarters are accepted, that result (about February 2027) would be the twelfth quarter; without them, the twelfth would be April to June 2027.
 
+**Live forecast.** `forecast_live.py` rebuilds all 13 scored quarters exactly (`--check`) and saves the October to December 2026 forecast before the results. October and November tonnes are already in `live_tonnes.csv`. The forecast is planned for 5 January 2027.
+
 ## Other early news looked for
 
 - **No sales or volume target found** in the corporate-intent statement or the 2024 and 2025 annual reports. The statement leaves its profit forecast blank.
