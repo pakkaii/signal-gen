@@ -2,7 +2,7 @@
 
 Can free, public data forecast a listed company's reported results before the company reports them?
 
-This repository holds 386 forecasting ideas built from a list of 605 free data sources, and the results of testing 204 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 35 companies and families. Every result first recorded as a pass was then reviewed independently, and 11 of 22 now stand: nine survived the review, and two were lowered and then restored by a re-test. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
+This repository holds 386 forecasting ideas built from a list of 3,168 sources (2,467 of data and 701 tools; nearly all free, and the 35 paid ones are listed for reference only), and the results of testing 204 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 35 companies and families. Every result first recorded as a pass was then reviewed independently, and 11 of 22 now stand: nine survived the review, and two were lowered and then restored by a re-test. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
 
 Findings as of 24 December 2026. Nothing here is investment advice.
 
@@ -41,7 +41,7 @@ A further 537 untested ideas, nearly all mixing several signals, are in three li
 
 ## What we did
 
-1. **Gathered ideas.** We started from a list of free data sources, now 605 in 21 categories (`open-signal-sources.csv`). Each idea pairs one or more sources with one listed company and one figure that company reports.
+1. **Gathered ideas.** We started from a list of free data sources, now 3,168 entries in 27 categories (`open-signal-sources.csv`), of which 701 are tools for finding and handling data. Paid entries are never used as a signal. Each idea pairs one or more sources with one listed company and one figure that company reports.
    - Only sources whose cost is Free, Free account or Freemium were used.
    - Each idea was checked against the source's own "Watch out for" and "Terms" notes.
    - Tickers, reporting dates and company events were checked by web search, and anything not confirmed is marked "unverified".
