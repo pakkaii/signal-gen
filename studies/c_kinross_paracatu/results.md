@@ -2,7 +2,7 @@
 
 **Question.** Kinross prints sales for each mine every quarter. Its Paracatu mine in Brazil brought 25% of metal sales in July to September 2024 and 29% a year before. Brazil publishes gold exports by town each month. Do the exports from Paracatu give the mine's sales about four weeks before the results?
 
-**Short answer: skip.** The exports do follow the mine: the average miss is **5.8%**, against 10.3% for the hardest simple forecast. But they win only **8 of 19** quarters, and a pass needs 14. When the mine runs steadily, "same ounces as last quarter, at the new gold price" is already very close. Since 2024 Kinross's own yearly output target has done better than the exports.
+**Short answer: skip.** The exports do follow the mine: the average miss is **5.8%**, against 10.3% for the hardest simple forecast. But they win only **8 of 19** quarters. A pass needs 14, and even "caution" needs 10, so this alone makes it a skip. When the mine runs steadily, "same ounces as last quarter, at the new gold price" is already very close. Since 2024 Kinross's own yearly output target has done better than the exports.
 
 | Quarters | Our miss | Last quarter's output x new price (hardest) | Won | Last quarter's ounces sold x new price | Won |
 |---|---|---|---|---|---|
@@ -45,7 +45,7 @@ Five versions in all, counting ours.
 | Last quarter's ratio only | 8.2% | 11 of 19 |
 | First two months only | 11.7% | 8 of 19 |
 
-None comes near the 14 wins needed. Counting exports half a month later does not cut the miss, so a fixed shipping lag is not the problem.
+None comes near the 14 wins a pass needs. Two of them (half a month later, last quarter's ratio) win just over half with a smaller miss, which on its own would be "caution". They do not change the verdict: only our formula decides, and from 2024 on both also lose to the yearly target (6.0% and 7.9% against 3.5%). Counting exports half a month later does not cut the miss, so a fixed shipping lag is not the problem.
 
 **Ounces instead of dollars** (side view, 2016 on): miss 7.4% against 17.0%, won 17 of 27. From 2024 on: 5.4% against 5.9%, won 6 of 11.
 
@@ -86,7 +86,7 @@ It is useful as a warning of a big change, not as a better number in a normal qu
 
 ## For a live forecast
 
-Not advised. For the record: October and November 2026 exports were US$387m. Results for October to December are due 18 February 2027.
+Not advised. For the record: October and November 2026 exports were US$387m. Results for October to December are expected around 17 February 2027: Quartr lists the call for 18 February, and Kinross usually reports the evening before. The company had not confirmed the date in the papers read.
 
 ## Sources
 
