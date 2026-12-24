@@ -4,7 +4,7 @@
 
 **Question.** About a week after each quarter ends, Endeavour Silver (EDR in Toronto, EXK in New York) prints how many ounces of silver and gold it sold. Revenue follows about four weeks later. Do those ounces, at public metal prices, give revenue early?
 
-**Short answer: worth building.** The average miss is **2.8%**, against 14.8% for the hardest simple forecast, and it wins **24 of 26** quarters. Two cautions:
+**Verdict: not testable for now.** The test first said "worth building", but none of the early releases behind it could be opened in a place we are allowed to read, and some figures were gathered through search after a site had refused us. That breaks our access rules, so the score below does not count. As first scored, the average miss is **2.8%**, against 14.8% for the hardest simple forecast, and it wins **24 of 26** quarters. Two cautions:
 
 - **It may not last long.** On 16 December 2026 First Majestic Silver agreed to buy the company, with closing expected in the second quarter of 2027. Only one or two more quarters may be reported separately.
 - **The early ounces were read in search excerpts,** not on opened pages, for all 26 counted quarters. These are summaries written by the search tool, and they were not saved in this folder (reviewer).
