@@ -1,0 +1,337 @@
+against,view,forecast,wins,of,miss,rival
+bar,outside 2020-23,form,13,23,4.19975,5.71155
+bar,outside 2020-23,F_half,16,23,4.69453,5.71155
+bar,outside 2020-23,F_run,16,23,4.24895,5.71155
+bar,outside 2020-23,F_norates,11,23,5.54505,5.71155
+bar,last 8,form,4,8,4.13994,4.99706
+bar,last 8,F_half,5,8,4.47678,4.99706
+bar,last 8,F_run,4,8,6.90294,4.99706
+bar,last 8,F_norates,5,8,4.68683,4.99706
+bar,"outside, before last 8",form,9,15,4.23166,6.09261
+bar,"outside, before last 8",F_half,11,15,4.81067,6.09261
+bar,"outside, before last 8",F_run,12,15,2.83348,6.09261
+bar,"outside, before last 8",F_norates,6,15,6.00277,6.09261
+bar,"outside, not seen",form,12,21,4.41195,5.95524
+bar,"outside, not seen",F_half,14,21,4.93069,5.95524
+bar,"outside, not seen",F_run,14,21,4.40901,5.95524
+bar,"outside, not seen",F_norates,9,21,5.97138,5.95524
+bar,"last 8, not seen",form,3,6,4.86268,5.6118
+bar,"last 8, not seen",F_half,3,6,5.23074,5.6118
+bar,"last 8, not seen",F_run,2,6,8.34781,5.6118
+bar,"last 8, not seen",F_norates,3,6,5.8929,5.6118
+bar,all,form,23,39,4.14786,5.5711
+bar,all,F_half,27,39,4.4389,5.5711
+bar,all,F_run,26,39,4.12921,5.5711
+bar,all,F_norates,19,39,5.98707,5.5711
+bar,2020-23,form,10,16,4.07327,5.36921
+bar,2020-23,F_half,11,16,4.07142,5.36921
+bar,2020-23,F_run,10,16,3.9571,5.36921
+bar,2020-23,F_norates,8,16,6.62247,5.36921
+bar,"outside, no 2017Q3, 2018Q3",form,12,21,3.92921,5.78753
+bar,"outside, no 2017Q3, 2018Q3",F_half,15,21,4.65286,5.78753
+bar,"outside, no 2017Q3, 2018Q3",F_run,15,21,3.91628,5.78753
+bar,"outside, no 2017Q3, 2018Q3",F_norates,11,21,4.58971,5.78753
+bar,2017 to 2019,form,8,12,4.75233,7.07804
+bar,2017 to 2019,F_half,9,12,5.57532,7.07804
+bar,2017 to 2019,F_run,9,12,3.44699,7.07804
+bar,2017 to 2019,F_norates,6,12,6.65217,7.07804
+bar,2024 on,form,5,11,3.59694,4.22083
+bar,2024 on,F_half,7,11,3.73368,4.22083
+bar,2024 on,F_run,7,11,5.12381,4.22083
+bar,2024 on,F_norates,5,11,4.33729,4.22083
+bar,"outside, peaks moved over 4%",form,7,11,5.30506,7.99793
+bar,"outside, peaks moved over 4%",F_half,9,11,6.18572,7.99793
+bar,"outside, peaks moved over 4%",F_run,8,11,5.24445,7.99793
+bar,"outside, peaks moved over 4%",F_norates,6,11,6.12529,7.99793
+bar,"outside, no fourth quarters",form,11,18,3.86349,5.91249
+bar,"outside, no fourth quarters",F_half,14,18,4.56816,5.91249
+bar,"outside, no fourth quarters",F_run,13,18,3.50521,5.91249
+bar,"outside, no fourth quarters",F_norates,9,18,4.98695,5.91249
+S_rate,outside 2020-23,form,13,23,4.19975,5.71155
+S_rate,outside 2020-23,F_half,16,23,4.69453,5.71155
+S_rate,outside 2020-23,F_run,16,23,4.24895,5.71155
+S_rate,outside 2020-23,F_norates,11,23,5.54505,5.71155
+S_rate,last 8,form,4,8,4.13994,4.99706
+S_rate,last 8,F_half,5,8,4.47678,4.99706
+S_rate,last 8,F_run,4,8,6.90294,4.99706
+S_rate,last 8,F_norates,5,8,4.68683,4.99706
+S_rate,"outside, before last 8",form,9,15,4.23166,6.09261
+S_rate,"outside, before last 8",F_half,11,15,4.81067,6.09261
+S_rate,"outside, before last 8",F_run,12,15,2.83348,6.09261
+S_rate,"outside, before last 8",F_norates,6,15,6.00277,6.09261
+S_rate,"outside, not seen",form,12,21,4.41195,5.95524
+S_rate,"outside, not seen",F_half,14,21,4.93069,5.95524
+S_rate,"outside, not seen",F_run,14,21,4.40901,5.95524
+S_rate,"outside, not seen",F_norates,9,21,5.97138,5.95524
+S_rate,"last 8, not seen",form,3,6,4.86268,5.6118
+S_rate,"last 8, not seen",F_half,3,6,5.23074,5.6118
+S_rate,"last 8, not seen",F_run,2,6,8.34781,5.6118
+S_rate,"last 8, not seen",F_norates,3,6,5.8929,5.6118
+S_rate,all,form,23,39,4.14786,5.5711
+S_rate,all,F_half,27,39,4.4389,5.5711
+S_rate,all,F_run,26,39,4.12921,5.5711
+S_rate,all,F_norates,19,39,5.98707,5.5711
+S_rate,2020-23,form,10,16,4.07327,5.36921
+S_rate,2020-23,F_half,11,16,4.07142,5.36921
+S_rate,2020-23,F_run,10,16,3.9571,5.36921
+S_rate,2020-23,F_norates,8,16,6.62247,5.36921
+S_rate,"outside, no 2017Q3, 2018Q3",form,12,21,3.92921,5.78753
+S_rate,"outside, no 2017Q3, 2018Q3",F_half,15,21,4.65286,5.78753
+S_rate,"outside, no 2017Q3, 2018Q3",F_run,15,21,3.91628,5.78753
+S_rate,"outside, no 2017Q3, 2018Q3",F_norates,11,21,4.58971,5.78753
+S_rate,2017 to 2019,form,8,12,4.75233,7.07804
+S_rate,2017 to 2019,F_half,9,12,5.57532,7.07804
+S_rate,2017 to 2019,F_run,9,12,3.44699,7.07804
+S_rate,2017 to 2019,F_norates,6,12,6.65217,7.07804
+S_rate,2024 on,form,5,11,3.59694,4.22083
+S_rate,2024 on,F_half,7,11,3.73368,4.22083
+S_rate,2024 on,F_run,7,11,5.12381,4.22083
+S_rate,2024 on,F_norates,5,11,4.33729,4.22083
+S_rate,"outside, peaks moved over 4%",form,7,11,5.30506,7.99793
+S_rate,"outside, peaks moved over 4%",F_half,9,11,6.18572,7.99793
+S_rate,"outside, peaks moved over 4%",F_run,8,11,5.24445,7.99793
+S_rate,"outside, peaks moved over 4%",F_norates,6,11,6.12529,7.99793
+S_rate,"outside, no fourth quarters",form,11,18,3.86349,5.91249
+S_rate,"outside, no fourth quarters",F_half,14,18,4.56816,5.91249
+S_rate,"outside, no fourth quarters",F_run,13,18,3.50521,5.91249
+S_rate,"outside, no fourth quarters",F_norates,9,18,4.98695,5.91249
+S_guid,outside 2020-23,form,0,0,,
+S_guid,outside 2020-23,F_half,0,0,,
+S_guid,outside 2020-23,F_run,0,0,,
+S_guid,outside 2020-23,F_norates,0,0,,
+S_guid,last 8,form,0,0,,
+S_guid,last 8,F_half,0,0,,
+S_guid,last 8,F_run,0,0,,
+S_guid,last 8,F_norates,0,0,,
+S_guid,"outside, before last 8",form,0,0,,
+S_guid,"outside, before last 8",F_half,0,0,,
+S_guid,"outside, before last 8",F_run,0,0,,
+S_guid,"outside, before last 8",F_norates,0,0,,
+S_guid,"outside, not seen",form,0,0,,
+S_guid,"outside, not seen",F_half,0,0,,
+S_guid,"outside, not seen",F_run,0,0,,
+S_guid,"outside, not seen",F_norates,0,0,,
+S_guid,"last 8, not seen",form,0,0,,
+S_guid,"last 8, not seen",F_half,0,0,,
+S_guid,"last 8, not seen",F_run,0,0,,
+S_guid,"last 8, not seen",F_norates,0,0,,
+S_guid,all,form,0,0,,
+S_guid,all,F_half,0,0,,
+S_guid,all,F_run,0,0,,
+S_guid,all,F_norates,0,0,,
+S_guid,2020-23,form,0,0,,
+S_guid,2020-23,F_half,0,0,,
+S_guid,2020-23,F_run,0,0,,
+S_guid,2020-23,F_norates,0,0,,
+S_guid,"outside, no 2017Q3, 2018Q3",form,0,0,,
+S_guid,"outside, no 2017Q3, 2018Q3",F_half,0,0,,
+S_guid,"outside, no 2017Q3, 2018Q3",F_run,0,0,,
+S_guid,"outside, no 2017Q3, 2018Q3",F_norates,0,0,,
+S_guid,2017 to 2019,form,0,0,,
+S_guid,2017 to 2019,F_half,0,0,,
+S_guid,2017 to 2019,F_run,0,0,,
+S_guid,2017 to 2019,F_norates,0,0,,
+S_guid,2024 on,form,0,0,,
+S_guid,2024 on,F_half,0,0,,
+S_guid,2024 on,F_run,0,0,,
+S_guid,2024 on,F_norates,0,0,,
+S_guid,"outside, peaks moved over 4%",form,0,0,,
+S_guid,"outside, peaks moved over 4%",F_half,0,0,,
+S_guid,"outside, peaks moved over 4%",F_run,0,0,,
+S_guid,"outside, peaks moved over 4%",F_norates,0,0,,
+S_guid,"outside, no fourth quarters",form,0,0,,
+S_guid,"outside, no fourth quarters",F_half,0,0,,
+S_guid,"outside, no fourth quarters",F_run,0,0,,
+S_guid,"outside, no fourth quarters",F_norates,0,0,,
+S_last,outside 2020-23,form,19,23,4.19975,12.5871
+S_last,outside 2020-23,F_half,19,23,4.69453,12.5871
+S_last,outside 2020-23,F_run,21,23,4.24895,12.5871
+S_last,outside 2020-23,F_norates,19,23,5.54505,12.5871
+S_last,last 8,form,7,8,4.13994,16.2013
+S_last,last 8,F_half,7,8,4.47678,16.2013
+S_last,last 8,F_run,7,8,6.90294,16.2013
+S_last,last 8,F_norates,7,8,4.68683,16.2013
+S_last,"outside, before last 8",form,12,15,4.23166,10.6596
+S_last,"outside, before last 8",F_half,12,15,4.81067,10.6596
+S_last,"outside, before last 8",F_run,14,15,2.83348,10.6596
+S_last,"outside, before last 8",F_norates,12,15,6.00277,10.6596
+S_last,"outside, not seen",form,17,21,4.41195,12.9569
+S_last,"outside, not seen",F_half,17,21,4.93069,12.9569
+S_last,"outside, not seen",F_run,19,21,4.40901,12.9569
+S_last,"outside, not seen",F_norates,17,21,5.97138,12.9569
+S_last,"last 8, not seen",form,5,6,4.86268,18.7003
+S_last,"last 8, not seen",F_half,5,6,5.23074,18.7003
+S_last,"last 8, not seen",F_run,5,6,8.34781,18.7003
+S_last,"last 8, not seen",F_norates,5,6,5.8929,18.7003
+S_last,all,form,31,39,4.14786,11.6899
+S_last,all,F_half,30,39,4.4389,11.6899
+S_last,all,F_run,32,39,4.12921,11.6899
+S_last,all,F_norates,29,39,5.98707,11.6899
+S_last,2020-23,form,12,16,4.07327,10.4
+S_last,2020-23,F_half,11,16,4.07142,10.4
+S_last,2020-23,F_run,11,16,3.9571,10.4
+S_last,2020-23,F_norates,10,16,6.62247,10.4
+S_last,"outside, no 2017Q3, 2018Q3",form,17,21,3.92921,12.0653
+S_last,"outside, no 2017Q3, 2018Q3",F_half,17,21,4.65286,12.0653
+S_last,"outside, no 2017Q3, 2018Q3",F_run,19,21,3.91628,12.0653
+S_last,"outside, no 2017Q3, 2018Q3",F_norates,18,21,4.58971,12.0653
+S_last,2017 to 2019,form,9,12,4.75233,11.5902
+S_last,2017 to 2019,F_half,9,12,5.57532,11.5902
+S_last,2017 to 2019,F_run,11,12,3.44699,11.5902
+S_last,2017 to 2019,F_norates,9,12,6.65217,11.5902
+S_last,2024 on,form,10,11,3.59694,13.6747
+S_last,2024 on,F_half,10,11,3.73368,13.6747
+S_last,2024 on,F_run,10,11,5.12381,13.6747
+S_last,2024 on,F_norates,10,11,4.33729,13.6747
+S_last,"outside, peaks moved over 4%",form,9,11,5.30506,14.791
+S_last,"outside, peaks moved over 4%",F_half,9,11,6.18572,14.791
+S_last,"outside, peaks moved over 4%",F_run,11,11,5.24445,14.791
+S_last,"outside, peaks moved over 4%",F_norates,8,11,6.12529,14.791
+S_last,"outside, no fourth quarters",form,14,18,3.86349,9.6273
+S_last,"outside, no fourth quarters",F_half,14,18,4.56816,9.6273
+S_last,"outside, no fourth quarters",F_run,16,18,3.50521,9.6273
+S_last,"outside, no fourth quarters",F_norates,14,18,4.98695,9.6273
+S_yearago,outside 2020-23,form,15,23,4.19975,6.32776
+S_yearago,outside 2020-23,F_half,16,23,4.69453,6.32776
+S_yearago,outside 2020-23,F_run,14,23,4.24895,6.32776
+S_yearago,outside 2020-23,F_norates,15,23,5.54505,6.32776
+S_yearago,last 8,form,5,8,4.13994,6.01052
+S_yearago,last 8,F_half,6,8,4.47678,6.01052
+S_yearago,last 8,F_run,4,8,6.90294,6.01052
+S_yearago,last 8,F_norates,6,8,4.68683,6.01052
+S_yearago,"outside, before last 8",form,10,15,4.23166,6.49695
+S_yearago,"outside, before last 8",F_half,10,15,4.81067,6.49695
+S_yearago,"outside, before last 8",F_run,10,15,2.83348,6.49695
+S_yearago,"outside, before last 8",F_norates,9,15,6.00277,6.49695
+S_yearago,"outside, not seen",form,13,21,4.41195,6.22798
+S_yearago,"outside, not seen",F_half,14,21,4.93069,6.22798
+S_yearago,"outside, not seen",F_run,12,21,4.40901,6.22798
+S_yearago,"outside, not seen",F_norates,13,21,5.97138,6.22798
+S_yearago,"last 8, not seen",form,3,6,4.86268,5.55554
+S_yearago,"last 8, not seen",F_half,4,6,5.23074,5.55554
+S_yearago,"last 8, not seen",F_run,2,6,8.34781,5.55554
+S_yearago,"last 8, not seen",F_norates,4,6,5.8929,5.55554
+S_yearago,all,form,29,39,4.14786,7.14378
+S_yearago,all,F_half,29,39,4.4389,7.14378
+S_yearago,all,F_run,26,39,4.12921,7.14378
+S_yearago,all,F_norates,26,39,5.98707,7.14378
+S_yearago,2020-23,form,14,16,4.07327,8.31681
+S_yearago,2020-23,F_half,13,16,4.07142,8.31681
+S_yearago,2020-23,F_run,12,16,3.9571,8.31681
+S_yearago,2020-23,F_norates,11,16,6.62247,8.31681
+S_yearago,"outside, no 2017Q3, 2018Q3",form,14,21,3.92921,6.44493
+S_yearago,"outside, no 2017Q3, 2018Q3",F_half,15,21,4.65286,6.44493
+S_yearago,"outside, no 2017Q3, 2018Q3",F_run,13,21,3.91628,6.44493
+S_yearago,"outside, no 2017Q3, 2018Q3",F_norates,15,21,4.58971,6.44493
+S_yearago,2017 to 2019,form,8,12,4.75233,7.29683
+S_yearago,2017 to 2019,F_half,8,12,5.57532,7.29683
+S_yearago,2017 to 2019,F_run,7,12,3.44699,7.29683
+S_yearago,2017 to 2019,F_norates,7,12,6.65217,7.29683
+S_yearago,2024 on,form,7,11,3.59694,5.27059
+S_yearago,2024 on,F_half,8,11,3.73368,5.27059
+S_yearago,2024 on,F_run,7,11,5.12381,5.27059
+S_yearago,2024 on,F_norates,8,11,4.33729,5.27059
+S_yearago,"outside, peaks moved over 4%",form,7,11,5.30506,7.26304
+S_yearago,"outside, peaks moved over 4%",F_half,8,11,6.18572,7.26304
+S_yearago,"outside, peaks moved over 4%",F_run,7,11,5.24445,7.26304
+S_yearago,"outside, peaks moved over 4%",F_norates,7,11,6.12529,7.26304
+S_yearago,"outside, no fourth quarters",form,14,18,3.86349,7.36711
+S_yearago,"outside, no fourth quarters",F_half,15,18,4.56816,7.36711
+S_yearago,"outside, no fourth quarters",F_run,13,18,3.50521,7.36711
+S_yearago,"outside, no fourth quarters",F_norates,13,18,4.98695,7.36711
+S_growth,outside 2020-23,form,15,23,4.19975,6.67571
+S_growth,outside 2020-23,F_half,16,23,4.69453,6.67571
+S_growth,outside 2020-23,F_run,17,23,4.24895,6.67571
+S_growth,outside 2020-23,F_norates,12,23,5.54505,6.67571
+S_growth,last 8,form,5,8,4.13994,6.21081
+S_growth,last 8,F_half,5,8,4.47678,6.21081
+S_growth,last 8,F_run,4,8,6.90294,6.21081
+S_growth,last 8,F_norates,4,8,4.68683,6.21081
+S_growth,"outside, before last 8",form,10,15,4.23166,6.92366
+S_growth,"outside, before last 8",F_half,11,15,4.81067,6.92366
+S_growth,"outside, before last 8",F_run,13,15,2.83348,6.92366
+S_growth,"outside, before last 8",F_norates,8,15,6.00277,6.92366
+S_growth,"outside, not seen",form,14,21,4.41195,7.22329
+S_growth,"outside, not seen",F_half,15,21,4.93069,7.22329
+S_growth,"outside, not seen",F_run,16,21,4.40901,7.22329
+S_growth,"outside, not seen",F_norates,11,21,5.97138,7.22329
+S_growth,"last 8, not seen",form,4,6,4.86268,7.97239
+S_growth,"last 8, not seen",F_half,4,6,5.23074,7.97239
+S_growth,"last 8, not seen",F_run,3,6,8.34781,7.97239
+S_growth,"last 8, not seen",F_norates,3,6,5.8929,7.97239
+S_growth,all,form,27,39,4.14786,6.91057
+S_growth,all,F_half,27,39,4.4389,6.91057
+S_growth,all,F_run,28,39,4.12921,6.91057
+S_growth,all,F_norates,22,39,5.98707,6.91057
+S_growth,2020-23,form,12,16,4.07327,7.24818
+S_growth,2020-23,F_half,11,16,4.07142,7.24818
+S_growth,2020-23,F_run,11,16,3.9571,7.24818
+S_growth,2020-23,F_norates,10,16,6.62247,7.24818
+S_growth,"outside, no 2017Q3, 2018Q3",form,14,21,3.92921,6.14582
+S_growth,"outside, no 2017Q3, 2018Q3",F_half,14,21,4.65286,6.14582
+S_growth,"outside, no 2017Q3, 2018Q3",F_run,16,21,3.91628,6.14582
+S_growth,"outside, no 2017Q3, 2018Q3",F_norates,12,21,4.58971,6.14582
+S_growth,2017 to 2019,form,8,12,4.75233,7.68681
+S_growth,2017 to 2019,F_half,9,12,5.57532,7.68681
+S_growth,2017 to 2019,F_run,10,12,3.44699,7.68681
+S_growth,2017 to 2019,F_norates,6,12,6.65217,7.68681
+S_growth,2024 on,form,7,11,3.59694,5.57269
+S_growth,2024 on,F_half,7,11,3.73368,5.57269
+S_growth,2024 on,F_run,7,11,5.12381,5.57269
+S_growth,2024 on,F_norates,6,11,4.33729,5.57269
+S_growth,"outside, peaks moved over 4%",form,6,11,5.30506,8.18225
+S_growth,"outside, peaks moved over 4%",F_half,7,11,6.18572,8.18225
+S_growth,"outside, peaks moved over 4%",F_run,8,11,5.24445,8.18225
+S_growth,"outside, peaks moved over 4%",F_norates,6,11,6.12529,8.18225
+S_growth,"outside, no fourth quarters",form,11,18,3.86349,6.61754
+S_growth,"outside, no fourth quarters",F_half,12,18,4.56816,6.61754
+S_growth,"outside, no fourth quarters",F_run,13,18,3.50521,6.61754
+S_growth,"outside, no fourth quarters",F_norates,10,18,4.98695,6.61754
+S_avg2y,outside 2020-23,form,18,23,4.19975,7.63041
+S_avg2y,outside 2020-23,F_half,18,23,4.69453,7.63041
+S_avg2y,outside 2020-23,F_run,19,23,4.24895,7.63041
+S_avg2y,outside 2020-23,F_norates,15,23,5.54505,7.63041
+S_avg2y,last 8,form,7,8,4.13994,8.42021
+S_avg2y,last 8,F_half,6,8,4.47678,8.42021
+S_avg2y,last 8,F_run,5,8,6.90294,8.42021
+S_avg2y,last 8,F_norates,6,8,4.68683,8.42021
+S_avg2y,"outside, before last 8",form,11,15,4.23166,7.20919
+S_avg2y,"outside, before last 8",F_half,12,15,4.81067,7.20919
+S_avg2y,"outside, before last 8",F_run,14,15,2.83348,7.20919
+S_avg2y,"outside, before last 8",F_norates,9,15,6.00277,7.20919
+S_avg2y,"outside, not seen",form,16,21,4.41195,7.36651
+S_avg2y,"outside, not seen",F_half,16,21,4.93069,7.36651
+S_avg2y,"outside, not seen",F_run,17,21,4.40901,7.36651
+S_avg2y,"outside, not seen",F_norates,13,21,5.97138,7.36651
+S_avg2y,"last 8, not seen",form,5,6,4.86268,7.75981
+S_avg2y,"last 8, not seen",F_half,4,6,5.23074,7.75981
+S_avg2y,"last 8, not seen",F_run,3,6,8.34781,7.75981
+S_avg2y,"last 8, not seen",F_norates,4,6,5.8929,7.75981
+S_avg2y,all,form,30,39,4.14786,8.51663
+S_avg2y,all,F_half,31,39,4.4389,8.51663
+S_avg2y,all,F_run,31,39,4.12921,8.51663
+S_avg2y,all,F_norates,26,39,5.98707,8.51663
+S_avg2y,2020-23,form,12,16,4.07327,9.79057
+S_avg2y,2020-23,F_half,13,16,4.07142,9.79057
+S_avg2y,2020-23,F_run,12,16,3.9571,9.79057
+S_avg2y,2020-23,F_norates,11,16,6.62247,9.79057
+S_avg2y,"outside, no 2017Q3, 2018Q3",form,17,21,3.92921,7.5441
+S_avg2y,"outside, no 2017Q3, 2018Q3",F_half,16,21,4.65286,7.5441
+S_avg2y,"outside, no 2017Q3, 2018Q3",F_run,18,21,3.91628,7.5441
+S_avg2y,"outside, no 2017Q3, 2018Q3",F_norates,15,21,4.58971,7.5441
+S_avg2y,2017 to 2019,form,8,12,4.75233,7.45652
+S_avg2y,2017 to 2019,F_half,9,12,5.57532,7.45652
+S_avg2y,2017 to 2019,F_run,11,12,3.44699,7.45652
+S_avg2y,2017 to 2019,F_norates,7,12,6.65217,7.45652
+S_avg2y,2024 on,form,10,11,3.59694,7.82011
+S_avg2y,2024 on,F_half,9,11,3.73368,7.82011
+S_avg2y,2024 on,F_run,8,11,5.12381,7.82011
+S_avg2y,2024 on,F_norates,8,11,4.33729,7.82011
+S_avg2y,"outside, peaks moved over 4%",form,8,11,5.30506,7.50028
+S_avg2y,"outside, peaks moved over 4%",F_half,7,11,6.18572,7.50028
+S_avg2y,"outside, peaks moved over 4%",F_run,8,11,5.24445,7.50028
+S_avg2y,"outside, peaks moved over 4%",F_norates,7,11,6.12529,7.50028
+S_avg2y,"outside, no fourth quarters",form,16,18,3.86349,8.64666
+S_avg2y,"outside, no fourth quarters",F_half,16,18,4.56816,8.64666
+S_avg2y,"outside, no fourth quarters",F_run,16,18,3.50521,8.64666
+S_avg2y,"outside, no fourth quarters",F_norates,13,18,4.98695,8.64666
