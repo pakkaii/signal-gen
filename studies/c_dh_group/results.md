@@ -1,6 +1,6 @@
 # DH Group (formerly Duna House): revenue from its own quarterly loan notices (24 December 2026)
 
-Draft, not yet independently reviewed.
+Independently reviewed: see [review.md](review.md). The reviewer agreed with the verdict and found no input errors.
 
 **Question.** DH Group is paid a commission for arranging home loans and selling homes in Hungary, Poland and Italy. A few days after each quarter it says how many loans it arranged and how much commission its agents earned. Does that give its revenue, about seven weeks before the results?
 
@@ -22,7 +22,7 @@ Forecasts of a reported figure, not investment advice.
 
 ## The figure
 
-**Services revenue:** loan broking plus property services, as first printed. Loan broking is now about 93% of it.
+**Services revenue:** loan broking plus property services, as first printed. Loan broking was about 93% of it in the last two quarters, and 90% to 92% in 2025.
 
 Group revenue also holds sales of flats the company builds, which swing it badly. They were more than half of revenue in January to March 2018. The reports print them apart, so they are left out. In 2025 the company merged three property segments into one; the sum is the same thing before and after.
 
@@ -50,7 +50,7 @@ Yes, a little. Most of the gain over the plain loan count comes from treating pr
 
 For information, not the verdict:
 - **Loan broking alone:** miss 5.7% against 11.9%, won 13 of 19 against "a year ago x latest growth" and 14 of 19 against "same as last quarter".
-- **Whole group revenue, flats held flat:** miss 10.9% against 13.3%, won 12 of 19. The flats spoil it.
+- **Whole group revenue, flats held flat:** miss 10.9% against 13.3%, won 12 of 19. The flats spoil it, mostly before 2024: from 2024 on this miss is 3.95%.
 
 ## How fragile is it?
 

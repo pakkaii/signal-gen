@@ -1,6 +1,6 @@
 # Chubu Suisan: quarterly sales from Nagoya's fish market counts (24 December 2026)
 
-Draft, not yet independently reviewed.
+Independently reviewed: see [review.md](review.md). The reviewer agreed with the verdict.
 
 **Question.** Chubu Suisan sells fish wholesale in Nagoya's city market. The city prints how many yen of fish it sold each month, by name, one to two weeks after the month ends. Does that give the company's quarterly sales before the results?
 
@@ -44,11 +44,11 @@ Fixed in `frozen_choices.json` before any company figure or city count was colle
 | Last quarter's ratio (plain "last quarter x growth in the count") | 13 of 28 | 3.5% | 4 of 8 |
 | Ratio of the last four quarters | 11 of 28 | 2.7% | 4 of 8 |
 | Last year's ratio, moved by its latest drift | 13 of 28 | 3.6% | 2 of 8 |
-| Main form, without the two quarters around the 2024 inquiry | 14 of 27 | 2.3% (rival 2.6%) | 4 of 8 |
+| Main form, without January to March 2024 (the inquiry) | 14 of 27 | 2.3% (rival 2.6%) | 4 of 8 |
 | Main form, all forecasts made 35 days after the quarter | 14 of 28 | 2.5% | 4 of 8 |
 
 - **Before 2020** the drift version had a miss of about 1.0% against 1.4%, but won only 10 of 17. It then failed badly.
-- **One win more or less changes nothing.** The verdict is six wins short of a pass, and the miss is not smaller.
+- **One win more or less changes nothing.** The verdict is six wins short of a pass, and the miss is not smaller. Without January to March 2024 the miss is 9.7% smaller, just under the 10% that "caution" needs.
 - **Seen only after scoring:** halfway between our forecast and last year's quarter would have missed by 2.1%. It was not fixed in advance, so it does not count.
 
 ## What the company gives away earlier
@@ -78,7 +78,6 @@ Median 19 days, shortest 12, no quarter without a lead. This is probably underst
 
 - **Past publication dates are assumed** for 40 of 44 quarters.
 - **Some figures were seen first** in search summaries: 25 of the 28 quarters were unseen. On those the score is 12 of 25, with a miss of 2.4% against 2.1%.
-- **Nobody outside the study has checked it yet.**
 
 ## Files
 

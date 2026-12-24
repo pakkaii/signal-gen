@@ -23,7 +23,7 @@
 | 9 | **Autobacs Seven**, Japanese car-parts chain, quarterly sales | Its own monthly shop growth + snow and cold days + used-car auction prices | 3 weeks | The monthly figure drives only the wholesale part |
 | 10 | **Pullup Entertainment**, French game publisher, quarterly revenue | Player counts and reviews of its games, launch dates + dollar rate | 3 weeks | Console sales and money booked later are not visible |
 
-**Update, later on 24 December: 1, 3 and 6 have been tested. Hydro One and Tan Chong Motor: caution. Cross-Harbour: skip.**
+**Update, later on 24 December: 1, 3 and 6 have been tested. Hydro One and Tan Chong Motor: caution. Cross-Harbour: skip. Then 2, 4 and 5: DH Group: caution. Chubu Suisan: skip. Pakistan State Oil: too few quarters (won all 9 that could be forecast on time).**
 
 **Suggested first run, side by side: 1, 3 and 6.** Their main sources are open, free, and allowed for reuse. I opened the data folder for Hydro One and the city page for Chubu Suisan myself on 24 December.
 

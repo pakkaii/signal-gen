@@ -1,19 +1,26 @@
 # Pakistan State Oil: petroleum sales from tonnes sold and pump prices (24 December 2026)
 
-**Draft, not yet independently reviewed**
+Independently reviewed: see [review.md](review.md). The reviewer changed the verdict from "worth building" to "too few quarters".
 
-**Question.** Pakistan's oil companies' council counts the tonnes each fuel seller moves every month, and the press prints them within days. The state sets the pump price. Do tonnes x price give the quarterly petroleum sales of Pakistan State Oil (PSO) before it reports?
+**Question.** Pakistan's oil companies' council counts the tonnes each fuel seller moves every month, and the press usually prints them within days (not shown for some 2018, 2019 and June 2024 figures). The state sets the pump price. Do tonnes x price give the quarterly petroleum sales of Pakistan State Oil (PSO) before it reports?
 
-**Short answer: worth building, with one condition.** The formula won 12 of 13 quarters against the hardest simple forecast and missed by 1.2% on average, against 12.3%. The condition: two of those quarters, both in 2019, rest on tonnes partly rebuilt from percentages printed a year later. Without them it is 11 of 11, but that is one quarter short of the twelve we ask for.
+**Short answer: too few quarters to judge, but promising.** Nine quarters could have been forecast on time from what was in print, and the formula won all nine: an average miss of 0.9% against 12.3%. We ask for at least twelve quarters.
 
-| | Won | Our miss | Rival's miss |
+| Quarters counted | Won | Our miss | Hardest simple forecast's miss |
 |---|---|---|---|
-| **All scored quarters** | **12 of 13 (92%)** | **1.2%** | **12.3%** |
-| January 2024 on | 11 of 11 | 0.9% | 14.0% |
-| Last 8 | 8 of 8 | 0.9% | 15.7% |
-| The two 2019 quarters | 1 of 2 | 2.9% | 3.3% |
+| **Tonnes all in print on the forecast date** | **9 of 9** | **0.9%** | **12.3%** |
+| Last 8 | 8 of 8 | 0.9% | 13.4% (15.7% for the frozen pick) |
+| January 2024 on | 11 of 11 | 0.9% | 13.4% |
+| All 13 first scored | 12 of 13 | 1.2% | 12.3% |
 
-The rival is the hardest of five simple forecasts: last quarter's sales moved by the change in pump prices, without tonnes. The lead is 16 to 85 days, usually 27.
+**What changed after review.** The first write-up said "worth building", counting 13 quarters. The independent reviewer found that four of them use tonnes first printed after the forecast date, in the papers we hold:
+
+- **January to March 2019 and October to December 2019:** monthly tonnes worked back from news printed about a year or more later. These two were added by a rule written after seeing that only 11 quarters were possible.
+- **April to June and July to September 2024:** June 2024 comes from a percentage printed on 2 July 2025. From what was in print in July 2024, the later quarter is still won; the earlier is won on one reading and lost on another.
+
+The oil companies' council probably held the same numbers at the time, but we have no copy. So at most 11 quarters count.
+
+Five simple forecasts were compared. Over the 13 the hardest is last quarter's sales moved by the change in pump prices, without tonnes; that is the rival in the tables below. Over the nine and since 2024 it is a year ago x latest growth. The lead is 22 to 85 days in the nine quarters, usually 27.
 
 Forecasts of a reported figure, not investment advice.
 
@@ -73,17 +80,22 @@ One input changed at a time (`fragility.py`, run after the first score):
 | PSO's tonnes rounded to 0.05 million | 10 of 13 | 2.7% | 7 of 8 |
 | Without the six quarters that rest on rebuilt tonnes | 7 of 7 | 0.9% | - |
 
-It passes each test except the last, which has too few quarters. With one win turned into a loss it still passes. No quarter from 2020 to 2023 is scored.
+The score holds up in every test. The last line is the one that matters: too few quarters have tonnes that were in print on time. With all 13 quarters, it would take three fewer wins to fail. No quarter from 2020 to 2023 is scored.
 
 ## Weak points
 
-- **The twelfth quarter depends on rebuilt tonnes.** For 2019 we found few of PSO's monthly tonnes printed at the time. We took later news such as "382,000 tonnes, down 39%" and worked back. July to September 2019 is market tonnes x the share in PSO's own report. The rule was written before scoring, but after seeing that only 11 quarters were possible.
-- **June and October 2024 are rebuilt the same way,** each from one printed percentage. They touch four quarters.
+- **The 2019 quarters depend on rebuilt tonnes and do not count.** For 2019 we found few of PSO's monthly tonnes printed at the time. We took later news such as "382,000 tonnes, down 39%" and worked back. July to September 2019 is market tonnes x the share in PSO's own report. The rule was written before scoring, but after seeing that only 11 quarters were possible. The tonnes are uncertain by about 3%, as much as the rival's miss in those quarters.
+- **June and October 2024 are rebuilt the same way,** each from one printed percentage. June's was printed on 2 July 2025, after both forecasts that use it. October's was printed on 4 December 2024, in time.
+- **October 2023 to April 2024** is the market's tonnes x PSO's printed share, from the same day's news, not printed PSO tonnes.
 - **It forecasts one line, not the headline.** Total net sales include imported gas, which the formula knows nothing about. An extra check, not fixed beforehand: adding last quarter's gas and other sales gives the total with a 4.1% miss, against 9.0% for "same as last quarter" (10 of 13). It lost three of the last four.
 - **Rounded tonnes.** Many months are printed only to 0.01 million, about 2% of a month. January 2025 is printed as 0.6 million.
 - **December 2018 sales tax (petrol 8%, diesel 13%) is unverified.** It comes from a search summary of a story we could not open. The zero rate from March 2022 is also from a search summary of the tax office's notice. That sales tax stayed at 17% through 2019 rests on partial reports.
 - **The forecast date for 2018 news is assumed,** and annual accounts may have been public earlier than 21 days before the meeting. Neither shortens the lead.
 - **The year to June 2022** is read from the comparison column a year later. Only one simple forecast uses it.
+
+## What would settle it
+
+October to December 2026 can be forecast in early January 2027, when December's tonnes are printed. If the two mid-2024 quarters are accepted, that result (about February 2027) would be the twelfth quarter; without them, the twelfth would be April to June 2027.
 
 ## Other early news looked for
 
