@@ -1,0 +1,68 @@
+period: exported kt | copper sold t (payable) | copper sold per tonne exported % | revenue / export dollars | exports of the last month, share %
+2019Q3   65.6   13757   21.0   1.10    33
+2019Q4   76.9   16127   21.0   1.12    41
+2020Q1   56.1   11487   20.5   1.04    39
+2020Q2   54.8   13446   24.5   1.36    41
+2020Q3   65.7   11220   17.1   0.95    53
+2020Q4   53.3   10966   20.6   1.17    62
+2021Q1   31.1    7379   23.7   1.23    69
+2021Q2   65.1   12247   18.8   1.00    35
+2021Q3   55.4   13869   25.0   1.24    60
+2021Q4   76.1   13628   17.9   0.96    27
+2022Q1   52.8   12804   24.2   1.37    39
+2022Q2   43.1    7905   18.3   0.64    50
+2022Q3   54.4   12817   23.6   1.12    43
+2022Q4   75.1   12037   16.0   0.98    58
+2023Q1   43.0    9072   21.1   1.29    50
+2023Q2   53.4   10164   19.0   0.95    57
+2023Q3   51.7   11445   22.1   1.15    40
+2023Q4   72.4   13080   18.1   1.06    45
+2024Q1   43.0    8742   20.3   0.99    53
+2024Q2   42.4    8293   19.5   1.14    52
+2024Q3   51.7   12380   23.9   1.28    20
+2024Q4   72.5   10200   14.1   0.70    42
+2025Q1   43.0    8346   19.4   1.18    27
+2025Q2   32.1   10284   32.0   1.92    67
+2025Q3   64.2   13997   21.8   1.29    32
+2025Q4   56.6    9413   16.6   1.15    42
+2026Q1   45.1   10371   23.0   1.44     0
+2026Q2   67.4   11083   16.4   0.91    34
+2026Q3   90.3   13226   14.6   0.84    38
+
+year: exported kt, copper sold t, share %, produced t, revenue m, exports m, ratio
+2020 229.9 47119 20.5 50038 445 399 1.12
+2021 227.8 47123 20.7 52019 567 527 1.08
+2022 225.4 45563 20.2 45739 478 458 1.04
+2023 220.5 43761 19.8 45719 461 419 1.10
+2024 209.6 39615 18.9 43261 498 500 0.99
+2025 195.9 42040 21.5 43974 665 504 1.32
+2026 202.9 34680 17.1 35200 686 700 0.98
+all 28 correlation of quarterly change: export tonnes with copper sold 0.64, export dollars with revenue 0.54, copper sold x price with revenue 0.84
+12 outside correlation of quarterly change: export tonnes with copper sold 0.53, export dollars with revenue 0.44, copper sold x price with revenue 0.94
+2020-23 correlation of quarterly change: export tonnes with copper sold 0.71, export dollars with revenue 0.63, copper sold x price with revenue 0.83
+
+seen after scoring (extra versions, not the verdict): export window ending one month earlier, or half of the last month carried into the next quarter
+D4 | outside 2020-2023: miss 22.4, won against usual tonnes x price 6/12 | 2024 on: miss 24.3, won against usual tonnes x price 5/11 | last 8: miss 28.9, won against usual tonnes x price 2/8 | 2020-2023: miss 15.7, won against usual tonnes x price 7/16 | all: miss 18.6, won against usual tonnes x price 13/28
+X1 | outside 2020-2023: miss 19.9, won against usual tonnes x price 6/12 | 2024 on: miss 19.1, won against usual tonnes x price 6/11 | last 8: miss 23.0, won against usual tonnes x price 3/8 | 2020-2023: miss 24.2, won against usual tonnes x price 6/16 | all: miss 22.3, won against usual tonnes x price 12/28
+X2 | outside 2020-2023: miss 18.4, won against usual tonnes x price 6/12 | 2024 on: miss 18.5, won against usual tonnes x price 6/11 | last 8: miss 22.1, won against usual tonnes x price 3/8 | 2020-2023: miss 16.0, won against usual tonnes x price 10/16 | all: miss 17.0, won against usual tonnes x price 16/28
+SOLD | outside 2020-2023: miss 5.8, won against usual tonnes x price 9/12 | 2024 on: miss 6.2, won against usual tonnes x price 8/11 | last 8: miss 6.6, won against usual tonnes x price 6/8 | 2020-2023: miss 10.8, won against usual tonnes x price 12/16 | all: miss 8.6, won against usual tonnes x price 21/28
+(SOLD = what a perfect count of metal sold would give; not available before the results)
+
+D4 without one quarter (12 outside), miss of D4 and of usual tonnes x price, wins
+2019Q4 24.3 13.1 5/11
+2024Q1 23.4 12.7 5/11
+2024Q2 23.6 13.2 5/11
+2024Q3 23.1 12.2 5/11
+2024Q4 19.1 13.3 6/11
+2025Q1 23.0 13.2 6/11
+2025Q2 20.2 13.0 6/11
+2025Q3 23.5 11.2 5/11
+2025Q4 24.3 13.8 5/11
+2026Q1 23.7 13.5 6/11
+2026Q2 19.8 13.7 6/11
+2026Q3 21.0 13.4 6/11
+without 2020Q4 to 2021Q1 (stoppage), 2020-23: D4 16.9 A4P 25.4
+direction (up or down from last quarter), 12 outside: D4 9  usual tonnes x price 10
+average size of the quarterly move, %: outside 21.8
+lead in days from day 15 after quarter end: [36, 14, 14, 13, 34, 13, 13, 12, 33, 12, 12, 10, 38, 18, 18, 17, 37, 16, 15, 22, 35, 22, 22, 21, 35, 21, 21, 20] median 20 min 10
+live: Oct+Nov 2026 exports m 41.666078
