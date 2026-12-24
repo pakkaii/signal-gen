@@ -1,0 +1,365 @@
+against,view,forecast,wins,of,miss,rival
+bar,outside 2020-23,form,24,26,2.80374,14.8404
+bar,outside 2020-23,F_plain,24,26,3.49494,14.8404
+bar,outside 2020-23,F_avg4,23,26,2.61522,14.8404
+bar,outside 2020-23,F_add,24,26,2.62643,14.8404
+bar,last 8,form,7,8,4.39104,22.2888
+bar,last 8,F_plain,7,8,8.12532,22.2888
+bar,last 8,F_avg4,7,8,5.04516,22.2888
+bar,last 8,F_add,7,8,3.90662,22.2888
+bar,"outside, before last 8",form,17,18,2.09828,11.5301
+bar,"outside, before last 8",F_plain,17,18,1.43699,11.5301
+bar,"outside, before last 8",F_avg4,16,18,1.53525,11.5301
+bar,"outside, before last 8",F_add,17,18,2.05746,11.5301
+bar,"outside, not seen",form,16,17,2.19629,13.7084
+bar,"outside, not seen",F_plain,16,17,2.43215,13.7084
+bar,"outside, not seen",F_avg4,15,17,1.79377,13.7084
+bar,"outside, not seen",F_add,16,17,1.8542,13.7084
+bar,"last 8, not seen",form,4,5,2.7333,22.873
+bar,"last 8, not seen",F_plain,4,5,5.13357,22.873
+bar,"last 8, not seen",F_avg4,4,5,2.69708,22.873
+bar,"last 8, not seen",F_add,4,5,1.66366,22.873
+bar,all,form,25,27,2.89879,17.5255
+bar,all,F_plain,25,27,3.51209,17.5255
+bar,all,F_avg4,23,26,2.61522,14.8404
+bar,all,F_add,25,27,2.76872,17.5255
+bar,2020-23,form,1,1,5.36994,87.3377
+bar,2020-23,F_plain,1,1,3.95802,87.3377
+bar,2020-23,F_avg4,0,0,,
+bar,2020-23,F_add,1,1,6.46828,87.3377
+bar,2015 to 2017,form,9,10,2.42226,11.7657
+bar,2015 to 2017,F_plain,9,10,1.66719,11.7657
+bar,2015 to 2017,F_avg4,9,10,1.78753,11.7657
+bar,2015 to 2017,F_add,9,10,2.32757,11.7657
+bar,2018 and 2019,form,5,5,2.38116,10.1447
+bar,2018 and 2019,F_plain,5,5,1.73497,10.1447
+bar,2018 and 2019,F_avg4,4,5,1.8071,10.1447
+bar,2018 and 2019,F_add,5,5,2.4957,10.1447
+bar,2024 on,form,10,11,3.34263,19.7701
+bar,2024 on,F_plain,10,11,5.95652,19.7701
+bar,2024 on,F_avg4,10,11,3.73499,19.7701
+bar,2024 on,F_add,10,11,2.95755,19.7701
+bar,"outside, no mine changes",form,19,21,2.50128,12.6845
+bar,"outside, no mine changes",F_plain,19,21,2.09054,12.6845
+bar,"outside, no mine changes",F_avg4,18,21,1.94467,12.6845
+bar,"outside, no mine changes",F_add,19,21,2.37579,12.6845
+bar,"outside, no silver jump >10%",form,17,19,3.22642,14.9879
+bar,"outside, no silver jump >10%",F_plain,17,19,2.83025,14.9879
+bar,"outside, no silver jump >10%",F_avg4,16,19,2.62157,14.9879
+bar,"outside, no silver jump >10%",F_add,17,19,3.07717,14.9879
+bar,"outside, no move over 10%",form,15,16,2.91441,13.8744
+bar,"outside, no move over 10%",F_plain,15,16,2.03274,13.8744
+bar,"outside, no move over 10%",F_avg4,14,16,2.12819,13.8744
+bar,"outside, no move over 10%",F_add,15,16,2.8838,13.8744
+S_last,outside 2020-23,form,24,26,2.80374,14.8404
+S_last,outside 2020-23,F_plain,24,26,3.49494,14.8404
+S_last,outside 2020-23,F_avg4,23,26,2.61522,14.8404
+S_last,outside 2020-23,F_add,24,26,2.62643,14.8404
+S_last,last 8,form,7,8,4.39104,22.2888
+S_last,last 8,F_plain,7,8,8.12532,22.2888
+S_last,last 8,F_avg4,7,8,5.04516,22.2888
+S_last,last 8,F_add,7,8,3.90662,22.2888
+S_last,"outside, before last 8",form,17,18,2.09828,11.5301
+S_last,"outside, before last 8",F_plain,17,18,1.43699,11.5301
+S_last,"outside, before last 8",F_avg4,16,18,1.53525,11.5301
+S_last,"outside, before last 8",F_add,17,18,2.05746,11.5301
+S_last,"outside, not seen",form,16,17,2.19629,13.7084
+S_last,"outside, not seen",F_plain,16,17,2.43215,13.7084
+S_last,"outside, not seen",F_avg4,15,17,1.79377,13.7084
+S_last,"outside, not seen",F_add,16,17,1.8542,13.7084
+S_last,"last 8, not seen",form,4,5,2.7333,22.873
+S_last,"last 8, not seen",F_plain,4,5,5.13357,22.873
+S_last,"last 8, not seen",F_avg4,4,5,2.69708,22.873
+S_last,"last 8, not seen",F_add,4,5,1.66366,22.873
+S_last,all,form,25,27,2.89879,17.5255
+S_last,all,F_plain,25,27,3.51209,17.5255
+S_last,all,F_avg4,23,26,2.61522,14.8404
+S_last,all,F_add,25,27,2.76872,17.5255
+S_last,2020-23,form,1,1,5.36994,87.3377
+S_last,2020-23,F_plain,1,1,3.95802,87.3377
+S_last,2020-23,F_avg4,0,0,,
+S_last,2020-23,F_add,1,1,6.46828,87.3377
+S_last,2015 to 2017,form,9,10,2.42226,11.7657
+S_last,2015 to 2017,F_plain,9,10,1.66719,11.7657
+S_last,2015 to 2017,F_avg4,9,10,1.78753,11.7657
+S_last,2015 to 2017,F_add,9,10,2.32757,11.7657
+S_last,2018 and 2019,form,5,5,2.38116,10.1447
+S_last,2018 and 2019,F_plain,5,5,1.73497,10.1447
+S_last,2018 and 2019,F_avg4,4,5,1.8071,10.1447
+S_last,2018 and 2019,F_add,5,5,2.4957,10.1447
+S_last,2024 on,form,10,11,3.34263,19.7701
+S_last,2024 on,F_plain,10,11,5.95652,19.7701
+S_last,2024 on,F_avg4,10,11,3.73499,19.7701
+S_last,2024 on,F_add,10,11,2.95755,19.7701
+S_last,"outside, no mine changes",form,19,21,2.50128,12.6845
+S_last,"outside, no mine changes",F_plain,19,21,2.09054,12.6845
+S_last,"outside, no mine changes",F_avg4,18,21,1.94467,12.6845
+S_last,"outside, no mine changes",F_add,19,21,2.37579,12.6845
+S_last,"outside, no silver jump >10%",form,17,19,3.22642,14.9879
+S_last,"outside, no silver jump >10%",F_plain,17,19,2.83025,14.9879
+S_last,"outside, no silver jump >10%",F_avg4,16,19,2.62157,14.9879
+S_last,"outside, no silver jump >10%",F_add,17,19,3.07717,14.9879
+S_last,"outside, no move over 10%",form,15,16,2.91441,13.8744
+S_last,"outside, no move over 10%",F_plain,15,16,2.03274,13.8744
+S_last,"outside, no move over 10%",F_avg4,14,16,2.12819,13.8744
+S_last,"outside, no move over 10%",F_add,15,16,2.8838,13.8744
+S_guid,outside 2020-23,form,0,0,,
+S_guid,outside 2020-23,F_plain,0,0,,
+S_guid,outside 2020-23,F_avg4,0,0,,
+S_guid,outside 2020-23,F_add,0,0,,
+S_guid,last 8,form,0,0,,
+S_guid,last 8,F_plain,0,0,,
+S_guid,last 8,F_avg4,0,0,,
+S_guid,last 8,F_add,0,0,,
+S_guid,"outside, before last 8",form,0,0,,
+S_guid,"outside, before last 8",F_plain,0,0,,
+S_guid,"outside, before last 8",F_avg4,0,0,,
+S_guid,"outside, before last 8",F_add,0,0,,
+S_guid,"outside, not seen",form,0,0,,
+S_guid,"outside, not seen",F_plain,0,0,,
+S_guid,"outside, not seen",F_avg4,0,0,,
+S_guid,"outside, not seen",F_add,0,0,,
+S_guid,"last 8, not seen",form,0,0,,
+S_guid,"last 8, not seen",F_plain,0,0,,
+S_guid,"last 8, not seen",F_avg4,0,0,,
+S_guid,"last 8, not seen",F_add,0,0,,
+S_guid,all,form,0,0,,
+S_guid,all,F_plain,0,0,,
+S_guid,all,F_avg4,0,0,,
+S_guid,all,F_add,0,0,,
+S_guid,2020-23,form,0,0,,
+S_guid,2020-23,F_plain,0,0,,
+S_guid,2020-23,F_avg4,0,0,,
+S_guid,2020-23,F_add,0,0,,
+S_guid,2015 to 2017,form,0,0,,
+S_guid,2015 to 2017,F_plain,0,0,,
+S_guid,2015 to 2017,F_avg4,0,0,,
+S_guid,2015 to 2017,F_add,0,0,,
+S_guid,2018 and 2019,form,0,0,,
+S_guid,2018 and 2019,F_plain,0,0,,
+S_guid,2018 and 2019,F_avg4,0,0,,
+S_guid,2018 and 2019,F_add,0,0,,
+S_guid,2024 on,form,0,0,,
+S_guid,2024 on,F_plain,0,0,,
+S_guid,2024 on,F_avg4,0,0,,
+S_guid,2024 on,F_add,0,0,,
+S_guid,"outside, no mine changes",form,0,0,,
+S_guid,"outside, no mine changes",F_plain,0,0,,
+S_guid,"outside, no mine changes",F_avg4,0,0,,
+S_guid,"outside, no mine changes",F_add,0,0,,
+S_guid,"outside, no silver jump >10%",form,0,0,,
+S_guid,"outside, no silver jump >10%",F_plain,0,0,,
+S_guid,"outside, no silver jump >10%",F_avg4,0,0,,
+S_guid,"outside, no silver jump >10%",F_add,0,0,,
+S_guid,"outside, no move over 10%",form,0,0,,
+S_guid,"outside, no move over 10%",F_plain,0,0,,
+S_guid,"outside, no move over 10%",F_avg4,0,0,,
+S_guid,"outside, no move over 10%",F_add,0,0,,
+S_yearago,outside 2020-23,form,25,26,2.80374,26.1336
+S_yearago,outside 2020-23,F_plain,26,26,3.49494,26.1336
+S_yearago,outside 2020-23,F_avg4,25,26,2.61522,26.1336
+S_yearago,outside 2020-23,F_add,25,26,2.62643,26.1336
+S_yearago,last 8,form,7,8,4.39104,43.5467
+S_yearago,last 8,F_plain,8,8,8.12532,43.5467
+S_yearago,last 8,F_avg4,8,8,5.04516,43.5467
+S_yearago,last 8,F_add,7,8,3.90662,43.5467
+S_yearago,"outside, before last 8",form,18,18,2.09828,18.3944
+S_yearago,"outside, before last 8",F_plain,18,18,1.43699,18.3944
+S_yearago,"outside, before last 8",F_avg4,17,18,1.53525,18.3944
+S_yearago,"outside, before last 8",F_add,18,18,2.05746,18.3944
+S_yearago,"outside, not seen",form,16,17,2.19629,24.8766
+S_yearago,"outside, not seen",F_plain,17,17,2.43215,24.8766
+S_yearago,"outside, not seen",F_avg4,16,17,1.79377,24.8766
+S_yearago,"outside, not seen",F_add,16,17,1.8542,24.8766
+S_yearago,"last 8, not seen",form,4,5,2.7333,45.0071
+S_yearago,"last 8, not seen",F_plain,5,5,5.13357,45.0071
+S_yearago,"last 8, not seen",F_avg4,5,5,2.69708,45.0071
+S_yearago,"last 8, not seen",F_add,4,5,1.66366,45.0071
+S_yearago,all,form,25,26,2.80374,26.1336
+S_yearago,all,F_plain,26,26,3.49494,26.1336
+S_yearago,all,F_avg4,25,26,2.61522,26.1336
+S_yearago,all,F_add,25,26,2.62643,26.1336
+S_yearago,2020-23,form,0,0,,
+S_yearago,2020-23,F_plain,0,0,,
+S_yearago,2020-23,F_avg4,0,0,,
+S_yearago,2020-23,F_add,0,0,,
+S_yearago,2015 to 2017,form,10,10,2.42226,19.549
+S_yearago,2015 to 2017,F_plain,10,10,1.66719,19.549
+S_yearago,2015 to 2017,F_avg4,9,10,1.78753,19.549
+S_yearago,2015 to 2017,F_add,10,10,2.32757,19.549
+S_yearago,2018 and 2019,form,5,5,2.38116,20.2393
+S_yearago,2018 and 2019,F_plain,5,5,1.73497,20.2393
+S_yearago,2018 and 2019,F_avg4,5,5,1.8071,20.2393
+S_yearago,2018 and 2019,F_add,5,5,2.4957,20.2393
+S_yearago,2024 on,form,10,11,3.34263,34.7988
+S_yearago,2024 on,F_plain,11,11,5.95652,34.7988
+S_yearago,2024 on,F_avg4,11,11,3.73499,34.7988
+S_yearago,2024 on,F_add,10,11,2.95755,34.7988
+S_yearago,"outside, no mine changes",form,20,21,2.50128,21.3416
+S_yearago,"outside, no mine changes",F_plain,21,21,2.09054,21.3416
+S_yearago,"outside, no mine changes",F_avg4,20,21,1.94467,21.3416
+S_yearago,"outside, no mine changes",F_add,20,21,2.37579,21.3416
+S_yearago,"outside, no silver jump >10%",form,18,19,3.22642,22.5167
+S_yearago,"outside, no silver jump >10%",F_plain,19,19,2.83025,22.5167
+S_yearago,"outside, no silver jump >10%",F_avg4,19,19,2.62157,22.5167
+S_yearago,"outside, no silver jump >10%",F_add,18,19,3.07717,22.5167
+S_yearago,"outside, no move over 10%",form,15,16,2.91441,17.4771
+S_yearago,"outside, no move over 10%",F_plain,16,16,2.03274,17.4771
+S_yearago,"outside, no move over 10%",F_avg4,16,16,2.12819,17.4771
+S_yearago,"outside, no move over 10%",F_add,15,16,2.8838,17.4771
+S_growth,outside 2020-23,form,26,26,2.80374,23.0066
+S_growth,outside 2020-23,F_plain,25,26,3.49494,23.0066
+S_growth,outside 2020-23,F_avg4,25,26,2.61522,23.0066
+S_growth,outside 2020-23,F_add,25,26,2.62643,23.0066
+S_growth,last 8,form,8,8,4.39104,32.8492
+S_growth,last 8,F_plain,8,8,8.12532,32.8492
+S_growth,last 8,F_avg4,8,8,5.04516,32.8492
+S_growth,last 8,F_add,8,8,3.90662,32.8492
+S_growth,"outside, before last 8",form,18,18,2.09828,18.6321
+S_growth,"outside, before last 8",F_plain,17,18,1.43699,18.6321
+S_growth,"outside, before last 8",F_avg4,17,18,1.53525,18.6321
+S_growth,"outside, before last 8",F_add,17,18,2.05746,18.6321
+S_growth,"outside, not seen",form,17,17,2.19629,20.0766
+S_growth,"outside, not seen",F_plain,16,17,2.43215,20.0766
+S_growth,"outside, not seen",F_avg4,16,17,1.79377,20.0766
+S_growth,"outside, not seen",F_add,16,17,1.8542,20.0766
+S_growth,"last 8, not seen",form,5,5,2.7333,30.1853
+S_growth,"last 8, not seen",F_plain,5,5,5.13357,30.1853
+S_growth,"last 8, not seen",F_avg4,5,5,2.69708,30.1853
+S_growth,"last 8, not seen",F_add,5,5,1.66366,30.1853
+S_growth,all,form,26,26,2.80374,23.0066
+S_growth,all,F_plain,25,26,3.49494,23.0066
+S_growth,all,F_avg4,25,26,2.61522,23.0066
+S_growth,all,F_add,25,26,2.62643,23.0066
+S_growth,2020-23,form,0,0,,
+S_growth,2020-23,F_plain,0,0,,
+S_growth,2020-23,F_avg4,0,0,,
+S_growth,2020-23,F_add,0,0,,
+S_growth,2015 to 2017,form,10,10,2.42226,19.8917
+S_growth,2015 to 2017,F_plain,10,10,1.66719,19.8917
+S_growth,2015 to 2017,F_avg4,10,10,1.78753,19.8917
+S_growth,2015 to 2017,F_add,10,10,2.32757,19.8917
+S_growth,2018 and 2019,form,5,5,2.38116,16.0938
+S_growth,2018 and 2019,F_plain,4,5,1.73497,16.0938
+S_growth,2018 and 2019,F_avg4,4,5,1.8071,16.0938
+S_growth,2018 and 2019,F_add,4,5,2.4957,16.0938
+S_growth,2024 on,form,11,11,3.34263,28.9805
+S_growth,2024 on,F_plain,11,11,5.95652,28.9805
+S_growth,2024 on,F_avg4,11,11,3.73499,28.9805
+S_growth,2024 on,F_add,11,11,2.95755,28.9805
+S_growth,"outside, no mine changes",form,21,21,2.50128,20.8523
+S_growth,"outside, no mine changes",F_plain,20,21,2.09054,20.8523
+S_growth,"outside, no mine changes",F_avg4,20,21,1.94467,20.8523
+S_growth,"outside, no mine changes",F_add,20,21,2.37579,20.8523
+S_growth,"outside, no silver jump >10%",form,19,19,3.22642,25.0098
+S_growth,"outside, no silver jump >10%",F_plain,19,19,2.83025,25.0098
+S_growth,"outside, no silver jump >10%",F_avg4,19,19,2.62157,25.0098
+S_growth,"outside, no silver jump >10%",F_add,19,19,3.07717,25.0098
+S_growth,"outside, no move over 10%",form,16,16,2.91441,21.597
+S_growth,"outside, no move over 10%",F_plain,16,16,2.03274,21.597
+S_growth,"outside, no move over 10%",F_avg4,16,16,2.12819,21.597
+S_growth,"outside, no move over 10%",F_add,16,16,2.8838,21.597
+S_avg2y,outside 2020-23,form,22,23,2.76964,32.533
+S_avg2y,outside 2020-23,F_plain,23,23,3.71888,32.533
+S_avg2y,outside 2020-23,F_avg4,22,23,2.72389,32.533
+S_avg2y,outside 2020-23,F_add,22,23,2.56083,32.533
+S_avg2y,last 8,form,8,8,4.39104,52.2212
+S_avg2y,last 8,F_plain,8,8,8.12532,52.2212
+S_avg2y,last 8,F_avg4,8,8,5.04516,52.2212
+S_avg2y,last 8,F_add,8,8,3.90662,52.2212
+S_avg2y,"outside, before last 8",form,14,15,1.90489,22.0326
+S_avg2y,"outside, before last 8",F_plain,15,15,1.36878,22.0326
+S_avg2y,"outside, before last 8",F_avg4,14,15,1.48589,22.0326
+S_avg2y,"outside, before last 8",F_add,14,15,1.84307,22.0326
+S_avg2y,"outside, not seen",form,15,15,2.20379,32.3792
+S_avg2y,"outside, not seen",F_plain,15,15,2.54301,32.3792
+S_avg2y,"outside, not seen",F_avg4,14,15,1.86823,32.3792
+S_avg2y,"outside, not seen",F_add,15,15,1.81285,32.3792
+S_avg2y,"last 8, not seen",form,5,5,2.7333,54.4195
+S_avg2y,"last 8, not seen",F_plain,5,5,5.13357,54.4195
+S_avg2y,"last 8, not seen",F_avg4,5,5,2.69708,54.4195
+S_avg2y,"last 8, not seen",F_add,5,5,1.66366,54.4195
+S_avg2y,all,form,22,23,2.76964,32.533
+S_avg2y,all,F_plain,23,23,3.71888,32.533
+S_avg2y,all,F_avg4,22,23,2.72389,32.533
+S_avg2y,all,F_add,22,23,2.56083,32.533
+S_avg2y,2020-23,form,0,0,,
+S_avg2y,2020-23,F_plain,0,0,,
+S_avg2y,2020-23,F_avg4,0,0,,
+S_avg2y,2020-23,F_add,0,0,,
+S_avg2y,2015 to 2017,form,7,7,2.1467,26.1709
+S_avg2y,2015 to 2017,F_plain,7,7,1.61968,26.1709
+S_avg2y,2015 to 2017,F_avg4,6,7,1.78989,26.1709
+S_avg2y,2015 to 2017,F_add,7,7,1.98393,26.1709
+S_avg2y,2018 and 2019,form,4,5,2.38116,17.793
+S_avg2y,2018 and 2019,F_plain,5,5,1.73497,17.793
+S_avg2y,2018 and 2019,F_avg4,5,5,1.8071,17.793
+S_avg2y,2018 and 2019,F_add,4,5,2.4957,17.793
+S_avg2y,2024 on,form,11,11,3.34263,43.2816
+S_avg2y,2024 on,F_plain,11,11,5.95652,43.2816
+S_avg2y,2024 on,F_avg4,11,11,3.73499,43.2816
+S_avg2y,2024 on,F_add,11,11,2.95755,43.2816
+S_avg2y,"outside, no mine changes",form,17,18,2.40729,28.1194
+S_avg2y,"outside, no mine changes",F_plain,18,18,2.14262,28.1194
+S_avg2y,"outside, no mine changes",F_avg4,17,18,1.97178,28.1194
+S_avg2y,"outside, no mine changes",F_add,17,18,2.25019,28.1194
+S_avg2y,"outside, no silver jump >10%",form,15,16,3.25664,29.3283
+S_avg2y,"outside, no silver jump >10%",F_plain,16,16,3.02754,29.3283
+S_avg2y,"outside, no silver jump >10%",F_avg4,16,16,2.77899,29.3283
+S_avg2y,"outside, no silver jump >10%",F_add,15,16,3.06738,29.3283
+S_avg2y,"outside, no move over 10%",form,12,13,2.87961,22.2082
+S_avg2y,"outside, no move over 10%",F_plain,13,13,2.09151,22.2082
+S_avg2y,"outside, no move over 10%",F_avg4,13,13,2.20807,22.2082
+S_avg2y,"outside, no move over 10%",F_add,12,13,2.82713,22.2082
+S_price,outside 2020-23,form,24,26,2.80374,14.7075
+S_price,outside 2020-23,F_plain,22,26,3.49494,14.7075
+S_price,outside 2020-23,F_avg4,24,26,2.61522,14.7075
+S_price,outside 2020-23,F_add,24,26,2.62643,14.7075
+S_price,last 8,form,7,8,4.39104,17.8584
+S_price,last 8,F_plain,6,8,8.12532,17.8584
+S_price,last 8,F_avg4,7,8,5.04516,17.8584
+S_price,last 8,F_add,7,8,3.90662,17.8584
+S_price,"outside, before last 8",form,17,18,2.09828,13.307
+S_price,"outside, before last 8",F_plain,16,18,1.43699,13.307
+S_price,"outside, before last 8",F_avg4,17,18,1.53525,13.307
+S_price,"outside, before last 8",F_add,17,18,2.05746,13.307
+S_price,"outside, not seen",form,17,17,2.19629,15.0152
+S_price,"outside, not seen",F_plain,16,17,2.43215,15.0152
+S_price,"outside, not seen",F_avg4,17,17,1.79377,15.0152
+S_price,"outside, not seen",F_add,17,17,1.8542,15.0152
+S_price,"last 8, not seen",form,5,5,2.7333,21.9827
+S_price,"last 8, not seen",F_plain,5,5,5.13357,21.9827
+S_price,"last 8, not seen",F_avg4,5,5,2.69708,21.9827
+S_price,"last 8, not seen",F_add,5,5,1.66366,21.9827
+S_price,all,form,25,27,2.89879,17.1193
+S_price,all,F_plain,23,27,3.51209,17.1193
+S_price,all,F_avg4,24,26,2.61522,14.7075
+S_price,all,F_add,25,27,2.76872,17.1193
+S_price,2020-23,form,1,1,5.36994,79.828
+S_price,2020-23,F_plain,1,1,3.95802,79.828
+S_price,2020-23,F_avg4,0,0,,
+S_price,2020-23,F_add,1,1,6.46828,79.828
+S_price,2015 to 2017,form,9,10,2.42226,10.4094
+S_price,2015 to 2017,F_plain,8,10,1.66719,10.4094
+S_price,2015 to 2017,F_avg4,9,10,1.78753,10.4094
+S_price,2015 to 2017,F_add,9,10,2.32757,10.4094
+S_price,2018 and 2019,form,5,5,2.38116,14.4765
+S_price,2018 and 2019,F_plain,5,5,1.73497,14.4765
+S_price,2018 and 2019,F_avg4,5,5,1.8071,14.4765
+S_price,2018 and 2019,F_add,5,5,2.4957,14.4765
+S_price,2024 on,form,10,11,3.34263,18.7198
+S_price,2024 on,F_plain,9,11,5.95652,18.7198
+S_price,2024 on,F_avg4,10,11,3.73499,18.7198
+S_price,2024 on,F_add,10,11,2.95755,18.7198
+S_price,"outside, no mine changes",form,19,21,2.50128,14.3691
+S_price,"outside, no mine changes",F_plain,18,21,2.09054,14.3691
+S_price,"outside, no mine changes",F_avg4,19,21,1.94467,14.3691
+S_price,"outside, no mine changes",F_add,19,21,2.37579,14.3691
+S_price,"outside, no silver jump >10%",form,17,19,3.22642,14.1344
+S_price,"outside, no silver jump >10%",F_plain,16,19,2.83025,14.1344
+S_price,"outside, no silver jump >10%",F_avg4,17,19,2.62157,14.1344
+S_price,"outside, no silver jump >10%",F_add,17,19,3.07717,14.1344
+S_price,"outside, no move over 10%",form,15,16,2.91441,14.0511
+S_price,"outside, no move over 10%",F_plain,14,16,2.03274,14.0511
+S_price,"outside, no move over 10%",F_avg4,15,16,2.12819,14.0511
+S_price,"outside, no move over 10%",F_add,15,16,2.8838,14.0511
