@@ -126,7 +126,7 @@ Save by hand unless the owner clears scripts:
 
 ## Access: the regulator's terms need a ruling
 
-`results.md` said the terms were not found. They are linked at the foot of the pages the author saved.
+`results.md` said the terms were not found. They are linked on the pages the author saved.
 
 - The [site terms](https://www.gov.br/anp/pt-br/acesso-a-informacao/termos-de-uso-privacidade-e-seguranca-1) allow non-profit copying if the source is named, and forbid using the content to sell services.
 - A [2021 document on its services](https://www.gov.br/anp/pt-br/acesso-a-informacao/termo-uso-politica-privacidade-lgpd.pdf) forbids robots, scrapers and any automatic collection without written permission. It describes the service mainly as log-in systems that hold personal data, so it may not be meant for open data files. That is a reading, not a ruling.
