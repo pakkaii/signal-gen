@@ -25,11 +25,11 @@ Fixed in `frozen_choices.json` before any revenue table was typed. Nothing is fi
 
 **Forecast** = share booked last quarter x (opening unbooked balance + this quarter's net sales).
 
-"Share booked" is last quarter's homes revenue over its own opening balance plus net sales. Direcional's form also handles services and sales taxes. MRV prints homes revenue after taxes with no separate services line, so those steps fall away.
+"Share booked" is last quarter's homes revenue over its own opening balance plus net sales. Direcional's steps for services and sales taxes fall away, because MRV prints homes revenue after taxes with no services line.
 
 ## Does it back the hint from Direcional?
 
-Yes, but modestly. There, the last-quarter share looked better only afterwards: miss 9.6% against 11.5%, 17 of 31 won. Here it was fixed in advance and gave the same picture: a smaller miss, just over half won.
+Yes, but modestly. There, this version was only a side version: miss 9.6% against 11.5%, 17 of 31 won. Fixed in advance here, it gave the same picture: a smaller miss, just over half won.
 
 | Version (three tried, first decides) | Miss | Won against hardest rival |
 |---|---|---|
@@ -47,7 +47,7 @@ MRV gave yearly revenue ranges covering 8 counted quarters (2024 and 2025). Spre
 
 - **One quarter matters.** Without October to December 2019, the lead over the hardest rival shrinks from 19% to 12% (6.2% against 7.0%). That still passes the 10% line, as does leaving out any other single quarter.
 - **Two quarters matter more.** Without the rival's two worst quarters against us, it is 6.3% against 6.5%: a near tie. Against "same as last quarter", dropping its two worst still leaves 6.1% against 7.1%.
-- **Luck.** Redrawing the 31 quarters at random, the lead over the hardest rival vanishes in 11% of draws and falls below the 10% line in 27%.
+- **Luck.** In random redraws of the 31 quarters, the lead vanishes 11% of the time and falls below the 10% line 27% of the time.
 - **Without 2018** (new accounting rules): 17 of 27, 5.9% against 8.0%.
 - **It runs low** in 20 of 31 quarters. July to September 2026 was a record 3,411 million reais; the formula said 2,877. Right direction, far too small.
 
@@ -58,12 +58,11 @@ MRV gave yearly revenue ranges covering 8 counted quarters (2024 and 2025). Spre
 - **Early notice.** One for every quarter scored, at MRV's share. Net sales are printed from April to June 2016. For the five quarters before that, gross sales were cut by the previous quarter's cancellation rate.
 - **Joint ventures** are in the sales but not in revenue or the balance.
 - **Unusual sales.** Two block sales to São Paulo city (2023 and 2024) stay in. So does a late-2019 sale of rental blocks to a fund, because the notice gave no amount.
-- **Sales of customer loans** go mostly to financial results. In 2021 and 2025 they lifted revenue by 26 to 41 million reais a quarter where disclosed. Left in.
 
 ## Weak points
 
-- **The meaning of a "sale" changed.** MRV moved in stages to counting a sale only once the bank loan is signed. In late 2025 it also restated two earlier quarters down by 1% and 4%. First prints are used.
-- **Read by eye.** Most tables are pictures. The typed figures were compared with the company's own later data file; every gap over 0.5% has a known cause (scope or restatement).
+- **The meaning of a "sale" changed.** MRV moved in stages to counting a sale only once the bank loan is signed. It later restated sales for two 2025 quarters down by 1% and 4%. First prints are used.
+- **Read by eye.** Most tables are pictures. Where MRV's later data file has the same figure, it agrees, bar gaps with a known cause (scope or restatement).
 - **Four uncounted figures were worked out**: two revenues by subtraction, two balances from a printed margin (`frozen_amendment.json`).
 - **Figures seen.** Homes revenue for six quarters (2024 and later) was in view before the rules were fixed. Without them it wins 13 of 25, 6.7% against 8.0%.
 - **Not compared with analysts' forecasts.** This verdict needs an independent review before anything is built.
