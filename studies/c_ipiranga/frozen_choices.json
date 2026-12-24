@@ -1,0 +1,60 @@
+{
+ "written": "25 December 2026, before the reported figures were put in a table, before any forecast was computed and before any litres were set beside a reported figure.",
+ "sister_study": "studies/c_vibra. Same formula, products, prices, forecast date and counted quarters. Every change is listed under 'changes_from_vibra'. The form is therefore not a fresh choice: it was already known to have won 11 of 11 for Vibra on these same quarters.",
+ "seen": "Figures for Ipiranga seen before this file: the results table of the 3Q26 release (3Q26, 3Q25 and 2Q26, nine months of 2026 and of 2025, from which 1Q26 follows) with the company's own volumes for them, and 3Q20 in a web search summary. So 4 of the 11 counted quarters, all among the last 8 (3Q25, 1Q26, 2Q26, 3Q26). Also Ultrapar's consolidated revenue rounded to R$ billion for 1Q24, 2Q24, 2Q25 and 1Q26. Yearly litres by company name in the regulator's files (signal only). All of Vibra's results and misses.",
+ "company": "Ultrapar Participacoes (B3: UGPA3), fuel segment Ipiranga.",
+ "figure": "Net revenues of the Ipiranga segment for the quarter, R$ million, as first printed in the segment table of Ultrapar's results release. It is before removing sales between segments. It includes convenience shops, lubricants (Iconic, consolidated since December 2017) and small resellers bought (Neodiesel, Neoagro from November 2025).",
+ "definition_changes": "The 1Q24 release moves the loyalty app (abastece ai, now KMV) back into Ipiranga and prints 2023 again on that basis. The forecast for 1Q24 still starts from 4Q23 as first printed, because that is what was in print on the forecast date; the score with 4Q23 as printed again is shown as a robustness line. Extrafarma was its own segment and is not in the figure. No other change of the segment was found in the release pages read. Any found while collecting is written in revenue.csv; it does not change which quarters count.",
+ "when_is_the_sale_booked": "When the fuel is delivered, as for Vibra. The regulator's file counts the distributor's own invoiced deliveries by month.",
+ "signal": {
+  "volumes": "The regulator's sales files already saved by the Vibra study (liquidos.zip: Gasolina C, Etanol Hidratado, Diesel B, Oleo Combustivel). Rows whose company name contains IPIRANGA. From 2010 the only such name is IPIRANGA PRODUTOS DE PETROLEO S.A; the two older firms (Companhia Brasileira de Petroleo Ipiranga, Distribuidora de Produtos de Petroleo Ipiranga) end in 2009, in today's file and in the copy of early 2022 alike, so history is not relabelled for Ipiranga. Purchases: DNP was bought in 2010 and ended in 2011; the purchase of Ale was blocked in 2017 and Ale stays outside. Both statements about purchases are general knowledge, not checked; neither touches the quarters used (Ale is still a separate name in the file in 2026). Small resellers (TRR) are not distributors and are in another file.",
+  "prices": "Identical to c_vibra/prices.csv: national monthly average pump prices for petrol, ethanol and diesel (mean of the two diesel grades), producer price for fuel oil.",
+  "missing_month": "Mean of the months present in the quarter (September 2020), as for Vibra."
+ },
+ "main_formula": "forecast = Ipiranga's reported figure of last quarter x B(this quarter) / B(last quarter), where B = sum over the three months and the products of Ipiranga's m3 x that month's price. Nothing fitted. Last quarter's ratio, for the same reason as for Vibra: taxes and margins move with the rules, the season is already in litres and prices.",
+ "side_versions": {
+  "a_volume_only": "last quarter's figure x own total m3 / own total m3 last quarter",
+  "b_year_ago_ratio": "year-ago figure x B / B a year ago x last quarter's ratio of actual yearly growth to growth in B",
+  "c_vibra_litres": "as the main formula with Vibra's m3 of the same four products in place of Ipiranga's. Tells whether Ipiranga's own litres matter. Replaces Vibra's side version 'whole market', which is now a named rival."
+ },
+ "simple_forecasts": {
+  "last_quarter": "same as last quarter",
+  "year_ago": "same as the quarter a year ago",
+  "year_ago_growth": "year ago x last quarter's yearly growth",
+  "diesel_price": "last quarter x change in the average diesel pump price",
+  "last_volume_new_price": "last quarter's litres by product at this quarter's prices",
+  "national_litres_price": "last quarter x (national m3 by product x price) / (the same last quarter). The harder rival the Vibra reviewer asked for. It needs no litres of Ipiranga's own.",
+  "guidance": "included for any quarter where the company printed a number for Ipiranga's revenue beforehand; none found so far"
+ },
+ "hardest": "The named rival with the smallest average miss over the counted quarters on which all exist, national_litres_price included. The result against the Vibra study's five rivals alone is printed beside it, for comparison only.",
+ "vibra_result_as_input": "Not used. Vibra reports in the first half of the second month after the quarter, always after our forecast date of the 25th of the first month.",
+ "forecast_date": "The 25th of the month after the quarter ends, as for Vibra.",
+ "sets": {
+  "A_counted": "1Q24 to 3Q26, 11 quarters, the same as for Vibra.",
+  "C_information": "2Q21 to 4Q23, information only: 2020 to 2023 never counts.",
+  "2015_to_2019": "Cannot be scored. Quartr holds quarterly releases only from 1Q21, and yearly reports before that. The company's own site (ri.ultra.com.br) answered 403 to the request for its robots file, so it was left alone, and so were its files on the MZ file host. www.sec.gov is barred. No rule for these quarters is therefore needed or written.",
+  "warned": "4Q25 and 1Q26 count, as in the sister study, but are flagged and the score is also given without them: a copy of the regulator's page updated on 7 May 2026 says the open data on liquid fuels had errors from October 2025 on and would be corrected. The warning is not on the copies updated 2 February and 23 March 2026 and is gone from the one updated 3 August 2026. What the file showed in January and April 2026 cannot be recovered."
+ },
+ "timing_evidence": "Listed per quarter in timing.csv, written before scoring. New here: the regulator's national sales page was updated on 28 March, 30 July and 30 December 2024.",
+ "timing_before_2020": "Found, for the record: the regulator printed monthly tables of fuel delivered by producers TO each distributor (petrol and diesel before blending, fuel oil, jet) from 2016 to May 2019. January to March 2019 was in print on 26 April 2019 and May 2019 on 25 June 2019. After that no new month appears in copies up to February 2020. These are purchases, not sales, and no revenue figures can be read for those years, so they are not scored.",
+ "robustness_fixed_now": [
+  "last month of both quarters left out",
+  "fuel oil left out",
+  "pump prices less a fixed R$0.60 a litre",
+  "4Q23 as printed again in the 1Q24 release",
+  "without figures seen before",
+  "without the two quarters under the regulator's warning",
+  "each counted quarter dropped in turn"
+ ],
+ "separate_evidence_test": "Fixed now: correlation over the counted quarters of the two companies' revenue growth and of the two formulas' misses, the formula against national_litres_price, and side version c. If the formula does not beat national litres x price and Vibra's litres clearly, Ipiranga is the same price and market move counted again.",
+ "changes_from_vibra": [
+  "Jet fuel is left out of B, of the national litres and of Vibra's litres in side version c: Ipiranga sells none (its total in the file is zero).",
+  "The rival national_litres_price is added, on the four products Ipiranga sells.",
+  "Side version c is Vibra's litres instead of the whole market.",
+  "Revenue is a segment's, so no split of electricity is needed.",
+  "2018 to 2019 is not scored: no permitted quarterly figures.",
+  "4Q25 and 1Q26 flagged for the regulator's warning, which the Vibra study had not noticed."
+ ],
+ "verdict_rule": "Fewer than 12 counted quarters, so no verdict better than 'too few quarters to judge' is possible. If set A fails so badly that a twelfth quarter could not lift it to 'build with caution' (at least half won and average miss at least 10% smaller than the hardest), the verdict is skip. The record is still set against the usual bar (70% won, 5 of last 8, smaller miss, real lead) and stated.",
+ "release_dates": "The date printed on the first page of the release."
+}
