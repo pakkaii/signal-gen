@@ -11,7 +11,8 @@ def get(url, dest):
     return b.decode('utf-8', 'replace')
 def links(page, base):
     for h, t in re.findall(r'(?s)<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', page): yield urllib.parse.urljoin(base, html.unescape(h)), html.unescape(re.sub(r'<[^>]+>|\s+', '', t))
-if sys.argv[1] == 'city':
+if __name__ != '__main__': pass
+elif sys.argv[1] == 'city':
     seen = set()
     for u, t in links(get(B + '1034823/index.html', 'city_yearidx.html'), B + '1034823/index.html'):
         m = re.match(r'(令和|平成)(元|\d+)年名古屋市中央卸売市場取扱高', t)

@@ -44,3 +44,215 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-24T11:51:42+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034823/1043346.html,200,78981,"Thu, 24 Dec 2026 10:08:07 GMT",data/pages/year_2014.html
 2026-12-24T11:51:53+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034823/1042781.html,200,78981,"Thu, 24 Dec 2026 10:08:07 GMT",data/pages/year_2013.html
 2026-12-24T11:52:04+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1046051/index.html,200,47929,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/months_2026.html
+2026-12-24T11:52:16+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1046051/1048954.html,200,58114,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202603.html
+2026-12-24T11:52:16+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/2217.html,200,39984,,data/co/post_2217.html
+2026-12-24T11:52:27+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1046051/1051542.html,200,58109,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202606.html
+2026-12-24T11:52:29+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/2178.html,200,39957,,data/co/post_2178.html
+2026-12-24T11:52:38+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1046051/1054545.html,200,58109,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202609.html
+2026-12-24T11:52:41+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/2148.html,200,39646,,data/co/post_2148.html
+2026-12-24T11:52:50+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1034826/index.html,200,48120,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/months_2025.html
+2026-12-24T11:52:53+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/2091.html,200,39953,,data/co/post_2091.html
+2026-12-24T11:53:01+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1034826/1033662.html,200,58039,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202503.html
+2026-12-24T11:53:05+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/2067.html,200,39943,,data/co/post_2067.html
+2026-12-24T11:53:12+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1034826/1036225.html,200,58054,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202506.html
+2026-12-24T11:53:18+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/2049.html,200,39947,,data/co/post_2049.html
+2026-12-24T11:53:24+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1034826/1041444.html,200,58040,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202509.html
+2026-12-24T11:53:29+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/2014.html,200,39646,,data/co/post_2014.html
+2026-12-24T11:53:35+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1034826/1044961.html,200,58049,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202512.html
+2026-12-24T11:53:41+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1989.html,200,39945,,data/co/post_1989.html
+2026-12-24T11:53:46+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016175/index.html,200,48120,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/months_2024.html
+2026-12-24T11:53:53+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1970.html,200,40241,,data/co/post_1970.html
+2026-12-24T11:53:58+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016175/1016185.html,200,58037,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202403.html
+2026-12-24T11:54:05+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1943.html,200,39964,,data/co/post_1943.html
+2026-12-24T11:54:09+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016175/1016182.html,200,58042,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202406.html
+2026-12-24T11:54:17+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1910.html,200,39660,,data/co/post_1910.html
+2026-12-24T11:54:20+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016175/1016179.html,200,58038,"Thu, 24 Dec 2026 10:08:11 GMT",data/pages/month_202409.html
+2026-12-24T11:54:29+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1882.html,200,39948,,data/co/post_1882.html
+2026-12-24T11:54:32+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016175/1016176.html,200,58053,"Thu, 24 Dec 2026 10:08:11 GMT",data/pages/month_202412.html
+2026-12-24T11:54:41+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1880.html,200,41262,,data/co/post_1880.html
+2026-12-24T11:54:43+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016188/index.html,200,48120,"Thu, 24 Dec 2026 10:08:11 GMT",data/pages/months_2023.html
+2026-12-24T11:54:53+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1878.html,200,41262,,data/co/post_1878.html
+2026-12-24T11:54:54+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016188/1016198.html,200,58028,"Thu, 24 Dec 2026 10:08:11 GMT",data/pages/month_202303.html
+2026-12-24T11:55:05+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1873.html,200,41028,,data/co/post_1873.html
+2026-12-24T11:55:06+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016188/1016195.html,200,58038,"Thu, 24 Dec 2026 10:08:11 GMT",data/pages/month_202306.html
+2026-12-24T11:55:17+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016188/1016192.html,200,58038,"Thu, 24 Dec 2026 10:08:11 GMT",data/pages/month_202309.html
+2026-12-24T11:55:17+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1871.html,200,41243,,data/co/post_1871.html
+2026-12-24T11:55:28+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016188/1016189.html,200,58049,"Thu, 24 Dec 2026 10:08:11 GMT",data/pages/month_202312.html
+2026-12-24T11:55:29+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1803.html,200,39280,,data/co/post_1803.html
+2026-12-24T11:55:40+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016201/index.html,200,48120,"Thu, 24 Dec 2026 10:08:11 GMT",data/pages/months_2022.html
+2026-12-24T11:55:41+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1781.html,200,39265,,data/co/post_1781.html
+2026-12-24T11:55:51+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016201/1016211.html,200,58037,"Thu, 24 Dec 2026 10:08:11 GMT",data/pages/month_202203.html
+2026-12-24T11:55:53+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1748.html,200,40052,,data/co/post_1748.html
+2026-12-24T11:56:02+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016201/1016208.html,200,58038,"Thu, 24 Dec 2026 10:08:11 GMT",data/pages/month_202206.html
+2026-12-24T11:56:05+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1745.html,200,39049,,data/co/post_1745.html
+2026-12-24T11:56:14+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016201/1016205.html,200,58038,"Thu, 24 Dec 2026 10:08:11 GMT",data/pages/month_202209.html
+2026-12-24T11:56:17+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1720.html,200,39264,,data/co/post_1720.html
+2026-12-24T11:56:25+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016201/1016202.html,200,58049,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/month_202212.html
+2026-12-24T11:56:29+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1683.html,200,39267,,data/co/post_1683.html
+2026-12-24T11:56:36+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016214/index.html,200,48120,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/months_2021.html
+2026-12-24T11:56:42+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1606.html,200,39269,,data/co/post_1606.html
+2026-12-24T11:56:48+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016214/1016224.html,200,58038,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/month_202103.html
+2026-12-24T11:56:54+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1582.html,200,39669,,data/co/post_1582.html
+2026-12-24T11:56:59+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016214/1016221.html,200,58343,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/month_202106.html
+2026-12-24T11:57:06+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1578.html,200,39042,,data/co/post_1578.html
+2026-12-24T11:57:10+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016214/1016218.html,200,58218,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/month_202109.html
+2026-12-24T11:57:18+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1485.html,200,39277,,data/co/post_1485.html
+2026-12-24T11:57:22+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016214/1016215.html,200,58049,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/month_202112.html
+2026-12-24T11:57:30+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1462.html,200,39281,,data/co/post_1462.html
+2026-12-24T11:57:33+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016227/index.html,200,48120,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/months_2020.html
+2026-12-24T11:57:42+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1373.html,200,39042,,data/co/post_1373.html
+2026-12-24T11:57:44+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016227/1016237.html,200,58383,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/month_202003.html
+2026-12-24T11:57:54+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1340.html,200,39309,,data/co/post_1340.html
+2026-12-24T11:57:55+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016227/1016234.html,200,58383,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/month_202006.html
+2026-12-24T11:58:06+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1319.html,200,39128,,data/co/post_1319.html
+2026-12-24T11:58:07+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016227/1016231.html,200,58038,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/month_202009.html
+2026-12-24T11:58:18+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1317.html,200,39275,,data/co/post_1317.html
+2026-12-24T11:58:18+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016227/1016228.html,200,58049,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/month_202012.html
+2026-12-24T11:58:29+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016240/index.html,200,48541,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/months_2019.html
+2026-12-24T11:58:30+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1268.html,200,39275,,data/co/post_1268.html
+2026-12-24T11:58:41+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016240/1016250.html,200,58228,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/month_201903.html
+2026-12-24T11:58:42+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1216.html,200,39041,,data/co/post_1216.html
+2026-12-24T11:58:52+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016240/1016247.html,200,58257,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/month_201906.html
+2026-12-24T11:58:54+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1207.html,200,39307,,data/co/post_1207.html
+2026-12-24T11:59:03+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016240/1016244.html,200,58257,"Thu, 24 Dec 2026 10:08:12 GMT",data/pages/month_201909.html
+2026-12-24T11:59:06+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1176.html,200,39314,,data/co/post_1176.html
+2026-12-24T11:59:15+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016240/1016241.html,200,58268,"Thu, 24 Dec 2026 10:08:13 GMT",data/pages/month_201912.html
+2026-12-24T11:59:18+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1174.html,200,39617,,data/co/post_1174.html
+2026-12-24T11:59:26+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016252.html,200,50290,"Thu, 24 Dec 2026 10:08:13 GMT",data/pages/months_2018.html
+2026-12-24T11:59:30+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1137.html,200,39313,,data/co/post_1137.html
+2026-12-24T11:59:37+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016253.html,200,50291,"Thu, 24 Dec 2026 10:08:13 GMT",data/pages/months_2017.html
+2026-12-24T11:59:42+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1126.html,200,39007,,data/co/post_1126.html
+2026-12-24T11:59:49+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016254.html,200,50291,"Thu, 24 Dec 2026 10:08:13 GMT",data/pages/months_2016.html
+2026-12-24T11:59:54+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1121.html,200,39445,,data/co/post_1121.html
+2026-12-24T12:00:00+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016255.html,200,50291,"Thu, 24 Dec 2026 10:08:13 GMT",data/pages/months_2015.html
+2026-12-24T12:00:05+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1093.html,200,39275,,data/co/post_1093.html
+2026-12-24T12:00:11+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1016256.html,200,50291,"Thu, 24 Dec 2026 10:08:13 GMT",data/pages/months_2014.html
+2026-12-24T12:00:17+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1063.html,200,39275,,data/co/post_1063.html
+2026-12-24T12:00:29+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1039.html,200,39275,,data/co/post_1039.html
+2026-12-24T12:00:41+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/1001.html,200,38994,,data/co/post_1001.html
+2026-12-24T12:00:50+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/043/346/2014f05_suisan_oroshibetsu.xlsx,200,14855,"Thu, 20 Nov 2025 01:43:53 GMT",data/city/y2014.xlsx
+2026-12-24T12:00:54+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/988.html,200,39261,,data/co/post_988.html
+2026-12-24T12:01:01+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/043/579/2015f05_suisan_oroshibetsu.xlsx,200,14834,"Wed, 26 Nov 2025 02:07:16 GMT",data/city/y2015.xlsx
+2026-12-24T12:01:06+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/964.html,200,39257,,data/co/post_964.html
+2026-12-24T12:01:13+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/043/595/2016f05_suisan_oroshibetsu.xlsx,200,14844,"Wed, 26 Nov 2025 05:36:12 GMT",data/city/y2016.xlsx
+2026-12-24T12:01:18+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/929.html,200,39257,,data/co/post_929.html
+2026-12-24T12:01:24+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/043/596/2017f05_suisan_oroshibetsu.xlsx,200,14845,"Wed, 26 Nov 2025 05:38:28 GMT",data/city/y2017.xlsx
+2026-12-24T12:01:30+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/865.html,200,38974,,data/co/post_865.html
+2026-12-24T12:01:35+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/043/597/2018f05_suisan_oroshibetsu.xlsx,200,14851,"Thu, 27 Nov 2025 05:07:54 GMT",data/city/y2018.xlsx
+2026-12-24T12:01:42+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/142.html,200,39242,,data/co/post_142.html
+2026-12-24T12:01:47+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/147/2019f05_sui_orosibet.xlsx,200,17756,"Tue, 18 Mar 2025 07:28:41 GMT",data/city/y2019.xlsx
+2026-12-24T12:01:55+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/144.html,200,39242,,data/co/post_144.html
+2026-12-24T12:01:58+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/146/2020f05_sui_orosibet.xlsx,200,17780,"Tue, 18 Mar 2025 07:28:22 GMT",data/city/y2020.xlsx
+2026-12-24T12:02:06+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/146.html,200,39242,,data/co/post_146.html
+2026-12-24T12:02:09+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/145/2021f05_sui_orosibet.xlsx,200,16782,"Tue, 18 Mar 2025 07:28:04 GMT",data/city/y2021.xlsx
+2026-12-24T12:02:19+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/152.html,200,39242,,data/co/post_152.html
+2026-12-24T12:02:20+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/144/2022f05_sui_orosibet.xlsx,200,16793,"Tue, 18 Mar 2025 07:27:45 GMT",data/city/y2022.xlsx
+2026-12-24T12:02:31+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/155.html,200,39242,,data/co/post_155.html
+2026-12-24T12:02:32+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/143/2023f05_sui_orosibet.xlsx,200,16807,"Tue, 18 Mar 2025 07:27:27 GMT",data/city/y2023.xlsx
+2026-12-24T12:02:42+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/157.html,200,39242,,data/co/post_157.html
+2026-12-24T12:02:43+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/142/2024f05_sui_orosibet.xlsx,200,16535,"Tue, 20 May 2025 08:37:19 GMT",data/city/y2024.xlsx
+2026-12-24T12:02:54+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1046051/1046052.html,200,58114,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202601.html
+2026-12-24T12:02:54+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/181.html,200,38974,,data/co/post_181.html
+2026-12-24T12:03:05+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1046051/1047245.html,200,58115,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202602.html
+2026-12-24T12:03:06+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/183.html,200,39288,,data/co/post_183.html
+2026-12-24T12:03:17+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1046051/1050288.html,200,58288,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202604.html
+2026-12-24T12:03:18+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/188.html,200,39288,,data/co/post_188.html
+2026-12-24T12:03:28+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1046051/1050596.html,200,58161,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202605.html
+2026-12-24T12:03:39+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1046051/1052374.html,200,58109,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202607.html
+2026-12-24T12:03:47+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2026/11/k6mozc28sh3yc7vnawr35.pdf,200,255639,"Fri, 13 Nov 2026 07:05:19 GMT",data/co/2026-11-13_2217_0.pdf
+2026-12-24T12:03:51+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1046051/1053667.html,200,58109,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202608.html
+2026-12-24T12:03:59+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2026/08/vjcrihox6h7bhn6jw3tuzir4bj7cm.pdf,200,229063,"Thu, 13 Aug 2026 06:03:50 GMT",data/co/2026-08-13_2178_0.pdf
+2026-12-24T12:04:02+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1046051/1055384.html,200,58121,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202610.html
+2026-12-24T12:04:11+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2026/05/r260515f38b1w6q9js.pdf,200,341956,"Fri, 15 May 2026 05:26:35 GMT",data/co/2026-05-15_2148_0.pdf
+2026-12-24T12:04:13+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/kurashi/shisetsu/1037173/1016131/1034822/1016141/1034825/1046051/1056062.html,200,58121,"Thu, 24 Dec 2026 10:08:08 GMT",data/pages/month_202611.html
+2026-12-24T12:04:23+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2026/02/47wk42fs49wfs4g7d9f89khxa.pdf,200,231992,"Fri, 13 Feb 2026 01:25:28 GMT",data/co/2026-02-13_2091_0.pdf
+2026-12-24T12:04:25+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/250/201903b04_sui_orosibet.xlsx,200,15785,"Tue, 18 Mar 2025 07:38:25 GMT",data/city/m201903.xlsx
+2026-12-24T12:04:34+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2025/11/r251114dup_kkds.pdf,200,239002,"Fri, 14 Nov 2025 05:28:37 GMT",data/co/2025-11-14_2067_0.pdf
+2026-12-24T12:04:36+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/247/201906b04_sui_orosibet.xlsx,200,14892,"Tue, 18 Mar 2025 07:38:04 GMT",data/city/m201906.xlsx
+2026-12-24T12:04:46+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2025/08/r250812mN7WqQWYmYfY.pdf,200,227186,"Tue, 12 Aug 2025 06:00:18 GMT",data/co/2025-08-12_2049_0.pdf
+2026-12-24T12:04:47+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/244/201909b04_sui_orosibet.xlsx,200,14913,"Tue, 18 Mar 2025 07:37:43 GMT",data/city/m201909.xlsx
+2026-12-24T12:04:58+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2025/05/r250513ifo5ajv32ha.pdf,200,336890,"Tue, 13 May 2025 06:31:58 GMT",data/co/2025-05-13_2014_0.pdf
+2026-12-24T12:04:58+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/241/201912b04_sui_orosibet.xlsx,200,14899,"Tue, 18 Mar 2025 07:37:22 GMT",data/city/m201912.xlsx
+2026-12-24T12:05:09+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/237/202003b04_sui_orosibet.xlsx,200,14903,"Tue, 18 Mar 2025 07:37:01 GMT",data/city/m202003.xlsx
+2026-12-24T12:05:10+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2025/02/r250214p7hb82djda.pdf,200,270154,"Thu, 13 Feb 2025 11:33:46 GMT",data/co/2025-02-14_1989_0.pdf
+2026-12-24T12:05:21+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/234/202006b04_sui_orosibet.xlsx,200,14908,"Tue, 18 Mar 2025 07:36:40 GMT",data/city/m202006.xlsx
+2026-12-24T12:05:22+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2024/11/r241114_ppfhd.pdf,200,250324,"Thu, 14 Nov 2024 07:05:39 GMT",data/co/2024-11-14_1970_0.pdf
+2026-12-24T12:05:32+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/231/202009b04_sui_orosibet.xlsx,200,14902,"Tue, 18 Mar 2025 07:36:18 GMT",data/city/m202009.xlsx
+2026-12-24T12:05:34+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2024/08/r240813_jfdieejd4d.pdf,200,263247,"Tue, 13 Aug 2024 07:05:34 GMT",data/co/2024-08-13_1943_0.pdf
+2026-12-24T12:05:43+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/228/202012b04_sui_orosibet.xlsx,200,14878,"Tue, 18 Mar 2025 07:35:58 GMT",data/city/m202012.xlsx
+2026-12-24T12:05:46+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2024/05/9e6017a4fa51b59ed5e54a0795e539eb.pdf,200,353436,"Tue, 14 May 2024 05:08:31 GMT",data/co/2024-05-14_1910_0.pdf
+2026-12-24T12:05:54+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/224/202103b04_sui_orosibet.xlsx,200,14892,"Tue, 18 Mar 2025 07:35:36 GMT",data/city/m202103.xlsx
+2026-12-24T12:05:58+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2024/04/5_r20240415_b4j79amc.pdf,200,240047,"Mon, 15 Apr 2024 07:03:04 GMT",data/co/2024-04-15_1882_0.pdf
+2026-12-24T12:06:05+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/221/202106b04_sui_orosibet.xlsx,200,14910,"Tue, 18 Mar 2025 07:35:15 GMT",data/city/m202106.xlsx
+2026-12-24T12:06:09+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2024/04/1_r20240415_k4np9eau.pdf,200,113222,"Mon, 15 Apr 2024 07:03:00 GMT",data/co/2024-04-15_1871_0.pdf
+2026-12-24T12:06:17+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/218/202109b04_sui_orosibet.xlsx,200,14881,"Tue, 18 Mar 2025 07:34:54 GMT",data/city/m202109.xlsx
+2026-12-24T12:06:21+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2023/11/r051114_jji21gdkajkjkfdsaf.pdf,200,243920,"Tue, 14 Nov 2023 06:25:45 GMT",data/co/2023-11-14_1803_0.pdf
+2026-12-24T12:06:28+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/215/202112b04_sui_orosibet.xlsx,200,14915,"Tue, 18 Mar 2025 07:34:31 GMT",data/city/m202112.xlsx
+2026-12-24T12:06:33+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2023/08/r050810clum.pdf,200,220108,"Thu, 10 Aug 2023 06:54:25 GMT",data/co/2023-08-10_1781_0.pdf
+2026-12-24T12:06:39+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/211/202203b04_sui_orosibet.xlsx,200,13669,"Tue, 18 Mar 2025 07:34:09 GMT",data/city/m202203.xlsx
+2026-12-24T12:06:45+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2023/05/r050513djiojfedlo.pdf,200,351823,"Fri, 12 May 2023 06:45:45 GMT",data/co/2023-05-12_1745_0.pdf
+2026-12-24T12:06:50+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/208/202206b04_sui_orosibet.xlsx,200,13675,"Tue, 18 Mar 2025 07:33:48 GMT",data/city/m202206.xlsx
+2026-12-24T12:06:56+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2023/02/r050214jof.pdf,200,250278,"Tue, 14 Feb 2023 07:05:33 GMT",data/co/2023-02-14_1720_0.pdf
+2026-12-24T12:07:01+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/205/202209b04_sui_orosibet.xlsx,200,13683,"Tue, 18 Mar 2025 07:33:26 GMT",data/city/m202209.xlsx
+2026-12-24T12:07:08+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2022/11/r041114_fdhpd.pdf,200,259955,"Mon, 14 Nov 2022 06:52:58 GMT",data/co/2022-11-14_1683_0.pdf
+2026-12-24T12:07:13+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/202/202212b04_sui_orosibet.xlsx,200,13677,"Tue, 18 Mar 2025 07:33:05 GMT",data/city/m202212.xlsx
+2026-12-24T12:07:20+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2022/08/r040812_zthi0rg.pdf,200,239662,"Fri, 12 Aug 2022 06:35:47 GMT",data/co/2022-08-12_1606_0.pdf
+2026-12-24T12:07:24+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/198/202303b04_sui_orosibet.xlsx,200,13663,"Tue, 18 Mar 2025 07:32:44 GMT",data/city/m202303.xlsx
+2026-12-24T12:07:32+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2022/05/r040513zku.pdf,200,373304,"Fri, 13 May 2022 01:32:24 GMT",data/co/2022-05-13_1578_0.pdf
+2026-12-24T12:07:35+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/195/202306b04_sui_orosibet.xlsx,200,13665,"Tue, 18 Mar 2025 07:32:22 GMT",data/city/m202306.xlsx
+2026-12-24T12:07:44+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2022/02/r040214_afm.pdf,200,251241,"Mon, 14 Feb 2022 06:28:51 GMT",data/co/2022-02-14_1485_0.pdf
+2026-12-24T12:07:46+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/192/202309b04_sui_orosibet.xlsx,200,13642,"Tue, 18 Mar 2025 07:32:01 GMT",data/city/m202309.xlsx
+2026-12-24T12:07:55+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2021/11/r031115_01_optc.pdf,200,264730,"Mon, 15 Nov 2021 07:25:05 GMT",data/co/2021-11-15_1462_0.pdf
+2026-12-24T12:07:57+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/189/202312b04_sui_orosibet.xlsx,200,13663,"Tue, 18 Mar 2025 07:31:39 GMT",data/city/m202312.xlsx
+2026-12-24T12:08:07+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2021/08/r210813_kof.pdf,200,284634,"Fri, 13 Aug 2021 06:41:00 GMT",data/co/2021-08-13_1401_0.pdf
+2026-12-24T12:08:08+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/185/202403b04_sui_orosibet.xlsx,200,13654,"Tue, 18 Mar 2025 07:31:18 GMT",data/city/m202403.xlsx
+2026-12-24T12:08:19+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2021/05/r030517rki.pdf,200,377011,"Mon, 17 May 2021 06:10:49 GMT",data/co/2021-05-17_1373_0.pdf
+2026-12-24T12:08:20+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/182/202406b04_sui_orosibet.xlsx,200,13665,"Tue, 18 Mar 2025 07:30:56 GMT",data/city/m202406.xlsx
+2026-12-24T12:08:31+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/179/202409b04_sui_orosibet.xlsx,200,13677,"Tue, 18 Mar 2025 07:30:35 GMT",data/city/m202409.xlsx
+2026-12-24T12:08:31+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2021/02/r030215qs.pdf,200,270844,"Mon, 15 Feb 2021 04:36:56 GMT",data/co/2021-02-15_1340_0.pdf
+2026-12-24T12:08:42+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/016/176/202412b04_sui_orosibet.xlsx,200,13666,"Tue, 18 Mar 2025 07:30:14 GMT",data/city/m202412.xlsx
+2026-12-24T12:08:43+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2020/11/r201113hp.pdf,200,282546,"Fri, 13 Nov 2020 07:38:39 GMT",data/co/2020-11-13_1317_0.pdf
+2026-12-24T12:08:53+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/033/662/202503b04_sui_orosibet.xlsx,200,13959,"Tue, 20 May 2025 12:50:48 GMT",data/city/m202503.xlsx
+2026-12-24T12:08:55+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2020/08/r200812qr.pdf,200,272813,"Wed, 12 Aug 2020 04:14:46 GMT",data/co/2020-08-12_1268_0.pdf
+2026-12-24T12:09:04+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/036/225/202506b04_sui_orosibet.xlsx,200,14098,"Wed, 06 Aug 2025 06:35:22 GMT",data/city/m202506.xlsx
+2026-12-24T12:09:07+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2020/05/r020514sr.pdf,200,391740,"Thu, 28 May 2020 06:02:36 GMT",data/co/2020-05-14_1216_0.pdf
+2026-12-24T12:09:16+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/041/444/202509b04_sui_orosibet.xlsx,200,14187,"Mon, 20 Oct 2025 00:47:30 GMT",data/city/m202509.xlsx
+2026-12-24T12:09:18+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2020/02/r020214.pdf,200,271512,"Fri, 14 Feb 2020 04:09:00 GMT",data/co/2020-02-14_1207_0.pdf
+2026-12-24T12:09:27+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/044/961/202512b04_sui_orosibet.xlsx,200,14029,"Wed, 07 Jan 2026 01:58:55 GMT",data/city/m202512.xlsx
+2026-12-24T12:09:30+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2019/11/20191111_TZ356.pdf,200,274611,"Mon, 11 Nov 2019 04:29:46 GMT",data/co/2019-11-11_1176_0.pdf
+2026-12-24T12:09:38+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/046/052/202601_excel/202601b04_sui_orosibet.xlsx,200,14020,"Thu, 05 Feb 2026 03:13:49 GMT",data/city/m202601.xlsx
+2026-12-24T12:09:42+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2019/11/20191111_TQ53Y.pdf,200,113073,"Mon, 11 Nov 2019 04:28:51 GMT",data/co/2019-11-11_1174_0.pdf
+2026-12-24T12:09:49+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/047/245/202602_excel/202602b04_sui_orosibet.xlsx,200,13992,"Wed, 04 Mar 2026 04:52:01 GMT",data/city/m202602.xlsx
+2026-12-24T12:09:54+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2019/08/20190809_F85R.pdf,200,260362,"Fri, 09 Aug 2019 05:03:52 GMT",data/co/2019-08-09_1137_0.pdf
+2026-12-24T12:10:01+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/048/954/202603_excel/202603b04_sui_orosibet.xlsx,200,14174,"Thu, 09 Apr 2026 01:50:20 GMT",data/city/m202603.xlsx
+2026-12-24T12:10:06+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2019/05/r010513.pdf,200,467641,"Mon, 13 May 2019 04:29:06 GMT",data/co/2019-05-13_1126_0.pdf
+2026-12-24T12:10:12+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/050/288/202603_excel/202604/202604b04_sui_orosibet.xlsx,200,14025,"Tue, 26 May 2026 02:08:12 GMT",data/city/m202604.xlsx
+2026-12-24T12:10:17+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2019/05/r010509.pdf,200,64175,"Thu, 09 May 2019 05:23:28 GMT",data/co/2019-05-07_1121_0.pdf
+2026-12-24T12:10:23+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/050/596/202605-2exl/202605b04_sui_orosibet.xlsx,200,14032,"Fri, 05 Jun 2026 05:09:29 GMT",data/city/m202605.xlsx
+2026-12-24T12:10:29+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2019/02/h310214.pdf,200,269794,"Thu, 14 Feb 2019 05:14:02 GMT",data/co/2019-02-14_1093_0.pdf
+2026-12-24T12:10:34+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/051/542/202606exl/202606b04_sui_orosibet.xlsx,200,14024,"Wed, 08 Jul 2026 06:02:59 GMT",data/city/m202606.xlsx
+2026-12-24T12:10:41+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2018/11/h301113.pdf,200,275289,"Tue, 13 Nov 2018 04:22:48 GMT",data/co/2018-11-13_1063_0.pdf
+2026-12-24T12:10:45+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/052/374/202607exl/202607b04_sui_orosibet.xlsx,200,14018,"Mon, 10 Aug 2026 00:33:50 GMT",data/city/m202607.xlsx
+2026-12-24T12:10:53+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2018/08/h300810.pdf,200,597615,"Fri, 10 Aug 2018 04:40:11 GMT",data/co/2018-08-10_1039_0.pdf
+2026-12-24T12:10:56+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/053/667/202608exl/202608b04_sui_orosibet.xlsx,200,14027,"Fri, 04 Sep 2026 02:58:09 GMT",data/city/m202608.xlsx
+2026-12-24T12:11:05+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2018/05/h300511.pdf,200,823403,"Fri, 11 May 2018 04:32:50 GMT",data/co/2018-05-11_1001_0.pdf
+2026-12-24T12:11:07+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/054/545/202609exl/202609b04_sui_orosibet.xlsx,200,14039,"Tue, 06 Oct 2026 07:40:42 GMT",data/city/m202609.xlsx
+2026-12-24T12:11:17+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2018/02/h300209.pdf,200,675122,"Fri, 09 Feb 2018 05:05:41 GMT",data/co/2018-02-09_988_0.pdf
+2026-12-24T12:11:19+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/055/384/202610exl/202610b04_sui_orosibet.xlsx,200,14046,"Tue, 10 Nov 2026 05:45:57 GMT",data/city/m202610.xlsx
+2026-12-24T12:11:30+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/056/062/202611exl/202611b04_sui_orosibet.xlsx,200,14028,"Fri, 04 Dec 2026 06:44:54 GMT",data/city/m202611.xlsx
+2026-12-24T12:11:30+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/11/h291113.pdf,200,689501,"Mon, 13 Nov 2017 04:43:05 GMT",data/co/2017-11-13_964_0.pdf
+2026-12-24T12:11:42+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/08/h290809.pdf,200,633799,"Wed, 09 Aug 2017 05:30:58 GMT",data/co/2017-08-09_929_0.pdf
+2026-12-24T12:11:54+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/05/h290515.pdf,200,886971,"Mon, 15 May 2017 04:33:34 GMT",data/co/2017-05-15_865_0.pdf
+2026-12-24T12:12:07+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/02/h290210.pdf,200,505643,"Wed, 22 Feb 2017 02:39:04 GMT",data/co/2017-02-10_142_0.pdf
+2026-12-24T12:12:18+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/02/h281111.pdf,200,245980,"Wed, 22 Feb 2017 02:39:02 GMT",data/co/2016-11-11_144_0.pdf
+2026-12-24T12:12:30+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/02/h280812.pdf,200,223538,"Wed, 22 Feb 2017 02:39:00 GMT",data/co/2016-08-12_146_0.pdf
+2026-12-24T12:12:42+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/02/h280512.pdf,200,471654,"Wed, 22 Feb 2017 02:38:56 GMT",data/co/2016-05-12_150_0.pdf
+2026-12-24T12:12:54+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/02/h280210.pdf,200,240291,"Wed, 22 Feb 2017 02:38:54 GMT",data/co/2016-02-10_152_0.pdf
+2026-12-24T12:13:06+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/02/h271113.pdf,200,246339,"Wed, 22 Feb 2017 02:38:52 GMT",data/co/2015-11-13_155_0.pdf
+2026-12-24T12:13:17+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/02/h270810.pdf,200,229250,"Wed, 22 Feb 2017 02:38:49 GMT",data/co/2015-08-10_157_0.pdf
+2026-12-24T12:13:29+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/02/h270515.pdf,200,465139,"Wed, 22 Feb 2017 02:38:45 GMT",data/co/2015-05-15_181_0.pdf
+2026-12-24T12:13:43+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/02/h270213.pdf,200,2197231,"Wed, 22 Feb 2017 02:38:43 GMT",data/co/2015-02-13_183_0.pdf
+2026-12-24T12:13:54+00:00,www.nagoya-chusui.co.jp,GET,https://www.nagoya-chusui.co.jp/wp-content/uploads/2017/02/h261113.pdf,200,247031,"Wed, 22 Feb 2017 02:38:40 GMT",data/co/2014-11-13_188_0.pdf
+2026-12-24T12:15:17+00:00,www.nse.or.jp,GET,https://www.nse.or.jp/listing/search/files/140120240415570627.pdf,200,385495,"Mon, 15 Apr 2024 23:03:41 GMT",data/co/nse_2024-04-15_140120240415570627.pdf
+2026-12-24T12:15:29+00:00,www.nse.or.jp,GET,https://www.nse.or.jp/listing/search/files/140120240414570615.pdf,200,233688,"Mon, 15 Apr 2024 23:03:41 GMT",data/co/nse_2024-04-15_140120240414570615.pdf
+2026-12-24T12:15:42+00:00,www.nse.or.jp,GET,https://www.nse.or.jp/listing/search/files/140120240414570593.pdf,200,256511,"Mon, 15 Apr 2024 23:03:40 GMT",data/co/nse_2024-04-15_140120240414570593.pdf
