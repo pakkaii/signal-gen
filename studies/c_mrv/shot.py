@@ -15,7 +15,7 @@ for a in sys.argv[4:]:
     for p in pp.split(','):
         im = d[int(p) - 1].render(scale=dpi / 72).to_pil().convert('RGB'); im = im.crop((0, int(im.height * t), im.width, int(im.height * b)))
         ImageDraw.Draw(im).text((4, 2), f'{q} p{p}', fill='red', font_size=22); ims.append(im)
-C = min(3, len(ims)); rows = [ims[i:i + C] for i in range(0, len(ims), C)]; w = max(i.width for i in ims)
+C = min(int(__import__("os").environ.get("COLS", 2)), len(ims)); rows = [ims[i:i + C] for i in range(0, len(ims), C)]; w = max(i.width for i in ims)
 out = Image.new('RGB', (w * C, sum(max(i.height for i in r) for r in rows)), 'white'); y = 0
 for r in rows:
     for k, i in enumerate(r): out.paste(i, (w * k, y))
