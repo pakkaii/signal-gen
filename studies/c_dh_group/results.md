@@ -79,7 +79,7 @@ For information, not the verdict:
 
 ## Checks
 
-- **Reading:** in every loan and commission chart the countries add up to the printed total. From April 2020 they also match the workbooks published later, apart from small revisions and one large one (Polish commission for April to June 2026, first 1,160, later 1,041; the first is used).
+- **Reading:** in every loan and commission chart the countries add up to the printed total. The workbooks print the same volumes from 2020 on. They match apart from small revisions and two large ones: Polish loans for April to June 2020 (first HUF 37.7bn, later 42.9bn) and Polish commission for April to June 2026 (first HUF 1,160m, later 1,041m). The first print is used. For 2017 to 2019 there is no such cross-check.
 - **Revenue:** all 39 quarters add up to the printed group total.
 - **By hand:** one commission chart (October to December 2025) and one quarter's revenue (July to September 2021), both listed in `frozen_amendment.json`.
 - **Order kept in the public record:** rules and scorer, then inputs, then the first score (`out_first.txt`).
