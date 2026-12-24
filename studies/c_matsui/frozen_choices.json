@@ -1,0 +1,34 @@
+{
+ "written": "25 December 2026, before the reported figures were put in a table and before any signal was collected",
+ "status": "The company's site policy forbids reuse (tenyo) without permission. No signal is collected until the owner rules. The rules and scorer are fixed now so that the monthly figures can be dropped in later. What can be scored today is only the simple forecasts that need nothing but reported revenue.",
+ "seen_before_freezing": "Half-year revenue to September 2026 (34,048m yen) and the August to November 2026 monthly commission and currency figures were seen by the idea's checkers (the brief quotes some). While writing this the results report and deck of 28 July 2022 were read, which show revenue lines, trading value and average margin balance by quarter from July 2020 to June 2022. All of those quarters lie in the years that do not count. No forecast was computed.",
+ "figure": "Total operating revenue for the quarter, million yen, before interest costs, as first printed in the results deck or report.",
+ "main_formula": "customers' stock trading value x last quarter's (stock and ETF brokerage commission / trading value) + average margin loans x last quarter's (interest and dividend income / average margin loans) x days in quarter / days in last quarter + all other revenue at last quarter's level",
+ "why_last_quarter": "Fees and loan yields drift with fee cuts and interest rates, so the newest ratio is the sensible one. Not chosen on results.",
+ "average_margin_loans": "(half the month-end before the quarter + month-end 1 + month-end 2 + half of month-end 3) / 3, long positions only",
+ "side_versions": {
+  "S1": "main formula without the adjustment for days",
+  "S2": "from January to March 2025: printed monthly commission and currency revenue for the quarter + last quarter's remainder x change in average margin loans. Compared with rival R5, this shows what the idea still adds.",
+  "S3": "main formula with the ratios of the same quarter a year earlier"
+ },
+ "rivals": {
+  "R1": "last quarter's revenue",
+  "R2": "revenue of the same quarter a year ago",
+  "R3": "year ago x latest growth (last quarter / its own year-ago quarter)",
+  "R4": "last quarter's revenue x change in customers' trading value (needs the monthly figures)",
+  "R5": "from January to March 2025: printed monthly commission and currency revenue + last quarter's remainder (needs the monthly figures)"
+ },
+ "guidance": "None. The July 2022 report says the company gives no forecast and publishes monthly business information instead. To be confirmed in the newest report.",
+ "hardest_rival": "The smallest average miss among R1 to R4 on the counted quarters. From January 2025, R5 as well, on the quarters where it exists.",
+ "stand_in": {
+  "R5_stand_in": "For information only: commission and currency revenue as printed in the RESULTS + last quarter's remainder. The results come later than the monthly notices, so this is not a forecast. It shows how small R5's miss could be, and so how much room is left for the idea after January 2025."
+ },
+ "print_on_time": "A monthly figure counts only if the notice for the quarter's last month was out before the results date. The dates of the monthly notices are not yet verified.",
+ "counted_quarters": "January to March 2024 onward, plus any 2015 to 2019 quarter whose first-printed revenue and inputs can be had. Quarters in 2020 to 2023 are shown, not counted.",
+ "exclusions": "None planned. A change of accounting basis (for example to group accounts) is noted, and the previous basis is used for the inputs if printed.",
+ "missing_data": "Left out, never estimated.",
+ "miss": "absolute (forecast / reported - 1)",
+ "bar": "At least 12 counted quarters, 70% won against the hardest rival, 5 of the last 8 won, smaller average miss. Under 12: too few quarters to judge.",
+ "limit_known_now": "The results documents at hand start with April to June 2022, so at most 11 quarters outside 2020 to 2023 can be read without the company's site. Even with permission for the monthly file, a verdict needs its older reports or the results due 27 January 2027 (date as listed on Quartr).",
+ "versions": 4
+}
