@@ -1,0 +1,40 @@
+{
+ "written": "25 December 2026, before the reported figures were put in a table and before any forecast was computed or any volume was set beside a reported figure.",
+ "seen": "While finding out what exists I read whole pages of the 4Q18, 1Q19, 1Q24, 1Q25 and 3Q26 releases, so I have seen net revenue for 4Q17, 1Q18, 3Q18, 4Q18, 1Q19, 1Q23, 4Q23, 1Q24, 4Q24, 1Q25, 3Q25, 2Q26 and 3Q26 and the company's own total volumes for those quarters. The idea row also carried the 3Q26 figure. I have seen Vibra's all-years totals by product in the regulator's files, not its quarterly volumes. No forecast was tried.",
+ "company": "Vibra Energia (B3: VBBR3), formerly Petrobras Distribuidora / BR Distribuidora (BRDT3).",
+ "figure": "Fuel-only net revenue of the quarter, R$ million, as first printed in the results release. Up to 4Q24: the 'Net revenue' / 'Adjusted net revenue' line of the consolidated table. From 1Q25, when Comerc (electricity) was consolidated: Retail adjusted net revenue + B2B adjusted net revenue, i.e. the consolidated line less the Renewables segment. The two definitions agree in 4Q24 as reprinted in the 1Q25 release (27,966 + 16,481 = 44,447). For 1Q25 the quarter before (4Q24) needs no change of basis.",
+ "when_is_the_sale_booked": "A distributor books the sale when the fuel is delivered to the station, airport or factory. The regulator's file counts the distributor's own invoiced deliveries by month of movement, so it should be the same event in the same quarter. Not covered by the volume files used: lubricants, petroleum coke, asphalt, gas and services; the ratio carries them.",
+ "signal": {
+  "volumes": "ANP open data, liquidos.zip (Vendas files: Gasolina C, Etanol Hidratado, Diesel B, Oleo Combustivel) and aviacao.zip (Vendas files: QAV and GAV), rows whose 'Agente Regulado' is VIBRA ENERGIA S.A. Today's file uses that one name for all years; the copy of March 2022 shows PETROBRAS DISTRIBUIDORA S.A. for early years, so no mapping is needed today. All buyers and regions summed. Thousand m3 per month.",
+  "pump_prices": "ANP price survey, monthly national averages (sales-weighted), R$ per litre: GASOLINA COMUM for Gasolina C, ETANOL HIDRATADO for ethanol, simple mean of OLEO DIESEL and OLEO DIESEL S10 for Diesel B.",
+  "producer_prices": "ANP weekly producer and importer prices, column Brasil, without ICMS: QAV for jet fuel (and for the tiny aviation petrol volume), Oleo Combustivel A1 (R$/kg, taken as 1.0 kg per litre) for fuel oil. Weeks are given to the month that holds their fourth day.",
+  "missing_month": "If the survey has no price for a month (September 2020), the mean of the months present in the quarter is used."
+ },
+ "main_formula": "forecast = reported figure of last quarter x B(this quarter) / B(last quarter), where B = sum over the three months and six products of Vibra's m3 x that month's price. Nothing fitted. Last quarter's ratio, not last year's, because taxes and margins inside the ratio move with the tax regime and not with the season, and the season is already in the volumes and prices.",
+ "side_versions": {
+  "a_volume_only": "last quarter's figure x own total m3 / own total m3 last quarter",
+  "b_year_ago_ratio": "year-ago figure x B / B a year ago x last quarter's ratio of actual yearly growth to growth in B",
+  "c_whole_market": "as the main formula with the whole Brazilian market's m3 in place of Vibra's (do Vibra's own litres add anything?)"
+ },
+ "simple_forecasts": {
+  "last_quarter": "same as last quarter",
+  "year_ago": "same as the quarter a year ago",
+  "year_ago_growth": "year ago x last quarter's yearly growth",
+  "diesel_price": "last quarter x change in the average diesel pump price",
+  "last_volume_new_price": "last quarter x (last quarter's m3 by product at this quarter's prices) / (the same m3 at last quarter's prices), quarter-average prices",
+  "guidance": "included for any quarter where the company printed a number for revenue beforehand; none found so far"
+ },
+ "hardest": "The simple forecast with the smallest average miss over the counted quarters (set A) on which all of them exist. For set A+B the same rule is applied to those quarters.",
+ "in_print_on_time": "The regulator's page says, in a copy dated 2 March 2022 and in copies up to February 2026, that the database is updated on the 20th of each month with a preview of the month before, and on the 1st with the final data of two months before. Update dates seen in dated copies: 21 Feb 2022, 20 Dec 2024, 25 Mar 2025, 25 Apr 2025, 24 Nov 2025, 24 Feb 2026, 23 Mar 2026, 21 Dec 2026. The file dated 20 February 2022 inside an archived zip does hold January 2022 for this company. So the forecast date is set at the 25th of the month after the quarter ends, the latest preview date seen. No such proof was found for any date before October 2021.",
+ "sets": {
+  "A_counted": "1Q24 to 3Q26, 11 quarters: outside 2020 to 2023 and covered by the regulator's printed schedule.",
+  "B_not_shown_in_print": "1Q19 to 4Q19: outside 2020 to 2023, but I found no proof that the monthly file or dashboard by distributor was public then. Scored and shown apart; they do not count towards the twelve unless proof is found before the first score.",
+  "C_information": "1Q20 to 4Q23: scored for information only. Never counted: pandemic, federal taxes zeroed in 2022 and brought back in 2023, state tax changed to a fixed amount per litre collected at the refinery (diesel May 2023, petrol June 2023).",
+  "left_out": "4Q18: the 3Q18 figure could be read only as a comparative in the 4Q18 release."
+ },
+ "year_ago_figures_for_2019": "Quarters of 2018 are read as comparatives in the 2019 and 4Q18 releases, because the 2018 releases are not on Quartr. Used only in two simple forecasts, flagged in revenue.csv.",
+ "volume_history_used": "Today's file, which is the revised one. Checked before freezing, signal against signal only: Vibra's monthly totals for January 2018 to January 2022 differ from the archived copy of early 2022 by at most 0.04%, and January 2022 (then a preview) by 0.00%.",
+ "robustness_fixed_now": ["last month of both quarters left out (volumes of the first two months only)", "fuel oil and jet left out of B", "pump prices less a fixed R$0.60 a litre (station margin)", "today's volumes for 2019 replaced by the 2022 copy", "each counted quarter dropped in turn"],
+ "verdict_rule": "Counted quarters are set A. Fewer than 12, so no verdict better than 'too few quarters to judge' is possible. If set A already fails so badly that a twelfth quarter could not lift it to 'build with caution' (at least half won and average miss at least 10% smaller than the hardest), the verdict is skip. The record on set A is still set against the usual bar (70% won, 5 of last 8, smaller miss, real lead) and stated.",
+ "release_dates": "Date the release or the quarterly accounts were filed according to Quartr, whichever is earlier; where Quartr's date is plainly the period end or later than the call, the day before the call."
+}
