@@ -13,7 +13,7 @@
 
 - **Hardest rival.** It was picked after scoring, from eight written down before, as the rules ask. The two rivals expected to be hardest also beat us: "last quarter's revenue" (20.4%) and "last quarter's revenue x change in copper price" (20.4%, we won 5 of 12).
 - **Where it looked good.** In 2020 to 2023 our average miss was much smaller, but those years do not count, and even there it won only 7 of 16.
-- **Lead:** usually 20 days, shortest 10, counted from day 15 after the quarter ends (see "Weak points").
+- **Lead:** usually 19 days, shortest 10, counted from day 15 after the quarter ends (see "Weak points").
 - **Direction:** right on up or down in 9 of 12. The hardest rival got 10.
 
 Forecasts of a reported figure, not investment advice.
@@ -74,11 +74,11 @@ Other rivals: company guidance x price 15.4%, last quarter's tonnes and gold oun
 
 ## Checks
 
-- Quarterly revenue, copper sold and copper produced add up to the printed full-year totals for 2020 to 2025.
+- Quarterly revenue, copper sold and copper produced add up to the printed full-year totals for 2020 to 2025. This is a real test only for 2023 to 2025: before that, October to December is itself worked out from the year's total.
 - Order kept in the public record: rules and scorer, then inputs, then the first score (`out_first.txt`, unchanged).
 
 ## Sources
 
 - **Revenue, sales, output, guidance, dates:** Lundin's [quarterly reports](https://lundinmining.com/investors/financial-reports/) and [news page](https://lundinmining.com/news/). The site has no robots file, and its disclaimer page has no rule against scripts. Link and page per value in `revenue.csv`, with a second link on Quartr.
-- **Exports:** Brazil's trade ministry, Comex Stat service, heading 2603 by town.
+- **Exports:** Brazil's trade ministry, Comex Stat service, heading 2603 by town. The raw files are not in the repository; the town's monthly rows are in `review_exports.csv`.
 - **Copper and gold prices:** World Bank monthly prices, file updated 2 December 2026.
