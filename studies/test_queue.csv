@@ -82,3 +82,7 @@ order,company,rank_when_queued,figure,signal,why it can be tested,status,verdict
 77,Kinross Gold,idea stockpile round 4,Quarterly sales of the Paracatu mine,Its town's gold exports x last ratio,Comex Stat (Brazil),done,Skip (8 of 19),studies/c_kinross_paracatu,2026-12-25
 78,Lundin Mining,idea stockpile round 4,Quarterly revenue of the Chapada mine,Its town's copper exports x last ratio,Comex Stat (Brazil),done,Skip (6 of 12),studies/c_lundin_chapada,2026-12-25
 79,Direcional Engenharia,idea stockpile round 4,Quarterly net revenue,Unbooked sales + early sales notice x share booked,own notices and reports,done,Skip (10 of 31),studies/c_direcional,2026-12-25
+80,Vibra Energia,idea stockpile round 1,Quarterly fuel revenue,Own litres x prices,ANP files,done,Too few quarters (11 of 11; 12 needed),studies/c_vibra,2026-12-25
+81,MRV,follow-up of Direcional,Quarterly homes revenue in Brazil,Unbooked sales + early sales notice x last quarter's share,own notices and reports,done,Caution (18 of 31),studies/c_mrv,2026-12-25
+82,Endeavour Silver,idea stockpile round 1,Quarterly revenue,Ounces sold x metal prices,early releases not opened,done,Not testable (evidence outside our access rules),studies/c_endeavour_silver,2026-12-25
+83,Matsui Securities,idea stockpile round 1,Quarterly operating revenue,Own monthly trading and loans,site needs permission,done,Not testable without permission,studies/c_matsui,2026-12-25
