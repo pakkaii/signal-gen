@@ -76,3 +76,8 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-24T19:07:01+00:00,www.gov.br,GET,https://www.gov.br/anp/pt-br/centrais-de-conteudo/publicacoes/boletins-anp/arquivos-boletim-trimestral-do-mercado-de-combustiveis/boletim-trimestral-3.pdf,200,950533,,data/review/btmc_3.pdf
 2026-12-24T19:15:16+00:00,www.gov.br,GET,https://www.gov.br/anp/pt-br/acesso-a-informacao/termos-de-uso-privacidade-e-seguranca-1,200,293365,,data/review/terms1.html
 2026-12-24T19:15:35+00:00,www.gov.br,GET,https://www.gov.br/anp/pt-br/acesso-a-informacao/termo-uso-politica-privacidade-lgpd.pdf,200,833357,,data/review/terms.pdf
+2026-12-24T19:29:51+00:00,www.gov.br,GET,https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-abertos-movimentacao-de-derivados-de-petroleo,200,296073,,data/live/2026-12-25/pagina.html
+2026-12-24T19:31:08+00:00,www.gov.br,GET,https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/mdpg/liquidos.zip,200,22096217,,data/live/2026-12-25/liquidos.zip
+2026-12-24T19:31:26+00:00,www.gov.br,GET,https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/mdpg/aviacao.zip,200,1013447,,data/live/2026-12-25/aviacao.zip
+2026-12-24T19:31:40+00:00,www.gov.br,GET,https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/mensal/mensal-brasil-desde-jan2013.xlsx,200,114400,,data/live/2026-12-25/mensal_brasil.xlsx
+2026-12-24T19:31:59+00:00,www.gov.br,GET,https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/ppidp/precos-medios-ponderados-semanais-2013.xls,200,2054144,,data/live/2026-12-25/precos_produtor.xls
