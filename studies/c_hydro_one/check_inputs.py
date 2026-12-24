@@ -12,4 +12,4 @@ for y in range(2014, 2027):
 D = pd.concat(L); D['Ontario Demand'] = pd.to_numeric(D['Ontario Demand']); n = D.groupby('m').size(); print('hours missing in full months:', [(m, k, pd.Period(m).days_in_month * 24) for m, k in n.items() if k != pd.Period(m).days_in_month * 24])
 M = D.groupby('m')['Ontario Demand'].max(); M.index = pd.PeriodIndex(M.index, freq='M'); Q = M.groupby(M.index.asfreq('Q')).mean()
 c = pd.DataFrame({'ours': Q.round(0), 'printed': R.peak_printed}).dropna(); c['diff'] = c.ours - c.printed; print(c.T.to_string(max_cols=60)); print(c['diff'].abs().describe())
-M.rename('peak_mw').rename_axis('month').to_csv(H / 'peaks.csv')
+# peaks.csv was written once from M, with the IESO copyright line put on top; it is not rewritten here
