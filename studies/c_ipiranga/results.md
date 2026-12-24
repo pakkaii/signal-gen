@@ -2,7 +2,7 @@
 
 **Question.** Brazil's fuel regulator, ANP, publishes each distributor's litres by month and product. Do Ipiranga's litres x prices give its quarterly net revenue before Ultrapar reports?
 
-**Short answer: too few quarters to judge.** Eleven count; we ask for twelve. The formula won 9 of 11, missing by 1.7% on average against 2.7%. That record would pass our bar if it were longer. **It is not separate evidence for the Vibra finding:** Vibra's litres forecast Ipiranga's revenue about as well as Ipiranga's own.
+**Short answer: too few quarters to judge.** Eleven count; we ask for twelve. The formula won 9 of 11, missing by 1.7% on average against 2.7%. That record would pass our bar if it were longer, but for two quarters the regulator's file may have been faulty at the time (see below). **It must not be counted as separate evidence for the Vibra finding:** on these eleven quarters Vibra's litres forecast Ipiranga's revenue about as well as Ipiranga's own.
 
 | Quarters | Won | Our miss | Hardest simple forecast | Its miss |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@
 | Last 8 | 6 of 8 | 2.0% | the same | 3.2% |
 | Counted, figures not seen beforehand | 5 of 7 | 1.4% | the same | 1.9% |
 | Counted, without two quarters ANP warned about | 7 of 9 | 1.7% | the same | 2.7% |
+| Counted, dated page and no warning (5 quarters) | 4 of 5 | 2.2% | the same | 3.8% |
 | Apr 2021 to Dec 2023 (never counted) | 7 of 11 | 2.4% | the same | 3.5% |
 
 Against only the five simple forecasts used for Vibra it also won 9 of 11, 1.7% against 4.7%.
@@ -44,7 +45,12 @@ Fixed in `frozen_choices.json`, with the scorer, before the revenue table. Nothi
 - **Shown by dated page copies, for seven quarters:** 1 to 30 days, usually 8. The copies show the update date, not the file. On those seven: 6 of 7, 2.0% against 3.6%.
 - **2024 rests on the printed timetable.** National litres are dated before results for January-March and October-December, and probably April-June. Nothing was found for July-September.
 - **The last month is essential.** Without it the formula misses by 3.3% and loses to the full national forecast (3 of 11). With it missing from both, 5 of 11.
-- **ANP's warning.** Its page, as changed on 7 May 2026, said these data had errors from October 2025 on and would be corrected. The warning was gone by 3 August. What was public in January and April 2026 cannot be recovered. This affects Vibra too, and that study does not mention it.
+- **ANP's warning.** The page as changed on 7 May 2026 said these data had "inconsistencies" from October 2025 on and would be updated soon. The files carried the date 5 May, so the notice probably went up on 7 May, a day after both results. It was gone by 3 August.
+  - The file of 5 May 2026, our dated proof for January-March, is the one ANP warned about. The file of 2 February, our proof for October-December, may have had the same fault. What Ipiranga's own litres looked like then cannot be recovered. We score with today's corrected file, which can flatter the test.
+  - National litres were right at the time: ANP's monthly papers made on 28 January and 4 May 2026 agree with today's file within 0.11%. So the rival could have been worked out, but we cannot show that our formula could.
+  - If both quarters had been lost, the record would be 7 of 11 (64%), under our 70% bar.
+  - April to June 2026 also divides by January-March litres. Without all three: 6 of 8, 1.6% against 2.4%.
+  - This affects Vibra too; a dated note is now in that study.
 
 ## Separate evidence, or the same quarters again?
 
@@ -52,7 +58,8 @@ Mostly the same quarters again, by the test fixed beforehand.
 
 - Vibra's litres in Ipiranga's formula miss by 1.8%; Ipiranga's own by 1.7%, winning only 5 of 11 directly.
 - The two companies' revenue growth moves together (correlation 0.87).
-- What is Ipiranga's own is small. Its litres beat the national ones, and the two formulas' misses are unrelated (-0.12), so there is no shared error.
+- What is Ipiranga's own is small on these quarters. Its litres beat the national ones, and the two formulas' misses are unrelated (-0.12), so no shared error shows.
+- **In 2021 to 2023 its own litres mattered much more:** 9 of 11 against Vibra's litres, 2.4% against 4.3%. Those quarters never count, but they show the formula is not only a market move.
 
 It shows the method works on a second set of accounts. It must not be added to Vibra's eleven to make twenty-two.
 
@@ -68,7 +75,7 @@ It shows the method works on a second set of accounts. It must not be added to V
 
 - It is close to bookkeeping, and revenue does not drive this company's profit.
 - Tax changes break the ratio: misses reached 8% in 2022.
-- The loyalty app moved into Ipiranga in 2024. Small resellers, trading and an import subsidy also add to revenue.
+- The loyalty app moved into Ipiranga in 2024. Small resellers and trading also add to revenue. The 2026 diesel import subsidy does not: it is booked as a lower cost ([note 5](https://web.quartr.com/m/sources/s45123201542)).
 
 ## Checks and rules
 
@@ -76,6 +83,7 @@ It shows the method works on a second set of accounts. It must not be added to V
 - **Already seen:** four counted figures, all in the last 8, and all of Vibra's results.
 - **Revenue:** every counted figure was read on the page. Six of 2021-2023 were read in Quartr's text of the page. Printed yearly totals agree.
 - **ANP:** used with owner-reported permission (25 December 2026); we have not seen it. ANP's [site terms](https://www.gov.br/anp/pt-br/acesso-a-informacao/termos-de-uso-privacidade-e-seguranca-1) allow non-profit copying with the source named.
+- **Independent review:** `review.md`. Every number was reproduced; the warning, the 2021 to 2023 comparison and the subsidy were corrected here.
 - **Blocked:** Ultrapar's site refused (403) and was left alone. Quartr has quarterly releases only from 2021, so 2015-2019 cannot be scored.
 - **Slip:** Quartr asked for a 10-second pause (429). A second batch went out before the pause was over and was refused; after a minute it worked.
 

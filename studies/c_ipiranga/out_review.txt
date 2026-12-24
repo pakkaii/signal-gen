@@ -1,0 +1,124 @@
+== 1. Against out_first.txt
+  A counted, 1Q24-3Q26: FORMULA v national_litres_price: won 9 of 11, miss 1.68 v 2.74
+  last 8: FORMULA v national_litres_price: won 6 of 8, miss 1.95 v 3.18
+  A without figures seen before: FORMULA v national_litres_price: won 5 of 7, miss 1.36 v 1.95
+  A without the two quarters under: FORMULA v national_litres_price: won 7 of 9, miss 1.73 v 2.68
+  C 2021-2023: FORMULA v national_litres_price: won 7 of 11, miss 2.35 v 3.46
+  all: FORMULA v national_litres_price: won 16 of 22, miss 2.01 v 3.10
+  last 8 against the rival: FORMULA v national_litres_price: won 6 of 8, miss 1.95 v 3.18
+  last month of both quarters missing: FORMULA v national_litres_price: won 3 of 11, miss 3.26 v 2.74
+  fuel oil left out: FORMULA v national_litres_price: won 9 of 11, miss 1.68 v 2.74
+  pump prices less R$0.60: FORMULA v national_litres_price: won 10 of 11, miss 1.77 v 2.74
+  4Q23 as printed again: FORMULA v national_litres_price: won 9 of 11, miss 1.65 v 2.77
+  without 2024Q1: FORMULA v national_litres_price: won 8 of 10, miss 1.67 v 2.78
+  without 2024Q2: FORMULA v national_litres_price: won 8 of 10, miss 1.80 v 2.94
+  without 2024Q3: FORMULA v national_litres_price: won 8 of 10, miss 1.78 v 2.86
+  without 2024Q4: FORMULA v national_litres_price: won 9 of 10, miss 1.68 v 3.00
+  without 2025Q1: FORMULA v national_litres_price: won 8 of 10, miss 1.57 v 2.53
+  without 2025Q2: FORMULA v national_litres_price: won 9 of 10, miss 1.75 v 2.93
+  without 2025Q3: FORMULA v national_litres_price: won 8 of 10, miss 1.63 v 2.63
+  without 2025Q4: FORMULA v national_litres_price: won 8 of 10, miss 1.70 v 2.71
+  without 2026Q1: FORMULA v national_litres_price: won 8 of 10, miss 1.70 v 2.72
+  without 2026Q2: FORMULA v national_litres_price: won 8 of 10, miss 1.56 v 2.54
+  without 2026Q3: FORMULA v national_litres_price: won 8 of 10, miss 1.59 v 2.52
+  A: FORMULA v last_quarter: won 9 of 11, miss 1.68 v 5.83
+  A: FORMULA v year_ago: won 10 of 11, miss 1.68 v 8.01
+  A: FORMULA v year_ago_growth: won 9 of 11, miss 1.68 v 4.70
+  A: FORMULA v diesel_price: won 9 of 11, miss 1.68 v 6.39
+  A: FORMULA v last_volume_new_price: won 10 of 11, miss 1.68 v 6.28
+  A: FORMULA v national_litres_price: won 9 of 11, miss 1.68 v 2.74
+  A: a_volume_only v national_litres_price: won 5 of 11, miss 2.63 v 2.74
+  A: b_year_ago_ratio v national_litres_price: won 7 of 11, miss 2.59 v 2.74
+  A: c_vibra_litres v national_litres_price: won 8 of 11, miss 1.81 v 2.74
+  487 numbers compared; differences: 0
+== 2. Litres rebuilt from the raw files
+  liquidos.zip sha256 291178feb095fb54
+  ipiranga: 428 month-products, largest difference 0.0005 thousand m3
+  vibra: 428 month-products, largest difference 0.0005 thousand m3
+  market: 428 month-products, largest difference 0.0005 thousand m3
+  names with IPIRANGA: {'IPIRANGA PRODUTOS DE PETROLEO S.A': (2018, 2026)}
+== 3. The regulator's warning (litres from October 2025). Both studies
+  days with the warning possibly standing: after the copy of 23 March, by 7 May 2026, gone by 3 August. The 25 July 2026 forecast also divides by January-March litres.
+ IPIRANGA, five simple rivals
+  all eleven: FORMULA v year_ago_growth: won 9 of 11, miss 1.68 v 4.70
+  without the two: FORMULA v year_ago_growth: won 7 of 9, miss 1.73 v 5.03
+  without the three: FORMULA v year_ago_growth: won 6 of 8, miss 1.59 v 4.23
+  without the two, rival fixed on eleven: FORMULA v year_ago_growth: won 7 of 9, miss 1.73 v 5.03
+  last 8 without the two: FORMULA v year_ago_growth: won 4 of 6, miss 2.12 v 4.44
+ IPIRANGA, with national litres x prices as a rival
+  all eleven: FORMULA v national_litres_price: won 9 of 11, miss 1.68 v 2.74
+  without the two: FORMULA v national_litres_price: won 7 of 9, miss 1.73 v 2.68
+  without the three: FORMULA v national_litres_price: won 6 of 8, miss 1.59 v 2.42
+  without the two, rival fixed on eleven: FORMULA v national_litres_price: won 7 of 9, miss 1.73 v 2.68
+  last 8 without the two: FORMULA v national_litres_price: won 4 of 6, miss 2.12 v 3.23
+  dated page and clean file, five simple rivals: FORMULA v year_ago_growth: won 3 of 5, miss 2.22 v 4.60
+  dated by-distributor page, clean file only (1Q25 2Q25 3Q25 2Q26 3Q26): FORMULA v national_litres_price: won 4 of 5, miss 2.22 v 3.84
+  IPIRANGA: if both warned quarters had been lost: 7 of 11 against national litres x prices
+ VIBRA, five simple rivals
+  all eleven: FORMULA v last_volume_new_price: won 11 of 11, miss 0.97 v 5.68
+  without the two: FORMULA v last_volume_new_price: won 9 of 9, miss 1.10 v 5.55
+  without the three: FORMULA v last_quarter: won 7 of 8, miss 0.90 v 4.77
+  without the two, rival fixed on eleven: FORMULA v last_volume_new_price: won 9 of 9, miss 1.10 v 5.55
+  last 8 without the two: FORMULA v last_quarter: won 5 of 6, miss 1.10 v 4.90
+ VIBRA, with national litres x prices as a rival
+  all eleven: FORMULA v national_litres_price: won 9 of 11, miss 0.97 v 2.69
+  without the two: FORMULA v national_litres_price: won 7 of 9, miss 1.10 v 2.45
+  without the three: FORMULA v national_litres_price: won 6 of 8, miss 0.90 v 1.67
+  without the two, rival fixed on eleven: FORMULA v national_litres_price: won 7 of 9, miss 1.10 v 2.45
+  last 8 without the two: FORMULA v national_litres_price: won 5 of 6, miss 1.10 v 2.88
+  dated page and clean file, five simple rivals: FORMULA v last_quarter: won 4 of 5, miss 1.24 v 4.99
+  dated by-distributor page, clean file only (1Q25 2Q25 3Q25 2Q26 3Q26): FORMULA v national_litres_price: won 4 of 5, miss 1.24 v 2.64
+  VIBRA: if both warned quarters had been lost: 7 of 11 against national litres x prices
+ how wrong could Ipiranga's litres for the quarter have been (all months and products alike) and the formula still beat the national rival?
+  2025Q4: from -4.4% to +1.6%
+  2026Q1: from -4.4% to +1.5%
+ today's file, national litres, against the regulator's monthly papers made before results (thousand m3)
+  202510 paper of 2026-01-28: petrol 4145 v 4145 (-0.00%), ethanol 1845 v 1845 (-0.00%), diesel 6430 v 6432 (+0.03%)
+  202511 paper of 2026-01-28: petrol 3850 v 3850 (+0.01%), ethanol 1686 v 1686 (+0.01%), diesel 5624 v 5627 (+0.05%)
+  202512 paper of 2026-01-28: petrol 4636 v 4639 (+0.06%), ethanol 1962 v 1962 (+0.01%), diesel 5423 v 5425 (+0.03%)
+  202601 paper of 2026-05-04: petrol 3918 v 3918 (-0.00%), ethanol 1650 v 1651 (+0.06%), diesel 5200 v 5199 (-0.02%)
+  202602 paper of 2026-05-04: petrol 3764 v 3763 (-0.02%), ethanol 1517 v 1517 (+0.00%), diesel 5324 v 5326 (+0.03%)
+  202603 paper of 2026-05-04: petrol 4173 v 4174 (+0.03%), ethanol 1798 v 1800 (+0.11%), diesel 6299 v 6304 (+0.07%)
+ today's file, Ipiranga, against the volumes it printed (diesel; petrol + ethanol), thousand m3
+  2023Q4: diesel 3143 v 3162 (-0.6%), petrol + ethanol 2805 v 2851 (-1.6%)
+  2024Q1: diesel 2722 v 2750 (-1.0%), petrol + ethanol 2704 v 2745 (-1.5%)
+  2024Q2: diesel 2983 v 3016 (-1.1%), petrol + ethanol 2687 v 2727 (-1.5%)
+  2024Q3: diesel 3264 v 3283 (-0.6%), petrol + ethanol 2699 v 2735 (-1.3%)
+  2024Q4: diesel 2954 v 2974 (-0.7%), petrol + ethanol 2908 v 2941 (-1.1%)
+  2025Q1: diesel 2764 v 2775 (-0.4%), petrol + ethanol 2670 v 2699 (-1.1%)
+  2025Q2: diesel 2905 v 2925 (-0.7%), petrol + ethanol 2675 v 2700 (-0.9%)
+  2025Q3: diesel 3264 v 3284 (-0.6%), petrol + ethanol 2741 v 2770 (-1.0%)
+  2025Q4: diesel 3153 v 3162 (-0.3%), petrol + ethanol 3138 v 3171 (-1.1%)
+  2026Q1: diesel 2999 v 3026 (-0.9%), petrol + ethanol 2851 v 2890 (-1.3%)
+  2026Q2: diesel 3194 v 3208 (-0.4%), petrol + ethanol 2835 v 2868 (-1.1%)
+  2026Q3: diesel 3556 v 3580 (-0.7%), petrol + ethanol 3026 v 3054 (-0.9%)
+== 4. Timing: days from the date shown to results
+  2024Q1 results 2024-05-08 (Vibra 2024-05-08) assumed 13 | by-distributor -  | national 2024-04-29 9
+  2024Q2 results 2024-08-07 (Vibra 2024-08-06) assumed 13 | by-distributor -  | national 2024-07-30 8
+  2024Q3 results 2024-11-13 (Vibra 2024-11-05) assumed 19 | by-distributor -  | national - 
+  2024Q4 results 2025-02-26 (Vibra 2025-02-24) assumed 32 | by-distributor -  | national 2025-02-04 22
+  2025Q1 results 2025-05-07 (Vibra 2025-05-06) assumed 12 | by-distributor 2025-04-25 12 | national - 
+  2025Q2 results 2025-08-13 (Vibra 2025-08-11) assumed 19 | by-distributor 2025-08-05 8 | national - 
+  2025Q3 results 2025-11-12 (Vibra 2025-11-05) assumed 18 | by-distributor 2025-11-04 8 | national - 
+  2025Q4 results 2026-03-04 (Vibra 2026-03-11) assumed 38 | by-distributor 2026-02-02 30 | national - 
+  2026Q1 results 2026-05-06 (Vibra 2026-05-06) assumed 11 | by-distributor 2026-05-05 1 | national - 
+  2026Q2 results 2026-08-12 (Vibra 2026-08-14) assumed 18 | by-distributor 2026-08-03 9 | national - 
+  2026Q3 results 2026-11-11 (Vibra 2026-11-04) assumed 17 | by-distributor 2026-11-03 8 | national - 
+  seven with a dated by-distributor page: FORMULA v national_litres_price: won 6 of 7, miss 2.00 v 3.61
+  2024: FORMULA v national_litres_price: won 3 of 4, miss 1.11 v 1.23
+== 5. Separate from Vibra?
+  Ipiranga's own litres against Vibra's, counted: FORMULA v c_vibra_litres: won 5 of 11, miss 1.68 v 1.81
+  Vibra's litres against national, counted: c_vibra_litres v national_litres_price: won 8 of 11, miss 1.81 v 2.74
+  Ipiranga's own litres against Vibra's, 2021-2023: FORMULA v c_vibra_litres: won 9 of 11, miss 2.35 v 4.31
+  Vibra's litres against national, 2021-2023: c_vibra_litres v national_litres_price: won 4 of 11, miss 4.31 v 3.46
+  Ipiranga's own litres against Vibra's, all 22: FORMULA v c_vibra_litres: won 14 of 22, miss 2.01 v 3.06
+  Vibra's litres against national, all 22: c_vibra_litres v national_litres_price: won 12 of 22, miss 3.06 v 3.10
+  the other way round: Vibra's revenue from Ipiranga's litres (Vibra's five products, Ipiranga has no jet): FORMULA v x_ipiranga_litres: won 9 of 11, miss 0.97 v 2.39
+  correlations: revenue growth 0.87 | formula misses -0.12 | national rival's misses 0.53 | gain over the national rival -0.05
+  change in share of national value, Ipiranga v Vibra: correlation 0.78
+  both won in 7 of 11 against national litres x prices
+== 6. Rivals the study did not name
+  Vibra's just printed revenue growth (too late for the 25th; out before Ultrapar in 7 of 11): FORMULA v x_vibra_result: won 7 of 11, miss 1.68 v 2.60
+  year ago x growth in national litres x prices: FORMULA v x_year_ago_national: won 8 of 11, miss 1.68 v 3.56
+  average of the forecasts from both companies' litres: FORMULA v x_mean_own_and_vibra: won 5 of 11, miss 1.68 v 1.61
+  days Vibra reported before Ultrapar: {'2024Q1': 0, '2024Q2': 1, '2024Q3': 8, '2024Q4': 2, '2025Q1': 1, '2025Q2': 2, '2025Q3': 7, '2025Q4': -7, '2026Q1': 0, '2026Q2': -2, '2026Q3': 7}
