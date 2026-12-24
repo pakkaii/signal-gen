@@ -1351,7 +1351,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 196. Port of Tauranga (POT) — half-year container volume and trade tonnes
+## 197. Port of Tauranga (POT) — half-year container volume and trade tonnes
 *Exposure: Strong. Lead: Useful (about 30 to 55 days).*
 
 **Data to collect.** Daily ship calls and estimated import and export tonnes for the port of Tauranga from IMF PortWatch, from 2019, and the company's half-year container volume in TEUs (the standard 20-foot box unit) and total trade tonnes.
@@ -1371,7 +1371,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 197. Ryanair (RYA) — monthly passengers
+## 198. Ryanair (RYA) — monthly passengers
 *Exposure: Strong. Lead: Little or none (about 2 days).*
 
 **Data to collect.** Daily Ryanair flights from adsb.lol (open aircraft tracking), airport codes and locations from OurAirports data, official daily airport flights from Eurocontrol performance data, and Ryanair's monthly passenger count.
@@ -1391,7 +1391,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 201. Applied Digital (APLD) — data-centre hosting revenue
+## 202. Applied Digital (APLD) — data-centre hosting revenue
 *Exposure: Strong. Lead: Useful (about 37 days).*
 
 **Data to collect.** The building timeline for the Ellendale, North Dakota campus from Epoch AI data centres, where it is listed as 'CoreWeave Ellendale ND', fortnightly satellite images from Copernicus Browser, and Applied Digital's quarterly hosting revenue and base rent.
@@ -1411,7 +1411,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 205. Genting Singapore (G13) — quarterly revenue
+## 206. Genting Singapore (G13) — quarterly revenue
 *Exposure: Strong. Lead: Short (about 10 days).*
 
 **Data to collect.** Monthly visitor arrivals to Singapore from SingStat Table Builder, monthly passenger movements from Changi Airport traffic statistics, and Genting Singapore's quarterly revenue.
@@ -1431,7 +1431,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 207. MMG (1208) — quarterly Las Bambas copper production
+## 208. MMG (1208) — quarterly Las Bambas copper production
 *Exposure: Strong. Lead: Short (about 14 days).*
 
 **Data to collect.** Daily counts of news reports of road blockades and protests on the route from the Las Bambas mine to the coast from GDELT, protest events on the same route from ACLED, and MMG's quarterly copper production at Las Bambas.
@@ -1451,7 +1451,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 208. Maximus (MMS) — U.S. Federal Services segment revenue
+## 209. Maximus (MMS) — U.S. Federal Services segment revenue
 *Exposure: Strong. Lead: Useful (about 20 to 30 days, unverified).*
 
 **Data to collect.** Money committed to Maximus by civilian federal agencies each month from USAspending, and the company's quarterly U.S. Federal Services segment revenue ($731.3m in the quarter ended 30 Sep 2026).
@@ -1471,7 +1471,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 209. Micron Technology (MU) — quarterly revenue
+## 210. Micron Technology (MU) — quarterly revenue
 *Exposure: Strong. Lead: Useful (about 27 days).*
 
 **Data to collect.** Memory chip spot prices (prices for immediate delivery) from DRAMeXchange, contract price notes from the TrendForce press centre, retail memory prices from PCPartPicker price trends, any memory export figures in Korea trade ministry releases, and Micron's quarterly revenue and guidance.
@@ -1491,7 +1491,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 210. Mid-America Apartment (MAA) — new-lease and blended lease rate growth
+## 211. Mid-America Apartment (MAA) — new-lease and blended lease rate growth
 *Exposure: Strong. Lead: Short (about 13 days).*
 
 **Data to collect.** Monthly asking rents by city from Zillow Research data, and MAA's new-lease and blended lease rate growth each quarter (blended mixes new tenants and renewals), plus its count of flats in each city.
@@ -1511,7 +1511,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 211. Mission Produce (AVO) — avocado volume and price per pound
+## 212. Mission Produce (AVO) — avocado volume and price per pound
 *Exposure: Strong. Lead: Little or none (about 4 days for the full quarter; first two months 5 to 9 weeks ahead).*
 
 **Data to collect.** US monthly avocado imports from Mexico and Peru, in pounds and dollars, from USITC DataWeb or USA Trade Online and Mission's volume sold and average sales price per pound (252.7m lb at $1.58 in the quarter ended 31 Jul 2026).
@@ -1531,7 +1531,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 212. Oriental Land (4661) — half-year park attendance
+## 213. Oriental Land (4661) — half-year park attendance
 *Exposure: Strong. Lead: Useful (about 29 days).*
 
 **Data to collect.** Average ride waiting times at Tokyo Disneyland and Tokyo DisneySea for each day from Queue-Times, and Oriental Land's half-year attendance.
@@ -1551,7 +1551,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 213. Six Flags (FUN) — quarterly attendance
+## 214. Six Flags (FUN) — quarterly attendance
 *Exposure: Strong. Lead: Useful (about 39 days).*
 
 **Data to collect.** Ride waiting times at each Six Flags park from Queue-Times, daily weather at each park from Open-Meteo, and the company's quarterly attendance.
@@ -1572,7 +1572,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 215. United Parks & Resorts (PRKS) — quarterly attendance
+## 216. United Parks & Resorts (PRKS) — quarterly attendance
 *Exposure: Strong. Lead: Useful (about 36 days).*
 
 **Data to collect.** Average ride waiting times at its SeaWorld and Busch Gardens parks for each operating day from Queue-Times, Florida weather from Open-Meteo, and the company's quarterly attendance.
@@ -1592,7 +1592,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 219. Equinor (EQNR) — quarterly Norwegian production
+## 220. Equinor (EQNR) — quarterly Norwegian production
 *Exposure: Medium. Lead: Useful (about 28 days).*
 
 **Data to collect.** Daily gas flows through the pipelines leaving Norway for Germany, Belgium, France and Britain from the ENTSOG Transparency Platform, back to 2013, gas tanker departures from the Hammerfest plant from Norwegian Coastal Administration AIS (ship position signals), and Equinor's quarterly Norwegian production, gas where given.
@@ -1612,7 +1612,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 224. Hexcel (HXL) — quarterly commercial aerospace sales
+## 225. Hexcel (HXL) — quarterly commercial aerospace sales
 *Exposure: Medium. Lead: Short (about 13 days).*
 
 **Data to collect.** Monthly deliveries of the A350 and A320 family from Airbus orders and deliveries, monthly 787 deliveries from Boeing orders and deliveries, and Hexcel's quarterly commercial aerospace sales.
@@ -1632,7 +1632,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 230. SQM (SQM) — quarterly lithium sales volume
+## 231. SQM (SQM) — quarterly lithium sales volume
 *Exposure: Medium. Lead: Long (about 48 days, plus the year-long pond lead).*
 
 **Data to collect.** Satellite images of the evaporation ponds (shallow pools where salty water is left to dry) at SQM's Atacama salt flat site from Copernicus Browser and USGS EarthExplorer, lithium export figures from UN Comtrade, and quarterly lithium sales volume (78.9 thousand tonnes in Q3 2026).
@@ -1653,7 +1653,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 231. TUI (TUI1) — quarterly customer volumes and revenue
+## 232. TUI (TUI1) — quarterly customer volumes and revenue
 *Exposure: Medium. Lead: Long (about 43 days).*
 
 **Data to collect.** Daily flights by TUI's own airlines from adsb.lol, airport details from OurAirports data, daily airport flight totals from Eurocontrol performance data, search interest in 'TUI' in Germany and the UK from Google Trends, and TUI's quarterly customer volumes and revenue.
@@ -1673,7 +1673,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 232. Textron (TXT) — quarterly jet and turboprop deliveries
+## 233. Textron (TXT) — quarterly jet and turboprop deliveries
 *Exposure: Medium. Lead: Useful (about 26 days).*
 
 **Data to collect.** The full file from FAA aircraft registry download, filtered to Cessna and Beechcraft aircraft, and Textron Aviation's quarterly deliveries of jets and turboprops (propeller aircraft driven by a jet-type engine).
@@ -1693,7 +1693,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 247. Volkswagen Group (VOW3) — Western Europe deliveries
+## 248. Volkswagen Group (VOW3) — Western Europe deliveries
 *Exposure: Weak. Lead: Short (about 8 days).*
 
 **Data to collect.** Monthly new registrations of VW, Audi, Skoda, Seat and Porsche from KBA new registrations (Germany) and RDW open data (Netherlands), the Europe-wide table from ACEA figures and the free top ten from SMMT car registrations (UK), and the group's quarterly deliveries in Western Europe.
@@ -1714,7 +1714,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 253. Fortescue (FMG) — quarterly iron ore shipments
+## 254. Fortescue (FMG) — quarterly iron ore shipments
 *Exposure: Strong. Lead: Short (about 8 days).*
 
 **Data to collect.** Departures of bulk carriers (ships that carry loose cargo such as ore) from Fortescue's own berths at Port Hedland from AISStream, port totals from IMF PortWatch, and quarterly shipments (46.8 million tonnes in the September 2026 quarter).
@@ -1734,7 +1734,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 261. Aena (AENA) — monthly passengers
+## 262. Aena (AENA) — monthly passengers
 *Exposure: Strong. Lead: Short (about 10 days).*
 
 **Data to collect.** Daily take-offs and landings at Aena's main Spanish airports from Eurocontrol performance data, live flight counts from adsb.lol, the airport code list from OurAirports data, and Aena's monthly passengers (36.6 million across the group in October 2026).
@@ -1754,7 +1754,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 264. Jet2 (JET2) — half-year flown passengers
+## 265. Jet2 (JET2) — half-year flown passengers
 *Exposure: Strong. Lead: Long (about 49 days).*
 
 **Data to collect.** Daily Jet2 flights from adsb.lol and OpenSky Network, airport details from OurAirports data, passenger counts from UK CAA airport data as a cross-check, and Jet2's half-year flown passengers.
@@ -1774,7 +1774,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 265. Klaviyo (KVYO) — customer count
+## 266. Klaviyo (KVYO) — customer count
 *Exposure: Strong. Lead: Useful (about 35 days).*
 
 **Data to collect.** The number of websites carrying Klaviyo's tracking code in each monthly crawl from Common Crawl, a second count from BuiltWith, and the rounded customer count Klaviyo gives in its earnings releases.
@@ -1794,7 +1794,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 267. Nvidia (NVDA) — quarterly Data Center revenue
+## 268. Nvidia (NVDA) — quarterly Data Center revenue
 *Exposure: Strong. Lead: Short (about 7 days).*
 
 **Data to collect.** Monthly sales of the Taiwan-listed companies that build AI servers from Taiwan MOPS, the chip maker's figure from TSMC monthly revenue, and Nvidia's quarterly Data Center revenue.
@@ -1815,7 +1815,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 270. Singapore Airlines (C6L) — monthly passengers and load factor
+## 271. Singapore Airlines (C6L) — monthly passengers and load factor
 *Exposure: Strong. Lead: Little or none (none from the airport figure; a few days from flight counts).*
 
 **Data to collect.** Monthly passenger movements from Changi Airport traffic statistics, a daily count of the airline's flights from adsb.lol, and the airline's monthly passengers carried and load factor (the share of seats filled).
@@ -1835,7 +1835,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 276. Deere (DE) — Production & Precision Agriculture net sales
+## 277. Deere (DE) — Production & Precision Agriculture net sales
 *Exposure: Medium. Lead: Little or none (about 5 days).*
 
 **Data to collect.** Monthly US and Canadian retail unit sales of large tractors and combines (grain-harvesting machines) from AEM market data, crop prices received by farmers from USDA NASS Quick Stats, and Deere's quarterly Production & Precision Agriculture net sales.
@@ -1855,7 +1855,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 278. GEO Group (GEO) — quarterly revenue
+## 279. GEO Group (GEO) — quarterly revenue
 *Exposure: Medium. Lead: Useful (about 20 to 30 days, unverified).*
 
 **Data to collect.** Money committed each month to GEO by the immigration enforcement agency and the US Marshals from USAspending, and GEO's quarterly revenue.
@@ -1875,7 +1875,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 279. J.B. Hunt (JBHT) — quarterly intermodal loads
+## 280. J.B. Hunt (JBHT) — quarterly intermodal loads
 *Exposure: Medium. Lead: Short (about 10 days).*
 
 **Data to collect.** Weekly US rail container and trailer counts from AAR rail traffic, monthly loaded imports from Port of Los Angeles container statistics, and J.B. Hunt's quarterly intermodal loads (containers moved by rail then truck).
@@ -1895,7 +1895,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 282. Vail Resorts (MTN) — season-to-date skier visits
+## 284. Vail Resorts (MTN) — season-to-date skier visits
 *Exposure: Medium. Lead: Short (4 to 11 days).*
 
 **Data to collect.** Daily snowfall and temperature at Vail's North American resorts from Open-Meteo and Copernicus Climate Data Store, snow-cover images from NASA Worldview as a visual check, and the percent change in season-to-date skier visits from each ski season metrics release.
@@ -1915,7 +1915,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 298. 3i Group (III) — net new stores at Action
+## 300. 3i Group (III) — net new stores at Action
 *Exposure: Strong. Lead: Little or none (about 4 days).*
 
 **Data to collect.** The weekly count of Action stores from All The Places, which reads Action's own store finder, and the net new store figure in each of 3i's four reports a year.
@@ -1935,7 +1935,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 300. Formosa Petrochemical (6505) — monthly crude oil processed
+## 302. Formosa Petrochemical (6505) — monthly crude oil processed
 *Exposure: Strong. Lead: Little or none (about 5 days).*
 
 **Data to collect.** Hourly smokestack readings for its Mailiao complex from Taiwan stack monitoring open data, flare heat spots at the site from NASA FIRMS, and the company's monthly crude oil processed.
@@ -1955,7 +1955,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 305. China Steel (2002) — monthly steel shipments
+## 307. China Steel (2002) — monthly steel shipments
 *Exposure: Strong. Lead: Short (about 10 days).*
 
 **Data to collect.** Hourly smokestack readings for the blast furnaces (which melt ore into iron) and sinter plants (which prepare the ore) in Kaohsiung from Taiwan stack monitoring open data, heat spots from NASA FIRMS, and the parent company's monthly shipments (685,000 tonnes in October 2026).
@@ -1976,7 +1976,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 307. Nanjing Iron & Steel (600282) — quarterly steel output
+## 309. Nanjing Iron & Steel (600282) — quarterly steel output
 *Exposure: Strong. Lead: Useful (about 22 to 27 days).*
 
 **Data to collect.** Hourly smokestack readings for the furnaces and sinter lines (which prepare ore for the furnace) from IPE Blue Map enterprise map, the 2015 to 2018 readings in CIED industrial emissions database, heat spots from NASA FIRMS, and quarterly steel output.
@@ -1996,7 +1996,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 308. Tokyo Electron (8035) — quarterly net sales
+## 310. Tokyo Electron (8035) — quarterly net sales
 *Exposure: Strong. Lead: Short (about 9 days).*
 
 **Data to collect.** Monthly billings of Japanese-made chip equipment from SEAJ statistics, monthly exports of chip-making machines by destination from Japan trade statistics, back to 1988, and Tokyo Electron's quarterly net sales.
@@ -2016,7 +2016,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 311. Fraport (FRA) — monthly movements and passengers at Frankfurt
+## 313. Fraport (FRA) — monthly movements and passengers at Frankfurt
 *Exposure: Medium. Lead: Short (about 11 days).*
 
 **Data to collect.** Daily take-offs and landings at Frankfurt counted from adsb.lol aircraft-tracking history, the airport's position and runways from OurAirports data, official daily flights by airport from Eurocontrol performance data, back to 2016, and Fraport's monthly aircraft movements (take-offs plus landings) and passengers.
@@ -2036,7 +2036,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 318. Nebius Group (NBIS) — quarterly revenue
+## 320. Nebius Group (NBIS) — quarterly revenue
 *Exposure: Weak. Lead: Long (about 43 days).*
 
 **Data to collect.** Hourly rental prices of the main AI chips from GetDeploying cloud GPU prices and Vast.ai pricing, with changedetection.io to alert you when either page changes, and Nebius's quarterly revenue.
@@ -2056,7 +2056,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 320. Ubisoft (UBI) — quarterly net bookings
+## 322. Ubisoft (UBI) — quarterly net bookings
 *Exposure: Weak. Lead: Useful (about 23 to 50 days).*
 
 **Data to collect.** Monthly average players for Rainbow Six Siege and Ubisoft's other main games from Steam Charts, Twitch hours watched for the same games from SullyGnome, and Ubisoft's quarterly net bookings (its measure of sales in the period).
@@ -2076,7 +2076,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 326. J D Wetherspoon (JDW) — like-for-like sales growth
+## 328. J D Wetherspoon (JDW) — like-for-like sales growth
 *Exposure: Strong. Lead: Little or none (about 3 days from the daily diner series).*
 
 **Data to collect.** The daily year-on-year change in seated diners in UK cities from OpenTable State of the Industry, footfall and card spending on eating out from ONS real-time indicators (UK), weather from Open-Meteo, and Wetherspoon's like-for-like sales growth (growth in pubs open in both periods).
@@ -2096,7 +2096,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 328. Fanuc (6954) — quarterly orders received
+## 330. Fanuc (6954) — quarterly orders received
 *Exposure: Medium. Lead: Short (about 13 days, release day unverified).*
 
 **Data to collect.** Japan's monthly machine tool orders from JMTBA machine tool orders, China's monthly industrial robot output from China NBS output data, and Fanuc's quarterly orders received.
@@ -2116,7 +2116,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 331. Reddit (RDDT) — daily active uniques
+## 333. Reddit (RDDT) — daily active uniques
 *Exposure: Medium. Lead: Useful (about 29 days).*
 
 **Data to collect.** The number of distinct accounts posting or commenting each day from Arctic Shift, and Reddit's quarterly daily active uniques (people who visit on an average day).
@@ -2136,7 +2136,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 336. BYD (1211) — monthly overseas sales
+## 338. BYD (1211) — monthly overseas sales
 *Exposure: Weak. Lead: Little or none (about 1 day against the company's figure).*
 
 **Data to collect.** BYD registrations from RDW open data (Netherlands), KBA new registrations (Germany) and EU-EVs, EU imports of Chinese electric cars from Eurostat Comext, monthly company figures relayed by CnEVPost, and BYD's monthly overseas sales (about 170,000 in October 2026).
@@ -2156,7 +2156,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 342. Galaxy Digital (GLXY) — data-centre leasing revenue
+## 344. Galaxy Digital (GLXY) — data-centre leasing revenue
 *Exposure: Weak. Lead: Useful (about 27 days).*
 
 **Data to collect.** The building timeline for the Helios campus in Texas from Epoch AI data centres, where it is listed as 'Coreweave Helios', satellite images from Copernicus Browser, and Galaxy's quarterly data-centre leasing revenue.
@@ -2176,7 +2176,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 344. Sao Martinho (SMTO3) — sugarcane crushed
+## 346. Sao Martinho (SMTO3) — sugarcane crushed
 *Exposure: Strong. Lead: Useful (about 40 days, plus a seasonal lead).*
 
 **Data to collect.** Greenness of the cane fields around its four mills from NASA GLAM, back to 2000, with USDA Crop Explorer as a visual check, rainfall from Open-Meteo, finer field images from NASA Harmonized Landsat Sentinel-2, and the cane crushed (milled) each quarter and each April to March season.
@@ -2196,7 +2196,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 346. CapitaLand Integrated Commercial Trust (C38U) — quarterly shopper traffic change
+## 348. CapitaLand Integrated Commercial Trust (C38U) — quarterly shopper traffic change
 *Exposure: Weak. Lead: Useful (about 29 days).*
 
 **Data to collect.** Live counts of free parking spaces at the trust's Singapore malls from LTA DataMall (Singapore) and data.gov.sg, and the quarterly change in shopper traffic and tenant sales the trust reports.
@@ -2216,7 +2216,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 357. Dino Polska (DNP) — store count and openings
+## 360. Dino Polska (DNP) — store count and openings
 *Exposure: Strong. Lead: Useful (about 37 days).*
 
 **Data to collect.** The weekly list of Dino stores from All The Places (an open project that already collects Dino's store finder), a cross-check count from Overpass Turbo (a query tool for the open street map), and the company's store count (3,283) and quarterly openings (108 in Q3 2026).
@@ -2236,7 +2236,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 358. Chipotle Mexican Grill (CMG) — comparable restaurant transactions
+## 361. Chipotle Mexican Grill (CMG) — comparable restaurant transactions
 *Exposure: Strong. Lead: Useful (about 28 days).*
 
 **Data to collect.** The live busyness bar against the usual level for that hour from Google Maps popular times at a fixed sample of about 100 restaurants, drawn from the All The Places list, with BestTime as a small cross-check, and Chipotle's quarterly comparable restaurant transactions (visits at restaurants open over a year).
@@ -2256,7 +2256,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 360. APR Corp (278470) — quarterly overseas revenue
+## 363. APR Corp (278470) — quarterly overseas revenue
 *Exposure: Medium. Lead: Short (about 15 days).*
 
 **Data to collect.** South Korea's monthly export value of cosmetics to the US and Europe from Korea Customs Service trade data, the monthly headline from Korea trade ministry releases, and APR's quarterly overseas revenue.
@@ -2276,7 +2276,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 363. Tesla (TSLA) — quarterly vehicle deliveries
+## 366. Tesla (TSLA) — quarterly vehicle deliveries
 *Exposure: Medium. Lead: Little or none (about 2 days for the full quarter; weekly running count).*
 
 **Data to collect.** Daily Dutch registrations of Tesla models from RDW open data (Netherlands), other European countries from EU-EVs, monthly German registrations from KBA new registrations (Germany), weekly Chinese insurance registrations relayed by CnEVPost, and Tesla's quarterly deliveries (486,532 in Q3 2026).

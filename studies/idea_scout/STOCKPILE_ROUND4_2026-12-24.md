@@ -23,6 +23,8 @@
 | 9 | **Newag**, Polish trains, quarterly revenue | Trains handed over x contract price | not settled | No single public count of handovers |
 | 10 | **MSCI**, index firm, quarterly fees from funds | Its own monthly average of assets in linked funds | 5 days | Its investor site refuses our script: needs permission |
 
+**Update, 25 December: 1, 2 and 6 have been tested, and all three are skips.** Town exports track the two mines over a year but not within a quarter, so ideas that rest on export dates alone (such as Ero Copper, rank 13) should wait.
+
 **Suggested first run, side by side: 1, 2 and 6.** Kinross and Lundin share one public source, checked on 24 December (below). The reports of all three can be reached.
 
 ## Coverage check: Brazil's exports by town
