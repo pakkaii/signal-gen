@@ -1,0 +1,97 @@
+54 quarter-end notices read again; ["2015Q1: makers read 235178, printed total 244554, names ['GuangqiHondaAutomobileCo.,Ltd.（廣汽本田汽車有限公司）', 'GACToyotaMotorCo.Ltd.（廣汽豐田汽車有限公司）', 'GuangzhouAutomobileGroupMotorCo.Ltd.（廣州汽車集團乘用車有限公司）', 'GACMitsubishiMotorCo.,Ltd.（廣汽三菱汽車有限公司）', 'GACGonowAutomobileCo.,Ltd.（廣汽吉奧汽車有限公司）', 'HondaAutomobile（China）Co.,Ltd.（本田汽車（中國）有限公司）', 'GACHinoMotorsCo.,Ltd.（廣汽日野汽車有限公司）', 'GuangzhouAutomobileGroupAutobusCo.,Ltd.（廣州汽車集團客車有限公司）']", "2015Q2: makers read 552099, printed total 569270, names ['GuangqiHondaAutomobileCo.,Ltd.（廣汽本田汽車有限公司）', 'GACToyotaMotorCo.Ltd.（廣汽豐田汽車有限公司）', 'GuangzhouAutomobileGroupMotorCo.Ltd.（廣州汽車集團乘用車有限公司）', 'GACMitsubishiMotorCo.,Ltd.（廣汽三菱汽車有限公司）', 'GACGonowAutomobileCo.,Ltd.（廣汽吉奧汽車有限公司）', 'HondaAutomobile（China）Co.,Ltd.（本田汽車（中國）有限公司）', 'GACHinoMotorsCo.,Ltd.（廣汽日野汽車有限公司）', 'GuangzhouAutomobileGroupAutobusCo.,Ltd.（廣州汽車集團客車有限公司）']", '2015Q3: no makers in the notice', "2017Q4: makers read 1795859, printed total 2001036, names ['GuangqiHondaAutomobileCo.,Ltd.（廣汽本田汽車有限公司）', 'GACToyotaMotorCo.Ltd.（廣汽豐田汽車有限公司）', 'GuangzhouAutomobileGroupMotorCo.Ltd.（廣州汽車集團乘用車有限公司）', 'GACMitsubishiMotorCo.,Ltd.（廣汽三菱汽車有限公司）', 'GuangzhouAutomobileGroupMotor（Hangzhou）Co.Ltd.（廣州汽車集團乘用車（杭州）有限公司）', 'HondaAutomobile（China）Co.,Ltd.（本田汽車（中國）有限公司）', 'GACHinoMotorsCo.,Ltd.（廣汽日野汽車有限公司）', 'GuangzhouGACBYDNewEnergyPassengerVehicleCo.,Ltd.（廣州廣汽比亞迪新能源客車有限公司）']"]
+own-brand year-to-date cars, my reading against units_rows.csv: differ in [] ; ventures differ in []
+52 quarters rebuilt, 52 in out_first.txt; differing (lead, actual, forecast or rival): []
+average miss of the four named rivals, outside: {'S_last': 17.03, 'S_yearago': 20.44, 'S_growth': 12.2, 'S_avg2y': 26.64} -> hardest S_growth
+outside 2020-23                   22/36  9.57 v 12.20  ratio 0.78
+last 8                            3/8  10.97 v 9.66  ratio 1.14
+outside, before the last 8        19/28  9.18 v 12.93  ratio 0.71
+2013 to 2015                      5/9  14.73 v 14.46  ratio 1.02
+2016 to 2019                      11/16  6.49 v 10.84  ratio 0.60
+2024 on                           6/11  9.84 v 12.33  ratio 0.80
+all                               32/52  9.37 v 13.09  ratio 0.72
+without half-seen 2026Q1 and Q2   22/34  8.67 v 12.22  ratio 0.71
+last 6 without them               3/6  6.29 v 8.90  ratio 0.71
+F_all                             17/36  11.97 v 12.20  ratio 0.98
+F_venture                         21/36  10.64 v 12.20  ratio 0.87
+form v S_last                     27/36  9.57 v 17.03  ratio 0.56   last 8: 7/8  10.97 v 24.34  ratio 0.45
+form v S_yearago                  25/36  9.57 v 20.44  ratio 0.47   last 8: 5/8  10.97 v 10.09  ratio 1.09
+form v S_avg2y                    32/36  9.57 v 26.64  ratio 0.36   last 8: 5/8  10.97 v 15.35  ratio 0.71
+VERDICT BAR: 22 of 36 (61%; needs 26), last 8 3 (needs 5), miss 9.57 v 12.20 (22% smaller), shortest lead 14 days -> build with caution
+
+rivals not named in the frozen file (hindsight, for information): outside / last 8
+  x_avg4                  23/36  9.57 v 16.23  ratio 0.59   last 8: 6/8  10.97 v 16.75  ratio 0.65
+  x_half_growth           18/36  9.57 v 11.83  ratio 0.81   last 8: 4/8  10.97 v 9.29  ratio 1.18
+  x_year_growth           25/36  9.57 v 16.58  ratio 0.58   last 8: 6/8  10.97 v 12.65  ratio 0.87
+  x_mix                   19/36  9.57 v 15.09  ratio 0.63   last 8: 4/8  10.97 v 13.66  ratio 0.80
+  x_cars_unweighted_yoy   22/36  9.57 v 11.81  ratio 0.81   last 8: 4/8  10.97 v 14.51  ratio 0.76
+largest gains over the rival (points): [('2024Q1', 30.6), ('2019Q1', 25.2), ('2017Q3', 18.0), ('2016Q4', 16.9), ('2014Q3', 16.7), ('2013Q2', 13.1)]
+largest losses: [('2014Q4', -9.1), ('2017Q4', -10.1), ('2015Q1', -10.7), ('2018Q3', -11.1), ('2026Q1', -19.5), ('2013Q4', -26.1)]
+  without the 1 best quarters: 21/35, ratio 0.84 -> caution
+  without the 2 best quarters: 20/34, ratio 0.90 -> caution
+  without the 3 best quarters: 19/33, ratio 0.94 -> skip
+  without the 4 best quarters: 18/32, ratio 0.99 -> skip
+  without the 5 best quarters: 17/31, ratio 1.04 -> skip
+  without the 6 best quarters: 16/30, ratio 1.09 -> skip
+drawing the quarters again at random: ratio of misses, middle 90% [0.57 1.05] ; share of draws at or under 0.90: 0.78
+misses over 15%: [('2013Q4', np.float64(37.0)), ('2014Q1', np.float64(-25.0)), ('2014Q4', np.float64(19.8)), ('2015Q1', np.float64(-18.0)), ('2020Q2', np.float64(-17.0)), ('2021Q4', np.float64(27.0)), ('2022Q1', np.float64(-16.9)), ('2024Q4', np.float64(15.6)), ('2026Q1', np.float64(31.4)), ('2026Q2', np.float64(-18.6))]
+revenue per own-brand car (RMB thousand), last 12: {'2023Q4': 132.0, '2024Q1': 161.0, '2024Q2': 137.0, '2024Q3': 151.0, '2024Q4': 116.0, '2025Q1': 171.0, '2025Q2': 164.0, '2025Q3': 152.0, '2025Q4': 152.0, '2026Q1': 122.0, '2026Q2': 146.0, '2026Q3': 156.0} ; average change a quarter 12%
+Great Wall 50 shared quarters: correlation of the signed misses 0.16 ; same result (won or lost, both against year ago x growth) in 29 ; both lost ['2017Q4', '2019Q2', '2020Q4', '2021Q4', '2026Q1', '2026Q2']
+Geely 10 shared quarters: correlation of the signed misses 0.2 ; same result (won or lost, both against year ago x growth) in 6 ; both lost ['2025Q2', '2025Q4', '2026Q2']
+
+Quartr: 36 printed totals compared, differing: {}
+share of revenue outside 营业收入 (should be a small plus): {'2019Q1': '0.83%', '2020Q1': '1.04%', '2021Q1': '0.84%', '2025Q1': '1.17%', '2025Q3': '0.88%', '2026Q1': '0.95%', '2026Q3': '0.82%'}
+47 results dates compared with Quartr; differing (file, Quartr): {'2016Q4': ('2017-03-30', '2017-03-31'), '2018Q4': ('2019-03-29', '2019-03-30')}
+
+quarter  lead   actual     form  S_growth  form %  rival % won
+ 2013Q2    55  4230.35  4499.22   5054.00    6.36    19.47 yes
+ 2013Q3    19  4184.50  3608.56   4387.14  -13.76     4.84    
+ 2013Q4    83  6392.43  8755.06   5699.37   36.96   -10.84    
+ 2014Q1    20  4750.41  3561.07   5951.81  -25.04    25.29 yes
+ 2014Q2    53  6015.99  6302.29   5002.81    4.76   -16.84 yes
+ 2014Q3    18  4877.80  4619.08   5950.80   -5.30    22.00 yes
+ 2014Q4    78  6731.74  8065.08   7451.53   19.81    10.69    
+ 2015Q1    19  5395.32  4423.86   5002.56  -18.01    -7.28    
+ 2015Q2    53  6054.35  5897.50   6832.71   -2.59    12.86 yes
+ 2016Q1    20 10144.34  9587.89   8386.95   -5.49   -17.32 yes
+ 2016Q2    50 11284.77 11261.16  11383.47   -0.21     0.87 yes
+ 2016Q3    18 12958.10 12220.60  13987.05   -5.69     7.94 yes
+ 2016Q4    85 15030.47 14528.49  18069.86   -3.34    20.22 yes
+ 2017Q1    23 16884.71 15657.97  14570.74   -7.27   -13.70 yes
+ 2017Q2    50 17880.73 17593.35  18782.89   -1.61     5.05 yes
+ 2017Q3    17 16865.99 17493.76  20532.13    3.72    21.74 yes
+ 2017Q4    85 19943.51 17547.56  19563.34  -12.01    -1.91    
+ 2018Q1    23 19453.98 21735.14  22403.85   11.73    15.16 yes
+ 2018Q2    50 17746.33 16672.80  20601.56   -6.05    16.09 yes
+ 2018Q3    17 16308.10 18547.30  16739.21   13.73     2.64    
+ 2018Q4    84 18871.37 17617.15  19283.83   -6.65     2.19    
+ 2019Q1    20 14374.36 13962.62  18408.15   -2.86    28.06 yes
+ 2019Q2    56 13977.10 15609.72  13112.60   11.68    -6.19    
+ 2019Q3    18 14679.67 13250.41  12844.34   -9.74   -12.50 yes
+ 2019Q4    85 16673.19 16334.47  16986.99   -2.03     1.88    
+ 2020Q1    15 10877.70 12463.72  12700.00   14.58    16.75 yes
+ 2020Q2    49 14763.88 12247.83  10577.08  -17.04   -28.36 yes
+ 2020Q3    17 17507.11 17419.40  15506.00   -0.50   -11.43 yes
+ 2020Q4    78 20008.29 19392.81  19884.59   -3.08    -0.62    
+ 2021Q1    21 16023.65 17416.69  13053.55    8.69   -18.54 yes
+ 2021Q2    52 18548.10 17088.84  21748.27   -7.87    17.25 yes
+ 2021Q3    21 20940.89 18975.23  21994.47   -9.39     5.03    
+ 2021Q4    84 20163.12 25602.70  23932.64   26.98    18.70    
+ 2022Q1    20 23267.75 19335.18  16147.65  -16.90   -30.60 yes
+ 2022Q2    56 25420.90 23512.24  26933.47   -7.51     5.95    
+ 2022Q3    17 31678.36 30374.41  28700.31   -4.12    -9.40 yes
+ 2022Q4    83 29639.42 32549.86  30501.80    9.82     2.91    
+ 2023Q1    22 26556.72 27094.65  34203.17    2.03    28.79 yes
+ 2023Q2    51 35354.28 35184.90  29014.23   -0.48   -17.93 yes
+ 2023Q3    17 36271.00 36923.24  44056.89    1.80    21.47 yes
+ 2023Q4    83 31524.16 35193.80  33936.46   11.64     7.65    
+ 2024Q1    18 21566.43 21488.69  28245.44   -0.36    30.97 yes
+ 2024Q2    56 24688.62 26977.86  28710.84    9.27    16.29 yes
+ 2024Q3    21 28485.81 25379.35  25328.78  -10.91   -11.08 yes
+ 2024Q4    84 33042.94 38199.34  24757.83   15.61   -25.07 yes
+ 2025Q1    22 19879.06 18696.93  22605.47   -5.95    13.71 yes
+ 2025Q2    56 22731.88 22666.46  22756.96   -0.29     0.11    
+ 2025Q3    14 24317.72 24695.89  26228.12    1.56     7.86 yes
+ 2025Q4    79 29613.73 27387.81  28208.04   -7.52    -4.75    
+ 2026Q1    27 20228.70 26578.50  17816.00   31.39   -11.93    
+ 2026Q2    57 26271.64 21377.13  23131.70  -18.63   -11.95    
+ 2026Q3    21 28655.26 26701.78  28104.42   -6.82    -1.92    

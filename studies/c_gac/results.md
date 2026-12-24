@@ -1,6 +1,6 @@
 # Guangzhou Automobile Group (GAC): quarterly revenue from its own monthly sales notices (25 December 2026)
 
-An independent review is under way; its findings will be in review.md.
+Independently reviewed the same day: it reproduces and the verdict stands. See [review.md](review.md).
 
 **Question.** Each month GAC (2238 Hong Kong, 601238 Shanghai) publishes how many cars each of its makers sold. Do its own-brand cars (Trumpchi and Aion) give the quarter's revenue before the results?
 
