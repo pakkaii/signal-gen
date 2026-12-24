@@ -1,0 +1,30 @@
+{
+ "written": "25 December 2026, after reading the lists of files and dates and the layout of the notices and reports with numbers masked. No revenue table has been typed and no forecast has been worked out.",
+ "company": "Direcional Engenharia (DIRR3, Sao Paulo), Brazilian home builder. Quartr company 23901.",
+ "seen": "While finding the layout some numbers were read unmasked: the January to March 2017 report (net revenue for 2016Q1, 2016Q4 and 2017Q1, real-estate balance 2014Q4 to 2017Q1), the July to September 2026 report (net revenue 2025Q3, 2026Q2, 2026Q3 and the balances of those quarters), several notices' sales. From the idea list: 2026Q3 net revenue, down about 9% on the quarter. No ratio or forecast was worked out from them.",
+ "figure": "Net operating revenue of the quarter (receita operacional liquida, R$ thousand), as first printed in the results release. Projects not controlled by the company are not in it.",
+ "first_quarter_on_time": "The company's own site lists an operating preview for every quarter from 2010Q2. Those of 2013Q1 to 2024Q2 opened so far carry the print date inside, 3 to 28 days after quarter end (2019Q2 and 2021Q2 are pictures or lack a date in the text: to be read by eye). So the preview is on time for every quarter scored; no quarter falls back to the opening balance alone. If a preview's date cannot be confirmed as before the results, that quarter is not scored.",
+ "periods": "2015Q1 to 2026Q3. Outside 2020 to 2023: 2015Q1 to 2019Q4 and 2024Q1 to 2026Q3, 31 quarters. Earlier quarters are read only as inputs.",
+ "excluded": "None. The revenue rules changed on 1 January 2018 (IFRS 9 and 15), but Brazil's regulator kept revenue booked as buildings rise; the result is also shown without 2018, without 2018Q3 and 2018Q4 (block sale of finished homes to a property fund, September 2018), and before and after 2018.",
+ "inputs": {
+  "B": "Unbooked sales balance of real-estate sales (receitas a apropriar, incorporacao / vendas de imoveis), gross, end of quarter, from the results release. The balance of government building contracts (empreitada, MCMV Faixa 1) is left out: the company itself says most of those works had not started. Consolidated projects only.",
+  "S": "Net contracted sales of the quarter from its operating preview, company's share (% Direcional), after cancellations. Left out where the notice prints the amount: Faixa 1 government contracts (they go to the other balance), land, sale of a whole company's quotas, block sale to a fund. If a notice prints only the 100% amount, it is multiplied by the ratio of share to 100% in the latest notice that prints both.",
+  "RE": "Gross revenue from real-estate sales, from the release.",
+  "SV": "Gross revenue from services (government building contracts, fees), from the release.",
+  "NG": "Net revenue / gross revenue."
+ },
+ "form": "RE[p] = pace x (B[p-1] + S[p]); pace = sum of RE over p-4..p-1 / sum of (B[k-1] + S[k]) over the same four quarters. Forecast of net revenue = (RE[p] + SV[p-1]) x (sum of net revenue / sum of gross revenue over p-4..p-1). Nothing fitted. Four quarters rather than one because this project's rule says to smooth a ratio that swings more than about 5% a quarter, and a builder's pace does.",
+ "side_forms": {
+  "F_lastpace": "the same with last quarter's pace and last quarter's net/gross ratio instead of four quarters",
+  "F_nosplit": "net revenue[p-1] x (B[p-1] + S[p]) / (B[p-2] + S[p-1]) (no split between homes and services)",
+  "F_openonly": "the main form without the notice: pace = sum RE / sum of opening B, times B[p-1]. Shows what the preview adds; could be made on the day of the previous results"
+ },
+ "forecast_date": "Date printed inside the operating preview.",
+ "event_date": "Date printed in the results release (if not printed, the day before the results call, or the site's list).",
+ "simple_forecasts": "Last quarter; same quarter a year ago; year ago x last quarter's yearly growth; average of the same quarter one and two years ago; and S_backlog = net revenue[p-1] / B[p-2] x B[p-1] (last quarter's revenue over its opening balance, times the new opening balance). First-printed figures public on the forecast date.",
+ "hardest_simple": "The simple forecast with the smallest average miss over ALL scored quarters outside 2020 to 2023. The house scorer also picks one from before the last 8 quarters; the form must clear the bar against both, else the lower verdict stands.",
+ "guidance": "Searched the list of notices for guidance: none on revenue. Early releases say what share of the balance will be booked in the next 12 months; this is not a figure for the quarter, so it is not a rival. Previews that print revenue would count as giving the figure away: none found in the text of the notices read.",
+ "bar": "At least 70% won outside 2020 to 2023 over at least 12 quarters, at least 5 of the last 8, a smaller average miss, a real lead: worth building. Miss at least 10% smaller and at least half won: caution. Else skip.",
+ "missing_data": "A figure that cannot be read stays blank and its quarter is not scored; nothing is estimated.",
+ "mrv": "MRV is a separate check only if this test gives a reason to go on and it is cheap; never pooled."
+}
