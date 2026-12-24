@@ -1,5 +1,5 @@
 """Polite fetcher shared by get_data.py. One process per host at a time (lock file), at least
-7 seconds between requests to one host (10 for corporate.easyjet.com, whose robots file asks for it),
+10 seconds between requests to one host,
 generic User-Agent, no cookies, no personal details. Every request is logged to requests_log.csv."""
 import csv
 import datetime as dt
