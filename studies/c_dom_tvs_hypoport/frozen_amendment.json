@@ -1,0 +1,4 @@
+{
+ "written": "24 December 2026, before any revenue, volume or price of the three companies was opened.",
+ "dom_price_term": "The National Bank of Poland's site answered our script with a bot-check page, so its price file is not used (a copy fetched from its file server in the same run was deleted unopened). N is instead Eurostat's quarterly house price index for newly built dwellings in Poland (prc_hpi_q, DW_NEW, 2015 = 100). It covers the whole country, not Warsaw. Formula, lags and everything else unchanged. Today's version of the index is used; it may have been revised since."
+}
