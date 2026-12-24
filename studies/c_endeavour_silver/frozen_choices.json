@@ -1,0 +1,26 @@
+{
+ "written": "25 December 2026, after finding which quarters have an early release and a results release, and before any table of revenue or ounces was typed. No forecast has been worked out.",
+ "company": "Endeavour Silver (EDR Toronto, EXK New York). Quartr company 13072, SEC filer number 1277866.",
+ "seen": "Read while finding the layout: revenue and ounces sold of 2014Q4, 2015Q4, 2016Q4, 2017Q4, 2018Q4, 2019Q4 (revenue), 2021Q3, 2022Q3, 2024Q2, 2025Q2, 2025Q3, 2026Q3; revenue of every quarter from 2025Q1; ounces sold of 2015Q1, 2015Q2 and 2016Q1 to 2016Q4. It was plain from these that ounces sold x the company's own realised price is its revenue in the years with no base metals. No forecast with public prices was worked out.",
+ "figure": "The line 'Revenue ($ millions)', from 2025 'Revenue from operations ($ millions)', in the highlights table of the results release, as first printed. It was gross (before smelting and refining charges) in 2014 to 2019 and net by 2022; the quarter where it changed is to be read from the releases and stated. Revenue from Terronera before its commercial start is printed on its own line in 2025 and is not in the figure.",
+ "early_release": "The production release printed 7 to 12 days after quarter end. Print date = date of its filing in the SEC list of filings (data.sec.gov), checked against the date inside where a copy was read. First quarter for which sold ounces have been seen in the early release itself: 2015Q2 (filed 9 July 2015). 2015Q1: the excerpt read shows production and stocks held but not ounces sold, so it is not counted.",
+ "counted_quarters": "2015Q2 to 2019Q4 and 2024Q1 to 2026Q3, wherever the early release itself (a copy in Quartr, or a search excerpt of it) was seen to give silver AND gold ounces sold for the quarter. A quarter where that could not be seen is a side view with the later-printed ounces and never counts. 2020 to 2023 are shown for information where the figures are at hand.",
+ "mine_changes": "No quarter is taken out of the main count, because each change was public before the forecast date and hurts the rivals too. Shown again without the change quarters: 2019Q4 (El Cubo stopped, end of November 2019), 2025Q2 and 2025Q3 (Kolpa in from 1 May 2025, with lead, zinc and copper sales), 2025Q4 (Terronera counted in revenue), 2026Q1 (Bolanitos sold 15 January 2026).",
+ "prices": "World Bank Pink Sheet monthly averages, file updated 2 December 2026. Quarter price = plain average of the three months. The sheet is updated about the second working day of each month, so the quarter's last month is out before the production release.",
+ "form": "V[p] = silver sold x silver price + gold sold x gold price. Forecast = V[p] x revenue[p-1] / V[p-1]. Last quarter's ratio, not a longer average, because the ratio should step when a mine with base metals comes in, and the brief says to follow recent levels. Nothing fitted. Ounces of p from the early release; ounces of p-1 as in the results release.",
+ "side_forms": {
+  "F_plain": "V[p] with no ratio (for information, asked for in the task)",
+  "F_avg4": "V[p] x sum of the last four revenues / sum of the last four V",
+  "F_add": "V[p] + (revenue[p-1] - V[p-1]): last quarter's gap kept in dollars, because base-metal money does not move with the silver price"
+ },
+ "simple_forecasts": {
+  "S_last": "last quarter's revenue", "S_yearago": "same quarter a year ago", "S_growth": "year ago x last quarter's yearly growth", "S_avg2y": "average of the same quarter one and two years ago",
+  "S_price": "last quarter's ounces sold x this quarter's prices x last quarter's ratio (= last quarter's revenue moved by prices)"
+ },
+ "hardest_simple": "The one of the five with the smallest average miss over all counted quarters outside 2020 to 2023 where all five exist. The house scorer also picks one from before the last 8 quarters. The form must clear the bar against both, else the lower verdict stands.",
+ "guidance": "The company guides yearly ounces produced and costs, not revenue, so guidance is not a rival for this figure. If the January figures can be read, a quarter of guided ounces x prices is shown for information only.",
+ "price_jump": "Silver jumped = quarter average up more than 10% on the quarter before. Results shown without those, and without any move over 10% either way.",
+ "no_lead_test": "Shown: share of quarters the form and F_plain land within 1%, 2% and 5%. The early release prints neither revenue nor selling prices. If revenue or the selling price is found in an early release, that quarter has no lead.",
+ "missing_data": "A figure that cannot be read stays blank and the quarter is not scored; nothing is estimated. Figures read only in search excerpts are marked so and checked against the printed year totals.",
+ "bar": "At least 70% won outside 2020 to 2023 over at least 12 quarters, at least 5 of the last 8, smaller average miss, a real lead: worth building. Miss at least 10% smaller and at least half won: caution. Else skip. Under 12: too few quarters to judge."
+}

@@ -1,0 +1,15 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-24T18:26:32+00:00,finviz.com,GET,https://finviz.com/robots.txt,200,3709,,
+2026-12-24T18:26:42+00:00,finviz.com,GET,https://finviz.com/robots.txt,200,3709,,
+2026-12-24T18:26:44+00:00,edrsilver.com,GET,https://edrsilver.com/robots.txt,200,2676,,
+2026-12-24T18:26:45+00:00,www.edrsilver.com,GET,https://www.edrsilver.com/robots.txt,200,2676,,
+2026-12-24T18:27:57+00:00,www.benzinga.com,GET,https://www.benzinga.com/robots.txt,200,4148,,
+2026-12-24T18:27:58+00:00,www.stocktitan.net,GET,https://www.stocktitan.net/robots.txt,200,533,"Fri, 06 Nov 2026 00:10:27 GMT",
+2026-12-24T18:27:58+00:00,www.juniorminingnetwork.com,GET,https://www.juniorminingnetwork.com/robots.txt,200,2676,,
+2026-12-24T18:27:59+00:00,www.marketscreener.com,GET,https://www.marketscreener.com/robots.txt,403,390,,
+2026-12-24T18:27:59+00:00,data.sec.gov,GET,https://data.sec.gov/robots.txt,404,301,,
+2026-12-24T18:28:09+00:00,www.stocktitan.net,GET,https://www.stocktitan.net/terms-of-service,403,9,,
+2026-12-24T18:28:10+00:00,finviz.com,GET,https://finviz.com/help/terms.ashx,404,3000,,
+2026-12-24T18:28:11+00:00,www.newsfilecorp.com,GET,https://www.newsfilecorp.com/robots.txt,202,0,,
+2026-12-24T18:28:12+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001277866.json,200,159405,,data/sec/sub.json
+2026-12-24T18:29:30+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001277866.json,200,443267,,data/sec/facts.json
