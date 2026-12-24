@@ -1,11 +1,13 @@
 # Endeavour Silver: revenue from the ounces sold in its early release (25 December 2026)
 
+> **Reviewer's note, 25 December 2026.** The numbers reproduce, but the review does not support "worth building" yet: see `review.md`. No early release behind a counted quarter was opened for this test, and part of the evidence came from sites that refuse scripts. Verdict: **not testable until the owner rules on that evidence**; if it is accepted, **build with caution**. Lines marked (reviewer) were corrected.
+
 **Question.** About a week after each quarter ends, Endeavour Silver (EDR in Toronto, EXK in New York) prints how many ounces of silver and gold it sold. Revenue follows about four weeks later. Do those ounces, at public metal prices, give revenue early?
 
 **Short answer: worth building.** The average miss is **2.8%**, against 14.8% for the hardest simple forecast, and it wins **24 of 26** quarters. Two cautions:
 
 - **It may not last long.** On 16 December 2026 First Majestic Silver agreed to buy the company, with closing expected in the second quarter of 2027. Only one or two more quarters may be reported separately.
-- **The early ounces were read in search excerpts,** not on opened pages, for all 26 counted quarters.
+- **The early ounces were read in search excerpts,** not on opened pages, for all 26 counted quarters. These are summaries written by the search tool, and they were not saved in this folder (reviewer).
 
 | Quarters | Our miss | Last quarter's revenue (hardest) | Won | Last quarter's ounces x new prices | Won |
 |---|---|---|---|---|---|
@@ -32,11 +34,11 @@ No. The early releases seen give ounces but no revenue or selling price, so the 
 
 ## The figure
 
-**Revenue, US$ million,** as first printed. It was before smelting charges up to 2019 and after them by late 2021 (a 1% to 2% difference). The change falls in 2020 or 2021, outside the counted quarters. In 2025, sales from the Terronera mine before its official start were printed apart and are not included.
+**Revenue, US$ million,** as first printed. It was before smelting charges up to the 2019 results and after them by the 2020 year-end results. For 2019 the difference is about 3.5% (121.7 against 117.4). The change falls in 2020, outside the counted quarters (reviewer). In 2025, sales from the Terronera mine before its official start were printed apart and are not included.
 
 ## The method
 
-Fixed in `frozen_choices.json` before any table of figures.
+Fixed in `frozen_choices.json` before any table of figures. By then the revenue of all of the last 8 quarters had been read, so they are not a clean test (reviewer).
 
 **Forecast** = (silver sold x average silver price + gold sold x average gold price) x last quarter's ratio of revenue to the same sum.
 
@@ -78,14 +80,14 @@ Four versions in all, counting ours, all fixed beforehand.
 
 ## Checks
 
-- Quarterly ounces add up to the printed year in all ten years checked, within one ounce (in 2014, 2019 and 2022 one quarter was itself got by subtraction, so revenue there proves nothing). Revenue adds up too, except 2015: 184.2 against 183.6 printed. The cause was not found.
+- Quarterly ounces add up to the printed year in all ten years checked, within one ounce (in 2014, 2019 and 2022 one quarter was itself got by subtraction, so revenue there proves nothing). Revenue adds up too, except 2015: 184.2 against 183.6 printed. The likely cause is a misprint: October to December 2015 was first printed as 42.7, and a year later as 41.9. The first-printed 42.7 is used. With 41.9 the score is 23 of 26 (reviewer).
 - Two counted-period revenue inputs (July to September 2014 and 2019) are the year less the other quarters. Both fit the growth rate the company printed.
 - **Order kept:** rules, inputs, first score (`out_first.txt`), then `checks.py`. No amendment.
-- **Rule slips:** requests to different sites were sometimes only a second apart. Early searches, and three later ones, returned excerpts from sites whose robots file bars us. Some counted early ounces come from excerpts of MarketScreener, which refused our own request. No refused page was requested again.
+- **Rule slips:** requests to different sites were sometimes only a second apart. Early searches, and three later ones, returned excerpts from sites whose robots file bars us. Some counted early ounces come from excerpts of MarketScreener, which refused our own request. No refused page was requested again, but 27 later searches were limited to short lists of sites that included MarketScreener. In all, 35 were limited to lists that included sec.gov, whose documents the brief bars (reviewer).
 
 ## For a live forecast
 
-October to December 2026: the early release should come around 8 January 2027 (going by past years; not confirmed). Multiply ounces x average prices by **1.152**. Silver averaged US$57.0 in October and US$47.4 in November, so revenue may move a lot. Before relying on this, ask Endeavour Silver for permission to read edrsilver.com and check the 26 early releases.
+October to December 2026: the early release should come around 8 January 2027 (going by past years; not confirmed). Multiply ounces x average prices by **1.152**. Silver averaged US$57.0 in October and US$47.4 in November, so revenue may move a lot. There is no permitted way yet to read that release by script (reviewer). Before relying on this, ask Endeavour Silver for permission to read edrsilver.com and check the 26 early releases.
 
 ## Sources
 

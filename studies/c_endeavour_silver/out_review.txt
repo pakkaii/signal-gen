@@ -1,0 +1,44 @@
+1. REBUILD
+  rivals, on 23 quarters: {'S_last': 15.96, 'S_yearago': 28.07, 'S_growth': 23.91, 'S_avg2y': 32.53, 'S_price': 16.24} -> hardest S_last
+  form, counted: won 24 of 26 (92%), miss 2.80 v 14.84
+  form, last 8: won 7 of 8 (88%), miss 4.39 v 22.29
+  F_plain, counted: won 24 of 26 (92%), miss 3.49 v 14.84
+  F_plain, last 8: won 7 of 8 (88%), miss 8.13 v 22.29
+  F_avg4, counted: won 23 of 26 (88%), miss 2.62 v 14.84
+  F_avg4, last 8: won 7 of 8 (88%), miss 5.05 v 22.29
+  F_add, counted: won 24 of 26 (92%), miss 2.63 v 14.84
+  F_add, last 8: won 7 of 8 (88%), miss 3.91 v 22.29
+  against last quarter's ounces x new prices: won 24 of 26 (92%), miss 2.80 v 14.71
+  against ounces x price without the ratio (it also uses the early ounces): won 14 of 26 (54%), miss 2.80 v 3.49
+  the same, before the last 8: won 9 of 18 (50%), miss 2.10 v 1.44
+  the same, last 8: won 5 of 8 (62%), miss 4.39 v 8.13
+  lead: 20 to 60 days, middle 28.0
+  51 quarter rows and summary cells compared with out_first.txt; differences: 0
+2. DATES against the SEC list of filings
+  49 filing numbers looked up, 0 dates differ; counted quarters without one: ['2019Q4']
+3. PROVENANCE
+  a: 20 2015Q2 2016Q1 2016Q2 2016Q3 2016Q4 2017Q1 2017Q4 2018Q3 2018Q4 2019Q1 2019Q3 2024Q1 2024Q2 2024Q3 2025Q2 2025Q3 2025Q4 2026Q1 2026Q2 2026Q3
+  b: 6 2015Q3 2015Q4 2017Q2 2019Q4 2024Q4 2025Q1
+  site: {'sec': 11, 'other': 8, 'unsaid': 5, 'refused': 2}
+  class a only: won 19 of 20 (95%), miss 2.98 v 14.27
+  class a only, last 8 of the study: won 5 of 6 (83%), miss 5.37 v 19.70
+  class a, its own last 8: won 7 of 8 (88%), miss 4.03 v 17.08
+  class a, against last quarter's ounces x new prices: won 19 of 20 (95%), miss 2.98 v 14.22
+  a + b: won 24 of 26 (92%), miss 2.80 v 14.84
+  class a without its four weakest (2017Q4 garbled, 2019Q1 silver from a German reprint, 2024Q1 silver rounded, 2025Q4 gold not named): won 15 of 16 (94%), miss 3.16 v 13.05
+  without sites that are barred or refused:
+  site named and not barred (2016Q1 2016Q3 2018Q4 2019Q1 2024Q1 2026Q1 2026Q3): won 7 of 7 (100%), miss 2.97 v 12.77
+  adding those where the site was not said: won 11 of 12 (92%), miss 3.44 v 14.16
+  of these, with revenue of the quarter and of the one before both from Quartr: won 7 of 8 (88%), miss 4.03 v 16.74
+  early release opened as a page: 2026Q3 only (a scout, before this test); held in Quartr: 2022Q2 only (not counted)
+4. FRAGILITY
+  lost: ['2015Q4', '2026Q2'] ; wins by under 1 point: {'2018Q3': 0.17}
+  1 fewer wins of 26: 88%;  5 fewer wins of 26: 73%;  6 fewer wins of 26: 69%;
+  2015Q4 revenue 41.9, as reprinted a year later, in place of 42.7: won 23 of 26 (88%), miss 2.81 v 14.84
+   changes: ['2016Q1'] {'act': 41.5, 'form': 40.69, 'S_last': 41.9}
+  2024Q1 silver as the tool gave it, 'about 1.76 million': won 24 of 26 (92%), miss 2.81 v 14.84
+  Kolpa in, 2025Q2 on: won 5 of 6 (83%), miss 5.37 v 19.70
+  before Kolpa: won 19 of 20 (95%), miss 2.03 v 13.38
+  revenue not in the tester's log before the rules were fixed: won 11 of 11 (100%), miss 2.15 v 9.95
+5. REVENUE of 2015: realised price x ounces, US$m: {'2015Q2': 47.68, '2015Q3': 42.74, '2015Q4': 41.98} printed 47.7, 42.7, 42.7; year 183.556
+6. RATIO for the next forecast: 1.152
