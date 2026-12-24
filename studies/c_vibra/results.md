@@ -2,7 +2,7 @@
 
 **Question.** Brazil's fuel regulator, ANP, publishes how much each distributor sold every month, by product, and the average pump price. Do Vibra's litres x prices give its quarterly net revenue before it reports?
 
-**Short answer: too few quarters to judge, but very promising.** Eleven quarters count and the formula won all eleven: an average miss of 1.0% against 5.7%. We ask for at least twelve. The next one, October to December 2026, would be the twelfth, with results expected in late February or March 2027. Even a loss there would leave 11 of 12.
+**Short answer: too few quarters to judge, but very promising.** Eleven quarters count and the formula won all eleven: an average miss of 1.0% against 5.7%. We ask for at least twelve. The next one, October to December 2026, would be the twelfth, with results expected in late February or March 2027. A loss there would leave 10 or 11 of 12, depending on which simple forecast is then the hardest: the two hardest are almost level (5.68% and 5.70%), and against the second the formula has won 10 of 11.
 
 | Quarters | Won | Our miss | Hardest simple forecast | Its miss |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@
 | 2019 and 2024 on together | 15 of 15 | 0.9% | last quarter's litres at new prices | 5.4% |
 | 2020 to 2023 (never counted) | 14 of 16 | 3.2% | diesel price | 9.4% |
 
-**Lead: 10 to 45 days, usually 12.** Direction against the quarter before: right in 10 of 11.
+**Lead: 10 to 45 days, usually 12, if the regulator keeps its timetable.** Shown by dated copies, for seven quarters: 1 to 37 days, and one day for three of them. Direction against the quarter before: right in 10 of 11.
 
 Forecasts of a reported figure, not investment advice.
 
@@ -48,10 +48,11 @@ Other simple forecasts on the eleven: same as last quarter 5.7% (it won once), d
 This is the main doubt.
 
 - **The timetable:** ANP's page says it updates on the 20th with a preview of the month before, and on the 1st with the final month before that. Dated copies from March 2022 to February 2026 say so. We date each forecast the 25th, the latest preview day seen.
-- **January 2025 on (7 quarters):** a dated copy shows an update before each results day. For three of them that is only one day before. On these seven alone: 7 of 7, 1.0% against 5.7%.
-- **The four quarters of 2024** rest on the printed timetable. We found no copy of the page between January and December 2024.
-- **The preview can be trusted, where it could be checked.** Files saved in March 2022 already held January 2022. For fuel and for jet fuel, today's figure for that month is the same. No earlier month changed by more than 0.04%. The jet fuel file saved in August 2026 has not changed since.
-- **2019 is not counted.** We found no proof that sales by distributor were public then. The rule was set before scoring. If proof turned up, there would be 15 quarters, all won.
+- **January 2025 on (7 quarters):** a dated copy shows an update before each results day. For three of them that is only one day before. On these seven alone: 7 of 7, 1.0% against 5.7% (6 of 7 against "same as last quarter", which is the hardest there at 4.7%).
+- **The four quarters of 2024** rest on the printed timetable. We found no copy of the page between January and December 2024. The review found that the regulator's own monthly paper already held national litres for March 2024 on 29 April and for December 2024 on 4 February 2025, both before results. For June and September 2024 nothing dated before results was found.
+- **The timetable is not always kept.** Copies of 24 April, 24 August and 23 September 2025 do not yet show that month's preview, and in January 2024 an update came on the 15th.
+- **The preview can be trusted, where it could be checked.** Files saved in March 2022 already held January 2022. For fuel and for jet fuel, today's figure for that month is the same. That is one preview only. No earlier month changed by more than 0.04%. The jet fuel file saved in August 2026 has not changed since, but it already held final figures, so it says nothing about previews.
+- **2019 is not counted.** We found no proof that the monthly file was public then. The rule was set before scoring: proof had to be found before the first score, so none found later can add these quarters. The review did find that the regulator printed each distributor's share by product in a quarterly bulletin. The two 2019 issues it could date came out after Vibra's results (10 June and 14 August, against 6 May and 31 July).
 
 ## How much is skill?
 
@@ -64,7 +65,7 @@ This is the main doubt.
 | Whole market's litres, not Vibra's | 10 of 11 | 2.7% |
 | Year-ago ratio | 9 of 11 | 2.4% |
 
-Vibra's own litres and the prices both matter.
+Vibra's own litres and the prices both matter. Set directly against the whole-market version, the formula won 9 of 11.
 
 ## How fragile?
 
@@ -93,10 +94,13 @@ Items fixed beforehand (`fragility.py`):
 ## Checks and rules
 
 - **Order kept in the record:** rules and scorer, then revenue, then one score (`out_first.txt`). Nothing was amended.
-- **What was already seen:** while finding out what exists, some releases were read, so about a dozen revenue figures were known before the rules were fixed. No forecast had been tried. They are listed in the frozen file.
+- **What was already seen:** while finding out what exists, some releases were read, so 13 revenue figures were known before the rules were fixed: 6 of the 11 counted quarters and 5 of the last 8. The last 8 are therefore not an untouched test. No forecast had been tried. On the five counted quarters not seen, the formula won 5 of 5 (0.7% against 4.9%). The figures seen are listed in the frozen file.
 - **No input rests on a search summary.** Every revenue figure was read on the page of the company's own release, linked in `revenue.csv`. Figures for 2018 are comparatives in later releases, because the 2018 releases were not available.
-- **Not confirmed:** ANP's terms of use were not found. The Internet Archive's terms page could not be read.
+- **ANP's terms need a ruling by the owner.** They are linked on its pages, but were read only at the review. The [site terms](https://www.gov.br/anp/pt-br/acesso-a-informacao/termos-de-uso-privacidade-e-seguranca-1) allow non-profit copying with the source named. A [2021 document on its services](https://www.gov.br/anp/pt-br/acesso-a-informacao/termo-uso-politica-privacidade-lgpd.pdf) forbids robots and automatic collection without written permission. It is unclear whether that covers the open data files. No more scripted downloads until it is settled.
+- **Not confirmed:** the Internet Archive's terms page could not be read.
 - **Blocked:** the Internet Archive's search failed four times (error 503, out of service) on different old ANP addresses. No page refused us.
+
+**Independent review:** `review.md`. Every number was reproduced; sentences on lead, timing, 2019 and the figures already seen were corrected.
 
 ## Sources
 

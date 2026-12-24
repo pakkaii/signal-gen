@@ -1,0 +1,86 @@
+== 1. Against out_first.txt
+A counted: FORMULA v last_volume_new_price: won 11 of 11, miss 0.97 v 5.68
+last 8: FORMULA v last_quarter: won 7 of 8, miss 0.92 v 4.70
+B 2019: FORMULA v year_ago: won 3 of 4, miss 0.67 v 3.80
+A+B outside: FORMULA v last_volume_new_price: won 15 of 15, miss 0.89 v 5.36
+C 2020-2023: FORMULA v diesel_price: won 14 of 16, miss 3.18 v 9.42
+all: FORMULA v last_volume_new_price: won 29 of 31, miss 2.07 v 7.63
+last 8 against the rival: FORMULA v last_volume_new_price: won 8 of 8, miss 0.92 v 5.47
+399 numbers compared; differences: 0
+== 2. Against out_fragility.txt
+last month left out of both quarters: FORMULA v last_volume_new_price: won 10 of 11, miss 3.07 v 5.68
+     worst 8.3
+fuel oil and jet left out: FORMULA v last_volume_new_price: won 10 of 11, miss 1.61 v 5.68
+     worst 5.72
+pump prices less R$0.60: FORMULA v last_volume_new_price: won 11 of 11, miss 0.84 v 5.68
+     worst 1.86
+2019 with the copy of 2022: FORMULA v last_volume_new_price: won 4 of 4, miss 0.66 v 4.48
+     worst 1.35
+  without 2024Q1: FORMULA v last_quarter: won 9 of 10, miss 1.00 v 5.25
+  without 2024Q2: FORMULA v last_quarter: won 9 of 10, miss 0.95 v 5.68
+  without 2024Q3: FORMULA v last_quarter: won 9 of 10, miss 0.91 v 5.38
+  without 2024Q4: FORMULA v last_quarter: won 9 of 10, miss 1.02 v 5.82
+  without 2025Q1: FORMULA v last_volume_new_price: won 10 of 10, miss 0.93 v 5.63
+  without 2025Q2: FORMULA v last_volume_new_price: won 10 of 10, miss 1.05 v 5.84
+  without 2025Q3: FORMULA v last_volume_new_price: won 10 of 10, miss 1.01 v 5.59
+  without 2025Q4: FORMULA v last_quarter: won 9 of 10, miss 1.01 v 5.90
+  without 2026Q1: FORMULA v last_volume_new_price: won 10 of 10, miss 1.04 v 5.34
+  without 2026Q2: FORMULA v last_quarter: won 9 of 10, miss 0.79 v 4.63
+  without 2026Q3: FORMULA v last_volume_new_price: won 10 of 10, miss 0.90 v 5.82
+== 3. Seen before the rules were fixed (13 figures listed)
+counted: 6 of 11 ['2024Q1', '2024Q4', '2025Q1', '2025Q3', '2026Q2', '2026Q3'] | last 8: 5 of 8
+not seen 2024Q2 2024Q3 2025Q2 2025Q4 2026Q1: FORMULA v last_quarter: won 5 of 5, miss 0.68 v 4.87
+not seen, same rival: FORMULA v last_volume_new_price: won 5 of 5, miss 0.68 v 5.57
+seen: FORMULA v last_volume_new_price: won 6 of 6, miss 1.20 v 5.78
+== 4. Timing. Days before results: assumed (25th) and shown by a dated page or paper
+  2024Q1 results 2024-05-08 assumed  13 | shown 2024-04-29 T   9 | miss -0.65, with the last month left out -4.04 v rival +7.56
+  2024Q2 results 2024-08-06 assumed  12 | nothing dated before results | miss -1.10, with the last month left out +1.90 v rival -4.29
+  2024Q3 results 2024-11-05 assumed  11 | nothing dated before results | miss -1.53, with the last month left out -0.08 v rival -6.88
+  2024Q4 results 2025-02-24 assumed  30 | shown 2025-02-04 T  20 | miss +0.44, with the last month left out +0.36 v rival +4.19
+  2025Q1 results 2025-05-06 assumed  11 | shown 2025-04-25 F  11 | miss -1.27, with the last month left out -4.61 v rival +6.23
+  2025Q2 results 2025-08-11 assumed  17 | shown 2025-08-05 F   6 | miss +0.07, with the last month left out +4.13 v rival -4.16
+  2025Q3 results 2025-11-05 assumed  11 | shown 2025-11-04 F   1 | miss +0.54, with the last month left out -1.12 v rival -6.64
+  2025Q4 results 2026-03-11 assumed  45 | shown 2026-02-02 F  37 | miss -0.55, with the last month left out -1.43 v rival -3.41
+  2026Q1 results 2026-05-06 assumed  11 | shown 2026-05-05 F   1 | miss +0.18, with the last month left out -8.30 v rival +9.12
+  2026Q2 results 2026-08-14 assumed  20 | shown 2026-08-03 F  11 | miss -2.71, with the last month left out +7.74 v rival -5.69
+  2026Q3 results 2026-11-04 assumed  10 | shown 2026-11-03 F   1 | miss +1.59, with the last month left out -0.08 v rival -4.34
+by-distributor file dated before results: FORMULA v last_quarter: won 6 of 7, miss 0.99 v 4.73
+same, hardest on the eleven: FORMULA v last_volume_new_price: won 7 of 7, miss 0.99 v 5.66
+plus the two monthly papers: FORMULA v last_quarter: won 8 of 9, miss 0.89 v 5.31
+the four of 2024: FORMULA v year_ago: won 4 of 4, miss 0.93 v 5.33
+2024 with the last month left out: FORMULA v last_volume_new_price: won 4 of 4, miss 1.59 v 5.73
+last month left out, hardest picked again: FORMULA v last_volume_new_price: won 10 of 11, miss 3.07 v 5.68
+== 5. Rivals the study did not name, on the eleven
+  : FORMULA v x_diesel_price_x_market_litres: won 10 of 11, miss 0.97 v 3.02
+  : FORMULA v x_diesel_price_x_market_diesel: won 10 of 11, miss 0.97 v 3.45
+  : FORMULA v x_market_litres_only: won 10 of 11, miss 0.97 v 4.39
+  : FORMULA v x_two_year_average: won 9 of 11, miss 0.97 v 7.98
+  : FORMULA v x_market_year_ago: won 11 of 11, miss 0.97 v 3.29
+  : FORMULA v x_mean_last_and_new_price: won 11 of 11, miss 0.97 v 5.64
+  : FORMULA v c_whole_market: won 9 of 11, miss 0.97 v 2.69
+  last 8: FORMULA v c_whole_market: won 7 of 8, miss 0.92 v 3.10
+  outside 2020-2023: FORMULA v c_whole_market: won 11 of 15, miss 0.89 v 2.49
+gap between the two hardest named rivals: 0.019
+== 6. Noise in Vibra's own monthly litres (each month and product, 2,000 draws; middle draw)
+  1%: miss 1.03, won 11, worst 5% won 11
+  3%: miss 1.50, won 11, worst 5% won 10
+  5%: miss 2.16, won 10, worst 5% won 9
+same side of the last misses: -0.6 -1.1 -1.5 +0.4 -1.3 +0.1 +0.5 -0.5 +0.2 -2.7 +1.6
+== 7. Printed by others against today's file
+  growth on the quarter, company's release v file: 2024Q1 diesel -9.3 v -10.7, petrol -8.7 v -9.2, fuel_oil -9.2 v -9.1, jet +6.1 v +6.3, ethanol +6.8 v +6.7
+  growth on the quarter, company's release v file: 2024Q2 diesel +10.1 v +9.2, petrol +1.4 v +1.0, fuel_oil -18.1 v -17.6, jet -4.9 v -6.9, ethanol -2.8 v -2.8
+  growth on the quarter, company's release v file: 2024Q3 diesel +10.0 v +9.1, petrol +6.2 v +3.0, fuel_oil +9.8 v +10.1, jet +6.8 v +8.3, ethanol -8.3 v -8.3
+  Vibra's share, bulletin v file: Jan-Dec 2018 petrol 24.09 v 24.07, ethanol 17.3 v 17.29, diesel 30.87 v 30.83, fuel_oil 84.99 v 85.10, jet 54.11 v 54.00
+  Vibra's share, bulletin v file: Jan-Mar 2019 petrol 23.52 v 23.53, ethanol 16.54 v 16.52, diesel 29.55 v 29.56, fuel_oil 82.22 v 85.30, jet 51.62 v 51.54
+  Vibra's share, bulletin v file: Jan-Jun 2019 petrol 23.66 v 23.66, ethanol 16.96 v 16.97, diesel 29.78 v 29.78, fuel_oil 83.89 v 85.26, jet 51.66 v 51.57
+  national litres, monthly paper v file: 2024-03 petrol 3626.0 v 3625.5 (-0.01%), ethanol 1845.3 v 1918.0 (+3.94%), diesel 5396.9 v 5396.9 (+0.00%)
+  national litres, monthly paper v file: 2024-06 petrol 3514.3 v 3518.9 (+0.13%), ethanol 1624.0 v 1678.9 (+3.38%), diesel 5664.6 v 5664.1 (-0.01%)
+== 8. Raw files
+  sha256 291178feb095fb54 liquidos.zip
+  sha256 f7661ad38b049136 aviacao.zip
+  sha256 d20fafbe6d53ad1d mensal_brasil.xlsx
+  sha256 2e2e959682f409fd precos_produtor_2013.xls
+  sha256 c26f57c2cdafe76e liquidos_20220303.zip
+  volumes.csv: rows 535 largest difference from the raw files (thousand m3): 0.0005 | names: {'VIBRA ENERGIA S.A'}
+  prices.csv: largest difference at the pump (R$/litre): 0.0
+  prices.csv: largest difference at the producer: 5e-05 | column used: ['(Não inclui ICMS)', 'Brasil', '1.2935999999999999']
