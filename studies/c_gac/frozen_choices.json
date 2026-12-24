@@ -1,0 +1,34 @@
+{
+ "written": "25 December 2026, after reading filing titles and dates and the text of notices and reports with every digit hidden (masked.py, to_text.py), and before any revenue figure was put in a table or any forecast made.",
+ "company": "Guangzhou Automobile Group, GAC (2238 Hong Kong, 601238 Shanghai).",
+ "seen": "January to June 2026 revenue (RMB 46.5bn, 43.9bn of it vehicles and related) and a few single-month unit counts, in the idea's row. General memory of rough yearly revenue, press level. 2026Q1 and 2026Q2 are therefore marked half-seen and the score is also given without them. While reading layouts, percentages of difference between two lines of the same report, or between two unit columns, were printed; no levels.",
+ "figure": "Group revenue for the calendar quarter, RMB: 'total revenue from operations' under Chinese accounting rules (it includes interest and fee income of the finance units). The results announcements in Hong Kong print the same number as 'Revenue': checked for the half-years of 2012, 2014 to 2020 as nine months less third quarter, difference 0.00%. January to March is printed directly. April to June = half-year less first quarter; July to September = nine months less half-year (or as printed); October to December = full year less nine months. Every part as first printed; comparatives only for 2011, when no quarterly report was published in English.",
+ "event": "The first document that prints the revenue. Profit alerts and business updates count only if they print revenue or a range for it. All alerts from 2012 to 2026 are opened and searched for revenue before scoring.",
+ "signal": "GAC's own monthly production and sales notice on HKEXnews for the last month of the quarter; SALES columns (cars sold by the maker, in practice to dealers), not production. Quarter = year-to-date sales in that notice less year-to-date sales in the notice three months before, each as first printed. Forecast date = date of that notice.",
+ "own_brand_cars": "Makers whose accounts are inside group revenue: GAC Motor (Trumpchi; until December 2020 this row held Aion too, shown by the 2021 notices' year-ago columns adding up to the 2020 row), GAC Aion (own row from 2021, Hyptec inside it), GAC Gonow, later GAC Motor (Hangzhou) (a 51% subsidiary, wholly owned from April 2016), and Aistaland/Qijing (own row from September 2026; held by the company and Aion). Left out: Honda, Toyota, Fiat Chrysler and Mitsubishi ventures, Honda (China), Hycan, buses, and trucks (GAC Hino, a subsidiary only from 2024, under 1% of own-brand cars).",
+ "main_formula": "Forecast = R[q-1] x ( a x N[q]/N[q-1] + 1 - a ). N = own-brand cars sold. a = passenger vehicles' share of group revenue in the newest results document out on the forecast date (table 'principal business by product', printed every half-year since 29 March 2016). The rest (dealers and other trade, parts, finance) is held at last quarter's level. Before 29 March 2016 no document splits cars from trade, so a = 1. No fitted number.",
+ "why_this_form": "Same form as BYD's in c_hk_trio. The ratio of revenue to cars moves with prices and mix (Trumpchi, Aion, exports), so last quarter's ratio is fresher than last year's. Seasonality is already in the car count itself. Revenue is booked when cars go to dealers, and the notice counts the same event.",
+ "side_forms": {
+  "F_all": "R[q-1] x N[q]/N[q-1] (all revenue moves with own-brand cars)",
+  "F_venture": "as the main form, but the rest moves with cars sold by the Honda and Toyota ventures (GAC's dealers and parts units serve them)",
+  "F_yearago": "R[q-4] x N[q]/N[q-4] x last quarter's yearly change in revenue per car; year-ago cars from the same notice's year-ago column"
+ },
+ "side_forms_rule": "Shown, never chosen; they cannot rescue the verdict.",
+ "simple_forecasts": {
+  "S_last": "last quarter",
+  "S_yearago": "same quarter a year ago",
+  "S_growth": "year ago x last quarter's yearly growth",
+  "S_avg2y": "average of the same quarter one and two years ago"
+ },
+ "public_price_rival": "None: there is no public price for this mix of cars.",
+ "guidance": "The results documents give yearly growth aims for cars sold by the whole group including the ventures, not for revenue. If an alert or share plan turns out to print a revenue figure or range, it is added as a fifth simple forecast for the quarter it pins.",
+ "hardest_simple": "The smallest average miss among the simple forecasts on all counted quarters outside 2020 to 2023. The score against each of the others is shown too.",
+ "in_print_on_time": "Every input must carry a release date on or before the notice date. Dates are those of HKEXnews.",
+ "periods": "2013Q2 to 2026Q3. The first notice is for February 2013, so 2013Q1 has no earlier quarter to compare with.",
+ "missing_data": "The notices for September to November 2015 print kinds of vehicle instead of makers, so cars per maker for 2015Q3 and 2015Q4 were not public then: both quarters are not scored. For 2016Q1 the base is the average quarter of July to December 2015 (year-to-date December less June). Nothing else is filled in.",
+ "other_breaks_kept": "New revenue rules from 2018Q1; the finance leasing unit left at the end of January 2025 (about 1% of revenue or less comes from all finance units together). No quarter is excluded for these; the score without 2025Q1 is shown.",
+ "bar": "Outside 2020 to 2023: at least 12 quarters, at least 70% won, at least 5 of the last 8, smaller average miss, real lead: worth building. Miss at least 10% smaller and at least half won: build with caution. Else skip. Under 12: too few quarters. A quarter with no lead counts as lost. If one win fewer would fail the bar, it is recorded as 'caution, close to worth building'.",
+ "versions": "One main form and three side forms.",
+ "access": "HKEXnews by script, resting on the owner-reported permission from HKEX of 21 December 2026 (not seen by us). Tables of cars stay local.",
+ "alerts_read": "All 22 alerts and other papers from January 2012 to September 2026 opened and searched (digits hidden) before this was fixed. None prints group revenue for a period not yet reported (the paper of 27 March 2012 carries yearly accounts three days before the 2011 results, outside the scored span). One gives part of it: GAC's reply to the Shanghai exchange of 15 March 2026 prints preliminary 2025 revenue from making cars, 12 days before the results. It comes long after the notice of 7 January 2026, so the forecast date stands; it is reported as the true end of the lead for 2025Q4."
+}
