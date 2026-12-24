@@ -1,0 +1,57 @@
+miss in % of the reported figure, + = forecast too high
+quarter  reported  released    lead         FORMULA    last_quarter        year_ago year_ago_growth    diesel_price last_volume_new   a_volume_only b_year_ago_rati  c_whole_market
+2019Q1     22432  2019-05-06   11           -0.96           12.42            0.30            9.01            7.98            6.12            5.21               -            0.19
+2019Q2     24045  2019-07-31    6            1.35           -6.71           -1.86           -2.16           -3.26           -2.40           -3.78            3.04            0.05
+2019Q3     24360  2019-11-11   17            0.01           -1.29            8.60           10.66           -2.82           -4.06            3.00            2.61            1.66
+2019Q4     24148  2020-03-11   46           -0.35            0.88            4.44           -3.84            5.35            5.34           -4.39           -4.33            5.89
+2020Q1     21188  2020-06-10   46            3.72           13.97            5.87            1.38           13.28           15.05            2.93            4.72            4.54
+2020Q2     14882  2020-08-11   17            6.00           42.37           61.57           52.61           21.30           19.15           21.39            4.59            3.84
+2020Q3     21137  2020-11-10   16           -7.51          -29.59           15.25          -28.67          -26.01          -25.29          -12.51           -7.53          -10.11
+2020Q4     24294  2021-03-10   44            1.05          -12.99           -0.60          -13.75           -6.93           -6.86           -3.07            1.41           -0.56
+2021Q1     26133  2021-05-11   16           -2.31           -7.04          -18.92          -18.43            4.03            5.99          -13.63           -5.81           -4.38
+2021Q2     29023  2021-08-10   16            0.76           -9.96          -48.72          -36.76           -0.43            0.44          -10.72           -4.95            1.75
+2021Q3     35694  2021-11-15   21           -0.61          -18.69          -40.78           15.49          -14.15          -13.74           -4.68            7.47           -4.00
+2021Q4     39271  2022-03-23   57            0.43           -9.11          -38.14            4.47            2.85            2.90          -11.59           -0.62            0.57
+2022Q1     38381  2022-05-17   22           -0.89            2.32          -31.91           10.06           12.88            9.41           -8.01            1.45            0.99
+2022Q2     47154  2022-08-15   21           -3.28          -18.60          -38.45           -9.60           -3.04           -6.26          -15.93           -4.01           -5.35
+2022Q3     52006  2022-11-11   17           -4.80           -9.33          -31.37           11.51           -6.19          -15.17            1.72           -4.22           -9.71
+2022Q4     45077  2023-03-22   56            1.65           15.37          -12.88           26.93            5.34            5.51           12.54            1.22            4.47
+2023Q1     39212  2023-05-13   18            3.99           14.96           -2.12           12.35            7.54           11.98            6.53            4.93            6.98
+2023Q2     37363  2023-08-15   21           -5.20            4.95           26.21           28.94           -7.48           -2.36            1.71           -1.99            2.39
+2023Q3     43243  2023-11-06   12           -8.16          -13.60           20.26           -4.71          -11.26          -11.60           -9.96           -3.53           -6.09
+2023Q4     43846  2024-03-05   40            0.46           -1.38            2.81          -14.52            8.03            4.44           -3.67           -1.17            2.56
+2024Q1     39771  2024-05-08   13           -0.65           10.25           -1.41           -4.10            7.08            7.56            3.07           -4.46            2.18
+2024Q2     42297  2024-08-06   12           -1.10           -5.97          -11.67          -10.41           -6.05           -4.29           -3.85            4.33            0.43
+2024Q3     46444  2024-11-05   11           -1.53           -8.93           -6.89            5.40           -7.82           -6.88           -3.98            7.22           -2.19
+2024Q4     44447  2025-02-24   30            0.44            4.49           -1.35            5.95            5.28            4.19            0.93           -0.02            4.08
+2025Q1     43838  2025-05-06   11           -1.27            1.39           -9.28           -8.03            6.19            6.23           -5.85           -0.63            0.54
+2025Q2     44401  2025-08-11   17            0.07           -1.27           -4.74            5.00           -4.27           -4.16            2.50            1.18           -0.77
+2025Q3     46882  2025-11-05   11            0.54           -5.29           -0.93            3.99           -6.81           -6.64            1.77            2.10           -0.87
+2025Q4     48717  2026-03-11   45           -0.55           -3.77           -8.76           -7.90           -3.58           -3.41           -0.65           -0.98           -3.27
+2026Q1     46664  2026-05-06   11            0.18            4.40           -6.06            2.97           10.72            9.12           -4.32            1.46            4.28
+2026Q2     55820  2026-08-14   20           -2.71          -16.40          -20.46          -15.33           -6.88           -5.69          -13.52           -2.78           -8.68
+2026Q3     55500  2026-11-04   10            1.59            0.58          -15.53            6.20           -3.92           -4.34            7.21            1.04            2.33
+
+A counted, 1Q24-3Q26: FORMULA v last_volume_new_price: won 11 of 11 (100%), miss 0.97 v 5.68
+   average miss: FORMULA 0.97, last_quarter 5.70, year_ago 7.92, year_ago_growth 6.84, diesel_price 6.24, last_volume_new_price 5.68, a_volume_only 4.33, b_year_ago_ratio 2.38, c_whole_market 2.69
+last 8: FORMULA v last_quarter: won 7 of 8 (88%), miss 0.92 v 4.70
+   average miss: FORMULA 0.92, last_quarter 4.70, year_ago 8.39, year_ago_growth 6.92, diesel_price 5.96, last_volume_new_price 5.47, a_volume_only 4.59, b_year_ago_ratio 1.27, c_whole_market 3.10
+B 2019, not shown in print: FORMULA v year_ago: won 3 of 4 (75%), miss 0.67 v 3.80
+   average miss: FORMULA 0.67, last_quarter 5.33, year_ago 3.80, year_ago_growth 6.42, diesel_price 4.85, last_volume_new_price 4.48, a_volume_only 4.10, b_year_ago_ratio 3.33, c_whole_market 1.95
+A+B outside 2020-2023: FORMULA v last_volume_new_price: won 15 of 15 (100%), miss 0.89 v 5.36
+   average miss: FORMULA 0.89, last_quarter 5.60, year_ago 6.82, year_ago_growth 6.73, diesel_price 5.87, last_volume_new_price 5.36, a_volume_only 4.27, b_year_ago_ratio 2.58, c_whole_market 2.49
+C 2020-2023, information: FORMULA v diesel_price: won 14 of 16 (88%), miss 3.18 v 9.42
+   average miss: FORMULA 3.18, last_quarter 14.01, year_ago 24.74, year_ago_growth 18.14, diesel_price 9.42, last_volume_new_price 9.76, a_volume_only 8.79, b_year_ago_ratio 3.73, c_whole_market 4.27
+all: FORMULA v last_volume_new_price: won 29 of 31 (94%), miss 2.07 v 7.63
+   average miss: FORMULA 2.07, last_quarter 9.94, year_ago 16.07, year_ago_growth 12.62, diesel_price 7.70, last_volume_new_price 7.63, a_volume_only 6.60, b_year_ago_ratio 3.19, c_whole_market 3.41
+
+last 8 against the rival picked on set A: FORMULA v last_volume_new_price: won 8 of 8 (100%), miss 0.92 v 5.47
+A: FORMULA v last_quarter: won 10 of 11 (91%), miss 0.97 v 5.70
+A: FORMULA v year_ago: won 11 of 11 (100%), miss 0.97 v 7.92
+A: FORMULA v year_ago_growth: won 11 of 11 (100%), miss 0.97 v 6.84
+A: FORMULA v diesel_price: won 11 of 11 (100%), miss 0.97 v 6.24
+A: FORMULA v last_volume_new_price: won 11 of 11 (100%), miss 0.97 v 5.68
+A side version: a_volume_only v last_volume_new_price: won 9 of 11 (82%), miss 4.33 v 5.68
+A side version: b_year_ago_ratio v last_volume_new_price: won 9 of 11 (82%), miss 2.38 v 5.68
+A side version: c_whole_market v last_volume_new_price: won 10 of 11 (91%), miss 2.69 v 5.68
+mean signed miss on A -0.45 | lead days on A 10 to 45
