@@ -4,7 +4,7 @@
 
 **Question.** Pakistan's oil companies' council counts the tonnes each fuel seller moves every month, and the press prints them within days. The state sets the pump price. Do tonnes x price give the quarterly petroleum sales of Pakistan State Oil (PSO) before it reports?
 
-**Short answer: worth building, with one condition.** The formula won 12 of 13 quarters against the hardest simple forecast and missed by 1.2% on average, against 12.3%. The condition: only 11 of those quarters use tonnes seen in news of the time or one later month's news. The other two, both in 2019, were partly rebuilt from later percentages. Without them it is 11 of 11, but that is one quarter short of the twelve we ask for.
+**Short answer: worth building, with one condition.** The formula won 12 of 13 quarters against the hardest simple forecast and missed by 1.2% on average, against 12.3%. The condition: two of those quarters, both in 2019, rest on tonnes partly rebuilt from percentages printed a year later. Without them it is 11 of 11, but that is one quarter short of the twelve we ask for.
 
 | | Won | Our miss | Rival's miss |
 |---|---|---|---|
@@ -19,7 +19,7 @@ Forecasts of a reported figure, not investment advice.
 
 ## The method
 
-Fixed in `frozen_choices.json` before any table was collected; extra rules in `frozen_amendment.json`, saved before any reported sales figure was read for the study (three were already known from the idea search and are listed). Nothing is fitted.
+Fixed in `frozen_choices.json` before any table was collected; extra rules in `frozen_amendment.json`, saved before any reported sales figure was read for the study (one, July to September 2025, was already known from the idea search, with that quarter's total and gas sales and one later total; all are listed). Nothing is fitted.
 
 - **Figure:** net sales of the "Petroleum Products" segment in PSO's own (parent-only) accounts, as first printed. Imported gas is a separate line there, so no rule for gas was needed. The accounts deduct sales tax, discounts and freight equalisation. The petroleum levy is not on the list, so it stays in.
 - **Forecast:** last quarter's petroleum sales x the change in (PSO's tonnes x average value of a tonne).
@@ -53,7 +53,7 @@ Average miss of the other simple forecasts: same as last quarter 13.6%, year ago
 |---|---|---|
 | **The formula** | 12 of 13 | 1.2% |
 | Tonnes only, no price | 9 of 13 | 6.2% |
-| Whole market's tonnes x price, not PSO's | not a frozen side form | 5.0% |
+| Whole market's tonnes x price, not PSO's | 10 of 13 | 4.9% |
 | PSO's own fuel split where printed (one quarter only) | 12 of 13 | 1.2% |
 | Year-ago version (7 quarters possible) | 7 of 7 | 0.8% |
 
@@ -71,7 +71,7 @@ One input changed at a time (`fragility.py`, run after the first score):
 | Other litres per tonne | 12 of 13 | 1.2% | 8 of 8 |
 | March and December 2019 tonnes 5% higher | 12 of 13 | 1.5% | 8 of 8 |
 | PSO's tonnes rounded to 0.05 million | 10 of 13 | 2.7% | 7 of 8 |
-| Without any quarter resting on rebuilt tonnes | 7 of 7 | 0.9% | - |
+| Without the six quarters that rest on rebuilt tonnes | 7 of 7 | 0.9% | - |
 
 It passes each test except the last, which has too few quarters. With one win turned into a loss it still passes. No quarter from 2020 to 2023 is scored.
 
