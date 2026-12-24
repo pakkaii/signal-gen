@@ -77,6 +77,10 @@ TVS could lose three more quarters and still pass. Dom could lose six overall, b
 
 An independent reviewer rebuilt every forecast with separate code and matched all of them ([review.md](review.md)). They found one input to correct: Hypoport restated a volume in July 2025. That moved its miss from 4.77% to 4.78%. One Dom report date was a day off, with no effect. First outputs are kept (`out_*_first.txt`). Two TVS figures the reviewer could not confirm were then confirmed in the company's own slides ([December 2022](https://web.quartr.com/m/sources/s49821886105), [June 2025](https://web.quartr.com/m/sources/s59568091661)). So were three Hypoport segment figures ([October to December 2025](https://web.quartr.com/m/sources/s50076199654), [January to March 2026](https://web.quartr.com/m/sources/s57171746820), [April to June 2026](https://web.quartr.com/m/sources/s79801868734)).
 
+## Live forecasts
+
+Forecasts of October to December 2026 will be saved before the results by `forecast_live.py`: TVS Motor on 8 January 2027, Dom Development on 13 January. Rehearsed on past quarters, the script gave the same forecasts as the study. Where a release could not be read safely it stopped instead of saving. Both are on the [scoreboard](../scoreboard/SCOREBOARD.md). Dom is shown three ways: our formula, the same without flat prices, and against last year's quarter moved by the growth in flats. Hypoport has no live forecast yet.
+
 ## Sources
 
 - **Dom Development:** its [investor site](https://inwestor.domd.pl/) and Eurostat's house price index.
