@@ -54,6 +54,14 @@ This is the main doubt.
 - **The preview can be trusted, where it could be checked.** Files saved in March 2022 already held January 2022. For fuel and for jet fuel, today's figure for that month is the same. That is one preview only. No earlier month changed by more than 0.04%. The jet fuel file saved in August 2026 has not changed since, but it already held final figures, so it says nothing about previews.
 - **2019 is not counted.** We found no proof that the monthly file was public then. The rule was set before scoring: proof had to be found before the first score, so none found later can add these quarters. The review did find that the regulator printed each distributor's share by product in a quarterly bulletin. The two 2019 issues it could date came out after Vibra's results (10 June and 14 August, against 6 May and 31 July).
 
+**Note added 25 December 2026, after the review: a warning from the regulator that this study had missed.**
+
+- **What it said.** A saved copy of ANP's download page, changed on 7 May 2026, carries this notice above the fuel file (translated): "The open data on the movement of liquid fuels show inconsistencies in the recent data (from October 2025 on). The data will be updated soon." It is not on the copy changed on 23 March and is gone from the one changed on 3 August. It does not cover the jet fuel file.
+- **What it means.** For October-December 2025 and January-March 2026 the litres then in print may have been wrong, and nobody can now say by how much: no older copy of the file was found. This study uses today's corrected file, which can flatter those two quarters. Their dated copies prove an update, not a sound file.
+- **Score without the two:** 9 of 9, 1.1% against 5.6% (last quarter's litres at new prices). Against national litres x prices: 7 of 9, 1.1% against 2.5%.
+- **Also without April-June 2026,** whose forecast divides by the January-March litres: 7 of 8, 0.9% against 4.8% (same as last quarter).
+- **The two quarters still count under the rules fixed beforehand,** and the first score is unchanged. But a twelfth quarter in 2027 would complete a dozen that includes these two. Worked out in `../c_ipiranga/review.py`.
+
 ## How much is skill?
 
 **Very little. This is close to bookkeeping.** Its value is that both halves are public before the accounts. Anyone can do the sum, and analysts may already.
