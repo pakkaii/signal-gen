@@ -36,7 +36,7 @@ Forecasts for October to December 2026 are being saved before 24 main lines of c
 
 ## Ideas waiting to be tested
 
-A further 446 untested ideas, nearly all mixing several signals, are in two lists, each with a suggested order: [the first round, 239 ideas](studies/idea_scout/STOCKPILE_2026-12-24.md) and [the second round, 207 ideas](studies/idea_scout/STOCKPILE_ROUND2_2026-12-24.md). They are not counted in `ideas.csv` until they are tested.
+A further 543 untested ideas, nearly all mixing several signals, are in three lists, each with a suggested order: [the first round, 239 ideas](studies/idea_scout/STOCKPILE_2026-12-24.md), [the second round, 207 ideas](studies/idea_scout/STOCKPILE_ROUND2_2026-12-24.md), of which three are now being tested, and [the third round, 100 ideas](studies/idea_scout/STOCKPILE_ROUND3_2026-12-24.md). They are not counted in `ideas.csv` until they are tested.
 
 ## What we did
 
