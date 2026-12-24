@@ -37,7 +37,7 @@ elif co == 'tvs':
         if p not in U.index or p - 5 not in U.index: continue
         fd = M.date[p.asfreq('M', 'end')]; l, y, z = p - 1, p - 4, p - 5; r = lambda k: rv(k, fd); c = lambda k: U.loc[k, ['two_dom', 'two_exp', 'three']].sum()
         rows.append(row(p, fd, r(l) * W(p, X[p] / X[l]) / W(l), F_units=r(l) * c(p) / c(l), F_nofx=r(l) * W(p) / W(l), F_yago=r(y) * W(p, X[p] / X[y]) / W(y) * (r(l) / r(z)) / (W(l, X[l] / X[z]) / W(z))))
-    sides = ['F_units', 'F_nofx', 'F_yago']; tax = ['2017Q2', '2017Q3', '2017Q4']; extra = {'outside, no 2017 tax change': lambda d: d.out & ~d.quarter.isin(tax), 'outside, before 2025Q3': lambda d: d.out & (d.quarter < '2025Q3')}
+    sides = ['F_units', 'F_nofx', 'F_yago']; tax = ['2017Q2', '2017Q3', '2017Q4']; extra = {'outside, no 2017 tax change': lambda d: d.out & ~d.quarter.isin(tax), 'outside, before 2025Q3': lambda d: d.out & (d.quarter < '2025Q3'), 'outside, no excise year': lambda d: d.out & ~d.quarter.isin(['2016Q3', '2016Q4', '2017Q1', '2017Q2', '2017Q3'])}
 else:
     V = table('hypo_volumes.csv', ['date'])      # mort, total: volume of the quarter; mort_last, total_last: the quarter before, if the same release restates it
     for p in span:

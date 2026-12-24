@@ -11,5 +11,11 @@
     "written": "24 December 2026, after the volume releases of 2016 to 2018 were read, before any forecast or error of Hypoport was computed.",
     "what_happened": "From the 2016 year-end release to the one for the third quarter of 2018 the early release printed no mortgage volume for the quarter, only the total volume of the platform (mortgages, home savings contracts, consumer loans).",
     "rule": "Where the mortgage volume of the quarter or of the quarter before was not public in an early release by the forecast date, the ratio is that of the total volume for both quarters. The side form that compares with a year ago uses the total for all four quarters if any mortgage figure is missing. Mortgage figures printed only in later results releases are not used."
+  },
+  "tvs_excise": {
+    "written": "24 December 2026, after the revenue figures of TVS were read in its releases, before any forecast or error of TVS was computed.",
+    "what_happened": "The releases for 2016Q3, 2016Q4, 2017Q1 and 2017Q2 printed revenue including excise duty only (new accounting rules). The figure net of excise, which the frozen choices ask for, was first printed in the release a year later (2017Q2: in the half-year figures of 1 November 2017).",
+    "rule": "These four quarters use the net figure, dated on their own release as if it had been known then. That is a small look-ahead, the same for our form and for every simple forecast. A view without 2016Q3 to 2017Q3 is shown next to the main one.",
+    "missing_releases": "Eleven or so monthly releases are not on the site or open without text; their counts are the year-ago figures of the next year (March 2019: the figures of the company release as carried by the press, which add up to its total). Their date is assumed to be the 3rd of the next month."
   }
 }
