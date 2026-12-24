@@ -1,4 +1,10 @@
 {
  "written": "24 December 2026, before any revenue, volume or price of the three companies was opened.",
- "dom_price_term": "The National Bank of Poland's site answered our script with a bot-check page, so its price file is not used (a copy fetched from its file server in the same run was deleted unopened). N is instead Eurostat's quarterly house price index for newly built dwellings in Poland (prc_hpi_q, DW_NEW, 2015 = 100). It covers the whole country, not Warsaw. Formula, lags and everything else unchanged. Today's version of the index is used; it may have been revised since."
+ "dom_price_term": "The National Bank of Poland's site answered our script with a bot-check page, so its price file is not used (a copy fetched from its file server in the same run was deleted unopened). N is instead Eurostat's quarterly house price index for newly built dwellings in Poland (prc_hpi_q, DW_NEW, 2015 = 100). It covers the whole country, not Warsaw. Formula, lags and everything else unchanged. Today's version of the index is used; it may have been revised since.",
+ "hypo_change_of_basis": {
+  "written": "24 December 2026, after the figures below were seen in the releases, before any forecast or error was computed.",
+  "what_happened": "On 19 February 2025 Hypoport began to count one subsidiary's revenue gross instead of net. The year 2024 became about EUR 100m larger (561 instead of about 460). Quarters of 2024 on the new basis were printed only later, each next to its 2025 quarter.",
+  "rule": "2024Q4 and 2025Q1 are left out of the main scoring: for 2024Q4 only the new basis was printed while every earlier quarter was on the old one, and for 2025Q1 no like-for-like last quarter was public on the forecast date, for our form or any simple forecast. From 2025Q2 on, every simple forecast is given the 2024 quarters on the new basis even though they were printed days after the forecast date. That helps the rivals, not our form. 2023 quarters were never printed on the new basis and stay as they were (they enter only the two-year average).",
+  "also_run": "The same scoring with 2024Q4 and 2025Q1 put back in (2024Q4 = 560.7 less 409.6 on the new basis), shown as a side run."
+ }
 }

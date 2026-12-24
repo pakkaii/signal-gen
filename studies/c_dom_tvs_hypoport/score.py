@@ -10,12 +10,16 @@ def table(name, dates):
 # revenue: quarter, actual, event_date (first document that prints it, even rounded), report_date (first document with the exact figure)
 R = table(f'revenue_{co}.csv', ['event_date', 'report_date']); assert R.actual.gt(0).all() and R.event_date.notna().all() and R.report_date.notna().all() and (R.event_date <= R.report_date).all()
 G = pd.read_csv(H / 'guidance.csv', parse_dates=['public']); G = G[G.company == co]
-def rv(k, fd): return float(R.actual[k]) if k in R.index and R.report_date[k] <= fd else nan
+NEW = 'restated' in R.columns; BACK = '--with-basis-change' in sys.argv      # Hypoport's 2024 quarters on the basis used from 2025 (frozen_amendment.json)
+if BACK: OUT = H / f'out_{co}_all'; OUT.mkdir(exist_ok=True)
+def rv(k, fd):
+    if k not in R.index or R.report_date[k] > fd: return nan
+    return float(R.restated[k]) if NEW and fd >= pd.Timestamp('2025-03-10') and pd.notna(R.restated[k]) else float(R.actual[k])
 def row(p, fd, form, **side):
     v = lambda k: rv(k, fd); g = G[(G.year == p.year) & (G.public <= fd)].sort_values('public')
     guid = float(g.value.iloc[-1]) - sum(v(p - i) for i in (1, 2, 3)) if p.quarter == 4 and len(g) else nan      # target of the calendar year less nine months
     return dict(quarter=str(p), results_date=R.event_date[p], forecast_date=fd, actual=float(R.actual[p]), form=form, **side, **T.simple(v, p), S_guid=guid)
-rows = []; first = '2014Q1' if co == 'hypo' else '2015Q1'; span = [q for q in pd.period_range(first, '2026Q3', freq='Q') if q in R.index]
+rows = []; first = '2014Q1' if co == 'hypo' else '2015Q1'; span = [q for q in pd.period_range(first, '2026Q3', freq='Q') if q in R.index and (co != 'hypo' or BACK or str(q) not in ('2024Q4', '2025Q1'))]
 if co == 'dom':
     D = table('dom_flats.csv', ['date']); n = pd.read_csv(H / 'data/hpi_pl_new.csv').dropna(subset=['OBS_VALUE']); N = pd.Series(n.OBS_VALUE.values, index=pd.PeriodIndex(n.TIME_PERIOD.str.replace('-', ''), freq='Q'))
     for p in span:
