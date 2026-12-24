@@ -1,0 +1,46 @@
+quarter,early_date,early_ag,early_au,early_seen,ag,au,early_link,note
+2014Q1,,,,no,1537665,16445,,before the test
+2014Q2,,,,no,1774302,14612,,before the test
+2014Q3,,,,no,1227466,13631,,before the test
+2014Q4,,,,no,2000253,13635,,before the test
+2015Q1,2015-04-08,,,no,1861975,15799,https://www.sec.gov/Archives/edgar/data/1277866/000110262415000542,sold ounces not seen in the excerpts
+2015Q2,2015-07-09,1912595,13797,excerpt,1912595,13797,https://www.sec.gov/Archives/edgar/data/1277866/000110262415001087,
+2015Q3,2015-10-08,1844556,14599,excerpt,1844556,14599,https://www.sec.gov/Archives/edgar/data/1277866/000110262415001549,
+2015Q4,2016-01-12,1682572,15255,excerpt,1682572,15255,https://www.sec.gov/Archives/edgar/data/1277866/000110262416001933,"gold seen as the year total, 59,450; quarter = year less the three quarters already printed"
+2016Q1,2016-04-08,1511319,15255,excerpt,1511319,15255,https://www.sec.gov/Archives/edgar/data/1277866/000110262416002514,
+2016Q2,2016-07-11,1493790,15364,excerpt,1493790,15364,https://www.sec.gov/Archives/edgar/data/1277866/000110262416003083,
+2016Q3,2016-10-11,1200466,14228,excerpt,1200467,14228,https://www.sec.gov/Archives/edgar/data/1277866/000110262416003460,
+2016Q4,2017-01-10,946456,11004,excerpt,946456,11004,https://www.sec.gov/Archives/edgar/data/1277866/000110262417000012,
+2017Q1,2017-04-11,1235594,11290,excerpt,1235594,11290,https://www.sec.gov/Archives/edgar/data/1277866/000110262417000206,
+2017Q2,2017-07-12,988821,12294,excerpt,988821,12294,https://www.sec.gov/Archives/edgar/data/1277866/000110262417000315,"silver from a copy of the release, gold from the SEC exhibit"
+2017Q3,2017-10-10,1275922,,silver only,1275922,13759,https://www.sec.gov/Archives/edgar/data/1277866/000117184317005979,gold not seen in the excerpts
+2017Q4,2018-01-10,1392518,14117,excerpt,1392518,14117,https://www.sec.gov/Archives/edgar/data/1277866/000117184318000276,
+2018Q1,2018-04-09,,,no,1406143,12674,https://www.sec.gov/Archives/edgar/data/1277866/000117184318002586,sold ounces not seen in the excerpts
+2018Q2,2018-07-10,,,no,1258617,13800,https://www.sec.gov/Archives/edgar/data/1277866/000117184318005115,excerpt gives them but does not say from which of two releases
+2018Q3,2018-10-11,1532097,13025,excerpt,1532097,13025,https://www.sec.gov/Archives/edgar/data/1277866/000117184318006944,
+2018Q4,2019-01-10,1264340,11819,excerpt,1264340,11819,https://www.sec.gov/Archives/edgar/data/1277866/000117184319000218,
+2019Q1,2019-04-11,1069385,9559,excerpt,1069385,9559,https://www.sec.gov/Archives/edgar/data/1277866/000117184319002353,"silver from a German copy of the release, gold from the SEC exhibit"
+2019Q2,2019-07-10,,,no,1100065,9416,https://www.sec.gov/Archives/edgar/data/1277866/000117184319004494,sold ounces not seen in the excerpts
+2019Q3,2019-10-09,835045,9373,excerpt,835045,9373,https://www.sec.gov/Archives/edgar/data/1277866/000117184319006419,
+2019Q4,2020-01-10,1050157,10803,excerpt,1050157,10803,,marketscreener and goldseiten copies in search
+2021Q3,,,,no,699539,9925,,before the test
+2021Q4,,,,no,1413699,8715,,before the test
+2022Q1,,,,no,1717768,8381,,before the test
+2022Q2,2022-07-08,602894,9792,copy,602894,9792,https://web.quartr.com/m/documents/134407,"Quartr p1, p3"
+2022Q3,2022-10-11,,,no,1327325,8852,https://www.sec.gov/Archives/edgar/data/1277866/000117184322006535,not looked for
+2022Q4,2023-01-10,,,no,2816882,11843,https://www.sec.gov/Archives/edgar/data/1277866/000117184323000172,not looked for
+2023Q1,2023-04-10,,,no,1667408,9126,,not looked for
+2023Q2,2023-07-11,,,no,1299672,9883,,not looked for
+2023Q3,2023-10-11,,,no,1370032,8760,,not looked for
+2023Q4,2024-01-09,,,no,1332648,9417,https://www.sec.gov/Archives/edgar/data/1277866/000117184324000146,not looked for
+2024Q1,2024-04-09,1756094,10880,excerpt,1756094,10880,https://www.sec.gov/Archives/edgar/data/1277866/000117184324001909,
+2024Q2,2024-07-09,1217569,9887,excerpt,1217569,9887,https://www.sec.gov/Archives/edgar/data/1277866/000117184324003849,
+2024Q3,2024-10-08,1017392,9412,excerpt,1017392,9412,https://www.sec.gov/Archives/edgar/data/1277866/000117184324005556,
+2024Q4,2025-01-10,654519,8343,excerpt,654519,8343,https://www.sec.gov/Archives/edgar/data/1277866/000117184325000141,from a news summary of the January release
+2025Q1,2025-04-09,1223684,8538,excerpt,1223684,8538,https://www.sec.gov/Archives/edgar/data/1277866/000117184325002097,
+2025Q2,2025-07-08,1477197,7706,excerpt,1455680,7706,https://www.sec.gov/Archives/edgar/data/1277866/000117184325004358,"21,517 oz more silver than the results release"
+2025Q3,2025-10-08,1762484,7478,excerpt,1762484,7478,https://www.sec.gov/Archives/edgar/data/1277866/000117184325006340,
+2025Q4,2026-01-08,1879937,12614,excerpt,1879936,12614,https://www.sec.gov/Archives/edgar/data/1277866/000117184326000131,
+2026Q1,2026-04-08,1642220,10942,excerpt,1642220,10942,https://www.sec.gov/Archives/edgar/data/1277866/000117184326002318,
+2026Q2,2026-07-08,2086717,10823,excerpt,2054108,10823,https://www.sec.gov/Archives/edgar/data/1277866/000117184326004526,"32,609 oz more silver than the results release"
+2026Q3,2026-10-08,1900368,9499,excerpt,1900368,9499,https://www.sec.gov/Archives/edgar/data/1277866/000117184326006526,
