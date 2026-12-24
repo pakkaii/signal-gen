@@ -9,7 +9,7 @@ M = pd.read_csv(H / 'tonnes.csv', parse_dates=['news_date']); M.index = pd.Perio
 assert R.index.is_unique and M.index.is_unique
 # daily prices before sales tax
 D = pd.date_range('2017-01-01', '2026-12-24')
-def daily(df, c): s = df.dropna(subset=[c]).set_index('date')[c]; return s[~s.index.duplicated(keep='last')].sort_index().reindex(s.index.union(D)).sort_index().ffill().reindex(D)
+def daily(df, c): s = df.dropna(subset=[c]).set_index("date")[c]; s = s[~s.index.duplicated(keep="last")].sort_index(); return s.reindex(s.index.union(D)).sort_index().ffill().reindex(D)
 P = pd.read_csv(H / 'prices.csv', parse_dates=['date']); G = pd.read_csv(H / 'gst.csv', parse_dates=['date']); F = pd.read_csv(H / 'fo_prices.csv', parse_dates=['date']).sort_values('date')
 X = pd.DataFrame({k: daily(P, k) / (1 + daily(G, k) / 100) for k in ('ms', 'hsd', 'sko')}); X['sko'] = X.sko.fillna(X.hsd)
 hsd_t = X.hsd * LT['hsd']; F = F[F.date.isin(D)].copy(); F['ratio'] = F.price.values / hsd_t.reindex(F.date).values
