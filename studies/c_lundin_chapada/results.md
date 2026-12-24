@@ -42,7 +42,7 @@ Other rivals: company guidance x price 15.4%, last quarter's tonnes and gold oun
 ## Why it fails
 
 - **Over a year it works.** Copper sold was 19% to 22% of the tonnes exported in every full year from 2020 to 2025.
-- **Within a quarter it swings from 14% to 32%.** Exports leave in lots of about 11,000 tonnes, four to seven a quarter. The likely cause is that customs counts a lot in one quarter and Lundin books the sale in the next. The trade data cannot show this.
+- **Within a quarter it swings from 14% to 32%.** Monthly exports come in rough multiples of 11,000 tonnes, so about three to eight ship lots a quarter. The likely cause is that customs counts a lot in one quarter and Lundin books the sale in the next. The trade data cannot show this.
 - **Recent quarters are the worst.** For October to December 2024 we said $193m and the mine reported $121m. For April to June 2026 we said $332m against $219m. For July to September 2026, $371m against $268m.
 - **2026 so far:** copper sold is only 17% of the tonnes exported, below any full year. The reason was not found.
 - **The metal sold is what matters.** If the tonnes and ounces sold were known, the same method would miss by about 6%. They are printed only with the results.
