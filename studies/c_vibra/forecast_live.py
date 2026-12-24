@@ -89,6 +89,7 @@ def main():
             s, h, b = net.fetch(u, P[k])
             if s != 200 or not b: sys.exit(f"{u} answered {s}: stop, do not retry. Nothing saved")
         t = re.sub(r"<[^>]+>", " ", P["pagina.html"].read_text(encoding="utf-8", errors="replace")); print("update dates printed on the page:", sorted(set(re.findall(r"[Aa]tualizad\w+ em:?\s*(\d\d/\d\d/\d{4})", re.sub(r"\s+", " ", t)))))
+        W = [x.strip() for x in re.split(r"(?<=[.!?])\s", re.sub(r"\s+", " ", t)) if re.search(r"inconsist|erros? n|ser[ãa]o (atualizad|corrigid)|instabilidade", x, re.I)]; print("WARNING ON THE PAGE, report it with the forecast:" if W else "no warning about the data on the page", *[x[-400:] for x in W[:3]], sep="\n  ")
         with open(H / "live_files.csv", "a", newline="", encoding="utf-8") as g:
             w = csv.writer(g); g.tell() == 0 and w.writerow(["day", "file", "bytes", "sha256"]); [w.writerow([today, k, p.stat().st_size, hashlib.sha256(p.read_bytes()).hexdigest()]) for k, p in P.items()]
     own, mkt = volumes(P["liquidos.zip"], P["aviacao.zip"]); pr = prices(P["mensal_brasil.xlsx"], P["precos_produtor.xls"]); o, k, x = score.load()[1:]
