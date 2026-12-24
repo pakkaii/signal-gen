@@ -1,0 +1,24 @@
+as frozen                                                  miss 0.97 v 5.68, won 11 of 11, worst 2.71
+(i) last month of both quarters left out                   miss 3.07 v 5.68, won 10 of 11, worst 8.30
+(ii) fuel oil and jet left out                             miss 1.61 v 5.68, won 10 of 11, worst 5.72
+(iii) pump prices less R$0.60 a litre                      miss 0.84 v 5.68, won 11 of 11, worst 1.86
+(iv) 2019, today's volumes                                 miss 0.67 v 4.48, won 4 of 4, worst 1.35
+(iv) 2019, volumes from the 2022 copy                      miss 0.66 v 4.48, won 4 of 4, worst 1.35
+(v) each counted quarter dropped in turn: formula's miss, hardest rival and its miss
+   without 2024Q1 1.00 v last_quarter 5.25
+   without 2024Q2 0.95 v last_quarter 5.68
+   without 2024Q3 0.91 v last_quarter 5.38
+   without 2024Q4 1.02 v last_quarter 5.82
+   without 2025Q1 0.93 v last_volume_new_price 5.63
+   without 2025Q2 1.05 v last_volume_new_price 5.84
+   without 2025Q3 1.01 v last_volume_new_price 5.59
+   without 2025Q4 1.01 v last_quarter 5.90
+   without 2026Q1 1.04 v last_volume_new_price 5.34
+   without 2026Q2 0.79 v last_quarter 4.63
+   without 2026Q3 0.90 v last_volume_new_price 5.82
+
+Added after the first score, for information only
+headline revenue incl. electricity, last quarter's electricity added: miss 1.01 v 5.42 same as last quarter, 6 quarters
+direction against the quarter before right in 10 of 11
+only quarters with a dated update seen before results      miss 0.99 v 5.66, won 7 of 7, worst 2.71
+median lead 12

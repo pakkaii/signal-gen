@@ -1,0 +1,104 @@
+# Vibra Energia: fuel revenue from its own monthly litres and pump prices (25 December 2026)
+
+**Question.** Brazil's fuel regulator, ANP, publishes how much each distributor sold every month, by product, and the average pump price. Do Vibra's litres x prices give its quarterly net revenue before it reports?
+
+**Short answer: too few quarters to judge, but very promising.** Eleven quarters count and the formula won all eleven: an average miss of 1.0% against 5.7%. We ask for at least twelve. The next one, October to December 2026, would be the twelfth, with results expected in late February or March 2027. Even a loss there would leave 11 of 12.
+
+| Quarters | Won | Our miss | Hardest simple forecast | Its miss |
+|---|---|---|---|---|
+| **Counted: Jan-Mar 2024 to Jul-Sep 2026** | **11 of 11** | **1.0%** | last quarter's litres at new prices | **5.7%** |
+| Last 8, same rival | 8 of 8 | 0.9% | the same | 5.5% |
+| Last 8, hardest over those 8 | 7 of 8 | 0.9% | same as last quarter | 4.7% |
+| 2019 (not counted, see below) | 3 of 4 | 0.7% | year ago | 3.8% |
+| 2019 and 2024 on together | 15 of 15 | 0.9% | last quarter's litres at new prices | 5.4% |
+| 2020 to 2023 (never counted) | 14 of 16 | 3.2% | diesel price | 9.4% |
+
+**Lead: 10 to 45 days, usually 12.** Direction against the quarter before: right in 10 of 11.
+
+Forecasts of a reported figure, not investment advice.
+
+## The method
+
+Fixed in `frozen_choices.json`, with the scorer, before any revenue table. Nothing is fitted. One main formula and three side versions were tried, once each.
+
+- **Forecast** = last quarter's revenue x (litres x prices this quarter) / (litres x prices last quarter).
+- **Litres:** Vibra's own monthly sales of petrol, ethanol, diesel, fuel oil and jet fuel.
+- **Prices:** national average pump prices; producer prices for jet fuel and fuel oil, which have no pump price.
+- **Why last quarter's ratio:** taxes and margins sit inside it and move with the rules, not the season. The season is already in the litres.
+- **Revenue:** fuel only, as first printed. Up to 2024 this is the company's net revenue line. From 2025, when the electricity company Comerc came in, it is Retail + B2B adjusted net revenue. That is the consolidated line less Renewables.
+
+| Quarter | Results | Lead, days | Reported, R$ m | Our miss | Rival's miss | Same as last quarter |
+|---|---|---|---|---|---|---|
+| Jan-Mar 2024 | 8 May 2024 | 13 | 39,771 | -0.7% | +7.6% | +10.3% |
+| Apr-Jun 2024 | 6 Aug 2024 | 12 | 42,297 | -1.1% | -4.3% | -6.0% |
+| Jul-Sep 2024 | 5 Nov 2024 | 11 | 46,444 | -1.5% | -6.9% | -8.9% |
+| Oct-Dec 2024 | 24 Feb 2025 | 30 | 44,447 | +0.4% | +4.2% | +4.5% |
+| Jan-Mar 2025 | 6 May 2025 | 11 | 43,838 | -1.3% | +6.2% | +1.4% |
+| Apr-Jun 2025 | 11 Aug 2025 | 17 | 44,401 | +0.1% | -4.2% | -1.3% |
+| Jul-Sep 2025 | 5 Nov 2025 | 11 | 46,882 | +0.5% | -6.6% | -5.3% |
+| Oct-Dec 2025 | 11 Mar 2026 | 45 | 48,717 | -0.6% | -3.4% | -3.8% |
+| Jan-Mar 2026 | 6 May 2026 | 11 | 46,664 | +0.2% | +9.1% | +4.4% |
+| Apr-Jun 2026 | 14 Aug 2026 | 20 | 55,820 | -2.7% | -5.7% | -16.4% |
+| Jul-Sep 2026 | 4 Nov 2026 | 10 | 55,500 | +1.6% | -4.3% | +0.6% (won) |
+
+Other simple forecasts on the eleven: same as last quarter 5.7% (it won once), diesel price 6.2%, year ago x latest growth 6.8%, year ago 7.9%. No company guidance for fuel revenue was found; it only guides on Comerc's profit.
+
+## Were the litres public in time?
+
+This is the main doubt.
+
+- **The timetable:** ANP's page says it updates on the 20th with a preview of the month before, and on the 1st with the final month before that. Dated copies from March 2022 to February 2026 say so. We date each forecast the 25th, the latest preview day seen.
+- **January 2025 on (7 quarters):** a dated copy shows an update before each results day. For three of them that is only one day before. On these seven alone: 7 of 7, 1.0% against 5.7%.
+- **The four quarters of 2024** rest on the printed timetable. We found no copy of the page between January and December 2024.
+- **The preview can be trusted, where it could be checked.** Files saved in March 2022 already held January 2022. For fuel and for jet fuel, today's figure for that month is the same. No earlier month changed by more than 0.04%. The jet fuel file saved in August 2026 has not changed since.
+- **2019 is not counted.** We found no proof that sales by distributor were public then. The rule was set before scoring. If proof turned up, there would be 15 quarters, all won.
+
+## How much is skill?
+
+**Very little. This is close to bookkeeping.** Its value is that both halves are public before the accounts. Anyone can do the sum, and analysts may already.
+
+| Version | Won against the hardest rival | Miss |
+|---|---|---|
+| **The formula** | 11 of 11 | 1.0% |
+| Litres only, no price | 9 of 11 | 4.3% |
+| Whole market's litres, not Vibra's | 10 of 11 | 2.7% |
+| Year-ago ratio | 9 of 11 | 2.4% |
+
+Vibra's own litres and the prices both matter.
+
+## How fragile?
+
+Items fixed beforehand (`fragility.py`):
+
+| Test | Won | Our miss |
+|---|---|---|
+| Last month missing from both quarters | 10 of 11 | 3.1% |
+| No jet fuel or fuel oil | 10 of 11 | 1.6% |
+| Pump prices less R$0.60 a litre | 11 of 11 | 0.8% |
+| 2019 with the litres as saved in 2022 | 4 of 4 | 0.7% |
+| Any one quarter dropped | 10 of 10 | 0.8% to 1.1% |
+
+**The odd quarter** is April to June 2026, when revenue jumped 20%. It is our worst miss (2.7%). Without it our miss is 0.8% against 4.6%.
+
+## Weak points
+
+- **Revenue is not what moves this company.** Its profit depends on the margin per m3, which this says nothing about.
+- **Tax changes break the ratio.** In 2022 and 2023 the misses reached 8%, when federal taxes were cut and restored and the state tax became a fixed amount. A new change would do the same in its first quarter.
+- **Pump prices include tax and the station's margin.** Only their change matters here, and taking off a fixed margin changes little.
+- **The headline includes electricity.** Adding last quarter's figure for it gives 1.0% against 5.4% over six quarters. This check was added after scoring.
+- **Litres are declared by the companies** and may be corrected later.
+- **Lubricants, coke and services** are not in the litres; the ratio carries them.
+- **Name changes** are no problem: today's file uses "Vibra Energia" throughout, older files "Petrobras Distribuidora".
+
+## Checks and rules
+
+- **Order kept in the record:** rules and scorer, then revenue, then one score (`out_first.txt`). Nothing was amended.
+- **What was already seen:** while finding out what exists, some releases were read, so about a dozen revenue figures were known before the rules were fixed. No forecast had been tried. They are listed in the frozen file.
+- **No input rests on a search summary.** Every revenue figure was read on the page of the company's own release, linked in `revenue.csv`. Figures for 2018 are comparatives in later releases, because the 2018 releases were not available.
+- **Not confirmed:** ANP's terms of use were not found. The Internet Archive's terms page could not be read.
+- **Blocked:** the Internet Archive's search failed four times (error 503, out of service) on different old ANP addresses. No page refused us.
+
+## Sources
+
+- ANP: [sales files](https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-abertos-movimentacao-de-derivados-de-petroleo), [prices](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos). Saved copies: Internet Archive, listed in `requests_log.csv`.
+- Vibra's results releases, read in Quartr, for example [Jul-Sep 2026](https://web.quartr.com/m/documents/4030465).
