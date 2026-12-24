@@ -11,7 +11,7 @@ Draft, not yet independently reviewed.
 | **Outside 2020 to 2023** | **14 of 28** | **2.5%** | **2.5%** |
 | October 2015 to 2019 | 8 of 17 | 1.3% | 1.4% |
 | 2024 on | 6 of 11 | 4.5% | 4.3% |
-| Last 8 | 4 of 8 | 4.7% | 4.7% |
+| Last 8 | 4 of 8 | 4.7% | 4.6% |
 | 2020 to 2023 (not counted) | 9 of 16 | 3.8% | 4.4% |
 
 - **The hardest simple forecast** is the average of the same quarter one and two years ago. It was the hardest both before the last 8 and over all 28 quarters.
