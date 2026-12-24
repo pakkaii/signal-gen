@@ -2,9 +2,9 @@
 
 Can free, public data forecast a listed company's reported results before the company reports them?
 
-This repository holds 377 forecasting ideas built from a list of 595 free data sources, and the results of testing 195 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 26 companies and families. Every result first recorded as a pass was then reviewed independently, and 9 of 20 now stand: seven survived the review, and two were lowered and then restored by a re-test. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
+This repository holds 380 forecasting ideas built from a list of 598 free data sources, and the results of testing 198 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 29 companies and families. Every result first recorded as a pass was then reviewed independently, and 11 of 22 now stand: nine survived the review, and two were lowered and then restored by a re-test. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
 
-Findings as of 23 December 2026. Nothing here is investment advice.
+Findings as of 24 December 2026. Nothing here is investment advice.
 
 ## Independent review, 22 November 2026
 
@@ -18,14 +18,15 @@ The rest of this page gives the reviewed verdicts. Where a table shows a result 
 
 ## Findings in brief
 
-- **Eight ideas pass, and they are all the same kind of signal:** a public count of the company's own activity, closely tied to the reported figure, with a ratio to the reported figure that moves only a few percent a quarter.
+- **Eleven ideas pass, and they are all the same kind of signal:** a public count of the company's own activity, closely tied to the reported figure, with a ratio to the reported figure that moves only a few percent a quarter.
   - Boeing's and Airbus's monthly deliveries by model, weighted by aircraft price, forecast their commercial aircraft revenue 15 to 20 days before results. Boeing won 39 of 47 quarters and Airbus 22 of 25, each against the harder simple forecast.
   - Korea's monthly chip exports times SK hynix's ratio to them last quarter forecast its revenue: 33 of 38 quarters against the hardest simple forecast found, and 8 of the last 8.
   - Scraped store counts forecast the openings later reported by Outback (13 of 14 quarters against "same quarter a year ago"), Fastned (11 of 13 against a four-quarter average) and B&M (10 of 13 against both).
   - Eurocontrol's free daily flight counts forecast Ryanair's monthly guests (29 of 35 months from 2024 on, miss 0.58% against 2.14%) and Wizz Air's monthly seats (30 of 35, 0.63% against 3.17%), with the last three days of each month left out.
+  - Three companies' own sales notices forecast their revenue: TVS Motor's monthly motorbike sales (25 of 31 quarters, miss 1.7% against 6.4%), Dom Development's flats handed over (28 of 31, 8.0% against 31.0%), and Geely's monthly vehicle sales (25 of 30, but only 3 of the last 8 against a growth forecast).
 - **Store counts work for 3 of 58 chains, not 11.** The first test compared only with "same openings as last quarter" and dropped quarters where the scraped count disagreed with the reported one, which is hindsight. Seven of the ten reviewed passes were downgraded. The other 48 chains were tested the same way and not reviewed; their verdicts can only be weaker than recorded.
 - **Four other first passes were downgraded.** Volkswagen has 11 quarters outside 2020 to 2023 where the rule needs 12. Sands China and Okuma lost their win rate against "same as last quarter". CEZ's own power plants post nuclear output every working day, so that signal has no lead.
-- **Many tested ideas cut the average miss without winning reliably.** 88 of the 195 tested are recorded as "caution": typically the signal is closer on average but beats the simple forecast in fewer than 70% of quarters, or only in the 2020 to 2023 swings.
+- **Many tested ideas cut the average miss without winning reliably.** 89 of the 198 tested are recorded as "caution": typically the signal is closer on average but beats the simple forecast in fewer than 70% of quarters, or only in the 2020 to 2023 swings.
 - **Market-wide signals were mostly weak.** Five of the six market studies found little or no link, and the sixth explained the price level but not its timing. In four, most of the link came from the 2020 to 2023 crisis years or from one disaster year.
 - **A signal that only confirms what a company already announced is worth nothing.** Neste's refinery shutdowns showed clearly in port traffic, but every one had been announced months earlier.
 - **Failed ideas are demoted.** A failed test subtracts 4 points from an idea's score and a "caution" result subtracts 1, so the ranking in `ideas.csv` reflects the evidence.
@@ -36,11 +37,11 @@ Forecasts for October to December 2026 are being saved before 24 main lines of c
 
 ## Ideas waiting to be tested
 
-A further 543 untested ideas, nearly all mixing several signals, are in three lists, each with a suggested order: [the first round, 239 ideas](studies/idea_scout/STOCKPILE_2026-12-24.md), [the second round, 207 ideas](studies/idea_scout/STOCKPILE_ROUND2_2026-12-24.md), of which three are now being tested, and [the third round, 100 ideas](studies/idea_scout/STOCKPILE_ROUND3_2026-12-24.md). They are not counted in `ideas.csv` until they are tested.
+A further 543 untested ideas, nearly all mixing several signals, are in three lists, each with a suggested order: [the first round, 239 ideas](studies/idea_scout/STOCKPILE_2026-12-24.md), [the second round, 207 ideas](studies/idea_scout/STOCKPILE_ROUND2_2026-12-24.md), of which three have since been tested, and [the third round, 100 ideas](studies/idea_scout/STOCKPILE_ROUND3_2026-12-24.md). They are not counted in `ideas.csv` until they are tested.
 
 ## What we did
 
-1. **Gathered ideas.** We started from a list of 595 free data sources in 20 categories (`open-signal-sources.csv`). Each idea pairs one or more sources with one listed company and one figure that company reports.
+1. **Gathered ideas.** We started from a list of 598 free data sources in 20 categories (`open-signal-sources.csv`). Each idea pairs one or more sources with one listed company and one figure that company reports.
    - Only sources whose cost is Free, Free account or Freemium were used.
    - Each idea was checked against the source's own "Watch out for" and "Terms" notes.
    - Tickers, reporting dates and company events were checked by web search, and anything not confirmed is marked "unverified".
@@ -193,6 +194,7 @@ Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_
 | 52 | Mexican airports (OMA, GAP, ASUR) on passengers and the peso | Too few quarters | Each has 11 usable quarters and needs 12. So far OMA won 8 (miss 2.3% against 4.5%), GAP 7 (4.3% against 7.0%) and ASUR 3 (6.5% against 5.3%). One re-score is due after the February 2027 results. See [studies/c_mexico_airports/results.md](studies/c_mexico_airports/results.md). |
 | 53 | Great Wall Motor, China Southern Airlines and BYD on their own monthly notices | Caution for all three; Great Wall close to worth building | Vehicles sold (or traffic carried) moved on from the last known revenue. Outside 2020 to 2023 Great Wall won 27 of 36 quarters (miss 4.8% against 12.2%), China Southern 18 of 26 (2.7% against 6.9%) and BYD 11 of 18 (6.2% against 10.8%); each won 5 of the last 8. Great Wall meets every bar, but one fewer win would fail it. See [studies/c_hk_trio/results.md](studies/c_hk_trio/results.md). |
 | 54 | Geely, China Eastern, Air China and Cathay Pacific on their own monthly notices | Geely: worth building; China Eastern and Air China: caution; Cathay: skip | Vehicles sold (or traffic carried) moved on from the last known revenue. Outside 2020 to 2023 Geely won 25 of 30 periods (miss 5.8% against 12.4%), though only 3 of the last 8 against a growth forecast; China Eastern 16 of 26 (3.4% against 7.4%) once the harder rival is used, 23 of 26 against the one first picked; Air China 17 of 26 (5.1% against 7.3%); Cathay 8 of 19. See [studies/c_hk_four/results.md](studies/c_hk_four/results.md). |
+| 55 | TVS Motor, Dom Development and Hypoport on their own early volume notices | TVS and Dom: worth building; Hypoport: caution | Motorbikes sold, flats handed over or mortgages arranged, moved on from recent revenue. Outside 2020 to 2023 TVS won 25 of 31 quarters (miss 1.7% against 6.4%), Dom 28 of 31 (8.0% against 31.0%, though simple forecasts are very weak there) and Hypoport 19 of 33 (4.8% against 6.6%; no edge before 2020, nine of nine since 2024). See [studies/c_dom_tvs_hypoport/results.md](studies/c_dom_tvs_hypoport/results.md). |
 | Audit | Checkpoint audit of the tests of 17 and 18 December by six independent auditors | Orsted and TUI changed to not testable; Antofagasta to failed; Suburban numbers corrected | No use of future data and no misread company figure that changed a result. Four habits were written into the protocol as rules (caution versus skip; newest published figure as a simple forecast; not testable when the fixed signal cannot be built; calendar cut for 2020 to 2023). See [studies/CHECKPOINT_2026-12-18.md](studies/CHECKPOINT_2026-12-18.md). |
 
 **Rule change, 21 November 2026.** A signal no longer has to beat the company's own guidance to count. Companies miss their guidance, and the gap between results and guidance is what moves the share price. Cameco and Robert Half, first recorded as "no lead" because the company's guidance forecast better, are now "caution". "No lead" is kept for companies that publish the actual figure first. Version 2 of the deep-test protocol also requires alternative data (satellite, ship and flight tracking, web and app data, store scrapers) in every test, and pools similar companies so the models have enough data.
@@ -263,8 +265,8 @@ The failures fell into seven patterns. Each shows something to check before trus
 
 | Test verdict | Penalty | Ideas |
 |---|---|---|
-| Passed | 0 | 9 |
-| Caution | -1 | 88 |
+| Passed | 0 | 11 |
+| Caution | -1 | 89 |
 | Too few quarters to judge | 0 | 15 |
 | Not testable | 0 | 9 |
 | Failed | -4 | 71 |
@@ -329,4 +331,4 @@ Each market study has its own `get_data.py` and `analyse.py`. Downloaded data is
 - **Only the passes were reviewed.** The independent review covered the 17 results recorded as passes. Results recorded as caution or failed were not reviewed.
 - **Company figures for some tests came through a paid document service.** Volkswagen, Mowi, Rémy Cointreau, Samyang, BMW, Renault and APR had their own past reported figures read that way. Every signal is free.
 - **Openings are not revenue.** A good openings forecast matters most for chains whose growth comes mainly from new stores.
-- **Most ideas are untested.** 182 of the 377 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.
+- **Most ideas are untested.** 182 of the 380 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.

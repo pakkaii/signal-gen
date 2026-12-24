@@ -1,4 +1,5 @@
-"""TVS Motor: revenue of the quarter, Rs crore, typed from the company's results releases (data/tvs), with the date of the release. Net of excise duty (frozen_amendment.json, tvs_excise)."""
+"""TVS Motor: revenue of the quarter, Rs crore, typed from the company's results releases (data/tvs), with the date of the release.
+2022Q4 and 2025Q2: own releases are not in data/tvs; figures and dates confirmed in the company's results slides on Quartr (documents 1819646 and 2080690). Net of excise duty (frozen_amendment.json, tvs_excise)."""
 import pandas as pd
 R = [  # quarter, revenue, date of the release
  ('2014Q4', 2653, '2015-02-03'), ('2015Q1', 2456.85, '2015-04-29'), ('2015Q2', 2621.23, '2015-07-24'), ('2015Q3', 2881, '2015-10-27'), ('2015Q4', 2940, '2016-01-29'), ('2016Q1', 2815, '2016-05-03'),

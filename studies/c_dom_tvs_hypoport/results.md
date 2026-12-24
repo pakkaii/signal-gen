@@ -1,0 +1,84 @@
+# Dom Development, TVS Motor and Hypoport: revenue from their own early volume notices (24 December 2026)
+
+**Question.** Shortly after each quarter, a Polish flat builder says how many flats it handed over, an Indian motorbike maker how many it sold, and a German mortgage platform how many loans ran through it. Do those counts give revenue before the results?
+
+**Short answer: worth building for TVS Motor and Dom Development. Caution for Hypoport.**
+
+| Company | Won outside 2020 to 2023 | Last 8 | Our miss | Hardest simple forecast's miss | Usual lead | Verdict |
+|---|---|---|---|---|---|---|
+| **TVS Motor** | **25 of 31 (81%)** | 8 of 8 | 1.7% | 6.4% | 27 days | **Worth building** |
+| **Dom Development** | **28 of 31 (90%)** | 6 of 8 | 8.0% | 31.0% | 47 days | **Worth building** |
+| **Hypoport** | 19 of 33 (58%) | 8 of 8 | 4.8% | 6.6% | 12 days | **Caution** |
+
+- **TVS is the stronger pass.** The miss is small and steady, and it beats every simple forecast in all of the last 8 quarters.
+- **Dom's big margin flatters it.** Flats are handed over in lumps, so simple forecasts are very poor. Our own miss is about 10% in the last 8 quarters.
+- **Hypoport shows no edge before 2020** (10 of 24) **and wins all nine scored quarters since 2024.** That may be a real change or luck; nine quarters cannot tell.
+
+Forecasts of a reported figure, not investment advice.
+
+## The method
+
+Fixed in `frozen_choices.json` before any of the companies' figures were read, apart from the few listed there. Nothing is fitted.
+
+- **Dom Development:** flats handed over x average revenue per flat of the last four quarters x the rise in Polish flat prices one to two years earlier, when the flats were sold.
+- **TVS Motor:** last quarter's revenue x the change in vehicles sold. An electric scooter counts as 1.8 petrol two-wheelers and a three-wheeler as 2.2; exports move with the rupee.
+- **Hypoport:** last quarter's revenue, with the part paid on mortgages (about three quarters of it) moved by the change in mortgage volume. The rest is held flat.
+
+The forecast date is the day the notice comes out. A **win** means our miss was smaller than the hardest simple forecast's: "same quarter a year ago" for Dom, "a year ago times latest growth" for TVS, "same as last quarter" for Hypoport.
+
+| Quarters | TVS won | Miss, ours / rival's | Dom won | Miss | Hypoport won | Miss |
+|---|---|---|---|---|---|---|
+| **Outside 2020 to 2023** | **25 of 31** | **1.7% / 6.4%** | **28 of 31** | **8.0% / 31.0%** | **19 of 33** | **4.8% / 6.6%** |
+| Before 2020 | 16 of 20 | 1.8% / 7.8% | 19 of 20 | 7.2% / 36.7% | 10 of 24 | 5.6% / 6.0% |
+| 2024 on | 9 of 11 | 1.6% / 4.0% | 9 of 11 | 9.7% / 20.7% | 9 of 9 | 2.6% / 8.3% |
+| Last 8 | 8 of 8 | 1.4% / 4.1% | 6 of 8 | 10.0% / 18.4% | 8 of 8 | 2.4% / 7.6% |
+
+## How much is skill?
+
+**Most of it is the count itself.** Revenue is booked when the flat or motorbike is delivered, so this is close to bookkeeping. The value is that the count is public weeks earlier.
+
+- **TVS:** plain units at last quarter's revenue per unit would pass alone (22 of 31, 2.0%). The weights and the rupee cut the miss by only 0.3 points.
+- **Dom:** the price term adds nothing. Without it: 29 of 31, 7.6%, and 6.4% in the last 8. Any live forecast should show both versions.
+- **Dom, a warning:** "last year's quarter x growth in flats" uses the same count and did better than our form in the last 8 (5.4% against 10.0%). Over all 31 quarters ours is ahead, but narrowly (17 of 31).
+- **Hypoport:** it called the direction right in 27 of 33 quarters, but often got the size wrong. Total volume does about as well as mortgage volume.
+
+## How fragile are the passes?
+
+| Test | Won | Miss, ours / rival's | Last 8 |
+|---|---|---|---|
+| TVS without months dated by assumption | 20 of 26 | 1.7% / 5.9% | 6 of 6 |
+| TVS without months read by hand | 17 of 22 | 1.7% / 6.2% | 6 of 6 |
+| TVS without either | 12 of 17 | 2.0% / 6.2% | 3 of 3 |
+| TVS, tax quarters as first printed | 28 of 31 | 2.3% / 7.5% | 8 of 8 |
+| Dom without 2017, when it bought another builder | 24 of 27 | 8.3% / 32.5% | 6 of 8 |
+| Dom, prices lagged 4 to 8 quarters | 27 to 29 of 31 | 8.0% to 8.3% / 31.0% | 5 to 7 of 8 |
+
+TVS could lose three more quarters and still pass. Dom could lose six overall, but only one in the last 8. Hypoport is five wins short of a pass, so it is not "close".
+
+## Weak points
+
+- **TVS forecasts run low:** 23 of 31 quarters, and 7 of the last 8, probably because dearer models sell better each year.
+- **TVS, four quarters use figures printed a year later.** From July 2016 to June 2017 the releases included a sales tax (excise duty) that is not in the other quarters. We used the later net figures. The rule was written before scoring.
+- **TVS, March 2019 units** come from press copies of the company's release. They add up to its total but we have not seen the release.
+- **Dom, blocks sold to investors distort the average.** October to December 2024 was 26% too high after 300 flats went to one buyer. We count those 300 but leave out 97 similar flats in April to June 2025, because of how each notice was worded. The other way round it is still 28 of 31.
+- **Dom, the inputs were saved to the public record after scoring, not before.** The formula and scorer were saved first. File times show the inputs were finished 15 seconds before the score, but the record cannot prove it.
+- **Dom, the price source was changed before scoring:** Poland's central bank refused our script, so we used Eurostat's index.
+- **Hypoport changed how it counts revenue in 2025.** Two quarters across the change are left out. With them in: 21 of 35, still caution.
+- **Hypoport, late 2016 to 2018:** early notices gave only total volume, so total volume is used there. The rule was written before scoring.
+- **Hypoport's 2026 lead of 25 days is overstated.** Its early notices now give gross profit about two weeks before revenue.
+
+## Other early news looked for
+
+- **Dom and TVS:** no early revenue figure or revenue target in any notice we hold.
+- **Hypoport:** its expected-revenue notices count as the results date. Twice, in 2016, that was the same day as the volumes; both count as lost. Its yearly targets pin only three scored quarters, and missed by 12% on average.
+- Press interviews and analysts' forecasts were not checked.
+
+## Checks
+
+An independent reviewer rebuilt every forecast with separate code and matched all of them ([review.md](review.md)). They found one input to correct: Hypoport restated a volume in July 2025. That moved its miss from 4.77% to 4.78%. One Dom report date was a day off, with no effect. First outputs are kept (`out_*_first.txt`). Two TVS figures the reviewer could not confirm were then confirmed in the company's own slides ([December 2022](https://web.quartr.com/m/sources/s49821886105), [June 2025](https://web.quartr.com/m/sources/s59568091661)). So were three Hypoport segment figures ([October to December 2025](https://web.quartr.com/m/sources/s50076199654), [January to March 2026](https://web.quartr.com/m/sources/s57171746820), [April to June 2026](https://web.quartr.com/m/sources/s79801868734)).
+
+## Sources
+
+- **Dom Development:** its [investor site](https://inwestor.domd.pl/) and Eurostat's house price index.
+- **TVS Motor:** its [press releases](https://www.tvsmotor.com/) and ECB exchange rates.
+- **Hypoport:** its [press releases and reports](https://www.hypoport.de/presse/).

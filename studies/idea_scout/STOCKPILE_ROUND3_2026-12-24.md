@@ -1,6 +1,6 @@
 # Idea stockpile, third round (24 December 2026)
 
-**What this is.** A search built on the owner's expanded source list, which has 1,161 sources our list did not. Five agents proposed 133 ideas, then each checked a list written by another. After removing 8 repeats and 25 that failed, **100 are left: 5 strong, 33 fair, 62 weak.** With the [first round](STOCKPILE_2026-12-24.md) (239) and the [second round](STOCKPILE_ROUND2_2026-12-24.md) (207), the three lists hold **546 ideas**. Three from the second list are now being tested.
+**What this is.** A search built on the owner's expanded source list, which has 1,161 sources our list did not. Five agents proposed 133 ideas, then each checked a list written by another. After removing 8 repeats and 25 that failed, **100 are left: 5 strong, 33 fair, 62 weak.** With the [first round](STOCKPILE_2026-12-24.md) (239) and the [second round](STOCKPILE_ROUND2_2026-12-24.md) (207), the three lists hold **546 ideas**. Three from the second list have since been tested.
 
 **These are ideas, not results.** Nothing was tested. Many facts come from search summaries, not opened pages.
 
