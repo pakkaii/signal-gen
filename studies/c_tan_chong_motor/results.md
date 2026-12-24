@@ -40,7 +40,7 @@ Fixed in `frozen_choices.json` before any count or revenue table was opened. Not
 
 ## Why it has weakened
 
-Nissan registrations fell from about 11,000 a quarter in 2016 to about 1,000 in 2026. Revenue fell much less. Revenue per car counted went from about RM100,000 to RM245,000, so a growing part of revenue is not new cars in Malaysia. A fixed 75% now overreacts.
+Nissan registrations fell from about 10,000 a quarter in 2016 to about 1,000 in 2026. Revenue fell much less. Revenue per car counted (weighted) went from about RM100,000 to RM245,000, so a growing part of revenue is not new cars in Malaysia. A fixed 75% now overreacts.
 
 With 30% to 50% instead, the same formula wins 21 or 22 of 31 and 4 or 5 of the last 8. **That was tried after seeing the score, so it does not count.** It is a fair idea to fix now and test on new quarters.
 
@@ -59,7 +59,7 @@ With 30% to 50% instead, the same formula wins 21 or 22 of 31 and 4 or 5 of the 
 
 ## Weak points
 
-- **Revenue comes from a broker, not from the company.** The company's site terms bar copying and the exchange refuses scripts. We read MIDF's public results reviews instead. All 13 yearly totals agree within RM0.2m, but no company report was opened.
+- **Revenue comes from a broker, not from the company.** The company's site terms bar copying and the exchange refuses scripts. We read MIDF's public results reviews instead. The quarters add up to the printed yearly totals within RM0.2m for 2014 to 2025, but no company report was opened.
 - **Nine of 55 figures are not from the quarter's own review.** Seven come from a later review's comparison column. Two, for early 2013, are worked out from growth rates and the year's total.
 - **Results dates are assumed:** the working day before the review, or two months after the quarter if there is none.
 - **Brands are only partly confirmed.** The reviews name Nissan and, from late 2025, TQ Wuling. Renault and Infiniti are from general knowledge and a web search. They are few.
