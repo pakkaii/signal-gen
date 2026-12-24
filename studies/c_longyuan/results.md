@@ -1,5 +1,7 @@
 # China Longyuan Power: quarterly revenue from its own monthly output notices (25 December 2026)
 
+Independently reviewed: see [review.md](review.md). The reviewer rebuilt the score, found no input errors and agreed with the verdict.
+
 **Verdict: build with caution**, by the rule fixed beforehand. It is a weak caution: the formula won only **4 of the 11** quarters since 2024, and its average miss there was larger than a simple forecast's. Do not use this exact formula live.
 
 **Question.** China Longyuan owns one of the world's largest wind farm fleets. A few days after each month it says how much power it made from wind, coal and solar. Does that give the quarter's revenue before the results?
@@ -15,7 +17,7 @@
 
 - **Hardest simple forecast:** "same quarter a year ago", by a hair, over all counted quarters. The shared scorer picks "year ago x latest growth". The result is caution against both: 65% and 60% won, where a pass needs 70%.
 - **In the last 8 quarters** an even simpler forecast, the average of the same quarter one and two years ago, missed by 8.4%. We missed by 19.0% and won 2 of 8.
-- **Lead:** 14 to 81 days, typically 34. No quarter lacked a lead.
+- **Lead:** 14 to 81 days, middle value 28.5. No quarter lacked a lead.
 - **Direction:** right side of the year-ago figure in 34 of 40.
 
 Forecasts of a reported figure, not investment advice.
@@ -32,7 +34,7 @@ Fixed in `frozen_choices.json` before any revenue table was read.
 
 ## What went wrong: one quarter hits four
 
-October to December 2024 wind revenue was RMB 9,550m, against 6,639m a year earlier, on the same output. The yearly paper prints it in several places, so it is not a misreading. About RMB 380m comes from restating the first nine months for a purchase. I found no explanation in the paper for the rest.
+October to December 2024 wind revenue was RMB 9,550m, against 6,639m a year earlier, on the same output. The yearly paper prints it in several places, so it is not a misreading. About RMB 380m comes from restating the first nine months for a purchase. I found no explanation in the paper for the rest. (Coal also brought in RMB 261m that quarter with no output, which the formula cannot see.)
 
 It spoils that quarter (35% too low) and three later forecasts that use it: 45% too high, 31% too high and 27% too low.
 
@@ -69,12 +71,12 @@ Every notice and every results paper carries a date and time on HKEXnews. All ar
 
 ## Main doubt
 
-Price. Output says nothing about it, and since 2024 it has been jumping: revenue per unit of wind power ranged from RMB 376 to 572 per MWh, against 455 to 480 in 2017 to 2019. More power is now sold at market prices.
+Price. Output says nothing about it, and since 2024 it has been jumping: revenue per unit of wind power ranged from RMB 376 to 572 per MWh, against 454 to 480 in 2017 to 2019. More power is now sold at market prices.
 
 ## Checks and history
 
 - **Output:** 63 notices. Many tables are jumbled in the PDFs, so each number had to reproduce the growth printed in the text and add up. Three were typed by hand. The year-to-date outputs were then searched in the results papers: 174 of 179 found by script, and the other five agree once read (four in different units or layout, one follows from leaving coal out).
-- **Past output** printed a year later never differed from the first print by more than 0.05%.
+- **Past output** printed a year later never differed from the first print.
 - **Revenue:** parts add up to the printed total in all 62 papers.
 - **Small mismatch:** a solar company bought in September 2026 is in revenue but seems not to be in earlier output.
 - **Seen before the freeze:** January to September 2026 revenue (in the idea's notes), and a few small "other revenue" and profit amounts that slipped through while hiding figures.
