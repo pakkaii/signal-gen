@@ -1,0 +1,289 @@
+against,view,forecast,wins,of,miss,rival
+bar,outside 2020-23,form,14,19,5.68217,10.8605
+bar,outside 2020-23,F_onerate,11,19,6.3736,10.8605
+bar,outside 2020-23,F_plain,11,19,6.3736,10.8605
+bar,outside 2020-23,F_yago,13,19,8.94511,10.8605
+bar,last 8,form,6,8,4.13192,9.99205
+bar,last 8,F_onerate,6,8,4.58197,9.99205
+bar,last 8,F_plain,6,8,4.58197,9.99205
+bar,last 8,F_yago,7,8,6.23316,9.99205
+bar,"outside, before last 8",form,8,11,6.80962,11.4922
+bar,"outside, before last 8",F_onerate,5,11,7.67661,11.4922
+bar,"outside, before last 8",F_plain,5,11,7.67661,11.4922
+bar,"outside, before last 8",F_yago,6,11,10.9174,11.4922
+bar,"outside, not seen",form,14,19,5.68217,10.8605
+bar,"outside, not seen",F_onerate,11,19,6.3736,10.8605
+bar,"outside, not seen",F_plain,11,19,6.3736,10.8605
+bar,"outside, not seen",F_yago,13,19,8.94511,10.8605
+bar,"last 8, not seen",form,6,8,4.13192,9.99205
+bar,"last 8, not seen",F_onerate,6,8,4.58197,9.99205
+bar,"last 8, not seen",F_plain,6,8,4.58197,9.99205
+bar,"last 8, not seen",F_yago,7,8,6.23316,9.99205
+bar,all,form,27,34,4.27523,12.731
+bar,all,F_onerate,24,34,5.11643,12.731
+bar,all,F_plain,24,34,5.11643,12.731
+bar,all,F_yago,24,34,8.97769,12.731
+bar,2020-23,form,13,15,2.4931,15.1002
+bar,2020-23,F_onerate,13,15,3.524,15.1002
+bar,2020-23,F_plain,13,15,3.524,15.1002
+bar,2020-23,F_yago,11,15,9.01896,15.1002
+bar,before 2020,form,5,8,8.52105,14.2797
+bar,before 2020,F_onerate,5,8,8.52105,14.2797
+bar,before 2020,F_plain,5,8,8.52105,14.2797
+bar,before 2020,F_yago,5,8,13.247,14.2797
+bar,2024 on,form,9,11,3.61753,8.3739
+bar,2024 on,F_onerate,6,11,4.81183,8.3739
+bar,2024 on,F_plain,6,11,4.81183,8.3739
+bar,2024 on,F_yago,8,11,5.81645,8.3739
+bar,"outside, no 2018Q4-2019Q1",form,13,17,3.66785,8.73757
+bar,"outside, no 2018Q4-2019Q1",F_onerate,10,17,4.44063,8.73757
+bar,"outside, no 2018Q4-2019Q1",F_plain,10,17,4.44063,8.73757
+bar,"outside, no 2018Q4-2019Q1",F_yago,12,17,6.85304,8.73757
+bar,"outside, no 2025Q1",form,13,18,5.71609,10.9863
+bar,"outside, no 2025Q1",F_onerate,10,18,6.3601,10.9863
+bar,"outside, no 2025Q1",F_plain,10,18,6.3601,10.9863
+bar,"outside, no 2025Q1",F_yago,12,18,9.20356,10.9863
+bar,"outside, no 2026Q3",form,14,18,5.86141,11.4087
+bar,"outside, no 2026Q3",F_onerate,11,18,6.60622,11.4087
+bar,"outside, no 2026Q3",F_plain,11,18,6.60622,11.4087
+bar,"outside, no 2026Q3",F_yago,12,18,9.39242,11.4087
+S_last,outside 2020-23,form,14,19,5.68217,10.8605
+S_last,outside 2020-23,F_onerate,11,19,6.3736,10.8605
+S_last,outside 2020-23,F_plain,11,19,6.3736,10.8605
+S_last,outside 2020-23,F_yago,13,19,8.94511,10.8605
+S_last,last 8,form,6,8,4.13192,9.99205
+S_last,last 8,F_onerate,6,8,4.58197,9.99205
+S_last,last 8,F_plain,6,8,4.58197,9.99205
+S_last,last 8,F_yago,7,8,6.23316,9.99205
+S_last,"outside, before last 8",form,8,11,6.80962,11.4922
+S_last,"outside, before last 8",F_onerate,5,11,7.67661,11.4922
+S_last,"outside, before last 8",F_plain,5,11,7.67661,11.4922
+S_last,"outside, before last 8",F_yago,6,11,10.9174,11.4922
+S_last,"outside, not seen",form,14,19,5.68217,10.8605
+S_last,"outside, not seen",F_onerate,11,19,6.3736,10.8605
+S_last,"outside, not seen",F_plain,11,19,6.3736,10.8605
+S_last,"outside, not seen",F_yago,13,19,8.94511,10.8605
+S_last,"last 8, not seen",form,6,8,4.13192,9.99205
+S_last,"last 8, not seen",F_onerate,6,8,4.58197,9.99205
+S_last,"last 8, not seen",F_plain,6,8,4.58197,9.99205
+S_last,"last 8, not seen",F_yago,7,8,6.23316,9.99205
+S_last,all,form,27,34,4.27523,12.731
+S_last,all,F_onerate,24,34,5.11643,12.731
+S_last,all,F_plain,24,34,5.11643,12.731
+S_last,all,F_yago,24,34,8.97769,12.731
+S_last,2020-23,form,13,15,2.4931,15.1002
+S_last,2020-23,F_onerate,13,15,3.524,15.1002
+S_last,2020-23,F_plain,13,15,3.524,15.1002
+S_last,2020-23,F_yago,11,15,9.01896,15.1002
+S_last,before 2020,form,5,8,8.52105,14.2797
+S_last,before 2020,F_onerate,5,8,8.52105,14.2797
+S_last,before 2020,F_plain,5,8,8.52105,14.2797
+S_last,before 2020,F_yago,5,8,13.247,14.2797
+S_last,2024 on,form,9,11,3.61753,8.3739
+S_last,2024 on,F_onerate,6,11,4.81183,8.3739
+S_last,2024 on,F_plain,6,11,4.81183,8.3739
+S_last,2024 on,F_yago,8,11,5.81645,8.3739
+S_last,"outside, no 2018Q4-2019Q1",form,13,17,3.66785,8.73757
+S_last,"outside, no 2018Q4-2019Q1",F_onerate,10,17,4.44063,8.73757
+S_last,"outside, no 2018Q4-2019Q1",F_plain,10,17,4.44063,8.73757
+S_last,"outside, no 2018Q4-2019Q1",F_yago,12,17,6.85304,8.73757
+S_last,"outside, no 2025Q1",form,13,18,5.71609,10.9863
+S_last,"outside, no 2025Q1",F_onerate,10,18,6.3601,10.9863
+S_last,"outside, no 2025Q1",F_plain,10,18,6.3601,10.9863
+S_last,"outside, no 2025Q1",F_yago,12,18,9.20356,10.9863
+S_last,"outside, no 2026Q3",form,14,18,5.86141,11.4087
+S_last,"outside, no 2026Q3",F_onerate,11,18,6.60622,11.4087
+S_last,"outside, no 2026Q3",F_plain,11,18,6.60622,11.4087
+S_last,"outside, no 2026Q3",F_yago,12,18,9.39242,11.4087
+S_guid,outside 2020-23,form,0,0,,
+S_guid,outside 2020-23,F_onerate,0,0,,
+S_guid,outside 2020-23,F_plain,0,0,,
+S_guid,outside 2020-23,F_yago,0,0,,
+S_guid,last 8,form,0,0,,
+S_guid,last 8,F_onerate,0,0,,
+S_guid,last 8,F_plain,0,0,,
+S_guid,last 8,F_yago,0,0,,
+S_guid,"outside, before last 8",form,0,0,,
+S_guid,"outside, before last 8",F_onerate,0,0,,
+S_guid,"outside, before last 8",F_plain,0,0,,
+S_guid,"outside, before last 8",F_yago,0,0,,
+S_guid,"outside, not seen",form,0,0,,
+S_guid,"outside, not seen",F_onerate,0,0,,
+S_guid,"outside, not seen",F_plain,0,0,,
+S_guid,"outside, not seen",F_yago,0,0,,
+S_guid,"last 8, not seen",form,0,0,,
+S_guid,"last 8, not seen",F_onerate,0,0,,
+S_guid,"last 8, not seen",F_plain,0,0,,
+S_guid,"last 8, not seen",F_yago,0,0,,
+S_guid,all,form,0,0,,
+S_guid,all,F_onerate,0,0,,
+S_guid,all,F_plain,0,0,,
+S_guid,all,F_yago,0,0,,
+S_guid,2020-23,form,0,0,,
+S_guid,2020-23,F_onerate,0,0,,
+S_guid,2020-23,F_plain,0,0,,
+S_guid,2020-23,F_yago,0,0,,
+S_guid,before 2020,form,0,0,,
+S_guid,before 2020,F_onerate,0,0,,
+S_guid,before 2020,F_plain,0,0,,
+S_guid,before 2020,F_yago,0,0,,
+S_guid,2024 on,form,0,0,,
+S_guid,2024 on,F_onerate,0,0,,
+S_guid,2024 on,F_plain,0,0,,
+S_guid,2024 on,F_yago,0,0,,
+S_guid,"outside, no 2018Q4-2019Q1",form,0,0,,
+S_guid,"outside, no 2018Q4-2019Q1",F_onerate,0,0,,
+S_guid,"outside, no 2018Q4-2019Q1",F_plain,0,0,,
+S_guid,"outside, no 2018Q4-2019Q1",F_yago,0,0,,
+S_guid,"outside, no 2025Q1",form,0,0,,
+S_guid,"outside, no 2025Q1",F_onerate,0,0,,
+S_guid,"outside, no 2025Q1",F_plain,0,0,,
+S_guid,"outside, no 2025Q1",F_yago,0,0,,
+S_guid,"outside, no 2026Q3",form,0,0,,
+S_guid,"outside, no 2026Q3",F_onerate,0,0,,
+S_guid,"outside, no 2026Q3",F_plain,0,0,,
+S_guid,"outside, no 2026Q3",F_yago,0,0,,
+S_yearago,outside 2020-23,form,19,19,5.68217,27.034
+S_yearago,outside 2020-23,F_onerate,19,19,6.3736,27.034
+S_yearago,outside 2020-23,F_plain,19,19,6.3736,27.034
+S_yearago,outside 2020-23,F_yago,18,19,8.94511,27.034
+S_yearago,last 8,form,8,8,4.13192,20.3727
+S_yearago,last 8,F_onerate,8,8,4.58197,20.3727
+S_yearago,last 8,F_plain,8,8,4.58197,20.3727
+S_yearago,last 8,F_yago,8,8,6.23316,20.3727
+S_yearago,"outside, before last 8",form,11,11,6.80962,31.8786
+S_yearago,"outside, before last 8",F_onerate,11,11,7.67661,31.8786
+S_yearago,"outside, before last 8",F_plain,11,11,7.67661,31.8786
+S_yearago,"outside, before last 8",F_yago,10,11,10.9174,31.8786
+S_yearago,"outside, not seen",form,19,19,5.68217,27.034
+S_yearago,"outside, not seen",F_onerate,19,19,6.3736,27.034
+S_yearago,"outside, not seen",F_plain,19,19,6.3736,27.034
+S_yearago,"outside, not seen",F_yago,18,19,8.94511,27.034
+S_yearago,"last 8, not seen",form,8,8,4.13192,20.3727
+S_yearago,"last 8, not seen",F_onerate,8,8,4.58197,20.3727
+S_yearago,"last 8, not seen",F_plain,8,8,4.58197,20.3727
+S_yearago,"last 8, not seen",F_yago,8,8,6.23316,20.3727
+S_yearago,all,form,33,34,4.27523,29.4873
+S_yearago,all,F_onerate,33,34,5.11643,29.4873
+S_yearago,all,F_plain,33,34,5.11643,29.4873
+S_yearago,all,F_yago,29,34,8.97769,29.4873
+S_yearago,2020-23,form,14,15,2.4931,32.5947
+S_yearago,2020-23,F_onerate,14,15,3.524,32.5947
+S_yearago,2020-23,F_plain,14,15,3.524,32.5947
+S_yearago,2020-23,F_yago,11,15,9.01896,32.5947
+S_yearago,before 2020,form,8,8,8.52105,32.6901
+S_yearago,before 2020,F_onerate,8,8,8.52105,32.6901
+S_yearago,before 2020,F_plain,8,8,8.52105,32.6901
+S_yearago,before 2020,F_yago,7,8,13.247,32.6901
+S_yearago,2024 on,form,11,11,3.61753,22.9205
+S_yearago,2024 on,F_onerate,11,11,4.81183,22.9205
+S_yearago,2024 on,F_plain,11,11,4.81183,22.9205
+S_yearago,2024 on,F_yago,11,11,5.81645,22.9205
+S_yearago,"outside, no 2018Q4-2019Q1",form,17,17,3.66785,24.4507
+S_yearago,"outside, no 2018Q4-2019Q1",F_onerate,17,17,4.44063,24.4507
+S_yearago,"outside, no 2018Q4-2019Q1",F_plain,17,17,4.44063,24.4507
+S_yearago,"outside, no 2018Q4-2019Q1",F_yago,16,17,6.85304,24.4507
+S_yearago,"outside, no 2025Q1",form,18,18,5.71609,27.6639
+S_yearago,"outside, no 2025Q1",F_onerate,18,18,6.3601,27.6639
+S_yearago,"outside, no 2025Q1",F_plain,18,18,6.3601,27.6639
+S_yearago,"outside, no 2025Q1",F_yago,17,18,9.20356,27.6639
+S_yearago,"outside, no 2026Q3",form,18,18,5.86141,27.6208
+S_yearago,"outside, no 2026Q3",F_onerate,18,18,6.60622,27.6208
+S_yearago,"outside, no 2026Q3",F_plain,18,18,6.60622,27.6208
+S_yearago,"outside, no 2026Q3",F_yago,17,18,9.39242,27.6208
+S_growth,outside 2020-23,form,13,19,5.68217,11.925
+S_growth,outside 2020-23,F_onerate,13,19,6.3736,11.925
+S_growth,outside 2020-23,F_plain,13,19,6.3736,11.925
+S_growth,outside 2020-23,F_yago,10,19,8.94511,11.925
+S_growth,last 8,form,3,8,4.13192,4.42822
+S_growth,last 8,F_onerate,4,8,4.58197,4.42822
+S_growth,last 8,F_plain,4,8,4.58197,4.42822
+S_growth,last 8,F_yago,3,8,6.23316,4.42822
+S_growth,"outside, before last 8",form,10,11,6.80962,17.3772
+S_growth,"outside, before last 8",F_onerate,9,11,7.67661,17.3772
+S_growth,"outside, before last 8",F_plain,9,11,7.67661,17.3772
+S_growth,"outside, before last 8",F_yago,7,11,10.9174,17.3772
+S_growth,"outside, not seen",form,13,19,5.68217,11.925
+S_growth,"outside, not seen",F_onerate,13,19,6.3736,11.925
+S_growth,"outside, not seen",F_plain,13,19,6.3736,11.925
+S_growth,"outside, not seen",F_yago,10,19,8.94511,11.925
+S_growth,"last 8, not seen",form,3,8,4.13192,4.42822
+S_growth,"last 8, not seen",F_onerate,4,8,4.58197,4.42822
+S_growth,"last 8, not seen",F_plain,4,8,4.58197,4.42822
+S_growth,"last 8, not seen",F_yago,3,8,6.23316,4.42822
+S_growth,all,form,28,34,4.27523,22.0585
+S_growth,all,F_onerate,27,34,5.11643,22.0585
+S_growth,all,F_plain,27,34,5.11643,22.0585
+S_growth,all,F_yago,22,34,8.97769,22.0585
+S_growth,2020-23,form,15,15,2.4931,34.8943
+S_growth,2020-23,F_onerate,14,15,3.524,34.8943
+S_growth,2020-23,F_plain,14,15,3.524,34.8943
+S_growth,2020-23,F_yago,12,15,9.01896,34.8943
+S_growth,before 2020,form,7,8,8.52105,19.5583
+S_growth,before 2020,F_onerate,7,8,8.52105,19.5583
+S_growth,before 2020,F_plain,7,8,8.52105,19.5583
+S_growth,before 2020,F_yago,5,8,13.247,19.5583
+S_growth,2024 on,form,6,11,3.61753,6.37351
+S_growth,2024 on,F_onerate,6,11,4.81183,6.37351
+S_growth,2024 on,F_plain,6,11,4.81183,6.37351
+S_growth,2024 on,F_yago,5,11,5.81645,6.37351
+S_growth,"outside, no 2018Q4-2019Q1",form,12,17,3.66785,10.1491
+S_growth,"outside, no 2018Q4-2019Q1",F_onerate,12,17,4.44063,10.1491
+S_growth,"outside, no 2018Q4-2019Q1",F_plain,12,17,4.44063,10.1491
+S_growth,"outside, no 2018Q4-2019Q1",F_yago,9,17,6.85304,10.1491
+S_growth,"outside, no 2025Q1",form,12,18,5.71609,12.0545
+S_growth,"outside, no 2025Q1",F_onerate,12,18,6.3601,12.0545
+S_growth,"outside, no 2025Q1",F_plain,12,18,6.3601,12.0545
+S_growth,"outside, no 2025Q1",F_yago,9,18,9.20356,12.0545
+S_growth,"outside, no 2026Q3",form,13,18,5.86141,12.5321
+S_growth,"outside, no 2026Q3",F_onerate,13,18,6.60622,12.5321
+S_growth,"outside, no 2026Q3",F_plain,13,18,6.60622,12.5321
+S_growth,"outside, no 2026Q3",F_yago,9,18,9.39242,12.5321
+S_avg2y,outside 2020-23,form,19,19,5.68217,33.6775
+S_avg2y,outside 2020-23,F_onerate,19,19,6.3736,33.6775
+S_avg2y,outside 2020-23,F_plain,19,19,6.3736,33.6775
+S_avg2y,outside 2020-23,F_yago,19,19,8.94511,33.6775
+S_avg2y,last 8,form,8,8,4.13192,29.5586
+S_avg2y,last 8,F_onerate,8,8,4.58197,29.5586
+S_avg2y,last 8,F_plain,8,8,4.58197,29.5586
+S_avg2y,last 8,F_yago,8,8,6.23316,29.5586
+S_avg2y,"outside, before last 8",form,11,11,6.80962,36.6731
+S_avg2y,"outside, before last 8",F_onerate,11,11,7.67661,36.6731
+S_avg2y,"outside, before last 8",F_plain,11,11,7.67661,36.6731
+S_avg2y,"outside, before last 8",F_yago,11,11,10.9174,36.6731
+S_avg2y,"outside, not seen",form,19,19,5.68217,33.6775
+S_avg2y,"outside, not seen",F_onerate,19,19,6.3736,33.6775
+S_avg2y,"outside, not seen",F_plain,19,19,6.3736,33.6775
+S_avg2y,"outside, not seen",F_yago,19,19,8.94511,33.6775
+S_avg2y,"last 8, not seen",form,8,8,4.13192,29.5586
+S_avg2y,"last 8, not seen",F_onerate,8,8,4.58197,29.5586
+S_avg2y,"last 8, not seen",F_plain,8,8,4.58197,29.5586
+S_avg2y,"last 8, not seen",F_yago,8,8,6.23316,29.5586
+S_avg2y,all,form,34,34,4.27523,37.6217
+S_avg2y,all,F_onerate,34,34,5.11643,37.6217
+S_avg2y,all,F_plain,34,34,5.11643,37.6217
+S_avg2y,all,F_yago,33,34,8.97769,37.6217
+S_avg2y,2020-23,form,15,15,2.4931,42.6177
+S_avg2y,2020-23,F_onerate,15,15,3.524,42.6177
+S_avg2y,2020-23,F_plain,15,15,3.524,42.6177
+S_avg2y,2020-23,F_yago,14,15,9.01896,42.6177
+S_avg2y,before 2020,form,8,8,8.52105,41.774
+S_avg2y,before 2020,F_onerate,8,8,8.52105,41.774
+S_avg2y,before 2020,F_plain,8,8,8.52105,41.774
+S_avg2y,before 2020,F_yago,8,8,13.247,41.774
+S_avg2y,2024 on,form,11,11,3.61753,27.7892
+S_avg2y,2024 on,F_onerate,11,11,4.81183,27.7892
+S_avg2y,2024 on,F_plain,11,11,4.81183,27.7892
+S_avg2y,2024 on,F_yago,11,11,5.81645,27.7892
+S_avg2y,"outside, no 2018Q4-2019Q1",form,17,17,3.66785,31.0968
+S_avg2y,"outside, no 2018Q4-2019Q1",F_onerate,17,17,4.44063,31.0968
+S_avg2y,"outside, no 2018Q4-2019Q1",F_plain,17,17,4.44063,31.0968
+S_avg2y,"outside, no 2018Q4-2019Q1",F_yago,17,17,6.85304,31.0968
+S_avg2y,"outside, no 2025Q1",form,18,18,5.71609,33.9074
+S_avg2y,"outside, no 2025Q1",F_onerate,18,18,6.3601,33.9074
+S_avg2y,"outside, no 2025Q1",F_plain,18,18,6.3601,33.9074
+S_avg2y,"outside, no 2025Q1",F_yago,18,18,9.20356,33.9074
+S_avg2y,"outside, no 2026Q3",form,18,18,5.86141,34.0661
+S_avg2y,"outside, no 2026Q3",F_onerate,18,18,6.60622,34.0661
+S_avg2y,"outside, no 2026Q3",F_plain,18,18,6.60622,34.0661
+S_avg2y,"outside, no 2026Q3",F_yago,18,18,9.39242,34.0661
