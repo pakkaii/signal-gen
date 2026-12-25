@@ -52,11 +52,10 @@ Fixed in `frozen_choices.json` and committed before any figure was read. Nothing
 
 ## Doubts
 
-1. **The charge step does harm.** It is usually EUR 5m to 30m. In the fourth quarters of 2023 and 2024 it jumped to 238m and 404m, because Porsche SE wrote down hidden reserves. We carried both jumps into the next quarter, where they did not recur.
-2. **The better sum was found by this test.** Its 7.0% was not a prediction made beforehand. It would need its own count from Q4 2026.
+1. **The charge step does harm.** It is usually EUR 5m to 30m. In the fourth quarters of 2023 and 2024 it jumped to 238m and 404m, because Porsche SE wrote down hidden reserves. Volkswagen's profit does not show these, and we wrongly carried both jumps into the next quarter.
+2. **The better sum was found by this test.** Its 7.0% was not a prediction made beforehand. It needs its own count from Q4 2026.
 3. **We knew about the goodwill step before fixing the rules.** Without those two quarters the verdict is the same.
-4. **Fourth quarters are the weak spot.** Porsche SE's own write-downs land there, and Volkswagen's profit does not show them.
-5. **Small differences decide the wins.** With EUR 25m of random error in our forecast, we win 5 of 15.
+4. **Small differences decide the wins.** With EUR 25m of random error in our forecast, we win 5 of 15.
 
 **One unusual quarter.** Q4 2024: forecast EUR 987m, reported 595m. Without it our miss is 8.2% and the simpler sum's 4.3%. Leaving out any single quarter still gives "skip".
 
@@ -107,8 +106,8 @@ Porsche SE reports 2026 on 25 March 2027; Volkswagen is due on 9 March. A live f
 
 - **Porsche SE:** [its reports](https://www.porsche-se.com/) and urgent notices, one link per value in `pse.csv` and `guidance.csv`. The site has no robots file. Its imprint and privacy pages set no limit on copying or scripts.
 - **Volkswagen:** its own reports, read on Quartr, one link per value in `vw.csv`. We took no figures from its website, whose terms say users shall "not use them for any commercial purpose".
-- **For the owner to confirm:** the standing rule is never to use Quartr for signals. Here it was the reading route for Volkswagen's public reports, as the task directed. A live forecast could read the figure in Volkswagen's own report by hand.
+- **For the owner to confirm:** the standing rule is never to use Quartr for signals. Here it was the reading route for Volkswagen's public reports, as the task directed.
 - **Why no 2015 to 2018:** Volkswagen's interim reports for those years are only on its website. Its permission would add up to 16 quarters.
 - **Not confirmed:** the dates of Volkswagen's Q1 and Q2 2018 reports and of Porsche SE's 2020 annual report. No counted quarter depends on them.
-- **Seen before the rules were fixed:** Porsche SE's nine-month sums for 2025 and 2026, both goodwill write-downs, and the 32% share. Without the six quarters in those sums our miss is 8.0% against 7.1%, with 6 of 9 won. That is too few to judge.
+- **Seen before the rules were fixed:** Porsche SE's nine-month sums for 2025 and 2026, both goodwill write-downs, and the 32% share. Without the six quarters in those sums our miss is 8.0% against 7.1%, with 6 of 9 won.
 - **Rule slips:** several Quartr calls were sent at once, about four times. None was refused.
