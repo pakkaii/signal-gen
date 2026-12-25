@@ -1,0 +1,65 @@
+1. REBUILD
+   forecasts and rivals rebuilt: 254, largest gap NZ$ 0.000000m; halves 23 against 23; counted lists equal: True
+   values in periods.csv checked: 323, different: 0
+   lead: middle 40.0 shortest 29 longest 46
+   every base margin and table column was printed before its forecast date (checked in code)
+   our table total with the columns reprinted a year later, change in %: {'2019, 12 months': 0.47, '2020, 12 months': -0.35, '2025, 6 months': 0.12, '2025, 12 months': 0.16} ; all others within 0.1
+   table cells read against the page images by eye: 686
+
+2. RIVALS, 14 counted halves (won = formula closer)
+   S2                                               n=14 miss   0.81%  formula 0.78%  won  9, last 8 5  smaller by   3.8%  -> skip
+   S3                                               n=14 miss   1.08%  formula 0.78%  won  7, last 8 4  smaller by  28.3%  -> caution
+   last_half                                        n=14 miss   7.04%  formula 0.78%  won 12, last 8 7  smaller by  89.0%  -> worth building
+   year_ago                                         n=14 miss  12.69%  formula 0.78%  won 14, last 8 8  smaller by  93.9%  -> worth building
+   year_ago_x_growth                                n=14 miss  10.16%  formula 0.78%  won 14, last 8 8  smaller by  92.4%  -> worth building
+   avg_two_years                                    n=14 miss  10.90%  formula 0.78%  won 12, last 8 8  smaller by  92.9%  -> worth building
+   generation_revenue                               n=14 miss  27.57%  formula 0.78%  won 14, last 8 8  smaller by  97.2%  -> worth building
+   generation_revenue_year_ago                      n=14 miss  36.39%  formula 0.78%  won 14, last 8 8  smaller by  97.9%  -> worth building
+   generation_volume                                n=14 miss   9.11%  formula 0.78%  won 13, last 8 8  smaller by  91.5%  -> worth building
+   ADD plain sum, no hedges or extras               n=14 miss  11.21%  formula 0.78%  won 12, last 8 8  smaller by  93.1%  -> worth building
+   ADD plain sum, no close-outs or demand response  n=14 miss   2.75%  formula 0.78%  won  9, last 8 4  smaller by  71.7%  -> caution
+   ADD the no-hedge sum x latest ratio              n=14 miss   9.67%  formula 0.78%  won 12, last 8 8  smaller by  92.0%  -> worth building
+   ADD customer sales x latest ratio                n=14 miss   5.94%  formula 0.78%  won 14, last 8 8  smaller by  86.9%  -> worth building
+   ADD year ago x growth in plain sum               n=14 miss   0.85%  formula 0.78%  won  8, last 8 5  smaller by   8.1%  -> skip
+   ADD average of last half and year ago            n=14 miss   8.48%  formula 0.78%  won 14, last 8 8  smaller by  90.8%  -> worth building
+   the plain sum itself against last half: 11 of 14, last 8 7 1.08% v 7.04% -> worth building
+   formula against plain sum, to 2019: won 4 of 10, 0.84% v 0.99%
+   formula against plain sum, 2024 on: won 3 of 4, 0.62% v 1.31%
+   formula against plain sum, 2020 to 2023: won 6 of 8, 0.52% v 0.84%
+   formula against plain sum, all 23: won 14 of 23, 0.68% v 1.08%
+   plain sum too high in 19 of 23 halves, average +0.89%
+   formula too high in 8 of 14, average +0.06%
+
+3. HOW FIRM
+   all counted                                                12 of 14, last 8: 7, 0.78% v 7.04% -> worth building
+      losses: ['2018H1', '2020H1']  wins that must flip to lose the pass: 3
+   all counted, 2013 prospectus put in                        11 of 14, last 8: 7, 0.78% v 6.95% -> worth building
+      losses: ['2015H2', '2018H1', '2020H1']  wins that must flip to lose the pass: 2
+   last 8 only (information)                                  7 of 8, last 8: 7, 0.83% v 9.73% -> too few
+   without July to December 2025 (seen, also most influential) 11 of 13, last 8: 6, 0.81% v 5.74% -> worth building
+   without July to December 2025 (seen, also most influential), prospectus in 10 of 13, last 8: 6, 0.81% v 5.63% -> worth building
+   without January to June 2015 (stand-ins)                   11 of 13, last 8: 7, 0.72% v 7.42% -> worth building
+   without January to June 2015 (stand-ins), prospectus in    11 of 13, last 8: 7, 0.72% v 7.42% -> worth building
+   without the next most influential, January to June 2025    11 of 13, last 8: 6, 0.77% v 6.24% -> worth building
+   without the next most influential, January to June 2025, prospectus in 10 of 13, last 8: 6, 0.77% v 6.14% -> worth building
+   without all three halves after July 2024                   9 of 11, last 8: 6, 0.79% v 4.54% -> too few
+   without all three halves after July 2024, prospectus in    8 of 11, last 8: 6, 0.79% v 4.42% -> too few
+   with July to December 2024 added                           13 of 15, last 8: 7, 0.76% v 9.62% -> worth building
+   last 8 without the seen half: 6 of 8;  last 8 by the calendar: 8 of 8, two of them seen beforehand
+   narrowest wins, points: [(0.66, '2015H2'), (1.8, '2016H2'), (2.5, '2024H2'), (2.98, '2019H1')]
+   forecast moved -3%: 9 of 14, last 8 6 (prospectus in)
+   forecast moved -2%: 12 of 14, last 8 7 (prospectus in)
+   forecast moved -1%: 13 of 14, last 8 7 (prospectus in)
+   forecast moved -0.5%: 12 of 14, last 8 7 (prospectus in)
+   forecast moved +0.5%: 11 of 14, last 8 7 (prospectus in)
+   forecast moved +1%: 11 of 14, last 8 7 (prospectus in)
+   forecast moved +2%: 10 of 14, last 8 7 (prospectus in)
+   forecast moved +3%: 9 of 14, last 8 6 (prospectus in)
+   if the regulator's weekly figure had been closer in j of the three later halves (prospectus in): {0: 'worth building', 1: 'worth building', 2: 'caution', 3: 'caution'}  without the prospectus: {0: 'worth building', 1: 'worth building', 2: 'worth building', 3: 'caution'}
+   regulator's 23 weeks to 8 December 2024, extended at the last four weeks' pace: -1.2% from the reported margin (formula +0.6%)
+   regulator's 23 weeks to 8 December 2024, extended at the average pace: -5.9% from the reported margin (formula +0.6%)
+
+4. WHAT THE COMMITTED FILES GIVE AWAY (periods.csv with margin.csv)
+   yearly growth in generation volume per half: recovered in 23 halves, within 0.06 points
+   yearly growth in generation revenue (hence in average price): recovered in 23 halves, within 0.05 points
+   our own total of the table per half: within 0.05%. No single line of the table and no month can be worked back.
