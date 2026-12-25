@@ -1,0 +1,17 @@
+1. the closest simple forecast in each half, picked with hindsight (unfair to us)
+   won 10 of 14, last 8: 7
+2. losses to last half: [('2018H1', '1.1', '0.7'), ('2020H1', '1.5', '0.0')]
+3. lead in days: middle 40.0 from 29 to 46
+4. our largest misses: [(1.5, '2020H1'), (1.5, '2015H2'), (1.2, '2018H2'), (1.1, '2018H1')]
+5. miss in NZ$ million: average 4.2 largest 9.0
+6. without the half with stand-in lines (2015H2): 0.72% v 7.42%, won 11 of 13
+7. monthly reports that print an energy margin or an "Electricity Authority reported margin"
+   reports read: 144  no words found in: []
+   "energy margin": ['m_2408', 'm_2410', 'm_2411', 'm_2412']
+   "reported margin": ['m_2408', 'm_2410', 'm_2411', 'm_2412']
+   "ebitdaf": []
+   "earnings guidance": []
+8. strict reading: no half counts from the first report with that page (August 2024) on
+   11 halves, 0.78% v last half 4.54%, won 9; last 8: 6
+   average miss of the others there: {'last_half': 4.54, 'year_ago': 8.25, 'year_ago_x_growth': 6.09, 'avg_two_years': 8.75, 'generation_revenue': 26.53, 'generation_revenue_year_ago': 32.79, 'generation_volume': 6.08}
+   the other three (2025H2 to 2026H2): won 3 of 3
