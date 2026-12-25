@@ -1,0 +1,141 @@
+REVENUE re-read from the papers: 33 halves x 5 figures, differences: none
+release dates that differ: none
+Brazil halves that differ: none
+largest difference from periods.csv, HK$ million: {'form': 0.0, 'F_yearago': 0.0, 'F_mean': 0.0, 'last': 0.0, 'yearago': 0.0, 'growth': 0.0, 'head': 0.09, 'headlast': 0.08, 'p_yoy': 0.0, 'p_seq': 0.0}
+the same with the December 2016 and 2017 files as REPLACED in March 2018: form 0.0  headlast 0.0
+
+average miss of simple forecasts, 21 counted: {'last': 5.87, 'yearago': 7.68, 'growth': 8.2, 'head': 9.02, 'headlast': 5.8}
+
+form against headlast
+  counted                            15/21  2.58 v 5.80  last 8: 6/8
+  2012-2019                          12/16  2.33 v 6.62  last 8: 7/8
+  since 2024                         3/5  3.37 v 3.16  last 8: 3/5
+  proven dates                       10/13  3.09 v 7.31  last 8: 6/8
+  proven, without 2 replaced files   9/11  3.37 v 8.17  last 8: 7/8
+  not proven                         5/8  1.76 v 3.34  last 8: 5/8
+  without June 2026                  14/20  2.53 v 5.89  last 8: 6/8
+  2020-2023                          6/8  7.68 v 7.32  last 8: 6/8
+  all 29                             21/29  3.99 v 6.22  last 8: 5/8
+
+F_yearago against headlast
+  counted                            12/21  3.98 v 5.80  last 8: 4/8
+  2012-2019                          11/16  3.99 v 6.62  last 8: 7/8
+  since 2024                         1/5  3.93 v 3.16  last 8: 1/5
+  proven dates                       8/13  4.62 v 7.31  last 8: 4/8
+  proven, without 2 replaced files   8/11  4.43 v 8.17  last 8: 6/8
+  not proven                         4/8  2.94 v 3.34  last 8: 4/8
+  without June 2026                  12/20  3.95 v 5.89  last 8: 5/8
+  2020-2023                          4/8  6.13 v 7.32  last 8: 4/8
+  all 29                             16/29  4.57 v 6.22  last 8: 3/8
+
+F_mean against headlast
+  counted                            13/21  3.10 v 5.80  last 8: 5/8
+  2012-2019                          11/16  3.05 v 6.62  last 8: 7/8
+  since 2024                         2/5  3.27 v 3.16  last 8: 2/5
+  proven dates                       9/13  3.68 v 7.31  last 8: 5/8
+  proven, without 2 replaced files   8/11  3.88 v 8.17  last 8: 6/8
+  not proven                         4/8  2.17 v 3.34  last 8: 4/8
+  without June 2026                  13/20  3.05 v 5.89  last 8: 6/8
+  2020-2023                          4/8  5.78 v 7.32  last 8: 4/8
+  all 29                             17/29  3.84 v 6.22  last 8: 4/8
+
+form against each rival, counted
+  last      15/21  2.58 v 5.87  last 8: 6/8
+  yearago   17/21  2.58 v 7.68  last 8: 7/8
+  growth    17/21  2.58 v 8.20  last 8: 6/8
+  head      18/21  2.58 v 9.02  last 8: 7/8
+  headlast  15/21  2.58 v 5.80  last 8: 6/8
+
+PARENT rivals
+  all 15 since 2019    form 5.426 headlast 5.470  p_yoy 8.441 (form wins 5/15)  p_seq 4.018 (form wins 6/15)  p_mean 6.042 (form wins 6/15)
+  counted (7)          form 2.845 headlast 3.353  p_yoy 12.730 (form wins 3/7)  p_seq 5.021 (form wins 5/7)  p_mean 8.774 (form wins 4/7)
+  since 2024 (5)       form 3.373 headlast 3.158  p_yoy 3.157 (form wins 1/5)  p_seq 3.404 (form wins 3/5)  p_mean 3.138 (form wins 2/5)
+  2020 to 2023 (8)     form 7.684 headlast 7.322  p_yoy 4.689 (form wins 2/8)  p_seq 3.140 (form wins 1/8)  p_mean 3.651 (form wins 2/8)
+  13 since 2020        form 6.026 headlast 5.721  p_yoy 4.100 (form wins 3/13)  p_seq 3.241 (form wins 4/13)  p_mean 3.454 (form wins 4/13)
+  headlast before 2019, p_yoy from 2019: 13/21, 2.58 v 8.92, last 8 4/8
+  headlast before 2019, p_seq from 2019: 15/21, 2.58 v 6.35, last 8 6/8
+  headlast before 2019, p_mean from 2019: 14/21, 2.58 v 7.60, last 8 5/8
+  since 2024, misses by half:
+         form  last  headlast  p_yoy  p_seq  p_mean
+2019-H1  0.87  2.99      1.71  48.69  11.95   30.32
+2019-H2  2.18  1.15      5.97  24.63   6.17   15.40
+2024-H1  1.91  2.37      1.28   0.34   4.38    2.02
+2024-H2  4.34  3.36      0.39   0.29   1.71    1.00
+2025-H1  5.85  7.36      6.27   3.24   7.75    5.50
+2025-H2  1.08  5.91      3.90   9.92   2.81    6.37
+2026-H1  3.70  6.12      3.94   1.99   0.37    0.81
+
+MARGINS under 0.5 points: {'2015-H1': -0.36, '2015-H2': 0.13, '2025-H1': 0.42, '2026-H1': 0.25} 
+under 1 point: {'2015-H1': -0.36, '2015-H2': 0.13, '2019-H1': 0.84, '2024-H1': -0.62, '2025-H1': 0.42, '2026-H1': 0.25}
+halves lost: {'2012-H1': -1.25, '2014-H1': -2.05, '2015-H1': -0.36, '2016-H2': -1.62, '2024-H1': -0.62, '2024-H2': -3.95}
+
+SWITCHES against headlast: counted | proven
+  bulk 3 tonnes a container                            11/21  3.59 v 5.80  last 8: 4/8  |  7/13  4.00 v 7.31  last 8: 4/8  | since 2024  2/5  3.44 v 3.16  
+  bulk 5 tonnes a container                            11/21  3.06 v 5.80  last 8: 4/8  |  8/13  3.48 v 7.31  last 8: 4/8  | since 2024  2/5  3.42 v 3.16  
+  bulk 6 tonnes a container                            13/21  2.89 v 5.80  last 8: 5/8  |  9/13  3.32 v 7.31  last 8: 5/8  | since 2024  2/5  3.41 v 3.16  
+  bulk 7 tonnes a container                            13/21  2.75 v 5.80  last 8: 5/8  |  9/13  3.19 v 7.31  last 8: 5/8  | since 2024  2/5  3.40 v 3.16  
+  bulk 8 tonnes a container                            14/21  2.65 v 5.80  last 8: 6/8  |  10/13  3.09 v 7.31  last 8: 6/8  | since 2024  3/5  3.39 v 3.16  
+  bulk 9 tonnes a container                            14/21  2.60 v 5.80  last 8: 6/8  |  10/13  3.07 v 7.31  last 8: 6/8  | since 2024  3/5  3.38 v 3.16  
+  bulk 10 tonnes a container                           15/21  2.58 v 5.80  last 8: 6/8  |  10/13  3.09 v 7.31  last 8: 6/8  | since 2024  3/5  3.37 v 3.16  
+  bulk 11 tonnes a container                           15/21  2.57 v 5.80  last 8: 6/8  |  10/13  3.10 v 7.31  last 8: 6/8  | since 2024  3/5  3.37 v 3.16  
+  bulk 12 tonnes a container                           15/21  2.56 v 5.80  last 8: 6/8  |  10/13  3.12 v 7.31  last 8: 6/8  | since 2024  3/5  3.36 v 3.16  
+  bulk 13 tonnes a container                           15/21  2.55 v 5.80  last 8: 6/8  |  10/13  3.13 v 7.31  last 8: 6/8  | since 2024  3/5  3.35 v 3.16  
+  bulk 14 tonnes a container                           15/21  2.54 v 5.80  last 8: 6/8  |  10/13  3.15 v 7.31  last 8: 6/8  | since 2024  3/5  3.35 v 3.16  
+  bulk 15 tonnes a container                           15/21  2.55 v 5.80  last 8: 6/8  |  10/13  3.16 v 7.31  last 8: 6/8  | since 2024  3/5  3.34 v 3.16  
+  bulk 17 tonnes a container                           15/21  2.55 v 5.80  last 8: 6/8  |  10/13  3.19 v 7.31  last 8: 6/8  | since 2024  3/5  3.33 v 3.16  
+  bulk 20 tonnes a container                           16/21  2.57 v 5.80  last 8: 6/8  |  11/13  3.22 v 7.31  last 8: 6/8  | since 2024  3/5  3.32 v 3.16  
+  bulk 25 tonnes a container                           16/21  2.65 v 5.80  last 8: 6/8  |  11/13  3.30 v 7.31  last 8: 6/8  | since 2024  3/5  3.30 v 3.16  
+  bulk 30 tonnes a container                           14/21  2.73 v 5.80  last 8: 6/8  |  10/13  3.39 v 7.31  last 8: 6/8  | since 2024  3/5  3.29 v 3.16  
+  bulk 1e+09 tonnes a container                        15/21  3.24 v 5.80  last 8: 7/8  |  11/13  3.92 v 7.31  last 8: 7/8  | since 2024  4/5  3.21 v 3.16  
+  base = year ago                                      12/21  3.98 v 5.80  last 8: 4/8  |  8/13  4.62 v 7.31  last 8: 4/8  | since 2024  1/5  3.93 v 3.16  
+  no currency                                          13/21  3.85 v 5.80  last 8: 5/8  |  8/13  4.96 v 7.31  last 8: 5/8  | since 2024  2/5  4.71 v 3.16  
+  volumes flat, currency only                          11/21  5.16 v 5.80  last 8: 4/8  |  7/13  6.45 v 7.31  last 8: 4/8  | since 2024  2/5  4.60 v 3.16  
+  Brazil never apart                                   14/21  2.75 v 5.80  last 8: 5/8  |  9/13  3.36 v 7.31  last 8: 5/8  | since 2024  2/5  4.10 v 3.16  
+  Chiwan boxes left in                                 15/21  3.04 v 5.80  last 8: 6/8  |  10/13  3.83 v 7.31  last 8: 6/8  | since 2024  3/5  3.33 v 3.16  
+  only the part of Chiwan still in the file taken off (18%) 15/21  2.77 v 5.80  last 8: 6/8  |  10/13  3.38 v 7.31  last 8: 6/8  | since 2024  3/5  3.35 v 3.16  
+  new terminals ignored in their first half            15/21  2.56 v 5.80  last 8: 7/8  |  10/13  2.98 v 7.31  last 8: 7/8  | since 2024  4/5  2.57 v 3.16  
+  no currency, volumes flat (= last half)              7/21  5.87 v 5.80  last 8: 2/8  |  4/13  7.67 v 7.31  last 8: 2/8  | since 2024  0/5  5.02 v 3.16  
+
+without 2018: 13/19  2.09 v 4.17  last 8: 6/8
+without five deal halves: 12/16  1.94 v 4.35  last 8: 7/8
+signed misses since 2024: {'2024-H1': -1.9, '2024-H2': 4.3, '2025-H1': -5.8, '2025-H2': -1.1, '2026-H1': -3.7}
+lead, days from first upload: {'2016-H1': 16, '2016-H2': 14, '2017-H1': 16, '2017-H2': 44, '2018-H1': 16, '2018-H2': 42, '2019-H1': 15, '2019-H2': 45, '2024-H1': 49, '2024-H2': 45, '2025-H1': 15, '2025-H2': 46, '2026-H1': 4} ; H1 median 16.0  H2 median 44.5
+
+THE PARENT TABLE against its papers (each figure looked up to 0.001m in papers printed by then; the 2019 and early 2021 quarters come from later annual reports)
+  2019-H1 quarter in ['20200415', '20200504'] | year-ago quarter in ['20190329']
+  2019-H2 quarter in ['20200415', '20201030'] | year-ago quarter in ['20190329']
+  2020-H1 quarter in ['20200504', '20210330'] | year-ago quarter in ['20200415', '20200504']
+  2020-H2 quarter in ['20201030', '20210330'] | year-ago quarter in ['20200415', '20201030']
+  2021-H1 quarter in ['20220330', '20220429'] | year-ago quarter in ['20200504', '20210330']
+  2021-H2 quarter in ['20220330'] | year-ago quarter in NOT FOUND (split over two lines, read by eye)
+  2022-H1 quarter in ['20220429', '20230404', '20230428'] | year-ago quarter in ['20220330', '20220429']
+  2022-H2 quarter in ['20221028', '20230404', '20231025'] | year-ago quarter in ['20220330']
+  2023-H1 quarter in ['20230428', '20240429'] | year-ago quarter in ['20220429', '20230404', '20230428']
+  2023-H2 quarter in ['20231025'] | year-ago quarter in ['20221028', '20230404', '20231025']
+  2024-H1 quarter in ['20240429', '20250429'] | year-ago quarter in ['20230428', '20240429']
+  2024-H2 quarter in ['20241030'] | year-ago quarter in ['20231025']
+  2025-H1 quarter in ['20250429', '20260429'] | year-ago quarter in ['20240429', '20250429']
+  2025-H2 quarter in ['20251030'] | year-ago quarter in ['20241030']
+  2026-H1 quarter in ['20260429'] | year-ago quarter in ['20250429', '20260429']
+  p_seq if the missing quarter was 0.93 of the one before: since 2024 2.77, form wins 2/5; counted since 2019 4.57
+  p_seq if the missing quarter was 0.97 of the one before: since 2024 3.14, form wins 3/5; counted since 2019 4.83
+  p_seq if the missing quarter was 1.03 of the one before: since 2024 4.11, form wins 3/5; counted since 2019 5.52
+  p_seq if the missing quarter was 1.07 of the one before: since 2024 5.21, form wins 3/5; counted since 2019 6.31
+
+WHEN WERE THE SAVED VOLUME FILES MADE? (creation date inside each PDF, Hong Kong time)
+  2012-H1  made 2013-05-15  results 2012-08-30  AFTER the results
+  2012-H2  made 2013-05-15  results 2013-03-27  AFTER the results
+  2013-H1  made 2014-03-27  results 2013-08-29  AFTER the results
+  2013-H2  made 2014-03-27  results 2014-03-31  before
+  2014-H1  made 2015-02-16  results 2014-08-28  AFTER the results
+  2014-H2  made 2015-07-31  results 2015-03-31  AFTER the results
+  2015-H1  made 2016-02-11  results 2015-08-31  AFTER the results
+  2015-H2  made 2016-03-07  results 2016-03-31  before
+  2016-H1  made 2016-08-08  results 2016-08-31  before
+  2022-H1  made 2022-11-14  results 2022-08-30  AFTER the results
+  2024-H1  made 2024-08-26  results 2024-08-30  before
+  2025-H2  made 2026-03-16  results 2026-03-31  before
+  made after the results: ['2012-H1', '2012-H2', '2013-H1', '2014-H1', '2014-H2', '2015-H1']
+  counted halves without them: 12/15  2.85 v 7.12  last 8: 6/8
+  only the 13 dated halves  : 10/13  3.09 v 7.31  last 8: 6/8  against last half: 11/13  3.09 v 7.67  last 8: 6/8
+  simple forecasts on the 13: {'last': 7.67, 'yearago': 9.46, 'growth': 11.35, 'head': 11.09, 'headlast': 7.31}

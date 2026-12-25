@@ -187,3 +187,6 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-25T10:04:04+00:00,www.szse.cn,GET,https://www.szse.cn/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
 2026-12-25T10:04:11+00:00,www.cmp1872.com,GET,http://www.cmp1872.com/,200,18647,,data/p1872.html
 2026-12-25T10:04:24+00:00,www.cmp1872.com,GET,http://www.cmp1872.com/investor/notice,200,13602,,data/p1872n.html
+2026-12-25T10:10:53+00:00,archive.org,GET,https://archive.org/robots.txt,200,238,"Fri, 31 Jul 2026 21:25:36 GMT",data/review_ia_robots.txt
+2026-12-25T10:11:23+00:00,archive.org,GET,https://archive.org/about/terms,200,2394,"Thu, 24 Dec 2026 23:38:08 GMT",data/review_ia_terms.html
+2026-12-25T10:11:44+00:00,archive.org,GET,https://archive.org/about/terms.php,200,2394,"Thu, 24 Dec 2026 23:38:08 GMT",data/review_ia_terms2.html
