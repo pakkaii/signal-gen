@@ -1,0 +1,28 @@
+1. our units against the totals ENAV printed in its own slides and reports (difference, %)
+   2016Q2 year to date 0.006
+   2016Q4 year to date 0.028
+   2017Q1 year to date 0.016
+   2017Q2 year to date 0.011
+   2017Q3 year to date 0.005
+   2017Q4 year to date -0.0
+   2018Q2 year to date 0.015
+   2018Q3 year to date -0.003
+   2018Q4 year to date 0.009
+   2019Q2 year to date -0.011
+2. main formula against each simple forecast: wins and last 8, all counted, then new quarters alone
+   last_quarter           23 of 23, last 8: 8, miss 28.46% | new: 12 of 12, miss 29.75%
+   year_ago               22 of 23, last 8: 8, miss 6.73% | new: 11 of 12, miss 5.42%
+   year_ago_x_growth      17 of 23, last 8: 7, miss 2.83% | new: 7 of 12, miss 2.01%
+   avg_two_years          23 of 23, last 8: 8, miss 9.85% | new: 12 of 12, miss 7.79%
+   price_only             22 of 23, last 8: 8, miss 6.72% | new: 11 of 12, miss 6.02%
+   price_x_last_traffic   20 of 23, last 8: 7, miss 2.40% | new: 10 of 12, miss 2.53%
+   price_x_plan           19 of 23, last 8: 7, miss 2.64% | new: 9 of 12, miss 2.64%
+3. sign of our miss by quarter of the year (average, %): {'1': 0.03, '2': -0.45, '3': -0.43, '4': 0.62}
+4. ENAV's 2017 to 2019 remarks read another way (company numbers put in): won of 23, last 8, won of the 12 new, average miss of the rival on the 12
+   as frozen                                                  19, 4, 12, 2.83%
+   low end of the 2018 range (3.2%)                           19, 4, 12, 2.91%
+   high end of the 2018 range (5.4%)                          19, 4, 12, 2.74%
+   'same as the first half' not taken as a number             19, 4, 12, 3.58%
+   numbers quoted from Eurocontrol left out                   18, 4, 11, 2.45%
+5. days from the 25th to the results, new quarters: {'2017Q1': 15, '2017Q2': 15, '2017Q3': 19, '2017Q4': 46, '2018Q1': 19, '2018Q2': 8, '2018Q3': 19, '2018Q4': 45, '2019Q1': 20, '2019Q2': 12, '2019Q3': 19, '2019Q4': 47}
+6. 2019 first prints equal the comparatives printed a year later: True
