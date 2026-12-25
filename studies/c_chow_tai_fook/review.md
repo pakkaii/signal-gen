@@ -1,6 +1,6 @@
 # Independent review: Chow Tai Fook, half-year revenue (25 December 2026)
 
-**Verdict I would record: build with caution, close to worth building.** The numbers are right and reproduce exactly. The label "worth building" does not survive our own written rules. My code is `review.py`, its output `out_review.txt`.
+**Verdict I would record: build with caution, close to worth building.** The numbers reproduce exactly, but "worth building" does not survive our own written rules. Code: `review.py`; output: `out_review.txt`.
 
 ## Why caution
 
@@ -32,7 +32,6 @@ Won with company numbers in:
 | As frozen | 12 of 16 | 5 | worth building |
 | March 2024 in | 13 of 17 | 5 | worth building |
 | September 2013 and March 2014 in | 12 of 18 | 5 | caution |
-| Without the two half-seen | 10 of 14 | 4 | caution |
 
 - **March 2024 should be in.** Our rule cuts by the date a period ends, and this one ends in 2024. The label stays the same, and one win fewer in the last 8 still fails.
 - **September 2012 and March 2013** have growth for one quarter only. Applied to the whole half, it loses to "a year ago" both times. Leaving them out is fair.
@@ -40,8 +39,8 @@ Won with company numbers in:
 ## Other choices
 
 - **September 2019 was lost by 0.07 points.** Reading "flat" as 0% is fair. The same notice's growth words by region imply a 0.78% miss, and its "around 3%" of revenue for the gold-loan loss implies 1.6%. We would have beaten either.
-- **Currency.** Ten updates do not say how the yuan is treated. Reading the six counted ones the other way changes no win.
-- **Seen beforehand.** The frozen file also admits a general memory of yearly revenue since 2019 and of the falls in the year to March 2025. So September 2024 and March 2025 were not fully unseen either.
+- **Currency.** Six counted updates do not say how the yuan is treated. The other reading changes no win.
+- **Seen beforehand.** The frozen file admits a general memory of the falls in the year to March 2025. So September 2024 and March 2025 were not fully unseen either.
 - **Recent forecasts run high** in seven of the last eight halves.
 
 ## Order of work and early news
@@ -53,7 +52,7 @@ Won with company numbers in:
 
 ## Fixes needed
 
-1. **Before any push: the growth table is not really local.** `periods.csv` gives back the average group growth exactly in all 19 halves where the company printed it (`F_plain` divided by `S_yearago`). `out_first.txt` and `out_checks.txt` allow similar sums. Either drop those columns, also from the unpushed commits, or stop saying the table stays local.
+1. **Before any push: the growth table is not really local.** `periods.csv` gives back the average group growth exactly in all 19 halves where the company printed it (`F_plain` divided by `S_yearago`). The two output files allow similar sums. Either drop those columns, also from the unpushed commits, or stop saying the table stays local.
 2. Change the verdict and cite the one-flip rule.
 3. Add the last 8 (4 of 8) to the sentence about the half-seen halves.
 4. "65 updates": 64 are different; October 2024 was filed twice.
