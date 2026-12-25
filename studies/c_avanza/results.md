@@ -24,7 +24,7 @@
 
 1. **Avanza's permission** (investor relations): scripted download, for private research, of the monthly statistics files from 2015 on. This is the best route, because it covers the whole history and the dates.
 2. **Modular Finance's permission** for Avanza's notices on mfn.se. How far back they go was not checked. The one page tried showed no notices.
-3. **By hand:** the terms bar automatic tools, not reading. The owner could note the figures from the quarter-end notices. About 24 quarters need three months each, so roughly 80 to 130 notices with the year-ago ones. Whether that is acceptable is the owner's call.
+3. **By hand:** the terms bar automatic tools, not reading. The owner could note the figures from the quarter-end notices. The 23 quarters below need 69 monthly notices, or about 93 with 2016 and 2023 for the year-ago comparisons. Whether that is acceptable is the owner's call.
 
 ## If it opens
 
@@ -40,6 +40,6 @@
 
 - **Versions tried:** none. No `frozen_choices.json` or scorer was written, because the test stopped before that step.
 - **Seen beforehand:** income of SEK 1,334m for April to June 2026 (the scout's note), and from search summaries and Avanza's front page some customer, inflow and turnover figures for September and November 2026.
-- **Requests:** all are in `requests_log.csv`. The terms page is an empty shell that fills itself by script, so its text was found through the site's own page system. That took about 15 scripted requests to Avanza's sites, all made before the ban had been read. None was made after it.
+- **Requests:** all are in `requests_log.csv`. The terms page is an empty shell that fills itself by script, so its text was found through the site's own page system. That took 16 scripted requests to Avanza's sites, all made before the ban had been read. None was made after it. One web search for copies of the notices elsewhere was made after it. Its summary showed September 2026 figures, which were not used.
 - **Earlier requests:** the idea scouts opened two of Avanza's statistics files by script on 23 December 2026, with the terms unread.
 - **Nordnet,** the sister company in the idea list, appears to have its own page of rules on scraping (seen only as a search result, not opened). Read it before any test there.
