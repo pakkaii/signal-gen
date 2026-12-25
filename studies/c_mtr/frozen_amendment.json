@@ -1,0 +1,13 @@
+{
+  "written": "2026-12-26, after the announcements were read, BEFORE the first score",
+  "facts_settled_by_the_documents": {
+    "name_of_the_line": "Until August 2011 the income statement showed 'Hong Kong fare revenue', with other rail income inside another line. From 8 March 2012 it shows 'Revenue from Hong Kong transport operations', with 2010 and 2011 on the new basis (12,635 and 13,509). The two January to June halves of 2010 and 2011 are therefore printed fare revenue plus half of that year's other rail income (88 and 76, about 1% of the total). All of it was in print by 8 March 2012, before the first counted forecast date. January to June 2012 stays in the count because its base is on the same basis; the score is also given without 2012 by the era tables and by leaving out one half at a time.",
+    "light_rail_bus_intercity": "Printed together until August 2012. July to December 2012 is kept together as well.",
+    "intercity": "The 2018 annual results moved some income from 'others' to Intercity. Both are held at the last half's level, so only their sum matters.",
+    "high_speed_rail_and_intercity": "Printed as one line from 2024; no Intercity train ran."
+  },
+  "fare_dates": "The 2018 rise started on 30 June 2018 (results of 9 August 2018), not 3 June as typed from memory in the frozen fares.csv. The other dates found agree. The exact days in June 2013 and June 2014 stay unverified; a week changes the forecast by about 0.1%.",
+  "airport_express_2025": "The company later printed +9.24% overall. The frozen +6.1% (all fares, promotions included) is kept.",
+  "seen_while_typing_the_figures": "High Speed Rail earned HK$620m to 720m a half in 2020 to 2022 with no passengers. So a large part of that line is not paid per passenger, and 'passengers x revenue per passenger' is not how it is earned. The formula is NOT changed: the main version keeps the frozen rule. This could only be known to a forecaster from August 2020 on.",
+  "formula_and_rivals": "No change."
+}
