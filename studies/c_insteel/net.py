@@ -31,7 +31,7 @@ def fetch(url, dest=None, head=False, refresh=False):
     LOCKDIR.mkdir(parents=True, exist_ok=True)
     lock = LOCKDIR / (host.replace(":", "_") + ".lock")
     state = LOCKDIR / (host.replace(":", "_") + ".last")
-    for _ in range(600):
+    for _ in range(30000):
         try:
             fd = os.open(str(lock), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
             os.close(fd)
@@ -39,7 +39,7 @@ def fetch(url, dest=None, head=False, refresh=False):
         except FileExistsError:
             if time.time() - lock.stat().st_mtime > 900:      # stale lock from a killed run
                 os.remove(lock)
-            time.sleep(1)
+            time.sleep(0.1)
     else:
         raise RuntimeError("lock busy for " + host)
     try:

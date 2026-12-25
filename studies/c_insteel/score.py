@@ -30,8 +30,13 @@ def group(prod, weights, inprint):
     return out
 
 
+def pooled(g):
+    return {"ALL": [sum(x[0] for x in g.values()), sum(x[1] for x in g.values())]}
+
+
 def index(prod, new, old, inprint):
     a, b = group(prod, new, inprint), group(prod, old, inprint)
+    if "ALL" in a or "ALL" in b: a, b = pooled(a), pooled(b)      # amendment 1: a month without country table
     C = [c for c in a if c in b and a[c][1] >= 500 and b[c][1] >= 500]
     va, vb = sum(a[c][0] for c in C), sum(b[c][0] for c in C)
     s = sum((a[c][0] / va + b[c][0] / vb) / 2 * math.log((a[c][0] / a[c][1]) / (b[c][0] / b[c][1])) for c in C)
