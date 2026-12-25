@@ -12,4 +12,4 @@ def one(f):
     (D / "masked" / (f.stem + ".txt")).write_text("\n".join(l if l.startswith("####") else hide(l) for l in t.split("\n")), encoding="utf-8")
 if __name__ == "__main__":
     for x in ("txt", "masked"): (D / x).mkdir(exist_ok=True)
-    with ProcessPoolExecutor(5) as ex: list(ex.map(one, sorted(D.glob("20*Q?.pdf"))))
+    with ProcessPoolExecutor(3) as ex: list(ex.map(one, sorted(D.glob("20*Q?.pdf"))))
