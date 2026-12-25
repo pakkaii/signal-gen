@@ -89,3 +89,7 @@ order,company,rank_when_queued,figure,signal,why it can be tested,status,verdict
 84,Ipiranga (Ultrapar),idea stockpile round 1,Quarterly fuel revenue,Own litres x prices,ANP files (owner-reported permission),done,Too few quarters (9 of 11; 12 needed),studies/c_ipiranga,2026-12-25
 85,Guangzhou Automobile,idea stockpile round 1,Quarterly revenue,Own-brand cars sold,HKEXnews notices,done,Caution (22 of 36; 3 of last 8),studies/c_gac,2026-12-25
 86,China Longyuan Power,idea stockpile round 1,Quarterly revenue,Own power output by type,HKEXnews notices,done,Weak caution (26 of 40; 3 of last 8),studies/c_longyuan,2026-12-25
+87,COSCO SHIPPING Holdings,idea stockpile round 1,Quarterly revenue,Subsidiary OOCL's early revenue,HKEXnews notices,done,Worth building (21 of 28; 6 of last 8),studies/c_cosco,2026-12-25
+88,Chow Tai Fook Jewellery,idea stockpile round 1,Half-year revenue,Own shop-sales growth,HKEXnews notices,done,Caution (12 of 16; 5 of last 8),studies/c_chow_tai_fook,2026-12-25
+89,Humana,idea stockpile round 1,Quarterly premiums,Medicare members by plan,CMS files,done,Caution (13 of 18; 6 of last 8),studies/c_humana,2026-12-25
+90,Renova,idea stockpile round 1,Quarterly revenue,Own monthly power sales,Company site,done,Not testable (needs permission),studies/c_renova,2026-12-25
