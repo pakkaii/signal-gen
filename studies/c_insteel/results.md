@@ -77,6 +77,7 @@ Four versions were fixed beforehand. Only the first decides.
 2. **No price list for its products.** We assume it passes on rod changes in full. In 2019 and fiscal 2026 it did not.
 3. **Volume, start-up and closure costs are left out.**
 4. **Two rod files are gone** from the Census site (November 2018 and February 2019). We used the month before. With later files in their place the miss is 2.79.
+5. **Stand-in tables:** the preliminary country table was used for September 2015, February and November 2016, and March, August and December 2017; the national average for October 2015 (it touches the December 2015 and March 2016 quarters).
 
 ## Timing
 
@@ -117,7 +118,7 @@ The December 2025 date is the web file's own. For the two 2018 and 2019 quarters
 
 ## Next
 
-**October to December 2026: 8.5%, against 10.0% last quarter.** For information only, since the verdict is skip. One more month of delay should be scored beside it on the coming quarters. Results are expected on [21 January 2027](https://web.quartr.com/m/events/777982). The finance chief also [expects pressure on margins](https://web.quartr.com/m/sources/s71275976841337763123665).
+**October to December 2026: 8.5%, against 10.0% last quarter.** For information only, since the verdict is skip. One more month of delay (7.5%) should be scored beside it on the coming quarters. Results are expected on [21 January 2027](https://web.quartr.com/m/events/777982). The finance chief also [expects pressure on margins](https://web.quartr.com/m/sources/s71275976841337763123665).
 
 ## Sources and terms
 
