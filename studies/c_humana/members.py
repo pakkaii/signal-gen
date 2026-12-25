@@ -7,7 +7,9 @@ import pandas as pd
 H = pathlib.Path(__file__).resolve().parent; log = pd.read_csv(H/'requests_log.csv'); log = log[log.saved_as.astype(str).str.startswith('data/zips/plan') & log.status.astype(str).eq('200')].drop_duplicates('saved_as', keep='last').set_index('saved_as')
 rows, files, types = [], [], collections.Counter()
 for f in sorted((H/'data/zips').glob('plan_*.zip')):
-    m = f.stem[5:12]; z = zipfile.ZipFile(f); names = [n for n in z.namelist() if n.lower().endswith('.csv')]
+    m = f.stem[5:12]
+    if len(f.stem) > 12: print('second copy left out', f.name); continue   # July 2021 is listed twice on cms.gov; the two files are identical
+    z = zipfile.ZipFile(f); names = [n for n in z.namelist() if n.lower().endswith('.csv')]
     if len(names) != 1 or not re.search('by_?plan', names[0], re.I): print('skipped', f.name, z.namelist()); continue
     inside = re.search(r'(20\d\d)_?(\d\d)\.csv$', names[0]); assert inside and '-'.join(inside.groups()) == m, (f.name, names)
     d = pd.read_csv(io.BytesIO(z.read(names[0])), dtype=str, encoding='latin-1', keep_default_na=False); d.columns = [c.strip() for c in d.columns]
