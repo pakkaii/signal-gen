@@ -78,10 +78,15 @@ The last two repeat November's price for December.
 - Weiqiao's second half of 2016 and Leoch's second half of 2025 could not be formed, because the year paper covered other businesses (`frozen_amendment.json`, written before the score).
 - Steel prices are today's version, not the first print.
 - We did not search all company papers for margin guidance.
+- *Correction, 26 December 2026 (review):* there was no systematic search for company guidance at all. The Hong Kong firms printed a profit alert before the results in 45 of 72 counted half-years, and by the forecast date in 15. We had the titles and did not open them. The reviewer opened three: none gives a margin, two say which way it went. This can only make the test harder to pass.
+- *Added in review:* Russel's stock method was taken from memory and not checked. How much of its stock Coffee Holding hedges was not checked either.
+- *Added in review:* `score.py` cuts the stock cost of Houston Wire and Envela to whole dollars. This moves a forecast by 0.05 points at most.
 
 ## Seen before the rules were frozen
 
 Coffee Holding's cost share for two quarters of 2019 (scored without them above), and words on Texhong 2012 and Weiqiao 2017.
+
+*Correction, 26 December 2026 (review):* SEC files and 16 Hong Kong papers that contain margins were already on the disk. The screening scripts read only stock and cost, or hid the digits near words on margin and sales.
 
 ## Rules broken
 
