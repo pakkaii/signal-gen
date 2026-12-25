@@ -93,6 +93,16 @@ order,company,rank_when_queued,figure,signal,why it can be tested,status,verdict
 88,Chow Tai Fook Jewellery,idea stockpile round 1,Half-year revenue,Own shop-sales growth,HKEXnews notices,done,Caution (12 of 16; 5 of last 8),studies/c_chow_tai_fook,2026-12-25
 89,Humana,idea stockpile round 1,Quarterly premiums,Medicare members by plan,CMS files,done,Caution (13 of 18; 6 of last 8),studies/c_humana,2026-12-25
 90,Renova,idea stockpile round 1,Quarterly revenue,Own monthly power sales,Company site,done,Not testable (needs permission),studies/c_renova,2026-12-25
-91,ENAV,idea stockpile round 2,Quarterly en-route revenue as billed,Billed traffic units x price per unit,Eurocontrol files,done,Too few quarters (10 of 11; 12 needed),studies/c_enav,2026-12-25
+91,ENAV,idea stockpile round 2,Quarterly en-route revenue as billed,Billed traffic units x price per unit,Eurocontrol files,done,Caution (20 of 23 with older reports added; 4 of last 8 against its own numbers),studies/c_enav,2026-12-25
 92,China Merchants Port Holdings,idea stockpile round 2,Half-year ports revenue,Own monthly volumes by terminal,Company site,done,Caution (10 of 13 with proven dates; 6 of last 8),studies/c_cmport,2026-12-25
 93,TravelSky Technology,idea stockpile round 1,Half-year booking system revenue,Own monthly booking counts,HKEXnews results papers,done,Caution (19 of 22; not usable without permission),studies/c_travelsky,2026-12-25
+94,Weichai Power,idea stockpile round 1,Half-year forklift and warehouse revenue,KION's earlier report x yuan rate,Quartr and HKEXnews,done,Caution (11 of 15; 5 of last 8),studies/c_weichai,2026-12-25
+95,Porsche SE,idea stockpile round 1,Quarterly profit share from Volkswagen,Volkswagen's earlier profit,Quartr,done,Skip (8 of 15 against the plain sum),studies/c_porsche_se,2026-12-25
+96,Yamato Holdings,idea stockpile round 1,Quarterly parcel revenue,Own monthly parcel counts,Company site,done,Skip (19 of 33; miss no smaller),studies/c_yamato,2026-12-25
+97,Getlink,idea stockpile round 1,Quarterly Shuttle revenue,Own monthly truck and car counts,French state's open store,done,Caution (17 of 23; one flip fails),studies/c_getlink,2026-12-26
+98,Avanza Bank,idea stockpile round 1,Quarterly operating income,Own monthly statistics,Company site,done,Not testable (needs permission),studies/c_avanza,2026-12-25
+99,MTR Corporation,idea stockpile round 1,Half-year Hong Kong transport revenue,Own monthly passengers by service,Company site and HKEXnews,done,"Caution, only just (12 of 20; 6 of last 8)",studies/c_mtr,2026-12-26
+100,Meridian Energy,idea stockpile round 1,Half-year energy margin,"Own monthly table of volumes, prices and costs",Company site,done,Worth building (12 of 14; 7 of last 8); caution against the plain sum,studies/c_meridian,2026-12-26
+101,Matsuda Sangyo,idea stockpile round 2,Quarterly precious metals revenue,Metal prices x yen,World Bank and ECB,done,Not testable (needs permission or a 12th quarter),studies/c_matsuda,2026-12-25
+102,PrairieSky Royalty,idea stockpile round 1,Quarterly royalty revenue,Alberta oil and gas prices,Alberta government,done,Not testable (needs permission or a 12th quarter),studies/c_prairiesky,2026-12-25
+103,Legend Holdings,idea stockpile round 1,Half-year group revenue,Lenovo's earlier report x yuan rate,Quartr and HKEXnews,done,Skip (5 of 13),studies/c_legend,2026-12-26

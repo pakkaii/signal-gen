@@ -25,6 +25,8 @@
 
 **Suggested first run, side by side: 1, 2 and 4.** I opened all three companies' own sites on 24 December. Dom Development's early notices go back to at least the first quarter of 2019, and the two I read held no revenue. TVS lists monthly releases for 2015 to 2019. Hypoport lists its volume releases from late 2019 on; checkers found earlier ones by search.
 
+**Update, 26 December: ENAV (5) is now build with caution, after its older reports were added. Matsuda Sangyo (8) is not testable without permission.**
+
 ## Things to know before choosing
 
 - **SG Holdings (Sagawa parcels) was rated strong but is blocked.** Its parcel numbers load from another site whose robots file bars all scripts.

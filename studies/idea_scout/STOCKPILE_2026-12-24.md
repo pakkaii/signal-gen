@@ -27,6 +27,8 @@ Order chosen by hand: a company's own count, a price or tariff that is public, e
 
 **Update, 25 December: eleven have been tried. TravelSky (8): caution, not usable without permission. COSCO SHIPPING Holdings (rank 23): worth building. Chow Tai Fook (6) and Humana (5): caution. Renova (11): not testable without permission. Guangzhou Automobile (rank 1): caution. China Longyuan Power (2): weak caution. Ipiranga (3): too few quarters, won 9 of 11. Vibra Energia (rank 4): too few quarters, won all 11 that count. Matsui Securities (12) and Endeavour Silver (15): not testable without the companies' permission.**
 
+**Update, 26 December: nine more, twenty in all. Meridian Energy (18): worth building, almost all bookkeeping. Weichai Power (24), Getlink (31) and MTR (19): caution. Yamato (10), Porsche SE (17) and Legend Holdings (44): skip. Avanza (22) and PrairieSky (25): not testable without permission.** Numbers are ranks in the full list below.
+
 **Suggested first run, side by side: 1, 2 and 3.** For GAC, Longyuan and Datang I confirmed that the volume notices are on HKEXnews in both 2015 and 2026 (Datang's were quarterly in 2015). Chow Tai Fook's are there too.
 
 ## Things to know before choosing

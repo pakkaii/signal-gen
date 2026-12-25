@@ -47,7 +47,7 @@ Four versions were tried, all fixed beforehand. Only the first decides.
 | Ratio in place of difference | 0.81% | 12 |
 | Plain sum, nothing carried forward | 1.08% | 11 |
 
-**Order:** rules and scorer were committed first (22f4874), then the margins (f003ea8), then one run, unchanged (`out_first.txt`, 37256f7). Later looks are in `checks.py`.
+**Order:** rules and scorer were committed first (928fb35), then the margins (2350a22), then one run, unchanged (`out_first.txt`, 92c737b). Later looks are in `checks.py`.
 
 ## The early margin page
 
