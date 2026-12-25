@@ -1,0 +1,37 @@
+{
+ "written": "25 December 2026, after reading filing titles and dates, OOIL's notices, and the text of the parent's reports with every digit hidden (masked.py, to_text.py), and before any revenue figure of the parent was put in a table or any forecast made.",
+ "company": "COSCO SHIPPING Holdings (1919 Hong Kong, 601919 Shanghai; China COSCO until 2016).",
+ "seen": "July to September 2026: group revenue about RMB 75.7bn and OOCL US$3.285bn, both in the idea's row (from press reposts). So 2026Q3 is half-seen and the score is also given without it. General memory of rough yearly revenue, press level (2018 about RMB 120bn). While reading layouts, percentage differences between two printings of the same half-year were printed (2015, 2016, 2018); no levels.",
+ "figure": "Group revenue for the calendar quarter, RMB, as first printed: 'total operating revenue' / 'total revenue from operations' in the quarterly reports (Chinese accounting rules), which carry the first and third quarter directly. April to June = half-year results less first quarter; October to December = full-year results less nine months. Later restatements are never used.",
+ "two_sets_of_rules": "The half-year and yearly results in Hong Kong follow Hong Kong rules. The difference from the Chinese figure was measured on half-years before the freeze: -0.15% (2015) and -0.08% (2018), once sales of units being sold off ('discontinued operations'), which Hong Kong rules leave out and the quarterly reports keep in, are the same on both sides. So where a results paper splits off discontinued operations, their sales to outside customers are added back, so that the running totals match.",
+ "event": "The first document that prints the revenue. Preliminary results (8 March 2021, 10 March 2022) print yearly revenue, so they are the event for October to December 2020 and 2021. All profit alerts and estimated-results notices from September 2013 on are opened and searched for revenue before scoring.",
+ "signal": "OOCL's total liner revenue for the quarter, US$, in the quarterly operational update of Orient Overseas (International), first printing. Forecast date = date of that notice on HKEXnews. Turned into yuan with the average of the quarter's daily ECB rates (yuan per euro / dollars per euro).",
+ "same_event": "Both companies book freight as the voyage progresses, in the same calendar quarter, so there is no timing gap by design.",
+ "main_formula": "Forecast = R[q-1] x ( a x O[q]/O[q-1] + 1 - a ). O = OOCL liner revenue in yuan. a = container shipping's share of group sales to outside customers, in the newest half-year or yearly results on HKEXnews on the forecast date (continuing operations only). The rest (ports; before 2016 also bulk ships and container leasing) is held at last quarter's level. No fitted number.",
+ "why_this_form": "OOCL and the parent's own brand sail the same lanes at similar prices, so their revenue should move together; the ratio of the two shifts slowly with fleet size, so last quarter's ratio is fresher than last year's. Ports earn handling fees that do not move with freight rates, so they are held. The dollar rate matters because OOCL reports in dollars and the parent in yuan. Seasons are already in OOCL's quarter.",
+ "side_forms": {
+  "F_all": "R[q-1] x O[q]/O[q-1] (the form in the brief: everything moves with OOCL)",
+  "F_addup": "R[q-1] + O[q] - O[q-1]: only OOCL's own part moves, the rest is held. Pure adding up; from 2018Q4, when OOIL was inside the group",
+  "F_yearago": "R[q-4] x O[q]/O[q-4] x last quarter's yearly change in the ratio of group to OOCL revenue"
+ },
+ "side_forms_rule": "Shown, never chosen; they cannot rescue the verdict.",
+ "simple_forecasts": {"S_last": "last quarter", "S_yearago": "same quarter a year ago", "S_growth": "year ago x last quarter's yearly growth"},
+ "public_price_rival": "None used. The Shanghai Shipping Exchange's pages show only this week and last week; history needs an account, and its terms were not found, so no index is used.",
+ "guidance": "None gives revenue early. All 26 profit alerts, estimated-results notices and preliminary results from January 2014 to 2026 were opened and searched with digits hidden: only the two preliminary results print revenue (they are the event for those two quarters); the rest give profit. The operating plans in the yearly results name no revenue. If a figure turns up later, it is added as a fourth simple forecast for the quarter it pins.",
+ "hardest_simple": "The smallest average miss among the simple forecasts on all counted quarters outside 2020 to 2023. The score against each of the others is shown too.",
+ "oocl_inside_the_group": "The parent consolidated OOIL from 1 July 2018 (its third quarterly report for 2018 says so). Quarters before that are scored too: OOCL was then an outside rival on the same lanes, so its growth can still stand for the parent's, and those quarters have no adding up in them. Results are shown separately for before and after. When a year-ago base lies before July 2018 and the forecast quarter after it, OOCL's own revenue is added to the base, for every forecast alike, so the simple forecasts know about the purchase.",
+ "excluded": {
+  "2016Q1": "bulk ships sold and container leasing swapped, China Shipping's container fleet hired from 1 March 2016",
+  "2016Q2": "its base quarter is 2016Q1",
+  "2018Q3": "first quarter with OOIL inside: a jump by purchase"
+ },
+ "year_ago_after_2016": "For 2016Q3 to 2017Q1 the year-ago quarter is before the reshaping, so 'year ago' falls back on last quarter; 'year ago x growth' does so to 2017Q2, too. This helps those rivals.",
+ "in_print_on_time": "Every input must carry an HKEXnews date on or before the date of OOIL's notice.",
+ "lead": "Calendar days between the two HKEXnews dates. OOIL's notice and the parent's report came on the same evening in some first and third quarters up to 2020: lead 0, which counts as lost whatever the miss. The count on the miss alone is shown beside it.",
+ "periods": "2015Q1 to 2026Q3. Earlier quarters are not scored: bulk shipping, logistics and other units, sold later, were then a large part of the group.",
+ "missing_data": "Nothing is filled in.",
+ "adding_up": "Side analyses, fixed now: OOCL's share of group revenue; F_addup; the forecast of 'group revenue less OOCL revenue in yuan' against its own simple forecasts (the main form's miss in yuan is the same by construction, over a smaller figure); correlation of the change in that remainder with OOCL's change; and the quarters before OOIL joined.",
+ "bar": "Outside 2020 to 2023: at least 12 quarters, at least 70% won, at least 5 of the last 8, smaller average miss, real lead: worth building. Miss at least 10% smaller and at least half won: build with caution. Else skip. Under 12: too few quarters. If one win fewer would fail the bar, it is recorded as 'caution, close to worth building'.",
+ "versions": "One main form and three side forms.",
+ "access": "HKEXnews by script, resting on the owner-reported permission from HKEX of 21 December 2026 (not seen by us). The table of OOCL figures stays local."
+}
