@@ -1,12 +1,14 @@
 # TravelSky: half-year airline-system revenue from its own monthly booking counts (25 December 2026)
 
-**Verdict: build with caution.** The formula meets the bar fixed in advance (19 of 22 halves won, average miss 2.3% against 5.5%). It is held at caution for two reasons. The monthly papers themselves could not be opened. And most of the lead over the best rival comes from one half, January to June 2024.
+**Verdict: build with caution, but it cannot be used yet.** The forecast was closer than "same as the last half" in 19 of 22 half-years. It missed revenue by 2.3% on average, against 5.5%. We hold it at caution for three reasons. We could not open the monthly papers, so we used the same count as printed later, with the results. In 2010 to 2019, repeating the latest growth rate was just as close. And since July 2024, "same as a year earlier" has been closer in all three counted halves. Independently reviewed: see `review.md`.
 
 **Question.** TravelSky (0696 Hong Kong) runs the booking system of nearly all mainland Chinese airlines and prints its booking count every month. Do those counts give the half-year's "aviation information technology" revenue, its main line, before the results?
 
 **Short answer.** Partly. The forecast is close, but in calm years simply repeating the latest growth rate was as close. The count earns its place when travel turns sharply, as in 2024.
 
-| Half-years | Our miss | Last half unchanged (hardest by our rule) | Won | A year ago x latest growth | Won |
+A miss is a percentage of the revenue reported.
+
+| Half-years | Our miss | Same as the last half (the simple forecast with the smallest average miss) | Won | A year ago x latest growth | Won |
 |---|---|---|---|---|---|
 | **Counted (outside 2020 to 2023)** | **2.3%** | **5.5%** | **19 of 22** | 8.0% | 13 of 22 |
 | Last 8 counted | 3.0% | 6.9% | 7 of 8 | 18.3% | 4 of 8 |
@@ -58,13 +60,16 @@ So the counts very probably were the same, but for the 22 counted halves that is
 
 | Evidence that the count was out | Counted halves | Record |
 |---|---|---|
-| Dated June or December notice | 13 | 11 won, miss 2.8% v 5.8% |
-| December notice listed as "31 December", which cannot be right; upload date in the file name used | 6 (second halves of 2014 to 2019) | in `periods.csv` |
+| Dated notice, and the file name carries the same date | 9 | 8 won, 2.5% v 6.7% |
+| Dated notice, but the file on the site was uploaded in January 2015 (first halves of 2010 to 2013) | 4 | 3 won, 3.4% v 3.7% |
+| December notice listed as "31 December", which cannot be right; upload date in the file name used | 6 (second halves of 2014 to 2019) | 6 won, 1.1% v 5.1% |
 | Same, but only the date of the next monthly notice is known | 3 (second halves of 2011 to 2013) | without them: 17 of 19 |
 
-**Lead:** 14 to 66 days, middle value 36.5. First halves 25 to 43 (35); second halves 14 to 66 (52). Every half is listed in [periods.csv](periods.csv), notice dates in [notice_dates.csv](notice_dates.csv).
+No counted half has proof that the number itself was unchanged. The seven checks are all from 2020 to 2023. On the 15 halves with the best dates (first and third rows) the forecast won 14, and 9 against "a year ago x latest growth".
 
-**Company's own numbers.** The profit notices and results papers give no forecast of this line. The notice of 29 June 2020 gives the fall in total revenue for five months, in a half we do not count.
+**Lead:** 14 to 66 days, middle value 36.5. First halves 25 to 43 (35); second halves 14 to 66 (52). Every half is listed in [periods_public.csv](periods_public.csv), notice dates in [notice_dates.csv](notice_dates.csv).
+
+**Company's own numbers.** The profit notices and results papers give no forecast of this line. The notice of 29 June 2020 gives the fall in total revenue for five months, in a half we do not count. On 14 February 2025 and 8 August 2025 the company said this line had grown, without a number. Both came after our forecast date.
 
 ## What is counted
 
@@ -73,16 +78,17 @@ So the counts very probably were the same, but for the 22 counted halves that is
   - **January to June 2026** is forecast in the new line from the three old lines of a year earlier. They add up to 0.2% less than the restated figure.
   - **July to December 2025** is left out: its old line was never printed. (In the new line the miss would have been 0.7%.)
 - **Also left out:** 2020 to 2023; July to December 2010 (no December notice listed); January to June 2014 (the June notice is dated the day of the results).
-- **Seen beforehand:** revenue and bookings for January to June 2026. While layouts were read with digits hidden, the number of digits and words such as "increased" were still visible, so we knew whether some growth rates were above or below 10%.
+- **Seen beforehand:** revenue and bookings for January to June 2026. While layouts were read with digits hidden, the number of digits and words such as "increased" were still visible, so we knew whether some growth rates were above or below 10%. The papers were on disk before the rules were fixed, so the hiding rests on our word.
+- **Same count, new names:** the company calls it "flight bookings", from 2019 "system capacity", from 2022 "passengers". The numbers run on without a break.
 
 ## Next steps
 
-1. Ask the owner about media-travelsky.todayir.com. Opening the June and December papers would settle doubt 5, allow the route split, and is needed for any live forecast.
-2. Next test: July to December 2026. The December count is due around late January 2027, and results in late March.
+1. The company moved its site to ir.travelsky.cn on 1 December 2026, and the old one closes on 31 December. Ask the owner about the new site and about media-travelsky.todayir.com.
+2. Next test: July to December 2026. The December count is due around late January 2027, and results in late March. We will not run it live until the monthly papers can be read and it has beaten "same half last year" again.
 
 ## Sources
 
-- [HKEXnews](https://www.hkexnews.hk/): results papers, notices and the 2014 fee circular. Owner-reported permission (21 December 2026), not seen by us. Links and pages: [revenue.csv](revenue.csv), [counts.csv](counts.csv).
+- [HKEXnews](https://www.hkexnews.hk/): results papers, notices and the 2014 fee circular. Owner-reported permission (21 December 2026), not seen by us. Links and pages: [revenue.csv](revenue.csv) and [documents.csv](documents.csv). The table of booking counts, and the script that holds it (`make_tables.py`), stay on our computer.
 - [travelskyir.com](https://www.travelskyir.com/html/ir_operation.php): notice titles and dates. No robots file. Its [disclaimer](https://www.travelskyir.com/html/disclaimer.php) only limits liability; it says nothing about copying or scripts.
 - Quartr: [one slide deck](https://web.quartr.com/m/documents/4002529), read only to see whether the route split is printed.
 - **Not used:** China's aviation regulator (caac.gov.cn) for passenger totals. Our rules called for this extra rival after a pass, but its statistics pages are built by scripts and we found no terms of use. It is still missing.
