@@ -15,9 +15,9 @@ ONE = {"Sweden": "SEK SE", "Finland": "EUR FI", "Norway": "NOK NO", "Denmark": "
        "Benelux": "EUR NL", "Belgium": "EUR BE", "France": "EUR FR", "Spain": "EUR ES", "Iberia": "EUR ES", "Italy": "EUR IT",
        "Portugal": "EUR ES", "Austria": "EUR AT", "Switzerland": "CHF CH", "Poland": "PLN PL", "UK": "GBP UK", "US": "USD US", "Canada": "CAD US",
        "North America": "USD US", "Other Europe": "EUR DE", "Baltics Russia Poland": "EUR PL", "Baltics": "EUR PL",
-       "Rest of world": "USD XX", "Asia": "USD XX", "Other": "USD XX", "Other half euro": "EUR DE", "Turkey": "TRY XX", "Argentina": "USD XX", "EUR": "EUR DE",
+       "Rest of world": "USD XX", "Asia": "USD XX", "Other": "USD XX", "Turkey": "TRY XX", "Argentina": "USD XX", "EUR": "EUR DE",
        "Australia": "AUD XX", "Czech": "CZK XX", "Hungary": "HUF XX", "Romania": "RON XX", "China": "CNY XX", "Brazil": "BRL XX"}
-SPLIT = {"Other mixed": [("Other half euro", .5), ("Other", .5)], "Denmark and Norway": [("Denmark", .6), ("Norway", .4)]}
+SPLIT = {"Denmark and Norway": [("Denmark", .6), ("Norway", .4)]}
 # Indutrade 2015: shares by business area (rows) x sales of the six areas
 AREA = [1283, 2234, 1249, 2446, 938, 3772]
 I15 = {"Asia": (1, 3, 1, 0, 15, 8), "Baltics Russia Poland": (2, 6, 18, 5, 2, 1), "Benelux": (1, 0, 1, 1, 2, 23), "Denmark": (0, 14, 13, 4, 2, 1),

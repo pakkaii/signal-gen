@@ -1,0 +1,18 @@
+{
+ "written_on": "2026-12-26, before the first score. Nothing here was chosen by looking at a miss; no forecast had been computed. The frozen file is unchanged.",
+ "changes_to_score_py_after_the_freeze": [
+  "Deals carry a third date, the day the deal was in print. The main formula counts a deal if that date is on or before last quarter's report; S3 uses the first day owned. The frozen text says the same; the first draft of the code had only one date.",
+  "If no yearly sales table was in print yet on the forecast date, the earliest one is used (Indutrade 2016Q1, because its 2014 annual report is not in Quartr; its 2015 report is used from then to the end of 2019, since the 2018 report has no country table).",
+  "A quarter that is only an input may have an empty release date."
+ ],
+ "inputs": {
+  "all": "Deals dated only to a month count from the 1st and as in print at the month's end, or on the report date if the report says so. Small purchases without dates are put at 1 July. Deals dated only to a quarter are put at its first day. Businesses sold or bought without printed yearly sales are not counted.",
+  "labels": "Denmark and Norway together = 60/40. Benelux = euro, Dutch calendar. Baltics, Russia, Poland together = euro, Polish calendar. 'Other' = US dollar as frozen. A half-euro reading of 'Other' for Indutrade and Addtech was tried in the input file of commit 6ebbb60 and taken back before any score, because it departs from the frozen text.",
+  "Randstad": "Tables of sales by country from the fourth-quarter reports are used as yearly tables. Global Businesses = US dollar. Purchase effect 2016Q1 (1.5) worked out, 2018Q1, 2026Q2 and 2026Q3 (0) assumed; this touches only R3. The Monster business sold in 2024 had no printed yearly sales, so it is not counted.",
+  "Securitas": "Weights from segments: Ibero-America and Europe without Sweden as euro. Sweden's share 4.9% assumed for 2014 to 2018.",
+  "Lagercrantz": "Country shares are read from chart labels in the page text and are rough. The share table of March 2018 stands in for March 2019. The software business sold in early 2016 had no printed yearly sales.",
+  "Addtech": "2015 figures are the restated ones without the health business AddLife, in print on 12 May 2016. Shares for March 2023 and March 2025 are whole percents.",
+  "Loomis": "The reports for 2014, 2016 and 2018 split sales only into Sweden, USA and other countries. The other countries are taken as euro (the group's Europe segment), not as US dollar, because the dollar rule was meant for a small rest. From 2022 there is a table with six countries, and its 'other countries' is US dollar as frozen. The purchase table is counted as printed; MMPocket, Cash Central, Sighore, Kipfer and the Canadian vault had no printed yearly sales. 2015Q4 growth is the rounded percentage (no money table in that report). 2017 effects come from the year-ago columns of the 2018 reports and the 2017 full-year report."
+ },
+ "calls": "The figures of all six groups were complete at about 245 Quartr calls, before the limit of 260. The last deals and dates took the total to about 265."
+}
