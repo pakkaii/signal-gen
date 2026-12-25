@@ -67,6 +67,14 @@ Quartr starts with Q1 2020. The 2018 and 2019 reports were not reachable in a pe
 
 **Live, with October and November only** (+5.0% on a year earlier): EUR 197m to 198m for the quarter, against 191.2m a year ago.
 
+## Live forecast for October to December 2026
+
+Set up on 25 December 2026, before the quarter ended. `forecast_live.py` runs the test's own code on Eurocontrol's file once December is posted (mid-January) and saves one row before ENAV's results (about 25 March 2027, Quartr's estimate). Its check rebuilds all 364 tested values with none different. Three lines are on the [scoreboard](../scoreboard/SCOREBOARD.md):
+
+- **The main formula** against the hardest simple forecast: EUR 203.6m, already fixed.
+- **The main formula against ENAV's own guidance** of about 7% traffic growth in 2026: EUR 200.9m. ENAV gave no October figure on its November call ([transcript](https://web.quartr.com/m/events/673399)).
+- **The year-ago-ratio version,** which did better in the test and starts its own count here.
+
 ## Timing
 
 Eurocontrol bills in the middle of the next month. The six dated issues found carry dates 14 to 17 days after month end; their files were last saved 15 to 21 days after. We assume the 25th.
