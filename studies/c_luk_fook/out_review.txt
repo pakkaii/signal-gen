@@ -1,0 +1,109 @@
+1) TYPED FIGURES READ AGAIN FROM THE PAPERS
+  revenue                             40 read, 0 not matching
+  gross profit                        40 read, 0 not matching
+  inventories                         40 read, 0 not matching
+  release date is the notice date     79 read, 0 not matching
+  gold share in print                 27 read, 0 not matching
+  gold stock days                     22 read, 0 not matching
+  gold sales                          14 read, 0 not matching
+  gold gross profit                   14 read, 0 not matching
+  fixed-price sales                   14 read, 0 not matching
+  fixed-price gross profit            14 read, 0 not matching
+  not matching: []
+
+2) GOLD PRICE rebuilt from the World Bank file and ECB rates; latest 2026-11 3821.0 ; nominal months: 383
+
+3) THE FROZEN SCORE REBUILT
+  lf: largest gap to the testers' forecasts, actuals and rivals 0.0005 points. formula v O2 18/24  1.21 v 1.52, last 8 6/8  1.39 v 2.11 -> worth building
+     average miss of every simple forecast, counted halves: {'last': 2.42, 'yearago': 2.79, 'trend': 3.39, 'O1': 2.16, 'O2': 1.52, 'avg2': 2.46, 'avg4': 2.68, 'same2': 3.0}
+     leads: shortest 35, middle 57.5
+  css: largest gap to the testers' forecasts, actuals and rivals 0.0005 points. formula v O2 3/24  3.47 v 1.87, last 8 1/8  4.06 v 1.70 -> skip
+     average miss of every simple forecast, counted halves: {'last': 2.25, 'yearago': 2.06, 'trend': 4.19, 'O1': 2.35, 'O2': 1.87, 'avg2': 1.81, 'avg4': 2.07, 'same2': 2.3}
+     leads: shortest 41, middle 62.5
+
+4) RIVALS NOBODY NAMED (a). Formula against each, counted halves, last 8
+  avg2      17/24  1.21 v 2.46   last 8 8/8  1.39 v 4.37
+  avg4      18/24  1.21 v 2.68   last 8 7/8  1.39 v 4.85
+  same2     19/24  1.21 v 3.00   last 8 8/8  1.39 v 5.31
+  last      18/24  1.21 v 2.42   last 8 8/8  1.39 v 4.03
+  yearago   18/24  1.21 v 2.79   last 8 7/8  1.39 v 4.70
+  last printed "overall normal gross margin", four halves only: [('2025-03', 29.8, 'miss 3.6', 'formula 0.6'), ('2025-09', 29.8, 'miss 4.9', 'formula 0.7'), ('2026-03', 30.2, 'miss 7.8', 'formula 0.2'), ('2026-09', 29.8, 'miss 5.5', 'formula 4.1')]
+  with company hints as numbers (Sep 2013: "decrease by low single digit", taken as 2 points; Mar 2024 27.8): 19/24  1.21 v 1.49 last 8 7/8  1.39 v 2.21 -> worth building
+  Sep 2013 hint only: 18/24  1.21 v 1.45 last 8 6/8  1.39 v 2.11 -> worth building
+  Sep 2013 forecast by the hint 19.6, actual 20.1, formula 15.5, O2 17.9
+
+5) DO STOCK DAYS ADD ANYTHING? (b)
+  flat stock age 45 days                                         v O2 9/24  2.00 v 1.52 last 8 1/8   main v this 16/24  1.21 v 2.00
+  flat stock age 60 days                                         v O2 12/24  1.75 v 1.52 last 8 1/8   main v this 14/24  1.21 v 1.75
+  flat stock age 90 days                                         v O2 14/24  1.46 v 1.52 last 8 2/8   main v this 14/24  1.21 v 1.46
+  flat stock age 120 days                                        v O2 18/24  1.36 v 1.52 last 8 4/8   main v this 10/24  1.21 v 1.36
+  flat stock age 150 days                                        v O2 17/24  1.33 v 1.52 last 8 5/8   main v this 11/24  1.21 v 1.33
+  flat stock age 180 days                                        v O2 18/24  1.31 v 1.52 last 8 6/8   main v this 15/24  1.21 v 1.31
+  flat stock age 210 days                                        v O2 17/24  1.33 v 1.52 last 8 6/8   main v this 14/24  1.21 v 1.33
+  flat stock age 240 days                                        v O2 17/24  1.39 v 1.52 last 8 6/8   main v this 17/24  1.21 v 1.39
+  flat stock age 270 days                                        v O2 16/24  1.45 v 1.52 last 8 6/8   main v this 17/24  1.21 v 1.45
+  flat stock age 300 days                                        v O2 16/24  1.51 v 1.52 last 8 6/8   main v this 18/24  1.21 v 1.51
+  flat stock age 365 days                                        v O2 14/24  1.63 v 1.52 last 8 6/8   main v this 18/24  1.21 v 1.63
+  printed days (main)                                            v O2 18/24  1.21 v 1.52 last 8 6/8   main v this 0/24  1.21 v 1.21
+  flat age picked on earlier halves only                         v O2 14/24  1.47 v 1.52 last 8 3/8   main v this 13/24  1.21 v 1.47
+     ages picked: {'2011-03': 180, '2011-09': 45, '2012-03': 45, '2012-09': 90, '2013-03': 90, '2013-09': 90, '2014-03': 60, '2014-09': 60, '2015-03': 60, '2015-09': 60, '2016-03': 60, '2016-09': 60, '2017-03': 60, '2017-09': 90, '2018-03': 90, '2018-09': 90, '2019-03': 90, '2019-09': 90, '2024-03': 90, '2024-09': 120, '2025-03': 120, '2025-09': 120, '2026-03': 120, '2026-09': 120}
+  fitted price rule, gold against 1 months earlier               v O2 12/24  1.77 v 1.52 last 8 2/8   main v this 14/24  1.21 v 1.77
+  fitted price rule, gold against 2 months earlier               v O2 14/24  1.55 v 1.52 last 8 3/8   main v this 15/24  1.21 v 1.55
+  fitted price rule, gold against 3 months earlier               v O2 17/24  1.36 v 1.52 last 8 4/8   main v this 12/24  1.21 v 1.36
+  fitted price rule, gold against 4 months earlier               v O2 20/24  1.27 v 1.52 last 8 5/8   main v this 11/24  1.21 v 1.27
+  fitted price rule, gold against 5 months earlier               v O2 18/24  1.44 v 1.52 last 8 4/8   main v this 17/24  1.21 v 1.44
+  fitted price rule, gold against 6 months earlier               v O2 0/24  1.52 v 1.52 last 8 0/8   main v this 18/24  1.21 v 1.52
+  fitted price rule, gold against 8 months earlier               v O2 9/24  1.83 v 1.52 last 8 3/8   main v this 17/24  1.21 v 1.83
+  fitted price rule, gold against 12 months earlier              v O2 8/24  2.26 v 1.52 last 8 1/8   main v this 17/24  1.21 v 2.26
+  fitted price rule, lag AND slope from earlier halves only      v O2 16/24  1.41 v 1.52 last 8 5/8   main v this 13/24  1.21 v 1.41
+     lags picked: {'2011-03': 1, '2011-09': 1, '2012-03': 1, '2012-09': 1, '2013-03': 1, '2013-09': 1, '2014-03': 1, '2014-09': 1, '2015-03': 1, '2015-09': 1, '2016-03': 1, '2016-09': 1, '2017-03': 3, '2017-09': 4, '2018-03': 4, '2018-09': 4, '2019-03': 4, '2019-09': 3, '2024-03': 4, '2024-09': 4, '2025-03': 4, '2025-09': 4, '2026-03': 4, '2026-09': 4}
+     verdict by the frozen bar if that rule were the hardest rival: build with caution | last 8 6/8  1.39 v 2.13
+  printed days shuffled among the counted halves: average miss 1.37, 5% to 95% 1.21 to 1.53; true order 1.21 beats 95% of shuffles
+  days in print for gold alone (Sep 2016 on): main 11/13  1.14 v 1.79 | flat 90: 5/13  2.00 v 1.79 | flat 180: 11/13  1.15 v 1.79 | flat 270: 11/13  1.05 v 1.79 | flat 365: 10/13  1.16 v 1.79
+  before that (all-stock days):          main 7/11  1.30 v 1.21 | flat 90: 9/11  0.81 v 1.21 | flat 180: 7/11  1.50 v 1.21 | flat 270: 5/11  1.92 v 1.21 | flat 365: 4/11  2.18 v 1.21
+  the company's own "normal" gold margin (slides) against the one the stock clock implies, 1 - (1 - gold margin)/K:
+    2024-09: gold margin 27.5, printed normal 22.8; clock with printed 310 days 15.5; 180 days 19.5; 90 days 23.7; the age that matches the company 105 days  (Nov 2024)
+    2025-09: gold margin 30.3, printed normal 22.3; clock with printed 382 days 9.6; 180 days 20.1; 90 days 26.1; the age that matches the company 145 days  (Nov 2025)
+    2026-09: gold margin 20.6, printed normal 25.4; clock with printed 345 days 9.3; 180 days 19.0; 90 days 22.4; the age that matches the company 80 days  (Nov 2026; gold and platinum 25.6)
+
+6) CHOW SANG SANG (c)
+  hedge loss booked in cost of sales, share of turnover (points): printed v assumed by the frozen formula
+    2010-12:nan/0.0 2011-06:0.9/0.0 2011-12:0.8/0.0 2012-06:-0.0/-0.1 2012-12:0.7/0.2 2013-06:-1.0/-0.8 2013-12:-0.9/-1.2 2014-06:0.5/0.7 2014-12:-1.0/-1.1 2015-06:-0.1/-0.3 2015-12:-0.9/-1.9 2016-06:3.2/2.8 2016-12:-0.2/-2.0 2017-06:0.5/1.8 2017-12:-0.0/0.1 2018-06:0.0/0.4 2018-12:-0.1/-0.5 2019-06:1.0/1.4 2019-12:3.1/1.3 2020-06:2.7/4.7 2020-12:0.7/2.6 2021-06:0.1/-0.3 2021-12:-0.4/-0.5 2022-06:1.2/0.8 2022-12:0.1/-1.0 2023-06:2.8/2.6 2023-12:1.5/1.2 2024-06:4.1/4.4 2024-12:4.8/4.6 2025-06:6.6/11.2 2025-12:8.9/12.3 2026-06:6.7/-0.5
+  size over all halves: printed 1.79, assumed 2.03 points; correlation 0.82
+  frozen formula 3/24  3.47 v 1.87 | without the hedge piece 12/24  1.70 v 1.87
+  no hedge piece, flat 60 days 12/24  1.84 v 1.87;  no hedge piece, flat 90 days 15/24  1.63 v 1.87;  no hedge piece, flat 120 days 18/24  1.61 v 1.87;  no hedge piece, flat 180 days 12/24  1.71 v 1.87;
+  margin before hedge results (hindsight, printed later): the clock from the margin before hedging misses by 2.40, "same as last half" by 3.40, clock closer in 15 of 22
+  forecast of the printed margin if the true hedge result had been known: 9/22  2.40 v 1.94
+  Luk Fook's hedge result is outside gross profit. If it had been inside, its margin would have been: {'2024-09': (32.7, 28.5), '2025-03': (33.4, 30.1), '2025-09': (34.7, 28.7), '2026-03': (38.0, 33.8), '2026-09': (24.3, 27.9)}
+  stock days used, middle: {'lf': 174, 'css': 216} ; usual half-to-half move, counted: {'lf': 2.42, 'css': 2.25}
+
+7) INDEPENDENCE (d)
+  gold in the half against the half before (%), W = formula won: 2011-03:+14W 2011-09:+17W 2012-03:+5W 2012-09:-3L 2013-03:+2W 2013-09:-18L 2014-03:-7W 2014-09:+0L 2015-03:-6W 2015-09:-4W 2016-03:-1L 2016-09:+13W 2017-03:-6W 2017-09:+4W 2018-03:+3W 2018-09:-3W 2019-03:+1W 2019-09:+10W 2024-03:+4L 2024-09:+19W 2025-03:+15W 2025-09:+22L 2026-03:+34W 2026-09:-3W
+  runs of rising or falling gold: 13: 2011-03 to 2012-03 3/3; 2012-09 to 2012-09 0/1; 2013-03 to 2013-03 1/1; 2013-09 to 2014-03 1/2; 2014-09 to 2014-09 0/1; 2015-03 to 2016-03 2/3; 2016-09 to 2016-09 1/1; 2017-03 to 2017-03 1/1; 2017-09 to 2018-03 2/2; 2018-09 to 2018-09 1/1; 2019-03 to 2019-09 2/2; 2024-03 to 2026-03 3/5; 2026-09 to 2026-09 1/1
+  halves with gold moving 5% or more: 13, 10% or more: 8; gain over O2, one-step echo -0.34; half of the total gain comes from 2 halves
+  redrawing whole runs: gain 0.31, 5% to 95% 0.04 to 0.58; no gain in 3%
+  before 2016          v O2 7/10  1.36 v 1.26   v walk-forward lag rule 5/10  1.36 v 0.88   signed error -0.32
+  2016 to 2019         v O2 7/8  0.91 v 1.40   v walk-forward lag rule 3/8  0.91 v 1.47   signed error -0.47
+  2024 on              v O2 4/6  1.38 v 2.12   v walk-forward lag rule 5/6  1.38 v 2.22   signed error +0.80
+  gold rising          v O2 12/15  0.92 v 1.25   v walk-forward lag rule 9/15  0.92 v 1.37   signed error -0.04
+  gold falling         v O2 6/9  1.70 v 1.98   v walk-forward lag rule 4/9  1.70 v 1.48   signed error -0.17
+  move of 5% or more   v O2 11/13  1.01 v 1.44   v walk-forward lag rule 10/13  1.01 v 1.46   signed error -0.69
+  smaller move         v O2 7/11  1.45 v 1.62   v walk-forward lag rule 3/11  1.45 v 1.36   signed error +0.62
+
+8) FRAGILITY
+  leaving out one half: verdict changes for none ; closest wins [('2011-03', 0.18), ('2011-09', 0.06), ('2015-03', 0.17), ('2015-09', 0.18), ('2018-03', 0.17)]
+  narrowest wins turned to losses, 1 to 3: [(17, 6), (16, 6), (15, 6)]
+  no mix: 17/24  1.31 v 1.52 last 8 6/8  1.55 v 2.11
+  counting 2020 to 2023 as well: 23/32  1.19 v 1.49 ; last 8 of all 5/8  1.24 v 1.90 ; without the two counted halves whose margin had been seen 17/22  1.10 v 1.36
+  counted halves whose margin or its direction the testers had seen: 7/12  1.61 v 1.70 ; not seen at all: 11/12  0.81 v 1.34
+  halves with gold down 5% or more: [('2013-09', -18, 15.5, 17.9, 20.1), ('2014-03', -7, 22.8, 21.4, 24.0), ('2015-03', -6, 23.3, 23.1, 24.3), ('2017-03', -6, 24.2, 25.3, 23.8)] (half, gold %, formula, O2, actual)
+  largest rises in stock cost against price (rise, half, forecast less actual): [(0.145, '2026-09', 4.1), (0.106, '2013-09', -4.6), (0.08, '2017-03', 0.4), (0.062, '2012-03', -0.2)]
+
+9) TODAY'S PROVISIONAL FORECAST (f), half to March 2027
+  gold from December at 90% of November: 11.5  (K 0.875 -> 1.078); O2 20.7; 4-month rule 22.3; average gold against the last half -17.7%
+  gold from December at 100% of November: 15.2  (K 0.875 -> 1.020); O2 22.1; 4-month rule 24.3; average gold against the last half -11.9%
+  gold from December at 110% of November: 18.4  (K 0.875 -> 0.969); O2 23.5; 4-month rule 26.2; average gold against the last half -6.1%
+  the same with a flat 90 days: 23.3;  the same with a flat 180 days: 19.4;  the same with a flat 270 days: 16.6;
+  K = stock cost / price: 1.020 now; past range 0.707 to 1.108, highest in 2013-09; lowest half-year margin in the data 19.5; lowest forecast ever made 15.5 (actual 20.1); largest fall forecast before -9.5, now -9.2
+  halves with stock dearer than the price (half, K, forecast, actual): [('2012-09', 1.004, 20.3, 21.6), ('2013-09', 1.108, 15.5, 20.1), ('2014-03', 1.037, 22.8, 24.0), ('2014-09', 1.018, 26.3, 23.9), ('2015-03', 1.05, 23.3, 24.3), ('2015-09', 1.048, 24.3, 22.7), ('2016-03', 1.017, 24.4, 23.7), ('2017-03', 1.009, 24.2, 23.8), ('2018-09', 1.017, 23.4, 23.7)]
+  group normal margin for the last half worked out from the slides: 27.8 (24.3 plus gold share 0.70 x (25.6 - 20.6))

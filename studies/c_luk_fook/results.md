@@ -72,6 +72,12 @@ It got the direction right in 20 of 24.
 
 **Other company hints:** we searched the nine calls before counted halves that Quartr holds (from November 2017). They give directions ("stable", "even higher") or margins for one product, not the group's margin for a half. In two of them (November 2017 and June 2025) our word search showed the margin question but not the short reply. "Similar to last half" would not have beaten us in either case. Calls that only bear on 2020 to 2023 were not read in full. Quartr has no call for June 2026, so September 2026 is unchecked. All 19 profit alerts and business notices were searched: none gives a gross margin number, and the profit alerts came after our forecast date.
 
+**Correction, 26 December 2026 (independent review):**
+
+- **One hint was missed.** The sales update of [16 July 2013](https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0716/ltn20130716161.pdf) (a scanned picture) says the retail gross margin fell by a "low single digit" in April to June 2013. It was in print three months before our forecast for September 2013. Read as 2 points below a year earlier it gives 19.6%; the actual was 20.1%, our forecast 15.5%. That half was already lost, so the score stays 18 of 24, but the rival's average miss falls from 1.52 to 1.45.
+- **Luk Fook also prints a "normal" gross margin,** without gains or losses from the gold price, in its slides since at least November 2024. We had not named it. As a simple forecast it is weak: it misses by 3.6 to 7.8 points in the four halves it covers.
+- **The order of work cannot be proved.** Rules and figures were saved under six minutes apart, and readable copies of the papers were already on the disk. `frozen_choices.json` says they were not opened.
+
 ## Doubts
 
 1. **It failed the second test.** If the idea were general it should have come near at Chow Sang Sang.
@@ -133,6 +139,6 @@ Every half, both companies: `periods.csv`.
 - **[Quartr](https://web.quartr.com/):** company calls, for guidance only.
 - **Read by eye:** Chow Sang Sang's product shares since 2019 (pie charts) and one 2013 update (a picture).
 - **Seen before the rules were fixed:** Luk Fook's margins for September 2026, 2025, 2021 and 2020, and the direction, not the size, of 13 others (both companies). The full list is in `frozen_choices.json`.
-- **Rule slips:** none known.
+- **Rule slips:** none known to the testers; see the correction of 26 December 2026 above on the order of work.
 
 Forecasts of a reported figure, not investment advice.
