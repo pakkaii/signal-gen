@@ -47,13 +47,15 @@ Four versions of our formula were run. With nothing learned the miss is 4.3; mad
 | Results | 1 to 21 days later, usually 7 |
 | Version one month earlier | miss 3.5, about 40 days of lead |
 
+**Corrected in review:** the forecast date is the day after the notice, so the usable lead is 0 to 20 days, usually 6. October to December 2013 has no lead (notice 27 January 2014, results the 28th) and by the frozen rule should not have been counted. Without it: 45 quarters, 3.2 against 3.5, 25 won, still 7 percent, still skip.
+
 All 46 notice dates were read from the dated notices, and all result dates from the company's own list. None was inferred.
 
 ## Main doubts
 
-- **It is one part of profit.** After the score we looked at whole ordinary profit. Last year's quarter plus our change in the lag missed by 7.8 billion yen against 12.4 for last year alone, 27 of 33 won. The company's profit forecast was not tried as a rival there.
+- **It is one part of profit.** After the score we looked at whole ordinary profit. Last year's quarter plus our change in the lag missed by 8.0 billion yen against 12.2 for last year alone, 26 of 33 won (corrected in review: 7.8, 12.4 and 27 used an operating profit typed as ordinary profit for the year to March 2014). The company's own profit forecast, less what is already booked, missed by 9.8 to 11.5; ours was closer in 18 to 21 of 33.
 - **January to March is weak.** The company's own forecast then covers a single quarter and wins (2.9 against 4.8). We forecast too low by 3.7 on average.
-- **Prices are today's.** First-printed LNG prices are not kept. With random 1 percent price errors our miss stays between 3.0 and 3.5; we stayed ahead of the price-change version in 180 of 200 tries and reached the 10 percent mark in 44.
+- **Prices are today's.** Corrected in review: first-printed files are still on the Customs site for some recent months, and 43 of the 62 dated notices give the first-printed growth in LNG import value. Usual later change 0.1 percent, largest 1.1; too small to move the verdict. With much larger random 1 percent price errors our miss stays between 3.0 and 3.5; we stayed ahead of the price-change version in 180 of 200 tries and reached the 10 percent mark in 44.
 - **From April 2021** the gas part is read out of a total that includes power.
 - **One company.** Tokyo Gas, Toho Gas and Shizuoka Gas would repeat the same evidence.
 
@@ -65,11 +67,11 @@ October to December 2026. **Early version: a loss of 17.8 billion yen**, assumin
 
 ## How the company was chosen
 
-By a rule fixed before any figure was seen: the most quarters with the lag printed in yen outside 2020 to 2023. Osaka Gas has 46 counted, Shizuoka Gas about 15, Tokyo Gas 14, Toho Gas 11 (its site was down).
+By a rule fixed before any figure was seen: the most quarters with the lag printed in yen outside 2020 to 2023. Osaka Gas has 46 counted, Shizuoka Gas up to 27 (corrected in review from about 15: its site lists quarterly sheets from January 2016; the 2016 to 2018 ones were not opened), Tokyo Gas 14, Toho Gas 11 (its site was down).
 
 ## Sources and terms
 
-- Osaka Gas (Daigas group) results slides and figure tables, 66 releases; link and page for each figure in `lag.csv`. [Its terms](https://www.daigasgroup.com/policy/) allow personal use; documents stay local.
+- Osaka Gas (Daigas group) results slides and figure tables, 66 releases; link and page for each figure in `lag.csv`. [Its terms](https://www.daigasgroup.com/policy/) allow personal use and otherwise ask for prior permission to copy or distribute; the owner ruled on 25 December 2026 that this project is private use. Documents stay local.
 - [Japan Customs](https://www.customs.go.jp/toukei/suii/html/time.htm) trade statistics, monthly LNG file, Public Data License 1.0 ([terms](https://www.customs.go.jp/kyotsu/rules.htm)). Source: Trade Statistics of Japan (Ministry of Finance), processed by us.
 - European Central Bank yen and dollar rates.
 
@@ -83,3 +85,7 @@ By a rule fixed before any figure was seen: the most quarters with the lag print
 - No permission is needed for this result.
 
 Forecasts of a reported figure, not investment advice.
+
+## Corrections, 26 December 2026
+
+Independent review (`review.md`, `review.py`): verdict unchanged, skip. Five statements above were corrected: whole-profit misses, first-printed customs prices, the quarter without a lead, the terms, and Shizuoka Gas's count.

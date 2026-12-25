@@ -1,0 +1,137 @@
+1. THE FROZEN SCORE, REBUILT
+   notice dates that differ from notices.csv: 0 of 62
+   outside 2020-23: 46 quarters, ours 32.6
+      last quarter                               85.4   ours  32.6   won 37 of 46
+      year ago                                  111.0   ours  32.6   won 42 of 46
+      zero                                       72.5   ours  32.6   won 33 of 46
+      average of last 4                          79.9   ours  32.6   won 39 of 46
+      last + last change                        120.4   ours  32.6   won 35 of 46
+      company, spread evenly                     57.8   ours  32.6   won 27 of 46
+      company, all in next quarter               54.2   ours  32.6   won 29 of 46
+      company evenly, updated                    50.5   ours  32.6   won 28 of 46
+      company next, updated                      43.7   ours  32.6   won 25 of 46
+      PRICE CHANGE, delay and slope learned      35.1   ours  32.6   won 26 of 46
+      company April-September                    58.0   ours  25.5   won 10 of 12
+      company April-September, updated           54.6   ours  25.5   won 10 of 12
+   last 8: 8 quarters, ours 21.9
+      last quarter                               54.9   ours  21.9   won 8 of 8
+      year ago                                   75.9   ours  21.9   won 7 of 8
+      zero                                       57.0   ours  21.9   won 6 of 8
+      average of last 4                          60.1   ours  21.9   won 8 of 8
+      last + last change                         68.1   ours  21.9   won 4 of 8
+      company, spread evenly                     70.4   ours  21.9   won 7 of 8
+      company, all in next quarter               84.1   ours  21.9   won 7 of 8
+      company evenly, updated                    47.1   ours  21.9   won 8 of 8
+      company next, updated                      48.0   ours  21.9   won 7 of 8
+      PRICE CHANGE, delay and slope learned      22.2   ours  21.9   won 4 of 8
+   2020-23: 16 quarters, ours 43.7
+      last quarter                              115.9   ours  43.7   won 11 of 16
+      year ago                                  152.4   ours  43.7   won 15 of 16
+      zero                                      118.9   ours  43.7   won 12 of 16
+      average of last 4                         114.4   ours  43.7   won 11 of 16
+      last + last change                        178.1   ours  43.7   won 16 of 16
+      company, spread evenly                     92.2   ours  43.7   won 11 of 16
+      company, all in next quarter               88.0   ours  43.7   won 11 of 16
+      company evenly, updated                    91.2   ours  43.7   won 12 of 16
+      company next, updated                      85.6   ours  43.7   won 9 of 16
+      PRICE CHANGE, delay and slope learned      63.5   ours  43.7   won 12 of 16
+   all: 62 quarters, ours 35.5
+   against out_first.txt, 62 quarters: largest gap in reported 0.00, in our forecast 0.05, in any rival 0.50 (rivals were printed whole)
+   VERDICT skip     hardest: PRICE CHANGE, delay and slope learned; ours 32.6 against 35.1 (7.1% smaller), won 26 of 46
+   without the customs LNG price among the rivals: caution  hardest: company next, updated; ours 32.6 against 43.7 (25.4% smaller), won 25 of 46
+
+2. THE FROZEN DATE RULE: forecast on the day AFTER the notice; results on or before that day are not counted
+   quarters that break it and were still counted: [('2013-10..12', '2014-01-27', '2014-01-28')]
+   without them, 45 quarters: skip     hardest: PRICE CHANGE, delay and slope learned; ours 32.4 against 34.9 (7.1% smaller), won 25 of 45
+      and without the customs LNG price: caution  hardest: company next, updated; ours 32.4 against 44.6 (27.4% smaller), won 25 of 45
+   real lead, forecast day to results: 1 to 20 days, middle 6
+   last 8 against the price change and the updated company forecast: {'PRICE CHANGE, delay and slope learned': (4, 8), 'company next, updated': (7, 8)}
+
+3. FRAGILITY: whole verdict rule each time, hardest rival chosen again
+   all named rivals, 46 quarters, one quarter out: words {'worth building': 0, 'caution': 0, 'skip': 46} | hardest ['PRICE CHANGE, delay and slope learned'] | advantage 4.4% (without 2013-01..03) to 9.0% (without 2018-01..03) | turns: []
+   all named rivals, 45 quarters, one quarter out: words {'worth building': 0, 'caution': 0, 'skip': 45} | hardest ['PRICE CHANGE, delay and slope learned'] | advantage 4.3% (without 2013-01..03) to 9.1% (without 2018-01..03) | turns: []
+      without fiscal year 2011: skip     hardest: PRICE CHANGE, delay and slope learned; ours 32.5 against 34.9 (6.9% smaller), won 24 of 42
+      without fiscal year 2012: skip     hardest: PRICE CHANGE, delay and slope learned; ours 31.7 against 33.0 (3.8% smaller), won 24 of 42
+      without fiscal year 2013: skip     hardest: PRICE CHANGE, delay and slope learned; ours 33.0 against 35.6 (7.4% smaller), won 23 of 42
+      without fiscal year 2014: skip     hardest: PRICE CHANGE, delay and slope learned; ours 33.1 against 35.8 (7.6% smaller), won 25 of 42
+      without fiscal year 2015: skip     hardest: PRICE CHANGE, delay and slope learned; ours 31.8 against 33.9 (6.0% smaller), won 23 of 42
+      without fiscal year 2016: skip     hardest: PRICE CHANGE, delay and slope learned; ours 30.8 against 33.5 (8.3% smaller), won 23 of 42
+      without fiscal year 2017: skip     hardest: PRICE CHANGE, delay and slope learned; ours 31.6 against 34.7 (8.9% smaller), won 24 of 42
+      without fiscal year 2018: skip     hardest: PRICE CHANGE, delay and slope learned; ours 33.4 against 36.1 (7.5% smaller), won 24 of 42
+      without fiscal year 2019: skip     hardest: PRICE CHANGE, delay and slope learned; ours 32.4 against 35.0 (7.5% smaller), won 24 of 43
+      without fiscal year 2023: skip     hardest: PRICE CHANGE, delay and slope learned; ours 32.9 against 35.6 (7.7% smaller), won 26 of 45
+      without fiscal year 2024: skip     hardest: PRICE CHANGE, delay and slope learned; ours 34.5 against 36.3 (5.1% smaller), won 22 of 42
+      without fiscal year 2025: skip     hardest: PRICE CHANGE, delay and slope learned; ours 33.0 against 36.3 (9.3% smaller), won 25 of 42
+      without fiscal year 2026: skip     hardest: PRICE CHANGE, delay and slope learned; ours 32.8 against 34.9 (6.1% smaller), won 25 of 44
+   rivals without the customs LNG price, 46 quarters, one quarter out: words {'worth building': 0, 'caution': 46, 'skip': 0} | hardest ['company next, updated'] | advantage 21.4% (without 2015-10..12) to 29.6% (without 2017-01..03) | turns: []
+   rivals without the customs LNG price, 45 quarters, one quarter out: words {'worth building': 0, 'caution': 45, 'skip': 0} | hardest ['company next, updated'] | advantage 23.5% (without 2017-07..09) to 31.6% (without 2017-01..03) | turns: []
+      without fiscal year 2011: caution  hardest: company next, updated; ours 32.5 against 42.4 (23.4% smaller), won 22 of 42
+      without fiscal year 2012: caution  hardest: company next, updated; ours 31.7 against 44.3 (28.4% smaller), won 23 of 42
+      without fiscal year 2013: caution  hardest: company next, updated; ours 33.0 against 45.6 (27.7% smaller), won 23 of 42
+      without fiscal year 2014: caution  hardest: company next, updated; ours 33.1 against 43.4 (23.8% smaller), won 22 of 42
+      without fiscal year 2015: caution  hardest: company next, updated; ours 31.8 against 41.2 (22.7% smaller), won 23 of 42
+      without fiscal year 2016: caution  hardest: company next, updated; ours 30.8 against 45.5 (32.5% smaller), won 24 of 42
+      without fiscal year 2017: caution  hardest: company next, updated; ours 31.6 against 41.6 (23.9% smaller), won 23 of 42
+      without fiscal year 2018: caution  hardest: company next, updated; ours 33.4 against 42.4 (21.2% smaller), won 23 of 42
+      without fiscal year 2019: caution  hardest: company next, updated; ours 32.4 against 46.0 (29.6% smaller), won 25 of 43
+      without fiscal year 2023: caution  hardest: company next, updated; ours 32.9 against 44.6 (26.3% smaller), won 25 of 45
+      without fiscal year 2024: caution  hardest: company next, updated; ours 34.5 against 44.6 (22.7% smaller), won 22 of 42
+      without fiscal year 2025: caution  hardest: company next, updated; ours 33.0 against 42.5 (22.4% smaller), won 21 of 42
+      without fiscal year 2026: caution  hardest: company next, updated; ours 32.8 against 43.3 (24.4% smaller), won 24 of 44
+   any two quarters out, all named rivals: {'worth building': 0, 'caution': 7, 'skip': 1028} of 1035
+
+4. HARDER RIVALS NOBODY NAMED (post-score; can only make the test harder)
+   average of last 8                                         82.3   ours  32.6   won 36 of 46   ( 60.4%)   | 45 quarters: 83.8, won 36
+   average of same quarter, last 2 years                    103.2   ours  32.6   won 37 of 46   ( 68.5%)   | 45 quarters: 104.9, won 37
+   company: learned share of the remainder                   49.1   ours  32.6   won 28 of 46   ( 33.7%)   | 45 quarters: 50.0, won 28
+   the same, updated                                         41.1   ours  32.6   won 27 of 46   ( 20.7%)   | 45 quarters: 41.9, won 27
+   company next, whole oil and yen effect                    57.2   ours  32.6   won 25 of 46   ( 43.1%)   | 45 quarters: 58.2, won 25
+   company next, half the oil and yen effect                 45.0   ours  32.6   won 23 of 46   ( 27.6%)   | 45 quarters: 45.9, won 23
+   company next, updated with World Bank Dubai oil           53.3   ours  32.6   won 27 of 46   ( 38.8%)   | 45 quarters: 53.9, won 27
+   the same, Dubai a month earlier                           50.4   ours  32.6   won 26 of 46   ( 35.4%)   | 45 quarters: 51.0, won 26
+   company next in Jan-Mar, price change else                29.5   ours  32.6   won 23 of 46   (-10.3%)   | 45 quarters: 29.2, won 22
+   price change x volume, delay and middle slope learned     33.3   ours  32.6   won 26 of 46   (  2.2%)   | 45 quarters: 33.1, won 25
+   average of price change and company updated               27.3   ours  32.6   won 18 of 46   (-19.4%)   | 45 quarters: 27.4, won 18
+   verdict with these added: skip     hardest: average of price change and company updated; ours 32.6 against 27.3 (-19.4% smaller), won 18 of 46
+   the same without any use of the customs LNG price: caution  hardest: the same, updated; ours 32.6 against 41.1 (20.7% smaller), won 27 of 46
+
+5. CUSTOMS REVISIONS
+   growth of LNG import value on the year, first print against today's file: 43 of 62 quarter-end months give it; middle change 0.07%, nine in ten under 0.62%, largest [('2015-03', -1.06), ('2021-03', 0.97), ('2022-03', 0.73), ('2022-06', 0.72), ('2023-06', -0.62), ('2019-06', 0.6)]
+   (value, not price: tonnes are not in the notice. The print rounds to 0.1 point.)
+   2026-09 as printed then: 123.574 thousand yen a tonne; today 123.566; change -0.01%
+   2025-03 as printed then: 90.953 thousand yen a tonne; today 90.736; change -0.24%
+   2026-10 as printed then: 124.341 thousand yen a tonne; today 124.526; change +0.15%
+   score with the last month set back to its first-printed value (tonnes unchanged): skip     hardest: PRICE CHANGE, delay and slope learned; ours 32.7 against 35.2 (7.1% smaller), won 26 of 46
+   each of the quarter's three months off by a revision drawn from those seen: ours 31.7 to 33.3; advantage 5.9% to 8.5%; 10% and half won in 0 of 2000
+   the same, revisions three times as large: ours 30.0 to 35.2; advantage 3.6% to 10.7%; 10% and half won in 6 of 2000
+   1 percent at random: ours 30.4 to 35.3; advantage 3.6% to 10.7%; 10% and half won in 6 of 2000
+
+6. NEIGHBOURS OF THE CHOICES (post-score; cannot improve the verdict)
+   ratios from the last 8 quarters only     skip     hardest: PRICE CHANGE, delay and slope learned; ours 33.0 against 35.1 (5.8% smaller), won 24 of 46
+   last 12                                  skip     hardest: PRICE CHANGE, delay and slope learned; ours 31.6 against 35.1 (9.9% smaller), won 25 of 46
+   last 20                                  skip     hardest: PRICE CHANGE, delay and slope learned; ours 32.7 against 35.1 (6.6% smaller), won 24 of 46
+   bills 2 to 4 months back                 skip     hardest: PRICE CHANGE, delay and slope learned; ours 34.5 against 35.1 (1.6% smaller), won 21 of 46
+   bills 4 to 6 months back                 skip     hardest: PRICE CHANGE, delay and slope learned; ours 37.0 against 35.1 (-5.6% smaller), won 22 of 46
+   bills 3 and 4 months back                skip     hardest: PRICE CHANGE, delay and slope learned; ours 33.3 against 35.1 (4.9% smaller), won 23 of 46
+   bills 4 months back                      skip     hardest: PRICE CHANGE, delay and slope learned; ours 33.3 against 35.1 (5.0% smaller), won 24 of 46
+
+7. WHOLE ORDINARY PROFIT, side claim of results.md (year to date and the company's yearly forecast, from the figure tables)
+   the 33 quarters of checks.py: 33
+      same as a year ago                                    122.45 ours better in 26
+      year ago + our change in the lag                       79.88 
+      company's yearly forecast less booked, spread evenly  114.83 ours better in 21
+      the same, split like last year                        102.74 ours better in 18
+      split like last year, oil and yen updated              98.48 ours better in 19
+   all quarters with figures: 38
+      same as a year ago                                    124.47 ours better in 31
+      year ago + our change in the lag                       78.64 
+      company's yearly forecast less booked, spread evenly  121.33 ours better in 25
+      the same, split like last year                        111.70 ours better in 21
+      split like last year, oil and yen updated             109.46 ours better in 22
+   January to March 2014 was typed as 993 for the year in checks.py; the company's table says ordinary profit 106,044 million (993 is operating profit)
+
+8. NEXT FORECAST, October to December 2026 (December taken as equal to November), and small checks
+   slope 0.548, year-ago volume 1603: -178
+   company outlook left for the half-year -41; next quarter with oil and yen updated -156
+   year-ago lag figures compared: 62 ; more than 1 (0.1 billion yen) apart: []
+   notice, days after quarter end: 17 to 27
