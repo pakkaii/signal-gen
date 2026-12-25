@@ -1,0 +1,36 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T12:27:41+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/robots.txt,404,196,,
+2026-12-25T12:27:59+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/,200,2678424,,
+2026-12-25T12:28:18+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/,200,2678424,,data/idx/amf_root.html
+2026-12-25T12:28:29+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/0%20Presentation%20et%20documentation%20flux%20AMF/,200,1314,,
+2026-12-25T12:28:47+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/0%20Presentation%20et%20documentation%20flux%20AMF/DILA-Notices_relatives_au_Flux_AMF_20250409.pdf,200,2580805,"Wed, 09 Apr 2025 10:26:02 GMT",data/doc/DILA-Notices_relatives_au_Flux_AMF_20250409.pdf
+2026-12-25T12:28:58+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/0%20Presentation%20et%20documentation%20flux%20AMF/DILA_API-INFO-FINANCIERE_Presentation_20250325.pdf,200,325531,"Fri, 28 Mar 2025 11:28:14 GMT",data/doc/DILA_API-INFO-FINANCIERE_Presentation_20250325.pdf
+2026-12-25T12:29:10+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/0%20Presentation%20et%20documentation%20flux%20AMF/DILA_INFO-FINANCIERE_Presentation_20250325.pdf,200,472885,"Fri, 28 Mar 2025 11:31:21 GMT",data/doc/DILA_INFO-FINANCIERE_Presentation_20250325.pdf
+2026-12-25T12:29:24+00:00,www.info-financiere.gouv.fr,GET,https://www.info-financiere.gouv.fr/robots.txt,200,853,,
+2026-12-25T12:29:35+00:00,www.info-financiere.gouv.fr,GET,https://www.info-financiere.gouv.fr/api/explore/v2.1/catalog/datasets,200,37180,,
+2026-12-25T12:29:49+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/,200,2816,,data/idx/BWR_.html
+2026-12-25T12:30:00+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2015/,200,1809,,data/idx/BWR_2015_.html
+2026-12-25T12:30:11+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2015/12/,200,50032,,data/idx/BWR_2015_12_.html
+2026-12-25T12:30:25+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/2018/,200,55769,,data/idx/2018_.html
+2026-12-25T12:30:36+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/130/,200,1930,,data/idx/130_.html
+2026-12-25T12:30:47+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/,200,2596,,data/idx/ACT_.html
+2026-12-25T12:30:58+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/,200,1708,,data/idx/EQS_.html
+2026-12-25T12:31:09+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/LKn/,200,598,,data/idx/LKn_.html
+2026-12-25T12:31:20+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/CNS/,200,1930,,data/idx/CNS_.html
+2026-12-25T12:32:00+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2012/01/,200,56713,,data/idx/BWR_2012_01_.html
+2026-12-25T12:32:11+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2012/04/,200,80687,,data/idx/BWR_2012_04_.html
+2026-12-25T12:32:22+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2012/07/,200,80817,,data/idx/BWR_2012_07_.html
+2026-12-25T12:32:33+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2012/10/,200,74791,,data/idx/BWR_2012_10_.html
+2026-12-25T12:32:44+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2013/01/,200,65621,,data/idx/BWR_2013_01_.html
+2026-12-25T12:32:55+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2013/04/,200,79114,,data/idx/BWR_2013_04_.html
+2026-12-25T12:33:06+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2013/07/,200,75315,,data/idx/BWR_2013_07_.html
+2026-12-25T12:33:18+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2015/12/FCBWR089692_20151209.pdf,200,164538,"Thu, 10 Dec 2015 02:30:10 GMT",data/pdf/FCBWR089692_20151209.pdf
+2026-12-25T12:33:29+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2013/10/,200,65228,,data/idx/BWR_2013_10_.html
+2026-12-25T12:33:40+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/12/FCBWR097380_20161212.pdf,200,14891,"Mon, 12 Dec 2016 10:00:12 GMT",data/pdf/FCBWR097380_20161212.pdf
+2026-12-25T12:33:51+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2014/01/,200,63263,,data/idx/BWR_2014_01_.html
+2026-12-25T12:34:02+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2014/04/,200,86712,,data/idx/BWR_2014_04_.html
+2026-12-25T12:34:14+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2014/07/,200,80555,,data/idx/BWR_2014_07_.html
+2026-12-25T12:34:25+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2014/10/,200,54355,,data/idx/BWR_2014_10_.html
+2026-12-25T12:34:36+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2015/01/,200,59202,,data/idx/BWR_2015_01_.html
+2026-12-25T12:34:47+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2015/04/,200,77149,,data/idx/BWR_2015_04_.html
+2026-12-25T12:34:58+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2015/07/,200,69813,,data/idx/BWR_2015_07_.html

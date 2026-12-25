@@ -1,0 +1,47 @@
+{
+ "written": "25 December 2026, before any Getlink revenue release or results document for 2014 to 2026 was opened by this study",
+ "figure": "Getlink quarterly revenue of the 'Shuttle Services' line (trucks and passenger vehicles carried through the Channel Tunnel), EUR million, as FIRST printed in the current-year column of that quarter's release. If the release prints only a half-year, nine-month or full-year figure, the quarter is that figure less the earlier quarters as first printed in the same year. Other lines (rail network, Europorte, MyFerryLink, ElecLink) are never included.",
+ "main_formula": "Shuttle revenue in the same quarter a year ago x (0.5 + 0.5 x change in the ECB average euros-per-pound rate over the year) x growth in weighted vehicles (2 x trucks + 1 x passenger vehicles) x latest yield growth, where latest yield growth = the same three-part sum turned round for the newest reported quarter: its revenue growth / its currency change / its weighted vehicle growth.",
+ "why_this_main_form": [
+  "Revenue is billed per vehicle, so vehicles x revenue per vehicle.",
+  "Same quarter a year ago, not last quarter: cars are strongly seasonal (summer has about twice the cars of winter, at higher fares), so last quarter's revenue per vehicle belongs to another mix. The project's protocol asks for the year-ago ratio with its recent trend for a seasonal ratio.",
+  "Truck prices are mostly set by yearly contracts and fares move with the market, so the newest yield growth is the best guide to this quarter's."
+ ],
+ "truck_and_car_weight": "One truck counts as two passenger vehicles. Set by reasoning, not fitted: a truck takes a whole wagon of a truck shuttle (about 30 a train) and pays a freight rate, a car shares a double-deck shuttle (up to 180 cars) and pays a consumer fare; the company prints no split of the revenue in the documents opened so far. The weight matters only when trucks and cars grow at different rates. Weights 1, 1.5, 3 and 4 are shown as a check and cannot change the verdict.",
+ "sterling_rule": "Half of revenue moves with the pound. The company's own words in its reference documents for 2007 to 2013: 'around half of the Eurotunnel Group's revenue is in sterling'. Rate: plain average of the ECB's daily reference rates in the quarter, complete on the quarter's last day. Shares of 40% and 60% are shown as a check.",
+ "side_versions_at_most_three": {
+  "S1_no_yield_growth": "main formula without the latest yield growth",
+  "S2_yield_growth_four_quarters": "main formula with the average yield growth of the four newest reported quarters",
+  "S3_last_quarter_yield": "weighted vehicles this quarter x revenue per weighted vehicle last quarter, with half moved by the pound"
+ },
+ "side_versions_cannot_change_the_verdict": true,
+ "simple_forecasts": {
+  "last_quarter": "newest reported quarter",
+  "year_ago": "same quarter a year ago",
+  "year_ago_x_growth": "same quarter a year ago x year-on-year growth of the newest reported quarter",
+  "avg_two_years": "average of the same quarter one and two years ago",
+  "year_ago_fx": "same quarter a year ago with half moved by the pound",
+  "year_ago_fx_x_growth": "same quarter a year ago with half moved by the pound x newest reported quarter's growth at constant currency",
+  "all_vehicles": "same quarter a year ago with half moved by the pound x growth in all vehicles added together (no truck and car split, no yield step). This one uses the counts too: it is what any reader of the notices would do."
+ },
+ "company_guidance": "Counts as one more simple forecast in any quarter where the company had printed a number for Shuttle revenue before the forecast date. None is known at the time of writing; its guidance is for yearly EBITDA.",
+ "hardest_simple_forecast": "the one with the smallest average miss on the counted quarters among all named above. The record against the hardest one that does not use the counts is given beside it. If the main form beats that one but not 'all_vehicles', the counts work and the split and yield step do not help; the verdict still follows the hardest of all.",
+ "miss": "|forecast / reported - 1|",
+ "win": "our miss is smaller than the rival's in that quarter",
+ "forecast_date": "the day of the company's traffic notice for the quarter's last month. Only documents out by then are used.",
+ "volumes": "Each notice prints January-to-date counts for this year and last year. Quarter = this notice's count less that of the notice for the previous quarter-end, for this year and for last year alike. Growth is therefore like for like and as printed at the time. Passenger vehicles = cars, motorcycles, caravans and coaches; if a document prints cars and coaches apart they are added.",
+ "volumes_before_2016": "Regular monthly notices seem to begin with 2016. Quarters of 2015 are used only as inputs (yield growth), taken from the revenue releases of the time.",
+ "in_print_on_time": "a quarter counts only if a dated notice for its last month is found, dated before the revenue release",
+ "missing_data": "no forecast if a notice, rate or revenue figure is missing; nothing is filled in",
+ "counted": "Q1 2016 to Q4 2019 and Q1 2024 to Q3 2026: 27 quarters if every notice is found",
+ "not_counted": "2020 to 2023: scored for information only",
+ "no_quarter_dropped_for_disruption": "Known disruptions stay in: border and migrant disturbances 2015 to 2016, French customs work-to-rule in March 2019, Brexit stockpiling in Q1 and Q4 2019, strikes in December. Shown apart: the record without Q1, Q2 and Q4 2019 and without the quarters of 2016.",
+ "accounting_changes": "If a revenue release says the Shuttle line was redefined, quarters whose year-ago figure is on the old basis are shown with and without; this is written in frozen_amendment.json before the first score.",
+ "extra_checks_fixed_now": ["leave out each counted quarter in turn", "leave out the quarters partly seen before", "truck weights 1, 1.5, 3, 4", "sterling shares 0.4 and 0.6", "1% random error added", "by quarter of the year", "sign of the last eight misses", "2016 to 2019 and 2024 on apart"],
+ "seen_before_freezing": [
+  "Q3 2026 Shuttle revenue EUR 254m, trucks up 5%, passenger vehicles down 2% (scout's note); 'Shuttle growth has been a steady 4 to 5%' (scout's note, period not stated)",
+  "the title 'Q3 2024: revenue stable' and Q3 2024 vehicle counts, from a search summary",
+  "2008 Shuttle revenue EUR 431m and Q1 2008 EUR 120.5m, from old reference documents read for a price split (none found)",
+  "vehicle counts for November 2015 and 2016, March 2019 to 2026, June 2025 and 2026, and yearly trucks for 2013, 2014 and 2021, from notices and search summaries"
+ ]
+}
