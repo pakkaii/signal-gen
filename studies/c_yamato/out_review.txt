@@ -1,0 +1,95 @@
+== 1. Documents
+monthly notices read: 164; counts compared 322, not found in the notice 0; dates that differ 0
+notices dated oddly: []
+year-to-date volumes against the sum of the monthly counts: 99 compared, 1 differ by more than 0.001%
+volume and price in the same column of the quarter's own document: 99 of 99; to look at by eye: []
+company forecast likewise: 96 of 96; to look at by eye: []
+year-ago column of the later document equals the first print (volume and price): 87; differs or not read: []
+printed yen line in the quarter's own document: 14 of 32 equal, 18 differ by JPY 1m, 0 by more
+quarterly unit prices, printed for the year to March 2025 only: our 8 derived ones are within 1.0 yen
+results date not on the front page of the results notice: []
+dates.csv against the notices: 0 notice dates differ, 0 results dates differ
+
+== 2. Rebuilt score
+quarters 49 (periods.csv 49); 681 values compared with periods.csv, largest gap JPY 0.050bn (rounding there is 0.05)
+forecasts present in one and not the other: []
+all: 49 quarters, main 1.57%
+   last_quarter             n=49  14.33%  main 1.57%, main won 49 of 49
+   year_ago                 n=49   3.72%  main 1.57%, main won 40 of 49
+   year_ago_x_growth        n=49   2.17%  main 1.57%, main won 34 of 49
+   avg_two_years            n=46   5.51%  main 1.60%, main won 44 of 46
+   year_ago_x_parcels       n=49   3.38%  main 1.57%, main won 32 of 49
+   counts_x_year_ago_price  n=49   3.23%  main 1.57%, main won 34 of 49
+   counts_x_last_price      n=49   1.96%  main 1.57%, main won 31 of 49
+   company_rest_of_year     n=48   2.20%  main 1.47%, main won 32 of 48
+   counts_x_company_price   n=48   1.73%  main 1.47%, main won 28 of 48
+   S1                       n=49   1.71%  main 1.57%, main won 4 of 49
+   S2                       n=49   1.84%  main 1.57%, main won 32 of 49
+   S3                       n=49   1.63%  main 1.57%, main won 11 of 49
+outside 2020 to 2023: 33 quarters, main 1.71%
+   last_quarter             n=33  14.53%  main 1.71%, main won 33 of 33
+   year_ago                 n=33   3.44%  main 1.71%, main won 27 of 33
+   year_ago_x_growth        n=33   1.67%  main 1.71%, main won 19 of 33
+   avg_two_years            n=30   5.04%  main 1.76%, main won 28 of 30
+   year_ago_x_parcels       n=33   3.55%  main 1.71%, main won 20 of 33
+   counts_x_year_ago_price  n=33   3.96%  main 1.71%, main won 27 of 33
+   counts_x_last_price      n=33   1.93%  main 1.71%, main won 20 of 33
+   company_rest_of_year     n=33   2.12%  main 1.71%, main won 22 of 33
+   counts_x_company_price   n=33   2.06%  main 1.71%, main won 20 of 33
+   S1                       n=33   1.88%  main 1.71%, main won 3 of 33
+   S2                       n=33   2.04%  main 1.71%, main won 24 of 33
+   S3                       n=33   1.58%  main 1.71%, main won 3 of 33
+last 8: 8 quarters, main 0.76%
+   last_quarter             n= 8  12.74%  main 0.76%, main won 8 of 8
+   year_ago                 n= 8   1.94%  main 0.76%, main won 7 of 8
+   year_ago_x_growth        n= 8   0.97%  main 0.76%, main won 4 of 8
+   avg_two_years            n= 8   2.60%  main 0.76%, main won 8 of 8
+   year_ago_x_parcels       n= 8   0.35%  main 0.76%, main won 1 of 8
+   counts_x_year_ago_price  n= 8   1.83%  main 0.76%, main won 7 of 8
+   counts_x_last_price      n= 8   1.54%  main 0.76%, main won 6 of 8
+   company_rest_of_year     n= 8   1.30%  main 0.76%, main won 5 of 8
+   counts_x_company_price   n= 8   0.92%  main 0.76%, main won 5 of 8
+   S1                       n= 8   0.74%  main 0.76%, main won 0 of 8
+   S2                       n= 8   1.06%  main 0.76%, main won 7 of 8
+   S3                       n= 8   0.41%  main 0.76%, main won 2 of 8
+2014 to 2019: 22 quarters, main 2.12%
+   last_quarter             n=22  15.25%  main 2.12%, main won 22 of 22
+   year_ago                 n=22   4.33%  main 2.12%, main won 18 of 22
+   year_ago_x_growth        n=22   2.06%  main 2.12%, main won 13 of 22
+   avg_two_years            n=19   6.72%  main 2.28%, main won 18 of 19
+   year_ago_x_parcels       n=22   5.04%  main 2.12%, main won 18 of 22
+   counts_x_year_ago_price  n=22   5.04%  main 2.12%, main won 18 of 22
+   counts_x_last_price      n=22   2.16%  main 2.12%, main won 13 of 22
+   company_rest_of_year     n=22   2.25%  main 2.12%, main won 14 of 22
+   counts_x_company_price   n=22   2.53%  main 2.12%, main won 14 of 22
+   S1                       n=22   2.35%  main 2.12%, main won 2 of 22
+   S2                       n=22   2.50%  main 2.12%, main won 15 of 22
+   S3                       n=22   2.12%  main 2.12%, main won 0 of 22
+2024 on: 11 quarters, main 0.88%
+   last_quarter             n=11  13.10%  main 0.88%, main won 11 of 11
+   year_ago                 n=11   1.67%  main 0.88%, main won 9 of 11
+   year_ago_x_growth        n=11   0.88%  main 0.88%, main won 6 of 11
+   avg_two_years            n=11   2.13%  main 0.88%, main won 10 of 11
+   year_ago_x_parcels       n=11   0.56%  main 0.88%, main won 2 of 11
+   counts_x_year_ago_price  n=11   1.80%  main 0.88%, main won 9 of 11
+   counts_x_last_price      n=11   1.47%  main 0.88%, main won 7 of 11
+   company_rest_of_year     n=11   1.84%  main 0.88%, main won 8 of 11
+   counts_x_company_price   n=11   1.13%  main 0.88%, main won 6 of 11
+   S1                       n=11   0.93%  main 0.88%, main won 1 of 11
+   S2                       n=11   1.13%  main 0.88%, main won 9 of 11
+   S3                       n=11   0.50%  main 0.88%, main won 3 of 11
+lead from the last count to the results, counted quarters: 20 to 34 days
+the hardest rival needs no count: known 85 to 96 days before the results
+without October to December 2017 and 2018: 1.29% v 1.52%, won 19 of 31
+without April 2015 to March 2016 (mailbox parcels start inside the average price): 1.67% v 1.56%, won 17 of 29
+
+== 3. The printed yen line (to March 2021)
+year to date it is 0.26% above volume x price on average, from 0.06% to 0.50%
+forecast from volume x price, scored on the yen line: 2.13% v 1.99%, won 11 of 22
+everything rebuilt on the yen line:                   2.15% v 1.89%, won 11 of 22
+   each rival on the yen line: {'last_quarter': '15.12%', 'year_ago': '4.22%', 'year_ago_x_growth': '1.89%', 'avg_two_years': '6.63%', 'year_ago_x_parcels': '5.05%', 'counts_x_year_ago_price': '5.05%', 'counts_x_last_price': '2.10%', 'company_rest_of_year': '2.17%', 'counts_x_company_price': '2.86%'}
+
+== 4. Can the counts and prices be worked back from periods.csv?
+with one quarter's parcel total known, 48 other quarterly totals come out within 0.05% on average (0.09% at most), average prices within 0.05% (0.10% at most)
+the same from out_first.txt: within 0.02% on average (0.03% at most)
+from the table in results.md (reported, ours): needs 5 known average prices, then the next 13 come out within 0.13%
