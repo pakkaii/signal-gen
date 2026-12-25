@@ -1,0 +1,29 @@
+
+== FROZEN
+same 15 quarters where R4 exists: {'MAIN': 27.32, 'V1': 24.69, 'R1': 47.49, 'R2': 23.06, 'R3': 118.9, 'R4': 20.56, 'R5': 24.62, 'R6': 30.12} MAIN closer than R4 in 6
+counted {'MAIN': 29.61, 'R1': 47.64, 'R2': 22.21, 'R3': 113.15, 'R4': 20.56, 'R5': 24.96, 'R6': 29.17, 'C': 29.74}
+last 8 {'MAIN': 16.63, 'R1': 43.63, 'R2': 31.79, 'R3': 200.61, 'R4': 24.29, 'R5': 25.51, 'R6': 19.68, 'C': 20.25}
+2024-2026 {'MAIN': 18.18, 'R1': 50.16, 'R2': 28.38, 'R3': 156.52, 'R4': 23.86, 'R5': 27.83, 'R6': 18.06, 'C': 19.89}
+MAIN minus R2: lead -7.40 points; leave one out: lowest -13.10 without 2024Q4, highest -0.99 without 2019Q3
+MAIN minus R4: lead -6.76 points; leave one out: lowest -11.08 without 2024Q4, highest -0.86 without 2019Q3
+MAIN minus R6: lead -0.44 points; leave one out: lowest -3.24 without 2019Q3, highest 2.81 without 2018Q4
+MAIN minus C: lead 0.12 points; leave one out: lowest -1.71 without 2019Q3, highest 3.19 without 2018Q4
+without 2019Q3: {'MAIN': 23.38, 'R1': 48.92, 'R2': 22.39, 'R3': 119.55, 'R4': 19.62, 'R5': 23.35, 'R6': 20.14, 'C': 21.67} wins vs R6 7 vs R2 6
+signs of the last eight misses (forecast above + / below -): - - - + + + - -
+
+== AMENDED
+same 15 quarters where R4 exists: {'MAIN': 17.09, 'V1': 15.64, 'R1': 47.49, 'R2': 23.06, 'R3': 118.9, 'R4': 20.56, 'R5': 24.62, 'R6': 19.5} MAIN closer than R4 in 8
+counted {'MAIN': 16.31, 'R1': 47.64, 'R2': 22.21, 'R3': 113.15, 'R4': 20.56, 'R5': 24.96, 'R6': 18.88, 'C': 19.47}
+last 8 {'MAIN': 16.63, 'R1': 43.63, 'R2': 31.79, 'R3': 200.61, 'R4': 24.29, 'R5': 25.51, 'R6': 19.68, 'C': 20.25}
+2024-2026 {'MAIN': 18.18, 'R1': 50.16, 'R2': 28.38, 'R3': 156.52, 'R4': 23.86, 'R5': 27.83, 'R6': 18.06, 'C': 19.89}
+MAIN minus R2: lead 5.90 points; leave one out: lowest 1.09 without 2024Q4, highest 7.68 without 2019Q2
+MAIN minus R4: lead 3.47 points; leave one out: lowest -0.13 without 2024Q4, highest 5.19 without 2025Q2
+MAIN minus R6: lead 2.56 points; leave one out: lowest 0.42 without 2019Q3, highest 3.93 without 2019Q2
+MAIN minus C: lead 3.15 points; leave one out: lowest 1.53 without 2019Q3, highest 4.23 without 2019Q2
+without 2019Q3: {'MAIN': 16.25, 'R1': 48.92, 'R2': 22.39, 'R3': 119.55, 'R4': 19.62, 'R5': 23.35, 'R6': 16.67, 'C': 17.78} wins vs R6 8 vs R2 8
+signs of the last eight misses (forecast above + / below -): - - - + + + - -
+
+lead in days: {'2018Q4': 43, '2019Q1': 22, '2019Q2': 22, '2019Q3': 21, '2024Q1': 26, '2024Q2': 26, '2024Q3': 27, '2024Q4': 42, '2025Q1': 26, '2025Q2': 23, '2025Q3': 22, '2025Q4': 42, '2026Q1': 22, '2026Q2': 21, '2026Q3': 21} min 21 median 23
+
+Chilean pesos per Argentine peso, ours against CCU's accounts
+2018Q3 15.923 16,01 | 2018Q4 18.408 18,43 | 2019Q1 15.679 15,65 | 2019Q2 15.984 15,99 | 2019Q3 12.652 12,64 | 2019Q4 12.571 12,50 | 2020Q1 13.214 13,22 | 2020Q2 11.655 11,66 | 2020Q3 10.295 10,35 | 2020Q4 8.4432 not read | 2021Q1 7.8152 7,85 | 2021Q2 7.6681 7,60 | 2021Q3 8.2080 8,22 | 2021Q4 8.2925 not read | 2022Q4 4.7930 not read | 2023Q1 3.8097 not read | 2023Q2 3.1228 not read | 2023Q3 2.5451 not read | 2023Q4 1.0897 not read | 2024Q1 1.1422 not read | 2024Q2 1.0328 not read | 2024Q3 0.9245 0,92 | 2024Q4 0.9655 not read | 2025Q1 0.8859 0,89 | 2025Q2 0.7729 not read | 2025Q3 0.6973 not read | 2025Q4 0.6189 not read | 2026Q1 0.6706 not read | 2026Q2 0.6218 not read | 2026Q3 0.6419 not read | 
