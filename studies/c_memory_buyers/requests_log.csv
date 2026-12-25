@@ -23,3 +23,12 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-25T20:43:05+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000047217/us-gaap/CostOfGoodsAndServicesSold.json,404,368,,
 2026-12-25T20:43:13+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000047217/us-gaap/GrossProfit.json,200,6207,,data/hp/GrossProfit.json
 2026-12-25T20:43:20+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000047217/us-gaap/SalesRevenueNet.json,404,357,,
+2026-12-25T20:46:38+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2407.pdf,200,229165,"Fri, 09 Aug 2024 08:33:06 GMT",data/boj/cgpi2407.pdf
+2026-12-25T20:46:48+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2410.pdf,200,230772,"Tue, 12 Nov 2024 08:32:25 GMT",data/boj/cgpi2410.pdf
+2026-12-25T20:46:58+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2509.pdf,200,220216,"Thu, 09 Oct 2025 08:59:39 GMT",data/boj/cgpi2509.pdf
+2026-12-25T20:47:09+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2512.pdf,200,285104,"Wed, 14 Jan 2026 09:34:56 GMT",data/boj/cgpi2512.pdf
+2026-12-25T20:47:19+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2601.pdf,200,231988,"Tue, 10 Feb 2026 08:29:15 GMT",data/boj/cgpi2601.pdf
+2026-12-25T20:47:29+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2602.pdf,200,230025,"Tue, 10 Mar 2026 08:08:04 GMT",data/boj/cgpi2602.pdf
+2026-12-25T20:47:39+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2604.pdf,200,232065,"Thu, 14 May 2026 08:30:57 GMT",data/boj/cgpi2604.pdf
+2026-12-25T20:47:50+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2607.pdf,200,223177,"Wed, 12 Aug 2026 08:59:16 GMT",data/boj/cgpi2607.pdf
+2026-12-25T20:48:43+00:00,www.stat-search.boj.or.jp,GET,https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=csv&lang=en&db=PR01&startDate=202401&code=PRCG20_2500820001,200,7071,,data/boj/group.csv

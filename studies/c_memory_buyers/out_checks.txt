@@ -1,0 +1,75 @@
+1. Lenovo: our forecast differs from last quarter in 10 of 54 counted quarters; there we won 6 and missed by 0.902 against 0.890
+
+2. Straight line through all quarters (slope in margin points per 10% (log) memory rise; needs to be NEGATIVE for the idea; t = slope / its error)
+  lenovo  all          one and two quarters back: -0.02 (t -0.2, correlation -0.02, n 83); lag 0: +0.05 (t +0.5,; lag 1: +0.01 (t +0.1,; lag 2: -0.03 (t -0.3,; lag 3: +0.18 (t +1.4,
+  lenovo  before 2020  one and two quarters back: +0.04 (t +0.2, correlation +0.03, n 56); lag 0: +0.02 (t +0.1,; lag 1: -0.00 (t -0.0,; lag 2: +0.07 (t +0.4,; lag 3: +0.34 (t +1.8,
+  lenovo  2024 on      one and two quarters back: -0.01 (t -0.1, correlation -0.02, n 11); lag 0: +0.18 (t +1.4,; lag 1: +0.05 (t +0.3,; lag 2: -0.06 (t -0.5,; lag 3: -0.07 (t -0.3,
+  hp      all          one and two quarters back: -0.28 (t -1.8, correlation -0.27, n 43); lag 0: -0.12 (t -0.8,; lag 1: -0.22 (t -1.5,; lag 2: -0.28 (t -1.9,; lag 3: -0.16 (t -0.8,
+  hp      before 2020  one and two quarters back: +0.02 (t +0.1, correlation +0.02, n 15); lag 0: -0.04 (t -0.1,; lag 1: +0.09 (t +0.3,; lag 2: -0.06 (t -0.2,; lag 3: -0.07 (t -0.2,
+  hp      2024 on      one and two quarters back: -0.28 (t -1.5, correlation -0.43, n 12); lag 0: +0.10 (t +0.5,; lag 1: -0.14 (t -0.8,; lag 2: -0.33 (t -2.1,; lag 3: -0.24 (t -1.1,
+  xiaomi  all          one and two quarters back: -0.33 (t -1.5, correlation -0.26, n 34); lag 0: -0.23 (t -1.2,; lag 1: -0.34 (t -1.8,; lag 2: -0.20 (t -1.0,; lag 3: -0.03 (t -0.1,
+  xiaomi  before 2020  one and two quarters back: -0.29 (t -0.2, correlation -0.08, n 7); lag 0: -1.97 (t -1.1,; lag 1: -0.54 (t -0.4,; lag 2: -0.01 (t -0.0,; lag 3: +0.23 (t +0.1,
+  xiaomi  2024 on      one and two quarters back: +0.13 (t +0.5, correlation +0.16, n 11); lag 0: +0.17 (t +0.8,; lag 1: -0.05 (t -0.2,; lag 2: +0.23 (t +1.1,; lag 3: +0.68 (t +2.1,
+  Change on a year ago against the memory change over the four quarters ending one quarter back (takes out the season):
+  lenovo  +0.06 (t +1.0, correlation +0.11, n 81)
+  hp      -0.21 (t -3.4, correlation -0.48, n 40)
+  xiaomi  -0.55 (t -4.2, correlation -0.62, n 31)
+
+3. Same rule without the floor at zero (slope of any sign), and with other lags, Lenovo counted quarters; last quarter misses by 0.769
+  one and two back  floor: miss 0.771, won 6 of 54; no floor: miss 0.792, won 28 of 54
+  lag 0 only        floor: miss 0.774, won 5 of 54; no floor: miss 0.814, won 25 of 54
+  lag 1 only        floor: miss 0.772, won 6 of 54; no floor: miss 0.778, won 24 of 54
+  lag 2 only        floor: miss 0.771, won 3 of 54; no floor: miss 0.800, won 25 of 54
+  lag 3 only        floor: miss 0.769, won 0 of 54; no floor: miss 0.816, won 23 of 54
+
+4. Whole verdict rule with each counted quarter left out in turn:
+  Lenovo: {'worth building': 0, 'build with caution': 0, 'skip': 54}
+  hp: {'worth building': 0, 'build with caution': 0, 'skip': 23}
+  xiaomi: {'worth building': 0, 'build with caution': 0, 'skip': 14}
+
+5. Random noise in the monthly index (first prints differ from today's figures); 200 trials each, Lenovo:
+  noise 2%: wins 2 to 15, miss 0.770 to 0.778, skip in 200 of 200
+  noise 5%: wins 0 to 26, miss 0.769 to 0.785, skip in 200 of 200
+
+6. Memory price surges and slumps in the quarterly index (2020 base): turn = 10% back from the peak; surge = 25% or more up from the low
+  200903 to 201006: +29%
+  201206 to 201412: +29%
+  201606 to 201803: +48%
+  202012 to 202112: +30%
+  202312 to 202409: +40%
+  202503 to 202609: +390%
+
+7. Same-quarter margin moves in the 2025-26 surge (first print, points):
+  lenovo: 15.4 (202509) to 16.0 (202609)
+  hp: 20.5 (202507) to 17.5 (202610)
+  xiaomi: 11.5 (202506) to 9.2 (202609)
+
+8. Days from the forecast day (day after last quarter's results) to the results, Lenovo counted quarters:
+  shortest 75, middle 90, longest 112
+
+9. First print against today's figure, import group 'Electric and electronic products', contract currency, monthly change in % (the memory item itself has no first prints)
+  202407: first +0.5, today +0.2
+  202410: first +0.3, today -0.1
+  202509: first -0.2, today +0.0
+  202512: first +2.1, today +1.7
+  202601: first +4.6, today +5.8
+  202602: first +0.5, today +0.7
+  202604: first +1.8, today +2.5
+  202607: first +3.8, today +4.8
+  average gap +0.27, average size 0.55
+
+10. Shared slope (S3) on Lenovo with one of the other companies left out:
+  without hp: miss 0.794, won 7 of 54 -> skip
+  without xiaomi: miss 0.780, won 7 of 54 -> skip
+
+11. The change-on-a-year-ago line of part 2, HP and Xiaomi, harder looks (four-quarter sums overlap, so the t values in part 2 are too big):
+  lenovo  outside 2020-23: +0.07 (t +1.0, correlation +0.12, n 65)
+          every fourth quarter only: -0.02 (t -0.2, correlation -0.05, n 21); +0.17 (t +1.1, correlation +0.25, n 20); +0.15 (t +0.8, correlation +0.18, n 20); +0.07 (t +0.6, correlation +0.14, n 20)
+  hp      outside 2020-23: -0.17 (t -3.8, correlation -0.63, n 24)
+          every fourth quarter only: -0.31 (t -2.9, correlation -0.71, n 10); -0.24 (t -1.6, correlation -0.50, n 10); -0.14 (t -0.8, correlation -0.26, n 10); -0.23 (t -2.5, correlation -0.66, n 10)
+  xiaomi  outside 2020-23: -0.31 (t -2.6, correlation -0.59, n 15)
+          every fourth quarter only: -0.97 (t -3.7, correlation -0.83, n 8); -0.40 (t -2.0, correlation -0.63, n 8); -0.40 (t -1.5, correlation -0.51, n 8); -1.11 (t -2.8, correlation -0.79, n 7)
+
+12. Live: Lenovo, October-December 2026
+  last 16.01, x +25.7, own slope +0.0016 (floor 0), forecast 15.97; with the shared slope 0.0192: 15.52
+  year ago 15.08, average of four 16.00
