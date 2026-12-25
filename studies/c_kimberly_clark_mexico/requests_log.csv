@@ -1,0 +1,10 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T20:51:04+00:00,www.kimberly-clark.com.mx,GET,https://www.kimberly-clark.com.mx/robots.txt,403,3000,,
+2026-12-25T20:51:08+00:00,www.bmv.com.mx,GET,https://www.bmv.com.mx/robots.txt,200,0,,
+2026-12-25T20:51:24+00:00,www.bmv.com.mx,GET,https://www.bmv.com.mx/es/aviso-legal,200,61595,,data/terms/bmv_aviso.html
+2026-12-25T20:51:34+00:00,stivconsultas.cnbv.gob.mx,GET,https://stivconsultas.cnbv.gob.mx/robots.txt,"ERR URLError(gaierror(11001, 'getaddrinfo failed'))",0,,
+2026-12-25T20:51:57+00:00,stivconsultasexternas.cnbv.gob.mx,GET,https://stivconsultasexternas.cnbv.gob.mx/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
+2026-12-25T20:52:02+00:00,www.biva.mx,GET,https://www.biva.mx/robots.txt,403,862,,
+2026-12-25T20:52:16+00:00,stivconsultasexternas.cnbv.gob.mx,GET,https://stivconsultasexternas.cnbv.gob.mx/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
+2026-12-25T20:52:16+00:00,www.otcmarkets.com,GET,https://www.otcmarkets.com/robots.txt,403,386,,
+2026-12-25T20:52:26+00:00,stivconsultasexternas.cnbv.gob.mx,GET,https://stivconsultasexternas.cnbv.gob.mx/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
