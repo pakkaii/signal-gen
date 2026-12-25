@@ -1,0 +1,92 @@
+ 348 firm-periods, 228 counted; misses in points of margin, average over firms
+
+VERDICT                            us 2.41 v 1.78 (price_lag_year), won 86/228 = 38%, last 8 42%, firms 0/10, stories 0/6 -> skip
+
+Average miss of every version, counted:
+price_lag_year    1.783
+price_gap         1.822
+last              1.851
+flat60            1.865
+flat_chosen       1.872
+price_lag         1.878
+price_gap_year    1.916
+price_gap_pool    1.928
+B_slope           1.988
+flat30            1.998
+avg_year          1.998
+flat90            2.051
+C_dollar          2.232
+avg4              2.244
+flat120           2.386
+A_last            2.404
+main              2.410
+year_ago          2.462
+trend             2.689
+flat180           3.071
+flat270           3.733
+
+By firm
+                   us            hard  them  wins   n  ratio  beats   story
+firm                                                                      
+coffee_holding  4.30  price_gap_pool  3.87    15  39   1.11  False  coffee
+envela          2.35       price_gap  2.13    15  39   1.10  False    gold
+fountain_set    2.42  price_lag_year  1.63     4  15   1.48  False  cotton
+houston_wire    1.70  price_lag_year  0.75     6  28   2.26  False  copper
+jiangnan        3.27            last  0.82     1  12   3.99  False  copper
+leoch           1.52  price_gap_pool  1.21     6  17   1.25  False    lead
+olympic         1.99  price_lag_year  1.01     7  35   1.97  False   steel
+russel          1.13  price_lag_year  1.03     7  15   1.09  False   steel
+texhong         1.90       price_lag  1.55     8  19   1.23  False  cotton
+weiqiao         3.52       price_gap  2.08     1   9   1.69  False  cotton
+
+By price story
+         firms  ratio  wins   n  beats
+story                                
+coffee      1   1.11    15  39  False
+copper      2   3.12     7  40  False
+cotton      3   1.47    13  43  False
+gold        1   1.10    15  39  False
+lead        1   1.25     6  17  False
+steel       2   1.53    14  50  False
+
+Wins of the main formula against each rival, counted: {'last': '91/228', 'year_ago': '120/228', 'avg4': '109/228', 'avg_year': '102/228', 'trend': '127/228', 'price_lag': '94/228', 'price_lag_year': '86/228', 'price_gap': '84/228', 'price_gap_year': '85/228', 'price_gap_pool': '85/228', 'flat_chosen': '84/228'}
+without the rival that uses our signal us 2.41 v 1.78 (price_lag_year), won 86/228 = 38%, last 8 42%, firms 0/10, stories 0/6 -> skip
+without the periods seen           us 2.43 v 1.80 (price_lag_year), won 84/226 = 37%, last 8 42%, firms 0/10, stories 0/6 -> skip
+before 2020                        us 2.31 v 1.73 (price_gap), won 63/175 = 36%, last 8 36%, firms 1/10, stories 0/6 -> skip
+2024 on                            us 2.59 v 2.12 (price_lag_year), won 25/53 = 47%, last 8 50%, firms 0/7, stories 0/5 -> skip
+2020 to 2023 (not counted)         us 3.12 v 2.58 (price_gap_year), won 45/106 = 42%, last 8 41%, firms 1/10, stories 0/6 -> skip
+all                                us 2.61 v 2.09 (price_lag_year), won 133/348 = 38%, last 8 42%, firms 1/10, stories 0/6 -> skip
+
+Own stock days against other versions, same rule:
+A_last                             us 2.40 v 1.78 (price_lag_year), won 92/228 = 40%, last 8 40%, firms 0/10, stories 0/6 -> skip
+B_slope                            us 1.99 v 1.78 (price_lag_year), won 97/228 = 43%, last 8 49%, firms 0/10, stories 0/6 -> skip
+C_dollar                           us 2.23 v 1.78 (price_lag_year), won 98/228 = 43%, last 8 40%, firms 1/10, stories 0/6 -> skip
+flat30                             us 2.00 v 1.78 (price_lag_year), won 99/228 = 43%, last 8 55%, firms 0/10, stories 0/6 -> skip
+flat60                             us 1.87 v 1.78 (price_lag_year), won 98/228 = 43%, last 8 41%, firms 1/10, stories 0/6 -> skip
+flat90                             us 2.05 v 1.78 (price_lag_year), won 98/228 = 43%, last 8 46%, firms 2/10, stories 0/6 -> skip
+flat120                            us 2.39 v 1.78 (price_lag_year), won 84/228 = 37%, last 8 41%, firms 0/10, stories 0/6 -> skip
+flat180                            us 3.07 v 1.78 (price_lag_year), won 72/228 = 32%, last 8 34%, firms 0/10, stories 0/6 -> skip
+flat270                            us 3.73 v 1.78 (price_lag_year), won 53/228 = 23%, last 8 22%, firms 0/10, stories 0/6 -> skip
+
+Leaving out one at a time, whole rule:
+without olympic                    us 2.46 v 1.87 (price_lag_year), won 79/193 = 41%, last 8 46%, firms 0/9, stories 0/6 -> skip
+without russel                     us 2.55 v 1.87 (price_lag_year), won 79/213 = 37%, last 8 40%, firms 0/9, stories 0/6 -> skip
+without houston_wire               us 2.49 v 1.90 (price_lag_year), won 80/200 = 40%, last 8 43%, firms 0/9, stories 0/6 -> skip
+without jiangnan                   us 2.31 v 1.82 (price_lag_year), won 82/216 = 38%, last 8 44%, firms 0/9, stories 0/6 -> skip
+without coffee_holding             us 2.20 v 1.51 (price_lag_year), won 69/189 = 37%, last 8 40%, firms 0/9, stories 0/5 -> skip
+without envela                     us 2.42 v 1.72 (price_lag_year), won 64/189 = 34%, last 8 39%, firms 0/9, stories 0/5 -> skip
+without texhong                    us 2.47 v 1.77 (price_lag_year), won 77/209 = 37%, last 8 40%, firms 0/9, stories 0/6 -> skip
+without weiqiao                    us 2.29 v 1.74 (price_lag_year), won 84/219 = 38%, last 8 44%, firms 0/9, stories 0/6 -> skip
+without fountain_set               us 2.41 v 1.80 (price_lag_year), won 82/213 = 38%, last 8 44%, firms 0/9, stories 0/6 -> skip
+without leoch                      us 2.51 v 1.83 (price_lag_year), won 78/211 = 37%, last 8 43%, firms 0/9, stories 0/5 -> skip
+without coffee                     us 2.20 v 1.51 (price_lag_year), won 69/189 = 37%, last 8 40%, firms 0/9, stories 0/5 -> skip
+without copper                     us 2.39 v 1.96 (price_lag_year), won 76/188 = 40%, last 8 45%, firms 0/8, stories 0/5 -> skip
+without cotton                     us 2.32 v 1.72 (last), won 70/185 = 38%, last 8 36%, firms 0/7, stories 0/5 -> skip
+without gold                       us 2.42 v 1.72 (price_lag_year), won 64/189 = 34%, last 8 39%, firms 0/9, stories 0/5 -> skip
+without lead                       us 2.51 v 1.83 (price_lag_year), won 78/211 = 37%, last 8 43%, firms 0/9, stories 0/5 -> skip
+without steel                      us 2.62 v 1.97 (price_gap), won 70/178 = 39%, last 8 33%, firms 0/8, stories 0/5 -> skip
+one calendar quarter out: {'skip': 39} ; ratio of misses from 1.319 to 1.414 ; other verdicts: []
+
+right direction against last period: 134/228 ; lead days: shortest 18 middle 35.0 ; average stock days {'coffee_holding': 69.0, 'envela': 68.0, 'fountain_set': 84.0, 'houston_wire': 118.0, 'jiangnan': 133.0, 'leoch': 84.0, 'olympic': 95.0, 'russel': 101.0, 'texhong': 94.0, 'weiqiao': 166.0}
+usual move from period to period, points: {'coffee_holding': 4.61, 'envela': 2.13, 'fountain_set': 1.8, 'houston_wire': 0.83, 'jiangnan': 0.82, 'leoch': 1.23, 'olympic': 1.17, 'russel': 1.29, 'texhong': 2.43, 'weiqiao': 2.21}
+slope fitted on earlier periods, last value: 0.51 ; flat ages chosen: {60.0: 216, 90.0: 12}
