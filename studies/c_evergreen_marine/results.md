@@ -33,6 +33,16 @@
 
 The three share one freight cycle, so this is about one test. By our fixed rule, the side companies cannot change the verdict.
 
+## Corrections by the reviewer, 26 December 2026
+
+No table above was changed and the verdict stands.
+
+- **Two fuel shares were not in print on the day.** The slides filed under 15 March 2024 and 15 March 2026 hold April data, so they came out after our 11 April forecasts. With the older shares, our miss is 3.85 points, not 3.86, still 17 of 33.
+- **"Knowing revenue helps a lot" is too broad.** It rests on 2024 to 2026. In 2014 to 2019 our formula missed by 3.90 points and last quarter's margin by 3.69.
+- **The hardest simple forecast also uses the early revenue.** It is a better use of the same signal, not a forecast without it.
+- **A purchase was not mentioned.** Evergreen bought Hatsu Marine (Hong Kong) in December 2018. Without that quarter: 3.71 against 3.20, 17 of 32.
+- **One date was two days late.** The 2025 report is dated 13 March 2026, not 15 March.
+
 ## The method
 
 **Margin = 1 - last quarter's costs in US dollars, with the fuel part moved by the oil price, over this quarter's revenue in US dollars.** Nothing is fitted. Four versions were tried, all fixed beforehand.
@@ -66,7 +76,7 @@ Forecast on the 11th of the month after the quarter.
 | First three of the year | 30 to 34 |
 | October to December | 61 to 79 |
 
-Five Evergreen dates were read in the reports. The others are Quartr's event dates or legal deadlines, so those leads are approximate.
+Four Evergreen dates were read in the reports (corrected 26 December 2026; this said five). The others are Quartr's event dates or legal deadlines, so those leads are approximate.
 
 ## Next
 

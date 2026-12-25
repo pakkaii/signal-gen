@@ -1,0 +1,140 @@
+1. REBUILD against periods.csv
+  752 values compared, 0 differ, 0 present on one side only, 0 rows not rebuilt
+
+2. EVERGREEN, main formula against each rival (all counted quarters)
+  last_quarter                                n=33  miss  3.86 against  5.76   won 20
+  year_ago                                    n=33  miss  3.86 against  9.83   won 25
+  last_plus_change                            n=33  miss  3.86 against  6.83   won 22
+  obvious                                     n=33  miss  3.86 against  4.50   won 17
+  part_moving                                 n=33  miss  3.86 against  3.26   won 17
+  against part_moving, by group
+    counted                                   n=33  miss  3.86 against  3.26   won 17
+    last 8                                    n= 8  miss  3.10 against  3.40   won 5
+    2014 to 2019                              n=22  miss  3.90 against  3.14   won 11
+    2024 on                                   n=11  miss  3.77 against  3.50   won 6
+    unseen                                    n=23  miss  4.07 against  3.09   won 11
+    2020 to 2023, not counted                 n= 8  miss  4.21 against  4.39   won 3
+  wan_hai, obvious                            n=13  miss  2.20 against  3.48   won 10
+  wan_hai, part_moving                        n=11  miss  2.11 against  3.07   won 7
+  yang_ming, obvious                          n=10  miss  3.21 against  3.78   won 4
+  yang_ming, part_moving                      n=10  miss  3.21 against  2.48   won 4
+
+3. THE RIVAL ITSELF (information only): costs partly moving with KNOWN revenue, against forecasts without early revenue
+  last_quarter
+    counted                                   n=33  miss  3.26 against  5.76   won 22
+    last 8                                    n= 8  miss  3.40 against  8.65   won 7
+    2014 to 2019                              n=22  miss  3.14 against  3.69   won 12
+    2024 on                                   n=11  miss  3.50 against  9.91   won 10
+    unseen                                    n=23  miss  3.09 against  4.21   won 13
+    2020 to 2023, not counted                 n= 8  miss  4.39 against  5.05   won 4
+  year_ago
+    counted                                   n=33  miss  3.26 against  9.83   won 25
+    last 8                                    n= 8  miss  3.40 against 14.47   won 7
+    2014 to 2019                              n=22  miss  3.14 against  7.23   won 16
+    2024 on                                   n=11  miss  3.50 against 15.03   won 9
+    unseen                                    n=23  miss  3.09 against  7.46   won 17
+    2020 to 2023, not counted                 n= 8  miss  4.39 against 26.39   won 6
+  last_plus_change
+    counted                                   n=33  miss  3.26 against  6.83   won 21
+    last 8                                    n= 8  miss  3.40 against 12.73   won 7
+    2014 to 2019                              n=22  miss  3.14 against  4.57   won 11
+    2024 on                                   n=11  miss  3.50 against 11.36   won 10
+    unseen                                    n=23  miss  3.09 against  4.73   won 12
+    2020 to 2023, not counted                 n= 8  miss  4.39 against  6.75   won 4
+  r_avg2_margin
+    counted                                   n=33  miss  3.26 against  6.52   won 25
+    last 8                                    n= 8  miss  3.40 against  8.86   won 7
+    2014 to 2019                              n=22  miss  3.14 against  4.37   won 15
+    2024 on                                   n=11  miss  3.50 against 10.82   won 10
+    unseen                                    n=23  miss  3.09 against  5.02   won 16
+    2020 to 2023, not counted                 n= 8  miss  4.39 against  7.55   won 5
+  r_avg4_margin
+    counted                                   n=33  miss  3.26 against  7.23   won 23
+    last 8                                    n= 8  miss  3.40 against  9.40   won 6
+    2014 to 2019                              n=22  miss  3.14 against  5.14   won 15
+    2024 on                                   n=11  miss  3.50 against 11.42   won 8
+    unseen                                    n=23  miss  3.09 against  5.69   won 16
+    2020 to 2023, not counted                 n= 8  miss  4.39 against 14.95   won 6
+  main formula and the obvious version against last_quarter
+    MAIN, counted                             n=33  miss  3.86 against  5.76   won 20
+    MAIN, last 8                              n= 8  miss  3.10 against  8.65   won 7
+    MAIN, 2014 to 2019                        n=22  miss  3.90 against  3.69   won 11
+    MAIN, 2024 on                             n=11  miss  3.77 against  9.91   won 9
+    obvious, counted                          n=33  miss  4.50 against  5.76   won 15
+    obvious, last 8                           n= 8  miss  4.56 against  8.65   won 5
+    obvious, 2014 to 2019                     n=22  miss  4.55 against  3.69   won 8
+    obvious, 2024 on                          n=11  miss  4.41 against  9.91   won 7
+    S3_volume, counted                        n=33  miss  3.20 against  5.76   won 20
+    S3_volume, last 8                         n= 8  miss  2.87 against  8.65   won 8
+    S3_volume, 2014 to 2019                   n=22  miss  3.06 against  3.69   won 10
+    S3_volume, 2024 on                        n=11  miss  3.47 against  9.91   won 10
+  wan_hai: part_moving against last_quarter   n=11  miss  3.07 against  9.30   won 9
+  wan_hai: part_moving against year_ago       n=11  miss  3.07 against 18.92   won 10
+  yang_ming: part_moving against last_quarter n=10  miss  2.48 against  9.84   won 8
+  yang_ming: part_moving against year_ago     n=10  miss  2.48 against 21.32   won 9
+  slope b used: 2014Q2:0.31 2014Q3:0.24 2014Q4:0.21 2015Q1:0.17 2015Q2:0.39 2015Q3:0.37 2015Q4:0.26 2016Q1:0.33 2016Q2:0.37 2016Q3:0.34 2016Q4:0.38 2017Q1:0.39 2017Q2:0.40 2017Q3:0.47 2017Q4:0.51 2018Q1:0.46 2018Q2:0.46 2018Q3:0.48 2018Q4:0.50 2019Q2:0.57 2019Q3:0.57 2019Q4:0.58 2024Q1:0.21 2024Q2:0.24 2024Q3:0.23 2024Q4:0.21 2025Q1:0.19 2025Q2:0.19 2025Q3:0.20 2025Q4:0.21 2026Q1:0.21 2026Q2:0.21 2026Q3:0.22
+  part_moving against last_quarter, leave one out: miss gap -2.72 to -2.08; wins of 32: [21, 22]
+
+4. HARDER SIMPLE FORECASTS nobody named, main formula against each
+  r_half_moving                               n=33  miss  3.86 against  3.16   won 18
+  r_mid_last_obvious                          n=33  miss  3.86 against  3.18   won 17
+  r_avg2_cost                                 n=33  miss  3.86 against  4.86   won 20
+  r_avg2_margin                               n=33  miss  3.86 against  6.52   won 21
+  r_avg4_margin                               n=33  miss  3.86 against  7.23   won 22
+
+5. LEASE CHANGE (January to March 2019)
+  with 2019Q1 counted                         n=34  miss  3.91 against  3.29   won 17
+  2019Q1 pair left out of the slopes          n=33  miss  3.86 against  3.27   won 17
+    same, volume version                      n=33  miss  3.20 against  3.27   won 16
+  without 2019Q2 to Q4 as well                n=30  miss  3.98 against  3.44   won 15
+  without 2018Q4 (purchase of Hatsu HK)       n=32  miss  3.71 against  3.20   won 17
+  2019Q1: actual 7.47, main 1.64, part_moving 3.19. Rise in finance costs on a year before (1,334,684 less 380,014) = 2.1 points of revenue
+
+6. FUEL SHARES NOT IN PRINT ON THE DAY (two decks moved to 16 April)
+  evergreen 2024Q1: share 0.22 to 0.19, main 33.86 to 33.63, actual 21.38
+  evergreen 2026Q1: share 0.21 to 0.22, main 17.03 to 17.02, actual 15.47
+  evergreen, corrected, against part_moving   n=33  miss  3.85 against  3.26   won 17
+  evergreen, corrected, against obvious       n=33  miss  3.85 against  4.50   won 17
+  wan_hai 2024Q1: share 0.22 to 0.19, main 13.86 to 13.57, actual 12.45
+  wan_hai 2026Q1: share 0.21 to 0.22, main 22.96 to 22.96, actual 22.76
+  wan_hai, corrected, against part_moving     n=11  miss  2.08 against  3.07   won 7
+  wan_hai, corrected, against obvious         n=13  miss  2.18 against  3.48   won 10
+  yang_ming 2026Q1: share 0.21 to 0.22, main 7.15 to 7.15, actual 7.30
+  yang_ming, corrected, against part_moving   n=10  miss  3.21 against  2.48   won 4
+  yang_ming, corrected, against obvious       n=10  miss  3.21 against  3.78   won 4
+  evergreen last 8, corrected                 n= 8  miss  3.10 against  3.40   won 5
+  evergreen volume version, corrected         n=33  miss  3.19 against  3.26   won 16
+
+7. FRAGILITY
+  leave one out, verdict words: {'skip': 33}  smallest gap 0.43 points behind
+  leave two out: {'skip': 528}
+  oil lag 0 months (0 needs a later print)    n=33  miss  4.08 against  3.26   won 16
+  oil lag 1 months (0 needs a later print)    n=33  miss  3.86 against  3.26   won 17
+  oil lag 2 months (0 needs a later print)    n=33  miss  3.82 against  3.26   won 18
+  oil lag 3 months (0 needs a later print)    n=33  miss  4.06 against  3.26   won 16
+  fuel share x 0.5                            n=33  miss  3.98 against  3.26   won 19
+  fuel share x 0.75                           n=33  miss  3.88 against  3.26   won 19
+  fuel share x 1.25                           n=33  miss  3.93 against  3.26   won 15
+  fuel share x 1.5                            n=33  miss  4.01 against  3.26   won 16
+  rival with b fixed at 0.1                   n=33  miss  3.86 against  3.98   won 16
+  rival with b fixed at 0.2                   n=33  miss  3.86 against  3.68   won 16
+  rival with b fixed at 0.3                   n=33  miss  3.86 against  3.43   won 17
+  rival with b fixed at 0.4                   n=33  miss  3.86 against  3.28   won 17
+  rival with b fixed at 0.5                   n=33  miss  3.86 against  3.16   won 18
+  rival with b fixed at 0.6                   n=33  miss  3.86 against  3.37   won 18
+  verdict word for the frozen side versions against the same rival: {'S1_fuel_only': 'skip', 'S2_dollar_only': 'skip', 'S3_volume': 'skip'}
+  word part_moving would have earned against the forecasts without early revenue (AFTER the fact, not a verdict): {'last_quarter': 'caution', 'year_ago': 'worth building', 'last_plus_change': 'caution', 'r_avg2_margin': 'worth building'}
+
+8. MONTHLY REVENUE against reported revenue
+  2026-12-17 evergreen  month 11511: Jan-Nov less Oct and Nov 338,448,554 against reported nine months 338,448,554, gap 0. Last year: Jan-Oct 320,705,108 less reported nine months leaves October 27,330,016; full year less Jan-Nov leaves December 30,730,337
+  2026-12-17 yang_ming  month 11511: Jan-Nov less Oct and Nov 148,730,583 against reported nine months 148,730,584, gap -1. Last year: Jan-Oct 137,799,879 less reported nine months leaves October 11,534,406; full year less Jan-Nov leaves December 13,044,440
+  2026-12-17 wan_hai    month 11511: Jan-Nov less Oct and Nov 136,156,345 against reported nine months 136,156,344, gap 1. Last year: Jan-Oct 117,419,297 less reported nine months leaves October 10,447,720; full year less Jan-Nov leaves December 12,079,016
+  2026-12-24 evergreen  month 11511: Jan-Nov less Oct and Nov 338,448,554 against reported nine months 338,448,554, gap 0. Last year: Jan-Oct 320,705,108 less reported nine months leaves October 27,330,016; full year less Jan-Nov leaves December 30,730,337
+  2026-12-24 yang_ming  month 11511: Jan-Nov less Oct and Nov 148,730,583 against reported nine months 148,730,584, gap -1. Last year: Jan-Oct 137,799,879 less reported nine months leaves October 11,534,406; full year less Jan-Nov leaves December 13,044,440
+  2026-12-24 wan_hai    month 11511: Jan-Nov less Oct and Nov 136,156,345 against reported nine months 136,156,344, gap 1. Last year: Jan-Oct 117,419,297 less reported nine months leaves October 10,447,720; full year less Jan-Nov leaves December 12,079,016
+
+9. DATES
+  leads Jan-Sep 30 34  Oct-Dec 61 79
+  dates marked as read in the report: ['2018Q3', '2024Q2', '2025Q2', '2026Q3']
+  report dates that fall on a weekend: [('evergreen', '2025Q4', '2026-03-15'), ('wan_hai', '2020Q3', '2020-11-14'), ('wan_hai', '2021Q2', '2021-08-14'), ('wan_hai', '2021Q3', '2021-11-14'), ('wan_hai', '2022Q2', '2022-08-14')]
+  latest H.10 year/quarter read (2026, 4)  latest oil month (2026, 11)
