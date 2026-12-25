@@ -1,0 +1,41 @@
+--- right directions against last quarter, outside 2020-23
+  main                      44 of 46
+  company next, updated     39 of 46
+  price change fitted       44 of 46
+--- right sign (gain or loss), quarters of at least 20 either way
+  main                      35 of 37
+  company next, updated     30 of 37
+  price change fitted       35 of 37
+--- average error with sign (forecast less reported) -11.7 ; January to March only -36.9 ; other quarters -3.8
+  quarter 1 12 ours 31.8 company updated 38.8 price change 34.4
+  quarter 2 12 ours 18.4 company updated 61.8 price change 21.3
+  quarter 3 11 ours 33.2 company updated 44.1 price change 33.9
+  quarter 4 11 ours 48.2 company updated 28.8 price change 51.9
+--- slope in use: {'2011-04': 0.87, '2012-04': 0.87, '2013-04': 0.71, '2014-04': 0.7, '2015-04': 0.71, '2016-04': 0.82, '2017-04': 0.82, '2018-04': 0.82, '2019-04': 0.82, '2020-04': 0.71, '2021-04': 0.71, '2022-04': 0.68, '2023-04': 0.57, '2024-04': 0.57, '2025-04': 0.55, '2026-04': 0.57} last 0.57
+--- lead: days 1 to 21 middle 7.0
+--- leaving out one quarter at a time: advantage over the rival, percent
+  company next, updated     all 25.4  lowest 21.4 without 2015-10..12  highest 29.6 without 2017-01..03
+  price change fitted       all 7.1  lowest 4.4 without 2013-01..03  highest 9.0 without 2018-01..03
+--- without the year April 2015 to March 2016 (oil collapse):
+  last quarter                                    73.8 ours   31.8 won 33 of 42
+  year ago                                       105.0 ours   31.8 won 38 of 42
+  zero                                            60.0 ours   31.8 won 29 of 42
+  average of last 4                               73.5 ours   31.8 won 35 of 42
+  last + last change                             105.1 ours   31.8 won 32 of 42
+  company forecast, spread evenly                 52.6 ours   31.8 won 25 of 42
+  company forecast, all in next quarter           53.9 ours   31.8 won 27 of 42
+  company forecast even, oil and yen updated      43.4 ours   31.8 won 25 of 42
+  company forecast next, oil and yen updated      41.2 ours   31.8 won 23 of 42
+  price change, delay and slope fitted            33.9 ours   31.8 won 23 of 42
+  company April-September forecast                52.5 ours   23.6 won 8 of 10
+  the same, oil and yen updated                   45.1 ours   23.6 won 8 of 10
+--- both 40 days early (third month = second), against the company updated the same way
+  ours 35.1 company as printed 54.2 won 28 | company with full oil and yen 43.7 won 26
+--- noise test: customs prices off by 1 percent at random each month, 200 times
+  ours: from 30.4 to 35.3 | advantage over price change 10% or more in 44 of 200; ahead at all in 180
+--- half and half: main with the company's updated forecast 25.9 (seen after the score, not a result)
+--- luck: chance of the wins by coin toss, against company updated
+   25 of 46 0.33
+--- ordinary profit (whole company), year to date as printed; same quarter a year ago + change in the lag
+  quarters 33 | year ago 124.5 | with our lag forecast 77.9 won 27 | with the lag known exactly 80.1
+--- right about the direction of ordinary profit on the year: 28 of 33
