@@ -1,0 +1,77 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T18:33:49+00:00,www.census.gov,GET,https://www.census.gov/robots.txt,200,1301,"Wed, 23 Dec 2026 21:39:44 GMT",
+2026-12-25T18:34:00+00:00,www.census.gov,GET,https://www.census.gov/about/policies/citation.html,200,369368,,data/terms/citation.html
+2026-12-25T18:34:11+00:00,www.census.gov,GET,https://www.census.gov/data/developers/about/terms-of-service.html,200,302795,,data/terms/api_tos.html
+2026-12-25T18:34:23+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-release/steel_hist.html,200,1980970,"Tue, 22 Dec 2026 15:09:00 GMT",data/idx/steel_hist.html
+2026-12-25T18:34:34+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel_index.html,200,92136,"Tue, 22 Dec 2026 15:09:00 GMT",data/idx/steel_index.html
+2026-12-25T18:34:52+00:00,www.census.gov,GET,https://www.census.gov/about/policies.html,200,345305,,data/terms/policies.html
+2026-12-25T18:34:54+00:00,data.sec.gov,GET,https://data.sec.gov/robots.txt,404,281,,
+2026-12-25T18:35:01+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000764401.json,200,157217,,data/sec/submissions.json
+2026-12-25T18:35:57+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2610.zip,200,371261,"Tue, 08 Dec 2026 13:31:19 GMT",data/zip/steelf-excel_2610.zip
+2026-12-25T18:36:08+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelp-excel_2611.zip,200,434831,"Tue, 22 Dec 2026 15:00:09 GMT",data/zip/steelp-excel_2611.zip
+2026-12-25T18:36:20+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf_1001.zip,200,171326,"Tue, 14 Sep 2021 19:57:35 GMT",data/zip/steelf_1001.zip
+2026-12-25T18:36:31+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelp_1005.zip,200,198394,"Tue, 14 Sep 2021 19:58:56 GMT",data/zip/steelp_1005.zip
+2026-12-25T18:36:44+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/structures/stlstruc.txt,200,1542,"Fri, 24 Sep 2021 14:10:25 GMT",data/idx/stlstruc.txt
+2026-12-25T18:37:14+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2609.zip,200,372088,"Wed, 04 Nov 2026 13:31:09 GMT",data/zip/steelf-excel_2609.zip
+2026-12-25T18:37:26+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2608.zip,200,376458,"Tue, 06 Oct 2026 12:31:18 GMT",data/zip/steelf-excel_2608.zip
+2026-12-25T18:37:38+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2607.zip,200,373177,"Thu, 03 Sep 2026 12:32:01 GMT",data/zip/steelf-excel_2607.zip
+2026-12-25T18:37:49+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2606.zip,200,372827,"Tue, 04 Aug 2026 12:31:02 GMT",data/zip/steelf-excel_2606.zip
+2026-12-25T18:38:01+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2605.zip,200,373758,"Tue, 07 Jul 2026 12:32:04 GMT",data/zip/steelf-excel_2605.zip
+2026-12-25T18:38:12+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2604.zip,200,376039,"Tue, 09 Jun 2026 12:31:08 GMT",data/zip/steelf-excel_2604.zip
+2026-12-25T18:38:15+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/robots.txt,200,320,,data/terms/fr_robots.txt
+2026-12-25T18:38:24+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2603.zip,200,372065,"Tue, 05 May 2026 12:31:31 GMT",data/zip/steelf-excel_2603.zip
+2026-12-25T18:38:26+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22adjusting+imports+of+steel%22&conditions%5Btype%5D%5B%5D=PRESDOCU&per_page=100&order=oldest&fields%5B%5D=title&fields%5B%5D=publication_date&fields%5B%5D=signing_date&fields%5B%5D=document_number,200,5234,,data/fr/list.json
+2026-12-25T18:38:36+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2602.zip,200,358789,"Thu, 02 Apr 2026 12:32:00 GMT",data/zip/steelf-excel_2602.zip
+2026-12-25T18:38:40+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2018/03/28/2018-06425.txt,200,20072,"Sat, 01 Jun 2024 23:21:01 GMT",data/fr/2018-06425.txt
+2026-12-25T18:38:47+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2601.zip,200,358168,"Thu, 12 Mar 2026 12:32:32 GMT",data/zip/steelf-excel_2601.zip
+2026-12-25T18:38:51+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2018/05/07/2018-09841.txt,200,18693,"Sun, 02 Jun 2024 00:08:51 GMT",data/fr/2018-09841.txt
+2026-12-25T18:38:58+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2512.zip,200,367353,"Thu, 19 Feb 2026 13:30:44 GMT",data/zip/steelf-excel_2512.zip
+2026-12-25T18:39:02+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2018/06/05/2018-12140.txt,200,14971,"Sun, 02 Jun 2024 00:12:46 GMT",data/fr/2018-12140.txt
+2026-12-25T18:39:09+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2511.zip,200,365300,"Thu, 29 Jan 2026 13:31:48 GMT",data/zip/steelf-excel_2511.zip
+2026-12-25T18:39:12+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2018/08/15/2018-17703.txt,200,13748,"Sun, 02 Jun 2024 01:04:33 GMT",data/fr/2018-17703.txt
+2026-12-25T18:39:21+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2510.zip,200,364274,"Thu, 08 Jan 2026 13:32:00 GMT",data/zip/steelf-excel_2510.zip
+2026-12-25T18:39:23+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2019/05/21/2019-10759.txt,200,13853,"Sun, 02 Jun 2024 04:31:02 GMT",data/fr/2019-10759.txt
+2026-12-25T18:39:33+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2509.zip,200,362150,"Thu, 11 Dec 2025 13:32:39 GMT",data/zip/steelf-excel_2509.zip
+2026-12-25T18:39:34+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2019/05/23/2019-11002.txt,200,13472,"Sun, 02 Jun 2024 04:34:18 GMT",data/fr/2019-11002.txt
+2026-12-25T18:39:45+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2022/01/03/2021-28516.txt,200,27102,"Fri, 31 May 2024 03:48:04 GMT",data/fr/2021-28516.txt
+2026-12-25T18:39:45+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2508.zip,200,371034,"Wed, 19 Nov 2025 13:32:16 GMT",data/zip/steelf-excel_2508.zip
+2026-12-25T18:39:55+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2022/04/01/2022-07136.txt,200,19373,"Fri, 31 May 2024 04:53:01 GMT",data/fr/2022-07136.txt
+2026-12-25T18:39:56+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2507.zip,200,372123,"Thu, 04 Sep 2025 12:32:18 GMT",data/zip/steelf-excel_2507.zip
+2026-12-25T18:40:06+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2022/06/02/2022-11991.txt,200,17419,"Wed, 29 May 2024 18:30:17 GMT",data/fr/2022-11991.txt
+2026-12-25T18:40:08+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2506.zip,200,372712,"Tue, 05 Aug 2025 12:32:32 GMT",data/zip/steelf-excel_2506.zip
+2026-12-25T18:40:17+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2022/06/03/2022-12108.txt,200,26553,"Wed, 29 May 2024 18:32:59 GMT",data/fr/2022-12108.txt
+2026-12-25T18:40:20+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2505.zip,200,376481,"Thu, 03 Jul 2025 12:32:49 GMT",data/zip/steelf-excel_2505.zip
+2026-12-25T18:40:27+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2023/06/05/2023-12055.txt,200,25549,"Wed, 29 May 2024 23:30:16 GMT",data/fr/2023-12055.txt
+2026-12-25T18:40:31+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2504.zip,200,377429,"Thu, 05 Jun 2025 12:31:52 GMT",data/zip/steelf-excel_2504.zip
+2026-12-25T18:40:38+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2024/01/03/2023-28996.txt,200,27240,"Thu, 30 May 2024 02:04:56 GMT",data/fr/2023-28996.txt
+2026-12-25T18:40:43+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2503.zip,200,373165,"Tue, 06 May 2025 12:32:01 GMT",data/zip/steelf-excel_2503.zip
+2026-12-25T18:40:49+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2024/06/05/2024-12503.txt,200,24520,"Thu, 06 Jun 2024 15:31:01 GMT",data/fr/2024-12503.txt
+2026-12-25T18:40:51+00:00,www.usitc.gov,GET,https://www.usitc.gov/robots.txt,403,381,,
+2026-12-25T18:40:55+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2502.zip,200,367265,"Thu, 03 Apr 2025 12:31:48 GMT",data/zip/steelf-excel_2502.zip
+2026-12-25T18:41:00+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2024/07/15/2024-15641.txt,200,16779,"Mon, 15 Jul 2024 11:01:51 GMT",data/fr/2024-15641.txt
+2026-12-25T18:41:06+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2501.zip,200,366936,"Thu, 06 Mar 2025 13:32:08 GMT",data/zip/steelf-excel_2501.zip
+2026-12-25T18:41:10+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2025/02/18/2025-02833.txt,200,51359,"Tue, 18 Feb 2025 23:25:32 GMT",data/fr/2025-02833.txt
+2026-12-25T18:41:17+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2412.zip,200,366904,"Wed, 05 Feb 2025 13:32:06 GMT",data/zip/steelf-excel_2412.zip
+2026-12-25T18:41:21+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2025/06/09/2025-10524.txt,200,19124,"Mon, 09 Jun 2025 15:40:27 GMT",data/fr/2025-10524.txt
+2026-12-25T18:41:29+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2411.zip,200,369119,"Tue, 07 Jan 2025 13:34:54 GMT",data/zip/steelf-excel_2411.zip
+2026-12-25T18:41:32+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2025/06/23/2025-11473.txt,200,13992,"Tue, 24 Jun 2025 18:00:48 GMT",data/fr/2025-11473.txt
+2026-12-25T18:41:41+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2410.zip,200,371604,"Thu, 05 Dec 2024 13:34:48 GMT",data/zip/steelf-excel_2410.zip
+2026-12-25T18:41:42+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2025/09/09/2025-17389.txt,200,19062,"Tue, 09 Sep 2025 16:30:44 GMT",data/fr/2025-17389.txt
+2026-12-25T18:41:53+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2409.zip,200,368749,"Tue, 05 Nov 2024 13:33:09 GMT",data/zip/steelf-excel_2409.zip
+2026-12-25T18:41:53+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2026/04/09/2026-06960.txt,200,41521,"Thu, 09 Apr 2026 19:20:53 GMT",data/fr/2026-06960.txt
+2026-12-25T18:42:04+00:00,www.federalregister.gov,GET,https://www.federalregister.gov/documents/full_text/text/2026/06/04/2026-11314.txt,200,25880,"Fri, 05 Jun 2026 20:49:37 GMT",data/fr/2026-11314.txt
+2026-12-25T18:42:04+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2408.zip,200,373158,"Tue, 08 Oct 2024 12:31:59 GMT",data/zip/steelf-excel_2408.zip
+2026-12-25T18:42:16+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2407.zip,200,374278,"Wed, 04 Sep 2024 12:31:30 GMT",data/zip/steelf-excel_2407.zip
+2026-12-25T18:42:27+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2406.zip,200,373384,"Tue, 06 Aug 2024 12:30:46 GMT",data/zip/steelf-excel_2406.zip
+2026-12-25T18:42:39+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2405.zip,200,379863,"Wed, 03 Jul 2024 12:30:45 GMT",data/zip/steelf-excel_2405.zip
+2026-12-25T18:42:50+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2404.zip,200,375873,"Thu, 06 Jun 2024 12:32:41 GMT",data/zip/steelf-excel_2404.zip
+2026-12-25T18:43:02+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2403.zip,200,373385,"Thu, 02 May 2024 12:37:04 GMT",data/zip/steelf-excel_2403.zip
+2026-12-25T18:43:14+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2402.zip,200,406894,"Thu, 04 Apr 2024 12:30:59 GMT",data/zip/steelf-excel_2402.zip
+2026-12-25T18:43:25+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2401.zip,200,391222,"Thu, 07 Mar 2024 13:31:43 GMT",data/zip/steelf-excel_2401.zip
+2026-12-25T18:43:37+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2312.zip,200,367859,"Wed, 07 Feb 2024 13:32:13 GMT",data/zip/steelf-excel_2312.zip
+2026-12-25T18:43:48+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2311.zip,200,367029,"Tue, 09 Jan 2024 13:31:40 GMT",data/zip/steelf-excel_2311.zip
+2026-12-25T18:43:59+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2310.zip,200,374110,"Wed, 06 Dec 2023 13:31:19 GMT",data/zip/steelf-excel_2310.zip
+2026-12-25T18:44:11+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2309.zip,200,367338,"Tue, 07 Nov 2023 13:31:19 GMT",data/zip/steelf-excel_2309.zip
+2026-12-25T18:44:22+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2308.zip,200,369092,"Thu, 05 Oct 2023 12:30:59 GMT",data/zip/steelf-excel_2308.zip
+2026-12-25T18:44:34+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2307.zip,200,370114,"Wed, 06 Sep 2023 12:30:56 GMT",data/zip/steelf-excel_2307.zip
+2026-12-25T18:44:46+00:00,www.census.gov,GET,https://www.census.gov/foreign-trade/Press-Release/steel/steelf-excel_2306.zip,200,377729,"Tue, 08 Aug 2023 12:31:04 GMT",data/zip/steelf-excel_2306.zip

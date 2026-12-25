@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-26, before any quarterly gross margin was collected",
+ "company": "Insteel Industries (IIIN). Fiscal year ends about 30 September; quarters follow calendar quarters within a week.",
+ "figure": "Reported gross margin of the quarter in percent = gross profit / net sales, first filed values (SEC company facts). July-September = fiscal year less nine months. Miss = distance in percentage points.",
+ "forecast_date": "last calendar day of the quarter. Results come about 15 to 25 days later. Last quarter's results and 10-Q/10-K are out by then.",
+ "signal": {
+  "source": "US Census, U.S. Imports for Consumption of Steel Products (FT900A), monthly files, carbon (non-alloy) wire rods and wire drawn, by country of origin: customs value and tonnes.",
+  "vintage": "The first final file of each month; for the middle month of the forecast quarter the preliminary file, the newest in print on the forecast date. If its cover date is after the forecast date, or no such file exists, the newest month in print is used and the later months are left out. A window month not in print is replaced by the newest month in print.",
+  "tariff": "Customs value excludes duty. The section 232 steel duty in force is added in full, by country of origin and by day (month averaged): 25% from 23 Mar 2018 for all but Argentina, Australia, Brazil, Canada, Mexico, South Korea and the EU; Canada, Mexico and the EU 25% from 1 Jun 2018 (Canada and Mexico free from 20 May 2019; EU free within quota from 1 Jan 2022); Turkey 50% 13 Aug 2018 to 20 May 2019; Japan free within quota from 1 Apr 2022; UK from 1 Jun 2022; Ukraine free from 1 Jun 2022; everybody 25% from 12 Mar 2025; 50% from 4 Jun 2025 (UK 25%). In-quota goods are treated as all duty free. Anti-dumping duties and reciprocal tariffs are left out. Why in full: the company says domestic rod supply does not meet demand and imports are needed, so domestic rod is assumed to follow the landed price of foreign rod.",
+  "index": "Change between two groups of months = matched countries only: for each country with at least 500 tonnes in both groups, landed price per tonne in one over the other, averaged geometrically with the mean of the two value shares (Tornqvist). This removes the jumps that come from buying more in a cheap or dear country (seen in the signal alone: 2024 monthly averages swing 13% on country mix)."
+ },
+ "main_formula": {
+  "words": "Margin = 1 - (rod cost + other cost) / selling price, per dollar of last quarter's sales.",
+  "rod_share_of_cost": "10 x the pre-tax effect of a 10% rod price rise printed in the latest annual report filed before the forecast date (item 7A, 'average wire rod cost reflected in cost of sales') / that year's cost of sales. Applied to last quarter's cost ratio: rod = share x (1 - last margin).",
+  "delay": "S = stock at the end of the previous quarter / (that quarter's cost of sales / 3), in months, from the accounts. Rod used in month j of a quarter was bought in month j - S (straight line between months). S for last quarter uses the stock at the start of last quarter.",
+  "cost": "rod part x rod index(months bought for this quarter / months bought for last quarter); other cost per dollar of sales unchanged.",
+  "price": "selling price rises by the dollars of rod price change now: 1 + rod part x (rod index(months 1 and 2 of this quarter / three months of last quarter) - 1).",
+  "why_price_moves": "The annual report says selling prices tend to follow rod prices and that the company tries to pass cost changes on. All makers face the same rod market, so the new rod price, not the old stock, should set the selling price. Holding the price still would forecast a margin fall in every rod upturn.",
+  "nothing_fitted": true
+ },
+ "side_versions": {
+  "S1_price_held": "delayed rod cost, selling price held at last quarter's",
+  "S2_drawn_wire": "delayed rod cost, selling price moved by the matched-country landed index of drawn wire (months 1 and 2 against last quarter)",
+  "S3_year_ago_base": "the main formula from the same quarter a year ago instead of last quarter (season)"
+ },
+ "simple_forecasts": {
+  "last": "last quarter's margin",
+  "year_ago": "same quarter a year ago",
+  "last_plus_change": "last quarter plus its last change",
+  "avg_two_years": "mean of the same quarter one and two years ago",
+  "obvious_cost_now": "last margin, rod part of cost moved by this quarter's rod index (months 1 and 2 against last quarter) with no delay, price held",
+  "obvious_price_now": "last margin, selling price moved by the same rod index with no delay (times rod part), cost held",
+  "guidance": "any number for gross margin given by the company before the forecast date; if found it replaces nothing but is scored on its quarters"
+ },
+ "hardest": "the simple forecast with the smallest average miss on the counted quarters; it decides",
+ "delay_test": "main against the same formula with S = 0 in the cost (all else equal). If main is not better, the delay adds nothing and we say so.",
+ "words_rival": "The finance chief's words on the call about stock cost against last quarter's cost of sales, or on margin/spread direction: up or down against last quarter, only where the transcript is readable (Quartr: from July 2021). An explicit statement on margin or spread direction for the coming quarter outranks the stock cost sentence. Direction only.",
+ "counted": "Quarters from October-December 2015 (first one with a readable annual report printed before it) to July-September 2026, leaving out quarters ending in 2020 to 2023: 28 expected. 2020-2023 is shown but not counted. Quarters from 2010 to September 2015, with the rod share of the fiscal 2015 report (hindsight), are for information only.",
+ "special_periods": "Purchases of October and November 2024: no adjustment, October-December 2024 is counted, and the score is also given without it. Closure and start-up costs, stock write-downs: no adjustment. No quarter is dropped.",
+ "bar": "Outside 2020-2023, against the hardest: 12+ quarters, 70% won, 5 of last 8 won, smaller average miss = worth building. Average miss at least 10% smaller and at least half won = caution. Otherwise skip.",
+ "seen_before_freeze": "Quarterly margins 7.3%, 15.3%, 17.1% (fiscal 2025, first three quarters) and 11.3%, 9.6%, 10.2% (fiscal 2026, first three). Annual margins 10.1% (fiscal 2023), 9.4% (2024), 14.4% (2025), read by accident on a highlights page while looking for the rod sentence; the year gives July-September 2025 at about 16%. Rod sentence of fiscal 2023 to 2025. Scores are also given without the seven quarters from October 2024 to June 2026."
+}
