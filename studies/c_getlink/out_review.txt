@@ -1,0 +1,86 @@
+EXCHANGE RATE: 64 quarterly averages rebuilt from the central bank's file, largest gap 0.000000
+FORECASTS: 385 of 385 agree with periods.csv, largest gap EUR 0.050m (the file is rounded to 0.1); periods equal: True
+MISSES in out_first.txt: 385 of 385 agree, largest gap 0.0049 points
+SCORE LINES in out_first.txt: 176 of 176 agree
+LOOK-AHEAD: forecasts using anything dated after the notice: none; notice on or after the revenue day: none
+   last rate of the quarter is on or before the notice in 35 of 35 ; days from notice to revenue, counted: [3, 7, 7, 8, 9, 9, 10, 12, 12, 13, 13, 14, 14, 14, 14, 14, 14, 16, 16, 16, 16, 17, 19]
+
+TRAFFIC, 47 rows: {'revenue releases: counts found, passenger vehicles as a sum': 8, 'release to look at': 1, 'notices: four counts and the printed date read again and equal': 35, 'not on disk (Quartr)': 3} 
+   to look at: [('2015Q3', 'release', [1102139, 2068625, 1052000, 2037726])]
+   nine months of 2015: the release prints 2,204,022 cars (+2%): True ; half-year + third quarter = 1,159,863 + 864,159 = 2024022 ; the October 2016 notice repeats 2,024,022: True
+   last year's count equals the count printed a year earlier in 43 of 43: []
+
+REVENUE, 51 rows: {"read again in the 'published' column a year later": 9, 'printed in the release of the day, read again': 39, 'not on disk as a printed quarter': 3} 
+   not on disk: ['2016Q4 difference', '2017Q2 quoted', '2017Q4 difference']
+   first print against the 'published' column a year later: 22 of 28 equal; others: [('2015Q1', 124.6, 124.8), ('2015Q2', 150.9, 150.8), ('2015Q3', 172.0, 171.7), ('2023Q1', 154.2, 154.0), ('2023Q2', 184.7, 185.0), ('2023Q3', 231.5, 231.0)]
+   release date = file name = date printed in the document: 39 of 39
+   quarters less the year printed in the saved releases: {2014: 0.0, 2015: 0.2, 2018: 0.0, 2019: 0.0, 2020: 0.0, 2021: -0.2, 2022: 0.1, 2023: 0.4, 2024: 0.0, 2025: 0.0}
+   three quarters less the nine months: {2016: -0.0, 2017: 0.0}
+   counted quarters by basis: {'printed': 19, 'difference': 2, 'quoted': 2}
+   year-ago figure at the new rate (printed only with the revenue): used in no forecast; the forecasts match with first prints only
+   22 January 2019 was a Tuesday; the notice says 'Thursday 22 January 2019'. The Thursday was the 24th, so the lead for Q4 2018 is 12 or 14 days
+   store's saved date before the revenue: 21 of 23 ; same day as the notice: 20 ; not: [('2018Q4', '2019-02-26'), ('2019Q2', '2019-07-23'), ('2024Q4', '2025-01-13')]
+
+VERDICT TESTS against all_vehicles
+   17 of 23 = 73.9%; bar 17; wins that may flip before the 70% bar fails: 0; so 1 flip fails it. 16 of 23 = 69.6%
+   smallest winning margins, points: [('2026Q2', 0.032), ('2024Q3', 0.221), ('2025Q3', 0.438), ('2019Q2', 0.541)]   smallest losses: [('2025Q2', 0.183), ('2024Q2', 0.239), ('2018Q4', 0.548)]
+   counted                            n=23 ours 1.61% | all_vehicles 2.90%, won 17 (74%), 45% smaller | hardest here all_vehicles 2.90%, won 17 (74%) | hardest without counts year_ago_x_growth 3.14%, won 18
+   last 8                             n= 8 ours 1.83% | all_vehicles 2.70%, won 6 (75%), 32% smaller | hardest here year_ago_fx 2.61%, won 6 (75%) | hardest without counts year_ago_fx 2.61%, won 6
+   2024 on                            n=11 ours 2.03% | all_vehicles 2.32%, won 7 (64%), 12% smaller | hardest here all_vehicles 2.32%, won 7 (64%) | hardest without counts year_ago_fx 2.89%, won 9
+   2016 to 2019                       n=12 ours 1.22% | all_vehicles 3.43%, won 10 (83%), 65% smaller | hardest here year_ago_x_growth 2.92%, won 9 (75%) | hardest without counts year_ago_x_growth 2.92%, won 9
+   all 35                             n=35 ours 2.46% | all_vehicles 4.38%, won 24 (69%), 44% smaller | hardest here all_vehicles 4.38%, won 24 (69%) | hardest without counts year_ago 9.42%, won 29
+   2020 to 2023                       n=12 ours 4.10% | all_vehicles 7.22%, won 7 (58%), 43% smaller | hardest here all_vehicles 7.22%, won 7 (58%) | hardest without counts year_ago_fx 20.73%, won 10
+   without most influential 2017Q1    n=22 ours 1.67% | all_vehicles 2.78%, won 16 (73%), 40% smaller | hardest here all_vehicles 2.78%, won 16 (73%) | hardest without counts year_ago_x_growth 3.01%, won 17
+   without Q3 2024, Q3 2026           n=21 ours 1.67% | all_vehicles 2.93%, won 15 (71%), 43% smaller | hardest here all_vehicles 2.93%, won 15 (71%) | hardest without counts year_ago_x_growth 2.99%, won 16
+   without Q1, Q2, Q4 2019            n=20 ours 1.68% | all_vehicles 2.97%, won 14 (70%), 43% smaller | hardest here year_ago_x_growth 2.95%, won 16 (80%) | hardest without counts year_ago_x_growth 2.95%, won 16
+   without 2016                       n=21 ours 1.67% | all_vehicles 2.65%, won 15 (71%), 37% smaller | hardest here all_vehicles 2.65%, won 15 (71%) | hardest without counts avg_two_years 3.19%, won 18
+   without any 'quoted' or 'difference' n=19 ours 1.68% | all_vehicles 2.71%, won 14 (74%), 38% smaller | hardest here all_vehicles 2.71%, won 14 (74%) | hardest without counts avg_two_years 3.18%, won 16
+   without Q4 2018, Q2 2019 (store date) n=21 ours 1.62% | all_vehicles 3.04%, won 16 (76%), 47% smaller | hardest here year_ago_x_growth 2.86%, won 17 (81%) | hardest without counts year_ago_x_growth 2.86%, won 17
+   last 12                            n=12 ours 1.92% | all_vehicles 2.26%, won 8 (67%), 15% smaller | hardest here all_vehicles 2.26%, won 8 (67%) | hardest without counts avg_two_years 2.85%, won 10
+   quarter 1 of the year              n= 6 ours 2.12% | all_vehicles 3.58%, won 5 (83%), 41% smaller | hardest here avg_two_years 2.81%, won 4 (67%) | hardest without counts avg_two_years 2.81%, won 4
+   quarter 2 of the year              n= 5 ours 1.70% | all_vehicles 2.54%, won 3 (60%), 33% smaller | hardest here all_vehicles 2.54%, won 3 (60%) | hardest without counts year_ago 2.78%, won 4
+   quarter 3 of the year              n= 6 ours 1.40% | all_vehicles 2.89%, won 5 (83%), 51% smaller | hardest here year_ago 2.64%, won 5 (83%) | hardest without counts year_ago 2.64%, won 5
+   quarter 4 of the year              n= 6 ours 1.21% | all_vehicles 2.52%, won 4 (67%), 52% smaller | hardest here year_ago_fx_x_growth 1.56%, won 4 (67%) | hardest without counts year_ago_fx_x_growth 1.56%, won 4
+   leave one out: wins of 22 from (16, '2016Q3') to 17 ; two out, share of pairs keeping 70%: 1.0
+   chance of 17 or more of 23 with a fair coin: 0.017
+
+EXTRA RIVALS (after the score; none can decide)      miss | ours closer of 23 | last 8 miss | ours closer of 8 | 2024 on
+   all_vehicles                             n=23  2.90% | 17 | 2.70% | 6 | 2.32%, 7 of 11
+   S2                                       n=23  1.73% | 10 | 1.39% | 2 | 2.38%, 5 of 11
+   r_allveh_4q_price                        n=23  1.52% | 11 | 1.37% | 4 | 1.53%, 4 of 11
+   r_allveh_all_past_price                  n=23  2.54% | 15 | 2.66% | 5 | 3.59%, 8 of 11
+   r_allveh_latest_price                    n=23  1.78% | 15 | 1.60% | 5 | 1.82%, 6 of 11
+   r_allveh_middle_past_price               n=23  1.84% | 16 | 1.31% | 4 | 2.00%, 7 of 11
+   r_allveh_plus_1pct                       n=23  2.07% | 12 | 1.83% | 4 | 1.64%, 4 of 11
+   r_allveh_plus_2pct                       n=23  1.60% | 11 | 1.16% | 2 | 1.39%, 3 of 11
+   r_allveh_plus_3pct                       n=23  1.63% | 13 | 1.09% | 4 | 1.61%, 6 of 11
+   r_allveh_plus_4pct                       n=23  1.87% | 14 | 1.42% | 3 | 2.13%, 6 of 11
+   r_allveh_price_same_quarter_last_year    n=23  2.38% | 14 | 1.79% | 2 | 2.69%, 5 of 11
+   r_price_without_counts                   n=23  3.78% | 18 | 2.61% | 6 | 3.23%, 9 of 11
+   r_year_ago_fx_x_3pct                     n=23  3.64% | 17 | 1.96% | 4 | 2.99%, 7 of 11
+   r_year_ago_x_3pct                        n=23  3.28% | 16 | 2.55% | 5 | 3.09%, 7 of 11
+   r_year_ago_x_avg_growth_4q               n=23  3.56% | 16 | 3.40% | 5 | 3.46%, 7 of 11
+   ours: 1.61% | last 8 1.83% | 2024 on 2.03%
+   price growth known on the day, all past quarters averaged (one weight for all vehicles): {'2016Q3': 3.8, '2018Q1': 4.3, '2024Q1': 6.3, '2026Q3': 5.3}
+
+WHERE THE EDGE COMES FROM (average miss, counted quarters)
+   year ago with the pound      4.19%   2016-19 5.38%   2024 on 2.89%
+   + counts                     2.82%   2016-19 3.42%   2024 on 2.16%
+   + price step, no counts      3.78%   2016-19 4.29%   2024 on 3.23%
+   + both (ours)                1.61%   2016-19 1.22%   2024 on 2.03%
+   from 4.19 to 1.61: counts 1.77 points, price 0.81 (average of the two orders). From the hardest rival 2.90: truck weight 0.08, price 1.22
+
+WITH Q2 AND Q3 2018 (assumed dates): 19 of 25 (76%) against all_vehicles, 1.61% v 2.91%; one flip 72%, two flips 68%
+WITH Q1 AND Q2 2016 (no such notices were printed; assumed dates): 19 of 25, 1.57% v 2.96%; {'2016Q1': [1.0, -1.83], '2016Q2': [-1.4, -5.38]}
+   store's 2018 folders: October holds files dated 20181026 to 20181031 ; July answered 404 in the request log: 2 times
+
+ROUNDING redrawn 8,000 times (15 whole-million figures): 70% kept in 63%; five of the last 8 in 93%
+1% RANDOM ERROR: 70% kept in 44%; at least half won in 100%
+   ours -1% throughout: won 18 of 23, last 8 6
+   ours -0.5% throughout: won 16 of 23, last 8 6
+   ours +0.5% throughout: won 17 of 23, last 8 5
+   ours +1% throughout: won 15 of 23, last 8 5
+
+FILES OPENED in the store: 1056 ; not Getlink's: 902 ; without readable text: 4
+PERSONAL DETAILS in 27 committed files: {"commit.sh: the project's public commit address": 2}
+Q4 2026 with no growth in vehicles: EUR 163.3m
