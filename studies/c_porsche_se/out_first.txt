@@ -1,0 +1,185 @@
+15 counted quarters: 2019Q1 2019Q2 2019Q3 2019Q4 2024Q1 2024Q2 2024Q3 2024Q4 2025Q1 2025Q2 2025Q3 2025Q4 2026Q1 2026Q2 2026Q3
+hardest without Volkswagen's result: last_quarter
+hardest of all: share_only_goodwill
+guidance on its 15 counted quarters better than share_only_goodwill: False
+
+MAIN against last_quarter: won 13 of 15, 10.5% v 33.3%; last 8: 6 of 8, 16.8% v 42.6% -> worth building
+MAIN against share_only_goodwill: won 8 of 15, 10.5% v 7.0%; last 8: 4 of 8, 16.8% v 11.7% -> skip
+MAIN against COMBINED: won 8 of 15, 10.5% v 7.0%; last 8: 4 of 8, 16.8% v 11.7% -> skip
+S1 against last_quarter: won 11 of 15, 10.5% v 33.3%; last 8: 5 of 8, 17.8% v 42.6% -> worth building
+S1 against share_only_goodwill: won 6 of 15, 10.5% v 7.0%; last 8: 3 of 8, 17.8% v 11.7% -> skip
+S1 against COMBINED: won 6 of 15, 10.5% v 7.0%; last 8: 3 of 8, 17.8% v 11.7% -> skip
+S2 against last_quarter: won 10 of 15, 42.2% v 33.3%; last 8: 3 of 8, 76.3% v 42.6% -> skip
+S2 against share_only_goodwill: won 6 of 15, 42.2% v 7.0%; last 8: 2 of 8, 76.3% v 11.7% -> skip
+S2 against COMBINED: won 6 of 15, 42.2% v 7.0%; last 8: 2 of 8, 76.3% v 11.7% -> skip
+
+quarter  VW report   PSE report lead share  charge yardstick reported        MAIN          S1          S2 last_quarte    year_ago year_ago_x_ avg_two_yea    guidance plain_ratio plain_ratio  share_only share_only_
+2018Q2   2018-08-01 2018-08-10   9 30.80      25      843       972         970                     970         967         943         906                                 970         970         995         995
+2018Q3   2018-10-30 2018-11-20  21 30.80      23      850       801         798                     798         972         305         314                                 802         802         821         821
+2018Q4   2019-03-12 2019-03-19   7 30.80      20      974       810         814                     814         801        1157        3039                                 814         814         834         834
+2019Q1 * 2019-05-02 2019-05-17  15 30.87      24      888       894         875         876         875         810         967         677         987         984         871         871         899         899
+2019Q2 * 2019-07-25 2019-08-07  13 30.87       5      869      1201        1218        1205        1218         894         972         899         958         673        1217        1217        1223        1223
+2019Q3 * 2019-10-30 2019-11-12  13 31.30      22      926      1167        1164        1168        1164        1201         801         990         553         720        1148        1148        1186        1186
+2019Q4 * 2020-03-17 2020-03-19   2 31.30      19     1018       821         821         822         821        1167         810        1180         984         402         826         826         839         839
+2020Q1   2020-04-29 2020-05-12  13 31.30      18     1021       109         108         111         108         821         894         906         930                     124         124         127         127
+2020Q2   2020-07-30 2020-08-10  11 31.30      18      824      -526        -520        -522        -520         109        1201         146        1086                    -432        -432        -503        -503
+2020Q3   2020-10-29 2020-11-10  12 31.30      23      656       796         785         789         785        -526        1167        -560         984                     846         846         808         808
+2020Q4   2021-03-16 2021-03-23   7 31.30      12      563      2145        2163        2158        2163         796         821         560         816        2193        2142        2142        2176        2176
+2021Q1   2021-05-06 2021-05-19  13 31.40      31      894      1003         988         997         988        2145         109         285         502         796        1001        1001        1019        1019
+2021Q2   2021-07-29 2021-08-10  12 31.40      16     1118      1511        1510        1505        1510        1003        -526       -4840         338         793        1503        1503        1526        1526
+2021Q3   2021-10-28 2021-11-09  12 31.40      15     1364       852         852         848         852        1511         796        2833         982         885         858         858         867         867
+2021Q4   2022-03-15 2022-03-29  14 31.40      15     1378      1262        1234        1230        1234         852        2145        2296        1483         868        1228        1228        1249        1249
+2022Q1   2022-05-04 2022-05-11   7 31.40     -13     1157      2044        2071        2050        2071        1262        1003         590         556        1270        2080        2080        2058        2058
+2022Q2   2022-07-28 2022-08-08  11 31.40      14     1417      1168        1160        1167        1160        2044        1511        3079         492         904        1167        1167        1175        1175
+2022Q3   2022-10-28 2022-11-08  11 31.90       7     1332       593         618         619         618        1168         852         659         824         990         611         611         624         624
+2022Q4   2023-03-14 2023-03-23   9 31.90      31     1267       826         803         824         803         593        1262         878        1704         874         792         792         834         834
+2023Q1   2023-05-04 2023-05-15  11 31.90       8     1158      1336        1335        1328        1335         826        2044        1338        1524        1443        1330        1330        1343        1343
+2023Q2   2023-07-27 2023-08-08  12 31.90       7      981      1029        1030        1024        1030        1336        1168         763        1340        1483        1032        1032        1037        1037
+2023Q3   2023-10-26 2023-11-13  18 31.90       8      946      1234        1233        1227        1233        1029         593         522         722        1332        1231        1231        1241        1241
+2023Q4   2024-03-13 2024-03-20   7 31.90       7     1106      1250        1482        1481        1482        1234         826        1719        1044         940        1480        1480        1488        1488
+2024Q1 * 2024-04-30 2024-05-14  14 31.90     238     1212      1011         804         977         804        1250        1336        2022        1690        1155         875         875        1042        1042
+2024Q2 * 2024-08-01 2024-08-13  12 31.90      31     1131       980         962         922         962        1011        1029         779        1098        1087         963         963         993         993
+2024Q3 * 2024-10-30 2024-11-13  14 31.90      13     1119       375         374         315         374         980        1234        1175         914         550         382         382         387         387
+2024Q4 * 2025-03-11 2025-03-26  15 31.90      12      904       595         987         925         987         375        1250         380        1038         793         969         969         999         999
+2025Q1 * 2025-04-30 2025-05-14  14 31.90     404      740       469         180         469         180         595        1011         481        1174         801         348         348         584         584
+2025Q2 * 2025-07-25 2025-08-13  19 31.90     115      605       686         578         558         578         469         980         455        1004         957         557         557         694         694
+2025Q3 * 2025-10-30 2025-11-11  12 31.90       8      531       568         488         361        -161         686         375         262         804         455        -152         490        -154         496
+2025Q4 * 2026-03-10 2026-03-26  16 31.90     -72      580      1047        1077         891        1727         568         595         901         922         390       -3712        1151        1005        1005
+2026Q1 * 2026-04-30 2026-05-13  13 31.94     -42      692       403         454         410         454        1047         469         825         740         372         429         429         412         412
+2026Q2 * 2026-07-24 2026-08-07  14 31.94       9      676       400         401         435         401         403         686         589         833         727         401         401         410         410
+2026Q3 * 2026-10-29 2026-11-10  12 31.90      10      604         6          47          81       -1493         400         568         331         472        -392       -1448          55       -1483          57
+
+== COUNTED: 15 quarters, 2019Q1 to 2026Q3; average yardstick EUR 833m
+  MAIN                   n=15  scaled miss   10.5%  EUR     84m  percent miss: average    58.5%, middle    2.9%
+  S1                     n=15  scaled miss   10.5%  EUR     74m  percent miss: average    93.8%, middle    5.9%   MAIN there  10.5%, won 8 of 15
+  S2                     n=15  scaled miss   42.2%  EUR    268m  percent miss: average  1690.4%, middle   12.7%   MAIN there  10.5%, won 3 of 15
+  last_quarter           n=15  scaled miss   33.3%  EUR    256m  percent miss: average   477.2%, middle   26.9%   MAIN there  10.5%, won 13 of 15
+  year_ago               n=15  scaled miss   42.4%  EUR    331m  percent miss: average   675.1%, middle   34.0%   MAIN there  10.5%, won 15 of 15
+  year_ago_x_growth      n=15  scaled miss   38.4%  EUR    328m  percent miss: average   410.3%, middle   36.2%   MAIN there  10.5%, won 13 of 15
+  avg_two_years          n=15  scaled miss   45.9%  EUR    367m  percent miss: average   573.4%, middle   52.6%   MAIN there  10.5%, won 15 of 15
+  guidance               n=15  scaled miss   37.5%  EUR    282m  percent miss: average   477.1%, middle   39.5%   MAIN there  10.5%, won 12 of 15
+  plain_ratio            n=15  scaled miss   86.7%  EUR    520m  percent miss: average  1663.4%, middle    6.4%   MAIN there  10.5%, won 9 of 15
+  plain_ratio_goodwill   n=15  scaled miss    9.6%  EUR     74m  percent miss: average    65.7%, middle    6.4%   MAIN there  10.5%, won 8 of 15
+  share_only             n=15  scaled miss   31.0%  EUR    195m  percent miss: average  1670.3%, middle    2.5%   MAIN there  10.5%, won 9 of 15
+  share_only_goodwill    n=15  scaled miss    7.0%  EUR     55m  percent miss: average    65.0%, middle    2.5%   MAIN there  10.5%, won 8 of 15
+
+== last 8: 8 quarters, 2024Q4 to 2026Q3; average yardstick EUR 667m
+  MAIN                   n= 8  scaled miss   16.8%  EUR    124m  percent miss: average   106.4%, middle   14.9%
+  S1                     n= 8  scaled miss   17.8%  EUR    117m  percent miss: average   172.4%, middle   16.8%   MAIN there  16.8%, won 5 of 8
+  S2                     n= 8  scaled miss   76.3%  EUR    469m  percent miss: average  3166.2%, middle   63.2%   MAIN there  16.8%, won 3 of 8
+  last_quarter           n= 8  scaled miss   42.6%  EUR    275m  percent miss: average   861.2%, middle   34.3%   MAIN there  16.8%, won 6 of 8
+  year_ago               n= 8  scaled miss   56.7%  EUR    381m  percent miss: average  1225.0%, middle   57.3%   MAIN there  16.8%, won 8 of 8
+  year_ago_x_growth      n= 8  scaled miss   36.1%  EUR    231m  percent miss: average   714.0%, middle   41.8%   MAIN there  16.8%, won 6 of 8
+  avg_two_years          n= 8  scaled miss   56.6%  EUR    383m  percent miss: average  1034.4%, middle   79.0%   MAIN there  16.8%, won 8 of 8
+  guidance               n= 8  scaled miss   45.6%  EUR    291m  percent miss: average   867.6%, middle   51.1%   MAIN there  16.8%, won 6 of 8
+  plain_ratio            n= 8  scaled miss  160.0%  EUR    948m  percent miss: average  3116.0%, middle   44.3%   MAIN there  16.8%, won 5 of 8
+  plain_ratio_goodwill   n= 8  scaled miss   15.5%  EUR    110m  percent miss: average   120.2%, middle   16.2%   MAIN there  16.8%, won 4 of 8
+  share_only             n= 8  scaled miss   56.7%  EUR    350m  percent miss: average  3130.2%, middle   14.3%   MAIN there  16.8%, won 5 of 8
+  share_only_goodwill    n= 8  scaled miss   11.7%  EUR     89m  percent miss: average   120.2%, middle    8.4%   MAIN there  16.8%, won 4 of 8
+
+== 2020 to 2023: 16 quarters, 2020Q1 to 2023Q4; average yardstick EUR 1074m
+  MAIN                   n=16  scaled miss    2.3%  EUR     25m  percent miss: average     2.2%, middle    1.0%
+  S1                     n=16  scaled miss    2.1%  EUR     22m  percent miss: average     2.0%, middle    0.6%   MAIN there   2.3%, won 8 of 16
+  S2                     n=16  scaled miss    2.3%  EUR     25m  percent miss: average     2.2%, middle    1.0%   MAIN there   2.3%, won 0 of 16
+  last_quarter           n=16  scaled miss   70.5%  EUR    640m  percent miss: average    99.0%, middle   50.6%   MAIN there   2.3%, won 15 of 16
+  year_ago               n=16  scaled miss   79.9%  EUR    754m  percent miss: average   111.7%, middle   52.4%   MAIN there   2.3%, won 16 of 16
+  year_ago_x_growth      n=16  scaled miss  120.7%  EUR   1214m  percent miss: average   142.7%, middle   72.8%   MAIN there   2.3%, won 16 of 16
+  avg_two_years          n=16  scaled miss   69.4%  EUR    654m  percent miss: average   105.3%, middle   45.7%   MAIN there   2.3%, won 15 of 16
+  guidance               n=13  scaled miss   26.2%  EUR    296m  percent miss: average    24.9%, middle   22.6%   MAIN there   2.7%, won 13 of 13
+  plain_ratio            n=16  scaled miss    3.4%  EUR     34m  percent miss: average     4.4%, middle    1.2%   MAIN there   2.3%, won 11 of 16
+  plain_ratio_goodwill   n=16  scaled miss    3.4%  EUR     34m  percent miss: average     4.4%, middle    1.2%   MAIN there   2.3%, won 11 of 16
+  share_only             n=16  scaled miss    2.8%  EUR     29m  percent miss: average     3.6%, middle    1.2%   MAIN there   2.3%, won 12 of 16
+  share_only_goodwill    n=16  scaled miss    2.8%  EUR     29m  percent miss: average     3.6%, middle    1.2%   MAIN there   2.3%, won 12 of 16
+
+== 2018, later-printed Volkswagen figures: 3 quarters, 2018Q2 to 2018Q4; average yardstick EUR 889m
+  MAIN                   n= 3  scaled miss    0.3%  EUR      3m  percent miss: average     0.4%, middle    0.4%
+  S2                     n= 3  scaled miss    0.3%  EUR      3m  percent miss: average     0.4%, middle    0.4%   MAIN there   0.3%, won 0 of 3
+  last_quarter           n= 3  scaled miss    7.2%  EUR     62m  percent miss: average     7.7%, middle    1.1%   MAIN there   0.3%, won 3 of 3
+  year_ago               n= 3  scaled miss   32.5%  EUR    291m  percent miss: average    35.9%, middle   42.8%   MAIN there   0.3%, won 3 of 3
+  year_ago_x_growth      n= 3  scaled miss   98.0%  EUR    927m  percent miss: average   114.2%, middle   60.8%   MAIN there   0.3%, won 3 of 3
+  plain_ratio            n= 3  scaled miss    0.3%  EUR      2m  percent miss: average     0.3%, middle    0.2%   MAIN there   0.3%, won 1 of 3
+  plain_ratio_goodwill   n= 3  scaled miss    0.3%  EUR      2m  percent miss: average     0.3%, middle    0.2%   MAIN there   0.3%, won 1 of 3
+  share_only             n= 3  scaled miss    2.5%  EUR     23m  percent miss: average     2.6%, middle    2.5%   MAIN there   0.3%, won 3 of 3
+  share_only_goodwill    n= 3  scaled miss    2.5%  EUR     23m  percent miss: average     2.6%, middle    2.5%   MAIN there   0.3%, won 3 of 3
+
+== guidance quarters that are Q4 (pinned): 3 quarters, 2019Q4 to 2025Q4; average yardstick EUR 834m
+  MAIN                   n= 3  scaled miss   16.2%  EUR    141m  percent miss: average    22.9%, middle    2.9%
+  S1                     n= 3  scaled miss   21.2%  EUR    162m  percent miss: average    23.5%, middle   14.9%   MAIN there  16.2%, won 2 of 3
+  S2                     n= 3  scaled miss   53.6%  EUR    357m  percent miss: average    43.6%, middle   64.9%   MAIN there  16.2%, won 1 of 3
+  last_quarter           n= 3  scaled miss   47.0%  EUR    348m  percent miss: average    41.6%, middle   42.1%   MAIN there  16.2%, won 2 of 3
+  year_ago               n= 3  scaled miss   50.5%  EUR    373m  percent miss: average    51.5%, middle   43.2%   MAIN there  16.2%, won 3 of 3
+  year_ago_x_growth      n= 3  scaled miss   28.1%  EUR    240m  percent miss: average    31.3%, middle   36.2%   MAIN there  16.2%, won 2 of 3
+  avg_two_years          n= 3  scaled miss   28.8%  EUR    243m  percent miss: average    35.4%, middle   19.8%   MAIN there  16.2%, won 3 of 3
+  guidance               n= 3  scaled miss   58.8%  EUR    425m  percent miss: average    49.0%, middle   51.0%   MAIN there  16.2%, won 2 of 3
+  plain_ratio            n= 3  scaled miss  287.7%  EUR   1713m  percent miss: average   172.7%, middle   62.8%   MAIN there  16.2%, won 2 of 3
+  plain_ratio_goodwill   n= 3  scaled miss   19.9%  EUR    161m  percent miss: average    24.5%, middle   10.0%   MAIN there  16.2%, won 2 of 3
+  share_only             n= 3  scaled miss   17.9%  EUR    155m  percent miss: average    24.7%, middle    4.0%   MAIN there  16.2%, won 3 of 3
+  share_only_goodwill    n= 3  scaled miss   17.9%  EUR    155m  percent miss: average    24.7%, middle    4.0%   MAIN there  16.2%, won 3 of 3
+
+== all: 34 quarters, 2018Q2 to 2026Q3; average yardstick EUR 951m
+  MAIN                   n=34  scaled miss    5.8%  EUR     49m  percent miss: average    26.9%, middle    1.3%
+  last_quarter           n=34  scaled miss   48.5%  EUR    420m  percent miss: average   257.8%, middle   33.1%   MAIN there   5.8%, won 31 of 34
+  share_only_goodwill    n=34  scaled miss    4.7%  EUR     40m  percent miss: average    30.6%, middle    2.1%   MAIN there   5.8%, won 23 of 34
+
+== 2019: 4 quarters, 2019Q1 to 2019Q4; average yardstick EUR 925m
+  MAIN                   n= 4  scaled miss    1.2%  EUR     10m  percent miss: average     1.0%, middle    0.9%
+  last_quarter           n= 4  scaled miss   20.6%  EUR    193m  percent miss: average    20.0%, middle   17.5%   MAIN there   1.2%, won 4 of 4
+  share_only_goodwill    n= 4  scaled miss    1.7%  EUR     16m  percent miss: average     1.6%, middle    1.7%   MAIN there   1.2%, won 3 of 4
+
+== 2024 on: 11 quarters, 2024Q1 to 2026Q3; average yardstick EUR 800m
+  MAIN                   n=11  scaled miss   14.0%  EUR    111m  percent miss: average    79.4%, middle   14.0%
+  last_quarter           n=11  scaled miss   37.9%  EUR    280m  percent miss: average   643.4%, middle   31.6%   MAIN there  14.0%, won 9 of 11
+  share_only_goodwill    n=11  scaled miss    8.9%  EUR     70m  percent miss: average    88.1%, middle    3.1%   MAIN there  14.0%, won 5 of 11
+
+== without Q3 2025 and Q3 2026: 13 quarters, 2019Q1 to 2026Q2; average yardstick EUR 874m
+  MAIN                   n=13  scaled miss   10.5%  EUR     88m  percent miss: average    14.3%, middle    2.2%
+  last_quarter           n=13  scaled miss   31.7%  EUR    257m  percent miss: average    43.8%, middle   26.9%   MAIN there  10.5%, won 11 of 13
+  share_only_goodwill    n=13  scaled miss    6.4%  EUR     54m  percent miss: average     8.9%, middle    2.2%   MAIN there  10.5%, won 7 of 13
+
+== without nine-month sums seen: 9 quarters, 2019Q1 to 2025Q4; average yardstick EUR 961m
+  MAIN                   n= 9  scaled miss    8.0%  EUR     77m  percent miss: average    10.6%, middle    1.8%
+  last_quarter           n= 9  scaled miss   29.6%  EUR    261m  percent miss: average    39.0%, middle   25.6%   MAIN there   8.0%, won 8 of 9
+  share_only_goodwill    n= 9  scaled miss    7.1%  EUR     63m  percent miss: average     9.5%, middle    2.2%   MAIN there   8.0%, won 6 of 9
+
+== small figures (under half the yardstick): 2 quarters, 2024Q3 to 2026Q3; average yardstick EUR 862m
+  MAIN                   n= 2  scaled miss    3.4%  EUR     21m  percent miss: average   339.1%, middle  339.1%
+  last_quarter           n= 2  scaled miss   59.6%  EUR    500m  percent miss: average  3364.0%, middle 3364.0%   MAIN there   3.4%, won 2 of 2
+  share_only_goodwill    n= 2  scaled miss    4.7%  EUR     31m  percent miss: average   424.7%, middle  424.7%   MAIN there   3.4%, won 2 of 2
+
+== quarter 1: 4 quarters, 2019Q1 to 2026Q1; average yardstick EUR 883m
+  MAIN                   n= 4  scaled miss   16.4%  EUR    142m  percent miss: average    24.2%, middle   16.6%
+  last_quarter           n= 4  scaled miss   34.8%  EUR    273m  percent miss: average    54.9%, middle   25.3%   MAIN there  16.4%, won 3 of 4
+  share_only_goodwill    n= 4  scaled miss    5.0%  EUR     40m  percent miss: average     7.6%, middle    2.6%   MAIN there  16.4%, won 0 of 4
+
+== quarter 2: 4 quarters, 2019Q2 to 2026Q2; average yardstick EUR 820m
+  MAIN                   n= 4  scaled miss    5.4%  EUR     36m  percent miss: average     4.8%, middle    1.7%
+  last_quarter           n= 4  scaled miss   18.6%  EUR    140m  percent miss: average    15.3%, middle   14.4%   MAIN there   5.4%, won 4 of 4
+  share_only_goodwill    n= 4  scaled miss    1.6%  EUR     13m  percent miss: average     1.7%, middle    1.6%   MAIN there   5.4%, won 2 of 4
+
+== quarter 3: 4 quarters, 2019Q3 to 2026Q3; average yardstick EUR 795m
+  MAIN                   n= 4  scaled miss    5.6%  EUR     31m  percent miss: average   173.1%, middle    7.2%
+  last_quarter           n= 4  scaled miss   36.3%  EUR    288m  percent miss: average  1687.9%, middle   91.1%   MAIN there   5.6%, won 4 of 4
+  share_only_goodwill    n= 4  scaled miss    6.3%  EUR     38m  percent miss: average   216.0%, middle    7.9%   MAIN there   5.6%, won 3 of 4
+
+== quarter 4: 3 quarters, 2019Q4 to 2025Q4; average yardstick EUR 834m
+  MAIN                   n= 3  scaled miss   16.2%  EUR    141m  percent miss: average    22.9%, middle    2.9%
+  last_quarter           n= 3  scaled miss   47.0%  EUR    348m  percent miss: average    41.6%, middle   42.1%   MAIN there  16.2%, won 2 of 3
+  share_only_goodwill    n= 3  scaled miss   17.9%  EUR    155m  percent miss: average    24.7%, middle    4.0%   MAIN there  16.2%, won 3 of 3
+
+leave one out:
+  without 2019Q1 MAIN against share_only_goodwill: won 8 of 14, 11.1% v 7.5%; last 8: 4 of 8, 16.8% v 11.7% -> skip
+  without 2019Q2 MAIN against share_only_goodwill: won 7 of 14, 11.1% v 7.3%; last 8: 4 of 8, 16.8% v 11.7% -> skip
+  without 2019Q3 MAIN against share_only_goodwill: won 7 of 14, 11.3% v 7.4%; last 8: 4 of 8, 16.8% v 11.7% -> skip
+  without 2019Q4 MAIN against share_only_goodwill: won 7 of 14, 11.3% v 7.4%; last 8: 4 of 8, 16.8% v 11.7% -> skip
+  without 2024Q1 MAIN against share_only_goodwill: won 8 of 14, 10.1% v 7.3%; last 8: 4 of 8, 16.8% v 11.7% -> skip
+  without 2024Q2 MAIN against share_only_goodwill: won 8 of 14, 11.2% v 7.4%; last 8: 4 of 8, 16.8% v 11.7% -> skip
+  without 2024Q3 MAIN against share_only_goodwill: won 7 of 14, 11.3% v 7.4%; last 8: 4 of 8, 16.8% v 11.7% -> skip
+  without 2024Q4 MAIN against share_only_goodwill: won 7 of 14, 8.2% v 4.3%; last 8: 4 of 8, 11.4% v 6.2% -> skip
+  without 2025Q1 MAIN against share_only_goodwill: won 8 of 14, 8.5% v 6.4%; last 8: 5 of 8, 12.0% v 9.9% -> skip
+  without 2025Q2 MAIN against share_only_goodwill: won 8 of 14, 10.0% v 7.4%; last 8: 5 of 8, 14.6% v 11.7% -> skip
+  without 2025Q3 MAIN against share_only_goodwill: won 8 of 14, 10.2% v 6.5%; last 8: 5 of 8, 15.0% v 10.1% -> skip
+  without 2025Q4 MAIN against share_only_goodwill: won 7 of 14, 10.9% v 7.0%; last 8: 4 of 8, 16.2% v 10.9% -> skip
+  without 2026Q1 MAIN against share_only_goodwill: won 8 of 14, 10.8% v 7.4%; last 8: 5 of 8, 15.9% v 11.7% -> skip
+  without 2026Q2 MAIN against share_only_goodwill: won 7 of 14, 11.3% v 7.4%; last 8: 4 of 8, 16.8% v 11.6% -> skip
+  without 2026Q3 MAIN against share_only_goodwill: won 7 of 14, 10.8% v 6.9%; last 8: 4 of 8, 16.0% v 10.8% -> skip
+with EUR 25m random error: middle number of wins 5.0 of 15
