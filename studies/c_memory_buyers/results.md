@@ -7,7 +7,7 @@
 | Lenovo quarters | Our miss (points) | Hardest simple forecast | Won |
 |---|---|---|---|
 | **Counted: 2009 to 2026 without 2020 to 2023 (54)** | **0.771** | **0.769 (last quarter)** | **6 of 54** |
-| Last 8 | 0.681 | 0.661 | 3 of 8 |
+| Last 8 | 0.681 | 0.651 (average of four) | 3 of 8 |
 | From 2015 on (31) | 0.854 | 0.850 | 6 of 31 |
 | 2024 on (11, too few to judge) | 0.750 | 0.702 (average of four) | 4 of 11 |
 | Without 2025 and 2026 (47) | 0.773 | 0.773 | 3 of 47 |
@@ -47,7 +47,7 @@ Four versions were fixed beforehand. Only the first decides.
 | Company | Quarters | Our miss | Hardest simple forecast | Won |
 |---|---|---|---|---|
 | HP | 23 | 0.827 | 0.768 | 11 |
-| HP, last 8 | 8 | 0.692 | 1.180 | 6 |
+| HP, last 8 | 8 | 0.692 | 0.698 (plain memory) | 4 |
 | Xiaomi smartphones | 14 | 1.479 | 1.432 (plain memory) | 6 |
 | Xiaomi without three quarters seen beforehand | 10 (too few) | 1.587 | 1.476 | 4 |
 
@@ -59,6 +59,8 @@ Four versions were fixed beforehand. Only the first decides.
 - **A hint at HP and Xiaomi.** Compared with a year earlier, their margins did tend to fall after memory rose over the year. We saw this only after the score. It rests on the same few surges and was not tested as a forecast.
 - **One odd quarter:** leaving out any single quarter gives skip every time, for all three companies. So does leaving HP or Xiaomi out of the shared slope.
 - **Direction, for information:** right in 6 of the 10 quarters where we differed from last quarter.
+
+**Corrections by the reviewer, 26 December 2026.** (1) The two "last 8" rows showed the rival that is hardest over all quarters, not over those eight. HP read "1.180, 6 won" and Lenovo "0.661". The hardest in those eight are 0.698 (4 won) and 0.651 (3 won). (2) From its April to June 2013 results on, Lenovo counts some costs as administration that it used to count as cost of sales. April to June 2012 was first printed as 12.0% and later reprinted as 13.1%. So part of the jump from 12.3% to 13.6% in June 2013 is accounting. The test did not mention it. Leaving that quarter out gives 0.762 against 0.760, still skip. (3) A rival nobody named, halfway between last quarter and the average of the last four, misses by 0.727. Details are in `review.md`.
 
 ## Doubts
 

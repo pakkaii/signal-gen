@@ -1,0 +1,117 @@
+1. REBUILD
+Lenovo: 54 quarters, miss 0.771 against 0.769 (last_quarter), won 6, last 8 won 3 -> skip
+Lenovo from 2015: 31 quarters, miss 0.854 against 0.850 (last_quarter), won 6, last 8 won 3 -> skip
+Lenovo 2024 on: 11 quarters, miss 0.750 against 0.702 (average_four), won 4, last 8 won 3 -> too few
+   rivals: {'last_quarter': (0.769, 6), 'year_ago': (1.237, 39), 'average_four': (0.826, 25), 'last_plus_change': (1.158, 41), 'seasonal_step': (1.022, 34), 'plain_memory': (0.846, 33)}
+   slope zero in 44; other quarters: [(201606, -0.0051), (202403, -0.001), (202406, -0.002), (202409, -0.0045), (202412, -0.0077), (202503, -0.0075), (202506, -0.0076), (202509, -0.0049), (202512, -0.0053), (202603, -0.0057)]
+hp (shared slope): 23 quarters, miss 0.827 against 0.768 (seasonal_step), won 11, last 8 won 6 -> skip
+hp last 8: 8 quarters, miss 0.692 against 0.698 (plain_memory), won 4, last 8 won 4 -> too few
+xiaomi (shared slope): 14 quarters, miss 1.479 against 1.432 (plain_memory), won 6, last 8 won 3 -> skip
+xiaomi last 8: 8 quarters, miss 1.188 against 1.112 (last_quarter), won 3, last 8 won 3 -> too few
+
+2. SLOPE LEFT FREE (after the score; cannot improve the verdict)
+Lenovo: 54 quarters, miss 0.792 against 0.769 (last_quarter), won 28, last 8 won 4 -> skip
+Lenovo from 2015: 31 quarters, miss 0.861 against 0.850 (last_quarter), won 17, last 8 won 4 -> skip
+hp: 23 quarters, miss 0.843 against 0.768 (seasonal_step), won 10, last 8 won 6 -> skip
+xiaomi: 14 quarters, miss 1.486 against 1.432 (plain_memory), won 6, last 8 won 3 -> skip
+   ties left: 0
+
+3. ONLY AFTER A LARGE MEMORY MOVE (|average log change one and two quarters back|)
+  move >= 5, floor: 28 quarters, miss 0.803 against 0.798 (last_quarter), won 3, last 8 won 3 -> skip
+  move >= 5, free: 28 quarters, miss 0.849 against 0.798 (last_quarter), won 12, last 8 won 4 -> skip
+     margin fell after 9 of 15 rises; rose after 6 of 13 falls
+  move >= 7.5, floor: 20 quarters, miss 0.834 against 0.831 (last_quarter), won 2, last 8 won 2 -> skip
+  move >= 7.5, free: 20 quarters, miss 0.899 against 0.831 (last_quarter), won 9, last 8 won 5 -> skip
+     margin fell after 5 of 9 rises; rose after 6 of 11 falls
+  move >= 10, floor: 14 quarters, miss 0.831 against 0.825 (last_quarter), won 1, last 8 won 1 -> skip
+  move >= 10, free: 14 quarters, miss 0.899 against 0.825 (last_quarter), won 6, last 8 won 5 -> skip
+     margin fell after 3 of 6 rises; rose after 4 of 8 falls
+  move >= 15, floor: 3 quarters, miss 0.688 against 0.652 (last_quarter), won 0, last 8 won 0 -> too few
+  move >= 15, free: 3 quarters, miss 0.699 against 0.652 (last_quarter), won 1, last 8 won 1 -> too few
+     margin fell after 1 of 3 rises; rose after 0 of 0 falls
+  move >= 20, floor: 2 quarters, miss 0.322 against 0.322 (last_quarter), won 0, last 8 won 0 -> too few
+  move >= 20, free: 2 quarters, miss 0.338 against 0.322 (last_quarter), won 1, last 8 won 1 -> too few
+     margin fell after 1 of 2 rises; rose after 0 of 0 falls
+
+4. BEST CASE: one slope fitted with hindsight on the counted quarters themselves
+   all counted (54): best slope +0.000, miss 0.769 against 0.769, 0.0% smaller (10% needed)
+   move >= 10 (14): best slope +0.000, miss 0.825 against 0.825, 0.0% smaller (10% needed)
+
+5. NEIGHBOURS (post-freeze)
+   lags (0,), floor: 54 quarters, miss 0.774 against 0.769 (last_quarter), won 5, last 8 won 4 -> skip
+   lags (0,), free: 54 quarters, miss 0.814 against 0.769 (last_quarter), won 25, last 8 won 5 -> skip
+   lags (1,), floor: 54 quarters, miss 0.772 against 0.769 (last_quarter), won 6, last 8 won 2 -> skip
+   lags (1,), free: 54 quarters, miss 0.778 against 0.769 (last_quarter), won 24, last 8 won 3 -> skip
+   lags (2,), floor: 54 quarters, miss 0.771 against 0.769 (last_quarter), won 3, last 8 won 2 -> skip
+   lags (2,), free: 54 quarters, miss 0.800 against 0.769 (last_quarter), won 25, last 8 won 2 -> skip
+   lags (3,), floor: 54 quarters, miss 0.769 against 0.769 (last_quarter), won 0, last 8 won 0 -> skip
+   lags (3,), free: 54 quarters, miss 0.816 against 0.769 (last_quarter), won 23, last 8 won 4 -> skip
+   lags (0, 1), floor: 54 quarters, miss 0.773 against 0.769 (last_quarter), won 6, last 8 won 3 -> skip
+   lags (0, 1), free: 54 quarters, miss 0.800 against 0.769 (last_quarter), won 24, last 8 won 4 -> skip
+   lags (2, 3), floor: 54 quarters, miss 0.769 against 0.769 (last_quarter), won 0, last 8 won 0 -> skip
+   lags (2, 3), free: 54 quarters, miss 0.822 against 0.769 (last_quarter), won 25, last 8 won 5 -> skip
+   lags (1, 2, 3), floor: 54 quarters, miss 0.769 against 0.769 (last_quarter), won 0, last 8 won 0 -> skip
+   lags (1, 2, 3), free: 54 quarters, miss 0.802 against 0.769 (last_quarter), won 24, last 8 won 4 -> skip
+   lags (0, 1, 2, 3), floor: 54 quarters, miss 0.769 against 0.769 (last_quarter), won 0, last 8 won 0 -> skip
+   lags (0, 1, 2, 3), free: 54 quarters, miss 0.807 against 0.769 (last_quarter), won 24, last 8 won 4 -> skip
+
+6. LEAVE ONE OUT
+   floor {'skip': 54}
+   free {'skip': 54}
+
+7. RIVALS NOBODY NAMED
+   lenovo: named best 0.769; average_2 0.790/54; average_3 0.818/54; average_6 0.938/54; average_8 1.095/54; half_way 0.727/54; smoothed 0.747/54; season_mean 0.755/54
+   hp: named best 0.768; average_2 0.932/23; average_3 0.899/23; average_6 1.004/22; average_8 1.092/20; half_way 0.844/23; smoothed 0.890/23; season_mean 0.823/15
+   xiaomi: named best 1.432; average_2 1.486/14; average_3 1.583/14; average_6 1.931/13; average_8 1.926/11; half_way 1.337/14; smoothed 1.335/14; season_mean 1.469/11
+
+8. PRICE INDEX AS PRINTED AT THE TIME (no first prints exist): last month understated or overstated, and noise that grows for the newest months
+   newest price changes off by -10%: 54 quarters, miss 0.771 against 0.769 (last_quarter), won 6, last 8 won 3 -> skip
+   newest price changes off by -5%: 54 quarters, miss 0.771 against 0.769 (last_quarter), won 6, last 8 won 3 -> skip
+   newest price changes off by +5%: 54 quarters, miss 0.772 against 0.769 (last_quarter), won 3, last 8 won 1 -> skip
+   newest price changes off by +10%: 54 quarters, miss 0.772 against 0.769 (last_quarter), won 4, last 8 won 2 -> skip
+
+9. FIGURES AGAINST FIRST-PRINTED ANNOUNCEMENTS (US$ million; opened by the reviewer through Quartr)
+   20 quarters read (15 in their own first announcement, 5 of those as search extracts of its page 1; 201112, 201503, 201612, 201803 and 202509 in the comparison column a year later); largest gap in margin 0.005 points; revenue off by more than 0.6: [201712]
+   Apr-Dec 2010: quarters add to revenue +0.00, gross profit +0.00 against the printed total
+   Apr-Dec 2011: quarters add to revenue +0.00, gross profit +0.00 against the printed total
+   Apr-Dec 2012: quarters add to revenue -0.00, gross profit +0.00 against the printed total
+   Apr-Dec 2013: quarters add to revenue +0.00, gross profit +0.00 against the printed total
+   Apr-Dec 2016: quarters add to revenue +0.03, gross profit +0.02 against the printed total
+   Apr-Dec 2017: quarters add to revenue -0.90, gross profit +0.16 against the printed total
+   year to Mar 2015: quarters add to revenue -0.14, gross profit -0.13 against the printed total
+   year to Mar 2016: quarters add to revenue +0.35, gross profit +0.30 against the printed total
+   year to Mar 2018: quarters add to revenue -0.90, gross profit +0.16 against the printed total
+   year to Mar 2019: quarters add to revenue -0.47, gross profit -0.56 against the printed total
+   year to Mar 2024: quarters add to revenue -0.29, gross profit +0.06 against the printed total
+   year to Mar 2025: quarters add to revenue +0.15, gross profit -0.01 against the printed total
+   year to Mar 2026: quarters add to revenue -0.77, gross profit +0.12 against the printed total
+   Apr-Sep 2026: quarters add to revenue +0.32, gross profit -0.16 against the printed total
+   Reprinted later on a new cost split: 200912 first 11.09%, reprinted 11.15%; 201206 first 11.97%, reprinted 13.06%; 201212 first 11.77%, reprinted 12.71%
+
+10. SCORE WITH THE JUNE 2013 BREAK HANDLED
+   June 2013 left out of the count: 53 quarters, miss 0.762 against 0.760 (last_quarter), won 6, last 8 won 3 -> skip
+   same, slope free: 53 quarters, miss 0.783 against 0.760 (last_quarter), won 27, last 8 won 4 -> skip
+   every quarter before June 2013 raised by 0.94 points: 54 quarters, miss 0.754 against 0.752 (last_quarter), won 6, last 8 won 3 -> skip
+
+11. BASE YEAR IN PRINT ON THE FORECAST DAY (the frozen rule uses the base of the quarter's last month, not yet out for June 2012)
+   base of three months earlier: 54 quarters, miss 0.772 against 0.769 (last_quarter), won 6, last 8 won 3 -> skip
+
+12. HARDER RIVALS, WHOLE RULE (chosen after the score; can only lower a verdict)
+   half_way: 54 quarters, miss 0.771 against 0.727 (half_way), won 21, last 8 won 3 -> skip
+     slope free: 54 quarters, miss 0.792 against 0.727 (half_way), won 22, last 8 won 3 -> skip
+   smoothed: 54 quarters, miss 0.771 against 0.747 (smoothed), won 23, last 8 won 3 -> skip
+     slope free: 54 quarters, miss 0.792 against 0.747 (smoothed), won 25, last 8 won 3 -> skip
+   season_mean: 54 quarters, miss 0.771 against 0.755 (season_mean), won 23, last 8 won 3 -> skip
+     slope free: 54 quarters, miss 0.792 against 0.755 (season_mean), won 23, last 8 won 3 -> skip
+
+13. THE HINT AT HP AND XIAOMI AS A REAL FORECAST (seen after the score; does not count): year-ago margin + slope x memory rise over the four quarters ending one quarter back
+   lenovo, own slope: 52 quarters, miss 1.109 against 0.742 (last_quarter), won 15, last 8 won 2 -> skip
+   lenovo, shared slope: 52 quarters, miss 1.204 against 0.742 (last_quarter), won 16, last 8 won 3 -> skip
+   hp, own slope: 12 quarters, miss 0.908 against 0.865 (plain_memory), won 5, last 8 won 2 -> skip
+   hp, shared slope: 23 quarters, miss 0.728 against 0.768 (seasonal_step), won 14, last 8 won 4 -> skip
+   xiaomi, own slope: 11 quarters, miss 2.439 against 1.194 (plain_memory), won 4, last 8 won 2 -> too few
+   xiaomi, shared slope: 14 quarters, miss 1.927 against 1.432 (plain_memory), won 5, last 8 won 3 -> skip
+
+14. HP AND XIAOMI INPUTS
+   HP: 33 single quarters rebuilt from the filing service, 0 differ
+   Xiaomi: 19 quarters found again in the saved report passages, 19 agree
