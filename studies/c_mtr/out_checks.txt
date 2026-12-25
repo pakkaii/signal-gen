@@ -1,0 +1,33 @@
+RIVALS
+frozen hardest: last half x total passengers                               miss 1.88%  MAIN 1.50% (+20% smaller), MAIN closer in 12 of 20; last 8: 2.66% v 1.72%, 6 of 8
+frozen: last half x total passengers x fare                                miss 1.89%  MAIN 1.50% (+21% smaller), MAIN closer in 10 of 20; last 8: 2.67% v 1.72%, 5 of 8
+added: last half x total passengers, knows the new line                    miss 1.66%  MAIN 1.50% (+10% smaller), MAIN closer in 12 of 20; last 8: 2.13% v 1.72%, 6 of 8
+added: last half x total passengers x fare, knows the new line             miss 1.67%  MAIN 1.50% (+10% smaller), MAIN closer in 10 of 20; last 8: 2.14% v 1.72%, 5 of 8
+without January to June 2019
+  last half x total passengers                                             miss 1.60%  MAIN 1.46% (+9% smaller), MAIN closer in 11 of 19; last 8: 2.00% v 1.75%, 5 of 8
+  last half x total passengers x fare                                      miss 1.61%  MAIN 1.46% (+9% smaller), MAIN closer in 9 of 19; last 8: 2.07% v 1.75%, 4 of 8
+2024 on (five halves)
+  last half x total passengers x fare                                      miss 1.45%  MAIN 1.60% (-11% smaller), MAIN closer in 2 of 5; last 8: 1.45% v 1.60%, 2 of 8
+
+SIDE VERSIONS against the added rivals (cannot decide)
+  S1 1.41% v 1.66% (+15%), closer in 13 of 20, last 8 5 
+  S1 1.41% v 1.67% (+16%), closer in 14 of 20, last 8 5 with fare
+  S2 1.19% v 1.66% (+28%), closer in 13 of 20, last 8 6 
+  S2 1.19% v 1.67% (+29%), closer in 14 of 20, last 8 5 with fare
+  S3 1.48% v 1.66% (+11%), closer in 11 of 20, last 8 6 
+  S3 1.48% v 1.67% (+11%), closer in 11 of 20, last 8 5 with fare
+
+PATTERN of MAIN's misses (forecast too high +): January to June [-0.4, 0.8, -0.9, -0.0, -2.0, -1.5, -2.9, -2.2, -3.9, 1.2, 0.9]  July to December [2.8, 0.2, 2.7, 0.2, 2.3, 2.4, 0.7, 1.8, 0.2]
+High Speed Rail held at last half's level, 2019H2 and 2024 on: miss 1.82 against MAIN 1.44
+
+BY SERVICE, average miss of MAIN's part over the counted halves (% of the service's revenue)
+  domestic       1.7%  (19 halves)
+  airport        1.8%  (19 halves)
+  cross          2.2%  (19 halves)
+  lightrail_bus  1.8%  (19 halves)
+  hsr            7.3%  (7 halves)
+0.5% random error in the forecast: at least half won in 85% of trials, 70% won in 3%
+1.0% random error in the forecast: at least half won in 60% of trials, 70% won in 2%
+halves where a dated copy proves the months used: 13 of 20
+only those halves                                                          miss 2.32%  MAIN 1.64% (+29% smaller), MAIN closer in 8 of 13; last 8: 2.85% v 1.92%, 6 of 8
+lead, days: {'2012H1': 13, '2012H2': 19, '2013H1': 26, '2013H2': 19, '2014H1': 25, '2014H2': 24, '2015H1': 13, '2015H2': 20, '2016H1': 9, '2016H2': 15, '2017H1': 10, '2017H2': 16, '2018H1': 9, '2019H1': 8, '2019H2': 14, '2024H1': 15, '2024H2': 14, '2025H1': 14, '2025H2': 20, '2026H1': 13} middle 14.5

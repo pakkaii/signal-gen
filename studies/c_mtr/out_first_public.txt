@@ -1,0 +1,176 @@
+hardest simple forecast on the counted halves: last_x_total_passengers 
+
+The half-by-half table is left out (local file out_first.txt, hash in inputs_sha256.txt). Averages are complete.
+
+== COUNTED (2012 on, outside 2020 to 2023, without 2018H2): 20 halves, 2012H1 to 2026H1
+  MAIN                             n=20  average miss  1.50%   MAIN on the same halves  1.50%, MAIN closer in 0
+  S1                               n=20  average miss  1.41%   MAIN on the same halves  1.50%, MAIN closer in 8
+  S2                               n=20  average miss  1.19%   MAIN on the same halves  1.50%, MAIN closer in 6
+  S3                               n=20  average miss  1.48%   MAIN on the same halves  1.50%, MAIN closer in 5
+  last_half                        n=20  average miss  4.89%   MAIN on the same halves  1.50%, MAIN closer in 16
+  year_ago                         n=20  average miss  5.89%   MAIN on the same halves  1.50%, MAIN closer in 19
+  year_ago_x_growth                n=20  average miss  4.44%   MAIN on the same halves  1.50%, MAIN closer in 15
+  avg_two_years                    n=20  average miss  9.53%   MAIN on the same halves  1.50%, MAIN closer in 20
+  year_ago_x_passengers            n=20  average miss  3.56%   MAIN on the same halves  1.50%, MAIN closer in 14
+  year_ago_x_fare                  n=20  average miss  3.87%   MAIN on the same halves  1.50%, MAIN closer in 13
+  year_ago_x_passengers_x_fare     n=20  average miss  2.39%   MAIN on the same halves  1.50%, MAIN closer in 9
+  last_x_total_passengers          n=20  average miss  1.88%   MAIN on the same halves  1.50%, MAIN closer in 12
+  last_x_total_passengers_x_fare   n=20  average miss  1.89%   MAIN on the same halves  1.50%, MAIN closer in 10
+  MAIN against last_x_total_passengers: won 12 of 20, 1.50% v 1.88%
+  S1 against last_x_total_passengers: won 13 of 20, 1.41% v 1.88%
+  S2 against last_x_total_passengers: won 13 of 20, 1.19% v 1.88%
+  S3 against last_x_total_passengers: won 11 of 20, 1.48% v 1.88%
+
+== last 8 counted: 8 halves, 2018H1 to 2026H1
+  MAIN                             n= 8  average miss  1.72%   MAIN on the same halves  1.72%, MAIN closer in 0
+  S1                               n= 8  average miss  1.61%   MAIN on the same halves  1.72%, MAIN closer in 5
+  S2                               n= 8  average miss  1.12%   MAIN on the same halves  1.72%, MAIN closer in 3
+  S3                               n= 8  average miss  1.70%   MAIN on the same halves  1.72%, MAIN closer in 1
+  last_half                        n= 8  average miss  5.09%   MAIN on the same halves  1.72%, MAIN closer in 6
+  year_ago                         n= 8  average miss  7.46%   MAIN on the same halves  1.72%, MAIN closer in 8
+  year_ago_x_growth                n= 8  average miss  8.57%   MAIN on the same halves  1.72%, MAIN closer in 7
+  avg_two_years                    n= 8  average miss 12.69%   MAIN on the same halves  1.72%, MAIN closer in 8
+  year_ago_x_passengers            n= 8  average miss  5.61%   MAIN on the same halves  1.72%, MAIN closer in 7
+  year_ago_x_fare                  n= 8  average miss  6.64%   MAIN on the same halves  1.72%, MAIN closer in 7
+  year_ago_x_passengers_x_fare     n= 8  average miss  4.03%   MAIN on the same halves  1.72%, MAIN closer in 6
+  last_x_total_passengers          n= 8  average miss  2.66%   MAIN on the same halves  1.72%, MAIN closer in 6
+  last_x_total_passengers_x_fare   n= 8  average miss  2.67%   MAIN on the same halves  1.72%, MAIN closer in 5
+  MAIN against last_x_total_passengers: won 6 of 8, 1.72% v 2.66%
+  S1 against last_x_total_passengers: won 5 of 8, 1.61% v 2.66%
+  S2 against last_x_total_passengers: won 6 of 8, 1.12% v 2.66%
+  S3 against last_x_total_passengers: won 6 of 8, 1.70% v 2.66%
+
+== 2012 to 2019: 15 halves, 2012H1 to 2019H2
+  MAIN                             n=15  average miss  1.46%   MAIN on the same halves  1.46%, MAIN closer in 0
+  S1                               n=15  average miss  1.31%   MAIN on the same halves  1.46%, MAIN closer in 4
+  S2                               n=15  average miss  1.16%   MAIN on the same halves  1.46%, MAIN closer in 3
+  S3                               n=15  average miss  1.47%   MAIN on the same halves  1.46%, MAIN closer in 5
+  last_half                        n=15  average miss  5.24%   MAIN on the same halves  1.46%, MAIN closer in 12
+  year_ago                         n=15  average miss  5.65%   MAIN on the same halves  1.46%, MAIN closer in 14
+  year_ago_x_growth                n=15  average miss  3.47%   MAIN on the same halves  1.46%, MAIN closer in 10
+  avg_two_years                    n=15  average miss  7.62%   MAIN on the same halves  1.46%, MAIN closer in 15
+  year_ago_x_passengers            n=15  average miss  3.00%   MAIN on the same halves  1.46%, MAIN closer in 9
+  year_ago_x_fare                  n=15  average miss  3.41%   MAIN on the same halves  1.46%, MAIN closer in 9
+  year_ago_x_passengers_x_fare     n=15  average miss  1.90%   MAIN on the same halves  1.46%, MAIN closer in 5
+  last_x_total_passengers          n=15  average miss  1.84%   MAIN on the same halves  1.46%, MAIN closer in 9
+  last_x_total_passengers_x_fare   n=15  average miss  2.03%   MAIN on the same halves  1.46%, MAIN closer in 8
+  MAIN against last_x_total_passengers: won 9 of 15, 1.46% v 1.84%
+  S1 against last_x_total_passengers: won 10 of 15, 1.31% v 1.84%
+  S2 against last_x_total_passengers: won 10 of 15, 1.16% v 1.84%
+  S3 against last_x_total_passengers: won 8 of 15, 1.47% v 1.84%
+
+== 2024 on: 5 halves, 2024H1 to 2026H1
+  MAIN                             n= 5  average miss  1.60%   MAIN on the same halves  1.60%, MAIN closer in 0
+  S1                               n= 5  average miss  1.71%   MAIN on the same halves  1.60%, MAIN closer in 4
+  S2                               n= 5  average miss  1.29%   MAIN on the same halves  1.60%, MAIN closer in 3
+  S3                               n= 5  average miss  1.51%   MAIN on the same halves  1.60%, MAIN closer in 0
+  last_half                        n= 5  average miss  3.86%   MAIN on the same halves  1.60%, MAIN closer in 4
+  year_ago                         n= 5  average miss  6.62%   MAIN on the same halves  1.60%, MAIN closer in 5
+  year_ago_x_growth                n= 5  average miss  7.35%   MAIN on the same halves  1.60%, MAIN closer in 5
+  avg_two_years                    n= 5  average miss 15.26%   MAIN on the same halves  1.60%, MAIN closer in 5
+  year_ago_x_passengers            n= 5  average miss  5.24%   MAIN on the same halves  1.60%, MAIN closer in 5
+  year_ago_x_fare                  n= 5  average miss  5.27%   MAIN on the same halves  1.60%, MAIN closer in 4
+  year_ago_x_passengers_x_fare     n= 5  average miss  3.87%   MAIN on the same halves  1.60%, MAIN closer in 4
+  last_x_total_passengers          n= 5  average miss  1.97%   MAIN on the same halves  1.60%, MAIN closer in 3
+  last_x_total_passengers_x_fare   n= 5  average miss  1.45%   MAIN on the same halves  1.60%, MAIN closer in 2
+  MAIN against last_x_total_passengers: won 3 of 5, 1.60% v 1.97%
+  S1 against last_x_total_passengers: won 3 of 5, 1.71% v 1.97%
+  S2 against last_x_total_passengers: won 3 of 5, 1.29% v 1.97%
+  S3 against last_x_total_passengers: won 3 of 5, 1.51% v 1.97%
+
+== 2020 to 2023, not counted: 8 halves, 2020H1 to 2023H2
+  MAIN                             n= 8  average miss 13.26%   MAIN on the same halves 13.26%, MAIN closer in 0
+  S1                               n= 8  average miss 18.55%   MAIN on the same halves 13.26%, MAIN closer in 4
+  S2                               n= 8  average miss 15.90%   MAIN on the same halves 13.26%, MAIN closer in 4
+  S3                               n= 8  average miss 12.78%   MAIN on the same halves 13.26%, MAIN closer in 1
+  last_half                        n= 8  average miss 19.92%   MAIN on the same halves 13.26%, MAIN closer in 6
+  year_ago                         n= 8  average miss 29.48%   MAIN on the same halves 13.26%, MAIN closer in 5
+  year_ago_x_growth                n= 8  average miss 25.95%   MAIN on the same halves 13.26%, MAIN closer in 6
+  avg_two_years                    n= 8  average miss 33.23%   MAIN on the same halves 13.26%, MAIN closer in 6
+  year_ago_x_passengers            n= 8  average miss 12.56%   MAIN on the same halves 13.26%, MAIN closer in 3
+  year_ago_x_fare                  n= 8  average miss 29.82%   MAIN on the same halves 13.26%, MAIN closer in 5
+  year_ago_x_passengers_x_fare     n= 8  average miss 12.68%   MAIN on the same halves 13.26%, MAIN closer in 3
+  last_x_total_passengers          n= 8  average miss  7.25%   MAIN on the same halves 13.26%, MAIN closer in 2
+  last_x_total_passengers_x_fare   n= 8  average miss  7.19%   MAIN on the same halves 13.26%, MAIN closer in 2
+  MAIN against last_x_total_passengers: won 2 of 8, 13.26% v 7.25%
+  S1 against last_x_total_passengers: won 2 of 8, 18.55% v 7.25%
+  S2 against last_x_total_passengers: won 1 of 8, 15.90% v 7.25%
+  S3 against last_x_total_passengers: won 2 of 8, 12.78% v 7.25%
+
+== June half: 11 halves, 2012H1 to 2026H1
+  MAIN                             n=11  average miss  1.51%   MAIN on the same halves  1.51%, MAIN closer in 0
+  S1                               n=11  average miss  1.49%   MAIN on the same halves  1.51%, MAIN closer in 4
+  S2                               n=11  average miss  1.25%   MAIN on the same halves  1.51%, MAIN closer in 4
+  S3                               n=11  average miss  1.51%   MAIN on the same halves  1.51%, MAIN closer in 4
+  last_half                        n=11  average miss  2.73%   MAIN on the same halves  1.51%, MAIN closer in 7
+  year_ago                         n=11  average miss  6.42%   MAIN on the same halves  1.51%, MAIN closer in 11
+  year_ago_x_growth                n=11  average miss  3.97%   MAIN on the same halves  1.51%, MAIN closer in 9
+  avg_two_years                    n=11  average miss 10.53%   MAIN on the same halves  1.51%, MAIN closer in 11
+  year_ago_x_passengers            n=11  average miss  3.96%   MAIN on the same halves  1.51%, MAIN closer in 9
+  year_ago_x_fare                  n=11  average miss  4.10%   MAIN on the same halves  1.51%, MAIN closer in 7
+  year_ago_x_passengers_x_fare     n=11  average miss  2.81%   MAIN on the same halves  1.51%, MAIN closer in 5
+  last_x_total_passengers          n=11  average miss  2.07%   MAIN on the same halves  1.51%, MAIN closer in 7
+  last_x_total_passengers_x_fare   n=11  average miss  2.00%   MAIN on the same halves  1.51%, MAIN closer in 6
+  MAIN against last_x_total_passengers: won 7 of 11, 1.51% v 2.07%
+  S1 against last_x_total_passengers: won 7 of 11, 1.49% v 2.07%
+  S2 against last_x_total_passengers: won 7 of 11, 1.25% v 2.07%
+  S3 against last_x_total_passengers: won 6 of 11, 1.51% v 2.07%
+
+== December half: 9 halves, 2012H2 to 2025H2
+  MAIN                             n= 9  average miss  1.48%   MAIN on the same halves  1.48%, MAIN closer in 0
+  S1                               n= 9  average miss  1.31%   MAIN on the same halves  1.48%, MAIN closer in 4
+  S2                               n= 9  average miss  1.12%   MAIN on the same halves  1.48%, MAIN closer in 2
+  S3                               n= 9  average miss  1.45%   MAIN on the same halves  1.48%, MAIN closer in 1
+  last_half                        n= 9  average miss  7.53%   MAIN on the same halves  1.48%, MAIN closer in 9
+  year_ago                         n= 9  average miss  5.25%   MAIN on the same halves  1.48%, MAIN closer in 8
+  year_ago_x_growth                n= 9  average miss  5.01%   MAIN on the same halves  1.48%, MAIN closer in 6
+  avg_two_years                    n= 9  average miss  8.30%   MAIN on the same halves  1.48%, MAIN closer in 9
+  year_ago_x_passengers            n= 9  average miss  3.08%   MAIN on the same halves  1.48%, MAIN closer in 5
+  year_ago_x_fare                  n= 9  average miss  3.59%   MAIN on the same halves  1.48%, MAIN closer in 6
+  year_ago_x_passengers_x_fare     n= 9  average miss  1.88%   MAIN on the same halves  1.48%, MAIN closer in 4
+  last_x_total_passengers          n= 9  average miss  1.64%   MAIN on the same halves  1.48%, MAIN closer in 5
+  last_x_total_passengers_x_fare   n= 9  average miss  1.74%   MAIN on the same halves  1.48%, MAIN closer in 4
+  MAIN against last_x_total_passengers: won 5 of 9, 1.48% v 1.64%
+  S1 against last_x_total_passengers: won 6 of 9, 1.31% v 1.64%
+  S2 against last_x_total_passengers: won 6 of 9, 1.12% v 1.64%
+  S3 against last_x_total_passengers: won 5 of 9, 1.45% v 1.64%
+
+== without 2019: 18 halves, 2012H1 to 2026H1
+  MAIN                             n=18  average miss  1.51%   MAIN on the same halves  1.51%, MAIN closer in 0
+  S1                               n=18  average miss  1.36%   MAIN on the same halves  1.51%, MAIN closer in 7
+  S2                               n=18  average miss  1.28%   MAIN on the same halves  1.51%, MAIN closer in 6
+  S3                               n=18  average miss  1.47%   MAIN on the same halves  1.51%, MAIN closer in 4
+  last_half                        n=18  average miss  4.30%   MAIN on the same halves  1.51%, MAIN closer in 14
+  year_ago                         n=18  average miss  5.29%   MAIN on the same halves  1.51%, MAIN closer in 17
+  year_ago_x_growth                n=18  average miss  3.26%   MAIN on the same halves  1.51%, MAIN closer in 13
+  avg_two_years                    n=18  average miss  9.51%   MAIN on the same halves  1.51%, MAIN closer in 18
+  year_ago_x_passengers            n=18  average miss  3.02%   MAIN on the same halves  1.51%, MAIN closer in 12
+  year_ago_x_fare                  n=18  average miss  3.01%   MAIN on the same halves  1.51%, MAIN closer in 11
+  year_ago_x_passengers_x_fare     n=18  average miss  2.01%   MAIN on the same halves  1.51%, MAIN closer in 7
+  last_x_total_passengers          n=18  average miss  1.64%   MAIN on the same halves  1.51%, MAIN closer in 10
+  last_x_total_passengers_x_fare   n=18  average miss  1.50%   MAIN on the same halves  1.51%, MAIN closer in 8
+  MAIN against last_x_total_passengers: won 10 of 18, 1.51% v 1.64%
+  S1 against last_x_total_passengers: won 12 of 18, 1.36% v 1.64%
+  S2 against last_x_total_passengers: won 11 of 18, 1.28% v 1.64%
+  S3 against last_x_total_passengers: won 9 of 18, 1.47% v 1.64%
+
+== without 2026H1 (total seen beforehand): 19 halves, 2012H1 to 2025H2
+  MAIN                             n=19  average miss  1.53%   MAIN on the same halves  1.53%, MAIN closer in 0
+  S1                               n=19  average miss  1.42%   MAIN on the same halves  1.53%, MAIN closer in 7
+  S2                               n=19  average miss  1.20%   MAIN on the same halves  1.53%, MAIN closer in 5
+  S3                               n=19  average miss  1.53%   MAIN on the same halves  1.53%, MAIN closer in 5
+  last_half                        n=19  average miss  5.05%   MAIN on the same halves  1.53%, MAIN closer in 15
+  year_ago                         n=19  average miss  6.05%   MAIN on the same halves  1.53%, MAIN closer in 18
+  year_ago_x_growth                n=19  average miss  4.61%   MAIN on the same halves  1.53%, MAIN closer in 14
+  avg_two_years                    n=19  average miss  9.80%   MAIN on the same halves  1.53%, MAIN closer in 19
+  year_ago_x_passengers            n=19  average miss  3.67%   MAIN on the same halves  1.53%, MAIN closer in 13
+  year_ago_x_fare                  n=19  average miss  3.94%   MAIN on the same halves  1.53%, MAIN closer in 12
+  year_ago_x_passengers_x_fare     n=19  average miss  2.45%   MAIN on the same halves  1.53%, MAIN closer in 8
+  last_x_total_passengers          n=19  average miss  1.96%   MAIN on the same halves  1.53%, MAIN closer in 12
+  last_x_total_passengers_x_fare   n=19  average miss  1.97%   MAIN on the same halves  1.53%, MAIN closer in 10
+  MAIN against last_x_total_passengers: won 12 of 19, 1.53% v 1.96%
+  S1 against last_x_total_passengers: won 13 of 19, 1.42% v 1.96%
+  S2 against last_x_total_passengers: won 13 of 19, 1.20% v 1.96%
+  S3 against last_x_total_passengers: won 11 of 19, 1.53% v 1.96%
+
+leave one out: MAIN's miss is 73% to 91% of the hardest rival's, won 11 or 12 of 19 each time (list kept local)
