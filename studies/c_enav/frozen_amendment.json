@@ -1,0 +1,36 @@
+{
+ "written": "25 December 2026, evening. ENAV's 2016 to 2019 reports are listed and dated, but none has been downloaded or opened. No forecast has been made for a new quarter.",
+ "why": "The owner ruled on 25 December 2026 that this project is private use. ENAV's site allows storing its pages 'in memory on your computer or printing extracts ... for personal, non-commercial, use only', so its 2016 to 2019 reports may now be read there.",
+ "unchanged": "frozen_choices.json stands: figure, main formula, side versions, simple forecasts, miss, win, forecast date (25th of the month after the quarter), verdict bar, and how the hardest simple forecast is chosen. score.py is not edited; score_all.py calls its functions. Only the history grows.",
+ "new_counted_quarters": "Q1 2017 to Q4 2019, 12 quarters, if ENAV's reports give them. With Q1 2024 to Q3 2026 that makes 23 outside 2020 to 2023.",
+ "history_only": "2016 quarters (first prints) and 2015 quarters (comparatives printed in the 2016 reports, used only from the release date of those reports) feed the year-ago, two-year and growth rivals and the ratio for Q1 2017. 2016 is not scored: its 2015 comparatives were printed only with the 2016 result itself, so no year-ago rival existed on the forecast date.",
+ "already_partly_seen": {
+  "2019Q1 to 2019Q4": "all four were seen as comparatives in 2020 documents, and results.md already says the formula missed the last three by 0.4% to 0.7%",
+  "2026Q3": "seen before the first freeze",
+  "2018Q1": "only the title of ENAV's release, which says air traffic increased",
+  "score_without_them": "a separate score leaves out 2019Q1 to 2019Q4 and 2026Q3 (18 quarters)"
+ },
+ "known_before_scoring": "The last eight quarters do not change: 7 of 8 against the simple forecast and 4 of 8 with company numbers in. So with company numbers in, the bar of 5 of the last 8 is already missed, and that way of judging can give 'build with caution' at best, whatever the new quarters show.",
+ "service_units": {
+  "2015": "Eurocontrol's follow-up file issued 14 August 2017 (Internet Archive copy)",
+  "2016 and 2017": "Eurocontrol's follow-up file issued 15 October 2018 (Internet Archive copy)",
+  "2018 on": "today's monthly file, as before, except January 2018",
+  "january_2018": "Today's file is 8.1% lower for Italy than the July and October 2018 issues, and 7% to 11% lower for five other countries checked, while February to September 2018 agree within 0.02%. That is a fault in today's file, so the October 2018 issue is used for that month. Found and decided before any 2018 revenue was read. The score with today's value is also given."
+ },
+ "unit_rates_and_planned_units": "2015 to 2017 from the same Eurocontrol sheet and columns as rates.csv (its source there: CRCO System Reports)",
+ "timing_proof_found": {
+  "2018Q2": "June 2018 file last saved 12 July 2018",
+  "2018Q3": "September 2018 file last saved 15 October 2018",
+  "2019Q1": "Eurocontrol's page copied on 24 April 2019 lists the update of 15 April 2019",
+  "2019Q2": "Eurocontrol's page with the June 2019 file says 'Published on 16 July 2019'",
+  "2019Q4": "Eurocontrol's page copied on 1 February 2020 lists the update of 16 January 2020",
+  "2017Q3": "the September 2017 file was linked on a copy of 31 October 2017, which is after the 25th, so not proof",
+  "2017Q1, 2017Q2, 2017Q4, 2018Q1, 2018Q4, 2019Q3": "timetable only (dated issues for other months: 16 January, 13 March, 15 May, 14 August 2017; 13 November 2018; 12 September and 12 November 2019)"
+ },
+ "release_dates": "date of ENAV's own press release, from its dated list; where the list was not clear, the date in its results notice. Full-year figures: the date of the annual report's filing if only the annual report prints the line (31 March 2017, 30 March 2018, March 2019), all before 25 April.",
+ "half_printed_rule": "The figure is the line before the balance. If a report prints only the total after the balance together with the balance itself, the line is worked out from those two numbers in the same document and marked so. If a report prints neither, that quarter is not counted, and every quarter that needs it as last quarter's ratio falls back on the latest earlier one, as in score.py. A year-to-date figure missing its predecessor gives no quarter. Nothing is estimated.",
+ "company_rivals_2017_to_2019": "collected, same rule as before: ENAV's latest number before the forecast date for growth in Italian en-route traffic, service units before flights. Its own number for the year goes before one it quotes from Eurocontrol; a quoted Eurocontrol number is used if it is all ENAV gives as the outlook. A range is read at its middle. Words without a number ('mid single digit') do not count. An average growth rate for several years counts only if it starts in that year and no one-year number exists. A company number for revenue as a whole is not used. For early traffic: growth in one or two months of the quarter printed before the forecast date. Read in the results presentations and reports on ENAV's site; there are no transcripts before 2020.",
+ "hardest_simple_forecast": "same rule on the enlarged set: smallest average miss among those that exist for all counted quarters",
+ "scores_to_print": ["all counted", "new quarters alone", "the 11 old quarters", "last 8", "without quarters seen beforehand", "quarters with dated proof only", "with today's January 2018 value", "each with company numbers put in", "leave one out", "one win turned into a loss", "1% random error"],
+ "verdict": "bar as before: at least 12 quarters outside 2020 to 2023, at least 70% won, at least 5 of the last 8, a smaller miss, a real lead. Held at caution if one flipped quarter would fail it. Given both ways: against the hardest of the named simple forecasts, and with company numbers in."
+}
