@@ -1,0 +1,51 @@
+{
+ "written": "25 December 2026, before any Porsche SE or Volkswagen figure was read by this study. The Porsche SE reports were downloaded and read only with every digit hidden (to_text.py, data/masked) to learn which lines exist. No Volkswagen document was opened.",
+ "figure": "Quarterly 'result from ongoing at-equity accounting, thereof Volkswagen AG' of the Porsche SE group, EUR million: after purchase-price effects, before write-downs, reversals and before one-time gains from buying more Volkswagen shares ('first-time at equity accounting', 'bargain purchase') where these are printed. Porsche AG and all other holdings left out. Results are year to date: quarter = this year-to-date figure less the previous one of the same year, each as FIRST printed. In reports without a 'thereof' line, the text figure for the investment in Volkswagen accounted for at equity is used, less any printed one-time gain or write-down.",
+ "main_formula": "S x (P + G) - C.  P = Volkswagen's quarterly result after tax attributable to shareholders of Volkswagen AG (after non-controlling interests AND after hybrid capital investors), from year-to-date figures as Volkswagen first printed them. S = Porsche SE's share of Volkswagen's subscribed capital (ordinary and preference shares together), the last one Porsche SE had printed before the forecast date. G = any write-down of GOODWILL that Volkswagen itself reports in that quarter for one of its segments, EUR 0.5bn or more, net of non-controlling interests if printed by the forecast date, otherwise gross x Volkswagen's own holding in that company. C = last known charge in euros = S x (P + G) - reported figure in the latest quarter Porsche SE had already reported.",
+ "why_this_main_form": "Equity accounting books S x P; hybrid holders and minorities are paid first, so P must be after both. The purchase-price charge is a run-off of fixed euro amounts, so it is carried in euros, not as a ratio, and the newest one is used because it changes when shares are bought or the book value is written down. Goodwill: under the equity method the investor replaces the partner's own goodwill with its own purchase-price calculation, so a goodwill write-down at Volkswagen is not passed on. The scout's entry (written before this study) already has this term.",
+ "goodwill_term_is_tainted": "We knew before freezing that Volkswagen wrote down Porsche goodwill in Q3 2025 and Q3 2026 and that Porsche SE did not pass it on. So the score is also given without Q3 2025, Q3 2026, and side version S2 leaves the term out.",
+ "side_versions_at_most_three": {
+  "S1_average_charge": "C = average of the charges in the last four reported quarters",
+  "S2_no_goodwill_term": "main formula with G = 0 everywhere, in the forecast and in the last charge (the shorter form in the task)"
+ },
+ "side_versions_cannot_change_the_verdict": true,
+ "simple_forecasts_without_volkswagens_result": {
+  "last_quarter": "latest reported quarter",
+  "year_ago": "same quarter a year ago",
+  "year_ago_x_growth": "same quarter a year ago x (latest reported quarter / the quarter a year before that). If either of those two is zero or negative, the change in euros is added instead.",
+  "avg_two_years": "average of the same quarter one and two years ago",
+  "guidance": "Porsche SE's own full-year forecast of its group result after tax (adjusted, once it uses that word), middle of the latest range printed before the forecast date. Quarter = (middle - group result already reported this year) / quarters left including this one - (group result less Volkswagen line in the latest reported quarter). It pins the quarter only in Q4; it is computed wherever a number was in force. A single number ('about X') counts as the middle. 'Withdrawn' or words only = no number."
+ },
+ "simple_forecasts_with_volkswagens_result": {
+  "plain_ratio": "P x (reported figure / P) of the latest reported quarter. The plain one-line version of the same signal.",
+  "plain_ratio_goodwill": "the same, with P + G in place of P in both places: shows what the ratio does once it is also told about the goodwill",
+  "share_only": "S x P, no charge",
+  "share_only_goodwill": "S x (P + G), no charge"
+ },
+ "hardest_simple_forecast": "Named twice: the smallest average scaled miss on the counted quarters (a) among those without Volkswagen's result, and (b) among all. The VERDICT uses (b), the hardest of all. Guidance exists only for some quarters: it is compared on those quarters, and if its average miss there is smaller than that of (b), a combined rival (guidance where it exists, (b) elsewhere) decides. Results.md must say separately whether the formula beats (a) and (b).",
+ "miss": "scaled miss = |forecast - reported| in EUR / yardstick. Yardstick = average absolute reported figure of the four quarters before (all public on the forecast date), the same for every forecaster in that quarter. This decides. Percent misses (|forecast / reported - 1|) and plain euro misses are shown beside it.",
+ "win": "our euro miss is smaller than the rival's in that quarter. Equal = lost.",
+ "forecast_date": "the day Volkswagen publishes the quarterly report, or for Q4 the annual report, that prints P. If Volkswagen printed a full-year P earlier, the first print is used and noted. Porsche SE's report must be dated later (at least one day), otherwise the quarter counts as lost for lack of lead.",
+ "sources": {
+  "Porsche SE": "its own reports from porsche-se.com. No robots.txt (404); the imprint and data privacy pages set no limit on copying, scripts or use (read 25 December 2026).",
+  "Volkswagen": "volkswagen-group.com is NOT used for data: robots.txt bars nothing, but the terms of use say users shall 'not incorporate the websites of Volkswagen AG or any part thereof into other advertising, whether private or commercial, and not use them for any commercial purpose'. As the task directs, Volkswagen's own published reports are read on Quartr. Quartr is only the reading route: the figures are Volkswagen's public reports. The owner's standing rule is 'never Quartr for signals'; the owner should confirm this use."
+ },
+ "counted": "every quarter outside 2020 to 2023 for which Volkswagen's own report of that quarter can be opened: expected Q1 2019 to Q4 2019 and Q1 2024 to Q3 2026, 15 quarters",
+ "not_counted": {
+  "2020 to 2023": "scored for information",
+  "2018": "Volkswagen's 2018 quarterly reports are not on Quartr. Its 2018 figures are taken from the year-ago columns of the 2019 reports, used as inputs for Q1 2019 and scored for information only (Q2 to Q4 2018).",
+  "2015 to 2017": "Volkswagen's quarterly reports of those years are not reachable without its website"
+ },
+ "missing_data": "no forecast if an input is missing; nothing is filled in",
+ "exclusions_after_seeing_results": "none allowed. A quarter with a one-time item stays in.",
+ "seen_before_freezing": [
+  "January to September 2026: core holdings' ongoing at-equity result about EUR 1,003m before write-downs",
+  "January to September 2025: EUR 1,796m, of which Volkswagen 1,723m and Porsche AG 73m",
+  "Volkswagen's goodwill write-downs in Q3 2025 (about EUR 3.0bn gross, from memory) and Q3 2026, and that Porsche SE did not pass them on",
+  "from the masked Q3 2026 text: purchase-price effects were called 'not significant' in the first nine months of 2025 and are a two-digit EUR million charge in 2026",
+  "the capital share is about 32% (scout)",
+  "result dates of both companies on Quartr's calendar"
+ ],
+ "extra_checks_fixed_now": ["leave out each counted quarter in turn", "without Q3 2025 and Q3 2026", "without Q1 to Q3 of 2025 and 2026 (nine-month sums seen)", "by quarter of the year", "2019 and 2024 on apart", "add EUR 25m random error to the forecast", "quarters where the figure is under half the yardstick"],
+ "verdict_bar": "TEST_BRIEF_R4: 12 counted quarters or more; 70% won, 5 of the last 8 won, smaller average miss, real lead = worth building; miss at least 10% smaller and at least half won = build with caution; otherwise skip"
+}
