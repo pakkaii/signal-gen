@@ -4,7 +4,7 @@ Built 2026-12-25 by `scoreboard.py`; do not edit by hand. How a win is counted: 
 
 No main forecast has been scored yet.
 
-## Main forecasts (29)
+## Main forecasts (30)
 
 These count toward the joint test and, over time, toward each verdict.
 
@@ -39,6 +39,7 @@ These count toward the joint test and, over time, toward each verdict.
 | Pakistan State Oil | petroleum segment sales, Rs m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-02-17 |
 | Vibra Energia | fuel net revenue, R$ m | 2026Q4 |  |  (last quarter's litres at new prices) |  |  |  | not saved yet | about 2027-03-11 |
 | Guangzhou Automobile | group revenue, RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-27 |
+| COSCO SHIPPING Holdings | group revenue, RMB m | 2026Q4 |  |  (last quarter) |  |  |  | not saved yet | about 2027-03-20 |
 
 ## Other forecasts
 
