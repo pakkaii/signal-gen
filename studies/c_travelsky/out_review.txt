@@ -1,0 +1,129 @@
+1. Re-read with another PDF reader: 37 revenue periods (AIT, data, logistics, platform, date) and 36 booking counts with growth.
+   differences from revenue.csv and counts.csv: none
+   year-ago revenue restated in the next paper: never
+   growth from first-printed levels less printed growth, points: largest [('2014FY', -0.59), ('2014H1', -0.35), ('2015H1', -0.11), ('2011H1', -0.08)]
+
+2. Largest difference from the study's periods.csv over 33 halves, % of the value: {'form': 0.0004, 'half_fee': 0.0003, 'full_fee': 0.0004, 'last_half': 0.0004, 'year_ago': 0.0004, 'latest_growth': 0.0004, 'same_half_growth': 0.0004, 'avg_two_years': 0.0004, 'actual': 0.0004}
+   counted halves: 22 | the frozen rule picks: last_half | last 8: ['2018H1', '2018H2', '2019H1', '2019H2', '2024H1', '2024H2', '2025H1', '2026H1']
+
+3. Main form against every simple forecast ("skip", "caution" and "over 70% won" by the written bars; "too few" under 12 halves)
+   all 22 counted: smallest average miss = last_half, smallest middle miss = same_half_growth
+      last_half         19/22 mean  2.26 v   5.48 ( -59%)  middle  1.78 v  4.82 ( -63%)  over 70% won
+      latest_growth     13/22 mean  2.26 v   7.96 ( -72%)  middle  1.78 v  2.36 ( -25%)  caution
+      year_ago          18/22 mean  2.26 v   8.23 ( -72%)  middle  1.78 v  8.08 ( -78%)  over 70% won
+      avg_two_years     20/22 mean  2.26 v  14.35 ( -84%)  middle  1.78 v 12.81 ( -86%)  over 70% won
+      same_half_growth  17/22 mean  2.26 v  14.99 ( -85%)  middle  1.78 v  2.36 ( -25%)  over 70% won
+   without 2024H1: smallest average miss = latest_growth, smallest middle miss = latest_growth
+      last_half         18/21 mean  2.21 v   5.10 ( -57%)  middle  1.76 v  4.78 ( -63%)  over 70% won
+      latest_growth     12/21 mean  2.21 v   2.64 ( -16%)  middle  1.76 v  2.18 ( -19%)  caution
+      year_ago          17/21 mean  2.21 v   7.83 ( -72%)  middle  1.76 v  8.00 ( -78%)  over 70% won
+      avg_two_years     19/21 mean  2.21 v  13.10 ( -83%)  middle  1.76 v 12.47 ( -86%)  over 70% won
+      same_half_growth  16/21 mean  2.21 v  11.10 ( -80%)  middle  1.76 v  2.34 ( -25%)  over 70% won
+   without 2024H1 and 2024H2: smallest average miss = latest_growth, smallest middle miss = latest_growth
+      last_half         17/20 mean  1.92 v   4.84 ( -60%)  middle  1.74 v  4.61 ( -62%)  over 70% won
+      latest_growth     11/20 mean  1.92 v   2.05 (  -6%)  middle  1.74 v  2.12 ( -18%)  skip
+      year_ago          17/20 mean  1.92 v   8.00 ( -76%)  middle  1.74 v  8.08 ( -79%)  over 70% won
+      avg_two_years     18/20 mean  1.92 v  12.05 ( -84%)  middle  1.74 v 12.31 ( -86%)  over 70% won
+      same_half_growth  15/20 mean  1.92 v   4.09 ( -53%)  middle  1.74 v  2.29 ( -24%)  over 70% won
+   2010 to 2019: smallest average miss = latest_growth, smallest middle miss = latest_growth
+      last_half         15/18 mean  1.85 v   4.45 ( -58%)  middle  1.50 v  4.27 ( -65%)  over 70% won
+      latest_growth     10/18 mean  1.85 v   1.85 (  +0%)  middle  1.50 v  1.94 ( -23%)  skip
+      year_ago          17/18 mean  1.85 v   8.68 ( -79%)  middle  1.50 v  8.39 ( -82%)  over 70% won
+      avg_two_years     17/18 mean  1.85 v  12.79 ( -86%)  middle  1.50 v 12.81 ( -88%)  over 70% won
+      same_half_growth  13/18 mean  1.85 v   3.38 ( -45%)  middle  1.50 v  2.22 ( -33%)  over 70% won
+   2015 to 2019: smallest average miss = latest_growth, smallest middle miss = latest_growth
+      last_half          9/10 mean  1.26 v   4.25 ( -70%)  middle  1.01 v  4.20 ( -76%)  too few
+      latest_growth      5/10 mean  1.26 v   1.32 (  -5%)  middle  1.01 v  1.31 ( -23%)  too few
+      year_ago          10/10 mean  1.26 v   8.77 ( -86%)  middle  1.01 v  8.39 ( -88%)  too few
+      avg_two_years     10/10 mean  1.26 v  12.92 ( -90%)  middle  1.01 v 13.00 ( -92%)  too few
+      same_half_growth   7/10 mean  1.26 v   1.87 ( -33%)  middle  1.01 v  1.64 ( -38%)  too few
+   last 8 counted: smallest average miss = year_ago, smallest middle miss = latest_growth
+      last_half          7/8  mean  3.02 v   6.85 ( -56%)  middle  2.50 v  5.05 ( -51%)  too few
+      latest_growth      4/8  mean  3.02 v  18.28 ( -83%)  middle  2.50 v  2.18 ( +15%)  too few
+      year_ago           5/8  mean  3.02 v   6.76 ( -55%)  middle  2.50 v  6.77 ( -63%)  too few
+      avg_two_years      7/8  mean  3.02 v  16.28 ( -81%)  middle  2.50 v 11.03 ( -77%)  too few
+      same_half_growth   7/8  mean  3.02 v  34.80 ( -91%)  middle  2.50 v  4.16 ( -40%)  too few
+   2024 on: smallest average miss = year_ago, smallest middle miss = year_ago
+      last_half          4/4  mean  4.12 v  10.07 ( -59%)  middle  3.29 v 10.76 ( -69%)  too few
+      latest_growth      3/4  mean  4.12 v  35.44 ( -88%)  middle  3.29 v  9.76 ( -66%)  too few
+      year_ago           1/4  mean  4.12 v   6.18 ( -33%)  middle  3.29 v  3.31 (  -1%)  too few
+      avg_two_years      3/4  mean  4.12 v  21.36 ( -81%)  middle  3.29 v 22.16 ( -85%)  too few
+      same_half_growth   4/4  mean  4.12 v  67.25 ( -94%)  middle  3.29 v 57.01 ( -94%)  too few
+   2024H2 on: smallest average miss = year_ago, smallest middle miss = year_ago
+      last_half          3/3  mean  4.34 v   8.95 ( -51%)  middle  3.11 v 10.29 ( -70%)  too few
+      latest_growth      2/3  mean  4.34 v   7.36 ( -41%)  middle  3.11 v  5.11 ( -39%)  too few
+      year_ago           0/3  mean  4.34 v   2.73 ( +59%)  middle  3.11 v  2.09 ( +49%)  too few
+      avg_two_years      2/3  mean  4.34 v  14.96 ( -71%)  middle  3.11 v 10.20 ( -70%)  too few
+      same_half_growth   3/3  mean  4.34 v  57.44 ( -92%)  middle  3.11 v 17.33 ( -82%)  too few
+   Protocol rule "build simple forecasts from undistorted periods only": the latest growth rests on a 2020-23 half in ['2024H1', '2024H2', '2025H1']
+      those halves left out       11/19 mean  1.85 v   2.02 (  -8%)  middle  1.71 v  2.07 ( -17%)  skip
+      year ago unchanged instead   all 22 counted  12/22 mean  2.26 v   2.80 ( -19%)  middle  1.78 v  2.13 ( -17%)  caution
+      year ago unchanged instead   last 8 counted   3/8  mean  3.02 v   4.10 ( -26%)  middle  2.50 v  1.95 ( +28%)  too few
+      last half unchanged instead  all 22 counted  14/22 mean  2.26 v   3.34 ( -32%)  middle  1.78 v  2.42 ( -26%)  caution
+      last half unchanged instead  last 8 counted   5/8  mean  3.02 v   5.57 ( -46%)  middle  2.50 v  3.46 ( -28%)  too few
+   redrawing the halves 20,000 times, against latest growth, all 22: at least 10% smaller and half won in 79%; no smaller at all in 6%; middle 90% of the ratio 0.13 to 1.04
+   redrawing the halves 20,000 times, against latest growth, without 2024H1: at least 10% smaller and half won in 59%; no smaller at all in 18%; middle 90% of the ratio 0.64 to 1.16
+   against last half, one half left out: ratio 0.35 0.44
+
+4. June or December counts printed early on HKEXnews: {'2020H1': ('2020-07-17', 148.58, 'later paper', 148.6), '2020FY': ('2021-01-20', 411.91, 'later paper', 411.9), '2021FY': ('2022-01-31', 432.7, 'later paper', 432.7), '2022H1': ('2022-07-22', 116.84, 'later paper', 116.8), '2022FY': ('2023-01-16', 249.31, 'later paper', 249.3), '2023H1': ('2023-07-20', 283.89, 'later paper', 283.9), '2023FY': ('2024-01-16', 620.07, 'later paper', 620.1)}
+   halves with solid proof that the same number was public before the results: ['2020H1', '2020H2', '2021H2', '2022H1', '2022H2', '2023H1', '2023H2'] | of these counted: none
+      solid halves, against last_half          5/7  mean 20.19 v  54.46 ( -63%)  middle 10.54 v 33.54 ( -69%)  too few
+      solid halves, against latest_growth      7/7  mean 20.19 v  78.43 ( -74%)  middle 10.54 v 51.46 ( -80%)  too few
+      solid halves, against year_ago           6/7  mean 20.19 v  74.68 ( -73%)  middle 10.54 v 62.02 ( -83%)  too few
+      solid halves, against avg_two_years      7/7  mean 20.19 v  79.31 ( -75%)  middle 10.54 v 54.18 ( -81%)  too few
+      solid halves, against same_half_growth   6/7  mean 20.19 v  89.67 ( -77%)  middle 10.54 v 65.64 ( -84%)  too few
+   the 22 counted halves by what shows a paper existed in time (the number itself is not shown for any of them)
+      A list date and file stamp agree: 9 ['2015H1', '2016H1', '2017H1', '2018H1', '2019H1', '2024H1', '2024H2', '2025H1', '2026H1']
+         last_half       8/9  mean  2.53 v   6.66 ( -62%)  middle  1.89 v  4.85 ( -61%)  too few
+         latest_growth   5/9  mean  2.53 v  16.45 ( -85%)  middle  1.89 v  2.07 (  -9%)  too few
+         year_ago        6/9  mean  2.53 v   7.87 ( -68%)  middle  1.89 v  8.16 ( -77%)  too few
+      B list date impossible, file stamp before the results: 6 ['2014H2', '2015H2', '2016H2', '2017H2', '2018H2', '2019H2']
+         last_half       6/6  mean  1.11 v   5.10 ( -78%)  middle  1.08 v  4.84 ( -78%)  too few
+         latest_growth   4/6  mean  1.11 v   1.22 (  -9%)  middle  1.08 v  0.74 ( +46%)  too few
+         year_ago        6/6  mean  1.11 v   8.55 ( -87%)  middle  1.08 v  8.31 ( -87%)  too few
+      C file stamped January 2015, long after the results: list date only: 4 ['2010H1', '2011H1', '2012H1', '2013H1']
+         last_half       3/4  mean  3.42 v   3.73 (  -8%)  middle  2.50 v  3.82 ( -35%)  too few
+         latest_growth   1/4  mean  3.42 v   2.21 ( +55%)  middle  2.50 v  2.67 (  -6%)  too few
+         year_ago        3/4  mean  3.42 v   8.95 ( -62%)  middle  2.50 v  7.51 ( -67%)  too few
+      D file stamped January 2015 and list date impossible: next notice's date only: 3 ['2011H2', '2012H2', '2013H2']
+         last_half       2/3  mean  2.23 v   5.02 ( -56%)  middle  2.09 v  5.25 ( -60%)  too few
+         latest_growth   3/3  mean  2.23 v   3.62 ( -38%)  middle  2.09 v  2.95 ( -29%)  too few
+         year_ago        3/3  mean  2.23 v   7.68 ( -71%)  middle  2.09 v  8.00 ( -74%)  too few
+      A and B together: 15
+         last_half      14/15 mean  1.96 v   6.03 ( -67%)  middle  1.29 v  4.85 ( -73%)  over 70% won
+         latest_growth   9/15 mean  1.96 v  10.36 ( -81%)  middle  1.29 v  1.80 ( -29%)  caution
+         year_ago       12/15 mean  1.96 v   8.15 ( -76%)  middle  1.29 v  8.16 ( -84%)  over 70% won
+      A and B without 2024H1, against latest_growth  8/14 mean  1.86 v   2.55 ( -27%)  middle  1.15 v  1.75 ( -34%)  caution
+      A and B without 2024H1 and 2024H2, against latest_growth  7/13 mean  1.38 v   1.64 ( -16%)  middle  1.02 v  1.70 ( -40%)  caution
+      A and B without the three halves whose growth rival rests on 2020-23, against latest_growth  7/12 mean  1.24 v   1.56 ( -21%)  middle  1.01 v  1.31 ( -23%)  caution
+      A and B, 2014H2 to 2019H2, against latest_growth  6/11 mean  1.18 v   1.24 (  -5%)  middle  1.00 v  0.93 (  +7%)  too few
+   if every early count had been -2% off: against last half 20/22, miss 2.10 v 5.48; against latest growth 10/22
+   if every early count had been -1% off: against last half 21/22, miss 2.04 v 5.48; against latest growth 13/22
+   if every early count had been +1% off: against last half 18/22, miss 2.76 v 5.48; against latest growth 11/22
+   if every early count had been +2% off: against last half 16/22, miss 3.57 v 5.48; against latest growth 9/22
+
+5. Since 2024, error in % (2025H2 is not counted)
+        count_growth  revenue_growth  form  half_fee  year_ago  latest_growth  last_half
+half                                                                                    
+2024H1         23.99           19.84  3.46      5.39    -16.55         119.69     -13.44
+2024H2         13.15            4.74  8.02      6.20     -4.53          14.41      10.29
+2025H1          5.31            2.14  3.11     -0.79     -2.09           2.55     -11.23
+2025H2          4.18            3.50  0.66     -0.91     -3.38          -1.40       7.26
+2026H1          0.32           -1.54  1.89      1.56      1.56           5.11      -5.32
+   counted since 2024           against year_ago        1/4  mean  4.12 v   6.18 ( -33%)  middle  3.29 v  3.31 (  -1%)  too few
+   counted since 2024           against last_half       4/4  mean  4.12 v  10.07 ( -59%)  middle  3.29 v 10.76 ( -69%)  too few
+   counted since 2024           against latest_growth   3/4  mean  4.12 v  35.44 ( -88%)  middle  3.29 v  9.76 ( -66%)  too few
+   counted since 2024H2         against year_ago        0/3  mean  4.34 v   2.73 ( +59%)  middle  3.11 v  2.09 ( +49%)  too few
+   counted since 2024H2         against last_half       3/3  mean  4.34 v   8.95 ( -51%)  middle  3.11 v 10.29 ( -70%)  too few
+   counted since 2024H2         against latest_growth   2/3  mean  4.34 v   7.36 ( -41%)  middle  3.11 v  5.11 ( -39%)  too few
+   all since 2024H2, 2025H2 in  against year_ago        1/4  mean  3.42 v   2.89 ( +18%)  middle  2.50 v  2.74 (  -9%)  too few
+   all since 2024H2, 2025H2 in  against last_half       4/4  mean  3.42 v   8.53 ( -60%)  middle  2.50 v  8.78 ( -72%)  too few
+   all since 2024H2, 2025H2 in  against latest_growth   3/4  mean  3.42 v   5.87 ( -42%)  middle  2.50 v  3.83 ( -35%)  too few
+   forecast above the figure: 2010-2019 10 of 18; since 2024 5 of 5
+   revenue per booking, RMB: {'2009': 7.26, '2014': 6.72, '2019': 6.55, '2023': 6.21, '2024': 5.9}
+
+6. Were the frozen choices tuned? With the three halves left out for other reasons than 2020-23 put back:
+   last_half      21/25 mean  2.23 v   5.29 ( -58%)  middle  1.76 v  4.78 ( -63%)  over 70% won
+   latest_growth  16/25 mean  2.23 v   7.54 ( -70%)  middle  1.76 v  2.18 ( -19%)  caution
+   year_ago       21/25 mean  2.23 v   8.10 ( -72%)  middle  1.76 v  8.16 ( -78%)  over 70% won
+   the 0.5 point rule changes only 2014H2: error 0.39% with it, -0.62% without; won either way: True
