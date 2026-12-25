@@ -79,7 +79,7 @@ It got the direction right in 20 of 24.
 3. **It overshoots when gold falls fast.** September 2013: forecast 15.5, actual 20.1. The present half is again of that kind.
 4. **Lately it runs high:** since 2024 the forecast was 0.8 points too high on average.
 5. **Stock days before June 2016** are for all stock, because gold alone was not printed.
-6. **Little surprise:** management explains this effect on every call. We did not compare with analysts' forecasts.
+6. **Little surprise:** management has explained this effect on several calls. We did not compare with analysts' forecasts.
 
 **One unusual half.** The largest gain is September 2026 (margin down from 38.0 to 24.3; we said 28.5, the rival 30.8). Without it: 17 of 23, and our miss is 83% of the rival's instead of 80%. One flipped win still passes (17 of 24, 5 of the last 8). Two flipped wins make it caution.
 
