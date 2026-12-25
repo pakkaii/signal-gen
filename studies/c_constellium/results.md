@@ -47,8 +47,10 @@ Forecasts of a reported figure, not investment advice.
 |---|---|---|---|
 | **Main** | 8.4m | 9.3m | 15 of 24 |
 | Without the duty | 12.5m | 22.9m | 14 of 24 |
-| Prices one month older | 7.3m | 12.3m | not counted |
-| Main times a learned factor | 7.6m (23 quarters) | 11.8m | not counted |
+| Prices one month older | 7.3m | 12.3m | 18 of 24 |
+| Main times a learned factor | 7.6m (23 quarters) | 11.8m | 17 of 23 |
+
+The month-older version would clear the 70% line. It was a side version, so it does not change the verdict; it is the one to watch on new quarters.
 
 **What the extra signals bring:** stock days take the miss from 16.8m to 12.5m, the duty takes it to 8.4m. Adding the duty to the plain price rule does not help it (18.6m).
 
