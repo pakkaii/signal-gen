@@ -1,6 +1,6 @@
 # CCU: Argentina's rewritten year (26 December 2026)
 
-**Verdict: skip.** 16 counted quarters. The frozen formula won 6 and missed by 29.6% on average, against 22.2% for "same quarter a year ago". **A correction written down before the score improves it to 16.3%, but one quarter carries that gain,** and from 2024 on the idea adds nothing over plain arithmetic.
+**Verdict: skip.** 16 counted quarters. The frozen formula won 6 and missed by 29.6% on average, against 22.2% for "same quarter a year ago" and, on 15 quarters, 27.3% against 20.6% for the average of two years, the hardest rival. **A correction written down before the score improves it to 16.3%, but taking out any one of four quarters undoes that gain,** and from 2024 on the idea adds nothing over plain arithmetic.
 
 **Question.** Argentina has very high inflation, so an accounting rule (IAS 29) makes firms rewrite all sales of the year so far in end-of-quarter prices and translate them at the closing peso rate. If a firm prints the quarter as "new year to date minus old year to date", part of the quarter is only that rewriting. It can be worked out the day the price index is out. Does that forecast the quarter's sales?
 
@@ -14,9 +14,9 @@
 |---|---|---|
 | **CCU** | Closing rate and rewriting from 1 July 2018. The printed quarter is the difference of two year-to-date sums: 585,432 - 352,437 = 232,995 for July to September 2022, exactly as printed | yes |
 | Coca-Cola Andina | Closing rate too, but the printed quarter is the quarter's own sales. In 2022, nine months minus six months gives 202,839; the printed quarter is 178,437. The rewriting shows only in the year to date | stopped |
-| Cencosud | Headline sales leave the effect out; the reports opened give it for the group only, not for Argentina's sales | stopped |
+| Cencosud | Headline sales leave the effect out, but the annex also prints sales with it, and there the quarter is the difference of two year-to-date sums: 10,279,796 - 6,390,271 = 3,889,525 for July to September 2022, printed 3,889,526 (group sales; the effect is given for the group) | stopped (see corrections) |
 
-CCU was therefore the only firm to test, by a rule fixed before any counted figure was read.
+CCU was the only firm tested.
 
 ## Result
 
@@ -32,11 +32,11 @@ CCU was therefore the only firm to test, by a rule fixed before any counted figu
 - **The average of two years** is really the hardest: 20.6% against 27.3% for the formula on the same 15 quarters, 6 won. The scoring script passed it over because it lacks one quarter. The verdict is the same.
 - **Last quarter** misses by 47.6%; **year ago x latest growth** by 113%. We found no company forecast of this figure (word search of the releases, not a full read).
 - **Direction against last quarter (information only):** right in 15 of 16. Sales are strongly seasonal, so this says little.
-- No counted CCU figure was seen before the rules were fixed. The 90.3% fall in the fourth quarter of 2023 was known; it is an excluded quarter.
+- We noted no counted CCU figure before the rules were fixed (one page of the 2025 yearly report was opened for its accounting note). The 90.3% fall in the fourth quarter of 2023 was known; it is an excluded quarter.
 
 ## The correction for 2018
 
-While collecting figures, before any score, we saw that CCU never rewrote January to June 2018: it applied the rule from 1 July only. The frozen formula assumed the whole year. This was in print on 7 November 2018, before every counted quarter, so it is a mistake of ours and not hindsight. The correction was committed before the first score. The frozen formula decides, as written there.
+While collecting figures, before any score, we saw that CCU never rewrote January to June 2018: it applied the rule from 1 July only. The frozen formula assumed the whole year. This was in print on 7 November 2018, before every counted quarter, and the reviewer confirmed it from CCU's own figures without the rule. But the releases of the counted quarters were already open when the correction was written (04:08), so we cannot prove it was made without knowing the outcome. It was committed four seconds before the first score. The frozen formula decides, as written there.
 
 | Corrected formula | Miss | Careful arithmetic | Average of two years |
 |---|---|---|---|
@@ -78,10 +78,19 @@ October to December 2026: **about 309,000 million Chilean pesos** (side versions
 
 - **CCU:** press releases and accounts on ccuinvestor.com (robots allow all; no terms page found). Links per value in figures.csv. Every year-to-date figure was found again in the accounts, except three quarters of 2022 whose accounts are not listed. Three old press-release links are dead; the accounts gave those figures.
 - **Peso rate:** Banco Central de la Republica Argentina (BCRA), official rate. Its terms allow reuse for information, teaching or study with the source named, not commercial use; the owner ruled this is private use. Our closing rates match the ones CCU prints wherever we could read them (within 1%).
-- **Prices:** INDEC, through the government series feed. INDEC's site states a Creative Commons licence. The feed itself lagged: on 26 December it stopped at October, while INDEC had printed November.
+- **Prices:** INDEC, through the government series feed. INDEC's site states a Creative Commons licence (Attribution-ShareAlike 4.0). The feed's terms leave the licence to each publisher; the feed's own description of this series says "Creative Commons Attribution 4.0" (read by the reviewer, after the download). The feed itself lagged: on 26 December it stopped at October, while INDEC had printed November.
 - **Coca-Cola Andina, Cencosud:** Quartr, 2022 reports only. Andina's own site bars use without consent and was dropped once its terms were read; two of its pages had been opened before that.
 - **CCU accounts hold a little wine sold in Argentina** in the Argentine line; the other-countries part is smaller by that amount. 
 - **Purchases not planned for in the frozen file:** Bolivia (August 2018), a water business in Argentina (from the third quarter of 2024) and a Paraguay partnership (from the fourth). CCU's own like-for-like growth is far lower: in the second quarter of 2025, -11.4% against +15.6% as printed. Some of the misses in 2024 and 2025 come from this.
 - **Order of work:** rules committed 03:59, figures 04:15:24, score 04:15:28. The commits show the order, not that nothing was seen.
 
 Forecasts of a reported figure, not investment advice.
+
+## Corrections after the independent review (26 December 2026)
+
+- **Hardest rival:** the first line now also names the average of two years. The scoring script had passed it over because it lacks one quarter. The verdict does not change.
+- **How many quarters carry the corrected version:** four, not one. Without any one of Q3 2019, Q4 2019, Q4 2024 or Q3 2026 it falls to skip.
+- **"Only CCU" was wrong.** Cencosud's sales on the reported basis are also printed as new year to date less old. Argentina's share of that figure was not looked for in its accounts, so a second test may be possible.
+- **Order of the 2018 correction:** the earlier text said "not hindsight". The files show the counted releases were open first, so that cannot be proved.
+- **Licence of the price feed:** the prices were downloaded before any licence had been read, because the government site was not answering. That broke the project's rule "if the terms cannot be read, stop". An earlier hand-over relied on a search summary; the licence above was read from the feed itself.
+- **Amendment A2** says the borrowed 2022 figures touch no counted quarter. They enter the first quarter of 2024, through the growth of the other countries.

@@ -1,0 +1,119 @@
+1. Levels rebuilt from raw files: largest difference from signals.csv 1.3e-08
+
+2. Figures against the company files (release holds the quarter; accounts hold the Argentine year to date; own quarter column = new less old year to date)
+   2017Q1 segment   113,104 in release: yes | Argentina to date   101,981.8 in accounts: yes | printed quarter less difference: -
+   2017Q2 segment    84,935 in release: -   | Argentina to date   177,444.9 in accounts: yes | printed quarter less difference: +0.000
+   2017Q3 segment   106,685 in release: yes | Argentina to date   272,646.6 in accounts: yes | printed quarter less difference: +0.001
+   2017Q4 segment   155,593 in release: -   | Argentina to date   413,466.7 in accounts: yes | printed quarter less difference: -
+   2018Q1 segment   131,155 in release: -   | Argentina to date   118,774.4 in accounts: yes | printed quarter less difference: -
+   2018Q2 segment    94,605 in release: -   | Argentina to date   202,827.3 in accounts: yes | printed quarter less difference: +0.000
+   2018Q3 segment    86,281 in release: yes | Argentina to date   273,143.9 in accounts: yes | printed quarter less difference: -0.000
+   2018Q4 segment   171,884 in release: yes | Argentina to date   421,607.1 in accounts: yes | printed quarter less difference: -
+   2019Q1 segment   121,148 in release: yes | Argentina to date   103,371.1 in accounts: yes | printed quarter less difference: -
+   2019Q2 segment    92,608 in release: yes | Argentina to date   181,471.8 in accounts: yes | printed quarter less difference: +0.001
+   2019Q3 segment    72,144 in release: yes | Argentina to date   235,944.4 in accounts: yes | printed quarter less difference: -0.001
+   2019Q4 segment   178,586 in release: yes | Argentina to date   390,443.6 in accounts: yes | printed quarter less difference: -
+   2020Q1 segment   124,542 in release: yes | Argentina to date   106,609.4 in accounts: yes | printed quarter less difference: -
+   2020Q2 segment    60,638 in release: yes | Argentina to date   158,397.4 in accounts: yes | printed quarter less difference: +0.000
+   2020Q3 segment    89,637 in release: yes | Argentina to date   235,733.9 in accounts: yes | printed quarter less difference: +0.001
+   2020Q4 segment   128,012 in release: yes | Argentina to date   338,214.9 in accounts: yes | printed quarter less difference: -
+   2021Q1 segment   124,662 in release: yes | Argentina to date   108,308.5 in accounts: yes | printed quarter less difference: -
+   2021Q2 segment    95,900 in release: yes | Argentina to date   186,221.4 in accounts: yes | printed quarter less difference: +3007.121
+   2021Q3 segment   185,199 in release: yes | Argentina to date   366,609.7 in accounts: yes | printed quarter less difference: -8246.426
+   2021Q4 segment   272,146 in release: yes | Argentina to date   612,603.0 in accounts: yes | printed quarter less difference: -
+   2022Q1 segment   188,548 in release: yes | Argentina to date   168,913.4 in accounts: -   | printed quarter less difference: -
+   2022Q2 segment   163,889 in release: yes | Argentina to date   319,662.5 in accounts: -   | printed quarter less difference: -
+   2022Q3 segment   232,995 in release: yes | Argentina to date   535,988.8 in accounts: -   | printed quarter less difference: -
+   2022Q4 segment   197,131 in release: yes | Argentina to date   700,321.5 in accounts: yes | printed quarter less difference: -
+   2023Q1 segment   197,387 in release: yes | Argentina to date   175,500.4 in accounts: yes | printed quarter less difference: -
+   2023Q2 segment   142,512 in release: yes | Argentina to date   300,215.9 in accounts: yes | printed quarter less difference: +0.000
+   2023Q3 segment   227,379 in release: NO  | Argentina to date   505,384.0 in accounts: yes | printed quarter less difference: +0.001
+   2023Q4 segment    19,207 in release: yes | Argentina to date   479,815.5 in accounts: yes | printed quarter less difference: -
+   2024Q1 segment   194,254 in release: yes | Argentina to date   163,306.4 in accounts: yes | printed quarter less difference: -
+   2024Q2 segment   111,002 in release: yes | Argentina to date   252,532.7 in accounts: yes | printed quarter less difference: -0.000
+   2024Q3 segment   177,834 in release: yes | Argentina to date   406,058.8 in accounts: yes | printed quarter less difference: +0.001
+   2024Q4 segment   367,029 in release: yes | Argentina to date   696,005.5 in accounts: yes | printed quarter less difference: -
+   2025Q1 segment   256,030 in release: yes | Argentina to date   216,073.5 in accounts: yes | printed quarter less difference: -
+   2025Q2 segment   128,328 in release: yes | Argentina to date   324,225.4 in accounts: yes | printed quarter less difference: +0.001
+   2025Q3 segment   161,979 in release: yes | Argentina to date   450,852.2 in accounts: yes | printed quarter less difference: -0.001
+   2025Q4 segment   233,959 in release: yes | Argentina to date   630,540.7 in accounts: yes | printed quarter less difference: -
+   2026Q1 segment   238,980 in release: yes | Argentina to date   196,303.6 in accounts: yes | printed quarter less difference: -
+   2026Q2 segment   148,452 in release: yes | Argentina to date   312,659.7 in accounts: yes | printed quarter less difference: -0.000
+   2026Q3 segment   247,446 in release: yes | Argentina to date   527,855.0 in accounts: yes | printed quarter less difference: +0.000
+
+3. FROZEN: largest difference from the tester's forecasts.csv, any quarter or version: 0.25 million pesos
+   counted (16): MAIN 29.61 (0/16), V1 24.47 (6/16), V2 31.64 (6/16), V3 31.54 (11/16), R1 47.64 (12/16), R2 22.21 (6/16), R3 113.15 (8/16), R4 20.56 (6/15), R5 24.96 (6/16), R6 29.17 (8/16), X4 31.99 (9/16), X6 27.06 (6/16), X6b 26.89 (5/16), C 29.74 (7/16)
+   last 8 (8): MAIN 16.63 (0/8), V1 9.00 (2/8), V2 16.05 (2/8), V3 14.96 (4/8), R1 43.63 (6/8), R2 31.79 (5/8), R3 200.61 (7/8), R4 24.29 (5/8), R5 25.51 (4/8), R6 19.68 (5/8), X4 34.25 (6/8), X6 11.49 (2/8), X6b 11.93 (1/8), C 20.25 (4/8)
+   Q4 2018 to 2019 (5): MAIN 54.77 (0/5), V1 40.79 (1/5), V2 60.59 (3/5), V3 61.30 (4/5), R1 42.09 (3/5), R2 8.65 (0/5), R3 17.72 (0/5), R4 11.48 (0/4), R5 18.64 (0/5), R6 53.62 (3/5), X4 31.90 (1/5), X6 49.53 (2/5), X6b 51.01 (2/5), C 51.40 (2/5)
+   2024 on (11): MAIN 18.18 (0/11), V1 17.05 (5/11), V2 18.48 (3/11), V3 18.01 (7/11), R1 50.16 (9/11), R2 28.38 (6/11), R3 156.52 (8/11), R4 23.86 (6/11), R5 27.83 (6/11), R6 18.06 (5/11), X4 32.03 (8/11), X6 16.84 (4/11), X6b 15.93 (3/11), C 19.89 (5/11)
+   the 15 with a two-year average (15): MAIN 27.32 (0/15), V1 24.69 (6/15), V2 26.77 (5/15), V3 28.81 (10/15), R1 47.49 (12/15), R2 23.06 (6/15), R3 118.90 (8/15), R4 20.56 (6/15), R5 24.62 (6/15), R6 30.12 (8/15), X4 31.99 (9/15), X6 27.08 (6/15), X6b 26.68 (5/15), C 30.51 (7/15)
+   misses weighted by size, total miss over total sales, counted: MAIN 24.6, R2 28.7, R4 24.2, R6 25.0, X6 20.5
+
+3. CORRECTED: largest difference from the tester's forecasts_amended.csv, any quarter or version: 0.25 million pesos
+   counted (16): MAIN 16.31 (0/16), V1 15.47 (8/16), V2 15.13 (4/16), V3 16.44 (10/16), R1 47.64 (14/16), R2 22.21 (9/16), R3 113.15 (11/16), R4 20.56 (8/15), R5 24.96 (9/16), R6 18.88 (9/16), X4 31.99 (12/16), X6 17.63 (7/16), X6b 17.47 (6/16), C 19.47 (8/16)
+   last 8 (8): MAIN 16.63 (0/8), V1 9.00 (2/8), V2 16.05 (2/8), V3 14.96 (4/8), R1 43.63 (6/8), R2 31.79 (5/8), R3 200.61 (7/8), R4 24.29 (5/8), R5 25.51 (4/8), R6 19.68 (5/8), X4 34.25 (6/8), X6 11.49 (2/8), X6b 11.93 (1/8), C 20.25 (4/8)
+   Q4 2018 to 2019 (5): MAIN 12.21 (0/5), V1 12.01 (3/5), V2 7.75 (1/5), V3 12.98 (3/5), R1 42.09 (5/5), R2 8.65 (3/5), R3 17.72 (3/5), R4 11.48 (2/4), R5 18.64 (3/5), R6 20.68 (4/5), X4 31.90 (4/5), X6 19.37 (3/5), X6b 20.85 (3/5), C 18.54 (3/5)
+   2024 on (11): MAIN 18.18 (0/11), V1 17.05 (5/11), V2 18.48 (3/11), V3 18.01 (7/11), R1 50.16 (9/11), R2 28.38 (6/11), R3 156.52 (8/11), R4 23.86 (6/11), R5 27.83 (6/11), R6 18.06 (5/11), X4 32.03 (8/11), X6 16.84 (4/11), X6b 15.93 (3/11), C 19.89 (5/11)
+   the 15 with a two-year average (15): MAIN 17.09 (0/15), V1 15.64 (7/15), V2 16.13 (4/15), V3 17.10 (9/15), R1 47.49 (13/15), R2 23.06 (8/15), R3 118.90 (10/15), R4 20.56 (8/15), R5 24.62 (8/15), R6 19.50 (8/15), X4 31.99 (11/15), X6 17.03 (6/15), X6b 16.63 (5/15), C 20.29 (7/15)
+   misses weighted by size, total miss over total sales, counted: MAIN 15.6, R2 28.7, R4 24.2, R6 19.2, X6 15.5
+
+4. Verdict word against each rival, one at a time (counted quarters)
+   FROZEN    R1  29.6 v 47.6 (+38%), 12/16 -> worth building
+   FROZEN    R2  29.6 v 22.2 (-33%), 6/16 -> skip
+   FROZEN    R3  29.6 v 113.1 (+74%), 8/16 -> caution
+   FROZEN    R4  27.3 v 20.6 (-33%), 6/15 -> skip
+   FROZEN    R5  29.6 v 25.0 (-19%), 6/16 -> skip
+   FROZEN    R6  29.6 v 29.2 (-2%), 8/16 -> skip
+   FROZEN    X4  29.6 v 32.0 (+7%), 9/16 -> skip
+   FROZEN    X6  29.6 v 27.1 (-9%), 6/16 -> skip
+   FROZEN    X6b 29.6 v 26.9 (-10%), 5/16 -> skip
+   CORRECTED R1  16.3 v 47.6 (+66%), 14/16 -> worth building
+   CORRECTED R2  16.3 v 22.2 (+27%), 9/16 -> caution
+   CORRECTED R3  16.3 v 113.1 (+86%), 11/16 -> caution
+   CORRECTED R4  17.1 v 20.6 (+17%), 8/15 -> caution
+   CORRECTED R5  16.3 v 25.0 (+35%), 9/16 -> caution
+   CORRECTED R6  16.3 v 18.9 (+14%), 9/16 -> caution
+   CORRECTED X4  16.3 v 32.0 (+49%), 12/16 -> worth building
+   CORRECTED X6  16.3 v 17.6 (+7%), 7/16 -> skip
+   CORRECTED X6b 16.3 v 17.5 (+7%), 6/16 -> skip
+
+5. Leave one quarter out (corrected version; hardest named rival chosen again each time on common quarters)
+   without 2018Q4: hardest R6; against it 17.1 v 19.5 (+12%), 8/15 -> caution; v R6 17.1 v 19.5 (+12%), 8/15 -> caution; v R4 17.1 v 20.6 (+17%), 8/15 -> caution; v X6 17.1 v 17.0 (-0%), 6/15 -> skip
+   without 2019Q1: hardest R6; against it 16.4 v 18.8 (+13%), 8/15 -> caution; v R6 16.4 v 18.8 (+13%), 8/15 -> caution; v R4 17.2 v 22.0 (+22%), 8/14 -> caution; v X6 16.4 v 18.8 (+13%), 7/15 -> skip
+   without 2019Q2: hardest R6; against it 15.9 v 19.8 (+20%), 9/15 -> caution; v R6 15.9 v 19.8 (+20%), 9/15 -> caution; v R4 16.7 v 21.8 (+24%), 8/14 -> caution; v X6 15.9 v 18.8 (+15%), 7/15 -> skip
+   without 2019Q3: hardest R6; against it 16.3 v 16.7 (+2%), 8/15 -> skip; v R6 16.3 v 16.7 (+2%), 8/15 -> skip; v R4 17.1 v 19.6 (+13%), 7/14 -> caution; v X6 16.3 v 15.0 (-8%), 6/15 -> skip
+   without 2019Q4: hardest R6; against it 17.3 v 19.0 (+9%), 8/15 -> skip; v R6 17.3 v 19.0 (+9%), 8/15 -> skip; v R4 18.3 v 21.4 (+15%), 7/14 -> caution; v X6 17.3 v 18.0 (+4%), 6/15 -> skip
+   without 2024Q1: hardest R6; against it 16.3 v 19.7 (+17%), 9/15 -> caution; v R6 16.3 v 19.7 (+17%), 9/15 -> caution; v R4 17.1 v 22.0 (+22%), 8/14 -> caution; v X6 16.3 v 18.2 (+11%), 7/15 -> skip
+   without 2024Q2: hardest R6; against it 14.6 v 18.3 (+20%), 9/15 -> caution; v R6 14.6 v 18.3 (+20%), 9/15 -> caution; v R4 15.3 v 19.3 (+21%), 8/14 -> caution; v X6 14.6 v 15.2 (+4%), 6/15 -> skip
+   without 2024Q3: hardest R4; against it 17.7 v 19.9 (+11%), 7/14 -> caution; v R6 16.8 v 19.7 (+14%), 9/15 -> caution; v R4 17.7 v 19.9 (+11%), 7/14 -> caution; v X6 16.8 v 16.8 (+0%), 6/15 -> skip
+   without 2024Q4: hardest R4; against it 17.1 v 17.0 (-1%), 7/14 -> skip; v R6 16.3 v 18.0 (+9%), 8/15 -> skip; v R4 17.1 v 17.0 (-1%), 7/14 -> skip; v X6 16.3 v 18.1 (+10%), 7/15 -> skip
+   without 2025Q1: hardest R6; against it 16.0 v 18.7 (+15%), 8/15 -> caution; v R6 16.0 v 18.7 (+15%), 8/15 -> caution; v R4 16.8 v 20.3 (+17%), 7/14 -> caution; v X6 16.0 v 18.6 (+14%), 7/15 -> skip
+   without 2025Q2: hardest R6; against it 15.9 v 19.7 (+19%), 9/15 -> caution; v R6 15.9 v 19.7 (+19%), 9/15 -> caution; v R4 16.8 v 21.9 (+24%), 8/14 -> caution; v X6 15.9 v 18.0 (+11%), 7/15 -> skip
+   without 2025Q3: hardest R6; against it 16.0 v 18.1 (+11%), 8/15 -> caution; v R6 16.0 v 18.1 (+11%), 8/15 -> caution; v R4 16.9 v 20.2 (+17%), 7/14 -> caution; v X6 16.0 v 18.2 (+12%), 7/15 -> skip
+   without 2025Q4: hardest R6; against it 15.0 v 17.1 (+12%), 8/15 -> caution; v R6 15.0 v 17.1 (+12%), 8/15 -> caution; v R4 15.8 v 20.8 (+24%), 8/14 -> caution; v X6 15.0 v 16.4 (+9%), 6/15 -> skip
+   without 2026Q1: hardest R6; against it 16.8 v 20.1 (+17%), 9/15 -> caution; v R6 16.8 v 20.1 (+17%), 9/15 -> caution; v R4 17.7 v 21.6 (+18%), 8/14 -> caution; v X6 16.8 v 18.4 (+9%), 7/15 -> skip
+   without 2026Q2: hardest R4; against it 17.9 v 20.6 (+13%), 7/14 -> caution; v R6 17.0 v 19.9 (+14%), 9/15 -> caution; v R4 17.9 v 20.6 (+13%), 7/14 -> caution; v X6 17.0 v 18.5 (+8%), 7/15 -> skip
+   without 2026Q3: hardest R6; against it 17.2 v 19.0 (+9%), 8/15 -> skip; v R6 17.2 v 19.0 (+9%), 8/15 -> skip; v R4 18.1 v 19.8 (+8%), 7/14 -> skip; v X6 17.2 v 18.1 (+5%), 6/15 -> skip
+
+6. By separate shock: average miss inside each, then the score without it (corrected version)
+   crash of 2018 and rebound (2018Q4): MAIN 4.6 R2 9.5 R6 9.6 X6 26.7 | without: v R6 17.1 v 19.5 (+12%), 8/15 -> caution; v R4 17.1 v 20.6 (+17%), 8/15 -> caution
+   early 2019 (2019Q1, 2019Q2): MAIN 19.1 R2 5.2 R6 12.4 X6 0.7 | without: v R6 15.9 v 19.8 (+20%), 8/14 -> caution; v R4 16.8 v 23.4 (+28%), 8/13 -> caution
+   August 2019 slump (2019Q3, 2019Q4): MAIN 9.1 R2 11.7 R6 34.5 X6 34.3 | without: v R6 17.4 v 16.6 (-4%), 7/14 -> skip; v R4 18.3 v 20.5 (+11%), 6/13 -> skip
+   after the December 2023 devaluation (2024): MAIN 20.9 R2 38.2 R6 18.4 X6 26.1 | without: v R6 14.8 v 19.0 (+22%), 8/12 -> caution; v R4 15.7 v 15.4 (-2%), 6/11 -> too few
+   2025: MAIN 24.7 R2 26.1 R6 26.0 X6 14.7 | without: v R6 13.5 v 16.5 (+18%), 6/12 -> caution; v R4 14.3 v 21.9 (+35%), 6/11 -> too few
+   2026: MAIN 5.8 R2 18.4 R6 7.0 X6 7.4 | without: v R6 18.7 v 21.6 (+13%), 8/13 -> caution; v R4 19.9 v 21.0 (+5%), 6/12 -> skip
+   shocks in which the corrected formula is closer than careful arithmetic: 4 of 6
+
+7. The same leave-one-out for the frozen version, verdict words only: {'2018Q4': 'skip', '2019Q1': 'skip', '2019Q2': 'skip', '2019Q3': 'skip', '2019Q4': 'skip', '2024Q1': 'skip', '2024Q2': 'skip', '2024Q3': 'skip', '2024Q4': 'skip', '2025Q1': 'skip', '2025Q2': 'skip', '2025Q3': 'skip', '2025Q4': 'skip', '2026Q1': 'skip', '2026Q2': 'skip', '2026Q3': 'skip'}
+
+8. Was January to June 2018 left alone? CCU's fourth-quarter 2018 release gives the segment with and without the inflation rule
+   effect printed: quarter 22,668, year 7,238, so July to September -15,430
+   if only July onward was rewritten: Q3 effect -17,484, Q4 effect 24,195
+   if the whole year had been rewritten: Q3 effect -98,782, Q4 effect 81,071
+
+9. Cencosud, reported basis, 2022 (Quartr documents 4123051 page 32 and 4123050 pages 36-37), million pesos
+   nine months 10,279,796 less six months 6,390,271 = 3,889,525; printed July to September 3,889,526
+   inflation-rule effect on sales: nine months 298,756 less six months 190,685 = 108,071; printed quarter 108,071
+
+10. Provisional fourth quarter 2026 (tester's assumptions: prices +1.5% in November and December, rate of 24 December)
+   MAIN 308,909, V1 320,973, V2 341,062, R2 233,959, R4 300,494
