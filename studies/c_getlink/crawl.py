@@ -28,20 +28,22 @@ def look(y, m, name):
     seen[name] = k; save(); return k
 def save(): REG.write_text(json.dumps(seen))
 def month(kind, spec):
-    ym, _, day = spec.partition(":"); y, m = ym.split("-")
+    ym, day, ref = (spec.split(":") + ["", ""])[:3]; y, m = ym.split("-"); ref = float(ref or 0)   # ref: usual file size in KB
     f = []
+    if not isinstance(ls(f"BWR/{y}/{m}/"), list): print(spec, "no such folder", flush=True); return
     for n, d, s in ls(f"BWR/{y}/{m}/"):
         x = re.match(r"FCBWR(\d+)_\d{6}(\d\d)\.pdf$", n)
         early = d[:10] == f"{y}-{m}-{x[2]}" and d[11:13] <= "13" if x else 0      # stored the same morning
         if x: f.append((int(x[1]), int(x[2]), kb(s), n, not early))
     f.sort()
-    lo, hi, g = (4, 16, int(day or 9)) if kind == "notice" else (16, 29, int(day or 21))
-    cap = 330 if kind == "notice" else 900
+    lo, hi, g = (4, 16, int(day or 9)) if kind == "notice" else (int(day or 21) - 2, int(day or 21) + 2, int(day or 21))
+    cap = 330 if kind == "notice" else 2500
     c = [x for x in f if lo <= x[1] <= hi and x[2] <= cap and x[2] > 5]
     second = {b[0] for a, b in zip(c, c[1:]) if b[0] - a[0] <= 2 and abs(a[2] - b[2]) <= .2 * max(a[2], b[2])}
-    c.sort(key=lambda x: (abs(x[1] - g) > 5, x[4], abs(x[1] - g), x[1], x[0] in second, x[0]))
+    c.sort(key=lambda x: (abs(x[1] - g) > 5, bool(ref) and not ref / 1.5 < x[2] < ref * 1.5, x[4], abs(x[1] - g), x[1], x[0] in second, x[0]))
     n = 0
     for x in c:
+        if n >= 32: break                                  # enough; the gap is noted
         new = x[3] not in seen; k = look(y, m, x[3]); n += new
         if k.startswith(kind):
             for z in f:                                   # its other-language twin
