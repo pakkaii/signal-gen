@@ -1,0 +1,44 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T09:23:25+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=00696&market=SEHK,200,649,,
+2026-12-25T09:23:25+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/robots.txt,404,236,,
+2026-12-25T09:23:36+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/,200,531,,data/ir_home.html
+2026-12-25T09:23:48+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=1625&documentType=-1&fromDate=20010101&toDate=20261225&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,707764,,data/list.json
+2026-12-25T09:23:55+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/c/index.php,200,24699,,data/ir_index.html
+2026-12-25T09:24:05+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/index.php,200,25441,,data/ir_index_en.html
+2026-12-25T09:24:15+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/disclaimer.php,200,1858,,data/terms_en.html
+2026-12-25T09:24:26+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/c/disclaimer.php,200,1856,,data/terms_tc.html
+2026-12-25T09:24:36+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php,200,37595,,data/op_index.html
+2026-12-25T09:24:52+00:00,media-travelsky.todayir.com,GET,https://media-travelsky.todayir.com/robots.txt,403,118,,
+2026-12-25T09:24:53+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2025,200,38366,,data/op_2025.html
+2026-12-25T09:25:03+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2024,200,38366,,data/op_2024.html
+2026-12-25T09:25:14+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2023,200,38366,,data/op_2023.html
+2026-12-25T09:25:24+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2022,200,38366,,data/op_2022.html
+2026-12-25T09:25:34+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2021,200,39109,,data/op_2021.html
+2026-12-25T09:25:44+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2020,200,36880,,data/op_2020.html
+2026-12-25T09:25:55+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2019,200,38366,,data/op_2019.html
+2026-12-25T09:26:05+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2018,200,38367,,data/op_2018.html
+2026-12-25T09:26:15+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2017,200,38368,,data/op_2017.html
+2026-12-25T09:26:25+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2016,200,38367,,data/op_2016.html
+2026-12-25T09:26:36+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2015,200,38318,,data/op_2015.html
+2026-12-25T09:26:46+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2014,200,38177,,data/op_2014.html
+2026-12-25T09:26:56+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2013,200,38174,,data/op_2013.html
+2026-12-25T09:27:06+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2012,200,38174,,data/op_2012.html
+2026-12-25T09:27:17+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2011,200,38130,,data/op_2011.html
+2026-12-25T09:27:27+00:00,www.travelskyir.com,GET,https://www.travelskyir.com/html/ir_operation.php?year=2010,200,37403,,data/op_2010.html
+2026-12-25T09:28:41+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0320/2020032000279.pdf,200,76754,"Fri, 20 Mar 2020 04:11:44 GMT",data/notices/20200320_2020032000279.pdf
+2026-12-25T09:29:02+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0629/2020062901459.pdf,200,77566,"Mon, 29 Jun 2020 11:28:42 GMT",data/notices/20200629_2020062901459.pdf
+2026-12-25T09:29:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0717/2020071700954.pdf,200,75574,"Fri, 17 Jul 2020 09:58:49 GMT",data/notices/20200717_2020071700954.pdf
+2026-12-25T09:29:42+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0728/2020072800726.pdf,200,72733,"Tue, 28 Jul 2020 10:11:49 GMT",data/notices/20200728_2020072800726.pdf
+2026-12-25T09:30:03+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0120/2021012000247.pdf,200,76405,"Wed, 20 Jan 2021 04:22:38 GMT",data/notices/20210120_2021012000247.pdf
+2026-12-25T09:30:23+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0312/2021031201097.pdf,200,74389,"Fri, 12 Mar 2021 10:38:41 GMT",data/notices/20210312_2021031201097.pdf
+2026-12-25T09:30:44+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0809/2021080901133.pdf,200,73754,"Mon, 09 Aug 2021 12:41:44 GMT",data/notices/20210809_2021080901133.pdf
+2026-12-25T09:31:04+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0131/2022013101286.pdf,200,76215,"Mon, 31 Jan 2022 09:29:25 GMT",data/notices/20220131_2022013101286.pdf
+2026-12-25T09:31:24+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0722/2022072200603.pdf,200,77902,"Fri, 22 Jul 2022 09:05:08 GMT",data/notices/20220722_2022072200603.pdf
+2026-12-25T09:31:45+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0116/2023011600711.pdf,200,463833,"Mon, 16 Jan 2023 10:50:27 GMT",data/notices/20230116_2023011600711.pdf
+2026-12-25T09:32:05+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0410/2023041000183.pdf,200,456078,"Mon, 10 Apr 2023 11:42:50 GMT",data/notices/20230410_2023041000183.pdf
+2026-12-25T09:32:26+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0720/2023072000711.pdf,200,81217,"Thu, 20 Jul 2023 09:36:08 GMT",data/notices/20230720_2023072000711.pdf
+2026-12-25T09:32:46+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0807/2023080700819.pdf,200,78629,"Mon, 07 Aug 2023 11:40:48 GMT",data/notices/20230807_2023080700819.pdf
+2026-12-25T09:33:07+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0116/2024011600640.pdf,200,98062,"Tue, 16 Jan 2024 10:53:29 GMT",data/notices/20240116_2024011600640.pdf
+2026-12-25T09:33:27+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0214/2025021400529.pdf,200,99331,"Fri, 14 Feb 2025 09:00:59 GMT",data/notices/20250214_2025021400529.pdf
+2026-12-25T09:33:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2009/0327/ltn20090327218.pdf,200,126645,"Fri, 27 Mar 2009 05:34:55 GMT",data/results/20090327_ltn20090327218.pdf
+2026-12-25T09:34:08+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2009/0828/ltn20090828145.pdf,200,98872,"Fri, 28 Aug 2009 05:30:15 GMT",data/results/20090828_ltn20090828145.pdf
