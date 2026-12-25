@@ -1,0 +1,38 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T15:23:26+00:00,investors.avanza.se,GET,https://investors.avanza.se/robots.txt,200,98,,data/robots_inv.txt
+2026-12-25T15:23:27+00:00,mfn.se,GET,https://mfn.se/robots.txt,200,257,,
+2026-12-25T15:23:28+00:00,www.riksbank.se,GET,https://www.riksbank.se/robots.txt,200,109,"Tue, 04 Nov 2025 17:03:30 GMT",
+2026-12-25T15:23:40+00:00,investors.avanza.se,GET,https://investors.avanza.se/,200,45208,,data/inv_home.bin
+2026-12-25T15:23:40+00:00,www.riksbank.se,GET,https://www.riksbank.se/en-gb/about-the-website/,404,3000,,
+2026-12-25T15:23:50+00:00,www.avanza.se,GET,https://www.avanza.se/robots.txt,200,105,"Wed, 23 Dec 2026 08:28:59 GMT",data/robots_www.txt
+2026-12-25T15:23:51+00:00,www.riksbank.se,GET,https://www.riksbank.se/,200,553981,,data/rb_home.bin
+2026-12-25T15:24:02+00:00,www.avanza.se,GET,https://www.avanza.se/kundservice/sakerhet-villkor/anvandarvillkor.html,200,10748,"Wed, 23 Dec 2026 08:28:59 GMT",data/av_terms.bin
+2026-12-25T15:24:03+00:00,www.riksbank.se,GET,https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/styrranta-in--och-utlaningsranta/,200,552140,,data/rb_styrranta-in--och-utlaningsranta.bin
+2026-12-25T15:24:14+00:00,www.riksbank.se,GET,https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/hamta-rantor-och-valutakurser-via-api/,200,540138,,data/rb_hamta-rantor-och-valutakurser-via-api.bin
+2026-12-25T15:24:23+00:00,investors.avanza.se,GET,https://investors.avanza.se/sitemap.xml,200,321199,,data/sitemap.bin
+2026-12-25T15:24:35+00:00,cdn.avanza.se,GET,https://cdn.avanza.se/robots.txt,404,38,,
+2026-12-25T15:24:35+00:00,cms.avanza.se,GET,https://cms.avanza.se/robots.txt,404,18,,
+2026-12-25T15:24:37+00:00,www.avanza.se,GET,https://www.avanza.se/sitemap2.xml,200,38449,,data/sm2.bin
+2026-12-25T15:24:55+00:00,cdn.avanza.se,GET,https://cdn.avanza.se/frontend/resources/app/main-LQNTMRE5.js,200,1117301,"Wed, 23 Dec 2026 08:30:11 GMT",data/av_main.js
+2026-12-25T15:25:20+00:00,mfn.se,GET,https://mfn.se/,200,163267,,data/mfn_se.bin
+2026-12-25T15:25:32+00:00,mfn.se,GET,https://mfn.se/a/avanza,200,26974,,data/mfn_anza.bin
+2026-12-25T15:25:40+00:00,cdn.avanza.se,GET,https://cdn.avanza.se/frontend/resources/app/chunk-DLb-G8qu.js,200,10580,"Wed, 23 Dec 2026 08:30:10 GMT",data/av_cms.js
+2026-12-25T15:25:50+00:00,cdn.avanza.se,GET,https://cdn.avanza.se/frontend/resources/app/chunk-CrLaWN9I.js,200,8917,"Mon, 14 Dec 2026 20:34:49 GMT",data/av_c2.js
+2026-12-25T15:26:10+00:00,cdn.avanza.se,GET,https://cdn.avanza.se/frontend/resources/app/chunk-BtkXyf-v.js,200,429352,"Mon, 14 Dec 2026 20:34:49 GMT",data/av_c3.js
+2026-12-25T15:26:19+00:00,cms.avanza.se,GET,https://cms.avanza.se/spaces/dzdx88dow2oa/environments/master/entries?content_type=fullPage&include=10&limit=1&locale=sv&fields.url=%2Fsakerhet-villkor%2Fanvandarvillkor.html,200,65,,data/av_terms.json
+2026-12-25T15:26:29+00:00,cms.avanza.se,GET,https://cms.avanza.se/spaces/dzdx88dow2oa/environments/master/entries?content_type=fullPage&include=10&limit=5&locale=sv&fields.url%5Bmatch%5D=anvandarvillkor,200,65,,data/av_terms.json
+2026-12-25T15:26:39+00:00,cms.avanza.se,GET,https://cms.avanza.se/spaces/dzdx88dow2oa/environments/master/entries?content_type=fullPage&include=0&limit=1&locale=sv&fields.url=%2Fsakerhet-villkor%2Fanvandarvillkor,200,805,,data/t1.json
+2026-12-25T15:26:49+00:00,cms.avanza.se,GET,https://cms.avanza.se/spaces/dzdx88dow2oa/environments/master/entries?content_type=fullPage&include=10&limit=1&locale=sv&fields.url=%2Fsakerhet-villkor%2Fanvandarvillkor,200,3708,,data/av_terms.json
+2026-12-25T15:27:00+00:00,mfn.se,GET,https://mfn.se/about,200,19690,,data/mfn_about.bin
+2026-12-25T15:27:11+00:00,mfn.se,GET,https://mfn.se/privacy-policy,200,20605,,data/mfn_priv.bin
+2026-12-25T15:27:12+00:00,modularfinance.com,GET,https://modularfinance.com/robots.txt,200,71,"Tue, 08 Dec 2026 11:00:22 GMT",
+2026-12-25T15:27:22+00:00,modularfinance.com,GET,https://modularfinance.com/,200,755389,"Tue, 08 Dec 2026 11:00:24 GMT",data/mf_home.bin
+2026-12-25T15:27:24+00:00,storage.mfn.se,GET,https://storage.mfn.se/robots.txt,404,24,,
+2026-12-25T15:27:28+00:00,terms.modularfinance.com,GET,https://terms.modularfinance.com/robots.txt,200,1248,,
+2026-12-25T15:27:39+00:00,terms.modularfinance.com,GET,https://terms.modularfinance.com/docs/privacy-policy,200,18659,,data/mf_terms.bin
+2026-12-25T15:27:50+00:00,terms.modularfinance.com,GET,https://terms.modularfinance.com/,200,4864,,data/mf_troot.bin
+2026-12-25T15:28:00+00:00,terms.modularfinance.com,GET,https://terms.modularfinance.com/docs/terms-of-service,200,26237,,data/mf_tos.bin
+2026-12-25T15:31:42+00:00,view.news.eu.nasdaq.com,GET,https://view.news.eu.nasdaq.com/robots.txt,404,0,,
+2026-12-25T15:31:42+00:00,attachment.news.eu.nasdaq.com,GET,https://attachment.news.eu.nasdaq.com/robots.txt,403,523,,
+2026-12-25T15:31:48+00:00,www.nasdaq.com,GET,https://www.nasdaq.com/robots.txt,403,382,,
+2026-12-25T15:31:49+00:00,api.news.eu.nasdaq.com,GET,https://api.news.eu.nasdaq.com/robots.txt,404,0,,
