@@ -53,19 +53,21 @@ def avg(cur, home, q):
 fig = {}
 for r in rows("figures.csv"):
     f = lambda k: float(r[k]) if r[k] not in ("", None) else None
-    fig[r["group"], r["quarter"]] = dict(rev=f("revenue"), rel=dt.date.fromisoformat(r["release_date"]),
+    fig[r["group"], r["quarter"]] = dict(rev=f("revenue"), rel=dt.date.fromisoformat(r["release_date"]) if len(r["release_date"]) == 10 else None,
                                          org=f("organic_pct"), pur=f("purchase_pct"), restated=f("restated_year_ago"))
 wt = {}
 for r in rows("weights.csv"):
     wt.setdefault((r["group"], int(r["anchor"])), []).append((float(r["share"]), r["currency"], r["calendar"]))
 deals = {}
 for r in rows("deals.csv"):
-    deals.setdefault(r["group"], []).append((dt.date.fromisoformat(r["from"]), float(r["yearly_sales"])))
+    deals.setdefault(r["group"], []).append((dt.date.fromisoformat(r["from"]), float(r["yearly_sales"]), dt.date.fromisoformat(r["known"])))
 
 
 def weights(g, day):
     m = (dt.date(1, 7, 31) if g in MARCH else dt.date(1, 4, 30))
     ok = [a for (x, a) in wt if x == g and dt.date(a + 1, m.month, m.day) < day]
+    if not ok:
+        ok = [min(a for (x, a) in wt if x == g)] if any(x == g for x, _ in wt) else []
     if not ok:
         return None
     w = wt[g, max(ok)]
@@ -96,9 +98,9 @@ def forecast(g, q):
     dn, dl, be = dd(q), 0 if g in PER_DAY else dd(l), B[g]
     o, pu = L["org"] / 100, L["pur"] / 100
     R4 = Y["restated"] if Y["restated"] else Y["rev"]       # restated only if in print before the forecast (see figures.csv)
-    P = lambda cut: sum(s * (owned(d, q) - owned(d, y)) / 365 for d, s in deals.get(g, []) if d <= cut)
+    P = lambda cut, i: sum(x[1] * (owned(x[0], q) - owned(x[0], y)) / 365 for x in deals.get(g, []) if x[i] <= cut)
     core = lambda be_: R4 * ((1 + o) / (1 + be_ * dl)) * (1 + be_ * dn) * (1 + fx)
-    p1, p2 = P(L["rel"]), P(b)
+    p1, p2 = P(L["rel"], 2), P(b, 0)      # 2 = date the deal was in print, 0 = first day owned
     out = {"MAIN": core(be) + p1, "S1_no_days": core(0) + p1, "S2_no_purchases": core(be), "S3_all_deals": core(be) + p2,
            "SAME_LAST": L["rev"], "SAME_YEAR": R4, "R1_total_growth": R4 * L["rev"] / LY["rev"],
            "R2_organic_fx": R4 * (1 + o) * (1 + fx), "R3_constant_fx": R4 * (1 + o + pu) * (1 + fx),
