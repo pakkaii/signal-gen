@@ -64,7 +64,7 @@ def table(name, F, ps, hard):
         if not ok: continue
         e = lambda p, k: abs(F[p][k] - F[p]['actual'])
         dirs = sum((F[p][n] - F[p]['last_quarter']) * (F[p]['actual'] - F[p]['last_quarter']) > 0 for p in ok)
-        print(f'  {n:18s} n={len(ok):2d}  miss {ms(F, ok, n):6.2f} pts   MAIN won {sum(e(p, "MAIN") < e(p, n) for p in ok):2d}   it won against {hard} {sum(e(p, n) < e(p, hard) for p in ok):2d}   right direction {dirs}')
+        print(f'  {n:18s} n={len(ok):2d}  miss {ms(F, ok, n):6.2f} pts   MAIN won {sum(e(p, "MAIN") < e(p, n) for p in ok):2d}   it won against {hard} {sum(e(p, n) < e(p, hard) for p in ok if hard in F[p]):2d}   right direction {dirs}')
 
 if __name__ == '__main__':
     per = []

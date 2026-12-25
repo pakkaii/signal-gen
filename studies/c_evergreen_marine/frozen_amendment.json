@@ -1,0 +1,6 @@
+{
+ "written": "26 December 2026, after the first score",
+ "what": "The first run stopped with an error in a printed table for Yang Ming, 2020 to 2023 (not counted): the rival has no forecast for one quarter there. The table now skips such quarters when counting. No formula, input, counted quarter or rival changed; every line of the first output up to the stop is the same in the second.",
+ "first output": "out_first.txt; the only edit is that the computer folder in the error message was replaced by [project folder] before the commit, because private paths are kept out of this repository.",
+ "second output": "out_second.txt"
+}
