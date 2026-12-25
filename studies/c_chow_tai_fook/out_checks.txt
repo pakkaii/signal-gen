@@ -1,0 +1,19 @@
+Main form against each simple forecast, company number put in where printed:
+  S_avg2y    12/16, 1.46 v 11.65; last 8 counted 5, calendar 5
+  S_yearago  13/16, 1.46 v 12.22; last 8 counted 5, calendar 6
+  S_growth   13/16, 1.46 v 11.89; last 8 counted 6, calendar 7
+  S_last     14/16, 1.46 v 20.41; last 8 counted 6, calendar 5
+Against the plain one-line version (year ago x group till growth): 11/16, 1.46 v 2.34; last 8 counted 5, calendar 5
+Changes to the main form, scored against S_avg2y with company numbers (after the fact, for information):
+  first quarter weighs 40%   12/16, 1.64 v 11.65; last 8 counted 5, calendar 5
+  first quarter weighs 60%   12/16, 2.05 v 11.65; last 8 counted 5, calendar 6
+  no currency step           13/16, 2.10 v 11.65; last 8 counted 6, calendar 5
+  no VAT step                12/16, 1.63 v 11.65; last 8 counted 5, calendar 5
+  neither                    13/16, 1.97 v 11.65; last 8 counted 6, calendar 5
+Margin of each counted half, points (company numbers in): {'2014-09': 7.3, '2015-03': 0.94, '2015-09': 16.89, '2016-03': 30.98, '2016-09': 32.43, '2017-03': 4.45, '2017-09': -2.25, '2018-03': 14.2, '2018-09': 21.85, '2019-03': 12.04, '2019-09': -0.07, '2024-09': -1.18, '2025-03': 5.3, '2025-09': 11.34, '2026-03': -1.6, '2026-09': 10.51}
+With 1% random error in the forecast the count bar (12 of 16) holds in 91% and both last-8 bars in 99% of 4,000 trials
+Revenue growth less what the till growth implies, points of level, by region:
+          2013-09  2014-03  2014-09  2015-03  2015-09  2016-03  2016-09  2017-03  2017-09  2018-03  2018-09  2019-03  2019-09  2020-03  2020-09  2021-03  2021-09  2022-03  2022-09  2023-03  2023-09  2024-03  2024-09  2025-03  2025-09  2026-03  2026-09
+mainland     -0.5      0.5      0.7     -4.0     -6.3     -3.4     -4.3      1.6      2.2      0.3      2.6      3.5      0.8     -4.3     -3.3    -12.3      2.2     -2.9     -2.4     -3.3     -6.5     -2.3      1.5     -3.3     -2.6     -2.1     -0.9
+other        -0.3     -0.0     -2.1      2.5      4.1      5.3      4.4      3.4      3.3      2.9     -3.2     -2.9      0.2      9.7     -6.4    -10.4      3.6      6.5     -0.5    -10.0     -0.8     -3.8      2.8      8.0     -2.8     -5.2     -1.0
+average size, counted halves: {'mainland': 2.51, 'other': 3.38}
