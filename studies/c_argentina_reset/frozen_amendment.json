@@ -1,0 +1,14 @@
+{
+ "written": "2026-12-26, while the figures were being collected and before any score was run",
+ "A1": {
+  "what": "In 2018 CCU did not rewrite January to June. The accounts to September 2018 (note 4b) apply IAS 29 from 1 July 2018 only, and the printed nine months (273,144 million pesos for Argentina) equal the old half-year figure (202,827) plus the quarter (70,317).",
+  "effect": "The frozen formula assumes the whole of 2018 was rewritten. That is wrong for the fourth quarter of 2018 and for the 2018 base used in 2019.",
+  "known_in_time": "Yes: the September 2018 accounts were printed on 7 November 2018, before every counted quarter's report.",
+  "repair": "score_amended.py: January to June 2018 stay as printed, only July onward is rewritten. Nothing else changes.",
+  "standing": "The frozen formula (score.py, unchanged) is scored first and decides; the amended score is shown beside it."
+ },
+ "A2": {
+  "what": "The site's links to the press releases for 2017Q2, 2018Q1 and 2018Q2 give 'not found'. Segment sales for those quarters come from the segment note of the accounts of the same quarter (same printed figure). The accounts for 2022Q1 to 2022Q3 are not listed; Argentina's year to date for those quarters is taken from the comparison column of the 2023 accounts, which touches only the excluded year 2023 and earlier.",
+  "effect_on_counted_quarters": "none"
+ }
+}

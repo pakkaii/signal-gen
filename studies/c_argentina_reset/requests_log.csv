@@ -41,3 +41,87 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-25T19:58:37+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2024-01-01&fechahasta=2024-12-31&limit=1000,200,34664,,data/fx/usd_2024.json
 2026-12-25T19:58:48+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2025-01-01&fechahasta=2025-12-31&limit=1000,200,34311,,data/fx/usd_2025.json
 2026-12-25T19:58:59+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2026-01-01&fechahasta=2026-12-24&limit=1000,200,33601,,data/fx/usd_2026.json
+2026-12-25T19:59:31+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press-Release-T117.docx.pdf,200,183680,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2017Q1.pdf
+2026-12-25T19:59:43+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press_Release_T217_espa%C3%B1ol_final.pdf,404,3000,,
+2026-12-25T19:59:54+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press-Release-T317.pdf,200,205324,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2017Q3.pdf
+2026-12-25T20:00:06+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press%20Release%201T18%20ESPA%C3%91OL_final.pdf,404,3000,,
+2026-12-25T20:00:18+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press%20Release%202Q18_final%20-%20ESPA%C3%91OL.pdf,404,3000,,
+2026-12-25T20:00:29+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press%20Release%203Q18_final_esp_1.pdf,200,290026,"Fri, 17 Apr 2026 23:07:24 GMT",data/ccu/pr_2018Q3.pdf
+2026-12-25T20:00:40+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press%20Release%204Q18_ESP.pdf,200,352871,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2018Q4.pdf
+2026-12-25T20:00:52+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press%20Release%201T19.pdf,200,247784,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2019Q1.pdf
+2026-12-25T20:01:03+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press_Release2T19.pdf,200,221821,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2019Q2.pdf
+2026-12-25T20:01:12+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/robots.txt,200,70,"Wed, 11 Sep 2019 17:00:47 GMT",
+2026-12-25T20:01:14+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press_Release_3T19_ESP.pdf,200,218452,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2019Q3.pdf
+2026-12-25T20:01:25+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press_Release_4T19_web.pdf,200,278390,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2019Q4.pdf
+2026-12-25T20:01:37+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press_Release_1Q20_05.06.pdf,200,188681,"Fri, 17 Apr 2026 23:07:24 GMT",data/ccu/pr_2020Q1.pdf
+2026-12-25T20:01:48+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press%20Release%202Q20%20V13.pdf,200,213246,"Fri, 17 Apr 2026 23:07:24 GMT",data/ccu/pr_2020Q2.pdf
+2026-12-25T20:01:59+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2021/10/Press-Release-3Q20-VF.pdf,200,308893,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2020Q3.pdf
+2026-12-25T20:02:11+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Press%20Release%204Q20.pdf,200,272675,"Fri, 17 Apr 2026 23:07:24 GMT",data/ccu/pr_2020Q4.pdf
+2026-12-25T20:02:22+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31,200,38070,,data/terms/indec_ipc.html
+2026-12-25T20:02:22+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2021/05/Press-Release-1Q21-VF.pdf,200,250131,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2021Q1.pdf
+2026-12-25T20:02:33+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2021/08/Press-Release-2Q21-VF-ENG.pdf,200,321894,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2021Q2.pdf
+2026-12-25T20:02:41+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2018.pdf,200,79900,"Tue, 13 Nov 2018 19:41:01 GMT",data/indec/cal_2018_2.pdf
+2026-12-25T20:02:45+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2021/11/Press-Release-3Q21_vf.pdf,200,257071,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2021Q3.pdf
+2026-12-25T20:02:54+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_1sem2019.pdf,200,67059,"Tue, 23 Apr 2019 22:58:36 GMT",data/indec/cal_2019_1.pdf
+2026-12-25T20:02:56+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2022/02/Press-Release-4Q21_vf.pdf,200,261050,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2021Q4.pdf
+2026-12-25T20:03:06+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2019.pdf,200,59218,"Fri, 22 Nov 2019 21:26:35 GMT",data/indec/cal_2019_2.pdf
+2026-12-25T20:03:08+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2022/05/Press-Release-1Q22-VF.pdf,200,230665,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2022Q1.pdf
+2026-12-25T20:03:18+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_1sem2024.pdf,200,42712,"Mon, 13 May 2024 19:32:56 GMT",data/indec/cal_2024_1.pdf
+2026-12-25T20:03:19+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2023/02/Press_Release-4T22-v3_VF.pdf,200,269805,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2022Q4.pdf
+2026-12-25T20:03:30+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2024.pdf,200,42563,"Fri, 29 Nov 2024 20:42:18 GMT",data/indec/cal_2024_2.pdf
+2026-12-25T20:03:30+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2023/05/Press-Release-1Q23.pdf,200,254998,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2023Q1.pdf
+2026-12-25T20:03:42+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2023/08/Press-Release-2Q23.pdf,200,280304,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2023Q2.pdf
+2026-12-25T20:03:42+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_1sem2025.pdf,200,41575,"Thu, 22 May 2025 19:40:21 GMT",data/indec/cal_2025_1.pdf
+2026-12-25T20:03:53+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2023/11/Press-Release-3Q23.pdf,200,618231,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2023Q3.pdf
+2026-12-25T20:03:55+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2025.pdf,200,256424,"Tue, 25 Nov 2025 22:24:02 GMT",data/indec/cal_2025_2.pdf
+2026-12-25T20:04:05+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2024/02/Press-Release-4Q23.pdf,200,298415,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2023Q4.pdf
+2026-12-25T20:04:07+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_1sem2026.pdf,200,56316,"Mon, 02 Mar 2026 19:47:54 GMT",data/indec/cal_2026_1.pdf
+2026-12-25T20:04:16+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2024/05/Press-Release-1Q24.pdf,200,244493,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2024Q1.pdf
+2026-12-25T20:04:20+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_2sem2026.pdf,200,61261,"Thu, 01 Oct 2026 21:00:24 GMT",data/indec/cal_2026_2.pdf
+2026-12-25T20:04:27+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2024/08/Press-Release-2Q24_vf.pdf,200,339476,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2024Q2.pdf
+2026-12-25T20:04:32+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/ftp/cuadros/publicaciones/calendario_1sem2027.pdf,200,56222,"Wed, 11 Nov 2026 19:25:40 GMT",data/indec/cal_2027_1.pdf
+2026-12-25T20:04:39+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2024/11/Press-Release-3Q24.pdf,200,353218,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2024Q3.pdf
+2026-12-25T20:04:46+00:00,www.indec.gob.ar,GET,https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf,200,1240578,"Tue, 15 Dec 2026 19:06:42 GMT",data/indec/ipc_2026_11.pdf
+2026-12-25T20:04:50+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2025/02/Press-Release-4Q24-vf-1.pdf,200,250640,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2024Q4.pdf
+2026-12-25T20:05:01+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2025/05/Press-Release-1Q25-VF_2.pdf,200,282691,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2025Q1.pdf
+2026-12-25T20:05:13+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2025/08/Press-Release-2Q25-vf.pdf,200,277209,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2025Q2.pdf
+2026-12-25T20:05:24+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2025/11/Press-Release-3Q25.pdf,200,272764,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2025Q3.pdf
+2026-12-25T20:05:36+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2026/02/Press-Release-4Q25-VF_2.pdf,200,333292,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/pr_2025Q4.pdf
+2026-12-25T20:05:47+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2026/07/Press-Release-1Q26-vf.pdf,200,288353,"Tue, 28 Jul 2026 21:14:59 GMT",data/ccu/pr_2026Q1.pdf
+2026-12-25T20:05:58+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2026/08/Press-Release-2Q26_vf.pdf,200,458639,"Tue, 04 Aug 2026 22:40:48 GMT",data/ccu/pr_2026Q2.pdf
+2026-12-25T20:06:10+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2026/11/Press-Release-3Q26_vf.pdf,200,388730,"Tue, 03 Nov 2026 21:07:51 GMT",data/ccu/pr_2026Q3.pdf
+2026-12-25T20:06:22+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Estados_financieros_PDF90413000_201703.pdf,200,2514650,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/fs_2017Q1.pdf
+2026-12-25T20:06:34+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Estados_financieros_(PDF)90413000_201706.pdf,200,2709013,"Fri, 17 Apr 2026 23:07:24 GMT",data/ccu/fs_2017Q2.pdf
+2026-12-25T20:06:46+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Estados_financieros_CCU_Sep_2017.pdf,200,2586173,"Fri, 17 Apr 2026 23:07:22 GMT",data/ccu/fs_2017Q3.pdf
+2026-12-25T20:06:58+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Estados_financieros_31.12.2017.pdf,200,3036342,"Fri, 17 Apr 2026 23:07:24 GMT",data/ccu/fs_2017Q4.pdf
+2026-12-25T20:07:10+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2018-1QCCU-Fecu.pdf,200,3477294,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/fs_2018Q1.pdf
+2026-12-25T20:07:22+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/CCU%20Estados_financieros_Junio_2018.pdf,200,2932059,"Fri, 17 Apr 2026 23:07:24 GMT",data/ccu/fs_2018Q2.pdf
+2026-12-25T20:07:34+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/CCU_EEFF_Septiembre_2018.pdf,200,4011590,"Fri, 17 Apr 2026 23:07:24 GMT",data/ccu/fs_2018Q3.pdf
+2026-12-25T20:07:46+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/CCU_EEFF_201812.pdf,200,2141809,"Fri, 17 Apr 2026 23:07:24 GMT",data/ccu/fs_2018Q4.pdf
+2026-12-25T20:07:58+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/EEFF%20CCU%201Q19.pdf,200,3943535,"Fri, 17 Apr 2026 23:07:24 GMT",data/ccu/fs_2019Q1.pdf
+2026-12-25T20:08:09+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/EEFF%20CCU%202Q19.pdf,200,1696833,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/fs_2019Q2.pdf
+2026-12-25T20:08:21+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/EEFF%20CCU%203Q19.pdf,200,4260726,"Fri, 17 Apr 2026 23:07:22 GMT",data/ccu/fs_2019Q3.pdf
+2026-12-25T20:08:33+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2020/06/EEFF_CCU_201912.pdf,200,3353437,"Fri, 17 Apr 2026 23:07:22 GMT",data/ccu/fs_2019Q4.pdf
+2026-12-25T20:08:45+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Estados_financieros_CCU_03.20.pdf,200,4185981,"Fri, 17 Apr 2026 23:07:24 GMT",data/ccu/fs_2020Q1.pdf
+2026-12-25T20:08:57+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/Estados_financieros_(pdf)90413000_202006%20CCU.pdf,200,3449268,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/fs_2020Q2.pdf
+2026-12-25T20:09:09+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/CCU%20estados_financieros_(pdf)90413000_202009.pdf,200,4517332,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/fs_2020Q3.pdf
+2026-12-25T20:09:21+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2021/11/Informe-Ingles_Dic_2020.pdf,200,4501628,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/fs_2020Q4.pdf
+2026-12-25T20:09:33+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2021/05/Estados_financieros_PDF90413000_202103.pdf,200,4369002,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/fs_2021Q1.pdf
+2026-12-25T20:09:46+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2021/08/Estados_financieros_PDF90413000_202106.pdf,200,3978643,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/fs_2021Q2.pdf
+2026-12-25T20:09:57+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2022/04/EEFF_CCU_31.12.21_english.pdf,200,4538126,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/fs_2021Q4.pdf
+2026-12-25T20:10:10+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2023/06/C-EEFF-Inf_Ing_CCU-122022.pdf,200,2800363,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/fs_2022Q4.pdf
+2026-12-25T20:10:22+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2023/06/InformeCCU_032023_ING_1005.pdf,200,3103830,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/fs_2023Q1.pdf
+2026-12-25T20:10:34+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2023/08/InformeCCU_062023_ING_08082023.pdf,200,2836936,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/fs_2023Q2.pdf
+2026-12-25T20:10:45+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2023/11/02.-InformeCCUIngles_092023_VF.pdf,200,2775128,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/fs_2023Q3.pdf
+2026-12-25T20:10:58+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2024/03/Full-InformeCCU_Ingles_122023_Con-dictamen.pdf,200,3779733,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/fs_2023Q4.pdf
+2026-12-25T20:11:09+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2024/06/InformeCCU_ING_032024.pdf,200,2600070,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/fs_2024Q1.pdf
+2026-12-25T20:11:21+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2024/08/02.Informe_ING_CCU_062024_0808.pdf,200,2775423,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/fs_2024Q2.pdf
+2026-12-25T20:11:34+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2024/11/Estados_financieros_PDF90413000_202409.pdf,200,6369588,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/fs_2024Q3.pdf
+2026-12-25T20:11:46+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2025/03/02.-Informe-CCU-12-2024_2502-Ingles-firmado.pdf,200,4219999,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/fs_2024Q4.pdf
+2026-12-25T20:11:58+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2025/05/Estados_financieros_PDF90413000_202503.pdf,200,5676479,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/fs_2025Q1.pdf
+2026-12-25T20:12:10+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2025/08/02.-Informe-CCU-06-2025_0608-.pdf,200,2559326,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/fs_2025Q2.pdf
+2026-12-25T20:12:22+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2025/11/02.-Informe-CCU-09-2025_eng.pdf,200,3543045,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/fs_2025Q3.pdf
+2026-12-25T20:12:34+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2026/03/Compania-Cervecerias-Unidas-SA-eeff-6K.pdf,200,3297250,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/fs_2025Q4.pdf
+2026-12-25T20:12:46+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2026/07/Informe-Ingles_CCU-03-2026.pdf,200,2319099,"Tue, 28 Jul 2026 21:10:24 GMT",data/ccu/fs_2026Q1.pdf
+2026-12-25T20:12:58+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2026/08/02.-Informe-ING-CCU-062026_Definitivo.pdf,200,2461236,"Wed, 05 Aug 2026 21:20:55 GMT",data/ccu/fs_2026Q2.pdf
+2026-12-25T20:13:10+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2026/11/Informe-ING-CCU-092026.pdf,200,2508206,"Wed, 04 Nov 2026 20:12:49 GMT",data/ccu/fs_2026Q3.pdf
