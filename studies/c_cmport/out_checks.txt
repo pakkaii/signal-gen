@@ -1,0 +1,44 @@
+against S_headlast:                                        all 21 | last 8 | 13 proven
+as frozen                                                 15/21 2.58 v 5.80  6/8 2.53 v 6.29  10/13 3.09 v 7.31
+bulk: 5 tonnes a TEU                                      11/21 3.06 v 5.80  4/8 2.71 v 6.29  8/13 3.48 v 7.31
+bulk: 15 tonnes a TEU                                     15/21 2.55 v 5.80  6/8 2.64 v 6.29  10/13 3.16 v 7.31
+bulk: 20 tonnes a TEU                                     16/21 2.57 v 5.80  6/8 2.72 v 6.29  11/13 3.22 v 7.31
+no currency step                                          13/21 3.85 v 5.80  5/8 4.50 v 6.29  8/13 4.96 v 7.31
+currency only, no volumes (terminals as last half)        11/21 5.16 v 5.80  4/8 5.59 v 6.29  7/13 6.45 v 7.31
+Brazil never apart                                        14/21 2.75 v 5.80  5/8 2.98 v 6.29  9/13 3.36 v 7.31
+Chiwan container terminal: no correction                  15/21 3.04 v 5.80  6/8 4.01 v 6.29  10/13 3.83 v 7.31
+
+miss since 2024, five halves: {'form': np.float64(3.37), 'F_yearago': np.float64(3.93), 'F_early': np.float64(3.27), 'S_last': np.float64(5.02), 'S_yearago': np.float64(8.14), 'S_growth': np.float64(4.31), 'S_head': np.float64(6.79), 'S_headlast': np.float64(3.16), 'S_pyoy': np.float64(3.16), 'S_pseq': np.float64(3.4)}
+since 2024: form beats each in {'S_last': '4/5', 'S_yearago': '4/5', 'S_growth': '3/5', 'S_headlast': '3/5', 'S_pyoy': '1/5', 'S_pseq': '3/5'}
+all 15 halves since 2019: {'form': np.float64(5.43), 'S_headlast': np.float64(5.47), 'S_pyoy': np.float64(8.44), 'S_pseq': np.float64(4.02)} form beats S_pseq in 6
+narrowest wins and losses (points of miss): {'2015-H2': 0.13, '2026-H1': 0.25, '2015-H1': -0.36, '2025-H1': 0.42, '2024-H1': -0.62, '2019-H1': 0.84}
+0.5% random error in the forecast: 15 wins or more in 46% of trials
+1.0% random error in the forecast: 15 wins or more in 34% of trials
+2.0% random error in the forecast: 15 wins or more in 15% of trials
+without 2018: (13, 19, np.float64(2.0857855856505325), np.float64(4.172419408785398))
+
+by region, forecast / printed (counted halves):
+   half         prd      main overseas (rest)
+2012-H1 2933 / 2979 279 / 289          -0 / 0
+2012-H2 3100 / 3051 315 / 334          -0 / 0
+2013-H1 3057 / 3090 371 / 304           0 / 0
+2013-H2 3192 / 3231 327 / 349         24 / 42
+2014-H1 2856 / 3128 319 / 330       199 / 103
+2014-H2 3340 / 3350 340 / 357       161 / 198
+2015-H1 3073 / 3107 366 / 302       399 / 464
+2015-H2 3108 / 3100 240 / 259       588 / 557
+2016-H1 2845 / 2838 262 / 231       568 / 577
+2016-H2 3091 / 3035 233 / 237       673 / 652
+2017-H1 2936 / 2869 213 / 203       699 / 749
+2017-H2 2999 / 2975 521 / 398       944 / 991
+2018-H1 2831 / 3035 558 / 492     1133 / 1748
+2018-H2 1863 / 1910 462 / 477     1957 / 1882
+2019-H1 1835 / 1898 384 / 432     1890 / 1815
+2019-H2 1842 / 1756 423 / 486     1922 / 1856
+2024-H1 1931 / 2091 478 / 503     2889 / 2808
+2024-H2 2316 / 2087 599 / 538     2918 / 2965
+2025-H1 2025 / 2303 513 / 542     3143 / 3189
+2025-H2 2309 / 2192 581 / 597     3454 / 3624
+2026-H1 2385 / 2465 569 / 570     3624 / 3796
+
+LIVE, side form F_early (files to November 2026, currencies to 23 December): July to December 2026 ports revenue about HK$ 6970 m; year ago 6413 ; last half 6831
