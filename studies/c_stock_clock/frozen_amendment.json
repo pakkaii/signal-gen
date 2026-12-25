@@ -1,0 +1,11 @@
+{
+ "written": "2026-12-26, while collecting, before the inputs were committed and before any score was run",
+ "rule_added": "A second half (year less first half) is not formed when the year paper restates the sales of the year before by more than 5%, because the two papers then cover different things. Applied to all five Hong Kong members by make_hk.py. The scorer already needs four earlier periods in a row, so the next four half-years drop out as well.",
+ "where_it_bites": {
+  "Leoch, second half of 2025": "the 2025 year paper covers continuing business only: its comparison for 2024 shows sales 38% below the first print. The first half of 2026 drops out too.",
+  "Weiqiao, second half of 2016": "the 2016 year paper, printed late in August 2017, shows sales of 2015 28% above the first print and a margin 12 points higher. The half-years to December 2018 drop out too."
+ },
+ "how_found": "from jumps in sales and the check of comparison columns; no forecast had been compared with a margin",
+ "kept_as_frozen": "Leoch moved some cost lines in its 2014 year paper (2013 margin 0.63 points lower, same sales), so its second half of 2014 is about that much too low. Left as the frozen rule says.",
+ "member_rule_6": "After this Weiqiao has 9 countable half-years, under the 12 the member rule asks for. It stays in, because the list was committed; the score without it is printed by the scorer in any case."
+}
