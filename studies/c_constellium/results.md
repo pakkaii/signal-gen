@@ -34,7 +34,7 @@ Forecasts of a reported figure, not investment advice.
 - **Meaning:** metal at today's price less metal at the average cost of the stock, times tonnes sold. [The company's own definition](https://web.quartr.com/m/sources/s79959717187) has stayed much the same since the annual report for 2014.
 - **Printed since:** January to March 2013, [by quarter](https://web.quartr.com/m/sources/s50609342229). Results releases we can open start with October to December 2016.
 - **Sign:** here plus means profit was raised. Up to 2023 the company's table shows it the other way round.
-- **Never announced early,** as far as we found. Guidance leaves the line out, and the outlook in the 2017 releases says the company is unable to forecast it. The one early results notice (February 2021) does not mention it. For the calls of April 2024 on we searched the text; earlier calls were not available.
+- **Never announced early,** as far as we found. Guidance leaves the line out, and the outlook in the 2017 releases says the company is unable to forecast it. The one early results notice (February 2021) gives no figure for it. For the calls of April 2024 on we searched the text. *Corrected 26 December 2026 (review): the notice names the lag in a footnote, inside "Other". Calls from October 2022 on can also be read. Our searches returned none from the counted years 2016 to 2019.*
 - **Corrections:** in October 2025 the company corrected some quarters of 2024 and 2025. We used first prints. January to March 2025 went from +46 to +39, April to June from -13 to -19.
 
 ## The method
@@ -52,14 +52,14 @@ Forecasts of a reported figure, not investment advice.
 
 The month-older version would clear the 70% line. It was a side version, so it does not change the verdict; it is the one to watch on new quarters.
 
-**What the extra signals bring:** stock days take the miss from 16.8m to 12.5m, the duty takes it to 8.4m. Adding the duty to the plain price rule does not help it (18.6m).
+**What the extra signals bring:** stock days take the miss from 16.8m to 12.5m, the duty takes it to 8.4m. Adding the duty to the plain price rule does not help it (18.6m). *Corrected 26 December 2026 (review): most of the first step is not the company's stock days but the shape of the formula. With one flat age of two months and no duty the miss is already 14.4m. With the duty it is 10.0m, against 8.4m with the company's own stock days, and the flat age is closer in 11 of 24 quarters.*
 
 **Order:** rules and scorer first (4b98b35), then the inputs (b3d431f), then one run, unchanged (`out_first.txt`, 93f0a9a). The request log shows every results release was fetched after the first commit. All three commits fall within half an hour. Two lines that stop an error in 2013 were added before the score (`frozen_amendment.json`).
 
 ## Doubts
 1. **The gain is seven quarters.** From January 2025 metal and the US duty moved more than ever before in the test. If that calms down, this is worth little.
 2. **The duty was chosen with hindsight.** The dates and rates are law and were public, but we knew from memory that US prices had followed them.
-3. **Another plain rule is almost as hard.** Tried after the score: a slope on the dollar price change misses by 15.9m overall, and by 8.0m against our 7.9m without the quarters seen beforehand.
+3. **Other plain rules are as hard or harder.** Tried after the score: a slope on the dollar price change misses by 15.9m overall, and by 8.0m against our 7.9m without the quarters seen beforehand. *Added 26 December 2026 (review): the hardest found, with lag, look-back and slope all learned from earlier quarters, misses by 13.1m. We are closer in 14 of 24. The verdict word stays.*
 4. **Delivery premiums are missing.** Nothing free and timely was found. They hurt when they move without the duty.
 5. **July to September 2026:** we said -25m, the company printed -4m. This was our largest miss.
 
@@ -80,5 +80,5 @@ The month-older version would clear the 70% line. It was a side version, so it d
 - **Duty:** Federal Register, proclamations of [March 2018](https://www.federalregister.gov/d/2018-05477), [February 2025](https://www.federalregister.gov/d/2025-02832) and [June 2025](https://www.federalregister.gov/d/2025-10524). [April 2026](https://www.federalregister.gov/d/2026-06960) keeps 50%. We found no later change to the general rate.
 - **Seen before the rules were fixed:** the lines of 2013 and 2014; July to September of 2025 and 2026; the nine-month totals of both years.
 - **Checks:** quarters add up to the printed year for 2013, 2014, 2016 to 2022 and, within rounding, 2023. 2025 differs by 13m because of the corrections. No figure was read from a slide.
-- **Weak spots:** five of the twelve US shares, and the history from October 2015 to September 2016, were read in the next year's comparison column. January to September 2015 is not available by quarter.
+- **Weak spots:** five of the twelve US shares, and the history from October 2015 to September 2016, were read in the next year's comparison column. *Review, 26 December 2026: all five shares were found unchanged in the reports of their own years.* January to September 2015 is not available by quarter.
 - **Rule slip:** the company's home page and site map were opened before its legal notice.
