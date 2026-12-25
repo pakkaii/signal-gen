@@ -1,0 +1,13 @@
+{
+ "saved": "2026-12-26, after the margins were collected and before any forecast was scored",
+ "changes": {
+  "1_january_march_quarters_to_2014": "Lenovo printed only the full year with its January-March results up to 2014. Those quarters are the year less the first nine months, all as first printed. Checked on two releases (December 2008 and December 2011): the nine months printed equal the sum of the three quarters (sales differ by 0.6 million of 12,131 in the first).",
+  "2_phones_sold_in_2008": "January-March 2008 (training only): year and nine months both without the phone business sold in January 2008; the nine months were reprinted on 5 February 2009, so that quarter enters the fits from then.",
+  "3_company_number": "One found: the smartphone stock clearance announced on 13 August 2015 for July-September 2015 (company_numbers.csv). Words only elsewhere, for example 'we expect the gross margin to show gradual improvement' (10 November 2010, memory chips named as the reason), 'Q4 is typically a low season with low gross margin' (4 February 2010), 'we will improve the gross margin' (23 May 2012). An analyst on 18 August 2011: 'I know you do not give specific guidance'. Search: every passage with 'gross margin' in Lenovo's calls to December 2019 and from October 2023 (Quartr returned 112 passages), read by word filter for the years before 2015 and in full after.",
+  "4_scorer": "score.py now also prints the score with that number in place of the hardest rival. Nothing else changed.",
+  "5_stock_days": "The stock figure of September 2005 is unusable (side version S1 only).",
+  "6_hp_dates": "HP's August-October quarters carry the date of the annual report; the results came out about three weeks earlier.",
+  "7_hp_and_xiaomi": "Company remarks were not searched for the two second tests."
+ },
+ "seen_while_collecting": "All margins of all three companies, as they had to be typed or parsed. The signal had been looked at earlier. No forecast was computed from the two before this file and the inputs were committed."
+}

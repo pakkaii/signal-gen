@@ -16,3 +16,10 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-25T20:39:12+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/outline/exp/pi/cgpi_2020/nrr2025a.pdf,200,41075,"Mon, 25 May 2026 06:08:17 GMT",data/boj/nrr2025a.pdf
 2026-12-25T20:39:46+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/outline/exp/pi/cgpi_2020/outline.htm,200,62087,,data/boj/outline.htm
 2026-12-25T20:39:48+00:00,www.stat-search.boj.or.jp,GET,"https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=csv&lang=en&db=PR01&startDate=200001&code=PRCG20_2500850005,PRCG15_2500850005,PRCG10_2500850003,PRCG_1500850041,PRCG_130075046",200,204413,,data/boj/import_all.csv
+2026-12-25T20:42:30+00:00,data.sec.gov,GET,https://data.sec.gov/robots.txt,404,281,,
+2026-12-25T20:42:43+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000047217/us-gaap/Revenues.json,200,37114,,data/hp/Revenues.json
+2026-12-25T20:42:51+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000047217/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,404,393,,
+2026-12-25T20:42:58+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000047217/us-gaap/CostOfRevenue.json,200,23321,,data/hp/CostOfRevenue.json
+2026-12-25T20:43:05+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000047217/us-gaap/CostOfGoodsAndServicesSold.json,404,368,,
+2026-12-25T20:43:13+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000047217/us-gaap/GrossProfit.json,200,6207,,data/hp/GrossProfit.json
+2026-12-25T20:43:20+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000047217/us-gaap/SalesRevenueNet.json,404,357,,

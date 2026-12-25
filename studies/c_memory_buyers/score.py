@@ -129,6 +129,10 @@ def verdict(rows, k="main", rivals=RIVALS):
     return "skip", h
 
 
+def company_numbers(path=H / "company_numbers.csv"):
+    return {(r["company"], int(r["period_end"])): float(r["margin"]) for r in csv.DictReader(open(path, encoding="utf-8"))}
+
+
 def report(rows, title):
     if not rows: print(title, "no quarters"); return
     v, h = verdict(rows)
@@ -136,6 +140,10 @@ def report(rows, title):
     h = h or min(RIVALS, key=lambda v: miss(rows, v))
     print(f"   main {miss(rows,'main'):.3f} vs {h} {miss(rows,h):.3f}; won {wins(rows,'main',h)} of {len(rows)}; "
           f"last 8: {wins(rows[-8:],'main',h)} won, {miss(rows[-8:],'main'):.3f} vs {miss(rows[-8:],h):.3f}")
+    cn = company_numbers()
+    if any((r["c"], r["e"]) in cn for r in rows):
+        for r in rows: r["with_company"] = cn.get((r["c"], r["e"]), r[h])
+        print(f"   with the company's own number put in: rival {miss(rows,'with_company'):.3f}, won {wins(rows,'main','with_company')} -> {verdict(rows, rivals=['with_company'])[0]}")
     print("   rivals:", "; ".join(f"{k} {miss(rows,k):.3f} (we won {wins(rows,'main',k)})" for k in RIVALS))
     for k in OURS[1:]:
         z = [r for r in rows if r[k] is not None]
