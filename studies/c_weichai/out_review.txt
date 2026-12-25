@@ -1,0 +1,70 @@
+1. REBUILD, FIGURE A
+  276 values compared with periods_a.csv: 0 differ
+  rival                        all 23          outside 2020-23                   last 8           last 8 outside
+  S_last           21/23, 0.86 v 6.03       13/15, 1.11 v 5.53         8/8, 0.58 v 4.38         7/8, 1.50 v 4.31
+  S_yearago        21/23, 0.86 v 7.74       14/15, 1.11 v 7.47         7/8, 0.58 v 5.05         7/8, 1.50 v 5.39
+  S_growth         22/23, 0.86 v 8.28       14/15, 1.11 v 6.54         8/8, 0.58 v 5.06         7/8, 1.50 v 4.72
+  S_fx             21/23, 0.86 v 6.12       13/15, 1.11 v 4.68         7/8, 0.58 v 2.55         6/8, 1.50 v 4.15
+  S_kq             21/23, 0.86 v 6.26       13/15, 1.11 v 5.22         7/8, 0.58 v 4.75         6/8, 1.50 v 2.61
+  S_kqfx           17/23, 0.86 v 2.35       11/15, 1.11 v 1.87         5/8, 0.58 v 1.44         5/8, 1.50 v 1.77
+  S_guid           11/15, 1.11 v 3.01       11/15, 1.11 v 3.01         3/5, 0.62 v 0.98         5/8, 1.50 v 3.55
+  F_half           17/23, 0.95 v 2.35       10/15, 1.27 v 1.87         6/8, 0.50 v 1.44         4/8, 1.83 v 1.77 (side form against S_kqfx)
+  F_yearago        17/23, 1.31 v 2.35       11/15, 1.68 v 1.87         6/8, 0.62 v 1.44         6/8, 2.15 v 1.77 (side form against S_kqfx)
+  F_plain          17/23, 0.82 v 2.35       11/15, 1.01 v 1.87         4/8, 0.61 v 1.44         4/8, 1.73 v 1.77 (side form against S_kqfx)
+  lead, days: all 13 28 35 | counted 13 28 35
+
+2. REBUILD, FIGURE B (group revenue, for information)
+  198 values compared with periods_b.csv: 0 differ
+  B_last               17/22, 8.09 v 12.16        13/14, 5.42 v 9.58          7/8, 3.33 v 6.30
+  B_yearago            14/22, 8.09 v 17.29       10/14, 5.42 v 14.59         5/8, 3.33 v 10.11
+  B_double               9/22, 8.09 v 4.93         8/14, 5.42 v 5.25          2/8, 3.33 v 1.63
+  B_extend               9/22, 8.09 v 7.81         5/14, 5.42 v 5.77          3/8, 3.33 v 3.35
+  B_quarterplus         12/22, 8.09 v 8.35         8/14, 5.42 v 7.76          5/8, 3.33 v 4.66
+  B_growth             16/22, 8.09 v 17.07       12/14, 5.42 v 15.24         7/8, 3.33 v 11.95
+  B_budget             14/22, 8.09 v 18.75        9/14, 5.42 v 16.35         6/8, 3.33 v 12.10
+
+3. SOURCES ON DISK
+  segment, first print: 24 of 24 values in segment.csv equal my own reading of the papers
+  same figure as printed a year later: 21 pairs, largest change RMB 0.00m, so no restatement of the logistics line and no mixed bases in print
+  Weichai's release date and time against the exchange's own list: 24 of 24 agree
+  KION quarters read on its slides: 14 | off by more than rounding: none
+  KION years (annual report 2018): 2016 table 5587.1 report 5587.2, 2017 table 7653.5 report 7653.6, 2018 table 7995.8 report 7995.7
+  yearly euro/yuan average, ours (ECB) against KION's annual reports (Bloomberg): 2015 6.9733/6.9767, 2020 7.8747/7.8729, 2021 7.6282/7.6304, 2022 7.0788/7.0796, 2023 7.6600/7.6584, 2024 7.7875/7.7849, 2025 8.1185/8.1193
+
+4. HARDER SIMPLE FORECASTS, ADDED AFTER THE FACT (none uses KION's figure for the half; all public before KION's results day)
+                                       outside 2020-23                last 8               2024 on  bar
+  S_kqfx                            11/15, 1.11 v 1.87      5/8, 0.58 v 1.44      4/5, 0.62 v 1.88  worth building
+  S_guid                            11/15, 1.11 v 3.01      3/5, 0.62 v 0.98      3/5, 0.62 v 0.98  worth building
+  early growth, newest ratio        12/15, 1.11 v 1.96      6/8, 0.58 v 1.51      5/5, 0.62 v 1.98  worth building
+  early growth, by paper            12/15, 1.11 v 1.95      6/8, 0.58 v 1.51      5/5, 0.62 v 1.98  worth building
+  nine months, newest ratio         11/15, 1.11 v 2.05      6/8, 0.58 v 1.82      4/5, 0.62 v 2.18  worth building
+  nine months, by paper             11/15, 1.11 v 2.04      6/8, 0.58 v 1.82      4/5, 0.62 v 2.18  worth building
+  two-year share, newest ratio      11/15, 1.11 v 1.80      8/8, 0.58 v 1.97      5/5, 0.62 v 2.23  worth building
+  two-year share, by paper          11/15, 1.11 v 1.79      8/8, 0.58 v 1.98      5/5, 0.62 v 2.23  worth building
+  growth inside range, ratio        13/15, 1.11 v 2.04      6/8, 0.58 v 1.33      5/5, 0.62 v 1.69  worth building
+  growth inside range, by paper     13/15, 1.11 v 2.04      6/8, 0.58 v 1.33      5/5, 0.62 v 1.70  worth building
+  growth+guidance mean, ratio       11/15, 1.11 v 1.82      6/8, 0.58 v 1.15      5/5, 0.62 v 1.41  worth building
+  growth+guidance mean, paper       12/15, 1.11 v 1.83      6/8, 0.58 v 1.16      5/5, 0.62 v 1.42  worth building
+  guidance only, by paper           10/13, 1.03 v 3.01      3/5, 0.62 v 0.99      3/5, 0.62 v 0.99  worth building
+
+5. THE ODD HALF, JULY TO DECEMBER 2018
+  forecast 32,517, actual 30,487, +6.7%; as a full year 62,338 against 60,308, +3.4%, a gap of RMB 2,030m; effect of the rule change on the whole group, as printed: 1,934.6m
+  without 2018H2: 11/14, 0.71 v 1.84
+  without 2018H2 and 2019H1/H2 (ratio still settling): 10/12, 0.64 v 1.94
+
+6. HOW CLOSE THE PASS IS
+  margins, points: 2018H2 -4.30, 2015H1 -1.36, 2019H2 -0.90, 2024H2 -0.36, 2025H2 +0.20, 2016H1 +0.95, 2019H1 +1.06, 2024H1 +1.14, 2016H2 +1.25, 2025H1 +1.26, 2018H1 +1.41, 2017H1 +1.84, 2015H2 +2.27, 2017H2 +2.94, 2026H1 +4.04
+  last 8, margins: 2022H2 -0.46, 2023H1 -0.00, 2023H2 +1.11, 2024H1 +1.14, 2024H2 -0.36, 2025H1 +1.26, 2025H2 +0.20, 2026H1 +4.04
+  signed misses of the main form, counted halves (%): 2015H1 +3.14, 2015H2 +0.11, 2016H1 +0.04, 2016H2 -0.32, 2017H1 -0.30, 2017H2 +0.57, 2018H1 +0.13, 2018H2 +6.66, 2019H1 -1.30, 2019H2 -0.96, 2024H1 +1.12, 2024H2 -0.58, 2025H1 -0.11, 2025H2 -0.29, 2026H1 -1.01
+  the ratio-free sum (F_plain) against the main form: closer in 5 of 15
+
+7. LEFT OUT, OR SHIFTED (main form against S_kqfx)
+  without the two part-seen halves: 9/13, 1.19 v 1.67 = 69%
+  without the three Dematic halves: 8/12, 1.29 v 1.74 = 67%
+  2024 on, against guidance: 3/5, 0.62 v 0.98 = 60%
+  forecast -1%: 10/15, 1.59 v 1.87; last 8 4/8, 1.11 v 1.44
+  forecast -0.5%: 10/15, 1.30 v 1.87; last 8 4/8, 0.82 v 1.44
+  forecast +0.5%: 12/15, 1.21 v 1.87; last 8 6/8, 0.57 v 1.44
+  forecast +1%: 10/15, 1.51 v 1.87; last 8 4/8, 0.92 v 1.44
+  January to June 2023, the closest loss: ours 0.1944%, rival 0.1903%
+  no ratio (F_plain) against main form, without 2018H2: 0.60 v 0.71
