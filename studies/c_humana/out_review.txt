@@ -1,0 +1,57 @@
+1. REPORTED FIGURES: first filing in facts.json against revenue.csv
+  (lines above: a mismatch, a later revision, or a filing more than 25 days after the release)
+2. RESULTS DATES: 8-K with item 2.02 on the release date?
+  no 2.02 filing on the day: []
+3. MEMBERS: own count from the zips against members_monthly.csv
+  months 147 differences 0 | no plan number: {('Local CCP', 'HMO/HMOPOS'): 0, ('Local CCP', 'Local PPO'): 0} | Humana name, other parent: {'CareSource Management Group Co.': 19901}
+  hidden plans per month, most: 181 ; if each had 10 members, at most 150 individual members
+  biggest month-to-month moves inside a year, individual: [(3.31, '2026-02'), (3.27, '2023-02'), (2.3, '2015-02'), (2.01, '2021-02')]
+4. TIMING: table date inside each month file, and what proves the forecast date
+   2018Q1 date 2018-03-15 assumed | tables made ['2018-01-16', '2018-02-06', '2018-03-06'] | server date now none
+   2018Q2 date 2018-06-15 assumed | tables made ['2018-04-09', '2018-05-07', '2018-06-05'] | server date now none
+   2018Q3 date 2018-09-15 assumed | tables made ['2018-07-09', '2018-08-06', '2018-09-04'] | server date now none
+   2018Q4 date 2018-12-15 assumed | tables made ['2018-10-09', '2018-11-05', '2018-12-04'] | server date now Fri, 13 Sep 2019 17:19:31 GMT
+   2019Q1 date 2019-03-15 assumed | tables made ['2019-01-07', '2019-02-10', '2019-03-07'] | server date now none
+   2019Q2 date 2019-06-15 assumed | tables made ['2019-04-05', '2019-05-08', '2019-06-03'] | server date now Fri, 13 Sep 2019 17:19:39 GMT
+   2019Q3 date 2019-09-15 assumed | tables made ['2019-07-09', '2019-08-05', '2019-09-10'] | server date now none
+   2019Q4 date 2019-12-15 assumed | tables made ['2019-10-08', '2019-11-05', '2019-12-06'] | server date now none
+  lead, counted quarters: shortest 42 longest 62 ; server-dated 11 assumed 7
+  other company notices (8-K, not results) between forecast date and results: [('2018Q4', '2019-01-02', '7.01'), ('2019Q4', '2019-12-16', '7.01,9.01'), ('2019Q4', '2020-01-08', '7.01'), ('2024Q3', '2024-10-02', '7.01'), ('2025Q3', '2025-10-02', '7.01'), ('2025Q4', '2025-12-16', '5.02,7.01,9.01'), ('2026Q3', '2026-10-09', '7.01'), ('2026Q3', '2026-10-13', '7.01,9.01')]
+5. SCORE rebuilt
+  largest gap to the study's forecast, $m: 0.05 ; guidance: 0.03
+                                                                  all guided              counted 18                  last 8         counted Jan-Mar         counted Apr-Dec
+  last quarter                                            13/31  2.08 v  3.92       9/18  1.50 v  3.31       5/8   1.75 v  4.04       4/4   4.16 v 12.67       5/14  0.74 v  0.64
+  year ago                                                31/31  2.08 v 10.74      18/18  1.50 v 11.15       8/8   1.75 v 13.12       4/4   4.16 v 11.95      14/14  0.74 v 10.92
+  year ago x latest growth                                16/31  2.08 v  2.31      13/18  1.50 v  2.13       6/8   1.75 v  2.33       4/4   4.16 v  6.17       9/14  0.74 v  0.98
+  last quarter + last change                              23/31  2.08 v  7.01      14/18  1.50 v  6.26       7/8   1.75 v  6.86       4/4   4.16 v 12.70      10/14  0.74 v  4.41
+  guidance                                                19/31  2.08 v  3.29      14/18  1.50 v  3.82       6/8   1.75 v  4.31       1/4   4.16 v  2.24      13/14  0.74 v  4.27
+  same quarter, average of 2 years (not in study)         31/31  2.08 v 14.59      18/18  1.50 v 14.35       8/8   1.75 v 17.43       4/4   4.16 v 15.40      14/14  0.74 v 14.06
+  COMBINED last quarter, guidance in Jan-Mar               7/31  2.08 v  1.25       6/18  1.50 v  0.99       3/8   1.75 v  0.96       1/4   4.16 v  2.24       5/14  0.74 v  0.64
+  COMBINED last quarter, growth in Jan-Mar                10/31  2.08 v  1.94       9/18  1.50 v  1.87       5/8   1.75 v  2.18       4/4   4.16 v  6.17       5/14  0.74 v  0.64
+6. WHICH QUARTERS COUNT (against year ago x latest growth ; second line: hardest named rival on that set)
+  as counted                              13/18 = 72%  1.50 v 2.13 (ratio 0.70) | hardest: year ago x latest growth 13/18 2.13
+  plus 2018Q1                             13/19 = 68%  1.50 v 2.07 (ratio 0.72) | hardest: year ago x latest growth 13/19 2.07
+  all from 2017Q1                         15/23 = 65%  1.58 v 2.19 (ratio 0.72) | hardest: year ago x latest growth 15/23 2.19
+  without 2024Q2-Q4 (stale guidance)      13/15 = 87%  1.55 v 2.43 (ratio 0.64) | hardest: year ago x latest growth 13/15 2.43
+  plus 2018Q1, without 2024Q2-Q4          13/16 = 81%  1.54 v 2.34 (ratio 0.66) | hardest: year ago x latest growth 13/16 2.34
+  without the 7 assumed dates             7/11 = 64%  1.86 v 2.41 (ratio 0.77) | hardest: year ago x latest growth 7/11 2.41
+  guidance miss, 18 quarters: 3.82 ; if 2024Q2-Q4 guidance had been exactly right (upper limit, not a finding): 2.05 ; wins then 11
+7. HOW FIRM IS 13 OF 18
+  margins, points and $m: [('2019Q3', -1.249, -196.3), ('2024Q2', -0.931, -261.9), ('2024Q3', -0.546, -152.7), ('2026Q3', -0.543, -210.1), ('2024Q4', -0.361, -100.2), ('2018Q2', 0.004, 0.5), ('2019Q4', 0.131, 20.8), ('2025Q3', 0.478, 146.7), ('2018Q4', 0.531, 72.8), ('2025Q2', 0.609, 187.2), ('2026Q1', 0.834, 314.7), ('2025Q4', 0.908, 280.6), ('2019Q2', 1.119, 176.5), ('2025Q1', 1.178, 359.5), ('2018Q3', 1.519, 208.3), ('2026Q2', 1.585, 615.7), ('2024Q1', 2.84, 802.5), ('2019Q1', 3.212, 502.7)]
+  hidden plans counted as 5 members       13/18 1.50 v 2.13; 2018Q2 won: True
+  hidden plans counted as 10 members      13/18 1.50 v 2.13; 2018Q2 won: True
+  first two months of each quarter only   12/18 1.47 v 2.13; 2018Q2 won: False
+  members frozen at last quarter: 12/18 2.07 v 2.13; Apr-Dec it is "same as last quarter"
+  Apr-Dec: change called in the right direction 5 of 14 ; forecast above actual in 11
+  our form Apr-Dec + guidance Jan-Mar against the combined rival (ties in Jan-Mar are not wins): 1.08 v 0.99, wins 5 of 14 that differ
+8. MEMBERS against Humana's own 30 September counts (documents 1762246 p46, 2237328 p41, 3688075 p48)
+   2024 {'ind': '5646085 CMS September v 5659200 (-0.2%)', 'grp': '547476 CMS September v 546700 (+0.1%)', 'pdp': '2139997 CMS September v 2315700 (-7.6%)'}
+   2025 {'ind': '5239673 CMS September v 5237300 (+0.0%)', 'grp': '570676 CMS September v 569800 (+0.2%)', 'pdp': '2298422 CMS September v 2446200 (-6.0%)'}
+   2026 {'ind': '6463275 CMS September v 6456900 (+0.1%)', 'grp': '729019 CMS September v 728300 (+0.1%)', 'pdp': '3874438 CMS September v 4027500 (-3.8%)'}
+9. PRODUCT SPLIT: 2023Q4 from print available before 13 March 2024 (10-K of 15 February 2024, document 322087 p117, less nine months, 1762246 p46): [19642, 1677, 512] table ['19642', '1677', '512']
+10. THE DECIDING QUARTER, 2018Q2
+  our forecast 13815.51, rival 13609.99, halfway point 13712.75, printed 13713 (rounded to the nearest million, so 13712.5 to 13713.5): below the halfway point the quarter is lost
+  one flipped quarter: 12/18 = 67%; two flipped 11/18 = 61%; caution bar (miss at least 10% smaller, half won) still met: True
+  2018Q1 with the guidance range of 7 February 2018 (350372 p18: "no change"): guidance 13660 our miss 1.39 rival 0.95
+11. ORDER OF WORK (file times; first commits: rules 14:45:38, inputs 15:34:20, score 15:37:50, 25 December 2026, +0800)
+   {'data/sec/facts.json': '14:42:23', 'frozen_choices.json': '14:44:55', 'score.py': '14:45:29', 'make_inputs.py': '14:54:41', 'revenue.csv': '14:54:42', 'frozen_amendment.json': '14:54:50', 'data/zips/plan_2018-03.zip': '15:19:36', 'data/zips/plan_2017-10.zip': '15:21:21', 'members.py': '15:33:58', 'members_monthly.csv': '15:34:13', 'out_first.txt': '15:34:29', 'extra.py': '15:35:39'}
