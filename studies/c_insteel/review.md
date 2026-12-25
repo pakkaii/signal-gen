@@ -1,6 +1,6 @@
 # Review of the Insteel gross margin test (26 December 2026)
 
-**Verdict: agree. Skip.** My own rebuild gives the same forecast for all 44 quarters. It misses by 2.82 points against 3.02 for "same as last quarter" and wins 14 of 28. No mistake in `results.md` needed fixing.
+**Verdict: agree. Skip.** My own rebuild gives the same forecast, to one decimal, for all 44 quarters. It misses by 2.82 points against 3.02 for "same as last quarter" and wins 14 of 28. No mistake in `results.md` needed fixing.
 
 **What I rebuilt:** `review.py` reads the raw Census files and the SEC figures with its own code, tariff table and price comparison. It takes the rod shares and release dates from the study's tables. Results are in `out_review.txt`.
 
@@ -49,7 +49,7 @@ The first two are a skip and the last two just reach "caution". The past did poi
 
 The study left out the average of the last four, which the brief asks for. A plain rod price change, with lag and slope taken from earlier quarters, misses by 2.84 on the 25 quarters it can cover. Our formula misses by 2.91 there. So the stock method adds nothing over a simple fit.
 
-**5. Reported margins are right.** I compared 20 quarters with six company documents on Quartr: the results of [April 2024](https://web.quartr.com/m/documents/358732), [April 2025](https://web.quartr.com/m/documents/1896018) and [October 2026](https://web.quartr.com/m/documents/3843967), and the annual reports for fiscal [2015](https://web.quartr.com/m/documents/216678), [2016](https://web.quartr.com/m/documents/216677) and [2019](https://web.quartr.com/m/documents/216674). Sales and gross profit all agree, and so do the three rod sentences.
+**5. Reported margins are right.** I compared 25 quarters (16 of them counted) with six company documents on Quartr: the results of [April 2024](https://web.quartr.com/m/documents/358732), [April 2025](https://web.quartr.com/m/documents/1896018) and [October 2026](https://web.quartr.com/m/documents/3843967), and the annual reports for fiscal [2015](https://web.quartr.com/m/documents/216678), [2016](https://web.quartr.com/m/documents/216677) and [2019](https://web.quartr.com/m/documents/216674). Sales and gross profit all agree, and so do the three rod sentences.
 
 ## Other checks
 
@@ -59,6 +59,6 @@ The study left out the average of the last four, which the brief asks for. A pla
 
 ## Remaining doubts
 
-1. **The import price may be the wrong price.** In October 2026 the company said domestic rod prices were "well above prices in global markets". Most of its rod is domestic.
+1. **The import price may be the wrong price.** In October 2026 the company said domestic rod prices were "well above prices in global markets". By the import shares in the study, most of its rod is domestic.
 2. **Long quarters.** July to September 2026 had 14 weeks, which makes the stock look about 7% shorter in the live forecast. The same thing in 2015 moved one forecast by 0.2 points.
 3. **Not checked:** the import shares (15% and 27%), the call wording, and the rod sentences of the other nine annual reports.
