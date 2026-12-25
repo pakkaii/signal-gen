@@ -1,0 +1,140 @@
+growth taken from the paper, not from the two levels (period, from levels, printed): [('2009H1', nan, 13.0), ('2014FY', 10.11, 10.7)]
+
+22 counted halves. Average miss of the simple forecasts, %: {'S_yearago': np.float64(8.23), 'S_growth': np.float64(7.96), 'S_growth_same': np.float64(14.99), 'S_last': np.float64(5.48), 'S_avg2y': np.float64(14.35)}; hardest: S_last
+
+== against S_mix (= S_last, or a number the company printed before the forecast date)
+                                                    form                 F_drift                  F_half                 F_split
+counted (outside 2020-23)           19/22   2.26 v  5.48    20/22   2.56 v  5.48    20/22   1.99 v  5.48     0/0     nan v   nan
+last 8 counted                       7/8    3.02 v  6.85     8/8    3.04 v  6.85     8/8    2.49 v  6.85     0/0     nan v   nan
+counted, not seen before            18/21   2.28 v  5.48    19/21   2.62 v  5.48    19/21   2.01 v  5.48     0/0     nan v   nan
+2010 to 2014                         6/8    2.60 v  4.71     6/8    3.39 v  4.71     6/8    2.40 v  4.71     0/0     nan v   nan
+2015 to 2019                         9/10   1.26 v  4.25    10/10   1.17 v  4.25    10/10   1.07 v  4.25     0/0     nan v   nan
+2010 to 2019                        15/18   1.85 v  4.45    16/18   2.16 v  4.45    16/18   1.66 v  4.45     0/0     nan v   nan
+2024 on                              4/4    4.12 v 10.07     4/4    4.38 v 10.07     4/4    3.49 v 10.07     0/0     nan v   nan
+dated notice only                   11/13   2.81 v  5.76    12/13   2.77 v  5.76    12/13   2.34 v  5.76     0/0     nan v   nan
+first halves                        10/12   2.37 v  5.38    11/12   2.63 v  5.38    11/12   2.02 v  5.38     0/0     nan v   nan
+second halves                        9/10   2.14 v  5.59     9/10   2.48 v  5.59     9/10   1.96 v  5.59     0/0     nan v   nan
+pandemic halves (not counted)        5/8   18.81 v 47.85     3/8   29.05 v 47.85     4/8   23.06 v 47.85     0/0     nan v   nan
+every half with a forecast          26/33   6.25 v 15.61    24/33   9.11 v 15.61    26/33   7.17 v 15.61     0/0     nan v   nan
+halves with the split                0/0     nan v   nan     0/0     nan v   nan     0/0     nan v   nan     0/0     nan v   nan
+
+== against S_last
+                                                    form                 F_drift                  F_half                 F_split
+counted (outside 2020-23)           19/22   2.26 v  5.48    20/22   2.56 v  5.48    20/22   1.99 v  5.48     0/0     nan v   nan
+last 8 counted                       7/8    3.02 v  6.85     8/8    3.04 v  6.85     8/8    2.49 v  6.85     0/0     nan v   nan
+counted, not seen before            18/21   2.28 v  5.48    19/21   2.62 v  5.48    19/21   2.01 v  5.48     0/0     nan v   nan
+2010 to 2014                         6/8    2.60 v  4.71     6/8    3.39 v  4.71     6/8    2.40 v  4.71     0/0     nan v   nan
+2015 to 2019                         9/10   1.26 v  4.25    10/10   1.17 v  4.25    10/10   1.07 v  4.25     0/0     nan v   nan
+2010 to 2019                        15/18   1.85 v  4.45    16/18   2.16 v  4.45    16/18   1.66 v  4.45     0/0     nan v   nan
+2024 on                              4/4    4.12 v 10.07     4/4    4.38 v 10.07     4/4    3.49 v 10.07     0/0     nan v   nan
+dated notice only                   11/13   2.81 v  5.76    12/13   2.77 v  5.76    12/13   2.34 v  5.76     0/0     nan v   nan
+first halves                        10/12   2.37 v  5.38    11/12   2.63 v  5.38    11/12   2.02 v  5.38     0/0     nan v   nan
+second halves                        9/10   2.14 v  5.59     9/10   2.48 v  5.59     9/10   1.96 v  5.59     0/0     nan v   nan
+pandemic halves (not counted)        5/8   18.81 v 47.85     3/8   29.05 v 47.85     4/8   23.06 v 47.85     0/0     nan v   nan
+every half with a forecast          26/33   6.25 v 15.61    24/33   9.11 v 15.61    26/33   7.17 v 15.61     0/0     nan v   nan
+halves with the split                0/0     nan v   nan     0/0     nan v   nan     0/0     nan v   nan     0/0     nan v   nan
+
+== against S_growth
+                                                    form                 F_drift                  F_half                 F_split
+counted (outside 2020-23)           13/22   2.26 v  7.96    10/22   2.56 v  7.96    12/22   1.99 v  7.96     0/0     nan v   nan
+last 8 counted                       4/8    3.02 v 18.28     4/8    3.04 v 18.28     5/8    2.49 v 18.28     0/0     nan v   nan
+counted, not seen before            12/21   2.28 v  8.09     9/21   2.62 v  8.09    11/21   2.01 v  8.09     0/0     nan v   nan
+2010 to 2014                         5/8    2.60 v  2.52     1/8    3.39 v  2.52     3/8    2.40 v  2.52     0/0     nan v   nan
+2015 to 2019                         5/10   1.26 v  1.32     6/10   1.17 v  1.32     5/10   1.07 v  1.32     0/0     nan v   nan
+2010 to 2019                        10/18   1.85 v  1.85     7/18   2.16 v  1.85     8/18   1.66 v  1.85     0/0     nan v   nan
+2024 on                              3/4    4.12 v 35.44     3/4    4.38 v 35.44     4/4    3.49 v 35.44     0/0     nan v   nan
+dated notice only                    6/13   2.81 v 12.07     7/13   2.77 v 12.07     8/13   2.34 v 12.07     0/0     nan v   nan
+first halves                         5/12   2.37 v 11.87     6/12   2.63 v 11.87     7/12   2.02 v 11.87     0/0     nan v   nan
+second halves                        8/10   2.14 v  3.26     4/10   2.48 v  3.26     5/10   1.96 v  3.26     0/0     nan v   nan
+pandemic halves (not counted)        8/8   18.81 v 75.61     6/8   29.05 v 75.61     7/8   23.06 v 75.61     0/0     nan v   nan
+every half with a forecast          24/33   6.25 v 24.05    17/33   9.11 v 24.05    22/33   7.17 v 24.05     0/0     nan v   nan
+halves with the split                0/0     nan v   nan     0/0     nan v   nan     0/0     nan v   nan     0/0     nan v   nan
+
+== against S_yearago
+                                                    form                 F_drift                  F_half                 F_split
+counted (outside 2020-23)           18/22   2.26 v  8.23    20/22   2.56 v  8.23    20/22   1.99 v  8.23     0/0     nan v   nan
+last 8 counted                       5/8    3.02 v  6.76     7/8    3.04 v  6.76     7/8    2.49 v  6.76     0/0     nan v   nan
+counted, not seen before            18/21   2.28 v  8.55    19/21   2.62 v  8.55    19/21   2.01 v  8.55     0/0     nan v   nan
+2010 to 2014                         7/8    2.60 v  8.57     7/8    3.39 v  8.57     7/8    2.40 v  8.57     0/0     nan v   nan
+2015 to 2019                        10/10   1.26 v  8.77    10/10   1.17 v  8.77    10/10   1.07 v  8.77     0/0     nan v   nan
+2010 to 2019                        17/18   1.85 v  8.68    17/18   2.16 v  8.68    17/18   1.66 v  8.68     0/0     nan v   nan
+2024 on                              1/4    4.12 v  6.18     3/4    4.38 v  6.18     3/4    3.49 v  6.18     0/0     nan v   nan
+dated notice only                    9/13   2.81 v  8.20    11/13   2.77 v  8.20    11/13   2.34 v  8.20     0/0     nan v   nan
+first halves                         9/12   2.37 v  8.51    10/12   2.63 v  8.51    11/12   2.02 v  8.51     0/0     nan v   nan
+second halves                        9/10   2.14 v  7.89    10/10   2.48 v  7.89     9/10   1.96 v  7.89     0/0     nan v   nan
+pandemic halves (not counted)        7/8   18.81 v 69.41     6/8   29.05 v 69.41     7/8   23.06 v 69.41     0/0     nan v   nan
+every half with a forecast          28/33   6.25 v 22.97    29/33   9.11 v 22.97    30/33   7.17 v 22.97     0/0     nan v   nan
+halves with the split                0/0     nan v   nan     0/0     nan v   nan     0/0     nan v   nan     0/0     nan v   nan
+
+== against S_avg2y
+                                                    form                 F_drift                  F_half                 F_split
+counted (outside 2020-23)           20/22   2.26 v 14.35    21/22   2.56 v 14.35    21/22   1.99 v 14.35     0/0     nan v   nan
+last 8 counted                       7/8    3.02 v 16.28     7/8    3.04 v 16.28     7/8    2.49 v 16.28     0/0     nan v   nan
+counted, not seen before            20/21   2.28 v 15.01    21/21   2.62 v 15.01    21/21   2.01 v 15.01     0/0     nan v   nan
+2010 to 2014                         7/8    2.60 v 12.63     8/8    3.39 v 12.63     8/8    2.40 v 12.63     0/0     nan v   nan
+2015 to 2019                        10/10   1.26 v 12.92    10/10   1.17 v 12.92    10/10   1.07 v 12.92     0/0     nan v   nan
+2010 to 2019                        17/18   1.85 v 12.79    18/18   2.16 v 12.79    18/18   1.66 v 12.79     0/0     nan v   nan
+2024 on                              3/4    4.12 v 21.36     3/4    4.38 v 21.36     3/4    3.49 v 21.36     0/0     nan v   nan
+dated notice only                   11/13   2.81 v 15.90    12/13   2.77 v 15.90    12/13   2.34 v 15.90     0/0     nan v   nan
+first halves                        10/12   2.37 v 14.38    11/12   2.63 v 14.38    11/12   2.02 v 14.38     0/0     nan v   nan
+second halves                       10/10   2.14 v 14.32    10/10   2.48 v 14.32    10/10   1.96 v 14.32     0/0     nan v   nan
+pandemic halves (not counted)        7/8   18.81 v 70.53     7/8   29.05 v 70.53     8/8   23.06 v 70.53     0/0     nan v   nan
+every half with a forecast          30/33   6.25 v 27.64    31/33   9.11 v 27.64    32/33   7.17 v 27.64     0/0     nan v   nan
+halves with the split                0/0     nan v   nan     0/0     nan v   nan     0/0     nan v   nan     0/0     nan v   nan
+
+== against S_growth_same
+                                                    form                 F_drift                  F_half                 F_split
+counted (outside 2020-23)           17/22   2.26 v 14.99    15/22   2.56 v 14.99    15/22   1.99 v 14.99     0/0     nan v   nan
+last 8 counted                       7/8    3.02 v 34.80     6/8    3.04 v 34.80     6/8    2.49 v 34.80     0/0     nan v   nan
+counted, not seen before            16/21   2.28 v 15.53    14/21   2.62 v 15.53    14/21   2.01 v 15.53     0/0     nan v   nan
+2010 to 2014                         6/8    2.60 v  5.26     5/8    3.39 v  5.26     6/8    2.40 v  5.26     0/0     nan v   nan
+2015 to 2019                         7/10   1.26 v  1.87     6/10   1.17 v  1.87     5/10   1.07 v  1.87     0/0     nan v   nan
+2010 to 2019                        13/18   1.85 v  3.38    11/18   2.16 v  3.38    11/18   1.66 v  3.38     0/0     nan v   nan
+2024 on                              4/4    4.12 v 67.25     4/4    4.38 v 67.25     4/4    3.49 v 67.25     0/0     nan v   nan
+dated notice only                   10/13   2.81 v 23.94    11/13   2.77 v 23.94     9/13   2.34 v 23.94     0/0     nan v   nan
+first halves                         9/12   2.37 v 13.32    10/12   2.63 v 13.32     8/12   2.02 v 13.32     0/0     nan v   nan
+second halves                        8/10   2.14 v 17.00     5/10   2.48 v 17.00     7/10   1.96 v 17.00     0/0     nan v   nan
+pandemic halves (not counted)        7/8   18.81 v 87.18     7/8   29.05 v 87.18     7/8   23.06 v 87.18     0/0     nan v   nan
+every half with a forecast          27/33   6.25 v 31.60    24/33   9.11 v 31.60    25/33   7.17 v 31.60     0/0     nan v   nan
+halves with the split                0/0     nan v   nan     0/0     nan v   nan     0/0     nan v   nan     0/0     nan v   nan
+
+BAR: won 19/22 = 86%, average miss 2.26 v 5.48 (-59%); last 8 won 7, 3.02 v 6.85 -> meets the bar (recorded as build with caution, see cap)
+lead days: shortest 14.0 median 36.5 longest 66.0 {'H1': {'min': 25.0, 'median': 35.0, 'max': 43.0}, 'H2': {'min': 14.0, 'median': 52.0, 'max': 66.0}}
+rise or fall on a year ago called right: 21/22
+average signed error: {'counted (outside 2020-23)': np.float64(1.54), '2010 to 2014': np.float64(1.5), '2015 to 2019': np.float64(0.53), '2024 on': np.float64(4.12)}
+leaving one half out: ratio of misses (np.float64(0.351), '2013H1', (19, 21)) to (np.float64(0.438), '2014H2', (18, 21))
+
+  half     notice                        evidence    results  lead  actual  bookings_growth  actual_growth  form %  F_drift %  F_half %  F_split %  S_yearago %  S_growth %  S_growth_same %  S_last %  S_avg2y % counted won
+2010H1 2010-07-22                    dated notice 2010-08-27  36.0 1028.58            19.24          21.38   -1.76      -5.26     -3.53        NaN       -17.61       -2.68           -12.25     -6.58     -20.13     yes yes
+2010H2                     no notice in the index 2011-03-29   NaN 1054.09            15.42           9.70    5.22       7.11      6.16        NaN        -8.84       10.65             7.69     -2.42     -15.83            
+2011H1 2011-07-25                    dated notice 2011-08-26  32.0 1099.12            10.32           6.86    3.24      -1.88      0.65        NaN        -6.42        2.66            13.59     -4.10     -14.66     yes yes
+2011H2 2012-02-23 date of the next monthly notice 2012-03-28  34.0 1160.03             8.17          10.05   -1.71      -4.79     -3.26        NaN        -9.13       -2.90            -0.32     -5.25     -13.15     yes yes
+2012H1 2012-07-25                    dated notice 2012-08-29  35.0 1202.65             8.43           9.42   -0.90       0.82     -0.05        NaN        -8.61        0.58            -2.34     -3.54     -11.54     yes yes
+2012H2 2013-03-13 date of the next monthly notice 2013-03-27  14.0 1232.99             9.35           6.29    2.88       3.82      3.35        NaN        -5.92        2.95             3.54     -2.46     -10.21     yes    
+2013H1 2013-07-17                    dated notice 2013-08-29  43.0 1241.80            11.30           3.26    7.79       4.77      6.27        NaN        -3.15        2.94             5.97     -0.71      -7.32     yes    
+2013H2 2014-03-03 date of the next monthly notice 2014-03-24  21.0 1340.20            10.96           8.69    2.09      -5.29     -1.67        NaN        -8.00       -5.00            -2.21     -7.34     -10.72     yes yes
+2014H1 2014-08-28                    dated notice 2014-08-28   0.0 1369.78            10.15          10.31   -0.14      -2.18     -1.17        NaN        -9.34       -1.46            -6.39     -2.16     -10.77         yes
+2014H2 2015-01-26    upload date in the file name 2015-03-25  58.0 1484.56            11.20          10.77    0.39       0.53      0.46        NaN        -9.72       -0.42            -1.87     -7.73     -13.33     yes yes
+2015H1 2015-07-20                    dated notice 2015-08-27  38.0 1521.32            12.19          11.06    1.02       0.63      0.82        NaN        -9.96       -0.26            -0.68     -2.42     -14.17     yes yes
+2015H2 2016-01-25    upload date in the file name 2016-03-31  66.0 1613.66             9.65           8.70    0.88      -0.14      0.37        NaN        -8.00        2.18             1.91     -5.72     -12.47     yes yes
+2016H1 2016-08-01                    dated notice 2016-08-26  25.0 1688.55            10.87          10.99   -0.11      -0.98     -0.55        NaN        -9.90       -2.07             0.06     -4.44     -14.39     yes yes
+2016H2 2017-02-20    upload date in the file name 2017-03-29  37.0 1807.89            11.83          12.04   -0.18      -0.07     -0.13        NaN       -10.74       -0.93            -2.98     -6.60     -14.31     yes yes
+2017H1 2017-07-25                    dated notice 2017-08-25  31.0 1900.10            11.91          12.53   -0.55      -0.36     -0.46        NaN       -11.13       -0.44            -1.36     -4.85     -15.53     yes yes
+2017H2 2018-01-23    upload date in the file name 2018-03-25  61.0 1978.42            11.75           9.43    2.12       2.68      2.40        NaN        -8.62        2.83             2.38     -3.96     -13.53     yes yes
+2018H1 2018-08-03                    dated notice 2018-08-29  26.0 2042.47            11.39           7.49    3.63       1.48      2.55        NaN        -6.97        1.80             4.68     -3.14     -12.15     yes    
+2018H2 2019-02-04    upload date in the file name 2019-03-28  52.0 2117.67             8.42           7.04    1.29      -2.26     -0.50        NaN        -6.58        0.42             2.24     -3.55     -10.60     yes yes
+2019H1 2019-07-24                    dated notice 2019-08-28  35.0 2223.99             7.80           8.89   -1.00      -2.26     -1.63        NaN        -8.16       -1.70            -1.28     -4.78     -11.36     yes yes
+2019H2 2020-02-04    upload date in the file name 2020-03-27  52.0 2293.20             6.34           8.29   -1.80      -0.80     -1.30        NaN        -7.65        0.55            -1.15     -3.02     -10.69     yes yes
+2020H1 2020-08-04                    dated notice 2020-08-27  23.0  996.32           -55.94         -55.20   -1.66       0.14     -0.76        NaN       123.22      141.72           143.06    130.17     114.11         yes
+2020H2 2021-01-21                    dated notice 2021-03-31  69.0 1499.19           -25.20         -34.62   14.42      16.35     15.38        NaN        52.96      -31.47            65.64    -33.54      47.11         yes
+2021H1 2021-07-22                    dated notice 2021-08-26  35.0 1476.51            61.78          48.20    9.16      -4.59      2.05        NaN       -32.52      -55.89           -69.77      1.54       9.05            
+2021H2 2022-02-04                    dated notice 2022-03-24  48.0  650.96           -26.97         -56.58   68.20      54.08     60.99        NaN       130.30      241.30            50.56    126.82     191.29         yes
+2022H1 2022-07-25                    dated notice 2022-08-25  31.0  801.91           -51.41         -45.69  -10.54     -46.82    -31.02        NaN        84.12      -20.05           172.86    -18.82      54.18         yes
+2022H2 2023-01-18                    dated notice 2023-03-23  64.0  744.73           -31.10          14.40  -39.77     -32.68    -36.32        NaN       -12.59      -52.53           -62.05      7.68      44.36            
+2023H1 2023-07-20                    dated notice 2023-08-24  35.0 1890.12           143.07         135.70    3.12      71.23     32.88        NaN       -57.57      -51.46           -76.96    -60.60     -39.73         yes
+2023H2 2024-01-16                    dated notice 2024-03-27  71.0 1960.68           153.74         163.27   -3.62      -6.54     -5.09        NaN       -62.02      -10.47           -56.55     -3.60     -64.41            
+2024H1 2024-07-22                    dated notice 2024-08-28  37.0 2265.03            23.99          19.84    3.46       7.35      5.39        NaN       -16.55      119.69            96.69    -13.44     -40.57     yes yes
+2024H2 2025-01-22                    dated notice 2025-03-27  64.0 2053.67            13.15           4.74    8.02       4.41      6.20        NaN        -4.53       14.41           151.35     10.29     -34.13     yes yes
+2025H1 2025-07-18                    dated notice 2025-08-21  34.0 2313.44             5.31           2.14    3.11      -4.55     -0.79        NaN        -2.09        2.55            17.33    -11.23     -10.20     yes yes
+2025H2 2026-02-02                    dated notice 2026-03-27  53.0 2227.10             4.18           3.50    0.66      -2.46     -0.91        NaN        -3.38       -1.40             1.43      7.26      -5.67         yes
+2026H1 2026-07-14                    dated notice 2026-08-24  41.0 2352.18             0.32          -1.54    1.89       1.22      1.56        NaN         1.56        5.11             3.64     -5.32       0.54     yes yes
