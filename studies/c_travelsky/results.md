@@ -40,7 +40,7 @@ Two side versions were scored. They cannot change the verdict.
 
 1. **One half decides who the hardest rival is.** "A year ago x latest growth" missed January to June 2024 by 120%, because it copied the rebound from the 2022 lockdowns. Leave that half out and it becomes the hardest rival: 2.6% against our 2.2%, and we won only 12 of 21. That still counts as caution (16% smaller miss). Leave out July to December 2024 as well and our lead is 6%, which would be a skip.
 2. **In 2010 to 2019 the count added almost nothing:** 1.85% for both, 10 wins of 18.
-3. **It has lost to "same as last year" lately.** Since 2024 it won one of four counted halves, and it lost the last three. Growth is now small, and the fee per booking falls by about as much as bookings grow.
+3. **It has lost to "same as last year" lately.** Since 2024 it won one of four counted halves, and it lost the last three. Growth is now small, and falling fees eat much of it.
 4. **It runs too high.** All five halves since 2024 were too high (by 0.7% to 8.0%), counting July to December 2025, which is not in the score. Revenue per booking fell from about RMB 7.6 in 2008 to RMB 5.9 in 2024.
 5. **The monthly papers were not opened** (next section).
 
