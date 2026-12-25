@@ -1,0 +1,49 @@
+{
+ "written": "2026-12-26, before any report of a scored quarter was opened",
+ "accounting_note": {
+  "CCU": "Restates Argentina under IAS 29 and translates at the CLOSING rate, from 1 July 2018 (yearly report 2025, note on foreign currencies, page 175 of Quartr document 3343654; same wording in the September 2021 accounts, ccuinvestor.com). Index: INDEC consumer prices (series of the accountants' federation FACPCE). The printed quarter is the year to date minus the year to date printed last time: checked on an excluded quarter, July to September 2022: 585,432 - 352,437 = 232,995, exactly the printed quarter. PASSES.",
+  "Coca-Cola Andina": "Closing rate too, but the printed quarter is that quarter's own sales; the rewriting of earlier months shows only in the year to date. Checked on excluded quarters: January to September 2022 printed 552,479; January to June 349,640; the difference is 202,839 but the printed quarter is 178,437 (Quartr documents 4223859 and 4223858). The clawback is not in its quarterly figure. STOP, as the task says. (Its site's terms also bar other use without consent.)",
+  "Cencosud": "Headline revenue leaves the IAS 29 effect out; the annex gives the effect for the whole group, not for Argentina's revenue alone (Quartr document 4123050, pages 2, 5, 36). No Argentine segment figure with the rewriting. STOP."
+ },
+ "main_firm_rule": "The firm whose note and arithmetic show the rewriting inside the printed quarter, with the most quarters outside 2020 to 2023. Only CCU passes.",
+ "figure": "CCU (Compania Cervecerias Unidas, Chile), International Business segment (Argentina, Uruguay, Paraguay, Bolivia), net sales of the quarter in million Chilean pesos, first printed in that quarter's press release. Miss = distance in percent of the reported segment sales.",
+ "quarters": {
+  "possible_outside_2020_2023": 17,
+  "counted": "2018Q4 to 2019Q4 (5) and 2024Q1 to 2026Q3 (11) = 16. 2018Q3 is scored and shown but NOT counted: CCU's way of doing it was not in print before that report.",
+  "of_which_first_quarters_with_nothing_to_rewrite": ["2019Q1", "2024Q1", "2025Q1", "2026Q1"],
+  "excluded": "2020 to 2023, scored for information"
+ },
+ "signals": {
+  "peso": "BCRA (Argentine central bank) official quotation of the Chilean peso, last quotation of the quarter; averages = mean of daily quotations",
+  "prices": "INDEC national consumer price index, last month of the quarter, from the government series feed (apis.datos.gob.ar, 148.3_INIVELNAL_DICI_M_26)",
+  "level": "price index x Chilean pesos per Argentine peso; reset = level now / level one quarter earlier"
+ },
+ "main_formula": {
+  "words": "Argentine quarter = [year to date printed last quarter x reset] + own sales of the new quarter - [year to date printed last quarter]. Own sales = year-ago quarter's own sales (year-ago year to date minus the year to date before it x that quarter's reset), carried to today's level, x real growth of the year to date printed last quarter against the same year to date a year earlier (whole last year for a first quarter). Other countries = year-ago quarter x last quarter's growth on the year (held between 0.5 and 2).",
+  "argentine_part": "Argentina line of the note 'net sales by geographical location' in CCU's accounts (it holds a little wine sold in Argentina); other countries = segment minus that line",
+  "before_IAS_29": "2017Q1 to 2018Q2 were translated at monthly average rates; they are carried forward from the mean level of their three months. For 2018Q3 the reset applies to January to June 2018 in that way.",
+  "why_year_to_date_growth": "it uses only printed totals and end levels, so no estimated quarter is involved; chosen on logic",
+  "fitted_numbers": 0
+ },
+ "side_versions": {
+  "V1": "real growth = 1",
+  "V2": "real growth = last quarter's own sales against the year-ago quarter's own sales",
+  "V3": "whole segment treated as Argentine (no country note)"
+ },
+ "simple_forecasts": {
+  "R1": "last quarter", "R2": "same quarter a year ago", "R3": "same quarter a year ago x last quarter's growth on the year",
+  "R4": "mean of the same quarter in the last two years",
+  "R5": "ARITHMETIC-ONLY RIVAL named in the task: year-ago Argentine sales in local money (printed quarter / the rate CCU used: closing after June 2018, average before), grown by inflation (average index now / year-ago index of the matching kind), translated at this quarter's average rate; other countries as a year ago",
+  "R6": "the same arithmetic done by a careful analyst: year-ago OWN sales, same real growth and other-country rule as the main formula, at this quarter's average price and rate, no rewriting",
+  "guidance": "none for this figure known; to be checked while reading the releases, and added as a rival if it gives a number"
+ },
+ "hardest_rival_rule": "smallest average miss among R1 to R6 on the counted quarters",
+ "attribution_only": "C = own sales at closing level but without the rewriting of earlier months. Main minus C is what the rewriting itself adds. Not a rival, not a version to be chosen.",
+ "verdict_bar": "TEST_BRIEF_R4: counted quarters at least 12; 70% won, 5 of the last 8 won, smaller average miss = worth building; average miss at least 10% smaller and at least half won = build with caution; else skip",
+ "in_print_on_time": "The rate is out the same day. The accounts cannot be drawn up without the last month's index, so it was in print before every report; INDEC prints it about the middle of the next month. Year to date and country note come from the report before.",
+ "big_reset_quarters_known_from_signals_only": "Second to fourth quarters with a reset beyond 10 percent either way: 2018Q4 (+28.9%), 2019Q2 (+11.6%), 2019Q3 (-11.0%), 2019Q4 (+11.0%), 2024Q4 (+12.8%) = 5 counted; plus 2018Q3 (-19.8%, not counted). The others: 2024Q2 +7.2, 2024Q3 +0.4, 2025Q2 -7.5, 2025Q3 -4.4, 2025Q4 -4.3, 2026Q2 -1.0, 2026Q3 +9.3.",
+ "separate_shocks": ["peso crash of August-September 2018 and its rebound in the fourth quarter (2018Q3, 2018Q4)", "inflation ahead of a steady peso in early 2019 (2019Q2)", "election slump of August 2019 and catch-up (2019Q3, 2019Q4)", "December 2023 devaluation (2023Q4, excluded) and the year after, prices ahead of the peso (2024Q1 to 2024Q4)", "2025 slide after the April currency rules changed (2025Q2 to 2025Q4)", "2026 prices ahead of the peso (2026Q1, 2026Q3)"],
+ "seen_before_freeze": ["CCU segment sales fell 90.3% in October to December 2023 (excluded)", "CCU press releases for 2022Q2 and 2022Q3 and accounts for 2021Q3 (excluded quarters)", "Coca-Cola Andina and Cencosud reports for 2022 (excluded); a line that Argentina rose 48.7% in a profit measure at Andina in 2024", "Prosegur Cash: currency and IAS 29 together +0.2% of sales in nine months of 2026 (idea agents)"],
+ "seen_counted_quarters_for_CCU": [],
+ "missing_data": "a quarter without the inputs is not scored; country note missing = use the comparative column of the next year's report only if it was printed before the forecast date"
+}

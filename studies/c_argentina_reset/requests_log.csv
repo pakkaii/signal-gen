@@ -1,0 +1,43 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T19:52:38+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/robots.txt,404,0,,
+2026-12-25T19:52:41+00:00,www.bcra.gob.ar,GET,https://www.bcra.gob.ar/robots.txt,200,511,"Fri, 25 Dec 2026 19:52:44 GMT",
+2026-12-25T19:52:43+00:00,apis.datos.gob.ar,GET,https://apis.datos.gob.ar/robots.txt,404,58,,
+2026-12-25T19:52:46+00:00,datos.gob.ar,GET,https://datos.gob.ar/robots.txt,502,16,,
+2026-12-25T19:52:50+00:00,www.ccuinvestor.com,GET,https://www.ccuinvestor.com/robots.txt,200,173,,
+2026-12-25T19:52:52+00:00,www.koandina.com,GET,https://www.koandina.com/robots.txt,200,181,"Tue, 30 Jun 2026 20:06:00 GMT",
+2026-12-25T19:52:53+00:00,www.cencosud.com,GET,https://www.cencosud.com/robots.txt,200,156,"Fri, 01 Jul 2022 18:37:38 GMT",
+2026-12-25T19:53:01+00:00,www.bcra.gob.ar,GET,https://www.bcra.gob.ar/,200,152470,"Fri, 25 Dec 2026 18:29:48 GMT",data/terms/bcra_home.html
+2026-12-25T19:53:03+00:00,www.ccuinvestor.com,GET,https://www.ccuinvestor.com/en/,200,122004,"Fri, 25 Dec 2026 11:52:34 GMT",data/terms/ccu_home.html
+2026-12-25T19:53:07+00:00,www.koandina.com,GET,https://www.koandina.com/en/,200,287641,"Thu, 24 Dec 2026 13:06:03 GMT",data/terms/andina_home.html
+2026-12-25T19:53:20+00:00,www.bcra.gob.ar,GET,https://www.bcra.gob.ar/aviso-legal/,200,90261,"Fri, 25 Dec 2026 17:02:43 GMT",data/terms/bcra_legal.html
+2026-12-25T19:53:31+00:00,www.bcra.gob.ar,GET,https://www.bcra.gob.ar/apis-banco-central/,200,92683,"Fri, 25 Dec 2026 17:04:45 GMT",data/terms/bcra_api.html
+2026-12-25T19:53:34+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/mapa-del-sitio/?lang=en,200,85873,"Fri, 25 Dec 2026 19:53:37 GMT",data/terms/ccu_map.html
+2026-12-25T19:53:45+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/reportes-trimestrales/?lang=en,200,277683,"Fri, 25 Dec 2026 11:52:58 GMT",data/terms/ccu_q.html
+2026-12-25T19:53:48+00:00,www.koandina.com,GET,https://www.koandina.com/en/investors/financial-information/,200,995824,"Thu, 24 Dec 2026 13:04:38 GMT",data/terms/andina_fin.html
+2026-12-25T19:54:01+00:00,www.koandina.com,GET,https://www.koandina.com/en/terms-and-conditions/,200,155364,"Thu, 24 Dec 2026 15:42:01 GMT",data/terms/andina_terms.html
+2026-12-25T19:54:03+00:00,datos.gob.ar,GET,https://datos.gob.ar/acerca/seccion/marco-legal,502,16,,
+2026-12-25T19:54:18+00:00,apis.datos.gob.ar,GET,https://apis.datos.gob.ar/series/api/series/?ids=148.3_INIVELNAL_DICI_M_26&limit=1000&format=json,200,4321,,data/ipc.json
+2026-12-25T19:54:20+00:00,www.bcra.gob.ar,GET,https://www.bcra.gob.ar/archivos/Catalogo/Content/files/pdf/estadisticascambiarias-v1.pdf,200,291178,"Thu, 01 Aug 2024 19:20:22 GMT",data/terms/bcra_fx_manual.pdf
+2026-12-25T19:54:29+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/CLP?fechadesde=2018-01-01&fechahasta=2018-12-31&limit=1000,200,33380,,data/fx/clp_2018.json
+2026-12-25T19:55:33+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/CLP?fechadesde=2017-01-01&fechahasta=2017-12-31&limit=1000,200,34301,,data/fx/clp_2017.json
+2026-12-25T19:55:40+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2022/11/Press-Release-3Q22-vf.pdf,200,255625,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2022Q3.pdf
+2026-12-25T19:55:45+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/CLP?fechadesde=2019-01-01&fechahasta=2019-12-31&limit=1000,200,33517,,data/fx/clp_2019.json
+2026-12-25T19:55:52+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2021/11/Estados_financieros_PDF90413000_202109.pdf,200,4765980,"Fri, 17 Apr 2026 23:07:20 GMT",data/ccu/fs_2021Q3.pdf
+2026-12-25T19:55:57+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/CLP?fechadesde=2020-01-01&fechahasta=2020-12-31&limit=1000,200,33106,,data/fx/clp_2020.json
+2026-12-25T19:56:09+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/CLP?fechadesde=2021-01-01&fechahasta=2021-12-31&limit=1000,200,33654,,data/fx/clp_2021.json
+2026-12-25T19:56:21+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/CLP?fechadesde=2022-01-01&fechahasta=2022-12-31&limit=1000,200,33517,,data/fx/clp_2022.json
+2026-12-25T19:56:33+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/CLP?fechadesde=2023-01-01&fechahasta=2023-12-31&limit=1000,200,33380,,data/fx/clp_2023.json
+2026-12-25T19:56:45+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/CLP?fechadesde=2024-01-01&fechahasta=2024-12-31&limit=1000,200,33654,,data/fx/clp_2024.json
+2026-12-25T19:56:51+00:00,ccuinvestor.com,GET,https://ccuinvestor.com/wp-content/uploads/2022/08/Press-Release-2Q22-VF.pdf,200,256545,"Fri, 17 Apr 2026 23:07:18 GMT",data/ccu/pr_2022Q2.pdf
+2026-12-25T19:56:55+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/CLP?fechadesde=2025-01-01&fechahasta=2025-12-31&limit=1000,200,33106,,data/fx/clp_2025.json
+2026-12-25T19:57:07+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/CLP?fechadesde=2026-01-01&fechahasta=2026-12-24&limit=1000,200,32421,,data/fx/clp_2026.json
+2026-12-25T19:57:18+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2017-01-01&fechahasta=2017-12-31&limit=1000,200,35054,,data/fx/usd_2017.json
+2026-12-25T19:57:29+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2018-01-01&fechahasta=2018-12-31&limit=1000,200,34109,,data/fx/usd_2018.json
+2026-12-25T19:57:42+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2019-01-01&fechahasta=2019-12-31&limit=1000,200,34249,,data/fx/usd_2019.json
+2026-12-25T19:57:53+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2020-01-01&fechahasta=2020-12-31&limit=1000,200,33829,,data/fx/usd_2020.json
+2026-12-25T19:58:04+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2021-01-01&fechahasta=2021-12-31&limit=1000,200,34426,,data/fx/usd_2021.json
+2026-12-25T19:58:15+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2022-01-01&fechahasta=2022-12-31&limit=1000,200,34493,,data/fx/usd_2022.json
+2026-12-25T19:58:26+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2023-01-01&fechahasta=2023-12-31&limit=1000,200,34352,,data/fx/usd_2023.json
+2026-12-25T19:58:37+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2024-01-01&fechahasta=2024-12-31&limit=1000,200,34664,,data/fx/usd_2024.json
+2026-12-25T19:58:48+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2025-01-01&fechahasta=2025-12-31&limit=1000,200,34311,,data/fx/usd_2025.json
+2026-12-25T19:58:59+00:00,api.bcra.gob.ar,GET,https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2026-01-01&fechahasta=2026-12-24&limit=1000,200,33601,,data/fx/usd_2026.json
