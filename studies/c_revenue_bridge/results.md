@@ -1,6 +1,6 @@
 # Known parts of next quarter's revenue: six groups (26 December 2026)
 
-**Verdict: caution, and only just.** The pool misses by 2.63% against 2.96% for the hardest simple forecast, 11% less; the frozen rule asks for 10%. In the last eight quarters it is slightly worse than that rival (2.02% against 1.96%). The idea works as arithmetic, but a short formula with the same currency and calendar step does nearly as well. Not yet reviewed by anyone else.
+**Verdict: caution, and only just.** The pool misses by 2.63% against 2.96% for the hardest simple forecast, 11% less; the frozen rule asks for 10%. In the last eight quarters it is slightly worse than that rival (2.02% against 1.96%). The idea works as arithmetic, but a short formula with the same currency and calendar step does nearly as well. Independently reviewed on 26 December 2026 (`review.md`): the numbers reproduce, and the verdict stays caution at its lowest edge.
 
 **Question.** When a quarter ends, exchange rates, the calendar and finished company purchases are all known. If only underlying growth is carried forward from last quarter, does revenue follow, some 27 days before the report?
 
@@ -62,8 +62,9 @@ Nothing is fitted. Four versions were tried, all frozen beforehand; only the fir
 ## One unusual period
 
 - Leaving out any one calendar quarter keeps the gap between 9% and 12%. Without April to June 2017 (Easter) it is 9.2%, and the verdict would be skip.
-- Without Indutrade the gap is 5.8%, also a skip.
-- Redrawing the 27 calendar quarters at random gives a gap between 5% and 17% in nine cases of ten. It is below 10% in 39% of the draws, so the word "caution" is close to a coin toss. That we beat R3 at all is fairly safe over the whole period, not in the recent part.
+- **Correction, 26 December 2026 (review):** that is not the only one. Under the whole rule 15 of the 27 quarters, left out one at a time, give skip: three because the gap falls below 10%, twelve because Securitas (won 14 of 27) becomes a tie and only 3 of 6 groups are beaten.
+- Without Indutrade the gap is 5.8%, also a skip. **Correction, 26 December 2026 (review):** without Loomis it is 9.1%, a skip too.
+- Redrawing the 27 calendar quarters at random gives a gap between 5% and 17% in nine cases of ten. It is below 10% in 39% of the draws, so the word "caution" is close to a coin toss. (**Correction, 26 December 2026, review:** that counts the 10% test only. Under the whole rule 59% of the draws give skip.) That we beat R3 at all is fairly safe over the whole period, not in the recent part.
 
 ## Doubts
 
@@ -96,3 +97,4 @@ Loomis includes Hermes in Peru, bought on 5 October 2026 (about SEK 290m in the 
 - **Sources:** company reports through Quartr, a link for every value in `figures.csv`, `weights.csv` and `deals.csv` (owner's standing permission for companies' own past figures). Exchange rates: European Central Bank, file already in the project. No other website was used.
 - **Quartr calls:** all six groups' quarterly figures were complete at about 245 calls, inside the frozen limit of 260. Deals and dates took the total to about 265.
 - **Rules broken:** two Quartr calls were once sent in one message, before the freeze. The last input commit and the first score are one second apart, against the project's advice, so the clock cannot show a pause between them. An input reading that departed from the frozen text ("other countries" as half euro) stood in one commit and was taken back before any score.
+- **Correction, 26 December 2026 (review):** two readings in the final inputs still depart from the frozen text. Loomis's "other countries" are euro, not US dollar; in dollars alone the gap is 9.9%, a skip. Deals are cut by print date, not by the first day owned as the frozen text says; the frozen cut alone gives 13.1%. With both frozen readings the gap is 11.9%, still caution.
