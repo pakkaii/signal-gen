@@ -2,7 +2,7 @@
 
 **Question.** Every month Medicare's agency (CMS) publishes how many members each insurance plan has. Do Humana's members give its quarterly premiums before the results?
 
-**Short answer: it passes the bar by the letter ("worth building"), but only just, and we would not build it as it stands.** Outside 2020 to 2023 the average miss was **1.50%**, against **2.13%** for the hardest simple forecast. It won **13 of 18** (72%; a pass needs 13) and 6 of the last 8. One of the 13 was won by 0.004 of a point. Without it the verdict is "build with caution".
+**Verdict: build with caution, and we would not build it as it stands.** One independent reviewer rebuilt the score and agreed on the figures ([review.md](review.md)). Outside 2020 to 2023 the average miss was **1.50%**, against **2.13%** for the hardest simple forecast. It won **13 of 18** (72%; a pass needs 13) and 6 of the last 8. That is exactly the bar for a pass, but one of the 13 was won by 0.004 of a point, or half a million dollars out of 13.7 billion. Our rule holds a pass that hangs on one quarter at caution.
 
 | Quarters | Our miss | "Year ago x latest growth" | Won | Company guidance | Won |
 |---|---|---|---|---|---|
@@ -22,10 +22,10 @@ Forecasts of a reported figure, not investment advice.
 
 **The member files add little that simple forecasts do not already give.**
 
-- **April to December:** premiums hardly move (0.64% on average). "Same as last quarter" misses by 0.64%; we miss by 0.74% and win only 5 of 14.
+- **April to December:** premiums hardly move (0.64% on average). "Same as last quarter" misses by 0.64%; we miss by 0.74% and win only 5 of 14. We were too high in 11 of the 14 and got the direction of change right in 5.
 - **January to March:** the yearly jump matters, and Humana's own guidance is better, 2.24% against our 4.16%.
 - **Together:** "last quarter, but guidance in January to March" misses by 0.99% and beats us in 12 of 18. We looked at this mix after the score, so it is not the official rival.
-- **The count is fragile.** January to March 2018 was set apart beforehand for lack of guidance, which we then found. Adding that quarter, a loss, gives 13 of 19 (68%), "build with caution". All quarters from 2017 on, outside 2020 to 2023, give 15 of 23 (65%).
+- **The count is fragile.** January to March 2018 was set apart beforehand for lack of guidance, which we then found. The reviewer thinks our own rule should have counted it. Adding that quarter, a loss, gives 13 of 19 (68%), also "build with caution". All quarters from 2017 on, outside 2020 to 2023, give 15 of 23 (65%).
 
 **Why January goes wrong:** the member count is right, the price is not. CMS's yearly change is a national average. Humana's premium per individual member rose about 12% in January 2024 against 5% to 6% in our forecast. In January to March 2026 we were 9.1% too high: we expected 4.0 billion dollars from stand-alone drug plans and Humana printed 2.6 billion.
 
@@ -62,12 +62,12 @@ One row per quarter in [timing.csv](timing.csv).
 ## Figures, gaps and what was seen
 
 - **Premiums** are the consolidated line as first printed. All 36 quarters with a product table agree with the SEC's company data. Some product splits come from the next year's comparison column, as `products.csv` notes.
-- **Members** match Humana's own year-end count of individual members within 0.2% (2016, 2017 and 2021). Plans with 10 or fewer members are hidden and count as zero. No Humana-named plan sits under another parent.
+- **Members** match Humana's own year-end count of individual members within 0.2% (2016, 2017 and 2021). Drug-plan counts are 4% to 8% below Humana's own from September 2024 to 2026; we do not know why. Plans with 10 or fewer members are hidden and count as zero. One Humana-named plan sat under another parent in October to December 2014, which changes no score.
 - **Guidance for 2024** is only January's 113 billion dollars. Later updates are not on Quartr, so guidance looks worse than it should in 2024.
 - **2015 and 2016** have no readable product split, so the main form starts in 2017.
 - **Seen before the rules were fixed:** premiums for October to December 2020 and 2021 (not counted), some 2018 and 2019 segment guidance, and member counts from October 2025 to December 2026. The last fall inside counted quarters: without 2025Q4 to 2026Q3 it is 10 of 14 (71%), 1.15% against 1.75%.
-- **Clarifications** in `frozen_amendment.json` were made before the first score. No rule changed after it; `out_first.txt` is unchanged.
+- **Clarifications** in `frozen_amendment.json` were made before the first score. No rule changed after it; `out_first.txt` is unchanged. `members.py` was also edited after the rules were fixed, to skip a duplicate file.
 
 ## Sources
 
-Members, yearly payment change and drug bids: cms.gov. Its robots.txt allows the pages and files used, and we found no terms against copying. Results dates and totals: data.sec.gov. Humana's documents: Quartr, which briefly refused us when we asked too quickly; we carried on with fewer requests.
+Members, yearly payment change and drug bids: cms.gov. Its robots.txt allows the pages and files used, and we found no terms against copying. Results dates and totals: data.sec.gov. Humana's documents: Quartr, which refused a burst of nine requests; we carried on with fewer at a time. We did not confirm whether a refused request was repeated, which our own rule forbids.
