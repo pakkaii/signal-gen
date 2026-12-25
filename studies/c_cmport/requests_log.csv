@@ -1,0 +1,184 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T09:23:25+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/robots.txt,404,1163,,
+2026-12-25T09:23:36+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=00144&market=SEHK,200,620,,
+2026-12-25T09:23:38+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/EN/investor/Operation.aspx?p=6,200,54810,,data/cmp_op_p6.html
+2026-12-25T09:23:52+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/EN/,200,27558,,data/cmp_home_en.html
+2026-12-25T09:24:02+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/EN/connection/Default.aspx?p=1,200,18931,,data/cmp_contact.html
+2026-12-25T09:24:14+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/EN/connection/Sitelinks.aspx?p=3,200,32482,,data/cmp_sitelinks.html
+2026-12-25T09:24:25+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/Default.aspx,200,30280,,data/cmp_home_cn.html
+2026-12-25T09:24:36+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/EN/investor/Default.aspx?p=1,200,61711,,data/cmp_inv.html
+2026-12-25T09:24:41+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=248&documentType=-1&fromDate=20090101&toDate=20261225&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,563680,,data/list.json
+2026-12-25T09:25:37+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0714/ltn20170714694.pdf,200,83826,"Fri, 14 Jul 2017 11:04:15 GMT",data/other/20170714_ltn20170714694.pdf
+2026-12-25T09:25:38+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705054203466.pdf,200,40811,"Tue, 05 Jul 2016 09:42:03 GMT",data/volumes/201106.pdf
+2026-12-25T09:25:48+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0725/ltn20170725444.pdf,200,114781,"Tue, 25 Jul 2017 10:05:15 GMT",data/other/20170725_ltn20170725444.pdf
+2026-12-25T09:25:48+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705054535466.pdf,200,40590,"Tue, 05 Jul 2016 09:45:35 GMT",data/volumes/201112.pdf
+2026-12-25T09:25:58+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0730/ltn20170730003.pdf,200,82975,"Sun, 30 Jul 2017 10:03:15 GMT",data/other/20170730_ltn20170730003.pdf
+2026-12-25T09:25:58+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705055823247.pdf,200,40781,"Tue, 05 Jul 2016 09:58:23 GMT",data/volumes/201206.pdf
+2026-12-25T09:26:08+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/1208/ltn20171208835.pdf,200,113942,"Fri, 08 Dec 2017 12:18:15 GMT",data/other/20171208_ltn20171208835.pdf
+2026-12-25T09:26:08+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705060236888.pdf,200,40657,"Tue, 05 Jul 2016 10:02:36 GMT",data/volumes/201212.pdf
+2026-12-25T09:26:18+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0225/ltn20180225003.pdf,200,82766,"Sun, 25 Feb 2018 10:05:15 GMT",data/other/20180225_ltn20180225003.pdf
+2026-12-25T09:26:19+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705060956388.pdf,200,51858,"Tue, 05 Jul 2016 10:09:56 GMT",data/volumes/201306.pdf
+2026-12-25T09:26:29+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0615/ltn201806151085.pdf,200,4839347,"Fri, 15 Jun 2018 14:56:15 GMT",data/other/20180615_ltn201806151085.pdf
+2026-12-25T09:26:29+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705061413794.pdf,200,53004,"Tue, 05 Jul 2016 10:14:13 GMT",data/volumes/201312.pdf
+2026-12-25T09:26:39+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0620/ltn20180620629.pdf,200,82727,"Wed, 20 Jun 2018 11:03:15 GMT",data/other/20180620_ltn20180620629.pdf
+2026-12-25T09:26:39+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705062300732.pdf,200,53451,"Tue, 05 Jul 2016 10:23:00 GMT",data/volumes/201406.pdf
+2026-12-25T09:26:49+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0720/ltn20180720399.pdf,200,84246,"Fri, 20 Jul 2018 08:41:17 GMT",data/other/20180720_ltn20180720399.pdf
+2026-12-25T09:26:49+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705062603982.pdf,200,54617,"Tue, 05 Jul 2016 10:26:03 GMT",data/volumes/201412.pdf
+2026-12-25T09:26:59+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0714/2021071400354.pdf,200,152171,"Wed, 14 Jul 2021 08:36:07 GMT",data/other/20210714_2021071400354.pdf
+2026-12-25T09:27:00+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160707042009370.pdf,200,54556,"Thu, 07 Jul 2016 08:20:09 GMT",data/volumes/201506.pdf
+2026-12-25T09:27:00+00:00,web.archive.org,GET,https://web.archive.org/robots.txt,404,146,,
+2026-12-25T09:27:09+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2009/0420/ltn20090420097.pdf,200,112470,"Mon, 20 Apr 2009 04:39:20 GMT",data/results/20090420_ltn20090420097.pdf
+2026-12-25T09:27:10+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160707043427527.pdf,200,54254,"Thu, 07 Jul 2016 08:34:27 GMT",data/volumes/201512.pdf
+2026-12-25T09:27:20+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2009/0910/ltn20090910136.pdf,200,116955,"Thu, 10 Sep 2009 04:49:33 GMT",data/results/20090910_ltn20090910136.pdf
+2026-12-25T09:27:20+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-08/20160815051636748.pdf,200,58548,"Mon, 15 Aug 2016 09:16:36 GMT",data/volumes/201606.pdf
+2026-12-25T09:27:30+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2010/0331/ltn20100331126.pdf,200,119823,"Wed, 31 Mar 2010 04:34:20 GMT",data/results/20100331_ltn20100331126.pdf
+2026-12-25T09:27:30+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2017-08/20170815033617175.pdf,200,270670,"Tue, 15 Aug 2017 07:36:17 GMT",data/volumes/201706.pdf
+2026-12-25T09:27:36+00:00,web.archive.org,GET,"https://web.archive.org/cdx/search/cdx?url=cmhi.com.hk&matchType=domain&filter=urlkey:.*(operat|volume|throughput|monthly).*&collapse=urlkey&limit=150&fl=timestamp,original,statuscode",200,1027,,
+2026-12-25T09:27:40+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2010/0830/ltn20100830144.pdf,200,120509,"Mon, 30 Aug 2010 04:50:03 GMT",data/results/20100830_ltn20100830144.pdf
+2026-12-25T09:27:41+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2018-03/20180328064726945.pdf,200,79081,"Wed, 28 Mar 2018 10:47:26 GMT",data/volumes/201712.pdf
+2026-12-25T09:27:50+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2011/0330/ltn20110330244.pdf,200,119419,"Wed, 30 Mar 2011 04:34:21 GMT",data/results/20110330_ltn20110330244.pdf
+2026-12-25T09:27:52+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2018-03/20180328084327419.pdf,200,56433,"Wed, 28 Mar 2018 12:43:27 GMT",data/volumes/201612.pdf
+2026-12-25T09:27:52+00:00,web.archive.org,GET,"https://web.archive.org/cdx/search/cdx?url=cmhi.com.hk&matchType=domain&from=2010&to=2017&collapse=urlkey&limit=400&fl=timestamp,original,statuscode",503,3000,,
+2026-12-25T09:28:00+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2011/0830/ltn20110830138.pdf,200,112331,"Tue, 30 Aug 2011 04:03:35 GMT",data/results/20110830_ltn20110830138.pdf
+2026-12-25T09:28:02+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2018-08/20180815062116322.pdf,200,80078,"Wed, 15 Aug 2018 10:21:16 GMT",data/volumes/201806.pdf
+2026-12-25T09:28:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0329/ltn20120329331.pdf,200,117154,"Thu, 29 Mar 2012 03:59:58 GMT",data/results/20120329_ltn20120329331.pdf
+2026-12-25T09:28:13+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2019-02/20190215041312331.pdf,200,82164,"Fri, 15 Feb 2019 08:13:12 GMT",data/volumes/201812.pdf
+2026-12-25T09:28:21+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0830/ltn20120830146.pdf,200,128852,"Thu, 30 Aug 2012 03:59:34 GMT",data/results/20120830_ltn20120830146.pdf
+2026-12-25T09:28:23+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2019-08/20190815085422197.pdf,200,80642,"Thu, 15 Aug 2019 12:54:22 GMT",data/volumes/201906.pdf
+2026-12-25T09:28:31+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0327/ltn20130327309.pdf,200,134808,"Wed, 27 Mar 2013 03:56:41 GMT",data/results/20130327_ltn20130327309.pdf
+2026-12-25T09:28:34+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2020-02/20200214035938519.pdf,200,79561,"Fri, 14 Feb 2020 07:59:38 GMT",data/volumes/201912.pdf
+2026-12-25T09:28:44+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2020-08/20200824041335423.pdf,200,80464,"Mon, 24 Aug 2020 08:13:35 GMT",data/volumes/202006.pdf
+2026-12-25T09:28:51+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0829/ltn20130829159.pdf,200,129844,"Thu, 29 Aug 2013 04:04:15 GMT",data/results/20130829_ltn20130829159.pdf
+2026-12-25T09:28:55+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2021-03/20210315053138063.pdf,200,80210,"Mon, 15 Mar 2021 09:31:38 GMT",data/volumes/202012.pdf
+2026-12-25T09:29:06+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2021-08/20210813035805662.pdf,200,79590,"Fri, 13 Aug 2021 07:58:05 GMT",data/volumes/202106.pdf
+2026-12-25T09:29:12+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0331/ltn20140331485.pdf,200,134796,"Mon, 31 Mar 2014 08:49:15 GMT",data/results/20140331_ltn20140331485.pdf
+2026-12-25T09:29:16+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2022-03/20220314040421876.pdf,200,79334,"Mon, 14 Mar 2022 08:04:21 GMT",data/volumes/202112.pdf
+2026-12-25T09:29:27+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2022-11/20221114024454612.pdf,200,77500,"Mon, 14 Nov 2022 06:44:54 GMT",data/volumes/202206.pdf
+2026-12-25T09:29:32+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0828/ltn20140828134.pdf,200,129316,"Thu, 28 Aug 2014 04:01:15 GMT",data/results/20140828_ltn20140828134.pdf
+2026-12-25T09:29:37+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2023-02/20230214035248781.pdf,200,77374,"Tue, 14 Feb 2023 07:52:48 GMT",data/volumes/202212.pdf
+2026-12-25T09:29:48+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2023-07/20230714041235098.pdf,200,72948,"Fri, 14 Jul 2023 08:12:35 GMT",data/volumes/202306.pdf
+2026-12-25T09:29:53+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0331/ltn20150331357.pdf,200,146893,"Tue, 31 Mar 2015 04:01:15 GMT",data/results/20150331_ltn20150331357.pdf
+2026-12-25T09:29:58+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2024-02/20240219033235587.pdf,200,72941,"Mon, 19 Feb 2024 07:32:35 GMT",data/volumes/202312.pdf
+2026-12-25T09:30:09+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2024-08/20240826024140115.pdf,200,72815,"Mon, 26 Aug 2024 06:41:40 GMT",data/volumes/202406.pdf
+2026-12-25T09:30:13+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0831/ltn20150831313.pdf,200,134680,"Mon, 31 Aug 2015 04:01:16 GMT",data/results/20150831_ltn20150831313.pdf
+2026-12-25T09:30:19+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2025-02/20250214050008671.pdf,200,71781,"Fri, 14 Feb 2025 09:00:08 GMT",data/volumes/202412.pdf
+2026-12-25T09:30:30+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2025-08/20250814042313831.pdf,200,72168,"Thu, 14 Aug 2025 08:23:13 GMT",data/volumes/202506.pdf
+2026-12-25T09:30:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0331/ltn20160331295.pdf,200,144501,"Thu, 31 Mar 2016 04:00:15 GMT",data/results/20160331_ltn20160331295.pdf
+2026-12-25T09:30:40+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2026-03/20260327095951944.pdf,200,72073,"Fri, 27 Mar 2026 01:59:51 GMT",data/volumes/202512.pdf
+2026-12-25T09:30:51+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2026-08/20260824034057211.pdf,200,74387,"Mon, 24 Aug 2026 07:40:57 GMT",data/volumes/202606.pdf
+2026-12-25T09:30:54+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0831/ltn20160831171.pdf,200,512676,"Wed, 31 Aug 2016 04:01:15 GMT",data/results/20160831_ltn20160831171.pdf
+2026-12-25T09:31:14+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0329/ltn20170329245.pdf,200,251620,"Wed, 29 Mar 2017 04:11:15 GMT",data/results/20170329_ltn20170329245.pdf
+2026-12-25T09:31:35+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0831/ltn20170831157.pdf,200,530090,"Thu, 31 Aug 2017 04:02:15 GMT",data/results/20170831_ltn20170831157.pdf
+2026-12-25T09:31:55+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0329/ltn20180329539.pdf,200,556572,"Thu, 29 Mar 2018 04:04:15 GMT",data/results/20180329_ltn20180329539.pdf
+2026-12-25T09:32:15+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0831/ltn20180831293.pdf,200,542593,"Fri, 31 Aug 2018 04:00:19 GMT",data/results/20180831_ltn20180831293.pdf
+2026-12-25T09:32:36+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0329/ltn20190329529.pdf,200,539792,"Fri, 29 Mar 2019 04:07:15 GMT",data/results/20190329_ltn20190329529.pdf
+2026-12-25T09:32:56+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0830/ltn20190830149.pdf,200,523421,"Fri, 30 Aug 2019 04:01:44 GMT",data/results/20190830_ltn20190830149.pdf
+2026-12-25T09:33:17+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0330/2020033000277.pdf,200,537763,"Mon, 30 Mar 2020 04:00:05 GMT",data/results/20200330_2020033000277.pdf
+2026-12-25T09:33:37+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0415/2020041500299.pdf,200,543524,"Wed, 15 Apr 2020 04:00:33 GMT",data/results/20200415_2020041500299.pdf
+2026-12-25T09:33:58+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0828/2020082800223.pdf,200,541517,"Fri, 28 Aug 2020 04:02:03 GMT",data/results/20200828_2020082800223.pdf
+2026-12-25T09:34:18+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0330/2021033000475.pdf,200,571523,"Tue, 30 Mar 2021 04:02:31 GMT",data/results/20210330_2021033000475.pdf
+2026-12-25T09:34:38+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0830/2021083000267.pdf,200,366219,"Mon, 30 Aug 2021 04:01:07 GMT",data/results/20210830_2021083000267.pdf
+2026-12-25T09:34:59+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0330/2022033000515.pdf,200,554994,"Wed, 30 Mar 2022 04:06:29 GMT",data/results/20220330_2022033000515.pdf
+2026-12-25T09:35:19+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0830/2022083000229.pdf,200,549674,"Tue, 30 Aug 2022 04:08:19 GMT",data/results/20220830_2022083000229.pdf
+2026-12-25T09:35:40+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0331/2023033101395.pdf,200,549867,"Fri, 31 Mar 2023 08:31:50 GMT",data/results/20230331_2023033101395.pdf
+2026-12-25T09:36:00+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0830/2023083000257.pdf,200,505895,"Wed, 30 Aug 2023 04:12:21 GMT",data/results/20230830_2023083000257.pdf
+2026-12-25T09:36:20+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0328/2024032801564.pdf,200,556926,"Thu, 28 Mar 2024 09:56:13 GMT",data/results/20240328_2024032801564.pdf
+2026-12-25T09:36:41+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0830/2024083000343.pdf,200,523542,"Fri, 30 Aug 2024 04:22:32 GMT",data/results/20240830_2024083000343.pdf
+2026-12-25T09:37:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0331/2025033100319.pdf,200,546860,"Mon, 31 Mar 2025 04:17:38 GMT",data/results/20250331_2025033100319.pdf
+2026-12-25T09:37:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0829/2025082900461.pdf,200,521665,"Fri, 29 Aug 2025 04:01:37 GMT",data/results/20250829_2025082900461.pdf
+2026-12-25T09:37:42+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033100936.pdf,200,559274,"Tue, 31 Mar 2026 04:02:53 GMT",data/results/20260331_2026033100936.pdf
+2026-12-25T09:38:02+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082800257.pdf,200,530428,"Fri, 28 Aug 2026 04:01:04 GMT",data/results/20260828_2026082800257.pdf
+2026-12-25T09:38:23+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0429/2020042902629.pdf,200,153261,"Wed, 29 Apr 2020 12:23:19 GMT",data/parent/20200429_2020042902629.pdf
+2026-12-25T09:38:43+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0504/2020050400882.pdf,200,677330,"Mon, 04 May 2020 04:29:48 GMT",data/parent/20200504_2020050400882.pdf
+2026-12-25T09:39:04+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0504/2020042902629.pdf,200,153261,"Mon, 04 May 2020 08:31:05 GMT",data/parent/20200504_2020042902629.pdf
+2026-12-25T09:39:25+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2011/0426/ltn20110426301.pdf,200,3417423,"Tue, 26 Apr 2011 08:57:41 GMT",data/reports/20110426_ltn20110426301.pdf
+2026-12-25T09:39:45+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1030/2020103000939.pdf,200,518624,"Fri, 30 Oct 2020 09:35:17 GMT",data/parent/20201030_2020103000939.pdf
+2026-12-25T09:40:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0425/ltn20120425350.pdf,200,2765974,"Wed, 25 Apr 2012 08:33:47 GMT",data/reports/20120425_ltn20120425350.pdf
+2026-12-25T09:40:16+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1029/2021102901476.pdf,200,439483,"Fri, 29 Oct 2021 10:43:57 GMT",data/parent/20211029_2021102901476.pdf
+2026-12-25T09:40:37+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0429/ltn20130429335.pdf,200,9319442,"Mon, 29 Apr 2013 08:26:31 GMT",data/reports/20130429_ltn20130429335.pdf
+2026-12-25T09:40:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0429/2022042901226.pdf,200,702166,"Fri, 29 Apr 2022 08:41:03 GMT",data/parent/20220429_2022042901226.pdf
+2026-12-25T09:40:57+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0416/ltn20140416287.pdf,200,8355129,"Wed, 16 Apr 2014 08:22:15 GMT",data/reports/20140416_ltn20140416287.pdf
+2026-12-25T09:41:08+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/1028/2022102801559.pdf,200,428575,"Fri, 28 Oct 2022 12:02:07 GMT",data/parent/20221028_2022102801559.pdf
+2026-12-25T09:41:18+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0423/ltn20150423306.pdf,200,5862919,"Thu, 23 Apr 2015 08:24:15 GMT",data/reports/20150423_ltn20150423306.pdf
+2026-12-25T09:41:29+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0428/2023042801692.pdf,200,377623,"Fri, 28 Apr 2023 08:59:35 GMT",data/parent/20230428_2023042801692.pdf
+2026-12-25T09:41:50+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1025/2023102500582.pdf,200,673117,"Wed, 25 Oct 2023 09:39:31 GMT",data/parent/20231025_2023102500582.pdf
+2026-12-25T09:42:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0421/ltn20160421205.pdf,200,8599258,"Thu, 21 Apr 2016 08:18:15 GMT",data/reports/20160421_ltn20160421205.pdf
+2026-12-25T09:42:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0429/2024042904721.pdf,200,349675,"Mon, 29 Apr 2024 12:28:27 GMT",data/parent/20240429_2024042904721.pdf
+2026-12-25T09:42:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0427/ltn20170427351.pdf,200,7458043,"Thu, 27 Apr 2017 08:32:16 GMT",data/reports/20170427_ltn20170427351.pdf
+2026-12-25T09:42:43+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1030/2024103000848.pdf,200,735258,"Wed, 30 Oct 2024 09:49:32 GMT",data/parent/20241030_2024103000848.pdf
+2026-12-25T09:43:04+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0429/2025042903796.pdf,200,371628,"Tue, 29 Apr 2025 11:18:47 GMT",data/parent/20250429_2025042903796.pdf
+2026-12-25T09:43:14+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0426/ltn20180426605.pdf,200,6448958,"Thu, 26 Apr 2018 08:34:16 GMT",data/reports/20180426_ltn20180426605.pdf
+2026-12-25T09:43:24+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1030/2025103001607.pdf,200,371315,"Thu, 30 Oct 2025 11:20:11 GMT",data/parent/20251030_2025103001607.pdf
+2026-12-25T09:43:35+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0426/ltn20190426929.pdf,200,8837335,"Fri, 26 Apr 2019 08:46:16 GMT",data/reports/20190426_ltn20190426929.pdf
+2026-12-25T09:43:56+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042902712.pdf,200,365062,"Wed, 29 Apr 2026 09:56:25 GMT",data/parent/20260429_2026042902712.pdf
+2026-12-25T09:44:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1025/2019102500368.pdf,200,179349,"Fri, 25 Oct 2019 08:32:14 GMT",data/reports/20191025_2019102500368.pdf
+2026-12-25T09:44:27+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0428/2020042800846.pdf,200,10954787,"Tue, 28 Apr 2020 08:37:42 GMT",data/reports/20200428_2020042800846.pdf
+2026-12-25T09:44:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102900680.pdf,200,375843,"Thu, 29 Oct 2026 09:20:28 GMT",data/parent/20261029_2026102900680.pdf
+2026-12-25T09:44:59+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0428/2021042800699.pdf,200,20526751,"Wed, 28 Apr 2021 08:41:34 GMT",data/reports/20210428_2021042800699.pdf
+2026-12-25T09:45:21+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0427/2022042700457.pdf,200,6604048,"Wed, 27 Apr 2022 08:35:09 GMT",data/reports/20220427_2022042700457.pdf
+2026-12-25T09:45:42+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0427/2023042701103.pdf,200,4703817,"Thu, 27 Apr 2023 08:45:12 GMT",data/reports/20230427_2023042701103.pdf
+2026-12-25T09:46:04+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042501060.pdf,200,26842775,"Thu, 25 Apr 2024 08:47:32 GMT",data/reports/20240425_2024042501060.pdf
+2026-12-25T09:46:25+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0425/2025042501213.pdf,200,38855934,"Fri, 25 Apr 2025 08:56:00 GMT",data/reports/20250425_2025042501213.pdf
+2026-12-25T09:46:48+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042701104.pdf,200,45922506,"Mon, 27 Apr 2026 08:53:41 GMT",data/reports/20260427_2026042701104.pdf
+2026-12-25T09:46:59+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0329/ltn201903291819.pdf,200,2631057,"Fri, 29 Mar 2019 13:43:15 GMT",data/parent/20190329_ltn201903291819.pdf
+2026-12-25T09:47:29+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0415/2020041501387.pdf,200,4060986,"Wed, 15 Apr 2020 13:41:42 GMT",data/parent/20200415_2020041501387.pdf
+2026-12-25T09:52:41+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0330/2021033003802.pdf,200,2763898,"Tue, 30 Mar 2021 15:01:52 GMT",data/parent/20210330_2021033003802.pdf
+2026-12-25T09:52:41+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705054115107.pdf,200,40819,"Tue, 05 Jul 2016 09:41:15 GMT",data/volumes/201105.pdf
+2026-12-25T09:52:51+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0330/2022033002610.pdf,200,3215199,"Wed, 30 Mar 2022 13:30:37 GMT",data/parent/20220330_2022033002610.pdf
+2026-12-25T09:52:51+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705054507357.pdf,200,40786,"Tue, 05 Jul 2016 09:45:07 GMT",data/volumes/201111.pdf
+2026-12-25T09:52:55+00:00,web.archive.org,GET,"https://web.archive.org/cdx/search/cdx?url=cmhi.com.hk/*&from=2011&to=2017&collapse=urlkey&limit=300&fl=timestamp,original,statuscode",200,14302,,
+2026-12-25T09:53:02+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0404/2023040400778.pdf,200,3080840,"Tue, 04 Apr 2023 08:32:15 GMT",data/parent/20230404_2023040400778.pdf
+2026-12-25T09:53:02+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705055514325.pdf,200,40760,"Tue, 05 Jul 2016 09:55:14 GMT",data/volumes/201205.pdf
+2026-12-25T09:53:12+00:00,web.archive.org,GET,https://web.archive.org/web/20140606192402id_/http://cmhi.com.hk/Catalog_30.aspx,200,20116,,data/wb_c30.html
+2026-12-25T09:53:12+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0402/2024040200163.pdf,200,149690,"Tue, 02 Apr 2024 00:00:40 GMT",data/parent/20240402_2024040200163.pdf
+2026-12-25T09:53:12+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705060206200.pdf,200,40732,"Tue, 05 Jul 2016 10:02:06 GMT",data/volumes/201211.pdf
+2026-12-25T09:53:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0402/2025040202087.pdf,200,150045,"Wed, 02 Apr 2025 13:06:49 GMT",data/parent/20250402_2025040202087.pdf
+2026-12-25T09:53:22+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705060908560.pdf,200,51069,"Tue, 05 Jul 2016 10:09:08 GMT",data/volumes/201305.pdf
+2026-12-25T09:53:28+00:00,web.archive.org,GET,https://web.archive.org/web/20140606190923id_/http://cmhi.com.hk/Catalog_46.aspx,200,23816,,data/wb_c46.html
+2026-12-25T09:53:32+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0402/2026040202984.pdf,200,150295,"Thu, 02 Apr 2026 13:22:19 GMT",data/parent/20260402_2026040202984.pdf
+2026-12-25T09:53:32+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705061351654.pdf,200,53130,"Tue, 05 Jul 2016 10:13:51 GMT",data/volumes/201311.pdf
+2026-12-25T09:53:43+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705062236482.pdf,200,53701,"Tue, 05 Jul 2016 10:22:36 GMT",data/volumes/201405.pdf
+2026-12-25T09:53:53+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160705062531575.pdf,200,54745,"Tue, 05 Jul 2016 10:25:31 GMT",data/volumes/201411.pdf
+2026-12-25T09:54:00+00:00,web.archive.org,GET,"https://web.archive.org/cdx/search/cdx?url=cmhi.com.hk/upload*&from=2011&to=2017&filter=original:.*pdf&collapse=urlkey&limit=300&fl=timestamp,original,statuscode",200,164,,
+2026-12-25T09:54:03+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160707041930730.pdf,200,54406,"Thu, 07 Jul 2016 08:19:30 GMT",data/volumes/201505.pdf
+2026-12-25T09:54:13+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-07/20160707042346480.pdf,200,54479,"Thu, 07 Jul 2016 08:23:46 GMT",data/volumes/201511.pdf
+2026-12-25T09:54:24+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2016-08/20160815051720362.pdf,200,58252,"Mon, 15 Aug 2016 09:17:20 GMT",data/volumes/201605.pdf
+2026-12-25T09:54:30+00:00,web.archive.org,GET,"https://web.archive.org/cdx/search/cdx?url=cmhi.com.hk/Catalog_51.aspx*&limit=300&fl=timestamp,original,statuscode,digest",200,91,,
+2026-12-25T09:54:34+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2017-01/20170113030039826.pdf,200,56421,"Fri, 13 Jan 2017 07:00:39 GMT",data/volumes/201611.pdf
+2026-12-25T09:54:45+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2017-07/20170711112721270.pdf,200,270191,"Tue, 11 Jul 2017 03:27:21 GMT",data/volumes/201705.pdf
+2026-12-25T09:54:45+00:00,web.archive.org,GET,"https://web.archive.org/cdx/search/cdx?url=cmport.com.hk/EN/investor/Operation.aspx*&limit=300&fl=timestamp,original,statuscode,digest",503,3000,,
+2026-12-25T09:54:55+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2018-01/20180115015054812.pdf,200,267185,"Mon, 15 Jan 2018 05:50:54 GMT",data/volumes/201711.pdf
+2026-12-25T09:55:06+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2018-07/20180712062304290.pdf,200,80351,"Thu, 12 Jul 2018 10:23:04 GMT",data/volumes/201805.pdf
+2026-12-25T09:55:17+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2019-01/20190115054556773.pdf,200,82832,"Tue, 15 Jan 2019 09:45:56 GMT",data/volumes/201811.pdf
+2026-12-25T09:55:26+00:00,web.archive.org,GET,"https://web.archive.org/cdx/search/cdx?url=cmport.com.hk/UpFiles/bpic/*&filter=original:.*pdf&limit=400&fl=timestamp,original,statuscode",200,35476,,
+2026-12-25T09:55:27+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2019-07/20190715052548764.pdf,200,81435,"Mon, 15 Jul 2019 09:25:48 GMT",data/volumes/201905.pdf
+2026-12-25T09:55:38+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2020-01/20200115041327290.pdf,200,79633,"Wed, 15 Jan 2020 08:13:27 GMT",data/volumes/201911.pdf
+2026-12-25T09:55:42+00:00,web.archive.org,GET,https://web.archive.org/web/20170723040328id_/http://www.cmhi.com.hk/Catalog_51.aspx,200,26239,,data/wb_c51.html
+2026-12-25T09:55:48+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2020-08/20200824043300235.pdf,200,80467,"Mon, 24 Aug 2020 08:33:00 GMT",data/volumes/202005.pdf
+2026-12-25T09:55:59+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2021-01/20210115043941710.pdf,200,80460,"Fri, 15 Jan 2021 08:39:41 GMT",data/volumes/202011.pdf
+2026-12-25T09:56:05+00:00,web.archive.org,GET,"https://web.archive.org/cdx/search/cdx?url=cmport.com.hk/EN/investor/Operation.aspx&matchType=prefix&limit=300&fl=timestamp,original,statuscode",200,3266,,
+2026-12-25T09:56:09+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2021-07/20210714035854846.pdf,200,79381,"Wed, 14 Jul 2021 07:58:54 GMT",data/volumes/202105.pdf
+2026-12-25T09:56:20+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2022-01/20220114041833545.pdf,200,79301,"Fri, 14 Jan 2022 08:18:33 GMT",data/volumes/202111.pdf
+2026-12-25T09:56:24+00:00,web.archive.org,GET,https://web.archive.org/web/20170602013858id_/http://cmport.com.hk:80/EN/investor/Operation.aspx?p=6,200,31262,,data/wb_op_20170602013858.html
+2026-12-25T09:56:30+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2022-11/20221114024434719.pdf,200,77704,"Mon, 14 Nov 2022 06:44:34 GMT",data/volumes/202205.pdf
+2026-12-25T09:56:41+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2023-01/20230113040952865.pdf,200,77610,"Fri, 13 Jan 2023 08:09:52 GMT",data/volumes/202211.pdf
+2026-12-25T09:56:43+00:00,web.archive.org,GET,https://web.archive.org/web/20180323191933id_/http://www.cmport.com.hk:80/EN/investor/Operation.aspx?p=6,200,33162,,data/wb_op_20180323191933.html
+2026-12-25T09:56:51+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2023-06/20230614040354522.pdf,200,72854,"Wed, 14 Jun 2023 08:03:54 GMT",data/volumes/202305.pdf
+2026-12-25T09:57:00+00:00,web.archive.org,GET,https://web.archive.org/web/20220816040031id_/http://www.cmport.com.hk/EN/investor/Operation.aspx?p=6,200,43706,,data/wb_op_20220816040031.html
+2026-12-25T09:57:02+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2023-12/20231214045657830.pdf,200,72667,"Thu, 14 Dec 2023 08:56:57 GMT",data/volumes/202311.pdf
+2026-12-25T09:57:12+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2024-08/20240826024429487.pdf,200,74282,"Mon, 26 Aug 2024 06:44:29 GMT",data/volumes/202405.pdf
+2026-12-25T09:57:21+00:00,web.archive.org,GET,https://web.archive.org/web/20240713132416id_/https://www.cmport.com.hk/EN/investor/Operation.aspx?p=6,200,49038,,data/wb_op_20240713132416.html
+2026-12-25T09:57:22+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2025-01/20250114043932786.pdf,200,71951,"Tue, 14 Jan 2025 08:39:32 GMT",data/volumes/202411.pdf
+2026-12-25T09:57:33+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2025-07/20250714041738471.pdf,200,72159,"Mon, 14 Jul 2025 08:17:38 GMT",data/volumes/202505.pdf
+2026-12-25T09:57:39+00:00,web.archive.org,GET,https://web.archive.org/web/20260316151943id_/https://www.cmport.com.hk/EN/investor/Operation.aspx?p=6,200,52863,,data/wb_op_20260316151943.html
+2026-12-25T09:57:43+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2026-01/20260114044906739.pdf,200,72033,"Wed, 14 Jan 2026 08:49:06 GMT",data/volumes/202511.pdf
+2026-12-25T09:57:53+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2026-07/20260714032938975.pdf,200,74379,"Tue, 14 Jul 2026 07:29:38 GMT",data/volumes/202605.pdf
+2026-12-25T09:57:57+00:00,web.archive.org,GET,https://web.archive.org/web/20260711210613id_/https://www.cmport.com.hk/EN/investor/Operation.aspx?p=6,200,53664,,data/wb_op_20260711210613.html
+2026-12-25T09:58:03+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2026-12/20261214040404283.pdf,200,73835,"Mon, 14 Dec 2026 08:04:04 GMT",data/volumes/202611.pdf
+2026-12-25T09:58:14+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2017-03/20170315071910499.pdf,200,58526,"Wed, 15 Mar 2017 11:19:10 GMT",data/first/201612.pdf
+2026-12-25T09:58:24+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2018-02/20180213060126542.pdf,200,266928,"Tue, 13 Feb 2018 10:01:26 GMT",data/first/201712.pdf
+2026-12-25T09:58:34+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2022-08/20220812040128186.pdf,404,1163,,
+2026-12-25T09:58:44+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2024-07/20240712060710273.pdf,404,1163,,
+2026-12-25T09:58:55+00:00,www.cmport.com.hk,GET,https://www.cmport.com.hk/UpFiles/bpic/2026-02/20260213024606332.pdf,404,1163,,
+2026-12-25T09:59:53+00:00,web.archive.org,GET,"https://web.archive.org/cdx/search/cdx?url=www.cmport.com.hk/UpFiles/bpic/2024-07/20240712060710273.pdf&limit=5&fl=timestamp,original,statuscode",200,0,,
+2026-12-25T10:00:17+00:00,web.archive.org,GET,"https://web.archive.org/cdx/search/cdx?url=www.cmport.com.hk/UpFiles/bpic/2026-02/20260213024606332.pdf&limit=5&fl=timestamp,original,statuscode",200,0,,

@@ -1,0 +1,50 @@
+{
+ "written": "25 December 2026, after reading titles and dates of filings, the operating-data files (volumes only) and the text of results, annual reports and the parent's reports with digits hidden (masked.py, to_text.py, subs.py). No revenue figure has been put in a table and no forecast made. This file and score.py are committed before the figures are opened.",
+ "company": "China Merchants Port Holdings (0144 Hong Kong). Financial year ends 31 December.",
+ "seen": "January to June 2026, in the idea's row: Pearl River Delta HK$2,465m, other mainland 555m, Bohai 15m, outside China 3,796m (Brazil 1,558m), logistics 368m, other 98m, ports 6,831m, group 7,297m. From general memory, press level: yearly group revenue since 2018 is roughly HK$9bn to HK$13bn, down in 2019 and up in 2021. From the 2020 annual report, by accident: HK$83m from Ningbo Daxie in 2020. The score is also given without June 2026.",
+ "figure": "Revenue of 'Company and subsidiaries', ports operation (the sub-total of the segment table), half-year, HK$ million, first printed. It is chosen over group revenue because the volumes measure ports only and the same table is printed in every results paper from 2010 on. July to December = full year less January to June, both first printed. For 2019 the first print is the unaudited announcement of 30 March 2020.",
+ "event": "The results announcement on HKEXnews (always at or after noon Hong Kong time; the mainland parent reports the same evening or later).",
+ "signal": "The company's own monthly operating-data files (cmport.com.hk), June and December, year to date by terminal. Only consolidated terminals.",
+ "when_is_the_sale_booked": "Port handling is billed and booked as the ship is worked, so boxes and tonnes in a half earn revenue in that half. Storage runs a little longer; concession and yearly true-ups are small.",
+ "units": "1 unit = 1,000 containers (TEU) or 10,000 tonnes of bulk. The weight of 10 tonnes a TEU is a round assumption fixed now: revenue is not split between boxes and bulk by region.",
+ "consolidated_terminals": {
+  "source": "Notes 'principal subsidiaries' in the annual reports for 2010 to 2025.",
+  "PRD": "Western Shenzhen containers (Shekou, Haixing, Mawan, Chiwan, China Merchants Port Services) + bulk of China Merchants Port Services and Haixing + Shunde (from its first appearance in the files, December 2017, to December 2022) + until 8 June 2018 the bulk of Chiwan and Dongguan. Revenue: Pearl River Delta plus Hong Kong together (Hong Kong was a separate small column until 2016; its volume mixes a stake with a small subsidiary and is not used).",
+  "chiwan": "Chiwan left the group on 8 June 2018. From then its container terminal is only a stake but stays in the Western Shenzhen total and is no longer shown apart. Rule: its share of Western Shenzhen containers in January to June 2017 (the last file that shows it) is taken off: 1/6 of it for January to June 2018, all of it afterwards.",
+  "YRD": "Ningbo Daxie, consolidated from November 2020 (1/3 of July to December 2020 counts) until its sale in August 2023 (its volume then stops in the files).",
+  "MAIN": "Zhangzhou and Shantou (from its first appearance, December 2017), containers and bulk. Revenue: Bohai Rim plus others in Mainland China (Bohai is a few tens of millions).",
+  "OVERSEAS": "Colombo CICT, Lome LCT, Hambantota HIPG, Paranagua TCP (volume from March 2018), Jakarta NPH (from July 2024). Revenue: other locations.",
+  "left_out": "SIPG, Qingdao, Tianjin, Dalian/Liaoning, Zhanjiang, Chu Kong River Trade Terminal, Kaohsiung, Terminal Link, Lagos, Djibouti, Kumport: stakes, not in the revenue of 'Company and subsidiaries'."
+ },
+ "main_formula": "Sum over the four regions of: region's revenue last half x (units this half / units last half) x (average exchange rate this half / last half). Currencies against the Hong Kong dollar: yuan for the three mainland regions; overseas each terminal by its own: real for TCP, euro for LCT, US dollar for CICT, HIPG and NPH. Where the base half's Brazilian revenue can be worked out from papers already in print, Brazil is done apart (TCP units, real) and the rest of overseas apart.",
+ "why_last_half": "The two forms (last half's or last year's revenue per unit) are equally sensible. The project's rule is to follow recent levels unless the figure is seasonal. The season is in the volumes, which are counted; revenue per unit is a tariff and is not known to be seasonal; and with terminals joining and leaving, last half's group is closer to this half's. No fitted number.",
+ "purchases_rule": "A terminal that joins is counted from the first volume the company itself prints, at the region's last revenue per unit. A region with no revenue in the base half is valued at the Pearl River Delta's last revenue per unit. A terminal that leaves drops out of this half's units only. No half is left out for a purchase or sale; a view without 2017-H2, 2018-H1, 2018-H2, 2024-H1 and 2024-H2 is shown.",
+ "side_forms": {
+  "F_yearago": "the same with the same half a year ago as the base (the idea as first written)",
+  "F_mean": "average of the main form and F_yearago",
+  "F_early": "main form with volumes to May or November only: each terminal's units = units of the same half a year ago x growth to date (a terminal with none a year ago: to date x 6/5; July to December from the July to November part)"
+ },
+ "side_forms_rule": "Shown, never chosen; they cannot rescue the verdict.",
+ "simple_forecasts": {
+  "S_last": "last half",
+  "S_yearago": "same half a year ago",
+  "S_growth": "year ago x last half's yearly growth",
+  "S_head": "year ago x yearly growth of the headline total of containers (stakes included) in the same file",
+  "S_headlast": "last half x change in the headline total since last half",
+  "S_pyoy": "year ago x yearly growth of the parent's latest quarter in print (January to March, or July to September) x change in the yuan. Parent: China Merchants Port Group (001872 Shenzhen), which has consolidated the company since December 2018",
+  "S_pseq": "last half x parent's sales in that quarter / half its sales of last half x change in the yuan"
+ },
+ "parent_rule": "Quarterly reports are on HKEXnews from April 2020. For 2019 the quarterly sales are taken from the quarter tables in its annual reports for 2018 (restated for the deal) and 2019; the 2019 quarterly reports themselves were due by 30 April and 31 October 2019 and were not opened.",
+ "company_numbers": "The company posts no quarterly figures of its own and no revenue target was found in the masked text of results papers or in the three profit alerts (2017, 2018, 2021), which speak only of profit. The notice of 15 June 2018 gives January to March 2018 under mainland rules, without Chiwan, in yuan and with no year-ago quarter: not a number for the half, so not a rival. If any number for the half is found later it is treated as a rival and the change is recorded.",
+ "hardest_simple": "Tally A: the smallest average miss among S_last, S_yearago, S_growth, S_head, S_headlast on the counted halves. Tally B: in counted halves with parent figures (2019 on), the parent rival with the smaller average miss there replaces it, if it is smaller than tally A's on those same halves. The verdict is the worse of A and B.",
+ "in_print_on_time": "Forecast date = first upload of the June or December file (date in the file's address on the site; where the file was replaced later, the first address seen in Internet Archive copies of the page). Files to December 2015 carry only the date of the move to the new site (July 2016): for these eight halves the timing is NOT proven. They are counted in the main tally, but tally C gives the 13 halves with proven dates and is shown next to the verdict. If C would give a worse verdict than A and B, the worse one stands.",
+ "file_versions": "First upload used where it is still on the site (December 2016 and 2017). For June 2022, June 2024 and December 2025 the first upload is gone and the replaced file is used; its volumes may differ a little from what was first printed.",
+ "periods": "2012-H1 to 2026-H1, 29 halves.",
+ "counted": "Halves with no month in 2020 to 2023: 2012-H1 to 2019-H2 (16) and 2024-H1 to 2026-H1 (5) = 21.",
+ "last_8": "Last 8 counted: 2018-H2 to 2019-H2 and 2024-H1 to 2026-H1. The last 8 of the calendar (2022-H2 on) are shown too.",
+ "missing_data": "Nothing is filled in. The first papers print whole HK$ million.",
+ "accounting_changes_kept": "2012 to 2013: the China Nanshan group (consolidated from 2010 under an entrustment) left at the end of 2012. 2018: new revenue rules. 2019: new lease rules. First prints are used on both sides, so such breaks count against every forecast.",
+ "currency_rates": "European Central Bank daily reference rates, plain average of the days of the half, crossed through the euro.",
+ "bar": "At least 70% won, at least 5 of the last 8, smaller average miss, real lead: worth building. Miss at least 10% smaller and at least half won: build with caution. Else skip.",
+ "versions": "One main form and three side forms."
+}
