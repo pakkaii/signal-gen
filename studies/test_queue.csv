@@ -93,3 +93,6 @@ order,company,rank_when_queued,figure,signal,why it can be tested,status,verdict
 88,Chow Tai Fook Jewellery,idea stockpile round 1,Half-year revenue,Own shop-sales growth,HKEXnews notices,done,Caution (12 of 16; 5 of last 8),studies/c_chow_tai_fook,2026-12-25
 89,Humana,idea stockpile round 1,Quarterly premiums,Medicare members by plan,CMS files,done,Caution (13 of 18; 6 of last 8),studies/c_humana,2026-12-25
 90,Renova,idea stockpile round 1,Quarterly revenue,Own monthly power sales,Company site,done,Not testable (needs permission),studies/c_renova,2026-12-25
+91,ENAV,idea stockpile round 2,Quarterly en-route revenue as billed,Billed traffic units x price per unit,Eurocontrol files,done,Too few quarters (10 of 11; 12 needed),studies/c_enav,2026-12-25
+92,China Merchants Port Holdings,idea stockpile round 2,Half-year ports revenue,Own monthly volumes by terminal,Company site,done,Caution (10 of 13 with proven dates; 6 of last 8),studies/c_cmport,2026-12-25
+93,TravelSky Technology,idea stockpile round 1,Half-year booking system revenue,Own monthly booking counts,HKEXnews results papers,done,Caution (19 of 22; not usable without permission),studies/c_travelsky,2026-12-25
