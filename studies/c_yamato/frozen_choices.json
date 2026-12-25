@@ -1,0 +1,57 @@
+{
+ "written": "25 December 2026, after the owner's ruling on the site terms and before any Yamato results document was read with its figures showing",
+ "how_definitions_were_read": "Ten results documents were downloaded early and shown only through mask.py, which replaces every digit by 9. Labels, table layout and some words about direction were seen, no figure. This was needed to find out which lines have one definition.",
+ "figure": "Quarterly parcel delivery revenue = TA-Q-BIN family (TA-Q-BIN, Compact, EAZY) plus mailbox parcels (Nekopos, since October 2023 also Kuroneko Yu-Packet). Built as volume x unit price, both as printed in the results supplement. The company prints these year to date, so quarter = this year-to-date product less the previous one, each as FIRST printed. JPY billion. The catalogue mail product (DM-Bin, later Yu-Mail) is left out: it was handed to Japan Post in February 2024.",
+ "why_this_figure": "The printed revenue line 'TA-Q-BIN' stops with the year ended March 2021. The Delivery segment (to March 2021), the Retail and Corporate units (April 2021 to March 2024) and the Express segment (from April 2024) are three different definitions. Volume and unit price of the parcel family are printed in every supplement from April 2013 to today. Before April 2015 mailbox parcels did not exist; until the split was printed they were inside the TA-Q-BIN total.",
+ "check_of_the_figure": "Where the yen line 'TA-Q-BIN' is printed, compare it with volume x unit price. If they differ by more than 0.5% on average, say so in the write-up. The score against the yen line is shown as an extra table and does not change the verdict.",
+ "rounding": "Unit prices are printed in whole yen, so a derived quarter carries an error of about 0.1% (Q2) to 0.2% (Q4). Its effect is simulated.",
+ "main_formula": "Sum over products of [parcels counted in the quarter, from the three monthly notices] x [price in the same quarter a year ago] x [latest reported quarter's price / price in the same quarter a year before that] x [list-price step factor].",
+ "by_product": "Two products (TA-Q-BIN family; mailbox parcels) when volume and price of both are printed for all three reference quarters; otherwise one average price for the total.",
+ "why_this_main_form": "The mix is seasonal: December gifts are larger and dearer, so last quarter's price is the wrong level. The yearly change of the price moves slowly, because contracts are renewed through the year. Chosen on this logic, with no price seen.",
+ "list_price_step": {
+  "rule": "List index L. A rise that starts on the first days of quarter s multiplies L from s on by (1 + 0.10 x announced rise). The factor in the formula is L(t) x L(t-5) / (L(t-4) x L(t-1)), so the step is added in its first quarter and not counted twice a year later. Applied to the TA-Q-BIN family only.",
+  "why_0.10": "Yamato's notices of 28 April 2017 and 12 January 2024 both say that about 90% of parcels come from business customers with their own contracts. So about 10% pay list price.",
+  "rises": {
+   "2017Q4": "1 October 2017, announced 28 April and 19 May 2017: 140 to 180 yen per parcel; the middle, 160 yen, over the latest reported average price",
+   "2023Q2": "3 April 2023, announced 6 February 2023: about 10%",
+   "2024Q2": "1 April 2024, announced 12 January 2024: about 2%",
+   "2025Q4": "1 October 2025: used only if the percentage is found in a Yamato document printed before October 2025; otherwise left out. A trade article gave about 3.5%"
+  },
+  "not_used": "Tax changes of April 2014 and October 2019 (revenue is before tax). Contract prices for business customers are not published."
+ },
+ "side_versions_at_most_three": {
+  "S1_no_step": "main formula without the list-price step",
+  "S2_two_months": "month 3 not used: each product's count = year-ago quarter x growth of the first two months. Shows the result a month earlier",
+  "S3_one_average_price": "main formula with one average price for all parcels"
+ },
+ "side_versions_cannot_change_the_verdict": true,
+ "simple_forecasts": {
+  "last_quarter": "latest reported quarter",
+  "year_ago": "same quarter a year ago",
+  "year_ago_x_growth": "same quarter a year ago x yearly growth of the latest reported quarter",
+  "avg_two_years": "average of the same quarter one and two years ago",
+  "year_ago_x_parcels": "same quarter a year ago x growth in total parcels in the quarter",
+  "counts_x_year_ago_price": "each product's count x its price a year ago",
+  "counts_x_last_price": "each product's count x its price in the latest reported quarter",
+  "company_rest_of_year": "same quarter a year ago x the revenue growth that the company's own yearly forecast of parcels and unit price implies for the quarters not yet reported",
+  "counts_x_company_price": "each product's count x its price a year ago x the price growth that the company's yearly forecast implies for the quarters not yet reported"
+ },
+ "company_forecast_used": "the yearly forecast in the newest results supplement released before the forecast date",
+ "hardest_simple_forecast": "the one with the smallest average miss on the counted quarters among those that exist for all of them. A company forecast that is missing in some quarters is compared on the quarters it has and reported beside it.",
+ "miss": "|forecast / reported - 1|",
+ "win": "our miss is smaller than the rival's in that quarter",
+ "forecast_date": "the day after the notice with the third month's count",
+ "in_print_on_time": "each monthly notice carries its own date; that date is compared with the date of the results",
+ "missing_data": "no forecast if a count or a price is missing; nothing is filled in",
+ "history": "supplements from the quarter April to June 2013 on, so the first forecast is July to September 2014",
+ "counted": "quarters ending July 2014 to December 2019 and January 2024 to September 2026. About 33.",
+ "not_counted": "quarters ending in 2020 to 2023: scored for information",
+ "excluded": "none. The start of mailbox parcels (April 2015) and the move of Nekopos to Yu-Packet (from October 2023) stay in.",
+ "seen_before_freezing": [
+  "company forecast for the year to March 2027: 1,913.1m parcels at JPY 739 each (idea list)",
+  "express revenue JPY 750.8bn and group revenue JPY 906.9bn in the half to September 2026 (idea list)",
+  "words in the masked documents: in the half to September 2026 parcels fell and the unit price rose; in July to September 2024 the corporate price fell; group revenue growth was small",
+  "monthly counts for 2021 to 2026 (they are the signal)"
+ ],
+ "extra_checks_fixed_now": ["leave out each counted quarter in turn", "score without April to September 2026 (partly seen)", "score by quarter of the year", "score 2014 to 2019 and 2024 on separately", "redraw the whole-yen rounding 2,000 times", "add 1% random error to the forecast"]
+}
