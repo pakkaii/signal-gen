@@ -1,0 +1,8 @@
+{
+ "written": "25 December 2026, after one release was opened (fourth quarter 2025) and before any score",
+ "what_was_learned": "The company turns the year to date into euros at the average rate since January, and prints a quarter as year-to-date less the earlier quarters. So the second, third and fourth quarters carry a catch-up for the rate change of the earlier months. (For 2024 it printed a yearly rate of 1.184 euros a pound.)",
+ "A1_company_rate_method": "The main formula with the same three parts, but with currency handled the company's way: earlier year-to-date figures are put on one constant rate, the quarter is forecast there, and the year to date is turned back at this year's average ECB rate since January. Written in score_rate.py.",
+ "rivals_same_way": "year ago x latest growth, and year ago x growth in all vehicles, are also computed on the constant-rate figures, so that the better currency handling is not credited to the counts",
+ "verdict": "still follows the frozen main formula and score.py, which stay unchanged. A1 is information for a live forecast.",
+ "figures_seen_in_that_release": "Shuttle revenue Q4 2025 EUR 155m; Q4 2024 as published EUR 162m; years 2025 738m and 2024 727m. A search summary run after the freeze also showed Q3 2016 (178.6m, up 12%)."
+}
