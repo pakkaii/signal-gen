@@ -1,0 +1,56 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T20:44:36+00:00,data.sec.gov,GET,https://data.sec.gov/robots.txt,404,301,,
+2026-12-25T20:44:43+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000746515.json,200,158777,,data/subs.json
+2026-12-25T20:44:50+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000746515-submissions-001.json,200,154533,,data/CIK0000746515-submissions-001.json
+2026-12-25T20:46:09+00:00,www.kuehne-nagel.com,GET,https://www.kuehne-nagel.com/robots.txt,200,510,,
+2026-12-25T20:46:30+00:00,www.kuehne-nagel.com,GET,https://www.kuehne-nagel.com/company/legal-information,404,3000,,
+2026-12-25T20:46:41+00:00,www.kuehne-nagel.com,GET,https://www.kuehne-nagel.com/uk/company/legal-information,200,482400,,data/kn_legal.html
+2026-12-25T20:46:52+00:00,www.kuehne-nagel.com,GET,https://www.kuehne-nagel.com/uk/services/terms-conditions,200,482634,,data/kn_terms.html
+2026-12-25T20:47:04+00:00,www.kuehne-nagel.com,GET,https://www.kuehne-nagel.com/company/investor-relations,404,3000,,
+2026-12-25T20:47:14+00:00,www.kuehne-nagel.com,GET,https://www.kuehne-nagel.com/company/investor-relations/financial-performance,200,699868,,data/kn_ir.html
+2026-12-25T20:47:55+00:00,a.storyblok.com,GET,https://a.storyblok.com/robots.txt,403,263,,
+2026-12-25T20:48:02+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/robots.txt,200,128,,
+2026-12-25T20:48:16+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/sitemap.xml,200,912541,,data/nr_map.xml
+2026-12-25T20:48:27+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/kuehnenagels-earnings-grow-in-the-third-quarter-2024/,200,63221,,data/kn/2024Q3.html
+2026-12-25T20:48:43+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/increased-dynamics-in-volumes-and-results/,200,53990,,data/kn/increased-dynamics-in-volumes-and-results.html
+2026-12-25T20:48:54+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/high-level-result-in-a-tough-environment/,200,52943,,data/kn/high-level-result-in-a-tough-environment.html
+2026-12-25T20:49:05+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/successful-first-half-of-the-year--strong-increase-in-net-turnover-ebit-and-earnings-for-the-period/,200,53035,,data/kn/successful-first-half-of-the-year--strong-increase-in-net-tu.html
+2026-12-25T20:49:16+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/kuehne--nagel-increases-annual-results/,200,48584,,data/kn/kuehne--nagel-increases-annual-results.html
+2026-12-25T20:49:27+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/integrated-business-model-leads-to-good-results/,200,46690,,data/kn/integrated-business-model-leads-to-good-results.html
+2026-12-25T20:49:37+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/strong-growth-with-solid-results/,200,52385,,data/kn/strong-growth-with-solid-results.html
+2026-12-25T20:49:48+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/leveraging-volume-for-profit/,200,42439,,data/kn/leveraging-volume-for-profit.html
+2026-12-25T20:49:59+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/growing-profits/,200,35472,,data/kn/growing-profits.html
+2026-12-25T20:50:10+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/strong-profitability-confirmed/,200,36368,,data/kn/strong-profitability-confirmed.html
+2026-12-25T20:50:21+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/earnings-for-the-period-improved-despite-changes-in-currency-relations/,200,36427,,data/kn/earnings-for-the-period-improved-despite-changes-in-currency.html
+2026-12-25T20:50:32+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/ambitious-targets-met--new-record-result/,200,40514,,data/kn/ambitious-targets-met--new-record-result.html
+2026-12-25T20:50:42+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/kuehne--nagel-improves-results-further/,200,37727,,data/kn/kuehne--nagel-improves-results-further.html
+2026-12-25T20:50:53+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/solid-growth--currency-impacts/,200,44767,,data/kn/solid-growth--currency-impacts.html
+2026-12-25T20:51:04+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/improved-results-despite-reduced-volume-growth/,200,36626,,data/kn/improved-results-despite-reduced-volume-growth.html
+2026-12-25T20:51:43+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/kuehne--nagel-improves-results-further/,200,37727,"Fri, 25 Dec 2026 20:50:46 GMT",data/kn/2014Q3.html
+2026-12-25T20:51:53+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/ambitious-targets-met--new-record-result/,200,40514,"Fri, 25 Dec 2026 20:50:35 GMT",data/kn/2014Q4.html
+2026-12-25T20:52:00+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0122/ltn20130122015.pdf,200,22766,"Mon, 21 Jan 2013 23:37:53 GMT",data/oocl/2012Q4.pdf
+2026-12-25T20:52:04+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/earnings-for-the-period-improved-despite-changes-in-currency-relations/,200,36427,"Fri, 25 Dec 2026 20:50:24 GMT",data/kn/2015Q1.html
+2026-12-25T20:52:10+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0426/ltn20130426410.pdf,200,21383,"Fri, 26 Apr 2013 08:25:42 GMT",data/oocl/2013Q1.pdf
+2026-12-25T20:52:15+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/strong-profitability-confirmed/,200,36368,"Fri, 25 Dec 2026 20:50:13 GMT",data/kn/2015Q2.html
+2026-12-25T20:52:20+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0719/ltn20130719133.pdf,200,24793,"Fri, 19 Jul 2013 08:19:15 GMT",data/oocl/2013Q2.pdf
+2026-12-25T20:52:25+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/growing-profits/,200,35472,"Fri, 25 Dec 2026 20:50:02 GMT",data/kn/2015Q3.html
+2026-12-25T20:52:36+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/continued-success/,200,47506,,data/kn/2015Q4.html
+2026-12-25T20:52:49+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/download/374973/consolidatedfinancialstatements2015.pdf,200,1116556,"Wed, 31 May 2017 13:15:32 GMT",data/kn/2015Q4.pdf
+2026-12-25T20:53:00+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/positive-momentum-carried-into-2016/,200,41986,,data/kn/2016Q1.html
+2026-12-25T20:53:12+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/download/374969/condensedconsolidatedinterimfinancialstatementsq12016-unaudited.pdf,200,829834,"Wed, 31 May 2017 13:10:23 GMT",data/kn/2016Q1.pdf
+2026-12-25T20:53:22+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/leveraging-volume-for-profit/,200,42439,"Fri, 25 Dec 2026 20:49:51 GMT",data/kn/2016Q2.html
+2026-12-25T20:53:34+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/download/374960/condensedconsolidatedinterimfinancialstatementsq22016-unaudited.pdf,200,835333,"Wed, 31 May 2017 12:59:10 GMT",data/kn/2016Q2.pdf
+2026-12-25T20:53:45+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/success-continues/,200,42132,,data/kn/2016Q3.html
+2026-12-25T20:53:58+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/download/374955/condensedconsolidatedinterimfinancialstatementsq32016-unaudited.pdf,200,1332798,"Wed, 31 May 2017 12:54:02 GMT",data/kn/2016Q3.pdf
+2026-12-25T20:54:09+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/kuehne--nagel-group-in-good-shape/,200,56478,,data/kn/2016Q4.html
+2026-12-25T20:54:20+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/download/374808/pressinfo-en-kuehnenagelgroupfinancialstatements2016.pdf,200,57906,"Wed, 31 May 2017 08:14:44 GMT",data/kn/2016Q4.pdf
+2026-12-25T20:54:30+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/strong-start-into-the-2017-business-year/,200,51827,,data/kn/2017Q1.html
+2026-12-25T20:54:43+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/download/374951/condensedconsolidatedinterimfinancialstatementsq12017-unaudited.pdf,200,1345735,"Wed, 31 May 2017 12:42:47 GMT",data/kn/2017Q1.pdf
+2026-12-25T20:54:54+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/strong-growth-with-solid-results/,200,52385,"Fri, 25 Dec 2026 20:49:41 GMT",data/kn/2017Q2.html
+2026-12-25T20:55:07+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/download/403633/condensedconsolidatedinterimfinancialstatementsq22017unaudited.pdf,200,1353739,"Tue, 18 Jul 2017 06:08:15 GMT",data/kn/2017Q2.pdf
+2026-12-25T20:55:17+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/increased-dynamics-in-volumes-and-results/,200,53990,"Fri, 25 Dec 2026 20:48:46 GMT",data/kn/2017Q3.html
+2026-12-25T20:55:29+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/download/463580/condensedconsolidatedinterimfinancialstatementsq32017unaudited.pdf,200,765365,"Fri, 13 Oct 2017 15:35:45 GMT",data/kn/2017Q3.pdf
+2026-12-25T20:55:40+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/integrated-business-model-leads-to-good-results/,200,46690,"Fri, 25 Dec 2026 20:49:30 GMT",data/kn/2017Q4.html
+2026-12-25T20:55:50+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/download/517254/pressinfo-financialstatements2017kuehnenagelgroup.pdf,200,56697,"Tue, 27 Feb 2018 12:31:56 GMT",data/kn/2017Q4.pdf
+2026-12-25T20:56:01+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/a-good-start-into-2018/,200,42230,,data/kn/2018Q1.html
+2026-12-25T20:56:14+00:00,newsroom.kuehne-nagel.com,GET,https://newsroom.kuehne-nagel.com/download/536789/condensedconsolidatedinterimfinancialstatementsq12018unaudited.pdf,200,1358633,"Tue, 24 Apr 2018 03:56:37 GMT",data/kn/2018Q1.pdf

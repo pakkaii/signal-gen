@@ -1,0 +1,48 @@
+{
+ "written": "2026-12-26, before any Expeditors report of 2015 or later was opened",
+ "question": "Do OOCL's quarterly update and Kuehne+Nagel's quarterly report give Expeditors' ocean net revenue before Expeditors reports?",
+ "figure": "Ocean net revenue, US$ thousand = 'Ocean freight and ocean services' revenue less the 'Ocean freight and ocean services' operating expense line, for the single quarter, as first printed in the earnings release. In plain words: what Expeditors keeps after paying the ship lines.",
+ "miss": "distance between forecast and figure as a percent of the figure",
+ "forecast_day": "the day after the latest runner used was in print. A runner is used only if its printed date is before the day Expeditors reported.",
+ "release_day": "date of Expeditors' first earnings filing (form 8-K, item 2.02) for the quarter on data.sec.gov, set beside the date printed in the release where that page is read",
+ "signals": {
+  "oocl": "OOIL's quarterly operational update: boxes and revenue on the two long routes out of Asia (Trans-Pacific plus Asia/Europe), added together. P = revenue per box. V = boxes. Chosen on logic: Expeditors sells mainly Asia to America and Europe; half of OOCL's boxes are short Asian trips. As first printed.",
+  "kuehne_nagel": "Seafreight (later Sea Logistics) gross profit in francs, single quarter, from the interim accounts attached to its dated releases on newsroom.kuehne-nagel.com, turned into dollars at the quarter's average European Central Bank rate. April to June, July to September and October to December are the year-to-date figure less the one before. Used only where every number needed was in print by the forecast day and can be read there (first possible: April to June 2016, because the nine months of 2015 are not on that site). Its fourth quarter comes out after Expeditors', so it is never used for October to December.",
+  "kuehne_nagel_breaks": "If the new report reprints last year's year-to-date figure more than 1% away from its first print, last quarter's figure is multiplied by the same ratio. If it prints the gross profit of a purchased company inside Sea Logistics, that amount is left out of both quarters."
+ },
+ "main_formula": {
+  "name": "average of the runners that were out first",
+  "reading_A_OOCL": "N(t-1) x V(t)/V(t-1) x (1 + b x s(t)). s(t) = [Rev(t-1) x S(t)/S(t-1) - Cost(t-1) x P(t)/P(t-1)] / N(t-1) - 1, with S(t) = half P(t) + half P(t-1): Expeditors pays this quarter's price at once, its customers' prices follow with half a quarter's delay on average (contracts and quotes reset monthly to quarterly). Rev, Cost, N are Expeditors' own ocean lines of last quarter. (1 + b x s) is kept between 0.5 and 2.",
+  "b": "one number between 0 and 1: how much of OOCL's price move reaches Expeditors. Least squares through zero of N(j)/(N(j-1) x V(j)/V(j-1)) - 1 on s(j), over all earlier quarters j from April to June 2012, whose figures were in print.",
+  "reading_B_Kuehne_Nagel": "N(t-1) x growth of Kuehne+Nagel's sea gross profit in dollars from last quarter to this one. Nothing fitted.",
+  "main": "simple average of A and B where B may be used, else A"
+ },
+ "why_this_form": "Last quarter is the base because the level moves a lot over years; the boxes ratio carries the season. The share of A and B is equal because neither has a better claim before the test.",
+ "side_versions": [
+  "A alone (all quarters)",
+  "B alone (only quarters where it may be used)",
+  "volume only: N(t-1) x V(t)/V(t-1)"
+ ],
+ "rivals": {
+  "last quarter": "N(t-1)",
+  "year ago": "N(t-4)",
+  "average of last four": "mean N(t-1..t-4)",
+  "last quarter plus its last change": "2 N(t-1) - N(t-2)",
+  "year ago x latest growth": "N(t-4) x N(t-1)/N(t-5)",
+  "same quarter, average of last two years": "mean N(t-4), N(t-8)",
+  "plain OOCL price": "N(t-1) x exp(k x change in log of OOCL's revenue per box, ALL services, lagged 0, 1 or 2 quarters). Lag and slope k (through zero, no limit) both chosen from earlier quarters only: the lag with the smallest sum of squared errors.",
+  "plain OOCL price with boxes": "the same, times OOCL's boxes ratio (all services): the free arithmetic step our formula has",
+  "plain long-route price with boxes": "the same with our own long-route price and boxes",
+  "company's own number": "any figure Expeditors published between its last results and the forecast day that gives or pins this quarter's ocean net revenue. In such a quarter it takes the place of every rival (scored as if each simple forecast had used it)"
+ },
+ "hardest_rival": "the one with the smallest average miss on the counted quarters. If it uses OOCL, the hardest without OOCL is shown too, but this rule decides.",
+ "fitting": "every fitted number uses only quarters whose figure was printed before the forecast day, all of them (2020 to 2023 included), at least 8",
+ "periods": "forecasts from January to March 2015 to July to September 2026. Counted: outside calendar 2020 to 2023 (31 quarters at most). 2012 to 2014 only for fitting.",
+ "accounting_breaks": "Base figures are the newest print available on the forecast day (a reprint of last quarter on a new basis replaces the first print). If the year-ago ocean net revenue printed in the report of quarter t is more than 1% away from its newest earlier print, the definition changed in that report: quarter t is not counted and not used for fitting (also shown with it). Older quarters without a reprint are then multiplied by the ratio new/old of that year-ago figure, for revenue and cost separately.",
+ "missing_data": "a quarter without OOCL's notice before the release is not counted; without Kuehne+Nagel the main formula is reading A",
+ "verdict": "Against the hardest rival on the counted quarters: at least 12 quarters, at least 70% won, at least 5 of the last 8 won, smaller average miss = worth building. Average miss at least 10% smaller and at least half won = build with caution. Otherwise skip. Leaving out quarters or eras: the whole rule is applied again each time, the hardest rival chosen again.",
+ "also_shown": "right directions against last quarter (information only); last 8; 2020 to 2023; without July to September 2026; each quarter left out in turn; quarters with and without Kuehne+Nagel",
+ "seen_before": "The idea agents had seen third-party figures for July to September 2026 (Expeditors' total revenue up 41.9%, transport cost up 49.2%). The tester has read OOCL's notices, some Kuehne+Nagel releases, Expeditors' release for October to December 2013, lists of reports and dates, and knows from general memory that ocean results peaked in 2021 and 2022. No ocean figure of 2015 or later was looked up.",
+ "timing_checked_before": "data.sec.gov filing times against the dates on OOIL's notices: OOCL was out first in every quarter from 2013 Q3 to 2026 Q3, by 4 to 46 days.",
+ "data_rule": "OOCL's and Kuehne+Nagel's tables, and forecasts period by period, stay in the ignored data/ folder; scores, totals and SHA-256 fingerprints are committed"
+}
