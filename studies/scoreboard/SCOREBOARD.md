@@ -4,7 +4,7 @@ Built 2026-12-25 by `scoreboard.py`; do not edit by hand. How a win is counted: 
 
 No main forecast has been scored yet.
 
-## Main forecasts (30)
+## Main forecasts (31)
 
 These count toward the joint test and, over time, toward each verdict.
 
@@ -40,6 +40,7 @@ These count toward the joint test and, over time, toward each verdict.
 | Vibra Energia | fuel net revenue, R$ m | 2026Q4 |  |  (last quarter's litres at new prices) |  |  |  | not saved yet | about 2027-03-11 |
 | Guangzhou Automobile | group revenue, RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-27 |
 | COSCO SHIPPING Holdings | group revenue, RMB m | 2026Q4 |  |  (last quarter) |  |  |  | not saved yet | about 2027-03-20 |
+| ENAV | en-route revenue as billed, EUR m | 2026Q4 |  |  (a year ago x new rate x last quarter's traffic growth) |  |  |  | not saved yet | about 2027-03-25 |
 
 ## Other forecasts
 
@@ -72,6 +73,8 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | Vibra Energia | fuel net revenue (against national litres x prices), R$ m | 2026Q4 |  |  (national litres x prices) |  |  |  | not saved yet | about 2027-03-11 |
 | Ipiranga (Ultrapar) | net revenue, R$ m | 2026Q4 |  |  (national litres x prices) |  |  |  | not saved yet | about 2027-02-24 |
 | Ipiranga (Ultrapar) | net revenue (against the same sum with Vibra's litres), R$ m | 2026Q4 |  |  (Vibra's litres x prices) |  |  |  | not saved yet | about 2027-02-24 |
+| ENAV | en-route revenue as billed (against ENAV's own traffic guidance), EUR m | 2026Q4 |  |  (a year ago x new rate x ENAV's guided 7% growth) |  |  |  | not saved yet | about 2027-03-25 |
+| ENAV | en-route revenue as billed (side version, year-ago ratio), EUR m | 2026Q4 |  |  (a year ago x new rate x last quarter's traffic growth) |  |  |  | not saved yet | about 2027-03-25 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 
