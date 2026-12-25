@@ -92,7 +92,12 @@ The forecast is dated the day after the date printed on the report. **Middle lea
 
 ## Next
 
-**Results for July to December 2026 are expected on 24 February 2027** ([Quartr's calendar](https://web.quartr.com/m/events/738787)). A live forecast needs the December 2026 report, due about 20 January 2027, and a look for new lines in it (none up to November 2026). It must also face a new rival: in August 2026 Meridian gave the [first earnings guidance](https://web.quartr.com/m/sources/s46393713274) we found since the 2013 prospectus, EBITDAF (operating profit) of NZ$1,040m to 1,120m for the year to June 2027.
+**Live forecast set up on 26 December 2026** (`forecast_live.py`), before the December report. Results for July to December 2026 are expected on 24 February 2027 ([Quartr's calendar](https://web.quartr.com/m/events/738787)); the report is due about 20 January.
+
+- **To beat:** last half's margin, NZ$763m. This is the line that counts.
+- **Shown beside it:** the plain sum of the same table, and NZ$722m from the company's [first earnings guidance](https://web.quartr.com/m/sources/s46393713274) we found since the 2013 prospectus. Guidance is EBITDAF (operating profit) of NZ$1,040m to 1,120m for the whole year to June 2027. We took the middle and split it as last year, so NZ$722m is our reading, not the company's figure.
+- **Checks before saving:** the script stops if the table has a row that was not in the last reports, if the months do not add up, or if last year's column no longer matches last year's report. None of the rows up to November 2026 is new to the method.
+- **Rehearsed** on five past reports, and once from start to finish with the download replaced by a saved file. Every past forecast came out as in the test.
 
 ## Sources and terms
 

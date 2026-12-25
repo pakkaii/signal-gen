@@ -1,10 +1,10 @@
 # Live forecast scoreboard
 
-Built 2026-12-25 by `scoreboard.py`; do not edit by hand. How a win is counted: [RULES.md](RULES.md). These are forecasts of reported figures, not investment advice.
+Built 2026-12-26 by `scoreboard.py`; do not edit by hand. How a win is counted: [RULES.md](RULES.md). These are forecasts of reported figures, not investment advice.
 
 No main forecast has been scored yet.
 
-## Main forecasts (31)
+## Main forecasts (32)
 
 These count toward the joint test and, over time, toward each verdict.
 
@@ -41,6 +41,7 @@ These count toward the joint test and, over time, toward each verdict.
 | Guangzhou Automobile | group revenue, RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-27 |
 | COSCO SHIPPING Holdings | group revenue, RMB m | 2026Q4 |  |  (last quarter) |  |  |  | not saved yet | about 2027-03-20 |
 | ENAV | en-route revenue as billed, EUR m | 2026Q4 |  |  (a year ago x new rate x last quarter's traffic growth) |  |  |  | not saved yet | about 2027-03-25 |
+| Meridian Energy | New Zealand energy margin (July to December), NZ$ m | 2026H2 |  |  (same as last half) |  |  |  | not saved yet | about 2027-02-24 |
 
 ## Other forecasts
 
@@ -75,6 +76,8 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | Ipiranga (Ultrapar) | net revenue (against the same sum with Vibra's litres), R$ m | 2026Q4 |  |  (Vibra's litres x prices) |  |  |  | not saved yet | about 2027-02-24 |
 | ENAV | en-route revenue as billed (against ENAV's own traffic guidance), EUR m | 2026Q4 |  |  (a year ago x new rate x ENAV's guided 7% growth) |  |  |  | not saved yet | about 2027-03-25 |
 | ENAV | en-route revenue as billed (side version, year-ago ratio), EUR m | 2026Q4 |  |  (a year ago x new rate x last quarter's traffic growth) |  |  |  | not saved yet | about 2027-03-25 |
+| Meridian Energy | New Zealand energy margin (against the plain sum of the same table), NZ$ m | 2026H2 |  |  (plain sum of Meridian's monthly table) |  |  |  | not saved yet | about 2027-02-24 |
+| Meridian Energy | New Zealand energy margin (against the company's own profit guidance), NZ$ m | 2026H2 |  |  (middle of the full-year profit guidance, split as last year) |  |  |  | not saved yet | about 2027-02-24 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 
