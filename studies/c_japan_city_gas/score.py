@@ -110,7 +110,7 @@ RIVALS = {"last quarter": r_last, "year ago": r_yearago, "zero": r_zero, "averag
 def counted():
     out = []
     for k in sorted(Q):
-        if k not in R or R[k].get("exclude"): continue
+        if k not in R or R[k].get("exclude") or months(k)[2] not in NOTICE: continue   # before June 2011 fewer than 8 figures were in print
         if len(known(k)) >= MIN_TRAIN and None not in [v(k) for v in (r_last, r_yearago)]: out.append(k)
     return out
 

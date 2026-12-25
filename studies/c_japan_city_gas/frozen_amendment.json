@@ -16,5 +16,11 @@
   "written": "same",
   "change": "July 2011: no sensitivities were printed; April's are carried forward at three quarters of their size. In 2026 the company prints the effect with and without the lag: the difference is used.",
   "reason": "needed to fill the rival's inputs"
+ },
+ {
+  "number": 4,
+  "written": "26 December 2026, after the first run stopped with an error before printing any figure",
+  "change": "Quarters before June 2011 are skipped before their notice date is looked up (the list of notices starts there).",
+  "reason": "the scorer crashed; those quarters have at most 7 earlier figures in print and could not count anyway"
  }
 ]
