@@ -1,0 +1,72 @@
+
+#### lf
+wins and losses by less than 0.2 points: [('2011-03', 0.18), ('2011-09', 0.06), ('2015-03', 0.17), ('2015-09', 0.18), ('2016-03', -0.05), ('2018-03', 0.17)]
+three largest gains and losses over the rival: [('2013-09', np.float64(-2.41)), ('2014-09', np.float64(-1.47)), ('2024-03', np.float64(-0.68)), ('2014-03', np.float64(1.32)), ('2024-09', np.float64(1.45)), ('2026-09', np.float64(2.36))]
+1) the same formula with one stock age for every half in place of the printed days
+  stock age fixed at 60 days                                 12/24  1.75 v 1.52   last 8 1/8   all 1.70
+  stock age fixed at 90 days                                 14/24  1.46 v 1.52   last 8 2/8   all 1.42
+  stock age fixed at 120 days                                18/24  1.36 v 1.52   last 8 4/8   all 1.31
+  stock age fixed at 180 days                                18/24  1.31 v 1.52   last 8 6/8   all 1.24
+  stock age fixed at 240 days                                17/24  1.39 v 1.52   last 8 6/8   all 1.30
+  stock age fixed at 300 days                                16/24  1.51 v 1.52   last 8 6/8   all 1.43
+  stock age fixed at 365 days                                14/24  1.63 v 1.52   last 8 6/8   all 1.54
+  average of the last six printed ages                       18/24  1.14 v 1.52   last 8 6/8   all 1.15
+  printed days (main)                                        18/24  1.21 v 1.52   last 8 6/8   all 1.19
+  printed days x 0.5                                         18/24  1.34 v 1.52   last 8 3/8   all 1.25
+  printed days x 0.75                                        19/24  1.16 v 1.52   last 8 6/8   all 1.11
+  printed days x 1.25                                        17/24  1.32 v 1.52   last 8 6/8   all 1.31
+  printed days x 1.5                                         16/24  1.42 v 1.52   last 8 5/8   all 1.41
+2) what each piece brings
+  no hedge piece                                             18/24  1.21 v 1.52   last 8 6/8   all 1.19
+  no hedge, no mix                                           17/24  1.31 v 1.52   last 8 6/8   all 1.34
+  no hedge, base a year ago                                  14/24  1.47 v 1.52   last 8 4/8   all 1.31
+  last margin + mix effect only (no gold price)              7/24  2.29 v 1.52   last 8 1/8   all 2.16
+  O2 + mix effect                                            11/24  1.38 v 1.52   last 8 6/8   all 1.32
+  middle of main formula and O2                              19/24  1.27 v 1.52   last 8 6/8   all 1.26
+3) the obvious idea with other fixed lags, slope fitted (O2 is lag 6)
+  price against 3 months earlier                             17/24  1.36 v 1.52   last 8 4/8   all 1.29
+  price against 4 months earlier                             20/24  1.27 v 1.52   last 8 5/8   all 1.20
+  price against 5 months earlier                             18/24  1.44 v 1.52   last 8 4/8   all 1.35
+  price against 6 months earlier                             0/24  1.52 v 1.52   last 8 0/8   all 1.49
+  price against 8 months earlier                             9/24  1.83 v 1.52   last 8 3/8   all 1.86
+  price against 10 months earlier                            7/24  2.07 v 1.52   last 8 1/8   all 2.06
+4) random slips
+  0.3 points of noise on every forecast: wins 5% to 95%: 14 to 19 of 24; share of runs with 70% won: 51%
+  redrawing halves: gain over the rival 0.31 points, 5% to 95%: -0.02 to 0.63; share of runs with no gain 6%
+  signed error by era: {'before 2020': np.float64(-0.39), '2020-23': np.float64(0.07), '2024 on': np.float64(0.8)} ; halves ending {'03': np.float64(-0.04), '09': np.float64(-0.14)}
+
+#### css
+wins and losses by less than 0.2 points: [('2010-12', -0.08), ('2011-06', 0.06)]
+three largest gains and losses over the rival: [('2026-06', np.float64(-9.67)), ('2016-12', np.float64(-6.12)), ('2016-06', np.float64(-3.13)), ('2011-06', np.float64(0.06)), ('2018-12', np.float64(0.93)), ('2013-06', np.float64(1.42))]
+1) the same formula with one stock age for every half in place of the printed days
+  stock age fixed at 60 days                                 8/24  2.14 v 1.87   last 8 5/8   all 2.31
+  stock age fixed at 90 days                                 11/24  2.09 v 1.87   last 8 5/8   all 2.21
+  stock age fixed at 120 days                                10/24  2.24 v 1.87   last 8 5/8   all 2.30
+  stock age fixed at 180 days                                4/24  2.80 v 1.87   last 8 2/8   all 2.77
+  stock age fixed at 240 days                                4/24  3.38 v 1.87   last 8 2/8   all 3.30
+  stock age fixed at 300 days                                2/24  3.94 v 1.87   last 8 1/8   all 3.84
+  stock age fixed at 365 days                                3/24  4.54 v 1.87   last 8 1/8   all 4.41
+  average of the last six printed ages                       3/24  3.29 v 1.87   last 8 1/8   all 3.29
+  printed days (main)                                        3/24  3.47 v 1.87   last 8 1/8   all 3.48
+  printed days x 0.5                                         9/24  2.32 v 1.87   last 8 3/8   all 2.39
+  printed days x 0.75                                        4/24  2.86 v 1.87   last 8 1/8   all 2.89
+  printed days x 1.25                                        3/24  4.08 v 1.87   last 8 1/8   all 4.09
+  printed days x 1.5                                         2/24  4.68 v 1.87   last 8 1/8   all 4.70
+2) what each piece brings
+  no hedge piece                                             12/24  1.70 v 1.87   last 8 3/8   all 1.70
+  no hedge, no mix                                           12/24  1.70 v 1.87   last 8 3/8   all 1.70
+  no hedge, base a year ago                                  13/24  1.75 v 1.87   last 8 3/8   all 2.02
+  last margin + mix effect only (no gold price)              9/24  2.25 v 1.87   last 8 5/8   all 2.43
+  O2 + mix effect                                            0/24  1.87 v 1.87   last 8 0/8   all 1.80
+  middle of main formula and O2                              3/24  2.61 v 1.87   last 8 1/8   all 2.57
+3) the obvious idea with other fixed lags, slope fitted (O2 is lag 6)
+  price against 3 months earlier                             17/24  1.31 v 1.87   last 8 4/8   all 1.41
+  price against 4 months earlier                             16/24  1.50 v 1.87   last 8 5/8   all 1.49
+  price against 5 months earlier                             18/24  1.68 v 1.87   last 8 5/8   all 1.64
+  price against 6 months earlier                             0/24  1.87 v 1.87   last 8 0/8   all 1.80
+  price against 8 months earlier                             5/24  2.29 v 1.87   last 8 2/8   all 2.25
+  price against 10 months earlier                            6/24  2.42 v 1.87   last 8 2/8   all 2.50
+4) random slips
+  0.3 points of noise on every forecast: wins 5% to 95%: 2 to 5 of 24; share of runs with 70% won: 0%
+  redrawing halves: gain over the rival -1.59 points, 5% to 95%: -2.42 to -0.90; share of runs with no gain 100%
+  signed error by era: {'before 2020': np.float64(-0.42), '2020-23': np.float64(0.5), '2024 on': np.float64(1.16)} ; halves ending {'12': np.float64(1.35), '06': np.float64(-1.52)}

@@ -1,0 +1,8 @@
+{
+ "written": "2026-12-26, after the first score (out_first.txt, commit ce97be9)",
+ "change": "company number added for Luk Fook, half to March 2024: 27.8%. On the call of 29 November 2023 the finance chief said the first half's gross margin (27.8%) should be able to continue in the second half.",
+ "reason": "The frozen rule says a margin number from the company in print by the forecast date replaces the hardest rival in that half. company_numbers.csv was empty at the first score because the calls had not been searched.",
+ "source": "https://web.quartr.com/m/sources/s87912023126493097367884",
+ "effect": "The company number was further off than the rival it replaces, so this change helps the formula. Both scores are shown and the first one is the one quoted.",
+ "files": "company_numbers.csv, out_amended.txt"
+}

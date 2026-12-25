@@ -1,0 +1,16 @@
+lf: main formula against the fitted 3-month price rule (picked after the score): 12/24, miss 1.21 v 1.36, last 8 6/8
+lf: main formula against the fitted 4-month price rule (picked after the score): 11/24, miss 1.21 v 1.27, last 8 6/8
+lf: main formula against the fitted 5-month price rule (picked after the score): 17/24, miss 1.21 v 1.44, last 8 6/8
+css: main formula against the fitted 3-month price rule (picked after the score): 4/24, miss 3.47 v 1.31, last 8 1/8
+css: main formula against the fitted 4-month price rule (picked after the score): 3/24, miss 3.47 v 1.50, last 8 1/8
+css: main formula against the fitted 5-month price rule (picked after the score): 3/24, miss 3.47 v 1.68, last 8 1/8
+
+css, half to 2026-12. Last half 33.2, a year ago 31.7
+  gold from December at 90% of November (US$ 3439): {'no_mix': 29.5, 'O1': 32.0, 'O2': 25.8, 'lag4': 27.5, 'without the hedge piece': 21.0}
+  gold from December at 100% of November (US$ 3821): {'no_mix': 25.4, 'O1': 32.1, 'O2': 26.0, 'lag4': 27.9, 'without the hedge piece': 21.8}
+  gold from December at 110% of November (US$ 4203): {'no_mix': 21.5, 'O1': 32.2, 'O2': 26.3, 'lag4': 28.3, 'without the hedge piece': 22.6}
+
+lf, half to 2027-03. Last half 24.3, a year ago 38.0
+  gold from December at 90% of November (US$ 3439): {'no_mix': 11.5, 'O1': 22.6, 'O2': 20.7, 'lag4': 22.3, 'mix as in the September quarter': 11.0}
+  gold from December at 100% of November (US$ 3821): {'no_mix': 15.2, 'O1': 23.2, 'O2': 22.1, 'lag4': 24.3, 'mix as in the September quarter': 14.7}
+  gold from December at 110% of November (US$ 4203): {'no_mix': 18.4, 'O1': 23.8, 'O2': 23.5, 'lag4': 26.2, 'mix as in the September quarter': 18.0}
