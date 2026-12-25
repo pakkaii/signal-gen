@@ -1,6 +1,6 @@
 # Getlink: quarterly Shuttle revenue from its own vehicle counts (26 December 2026)
 
-**Verdict: worth building**, by the narrowest margin the bar allows (23 counted quarters: 17 won, 73.9%). One lost win would make it 16 of 23 (69.6%) and "build with caution". Not yet independently reviewed.
+**Verdict: build with caution.** All the bars are met (17 of 23, 73.9%), but one lost win makes it 69.6%, and the project holds such a pass at caution. Independently reviewed: see `review.md`.
 
 **Question.** Getlink runs the Channel Tunnel. About two weeks before its revenue it prints how many trucks and passenger vehicles its shuttles carried. Do those counts give the quarter's Shuttle revenue (EUR 254m in Q3 2026)?
 
@@ -14,6 +14,8 @@
 | 2024 on (11) | 2.03% | 2.32% | 7 (64%) | 3.39% | 9 |
 | All, with 2020 to 2023 (35) | 2.46% | 4.38% | 24 (69%) | 9.46% | 29 |
 | 2020 to 2023 (12, not counted) | 4.10% | 7.22% | 7 | 21.55% | 11 |
+
+Both rivals are the hardest on the 23 quarters, not on each row.
 
 - **Hardest simple forecast:** a year ago, adjusted for the pound, x growth in all vehicles added together. It uses the counts too, but no truck and car split and no change in price.
 - **Hardest one without the counts:** a year ago x latest growth.
@@ -46,11 +48,11 @@ Six other settings also ran: truck weights of 1, 1.5, 3 and 4 won 17, 17, 16 and
 
 ## Doubts
 
-1. **Most of the edge is price growth, not the counts.** Without that step we win only 13 of 23. A rival made up afterwards, the hardest forecast plus a flat 3% a year, misses by 1.63% overall and 1.09% in the last 8, better than ours there (we win 13 of 23 and 4 of 8). Nobody could have known the 3% in 2016, so it does not decide. A live test should carry a rival like it.
+1. **Against the hardest forecast, which already uses the counts, nearly all the edge is price growth.** Against a year ago with the pound, counts give about 1.8 points and price 0.8. Without the price step we win only 13 of 23. A rival made up afterwards, the hardest forecast plus a flat 3% a year, misses by 1.63% overall and 1.09% in the last 8, better than ours there (we win 13 of 23 and 4 of 8). With 2% it misses by 1.60% and 1.16%, and we win 11 and 2. Nobody could have known the 3% in 2016, so it does not decide. All vehicles x the average price growth of the last four quarters needs no hindsight and misses by 1.52% (built by the reviewer after the score). A live test should carry both.
 2. **The truck and car split adds little.** With every vehicle counted as one, the same formula misses by 1.78%, and by 1.60% in the last 8, better than the main one there. The main one was closer in 15 of 23.
 3. **The pass is fragile.**
    - With 1% random error in our forecast, wins stay at 70% or more in only 44% of trials.
-   - Since late 2023 Getlink prints whole millions, and two older quarters rest on a rounded year. Redrawing that rounding keeps 70% in 67% of trials, and 5 of the last 8 in 95%.
+   - Since late 2023 Getlink prints whole millions, and two older quarters rest on a rounded year. Redrawing that rounding keeps 70% in about 63% of trials, and 5 of the last 8 in 93%.
    - Q2 2026 is a win by less than 0.1 points.
 4. **The edge has shrunk since 2024.** On those 11 quarters alone the win share is 64%, under the bar.
 5. **The counts are public.** Anyone following the company can do this sum. We did not compare with analysts' forecasts.
@@ -72,7 +74,7 @@ Six other settings also ran: truck weights of 1, 1.5, 3 and 4 won 17, 17, 16 and
 | Q3 2017 | [11 Oct 2017](https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2017/10/FCBWR104572_20171011.pdf) | same day | 19 Oct 2017 | 8 |
 | Q4 2017 | [11 Jan 2018](https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2018/01/FCBWR106609_20180111.pdf) | same day | 25 Jan 2018 | 14 |
 | Q1 2018 | [11 Apr 2018](https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2018/04/FCBWR108675_20180411.pdf) | same day | 18 Apr 2018 | 7 |
-| Q4 2018 | [10 Jan 2019](https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2019/01/FCBWR114877_20190110.pdf) | 26 Feb 2019 (not before the revenue) | 22 Jan 2019 | 12 |
+| Q4 2018 | [10 Jan 2019](https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2019/01/FCBWR114877_20190110.pdf) | 26 Feb 2019 (not before the revenue) | 22 Jan 2019 | 12 or 14 |
 | Q1 2019 | [15 Apr 2019](https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2019/04/FCBWR117042_20190415.pdf) | same day | 18 Apr 2019 | 3 |
 | Q2 2019 | [11 Jul 2019](https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2019/07/FCBWR119221_20190711.pdf) | 23 Jul 2019 (not before the revenue) | 23 Jul 2019 | 12 |
 | Q3 2019 | [10 Oct 2019](https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2019/10/FCBWR121136_20191010.pdf) | same day | 23 Oct 2019 | 13 |
@@ -91,14 +93,15 @@ Six other settings also ran: truck weights of 1, 1.5, 3 and 4 won 17, 17, 16 and
 
 - **Middle lead 14 days,** shortest 3 (Q1 2019), longest 19.
 - **Proof:** every notice carries its own printed date, and France's official store files it under that date. For 21 of 23 the store's own saved date is also before the revenue. For Q4 2018 and Q2 2019 the file was saved again later, so only the printed date stands.
+- **Q4 2018:** the notice says "Thursday 22 January 2019", but that was a Tuesday, so the lead is 12 or 14 days.
 - **Four January and July dates** (Q4 2016, Q2 and Q4 2017, Q4 2018) are those announced for the revenue. The release itself was not found.
-- **Not counted: Q2 and Q3 2018.** The store has no Getlink notice for them. The frozen rule asks for a dated notice. With assumed dates the formula would have won both (1.4% and 2.0% against 2.1% and 4.0%).
+- **Not counted: Q2 and Q3 2018.** The store has no Getlink notice for them. The frozen rule asks for a dated notice. With assumed dates the formula would have won both (1.4% and 2.0% against 2.1% and 4.0%). With both: 19 of 25 (76%); one flip would leave 72%. The gap was in the store's listings before the second amendment.
 - **Q1 and Q2 2016** came before monthly notices began in August 2016.
 
 ## Figures
 
-- **`revenue.csv`:** first prints, one document each. 19 of the 23 counted figures come from the release of the day. Q2 2017 and Q4 2018 are the "published" column a year later; that column matched the first print wherever both were seen. Q4 2016 and Q4 2017 are the year in whole millions less nine months.
-- **`traffic.csv`:** counts since January, this year and last, as printed that day. The quarter is this notice less the previous quarter's.
+- **`revenue.csv`:** first prints, one document each. 19 of the 23 counted figures come from the release of the day. Q2 2017 and Q4 2018 are the "published" column a year later; that column matched the first print except in 2015, restated by 0.1 to 0.3. Q4 2016 and Q4 2017 are the year in whole millions less nine months.
+- **`traffic.csv`:** counts since January, this year and last, as printed that day, with one correction: the October 2015 release prints 2,204,022 cars for nine months, and we use 2,024,022, which the next notice confirms. The quarter is this notice less the previous quarter's.
 - **Checks:** 2014's quarters add up to its year and 2017's to its nine months. Cars plus coaches equal the notices' passenger vehicles for 2016 and Q3 2018. A script found each figure taken from the store in its document again.
 
 ## Next
@@ -106,12 +109,12 @@ Six other settings also ran: truck weights of 1, 1.5, 3 and 4 won 17, 17, 16 and
 - **Next result: Q4 2026.** Last time it came on 22 January. Quartr lists only the full-year results, 25 February 2027. The January date is not confirmed.
 - **Still needed:** December's traffic notice (last time 8 January) and the pound's average to 31 December.
 - **Known so far:** with no growth in vehicles the formula gives about EUR 163m (pound to 23 December), against 155m a year ago. Each 1% of growth adds about 1.6m. This is not a forecast.
-- **A live forecast** should save its row on the day of the December notice and carry three rivals: the hardest simple forecast, year ago x latest growth, and the hardest one plus 3%.
+- **A live forecast** should save its row on the day of the December notice and carry four rivals: the hardest simple forecast, year ago x latest growth, the hardest one plus 3%, and all vehicles x the average price growth of the last four quarters.
 
 ## Sources, terms and slips
 
 - **Getlink's notices and releases:** paternity Info-financiere.gouv.fr/DILA, from the [open store](https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/); file names and dates are in the links. DILA's own description, page 3: "Les données sont réutilisables gratuitement sous licence ouverte v2.0", with credit, link, file name and date. The host has no robots file.
-- **The store lists files without company names,** so about 500 other companies' files were opened to find Getlink's. They were deleted.
+- **The store lists files without company names,** so about 900 other companies' files were opened to find Getlink's. They were deleted.
 - **Exchange rates:** European Central Bank reference rates. **Remaining figures:** [Quartr](https://web.quartr.com/), used for Getlink's own past figures only.
 - **Seen before the rules were fixed:** Q3 2026 revenue (254m) and its vehicle growth, the title "Q3 2024: revenue stable", and some vehicle counts. After the rules but before the score: Q3 2016 revenue in a search summary.
 - **Slips:** one address on www.info-financiere.gouv.fr was asked for together with its robots file, which turned out to bar it. Only a catalogue came back; it was not used and the site was not visited again. A few Quartr calls went out two at a time. The 2018 gap was visible in the committed inputs before the score, but was not written into the amendment.
