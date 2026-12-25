@@ -18,6 +18,8 @@
 
 No counted figure of the main test was seen before the rules were fixed, so there is no separate "without seen" line for it.
 
+*Correction, 26 December 2026 (review): in the line "2024 on", 7 of 11 is against year ago x latest growth; against the average of two years, the hardest there, it is 6 of 11. That no counted figure was seen early is our statement and cannot be proved: the table of figures was saved two and a half minutes after the rules were committed.*
+
 **Do the outside signals add anything to NVR's own backlog?**
 
 | Quarters | 1. Backlog only | 2. Backlog + outside | 2 closer in |
@@ -86,14 +88,16 @@ The weight of the signal comes from earlier quarters only. It started at the set
 | Average of the last four (hardest) | 1.38% | 14 of 19 | 1.49%, 5 won | 3.77% |
 | Last quarter | 1.41% | 15 of 19 | 1.64%, 7 won | 1.70% |
 
-It stands exactly on the bar: one flipped win and it falls below it. It uses NVR's own last report and nothing from outside, so it says little that a careful reader of that report does not know. It would need a fresh test, best on other builders that print backlog prices.
+It stands exactly on the bar: one flipped win and it falls below it (see the correction below). It uses NVR's own last report and nothing from outside, so it says little that a careful reader of that report does not know. It would need a fresh test, best on other builders that print backlog prices.
+
+*Correction, 26 December 2026 (review): this does not clear the bar. A plain average of the last two quarters misses by 1.24%, and the backlog price beats it in only 12 of 19 quarters and 4 of the last 8. The comparison was chosen after the score, so it is an observation about NVR's own report, not a signal or a lead.*
 
 ## Doubts
 
 1. **Twelve quarters are missing.** Backlog prices at the ends of March, June and September 2014 to 2018 stand only in releases we may not fetch. The main count is therefore the first quarters of 2015 to 2018, all of 2019, and 2024 on. Side version B covers all 31 quarters and says the same: skip (14 of 31, 6.1% against 5.5%). On the 12 alone: 5 won, 3.7% against 2.9%.
 2. **Few quarters, uneven years.** The main forecast did better than the simple one in 2024 to 2026 and worse before 2020.
 3. **The Census area is far wider than NVR's.** US less West is the closest cut the release prints.
-4. **Census files were loaded again later.** The site's own time stamps are often months or years after the release, though each file carries its original release date. We could not check that nothing inside was changed.
+4. **Census files were loaded again later.** The site's own time stamps are often months or years after the release, though each file carries its original release date. We could not check that nothing inside was changed. *Added 26 December 2026 (review): the dates stored inside all 59 files are on or before the release day.*
 5. **2019 backlog prices** for March, June and September come from the year-ago column of the 2020 releases, not from first prints. So do the figures for Q4 2020 to Q3 2021 and Q4 2022 to Q3 2023. They are not counted, but they feed later ones.
 6. **Lennar was left out:** its homes under construction are not in the open SEC data, and purchases distort its growth.
 
@@ -102,6 +106,8 @@ It stands exactly on the bar: one flipped win and it falls below it. It uses NVR
 ## Timing
 
 The forecast is dated by the later of the Census release, KB Home's results and NVR's report before. **Average lead 27 days, middle 28, shortest 15.** Census dates are printed in the releases; the results dates are those of the 8-K filings in the SEC list.
+
+*Correction, 26 December 2026 (review): KB Home's revenue is dated by its results notice, but the value was taken from the quarterly or annual report filed later, and the notices were not opened. Counted from those reports, the lead is 12 days on average and 4 at the shortest.*
 
 | Quarter | Last signal in print | NVR's results | Days |
 |---|---|---|---|

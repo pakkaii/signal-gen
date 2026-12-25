@@ -1,0 +1,136 @@
+CENSUS re-read: 58 of 59 releases agree in completions, houses under construction and date. Others:
+   ('newresconst_202505', 'not readable this way', 0, 0)
+KB HOME rebuilt; quarters that differ from kbh.csv: []
+
+1. REBUILD. counted 19, left out 12: 2015Q2 2015Q3 2015Q4 2016Q2 2016Q3 2016Q4 2017Q2 2017Q3 2017Q4 2018Q2 2018Q3 2018Q4
+counted
+  MAIN                                           n=19 miss   7.33%
+  backlog only                                   n=19 miss   7.04% | reference  7.33%, reference closer in 12 of 19
+  last quarter                                   n=19 miss  15.08% | reference  7.33%, reference closer in 11 of 19
+  year ago                                       n=19 miss   8.96% | reference  7.33%, reference closer in 11 of 19
+  year ago x latest growth                       n=19 miss   7.09% | reference  7.33%, reference closer in 9 of 19
+  last quarter + last change                     n=19 miss  22.97% | reference  7.33%, reference closer in 14 of 19
+  average of last four                           n=19 miss   8.14% | reference  7.33%, reference closer in 10 of 19
+  same quarter, two years                        n=19 miss  10.31% | reference  7.33%, reference closer in 11 of 19
+last 8
+  MAIN                                           n= 8 miss   8.39%
+  backlog only                                   n= 8 miss   8.62% | reference  8.39%, reference closer in 6 of 8
+  last quarter                                   n= 8 miss  12.40% | reference  8.39%, reference closer in 4 of 8
+  year ago                                       n= 8 miss   9.48% | reference  8.39%, reference closer in 4 of 8
+  year ago x latest growth                       n= 8 miss   8.34% | reference  8.39%, reference closer in 4 of 8
+  last quarter + last change                     n= 8 miss  22.03% | reference  8.39%, reference closer in 6 of 8
+  average of last four                           n= 8 miss   8.70% | reference  8.39%, reference closer in 3 of 8
+  same quarter, two years                        n= 8 miss   9.15% | reference  8.39%, reference closer in 4 of 8
+2020 to 2023
+  MAIN                                           n=16 miss  10.24%
+  backlog only                                   n=16 miss  10.76% | reference 10.24%, reference closer in 10 of 16
+  last quarter                                   n=16 miss  10.60% | reference 10.24%, reference closer in 7 of 16
+  year ago                                       n=16 miss  13.13% | reference 10.24%, reference closer in 10 of 16
+  year ago x latest growth                       n=16 miss  10.07% | reference 10.24%, reference closer in 6 of 16
+  last quarter + last change                     n=16 miss  15.76% | reference 10.24%, reference closer in 12 of 16
+  average of last four                           n=16 miss  10.45% | reference 10.24%, reference closer in 12 of 16
+  same quarter, two years                        n=16 miss  12.06% | reference 10.24%, reference closer in 8 of 16
+largest difference from forecasts.csv, thousand dollars: (12.0, '2023Q3', '2 MAIN backlog + outside')
+lead days: average 27.1 shortest 15
+inputs not in print on the forecast date (KB opening stock filed later): []
+
+2. THE 12 QUARTERS LEFT OUT
+  side B2 on the 12                              n=12 miss   3.68%
+  year ago x latest growth on the 12             n=12 miss   2.93% | reference  3.68%, reference closer in 5 of 12
+  Upper limit: give our forecast the true price per home (nobody has it), so only the homes can be wrong
+  true price on the 12                           n=12 miss   3.03%
+  year ago x latest growth on the 12             n=12 miss   2.93% | reference  3.03%, reference closer in 6 of 12
+  31: main, true price on the 12                 n=31 miss   5.66%
+  31: year ago x latest growth                   n=31 miss   5.48% | reference  5.66%, reference closer in 15 of 31
+  Winning all 12 would give 21 of 31 = 67.7% (needs 70%). For caution the 12 would have to miss by 1.13% or less on average.
+  backlog prices filled in a straight line (hindsight) n=12 miss   3.42%
+  year ago x latest growth on the 12             n=12 miss   2.93% | reference  3.42%, reference closer in 5 of 12
+
+3. HARDER RIVALS NOBODY NAMED (scored after the fact; they can only lower a verdict)
+counted 19
+  our forecast                                   n=19 miss   7.33%
+  year ago x average growth, last 4 quarters     n=19 miss   8.75% | reference  7.33%, reference closer in 10 of 19
+  year ago x average growth, last 2 quarters     n=19 miss   7.20% | reference  7.33%, reference closer in 9 of 19
+  year ago x growth of the four-quarter total    n=19 miss   8.78% | reference  7.33%, reference closer in 10 of 19
+  last quarter x last year's step (= named rival) n=19 miss   7.09% | reference  7.33%, reference closer in 9 of 19
+  last quarter x average step of 2 years         n=18 miss   6.30% | reference  7.25%, reference closer in 8 of 18
+  year ago x half the latest growth              n=19 miss   6.80% | reference  7.33%, reference closer in 9 of 19
+last 8
+  our forecast                                   n= 8 miss   8.39%
+  year ago x average growth, last 4 quarters     n= 8 miss   9.99% | reference  8.39%, reference closer in 5 of 8
+  year ago x average growth, last 2 quarters     n= 8 miss   8.48% | reference  8.39%, reference closer in 4 of 8
+  year ago x growth of the four-quarter total    n= 8 miss   9.97% | reference  8.39%, reference closer in 5 of 8
+  last quarter x last year's step (= named rival) n= 8 miss   8.34% | reference  8.39%, reference closer in 4 of 8
+  last quarter x average step of 2 years         n= 8 miss   7.97% | reference  8.39%, reference closer in 5 of 8
+  year ago x half the latest growth              n= 8 miss   6.78% | reference  8.39%, reference closer in 3 of 8
+31 quarters, against side B2
+  our forecast                                   n=31 miss   6.13%
+  year ago x average growth, last 4 quarters     n=31 miss   6.68% | reference  6.13%, reference closer in 17 of 31
+  year ago x average growth, last 2 quarters     n=31 miss   5.64% | reference  6.13%, reference closer in 16 of 31
+  year ago x growth of the four-quarter total    n=31 miss   6.72% | reference  6.13%, reference closer in 18 of 31
+  last quarter x last year's step (= named rival) n=31 miss   5.48% | reference  6.13%, reference closer in 14 of 31
+  last quarter x average step of 2 years         n=30 miss   5.19% | reference  6.07%, reference closer in 14 of 30
+  year ago x half the latest growth              n=31 miss   5.82% | reference  6.13%, reference closer in 18 of 31
+2020 to 2023
+  our forecast                                   n=16 miss  10.24%
+  year ago x average growth, last 4 quarters     n=16 miss  13.30% | reference 10.24%, reference closer in 11 of 16
+  year ago x average growth, last 2 quarters     n=16 miss  11.84% | reference 10.24%, reference closer in 10 of 16
+  year ago x growth of the four-quarter total    n=16 miss  12.99% | reference 10.24%, reference closer in 10 of 16
+  last quarter x last year's step (= named rival) n=16 miss  10.07% | reference 10.24%, reference closer in 6 of 16
+  last quarter x average step of 2 years         n=16 miss   9.49% | reference 10.24%, reference closer in 8 of 16
+  year ago x half the latest growth              n=16 miss  10.35% | reference 10.24%, reference closer in 7 of 16
+
+4. ONE QUARTER REMOVED AT A TIME, and neighbours of the chosen numbers
+  leave one out: {'skip': 19, 'CAUTION': 0, 'WORTH': 0} | not skip: []
+  leave two out: 171 pairs, not skip: 8 ('2019Q1', '2019Q3', 'CAUTION', '6.66% against 7.71% (year ago x latest growth), won 9 of 17') ('2019Q1', '2025Q2', 'CAUTION', '6.89% against 7.73% (year ago x latest growth), won 9 of 17') ('2019Q1', '2025Q4', 'CAUTION', '6.71% against 7.84% (year ago x latest growth), won 9 of 17') ('2019Q1', '2026Q3', 'CAUTION', '6.50% against 7.75% (year ago x latest growth), won 9 of 17')
+  main                                     skip 7.33% against 7.09% (year ago x latest growth), won 9 of 19
+  backlog only                             skip 7.04% against 7.09% (year ago x latest growth), won 9 of 19
+  starting weight 0                        skip 7.03% against 7.09% (year ago x latest growth), won 9 of 19
+  starting weight 1                        skip 7.61% against 7.09% (year ago x latest growth), won 8 of 19
+  weight from 4 quarters on                skip 7.13% against 7.09% (year ago x latest growth), won 9 of 19
+  weight not limited                       skip 7.33% against 7.09% (year ago x latest growth), won 9 of 19
+  Census alone                             skip 6.88% against 7.09% (year ago x latest growth), won 9 of 19
+  KB Home alone                            skip 7.55% against 7.09% (year ago x latest growth), won 8 of 19
+  share: average of last two years         skip 7.13% against 7.09% (year ago x latest growth), won 9 of 19
+  price ratio of a year ago throughout     skip 7.12% against 7.09% (year ago x latest growth), won 9 of 19
+
+5. PRICE PER HOME (scored after the fact by the study)
+counted 19: backlog price x last ratio 0.98%
+  last quarter                                   1.41%, ours closer in 15 of 19
+  average of last four                           1.38%, ours closer in 14 of 19
+  average of last two                            1.24%, ours closer in 12 of 19
+  year ago                                       1.99%, ours closer in 14 of 19
+  year ago x average growth, last 4              2.09%, ours closer in 14 of 19
+  last quarter x last year's step                1.71%, ours closer in 14 of 19
+  last quarter, moved half way to backlog price  1.68%, ours closer in 15 of 19
+  backlog price itself                           2.80%, ours closer in 16 of 19
+last 8: backlog price x last ratio 1.15%
+  last quarter                                   1.64%, ours closer in 7 of 8
+  average of last four                           1.49%, ours closer in 5 of 8
+  average of last two                            1.45%, ours closer in 4 of 8
+  year ago                                       1.79%, ours closer in 5 of 8
+  year ago x average growth, last 4              2.31%, ours closer in 6 of 8
+  last quarter x last year's step                2.21%, ours closer in 7 of 8
+  last quarter, moved half way to backlog price  1.79%, ours closer in 6 of 8
+  backlog price itself                           3.37%, ours closer in 7 of 8
+2020 to 2023: backlog price x last ratio 0.80%
+  last quarter                                   1.70%, ours closer in 10 of 16
+  average of last four                           3.77%, ours closer in 14 of 16
+  average of last two                            2.48%, ours closer in 11 of 16
+  year ago                                       5.74%, ours closer in 14 of 16
+  year ago x average growth, last 4              4.96%, ours closer in 16 of 16
+  last quarter x last year's step                2.28%, ours closer in 11 of 16
+  last quarter, moved half way to backlog price  1.03%, ours closer in 9 of 16
+  backlog price itself                           2.95%, ours closer in 16 of 16
+  lost to the average of the last four in: 2018Q1 2019Q2 2024Q4 2025Q2 2025Q3
+
+6. SOURCES OPENED BY THE REVIEWER: 10 documents, figures typed from them, compared with nvr.csv
+  120 figures compared, 0 differ
+  2026Q2 = nine months less Q1 and Q3: 0.0 | 2025Q2 the same way: 0.0 | 2024Q2 + Q3 = year less Q1 and Q4: 0.0
+  homes roll forward 2014 to 2019, differences: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+7. KB HOME'S REVENUE: when is the value itself dated in the data used? (results notice, then the quarterly or annual report)
+  days from that report to NVR's results: average 12.4 shortest 4 [13, 13, 15, 13, 17, 10, 14, 4, 18, 18, 12, 4, 13, 13, 13, 5, 13, 14, 14]
+
+8. CENSUS FILES: the dates stored inside the 59 PDFs (made, last changed) lie 0 to 6 days before the printed release date; none is later
+   the harder rival on its own 18 quarters: step of two years 6.30%, named rival 6.96%, ours 7.25%
