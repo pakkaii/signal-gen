@@ -1,0 +1,56 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T19:57:10+00:00,www.tokyo-gas.co.jp,GET,https://www.tokyo-gas.co.jp/robots.txt,200,155,"Wed, 27 May 2026 03:26:24 GMT",
+2026-12-25T19:57:11+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/robots.txt,404,3000,,
+2026-12-25T19:57:11+00:00,www.tohogas.co.jp,GET,https://www.tohogas.co.jp/robots.txt,404,3000,"Fri, 04 Dec 2026 05:49:40 GMT",
+2026-12-25T19:57:13+00:00,www.shizuokagas.co.jp,GET,https://www.shizuokagas.co.jp/robots.txt,404,2422,"Wed, 09 Apr 2025 01:02:17 GMT",
+2026-12-25T19:57:13+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/robots.txt,200,72,"Fri, 25 Dec 2026 01:00:02 GMT",
+2026-12-25T19:57:24+00:00,www.tokyo-gas.co.jp,GET,https://www.tokyo-gas.co.jp/,200,64855,,data/tg_home.html
+2026-12-25T19:57:25+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/,200,31256,,data/og_home.html
+2026-12-25T19:57:26+00:00,www.tohogas.co.jp,GET,https://www.tohogas.co.jp/,404,3000,"Fri, 04 Dec 2026 05:49:40 GMT",
+2026-12-25T19:57:27+00:00,www.shizuokagas.co.jp,GET,https://www.shizuokagas.co.jp/,200,58632,"Fri, 25 Dec 2026 06:04:56 GMT",data/sz_home.html
+2026-12-25T19:57:35+00:00,www.tokyo-gas.co.jp,GET,https://www.tokyo-gas.co.jp/utility/attention/index.html,200,53595,,data/tg_terms.html
+2026-12-25T19:57:35+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/policy/,200,28700,,data/og_terms.html
+2026-12-25T19:57:37+00:00,www.shizuokagas.co.jp,GET,https://www.shizuokagas.co.jp/info/web.html,200,28594,"Fri, 25 Dec 2026 06:04:55 GMT",data/sz_terms.html
+2026-12-25T19:57:38+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/copyright.htm,200,17614,"Thu, 29 May 2025 01:52:16 GMT",data/cus_terms.html
+2026-12-25T19:57:45+00:00,www.tokyo-gas.co.jp,GET,https://www.tokyo-gas.co.jp/IR/index.html,200,63604,,data/tg_ir.html
+2026-12-25T19:57:46+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/,200,39527,,data/og_ir.html
+2026-12-25T19:57:46+00:00,ir.shizuokagas.co.jp,GET,https://ir.shizuokagas.co.jp/robots.txt,200,65,"Tue, 15 Dec 2026 01:17:02 GMT",data/sz_ir_robots.txt
+2026-12-25T19:57:50+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/kiyaku.htm,200,17286,"Tue, 03 Feb 2026 06:17:55 GMT",data/cus_kiyaku.html
+2026-12-25T19:57:55+00:00,www.tokyo-gas.co.jp,GET,https://www.tokyo-gas.co.jp/IR/library/document_j.html,200,86189,,data/tg_docs.html
+2026-12-25T19:57:57+00:00,ir.shizuokagas.co.jp,GET,https://ir.shizuokagas.co.jp/ja/ir/,200,37668,"Tue, 15 Dec 2026 01:10:12 GMT",data/sz_ir.html
+2026-12-25T19:58:06+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/kyotsu/rules.htm,200,18938,"Thu, 27 Mar 2025 02:16:59 GMT",data/cus_rules.html
+2026-12-25T19:58:07+00:00,www.tokyo-gas.co.jp,GET,https://www.tokyo-gas.co.jp/IR/library/earn_j.html,200,64936,,data/tg_earn.html
+2026-12-25T19:58:07+00:00,ir.shizuokagas.co.jp,GET,https://ir.shizuokagas.co.jp/ja/ir/Misc/Notice.html,200,24682,"Tue, 15 Dec 2026 01:30:04 GMT",data/sz_notice.html
+2026-12-25T19:58:08+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/,200,70793,,data/og_earn.html
+2026-12-25T19:58:18+00:00,ir.shizuokagas.co.jp,GET,https://ir.shizuokagas.co.jp/ja/ir/Library/Results.html,200,77547,"Tue, 15 Dec 2026 01:13:02 GMT",data/sz_results.html
+2026-12-25T19:58:28+00:00,ir.shizuokagas.co.jp,GET,https://ir.shizuokagas.co.jp/ja/ir/Library/Presentation.html,200,91971,"Tue, 15 Dec 2026 01:30:00 GMT",data/sz_pres.html
+2026-12-25T19:58:39+00:00,ir.shizuokagas.co.jp,GET,https://ir.shizuokagas.co.jp/ja/ir/Library/FactBook.html,200,22450,"Tue, 15 Dec 2026 01:30:00 GMT",data/sz_fact.html
+2026-12-25T19:58:56+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1302668_49777.html,200,24740,,data/og_idx_1302668.html
+2026-12-25T19:59:06+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1302672_49777.html,200,24716,,data/og_idx_1302672.html
+2026-12-25T19:59:16+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1302676_49777.html,200,24713,,data/og_idx_1302676.html
+2026-12-25T19:59:27+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1302680_49777.html,200,24745,,data/og_idx_1302680.html
+2026-12-25T19:59:37+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1302684_49777.html,200,24742,,data/og_idx_1302684.html
+2026-12-25T19:59:47+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1302689_49777.html,200,24763,,data/og_idx_1302689.html
+2026-12-25T19:59:57+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1302693_49777.html,200,24513,,data/og_idx_1302693.html
+2026-12-25T20:00:08+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1302697_49777.html,200,24811,,data/og_idx_1302697.html
+2026-12-25T20:00:18+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1306083_49777.html,200,25249,,data/og_idx_1306083.html
+2026-12-25T20:00:28+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1721407_49777.html,200,25641,,data/og_idx_1721407.html
+2026-12-25T20:00:38+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1778639_49777.html,200,25590,,data/og_idx_1778639.html
+2026-12-25T20:00:49+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1787662_49777.html,200,25590,,data/og_idx_1787662.html
+2026-12-25T20:01:02+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/__icsFiles/afieldfile/2015/07/30/150730_2_4.pdf,200,449675,"Thu, 20 Jan 2022 15:16:20 GMT",data/og/150730_2.pdf
+2026-12-25T20:01:13+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/__icsFiles/afieldfile/2018/07/31/20180731_2.pdf,200,284955,"Thu, 20 Jan 2022 15:16:20 GMT",data/og/180731_2.pdf
+2026-12-25T20:01:23+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/__icsFiles/afieldfile/2024/09/25/20240729_2.pdf,200,1017229,"Wed, 25 Sep 2024 05:21:54 GMT",data/og/240729_2.pdf
+2026-12-25T20:01:23+00:00,www.tokyo-gas.co.jp,GET,https://www.tokyo-gas.co.jp/IR/library/pdf/ktsn/190729presen.pdf,200,1449282,"Mon, 01 Nov 2021 05:58:35 GMT",data/tg/190729.pdf
+2026-12-25T20:01:25+00:00,ir.shizuokagas.co.jp,GET,https://ir.shizuokagas.co.jp/ja/ir/Library/Presentation/main/0/teaserItems1/01/linkList/0/link/19-1Q.pdf,200,591617,"Tue, 15 Dec 2026 13:19:59 GMT",data/sz/2019_1.pdf
+2026-12-25T20:01:35+00:00,ir.shizuokagas.co.jp,GET,https://ir.shizuokagas.co.jp/ja/ir/Library/Results/main/0/teaserItems1/15/linkList/5/link/2015_2.pdf,200,321168,"Wed, 16 Dec 2026 18:14:09 GMT",data/sz/t2015_2.pdf
+2026-12-25T20:02:08+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/toukei/latest/index.htm,200,13668,"Thu, 24 Dec 2026 23:30:36 GMT",data/cus_latest.html
+2026-12-25T20:02:19+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/toukei/shinbun/happyou.htm,200,164950,"Thu, 24 Dec 2026 23:30:36 GMT",data/cus_happyou.html
+2026-12-25T20:02:29+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/toukei/shinbun/trade-st/gaiyo2024_06.pdf,200,167555,"Wed, 17 Jul 2024 22:50:25 GMT",data/cus/gaiyo2024_06.pdf
+2026-12-25T20:02:39+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/toukei/shinbun/trade-st/2015/2015067.xml,404,196,,
+2026-12-25T20:02:50+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/toukei/shinbun/kako/happyou3.htm,200,97995,"Tue, 20 Feb 2024 22:50:22 GMT",data/cus_happyou3.html
+2026-12-25T20:03:05+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/toukei/suii/html/time.htm,200,16407,"Thu, 24 Dec 2026 23:30:37 GMT",data/cus_time.html
+2026-12-25T20:03:15+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/toukei/shinbun/trade-st/2024/2024067.xml,200,362295,"Wed, 12 Nov 2025 23:30:39 GMT",data/cus/2024067.xml
+2026-12-25T20:03:26+00:00,www.customs.go.jp,GET,https://www.customs.go.jp/toukei/suii/html/data/d61ma.csv,200,428383,"Thu, 24 Dec 2026 23:30:33 GMT",data/cus/d61ma.csv
+2026-12-25T20:04:02+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1302656_49777.html,200,23636,,data/og_idx_2011.html
+2026-12-25T20:04:12+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1302660_49777.html,200,24204,,data/og_idx_2012.html
+2026-12-25T20:04:22+00:00,www.daigasgroup.com,GET,https://www.daigasgroup.com/ir/library/earnings/1302664_49777.html,200,24709,,data/og_idx_2013.html

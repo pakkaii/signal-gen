@@ -1,0 +1,13 @@
+{
+ "written": "2026-12-26, before any reported figure of these companies was seen by the tester",
+ "rule": "Main company = the one whose own documents, in places we may use, print the yen effect of the price time lag for the most quarters outside 2020 to 2023. The lag effect is preferred to gross profit because the idea is about the lag itself.",
+ "counts_of_quarters_outside_2020_2023_ending_by_september_2026": {
+  "Osaka Gas (9532)": "38 at most: results slides for every quarter on its own site from April-June 2013 (27 up to December 2019, 11 from January 2024). Layout checked in 3 documents with every digit hidden; both the actual and a full-year forecast of the lag profit or loss are printed.",
+  "Shizuoka Gas (9543)": "about 15 for the lag (supplementary sheets from January-March 2019; calendar years). Results reports go back to 2004 but the one opened (digits hidden) names the lag without a yen amount.",
+  "Tokyo Gas (9531)": "14 (slides listed on its own site from April-June 2019)",
+  "Toho Gas (9533)": "11 (its own site answered with an outage page, not asked again; Quartr holds results only from April-June 2020)"
+ },
+ "chosen": "Osaka Gas (9532)",
+ "one_price_story": "All four follow the same national import price and the same rate rule, so they are one test. No other company will be used to rescue the verdict.",
+ "seen_beforehand_from_the_idea_agents": "Osaka Gas: a remark that oil 30 dollars dearer for a year cuts profit by 36bn yen with the lag and 6bn without. Toho Gas: April-June 2026 operating profit down 61%. Shizuoka Gas: lag cut first-half 2026 profit by 3.9bn yen, nine-month operating profit 10.8bn yen. No Osaka Gas lag amount."
+}
