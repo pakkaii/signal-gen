@@ -145,3 +145,192 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-25T13:45:46+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2020/news_200904.html,200,30574,,data/counts/2020-08.html
 2026-12-25T13:45:57+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2020/news_200806.html,200,30573,,data/counts/2020-07.html
 2026-12-25T13:46:07+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2020/news_200706_02.html,200,30582,,data/counts/2020-06.html
+2026-12-25T13:46:17+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2020/news_200604.html,200,30581,,data/counts/2020-05.html
+2026-12-25T13:46:27+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2020/news_200511.html,200,30581,,data/counts/2020-04.html
+2026-12-25T13:46:37+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/hosoku_26_03_fq.pdf,200,225205,"Mon, 29 Mar 2021 07:46:01 GMT",data/docs/hosoku_26_03_fq.pdf
+2026-12-25T13:46:48+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2020/news_200406.html,200,30584,,data/counts/2020-03.html
+2026-12-25T13:46:58+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_hosoku_26_03_fq.pdf,200,1147902,"Mon, 29 Mar 2021 07:45:42 GMT",data/docs/2q_hosoku_26_03_fq.pdf
+2026-12-25T13:47:08+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2019/news_200305.html,200,30584,,data/counts/2020-02.html
+2026-12-25T13:47:18+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/3q_hosoku_26_03_fq.pdf,200,226108,"Mon, 29 Mar 2021 07:45:41 GMT",data/docs/3q_hosoku_26_03_fq.pdf
+2026-12-25T13:47:28+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2019/news_200206.html,200,30582,,data/counts/2020-01.html
+2026-12-25T13:47:38+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_hosoku_26_03_fq.pdf,200,224557,"Mon, 29 Mar 2021 07:45:41 GMT",data/docs/4q_hosoku_26_03_fq.pdf
+2026-12-25T13:47:49+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2019/news_200109.html,200,30480,,data/counts/2019-12.html
+2026-12-25T13:47:59+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/hosoku_27_03_fq.pdf,200,228066,"Mon, 29 Mar 2021 07:46:01 GMT",data/docs/hosoku_27_03_fq.pdf
+2026-12-25T13:48:09+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2019/news_191205.html,200,30481,,data/counts/2019-11.html
+2026-12-25T13:48:19+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_hosoku_27_03_fq.pdf,200,1109603,"Mon, 29 Mar 2021 07:45:42 GMT",data/docs/2q_hosoku_27_03_fq.pdf
+2026-12-25T13:48:29+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2019/news_191107.html,200,30478,,data/counts/2019-10.html
+2026-12-25T13:48:40+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/3q_hosoku_27_03_fq.pdf,200,964847,"Mon, 29 Mar 2021 07:45:41 GMT",data/docs/3q_hosoku_27_03_fq.pdf
+2026-12-25T13:48:50+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2019/news_191004_01.html,200,30480,,data/counts/2019-09.html
+2026-12-25T13:49:00+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_hosoku_27_03_fq.pdf,200,710847,"Mon, 29 Mar 2021 07:45:41 GMT",data/docs/4q_hosoku_27_03_fq.pdf
+2026-12-25T13:49:10+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2019/news_190905.html,200,30467,,data/counts/2019-08.html
+2026-12-25T13:49:20+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/hosoku_28_03_fq.pdf,200,287025,"Mon, 29 Mar 2021 07:46:01 GMT",data/docs/hosoku_28_03_fq.pdf
+2026-12-25T13:49:30+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2019/news_190806.html,200,30469,,data/counts/2019-07.html
+2026-12-25T13:49:41+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_hosoku_28_03_fq.pdf,200,700090,"Mon, 29 Mar 2021 07:45:42 GMT",data/docs/2q_hosoku_28_03_fq.pdf
+2026-12-25T13:49:51+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2019/news_190704.html,200,30452,,data/counts/2019-06.html
+2026-12-25T13:50:01+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/3q_hosoku_28_03_fq.pdf,200,746924,"Mon, 29 Mar 2021 07:45:41 GMT",data/docs/3q_hosoku_28_03_fq.pdf
+2026-12-25T13:50:11+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2019/news_190606.html,200,30452,,data/counts/2019-05.html
+2026-12-25T13:50:21+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_hosoku_28_03_fq.pdf,200,286562,"Mon, 29 Mar 2021 07:46:04 GMT",data/docs/4q_hosoku_28_03_fq.pdf
+2026-12-25T13:50:31+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2019/news_190510.html,200,30453,,data/counts/2019-04.html
+2026-12-25T13:50:42+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/hosoku_29_03_fq.pdf,200,715491,"Mon, 29 Mar 2021 07:46:01 GMT",data/docs/hosoku_29_03_fq.pdf
+2026-12-25T13:50:52+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2019/news_190404.html,200,30168,,data/counts/2019-03.html
+2026-12-25T13:51:02+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_hosoku_29_03_fq.pdf,200,606644,"Mon, 29 Mar 2021 07:45:42 GMT",data/docs/2q_hosoku_29_03_fq.pdf
+2026-12-25T13:51:12+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/2018/news_190306.html,200,30168,,data/counts/2019-02.html
+2026-12-25T13:51:22+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/3q_hosoku_29_03_fq.pdf,200,575736,"Mon, 29 Mar 2021 07:45:41 GMT",data/docs/3q_hosoku_29_03_fq.pdf
+2026-12-25T13:51:33+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h30/h30_99_01news.html,200,4079,,data/counts/2019-01.html
+2026-12-25T13:51:43+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_hosoku_29_03_fq.pdf,200,476360,"Mon, 29 Mar 2021 07:46:04 GMT",data/docs/4q_hosoku_29_03_fq.pdf
+2026-12-25T13:51:53+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h30/h30_89_01news.html,200,4081,,data/counts/2018-12.html
+2026-12-25T13:52:03+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/hosoku_30_03_fq.pdf,200,674505,"Mon, 29 Mar 2021 07:46:01 GMT",data/docs/hosoku_30_03_fq.pdf
+2026-12-25T13:52:13+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h30/h30_82_01news.html,200,4081,,data/counts/2018-11.html
+2026-12-25T13:52:24+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_hosoku_2018_03_fq.pdf,200,274347,"Mon, 29 Mar 2021 07:45:42 GMT",data/docs/2q_hosoku_2018_03_fq.pdf
+2026-12-25T13:52:34+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h30/h30_70_01news.html,200,4079,,data/counts/2018-10.html
+2026-12-25T13:52:44+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/3q_hosoku_2018_03_fq.pdf,200,274381,"Mon, 29 Mar 2021 07:46:06 GMT",data/docs/3q_hosoku_2018_03_fq.pdf
+2026-12-25T13:52:54+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h30/h30_60_01news.html,200,4073,,data/counts/2018-09.html
+2026-12-25T13:53:04+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_hosoku_2018_03_fq.pdf,200,478404,"Mon, 29 Mar 2021 07:46:05 GMT",data/docs/4q_hosoku_2018_03_fq.pdf
+2026-12-25T13:53:15+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h30/h30_43_01news.html,200,5517,,data/counts/2018-08.html
+2026-12-25T13:53:25+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/hosoku_31_03_fq_01.pdf,200,566474,"Mon, 29 Mar 2021 07:46:01 GMT",data/docs/hosoku_31_03_fq_01.pdf
+2026-12-25T13:53:35+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h30/h30_36_01news.html,200,5517,,data/counts/2018-07.html
+2026-12-25T13:53:45+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_hosoku_2019_03_fq.pdf,200,844069,"Mon, 29 Mar 2021 07:45:42 GMT",data/docs/2q_hosoku_2019_03_fq.pdf
+2026-12-25T13:53:55+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h30/h30_28_01news.html,200,5517,,data/counts/2018-06.html
+2026-12-25T13:54:05+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/3q_hosoku_2019_03_fq.pdf,200,335633,"Mon, 29 Mar 2021 07:45:43 GMT",data/docs/3q_hosoku_2019_03_fq.pdf
+2026-12-25T13:54:16+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h30/h30_18_01news.html,200,5517,,data/counts/2018-05.html
+2026-12-25T13:54:26+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_hosoku_2019_03_fq.pdf,200,308553,"Mon, 29 Mar 2021 07:46:05 GMT",data/docs/4q_hosoku_2019_03_fq.pdf
+2026-12-25T13:54:36+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h30/h30_11_01news.html,200,5516,,data/counts/2018-04.html
+2026-12-25T13:54:46+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/hosoku_2020_03_fq.pdf,200,701348,"Tue, 02 Aug 2022 07:04:34 GMT",data/docs/hosoku_2020_03_fq.pdf
+2026-12-25T13:54:56+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h30/h30_04_01news.html,200,4993,,data/counts/2018-03.html
+2026-12-25T13:55:06+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_hosoku_2020_03_fq.pdf,200,383218,"Tue, 02 Aug 2022 06:56:21 GMT",data/docs/2q_hosoku_2020_03_fq.pdf
+2026-12-25T13:55:16+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h29/h29_131_01news.html,200,3929,,data/counts/2018-02.html
+2026-12-25T13:55:27+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/3q_hosoku_2020_03_fq.pdf,200,684135,"Tue, 02 Aug 2022 06:43:13 GMT",data/docs/3q_hosoku_2020_03_fq.pdf
+2026-12-25T13:55:37+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h29/h29_123_01news.html,200,4993,,data/counts/2018-01.html
+2026-12-25T13:55:47+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_hosoku_2020_03_fq.pdf,200,321527,"Tue, 02 Aug 2022 06:39:54 GMT",data/docs/4q_hosoku_2020_03_fq.pdf
+2026-12-25T13:55:57+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h29/h29_105_01news.html,200,5001,,data/counts/2017-12.html
+2026-12-25T13:56:07+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/hosoku_2021_03_fq.pdf,200,361751,"Tue, 02 Aug 2022 06:36:01 GMT",data/docs/hosoku_2021_03_fq.pdf
+2026-12-25T13:56:17+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h29/h29_94_01news.html,200,5001,,data/counts/2017-11.html
+2026-12-25T13:56:28+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_hosoku_2021_03_fq.pdf,200,356146,"Tue, 02 Aug 2022 06:30:58 GMT",data/docs/2q_hosoku_2021_03_fq.pdf
+2026-12-25T13:56:38+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h29/h29_84_01news.html,200,4999,,data/counts/2017-10.html
+2026-12-25T13:56:48+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/3q_hosoku_2021_03_fq.pdf,200,363036,"Tue, 02 Aug 2022 06:25:52 GMT",data/docs/3q_hosoku_2021_03_fq.pdf
+2026-12-25T13:56:58+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h29/h29_73_01news.html,200,4992,,data/counts/2017-09.html
+2026-12-25T13:57:08+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_hosoku_2021_03_fq.pdf,200,671714,"Tue, 02 Aug 2022 06:21:17 GMT",data/docs/4q_hosoku_2021_03_fq.pdf
+2026-12-25T13:57:19+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h29/h29_56_01news.html,200,4991,,data/counts/2017-08.html
+2026-12-25T13:57:29+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/1q_hosoku_2022_03.pdf,200,626317,"Tue, 02 Aug 2022 06:09:39 GMT",data/docs/1q_hosoku_2022_03.pdf
+2026-12-25T13:57:39+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h29/h29_48_01news.html,200,4992,,data/counts/2017-07.html
+2026-12-25T13:57:49+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_hosoku_2022_03.pdf,200,636313,"Tue, 02 Aug 2022 06:05:04 GMT",data/docs/2q_hosoku_2022_03.pdf
+2026-12-25T13:57:59+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h29/h29_34_01news.html,200,4991,,data/counts/2017-06.html
+2026-12-25T13:58:09+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/3q_hosoku_2022_03.pdf,200,637338,"Tue, 02 Aug 2022 05:58:28 GMT",data/docs/3q_hosoku_2022_03.pdf
+2026-12-25T13:58:20+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h29/h29_21_01news.html,200,4992,,data/counts/2017-05.html
+2026-12-25T13:58:30+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_hosoku_2022_03.pdf,200,615161,"Fri, 29 Jul 2022 00:53:47 GMT",data/docs/4q_hosoku_2022_03.pdf
+2026-12-25T13:58:40+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h29/h29_13_01news.html,200,4991,,data/counts/2017-04.html
+2026-12-25T13:58:50+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/1q_hosoku_2023_03.pdf,200,604776,"Mon, 08 Aug 2022 06:02:40 GMT",data/docs/1q_hosoku_2023_03.pdf
+2026-12-25T13:59:00+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h29/h29_03_01news.html,200,4997,,data/counts/2017-03.html
+2026-12-25T13:59:11+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_hosoku_2023_03.pdf,200,600671,"Mon, 07 Nov 2022 06:02:00 GMT",data/docs/2q_hosoku_2023_03.pdf
+2026-12-25T13:59:21+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h28/h28_120_01news.html,200,4996,,data/counts/2017-02.html
+2026-12-25T13:59:31+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/3q_hosoku_2023_03.pdf,200,610010,"Mon, 06 Feb 2023 05:02:28 GMT",data/docs/3q_hosoku_2023_03.pdf
+2026-12-25T13:59:41+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h28/h28_110_01news.html,200,4997,,data/counts/2017-01.html
+2026-12-25T13:59:51+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_hosoku_2023_03.pdf,200,595066,"Wed, 10 May 2023 05:17:28 GMT",data/docs/4q_hosoku_2023_03.pdf
+2026-12-25T14:00:01+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h28/h28_95_01news.html,200,5002,,data/counts/2016-12.html
+2026-12-25T14:00:12+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/1q_hosoku_2024_03.pdf,200,578783,"Thu, 03 Aug 2023 04:35:58 GMT",data/docs/1q_hosoku_2024_03.pdf
+2026-12-25T14:00:22+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h28/h28_89_01news.html,200,5002,,data/counts/2016-11.html
+2026-12-25T14:00:32+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_hosoku_2024_03.pdf,200,598202,"Wed, 01 Nov 2023 04:24:42 GMT",data/docs/2q_hosoku_2024_03.pdf
+2026-12-25T14:00:42+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h28/h28_81_01news.html,200,5000,,data/counts/2016-10.html
+2026-12-25T14:00:52+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/3q_hosoku_2024_03.pdf,200,591372,"Mon, 05 Feb 2024 04:50:27 GMT",data/docs/3q_hosoku_2024_03.pdf
+2026-12-25T14:01:02+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h28/h28_74_01news.html,200,4994,,data/counts/2016-09.html
+2026-12-25T14:01:13+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_hosoku_2024_03.pdf,200,611387,"Wed, 08 May 2024 05:28:04 GMT",data/docs/4q_hosoku_2024_03.pdf
+2026-12-25T14:01:23+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h28/h28_61_01news.html,200,4992,,data/counts/2016-08.html
+2026-12-25T14:01:33+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_setsumei_2025_03.pdf,200,2726515,"Mon, 03 Feb 2025 08:27:44 GMT",data/docs/2q_setsumei_2025_03.pdf
+2026-12-25T14:01:44+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h28/h28_49_01news.html,200,4991,,data/counts/2016-07.html
+2026-12-25T14:01:54+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_setsumei_2025_03.pdf,200,2460153,"Thu, 01 May 2025 07:06:52 GMT",data/docs/4q_setsumei_2025_03.pdf
+2026-12-25T14:02:04+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h28/h28_44_01news.html,200,4991,,data/counts/2016-06.html
+2026-12-25T14:02:14+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/1q_setsumei_2026_03.pdf,200,753279,"Wed, 30 Jul 2025 05:28:01 GMT",data/docs/1q_setsumei_2026_03.pdf
+2026-12-25T14:02:24+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h28/h28_27_01news.html,200,4991,,data/counts/2016-05.html
+2026-12-25T14:02:35+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_setsumei_2026_03.pdf,200,1025739,"Thu, 30 Oct 2025 06:21:13 GMT",data/docs/2q_setsumei_2026_03.pdf
+2026-12-25T14:02:45+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h28/h28_14_01news.html,200,4994,,data/counts/2016-04.html
+2026-12-25T14:02:55+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/4q_setsumei_2026_03.pdf,200,1057320,"Thu, 30 Apr 2026 10:37:50 GMT",data/docs/4q_setsumei_2026_03.pdf
+2026-12-25T14:03:05+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h28/h28_04_01news.html,200,4716,,data/counts/2016-03.html
+2026-12-25T14:03:15+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/1q_setsumei_2027_03.pdf,200,567153,"Mon, 03 Aug 2026 08:22:54 GMT",data/docs/1q_setsumei_2027_03.pdf
+2026-12-25T14:03:25+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h27/h27_109_01news.html,200,4716,,data/counts/2016-02.html
+2026-12-25T14:03:36+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/briefing/pdf/2q_setsumei_2027_03.pdf,200,770655,"Fri, 06 Nov 2026 04:49:19 GMT",data/docs/2q_setsumei_2027_03.pdf
+2026-12-25T14:03:46+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/information/,200,76,,data/site/irnews.html
+2026-12-25T14:03:56+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h27/h27_101_01news.html,200,4716,,data/counts/2016-01.html
+2026-12-25T14:04:06+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h27/h27_85_01news.html,200,4722,,data/counts/2015-12.html
+2026-12-25T14:04:16+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_202003.pdf,200,401165,"Tue, 02 Aug 2022 05:36:57 GMT",data/docs/4q_tansin_202003.pdf
+2026-12-25T14:04:27+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h27/h27_79_01news.html,200,4723,,data/counts/2015-11.html
+2026-12-25T14:04:37+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_202003.pdf,200,333265,"Tue, 02 Aug 2022 05:36:47 GMT",data/docs/3q_tansin_202003.pdf
+2026-12-25T14:04:47+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h27/h27_71_01news.html,200,4719,,data/counts/2015-10.html
+2026-12-25T14:04:57+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/2q_tansin_202003.pdf,200,359341,"Tue, 02 Aug 2022 05:36:37 GMT",data/docs/2q_tansin_202003.pdf
+2026-12-25T14:05:07+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h27/h27_57_01news.html,200,4713,,data/counts/2015-09.html
+2026-12-25T14:05:17+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/e_tansin_202003.pdf,200,388566,"Tue, 02 Aug 2022 05:36:27 GMT",data/docs/e_tansin_202003.pdf
+2026-12-25T14:05:28+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h27/h27_46_01news.html,200,4712,,data/counts/2015-08.html
+2026-12-25T14:05:38+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_202103.pdf,200,409135,"Tue, 02 Aug 2022 05:18:00 GMT",data/docs/4q_tansin_202103.pdf
+2026-12-25T14:05:48+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h27/h27_38_01news.html,200,4710,,data/counts/2015-07.html
+2026-12-25T14:05:58+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_202103.pdf,200,324198,"Tue, 02 Aug 2022 05:17:45 GMT",data/docs/3q_tansin_202103.pdf
+2026-12-25T14:06:08+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h27/h27_25_01news.html,200,4710,,data/counts/2015-06.html
+2026-12-25T14:06:18+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/2q_tansin_202103.pdf,200,323577,"Tue, 02 Aug 2022 05:17:26 GMT",data/docs/2q_tansin_202103.pdf
+2026-12-25T14:06:28+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h27/h27_19_01news.html,200,4710,,data/counts/2015-05.html
+2026-12-25T14:06:39+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/e_tansin_202103.pdf,200,318853,"Tue, 02 Aug 2022 05:17:07 GMT",data/docs/e_tansin_202103.pdf
+2026-12-25T14:06:49+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h27/h27_09_01news.html,200,4722,,data/counts/2015-04.html
+2026-12-25T14:06:59+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_2022_03.pdf,200,426949,"Fri, 29 Jul 2022 00:52:50 GMT",data/docs/4q_tansin_2022_03.pdf
+2026-12-25T14:07:09+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h27/h27_02_01news.html,200,5018,,data/counts/2015-03.html
+2026-12-25T14:07:19+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_2022_03.pdf,200,351966,"Tue, 02 Aug 2022 05:15:16 GMT",data/docs/3q_tansin_2022_03.pdf
+2026-12-25T14:07:30+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h26/h26_90_01news.html,200,5018,,data/counts/2015-02.html
+2026-12-25T14:07:40+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/2q_tansin_2022_03.pdf,200,354608,"Tue, 02 Aug 2022 05:15:04 GMT",data/docs/2q_tansin_2022_03.pdf
+2026-12-25T14:07:50+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h26/h26_84_01news.html,200,5018,,data/counts/2015-01.html
+2026-12-25T14:08:00+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/1q_tansin_2022_03.pdf,200,311198,"Tue, 02 Aug 2022 05:14:48 GMT",data/docs/1q_tansin_2022_03.pdf
+2026-12-25T14:08:10+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h26/h26_74_01news.html,200,5024,,data/counts/2014-12.html
+2026-12-25T14:08:20+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_2023_03.pdf,200,389394,"Wed, 10 May 2023 05:25:23 GMT",data/docs/4q_tansin_2023_03.pdf
+2026-12-25T14:08:31+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h26/h26_69_01news.html,200,5024,,data/counts/2014-11.html
+2026-12-25T14:08:41+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_2023_03.pdf,200,306762,"Mon, 06 Feb 2023 05:00:44 GMT",data/docs/3q_tansin_2023_03.pdf
+2026-12-25T14:08:51+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h26/h26_57_01news.html,200,5024,,data/counts/2014-10.html
+2026-12-25T14:09:01+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/2q_tansin_2023_03.pdf,200,312549,"Mon, 07 Nov 2022 06:02:00 GMT",data/docs/2q_tansin_2023_03.pdf
+2026-12-25T14:09:11+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h26/h26_45_01news.html,200,5017,,data/counts/2014-09.html
+2026-12-25T14:09:22+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_2024_03.pdf,200,399181,"Wed, 08 May 2024 05:28:04 GMT",data/docs/4q_tansin_2024_03.pdf
+2026-12-25T14:09:32+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h26/h26_37_01news.html,200,5015,,data/counts/2014-08.html
+2026-12-25T14:09:42+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_2024_03.pdf,200,308042,"Mon, 05 Feb 2024 04:43:14 GMT",data/docs/3q_tansin_2024_03.pdf
+2026-12-25T14:09:53+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h26/h26_35_01news.html,200,5019,,data/counts/2014-07.html
+2026-12-25T14:10:03+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/2q_tansin_2024_03.pdf,200,308183,"Wed, 01 Nov 2023 04:23:07 GMT",data/docs/2q_tansin_2024_03.pdf
+2026-12-25T14:10:13+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h26/h26_28_01news.html,200,5019,,data/counts/2014-06.html
+2026-12-25T14:10:23+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/1q_tansin_2024_03.pdf,200,300653,"Thu, 03 Aug 2023 04:23:57 GMT",data/docs/1q_tansin_2024_03.pdf
+2026-12-25T14:10:33+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h26/h26_19_01news.html,200,5017,,data/counts/2014-05.html
+2026-12-25T14:10:44+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_2025_03.pdf,200,421408,"Thu, 01 May 2025 04:41:54 GMT",data/docs/4q_tansin_2025_03.pdf
+2026-12-25T14:10:54+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h26/h26_08_01news.html,200,5017,,data/counts/2014-04.html
+2026-12-25T14:11:04+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_2025_03.pdf,200,375512,"Mon, 03 Feb 2025 04:58:45 GMT",data/docs/3q_tansin_2025_03.pdf
+2026-12-25T14:11:14+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h26/h26_04_01news.html,200,5023,,data/counts/2014-03.html
+2026-12-25T14:11:24+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/1q_tansin_2025_03.pdf,200,360827,"Thu, 01 Aug 2024 05:14:48 GMT",data/docs/1q_tansin_2025_03.pdf
+2026-12-25T14:11:35+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h25/h25_85_01news.html,200,6041,,data/counts/2014-02.html
+2026-12-25T14:11:45+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_2026_03.pdf,200,405078,"Thu, 30 Apr 2026 06:41:33 GMT",data/docs/4q_tansin_2026_03.pdf
+2026-12-25T14:11:55+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h25/h25_78_01news.html,200,6041,,data/counts/2014-01.html
+2026-12-25T14:12:05+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_2026_03.pdf,200,353687,"Mon, 02 Feb 2026 04:43:23 GMT",data/docs/3q_tansin_2026_03.pdf
+2026-12-25T14:12:15+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h25/h25_66_01news.html,200,6047,,data/counts/2013-12.html
+2026-12-25T14:12:25+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/2q_tansin_2026_03.pdf,200,315994,"Thu, 30 Oct 2025 06:21:13 GMT",data/docs/2q_tansin_2026_03.pdf
+2026-12-25T14:12:36+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h25/h25_60_01news.html,200,6048,,data/counts/2013-11.html
+2026-12-25T14:12:46+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/1q_tansin_2026_03.pdf,200,338010,"Wed, 30 Jul 2025 05:26:01 GMT",data/docs/1q_tansin_2026_03.pdf
+2026-12-25T14:12:56+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h25/h25_57_01news.html,200,6047,,data/counts/2013-10.html
+2026-12-25T14:13:06+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_201403.pdf,200,810025,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/4q_tansin_201403.pdf
+2026-12-25T14:13:16+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h25/h25_53_01news.html,200,6041,,data/counts/2013-09.html
+2026-12-25T14:13:26+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_201403.pdf,200,392647,"Mon, 29 Mar 2021 07:46:41 GMT",data/docs/3q_tansin_201403.pdf
+2026-12-25T14:13:37+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h25/h25_44_01news.html,200,6038,,data/counts/2013-08.html
+2026-12-25T14:13:47+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/2q_tansin_201403.pdf,200,396683,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/2q_tansin_201403.pdf
+2026-12-25T14:13:57+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h25/h25_38_01news.html,200,6039,,data/counts/2013-07.html
+2026-12-25T14:14:07+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/e_tansin_201403.pdf,200,380653,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/e_tansin_201403.pdf
+2026-12-25T14:14:18+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h25/h25_28_01news.html,200,6038,,data/counts/2013-06.html
+2026-12-25T14:14:28+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_201503.pdf,200,862216,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/4q_tansin_201503.pdf
+2026-12-25T14:14:38+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h25/h25_17_01news.html,200,6038,,data/counts/2013-05.html
+2026-12-25T14:14:48+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_201503.pdf,200,444157,"Mon, 29 Mar 2021 07:46:41 GMT",data/docs/3q_tansin_201503.pdf
+2026-12-25T14:14:58+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/news/h25/h25_11_01news.html,200,6039,,data/counts/2013-04.html
+2026-12-25T14:15:08+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/2q_tansin_201503.pdf,200,447647,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/2q_tansin_201503.pdf
+2026-12-25T14:15:19+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/e_tansin_201503.pdf,200,396663,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/e_tansin_201503.pdf
+2026-12-25T14:15:29+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_201603_revised.pdf,200,804963,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/4q_tansin_201603_revised.pdf
+2026-12-25T14:15:39+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_201603.pdf,200,425807,"Mon, 29 Mar 2021 07:46:41 GMT",data/docs/3q_tansin_201603.pdf
+2026-12-25T14:15:49+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/2q_tansin_201603.pdf,200,436950,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/2q_tansin_201603.pdf
+2026-12-25T14:15:59+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/e_tansin_201603.pdf,200,397598,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/e_tansin_201603.pdf
+2026-12-25T14:16:10+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_201703.pdf,200,564548,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/4q_tansin_201703.pdf
+2026-12-25T14:16:20+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_201703.pdf,200,404310,"Mon, 29 Mar 2021 07:46:41 GMT",data/docs/3q_tansin_201703.pdf
+2026-12-25T14:16:30+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/2q_tansin_201703.pdf,200,403670,"Mon, 29 Mar 2021 07:46:41 GMT",data/docs/2q_tansin_201703.pdf
+2026-12-25T14:16:40+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/e_tansin_201703.pdf,200,390718,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/e_tansin_201703.pdf
+2026-12-25T14:16:50+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_201803.pdf,200,551593,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/4q_tansin_201803.pdf
+2026-12-25T14:17:00+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_201803.pdf,200,410954,"Mon, 29 Mar 2021 07:46:41 GMT",data/docs/3q_tansin_201803.pdf
+2026-12-25T14:17:11+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/2q_tansin_201803.pdf,200,429342,"Mon, 29 Mar 2021 07:46:41 GMT",data/docs/2q_tansin_201803.pdf
+2026-12-25T14:17:21+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/e_tansin_201803.pdf,200,430617,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/e_tansin_201803.pdf
+2026-12-25T14:17:31+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/4q_tansin_201903.pdf,200,552844,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/4q_tansin_201903.pdf
+2026-12-25T14:17:41+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/3q_tansin_201903.pdf,200,417084,"Mon, 29 Mar 2021 07:46:41 GMT",data/docs/3q_tansin_201903.pdf
+2026-12-25T14:17:51+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/2q_tansin_201903.pdf,200,433061,"Mon, 29 Mar 2021 07:46:41 GMT",data/docs/2q_tansin_201903.pdf
+2026-12-25T14:18:02+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/e_tansin_201903_01.pdf,200,468972,"Mon, 29 Mar 2021 07:46:40 GMT",data/docs/e_tansin_201903_01.pdf
+2026-12-25T14:18:12+00:00,www.yamato-hd.co.jp,GET,https://www.yamato-hd.co.jp/investors/library/results/pdf/1q_tansin_2027_03.pdf,200,335949,"Mon, 03 Aug 2026 04:25:59 GMT",data/docs/1q_tansin_2027_03.pdf
