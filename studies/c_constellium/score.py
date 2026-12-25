@@ -82,6 +82,8 @@ def main(q, use_duty=True, shift=0):
         return None
     t = float(CO[last]["shipments_kt"]) / 3          # thousand tonnes a month
     n = stock_months(last)
+    if n is None:                                     # 2013: no balance sheet for the quarter before
+        return None
     fday = end(q) + dt.timedelta(7)
     u = ([s for d, s in US if d <= fday] or [US[0][1]])[-1]
     out, c_us, c_eu = 0.0, None, None

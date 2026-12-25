@@ -1,0 +1,5 @@
+{
+ "1": {"when": "after the figures were collected, before the first score", "what": "score.py: a quarter without any earlier balance sheet returns no main forecast instead of stopping with an error. It touches only the quarters of 2013, which only feed side version S3.", "effect_on_main": "none"},
+ "2": {"when": "same", "what": "Fact found: the annual reports for 2015 and later have no quarterly table, so the quarters of January 2015 to September 2015 are not available and the group 'shown apart' (January 2015 to September 2016) is empty. Four values (October 2015 to September 2016) come from year-ago columns and serve only as history for the simple forecasts.", "effect_on_main": "none"},
+ "3": {"when": "same", "what": "Fact found: in the results for July to September 2025 the company corrected small errors in the line for some quarters of 2024 and 2025. First prints are used, as the frozen rule says.", "effect_on_main": "none"}
+}
