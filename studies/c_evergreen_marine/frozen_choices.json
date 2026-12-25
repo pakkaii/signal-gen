@@ -1,0 +1,54 @@
+{
+ "written": "26 December 2026, before any quarterly figures were put in a table and before any forecast was worked out. What had been seen is listed at the end.",
+ "figure": "Quarterly consolidated gross margin, percent = 100 x (1 - operating costs / operating revenue), both as FIRST printed in that quarter's own report. Rounded to nothing: worked out from NT$ thousand. Fourth quarter = the year's report less the nine-month columns of the third-quarter report, each as first printed. The small line for unrealised profit with associates, where printed, is left out.",
+ "companies": {"evergreen": "main company, decides the verdict", "wan_hai": "side company, scored alone", "yang_ming": "side company, scored alone; fewer than 12 countable quarters expected", "note": "the three share one freight cycle: all three together count as about one test and never change the verdict"},
+ "revenue_stand_in": "The three monthly revenue notices (due by the 10th of the next month) are on a barred site, so the quarter's reported revenue is used as their sum. This is the main session's design decision, not an owner's ruling. A few quarters are checked against monthly figures where a permitted page shows them.",
+ "main_formula": {
+  "words": "Last quarter's operating costs, held in US dollars, with the fuel part moved by the oil price, over this quarter's known revenue in US dollars.",
+  "sum": "margin = 100 x (1 - C[q-1]/X[q-1] x (1 + s x (P[q]/P[q-1] - 1)) / (R[q]/X[q]))",
+  "C": "operating costs of last quarter, NT$, first print",
+  "R": "revenue of this quarter, NT$",
+  "X": "Taiwan dollars per US dollar, average of the daily Federal Reserve H.10 noon rates in the calendar quarter",
+  "P": "World Bank 'Crude oil, average', US$ a barrel, average of three months ending one month before the quarter ends (Q1: December, January, February), because fuel sits in the tanks",
+  "s": "share of fuel in operating costs, latest one in print on the forecast date (see fuel_share)"
+ },
+ "why_this_main_form": "Freight and nearly all ship costs (fuel, foreign ports, charters, ships owned by dollar subsidiaries) are priced in dollars or other foreign money. A move of the Taiwan dollar already sits in the known revenue, so leaving last quarter's costs in Taiwan dollars would forecast a false margin move. Staff cost was about 4% of all costs in the first quarter of 2014, so treating all costs as foreign is close. Fuel is the one large cost with a public price. Volume is left out of the main form because no monthly box count is in print and revenue mixes boxes with freight rates; it is tried in a side version and as a rival. No number is fitted.",
+ "fuel_share": {
+  "rule": "One series for all three companies. From 13 May 2020: Evergreen's own investor slides, 'Fuel Cost' as percent of operating cost, latest printed (quarter or longest period on the newest deck: the longest period is used). Before the first such slide Evergreen printed no fuel share in any document we can read (its accounts split costs only into staff, depreciation and other). Stand-in until then: Orient Overseas (0316 Hong Kong), another container line, bunker costs / total operating costs of the last full year in its latest annual report, printed about 1 April each year.",
+  "limit": "a yearly share, not rescaled to last quarter"
+ },
+ "side_versions_at_most_three": {
+  "S1_fuel_only": "the main sum in Taiwan dollars: no currency step",
+  "S2_dollar_only": "the main sum without the fuel step (s = 0)",
+  "S3_volume": "main costs x (R_usd[q]/R_usd[q-1])^b, b = slope through zero of log(actual dollar costs / main cost forecast) on log(dollar revenue change), fitted on all earlier quarters whose report was in print, at least 4"
+ },
+ "side_versions_cannot_change_the_verdict": true,
+ "simple_forecasts": {
+  "last_quarter": "margin of the latest reported quarter",
+  "year_ago": "same quarter a year ago",
+  "last_plus_change": "last quarter plus its change on the quarter before",
+  "obvious": "last quarter's costs in Taiwan dollars, unchanged, over the known revenue",
+  "part_moving": "costs moving partly with revenue: C[q-1] x (R[q]/R[q-1])^b in Taiwan dollars, b = slope through zero of log cost change on log revenue change over all earlier quarters in print, at least 4",
+  "company_number": "any margin, gross profit or operating profit for the quarter given by the company before the forecast date (guidance, or the one-month profit the exchange can demand after a share price jump). Compared where it exists; where it is closer it replaces the rival in a second count."
+ },
+ "hardest_simple_forecast": "the one with the smallest average miss on Evergreen's counted quarters among those that exist for all of them. The same rival is not forced on the other companies: each gets its own hardest.",
+ "miss": "distance in percentage points", "win": "our miss is smaller than the rival's",
+ "direction": "count of right directions against last quarter, for information only",
+ "forecast_date": "the 11th of the month after the quarter ends (revenue notices are due by the 10th). Inputs then in print: last quarter's report (due mid-May, mid-August, mid-November, end of March), oil price to the month before, daily exchange rates to the quarter's end (weekly release, Mondays).",
+ "lead": "days from the forecast date to the date of the auditor's report or board approval printed in the quarter's report; the public date is that day or later",
+ "missing_data": "no forecast if an input is missing; nothing is filled in. Quarters printed only as a year-ago column may be used as the history of rivals and slopes, never as a scored figure or as last quarter's cost.",
+ "counted": "quarters outside 2020 to 2023 whose own report and last quarter's own report are both read. Evergreen: April to June 2014 up to July to September 2026 (first report read in the archive is January to March 2014). Wan Hai: from April to June 2019. Yang Ming: from January to March 2024.",
+ "excluded": {"2019Q1": "new lease rules (IFRS 16) started on 1 January 2019 and move charter costs out of operating costs into interest; last quarter's costs are on the old basis. Known beforehand. Shown with it as an extra line.", "2020 to 2023": "scored for information only", "other breaks": "a purchase or new cost line announced in the reports is noted, not removed"},
+ "flagged": "quarters for which the company had to publish a month's profit before the forecast date: score shown with and without them, as far as permitted pages show them",
+ "verdict_bar": "On Evergreen's counted quarters against the hardest simple forecast: at least 12, at least 70% won, at least 5 of the last 8 won and a smaller average miss = worth building. At least 10% smaller miss and at least half won = build with caution. Otherwise skip.",
+ "extra_checks_fixed_now": ["2014 to 2019 and 2024 on apart", "last 8", "without all quarters seen in any form", "with 2019Q1", "leave out each quarter in turn", "2020 to 2023", "by quarter of the year", "each step on its own: obvious, then fuel, then dollar"],
+ "seen_before_freezing": {
+  "from the task": "Wan Hai: Q1 2026 (23%), Q1 2025 (29%), first half 2026 (27%), Q3 2026 (about 47.6%)",
+  "evergreen, single quarters": "Q1 2013 (-2.7%) and Q1 2014 (-0.5%) from the oldest report, read for the cost notes; Q1 2020 to Q2 2021 from slides",
+  "evergreen, half-years and years, on the slides read for the fuel share": "first half 2024 (28%), 2024 (38%), first half 2025 (26%), 2025 (24%), first half 2026 (19%); also 2021 to 2023 half-years and years. Single quarters of 2024 on were not seen",
+  "yang_ming": "first half 2025 (18.5%), nine months 2025 (17.7%), first half 2026 (12.9%), nine months 2026 (23.3%); hence Q3 2025 and Q3 2026",
+  "wan_hai, also": "2019 parent-only costs and revenue (about 5.7% margin); company level operating margins of 2020 to Q1 2021",
+  "blind": "Evergreen Q2 2014 to Q4 2019, and Q3 2026"
+ },
+ "seen_sets_for_the_scorer": {"evergreen": ["2024Q1","2024Q2","2024Q3","2024Q4","2025Q1","2025Q2","2025Q3","2025Q4","2026Q1","2026Q2"], "wan_hai": ["2019Q2","2019Q3","2019Q4","2025Q1","2026Q1","2026Q2","2026Q3"], "yang_ming": ["2025Q1","2025Q2","2025Q3","2026Q1","2026Q2","2026Q3"]}
+}
