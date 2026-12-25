@@ -1,0 +1,45 @@
+{
+ "written": "25 December 2026, before any revenue figure or booking count was opened. Layouts were read with every digit hidden (to_text.py mask, masked.py).",
+ "figure": "TravelSky's half-year aviation information technology (AIT) service revenue, RMB thousand, as first printed. Second half = full year less first half, both first printed.",
+ "definition_change": "The annual results of 27 March 2026 replaced the line by 'aviation information platform services' = AIT + 'data service income' + 'logistics business income' (its Note 1). Jul-Dec 2025 is NOT counted: its AIT revenue was never printed on its own, and the new line was unknown on the forecast date. Jan-Jun 2026 is forecast in the new line; its base is AIT + data service + logistics of Jan-Jun 2025, all printed on 21 August 2025, with the rule for adding them printed on 27 March 2026.",
+ "signal": "Total bookings processed (domestic + international on Chinese airlines + foreign and regional airlines) for the half, against the same half a year earlier.",
+ "access": {
+  "www.travelskyir.com": "No robots file (404). Disclaimer read: only a limit of liability, no limit on reading or copying. Its year pages list each monthly notice with a date.",
+  "media-travelsky.todayir.com": "All monthly PDFs sit here. Its robots file answered 403. The project treats that as closed until the owner rules, so no PDF was requested.",
+  "used_instead": "The same half-year count as printed in the company's results papers on HKEXnews (owner-reported permission). Those papers come out WITH the revenue. So the notice index proves that a June or December count was in print early, but not that its number was the same.",
+  "check": "Where HKEXnews also has an early notice with the June or December count (2020 to 2023) the two are compared.",
+  "cap_on_verdict": "Because of this, a result that meets the bar is recorded as 'build with caution' at most, until the monthly papers are read. A failure is a plain skip: with the same counts, permission would not change it."
+ },
+ "main_formula": "Revenue = same half last year x (total bookings this half / total bookings same half last year). That is, last year's revenue per booking, unchanged. Nothing fitted.",
+ "why_this_form": "The figure is seasonal, so the base is a year ago. The fee change of the last half is NOT carried forward in the main form: part of the line does not move with bookings, so revenue per booking jumps when bookings swing (2020 to 2024) and copying that jump forward would add error; and second halves are differences of two papers, which makes a single half's change noisy. The domestic/international split is not the main form because no permitted early or late text paper gives it for the counted halves.",
+ "side_versions": {
+  "F_drift": "main x (revenue per booking of the last half / the same a year before it)",
+  "F_half": "main x square root of that change",
+  "F_split": "international bookings weigh 1.45, domestic 1. Weight from the company's circular of 6 November 2014: domestic RMB 4.5 to 6.5 booking + up to 4 boarding = 9.5 at the middle; international RMB 6.5 to 7 + up to 7 = 13.75. International = Chinese airlines' international + all foreign and regional airlines. Only if the company's own slides (read on Quartr, one call at a time) print the split; reported on the halves that have it. If they do not, this version is dropped."
+ },
+ "side_versions_cannot_change_the_verdict": true,
+ "simple_forecasts": {
+  "S_yearago": "same half last year",
+  "S_growth": "same half last year x the last half's growth on a year earlier",
+  "S_growth_same": "same half last year x the growth of that same half last year",
+  "S_last": "last half",
+  "S_avg2y": "average of the same half one and two years ago",
+  "S_company": "company's own number for the line, if printed before the results; it then replaces the hardest one for that half. The layouts show none in the results papers. The profit notices will be read for one."
+ },
+ "hardest": "The simple forecast with the smallest average miss on the counted halves.",
+ "if_it_passes": "Then China's passenger totals from the aviation regulator are tried as one more rival, if its terms allow. If it fails that rival is not needed.",
+ "count_rules": {
+  "base": "First-printed counts. If growth worked out from two first-printed levels differs from the growth printed in the later paper by more than 0.5 points, the base is this year's level / (1 + printed growth), because the definition changed. Second half = year less first half, for both years.",
+  "forecast_date": "Date of the June or December notice on the company's index. The index gives 31 December for the December notices of 2011 to 2019, which cannot be right: then the upload date in the file name (December 2014 to 2019), or the date of the January notice that followed (2011 to 2013).",
+  "in_print_on_time": "Forecast date at least one day before the results date on HKEXnews, and every earlier revenue figure used printed by then."
+ },
+ "excluded": {
+  "pandemic": "any half with a month of 2020 to 2023 (first half 2020 to second half 2023): shown, not counted",
+  "2010H2": "no December 2010 notice in the index",
+  "2014H1": "June 2014 notice is dated 28 August 2014, the day of the results: no lead",
+  "2025H2": "definition change, see above"
+ },
+ "counted": ["2010H1","2011H1","2011H2","2012H1","2012H2","2013H1","2013H2","2014H2","2015H1","2015H2","2016H1","2016H2","2017H1","2017H2","2018H1","2018H2","2019H1","2019H2","2024H1","2024H2","2025H1","2026H1"],
+ "seen_before": "January-June 2026 (platform revenue RMB 2,352.2m, down 1.7%; bookings up 0.32%, international up 6.21%, domestic down 0.54%). Score also given without it. No other half's figure was seen; there is only a vague memory of yearly group revenue.",
+ "bar": "Against the hardest simple forecast on the counted halves: at least 70% won, at least 5 of the last 8 won, smaller average miss, real lead = pass (recorded as caution, see cap). Average miss at least 10% smaller and at least half won = build with caution. Otherwise skip."
+}
