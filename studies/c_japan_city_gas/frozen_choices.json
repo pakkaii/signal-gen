@@ -1,0 +1,33 @@
+{
+ "written": "2026-12-26, before any Osaka Gas lag amount, forecast or profit was seen by the tester. The documents are on the disk and were read only through masked.py, which hides every digit and sign.",
+ "company": "Osaka Gas (9532), chosen by rule in company_choice.json",
+ "figure": "The lag profit or loss of the gas business in one quarter, 100 million yen, as first printed in the results slides (called 'timing difference', 'slide' and later 'time lag' profit or loss). It is the profit made or lost because gas bills follow the import price three to five months late. Quarter = year to date less the year to date printed the quarter before.",
+ "which_line": "Until March 2021 the line covers the gas business only. From April 2021 the total also has a power part: only the gas part counts, as printed in the 'gas business' line or, where a release prints only the change of the gas part on the year, last year's gas figure plus that change (noted). Quarters where the gas part cannot be read are left out.",
+ "first_printed": "If the slides on the site carry a later correction, the original comes from the figure table of the day or from Quartr. The correction is noted. Year-ago figures printed as comparatives are used only for quarters no earlier document covers (April 2009 to March 2010) and count as known from the day of that later document.",
+ "rate_rule": "Company slide, 29 October 2026, page 30: the three-month average of Japan's customs price of LNG and LPG is put into gas bills three months later, five months at most. So the bill of month m carries the average price of months m-5, m-4 and m-3.",
+ "main_formula": "forecast = slope x (average price inside the bills of the quarter's three months - average customs price of LNG in the same three months) x gas volume of the same quarter a year ago x 45/54.6 tonnes of LNG per thousand cubic metres. The slope is the size-weighted middle of the past ratios (reported / full formula) over ALL earlier quarters already in print, at least 8. One fitted number.",
+ "why_a_slope": "Not every contract follows the national rule (industrial contracts have shorter delays) and the company pays its own contract prices, not the national average. The accounts do not give that share, so it is learned from earlier quarters only.",
+ "why_the_middle_and_all_past": "The rule has not changed, so all past quarters say the same thing; the middle is not pulled by one quarter with an odd cargo cost.",
+ "forecast_date": "The day after the Ministry of Finance prints the provisional trade figures for the quarter's last month (dated notices, notices.csv). A quarter whose results came on or before that day is not counted.",
+ "prices": "Japan Customs, d61ma.csv, LNG tonnes and value for all Japan, as the file stands on 26 December 2026. First-printed LNG lines are not kept by the publisher. Differences are expected to be small; a noise test will be run.",
+ "side_versions_at_most_three": {
+  "slope 1": "nothing fitted: every cubic metre follows the rule",
+  "40 days early": "forecast made when the second month is out; third month taken as equal to it",
+  "half from tank": "the gas burned costs half this month's price and half last month's"
+ },
+ "simple_forecasts": {
+  "last quarter": "", "year ago": "", "zero": "the lag nets out over time", "average of last 4": "", "last + last change": "",
+  "company forecast, spread evenly": "(its latest yearly forecast of the gas lag less the year to date) / quarters left. For January to March this is exact.",
+  "company forecast, all in next quarter": "the same remainder, all in the coming quarter, since the lag fades when prices are assumed flat",
+  "both, oil and yen updated": "plus the printed effect of 1 dollar of oil and 1 yen on the rest of the year's profit x (actual customs crude price and ECB yen rate less the printed assumption for the coming quarters) / quarters left. If a release gives no such effect, the last printed one is carried forward, scaled by quarters left. If only a yearly average is assumed, the assumption for the coming quarters is worked out from it and the year to date.",
+  "price change, delay and slope fitted": "slope x (price d months earlier less price now), d from 1 to 6, both chosen on earlier quarters (the obvious version)"
+ },
+ "company_forecasts_used": "only the version in the results document of the quarter before, or a dated change notice found before the forecast date",
+ "hardest_simple_forecast": "Among those with at least 12 counted quarters, the one with the smallest average miss relative to ours on the same quarters. It decides.",
+ "counted_quarters": "Quarters whose last month falls in 2019 or before, or in 2024 or later, with at least 8 earlier lag figures in print. No other exclusions are planned.",
+ "verdict_bar": "At least 12 counted quarters. Worth building: 70% won against the hardest, at least 5 of the last 8, smaller average miss, real lead. Caution: average miss at least 10% smaller and at least half won. Otherwise skip. A tie is not a win.",
+ "misses": "100 million yen, average of absolute misses. Percent is not used because the figure passes through zero.",
+ "information_only": ["right directions against last quarter", "whether the lag forecast also improves on 'same as a year ago' for ordinary profit: year-ago quarter's ordinary profit + forecast lag - year-ago lag", "noise test, leave-one-out, drift of the slope"],
+ "seen_beforehand": "No Osaka Gas lag figure. From the idea agents: 'oil 30 dollars dearer for a year cuts profit by 36bn yen with the lag and 6bn without'. Customs prices 2012 to 2026 were looked at. The wording of the slides was read with digits hidden, so it is known in words that the lag was a loss in 2013, turned to a gain in 2014-15, and was a loss in April to September 2026.",
+ "live_forecast": "October to December 2026, when the December customs figures are out (about 20 January 2027); an early version now with November's price for December."
+}
