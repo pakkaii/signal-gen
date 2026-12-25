@@ -1,0 +1,60 @@
+counted 28 hardest last 3.02
+
+1. Stock delay shortened by L months (import prices are agreed some months before arrival)
+  L=-2: main 2.83 won 18/28; price held 3.08 won 14/28
+  L=-1.5: main 2.61 won 16/28; price held 3.10 won 14/28
+  L=-1: main 2.53 won 17/28; price held 3.17 won 11/28
+  L=-0.5: main 2.65 won 16/28; price held 3.40 won 10/28
+  L=0: main 2.82 won 14/28; price held 3.82 won 11/28
+  L=0.5: main 3.21 won 9/28; price held 4.32 won 12/28
+  L=1: main 3.58 won 9/28; price held 4.80 won 11/28
+  L=2: main 3.46 won 13/28; price held 5.01 won 6/28
+  L=3: main 3.22 won 10/28; price held 4.95 won 5/28
+  L=4: main 3.15 won 12/28; price held 4.94 won 4/28
+
+2. Does either side see the margin change? correlation with (margin - last margin), counted quarters
+  rod price now            counted +0.16; all quarters +0.24
+  rod price when bought    counted -0.31; all quarters -0.19
+  now minus bought         counted +0.60; all quarters +0.57
+  drawn wire now           counted -0.09; all quarters +0.04
+  sizes: average change in margin 3.0 points; forecast change main 2.6
+
+3. Tariff left out (customs value only)
+  no tariff: main 3.07 won 12/28; price held 3.25; obvious cost 4.03; obvious price 3.30
+  tariff, all countries in one average: main 3.36 won 11/28; price held 3.56; obvious cost 4.04; obvious price 4.31
+
+4. One quarter left out at a time
+  main: 2.64 to 2.91; last: 2.84 to 3.13; least favourable gap +0.01
+  largest misses of main: 2019Q1 +7.6, 2025Q1 -6.5, 2019Q3 +5.9, 2016Q4 +4.7, 2019Q2 -3.9
+
+5. The finance chief's words, 2024 on: direction against last quarter
+  2024Q1 words up   main up   actual up   +7.2
+  2024Q2 words up   main down actual down -1.8
+  2024Q3 words up   main up   actual down -1.4
+  2024Q4 words down main down actual down -1.8
+  2025Q1 words up   main up   actual up   +7.9
+  2025Q2 words up   main down actual up   +1.8
+  2025Q3 words up   main down actual down -1.0
+  2025Q4 words down main down actual down -4.8
+  2026Q1 words up   main down actual down -1.7
+  2026Q2 words up   main up   actual up   +0.6
+  2026Q3 words up   main up   actual down -0.1
+  words right 6/11; main right 8/11
+
+6. Largest third of margin moves (9): main 3.67 against last 6.01, won 8; direction 8
+
+7. Delay head to head: main closer than the same formula without delay in 13 of 28
+   Main against each simple forecast: {'last': 14, 'year_ago': 20, 'last_plus_change': 20, 'avg_two_years': 21, 'obvious_cost_now': 21, 'obvious_price_now': 17}
+
+8. November 2018 and February 2019: preliminary files are gone from the site; with the final files standing in (not in print then)
+   main 2.79 won 14/28; 2018Q4 main 13.1 actual 10.5, 2019Q1 main 14.2 actual 6.3
+
+9. Chance: how often would coin flips win at least that many?
+   14 of 28: 0.57
+   average gain 0.20 points, standard error 0.46
+
+10. Without the quarter that helped most (2024Q1): main 2.88, last 2.87, won 13 of 27
+
+11. Months of stock as the company states them (forward shipments), instead of ours from the accounts
+   ours averages 2.6 months, theirs 3.0
+   April 2024 on, 10 quarters: theirs 2.36 won 4; ours 2.48 won 4; last 2.30
