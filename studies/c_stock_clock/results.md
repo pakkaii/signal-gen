@@ -13,13 +13,12 @@
 | Periods | Our miss | Hardest rival | Won | Firms ahead |
 |---|---|---|---|---|
 | **Counted (228)** | **2.41** | **1.78** | **86 (38%)** | **0 of 10** |
-| Last 8 per firm | not summed | | 42% | |
 | Before 2020 (175) | 2.31 | 1.73 | 63 (36%) | 1 of 10 |
 | 2024 on (53) | 2.59 | 2.12 | 25 (47%) | 0 of 7 |
 | Without the two periods seen beforehand | 2.43 | 1.80 | 84 of 226 (37%) | 0 of 10 |
 | 2020 to 2023, not counted (106) | 3.12 | 2.58 | 45 (42%) | 1 of 10 |
 
-Hardest rival: average margin of the last year plus a slope times the price change, with lag and slope chosen from earlier periods. Last period's margin alone (1.85) also beats us.
+In the last 8 periods of each firm we won 42%. Hardest rival: average margin of the last year plus a slope times the price change, with lag and slope chosen from earlier periods. Last period's margin alone (1.85) also beats us.
 
 | Firm (story) | Our miss | Own hardest rival | Won |
 |---|---|---|---|
@@ -34,14 +33,14 @@ Hardest rival: average margin of the last year plus a slope times the price chan
 | Fountain Set (cotton) | 2.42 | 1.63 | 4 of 15 |
 | Leoch (lead) | 1.52 | 1.21 | 6 of 17 |
 
-Wins by story: coffee 15 of 39, gold 15 of 39, steel 14 of 50, cotton 13 of 43, copper 7 of 40, lead 6 of 17.
+Wins by story: steel 14 of 50, copper 7 of 40, coffee 15 of 39, gold 15 of 39, cotton 13 of 43, lead 6 of 17.
 
 ## What we learned
 
 - **Stock days add nothing.** One flat age of 60 days for everybody misses by 1.87, better than own stock days (2.41), and still loses.
 - **The clock is worse than its own starting point.** The average margin of the last year, with no price at all, misses by 2.00.
-- **There is a trace of the effect at four firms.** At Russel, Texhong, Coffee Holding and Leoch the clock beats that plain average. At Russel it picks the right side 93% of the time. But a simple price rule does the job better there too.
-- **Why it fails elsewhere (our reading, not tested):** a wire maker may fix its selling price at today's copper price, and a mill may pass cotton on only partly. The formula assumes full pass-through. Slopes run from about 0 to 0.8 at most firms.
+- **There is a trace of the effect at three firms.** At Russel, Texhong and Coffee Holding the clock beats that plain average. At Russel it picks the right side of it in 14 of 15 quarters. But a simple price rule does better there too.
+- **Why it fails elsewhere (our reading, not tested):** a wire maker may fix its selling price at today's copper price, and a mill may pass cotton on only partly. The formula assumes full pass-through, a slope of 1. The actual slope is near 1 only at Coffee Holding, 0.7 to 0.8 at Russel and Texhong, 0.1 to 0.3 at four firms, and below zero at Envela, Fountain Set and Jiangnan.
 
 ## Is the result stable?
 
@@ -51,7 +50,7 @@ Leaving out any firm, story, year or single quarter still gives skip. The larges
 
 ## Timing
 
-The forecast stands 18 to 55 days before the results (middle 35).
+The forecast stands 18 days or more before the results (middle 35).
 
 ## Next forecasts, for the record only
 
