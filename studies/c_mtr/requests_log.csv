@@ -1,0 +1,113 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T15:23:42+00:00,www.mtr.com.hk,GET,https://www.mtr.com.hk/robots.txt,200,762,"Fri, 18 Oct 2024 07:48:06 GMT",data/robots_mtr.txt
+2026-12-25T15:23:52+00:00,www.mtr.com.hk,GET,https://www.mtr.com.hk/en/customers/main/terms_conditions.html,200,158797,"Thu, 20 Nov 2025 10:59:08 GMT",data/terms.html
+2026-12-25T15:24:03+00:00,www.mtr.com.hk,GET,https://www.mtr.com.hk/en/customers/main/index.html,200,158797,"Thu, 20 Nov 2025 10:59:08 GMT",data/home.html
+2026-12-25T15:24:14+00:00,www.mtr.com.hk,GET,https://www.mtr.com.hk/,200,917,"Fri, 25 Dec 2026 15:24:16 GMT",data/root.html
+2026-12-25T15:24:24+00:00,www.mtr.com.hk,GET,https://www.mtr.com.hk/en/customer/main/index.html,200,34580,"Mon, 14 Dec 2026 18:50:34 GMT",data/home.html
+2026-12-25T15:24:37+00:00,www.mtr.com.hk,GET,https://www.mtr.com.hk/share/customer/js/frame_responsive_rpyg.js,200,4882,"Thu, 18 Dec 2025 16:30:20 GMT",data/frame.js
+2026-12-25T15:24:47+00:00,www.mtr.com.hk,GET,https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,19961,,data/patronage_page.html
+2026-12-25T15:24:58+00:00,www.mtr.com.hk,GET,https://www.mtr.com.hk/share/corporate/js/common.js,200,17459,"Thu, 18 Dec 2025 16:30:20 GMT",data/common.js
+2026-12-25T15:25:08+00:00,www.mtr.com.hk,POST,https://www.mtr.com.hk/share/corporate/include/html_fragment.php,200,20329,,data/fragment.html
+2026-12-25T15:25:18+00:00,www.mtr.com.hk,GET,https://www.mtr.com.hk/en/customer/main/terms_of_use.html,200,31748,"Tue, 14 Jan 2025 08:33:44 GMT",data/terms.html
+2026-12-25T15:25:38+00:00,web.archive.org,GET,"https://web.archive.org/cdx/search/cdx?url=mtr.com.hk/en/corporate/investor/patronage.php&output=txt&fl=timestamp,original,statuscode,digest",200,28457,,data/cdx_new.txt
+2026-12-25T15:25:49+00:00,web.archive.org,GET,"https://web.archive.org/cdx/search/cdx?url=mtr.com.hk/eng/investrelation/patronage.php&output=txt&fl=timestamp,original,statuscode,digest",200,6822,,data/cdx_old.txt
+2026-12-25T15:26:03+00:00,web.archive.org,GET,https://web.archive.org/web/20150301033406id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,15994,,data/snaps/20150301033406.html
+2026-12-25T15:26:04+00:00,www.mtr.com.hk,POST,https://www.mtr.com.hk/en/corporate/investor/pf_export.php,200,17532,,data/patronage_export.bin
+2026-12-25T15:26:14+00:00,web.archive.org,GET,https://web.archive.org/web/20150315142352id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,15994,,data/snaps/20150315142352.html
+2026-12-25T15:26:26+00:00,web.archive.org,GET,https://web.archive.org/web/20150722183653id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,15979,,data/snaps/20150722183653.html
+2026-12-25T15:26:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=00066&market=SEHK,200,604,,data/prefix.txt
+2026-12-25T15:26:38+00:00,web.archive.org,GET,https://web.archive.org/web/20150803024448id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,15979,,data/snaps/20150803024448.html
+2026-12-25T15:26:44+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=111&documentType=-1&fromDate=20090101&toDate=20261225&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,715548,,data/list.json
+2026-12-25T15:26:52+00:00,web.archive.org,GET,https://web.archive.org/web/20160105133516id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,16232,,data/snaps/20160105133516.html
+2026-12-25T15:27:04+00:00,web.archive.org,GET,https://web.archive.org/web/20160302142414id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,16057,,data/snaps/20160302142414.html
+2026-12-25T15:27:16+00:00,web.archive.org,GET,https://web.archive.org/web/20160304061216id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,16057,,data/snaps/20160304061216.html
+2026-12-25T15:27:27+00:00,web.archive.org,GET,https://web.archive.org/web/20160312110300id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,16057,,data/snaps/20160312110300.html
+2026-12-25T15:27:30+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0326/ltn20130326288.pdf,200,38574,"Tue, 26 Mar 2013 08:36:26 GMT",data/notices/ltn20130326288.pdf
+2026-12-25T15:27:40+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0416/ltn20130416501.pdf,200,141421,"Tue, 16 Apr 2013 09:06:48 GMT",data/notices/ltn20130416501.pdf
+2026-12-25T15:27:41+00:00,web.archive.org,GET,https://web.archive.org/web/20170215043113id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,16654,,data/snaps/20170215043113.html
+2026-12-25T15:27:51+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0323/ltn20160323065.pdf,200,129613,"Tue, 22 Mar 2016 23:52:15 GMT",data/notices/ltn20160323065.pdf
+2026-12-25T15:27:52+00:00,web.archive.org,GET,https://web.archive.org/web/20170312015243id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,16654,,data/snaps/20170312015243.html
+2026-12-25T15:28:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0420/ltn20160420137.pdf,200,129598,"Wed, 20 Apr 2016 04:03:15 GMT",data/notices/ltn20160420137.pdf
+2026-12-25T15:28:03+00:00,web.archive.org,GET,https://web.archive.org/web/20170706091728id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,16641,,data/snaps/20170706091728.html
+2026-12-25T15:28:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0321/ltn20170321434.pdf,200,125624,"Tue, 21 Mar 2017 08:54:15 GMT",data/notices/ltn20170321434.pdf
+2026-12-25T15:28:15+00:00,web.archive.org,GET,https://web.archive.org/web/20170806113049id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,16617,,data/snaps/20170806113049.html
+2026-12-25T15:28:21+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0321/2023032100643.pdf,200,333057,"Tue, 21 Mar 2023 09:21:19 GMT",data/notices/2023032100643.pdf
+2026-12-25T15:28:26+00:00,web.archive.org,GET,https://web.archive.org/web/20180125174529id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,17060,,data/snaps/20180125174529.html
+2026-12-25T15:28:32+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0718/ltn20190718137.pdf,200,128199,"Thu, 18 Jul 2019 08:30:50 GMT",data/notices/ltn20190718137.pdf
+2026-12-25T15:28:37+00:00,web.archive.org,GET,https://web.archive.org/web/20180226025322id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,17058,,data/snaps/20180226025322.html
+2026-12-25T15:28:42+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0707/2020070700948.pdf,200,88076,"Tue, 07 Jul 2020 09:06:13 GMT",data/notices/2020070700948.pdf
+2026-12-25T15:28:49+00:00,web.archive.org,GET,https://web.archive.org/web/20180314150016id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,17058,,data/snaps/20180314150016.html
+2026-12-25T15:28:52+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0119/2021011900868.pdf,200,242406,"Tue, 19 Jan 2021 11:24:34 GMT",data/notices/2021011900868.pdf
+2026-12-25T15:28:58+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/robots.txt,200,934,"Mon, 09 Nov 2026 09:01:11 GMT",data/robots_legco.txt
+2026-12-25T15:29:00+00:00,web.archive.org,GET,https://web.archive.org/web/20180702110807id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,17055,,data/snaps/20180702110807.html
+2026-12-25T15:29:12+00:00,web.archive.org,GET,https://web.archive.org/web/20180721162451id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,17056,,data/snaps/20180721162451.html
+2026-12-25T15:29:13+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/en/general/disclaimer.html,200,8608,"Mon, 15 Sep 2025 10:24:49 GMT",data/legco_terms.html
+2026-12-25T15:29:23+00:00,web.archive.org,GET,https://web.archive.org/web/20180802154440id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,17056,,data/snaps/20180802154440.html
+2026-12-25T15:29:26+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr2025/english/panels/tp/papers/tp20250425cb3-542-3-e.pdf,200,1422990,"Thu, 24 Apr 2025 03:32:35 GMT",data/fares/legco_2025.pdf
+2026-12-25T15:29:35+00:00,web.archive.org,GET,https://web.archive.org/web/20190104193330id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,18295,,data/snaps/20190104193330.html
+2026-12-25T15:29:36+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr16-17/english/panels/tp/papers/tp20170421cb4-839-8-e.pdf,200,271894,"Wed, 12 Apr 2017 06:27:22 GMT",data/fares/legco_2017.pdf
+2026-12-25T15:29:46+00:00,web.archive.org,GET,https://web.archive.org/web/20190204163737id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,18498,,data/snaps/20190204163737.html
+2026-12-25T15:29:48+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr2024/english/panels/tp/papers/tp20240412cb4-406-5-e.pdf,200,853179,"Fri, 05 Apr 2024 09:07:46 GMT",data/fares/legco_2024.pdf
+2026-12-25T15:30:00+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr19-20/english/panels/tp/papers/tp20200424cb4-467-4-e.pdf,200,998039,"Mon, 20 Apr 2020 21:55:02 GMT",data/fares/legco_2020.pdf
+2026-12-25T15:30:02+00:00,web.archive.org,GET,https://web.archive.org/web/20190221112121id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,18311,,data/snaps/20190221112121.html
+2026-12-25T15:30:14+00:00,web.archive.org,GET,https://web.archive.org/web/20190308063555id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,18311,,data/snaps/20190308063555.html
+2026-12-25T15:30:26+00:00,web.archive.org,GET,https://web.archive.org/web/20190313172206id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,18311,,data/snaps/20190313172206.html
+2026-12-25T15:30:35+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr09-10/english/panels/tp/papers/tp0629cb1-2333-1-e.pdf,200,23201,"Wed, 23 Jun 2010 08:06:02 GMT",data/fares/legco_2010.pdf
+2026-12-25T15:30:37+00:00,web.archive.org,GET,https://web.archive.org/web/20190718180009id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,18318,,data/snaps/20190718180009.html
+2026-12-25T15:30:49+00:00,web.archive.org,GET,https://web.archive.org/web/20190722094225id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,18318,,data/snaps/20190722094225.html
+2026-12-25T15:30:51+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr14-15/english/panels/tp/papers/tpcb4-1076-1-e.pdf,200,34447295,"Fri, 29 May 2015 07:57:18 GMT",data/fares/legco_2015.pdf
+2026-12-25T15:31:00+00:00,web.archive.org,GET,https://web.archive.org/web/20190723132739id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,18318,,data/snaps/20190723132739.html
+2026-12-25T15:31:04+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr15-16/english/panels/tp/papers/tpcb4-1056-1-e.pdf,200,16181342,"Mon, 20 Jun 2016 07:06:40 GMT",data/fares/legco_2016.pdf
+2026-12-25T15:31:12+00:00,web.archive.org,GET,https://web.archive.org/web/20190807175741id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3730,,data/snaps/20190807175741.html
+2026-12-25T15:31:16+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr18-19/english/panels/tp/papers/tpcb4-916-1-e.pdf,200,25083838,"Wed, 22 May 2019 08:08:42 GMT",data/fares/legco_2019.pdf
+2026-12-25T15:31:23+00:00,web.archive.org,GET,https://web.archive.org/web/20200114140412id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3825,,data/snaps/20200114140412.html
+2026-12-25T15:31:32+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr2024/english/panels/tp/papers/tpcb4-737-1-e.pdf,200,25916573,"Fri, 14 Jun 2024 06:26:19 GMT",data/fares/legco_2024b.pdf
+2026-12-25T15:31:41+00:00,web.archive.org,GET,https://web.archive.org/web/20200119001344id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,18575,,data/snaps/20200119001344.html
+2026-12-25T15:31:53+00:00,web.archive.org,GET,https://web.archive.org/web/20200120170634id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,18575,,data/snaps/20200120170634.html
+2026-12-25T15:32:04+00:00,web.archive.org,GET,https://web.archive.org/web/20200219215920id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,18581,,data/snaps/20200219215920.html
+2026-12-25T15:32:17+00:00,web.archive.org,GET,https://web.archive.org/web/20200307235201id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3949,,data/snaps/20200307235201.html
+2026-12-25T15:32:28+00:00,web.archive.org,GET,https://web.archive.org/web/20200706014059id_/http://www.mtr.com.hk:80/en/corporate/investor/patronage.php,200,18846,,data/snaps/20200706014059.html
+2026-12-25T15:32:39+00:00,web.archive.org,GET,https://web.archive.org/web/20200714140139id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,18832,,data/snaps/20200714140139.html
+2026-12-25T15:32:51+00:00,web.archive.org,GET,https://web.archive.org/web/20200727052754id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,18832,,data/snaps/20200727052754.html
+2026-12-25T15:32:59+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr16-17/english/panels/tp/papers/tpcb4-1102-2-e.pdf,200,1993836,"Wed, 31 May 2017 06:12:46 GMT",data/fares/legco_2017ael.pdf
+2026-12-25T15:33:02+00:00,web.archive.org,GET,https://web.archive.org/web/20200804103620id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3886,,data/snaps/20200804103620.html
+2026-12-25T15:33:13+00:00,web.archive.org,GET,https://web.archive.org/web/20210101072401id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3846,,data/snaps/20210101072401.html
+2026-12-25T15:33:24+00:00,web.archive.org,GET,https://web.archive.org/web/20210123100215id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3862,,data/snaps/20210123100215.html
+2026-12-25T15:33:37+00:00,web.archive.org,GET,https://web.archive.org/web/20210130141322id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3862,,data/snaps/20210130141322.html
+2026-12-25T15:33:48+00:00,web.archive.org,GET,https://web.archive.org/web/20210201164005id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3862,,data/snaps/20210201164005.html
+2026-12-25T15:34:00+00:00,web.archive.org,GET,https://web.archive.org/web/20210204083410id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3862,,data/snaps/20210204083410.html
+2026-12-25T15:34:11+00:00,web.archive.org,GET,https://web.archive.org/web/20210206205656id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3862,,data/snaps/20210206205656.html
+2026-12-25T15:34:23+00:00,web.archive.org,GET,https://web.archive.org/web/20210310134705id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3941,,data/snaps/20210310134705.html
+2026-12-25T15:34:35+00:00,web.archive.org,GET,https://web.archive.org/web/20210705041247id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3846,,data/snaps/20210705041247.html
+2026-12-25T15:34:48+00:00,web.archive.org,GET,https://web.archive.org/web/20210727030736id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3829,,data/snaps/20210727030736.html
+2026-12-25T15:34:50+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr20-21/english/panels/tp/papers/tp20210420cb4-776-3-e.pdf,200,1509262,"Wed, 14 Apr 2021 09:14:00 GMT",data/fares/legco_2021.pdf
+2026-12-25T15:35:00+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr11-12/english/panels/tp/papers/tp0412cb1-1488-3-e.pdf,200,525036,"Mon, 02 Apr 2012 06:34:45 GMT",data/fares/legco_2012.pdf
+2026-12-25T15:35:01+00:00,web.archive.org,GET,https://web.archive.org/web/20220121021331id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,21628,,data/snaps/20220121021331.html
+2026-12-25T15:35:13+00:00,web.archive.org,GET,https://web.archive.org/web/20220126124519id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5427,,data/snaps/20220126124519.html
+2026-12-25T15:35:24+00:00,web.archive.org,GET,https://web.archive.org/web/20220217173215id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5136,,data/snaps/20220217173215.html
+2026-12-25T15:35:38+00:00,web.archive.org,GET,https://web.archive.org/web/20220308144631id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,19176,,data/snaps/20220308144631.html
+2026-12-25T15:35:49+00:00,web.archive.org,GET,https://web.archive.org/web/20230103003940id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5361,,data/snaps/20230103003940.html
+2026-12-25T15:36:00+00:00,web.archive.org,GET,https://web.archive.org/web/20230111101232id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5450,,data/snaps/20230111101232.html
+2026-12-25T15:36:11+00:00,web.archive.org,GET,https://web.archive.org/web/20230201223025id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,21668,,data/snaps/20230201223025.html
+2026-12-25T15:36:24+00:00,web.archive.org,GET,https://web.archive.org/web/20230219011056id_/http://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5188,,data/snaps/20230219011056.html
+2026-12-25T15:36:35+00:00,web.archive.org,GET,https://web.archive.org/web/20230303174854id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5188,,data/snaps/20230303174854.html
+2026-12-25T15:36:46+00:00,web.archive.org,GET,https://web.archive.org/web/20230314045409id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5188,,data/snaps/20230314045409.html
+2026-12-25T15:36:57+00:00,web.archive.org,GET,https://web.archive.org/web/20230314150612id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5188,,data/snaps/20230314150612.html
+2026-12-25T15:37:08+00:00,web.archive.org,GET,https://web.archive.org/web/20230702073413id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5029,,data/snaps/20230702073413.html
+2026-12-25T15:37:19+00:00,web.archive.org,GET,https://web.archive.org/web/20230710065006id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5029,,data/snaps/20230710065006.html
+2026-12-25T15:37:31+00:00,web.archive.org,GET,https://web.archive.org/web/20230715040602id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5029,,data/snaps/20230715040602.html
+2026-12-25T15:37:42+00:00,web.archive.org,GET,https://web.archive.org/web/20230812033234id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5046,,data/snaps/20230812033234.html
+2026-12-25T15:37:55+00:00,web.archive.org,GET,https://web.archive.org/web/20240301111122id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,18939,,data/snaps/20240301111122.html
+2026-12-25T15:38:06+00:00,web.archive.org,GET,https://web.archive.org/web/20240307144102id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5105,,data/snaps/20240307144102.html
+2026-12-25T15:38:18+00:00,web.archive.org,GET,https://web.archive.org/web/20240715121447id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5121,,data/snaps/20240715121447.html
+2026-12-25T15:38:29+00:00,web.archive.org,GET,https://web.archive.org/web/20240716005705id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5121,,data/snaps/20240716005705.html
+2026-12-25T15:38:40+00:00,web.archive.org,GET,https://web.archive.org/web/20240731015847id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,5111,,data/snaps/20240731015847.html
+2026-12-25T15:38:52+00:00,web.archive.org,GET,https://web.archive.org/web/20250101212930id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,4006,,data/snaps/20250101212930.html
+2026-12-25T15:39:03+00:00,web.archive.org,GET,https://web.archive.org/web/20250108175526id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,4006,,data/snaps/20250108175526.html
+2026-12-25T15:39:14+00:00,web.archive.org,GET,https://web.archive.org/web/20250126022021id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,21595,,data/snaps/20250126022021.html
+2026-12-25T15:39:25+00:00,web.archive.org,GET,https://web.archive.org/web/20250303231653id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3835,,data/snaps/20250303231653.html
+2026-12-25T15:39:37+00:00,web.archive.org,GET,https://web.archive.org/web/20250706045700id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3752,,data/snaps/20250706045700.html
+2026-12-25T15:39:52+00:00,web.archive.org,GET,https://web.archive.org/web/20250712113031id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3752,,data/snaps/20250712113031.html
+2026-12-25T15:40:03+00:00,web.archive.org,GET,https://web.archive.org/web/20250715062835id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3752,,data/snaps/20250715062835.html
+2026-12-25T15:40:14+00:00,web.archive.org,GET,https://web.archive.org/web/20250813172710id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,3751,,data/snaps/20250813172710.html
+2026-12-25T15:40:28+00:00,web.archive.org,GET,https://web.archive.org/web/20260209235337id_/https://www.mtr.com.hk/en/corporate/investor/patronage.php,200,21105,,data/snaps/20260209235337.html

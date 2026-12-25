@@ -1,0 +1,42 @@
+{
+  "written": "2026-12-25, before any MTR results announcement, interim report or annual report was downloaded (requests_log.csv shows the order)",
+  "figure": "MTR Corporation (0066 Hong Kong): revenue of Hong Kong Transport Operations in the half-year, HK$ million, as first printed. January to June from the interim results; July to December = first-printed full year less first-printed January to June.",
+  "definition_rules": {
+    "line": "The segment or revenue line called Hong Kong transport operations (passenger services, fare revenue plus 'other' rail income). Not station shops, not property, not railways outside Hong Kong.",
+    "kcrc_concession": "The former KCR lines have been run by MTR under a service concession since December 2007, so they are inside both the passenger counts and the revenue for the whole period. Payments to KCRC are costs and do not reduce the revenue line.",
+    "high_speed_rail": "Opened 23 September 2018. There is no earlier revenue per passenger, so July to December 2018 cannot be forecast by the formula and is not counted (known beforehand, not chosen by result). From January 2019 it is counted, first on the 2018 half's revenue per passenger.",
+    "intercity": "Through trains to the mainland (stopped January 2020) share a passenger column with Light Rail and Bus. Their revenue, where printed apart, is held at the base half's level.",
+    "unrest_2019": "Stays in the count. The passenger counts see it.",
+    "closures": "2020 to 2023 is shown but not counted, as in every study here.",
+    "scope_changes": "If a document says the line itself was redefined, the first half printed on the new basis is not counted, unless the same document prints the base half on the new basis; that half is still shown."
+  },
+  "signal": "MTR's own monthly passengers on five services (Domestic, Airport Express, Cross-boundary, Light Rail and Bus with Intercity, High Speed Rail) and the fare change announced before it starts.",
+  "main_formula": "For each service: passengers in the half x last half's revenue per passenger on that service x (average fare level this half / average fare level last half). Add up, plus 'other' and Intercity revenue at last half's level.",
+  "why_last_half_and_not_a_year_ago": "Decided on logic. Fares change once a year in June, so January to June has the same fares as the half before it, and one known step separates July to December from the half before. Discounts and rebates also run from mid-year to mid-year, so the last half carries them. The mix of passenger types (school term, visitors) differs a little by season; that is the case for a year ago, which is side version S1.",
+  "fare_level": "Controlled fares (Domestic, Cross-boundary, Light Rail, Bus): the overall rate announced each spring under the Fare Adjustment Mechanism, from the day it starts, weighted by days. Airport Express: +9.6% from 18 June 2017 and +6.1% in June 2025 (the company's average over all Airport Express fares, promotions included). High Speed Rail: no fare step. Rebates are not modelled separately.",
+  "side_versions": {
+    "S1": "The original idea: the same half a year ago as the base for each service (last half where the service has no year-ago revenue).",
+    "S2": "Average of MAIN and S1.",
+    "S3": "MAIN with all six months, that is, as it would stand when the last month is posted, whether or not that was before the forecast date."
+  },
+  "forecast_date": "31 July for January to June (results came between 6 and 26 August); 20 February for July to December (results came between 3 and 16 March).",
+  "months_in_hand": "For each half, the newest month shown by a dated copy of MTR's patronage page (Internet Archive) on or before the forecast date. If no copy settles it, the last month (June or December) is treated as NOT in print and five months are used; those halves are marked 'by timetable'. A month found to be out by a copy taken earlier than the forecast date counts as in print.",
+  "missing_month": "Same month a year ago x growth of the months in hand, service by service. If last year's months were zero: average of the months in hand.",
+  "simple_forecasts": {
+    "last_half": "last half's revenue",
+    "year_ago": "same half a year ago",
+    "year_ago_x_growth": "same half a year ago x last half's growth on a year earlier",
+    "avg_two_years": "average of the same half in the last two years",
+    "year_ago_x_passengers": "same half a year ago x growth in total passengers (same months in hand)",
+    "year_ago_x_fare": "same half a year ago x fare change",
+    "year_ago_x_passengers_x_fare": "same half a year ago x growth in total passengers x fare change",
+    "last_x_total_passengers": "last half x change in total passengers",
+    "last_x_total_passengers_x_fare": "last half x change in total passengers x fare change (the public price; it is our formula without the split by service)",
+    "guidance": "any number for this line given by the company before the forecast date (guidance.csv); the profit warnings of July 2019, July 2020 and January 2021 give none"
+  },
+  "hardest_rival": "The one with the smallest average miss on the counted halves, among those that exist for every counted half.",
+  "counted_halves": "January to June 2012 to January to June 2026, outside 2020 to 2023 and without July to December 2018. A half needs a last half with revenue by service in print on the forecast date.",
+  "verdict_bar": "TEST_BRIEF_R4.md: against the hardest rival, at least 12 halves, 70% won, 5 of the last 8 won, smaller miss, real lead = worth building. Miss at least 10% smaller and half won = build with caution. Otherwise skip. Side versions never rescue a verdict.",
+  "seen_before_the_freeze": "January to June 2026: HK$11,850m with its split by service, and its growth of 3.0% (in the task, from the idea list). So January to June 2025 is known roughly. From general memory: full-year revenue of about HK$13.5bn in 2011 and 14.5bn in 2012. The score is also given without January to June 2026. No forecast was computed.",
+  "versions": "1 main, 3 side versions"
+}
