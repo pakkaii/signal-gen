@@ -1,0 +1,36 @@
+1. Early HKEXnews notice (domestic airlines total + foreign airlines) against the count in the later results paper, million
+   notice 20200717: 2020H1  148.58 v 148.6   year ago 2019H1  337.28 v 337.3
+   notice 20210120: 2020FY  411.91 v 411.9   year ago 2019FY  689.28 v 689.3
+   notice 20220131: 2021FY  432.70 v 432.7   year ago 2020FY  411.91 v 411.9
+   notice 20220722: 2022H1  116.84 v 116.8   year ago 2021H1  240.42 v 240.4
+   notice 20230116: 2022FY  249.31 v 249.3   year ago 2021FY  432.70 v 432.7
+   notice 20230720: 2023H1  283.89 v 283.9   year ago 2022H1  116.84 v 116.8
+   notice 20240116: 2023FY  620.07 v 620.1   year ago 2022FY  249.31 v 249.3
+
+2. The rival "a year ago x latest growth" (S_growth) and the one half that spoils its average
+   all counted               won 13/22, miss 2.26 v 7.96 (-72%); middle miss 1.78 v 2.36
+   without 2024H1            won 12/21, miss 2.21 v 2.64 (-16%); middle miss 1.76 v 2.18
+   without 2024H1 and 2024H2 won 11/20, miss 1.92 v 2.05 (-6%); middle miss 1.74 v 2.12
+   2010 to 2019              won 10/18, miss 1.85 v 1.85 (+0%); middle miss 1.50 v 1.94
+   sensible version (made up after seeing the score): use the latest growth only when both halves behind it lie outside 2020-2023, otherwise a year ago unchanged
+      all counted      form: won 12/22, miss 2.26 v 2.80 (-19%); middle miss 1.78 v 2.14; F_half: won 11/22, miss 1.99 v 2.80 (-29%); middle miss 1.43 v 2.14; F_drift: won 10/22, miss 2.56 v 2.80 (-9%); middle miss 2.07 v 2.14
+      last 8 counted   form: won 3/8, miss 3.02 v 4.10 (-26%); middle miss 2.50 v 1.95; F_half: won 4/8, miss 2.49 v 4.10 (-39%); middle miss 1.59 v 1.95; F_drift: won 4/8, miss 3.04 v 4.10 (-26%); middle miss 2.26 v 1.95
+      2010 to 2019     form: won 10/18, miss 1.85 v 1.85 (+0%); middle miss 1.50 v 1.94; F_half: won 8/18, miss 1.66 v 1.85 (-10%); middle miss 1.06 v 1.94; F_drift: won 7/18, miss 2.16 v 1.85 (+17%); middle miss 1.68 v 1.94
+      2024 on          form: won 2/4, miss 4.12 v 7.07 (-42%); middle miss 3.29 v 4.82; F_half: won 3/4, miss 3.49 v 7.07 (-51%); middle miss 3.47 v 4.82; F_drift: won 3/4, miss 4.38 v 7.07 (-38%); middle miss 4.48 v 4.82
+
+3. Since 2024, error in % (2025H2 is not counted)
+  half  bookings_growth  actual  form  F_half  S_yearago  S_growth  S_last
+2024H1            23.99 2265.03  3.46    5.39     -16.55    119.70  -13.44
+2024H2            13.15 2053.67  8.02    6.20      -4.53     14.41   10.29
+2025H1             5.31 2313.44  3.11   -0.79      -2.09      2.55  -11.23
+2025H2             4.18 2227.10  0.66   -0.91      -3.38     -1.40    7.26
+2026H1             0.32 2352.18  1.89    1.56       1.56      5.11   -5.32
+   against a year ago: won 2/5, miss 3.43 v 5.62 (-39%); middle miss 3.11 v 3.38
+
+4. Revenue per booking, RMB, by year (AIT line; 2025 on = new line)
+   {'2008': 7.62, '2009': 7.26, '2010': 7.14, '2011': 7.09, '2012': 7.02, '2013': 6.7, '2014': 6.72, '2015': 6.66, '2016': 6.67, '2017': 6.62, '2018': 6.46, '2019': 6.55, '2020': 6.06, '2021': 4.92, '2022': 6.2, '2023': 6.21, '2024': 5.9, '2025': 6.02}
+
+5. New line against the sum of the old lines, RMB thousand: 2024 year 4526872 v 4492643 ; 2025 first half 2393266 v 2388873
+
+6. Without the halves whose notice date is indirect (2011H2, 2012H2, 2013H2), against last half: won 17/19, miss 2.27 v 5.55 (-59%); middle miss 1.76 v 4.78
+7. Forecast above the reported figure: 14/22 counted; since 2024 (2025H2 included) 5/5
