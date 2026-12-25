@@ -1,0 +1,55 @@
+{
+ "frozen_on": "2026-12-26, before any report, call or data table was opened for a margin of Lenovo, HP or Xiaomi",
+ "figure": "Reported gross margin in percent = gross profit / revenue as first printed for the quarter. In plain words: the part of each sales dollar left after paying for the goods sold. Miss = distance in percentage points.",
+ "history_settled_first": {
+  "xiaomi": "Smartphone segment margin. Quartr holds quarterly results from April-June 2018 (released 22 August 2018) to July-September 2026: 7 quarters before 2020 and 11 from 2024 on = 18 outside 2020 to 2023. A slope fitted on Xiaomi's own history needs 12 earlier quarters, which leaves only the 11 from 2024 on: too few for Xiaomi alone by the project's rule of 12.",
+  "lenovo": "Whole group. Results for every quarter since 2002 (list of documents read, not the documents). July-September 2005 is the first full quarter after the purchase of IBM's PC business.",
+  "hp": "Whole group (HP Inc). Quarterly since the split of November 2015 (quarter to January 2016)."
+ },
+ "rule_for_the_main_company": "Fixed before any margin was read: the main company is the one with the most countable quarters among those whose printed figure is made up of at least 70% phones, PCs, tablets and servers (all of which contain memory) and which gives no numeric gross margin guidance that we know of. Lenovo passes (devices and servers are nearly all of its sales) and has the longest history. HP fails the 70% (about a third of its sales is printing, from general knowledge). Xiaomi passes but is far shorter. Main = Lenovo. HP and Xiaomi are second tests and never rescue or sink the verdict; together with Lenovo they are ONE test, because they share one memory price.",
+ "signal": {
+  "series": "Bank of Japan, Corporate Goods Price Index, Import Price Index on contract currency basis, commodity 'MOS memory integrated circuits', monthly. Contract currency = the currency of the deal, so the yen does not move it. Prices are taken when the cargo is unloaded in Japan.",
+  "codes": {"2000 base": "PRCG_130075046", "2005 base": "PRCG_1500850041", "2010 base": "PRCG10_2500850003", "2015 base": "PRCG15_2500850005", "2020 base": "PRCG20_2500850005"},
+  "base_in_print": "For each forecast the base year that was being published for the last month of the quarter: 2000 base up to October 2007, 2005 base up to May 2012, 2010 base up to December 2016, 2015 base up to April 2022, 2020 base since. (The end months come from the Bank's own list of series.) Changes are always taken inside one base.",
+  "d": "d(k) = 100 x change in the natural log of the three-month average price, k quarters before the quarter being forecast (k = 0 is the quarter itself)"
+ },
+ "main_formula": {
+  "words": "Margin = last quarter's margin - b x x, where x = (d(1) + d(2)) / 2: the average memory price rise one and two quarters back.",
+  "b": "Least squares through zero of the change in margin on -x, over all earlier quarters of Lenovo in print (at least 12). b is the memory share of cost less what is passed on; the accounts do not print it, so it has to be fitted. A buyer cannot gain from dearer chips by this logic, so b below zero is set to zero (then the forecast is last quarter's margin and cannot win).",
+  "why_this_lag": "The task's idea says one to two quarters. Logic: price agreements with chip makers run about a quarter, and chips and finished machines lie in stock and at sea for one to two more months. Weighted average stock cost (Lenovo's printed policy) spreads it further. No margin was used to choose it.",
+  "why_natural_log": "The index rose more than fivefold in 2025-26; a straight percentage would explode."
+ },
+ "side_versions_never_decide": {
+  "S1_own_stock_days": "Lag set by the company's last printed stock days (year-end or quarter-end stock / cost of sales of that quarter x days): each month's sales carry the memory price of that many days earlier; x = 100 x log change of that three-month average. Own slope as in main.",
+  "S2_squeeze_that_heals": "Prices catch up a quarter later: x = main x less the x of a quarter earlier. Own slope.",
+  "S3_shared_slope": "main with b fitted on Lenovo, HP and Xiaomi together (all earlier quarters in print of all three, each quarter one row)."
+ },
+ "simple_forecasts": {
+  "last_quarter": "last reported margin",
+  "year_ago": "same quarter a year ago",
+  "average_four": "average of the last four reported margins",
+  "last_plus_change": "last quarter + (last quarter - the quarter before)",
+  "seasonal_step": "last quarter + the change seen between the same two quarters a year ago",
+  "plain_memory": "last quarter + c x d(k), lag k (0, 1, 2 or 3 quarters) and slope c (least squares through zero, any sign) both chosen on earlier quarters only (at least 12): the lag with the smallest squared miss so far. This is the obvious version named in the task.",
+  "company_number": "any number the company gave before the forecast day that states or pins the gross margin of the quarter. Searched after the freeze and before the score, by the same word search for every counted quarter; put in place of the hardest rival for the quarters it covers; both counts are shown and the lower verdict stands. Words without a number ('stable', 'pressure') are listed but not scored."
+ },
+ "hardest": "The simple forecast with the smallest average miss on the counted quarters. If plain_memory is hardest, the hardest one without memory prices is shown too, but the frozen rule decides.",
+ "counted": "Lenovo: quarters ending March 2009 to September 2026, except those ending in 2020 to 2023 and October-December 2014. Training starts with the change into October-December 2005. If the quarters from January-March 2015 on, judged alone by the same rule, give a lower verdict, the lower one stands.",
+ "excluded": "October-December 2014 (first quarter with IBM's server business and Motorola, both bought in October 2014): the margin moved because the business changed. Left out of the slope as well. Restructuring charges, smaller purchases (Medion and the NEC venture in 2011, Fujitsu PCs in 2018) and new accounting rules (HKFRS 15 from April 2018, HKFRS 16 from April 2019) are left as they fall. A quarter without a first-printed revenue and gross profit is not counted.",
+ "second_tests": {
+  "hp": "Gross margin from revenue and cost of revenue, first filing of each quarter (data.sec.gov company facts); August-October quarters = year less nine months. Shared slope (S3 rule). Three-month windows end with HP's own month. Counted from the quarter to January 2017 (first with four earlier prints), except quarters ending in 2020 to 2023: at most 24.",
+  "xiaomi": "Smartphone segment gross margin as printed. Shared slope (S3 rule). Counted from January-March 2019 (first with four earlier prints), except 2020 to 2023: at most 15.",
+  "note": "The slope of the shared version uses, for each forecast, only quarters released before the forecast day."
+ },
+ "forecast_day": "The day after the previous quarter's results are out (main formula), about three months before the next results. The rivals with d(0) need the price index for the last month of the quarter, printed on the eighth business day of the next month.",
+ "revisions": "The Bank revises a new figure in each of the next three months and once a year in September. The item index is not in its monthly releases, only in its database, which keeps no first prints. On the forecast day the quarters used by the main formula are one to six months old. Checks planned: group index first prints from the monthly releases against today's; the score with random noise in the index; the score with the newest quarter dropped (d(2) only).",
+ "verdict_bar": "At least 12 counted quarters outside 2020 to 2023, at least 70% won against the hardest simple forecast, at least 5 of the last 8 won, smaller average miss = worth building. Average miss at least 10% smaller and at least half won = build with caution. Otherwise skip. A tie is not a win.",
+ "independent_evidence": "Counted in memory price surges (rise of 25% or more from a low in the quarterly index, ended by a fall of 10%) and slumps, not in companies.",
+ "seen_before_freeze": {
+  "from_the_task": "Xiaomi smartphone margin 9.2% (July-September 2026), 8.5% and 11.1% (two recent quarters; the idea file says 11.1% was a year earlier).",
+  "from_general_knowledge": "The tester is a language model and knows roughly that Lenovo's yearly margin lay between about 11% and 17% over the period and that memory costs were blamed in 2017-18. No quarterly table was looked up. This cannot be undone and is a reason to trust the test a little less.",
+  "signal": "The whole memory price index up to November 2026 was looked at before the freeze, without any margin beside it.",
+  "rule": "Xiaomi is also scored without its three seen quarters."
+ },
+ "versions_tried": "main + 3 side versions"
+}

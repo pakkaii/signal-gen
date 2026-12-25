@@ -1,0 +1,18 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T20:36:12+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/robots.txt,404,3000,,
+2026-12-25T20:36:23+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/about/copyright.htm,200,38246,,data/terms/boj_copyright.htm
+2026-12-25T20:36:31+00:00,www.stat-search.boj.or.jp,GET,https://www.stat-search.boj.or.jp/robots.txt,404,3000,"Tue, 26 Oct 2021 05:44:28 GMT",
+2026-12-25T20:36:42+00:00,www.stat-search.boj.or.jp,GET,https://www.stat-search.boj.or.jp/index_en.html,200,59195,"Wed, 23 Dec 2026 05:07:51 GMT",data/terms/statsearch_index.html
+2026-12-25T20:36:52+00:00,www.stat-search.boj.or.jp,GET,https://www.stat-search.boj.or.jp/info/notice_en.html,200,9286,"Fri, 13 Feb 2026 08:41:36 GMT",data/terms/statsearch_notice.html
+2026-12-25T20:37:02+00:00,www.stat-search.boj.or.jp,GET,https://www.stat-search.boj.or.jp/info/manual_list_en.html,200,4978,"Wed, 18 Feb 2026 05:59:57 GMT",data/terms/statsearch_manuals.html
+2026-12-25T20:37:12+00:00,www.stat-search.boj.or.jp,GET,https://www.stat-search.boj.or.jp/info/api_notice_en.pdf,200,109822,"Tue, 17 Feb 2026 00:46:12 GMT",data/terms/api_notice.pdf
+2026-12-25T20:37:23+00:00,www.stat-search.boj.or.jp,GET,https://www.stat-search.boj.or.jp/info/api_manual_en.pdf,200,857117,"Tue, 17 Feb 2026 00:45:58 GMT",data/terms/api_manual.pdf
+2026-12-25T20:37:33+00:00,www.stat-search.boj.or.jp,GET,https://www.stat-search.boj.or.jp/api/v1/getMetadata?format=csv&lang=en&db=PR01,200,6701177,,data/boj/meta_pr01.csv
+2026-12-25T20:37:50+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/pi/cgpi_release/index.htm,200,51027,,data/boj/release_index.htm
+2026-12-25T20:37:51+00:00,www.stat-search.boj.or.jp,GET,"https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=csv&lang=en&db=PR01&startDate=201001&code=PRCG20_2500850005,PRCG20_2300550006,PRCG15_2500850005,PRCG15_2300550005,PRCG10_2500850003,PRCG10_2300550005",200,172028,,data/boj/memory.csv
+2026-12-25T20:38:00+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf,200,224073,"Wed, 09 Dec 2026 07:17:10 GMT",data/boj/cgpi2611.pdf
+2026-12-25T20:38:52+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/outline/exp/pi/cgpi_2020/index.htm,200,41064,,data/boj/exp2020.htm
+2026-12-25T20:39:02+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/outline/exp/pi/cgpi_2020/excgpi20e.pdf,200,246331,"Mon, 28 Nov 2022 13:09:09 GMT",data/boj/excgpi20e.pdf
+2026-12-25T20:39:12+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/outline/exp/pi/cgpi_2020/nrr2025a.pdf,200,41075,"Mon, 25 May 2026 06:08:17 GMT",data/boj/nrr2025a.pdf
+2026-12-25T20:39:46+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/outline/exp/pi/cgpi_2020/outline.htm,200,62087,,data/boj/outline.htm
+2026-12-25T20:39:48+00:00,www.stat-search.boj.or.jp,GET,"https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=csv&lang=en&db=PR01&startDate=200001&code=PRCG20_2500850005,PRCG15_2500850005,PRCG10_2500850003,PRCG_1500850041,PRCG_130075046",200,204413,,data/boj/import_all.csv
