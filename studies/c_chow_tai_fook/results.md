@@ -1,6 +1,6 @@
 # Chow Tai Fook Jewellery: half-year revenue from its own quarterly shop-sales updates (25 December 2026)
 
-**Verdict: worth building**, but only just by the stricter of our two counts, and on 16 half-years. Not yet independently reviewed.
+**Verdict: build with caution, close to a pass** (one independent reviewer, who lowered it from "worth building"; see [review.md](review.md)). The numbers were rebuilt from the original papers without a difference. The record sits exactly on the bar when the company's own number is the one to beat, and our rule says a pass that hangs on one period is held at caution.
 
 **Question.** Every quarter Chow Tai Fook (1929 Hong Kong) prints how much its shops' sales grew on a year earlier, in Mainland China and in Hong Kong, Macau and other markets. Does that give the half-year's revenue before the results?
 
@@ -18,7 +18,7 @@
 
 - **Hardest simple forecast:** the average of the same half one and two years ago. The others missed by 13.8% (a year ago), 15.7% (a year ago x latest growth) and 25.1% (last half). We won 14, 15 and 16 of 16 against them.
 - **Company's own numbers:** in two counted halves the company printed a revenue number the same evening as its update. There, that number is the one to beat. It won both times (0.6% and 0.5% against our 0.7% and 1.7%).
-- **A pass needs 12 of 16 and 5 of the last 8.** The stricter count sits exactly on both. One more loss would make it "caution".
+- **The last two columns decide.** A pass needs 12 of 16 and 5 of the last 8, and the record is exactly that. One more loss would fail, so the verdict is held at caution.
 
 Forecasts of a reported figure, not investment advice.
 
@@ -49,17 +49,17 @@ The worry was that sales to franchisees are booked when gold is delivered to the
 1. **The update nearly gives the answer to everyone.** The one-line version above misses by only 2.3%. We beat simple forecasts, but did not compare with analysts, who read the same update. This matters most for any use.
 2. **Company numbers are more exact, and more may come.** In October 2024 the update itself said revenue fell "18% to 22%".
 3. **Some errors cancel.** By region the average gap was 2.5% on the mainland and 3.4% elsewhere, often in opposite directions.
-4. **Recent forecasts run high:** each of the last four was too high, by 0.9% to 2.9%.
+4. **Recent forecasts run high:** seven of the last eight halves on the calendar were too high, including each of the last four (by 0.9% to 2.9%).
 
-**One unusual half.** Leaving out any single counted half keeps the ratio of our miss to the hardest simple forecast's between 0.10 and 0.13. Without the two halves whose revenue we partly knew beforehand (September 2025 and 2026): 12 of 14, or 10 of 14 with company numbers. With March 2024 put back: 15 of 17, or 13 of 17.
+**One unusual half.** Leaving out any single counted half keeps the ratio of our miss to the hardest simple forecast's between 0.10 and 0.13. Without the two halves whose revenue we partly knew beforehand (September 2025 and 2026): 12 of 14, or 10 of 14 with company numbers, but then only 4 of the last 8. With March 2024 put back: 15 of 17, or 13 of 17.
 
 **After-the-fact checks** (`out_checks.txt`): weighting the quarters 40/60 or 60/40, or dropping the currency or VAT step, still gives 12 or 13 of 16. With 1% random error in the forecast, the 12-win bar held in 91% of trials.
 
 ## What is counted
 
 - **Figure:** group revenue as first printed. October to March is the full year less the first half. It matches the company's own second-half column in the nine years checked.
-- **Pandemic:** a half is out if it holds any month of 2020 to 2023: March 2020 to March 2024. The half to March 2024 is out because it includes October to December 2023.
-- **September 2013 and March 2014 are not counted.** The updates then printed growth in revenue itself, so the answer was already public.
+- **Pandemic:** a half is out if it holds any month of 2020 to 2023: March 2020 to March 2024. The half to March 2024 is out because it includes October to December 2023. That goes against our usual rule, which looks only at the date a period ends; putting it back does not change the verdict.
+- **September 2013 and March 2014 are not counted.** The updates then printed growth in revenue itself, so the answer was already public. Counted as losses, they would make it 12 of 18, still a caution.
 - **September 2012 and March 2013 are not scored:** the quarterly updates or year-ago figures were missing.
 
 ## Timing
@@ -71,13 +71,13 @@ Every update and result has a dated notice on HKEXnews: see [updates_used.csv](u
 | April to September | 8 to 22 October | 21 to 29 November | 33 to 47 (40.5) |
 | October to March | 9 to 24 April | 5 to 17 June | 49 to 69 (56) |
 
-- **Early news.** The 65 updates and 14 alerts and other papers downloaded were searched for revenue. After 2014, three print a revenue number or range: October 2019 (flat for five months), April 2020 (down 11% to 13% for eleven months) and October 2024 (down 18% to 22%). All came on the day of the update, so none shortens the lead. The profit alerts of 2013, 2015, 2016 and 2026 give none.
+- **Early news.** The 64 different updates and 14 alerts and other papers downloaded were searched for revenue. After 2014, three print a revenue number or range: October 2019 (flat for five months, with a loss on gold loans of around 3% of revenue), April 2020 (down 11% to 13% for eleven months) and October 2024 (down 18% to 22%). All came on the day of the update, so none shortens the lead. The profit alerts of 2013, 2015, 2016 and 2026 give none.
 - **Guidance.** We searched the results papers, slides and call transcripts and found no revenue target in numbers. The five recent transcripts we read stop before questions, so an answer given there could be missed.
 - **Not checked:** analysts' forecasts, papers only in Chinese, and notices whose titles did not point to sales or profit.
 
 ## Sources
 
-- [HKEXnews](https://www.hkexnews.hk/): updates, alerts, results. Its terms forbid scripts without permission. This rests on an owner-reported permission (21 December 2026), which we have not seen. The table of growth rates stays local; its fingerprint is in `updates_used.csv`.
+- [HKEXnews](https://www.hkexnews.hk/): updates, alerts, results. Its terms forbid scripts without permission. This rests on an owner-reported permission (21 December 2026), which we have not seen. The table of growth rates is not published, though the average growth in a half can be worked out from the forecasts in `periods.csv`. The table's fingerprint is in `updates_used.csv`.
 - [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html): daily rates, file already in the project.
 - Quartr: searched for guidance only.
 - **Seen before the rules were fixed:** April to September 2026 revenue and its growth (idea list), the words "flat" for the five months to August 2019, and a general memory of yearly revenue since about 2019.
