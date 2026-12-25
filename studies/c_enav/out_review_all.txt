@@ -1,0 +1,196 @@
+1. REBUILD
+counted: 23 | hardest simple forecast by the frozen rule: price_x_last_traffic
+forecasts compared with periods_all_public.csv: 481, different: 0
+
+all 23: 23 quarters; hardest on this set alone: price_x_last_traffic
+   against last_quarter                   23 of 23,  0.57% v 28.46%, last 8 of the set 8
+   against year_ago                       22 of 23,  0.57% v  6.73%, last 8 of the set 8
+   against year_ago_x_growth              17 of 23,  0.57% v  2.83%, last 8 of the set 7
+   against avg_two_years                  23 of 23,  0.57% v  9.85%, last 8 of the set 8
+   against price_only                     22 of 23,  0.57% v  6.72%, last 8 of the set 8
+   against price_x_last_traffic           20 of 23,  0.57% v  2.40%, last 8 of the set 7
+   against price_x_plan                   19 of 23,  0.57% v  2.64%, last 8 of the set 7
+   against price_x_guidance               20 of 21,  0.51% v  2.79%, last 8 of the set 7
+   against price_x_guidance_rest          21 of 21,  0.51% v  3.18%, last 8 of the set 8
+   against price_x_company_early_traffic   7 of 10,  0.38% v  1.05%, last 8 of the set 5
+   company numbers put in                 19 of 23,  0.57% v  1.98%, last 8 of the set 4
+   the closer of company number and price_x_last_traffic 17 of 23,  0.57% v  1.46%, last 8 of the set 4
+   side version S1 against price_x_last_traffic 19 of 23,  0.72% v  2.40%, last 8 of the set 8 | company numbers in: 19 of 23,  0.72% v  1.98%, last 8 of the set 6
+   side version S2 against price_x_last_traffic 22 of 23,  0.38% v  2.40%, last 8 of the set 8 | company numbers in: 19 of 23,  0.38% v  1.98%, last 8 of the set 5
+   side version S3 against price_x_last_traffic 21 of 23,  0.74% v  2.40%, last 8 of the set 7 | company numbers in: 20 of 23,  0.74% v  1.98%, last 8 of the set 5
+
+new 12: 12 quarters; hardest on this set alone: year_ago_x_growth
+   against last_quarter                   12 of 12,  0.74% v 29.75%, last 8 of the set 8
+   against year_ago                       11 of 12,  0.74% v  5.42%, last 8 of the set 8
+   against year_ago_x_growth               7 of 12,  0.74% v  2.01%, last 8 of the set 4
+   against avg_two_years                  12 of 12,  0.74% v  7.79%, last 8 of the set 8
+   against price_only                     11 of 12,  0.74% v  6.02%, last 8 of the set 8
+   against price_x_last_traffic           10 of 12,  0.74% v  2.53%, last 8 of the set 7
+   against price_x_plan                    9 of 12,  0.74% v  2.64%, last 8 of the set 5
+   against price_x_guidance               10 of 10,  0.65% v  3.31%, last 8 of the set 8
+   against price_x_guidance_rest          10 of 10,  0.65% v  3.58%, last 8 of the set 8
+   against price_x_company_early_traffic   1 of  1,  0.28% v  0.50%, last 8 of the set 1
+   company numbers put in                 12 of 12,  0.74% v  2.83%, last 8 of the set 8
+   the closer of company number and price_x_last_traffic 10 of 12,  0.74% v  1.94%, last 8 of the set 7
+   side version S1 against price_x_last_traffic  8 of 12,  1.23% v  2.53%, last 8 of the set 6 | company numbers in: 10 of 12,  1.23% v  2.83%, last 8 of the set 6
+   side version S2 against price_x_last_traffic 11 of 12,  0.53% v  2.53%, last 8 of the set 8 | company numbers in: 11 of 12,  0.53% v  2.83%, last 8 of the set 7
+   side version S3 against price_x_last_traffic 11 of 12,  1.03% v  2.53%, last 8 of the set 8 | company numbers in: 12 of 12,  1.03% v  2.83%, last 8 of the set 8
+
+old 11: 11 quarters; hardest on this set alone: price_x_last_traffic
+   against last_quarter                   11 of 11,  0.39% v 27.04%, last 8 of the set 8
+   against year_ago                       11 of 11,  0.39% v  8.16%, last 8 of the set 8
+   against year_ago_x_growth              10 of 11,  0.39% v  3.72%, last 8 of the set 7
+   against avg_two_years                  11 of 11,  0.39% v 12.10%, last 8 of the set 8
+   against price_only                     11 of 11,  0.39% v  7.48%, last 8 of the set 8
+   against price_x_last_traffic           10 of 11,  0.39% v  2.25%, last 8 of the set 7
+   against price_x_plan                   10 of 11,  0.39% v  2.63%, last 8 of the set 7
+   against price_x_guidance               10 of 11,  0.39% v  2.32%, last 8 of the set 7
+   against price_x_guidance_rest          11 of 11,  0.39% v  2.81%, last 8 of the set 8
+   against price_x_company_early_traffic   6 of  9,  0.40% v  1.11%, last 8 of the set 5
+   company numbers put in                  7 of 11,  0.39% v  1.05%, last 8 of the set 4
+   the closer of company number and price_x_last_traffic  7 of 11,  0.39% v  0.93%, last 8 of the set 4
+   side version S1 against price_x_last_traffic 11 of 11,  0.16% v  2.25%, last 8 of the set 8 | company numbers in:  9 of 11,  0.16% v  1.05%, last 8 of the set 6
+   side version S2 against price_x_last_traffic 11 of 11,  0.22% v  2.25%, last 8 of the set 8 | company numbers in:  8 of 11,  0.22% v  1.05%, last 8 of the set 5
+   side version S3 against price_x_last_traffic 10 of 11,  0.42% v  2.25%, last 8 of the set 7 | company numbers in:  8 of 11,  0.42% v  1.05%, last 8 of the set 5
+
+last 8: 8 quarters; hardest on this set alone: price_x_plan
+   against last_quarter                    8 of  8,  0.41% v 27.58%, last 8 of the set 8
+   against year_ago                        8 of  8,  0.41% v  9.31%, last 8 of the set 8
+   against year_ago_x_growth               7 of  8,  0.41% v  4.05%, last 8 of the set 7
+   against avg_two_years                   8 of  8,  0.41% v 13.18%, last 8 of the set 8
+   against price_only                      8 of  8,  0.41% v  6.64%, last 8 of the set 8
+   against price_x_last_traffic            7 of  8,  0.41% v  2.22%, last 8 of the set 7
+   against price_x_plan                    7 of  8,  0.41% v  2.08%, last 8 of the set 7
+   against price_x_guidance                7 of  8,  0.41% v  1.81%, last 8 of the set 7
+   against price_x_guidance_rest           8 of  8,  0.41% v  2.06%, last 8 of the set 8
+   against price_x_company_early_traffic   3 of  6,  0.43% v  0.82%, last 8 of the set 3
+   company numbers put in                  4 of  8,  0.41% v  0.81%, last 8 of the set 4
+   the closer of company number and price_x_last_traffic  4 of  8,  0.41% v  0.81%, last 8 of the set 4
+   side version S1 against price_x_last_traffic  8 of  8,  0.16% v  2.22%, last 8 of the set 8 | company numbers in:  6 of  8,  0.16% v  0.81%, last 8 of the set 6
+   side version S2 against price_x_last_traffic  8 of  8,  0.19% v  2.22%, last 8 of the set 8 | company numbers in:  5 of  8,  0.19% v  0.81%, last 8 of the set 5
+   side version S3 against price_x_last_traffic  7 of  8,  0.51% v  2.22%, last 8 of the set 7 | company numbers in:  5 of  8,  0.51% v  0.81%, last 8 of the set 5
+
+without the 5 seen: 18 quarters; hardest on this set alone: price_x_last_traffic
+   against last_quarter                   18 of 18,  0.51% v 28.14%, last 8 of the set 8
+   against year_ago                       17 of 18,  0.51% v  7.67%, last 8 of the set 8
+   against year_ago_x_growth              13 of 18,  0.51% v  2.73%, last 8 of the set 7
+   against avg_two_years                  18 of 18,  0.51% v 10.56%, last 8 of the set 8
+   against price_only                     17 of 18,  0.51% v  7.18%, last 8 of the set 8
+   against price_x_last_traffic           15 of 18,  0.51% v  2.10%, last 8 of the set 7
+   against price_x_plan                   15 of 18,  0.51% v  2.79%, last 8 of the set 7
+   against price_x_guidance               17 of 18,  0.51% v  2.69%, last 8 of the set 7
+   against price_x_guidance_rest          18 of 18,  0.51% v  3.16%, last 8 of the set 8
+   against price_x_company_early_traffic   6 of  9,  0.37% v  0.96%, last 8 of the set 5
+   company numbers put in                 14 of 18,  0.51% v  1.72%, last 8 of the set 4
+   the closer of company number and price_x_last_traffic 12 of 18,  0.51% v  1.06%, last 8 of the set 4
+   side version S1 against price_x_last_traffic 15 of 18,  0.53% v  2.10%, last 8 of the set 8 | company numbers in: 15 of 18,  0.53% v  1.72%, last 8 of the set 6
+   side version S2 against price_x_last_traffic 17 of 18,  0.36% v  2.10%, last 8 of the set 8 | company numbers in: 14 of 18,  0.36% v  1.72%, last 8 of the set 5
+   side version S3 against price_x_last_traffic 16 of 18,  0.66% v  2.10%, last 8 of the set 7 | company numbers in: 15 of 18,  0.66% v  1.72%, last 8 of the set 5
+
+without those and Q1 2018 (worked out from Q1 2019's +2.9%): 17 quarters; hardest on this set alone: price_x_last_traffic
+   against last_quarter                   17 of 17,  0.52% v 29.00%, last 8 of the set 8
+   against year_ago                       16 of 17,  0.52% v  7.68%, last 8 of the set 8
+   against year_ago_x_growth              13 of 17,  0.52% v  2.88%, last 8 of the set 7
+   against avg_two_years                  17 of 17,  0.52% v 10.73%, last 8 of the set 8
+   against price_only                     16 of 17,  0.52% v  7.16%, last 8 of the set 8
+   against price_x_last_traffic           14 of 17,  0.52% v  2.10%, last 8 of the set 7
+   against price_x_plan                   14 of 17,  0.52% v  2.82%, last 8 of the set 7
+   against price_x_guidance               16 of 17,  0.52% v  2.64%, last 8 of the set 7
+   against price_x_guidance_rest          17 of 17,  0.52% v  3.14%, last 8 of the set 8
+   against price_x_company_early_traffic   5 of  8,  0.38% v  1.02%, last 8 of the set 5
+   company numbers put in                 13 of 17,  0.52% v  1.79%, last 8 of the set 4
+   the closer of company number and price_x_last_traffic 11 of 17,  0.52% v  1.09%, last 8 of the set 4
+   side version S1 against price_x_last_traffic 14 of 17,  0.53% v  2.10%, last 8 of the set 8 | company numbers in: 15 of 17,  0.53% v  1.79%, last 8 of the set 6
+   side version S2 against price_x_last_traffic 16 of 17,  0.30% v  2.10%, last 8 of the set 8 | company numbers in: 14 of 17,  0.30% v  1.79%, last 8 of the set 5
+   side version S3 against price_x_last_traffic 15 of 17,  0.67% v  2.10%, last 8 of the set 7 | company numbers in: 14 of 17,  0.67% v  1.79%, last 8 of the set 5
+
+dated proof only: 6 quarters; hardest on this set alone: price_x_plan
+   against last_quarter                    6 of  6,  0.69% v 34.31%, last 8 of the set 6
+   against year_ago                        6 of  6,  0.69% v  6.55%, last 8 of the set 6
+   against year_ago_x_growth               4 of  6,  0.69% v  2.66%, last 8 of the set 4
+   against avg_two_years                   6 of  6,  0.69% v  9.35%, last 8 of the set 6
+   against price_only                      6 of  6,  0.69% v  5.98%, last 8 of the set 6
+   against price_x_last_traffic            6 of  6,  0.69% v  2.89%, last 8 of the set 6
+   against price_x_plan                    3 of  6,  0.69% v  1.04%, last 8 of the set 3
+   against price_x_guidance                3 of  4,  0.45% v  3.26%, last 8 of the set 3
+   against price_x_guidance_rest           4 of  4,  0.45% v  3.46%, last 8 of the set 4
+   company numbers put in                  5 of  6,  0.69% v  3.00%, last 8 of the set 5
+   the closer of company number and price_x_last_traffic  5 of  6,  0.69% v  2.37%, last 8 of the set 5
+   side version S1 against price_x_last_traffic  6 of  6,  1.05% v  2.89%, last 8 of the set 6 | company numbers in:  5 of  6,  1.05% v  3.00%, last 8 of the set 5
+   side version S2 against price_x_last_traffic  6 of  6,  0.45% v  2.89%, last 8 of the set 6 | company numbers in:  5 of  6,  0.45% v  3.00%, last 8 of the set 5
+   side version S3 against price_x_last_traffic  6 of  6,  1.10% v  2.89%, last 8 of the set 6 | company numbers in:  5 of  6,  1.10% v  3.00%, last 8 of the set 5
+
+without dated proof: 17 quarters; hardest on this set alone: price_x_last_traffic
+   against last_quarter                   17 of 17,  0.53% v 26.39%, last 8 of the set 8
+   against year_ago                       16 of 17,  0.53% v  6.80%, last 8 of the set 8
+   against year_ago_x_growth              13 of 17,  0.53% v  2.89%, last 8 of the set 7
+   against avg_two_years                  17 of 17,  0.53% v 10.03%, last 8 of the set 8
+   against price_only                     16 of 17,  0.53% v  6.98%, last 8 of the set 8
+   against price_x_last_traffic           14 of 17,  0.53% v  2.22%, last 8 of the set 7
+   against price_x_plan                   16 of 17,  0.53% v  3.20%, last 8 of the set 8
+   against price_x_guidance               17 of 17,  0.53% v  2.69%, last 8 of the set 8
+   against price_x_guidance_rest          17 of 17,  0.53% v  3.11%, last 8 of the set 8
+   against price_x_company_early_traffic   7 of 10,  0.38% v  1.05%, last 8 of the set 5
+   company numbers put in                 14 of 17,  0.53% v  1.61%, last 8 of the set 5
+   the closer of company number and price_x_last_traffic 12 of 17,  0.53% v  1.13%, last 8 of the set 5
+   side version S1 against price_x_last_traffic 13 of 17,  0.60% v  2.22%, last 8 of the set 8 | company numbers in: 14 of 17,  0.60% v  1.61%, last 8 of the set 7
+   side version S2 against price_x_last_traffic 16 of 17,  0.36% v  2.22%, last 8 of the set 8 | company numbers in: 14 of 17,  0.36% v  1.61%, last 8 of the set 6
+   side version S3 against price_x_last_traffic 15 of 17,  0.61% v  2.22%, last 8 of the set 7 | company numbers in: 15 of 17,  0.61% v  1.61%, last 8 of the set 6
+
+lost to price_x_last_traffic ['2017Q1', '2018Q4', '2025Q2'] | to company numbers: ['2024Q4', '2025Q1', '2025Q2', '2025Q4']
+leave one out, our miss as a share of the rival's: 0.21 to 0.26
+1% noise, price_x_last_traffic : middle wins 18.0 | 70% or more in 0.9
+1% noise, company numbers in : middle wins 16.0 | 70% or more in 0.36
+
+2. FIGURES: is each year-to-date number on the stated page of the saved report?
+   2015Q1 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2015Q2 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2015Q3 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2015Q4 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2016Q1 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2016Q2 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2016Q3 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2016Q4 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2017Q1 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2017Q2 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2017Q3 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2017Q4 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2018Q1 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2018Q2 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2018Q3 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2018Q4 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2019Q1 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2019Q2 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2019Q3 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2019Q4 number on the page: True | line named there: True | page also names exempt flights or balance apart: True
+   2019 comparatives in revenue.csv equal the first prints: True
+
+3. JANUARY 2018 and other months
+   zones compared: 35; January today against the October 2018 issue: -18.5% to -5.1%, Italy -8.13%; widest gap in February to September: 0.21%
+   months of 2015 to September 2018 where sources differ by more than 0.05% (%): {(2016, 8): 0.31, (2016, 9): 0.09, (2016, 11): 0.39, (2018, 1): 8.85}
+   against ENAV's own printed year-to-date units, January 2018 from issue: {'2016Q4': 0.028, '2017Q1': 0.016, '2017Q2': 0.011, '2017Q3': 0.005, '2017Q4': -0.033, '2018Q1': 0.001, '2018Q2': 0.015, '2018Q3': -0.003, '2018Q4': 0.009, '2019Q1': -0.004, '2019Q2': -0.011, '2019Q3': 0.004, '2019Q4': -0.002}
+   against ENAV's own printed year-to-date units, January 2018 from today: {'2016Q4': 0.028, '2017Q1': 0.016, '2017Q2': 0.011, '2017Q3': 0.005, '2017Q4': -0.033, '2018Q1': -2.702, '2018Q2': -1.069, '2018Q3': -0.627, '2018Q4': -0.476, '2019Q1': -0.004, '2019Q2': -0.011, '2019Q3': 0.004, '2019Q4': -0.002}
+   score with today's January 2018 against price_x_plan (hardest there by the frozen rule) | 16 of 23,  0.77% v  2.60%, last 8 of the set 7 | company numbers in: 14 of 23,  0.77% v  1.54%, last 8 of the set 4
+   score with today's January 2018 against price_x_last_traffic  | 19 of 23,  0.77% v  2.63%, last 8 of the set 7 | company numbers in: 16 of 23,  0.77% v  1.90%, last 8 of the set 4
+   average miss of each simple forecast with today's value: {'last_quarter': 28.46, 'year_ago': 6.73, 'year_ago_x_growth': 2.83, 'avg_two_years': 9.85, 'price_only': 6.72, 'price_x_last_traffic': 2.63, 'price_x_plan': 2.6}
+
+4. SOURCES FOR 2016 AND 2017: as printed at the time against the values used
+   issue 2017_02: 14 months, widest gap 0.39%; dated 2017-03-13
+   issue 2017_07: 19 months, widest gap 0.03%; dated 2017-08-14
+   year's planned units inside the issues equal the sheet's: {'2017_02': True, '2017_07': True, '2018_06': True, '2018_09': True}
+
+5. READING THE COMPANY'S REMARKS: 2025 and 2026 (each alone, then all combinations)
+   as frozen                                                                   19 of 23, last 8: 4
+   Q2 2026: 5.1% for 4.1%                                                      18 of 23, last 8: 3
+   Q1 2025: 7.1% for 7.35%                                                     20 of 23, last 8: 5
+   Q4 2025: 5.9% for 6.2%                                                      20 of 23, last 8: 5
+   Q2 2026: 5.1% for 4.1% + Q1 2025: 7.1% for 7.35%                            19 of 23, last 8: 4
+   Q2 2026: 5.1% for 4.1% + Q4 2025: 5.9% for 6.2%                             19 of 23, last 8: 4
+   Q1 2025: 7.1% for 7.35% + Q4 2025: 5.9% for 6.2%                            21 of 23, last 8: 6
+   Q2 2026: 5.1% for 4.1% + Q1 2025: 7.1% for 7.35% + Q4 2025: 5.9% for 6.2%   20 of 23, last 8: 5
+   one company number per quarter instead of the closest in hindsight:
+      early traffic, else guidance for the year                         19 of 23, last 8: 4, its miss 2.11%
+      early traffic, else guidance still needed in the rest of the year 20 of 23, last 8: 5, its miss 2.24%
+      guidance only                                                     22 of 23, last 8: 7, its miss 2.79%
+      rest of the year only                                             23 of 23, last 8: 8, its miss 3.14%
+   last 8, our miss less the company number's (points): {'2024Q4': 0.62, '2025Q1': 0.02, '2025Q2': 0.22, '2025Q3': -2.1, '2025Q4': 0.23, '2026Q1': -0.53, '2026Q2': -0.28, '2026Q3': -1.34}
