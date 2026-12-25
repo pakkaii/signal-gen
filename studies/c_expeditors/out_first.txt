@@ -1,0 +1,41 @@
+definition changed in the reports of: {}
+company numbers used: []
+COUNTED
+  MAIN: 31 quarters, miss 7.07%, hardest rival "plain OOCL price with boxes" 5.73%, won 14, last 8 won 1, right direction 19 -> skip
+    rival plain OOCL price with boxes: 5.73%, MAIN won 14 of 31
+    rival plain OOCL price: 6.39%, MAIN won 15 of 31
+    rival last quarter: 6.61%, MAIN won 14 of 31
+    rival plain long-route price with boxes: 6.66%, MAIN won 18 of 31
+    rival average of last four: 7.77%, MAIN won 16 of 31
+    rival last plus last change: 9.45%, MAIN won 19 of 31
+    rival year ago x latest growth: 9.61%, MAIN won 17 of 31
+    rival same quarter, two-year average: 11.43%, MAIN won 16 of 31
+    rival year ago: 11.64%, MAIN won 23 of 31
+  without OOCL-based rivals:
+  MAIN: 31 quarters, miss 7.07%, hardest rival "last quarter" 6.61%, won 14, last 8 won 2, right direction 19 -> skip
+SIDE VERSIONS (same quarters as each can be scored on)
+  A alone: 31 quarters, miss 8.20%, hardest rival "plain OOCL price with boxes" 5.73%, won 10, last 8 won 2, right direction 20 -> skip
+  B alone: 20 quarters, miss 7.18%, hardest rival "plain OOCL price with boxes" 4.93%, won 8, last 8 won 1, right direction 12 -> skip
+  volume only: 31 quarters, miss 7.60%, hardest rival "plain OOCL price with boxes" 5.73%, won 12, last 8 won 3, right direction 21 -> skip
+LAST 8 on their own
+  MAIN: 8 quarters, miss 11.92%, hardest rival "same quarter, two-year average" 4.80%, won 1, last 8 won 1, right direction 2 -> too few
+2015 to 2019
+  MAIN: 20 quarters, miss 4.76%, hardest rival "average of last four" 5.00%, won 12, last 8 won 4, right direction 15 -> skip
+2024 on
+  MAIN: 11 quarters, miss 11.27%, hardest rival "plain OOCL price with boxes" 6.69%, won 2, last 8 won 1, right direction 4 -> too few
+2020 to 2023, not counted
+  MAIN: 16 quarters, miss 9.85%, hardest rival "plain OOCL price with boxes" 6.70%, won 7, last 8 won 1, right direction 13 -> skip
+counted plus quarters left out for a changed definition
+  MAIN: 31 quarters, miss 7.07%, hardest rival "plain OOCL price with boxes" 5.73%, won 14, last 8 won 1, right direction 19 -> skip
+without 2026Q3 (seen by the idea agents)
+  MAIN: 30 quarters, miss 6.54%, hardest rival "plain OOCL price with boxes" 5.55%, won 14, last 8 won 1, right direction 18 -> skip
+quarters with Kuehne+Nagel
+  MAIN: 20 quarters, miss 6.38%, hardest rival "plain OOCL price with boxes" 4.93%, won 9, last 8 won 1, right direction 12 -> skip
+  A alone: 20 quarters, miss 8.13%, hardest rival "plain OOCL price with boxes" 4.93%, won 5, last 8 won 2, right direction 13 -> skip
+quarters without
+  MAIN: 11 quarters, miss 8.33%, hardest rival "last quarter" 6.26%, won 4, last 8 won 3, right direction 7 -> too few
+each quarter left out, whole rule each time:
+   {'skip': 31} changed by: []
+lead of MAIN in days: shortest 4, middle 12, longest 46; OOCL alone 4, 22, 46
+pass-through b: first 0.12 last 0.04 fitted on 10 to 56 quarters
+lags chosen by the plain price rivals: {'plain OOCL price': {2: 11, 1: 9, 0: 11}, 'plain OOCL price with boxes': {1: 19, 0: 12}, 'plain long-route price with boxes': {1: 20, 0: 11}}
