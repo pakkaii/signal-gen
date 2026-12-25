@@ -1,0 +1,96 @@
+1. Main against the hardest simple forecast
+  counted                                      2 MAIN backlog + outside      7.33%  vs year ago x latest growth    7.09%  won 9 of 19
+  last 8                                       2 MAIN backlog + outside      8.39%  vs year ago x latest growth    8.34%  won 4 of 8
+  counted, 2015Q1 out (weight was a set 0.5)   2 MAIN backlog + outside      7.25%  vs year ago x latest growth    6.96%  won 8 of 18
+   leave one out: main - hardest, range -0.48 +0.90
+2. Outside signals against backlog only
+  counted                                      2 MAIN backlog + outside      7.33%  vs 1 backlog only              7.04%  won 12 of 19
+  counted, 2015Q1 out                          2 MAIN backlog + outside      7.25%  vs 1 backlog only              7.25%  won 12 of 18
+  last 8                                       2 MAIN backlog + outside      8.39%  vs 1 backlog only              8.62%  won 6 of 8
+  2020 to 2023                                 2 MAIN backlog + outside     10.24%  vs 1 backlog only             10.76%  won 10 of 16
+3. How well the outside readings follow NVR's own share delivered (year on year, ln)
+  2014Q1 on, all           both     n=51 correlation +0.21 slope through zero +0.19
+  2014Q1 on, all           Census   n=51 correlation +0.37 slope through zero +0.31
+  2014Q1 on, all           KB Home  n=51 correlation -0.01 slope through zero -0.01
+  outside 2020 to 2023     both     n=35 correlation +0.14 slope through zero +0.14
+  outside 2020 to 2023     Census   n=35 correlation +0.26 slope through zero +0.27
+  outside 2020 to 2023     KB Home  n=35 correlation +0.02 slope through zero +0.01
+  2024 on                  both     n=11 correlation +0.13 slope through zero +0.21
+  2024 on                  Census   n=11 correlation +0.46 slope through zero +0.42
+  2024 on                  KB Home  n=11 correlation -0.26 slope through zero -0.20
+4. Where the miss of forecast 1 comes from (counted): homes against price
+  homes 7.19%  price 0.98%
+5. Side version A (own trend carried on) against the hardest simple forecast
+  counted                                      A share trend carried on      5.72%  vs year ago x latest growth    7.09%  won 9 of 19
+  last 8                                       A share trend carried on      6.19%  vs year ago x latest growth    8.34%  won 4 of 8
+  2015 to 2019                                 A share trend carried on      6.32%  vs year ago x latest growth    5.35%  won 3 of 8
+  2024 on                                      A share trend carried on      5.29%  vs year ago x latest growth    8.35%  won 6 of 11
+  2020 to 2023                                 A share trend carried on      7.32%  vs year ago x latest growth   10.07%  won 8 of 16
+  without its most helpful quarter 2024Q1: gain falls from 1.37 to 0.63 points
+   A2 = the same with last quarter's price, a new version made after the score, for the quarters without a backlog price
+  31 quarters                                  A2 trend, last price          4.47%  vs year ago x latest growth    5.48%  won 16 of 31
+  the 12 not in the main count                 A2 trend, last price          3.20%  vs year ago x latest growth    2.93%  won 5 of 12
+  counted                                      A2 trend, last price          5.26%  vs year ago x latest growth    7.09%  won 11 of 19
+   2015Q1 2  -8.8 1  -3.2 A  -8.7 ye -9.4
+   2016Q1 2  -5.2 1  -5.3 A  -4.5 ye -1.8
+   2017Q1 2  +2.7 1  +2.3 A  +5.1 ye +1.1
+   2018Q1 2  +2.2 1  +1.5 A  -8.0 ye -13.2
+   2019Q1 2  -13.0 1  -12.8 A  -10.9 ye -0.5
+   2019Q2 2  -11.9 1  -11.9 A  +3.6 ye +9.8
+   2019Q3 2  -13.1 1  -13.2 A  -3.3 ye -3.0
+   2019Q4 2  -7.1 1  -7.5 A  +6.3 ye +3.9
+   2024Q1 2  +5.0 1  +1.8 A  -2.0 ye -16.6
+   2024Q2 2  -2.3 1  -3.4 A  -5.0 ye -3.9
+   2024Q3 2  -1.0 1  -1.9 A  +1.6 ye +4.7
+   2024Q4 2  -3.3 1  -5.1 A  -3.2 ye -8.5
+   2025Q1 2  -2.6 1  -2.8 A  +3.0 ye +13.3
+   2025Q2 2  -9.1 1  -8.7 A  -5.3 ye +2.8
+   2025Q3 2  -7.0 1  -7.5 A  -1.5 ye +4.6
+   2025Q4 2  -12.2 1  -12.6 A  -3.9 ye +0.9
+   2026Q1 2  +10.3 1  +9.2 A  +23.9 ye +21.4
+   2026Q2 2  +6.9 1  +6.9 A  -1.4 ye -12.7
+   2026Q3 2  +15.7 1  +16.1 A  +7.2 ye -2.5
+6. Next quarter, 2026Q4
+  share a year ago 0.6184, homes 6259, price 445.1, backlog only $2786m; A $2383m; year ago x growth $2418m
+  Census change -0.099 (1 month, released 2026-11-18); KB Home (None, None); main has no forecast until KB Home's quarter is in the SEC file; shares last quarter 0.4790, a year before 0.5600
+  weight now 0.19; Census alone would put it at $2732m
+7. Lead days 15 28 34 average 27
+8. Second figure: price per home settled (revenue / homes), counted quarters
+  main price                       0.98%  last 8 1.15%  main closer in 0 of 19, last 8: 0
+  last quarter                     1.41%  last 8 1.64%  main closer in 15 of 19, last 8: 7
+  year ago                         1.99%  last 8 1.79%  main closer in 14 of 19, last 8: 5
+  year ago x latest growth         1.71%  last 8 2.21%  main closer in 14 of 19, last 8: 7
+  last plus last change            2.18%  last 8 2.21%  main closer in 14 of 19, last 8: 5
+  average of last four             1.38%  last 8 1.49%  main closer in 14 of 19, last 8: 5
+  average same quarter, two years  2.36%  last 8 1.72%  main closer in 17 of 19, last 8: 7
+9. Share of the opening backlog settled in the quarter
+   2014 45% 49% 50% 56%
+   2015 46% 46% 48% 56%
+   2016 48% 49% 48% 58%
+   2017 47% 49% 47% 52%
+   2018 46% 47% 47% 53%
+   2019 54% 52% 54% 58%
+   2020 51% 48% 49% 50%
+   2021 44% 44% 45% 42%
+   2022 41% 43% 48% 53%
+   2023 51% 49% 50% 51%
+   2024 50% 51% 51% 55%
+   2025 52% 54% 56% 62%
+   2026 48% 50% 48% -
+10. Without one unusual quarter
+  without 2026Q1                               2 MAIN backlog + outside      7.16%  vs year ago x latest growth    6.29%  won 8 of 18
+  without 2024Q1                               2 MAIN backlog + outside      7.46%  vs year ago x latest growth    6.56%  won 8 of 18
+  without 2019Q1                               2 MAIN backlog + outside      7.01%  vs year ago x latest growth    7.45%  won 9 of 18
+    best and worst single quarter to drop, main - hardest: 2026Q3 2024Q1
+11. Price per home, 2020 to 2023:
+   main price 0.80% (main closer 0)
+   last quarter 1.70% (main closer 10)
+   average of last four 3.77% (main closer 14)
+   year ago x latest growth 2.28% (main closer 11)
+    counted, leaning: -0.16% | next quarter: 445.1
+12. Remaining wins for the table
+  B1, 31 quarters                              B1 backlog, last price        5.76%  vs year ago x latest growth    5.48%  won 14 of 31
+  C, counted                                   C fixed weight 0.5            7.26%  vs year ago x latest growth    7.09%  won 9 of 19
+  without 2026Q3                               2 MAIN backlog + outside      6.86%  vs year ago x latest growth    7.34%  won 9 of 18
+  B1, the 12 not in the main count             B1 backlog, last price        3.21%  vs year ago x latest growth    2.93%  won 5 of 12
+  B2, the same 12                              B2 backlog + outside, last p  3.68%  vs year ago x latest growth    2.93%  won 5 of 12
