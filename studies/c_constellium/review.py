@@ -145,7 +145,7 @@ if __name__ == "__main__":
     for k in ("last quarter", "last four", "zero", "year ago"): show("main against " + k, MAIN, {i: RV[i][k] for i in ALL})
 
     print("\n3. CURRENCY")
-    REV = dict(zip(CORE, (1161, 1328, 1382, 1279, 1248, 1386, 1474, 1428, 1398, 1536, 1538, 1461, 1372, 1731, 1795, 1639, 1721, 1979, 2103, 2166, 2201, 2461, 2748, 2639)))
+    REV = dict(zip(CORE, map(int, open("data/revenue_24.txt", encoding="utf-8").read().split(","))))  # typed from the saved releases; kept locally (private-use terms)
     show("misses as % of the quarter's revenue", MAIN, HARD, {i: REV[i] / 100 for i in CORE}, fmt="5.2f")
     for c, lab in ((False, "euros"), (True, "dollars")):
         f, g, a = {i: formula(i, c) for i in ALL}, {i: slope(i, c) for i in ALL}, {i: act(i, c) for i in ALL}
