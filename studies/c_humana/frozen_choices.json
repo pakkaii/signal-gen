@@ -1,0 +1,38 @@
+{
+ "written": "25 December 2026, before any reported figure was put in a table and before any forecast was made.",
+ "company": "Humana Inc. (HUM, New York), US health insurer.",
+ "seen": "Reported figures seen while learning the layout of the documents: the release for October to December 2021 (premiums and members by product for 2020Q4, 2021Q4 and the years 2020 and 2021), all inside 2020 to 2023 and so not counted. Guidance numbers seen: 2022 (same release) and a few 2018 and 2019 member and segment guidance numbers in search results. A list of tag names and dates (no amounts) from data.sec.gov. Humana's member counts for October 2025 to December 2026 in the CMS files were seen while testing the reader (signal, not the figure). General memory: Medicare drug payments jumped in 2025 under the Inflation Reduction Act; Humana left employer health cover in 2023 to 2024.",
+ "figure": "Consolidated 'Premiums' in the income statement for the calendar quarter, US$ million, as first printed (earnings release, or the 10-Q of the same day when the release has no table). Chosen over insurance segment revenue because the segments were redrawn (Retail / Group and Specialty until 2022, Insurance from 2023) while this line kept its name and scope. October to December is printed in the release, or is the year less nine months if it is not.",
+ "event": "The first document that prints quarterly premiums or total revenue: the results 8-K (item 2.02).",
+ "signal": "CMS 'Monthly Enrollment by Plan', plans whose Parent Organization in that month's own file is Humana Inc. A = average of the quarter's three months. ind = Medicare Advantage plans numbered below 800; grp = numbered 800 and up (employer and union plans); pdp = stand-alone drug plans. Medicare-Medicaid demonstration plans and the LI NET contract are left out. Plans with 10 or fewer members are hidden and counted as 0.",
+ "main_formula": "Forecast = R_ind[q-1] x A_ind[q]/A_ind[q-1] x s_ind + R_grp[q-1] x A_grp[q]/A_grp[q-1] x s_grp + R_pdp[q-1] x A_pdp[q]/A_pdp[q-1] x s_pdp + O[q-1]. R = premiums by product printed for last quarter, O = all other premiums (state contracts, Medicare Supplement, employer cover, specialty), held at last quarter's level. April to December: every s = 1. January to March of year Y: s_pdp = national average drug bid of Y / of Y-1. For ind and grp the premium per member is multiplied by 1 + c (CMS's expected average change in Medicare Advantage revenue for Y, including the expected rise in risk scores) and then the change in the government's monthly drug subsidy (national average bid less base beneficiary premium, Y less Y-1) is added for the share of members in plans with drug cover. No fitted number.",
+ "why_this_form": "Premium = members x payment per member. CMS sets the payment once a year, so within the year last quarter's payment is the freshest guide; at 1 January CMS's own announced change (first Monday of April before) and the drug bid (end of July before) are the public price. The Part D amount is added because CMS's percentage covers only the medical part, and Humana's Medicare Advantage premiums include drug cover.",
+ "c_rule": "c is the final (Rate Announcement) figure. Where CMS prints the total without the risk score rise ('coding trend'), the rise it states is added; if it states none (2022), the last stated one is used.",
+ "product_split": "From the results documents opened (from 2018Q1 on). For base quarters 2016Q4 to 2017Q4 no quarterly document can be opened: the product shares of the newest annual report (10-K) out on the forecast date are applied to last quarter's total premiums. Before that no split in print can be opened, so the main form starts at 2017Q1.",
+ "side_forms": {
+  "F_flat": "as main, but all three products are scaled in January to March by 1 + c only (no drug money)",
+  "F_laststep": "as main, but January to March uses Humana's own change in premium per member from the fourth quarter to the first quarter one year earlier, per product",
+  "F_total": "P[q-1] x growth in Medicare Advantage members (ind + grp) x (1 + c in January to March): needs no product split, so it can start in 2015 where c is known"
+ },
+ "side_forms_rule": "Shown, never chosen; they cannot rescue the verdict.",
+ "control": "The main form with members frozen at last quarter's level (payment change only). Not a version: it shows what the member files add.",
+ "simple_forecasts": {
+  "S_last": "last quarter",
+  "S_yearago": "same quarter a year ago",
+  "S_growth": "year ago x last quarter's yearly growth",
+  "S_change": "last quarter + last quarter's change from the quarter before",
+  "S_guid": "company guidance: (middle of the newest yearly consolidated total revenue guidance out on the forecast date, less total revenue of the quarters already reported) / quarters left, less last quarter's revenue other than premiums (total revenue less premiums)"
+ },
+ "guidance_rule": "GAAP consolidated revenue guidance. A range counts at its middle; 'at least X', 'approximately X' and 'greater than X' count as X. If only an adjusted figure is given, it is used. If a later document does not restate it, the last one stands. Only documents on Quartr.",
+ "own_early_disclosure": "Humana prints members at quarter end only with its results, so none before the forecast date; filings.csv lists every 8-K between forecast date and results with its item codes. The only results-type filing (2.02) inside such a gap from 2017 on is that of 18 January 2024 for 2023Q4 (not counted); its date is used as the results date if it proves to print revenue, else 25 January 2024. www.sec.gov documents are barred, so the 7.01 papers cannot be opened.",
+ "hardest_simple": "The smallest average miss among the five simple forecasts on the counted quarters. The score against each of the others is shown too.",
+ "counted_quarters": "Outside 2020 to 2023, with all five simple forecasts and the main form available: expected 2018Q2 to 2019Q4 and 2024Q1 to 2026Q3 (18). 2017Q1 to 2018Q1 have no readable guidance: shown apart, against the other four.",
+ "last_8": "2024Q4 to 2026Q3.",
+ "forecast_date": "The date the CMS server gives for the file of the quarter's third month (Last-Modified), when it falls in that month or within 10 days after; otherwise the 15th of the third month, which CMS states as its timetable ('by the 15th of each month'), marked 'timetable'. The date of the table inside the zip is listed too.",
+ "excluded": "None. Known breaks kept in: individual commercial cover left on 1 January 2018; employer cover run off from February 2023 to 2024 (inside O); military contracts are booked as services, not premiums; Part D redesign 2025. The Medicare spending cut (2%) was lifted May 2020 to March 2022 and halved to June 2022; not adjusted, all in uncounted quarters.",
+ "missing_data": "A month without a CMS file is not filled: the quarter is dropped.",
+ "bar": "On the counted quarters: at least 12, at least 70% won, at least 5 of the last 8, smaller average miss, real lead: worth building. Miss at least 10% smaller and at least half won: build with caution. Else skip. Under 12: too few quarters. A quarter without lead counts as lost.",
+ "also_shown": "First quarters alone (information); each counted quarter dropped in turn; forecast shifted and with random error; side of the guidance figure called right.",
+ "versions": "One main form and three side forms.",
+ "access": "cms.gov: robots.txt read 25 December 2026 (addresses with '?' are barred except site maps; plain pages and /files/ are open). No terms page limiting copying was found; US government work. data.sec.gov for dates and company facts. Quartr for Humana's own documents (owner's standing permission)."
+}
