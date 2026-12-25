@@ -1,0 +1,48 @@
+{
+ "written": "26 December 2026, before any margin of a scored quarter was put in a table and before any forecast was worked out. What had been seen is listed at the end.",
+ "figure": "Vestas group gross margin of the quarter, percent = gross profit / revenue, as FIRST printed in that quarter's own report or its slides. Fourth quarter: the printed quarter if there is one, else the year less the nine months.",
+ "companies": {"vestas": "main company, decides the verdict", "nordex": "second test, scored alone, cannot change the verdict. It prints no cost of sales, so its gross margin = gross profit (total output less cost of materials) / sales, as printed or worked out from printed lines. Reports in our archive start in 2016, so fewer quarters."},
+ "main_formula": {
+  "words": "Same quarter a year ago, moved by part of the year's change in the order price of the turbines now leaving the backlog, less the change in steel cost.",
+  "sum": "GM[q] = GM[q-4] + b * X[q];  X[q] = t * (1 - GM[q-4]) * ( ln(P[q]/P[q-4]) - 0.15 * c * ln(S[q-2]/S[q-6]) )",
+  "P (vintage price)": "First in, first out on the company's own backlog. Orders are lined up by quarter in euros (MW x printed average price). The backlog of turbine orders printed at the end of quarter q-1 (euros) is taken to be the newest orders that add up to it. The turbines now leaving are its oldest part: the oldest half year of turbine revenue (turbine revenue of the last four quarters / 2; two quarters rather than one, because orders are not delivered strictly in line). P = euros / MW of that slice. No lag is chosen or fitted.",
+  "constant currency": "Dollar orders put into euros at the order quarter's rate change the printed price but not the margin, as the costs of those jobs are largely in dollars too. So each quarter's order price is first multiplied by 1 + a x (EURUSD of the order quarter / 1.20 - 1), a = share of the Americas in that quarter's order MW. Only for this price step; backlog matching uses printed euros. ECB daily rates, quarter average. Where a quarter's regional split is not printed, that year's split is used.",
+  "t": "turbine share of revenue = 1 - service revenue / revenue in quarter q-4 (this quarter's is not known yet)",
+  "S": "Eurostat producer price of basic iron and steel (NACE C24.1), domestic market, quarter average, EU27 if it goes back to 2011, else Germany. Two quarters back. Today's file, not first prints (small revisions possible).",
+  "0.15": "judgement: about 110 to 130 tonnes of steel and iron per MW at EUR 700 to 1,000 a tonne, on a turbine cost of roughly EUR 0.8m per MW. No printed sensitivity was found. From memory, not from a page.",
+  "c": "1, but 0.5 for quarters from July to September 2023 on, because orders from 2022 on carry price clauses (reviewer's repair, from memory)",
+  "b": "share of an order price change that reaches the margin. Below 1 because the company itself says price per MW depends on turbine type, country and scope, and new products carry higher costs; larger turbines also cost less per MW each year. Fitted: slope through zero of GM[j]-GM[j-4] on X[j] over ALL earlier quarters in print, kept between 0 and 1. Fewer than 8 earlier quarters: b = 0.5.",
+  "freight": "left out: the Shanghai index is barred and no permitted free source was at hand",
+  "service": "no service gross margin is printed (only its operating margin), so it stays inside last year's margin"
+ },
+ "why_year_ago": "The figure is seasonal (the fourth quarter is best and the first weakest, since fixed cost is spread over few deliveries). The year-ago base also makes the test clean: base and simple forecast are the same, so any win over it comes from the signals.",
+ "offshore": "Printed total average price is used throughout (company stopped printing onshore alone after July to September 2023). Offshore backlog taken over with MHI Vestas in December 2020 has no order history here: EUR 3.9bn (printed for March 2021) is taken off the backlog at end 2020 and runs down in equal steps over 12 quarters.",
+ "side_versions_at_most_three": {
+  "S1_last_quarter_base": "same with quarter q-1 as base in place of q-4: change in P against the last quarter, steel q-2 against q-3, own slope by the same rule",
+  "S2_no_fit": "main with b = 1",
+  "S3_no_steel": "main without the steel term, own slope"
+ },
+ "side_versions_cannot_change_the_verdict": true,
+ "simple_forecasts": {
+  "last": "same as last quarter",
+  "year_ago": "same quarter a year ago",
+  "last_plus_change": "last quarter plus its change on the quarter before",
+  "obvious": "last quarter's margin plus the change in the printed order price without delay: GM[q-1] + t*(1-GM[q-1])*ln(price of orders q-1 / price of orders q-2), t of q-1",
+  "guidance": "Vestas only: gross margin implied by the yearly guidance for revenue and operating margin before special items in force on the forecast date. Remaining quarters of the year together: ( middle of margin x middle of revenue - operating profit so far + fixed costs of the same remaining quarters last year ) / ( middle of revenue - revenue so far ); 'at least' counts as the number given. Fixed costs = gross profit less operating profit before special items. For the fourth quarter that is the forecast. For the others add last year's gap between that quarter's margin and the margin of last year's remaining quarters."
+ },
+ "hardest_simple_forecast": "smallest average miss on Vestas's counted quarters among those that exist for all of them; guidance is included if it exists for at least 80% of them, compared on the quarters it has",
+ "forecast_date": "first day after the quarter ends. Inputs in print by then: last quarter's report (February, May, August, November), hence orders and backlog to q-1; steel q-2 (about 35 days after the month). Nothing from quarter q itself is used. Lead = days to the report's date.",
+ "counted": "quarters outside 2020 to 2023 with all inputs: Vestas January 2014 to December 2019 and January 2024 to September 2026 (35 expected). 2020 to 2023 for information only.",
+ "breaks": "IFRS 15 (2018) and IFRS 16 (2019) were adopted; both change gross margin little and stay in. Restated year-ago margins are not used: the base is always the first print. Large warranty charges stay in, named in the write-up. Any change of cost lines found while collecting is noted, not removed, unless the company printed the effect.",
+ "missing": "no forecast if an input is missing",
+ "verdict_bar": "Vestas, counted quarters, against the hardest simple forecast: at least 12, at least 70% won, at least 5 of the last 8, smaller average miss = worth building. At least 10% smaller miss and at least half won = build with caution. Otherwise skip.",
+ "extra_checks_fixed_now": ["last 8", "2014-19 and 2024 on apart", "fourth quarters apart, against guidance", "without seen quarters", "leave out each quarter in turn", "2020 to 2023", "b = 1 and no steel, to see which step helps", "directions right against last quarter"],
+ "versions_tried": 4,
+ "seen_before_freezing": {
+  "scored quarters": "July to September 2026: 14.5% (EUR 825m on EUR 5,677m), noted by the idea agent. The range 4.7% to 18.1% between Q1 2024 and Q3 2026, quarters not named: the quarters that turn out to be 4.7% and 18.1% are treated as seen.",
+  "whole years, from memory": "gross margin of about 17% (2014), 18% (2015), 21% (2016), 20% (2017), 16% (2018), 14.5% (2019), 10% (2020 and 2021), 1% (2022), 8% (2023), 12% (2024): so the slow drift was known, not the quarters. The falling order price of 2016 to 2019 was known too.",
+  "not scored": "Q1 2013 (5.3%), Q1 2012 (1.1%) and the years 2008 to 2012, from the first quarter 2013 report",
+  "signal": "order prices and MW for 2010-2012, 2013-Q1 2014 and 2020-2026 from slide pages, read before the freeze; the 2026 guidance (7.5% to 8.5% operating margin)"
+ },
+ "seen_quarters_for_the_scorer": ["2026Q3"]
+}
