@@ -71,7 +71,7 @@ Nothing is fitted. Four versions were tried, all frozen beforehand; only the fir
 2. **Five of six groups report in Swedish kronor** and three are the same trade. One quarter is one currency event, so 161 results are nearer 27.
 3. **Securitas and Loomis: our currency estimate is too high,** by 1.6 and 1.2 points of sales on average (worst: 4.8 points, Securitas January to March 2016). The likely reason is Argentina and Turkey, whose falling currencies are counted as euro or dollar under the frozen rule. We lean 1.9% and 1.0% too high there. A better treatment would be a new test.
 4. **Rounded and rough inputs.** The distributors print growth in whole percents. Lagercrantz's country shares are read from chart labels. Loomis printed only Sweden, USA and the rest before 2022; we took the rest as euro.
-5. **Businesses sold without printed yearly sales are not counted.** Lagercrantz in 2016 is too high by 6 to 7 points for that reason.
+5. **Businesses sold without printed yearly sales are not counted.** Our purchase effect for Lagercrantz in 2016 is 6 to 7 points above the printed one, probably for that reason (a software business sold early that year).
 6. **Print dates of yearly sales tables are assumed** (30 April, or 31 July for March year ends), not read.
 
 ## Live forecast, October to December 2026
