@@ -1,0 +1,39 @@
+1. Year-to-date figures read by the reviewer: 15 | different from revenue.csv: none
+2. Forecasts rebuilt: 152 | different from periods.csv (more than rounding): none
+   average miss: {'MAIN': 0.39, 'S1': 0.16, 'S2': 0.22, 'S3': 0.42, 'last_quarter': 27.04, 'year_ago': 8.16, 'year_ago_x_growth': 3.72, 'avg_two_years': 12.1, 'price_only': 7.48, 'price_x_last_traffic': 2.25, 'price_x_plan': 2.63, 'price_x_guidance': 2.32, 'price_x_guidance_rest': 2.81, 'price_x_company_early_traffic': 1.11}
+   hardest simple forecast: price_x_last_traffic
+   MAIN: against simple 10 of 11, 0.39% v 2.25%; last 8 7 of 8, 0.41% v 2.22% | against company number 7 of 11, 0.39% v 1.05%; last 8 4 of 8, 0.41% v 0.81%
+   S1: against simple 11 of 11, 0.16% v 2.25%; last 8 8 of 8, 0.16% v 2.22% | against company number 9 of 11, 0.16% v 1.05%; last 8 6 of 8, 0.16% v 0.81%
+   S2: against simple 11 of 11, 0.22% v 2.25%; last 8 8 of 8, 0.19% v 2.22% | against company number 8 of 11, 0.22% v 1.05%; last 8 5 of 8, 0.19% v 0.81%
+   S3: against simple 10 of 11, 0.42% v 2.25%; last 8 7 of 8, 0.51% v 2.22% | against company number 8 of 11, 0.42% v 1.05%; last 8 5 of 8, 0.51% v 0.81%
+   MAIN against the better of the two: 7 of 11, 0.39% v 0.93% | last 8: 4 of 8, 0.41% v 0.81%
+   2021 to 2023: 12 of 12, 0.93% v 30.19%
+   losses to a company number: {'2024Q4': (0.64, 0.02), '2025Q1': (0.09, 0.08), '2025Q2': (0.38, 0.16), '2025Q4': (0.27, 0.05)}
+3. Company record (all; last 8) when one entry is read another way
+   as the study has it: 7 of 11; 4 of 8; lost: ['2024Q4', '2025Q1', '2025Q2', '2025Q4']
+   2026 guidance 5.1% on 12 May 2026 ('something that we can take in consideration') instead of the 4.1% budget: 6 of 11; 3 of 8; lost: ['2024Q4', '2025Q1', '2025Q2', '2025Q4', '2026Q2']
+      Q2 2026: company number misses by 0.16 ours 0.52
+   2025 guidance 7.4% on 14 May 2025 (plan 6.2% plus the 1.2 points 'by the end of the year'): 7 of 11; 4 of 8; lost: ['2024Q4', '2025Q1', '2025Q2', '2025Q4']
+   first quarter of 2025: 7.1% for the first three months (same call, minute 63) instead of 7.35%: 8 of 11; 5 of 8; lost: ['2024Q4', '2025Q2', '2025Q4']
+   fourth quarter of 2025: 'an area around 6%' (same call as the 6.2%): 7 of 11; 4 of 8; lost: ['2024Q4', '2025Q1', '2025Q2', '2025Q4']
+   fourth quarter of 2025: 5.9%: 8 of 11; 5 of 8; lost: ['2024Q4', '2025Q1', '2025Q2']
+   third quarter of 2024: about 9% in service units ('one percentage point more' than flights): 7 of 11; 4 of 8; lost: ['2024Q4', '2025Q1', '2025Q2', '2025Q4']
+   range over all mixes: (6, 3) to (9, 6)
+4. Ratio always from an earlier report: True | smallest gap, days: 24 | days from the 25th to the results: [19, 11, 20, 66, 19, 6, 18, 57, 17, 9, 18] middle 18
+   days left if the third month came only on the last day of the next month: [14, 5, 14, 60, 14, 0, 12, 51, 12, 3, 12]
+   Q1 2024 with the year's figure rebuilt from the call's rounded growth (7.2%): miss 0.30% instead of 0.23%, company number 1.64%
+   Q1 2026 with the year's figure rebuilt from the call's rounded growth (15.5%): miss 0.34% instead of 0.49%, company number 1.02%
+   mon_2025_08: dated 2025-09-16, newest month 2025-08, 16 days after it ended; largest gap to the dashboard file 0.34%
+   mon_2025_12: dated 2026-01-14, newest month 2025-12, 14 days after it ended; largest gap to the dashboard file 0.34%
+   mon_2026_02: dated 2026-03-16, newest month 2026-02, 16 days after it ended; largest gap to the dashboard file 0.04%
+   mon_2026_08: dated 2026-09-14, newest month 2026-08, 14 days after it ended; largest gap to the dashboard file 0.04%
+   mon_2026_09: dated 2026-11-17, newest month 2026-10, 17 days after it ended; largest gap to the dashboard file 0.06%
+   mon_2026_11: dated 2026-12-15, newest month 2026-11, 15 days after it ended; largest gap to the dashboard file 0.06%
+   months of the current year in older issues changed later: 0 of 28
+   counted quarters whose third month is in an issue dated by the 25th: ['2025Q4']
+5. Dashboard service units, quarter sums, given exactly in periods.csv: True | first-two-month growth can be worked back from S3 / MAIN to within 0.05 points
+   before 2024, 2021Q1 to 2023Q4: main 0.93%, year-ago ratio 1.94%, year-ago ratio closer in 4 of 12
+   before 2024, 2022Q3 to 2023Q4: main 0.52%, year-ago ratio 0.55%, year-ago ratio closer in 3 of 6
+   before 2024, 2023Q1 to 2023Q4: main 0.51%, year-ago ratio 0.81%, year-ago ratio closer in 1 of 4
+6. 1% random error: middle wins [9.0, 6.0]
+   Q4 2026 from October and November: 198.1 or 197.1 | year ago 191.2
