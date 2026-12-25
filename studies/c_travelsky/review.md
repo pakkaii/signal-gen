@@ -48,7 +48,7 @@ So caution survives most readings, not all. It never wins 70% against this rival
 ## 4. Order of work
 
 - **Proved:** the rules and scorer were committed before the tables and never changed.
-- **Not proved:** that no figure had been seen. The papers were on disk 3 to 18 minutes before the freeze, and their text with digits visible from 9 to 11 minutes before. All 36 counts were typed and checked within 65 seconds of it. The hiding rests on the tester's word, which `results.md` should say.
+- **Not proved:** that no figure had been seen. The papers were on disk 3 to 18 minutes before the freeze, and their text, with digits visible, 2 to 8 minutes before. All 36 counts were typed and checked within 65 seconds of it. The hiding rests on the tester's word, which `results.md` should say.
 - **No sign of tuning.** The main form is not the best of the three. Putting back the three halves left out for other reasons helps (21 of 25, and 16 of 25 against latest growth). The 0.5 point rule changes one half and no win.
 
 ## 5. Problems, most important first
