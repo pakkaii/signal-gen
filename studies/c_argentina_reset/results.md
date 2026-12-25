@@ -82,6 +82,6 @@ October to December 2026: **about 309,000 million Chilean pesos** (side versions
 - **Coca-Cola Andina, Cencosud:** Quartr, 2022 reports only. Andina's own site bars use without consent and was dropped once its terms were read; two of its pages had been opened before that.
 - **CCU accounts hold a little wine sold in Argentina** in the Argentine line; the other-countries part is smaller by that amount. 
 - **Purchases not planned for in the frozen file:** Bolivia (August 2018), a water business in Argentina (from the third quarter of 2024) and a Paraguay partnership (from the fourth). CCU's own like-for-like growth is far lower: in the second quarter of 2025, -11.4% against +15.6% as printed. Some of the misses in 2024 and 2025 come from this.
-- **Order of work:** rules committed 03:59, figures 04:15, score two minutes later. The commits show the order, not that nothing was seen.
+- **Order of work:** rules committed 03:59, figures 04:15:24, score 04:15:28. The commits show the order, not that nothing was seen.
 
 Forecasts of a reported figure, not investment advice.
