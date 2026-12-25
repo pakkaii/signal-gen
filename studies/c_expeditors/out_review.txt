@@ -1,0 +1,80 @@
+REBUILD, counted quarters: 31 quarters, 7.08% against 5.90% (OOCL price with boxes), won 13, last 8 won 1 -> skip
+  A: 31 quarters, 8.22% against 5.90% (OOCL price with boxes), won 9, last 8 won 2 -> skip
+  B: 20 quarters, 7.18% against 4.92% (OOCL price with boxes), won 8, last 8 won 1 -> skip
+  boxes only: 31 quarters, 7.60% against 5.90% (OOCL price with boxes), won 12, last 8 won 3 -> skip
+    rival last quarter: 6.61%, MAIN won 14
+    rival year ago: 11.64%, MAIN won 23
+    rival average of last four: 7.77%, MAIN won 16
+    rival last plus last change: 9.45%, MAIN won 19
+    rival year ago x latest growth: 9.61%, MAIN won 17
+    rival same quarter, two years: 11.43%, MAIN won 16
+    rival OOCL price: 6.93%, MAIN won 14
+    rival OOCL price with boxes: 5.90%, MAIN won 13
+    rival long-route price with boxes: 6.63%, MAIN won 17
+  price passed on: first 0.14 highest 0.27 2017Q4 last 0.04 fitted on 11 to 57
+  same, leaving January to March 2013 out of the fit, as score.py does: 31 quarters, 7.07% against 5.73% (OOCL price with boxes), won 14, last 8 won 1 -> skip
+  largest gap to the tester's forecasts, mine, percent: {'MAIN': 0.441, 'A': 0.441, 'B': 0.0, 'OOCL price with boxes': 3.378, 'last quarter': 0.0}
+  largest gap to the tester's forecasts, mine without 2013Q1, percent: {'MAIN': 0.05, 'A': 0.05, 'B': 0.0, 'OOCL price with boxes': 0.0, 'last quarter': 0.0}
+  2015 to 2019: 20 quarters, 4.76% against 5.00% (average of last four), won 12, last 8 won 4 -> skip
+  2024 on: 11 quarters, 11.30% against 6.69% (OOCL price with boxes), won 2, last 8 won 1 -> too few
+  2020 to 2023: 16 quarters, 9.84% against 6.68% (OOCL price with boxes), won 7, last 8 won 1 -> skip
+  without 2026Q3: 30 quarters, 6.55% against 5.72% (OOCL price with boxes), won 13, last 8 won 1 -> skip
+  all 47: 47 quarters, 8.02% against 6.16% (OOCL price with boxes), won 20, last 8 won 1 -> skip
+  last 8 alone: 8 quarters, 11.96% against 4.80% (same quarter, two years), won 1, last 8 won 1 -> too few
+WITHOUT ANY OUTSIDE REPORT IN THE RIVALS
+  MAIN: 31 quarters, 7.08% against 6.61% (last quarter), won 14, last 8 won 2 -> skip
+  MAIN, my new own-history rivals added: 31 quarters, 7.08% against 6.44% (halfway last and four-quarter average), won 15, last 8 won 2 -> skip
+PLAIN OOCL RULE, hindsight only, no verdict
+  against last quarter alone: 31 quarters, 5.90% against 6.61% (last quarter), won 15, last 8 won 5 -> skip
+  against six named without OOCL: 31 quarters, 5.90% against 6.61% (last quarter), won 15, last 8 won 5 -> skip
+  my new own-history rivals added: 31 quarters, 5.90% against 6.44% (halfway last and four-quarter average), won 15, last 8 won 4 -> skip
+  the tester's fit (January to March 2013 left out), against last quarter: 31 quarters, 5.73% against 6.61% (last quarter), won 16, last 8 won 5 -> caution
+  the tester's fit (January to March 2013 left out), my new own-history rivals added: 31 quarters, 5.73% against 6.44% (halfway last and four-quarter average), won 15, last 8 won 4 -> skip
+  the tester's fit (January to March 2013 left out), each quarter left out: {'caution': 27, 'skip': 4} ; MAIN, each quarter left out: {'skip': 31}
+  without 2026Q3, against last quarter: 30 quarters, 5.72% against 5.97% (last quarter), won 14, last 8 won 5 -> skip
+  each quarter left out: {'caution': 16, 'skip': 15} ; with new rivals: {'skip': 24, 'caution': 7}
+  2015 to 2019, against six named: 20 quarters, 5.46% against 5.00% (average of last four), won 11, last 8 won 3 -> skip
+RIVALS NOBODY NAMED, counted quarters
+    halfway last and four-quarter average: 6.44% on 31, MAIN won 15, word for MAIN skip
+    average of last two: 7.60% on 31, MAIN won 17, word for MAIN skip
+    average of last three: 7.43% on 31, MAIN won 18, word for MAIN skip
+    halfway last and year ago: 7.22% on 31, MAIN won 15, word for MAIN skip
+    last plus half its change: 7.74% on 31, MAIN won 16, word for MAIN skip
+    middle of last four: 8.29% on 31, MAIN won 18, word for MAIN caution
+    last x usual season, two years: 6.46% on 31, MAIN won 15, word for MAIN skip
+    OOCL sales growth, nothing fitted: 5.62% on 31, MAIN won 11, word for MAIN skip
+    OOCL price x boxes, half the price move: 5.52% on 31, MAIN won 13, word for MAIN skip
+    OOCL price with boxes, same quarter only: 5.55% on 31, MAIN won 12, word for MAIN skip
+    halfway OOCL rule and four-quarter average: 6.21% on 31, MAIN won 12, word for MAIN skip
+  MAIN against every rival, named and new: 31 quarters, 7.08% against 5.52% (OOCL price x boxes, half the price move), won 13, last 8 won 1 -> skip
+FRAGILITY OF THE VERDICT, whole rule and hardest rival chosen again each time
+  all named rivals: one quarter out {'skip': 31} ; any two out {'skip': 465} ; one year out {'skip': 8}
+  rivals without outside reports: one quarter out {'skip': 31} ; any two out {'skip': 465} ; one year out {'skip': 8}
+  customer price delay 0, Kuehne+Nagel share 0: 31 quarters, 6.80% against 5.90% (OOCL price with boxes), won 12, last 8 won 3 -> skip
+  customer price delay 0, Kuehne+Nagel share 0.25: 31 quarters, 6.18% against 5.90% (OOCL price with boxes), won 15, last 8 won 5 -> skip
+  customer price delay 0, Kuehne+Nagel share 0.5: 31 quarters, 6.12% against 5.90% (OOCL price with boxes), won 16, last 8 won 3 -> skip
+  customer price delay 0, Kuehne+Nagel share 0.75: 31 quarters, 6.51% against 5.90% (OOCL price with boxes), won 16, last 8 won 2 -> skip
+  customer price delay 0, Kuehne+Nagel share 1: 31 quarters, 7.13% against 5.90% (OOCL price with boxes), won 14, last 8 won 2 -> skip
+  customer price delay 0.25, Kuehne+Nagel share 0: 31 quarters, 8.55% against 5.90% (OOCL price with boxes), won 9, last 8 won 2 -> skip
+  customer price delay 0.25, Kuehne+Nagel share 0.25: 31 quarters, 7.51% against 5.90% (OOCL price with boxes), won 11, last 8 won 2 -> skip
+  customer price delay 0.25, Kuehne+Nagel share 0.5: 31 quarters, 6.91% against 5.90% (OOCL price with boxes), won 14, last 8 won 1 -> skip
+  customer price delay 0.25, Kuehne+Nagel share 0.75: 31 quarters, 7.13% against 5.90% (OOCL price with boxes), won 13, last 8 won 1 -> skip
+  customer price delay 0.25, Kuehne+Nagel share 1: 31 quarters, 7.89% against 5.90% (OOCL price with boxes), won 11, last 8 won 1 -> skip
+  customer price delay 0.5, Kuehne+Nagel share 0: 31 quarters, 8.22% against 5.90% (OOCL price with boxes), won 9, last 8 won 2 -> skip
+  customer price delay 0.5, Kuehne+Nagel share 0.25: 31 quarters, 7.54% against 5.90% (OOCL price with boxes), won 11, last 8 won 1 -> skip
+  customer price delay 0.5, Kuehne+Nagel share 0.5: 31 quarters, 7.08% against 5.90% (OOCL price with boxes), won 13, last 8 won 1 -> skip
+  customer price delay 0.5, Kuehne+Nagel share 0.75: 31 quarters, 7.06% against 5.90% (OOCL price with boxes), won 14, last 8 won 1 -> skip
+  customer price delay 0.5, Kuehne+Nagel share 1: 31 quarters, 7.60% against 5.90% (OOCL price with boxes), won 12, last 8 won 1 -> skip
+  customer price delay 0.75, Kuehne+Nagel share 0: 31 quarters, 7.81% against 5.90% (OOCL price with boxes), won 12, last 8 won 3 -> skip
+  customer price delay 0.75, Kuehne+Nagel share 0.25: 31 quarters, 7.31% against 5.90% (OOCL price with boxes), won 12, last 8 won 2 -> skip
+  customer price delay 0.75, Kuehne+Nagel share 0.5: 31 quarters, 6.84% against 5.90% (OOCL price with boxes), won 15, last 8 won 2 -> skip
+  customer price delay 0.75, Kuehne+Nagel share 0.75: 31 quarters, 6.85% against 5.90% (OOCL price with boxes), won 16, last 8 won 2 -> skip
+  customer price delay 0.75, Kuehne+Nagel share 1: 31 quarters, 7.32% against 5.90% (OOCL price with boxes), won 14, last 8 won 2 -> skip
+  customer price delay 1, Kuehne+Nagel share 0: 31 quarters, 7.78% against 5.90% (OOCL price with boxes), won 12, last 8 won 3 -> skip
+  customer price delay 1, Kuehne+Nagel share 0.25: 31 quarters, 7.28% against 5.90% (OOCL price with boxes), won 12, last 8 won 2 -> skip
+  customer price delay 1, Kuehne+Nagel share 0.5: 31 quarters, 6.82% against 5.90% (OOCL price with boxes), won 15, last 8 won 2 -> skip
+  customer price delay 1, Kuehne+Nagel share 0.75: 31 quarters, 6.88% against 5.90% (OOCL price with boxes), won 16, last 8 won 2 -> skip
+  customer price delay 1, Kuehne+Nagel share 1: 31 quarters, 7.31% against 5.90% (OOCL price with boxes), won 14, last 8 won 2 -> skip
+LEAD in days, counted: MAIN 4 12 46 ; OOCL alone 4 22 46
+largest gap between first print and reprint a year later, US$ thousand: 2 over 51 quarters
+own history in order: every release after the one before True
