@@ -1,0 +1,12 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T15:37:00+00:00,www.prairiesky.com,GET,https://www.prairiesky.com/robots.txt,200,42,"Tue, 26 Nov 2024 03:34:41 GMT",
+2026-12-25T15:38:01+00:00,www.prairiesky.com,GET,https://www.prairiesky.com/legal-notice/,200,272661,"Fri, 25 Dec 2026 05:10:32 GMT",data/legal.html
+2026-12-25T15:38:36+00:00,www.alberta.ca,GET,https://www.alberta.ca/robots.txt,200,2357,"Thu, 17 Dec 2026 20:46:58 GMT",
+2026-12-25T15:38:46+00:00,www.alberta.ca,GET,https://www.alberta.ca/disclaimer,200,45657,"Fri, 25 Dec 2026 15:35:29 GMT",data/disclaimer.html
+2026-12-25T15:38:56+00:00,www.alberta.ca,GET,https://www.alberta.ca/oil-par-prices,200,72561,"Fri, 25 Dec 2026 15:37:46 GMT",data/oilpar.html
+2026-12-25T15:39:10+00:00,www.alberta.ca,GET,https://www.alberta.ca/alberta-natural-gas-reference-price,200,74608,"Fri, 25 Dec 2026 15:39:09 GMT",data/gasref.html
+2026-12-25T15:39:23+00:00,www.alberta.ca,GET,https://www.alberta.ca/robots.txt,200,2357,"Thu, 17 Dec 2026 20:46:58 GMT",
+2026-12-25T15:39:34+00:00,www.alberta.ca,GET,https://www.alberta.ca/system/files/em-information-lettter-2026-44-par-prices-for-feb-2027-production-month.pdf,200,250705,"Wed, 23 Dec 2026 16:44:29 GMT",data/il_2026_44.pdf
+2026-12-25T15:39:46+00:00,open.alberta.ca,GET,https://open.alberta.ca/robots.txt,403,3000,,
+2026-12-25T15:39:56+00:00,open.alberta.ca,GET,https://open.alberta.ca/licence,403,3000,,
+2026-12-25T15:40:21+00:00,inform.energy.gov.ab.ca,GET,https://inform.energy.gov.ab.ca/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
