@@ -22,6 +22,8 @@ for y in range(2011, 2027):
         if not n: d, how = "", "no preliminary file"
         first = f"{y%100:02d}{m-1:02d}"
         rows.append([f"{y}-{m:02d}", d, how, ";".join(map(str, alld)), LM.get(f"steelf-excel_{first}.zip", "")])
+# October 2025: the final file came out on 8 January 2026 (web file date), after the quarter ended; no preliminary was made (government shutdown)
+rows.append(["2025-10", "late", "final file dated 2026-01-08 on the web", "", ""])
 with open("print_dates.csv", "w", newline="") as f:
     w = csv.writer(f); w.writerow("month prelim_release how dates_seen web_date_of_final_month1".split()); w.writerows(rows)
 for r in rows: print(*r)

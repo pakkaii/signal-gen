@@ -66,7 +66,8 @@ def main():
         b = os.path.basename(path)
         ym = re.search(r"_(\d{4})\.zip", b).group(1)
         vint = "prelim" if b.startswith("steelp") else "final"
-        stamp, o = read(path)
+        try: stamp, o = read(path)
+        except zipfile.BadZipFile: print("damaged file, skipped:", b); continue
         if o and all(f"{y % 100:02d}{m:02d}" != ym for y, m, _ in o):
             print("country table is for another month, not used:", b, sorted({k[:2] for k in o}))
             try: stamp, o = exhibit(zipfile.ZipFile(path), path)
