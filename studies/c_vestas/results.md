@@ -1,10 +1,16 @@
 # Vestas: gross margin from the price of the orders now being built (26 December 2026)
 
-**Verdict: skip.** On 35 counted quarters our formula missed by 2.94 points on average. The margin implied by Vestas's own yearly guidance missed by 2.23. We won 11 of 35 and 3 of the last 8. Not independently reviewed.
+**Verdict: skip.** On 35 counted quarters our formula missed by 2.94 points on average. The margin implied by Vestas's own yearly guidance missed by 2.23. We won 11 of 35 and 3 of the last 8. Independently reviewed on 26 December 2026: skip confirmed (`review.md`).
+
+**Corrections, 26 December 2026 (reviewer).** None changes the verdict; the scores on this page are the first ones, unchanged.
+- **Wrong share for April to June 2024.** `orders.csv` gives the Americas 1,936 of 3,596 MW. That is onshore Europe, Middle East and Africa. The [report](https://web.quartr.com/m/sources/s66788566662) says 178 MW, so 5%, not 54%. Corrected: our miss is 2.93, still 11 of 35, and the live forecast is 16.3% instead of 16.6%.
+- **Skip does not depend on guidance.** With guidance left out, "same as last quarter" (2.75, we won 17 of 35) is the hardest and the word is still skip.
+- **A simple forecast nobody named did better than guidance:** the average of the last four quarters missed by 1.92 (guidance won 16 of 35 against it). For October to December 2026 it gives 14.6%.
+- Sentences changed below: the size of the price effect, the slope's range, what was in print, which figures came from later reports.
 
 **Question.** Vestas prints the average price of each quarter's new turbine orders, but builds them one to two years later. Do those old prices, less the change in steel cost, tell the gross margin before the results? Gross margin is what is left of each 100 euros of sales after the direct cost of making and installing the turbines and servicing them.
 
-**Short answer: no.** The order price moves far more with the kind of order (country, offshore or not, with or without installation) than with profit. A 10% higher price came with almost no higher margin, and since 2024 the link ran the wrong way. The formula ended up as little more than "same quarter a year ago".
+**Short answer: no.** The order price moves far more with the kind of order (country, offshore or not, with or without installation) than with profit. The fit gave a 10% higher price between nothing and about 1 point of extra margin, and since 2024 the link ran the wrong way. The formula ended up as little more than "same quarter a year ago".
 
 | Quarters | Our miss, points | Guidance's miss | Won |
 |---|---|---|---|
@@ -36,7 +42,7 @@ The bar for "build with caution" was a miss at least 10% smaller and half the qu
 - **Price of the orders being built.** Orders are lined up by quarter. The printed backlog is taken to be the newest orders that add up to it; its oldest half year of turbine sales is what is being built now. On average those orders were 3 to 7 quarters old.
 - **Dollar orders** are put at one constant euro rate, using each quarter's share of the Americas.
 - **Steel:** Eurostat's EU producer price for iron and steel, two quarters back.
-- **b**, the part of a price change that reaches the margin, is fitted on earlier quarters only. It was 0 in most quarters from 2015 to 2018 and 0.1 to 0.2 since 2019.
+- **b**, the part of a price change that reaches the margin, is fitted on earlier quarters only. It was 0 in most quarters from 2015 to 2018, about 0.1 in 2019, 0.02 to 0.12 in 2020 to 2023 and 0.14 to 0.20 since 2024.
 
 Four versions were tried, all fixed beforehand. Only the first decides.
 
@@ -65,7 +71,7 @@ Four versions were tried, all fixed beforehand. Only the first decides.
 
 ## Timing
 
-The forecast is dated the first day after the quarter ends. Everything used was in print by then. **Middle lead 37 days, range 28 to 50.**
+The forecast is dated the first day after the quarter ends. Everything used was in print by then, with one small exception: the fourth-quarter forecasts of 2015 to 2018 used a whole-year Americas share for early orders of the same year, printed a few weeks later. With the year before's share no forecast moves by more than 0.01 points. **Middle lead 37 days, range 28 to 50.**
 
 | Input | In print |
 |---|---|
@@ -84,7 +90,7 @@ The forecast is dated the first day after the quarter ends. Everything used was 
 | Same quarter a year ago | 15.1% |
 | Last quarter | 14.5% |
 
-Given the test, trust 15.0% over 16.6%. **Not worth more work** unless Vestas starts to print the margin or the onshore price of its backlog. **What did work:** guidance turned into a gross margin beat every other simple forecast here, above all in the fourth quarter.
+Given the test, trust 15.0% over 16.6%. **Not worth more work** unless Vestas starts to print the margin or the onshore price of its backlog. **What did work:** guidance turned into a gross margin beat the other simple forecasts named beforehand, above all in the fourth quarter (1.07 points). Over all quarters the plain average of the last four was closer still (1.92).
 
 Forecasts of a reported figure, not investment advice.
 
@@ -100,9 +106,9 @@ Forecasts of a reported figure, not investment advice.
 
 **Notes on the figures.**
 - Fourth quarters of 2017, 2023, 2024 and 2025 are the year less nine months.
-- April to June 2017, July to September 2018 and a few 2019 to 2020 quarters were read from the next year's report, where they stand as comparisons. They add up to the printed years.
+- April to June 2017, July to September 2018, April to June 2024, July to September 2025 and a few 2019 to 2023 quarters were read from a later report, where they stand as comparisons. They add up to the printed years.
 - 2011 comes from comparison columns; it is used only for sales history. No release date was looked up.
-- Americas' share for 2010 was not found; 2011's was used. For 2023 Q2 and Q3 and 2024 Q3 it was read from jumbled slide text. January to March 2025 and 2026 are worked out from 12-month totals.
+- Americas' share for 2010 was not found; 2011's was used. For 2023 Q2 and Q3 and 2024 Q3 it was read from jumbled slide text; the reviewer found these three right in the reports, but 2024 Q2 wrong (see the corrections above). January to March 2025 and 2026 are worked out from 12-month totals.
 - Guidance was suspended from 7 April to 11 August 2020; the scorer still used the February one for April to June 2020 (not counted).
 
 ## Seen beforehand

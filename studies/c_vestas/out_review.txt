@@ -1,0 +1,161 @@
+1. REBUILD against out_first.txt
+  quarters compared 51 ; different beyond rounding: none
+
+2. MAIN FORMULA AGAINST EACH SIMPLE FORECAST (35 counted quarters)
+  last quarter                                                    2.94 against  2.75  won 17 of 35
+     last 8                                                       3.81 against  3.87  won  5 of 8
+  year ago                                                        2.94 against  2.98  won 12 of 35
+     last 8                                                       3.81 against  3.65  won  3 of 8
+  last plus latest change                                         2.94 against  4.69  won 24 of 35
+     last 8                                                       3.81 against  6.35  won  5 of 8
+  obvious (newest order price)                                    2.94 against  5.00  won 25 of 35
+     last 8                                                       3.81 against  7.87  won  6 of 8
+  guidance                                                        2.94 against  2.23  won 11 of 35
+     last 8                                                       3.81 against  2.45  won  3 of 8
+  verdict word with all rivals: ('guidance', 'skip') ; with guidance left out: ('last quarter', 'skip')
+    if the only rival were last quarter -> skip
+    if the only rival were year ago -> skip
+    if the only rival were last plus latest change -> build with caution
+    if the only rival were obvious (newest order price) -> worth building
+
+3. OTHER SPLITS (against guidance)
+  2014 to 2019                                                    2.70 against  2.06  won  6 of 24
+  2024 on                                                         3.44 against  2.59  won  5 of 11
+  fourth quarters                                                 2.58 against  1.07  won  1 of 8
+  first to third quarters                                         3.04 against  2.57  won 10 of 27
+  without 2024Q2, 2024Q4, 2026Q3                                  2.80 against  2.23  won 10 of 32
+  2020 to 2023                                                    5.83 against  3.86  won  3 of 16
+
+4. GUIDANCE RIVAL: which notice was used, and other ways to turn it into a gross margin
+  2014Q1 forecast day 2014-04-01 guidance of 2014-02-04 gives   7.0, actual  14.3, ours   5.7
+  2014Q2 forecast day 2014-07-01 guidance of 2014-02-04 gives  14.0, actual  19.4, ours  14.4
+  2014Q3 forecast day 2014-10-01 guidance of 2014-08-20 gives  14.3, actual  17.5, ours  15.1
+  2014Q4 forecast day 2015-01-01 guidance of 2014-11-07 gives  18.2, actual  16.8, ours  17.5
+  2015Q1 forecast day 2015-04-01 guidance of 2015-02-11 gives  13.8, actual  14.9, ours  14.3
+  2015Q2 forecast day 2015-07-01 guidance of 2015-05-06 gives  19.0, actual  18.0, ours  19.4
+  2015Q3 forecast day 2015-10-01 guidance of 2015-05-06 gives  17.7, actual  18.3, ours  17.5
+  2015Q4 forecast day 2016-01-01 guidance of 2015-11-05 gives  17.2, actual  18.9, ours  16.8
+  2016Q1 forecast day 2016-04-01 guidance of 2016-02-09 gives  15.2, actual  16.9, ours  14.9
+  2016Q2 forecast day 2016-07-01 guidance of 2016-02-09 gives  18.1, actual  24.3, ours  18.0
+  2016Q3 forecast day 2016-10-01 guidance of 2016-08-18 gives  18.5, actual  20.4, ours  18.3
+  2016Q4 forecast day 2017-01-01 guidance of 2016-11-08 gives  19.2, actual  20.1, ours  18.9
+  2017Q1 forecast day 2017-04-01 guidance of 2017-02-08 gives  16.3, actual  20.0, ours  16.9
+  2017Q2 forecast day 2017-07-01 guidance of 2017-02-08 gives  23.2, actual  21.9, ours  24.3
+  2017Q3 forecast day 2017-10-01 guidance of 2017-02-08 gives  19.5, actual  19.2, ours  20.4
+  2017Q4 forecast day 2018-01-01 guidance of 2017-11-09 gives  18.2, actual  18.5, ours  20.1
+  2018Q1 forecast day 2018-04-01 guidance of 2018-02-07 gives  17.3, actual  16.6, ours  20.0
+  2018Q2 forecast day 2018-07-01 guidance of 2018-02-07 gives  19.2, actual  18.4, ours  21.9
+  2018Q3 forecast day 2018-10-01 guidance of 2018-08-15 gives  16.3, actual  15.5, ours  19.2
+  2018Q4 forecast day 2019-01-01 guidance of 2018-08-15 gives  15.9, actual  14.8, ours  18.0
+  2019Q1 forecast day 2019-04-01 guidance of 2019-02-07 gives  15.3, actual  13.6, ours  16.0
+  2019Q2 forecast day 2019-07-01 guidance of 2019-02-07 gives  17.9, actual  14.2, ours  17.7
+  2019Q3 forecast day 2019-10-01 guidance of 2019-08-15 gives  15.5, actual  16.9, ours  14.9
+  2019Q4 forecast day 2020-01-01 guidance of 2019-08-15 gives  14.3, actual  13.1, ours  14.9
+  2024Q1 forecast day 2024-04-01 guidance of 2024-02-07 gives   9.5, actual   9.1, ours   9.9
+  2024Q2 forecast day 2024-07-01 guidance of 2024-02-07 gives  10.4, actual   4.7, ours   9.3
+  2024Q3 forecast day 2024-10-01 guidance of 2024-08-12 gives  13.3, actual  10.5, ours   8.5
+  2024Q4 forecast day 2025-01-01 guidance of 2024-08-12 gives  19.1, actual  18.1, ours  11.4
+  2025Q1 forecast day 2025-04-01 guidance of 2025-02-05 gives   9.6, actual  10.4, ours   9.0
+  2025Q2 forecast day 2025-07-01 guidance of 2025-02-05 gives   5.4, actual  11.1, ours   3.5
+  2025Q3 forecast day 2025-10-01 guidance of 2025-02-05 gives   9.8, actual  14.5, ours  10.5
+  2025Q4 forecast day 2026-01-01 guidance of 2025-11-05 gives  14.1, actual  15.1, ours  18.5
+  2026Q1 forecast day 2026-04-01 guidance of 2026-02-05 gives  10.9, actual  11.9, ours  11.1
+  2026Q2 forecast day 2026-07-01 guidance of 2026-02-05 gives  11.5, actual  17.0, ours  12.3
+  2026Q3 forecast day 2026-10-01 guidance of 2026-08-12 gives  14.5, actual  14.5, ours  16.5
+  fixed costs grown with sales                                    2.94 against  2.35  won 14 of 35
+  fixed costs of the last four printed quarters                   2.94 against  2.19  won 11 of 35
+  no seasonal step                                                2.94 against  1.67  won  8 of 35
+  whole-year margin plus last year's cost ratio, no season        2.94 against  1.94  won  9 of 35
+  low end of the operating margin range                           2.94 against  2.47  won 13 of 35
+  high end of the operating margin range                          2.94 against  2.49  won 12 of 35
+
+5. UNNAMED SIMPLE FORECASTS
+  average of the last 2 quarters                                  2.94 against  2.43  won 15 of 35
+  average of the last 4 quarters                                  2.94 against  1.92  won 11 of 35
+  average of the last 8 quarters                                  2.94 against  2.82  won 20 of 35
+  year ago plus last quarter's change on the year                 2.94 against  3.26  won 14 of 35
+  half last quarter, half year ago                                2.94 against  2.22  won 12 of 35
+
+6. FIT: slope and number of earlier quarters; every margin used was printed before the forecast day (asserted)
+  2014Q1:0.50/4 2014Q2:0.50/5 2014Q3:0.50/6 2014Q4:0.50/7 2015Q1:0.00/8 2015Q2:0.00/9 2015Q3:0.00/10 2015Q4:0.00/11 2016Q1:0.00/12 2016Q2:0.00/13 2016Q3:0.00/14 2016Q4:0.00/15 2017Q1:0.00/16 2017Q2:0.00/17 2017Q3:0.00/18 2017Q4:0.00/19 2018Q1:0.00/20 2018Q2:0.00/21 2018Q3:0.00/22 2018Q4:0.04/23 2019Q1:0.08/24 2019Q2:0.10/25 2019Q3:0.13/26 2019Q4:0.12/27 2024Q1:0.20/44 2024Q2:0.19/45 2024Q3:0.16/46 2024Q4:0.16/47 2025Q1:0.17/48 2025Q2:0.17/49 2025Q3:0.14/50 2025Q4:0.14/51 2026Q1:0.14/52 2026Q2:0.14/53 2026Q3:0.16/54
+
+7. NEIGHBOURS OF THE CHOSEN NUMBERS (against guidance; cannot improve a verdict)
+  steel weight 0.10                                               2.91 against  2.23  won 11 of 35
+      word: skip ; without guidance: skip
+  steel weight 0.25                                               2.98 against  2.23  won 10 of 35
+      word: skip ; without guidance: skip
+  no price-clause cut                                             2.94 against  2.23  won 11 of 35
+      word: skip ; without guidance: skip
+  one quarter leaves                                              2.93 against  2.23  won  9 of 35
+      word: skip ; without guidance: skip
+  three quarters leave                                            2.89 against  2.23  won 10 of 35
+      word: skip ; without guidance: skip
+  whole year leaves                                               2.93 against  2.23  won 10 of 35
+      word: skip ; without guidance: skip
+  no offshore step                                                3.01 against  2.23  won 10 of 35
+      word: skip ; without guidance: skip
+  offshore over 20 quarters                                       2.89 against  2.23  won 11 of 35
+      word: skip ; without guidance: skip
+  starting slope 0                                                3.01 against  2.23  won 10 of 35
+      word: skip ; without guidance: skip
+  starting slope 1                                                2.93 against  2.23  won 11 of 35
+      word: skip ; without guidance: skip
+  slope allowed below 0 and above 1                               2.94 against  2.23  won 13 of 35
+      word: skip ; without guidance: skip
+  no dollar step                                                  2.88 against  2.23  won 13 of 35
+      word: skip ; without guidance: skip
+  fixed slope 0                                                   2.98 against  2.23  won  7 of 35
+  fixed slope 0.1                                                 2.92 against  2.23  won  9 of 35
+  fixed slope 0.25                                                2.99 against  2.23  won 11 of 35
+  fixed slope 0.5                                                 3.58 against  2.23  won  9 of 35
+
+8. AMERICAS SHARES
+  whole-year share used before that year's report was out (forecast quarter, order quarter): [('2015Q4', '2015Q1'), ('2016Q4', '2016Q1'), ('2016Q4', '2016Q2'), ('2017Q4', '2017Q1'), ('2018Q4', '2018Q1')]
+  only shares in print on the day (else the year before's)        2.93 against  2.23  won 11 of 35
+      largest change of a forecast 0.01 points; word skip
+  all shares 0                                                    2.88 against  2.23  won 13 of 35
+      largest change of a forecast 1.93 points; word skip
+  all shares 0.4                                                  2.92 against  2.23  won 11 of 35
+      largest change of a forecast 0.44 points; word skip
+  all shares 1                                                    2.98 against  2.23  won  7 of 35
+      largest change of a forecast 3.26 points; word skip
+  weak ones (2010, 2023 Q2 Q3, 2024 Q3, Q1 2025 and 2026) 0       2.93 against  2.23  won 11 of 35
+      largest change of a forecast 0.44 points; word skip
+  weak ones 0.4                                                   2.94 against  2.23  won 11 of 35
+      largest change of a forecast 0.08 points; word skip
+  weak ones 0.8                                                   2.95 against  2.23  won 12 of 35
+      largest change of a forecast 0.52 points; word skip
+  CHECK AGAINST THE REPORTS: orders of twelve months from the Americas, MW, as printed in the backlog tables
+    to 2024Q2: printed 7355, sum of orders.csv 9113
+    to 2024Q3: printed 7863, sum of orders.csv 9621
+    to 2025Q3: printed 4560, sum of orders.csv 4560
+    to 2026Q3: printed 5274, sum of orders.csv 5274
+  2024Q2 share corrected from 54% to 5%                           2.93 against  2.23  won 11 of 35
+     last 8                                                       3.80 against  2.45  won  3 of 8
+     2024 on                                                      3.44 against  2.59  won  5 of 11
+     against last quarter                                         2.93 against  2.75  won 17 of 35
+     against year ago                                             2.93 against  2.98  won 12 of 35
+     against last plus latest change                              2.93 against  4.69  won 24 of 35
+     against obvious (newest order price)                         2.93 against  5.00  won 25 of 35
+   word: ('guidance', 'skip') ; without guidance: ('last quarter', 'skip')
+   forecasts that change: {'2025Q4': (18.46, 18.7), '2026Q1': (11.1, 11.29), '2026Q2': (12.3, 12.34), '2026Q3': (16.48, 16.44)}
+
+8b. AVERAGE OF THE LAST FOUR QUARTERS (named by the reviewer afterwards) AGAINST GUIDANCE
+  counted                                                         1.92 against  2.23  won 19 of 35
+  2014 to 2019                                                    1.75 against  2.06  won 12 of 24
+  2024 on                                                         2.31 against  2.59  won  7 of 11
+  last 8                                                          2.26 against  2.45  won  5 of 8
+  fourth quarters                                                 2.46 against  1.07  won  2 of 8
+  2020 to 2023                                                    4.08 against  3.86  won  8 of 16
+  October to December 2026: ours 16.6 ; with the share corrected 16.3 ; guidance 15.0 ; guidance, fixed costs of the last four quarters 14.7 ; average of four 14.6
+  slope with last quarter as the base, quarters where it is not 0: {'2014Q1': 0.5}
+  slope of the main formula, all quarters since 2019: from 0.02 to 0.2
+
+9. LEAVE OUT EACH COUNTED QUARTER IN TURN
+  words: ['skip'] hardest rival: ['guidance']
+  smallest gap (0.56, '2024Q4') largest (0.76, '2024Q2')
+  worst quarters that would have to be dropped, one by one, before the word against guidance changes: 18
+
+10. DAYS from forecast day to report: [28, 31, 33, 34, 35, 35, 35, 35, 35, 35, 35, 35, 35, 37, 37, 37, 37, 37, 37, 38, 38, 38, 39, 39, 41, 41, 42, 43, 44, 45, 45, 47, 48, 49, 50]
+11. HINDSIGHT CEILING: best single slope chosen with all counted quarters known
+  slope 0.15                                                      2.90 against  2.23  won 11 of 35
