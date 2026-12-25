@@ -1,0 +1,44 @@
+{
+ "written": "25 December 2026, before any ENAV report was opened by this study",
+ "figure": "ENAV quarterly 'en-route revenues' before the balance: the line printed in the press release or the revenue note, without the balance and without the separate line for exempted flights if one is shown. Results are year to date, so quarter = this year-to-date figure less the previous one, each as FIRST printed. Unit: EUR million.",
+ "main_formula": "Italy's en-route service units in the quarter (sum of three months, Eurocontrol) x Italy's unit rate for that year x R, where R = revenue / (service units x unit rate) in the latest quarter reported before the forecast date.",
+ "why_this_main_form": "The unit rate and the part of it that goes to other bodies are set once for a calendar year, so the newest ratio should hold for Q2 to Q4. The ratio should be only slightly seasonal (military and state flights that are not billed to airlines weigh more in winter). Known weak spot: the first quarter, when the split can change with the new rate. Chosen on this logic, with no figure compared.",
+ "side_versions_at_most_three": {
+  "S1_year_ago_ratio": "R = ratio in the same quarter a year earlier (the same thing as year-ago revenue x growth in service units x change in unit rate)",
+  "S2_year_ago_ratio_with_drift": "R = ratio in the same quarter a year earlier x (latest reported ratio / the ratio a year before that)",
+  "S3_two_months": "main formula, but month 3 not used: service units = same quarter a year ago x growth of the first two months. Shows the result about a month earlier."
+ },
+ "side_versions_cannot_change_the_verdict": true,
+ "simple_forecasts": {
+  "last_quarter": "latest reported quarter",
+  "year_ago": "same quarter a year ago",
+  "year_ago_x_growth": "same quarter a year ago x year-on-year growth of the latest reported quarter",
+  "avg_two_years": "average of the same quarter one and two years ago",
+  "price_only": "same quarter a year ago x change in the unit rate (the rival that uses the public price)",
+  "price_x_last_traffic": "same quarter a year ago x change in the unit rate x growth in service units in the latest reported quarter",
+  "price_x_plan": "same quarter a year ago x change in the unit rate x (service units planned for the year in Italy's rate-setting table / service units flown the year before)",
+  "price_x_guidance": "same quarter a year ago x change in the unit rate x (1 + full-year traffic growth ENAV itself guided to in its latest document before the forecast date). Only where it gave a number.",
+  "price_x_guidance_rest": "as above, but with the growth still needed in the rest of the year to reach the guided total, given the quarters already reported",
+  "price_x_company_early_traffic": "same quarter a year ago x change in the unit rate x (1 + growth ENAV itself printed for part of the quarter before the forecast date). Only where it gave a number."
+ },
+ "hardest_simple_forecast": "the one with the smallest average miss on the counted quarters, among those that exist for all counted quarters. Guidance and early-traffic rivals that exist only for some quarters are compared on those quarters, and a second record is given in which the company's own number, where it exists, is the one to beat (the closer one if there are two).",
+ "miss": "|forecast / reported - 1|",
+ "win": "our miss is smaller than the rival's in that quarter",
+ "forecast_date": "the 25th of the month after the quarter ends. Eurocontrol sends its bills in the middle of the next month and posts the month a few days later. Only ENAV documents released before that date may be used.",
+ "in_print_on_time": "service units: all three months must have been posted by the forecast date. Dated proof is listed quarter by quarter; where there is none, the timetable is all we have and it is said so. Today's values are used; revisions are measured on every older issue found.",
+ "missing_data": "no forecast if any month or ratio is missing; nothing is filled in",
+ "counted": "quarters ending in 2024 or later: Q1 2024 to Q3 2026, 11 quarters",
+ "not_counted": {
+  "2020 to 2023": "scored for information only",
+  "2018 and 2019": "first-printed quarterly figures were not reachable in a permitted place (ENAV's site allows personal, non-commercial use only; the official storage site bars robots; MarketScreener refused; a site that reprints ENAV's releases forbids copying). Figures for 2019 appear only as comparatives in 2020 documents and there is none for 2018, so the year-ago rivals cannot be built."
+ },
+ "verdict_possible": "Fewer than 12 counted quarters, so the only possible verdict is 'too few quarters to judge'. The scores are given with the bar each would meet.",
+ "seen_before_freezing": [
+  "en-route revenue January to September 2026: EUR 690.6m, and the balance items for those months (scout's note)",
+  "ENAV guides to traffic growth of about 7% for 2026 (scout's note)",
+  "group revenue before balance January to September 2026: EUR 941.4m (scout's note)",
+  "Q1 2019 en-route revenue EUR 124.1m, up about 2.9%, from a search summary (not used)",
+  "Italy's monthly service units for 2024 to 2026 and all unit rates"
+ ],
+ "extra_checks_fixed_now": ["leave out each counted quarter in turn", "leave out Q3 2026 (partly seen)", "add 1% random error to the forecast", "score by quarter of the year"]
+}
