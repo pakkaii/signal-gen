@@ -1,0 +1,103 @@
+1. REBUILD
+forecasts compared 396, disagreeing beyond rounding 0, largest gap HK$0.050m (periods.csv is rounded to 0.1); halves 31, counted 20
+score lines in out_first.txt and out_first_public.txt: agree 306, disagree 0
+
+2. INPUTS AGAINST THE SAVED DOCUMENTS
+typed revenue figures (not zero): 231; printed in the announcement credited: 216; not printed there (worked out or combined): ['2010H1 lightrail_bus', '2010H1 other', '2010H1 total', '2010FY other', '2010FY total', '2011H1 other', '2011H1 total', '2011FY other', '2012H1 other', '2013H1 other', '2014H1 other', '2015H1 other', '2016FY other', '2017H1 other', '2017FY other']
+announcements where the services do not add up to the total within HK$1.5m: 0 of 33
+July to December = full year less January to June, first prints: 0 mismatches in 33 halves
+first-printed total repeated unchanged a year later: 29; not found there: []
+announcement date printed inside the document: 33 of 33
+dates and links equal to the exchange's list: 33 of 33 ; times 16:17 to 16:33
+passengers, half-year and yearly sums of today's table against the boardings printed at the time (millions, 1 decimal): 108 of 111 found; the other 3 (2020H1 hsr, 2023FY domestic, 2024H1 airport) within 0.1m of a printed number: 3
+  Light Rail and Bus column (today's table adds Intercity, most papers do not): a printed number equal or up to 2% lower in 33 of 33; a weak check
+
+3. MONTHS IN PRINT
+copies read 74; newest month equal to copies.csv: 74
+copies whose four main counts differ from today's table: [] ; High Speed Rail count different (timing.py does not compare this column): ['20200307235201']
+counted halves using a month no dated copy shows: none 
+  last month used is itself shown by a copy on time: 12 of 20 ; rests on the timetable: 8 ['2012H1', '2012H2', '2013H1', '2013H2', '2014H1', '2014H2', '2016H1', '2026H1']
+  halves where a copy after the forecast date still lacks the last month: none
+  base half's results out before the forecast date: True ; lead 8 to 26 middle 14.5
+
+4. THE VERDICT
+  FROZEN hardest: last half x total passengers                                                 1.50% v 1.88%,   20.2% smaller, won 12 of 20, last 8 6   -> caution
+  frozen: the same x fare                                                                      1.50% v 1.89%,   20.6% smaller, won 10 of 20, last 8 5   -> caution
+ the rule's own form (last year's figure plus the known addition: High Speed Rail's revenue a day in 2018 x the extra days; 2019 only)
+  year ago + addition                                                                          1.50% v 5.66%,   73.5% smaller, won 19 of 20, last 8 8   -> caution
+  year ago x fare + addition                                                                   1.50% v 3.64%,   58.8% smaller, won 12 of 20, last 8 6   -> caution
+  year ago x passengers without the new line x fare + addition                                 1.50% v 1.99%,   24.7% smaller, won 8 of 20, last 8 5   -> skip
+  last half + addition                                                                         1.50% v 4.67%,   67.9% smaller, won 15 of 20, last 8 5   -> caution
+ the tester's form and its neighbours (only January to June 2019 differs from the frozen rival)
+  TESTER: other services x their passengers + new line by days (100 -> 181)                    1.50% v 1.66%,   9.96% smaller, won 12 of 20, last 8 6   -> skip
+  tester, x fare                                                                               1.50% v 1.67%,   10.5% smaller, won 10 of 20, last 8 5   -> caution
+  new line by days, 99 days counted                                                            1.50% v 1.66%,    9.7% smaller, won 12 of 20, last 8 6   -> skip
+  new line by months (3.27 -> 6)                                                               1.50% v 1.66%,    9.6% smaller, won 12 of 20, last 8 6   -> skip
+  new line doubled                                                                             1.50% v 1.61%,    7.0% smaller, won 11 of 20, last 8 5   -> skip
+  new line by its own passengers                                                               1.50% v 1.63%,    8.4% smaller, won 12 of 20, last 8 6   -> skip
+  frozen forecast + addition (81 days)                                                         1.50% v 1.65%,    9.1% smaller, won 12 of 20, last 8 6   -> skip
+  last half made full (184 days of the new line, passengers too) x total passengers            1.50% v 1.67%,   10.1% smaller, won 12 of 20, last 8 6   -> caution
+  (last half + addition) x passengers without the new line                                     1.50% v 1.68%,   10.7% smaller, won 12 of 20, last 8 6   -> caution
+ gap to the bar with the tester's form: our miss would have to be 0.0006 points smaller; all 20 halves together 0.012 points
+ small choices that move it (tester's form)
+  June 2013 and 2014 fare days (unverified) moved -7 days, our side only                       1.48% v 1.66%,   10.7% smaller, won 11 of 20, last 8 6   -> caution
+  June 2013 and 2014 fare days (unverified) moved +7 days, our side only                       1.49% v 1.66%,   10.5% smaller, won 12 of 20, last 8 6   -> caution
+  Airport Express 2025 at +9.24% as printed later                                              1.50% v 1.66%,    9.6% smaller, won 12 of 20, last 8 6   -> skip
+  our side with six months everywhere (S3)                                                     1.48% v 1.66%,   10.9% smaller, won 11 of 20, last 8 6   -> caution
+  June 2018 fare rise on 3 June, as first frozen (amended to 30 June before the first score)   1.48% v 1.66%,   11.2% smaller, won 12 of 20, last 8 6   -> caution
+    the same against the frozen rival                                                          1.48% v 1.88%,   21.3% smaller, won 12 of 20, last 8 6   -> caution
+ both sides rebuilt with other months
+  last month always missing: frozen rival                                                      1.56% v 1.89%,   17.3% smaller, won 11 of 20, last 8 5   -> caution
+  last month always missing: tester's rival                                                    1.56% v 1.68%,    6.8% smaller, won 11 of 20, last 8 5   -> skip
+  last two months always missing: frozen rival                                                 1.97% v 2.13%,    7.5% smaller, won 10 of 20, last 8 4   -> skip
+  last two months always missing: tester's rival                                               1.97% v 1.92%,   -2.8% smaller, won 10 of 20, last 8 4   -> skip
+  all six months: frozen rival                                                                 1.48% v 1.87%,   20.8% smaller, won 12 of 20, last 8 6   -> caution
+  all six months: tester's rival                                                               1.48% v 1.66%,   10.7% smaller, won 12 of 20, last 8 6   -> caution
+  timetable halves given six months: frozen rival                                              1.46% v 1.89%,   23.0% smaller, won 12 of 20, last 8 6   -> caution
+  timetable halves given six months: tester's rival                                            1.46% v 1.68%,   13.2% smaller, won 12 of 20, last 8 6   -> caution
+ without the most influential half, and eras (frozen rivals)
+  without January to June 2019: x total passengers                                             1.46% v 1.60%,    8.7% smaller, won 11 of 19, last 8 5   -> skip
+  without January to June 2019: x total passengers x fare                                      1.46% v 1.61%,    9.3% smaller, won 9 of 19, last 8 4   -> skip
+  without 2019: x total passengers                                                             1.51% v 1.64%,    8.3% smaller, won 10 of 18, last 8 4   -> skip
+  without 2019: x total passengers x fare                                                      1.51% v 1.50%,   -0.3% smaller, won 8 of 18, last 8 3   -> skip
+  last 8: x total passengers                                                                   1.72% v 2.66%,   35.4% smaller, won 6 of 8, last 8 6   -> caution
+  last 8: x total passengers x fare                                                            1.72% v 2.67%,   35.6% smaller, won 5 of 8, last 8 5   -> caution
+  last 8 without January to June 2019: x total passengers                                      1.75% v 2.00%,   12.2% smaller, won 5 of 8, last 8 5   -> caution
+  last 8 without January to June 2019: x total passengers x fare                               1.75% v 2.07%,   15.4% smaller, won 4 of 8, last 8 4   -> caution
+  2024 on: x total passengers                                                                  1.60% v 1.97%,   18.7% smaller, won 3 of 5, last 8 3   -> caution
+  2024 on: x total passengers x fare                                                           1.60% v 1.45%,  -10.8% smaller, won 2 of 5, last 8 2   -> skip
+  only halves where a copy shows the last month used: x total passengers                       1.61% v 2.36%,   31.6% smaller, won 8 of 12, last 8 6   -> caution
+  only halves where a copy shows the last month used: x total passengers x fare                1.61% v 2.28%,   29.3% smaller, won 7 of 12, last 8 5   -> caution
+  last 8, tester's rival                                                                       1.72% v 2.13%,   19.2% smaller, won 6 of 8, last 8 6   -> caution
+ frozen rival: one half left out takes the margin under 10% in 1 of 20 ['2019H1']; two left out 15 of 190, of which with 2019H1 13; wins 12: 3 must flip to lose the half, 2 to reach 70%; redraws of the 20 halves that still say caution 68%
+ tester's rival: one half left out takes the margin under 10% in 11 of 20 ; two left out 95 of 190, of which with 2019H1 13; wins 12: 3 must flip to lose the half, 2 to reach 70%; redraws of the 20 halves that still say caution 49%
+
+5. HARDEST RIVAL IN EACH PERIOD (frozen rivals; then MAIN's record against the one hardest overall)
+  counted 20                     n=20 MAIN  1.50% | hardest last_x_total_passengers 1.88% won 12 | next last_x_total_passengers_x_fare 1.89% won 10 | fewest wins against year_ago_x_passengers_x_fare: 9
+  last 8                         n= 8 MAIN  1.72% | hardest last_x_total_passengers 2.66% won 6 | next last_x_total_passengers_x_fare 2.67% won 5 | fewest wins against last_x_total_passengers_x_fare: 5
+  2012 to 2019                   n=15 MAIN  1.46% | hardest last_x_total_passengers 1.84% won 9 | next year_ago_x_passengers_x_fare 1.90% won 5 | fewest wins against year_ago_x_passengers_x_fare: 5
+  2024 on                        n= 5 MAIN  1.60% | hardest last_x_total_passengers_x_fare 1.45% won 2 | next last_x_total_passengers 1.97% won 3 | fewest wins against last_x_total_passengers_x_fare: 2
+  without January to June 2019   n=19 MAIN  1.46% | hardest last_x_total_passengers 1.60% won 11 | next last_x_total_passengers_x_fare 1.61% won 9 | fewest wins against year_ago_x_passengers_x_fare: 8
+  without 2019                   n=18 MAIN  1.51% | hardest last_x_total_passengers_x_fare 1.50% won 8 | next last_x_total_passengers 1.64% won 10 | fewest wins against year_ago_x_passengers_x_fare: 7
+  without January to June 2026   n=19 MAIN  1.53% | hardest last_x_total_passengers 1.96% won 12 | next last_x_total_passengers_x_fare 1.97% won 10 | fewest wins against year_ago_x_passengers_x_fare: 8
+  January to June                n=11 MAIN  1.51% | hardest last_x_total_passengers_x_fare 2.00% won 6 | next last_x_total_passengers 2.07% won 7 | fewest wins against year_ago_x_passengers_x_fare: 5
+  July to December               n= 9 MAIN  1.48% | hardest last_x_total_passengers 1.64% won 5 | next last_x_total_passengers_x_fare 1.74% won 4 | fewest wins against year_ago_x_passengers_x_fare: 4
+  2020 to 2023                   n= 8 MAIN 13.26% | hardest last_x_total_passengers_x_fare 7.19% won 2 | next last_x_total_passengers 7.25% won 2 | fewest wins against last_x_total_passengers: 2
+  13 with a dated copy           n=13 MAIN  1.64% | hardest last_x_total_passengers_x_fare 2.25% won 7 | next last_x_total_passengers 2.32% won 8 | fewest wins against year_ago_x_passengers_x_fare: 6
+ other plain rivals, built after the score (information only)
+  average of last half and year ago, each x total passengers x fare                            1.50% v 1.88%,   20.2% smaller, won 7 of 20, last 8 4   -> skip
+  the same, knows the new line                                                                 1.50% v 1.68%,   11.1% smaller, won 7 of 20, last 8 4   -> skip
+  the same against S2 (its split twin; S2 cannot decide)                                       1.19% v 1.68%,   29.3% smaller, won 11 of 20, last 8 6   -> caution
+  last half x Domestic passengers only                                                         1.50% v 2.07%,   27.5% smaller, won 11 of 20, last 8 6   -> caution
+  sign of our misses: January to June too low 8 of 11 ; July to December too high 9 of 9 ; last four too high 4
+
+6. CAN PASSENGERS BE WORKED BACK FROM COMMITTED FILES?
+  out_checks.txt: our forecast for 20 halves follows from the signed misses and revenue.csv; largest error 0.05%. One number a half for five services: no single service follows.
+  out_first_public.txt (leave-one-out ratios) with out_checks.txt: growth in TOTAL passengers of each counted half, sign of the miss guessed: middle error 0.09 points, largest 0.26
+  out_extra.txt and results.md (live forecast): growth in total passengers from January-June 2026 to July-December 2026 (four months, scaled up) follows within 0.011%. This is after the last results paper, so the company has not printed it there.
+  out_checks.txt, January to June 2019: growth without the new line follows within 0.06%
+
+7. GIT HISTORY OF THE FOLDER
+  versions of files read 37, file names 32; local-only files ever committed: none; any path under data/: False
+  files holding a number equal to a monthly passenger count, or a half-year count in millions: none
+  personal details: [('studies/c_mtr/commit.sh', 'address ending anthropic.com'), ('studies/c_mtr/commit.sh', 'address ending users.noreply.github.com')]
