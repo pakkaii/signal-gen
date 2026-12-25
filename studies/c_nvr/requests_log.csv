@@ -1,0 +1,57 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T19:18:04+00:00,www.prnewswire.com,GET,https://www.prnewswire.com/robots.txt,200,3476,"Fri, 25 Dec 2026 02:50:15 GMT",
+2026-12-25T19:18:04+00:00,nvri.nvrinc.com,GET,https://nvri.nvrinc.com/robots.txt,"ERR URLError(gaierror(11001, 'getaddrinfo failed'))",0,,
+2026-12-25T19:18:06+00:00,www.nvrinc.com,GET,https://www.nvrinc.com/robots.txt,404,1245,,
+2026-12-25T19:18:07+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000906163.json,200,2157907,,data/sec/facts_nvr.json
+2026-12-25T19:18:14+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000906163.json,200,162054,,data/sec/sub_nvr.json
+2026-12-25T19:18:22+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000795266.json,200,3586947,,data/sec/facts_kbh.json
+2026-12-25T19:18:29+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000795266.json,200,164313,,data/sec/sub_kbh.json
+2026-12-25T19:18:36+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000920760.json,200,2921856,,data/sec/facts_len.json
+2026-12-25T19:18:43+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000920760.json,200,157899,,data/sec/sub_len.json
+2026-12-25T19:18:51+00:00,www.prnewswire.com,GET,https://www.prnewswire.com/terms-of-use/,200,202399,"Fri, 18 Dec 2026 15:50:17 GMT",data/terms/prn.html
+2026-12-25T19:19:05+00:00,www.nvrinc.com,GET,https://www.nvrinc.com/,200,11482,"Tue, 06 Oct 2026 23:21:14 GMT",data/idx/nvr_home.html
+2026-12-25T19:19:17+00:00,www.nvrinc.com,GET,https://www.nvrinc.com/terms-and-conditions,200,13667,"Tue, 06 Oct 2026 23:21:16 GMT",data/terms/nvr_terms.html
+2026-12-25T19:19:17+00:00,nvri.gcs-web.com,GET,https://nvri.gcs-web.com/robots.txt,403,384,,
+2026-12-25T19:20:20+00:00,investor.kbhome.com,GET,https://investor.kbhome.com/robots.txt,200,262,,
+2026-12-25T19:20:22+00:00,investors.lennar.com,GET,https://investors.lennar.com/robots.txt,404,3000,,
+2026-12-25T19:20:22+00:00,www.lennar.com,GET,https://www.lennar.com/robots.txt,403,3000,,
+2026-12-25T19:20:23+00:00,www.kbhome.com,GET,https://www.kbhome.com/robots.txt,403,3000,,
+2026-12-25T19:20:31+00:00,investor.kbhome.com,GET,https://investor.kbhome.com/,200,221936,,data/idx/kbh_home.html
+2026-12-25T19:20:33+00:00,investors.lennar.com,GET,https://investors.lennar.com/,200,49148,,data/idx/len_home.html
+2026-12-25T19:29:17+00:00,www.census.gov,GET,https://www.census.gov/robots.txt,200,1301,"Wed, 23 Dec 2026 21:40:32 GMT",
+2026-12-25T19:29:29+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/data/releases.html,200,696058,"Wed, 23 Dec 2026 12:56:04 GMT",data/idx/nrc_releases.html
+2026-12-25T19:30:38+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_201802.pdf,200,261475,"Thu, 30 May 2019 15:52:34 GMT",data/nrc/newresconst_201802.pdf
+2026-12-25T19:31:47+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202611.pdf,200,270344,"Wed, 23 Dec 2026 13:42:17 GMT",data/nrc/newresconst_202611.pdf
+2026-12-25T19:31:58+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202608.pdf,200,268861,"Wed, 23 Dec 2026 13:38:28 GMT",data/nrc/newresconst_202608.pdf
+2026-12-25T19:32:10+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202605.pdf,200,268418,"Wed, 23 Dec 2026 13:38:38 GMT",data/nrc/newresconst_202605.pdf
+2026-12-25T19:32:21+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202602.pdf,404,3000,"Fri, 25 Dec 2026 19:32:24 GMT",
+2026-12-25T19:32:32+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202511.pdf,404,3000,"Fri, 25 Dec 2026 19:32:35 GMT",
+2026-12-25T19:32:43+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202508.pdf,200,252814,"Thu, 05 Mar 2026 18:00:46 GMT",data/nrc/newresconst_202508.pdf
+2026-12-25T19:32:55+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202505.pdf,200,839945,"Thu, 05 Mar 2026 18:00:46 GMT",data/nrc/newresconst_202505.pdf
+2026-12-25T19:33:06+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202502.pdf,200,287926,"Thu, 05 Mar 2026 18:00:45 GMT",data/nrc/newresconst_202502.pdf
+2026-12-25T19:33:18+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202411.pdf,200,258108,"Fri, 13 Dec 2024 14:33:40 GMT",data/nrc/newresconst_202411.pdf
+2026-12-25T19:33:29+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202408.pdf,200,257760,"Mon, 16 Sep 2024 12:53:02 GMT",data/nrc/newresconst_202408.pdf
+2026-12-25T19:33:41+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202405.pdf,200,329217,"Fri, 14 Jun 2024 13:07:44 GMT",data/nrc/newresconst_202405.pdf
+2026-12-25T19:33:52+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202402.pdf,200,329186,"Thu, 14 Mar 2024 18:15:22 GMT",data/nrc/newresconst_202402.pdf
+2026-12-25T19:34:04+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202311.pdf,200,329608,"Thu, 14 Dec 2023 14:56:12 GMT",data/nrc/newresconst_202311.pdf
+2026-12-25T19:34:15+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202308.pdf,200,330211,"Fri, 15 Sep 2023 13:16:15 GMT",data/nrc/newresconst_202308.pdf
+2026-12-25T19:34:27+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202305.pdf,200,329979,"Wed, 14 Jun 2023 14:43:25 GMT",data/nrc/newresconst_202305.pdf
+2026-12-25T19:34:39+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202302.pdf,200,330479,"Tue, 14 Mar 2023 13:57:45 GMT",data/nrc/newresconst_202302.pdf
+2026-12-25T19:34:52+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202211.pdf,200,332358,"Thu, 15 Dec 2022 14:46:41 GMT",data/nrc/newresconst_202211.pdf
+2026-12-25T19:35:03+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202208.pdf,200,330530,"Thu, 15 Sep 2022 20:51:28 GMT",data/nrc/newresconst_202208.pdf
+2026-12-25T19:35:15+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202205.pdf,200,329633,"Tue, 14 Jun 2022 14:07:53 GMT",data/nrc/newresconst_202205.pdf
+2026-12-25T19:35:26+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202202.pdf,200,396966,"Mon, 14 Mar 2022 19:32:45 GMT",data/nrc/newresconst_202202.pdf
+2026-12-25T19:35:38+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202111.pdf,200,341732,"Thu, 16 Dec 2021 13:07:05 GMT",data/nrc/newresconst_202111.pdf
+2026-12-25T19:35:49+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202108.pdf,200,334985,"Thu, 16 Sep 2021 13:19:08 GMT",data/nrc/newresconst_202108.pdf
+2026-12-25T19:36:00+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202105.pdf,200,332670,"Mon, 14 Jun 2021 13:41:12 GMT",data/nrc/newresconst_202105.pdf
+2026-12-25T19:36:11+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202102.pdf,200,254952,"Fri, 12 Mar 2021 15:54:52 GMT",data/nrc/newresconst_202102.pdf
+2026-12-25T19:36:23+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202011.pdf,200,240914,"Wed, 10 Feb 2021 20:42:49 GMT",data/nrc/newresconst_202011.pdf
+2026-12-25T19:36:34+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202008.pdf,200,248594,"Wed, 10 Feb 2021 20:42:50 GMT",data/nrc/newresconst_202008.pdf
+2026-12-25T19:36:45+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202005.pdf,200,249645,"Wed, 10 Feb 2021 20:42:52 GMT",data/nrc/newresconst_202005.pdf
+2026-12-25T19:36:57+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_202002.pdf,200,328302,"Wed, 10 Feb 2021 20:42:53 GMT",data/nrc/newresconst_202002.pdf
+2026-12-25T19:37:09+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_201911.pdf,200,320959,"Tue, 28 Jan 2020 21:04:44 GMT",data/nrc/newresconst_201911.pdf
+2026-12-25T19:37:20+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_201908.pdf,200,243769,"Tue, 28 Jan 2020 21:04:47 GMT",data/nrc/newresconst_201908.pdf
+2026-12-25T19:37:32+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_201905.pdf,200,303133,"Tue, 28 Jan 2020 21:04:48 GMT",data/nrc/newresconst_201905.pdf
+2026-12-25T19:37:43+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_201902.pdf,200,306062,"Tue, 28 Jan 2020 21:04:49 GMT",data/nrc/newresconst_201902.pdf
+2026-12-25T19:37:54+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_201811.pdf,200,352533,"Thu, 30 May 2019 15:52:36 GMT",data/nrc/newresconst_201811.pdf
+2026-12-25T19:38:06+00:00,www.census.gov,GET,https://www.census.gov/construction/nrc/pdf/newresconst_201808.pdf,200,283220,"Thu, 30 May 2019 15:52:35 GMT",data/nrc/newresconst_201808.pdf

@@ -1,0 +1,53 @@
+{
+ "written": "26 December 2026, before any report of a counted quarter was opened for its figures",
+ "company": "NVR, Inc. (US homebuilder: Ryan Homes, NVHomes, Heartland Homes)",
+ "figure": "Homebuilding revenue of a calendar quarter, US dollars, as printed in the release of that quarter (2020 on) or in the quarterly table of that year's annual report (2015 to 2019). Miss = distance from the reported value in percent of the reported value.",
+ "why_history_starts_where_it_does": {
+  "had": "Quartr holds NVR's releases from the first quarter of 2020 and its annual reports from the year 2014. The annual reports give, for every quarter, revenue, homes settled and backlog in homes; average backlog price and backlog dollars only at year end. The 2020 releases print the year-ago backlog price for the ends of March, June and September 2019.",
+  "not_had": "Average backlog price or backlog dollars at the ends of March, June and September of 2014 to 2018, and quarterly order prices before 2019. They stand in NVR's quarterly releases, which we may not fetch: www.sec.gov documents are barred, PR Newswire's terms ban robots, NVR's investor site (nvri.gcs-web.com) refused our script (403).",
+  "effect": "The main test can count 19 quarters outside 2020 to 2023: the first quarters of 2015 to 2018, all of 2019, and 2024 to the third quarter of 2026 (11). The other 12 quarters of 2015 to 2018 are left out, not estimated. This is above the minimum of 12, so the test goes on. Side version B covers all 31."
+ },
+ "forecast_1_backlog_only": {
+  "homes": "Homes settled = backlog in homes at the start of the quarter x share delivered in the same quarter a year ago (homes settled / backlog in homes at the start of that quarter).",
+  "price": "Price per home = average price of the backlog at the start of the quarter x price ratio. Price ratio = revenue per home settled in a quarter / average backlog price at the start of that quarter. The ratio of last quarter is used; where it cannot be worked out because the backlog price is not had (first quarters of 2015 to 2019), the ratio of the same quarter a year ago.",
+  "forecast": "Homes x price.",
+  "why": "Share delivered is seasonal, so it comes from a year ago. The price ratio is not seasonal in any obvious way, so the newest one is used. Nothing is fitted.",
+  "source": "Only NVR's own earlier reports."
+ },
+ "forecast_2_backlog_plus_outside_MAIN": {
+  "idea": "Backlog and its price are fixed by contract, so outside data can only help with the SPEED of building and handing over. Two outside readings of speed, each set against a year earlier, move the share delivered.",
+  "census": "US Census, New Residential Construction, as first printed. Pace = one-family houses completed in the first two months of the quarter / one-family houses under construction at the end of the quarter before, not seasonally adjusted, US less West (NVR builds in no Western state). Change = ln(pace now / pace in the release for the same month a year earlier). Month three is never used.",
+  "census_late_release": "If no release covering month two is dated at least 3 days before NVR's results, the release for month one is used, for both years. If that is missing too, the Census part is left out and KB Home stands alone.",
+  "kb_home": "KB Home, quarter ending one month before NVR's. Pace = total revenue / homes under construction (dollars) at the start of its quarter. Change = ln(pace now / pace a year earlier). First filed values from data.sec.gov; the date counted is the 8-K with the results. Its fourth quarter = year less nine months.",
+  "lennar_left_out": "Lennar's homes under construction are not in the SEC data files, its site terms could not be read (403), and it made large purchases (WCI 2017, CalAtlantic 2018, Rausch Coleman 2025) and a land spin-off. Its revenue growth alone would not measure speed.",
+  "prices_left_out": "Census new-home prices and rivals' prices are not used: NVR's price is already in its signed contracts.",
+  "z": "z = plain average of the Census change and the KB Home change.",
+  "formula": "Homes settled = forecast 1's homes x exp(w x z). Price as in forecast 1.",
+  "w": "Slope through zero of NVR's own year-on-year ln change of share delivered on z, on all quarters from the first quarter of 2014 that were reported before the forecast (2020 to 2023 included), kept between 0 and 1. With fewer than 8 earlier quarters, w = 0.5."
+ },
+ "side_versions_information_only": {
+  "A": "Forecast 1 with the last quarter's year-on-year change of the share delivered carried on: share = share a year ago x (last quarter's share / the share of the same quarter a year before it).",
+  "B": "Forecasts 1 and 2 with price per home = last quarter's revenue per home in place of the backlog price. It needs no backlog price and covers all 31 quarters.",
+  "C": "Forecast 2 with w fixed at 0.5."
+ },
+ "simple_forecasts": ["same as last quarter", "same quarter a year ago", "year ago x latest year-on-year growth (the obvious version)", "last quarter plus the last change", "average of the last four quarters", "average of the same quarter one and two years ago", "company guidance, wherever a number for the quarter's revenue, homes settled or price is printed"],
+ "hardest_simple_forecast": "The one with the smallest average miss on the counted quarters. The verdict uses it.",
+ "verdict": {
+  "on": "forecast 2, counted quarters = all with every input, outside quarters ending in 2020 to 2023",
+  "worth_building": "at least 12 quarters, at least 70% won, at least 5 of the last 8 won, smaller average miss, real lead",
+  "caution": "average miss at least 10% smaller and at least half won",
+  "otherwise": "skip"
+ },
+ "credit_for_outside_signals": "Forecast 2 must have a smaller average miss than forecast 1 on the counted quarters AND win more than half of them. If not, any pass belongs to NVR's own backlog, and we say so.",
+ "forecast_date": "The latest of: NVR's report for the quarter before, KB Home's results, the Census release used. NVR's results date = the 8-K with item 2.02 in the SEC list. Lead = days between.",
+ "revenue_note": "Homebuilding revenue / homes settled is used as price per home; it may hold a little revenue other than homes.",
+ "accounting": "No purchase or accounting change is taken out. The new US revenue rule started in January 2018; the figures of each year come from that year's own report.",
+ "missing_values": "Never estimated. A quarter without an input is not counted.",
+ "seen_before_the_freeze": {
+  "not_counted_quarters": "All quarters of 2013 and 2014 (2014 annual report, opened to learn what the quarterly table holds), first quarters of 2021 and 2022 (2022 release, opened to learn the layout).",
+  "counted_only_in_side_version_B": "Third quarter of 2016: a web search for the company's investor site printed its revenue, orders and backlog.",
+  "from_the_idea_agents": "Gross margins only (about 24.5% to 18% over ten quarters; 18.3% in the third quarter of 2026). No revenue.",
+  "main_count_touched": "none"
+ },
+ "signals_seen": "KB Home's revenue and homes under construction and the Census figures were tabulated before this file was written. They were not compared with any NVR figure."
+}
