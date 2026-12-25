@@ -1,6 +1,6 @@
 # Meridian Energy: half-year energy margin from its own monthly reports (26 December 2026)
 
-**Verdict under the rules fixed beforehand: worth building** (14 counted half-years, 12 won, 7 of the last 8). **One reading would change that to "too few half-years to judge":** see [the early margin page](#the-early-margin-page).
+**Verdict: worth building** against the simple forecasts (14 counted half-years; 12 won, or 11 with the company's own 2013 forecast put in; 7 of the last 8). **Against the plain sum of the same table: caution** (7 of 14, 0.78% against 1.08%). The value is in the table, not in our formula: its last step is not proven to help. Independently reviewed: see `review.md`.
 
 **Question.** Meridian runs most of New Zealand's large hydro stations. Each month it prints volumes and average prices for everything it generates, buys and sells. Do the December and June reports give the half-year energy margin before the results?
 
@@ -20,6 +20,7 @@
 
 | Simple forecast | Miss | We won |
 |---|---|---|
+| Customer sales x latest ratio (added by the reviewer) | 5.94% | 14 |
 | Generation volume: year ago x growth in volume | 9.11% | 13 of 14 |
 | Year ago x latest growth | 10.16% | 14 |
 | Average of the same half one and two years ago | 10.90% | 12 |
@@ -53,8 +54,8 @@ Four versions were tried, all fixed beforehand. Only the first decides.
 **No monthly report prints Meridian's own energy margin or a half-year total for it.** But the reports for August, October, November and December 2024 carry a page headed "Meridian Electricity Authority reported margin". It gives a weekly margin since July 2024, as collected by the regulator. Meridian says it is unaudited and "is different to and not intended to replace" its reported figures. The page is absent from every later report read.
 
 - **Our rule, fixed before scoring:** leave out only the half that page covers, July to December 2024.
-- **Strict reading of the task:** nothing counts from the first such page on. That leaves **11 half-years, too few to judge** (9 won, 0.78% against 4.54%). The three halves lost that way were all won.
-- **The regulator's weekly figures** may still be public. We did not open them. They could be a closer rival, and earlier.
+- **Strict reading:** if nothing counted after the first such page, 11 half-years would be left, too few. The project's rules do not ask for that.
+- **The regulator's own page, checked on 26 December 2026.** The page stops at 8 December 2024 in Meridian's report. Carried on at its last four weeks' pace it lands 1.2% under the reported margin; we were 0.6% over. The [Electricity Authority](https://www.ea.govt.nz/data-and-insights/charts-and-dashboards/energy-margin/) says its company data cover "July to December 2024" only. From July 2026 it collects them again, but says it will publish [totals for all generators](https://www.ea.govt.nz/news/general-news/energy-margin-data-to-be-published-monthly/), monthly. So there was no such rival in the later half-years we count. If company figures come back, they must be added.
 
 ## Doubts
 
@@ -64,7 +65,7 @@ Four versions were tried, all fixed beforehand. Only the first decides.
 4. **The table changes.** Supply costs were split in three in 2019, and smelter payments and a battery were added since 2024. A new line has to be understood before the next forecast.
 5. **January to June 2015 used stand-ins** for lines not yet printed. Without it: 0.72% against 7.42%, 11 of 13.
 
-**One unusual half.** July to December 2025 rose 59% on a year earlier. We missed by 0.3%, last half by 24.0%. Leaving out any single half keeps our miss between 0.72% and 0.83%, and the rival's between 5.74% and 7.59%. One flipped win still gives 11 of 14 and 6 of the last 8. With 1% random error in our forecast, wins stay at 12 in the middle trial.
+**One unusual half.** July to December 2025 rose 59% on a year earlier. We missed by 0.3%, last half by 24.0%. Leaving out any single half keeps our miss between 0.72% and 0.83%, and the rival's between 5.74% and 7.59%. One flipped win still gives 11 of 14 and 6 of the last 8. The pass is lost after three flipped wins, or two with the 2013 forecast put in. With 1% random error in our forecast, wins stay at 12 in the middle trial.
 
 ## Timing
 
@@ -91,13 +92,14 @@ The forecast is dated the day after the date printed on the report. **Middle lea
 
 ## Next
 
-**Results for July to December 2026 are expected on 24 February 2027** ([Quartr's calendar](https://web.quartr.com/m/events/738787)). A live forecast needs the December 2026 report, due about 20 January 2027, and a look for new lines in it (none up to November 2026). It must also face a new rival: in August 2026 Meridian gave its [first earnings guidance](https://web.quartr.com/m/sources/s46393713274), EBITDAF (operating profit) of NZ$1,040m to 1,120m for the year to June 2027.
+**Results for July to December 2026 are expected on 24 February 2027** ([Quartr's calendar](https://web.quartr.com/m/events/738787)). A live forecast needs the December 2026 report, due about 20 January 2027, and a look for new lines in it (none up to November 2026). It must also face a new rival: in August 2026 Meridian gave the [first earnings guidance](https://web.quartr.com/m/sources/s46393713274) we found since the 2013 prospectus, EBITDAF (operating profit) of NZ$1,040m to 1,120m for the year to June 2027.
 
 ## Sources and terms
 
 - **Source: Meridian Energy,** www.meridianenergy.co.nz: monthly operating reports, results presentations and the 2013 offer document. Named, not linked, because its terms forbid direct links to files. Pages are in `margin.csv`.
 - **Its terms** do not mention scripts. Copying is allowed "for your personal, non-commercial use" or "for research or private study", "no more than one copy", with nothing redistributed. The owner ruled this is private use. The monthly table and the documents stay on our computer; `lines_sha256.txt` fixes the table used. Its robots file allows these pages. Nothing was refused.
 - **[Quartr](https://web.quartr.com/m/documents/3333199):** the year to June 2014, and the search for guidance.
-- **How the table was read:** reports up to 2018 are pictures, read by machine and checked by eye. The reports for 143 of the 145 months from November 2014 to November 2026 were searched for an early margin. September 2024 is missing from the company's list, and the file for November 2021 no longer exists (404).
-- **Seen before the rules were fixed:** the margins of July to December 2025 and 2024, and EBITDAF for July to December 2025. Four results documents had been downloaded, and were read with every digit hidden.
-- **Rule slips:** none known.
+- **How the table was read:** eight of the reports up to 2018 are pictures. Those and four later ones were typed by eye. The reports for 143 of the 145 months from November 2014 to November 2026 were searched for an early margin. September 2024 is missing from the company's list, and the file for November 2021 no longer exists (404).
+- **Seen before the rules were fixed:** the margins of July to December 2025 and 2024, and EBITDAF for July to December 2025. Four results documents had been downloaded, and were read with every digit hidden. Readable copies were on the disk.
+- **Rule slips:** one news page was opened before the terms were read. No document was downloaded before that.
+- **Regulator:** Electricity Authority Te Mana Hiko, www.ea.govt.nz, CC BY 4.0. Read for dates and coverage only; no figures taken.
