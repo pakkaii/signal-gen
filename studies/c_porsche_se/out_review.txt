@@ -1,0 +1,129 @@
+1. REBUILD
+578 values compared with periods.csv, 0 differ; 34 quarters, 15 counted
+39 summary lines of out_first.txt compared, 0 differ
+MAIN, all 34:
+   v last_quarter           won 31 of 34,    5.8% v   48.5%; last 8: 6 of 8,  16.8% v  42.6% -> worth building
+   v year_ago               won 34 of 34,    5.8% v   59.2%; last 8: 8 of 8,  16.8% v  56.7% -> worth building
+   v year_ago_x_growth      won 32 of 34,    5.8% v   82.4%; last 8: 6 of 8,  16.8% v  36.1% -> worth building
+   v avg_two_years          won 30 of 31,    6.3% v   58.0%; last 8: 8 of 8,  16.8% v  56.6% -> worth building
+   v guidance               won 25 of 28,    6.9% v   32.2%; last 8: 6 of 8,  16.8% v  45.6% -> worth building
+   v plain_ratio            won 21 of 34,    5.8% v   39.9%; last 8: 5 of 8,  16.8% v 160.0% -> caution
+   v plain_ratio_goodwill   won 20 of 34,    5.8% v    5.8%; last 8: 4 of 8,  16.8% v  15.5% -> skip
+   v share_only             won 24 of 34,    5.8% v   15.2%; last 8: 5 of 8,  16.8% v  56.7% -> worth building
+   v share_only_goodwill    won 23 of 34,    5.8% v    4.7%; last 8: 4 of 8,  16.8% v  11.7% -> skip
+MAIN, counted 15:
+   v last_quarter           won 13 of 15,   10.5% v   33.3%; last 8: 6 of 8,  16.8% v  42.6% -> worth building
+   v year_ago               won 15 of 15,   10.5% v   42.4%; last 8: 8 of 8,  16.8% v  56.7% -> worth building
+   v year_ago_x_growth      won 13 of 15,   10.5% v   38.4%; last 8: 6 of 8,  16.8% v  36.1% -> worth building
+   v avg_two_years          won 15 of 15,   10.5% v   45.9%; last 8: 8 of 8,  16.8% v  56.6% -> worth building
+   v guidance               won 12 of 15,   10.5% v   37.5%; last 8: 6 of 8,  16.8% v  45.6% -> worth building
+   v plain_ratio            won  9 of 15,   10.5% v   86.7%; last 8: 5 of 8,  16.8% v 160.0% -> caution
+   v plain_ratio_goodwill   won  8 of 15,   10.5% v    9.6%; last 8: 4 of 8,  16.8% v  15.5% -> skip
+   v share_only             won  9 of 15,   10.5% v   31.0%; last 8: 5 of 8,  16.8% v  56.7% -> caution
+   v share_only_goodwill    won  8 of 15,   10.5% v    7.0%; last 8: 4 of 8,  16.8% v  11.7% -> skip
+MAIN, 2020 to 2023:
+   v last_quarter           won 15 of 16,    2.3% v   70.5%; last 8: 7 of 8,   3.5% v  36.2% -> worth building
+   v year_ago               won 16 of 16,    2.3% v   79.9%; last 8: 8 of 8,   3.5% v  43.7% -> worth building
+   v year_ago_x_growth      won 16 of 16,    2.3% v  120.7%; last 8: 8 of 8,   3.5% v  51.8% -> worth building
+   v avg_two_years          won 15 of 16,    2.3% v   69.4%; last 8: 7 of 8,   3.5% v  47.9% -> worth building
+   v guidance               won 13 of 13,    2.7% v   26.2%; last 8: 8 of 8,   3.5% v  26.6% -> worth building
+   v plain_ratio            won 11 of 16,    2.3% v    3.4%; last 8: 5 of 8,   3.5% v   3.6% -> caution
+   v plain_ratio_goodwill   won 11 of 16,    2.3% v    3.4%; last 8: 5 of 8,   3.5% v   3.6% -> caution
+   v share_only             won 12 of 16,    2.3% v    2.8%; last 8: 5 of 8,   3.5% v   3.5% -> worth building
+   v share_only_goodwill    won 12 of 16,    2.3% v    2.8%; last 8: 5 of 8,   3.5% v   3.5% -> worth building
+
+2. SOURCES. Porsche SE's own reports (local text)
+   2019Q1 -16 found
+   2019Q2 2,149 in the text, table says 2,150 found
+   2019Q3 -71 found
+   2019Q4 4,172 found
+   2018Q4 30.87 found
+   2019Q4 31.3 found
+   2025Q4 31.9 found
+   2023Q4 4849 found
+   2024Q1 1011 found
+   2024Q2 1991 found
+   2024Q3 2366 found
+   2024Q4 2961 found
+   2025Q1 469 found
+   2025Q2 1155 found
+   2025Q4 2770 found
+   2026Q1 403 found
+   2026Q2 803 found
+   2026Q3 809 found
+   2025Q3 1723 found
+   2025Q3 goodwill net 2.0bn, study 2,036 found
+   2026Q3 goodwill net 4.8bn, study 4,826 found
+   Volkswagen, year to date, typed by me from its reports on Quartr: 17 of 17 equal
+   Volkswagen, single quarters printed: Q3 2026 True  Q3 2025 True  Q3 2019 True  Q2 2026 True
+   Porsche SE's printed share of Volkswagen's result before its own effects, against share x (profit + goodwill), year to date:
+      2026Q2 printed 820, our sum 822, gap -2
+      2026Q3 printed 884, our sum 878, gap +6
+      2025Q4 printed 2711, our sum 2778, gap -67
+      2024Q4 printed 3424, our sum 3420, gap +4
+      2023Q4 printed 5111, our sum 5108, gap +3
+      2025Q3 printed 1725, our sum 1773, gap -48
+      2025Q2 printed 1277, our sum 1278, gap -1
+
+3. VERDICT EACH WAY (hardest = smallest average miss among the rivals left in)
+   all rivals, as frozen: hardest share_only_goodwill: won  8 of 15,   10.5% v    7.0%; last 8: 4 of 8,  16.8% v  11.7% -> skip
+   without the shorter sum: hardest plain_ratio_goodwill: won  8 of 15,   10.5% v    9.6%; last 8: 4 of 8,  16.8% v  15.5% -> skip
+   without both goodwill rivals: hardest share_only: won  9 of 15,   10.5% v   31.0%; last 8: 5 of 8,  16.8% v  56.7% -> caution
+   the task's own list (plain ratio kept): hardest last_quarter: won 13 of 15,   10.5% v   33.3%; last 8: 6 of 8,  16.8% v  42.6% -> worth building
+   only rivals that ignore Volkswagen: hardest last_quarter: won 13 of 15,   10.5% v   33.3%; last 8: 6 of 8,  16.8% v  42.6% -> worth building
+
+4. THE SHORTER SUM AS A FORECAST (after the fact)
+   v last_quarter                 won 13 of 15,    7.0% v   33.3%; last 8: 6 of 8,  11.7% v  42.6% -> worth building
+   v year_ago                     won 14 of 15,    7.0% v   42.4%; last 8: 8 of 8,  11.7% v  56.7% -> worth building
+   v year_ago_x_growth            won 13 of 15,    7.0% v   38.4%; last 8: 6 of 8,  11.7% v  36.1% -> worth building
+   v avg_two_years                won 15 of 15,    7.0% v   45.9%; last 8: 8 of 8,  11.7% v  56.6% -> worth building
+   v guidance                     won 14 of 15,    7.0% v   37.5%; last 8: 7 of 8,  11.7% v  45.6% -> worth building
+   v plain_ratio                  won  9 of 15,    7.0% v   86.7%; last 8: 6 of 8,  11.7% v 160.0% -> caution
+   v plain_ratio_goodwill         won  8 of 15,    7.0% v    9.6%; last 8: 5 of 8,  11.7% v  15.5% -> caution
+   v share_only                   won  2 of 15,    7.0% v   31.0%; last 8: 2 of 8,  11.7% v  56.7% -> skip
+   v MAIN                         won  7 of 15,    7.0% v   10.5%; last 8: 4 of 8,  11.7% v  16.8% -> skip
+   v S1                           won  9 of 15,    7.0% v   10.5%; last 8: 5 of 8,  11.7% v  17.8% -> caution
+   v x_minus_median_charge        won  4 of 15,    7.0% v    6.5%; last 8: 3 of 8,  11.7% v  11.5% -> skip
+   v x_minus_capped_charge        won  4 of 15,    7.0% v    6.4%; last 8: 2 of 8,  11.7% v  11.1% -> skip
+   v x_average_of_main_and_short  won  5 of 15,    7.0% v    7.0%; last 8: 3 of 8,  11.7% v  11.5% -> skip
+   v MAIN, all 34: won 11 of 34,    4.7% v    5.8%; last 8: 4 of 8,  11.7% v  16.8% -> skip | v median charge: won 10 of 34,    4.7% v    3.9%; last 8: 3 of 8,  11.7% v  11.5% -> skip
+   v MAIN, 2020 to 2023: won  4 of 16,    2.8% v    2.3%; last 8: 3 of 8,   3.5% v   3.5% -> skip | v median charge: won  6 of 16,    2.8% v    2.1%; last 8: 5 of 8,   3.5% v   3.3% -> skip
+   v MAIN, 2024 on: won  6 of 11,    8.9% v   14.0%; last 8: 4 of 8,  11.7% v  16.8% -> too few | v median charge: won  3 of 11,    8.9% v    8.6%; last 8: 3 of 8,  11.7% v  11.5% -> too few
+   the MAIN formula with the middle of all past charges, against the shorter sum: won 11 of 15,    6.5% v    7.0%; last 8: 5 of 8,  11.5% v  11.7% -> worth building
+   shorter sum less reported, every quarter: 2018Q2:+23 2018Q3:+20 2018Q4:+24 2019Q1:+5 2019Q2:+22 2019Q3:+19 2019Q4:+18 2020Q1:+18 2020Q2:+23 2020Q3:+12 2020Q4:+31 2021Q1:+16 2021Q2:+15 2021Q3:+15 2021Q4:-13 2022Q1:+14 2022Q2:+7 2022Q3:+31 2022Q4:+8 2023Q1:+7 2023Q2:+8 2023Q3:+7 2023Q4:+238 2024Q1:+31 2024Q2:+13 2024Q3:+12 2024Q4:+404 2025Q1:+115 2025Q2:+8 2025Q3:-72 2025Q4:-42 2026Q1:+9 2026Q2:+10 2026Q3:+51
+   too high in 31 of 34, counted 13 of 15, last 8 6 of 8; middle 15
+   counted quarters missed by over EUR 40m: ['2024Q4', '2025Q1', '2025Q3', '2025Q4', '2026Q3']
+   without the two goodwill quarters v plain_ratio_goodwill: won  7 of 13,    6.4% v    9.3%; last 8: 5 of 8,   9.2% v  12.9% -> caution
+   leave one out v plain_ratio_goodwill: {'caution': ['2019Q1', '2019Q2', '2019Q3', '2019Q4', '2024Q1', '2024Q2', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q3', '2025Q4', '2026Q1', '2026Q2', '2026Q3']}
+
+5. YARDSTICKS for the miss: MAIN v shorter sum | MAIN v last quarter
+   four quarters before (frozen): hardest share_only_goodwill
+      won  8 of 15,   10.5% v    7.0%; last 8: 4 of 8,  16.8% v  11.7% -> skip
+      won 13 of 15,   10.5% v   33.3%; last 8: 6 of 8,  16.8% v  42.6% -> worth building
+   plain euros (one fixed size): hardest share_only_goodwill
+      won  8 of 15,   11.8% v    7.8%; last 8: 4 of 8,  17.5% v  12.5% -> skip
+      won 13 of 15,   11.8% v   36.2%; last 8: 6 of 8,  17.5% v  38.8% -> worth building
+   eight quarters before: hardest share_only_goodwill
+      won  8 of 15,    8.9% v    6.1%; last 8: 4 of 8,  13.6% v   9.9% -> skip
+      won 13 of 15,    8.9% v   30.9%; last 8: 6 of 8,  13.6% v  37.3% -> worth building
+   same quarter a year ago: hardest share_only_goodwill
+      won  8 of 15,    9.1% v    6.3%; last 8: 4 of 8,  14.4% v  10.4% -> skip
+      won 13 of 15,    9.1% v   35.2%; last 8: 6 of 8,  14.4% v  46.4% -> worth building
+   size of our own sum, at least EUR 100m: hardest share_only_goodwill
+      won  8 of 15,   13.5% v    9.9%; last 8: 4 of 8,  22.1% v  16.9% -> skip
+      won 13 of 15,   13.5% v   63.9%; last 8: 6 of 8,  22.1% v  87.2% -> worth building
+   reported figure, at least EUR 100m: hardest share_only_goodwill
+      won  8 of 15,   16.0% v   12.0%; last 8: 4 of 8,  26.7% v  20.7% -> skip
+      won 13 of 15,   16.0% v   65.6%; last 8: 6 of 8,  26.7% v  89.6% -> worth building
+   Volkswagen's usual share of profit (4 quarters before): hardest share_only_goodwill
+      won  8 of 15,    9.4% v    6.4%; last 8: 4 of 8,  14.9% v  10.5% -> skip
+      won 13 of 15,    9.4% v   31.1%; last 8: 6 of 8,  14.9% v  39.3% -> worth building
+   middle scaled miss (counted): {'MAIN': 5.2, 'S1': 5.1, 'share_only_goodwill': 2.0, 'plain_ratio_goodwill': 3.7, 'last_quarter': 24.3}
+   yardstick range, counted: 531 to 1212
+
+6. OTHER CHECKS
+   charges: {'2018Q1': 25, '2018Q2': 23, '2018Q3': 20, '2018Q4': 24, '2019Q1': 5, '2019Q2': 22, '2019Q3': 19, '2019Q4': 18, '2020Q1': 18, '2020Q2': 23, '2020Q3': 12, '2020Q4': 31, '2021Q1': 16, '2021Q2': 15, '2021Q3': 15, '2021Q4': -13, '2022Q1': 14, '2022Q2': 7, '2022Q3': 31, '2022Q4': 8, '2023Q1': 7, '2023Q2': 8, '2023Q3': 7, '2023Q4': 238, '2024Q1': 31, '2024Q2': 13, '2024Q3': 12, '2024Q4': 404, '2025Q1': 115, '2025Q2': 8, '2025Q3': -72, '2025Q4': -42, '2026Q1': 9, '2026Q2': 10, '2026Q3': 51}
+   charges outside EUR 5m to 31m, from Q4 2023: {'2023Q4': 238, '2024Q4': 404, '2025Q1': 115, '2025Q3': -72, '2025Q4': -42, '2026Q3': 51} of 12
+   words in results.md: 1528 in all, 879 outside tables
+   for the next forecast: charge of Q3 2026 50.8 | charge of Q2 2026 10.1 | last printed share 0.319
+   middle lead 14 days
