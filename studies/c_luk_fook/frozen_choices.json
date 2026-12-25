@@ -1,0 +1,38 @@
+{
+ "written": "2026-12-26, before any reported margin, mix, stock-day or shop-sales figure was put in a table. Documents were read with every digit hidden (to_text.py, data/masked). Readable copies were made by the same script and lie on the disk unopened.",
+ "question": "Does the age of the gold in the shop, rolled forward with the gold price, give the half-year gross margin before the results?",
+ "figure": "Group gross margin of the half-year in percent = gross profit / revenue, as first printed. October to March (Luk Fook) and July to December (Chow Sang Sang) = full year less first half, both as first printed. Miss = distance in percentage points.",
+ "companies": {"lf": "Luk Fook, 0590 Hong Kong. Main company, its record alone gives the verdict", "css": "Chow Sang Sang, 0116 Hong Kong. Second test, same rule, nothing refitted. Same gold price, so not independent evidence"},
+ "main_formula": {
+  "words": "last half's margin + effect of older or newer gold cost + effect of the product mix (- change in hedge result, only where the company books it in cost of sales)",
+  "stock_clock": "average cost c of gold stock, monthly: c = c(before) + min(1, 30.4/D) x (price - c(before)), from January 1995. K = average c over the six months / average price over the six months. D = gold stock days in the last accounts printed before the forecast; the same D is used for the whole path, for the last half's K and for this half's K.",
+  "price_effect": "- S x k x (K now - K last half), with S = gold share of revenue and k = (1 - gold margin of last half) / K last half. This is exact arithmetic if the selling price is spot times a steady mark-up; nothing is fitted.",
+  "mix_effect": "(new gold share - last half's gold share) x (gold margin - fixed-price margin), both margins of last half. New gold share: each product's sales in the same half a year ago x (1 + average same-store growth of the two quarters, group overall, from the company's own quarterly updates). Used only if both updates give both products and both product margins are printed; else zero.",
+  "hedge_effect": "Hedge share h booked in cost of sales: - (L now - L last half), L = h x S x k x (D/182.5) x (price in the last month of the half - price in the last month of the half before) / average price. Luk Fook books gold loan and hedge results below gross profit, so h = 0. Chow Sang Sang says bullion loan and contract results are in cost of sales, so h = its last printed 'hedging level of total gold inventories'; before the first printed level, bullion loans / inventories.",
+  "currency": "K and L are worked out in HK$ and in yuan and weighted by the mainland's share of revenue in the last half (last printed accounts).",
+  "gold_price": "World Bank Pink Sheet, monthly average, file of 2 December 2026; HK$ and yuan at ECB monthly average rates."
+ },
+ "why_last_half_as_base": "Mark-ups, shop mix and the 3D-Gold purchase change the level of the margin for good, so the newest level is best. The seasonal part (Chinese New Year brings more gold by weight) is in the product mix, which is taken from the same half a year ago. The clock compares K with the K of the base half, so either base is consistent.",
+ "changed_from_the_suggestion_on_logic": ["no hedge cut for Luk Fook, because its hedge result is below gross profit", "ratio form in place of 'holding part x share', because the mark-up is on the selling price", "gold margin and mix where printed"],
+ "fallbacks_when_a_piece_is_not_printed": {
+  "gold stock days": "all stock: average of opening and closing inventories / cost of sales x 182.5 (Chow Sang Sang: cost of sales less turnover of the bullion wholesale business). Longer than gold alone; accepted.",
+  "gold margin": "group margin of the same half; then no mix effect. If only the year is printed by product, the year's margins.",
+  "gold share, Luk Fook": "printed share of sales, latest one; else 70%",
+  "gold share, Chow Sang Sang": "jewellery retail share of turnover x gold share of its sales mix (mainland and Hong Kong/Macau weighted by turnover; mainland only if just that is printed); before the first printed mix, Luk Fook's latest printed gold share",
+  "year-only figures": "used for the second half as they stand"
+ },
+ "side_versions": {"A_fast": "D = 45 days for all: shops refill daily, so cost follows the price quickly", "B_nomix": "main formula without the mix effect", "C_yearago": "base is the same half a year ago (its margin, product margins, share and K; same D)"},
+ "simple_forecasts": {
+  "S_last": "last half's margin", "S_yearago": "same half a year ago", "S_trend": "last half plus the last change",
+  "O1": "the obvious version named in the task: last margin + b x (average gold price in US$ this half / last half - 1); b by least squares through zero on all earlier halves, at least 6",
+  "O2": "harder form added by me: last margin + b x (this half's price change - last half's price change), b fitted the same way. It is the price without the stock clock.",
+  "company": "a margin number from the company (guidance or alert) in print by the forecast date replaces the hardest rival in that half"
+ },
+ "hardest": "smallest average miss among S_last, S_yearago, S_trend, O1, O2 on the counted halves of each company. The verdict is taken against it. The result against the list without O2 is shown too.",
+ "does_the_clock_add": "if the main formula does not beat O1 and O2 on average, say that stock days add nothing",
+ "forecast_date": {"lf": "date of the company's update for the last quarter of the half (mid October, mid April); before the first such update (April 2013), the 10th of the month after the half", "css": "the 8th of the month after the half. The World Bank file comes out in the first days of the month (timetable; only the December 2026 file is dated by us)", "alerts": "every profit alert is logged; a half whose alert gives or pins the margin before the forecast date is lost"},
+ "periods": {"lf": "March 2011 to September 2026", "css": "December 2010 to June 2026", "not_counted": "halves ending in 2020 to 2023", "why_start": "six earlier changes are needed to fit O1, and the margins start with the halves to September 2007 and June 2007"},
+ "accounting_breaks": {"3D-Gold (HKRH)": "bought by Luk Fook in January 2024. March 2024 and September 2024 stay in; the score without them is shown", "stopped securities business": "Chow Sang Sang, from the 2020 accounts: continuing operations as first printed", "restated figures": "never used"},
+ "seen_before": {"figures": "Luk Fook: September 2026 24.3%, September 2025 34.7%, September 2021 26.8%, September 2020 33.2%; a 'normal' gold margin or margin of 25.6% and 22.8%; stock days 345 and 793. The score without the first two is shown (the others are not counted anyway).", "words": "while reading masked text I saw the direction, not the size, for: Luk Fook September 2012 down, March 2013 down, September 2013 down, year to March 2014 slightly up, September 2014 up, March 2015 up, September 2015 down, March 2016 down, September 2017 down, March 2020 up, March 2026 record; Chow Sang Sang 2025 up, 2021 down."},
+ "bar": "Judged on halves outside 2020 to 2023: at least 12 halves, at least 70% won, at least 5 of the last 8 won, smaller average miss, real lead = worth building. Average miss at least 10% smaller and at least half won = build with caution. Else skip."
+}
