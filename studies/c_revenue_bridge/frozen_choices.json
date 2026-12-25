@@ -1,0 +1,60 @@
+{
+ "frozen_on": "2026-12-26, before any figure of a counted quarter was opened or collected",
+ "figure": "Total quarterly revenue in the reporting currency, as first printed in that quarter's interim report. Miss = distance in percent of the reported figure.",
+ "groups": {
+  "rule": "Go down the queue's list in its order (Indutrade, Addtech, Lagercrantz, Assa Abloy, Securitas, Loomis, SKF, Atlas Copco, Bunzl, Intertek, Sweco). Keep a group if, judged only on reports from 2020 to 2023 (not counted here) and on the document list: (1) quarterly reports are in Quartr from 2015; (2) total revenue, organic growth, currency and purchase effects can be read or worked out for every quarter; (3) the company gives no number for the coming quarter's currency effect on sales. At most five groups with the same home currency. When the queue's list gives five, the sixth place goes to the first group with another home currency that passes, tried in this order among the quarterly reporters named in the idea file: Randstad, Brunel, Schindler, Kone.",
+  "list": ["Indutrade", "Randstad", "Securitas", "Lagercrantz", "Addtech", "Loomis"],
+  "checked": {
+   "Indutrade": "kept (Q4 2021 report, page 3)",
+   "Addtech": "kept; Quartr reports start with April to June 2015",
+   "Lagercrantz": "kept; prints currency and purchase effects in SEK million (Q3 21/22, page 3)",
+   "Assa Abloy": "left out: every report prints the expected currency and purchase effect on next quarter's sales (Q4 2021, page 8)",
+   "Securitas": "kept; table of currency change, purchases and organic growth in SEK million",
+   "Loomis": "kept; same kind of table",
+   "Randstad": "kept: organic growth per working day, working-day and currency effect printed (Q3 2021, page 5). The report also prints the number of working days for the year; it gives no currency number",
+   "not reached": "SKF, Atlas Copco, Bunzl, Intertek, Sweco (five Swedish groups already kept)"
+  },
+  "home_currency": {"Indutrade": "SEK", "Addtech": "SEK", "Lagercrantz": "SEK", "Securitas": "SEK", "Loomis": "SEK", "Randstad": "EUR"},
+  "independence": "Five of six share the Swedish krona and three are the same trade (Nordic technical distributors). Results are shown by home currency, and also by calendar quarter with the six groups averaged, because one quarter is one currency event.",
+  "cut_rule": "Collected in the order of 'list'. If the study passes 260 Quartr calls before a group's figures are complete, that group and those after it are dropped, unscored."
+ },
+ "quarters": {
+  "counted": "2016Q1 to 2019Q4 and 2024Q1 to 2026Q3 (calendar quarters; at most 27 per group). 2016 is the first year because year-ago first prints and last quarter's organic growth exist from 2015. Addtech starts at 2016Q2 for the same reason.",
+  "not_counted": "2020 to 2023 are not collected except as inputs (year-ago revenue and last organic growth), so there is no score for them.",
+  "exclusions": "None for large purchases: handling them is the job of the bridge. If the group's scope changes because a business is reclassified as discontinued, the year-ago figure is the first print unless a restated one was itself in print before the forecast date. A quarter is left out only if an input cannot be found; the reason is listed."
+ },
+ "forecast_date": "The first day after the quarter ends. By then last quarter's report, all daily exchange rates and the calendar are in print. Lead = days from the end of the quarter to the report.",
+ "main_formula": "R4 x (1 + u) x (1 + b x d_now) x (1 + fx) + P",
+ "parts": {
+  "R4": "same quarter a year ago, first print",
+  "u": "underlying growth = (1 + g) / (1 + b x d_last) - 1, where g is last quarter's printed organic growth. From money amounts where the report prints them (organic amount / year-ago revenue, or revenue less currency and purchase effect), otherwise the printed rounded percentage. Randstad prints g per working day already, so u = g.",
+  "d": "change on a year ago in working days, weighted by country (cal.py). For Securitas and Loomis: change in calendar days, because guards and cash rounds run every day.",
+  "b": "share of sales that moves with days, set on logic: Randstad 1 (hours billed), Securitas and Loomis 1 on calendar days (only leap years matter), the three distributors 0.5 (half order-driven daily shipments, half projects and stock orders).",
+  "fx": "sum over currencies of sales share x (quarter-average rate / year-ago quarter-average rate - 1), daily ECB rates, home currency per unit of foreign currency",
+  "weights": "yearly sales by country or currency from anchor annual reports: financial years 2014, 2016, 2018, 2022, 2024 (years ending in March 2015, 2017, 2019, 2023, 2025 for Addtech and Lagercrantz). The latest anchor in print on the forecast date is used; print dates are taken as 30 April (31 July for March year ends). If a document is missing, the nearest earlier year. Money tables, printed percentages or a currency table, whichever the report gives. Labels: a country = its own currency and calendar; Other Europe, Benelux, Iberia, DACH and the like = euro (calendar of the largest named country, Germany for Other Europe); North America = US dollar; rest of world, Asia, Other = US dollar and plain weekdays; a currency without an ECB rate = US dollar.",
+  "P": "sum over purchases and sales of businesses of yearly sales x (days owned in the quarter - days owned in the same quarter a year ago) / 365. Yearly sales and first consolidation date as listed in the company's own interim or annual report tables. Only deals consolidated on or before the release date of last quarter's report count, since that report lists them (deals after the balance sheet date included). If only a month is given, the first of that month. Businesses sold count with a minus sign if their yearly sales are printed. After twelve months a purchase drops out."
+ },
+ "side_versions": {
+  "S1_no_days": "main without the calendar part (b = 0)",
+  "S2_no_purchases": "main without P",
+  "S3_all_deals": "main, with every deal completed by the end of the quarter (assumes it was announced on the day)"
+ },
+ "simple_forecasts": {
+  "SAME_LAST": "last quarter's revenue",
+  "SAME_YEAR": "same quarter a year ago",
+  "R1_total_growth": "year ago x (1 + last quarter's total growth)",
+  "R2_organic_fx": "year ago x (1 + last quarter's organic growth, as printed) x (1 + fx): the harder rival named in the task",
+  "R3_constant_fx": "year ago x (1 + last quarter's organic growth + last quarter's printed purchase effect) x (1 + fx). Added here because R2 ignores purchases, which is too easy a rival for groups that buy a business every month",
+  "guidance": "none of the six gives a number for quarterly sales as far as known; if one is met while reading it is added as a rival"
+ },
+ "currency_only_line": "year ago x (1 + fx) against year ago; and R2 against year ago x (1 + last organic growth): what currency adds by itself",
+ "verdict_rule": {
+  "unit": "For each group: average miss and share of its counted quarters won. The pool average is the plain average of the six group averages, so no group counts twice. A group needs at least 12 counted quarters. A group is 'beaten on its own' if more than half its quarters are won AND its average miss is smaller than the rival's.",
+  "deciding_rival": "the simple forecast with the smallest pool average miss; the result against R2_organic_fx is always shown beside it",
+  "worth_building": "against BOTH the deciding rival and R2: pool average miss smaller; at least 70% of all group-quarters won; most groups (4 of 6, or more than half if fewer remain) beaten on their own; and at least 62.5% (5 of 8) of group-quarters won in 2024Q4 to 2026Q3",
+  "build_with_caution": "against BOTH: pool average miss at least 10% smaller, at least half of group-quarters won, and most groups beaten on their own",
+  "skip": "anything else"
+ },
+ "seen_before_freeze": "Only figures of 2020 to 2023 (Indutrade Q4 2020, Q3 and Q4 2021; Assa Abloy Q4 2021; Addtech six quarters 2020 to 2023; Lagercrantz two of 2021; Loomis 2021; Randstad 2020 to 2022; Securitas growth Q1 and Q2 2021). The idea file says currency took about 4% to 5% off sales at Addtech and Indutrade in early 2026. The pages were read to learn the reporting form.",
+ "versions": "1 main, 3 side versions"
+}
