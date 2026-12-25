@@ -1,0 +1,48 @@
+{
+ "written": "25 December 2026, before any document holding the energy margin was read unmasked. Four results documents (February 2016, February 2020 and two of February 2025) were read with every digit hidden, to learn the company's definition and the layout.",
+ "figure": "Meridian's NEW ZEALAND energy margin for a half-year, NZ$ million, as FIRST printed in the results documents (presentation or financial commentary) of that half. July to December (called H1) is printed directly. January to June (H2) = the year's figure less the H1 figure, each as first printed. The Australian business (sold in January 2022) had its own 'International' or 'Australian' energy margin line and is left out in all years; since it was sold the group figure is the New Zealand figure.",
+ "company_definition": "Sales to customers net of distribution costs, sales to large industrial customers and fixed-price revenue from financial contracts sold; less cost to supply those customers and contracts; less the fixed cost of hedges, net of their spot revenue, contract close-outs and (since 2024) demand response payments; plus generation spot revenue; plus the net margin of virtual asset swaps; plus other market revenue and costs (levies, frequency keeping).",
+ "monthly_sum": {
+  "S": "retail volume x retail price + (NZAS volume + derivative sales volume) x wholesale price + generation volume x generation price + hedge volume x (hedge spot revenue price - hedge cost price) + close-outs + demand response payments as signed in print - cost to supply. All New Zealand lines of the table 'Meridian operating information'.",
+  "cost_to_supply": "up to the June 2019 report: contracted sales supply volume x cost to supply contracted sales. After the split into three: retail supply volume x its cost + NZAS volume x wholesale cost + derivative sales volume x cost of financial contracts, plus battery (BESS) supply volume x its cost once printed.",
+  "what_is_not_in_the_table": "only the virtual asset swap margin and the 'market costs' line",
+  "stand_ins_before_the_december_2015_report": "acquired generation revenue price was not printed: average generation price used; close-outs not printed: 0; supply volume not printed: retail + NZAS + derivative sales volume",
+  "half_years": "H1 = the '6 months to December' column of the December report. H2 = the '12 months to June' column of the June report less the 6-month column of the same year's December report. Each as printed at the time."
+ },
+ "main_formula": "forecast margin = S of this half + (reported margin - S) of the latest reported half",
+ "why_this_main_form": "What the table leaves out (swap margin, levies, ancillary income) is a roughly fixed sum in dollars that does not grow or shrink with the margin, so a difference is carried forward, not a ratio. The latest half is used, not the same half a year ago, because nothing in the left-out items is clearly seasonal and levies and contracts change with time. Chosen on this logic, with no figure compared.",
+ "base_half_rule": "the latest reported half whose S, computed with the same treatment of lines (full lines, or stand-ins) as the target, was in print by the forecast date. In practice only July to December 2015 is affected: its base is July to December 2014, from the comparative column of the December 2015 report.",
+ "side_versions_at_most_three": {
+  "S1_year_ago_difference": "S + (reported margin - S) of the same half a year earlier",
+  "S2_last_ratio": "S x (reported margin / S) of the same base half as the main formula",
+  "S3_plain_sum": "S alone, nothing carried forward"
+ },
+ "side_versions_cannot_change_the_verdict": true,
+ "simple_forecasts": {
+  "last_half": "latest reported half",
+  "year_ago": "same half a year ago",
+  "year_ago_x_growth": "same half a year ago x year-on-year growth of the latest reported half",
+  "avg_two_years": "average of the same half one and two years ago",
+  "generation_revenue": "generation volume x average generation price x (reported margin / that product) in the latest reported half: the one-line version",
+  "generation_revenue_year_ago": "the same with the ratio of the same half a year earlier",
+  "generation_volume": "same half a year ago x growth in generation volume",
+  "guidance": "any number for energy margin given by the company before the forecast date; if it gave only EBITDAF (operating profit), that number + (margin - EBITDAF) of the same half a year ago; if only a full-year number, less the first half already reported or scaled by last year's split. Only where such a number exists."
+ },
+ "hardest_simple_forecast": "the one with the smallest average miss on the counted halves, among those that exist for all counted halves. Guidance is compared where it exists, and a second record is given in which it replaces the hardest rival there if closer.",
+ "miss": "|forecast / reported - 1|",
+ "win": "our miss is smaller than the rival's in that half",
+ "forecast_date": "the day after the date printed on the December or June operating report",
+ "in_print_on_time": "the monthly report must be printed at least one day before the results. Its printed date, and the date stamped inside the PDF, are listed for each half.",
+ "missing_data": "no forecast if a line of the main table is missing; nothing is filled in beyond the stand-ins above",
+ "counted": "halves ending outside calendar 2020 to 2023 for which main formula, last half and year ago exist: January to June 2015 to July to December 2019 (10) and January to June 2024 to January to June 2026 (5), less the exclusion below",
+ "excluded": {
+  "margin printed early": "any half for which the monthly reports in print on the forecast date print an energy margin for that half. The December 2024 report prints a weekly 'Electricity Authority reported margin' for July to December 2024. The company says it is different from the margin in its results, but the task's rule is that such halves do not count. So July to December 2024 is not counted. The score with it is shown as well. Any other half found to have this page is treated the same way.",
+  "2020 to 2023": "scored for information only"
+ },
+ "verdict_bar": "at least 12 counted halves, at least 70% won, at least 5 of the last 8 won and a smaller average miss = worth building. At least 10% smaller miss and at least half won = build with caution. Otherwise skip. Fewer than 12 = too few to judge.",
+ "seen_before_freezing": [
+  "energy margin July to December 2025 (NZ$708m) and July to December 2024 (NZ$444m), and EBITDAF for July to December 2025 (NZ$506m), from the task and the idea list",
+  "monthly tables with digits hidden"
+ ],
+ "extra_checks_fixed_now": ["leave out each counted half in turn", "leave out July to December 2025 (seen beforehand)", "add July to December 2024", "add 1% random error to the forecast", "H1 and H2 apart"]
+}
