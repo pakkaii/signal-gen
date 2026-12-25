@@ -1,0 +1,11 @@
+firm,name,story,price,currency,periods_per_year,good_share,share_basis,stock_method,why_in
+olympic,Olympic Steel (US),steel,ippi_hot_rolled,USD,4,0.90,reseller default (cost line is cost of metal sold),average cost; 14% to 21% LIFO (SEC tag),stock 91 to 95 days in 2012 to 2017; figures in SEC facts and Quartr
+russel,Russel Metals (Canada),steel,ippi_hot_rolled,CAD,4,0.90,reseller default,average cost (from memory; to be checked),reports in Quartr from January-March 2018
+houston_wire,Houston Wire & Cable (US; bought 2021),copper,copper,USD,4,0.60,maker default (not printed in a paper we may open; buys finished cable),no LIFO tag in SEC facts,stock 99 to 144 days
+jiangnan,Jiangnan Group 1366 (Hong Kong; left 2023),copper,copper,CNY,2,0.805,printed: copper and aluminium 80.5% of cost of goods sold (annual report 2012),not LIFO (IFRS),stock over 60 days (stock 1003m yuan end 2012; cost checked after the freeze)
+coffee_holding,Coffee Holding (US),coffee,coffee,USD,4,0.60,maker default,no LIFO tag,stock 26 to 43 days to 2015 and 66 to 124 after; average over all years 77
+envela,Envela (formerly DGSE; US),gold,gold,USD,4,0.60,maker default (jewellery scrap gold bullion coins),no LIFO tag,stock 42 to 86 days; average over all years 61
+texhong,Texhong 2678 (Hong Kong),cotton,cotton,CNY,2,0.833,printed: raw materials 83.3% of cost of sales (results 2012),not LIFO (IFRS),stock 78 days in 2012
+weiqiao,Weiqiao Textile 2698 (Hong Kong; left 2024),cotton,cotton,CNY,2,0.60,maker default,not LIFO (IFRS),stock 149 days in 2012
+fountain_set,Fountain Set 420 (Hong Kong),cotton,cotton,HKD,2,0.60,maker default (yarn),not LIFO (HKFRS),stock 1637m HK$ end 2013; over 60 days
+leoch,Leoch 842 (Hong Kong),lead,lead,CNY,2,0.60,maker default (lead is the most significant raw material),not LIFO (IFRS),share and days not printed in the pages searched; days checked after the freeze

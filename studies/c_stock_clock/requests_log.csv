@@ -1,0 +1,77 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T20:38:34+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000858655.json,200,156416,,data/sec/HAYN_sub.json
+2026-12-25T20:38:41+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000858655.json,200,2481140,,data/sec/HAYN_facts.json
+2026-12-25T20:38:48+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000931584.json,200,164407,,data/sec/USAP_sub.json
+2026-12-25T20:38:56+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000931584.json,200,1909773,,data/sec/USAP_facts.json
+2026-12-25T20:39:03+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001007019.json,200,93245,,data/sec/JVA_sub.json
+2026-12-25T20:39:11+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001007019.json,200,2444665,,data/sec/JVA_facts.json
+2026-12-25T20:39:18+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000095953.json,200,167249,,data/sec/ACNT_sub.json
+2026-12-25T20:39:25+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000095953.json,200,2924497,,data/sec/ACNT_facts.json
+2026-12-25T20:39:33+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000917470.json,200,166402,,data/sec/ZEUS_sub.json
+2026-12-25T20:39:40+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000917470.json,200,2619239,,data/sec/ZEUS_facts.json
+2026-12-25T20:39:47+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000039092.json,200,100076,,data/sec/FRD_sub.json
+2026-12-25T20:39:55+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000039092.json,200,1886183,,data/sec/FRD_facts.json
+2026-12-25T20:40:02+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001101396.json,200,164978,,data/sec/DLA_sub.json
+2026-12-25T20:40:09+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001101396.json,200,2351024,,data/sec/DLA_facts.json
+2026-12-25T20:40:17+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001019272.json,200,62627,,data/sec/ERS_sub.json
+2026-12-25T20:40:24+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001019272.json,200,1003186,,data/sec/ERS_facts.json
+2026-12-25T20:40:31+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000034563.json,200,173548,,data/sec/FARM_sub.json
+2026-12-25T20:40:39+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000034563.json,200,3436610,,data/sec/FARM_facts.json
+2026-12-25T20:40:46+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001089531.json,200,72870,,data/sec/KGJI_sub.json
+2026-12-25T20:40:54+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001089531.json,200,1850669,,data/sec/KGJI_facts.json
+2026-12-25T20:41:01+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000701719.json,200,128564,,data/sec/ELA_sub.json
+2026-12-25T20:41:09+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000701719.json,200,2138574,,data/sec/ELA_facts.json
+2026-12-25T20:41:16+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001356949.json,200,108582,,data/sec/HWCC_sub.json
+2026-12-25T20:41:23+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001356949.json,200,1449959,,data/sec/HWCC_facts.json
+2026-12-25T20:41:31+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000850460.json,200,116082,,data/sec/WIRE_sub.json
+2026-12-25T20:41:38+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000850460.json,200,1778629,,data/sec/WIRE_facts.json
+2026-12-25T20:41:45+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000100726.json,200,166853,,data/sec/UFI_sub.json
+2026-12-25T20:41:53+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000100726.json,200,3706377,,data/sec/UFI_facts.json
+2026-12-25T20:42:01+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001481582.json,200,153572,,data/sec/RYI_sub.json
+2026-12-25T20:42:08+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001481582.json,200,2806150,,data/sec/RYI_facts.json
+2026-12-25T20:42:08+00:00,www150.statcan.gc.ca,GET,https://www150.statcan.gc.ca/robots.txt,200,1862,"Mon, 16 Jun 2025 18:51:27 GMT",
+2026-12-25T20:42:15+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000018172.json,200,165475,,data/sec/CAS_sub.json
+2026-12-25T20:42:16+00:00,www.statcan.gc.ca,GET,https://www.statcan.gc.ca/robots.txt,200,2141,"Mon, 21 Dec 2026 14:04:11 GMT",
+2026-12-25T20:42:22+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000018172.json,200,2171305,,data/sec/CAS_facts.json
+2026-12-25T20:42:45+00:00,www.statcan.gc.ca,GET,https://www.statcan.gc.ca/en/reference/licence,200,26607,"Fri, 25 Dec 2026 20:34:55 GMT",data/terms/statcan_licence.html
+2026-12-25T20:43:09+00:00,www150.statcan.gc.ca,GET,https://www150.statcan.gc.ca/n1/tbl/csv/18100266-eng.zip,200,2178184,"Thu, 17 Dec 2026 13:30:39 GMT",data/ippi.zip
+2026-12-25T20:44:00+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=02678&market=SEHK,200,96,,
+2026-12-25T20:44:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=I&name=02678&market=SEHK,200,646,,
+2026-12-25T20:44:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=02698&market=SEHK,200,95,,
+2026-12-25T20:44:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=I&name=02698&market=SEHK,200,640,,
+2026-12-25T20:44:46+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=00842&market=SEHK,200,540,,
+2026-12-25T20:44:57+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=I&name=00842&market=SEHK,200,157,,
+2026-12-25T20:45:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=01366&market=SEHK,200,228,,
+2026-12-25T20:45:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=I&name=01366&market=SEHK,200,633,,
+2026-12-25T20:45:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=I&name=02698&market=SEHK,200,640,,
+2026-12-25T20:45:46+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=I&name=01366&market=SEHK,200,633,,
+2026-12-25T20:45:58+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=TSE%20SUI&market=SEHK,200,92,,
+2026-12-25T20:46:10+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=FOUNTAIN%20SET&market=SEHK,200,92,,
+2026-12-25T20:46:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=PACIFIC%20TEXT&market=SEHK,200,97,,
+2026-12-25T20:46:48+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&fromDate=19990401&toDate=20261226&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E&stockId=8327,200,384237,,data/hk/list_texhong.json
+2026-12-25T20:46:59+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&fromDate=19990401&toDate=20261226&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E&stockId=6556,200,113,,data/hk/list_weiqiao.json
+2026-12-25T20:47:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&fromDate=19990401&toDate=20261226&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E&stockId=55030,200,383513,,data/hk/list_leoch.json
+2026-12-25T20:47:23+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&fromDate=19990401&toDate=20261226&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E&stockId=73715,200,113,,data/hk/list_jiangnan.json
+2026-12-25T20:47:35+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&fromDate=19990401&toDate=20261226&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E&stockId=831,200,421239,,data/hk/list_fountain.json
+2026-12-25T20:47:46+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&fromDate=19990401&toDate=20261226&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E&stockId=827,200,420877,,data/hk/list_tsl.json
+2026-12-25T20:48:02+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=1&market=SEHK&documentType=-1&fromDate=19990401&toDate=20261226&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E&stockId=6556,200,453655,,
+2026-12-25T20:48:03+00:00,www.jacquetmetals.com,GET,https://www.jacquetmetals.com/robots.txt,200,179,"Fri, 25 Dec 2026 20:48:06 GMT",
+2026-12-25T20:48:14+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=1&market=SEHK&documentType=-1&fromDate=19990401&toDate=20261226&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E&stockId=6556,200,453655,,data/hk/list_weiqiao.json
+2026-12-25T20:48:27+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=1&market=SEHK&documentType=-1&fromDate=19990401&toDate=20261226&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E&stockId=73715,200,267176,,data/hk/list_jiangnan.json
+2026-12-25T20:48:28+00:00,www.jacquetmetals.com,GET,https://www.jacquetmetals.com/sitemap_index.xml,403,3000,,
+2026-12-25T20:48:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0228/ltn20130228166.pdf,200,850894,"Thu, 28 Feb 2013 04:03:54 GMT",data/hk/screen/texhong_2013-02-28.pdf
+2026-12-25T20:48:57+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0315/ltn20130315909.pdf,200,319074,"Fri, 15 Mar 2013 11:49:16 GMT",data/hk/screen/weiqiao_2013-03-15.pdf
+2026-12-25T20:49:07+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0328/ltn201303281163.pdf,200,186780,"Thu, 28 Mar 2013 11:21:43 GMT",data/hk/screen/leoch_2013-03-28.pdf
+2026-12-25T20:49:17+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0219/ltn20130219011.pdf,200,588174,"Mon, 18 Feb 2013 22:27:33 GMT",data/hk/screen/jiangnan_2013-02-19.pdf
+2026-12-25T20:49:28+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0321/ltn20140321802.pdf,200,371707,"Fri, 21 Mar 2014 11:26:15 GMT",data/hk/screen/fountain_2014-03-21.pdf
+2026-12-25T20:49:38+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0530/ltn20130530159.pdf,200,286029,"Thu, 30 May 2013 04:27:06 GMT",data/hk/screen/tsl_2013-05-30.pdf
+2026-12-25T20:50:00+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0327/ltn20130327523.pdf,200,2210231,"Wed, 27 Mar 2013 08:55:45 GMT",data/hk/screen/weiqiao_2013-03-27_ar.pdf
+2026-12-25T20:50:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0423/ltn20130423237.pdf,200,2850519,"Tue, 23 Apr 2013 08:28:12 GMT",data/hk/screen/leoch_2013-04-23_ar.pdf
+2026-12-25T20:50:21+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0326/ltn20130326151.pdf,200,3792295,"Tue, 26 Mar 2013 03:06:13 GMT",data/hk/screen/jiangnan_2013-03-26_ar.pdf
+2026-12-25T20:50:31+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0423/ltn20140423309.pdf,200,6755724,"Wed, 23 Apr 2014 08:24:15 GMT",data/hk/screen/fountain_2014-04-23_ar.pdf
+2026-12-25T20:50:42+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0619/ltn20130619174.pdf,200,7282690,"Wed, 19 Jun 2013 08:47:15 GMT",data/hk/screen/tsl_2013-06-19_ar.pdf
+2026-12-25T20:51:09+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0412/ltn20120412295.pdf,200,3606854,"Thu, 12 Apr 2012 08:51:18 GMT",data/hk/screen/weiqiao_2012-04-12_ar.pdf
+2026-12-25T20:51:19+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0410/ltn20180410427.pdf,200,1910855,"Tue, 10 Apr 2018 08:46:15 GMT",data/hk/screen/weiqiao_2018-04-10_ar.pdf
+2026-12-25T20:51:29+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0423/ltn20120423433.pdf,200,4010251,"Mon, 23 Apr 2012 09:02:37 GMT",data/hk/screen/leoch_2012-04-23_ar.pdf
+2026-12-25T20:51:39+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0418/ltn20180418489.pdf,200,7939363,"Wed, 18 Apr 2018 08:56:15 GMT",data/hk/screen/leoch_2018-04-18_ar.pdf
+2026-12-25T20:51:50+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0406/ltn20180406589.pdf,200,6354848,"Fri, 06 Apr 2018 08:34:15 GMT",data/hk/screen/fountain_2018-04-06_ar.pdf

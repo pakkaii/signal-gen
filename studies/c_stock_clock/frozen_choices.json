@@ -1,0 +1,60 @@
+{
+ "written": "2026-12-26, before any margin was collected. SEC company facts of the candidates are on the disk (data/sec); only cost of sales, stock and LIFO tags were read from them.",
+ "question": "A firm sells at today's price goods bought when its stock was filled. Does the price of its main good, run through its own printed stock days, give the next gross margin?",
+ "figure": "Gross margin of the quarter (half-year for Hong Kong firms) in percent = (revenue - cost of sales) / revenue, as first printed. Last quarter or second half = year less the earlier part, both as first printed. Olympic Steel: revenue less cost of materials sold. Miss = distance in percentage points.",
+ "member_rule": [
+  "1. The good (or metal or yarn made of it) is over half of the cost of sales, by a printed number or plainly so from what the firm sells.",
+  "2. Stock averages over 60 days of cost of sales.",
+  "3. Stock is booked at average cost or first-in first-out. LIFO on more than a quarter of it = out.",
+  "4. The firm does not hedge most of its stock, and gives no regular number for gross margin beforehand.",
+  "5. A monthly price of the good itself is free: World Bank, or Statistics Canada for steel.",
+  "6. At least 12 counted periods can be had from SEC company facts, Quartr or the Hong Kong exchange.",
+  "7. Not Luk Fook, Chow Sang Sang, Insteel, Evergreen or Constellium. At most three firms in one price story.",
+  "8. If a member turns out, from cost and stock figures alone, to average 60 days or less, it stays in and is flagged; the score without it is shown."
+ ],
+ "looked_at_and_left_out": {
+  "Haynes International": "nickel only 12% to 13% of cost of sales (its 2017 and 2018 annual reports)", "Universal Stainless": "a melter with several alloys, no printed nickel share; nickel cannot be over half",
+  "Friedman Industries": "main coil stock on LIFO", "Farmer Bros, Ryerson, Encore Wire, A. M. Castle": "LIFO", "Empire Resources": "aluminium, 100 days, but its hedge gains in the SEC facts show most of the stock is hedged",
+  "Jacquet Metals": "nickel; Quartr has quarterly papers only from 2023 and its own site refuses scripts (403)", "Kingold Jewelry": "stock under 60 days, accounts later in doubt", "Tse Sui Luen": "gem jewellery, gold not plainly over half of cost",
+  "Ascent (Synalloy)": "pipe and chemicals, no single good", "Delta Apparel": "cotton far from half of cost", "Unifi": "no free polyester price", "Chow Tai Fook": "gives a margin outlook", "Klockner": "needs a second, European steel price; left out to keep to size", "Sri Trang, Thai Vegetable Oil": "not in Quartr"
+ },
+ "cut_rule": "If collection proves too large (over 250 Quartr calls), firms are dropped in this order: Russel, Olympic periods after 2017, never by looking at a margin.",
+ "prices": {"copper, coffee (Arabica), gold, cotton (A index), lead": "World Bank Pink Sheet monthly, file of 2 December 2026, turned into the firm's currency at the ECB monthly average", "steel": "Statistics Canada table 18-10-0266, hot-rolled iron or steel products [31211], file of 17 December 2026, Canadian dollars; for Olympic in US dollars. Today's version of the index is used; months can be revised for half a year after printing. The newest month is out about the 20th of the next month, so the last month of the forecast period is set equal to the month before."},
+ "forecast_date": "10th of the month after the period. If the figure of the period before is printed later than that, the day it is printed. A period released on or before that day is lost.",
+ "main_formula": {
+  "clock": "cost c of the stock, monthly: c = c(before) + min(1, 30.4/D) x (price - c(before)). K = average c over the period / average price over the period. D = stock days in the last accounts printed: average of opening and closing stock / cost of sales x days in the period, held between 15 and 400. The same D is used for the whole path.",
+  "forecast": "For each period i of the last year (four quarters or two halves): f(i) = m(i) - s x (1 - m(i)) x (K(now) - K(i)) / K(i). Forecast = plain average of the f(i). s = the good's share of cost in members.csv, fixed. Slope is 1. Nothing is fitted.",
+  "hedge": "taken as zero: rule 4 leaves out firms that hedge most of their stock. Small hedges make the slope a little too large; accepted.",
+  "why_average_of_a_year": "the protocol asks for a smoothed ratio when it moves more than about 5% from period to period, as these thin margins do, and a full year also takes out the season."
+ },
+ "default_shares": "0.90 for resellers whose cost line is the metal itself, 0.60 for makers and mixed sellers whose share is not printed. Chosen as round numbers.",
+ "side_versions": {"A_last": "the same with only the last period as base", "B_slope": "main formula with one slope for all firms, fitted on all firms' earlier periods (from 20 firm-periods on; before that 1)", "C_dollar": "selling price moves by the same money as the good, not by the same percentage: revenue 1 + s(1-m(i))/K(i) x (P now / P(i) - 1), other cost unchanged"},
+ "rivals": {
+  "last": "last period", "year_ago": "same period a year ago", "avg4": "average of the last four periods", "avg_year": "average of the last year (same as avg4 for quarterly firms)", "trend": "last period plus its last change",
+  "price_lag": "last period + b x change in the log of the average price, both shifted back L months", "price_lag_year": "the same from the average of the last year (gives the rival our averaging step)",
+  "price_gap": "last period + b x change in (average price / average price L months earlier - 1)", "price_gap_year": "the same from the average of the last year",
+  "price_gap_pool": "as price_gap_year with one L and one b for all firms, scaled by s x (1 - margin)",
+  "flat_chosen": "our formula with one stock age for all firms, chosen from 30, 60, 90, 120, 180, 270 days on all firms' earlier periods (from 20 firm-periods on; before that 90)"
+ },
+ "how_lag_and_slope_are_chosen": "L from 0 to 9 months (gap: 1 to 9). L and b by least squares through zero on the firm's own periods printed before the forecast date, at least 8 of them; with fewer, on all firms' earlier periods (at least 20), scaled by s x (1 - margin); else b = 0.",
+ "flat_ages": "each fixed age 30, 60, 90, 120, 180, 270 is shown beside own stock days. If the best is as close as our main formula, we say that own stock days add nothing. Only flat_chosen is a rival, because the best flat age is known only afterwards.",
+ "hardest": "Pool: the rival with the smallest average over firms of the firm's average miss, on counted periods. Firm: the rival with the smallest average miss for that firm. The hardest rival without our signal (without flat_chosen) is shown too, but this rule decides.",
+ "counted": "periods ending from January 2013 on, outside 2020 to 2023, with four earlier periods printed. 2020 to 2023 is shown, not counted.",
+ "pass_rule": {
+  "miss": "average over firms of each firm's average miss, so a firm with more periods does not weigh more",
+  "firm_beats": "a firm beats its own hardest rival if its average miss is smaller AND it wins at least half of its counted periods",
+  "story_beats": "a price story beats if the average over its firms of (our miss / own hardest rival's miss) is under 1 AND at least half of its firm-periods are won",
+  "worth building": "against the hardest pool rival: smaller miss, at least 70% of firm-periods won, at least 62.5% of the last 8 counted periods of each firm won; AND more than half of the firms beat; AND more than half of the stories beat",
+  "build with caution": "miss at least 10% smaller and at least half of the firm-periods won; AND more than half of the firms beat; AND more than half of the stories beat",
+  "skip": "anything else"
+ },
+ "stability": "each firm, each story and each calendar quarter is left out in turn and the WHOLE rule is applied again, hardest rival chosen afresh.",
+ "also_shown": "score without the periods seen; without 2020 to 2023 it is the main table; the last 8; right direction against last period, for information.",
+ "independent_evidence": "six price stories, not ten firms. Firms in one story are nearly one test.",
+ "seen_before_freeze": {
+  "numbers": "Coffee Holding: cost 81.4% of sales for the nine months to July 2019, 80.9% for May to July 2019, 82.9% for February to April 2019 (search result). The score is shown without its periods ending April and July 2019.",
+  "words": "Texhong 2012: margin rebounded. Weiqiao 2017: margin of textile products fell. Tse Sui Luen (left out). Empire (left out): hedge gains.",
+  "from general knowledge": "nothing by period that I can recall; metal distributors did well in 2018 and 2021."
+ },
+ "publication": "Hong Kong exchange figures stay in data/ (not committed). Only totals, scores and a sha256 are published. SEC and Quartr figures are committed with links."
+}
