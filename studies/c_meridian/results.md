@@ -91,13 +91,13 @@ The forecast is dated the day after the date printed on the report. **Middle lea
 
 ## Next
 
-**Results for July to December 2026 are expected on 24 February 2027** ([Quartr's calendar](https://web.quartr.com/m/events/738787)). A live forecast needs the December 2026 report, due about 20 January 2027, and a look for new lines in it. It must also face a new rival: in August 2026 Meridian gave its [first earnings guidance](https://web.quartr.com/m/sources/s46393713274), EBITDAF (operating profit) of NZ$1,040m to 1,120m for the year to June 2027.
+**Results for July to December 2026 are expected on 24 February 2027** ([Quartr's calendar](https://web.quartr.com/m/events/738787)). A live forecast needs the December 2026 report, due about 20 January 2027, and a look for new lines in it (none up to November 2026). It must also face a new rival: in August 2026 Meridian gave its [first earnings guidance](https://web.quartr.com/m/sources/s46393713274), EBITDAF (operating profit) of NZ$1,040m to 1,120m for the year to June 2027.
 
 ## Sources and terms
 
 - **Source: Meridian Energy,** www.meridianenergy.co.nz: monthly operating reports, results presentations and the 2013 offer document. Named, not linked, because its terms forbid direct links to files. Pages are in `margin.csv`.
 - **Its terms** do not mention scripts. Copying is allowed "for your personal, non-commercial use" or "for research or private study", "no more than one copy", with nothing redistributed. The owner ruled this is private use. The monthly table and the documents stay on our computer; `lines_sha256.txt` fixes the table used. Its robots file allows these pages. Nothing was refused.
 - **[Quartr](https://web.quartr.com/m/documents/3333199):** the year to June 2014, and the search for guidance.
-- **How the table was read:** reports up to 2018 are pictures, read by machine and checked by eye. All 144 monthly reports from November 2014 to November 2026 on the list were searched for an early margin; the one for September 2024 is missing from it.
+- **How the table was read:** reports up to 2018 are pictures, read by machine and checked by eye. The reports for 143 of the 145 months from November 2014 to November 2026 were searched for an early margin. September 2024 is missing from the company's list, and the file for November 2021 no longer exists (404).
 - **Seen before the rules were fixed:** the margins of July to December 2025 and 2024, and EBITDAF for July to December 2025. Four results documents had been downloaded, and were read with every digit hidden.
-- **Rule slips:** none known. One listed file (November 2021, second copy) no longer exists (404).
+- **Rule slips:** none known.
