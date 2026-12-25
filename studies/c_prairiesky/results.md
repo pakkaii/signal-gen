@@ -15,7 +15,7 @@ The robots file allows everything and asks for 60 seconds between requests. The 
 
 > "Any unauthorized use regarding publication, copying or modification of information on this website, including trademarks, tradenames and design marks, may violate applicable legislation and may result in legal action."
 
-It gives no permission for private use and does not mention scripts. It also says that using the site means agreeing to the notice. This is stronger than "all rights reserved" but weaker than a plain ban. We took the strict reading and stopped. The owner may rule otherwise.
+It gives no permission for private use and does not mention scripts. This is stronger than "all rights reserved" but weaker than a plain ban. We took the strict reading and stopped. The owner may rule otherwise.
 
 ## What Quartr holds
 
@@ -29,7 +29,7 @@ A list of titles and dates only.
 | January to September 2026 | 3 | Yes |
 | **Outside 2020 to 2023** | **11** | One short |
 
-The 2020 reports may show 2019 figures for comparison. Those are not first prints, so they would not count.
+Any 2019 figures shown in the 2020 reports are not first prints, so they would not count.
 
 ## How it can be reopened
 
@@ -44,23 +44,23 @@ The 2020 reports may show 2019 figures for comparison. Those are not first print
 - The [letter of 23 December 2026](https://www.alberta.ca/system/files/em-information-lettter-2026-44-par-prices-for-feb-2027-production-month.pdf) sets February 2027. Its worksheet starts from the "January Contract Month" benchmark at Edmonton or Hardisty, then adjusts for transport and quality.
 - So each month's par price reflects the contract month before it. July to September would use the par prices labelled August, September and October.
 - The January benchmark was already in print before January began. It cannot contain any price move during January. The US oil price for the month itself is still needed.
-- On this timetable the inputs for a quarter are complete about a week before its last month starts. That rests on one dated letter.
+- On this timetable the par prices for a quarter are complete about a week before its last month starts. That rests on one dated letter. The US oil price for the last month (World Bank) comes out early in the month after the quarter.
 - The page links to letters back to 2012. The older ones sit on inform.energy.gov.ab.ca, which did not answer today. Its robots file and terms are unread.
 
 **Gas: probably too late for the last month or more.** The [gas reference price](https://www.alberta.ca/alberta-natural-gas-reference-price) table runs from 1994. On 25 December 2026 October was filled in and November was blank, so a month takes more than 25 days. Results come 13 to 26 days after the quarter ends in July and October. The quarter's last month would then be missing, and in July perhaps the last two. This was seen on one day only.
 
 **Gas liquids: blocked.** These prices are in monthly files on open.alberta.ca, which answered with a bot check (403).
 
-**Weights.** Oil was C$135.8m of C$153.4m in July to September 2026 (89%), by the idea's entry. Gas and liquids together are 11%, so losing their last month matters less than getting oil right.
+**Weights.** Oil was C$135.8m of C$153.4m in July to September 2026 (89%), by the idea's entry. Gas and liquids together are 11%.
 
 ## To settle before any figure is read
 
-These are proposals, not a frozen design. No `frozen_choices.json` or scorer was written.
+Proposals only. No `frozen_choices.json` or scorer was written.
 
 - **Main form:** last quarter's oil royalties x change in Canadian oil price, plus last quarter's gas and liquids royalties x change in the gas reference price for the months in print.
 - **Canadian oil price:** the US oil price in Canadian dollars for the month itself, less a local discount taken from the par price labelled one month later. The mix of light and heavy must come from something the company prints.
 - **Volumes:** last quarter's.
-- **Purchases of land:** add the company's own printed estimate, only if printed before the forecast date. Give the same help to the rivals.
+- **Purchases of land:** add the company's own printed estimate, only if printed before the forecast date.
 - **Rivals:** last quarter x change in US oil in Canadian dollars (the one to beat); the same with a gas part; last quarter; year ago; year ago x change in that oil price; year ago x latest growth.
 - **Main doubt:** the one to beat already holds most of the signal. The free data adds only the local discount and a late gas price.
 
@@ -75,7 +75,7 @@ From the idea's entry and the task: royalty production revenue of C$153.4m, tota
 - **open.alberta.ca:** two requests, both refused (403).
 - **inform.energy.gov.ab.ca:** one request, timed out.
 - **Quartr** (owner's standing permission): two calls, one at a time, none refused.
-- **World Bank prices and European Central Bank rates:** cleared and already on disk. Only the World Bank's column names were checked: it has US oil and US gas, but no Canadian gas.
+- **World Bank prices and European Central Bank rates:** already on disk, not used. The World Bank file has US oil and US gas, but no Canadian gas.
 
 **Rules broken:**
 
