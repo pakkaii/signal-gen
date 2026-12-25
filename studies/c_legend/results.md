@@ -13,7 +13,9 @@
 | 2020 to 2023 (not counted) | 0.98% | 1.90% | 7 of 8 |
 | Without January to June 2026, seen beforehand | 1.53% | 1.51% | 5 of 12 |
 
-Forecasts of a reported figure, not investment advice. Not independently reviewed.
+The rival is the one that is hardest on the counted halves. In the last 8 halves Lenovo's growth in yuan was harder (1.80%, we won 5 of 8), and in 2020 to 2023 too (1.37%, 4 of 8).
+
+Forecasts of a reported figure, not investment advice. Independently reviewed: see `review.md`.
 
 ## The method
 
@@ -37,27 +39,27 @@ Fixed in `frozen_choices.json` and committed before any of Legend's results pape
 
 The first three use the same Lenovo report on the same day as we do.
 
-**Side versions** (cannot change the verdict): rest of the group at last half's level 1.29%, 8 of 13, but 1.84% in the last 8; ratio of a year ago 1.79%, 4 of 13; no ratio 1.65%, 4 of 13. One main form and three side forms were tried.
+**Side versions** (cannot change the verdict): rest of the group at last half's level 1.29%, 8 of 13, but 1.84% in the last 8; ratio of a year ago 1.79%, 4 of 13; no ratio 1.65%, 4 of 13. The first would meet the numbers for caution, but the rules fixed beforehand bar side versions from the verdict. One main form and three side forms were tried.
 
 ## What the formula adds beyond arithmetic: almost nothing
 
 - **Lenovo's part is bookkeeping.** On its own it is forecast to within 0.57%.
 - **Currency matters.** Leaving it out doubles the miss (3.49%).
-- **The rest of the group causes most of the miss:** about 1.5% of group revenue, against 0.5% from Lenovo's part. "The same as a year ago" misses the rest by 22% on average, and we have no signal for it.
+- **The rest of the group causes most of the miss:** about 1.5% of group revenue, against 0.5% from Lenovo's part. "The same as a year ago" misses the rest by 22% on average, and we tested no signal for it.
 - **We were too low in 10 of 13 halves.** The rest kept growing, so last year's level lagged. Choosing a growing rule now would be hindsight.
 
 | Rest of the group, RMB bn | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | January to June | 7.0 | 9.7 | 7.8 | 12.7 | 15.3 | 16.6 | 17.8 | 19.7 | 23.9 | 25.4 | 24.4 | 28.0 |
-| July to December | 9.6 | not comparable | 9.1 | 15.5 | 16.7 | 16.0 | 16.8 | 19.6 | 19.6 | 18.6 | 21.1 | |
+| July to December | 9.6 | 14.7 with property, 6.7 without | 9.1 | 15.5 | 16.7 | 16.0 | 16.8 | 19.6 | 19.6 | 18.6 | 21.1 | |
 
-A Luxembourg bank joined in July 2018 and a salmon farmer in July 2019. We adjusted for neither.
+2015 and January to June 2016 include the property business sold in 2016. A Luxembourg bank joined in July 2018 and a salmon farmer in July 2019. We adjusted for neither.
 
 ## Restatements and unusual halves
 
 - **Legend restated a year-ago total only once,** when it sold its property business to Sunac (announced 18 September 2016). The Lenovo line was never restated.
-- **July to December 2016 is excluded,** by a rule fixed beforehand: the yearly paper leaves property out and the August paper includes it. Counting it as printed gives 6 of 14. With property left in both numbers we missed by 2.7% and the rival by 1.2%.
-- **January to June 2017 was our worst counted half (3.2% too low).** Our own fixed rule for the property sale cut the base too far. Without that cut the record is 6 of 13 and 1.41%, still a skip.
+- **July to December 2016 is excluded,** by a rule fixed beforehand: the income statement in the yearly paper leaves property out and the August paper includes it. Subtracting them anyway gives 6 of 14. Page 2 of the yearly paper also prints revenue with property (RMB 306,953m). On that footing we missed by 2.7% and the rival by 1.2%, and the record is 5 of 14, 1.65% against 1.48%.
+- **January to June 2017 was our worst counted half (3.2% too low).** Our own fixed rule for the property sale cut the base too far. It used property's 2015 share of the rest (62%); the August 2016 paper already showed 46%. With that figure the record is 5 of 13, 1.49% against 1.50%. Without that cut the record is 6 of 13 and 1.41%, still a skip.
 - **Leaving out any single half** gives 4 or 5 wins of 12. No half decides the verdict.
 - **January to June 2015 is not forecast:** its year-ago figure was not in print.
 
@@ -82,8 +84,8 @@ The gap between us and the rival is small (0.07 points). A forecast 1% higher wo
 ## Sources and terms
 
 - **Legend:** [HKEXnews](https://www.hkexnews.hk/), 23 results papers, the prospectus, 11 profit alerts and 7 deal notices by script. Its terms forbid scripts without permission. This rests on an owner-reported permission of 21 December 2026, which we have not seen. One link and page per value in `revenue.csv`.
-- **Lenovo:** quarterly revenue from Quartr's figures table (owner's standing permission), one link per value in `lenovo.csv`. The quarters add up to the printed years within US$1m. Only one paper was opened to check.
+- **Lenovo:** quarterly revenue from Quartr's figures table (owner's standing permission), one link per value in `lenovo.csv`. The quarters add up to the printed years within US$1m. Most January-to-March values appear to be the year less nine months, so this proves little for them. Only one paper was opened to check.
 - **European Central Bank** daily rates (file saved 23 December 2026).
-- **Levima** was left out: cninfo was not used.
+- **Levima and Joyvio** were left out. HKEXnews lists notices of their quarterly reports; we did not open them.
 
 **Seen before the rules were fixed:** group and Lenovo revenue for January to June 2026, from the idea's entry (both confirmed in the paper), and all Lenovo figures. The tester is a language model and may remember some of Legend's older yearly totals; none was used.
