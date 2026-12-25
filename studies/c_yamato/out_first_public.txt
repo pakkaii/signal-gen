@@ -1,0 +1,266 @@
+counted quarters: 33  hardest simple forecast on them: year_ago_x_growth
+rivals missing in some counted quarters: {'avg_two_years': ['2014Q3', '2014Q4', '2015Q1']}
+
+[quarter-by-quarter block kept on our computer: see results.md, Sources and terms]
+
+== ALL: 49 quarters, 2014Q3 to 2026Q3
+  MAIN                       n=49 average miss  1.57%   MAIN there  1.57%, wins 0 of 49
+  S1                         n=49 average miss  1.71%   MAIN there  1.57%, wins 4 of 49
+  S2                         n=49 average miss  1.84%   MAIN there  1.57%, wins 32 of 49
+  S3                         n=49 average miss  1.63%   MAIN there  1.57%, wins 11 of 49
+  last_quarter               n=49 average miss 14.33%   MAIN there  1.57%, wins 49 of 49
+  year_ago                   n=49 average miss  3.72%   MAIN there  1.57%, wins 40 of 49
+  year_ago_x_growth          n=49 average miss  2.17%   MAIN there  1.57%, wins 34 of 49
+  avg_two_years              n=46 average miss  5.51%   MAIN there  1.60%, wins 44 of 46
+  year_ago_x_parcels         n=49 average miss  3.38%   MAIN there  1.57%, wins 32 of 49
+  counts_x_year_ago_price    n=49 average miss  3.23%   MAIN there  1.57%, wins 34 of 49
+  counts_x_last_price        n=49 average miss  1.96%   MAIN there  1.57%, wins 31 of 49
+  company_rest_of_year       n=48 average miss  2.20%   MAIN there  1.47%, wins 32 of 48
+  counts_x_company_price     n=48 average miss  1.73%   MAIN there  1.47%, wins 28 of 48
+  MAIN against year_ago_x_growth: won 34 of 49, 1.57% v 2.17%
+  S1 against year_ago_x_growth: won 34 of 49, 1.71% v 2.17%
+  S2 against year_ago_x_growth: won 27 of 49, 1.84% v 2.17%
+  S3 against year_ago_x_growth: won 36 of 49, 1.63% v 2.17%
+  smallest miss among rivals in this table: counts_x_last_price 1.96%, MAIN won 31 of 49
+
+== COUNTED (outside 2020 to 2023): 33 quarters, 2014Q3 to 2026Q3
+  MAIN                       n=33 average miss  1.71%   MAIN there  1.71%, wins 0 of 33
+  S1                         n=33 average miss  1.88%   MAIN there  1.71%, wins 3 of 33
+  S2                         n=33 average miss  2.04%   MAIN there  1.71%, wins 24 of 33
+  S3                         n=33 average miss  1.58%   MAIN there  1.71%, wins 3 of 33
+  last_quarter               n=33 average miss 14.53%   MAIN there  1.71%, wins 33 of 33
+  year_ago                   n=33 average miss  3.44%   MAIN there  1.71%, wins 27 of 33
+  year_ago_x_growth          n=33 average miss  1.67%   MAIN there  1.71%, wins 19 of 33
+  avg_two_years              n=30 average miss  5.04%   MAIN there  1.76%, wins 28 of 30
+  year_ago_x_parcels         n=33 average miss  3.55%   MAIN there  1.71%, wins 20 of 33
+  counts_x_year_ago_price    n=33 average miss  3.96%   MAIN there  1.71%, wins 27 of 33
+  counts_x_last_price        n=33 average miss  1.93%   MAIN there  1.71%, wins 20 of 33
+  company_rest_of_year       n=33 average miss  2.12%   MAIN there  1.71%, wins 22 of 33
+  counts_x_company_price     n=33 average miss  2.06%   MAIN there  1.71%, wins 20 of 33
+  MAIN against year_ago_x_growth: won 19 of 33, 1.71% v 1.67%
+  S1 against year_ago_x_growth: won 19 of 33, 1.88% v 1.67%
+  S2 against year_ago_x_growth: won 14 of 33, 2.04% v 1.67%
+  S3 against year_ago_x_growth: won 22 of 33, 1.58% v 1.67%
+  smallest miss among rivals in this table: year_ago_x_growth 1.67%, MAIN won 19 of 33
+
+== last 8: 8 quarters, 2024Q4 to 2026Q3
+  MAIN                       n= 8 average miss  0.76%   MAIN there  0.76%, wins 0 of 8
+  S1                         n= 8 average miss  0.74%   MAIN there  0.76%, wins 0 of 8
+  S2                         n= 8 average miss  1.06%   MAIN there  0.76%, wins 7 of 8
+  S3                         n= 8 average miss  0.41%   MAIN there  0.76%, wins 2 of 8
+  last_quarter               n= 8 average miss 12.74%   MAIN there  0.76%, wins 8 of 8
+  year_ago                   n= 8 average miss  1.94%   MAIN there  0.76%, wins 7 of 8
+  year_ago_x_growth          n= 8 average miss  0.97%   MAIN there  0.76%, wins 4 of 8
+  avg_two_years              n= 8 average miss  2.60%   MAIN there  0.76%, wins 8 of 8
+  year_ago_x_parcels         n= 8 average miss  0.35%   MAIN there  0.76%, wins 1 of 8
+  counts_x_year_ago_price    n= 8 average miss  1.83%   MAIN there  0.76%, wins 7 of 8
+  counts_x_last_price        n= 8 average miss  1.54%   MAIN there  0.76%, wins 6 of 8
+  company_rest_of_year       n= 8 average miss  1.30%   MAIN there  0.76%, wins 5 of 8
+  counts_x_company_price     n= 8 average miss  0.92%   MAIN there  0.76%, wins 5 of 8
+  MAIN against year_ago_x_growth: won 4 of 8, 0.76% v 0.97%
+  S1 against year_ago_x_growth: won 4 of 8, 0.74% v 0.97%
+  S2 against year_ago_x_growth: won 3 of 8, 1.06% v 0.97%
+  S3 against year_ago_x_growth: won 7 of 8, 0.41% v 0.97%
+  smallest miss among rivals in this table: year_ago_x_parcels 0.35%, MAIN won 1 of 8
+
+== 2014 to 2019: 22 quarters, 2014Q3 to 2019Q4
+  MAIN                       n=22 average miss  2.12%   MAIN there  2.12%, wins 0 of 22
+  S1                         n=22 average miss  2.35%   MAIN there  2.12%, wins 2 of 22
+  S2                         n=22 average miss  2.50%   MAIN there  2.12%, wins 15 of 22
+  S3                         n=22 average miss  2.12%   MAIN there  2.12%, wins 0 of 22
+  last_quarter               n=22 average miss 15.25%   MAIN there  2.12%, wins 22 of 22
+  year_ago                   n=22 average miss  4.33%   MAIN there  2.12%, wins 18 of 22
+  year_ago_x_growth          n=22 average miss  2.06%   MAIN there  2.12%, wins 13 of 22
+  avg_two_years              n=19 average miss  6.72%   MAIN there  2.28%, wins 18 of 19
+  year_ago_x_parcels         n=22 average miss  5.04%   MAIN there  2.12%, wins 18 of 22
+  counts_x_year_ago_price    n=22 average miss  5.04%   MAIN there  2.12%, wins 18 of 22
+  counts_x_last_price        n=22 average miss  2.16%   MAIN there  2.12%, wins 13 of 22
+  company_rest_of_year       n=22 average miss  2.25%   MAIN there  2.12%, wins 14 of 22
+  counts_x_company_price     n=22 average miss  2.53%   MAIN there  2.12%, wins 14 of 22
+  MAIN against year_ago_x_growth: won 13 of 22, 2.12% v 2.06%
+  S1 against year_ago_x_growth: won 13 of 22, 2.35% v 2.06%
+  S2 against year_ago_x_growth: won 9 of 22, 2.50% v 2.06%
+  S3 against year_ago_x_growth: won 13 of 22, 2.12% v 2.06%
+  smallest miss among rivals in this table: year_ago_x_growth 2.06%, MAIN won 13 of 22
+
+== 2024 on: 11 quarters, 2024Q1 to 2026Q3
+  MAIN                       n=11 average miss  0.88%   MAIN there  0.88%, wins 0 of 11
+  S1                         n=11 average miss  0.93%   MAIN there  0.88%, wins 1 of 11
+  S2                         n=11 average miss  1.13%   MAIN there  0.88%, wins 9 of 11
+  S3                         n=11 average miss  0.50%   MAIN there  0.88%, wins 3 of 11
+  last_quarter               n=11 average miss 13.10%   MAIN there  0.88%, wins 11 of 11
+  year_ago                   n=11 average miss  1.67%   MAIN there  0.88%, wins 9 of 11
+  year_ago_x_growth          n=11 average miss  0.88%   MAIN there  0.88%, wins 6 of 11
+  avg_two_years              n=11 average miss  2.13%   MAIN there  0.88%, wins 10 of 11
+  year_ago_x_parcels         n=11 average miss  0.56%   MAIN there  0.88%, wins 2 of 11
+  counts_x_year_ago_price    n=11 average miss  1.80%   MAIN there  0.88%, wins 9 of 11
+  counts_x_last_price        n=11 average miss  1.47%   MAIN there  0.88%, wins 7 of 11
+  company_rest_of_year       n=11 average miss  1.84%   MAIN there  0.88%, wins 8 of 11
+  counts_x_company_price     n=11 average miss  1.13%   MAIN there  0.88%, wins 6 of 11
+  MAIN against year_ago_x_growth: won 6 of 11, 0.88% v 0.88%
+  S1 against year_ago_x_growth: won 6 of 11, 0.93% v 0.88%
+  S2 against year_ago_x_growth: won 5 of 11, 1.13% v 0.88%
+  S3 against year_ago_x_growth: won 9 of 11, 0.50% v 0.88%
+  smallest miss among rivals in this table: year_ago_x_parcels 0.56%, MAIN won 2 of 11
+
+== 2020 to 2023, not counted: 16 quarters, 2020Q1 to 2023Q4
+  MAIN                       n=16 average miss  1.29%   MAIN there  1.29%, wins 0 of 16
+  S1                         n=16 average miss  1.35%   MAIN there  1.29%, wins 1 of 16
+  S2                         n=16 average miss  1.41%   MAIN there  1.29%, wins 8 of 16
+  S3                         n=16 average miss  1.74%   MAIN there  1.29%, wins 8 of 16
+  last_quarter               n=16 average miss 13.91%   MAIN there  1.29%, wins 16 of 16
+  year_ago                   n=16 average miss  4.30%   MAIN there  1.29%, wins 13 of 16
+  year_ago_x_growth          n=16 average miss  3.19%   MAIN there  1.29%, wins 15 of 16
+  avg_two_years              n=16 average miss  6.41%   MAIN there  1.29%, wins 16 of 16
+  year_ago_x_parcels         n=16 average miss  3.03%   MAIN there  1.29%, wins 12 of 16
+  counts_x_year_ago_price    n=16 average miss  1.72%   MAIN there  1.29%, wins 7 of 16
+  counts_x_last_price        n=16 average miss  2.01%   MAIN there  1.29%, wins 11 of 16
+  company_rest_of_year       n=15 average miss  2.38%   MAIN there  0.94%, wins 10 of 15
+  counts_x_company_price     n=15 average miss  1.02%   MAIN there  0.94%, wins 8 of 15
+  MAIN against year_ago_x_growth: won 15 of 16, 1.29% v 3.19%
+  S1 against year_ago_x_growth: won 15 of 16, 1.35% v 3.19%
+  S2 against year_ago_x_growth: won 13 of 16, 1.41% v 3.19%
+  S3 against year_ago_x_growth: won 14 of 16, 1.74% v 3.19%
+  smallest miss among rivals in this table: counts_x_year_ago_price 1.72%, MAIN won 7 of 16
+
+== counted without 2026Q2 and 2026Q3 (partly seen): 31 quarters, 2014Q3 to 2026Q1
+  MAIN                       n=31 average miss  1.79%   MAIN there  1.79%, wins 0 of 31
+  S1                         n=31 average miss  1.98%   MAIN there  1.79%, wins 3 of 31
+  S2                         n=31 average miss  2.11%   MAIN there  1.79%, wins 22 of 31
+  S3                         n=31 average miss  1.67%   MAIN there  1.79%, wins 3 of 31
+  last_quarter               n=31 average miss 15.19%   MAIN there  1.79%, wins 31 of 31
+  year_ago                   n=31 average miss  3.59%   MAIN there  1.79%, wins 25 of 31
+  year_ago_x_growth          n=31 average miss  1.69%   MAIN there  1.79%, wins 18 of 31
+  avg_two_years              n=28 average miss  5.30%   MAIN there  1.86%, wins 26 of 28
+  year_ago_x_parcels         n=31 average miss  3.76%   MAIN there  1.79%, wins 20 of 31
+  counts_x_year_ago_price    n=31 average miss  4.07%   MAIN there  1.79%, wins 25 of 31
+  counts_x_last_price        n=31 average miss  2.00%   MAIN there  1.79%, wins 19 of 31
+  company_rest_of_year       n=31 average miss  2.07%   MAIN there  1.79%, wins 20 of 31
+  counts_x_company_price     n=31 average miss  2.13%   MAIN there  1.79%, wins 18 of 31
+  MAIN against year_ago_x_growth: won 18 of 31, 1.79% v 1.69%
+  S1 against year_ago_x_growth: won 18 of 31, 1.98% v 1.69%
+  S2 against year_ago_x_growth: won 13 of 31, 2.11% v 1.69%
+  S3 against year_ago_x_growth: won 20 of 31, 1.67% v 1.69%
+  smallest miss among rivals in this table: year_ago_x_growth 1.69%, MAIN won 18 of 31
+
+== calendar quarter 1: 8 quarters, 2015Q1 to 2026Q1
+  MAIN                       n= 8 average miss  1.73%   MAIN there  1.73%, wins 0 of 8
+  S1                         n= 8 average miss  1.73%   MAIN there  1.73%, wins 0 of 8
+  S2                         n= 8 average miss  2.27%   MAIN there  1.73%, wins 7 of 8
+  S3                         n= 8 average miss  1.87%   MAIN there  1.73%, wins 3 of 8
+  last_quarter               n= 8 average miss 30.63%   MAIN there  1.73%, wins 8 of 8
+  year_ago                   n= 8 average miss  3.66%   MAIN there  1.73%, wins 7 of 8
+  year_ago_x_growth          n= 8 average miss  1.70%   MAIN there  1.73%, wins 6 of 8
+  avg_two_years              n= 7 average miss  5.18%   MAIN there  1.75%, wins 7 of 7
+  year_ago_x_parcels         n= 8 average miss  3.76%   MAIN there  1.73%, wins 5 of 8
+  counts_x_year_ago_price    n= 8 average miss  4.16%   MAIN there  1.73%, wins 7 of 8
+  counts_x_last_price        n= 8 average miss  3.03%   MAIN there  1.73%, wins 6 of 8
+  company_rest_of_year       n= 8 average miss  1.11%   MAIN there  1.73%, wins 6 of 8
+  counts_x_company_price     n= 8 average miss  0.83%   MAIN there  1.73%, wins 3 of 8
+  MAIN against year_ago_x_growth: won 6 of 8, 1.73% v 1.70%
+  S1 against year_ago_x_growth: won 6 of 8, 1.73% v 1.70%
+  S2 against year_ago_x_growth: won 4 of 8, 2.27% v 1.70%
+  S3 against year_ago_x_growth: won 5 of 8, 1.87% v 1.70%
+  smallest miss among rivals in this table: counts_x_company_price 0.83%, MAIN won 3 of 8
+
+== calendar quarter 2: 8 quarters, 2015Q2 to 2026Q2
+  MAIN                       n= 8 average miss  1.16%   MAIN there  1.16%, wins 0 of 8
+  S1                         n= 8 average miss  1.23%   MAIN there  1.16%, wins 1 of 8
+  S2                         n= 8 average miss  1.29%   MAIN there  1.16%, wins 6 of 8
+  S3                         n= 8 average miss  0.79%   MAIN there  1.16%, wins 0 of 8
+  last_quarter               n= 8 average miss  5.24%   MAIN there  1.16%, wins 8 of 8
+  year_ago                   n= 8 average miss  3.46%   MAIN there  1.16%, wins 6 of 8
+  year_ago_x_growth          n= 8 average miss  1.64%   MAIN there  1.16%, wins 5 of 8
+  avg_two_years              n= 8 average miss  5.17%   MAIN there  1.16%, wins 7 of 8
+  year_ago_x_parcels         n= 8 average miss  3.27%   MAIN there  1.16%, wins 4 of 8
+  counts_x_year_ago_price    n= 8 average miss  3.61%   MAIN there  1.16%, wins 5 of 8
+  counts_x_last_price        n= 8 average miss  0.51%   MAIN there  1.16%, wins 3 of 8
+  company_rest_of_year       n= 8 average miss  2.56%   MAIN there  1.16%, wins 6 of 8
+  counts_x_company_price     n= 8 average miss  3.28%   MAIN there  1.16%, wins 7 of 8
+  MAIN against year_ago_x_growth: won 5 of 8, 1.16% v 1.64%
+  S1 against year_ago_x_growth: won 5 of 8, 1.23% v 1.64%
+  S2 against year_ago_x_growth: won 5 of 8, 1.29% v 1.64%
+  S3 against year_ago_x_growth: won 7 of 8, 0.79% v 1.64%
+  smallest miss among rivals in this table: counts_x_last_price 0.51%, MAIN won 3 of 8
+
+== calendar quarter 3: 9 quarters, 2014Q3 to 2026Q3
+  MAIN                       n= 9 average miss  1.01%   MAIN there  1.01%, wins 0 of 9
+  S1                         n= 9 average miss  1.01%   MAIN there  1.01%, wins 0 of 9
+  S2                         n= 9 average miss  1.52%   MAIN there  1.01%, wins 7 of 9
+  S3                         n= 9 average miss  0.86%   MAIN there  1.01%, wins 0 of 9
+  last_quarter               n= 9 average miss  8.73%   MAIN there  1.01%, wins 9 of 9
+  year_ago                   n= 9 average miss  3.40%   MAIN there  1.01%, wins 9 of 9
+  year_ago_x_growth          n= 9 average miss  1.28%   MAIN there  1.01%, wins 5 of 9
+  avg_two_years              n= 8 average miss  4.78%   MAIN there  1.02%, wins 8 of 8
+  year_ago_x_parcels         n= 9 average miss  3.23%   MAIN there  1.01%, wins 5 of 9
+  counts_x_year_ago_price    n= 9 average miss  3.82%   MAIN there  1.01%, wins 8 of 9
+  counts_x_last_price        n= 9 average miss  1.32%   MAIN there  1.01%, wins 6 of 9
+  company_rest_of_year       n= 9 average miss  2.55%   MAIN there  1.01%, wins 7 of 9
+  counts_x_company_price     n= 9 average miss  3.00%   MAIN there  1.01%, wins 7 of 9
+  MAIN against year_ago_x_growth: won 5 of 9, 1.01% v 1.28%
+  S1 against year_ago_x_growth: won 5 of 9, 1.01% v 1.28%
+  S2 against year_ago_x_growth: won 3 of 9, 1.52% v 1.28%
+  S3 against year_ago_x_growth: won 6 of 9, 0.86% v 1.28%
+  smallest miss among rivals in this table: year_ago_x_growth 1.28%, MAIN won 5 of 9
+
+== calendar quarter 4: 8 quarters, 2014Q4 to 2025Q4
+  MAIN                       n= 8 average miss  3.01%   MAIN there  3.01%, wins 0 of 8
+  S1                         n= 8 average miss  3.66%   MAIN there  3.01%, wins 2 of 8
+  S2                         n= 8 average miss  3.16%   MAIN there  3.01%, wins 4 of 8
+  S3                         n= 8 average miss  2.89%   MAIN there  3.01%, wins 0 of 8
+  last_quarter               n= 8 average miss 14.26%   MAIN there  3.01%, wins 8 of 8
+  year_ago                   n= 8 average miss  3.26%   MAIN there  3.01%, wins 5 of 8
+  year_ago_x_growth          n= 8 average miss  2.11%   MAIN there  3.01%, wins 3 of 8
+  avg_two_years              n= 7 average miss  5.03%   MAIN there  3.32%, wins 6 of 7
+  year_ago_x_parcels         n= 8 average miss  3.97%   MAIN there  3.01%, wins 6 of 8
+  counts_x_year_ago_price    n= 8 average miss  4.27%   MAIN there  3.01%, wins 7 of 8
+  counts_x_last_price        n= 8 average miss  2.94%   MAIN there  3.01%, wins 5 of 8
+  company_rest_of_year       n= 8 average miss  2.20%   MAIN there  3.01%, wins 3 of 8
+  counts_x_company_price     n= 8 average miss  1.01%   MAIN there  3.01%, wins 3 of 8
+  MAIN against year_ago_x_growth: won 3 of 8, 3.01% v 2.11%
+  S1 against year_ago_x_growth: won 3 of 8, 3.66% v 2.11%
+  S2 against year_ago_x_growth: won 2 of 8, 3.16% v 2.11%
+  S3 against year_ago_x_growth: won 4 of 8, 2.89% v 2.11%
+  smallest miss among rivals in this table: counts_x_company_price 1.01%, MAIN won 3 of 8
+
+leave one out: MAIN's miss / the hardest's, wins
+  without 2014Q3 1.02 19 of 32
+  without 2014Q4 1.03 18 of 32
+  without 2015Q1 1.05 18 of 32
+  without 2015Q2 1.06 18 of 32
+  without 2015Q3 1.02 19 of 32
+  without 2015Q4 0.98 19 of 32
+  without 2016Q1 1.08 18 of 32
+  without 2016Q2 1.04 18 of 32
+  without 2016Q3 1.02 19 of 32
+  without 2016Q4 1.01 19 of 32
+  without 2017Q1 1.02 18 of 32
+  without 2017Q2 1.02 18 of 32
+  without 2017Q3 1.04 18 of 32
+  without 2017Q4 0.95 19 of 32
+  without 2018Q1 0.94 19 of 32
+  without 2018Q2 1.06 18 of 32
+  without 2018Q3 1.02 18 of 32
+  without 2018Q4 0.93 19 of 32
+  without 2019Q1 1.0 19 of 32
+  without 2019Q2 1.06 18 of 32
+  without 2019Q3 1.03 18 of 32
+  without 2019Q4 1.1 18 of 32
+  without 2024Q1 1.03 18 of 32
+  without 2024Q2 0.98 19 of 32
+  without 2024Q3 1.03 18 of 32
+  without 2024Q4 1.01 19 of 32
+  without 2025Q1 1.04 18 of 32
+  without 2025Q2 1.0 19 of 32
+  without 2025Q3 1.02 19 of 32
+  without 2025Q4 1.03 18 of 32
+  without 2026Q1 1.02 18 of 32
+  without 2026Q2 1.02 19 of 32
+  without 2026Q3 1.06 18 of 32
+
+printed yen line 'TA-Q-BIN' against volume x price (year to date, %):
+   {'2013Q2': 0.23, '2013Q3': 0.31, '2013Q4': 0.26, '2014Q1': 0.25, '2014Q2': 0.43, '2014Q3': 0.36, '2014Q4': 0.31, '2015Q1': 0.5, '2015Q2': 0.41, '2015Q3': 0.31, '2015Q4': 0.4, '2016Q1': 0.43, '2016Q2': 0.34, '2016Q3': 0.21, '2016Q4': 0.27, '2017Q1': 0.35, '2017Q2': 0.28, '2017Q3': 0.36, '2017Q4': 0.3, '2018Q1': 0.26, '2018Q2': 0.25, '2018Q3': 0.16, '2018Q4': 0.17, '2019Q1': 0.18, '2019Q2': 0.21, '2019Q3': 0.1, '2019Q4': 0.1, '2020Q1': 0.12, '2020Q2': 0.12, '2020Q3': 0.06, '2020Q4': 0.08, '2021Q1': 0.06}
+  scored against the yen line, counted: MAIN won 11 of 22, 2.13% v 1.99%
+
+rounding redrawn 2,000 times: wins 15 to 20 (middle 17.0), miss ratio 0.97 to 1.10
+with 1% random error: middle wins 16.0 of 33
