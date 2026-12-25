@@ -21,7 +21,7 @@
 
 ## January 2018
 
-**The replacement is right.** Today's file is too low in that month for all 35 zones compared, by 5% to 18%, and by at most 0.21% off in any zone from February to September. ENAV's own printed totals settle it:
+**The replacement is right.** Today's file is too low in that month for all 35 zones compared, by 5% to 18%. From February to September 2018 no zone differs by more than 0.21%. ENAV's own printed totals settle it:
 
 | Our units against ENAV's printed total | With the October 2018 issue | With today's file |
 |---|---|---|
