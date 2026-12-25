@@ -1,0 +1,46 @@
+{
+ "written": "25 December 2026. Before any of Legend's results papers, its prospectus or its yearly reports was downloaded. Read so far: the title lists of Legend and Lenovo on HKEXnews, Lenovo's own figures, and Legend's profit alerts and purchase or disposal notices.",
+ "company": "Legend Holdings (3396 Hong Kong, listed 29 June 2015). It consolidates Lenovo Group (992 Hong Kong) in full. Lenovo reports by quarter, in US dollars, with a year ending in March.",
+ "seen": "From the task and the idea's row: January to June 2026 group revenue RMB 362.9bn, of which Lenovo 334.9bn (about 92%); so 2026H1 is seen and the score is also given without it. All of Lenovo's figures. The tester is a language model and may carry a rough memory of some of Legend's older yearly totals; none was looked up, written down or used in choosing the rules.",
+ "figure": "Group revenue as first printed, RMB million, per half: January to June as printed in the interim results announcement; July to December = the full year as printed in the annual results announcement less the six months as printed in August. 'Revenue' is the total line of the consolidated income statement.",
+ "lenovo_line": "The Lenovo part of Legend's segment table, revenue from outside customers. Legend showed Lenovo as its 'IT' segment under strategic investments when it listed; if a paper names it differently, the segment made up of Lenovo is used and the name is noted. If a table shows only a total with sales between segments, that total is used and noted. 'Rest of the group' = group revenue less this line.",
+ "count": "22 half-years from July 2015 to June 2026; 14 outside 2020 to 2023; at most one is excluded (below), leaving 13. January to June 2015 is not forecast: the prospectus gives full years, so the same half a year ago was first printed in the very paper to be forecast.",
+ "event_and_signal_date": "Lenovo's April-to-June quarter comes out in August and its October-to-December quarter in February. Forecast date = the day after that notice. Event = Legend's results announcement. Both dates are those of the notices on HKEXnews. Lead = calendar days from the forecast date to the event. Legend itself posts a notice of Lenovo's results on the same day, usually within minutes, which is a second proof.",
+ "when_the_sale_is_counted": "No timing problem: Legend adds Lenovo's income statement in line by line, and Lenovo's calendar quarters fill Legend's halves exactly.",
+ "main_formula": "Forecast = r x (sum over the two quarters of Lenovo's dollars x that quarter's average yuan per dollar) + rest of the group in the same half a year ago. r = Lenovo's line in Legend's newest paper divided by the same product for the months of that paper (the full year for January to June, the six months for July to December). Nothing is fitted.",
+ "why_this_form": "Lenovo's part is its income statement turned into yuan at average rates, so the ratio is fixed by accounting, is close to 1 and is not seasonal: the newest is used. A whole paper's ratio avoids a second half worked out by subtraction. The rest of the group is seasonal (property is handed over late in the year, fruit is sold early), so the same half a year ago is the natural level, not the last half.",
+ "rates": "ECB daily reference rates, yuan per euro divided by dollars per euro, averaged over the days of each quarter.",
+ "restatements": {
+  "principle": "Only numbers in print on the forecast date. First prints for what is forecast and for r. For the year-ago base, the newest footing in print.",
+  "forecast_of_july_to_december": "Year-ago half = last year's full year as first printed (March) less last year's January to June as shown in the year-ago column of this August's paper. If a business was taken out in the yearly paper, both numbers are without it.",
+  "forecast_of_january_to_june": "Year-ago half = as first printed last August, the only print there is. If the yearly paper in March has since taken a business out as a discontinued operation (new_disc = 1), the rest of the group is multiplied by (the year before, as restated in that yearly paper) / (the year before, as first printed). Otherwise unchanged.",
+  "fairness": "The same bases are given to every simple forecast."
+ },
+ "excluded": "A July-to-December half is excluded when its yearly paper takes out, as a discontinued operation, a business that the August paper still included, because the subtraction then mixes two groups. This is decided by the discontinued-operation line in the paper, not by the size of the miss. Expected: July to December 2016 only (property business sold to Sunac, announced 18 September 2016, five months before the forecast date). The score with it is shown too. If a paper has such a line without the August paper having included the business, nothing is excluded.",
+ "purchases": "Not adjusted, for us or for the simple forecasts: Banque Internationale a Luxembourg joined on 2 July 2018 and Australis Seafoods on 1 July 2019. The rest of the group is therefore likely to be forecast too low in the year after each. Noted in the results.",
+ "side_forms": {
+  "F_restlast": "rest of the group at last half's level",
+  "F_yaratio": "ratio r of the same half a year ago, not the newest",
+  "F_plain": "no ratio (r = 1)"
+ },
+ "side_forms_rule": "Shown, never chosen; they cannot change the verdict.",
+ "simple_forecasts": {
+  "S_yearago": "same half a year ago",
+  "S_last": "last half",
+  "S_growth": "a year ago x the group's latest yearly growth (last half's; the full year's where the yearly paper took a business out)",
+  "S_fx": "a year ago x the yearly change in the yuan rate of the dollar (the public price)",
+  "S_lusd": "a year ago x Lenovo's growth in dollars over the half, no currency",
+  "S_lcny": "a year ago x Lenovo's growth in yuan over the half. Nearly our formula; the one to beat if the rest of the group is to earn its place",
+  "S_early": "a year ago x the yuan growth of the Lenovo quarter reported three months earlier (January to March, or July to September)",
+  "S_ratio": "Lenovo in yuan x the group-to-Lenovo ratio of Legend's newest paper. Also nearly our formula"
+ },
+ "guidance": "Legend gives no revenue guidance that we know of. Its profit alerts were read before the freeze: they give profit, not revenue (see results.md). If a results paper turns out to give a number for coming revenue, it is added in an amendment and shown.",
+ "nine_month_paper_of_2015": "One paper gives part of a figure early: on 18 November 2015 Legend printed its January-to-September 2015 income statement under Chinese accounting rules for bond holders. Its balance sheet page was seen while checking what the paper is; its revenue was not. For July to December 2015 only, twice (nine months less the six months in the same rules or as first printed) is shown for information. No such paper was found for later years.",
+ "hardest_simple": "The smallest average miss among the eight simple forecasts on the counted halves. The verdict is against that one; all are shown. S_lusd, S_lcny and S_ratio use the same Lenovo figures on the same day as we do. If one of them is the hardest and we do not beat it clearly, Lenovo's figure is still useful, but our formula adds nothing to the plain sum, and the write-up says so. If the main form is on average within 0.1% of a simple forecast, they count as the same thing and beating it is not called a win.",
+ "bar": "Outside 2020 to 2023: at least 12 halves, at least 70% won, at least 5 of the last 8 won (the last 8 halves not excluded, whatever the year), smaller average miss, real lead: worth building. Miss at least 10% smaller and at least half won: build with caution. Otherwise skip. Held at caution if one half going the other way would fail the bar.",
+ "for_information": "Lenovo's line and the rest of the group are each scored on their own, with the part of the total miss that comes from each.",
+ "what_a_pass_means": "Lenovo is about nine tenths of the figure by consolidation. A pass mostly shows that the accounting holds. Anyone can do the sum.",
+ "missing_data": "Nothing is filled in.",
+ "versions": "One main form and three side forms.",
+ "access": "Legend: HKEXnews by script, on the owner-reported permission from HKEX of 21 December 2026 (not seen by us), 15 seconds between requests. Lenovo: values from Quartr (owner's standing permission), dates from HKEXnews' title list. ECB: free with credit; file saved 23 December 2026, copied from another study. cninfo not used, so Levima is left out as a signal."
+}
