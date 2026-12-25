@@ -4,3 +4,12 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-25T18:37:04+00:00,www.federalreserve.gov,GET,https://www.federalreserve.gov/disclaimer.htm,200,85306,"Thu, 26 Feb 2026 21:38:50 GMT",data/x.html
 2026-12-25T18:37:11+00:00,www.federalreserve.gov,GET,https://www.federalreserve.gov/releases/h10/hist/,200,81577,"Mon, 21 Dec 2026 21:15:01 GMT",data/x.html
 2026-12-25T18:37:18+00:00,www.federalreserve.gov,GET,https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm,200,1138327,"Mon, 21 Dec 2026 21:15:02 GMT",data/h10_twd.htm
+2026-12-25T18:43:56+00:00,www.twse.com.tw,GET,https://www.twse.com.tw/robots.txt,200,237,"Thu, 02 Jul 2026 02:26:11 GMT",
+2026-12-25T18:44:01+00:00,openapi.twse.com.tw,GET,https://openapi.twse.com.tw/robots.txt,404,146,,
+2026-12-25T18:44:18+00:00,www.twse.com.tw,GET,https://www.twse.com.tw/en/terms/use.html,200,17578,"Tue, 22 Dec 2026 06:54:49 GMT",data/twterms.html
+2026-12-25T18:50:48+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0401/ltn20140401913.pdf,200,3869693,"Tue, 01 Apr 2014 08:23:16 GMT",data/ooil/ar2013.pdf
+2026-12-25T18:50:56+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0401/ltn20150401963.pdf,200,7744985,"Wed, 01 Apr 2015 08:25:16 GMT",data/ooil/ar2014.pdf
+2026-12-25T18:51:03+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0401/ltn20160401917.pdf,200,10134320,"Fri, 01 Apr 2016 08:19:15 GMT",data/ooil/ar2015.pdf
+2026-12-25T18:51:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0403/ltn201704031075.pdf,200,9178378,"Mon, 03 Apr 2017 08:35:15 GMT",data/ooil/ar2016.pdf
+2026-12-25T18:51:18+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0406/ltn20180406585.pdf,200,6967792,"Fri, 06 Apr 2018 08:33:15 GMT",data/ooil/ar2017.pdf
+2026-12-25T18:51:26+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0424/ltn20190424458.pdf,200,6371755,"Wed, 24 Apr 2019 08:39:16 GMT",data/ooil/ar2018.pdf
