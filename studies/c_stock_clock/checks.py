@@ -18,7 +18,7 @@ print('\nThe largest single period for and against:'); dd = pd.DataFrame(dict(f=
 for k in (i, j): print('  ', P.firm[k], 'period in', P.period[k][:4], f'{d[k]:+.1f} points');  say('   without it', judge(c & (P.index != k))[0])
 wy = P.period.str[:4]
 for y in sorted(wy[c].unique()): say('without ' + y, judge(c & (wy != y))[0])
-print('\nNoise test: the same formula with each story\'s price path moved in time by 1 to 10 years (whole years, wrapped round), 300 draws'); real = S.PR.copy(); base = {k: v for k, v in S.CL.items()}; res = []
+print('\nNoise test: the same formula with each story\'s price path moved in time by 1 to 10 years (whole years, wrapped round)'); real = S.PR.copy(); base = {k: v for k, v in S.CL.items()}; res = []
 idx = [(k, P.firm[k], P.period[k], P.D[k]) for k in P.index[c]]; cols = {f'{S.M.price[f]}_{S.M.currency[f]}' for f in S.Q}
 def run():
     S.series.cache_clear(); S.CL.clear(); e = {}

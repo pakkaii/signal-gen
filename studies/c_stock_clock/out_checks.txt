@@ -1,0 +1,61 @@
+Counted periods:
+                  first     last   n   days  shortest_lead  middle_lead
+firm                                                                   
+coffee_holding  2013-01  2026-07  39   69.0             22         34.0
+envela          2013-03  2026-09  39   68.0             26         34.0
+fountain_set    2015-06  2026-06  15   84.0             39         49.0
+houston_wire    2013-03  2019-12  28  118.0             25         30.0
+jiangnan        2014-06  2019-12  12  133.0             32         55.0
+leoch           2013-06  2025-06  17   84.0             39         50.0
+olympic         2013-03  2025-09  35   95.0             18         24.0
+russel          2019-03  2026-09  15  101.0             21         27.0
+texhong         2013-06  2026-06  19   94.0             26         48.0
+weiqiao         2013-06  2019-12   9  166.0             37         44.0
+members at 60 stock days or less on average (rule 8): none
+
+Does the clock add to the plain average of the last year (same base)?
+                size  moved  link  slope  right_side  clock  average   story
+firm                                                                        
+coffee_holding  1.45   4.69  0.35   1.07        0.69   4.30     4.69  coffee
+envela          0.83   2.16 -0.13  -0.32        0.46   2.35     2.16    gold
+fountain_set    1.21   1.74 -0.33  -0.35        0.40   2.42     1.74  cotton
+houston_wire    1.46   0.90  0.18   0.11        0.57   1.70     0.90  copper
+jiangnan        2.68   0.85 -0.56  -0.21        0.17   3.27     0.85  copper
+leoch           1.00   1.37  0.20   0.25        0.59   1.52     1.37    lead
+olympic         1.44   1.33  0.09   0.08        0.54   1.99     1.33   steel
+russel          1.96   1.58  0.77   0.69        0.93   1.13     1.58   steel
+texhong         2.12   2.86  0.64   0.78        0.79   1.90     2.86  cotton
+weiqiao         3.39   2.51  0.73   0.33        0.56   3.52     2.51  cotton
+pool: clock less average of the last year +0.411 points; won 45%
+  range over 2,000 redraws of whole quarters (5% to 95%): [0.186 0.684]
+
+The largest single period for and against:
+   coffee_holding period in 2025 -5.0 points
+   without it                      us 2.41 v 1.78 (price_lag_year), won 85/227 = 37%, last 8 42%, firms 0/10, stories 0/6 -> skip
+   jiangnan period in 2016 +8.8 points
+   without it                      us 2.34 v 1.76 (price_lag_year), won 86/227 = 38%, last 8 42%, firms 0/10, stories 0/6 -> skip
+without 2013                       us 2.40 v 1.80 (price_gap), won 75/206 = 36%, last 8 33%, firms 0/10, stories 0/6 -> skip
+without 2014                       us 2.43 v 1.75 (price_lag_year), won 78/204 = 38%, last 8 43%, firms 0/10, stories 0/6 -> skip
+without 2015                       us 2.45 v 1.80 (price_lag_year), won 78/202 = 39%, last 8 42%, firms 0/10, stories 0/6 -> skip
+without 2016                       us 2.26 v 1.73 (price_lag_year), won 80/203 = 39%, last 8 41%, firms 0/10, stories 0/6 -> skip
+without 2017                       us 2.39 v 1.79 (price_lag_year), won 78/204 = 38%, last 8 42%, firms 0/10, stories 0/6 -> skip
+without 2018                       us 2.48 v 1.86 (price_lag_year), won 78/204 = 38%, last 8 41%, firms 0/10, stories 0/6 -> skip
+without 2019                       us 2.54 v 1.78 (price_lag_year), won 73/198 = 37%, last 8 38%, firms 0/10, stories 0/6 -> skip
+without 2024                       us 2.40 v 1.83 (price_lag_year), won 80/206 = 39%, last 8 45%, firms 0/10, stories 0/6 -> skip
+without 2025                       us 2.43 v 1.75 (price_lag_year), won 72/208 = 35%, last 8 35%, firms 0/10, stories 0/6 -> skip
+without 2026                       us 2.33 v 1.71 (price_gap), won 78/217 = 36%, last 8 30%, firms 1/10, stories 0/6 -> skip
+
+Noise test: the same formula with each story's price path moved in time by 1 to 10 years (whole years, wrapped round)
+  real prices 2.410; moved by 1..10 years: [3.397 3.942 4.234 4.539 3.886 3.925 4.732 5.08  5.269 4.915] ; 0 of 10 as good or better
+
+Live forecasts (gross margin, %):
+  coffee_holding: period ending 2026-10, clock 19.6, average of the last year 19.0, last period 25.0, stock days 109, prices known to 2026-11
+  envela: period ending 2026-12, clock 19.3, average of the last year 23.6, last period 29.4, stock days 88, prices known to 2026-11
+  fountain_set: period ending 2026-12, clock 14.2 (its past margins are kept local), prices known to 2026-11
+  houston_wire: last figures 2021-03, no forecast
+  jiangnan: last figures 2022-12, no forecast
+  leoch: period ending 2026-12, clock nan (its past margins are kept local), prices known to 2026-11
+  olympic: last figures 2025-09, no forecast
+  russel: period ending 2026-12, clock 22.1, average of the last year 22.8, last period 25.9, stock days 83, prices known to 2026-11
+  texhong: period ending 2026-12, clock 16.3 (its past margins are kept local), prices known to 2026-11
+  weiqiao: last figures 2023-06, no forecast
