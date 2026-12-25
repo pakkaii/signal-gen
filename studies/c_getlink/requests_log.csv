@@ -57,3 +57,194 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-25T12:38:54+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2019/10/,200,55010,,data/idx/BWR_2019_10_.html
 2026-12-25T12:39:05+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2020/01/,200,71516,,data/idx/BWR_2020_01_.html
 2026-12-25T12:39:16+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2020/04/,200,6540,,data/idx/BWR_2020_04_.html
+2026-12-25T12:39:27+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2020/07/,200,91821,,data/idx/BWR_2020_07_.html
+2026-12-25T12:39:39+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2020/10/,200,77149,,data/idx/BWR_2020_10_.html
+2026-12-25T12:39:50+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2021/01/,200,78852,,data/idx/BWR_2021_01_.html
+2026-12-25T12:40:01+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2021/04/,200,79900,,data/idx/BWR_2021_04_.html
+2026-12-25T12:40:12+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2021/07/,200,90249,,data/idx/BWR_2021_07_.html
+2026-12-25T12:40:24+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2021/10/,200,75315,,data/idx/BWR_2021_10_.html
+2026-12-25T12:40:35+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2022/01/,200,82258,,data/idx/BWR_2022_01_.html
+2026-12-25T12:40:46+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2022/04/,200,88022,,data/idx/BWR_2022_04_.html
+2026-12-25T12:40:58+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2022/07/,200,83568,,data/idx/BWR_2022_07_.html
+2026-12-25T12:41:09+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2022/10/,200,70730,,data/idx/BWR_2022_10_.html
+2026-12-25T12:41:20+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2023/01/,200,73219,,data/idx/BWR_2023_01_.html
+2026-12-25T12:41:31+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2023/04/,200,84878,,data/idx/BWR_2023_04_.html
+2026-12-25T12:41:43+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2023/07/,200,79376,,data/idx/BWR_2023_07_.html
+2026-12-25T12:41:54+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2023/10/,200,80293,,data/idx/BWR_2023_10_.html
+2026-12-25T12:42:05+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/01/,200,66145,,data/idx/BWR_2024_01_.html
+2026-12-25T12:42:16+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/04/,200,72433,,data/idx/BWR_2024_04_.html
+2026-12-25T12:42:28+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/07/,200,75446,,data/idx/BWR_2024_07_.html
+2026-12-25T12:42:39+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/10/,200,59595,,data/idx/BWR_2024_10_.html
+2026-12-25T12:42:50+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/,200,60119,,data/idx/BWR_2025_01_.html
+2026-12-25T12:43:01+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/04/,200,64704,,data/idx/BWR_2025_04_.html
+2026-12-25T12:43:12+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/07/,200,63787,,data/idx/BWR_2025_07_.html
+2026-12-25T12:43:24+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/10/,200,50032,,data/idx/BWR_2025_10_.html
+2026-12-25T12:43:35+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/01/,200,45709,,data/idx/BWR_2026_01_.html
+2026-12-25T12:43:46+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/04/,200,57368,,data/idx/BWR_2026_04_.html
+2026-12-25T12:43:57+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/07/,200,58940,,data/idx/BWR_2026_07_.html
+2026-12-25T12:44:08+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/10/,200,48722,,data/idx/BWR_2026_10_.html
+2026-12-25T12:44:21+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/10/FCBWR169712_20261008.pdf,200,255755,"Thu, 08 Oct 2026 11:00:12 GMT",data/tmp/FCBWR169712_20261008.pdf
+2026-12-25T12:44:32+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/10/FCBWR169714_20261008.pdf,200,165402,"Thu, 08 Oct 2026 09:00:11 GMT",data/tmp/FCBWR169714_20261008.pdf
+2026-12-25T12:44:45+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/10/FCBWR169711_20261007.pdf,200,429376,"Wed, 07 Oct 2026 18:05:12 GMT",data/tmp/FCBWR169711_20261007.pdf
+2026-12-25T12:44:56+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/10/FCBWR169713_20261008.pdf,200,250987,"Thu, 08 Oct 2026 11:00:12 GMT",data/tmp/FCBWR169713_20261008.pdf
+2026-12-25T12:45:08+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/10/FCBWR169715_20261008.pdf,200,163028,"Thu, 08 Oct 2026 09:00:11 GMT",data/tmp/FCBWR169715_20261008.pdf
+2026-12-25T12:45:19+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/07/FCBWR168544_20260707.pdf,200,165461,"Tue, 07 Jul 2026 09:00:12 GMT",data/tmp/FCBWR168544_20260707.pdf
+2026-12-25T12:45:32+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/07/FCBWR168541_20260706.pdf,200,468596,"Mon, 06 Jul 2026 18:05:17 GMT",data/tmp/FCBWR168541_20260706.pdf
+2026-12-25T12:45:44+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/07/FCBWR168542_20260706.pdf,200,580427,"Mon, 06 Jul 2026 18:05:16 GMT",data/tmp/FCBWR168542_20260706.pdf
+2026-12-25T12:45:56+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/07/FCBWR168543_20260706.pdf,200,486446,"Mon, 06 Jul 2026 18:05:19 GMT",data/tmp/FCBWR168543_20260706.pdf
+2026-12-25T12:46:08+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/07/FCBWR168545_20260707.pdf,200,161898,"Tue, 07 Jul 2026 09:00:13 GMT",data/tmp/FCBWR168545_20260707.pdf
+2026-12-25T12:46:19+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/04/FCBWR167286_20260410.pdf,200,177983,"Fri, 10 Apr 2026 09:00:12 GMT",data/tmp/FCBWR167286_20260410.pdf
+2026-12-25T12:46:30+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/04/FCBWR167284_20260409.pdf,200,73753,"Thu, 09 Apr 2026 18:05:12 GMT",data/tmp/FCBWR167284_20260409.pdf
+2026-12-25T12:47:21+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/04/FCBWR167285_20260409.pdf,200,73520,"Thu, 09 Apr 2026 18:05:16 GMT",data/tmp/FCBWR167285_20260409.pdf
+2026-12-25T12:47:32+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/04/FCBWR167287_20260410.pdf,200,175807,"Fri, 10 Apr 2026 09:00:12 GMT",data/tmp/FCBWR167287_20260410.pdf
+2026-12-25T12:47:44+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/01/FCBWR166059_20260108.pdf,200,223967,"Thu, 08 Jan 2026 08:00:13 GMT",data/tmp/FCBWR166059_20260108.pdf
+2026-12-25T12:47:56+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/01/FCBWR166072_20260108.pdf,200,302449,"Thu, 08 Jan 2026 08:00:13 GMT",data/tmp/FCBWR166072_20260108.pdf
+2026-12-25T12:48:08+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/01/FCBWR166092_20260108.pdf,200,252887,"Thu, 08 Jan 2026 10:00:11 GMT",data/tmp/FCBWR166092_20260108.pdf
+2026-12-25T12:48:19+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/01/FCBWR166094_20260108.pdf,200,91239,"Thu, 08 Jan 2026 12:00:12 GMT",data/tmp/FCBWR166094_20260108.pdf
+2026-12-25T12:48:31+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/01/FCBWR166073_20260108.pdf,200,317258,"Thu, 08 Jan 2026 08:00:12 GMT",data/tmp/FCBWR166073_20260108.pdf
+2026-12-25T12:48:42+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/01/FCBWR166090_20260108.pdf,200,179851,"Thu, 08 Jan 2026 10:00:12 GMT",data/tmp/FCBWR166090_20260108.pdf
+2026-12-25T12:48:54+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/01/FCBWR166087_20260107.pdf,200,273814,"Wed, 07 Jan 2026 19:05:14 GMT",data/tmp/FCBWR166087_20260107.pdf
+2026-12-25T12:49:05+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/01/FCBWR166088_20260107.pdf,200,159713,"Wed, 07 Jan 2026 19:05:13 GMT",data/tmp/FCBWR166088_20260107.pdf
+2026-12-25T12:49:16+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/01/FCBWR166089_20260107.pdf,200,151352,"Wed, 07 Jan 2026 19:05:14 GMT",data/tmp/FCBWR166089_20260107.pdf
+2026-12-25T12:49:28+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/01/FCBWR166091_20260108.pdf,200,176357,"Thu, 08 Jan 2026 10:00:11 GMT",data/tmp/FCBWR166091_20260108.pdf
+2026-12-25T12:49:39+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/10/FCBWR164938_20251008.pdf,200,180770,"Wed, 08 Oct 2025 07:00:12 GMT",data/tmp/FCBWR164938_20251008.pdf
+2026-12-25T12:49:51+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/10/FCBWR164939_20251008.pdf,200,293406,"Wed, 08 Oct 2025 07:00:12 GMT",data/tmp/FCBWR164939_20251008.pdf
+2026-12-25T12:50:03+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/10/FCBWR164950_20251008.pdf,200,148352,"Wed, 08 Oct 2025 11:00:12 GMT",data/tmp/FCBWR164950_20251008.pdf
+2026-12-25T12:50:14+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/10/FCBWR164951_20251008.pdf,200,152156,"Wed, 08 Oct 2025 11:00:12 GMT",data/tmp/FCBWR164951_20251008.pdf
+2026-12-25T12:50:26+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/10/FCBWR164903_20251007.pdf,200,154742,"Tue, 07 Oct 2025 03:00:11 GMT",data/tmp/FCBWR164903_20251007.pdf
+2026-12-25T12:50:38+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/10/FCBWR164928_20251007.pdf,200,178983,"Tue, 07 Oct 2025 09:00:12 GMT",data/tmp/FCBWR164928_20251007.pdf
+2026-12-25T12:50:50+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/10/FCBWR164925_20251006.pdf,200,475952,"Mon, 06 Oct 2025 18:05:14 GMT",data/tmp/FCBWR164925_20251006.pdf
+2026-12-25T12:51:02+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/10/FCBWR164926_20251006.pdf,200,244152,"Mon, 06 Oct 2025 18:05:14 GMT",data/tmp/FCBWR164926_20251006.pdf
+2026-12-25T12:51:13+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/10/FCBWR164929_20251007.pdf,200,180651,"Tue, 07 Oct 2025 09:00:12 GMT",data/tmp/FCBWR164929_20251007.pdf
+2026-12-25T12:51:25+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/07/FCBWR163750_20250707.pdf,200,172634,"Mon, 07 Jul 2025 07:00:12 GMT",data/tmp/FCBWR163750_20250707.pdf
+2026-12-25T12:51:36+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/07/FCBWR163764_20250707.pdf,200,109109,"Mon, 07 Jul 2025 09:00:12 GMT",data/tmp/FCBWR163764_20250707.pdf
+2026-12-25T12:51:47+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/07/FCBWR163761_20250704.pdf,200,127853,"Fri, 04 Jul 2025 18:05:13 GMT",data/tmp/FCBWR163761_20250704.pdf
+2026-12-25T12:52:00+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/07/FCBWR163762_20250704.pdf,200,531110,"Mon, 07 Jul 2025 09:00:11 GMT",data/tmp/FCBWR163762_20250704.pdf
+2026-12-25T12:52:12+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/07/FCBWR163763_20250704.pdf,200,525254,"Mon, 07 Jul 2025 09:00:12 GMT",data/tmp/FCBWR163763_20250704.pdf
+2026-12-25T12:52:23+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/07/FCBWR163765_20250707.pdf,200,92379,"Mon, 07 Jul 2025 09:00:11 GMT",data/tmp/FCBWR163765_20250707.pdf
+2026-12-25T12:52:35+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/04/FCBWR162336_20250408.pdf,200,156347,"Tue, 08 Apr 2025 11:00:12 GMT",data/tmp/FCBWR162336_20250408.pdf
+2026-12-25T12:52:46+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/04/FCBWR162340_20250408.pdf,200,103859,"Tue, 08 Apr 2025 09:00:13 GMT",data/tmp/FCBWR162340_20250408.pdf
+2026-12-25T12:52:58+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/04/FCBWR162337_20250408.pdf,200,192611,"Tue, 08 Apr 2025 11:00:12 GMT",data/tmp/FCBWR162337_20250408.pdf
+2026-12-25T12:53:10+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/04/FCBWR162338_20250407.pdf,200,136475,"Mon, 07 Apr 2025 20:00:18 GMT",data/tmp/FCBWR162338_20250407.pdf
+2026-12-25T12:53:21+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/04/FCBWR162339_20250407.pdf,200,152684,"Mon, 07 Apr 2025 20:00:17 GMT",data/tmp/FCBWR162339_20250407.pdf
+2026-12-25T12:53:32+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/04/FCBWR162341_20250408.pdf,200,85123,"Tue, 08 Apr 2025 09:00:12 GMT",data/tmp/FCBWR162341_20250408.pdf
+2026-12-25T12:53:44+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160858_20250107.pdf,200,256263,"Tue, 07 Jan 2025 12:00:12 GMT",data/tmp/FCBWR160858_20250107.pdf
+2026-12-25T12:53:56+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160859_20250107.pdf,200,199613,"Tue, 07 Jan 2025 12:00:12 GMT",data/tmp/FCBWR160859_20250107.pdf
+2026-12-25T12:54:07+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160806_20250106.pdf,200,173340,"Mon, 06 Jan 2025 10:00:12 GMT",data/tmp/FCBWR160806_20250106.pdf
+2026-12-25T12:54:19+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160808_20250106.pdf,200,286357,"Mon, 06 Jan 2025 10:00:13 GMT",data/tmp/FCBWR160808_20250106.pdf
+2026-12-25T12:54:31+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160812_20250106.pdf,200,169355,"Mon, 06 Jan 2025 12:00:13 GMT",data/tmp/FCBWR160812_20250106.pdf
+2026-12-25T12:54:42+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160813_20250106.pdf,200,76542,"Mon, 06 Jan 2025 12:00:13 GMT",data/tmp/FCBWR160813_20250106.pdf
+2026-12-25T12:54:53+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160814_20250106.pdf,200,152485,"Mon, 06 Jan 2025 12:00:13 GMT",data/tmp/FCBWR160814_20250106.pdf
+2026-12-25T12:55:05+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160815_20250106.pdf,200,120181,"Mon, 06 Jan 2025 12:00:13 GMT",data/tmp/FCBWR160815_20250106.pdf
+2026-12-25T12:55:16+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160807_20250106.pdf,200,175058,"Mon, 06 Jan 2025 10:00:12 GMT",data/tmp/FCBWR160807_20250106.pdf
+2026-12-25T12:55:31+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160809_20250106.pdf,200,288820,"Mon, 06 Jan 2025 10:00:12 GMT",data/tmp/FCBWR160809_20250106.pdf
+2026-12-25T12:55:43+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160998_20250113.pdf,200,176426,"Mon, 13 Jan 2025 09:37:38 GMT",data/tmp/FCBWR160998_20250113.pdf
+2026-12-25T12:55:55+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160999_20250113.pdf,200,168250,"Mon, 13 Jan 2025 09:37:37 GMT",data/tmp/FCBWR160999_20250113.pdf
+2026-12-25T12:56:07+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR161028_20250114.pdf,200,336064,"Tue, 14 Jan 2025 08:00:12 GMT",data/tmp/FCBWR161028_20250114.pdf
+2026-12-25T12:56:19+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR161037_20250114.pdf,200,320554,"Tue, 14 Jan 2025 10:00:12 GMT",data/tmp/FCBWR161037_20250114.pdf
+2026-12-25T12:56:30+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR161038_20250114.pdf,200,189382,"Tue, 14 Jan 2025 12:00:11 GMT",data/tmp/FCBWR161038_20250114.pdf
+2026-12-25T12:56:41+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160923_20250109.pdf,200,140008,"Mon, 13 Jan 2025 09:37:37 GMT",data/tmp/FCBWR160923_20250109.pdf
+2026-12-25T12:56:53+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160938_20250109.pdf,200,105714,"Mon, 13 Jan 2025 09:37:44 GMT",data/tmp/FCBWR160938_20250109.pdf
+2026-12-25T12:57:04+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160940_20250109.pdf,200,228980,"Mon, 13 Jan 2025 09:37:44 GMT",data/tmp/FCBWR160940_20250109.pdf
+2026-12-25T12:57:15+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160942_20250109.pdf,200,100668,"Mon, 13 Jan 2025 09:37:47 GMT",data/tmp/FCBWR160942_20250109.pdf
+2026-12-25T12:57:26+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160947_20250109.pdf,200,57167,"Mon, 13 Jan 2025 09:37:44 GMT",data/tmp/FCBWR160947_20250109.pdf
+2026-12-25T12:57:38+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160949_20250109.pdf,200,104802,"Mon, 13 Jan 2025 09:37:48 GMT",data/tmp/FCBWR160949_20250109.pdf
+2026-12-25T12:57:49+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160950_20250109.pdf,200,80551,"Mon, 13 Jan 2025 09:37:45 GMT",data/tmp/FCBWR160950_20250109.pdf
+2026-12-25T12:58:01+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160952_20250109.pdf,200,155698,"Mon, 13 Jan 2025 09:37:43 GMT",data/tmp/FCBWR160952_20250109.pdf
+2026-12-25T12:58:12+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160954_20250109.pdf,200,228838,"Mon, 13 Jan 2025 09:37:45 GMT",data/tmp/FCBWR160954_20250109.pdf
+2026-12-25T12:58:24+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160956_20250109.pdf,200,156348,"Mon, 13 Jan 2025 09:37:48 GMT",data/tmp/FCBWR160956_20250109.pdf
+2026-12-25T12:58:35+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160957_20250109.pdf,200,125036,"Mon, 13 Jan 2025 09:37:48 GMT",data/tmp/FCBWR160957_20250109.pdf
+2026-12-25T12:58:46+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160958_20250109.pdf,200,84023,"Mon, 13 Jan 2025 09:37:46 GMT",data/tmp/FCBWR160958_20250109.pdf
+2026-12-25T12:58:58+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160964_20250109.pdf,200,124054,"Mon, 13 Jan 2025 09:37:45 GMT",data/tmp/FCBWR160964_20250109.pdf
+2026-12-25T12:59:10+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160966_20250109.pdf,200,272387,"Mon, 13 Jan 2025 09:37:42 GMT",data/tmp/FCBWR160966_20250109.pdf
+2026-12-25T12:59:21+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2025/01/FCBWR160939_20250109.pdf,200,108478,"Mon, 13 Jan 2025 09:37:43 GMT",data/tmp/FCBWR160939_20250109.pdf
+2026-12-25T12:59:32+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/10/FCBWR159460_20241008.pdf,200,89440,"Tue, 08 Oct 2024 09:00:13 GMT",data/tmp/FCBWR159460_20241008.pdf
+2026-12-25T12:59:44+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/10/FCBWR159462_20241008.pdf,200,168076,"Tue, 08 Oct 2024 11:00:13 GMT",data/tmp/FCBWR159462_20241008.pdf
+2026-12-25T12:59:56+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/10/FCBWR159458_20241008.pdf,200,201398,"Tue, 08 Oct 2024 09:00:12 GMT",data/tmp/FCBWR159458_20241008.pdf
+2026-12-25T13:00:07+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/10/FCBWR159459_20241008.pdf,200,166952,"Tue, 08 Oct 2024 09:00:13 GMT",data/tmp/FCBWR159459_20241008.pdf
+2026-12-25T13:00:19+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/10/FCBWR159444_20241007.pdf,200,318567,"Mon, 07 Oct 2024 11:00:13 GMT",data/tmp/FCBWR159444_20241007.pdf
+2026-12-25T13:00:31+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/10/FCBWR159445_20241007.pdf,200,292042,"Mon, 07 Oct 2024 11:00:12 GMT",data/tmp/FCBWR159445_20241007.pdf
+2026-12-25T13:00:42+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/10/FCBWR159500_20241010.pdf,200,106836,"Thu, 10 Oct 2024 09:00:13 GMT",data/tmp/FCBWR159500_20241010.pdf
+2026-12-25T13:00:54+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/10/FCBWR159504_20241010.pdf,200,231212,"Thu, 10 Oct 2024 07:00:13 GMT",data/tmp/FCBWR159504_20241010.pdf
+2026-12-25T13:01:05+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/10/FCBWR159501_20241010.pdf,200,109652,"Thu, 10 Oct 2024 09:00:14 GMT",data/tmp/FCBWR159501_20241010.pdf
+2026-12-25T13:01:16+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/07/FCBWR158013_20240709.pdf,200,82060,"Tue, 09 Jul 2024 09:00:12 GMT",data/tmp/FCBWR158013_20240709.pdf
+2026-12-25T13:01:28+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/07/FCBWR158017_20240709.pdf,200,252218,"Tue, 09 Jul 2024 07:00:12 GMT",data/tmp/FCBWR158017_20240709.pdf
+2026-12-25T13:01:40+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/07/FCBWR158019_20240709.pdf,200,104657,"Tue, 09 Jul 2024 09:00:13 GMT",data/tmp/FCBWR158019_20240709.pdf
+2026-12-25T13:01:51+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/07/FCBWR158025_20240709.pdf,200,59257,"Tue, 09 Jul 2024 11:00:12 GMT",data/tmp/FCBWR158025_20240709.pdf
+2026-12-25T13:02:03+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/07/FCBWR158001_20240709.pdf,200,216203,"Tue, 09 Jul 2024 07:00:12 GMT",data/tmp/FCBWR158001_20240709.pdf
+2026-12-25T13:02:14+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/07/FCBWR158002_20240709.pdf,200,210164,"Tue, 09 Jul 2024 07:00:12 GMT",data/tmp/FCBWR158002_20240709.pdf
+2026-12-25T13:02:25+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/07/FCBWR158014_20240709.pdf,200,73326,"Tue, 09 Jul 2024 09:00:12 GMT",data/tmp/FCBWR158014_20240709.pdf
+2026-12-25T13:02:38+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/07/FCBWR158018_20240709.pdf,200,249618,"Tue, 09 Jul 2024 07:00:12 GMT",data/tmp/FCBWR158018_20240709.pdf
+2026-12-25T13:02:49+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/07/FCBWR158020_20240709.pdf,200,107549,"Tue, 09 Jul 2024 09:00:12 GMT",data/tmp/FCBWR158020_20240709.pdf
+2026-12-25T13:03:00+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/04/FCBWR156191_20240409.pdf,200,105545,"Tue, 09 Apr 2024 09:00:12 GMT",data/tmp/FCBWR156191_20240409.pdf
+2026-12-25T13:03:12+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/04/FCBWR156192_20240409.pdf,200,163589,"Tue, 09 Apr 2024 07:00:12 GMT",data/tmp/FCBWR156192_20240409.pdf
+2026-12-25T13:03:23+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/04/FCBWR156193_20240409.pdf,200,89741,"Tue, 09 Apr 2024 09:00:14 GMT",data/tmp/FCBWR156193_20240409.pdf
+2026-12-25T13:03:34+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/04/FCBWR156219_20240409.pdf,200,107587,"Tue, 09 Apr 2024 09:00:13 GMT",data/tmp/FCBWR156219_20240409.pdf
+2026-12-25T13:03:45+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/04/FCBWR156194_20240409.pdf,200,89405,"Tue, 09 Apr 2024 09:00:12 GMT",data/tmp/FCBWR156194_20240409.pdf
+2026-12-25T13:03:57+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/04/FCBWR156220_20240409.pdf,200,110744,"Tue, 09 Apr 2024 09:00:13 GMT",data/tmp/FCBWR156220_20240409.pdf
+2026-12-25T13:04:09+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/01/FCBWR154506_20240110.pdf,200,315364,"Wed, 10 Jan 2024 08:00:14 GMT",data/tmp/FCBWR154506_20240110.pdf
+2026-12-25T13:04:20+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/01/FCBWR154444_20240109.pdf,200,208428,"Tue, 09 Jan 2024 07:00:12 GMT",data/tmp/FCBWR154444_20240109.pdf
+2026-12-25T13:04:32+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/01/FCBWR154421_20240109.pdf,200,195526,"Tue, 09 Jan 2024 07:00:13 GMT",data/tmp/FCBWR154421_20240109.pdf
+2026-12-25T13:04:43+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/01/FCBWR154422_20240109.pdf,200,206480,"Tue, 09 Jan 2024 07:00:13 GMT",data/tmp/FCBWR154422_20240109.pdf
+2026-12-25T13:04:55+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/01/FCBWR154443_20240109.pdf,200,284114,"Tue, 09 Jan 2024 07:00:12 GMT",data/tmp/FCBWR154443_20240109.pdf
+2026-12-25T13:05:06+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/01/FCBWR154521_20240111.pdf,200,90237,"Thu, 11 Jan 2024 12:00:14 GMT",data/tmp/FCBWR154521_20240111.pdf
+2026-12-25T13:05:17+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/01/FCBWR154522_20240111.pdf,200,89928,"Thu, 11 Jan 2024 12:00:13 GMT",data/tmp/FCBWR154522_20240111.pdf
+2026-12-25T13:05:28+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/10/FCBWR096084_20161011.pdf,200,44504,"Tue, 11 Oct 2016 03:00:11 GMT",data/tmp/FCBWR096084_20161011.pdf
+2026-12-25T13:05:40+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/10/FCBWR096097_20161011.pdf,200,211549,"Tue, 11 Oct 2016 07:00:12 GMT",data/tmp/FCBWR096097_20161011.pdf
+2026-12-25T13:05:52+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/10/FCBWR096098_20161011.pdf,200,155109,"Tue, 11 Oct 2016 07:00:12 GMT",data/tmp/FCBWR096098_20161011.pdf
+2026-12-25T13:06:04+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/10/FCBWR096099_20161011.pdf,200,336821,"Tue, 11 Oct 2016 07:00:11 GMT",data/tmp/FCBWR096099_20161011.pdf
+2026-12-25T13:06:15+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/10/FCBWR096102_20161011.pdf,200,197845,"Tue, 11 Oct 2016 11:00:11 GMT",data/tmp/FCBWR096102_20161011.pdf
+2026-12-25T13:06:27+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/10/FCBWR096100_20161011.pdf,200,279865,"Tue, 11 Oct 2016 07:00:12 GMT",data/tmp/FCBWR096100_20161011.pdf
+2026-12-25T13:06:40+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/10/FCBWR096101_20161011.pdf,200,332193,"Tue, 11 Oct 2016 11:00:11 GMT",data/tmp/FCBWR096101_20161011.pdf
+2026-12-25T13:06:51+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/10/FCBWR096103_20161011.pdf,200,185567,"Tue, 11 Oct 2016 11:00:11 GMT",data/tmp/FCBWR096103_20161011.pdf
+2026-12-25T13:07:03+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/10/FCBWR096104_20161011.pdf,200,181226,"Tue, 11 Oct 2016 11:00:11 GMT",data/tmp/FCBWR096104_20161011.pdf
+2026-12-25T13:07:14+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/10/FCBWR096059_20161010.pdf,200,145665,"Mon, 10 Oct 2016 09:00:11 GMT",data/tmp/FCBWR096059_20161010.pdf
+2026-12-25T13:07:26+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/10/FCBWR096061_20161010.pdf,200,84779,"Mon, 10 Oct 2016 09:00:12 GMT",data/tmp/FCBWR096061_20161010.pdf
+2026-12-25T13:07:36+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/10/FCBWR096062_20161010.pdf,200,26260,"Mon, 10 Oct 2016 09:00:11 GMT",data/tmp/FCBWR096062_20161010.pdf
+2026-12-25T13:07:48+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094181_20160711.pdf,200,162371,"Fri, 05 Aug 2016 13:29:23 GMT",data/tmp/FCBWR094181_20160711.pdf
+2026-12-25T13:07:59+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094203_20160711.pdf,200,47256,"Fri, 05 Aug 2016 13:27:30 GMT",data/tmp/FCBWR094203_20160711.pdf
+2026-12-25T13:08:11+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094207_20160711.pdf,200,143073,"Fri, 05 Aug 2016 13:31:11 GMT",data/tmp/FCBWR094207_20160711.pdf
+2026-12-25T13:08:22+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094208_20160711.pdf,200,62041,"Fri, 05 Aug 2016 13:31:33 GMT",data/tmp/FCBWR094208_20160711.pdf
+2026-12-25T13:08:34+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094209_20160711.pdf,200,260847,"Fri, 05 Aug 2016 13:27:22 GMT",data/tmp/FCBWR094209_20160711.pdf
+2026-12-25T13:08:46+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094214_20160711.pdf,200,281743,"Fri, 05 Aug 2016 13:30:05 GMT",data/tmp/FCBWR094214_20160711.pdf
+2026-12-25T13:08:57+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094217_20160711.pdf,200,112082,"Fri, 05 Aug 2016 13:30:44 GMT",data/tmp/FCBWR094217_20160711.pdf
+2026-12-25T13:09:09+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094219_20160711.pdf,200,305568,"Fri, 05 Aug 2016 13:28:21 GMT",data/tmp/FCBWR094219_20160711.pdf
+2026-12-25T13:09:20+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094221_20160711.pdf,200,77336,"Fri, 05 Aug 2016 13:28:32 GMT",data/tmp/FCBWR094221_20160711.pdf
+2026-12-25T13:09:32+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094223_20160711.pdf,200,216249,"Fri, 05 Aug 2016 13:27:49 GMT",data/tmp/FCBWR094223_20160711.pdf
+2026-12-25T13:09:44+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094224_20160711.pdf,200,286887,"Fri, 05 Aug 2016 13:31:21 GMT",data/tmp/FCBWR094224_20160711.pdf
+2026-12-25T13:09:55+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094225_20160711.pdf,200,149422,"Fri, 05 Aug 2016 13:31:30 GMT",data/tmp/FCBWR094225_20160711.pdf
+2026-12-25T13:10:06+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094227_20160711.pdf,200,6441,"Fri, 05 Aug 2016 13:28:47 GMT",data/tmp/FCBWR094227_20160711.pdf
+2026-12-25T13:10:18+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094230_20160711.pdf,200,335793,"Fri, 05 Aug 2016 13:27:21 GMT",data/tmp/FCBWR094230_20160711.pdf
+2026-12-25T13:10:29+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094233_20160711.pdf,200,65557,"Fri, 05 Aug 2016 13:29:06 GMT",data/tmp/FCBWR094233_20160711.pdf
+2026-12-25T13:10:40+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094234_20160711.pdf,200,97558,"Fri, 05 Aug 2016 13:29:50 GMT",data/tmp/FCBWR094234_20160711.pdf
+2026-12-25T13:10:51+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094235_20160711.pdf,200,45986,"Fri, 05 Aug 2016 13:31:16 GMT",data/tmp/FCBWR094235_20160711.pdf
+2026-12-25T13:11:02+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094182_20160711.pdf,200,202458,"Fri, 05 Aug 2016 13:28:31 GMT",data/tmp/FCBWR094182_20160711.pdf
+2026-12-25T13:11:13+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094204_20160711.pdf,200,47330,"Fri, 05 Aug 2016 13:27:19 GMT",data/tmp/FCBWR094204_20160711.pdf
+2026-12-25T13:11:25+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094210_20160711.pdf,200,279586,"Fri, 05 Aug 2016 13:29:38 GMT",data/tmp/FCBWR094210_20160711.pdf
+2026-12-25T13:11:37+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094211_20160711.pdf,200,233142,"Fri, 05 Aug 2016 13:31:08 GMT",data/tmp/FCBWR094211_20160711.pdf
+2026-12-25T13:11:48+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094218_20160711.pdf,200,111348,"Fri, 05 Aug 2016 13:30:30 GMT",data/tmp/FCBWR094218_20160711.pdf
+2026-12-25T13:11:59+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094222_20160711.pdf,200,77070,"Fri, 05 Aug 2016 13:31:46 GMT",data/tmp/FCBWR094222_20160711.pdf
+2026-12-25T13:12:10+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094236_20160711.pdf,200,42880,"Fri, 05 Aug 2016 13:29:18 GMT",data/tmp/FCBWR094236_20160711.pdf
+2026-12-25T13:12:21+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094237_20160711.pdf,200,45916,"Fri, 05 Aug 2016 13:30:04 GMT",data/tmp/FCBWR094237_20160711.pdf
+2026-12-25T13:12:32+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094238_20160711.pdf,200,45168,"Fri, 05 Aug 2016 13:30:55 GMT",data/tmp/FCBWR094238_20160711.pdf
+2026-12-25T13:12:44+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094231_20160712.pdf,200,261389,"Fri, 05 Aug 2016 13:30:51 GMT",data/tmp/FCBWR094231_20160712.pdf
+2026-12-25T13:12:55+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094244_20160712.pdf,200,30263,"Fri, 05 Aug 2016 13:28:25 GMT",data/tmp/FCBWR094244_20160712.pdf
+2026-12-25T13:13:07+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094247_20160712.pdf,200,127839,"Fri, 05 Aug 2016 13:28:47 GMT",data/tmp/FCBWR094247_20160712.pdf
+2026-12-25T13:13:18+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094249_20160712.pdf,200,74135,"Fri, 05 Aug 2016 13:30:07 GMT",data/tmp/FCBWR094249_20160712.pdf
+2026-12-25T13:13:30+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094253_20160712.pdf,200,213739,"Fri, 05 Aug 2016 13:29:50 GMT",data/tmp/FCBWR094253_20160712.pdf
+2026-12-25T13:13:42+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094257_20160712.pdf,200,168831,"Fri, 05 Aug 2016 13:30:33 GMT",data/tmp/FCBWR094257_20160712.pdf
+2026-12-25T13:13:53+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094261_20160712.pdf,200,72302,"Fri, 05 Aug 2016 13:31:28 GMT",data/tmp/FCBWR094261_20160712.pdf
+2026-12-25T13:14:05+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094269_20160712.pdf,200,244017,"Fri, 05 Aug 2016 13:30:51 GMT",data/tmp/FCBWR094269_20160712.pdf
+2026-12-25T13:14:17+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094271_20160712.pdf,200,328210,"Fri, 05 Aug 2016 13:29:45 GMT",data/tmp/FCBWR094271_20160712.pdf
+2026-12-25T13:14:28+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094273_20160712.pdf,200,135034,"Fri, 05 Aug 2016 13:30:30 GMT",data/tmp/FCBWR094273_20160712.pdf
+2026-12-25T13:14:40+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094275_20160712.pdf,200,225229,"Fri, 05 Aug 2016 13:28:43 GMT",data/tmp/FCBWR094275_20160712.pdf
+2026-12-25T13:14:52+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094281_20160712.pdf,200,320868,"Fri, 05 Aug 2016 13:30:13 GMT",data/tmp/FCBWR094281_20160712.pdf
+2026-12-25T13:15:04+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094283_20160712.pdf,200,199221,"Fri, 05 Aug 2016 13:29:40 GMT",data/tmp/FCBWR094283_20160712.pdf
+2026-12-25T13:15:17+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094285_20160712.pdf,200,316177,"Fri, 05 Aug 2016 13:29:36 GMT",data/tmp/FCBWR094285_20160712.pdf
+2026-12-25T13:15:29+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094288_20160712.pdf,200,163587,"Fri, 05 Aug 2016 13:30:41 GMT",data/tmp/FCBWR094288_20160712.pdf
+2026-12-25T13:15:42+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094291_20160712.pdf,200,248807,"Fri, 05 Aug 2016 13:31:12 GMT",data/tmp/FCBWR094291_20160712.pdf
+2026-12-25T13:15:54+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094292_20160712.pdf,200,196226,"Fri, 05 Aug 2016 13:30:05 GMT",data/tmp/FCBWR094292_20160712.pdf
+2026-12-25T13:16:06+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094250_20160712.pdf,200,68917,"Fri, 05 Aug 2016 13:27:36 GMT",data/tmp/FCBWR094250_20160712.pdf
+2026-12-25T13:16:19+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094254_20160712.pdf,200,218926,"Fri, 05 Aug 2016 13:28:24 GMT",data/tmp/FCBWR094254_20160712.pdf
+2026-12-25T13:16:31+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094259_20160712.pdf,200,174708,"Fri, 05 Aug 2016 13:29:26 GMT",data/tmp/FCBWR094259_20160712.pdf
+2026-12-25T13:16:43+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2016/07/FCBWR094260_20160712.pdf,200,159580,"Fri, 05 Aug 2016 13:31:08 GMT",data/tmp/FCBWR094260_20160712.pdf

@@ -4,5 +4,11 @@
  "A1_company_rate_method": "The main formula with the same three parts, but with currency handled the company's way: earlier year-to-date figures are put on one constant rate, the quarter is forecast there, and the year to date is turned back at this year's average ECB rate since January. Written in score_rate.py.",
  "rivals_same_way": "year ago x latest growth, and year ago x growth in all vehicles, are also computed on the constant-rate figures, so that the better currency handling is not credited to the counts",
  "verdict": "still follows the frozen main formula and score.py, which stay unchanged. A1 is information for a live forecast.",
- "figures_seen_in_that_release": "Shuttle revenue Q4 2025 EUR 155m; Q4 2024 as published EUR 162m; years 2025 738m and 2024 727m. A search summary run after the freeze also showed Q3 2016 (178.6m, up 12%)."
+ "figures_seen_in_that_release": "Shuttle revenue Q4 2025 EUR 155m; Q4 2024 as published EUR 162m; years 2025 738m and 2024 727m. A search summary run after the freeze also showed Q3 2016 (178.6m, up 12%).",
+ "A2_first_counted_quarter": {
+  "written": "25 December 2026, before any score",
+  "what_was_learned": "Regular monthly notices with counts since January began in August 2016 (for July 2016); December 2015 was a one-off without a yearly count. No notice exists for the quarters ended March and June 2016.",
+  "change": "The first counted quarter is Q3 2016, so 25 quarters at most (14 in 2016 to 2019, 11 from 2024). Counts for 2015 and for January to June 2016 come from the revenue releases, all printed before October 2016, and serve as inputs only. The check 'without 2016' leaves out Q3 and Q4 2016.",
+  "also": "2020 to 2023 is information only, so its files are looked for last."
+ }
 }
