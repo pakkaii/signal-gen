@@ -1,0 +1,12 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-25T19:09:58+00:00,www.constellium.com,GET,https://www.constellium.com/robots.txt,200,140,"Fri, 25 Dec 2026 09:37:46 GMT",
+2026-12-25T19:09:58+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001563411.json,200,82188,,data/sub.json
+2026-12-25T19:10:09+00:00,www.constellium.com,GET,https://www.constellium.com/sitemap/sitemap-0.xml,404,3000,"Fri, 25 Dec 2026 09:37:46 GMT",
+2026-12-25T19:10:20+00:00,www.constellium.com,GET,https://www.constellium.com/,200,113181,"Fri, 25 Dec 2026 09:37:46 GMT",data/home.html
+2026-12-25T19:10:30+00:00,www.constellium.com,GET,https://www.constellium.com/sitemap-index.xml,200,190,"Fri, 25 Dec 2026 09:37:46 GMT",
+2026-12-25T19:10:42+00:00,www.constellium.com,GET,https://www.constellium.com/legal-notice,200,108528,"Fri, 25 Dec 2026 09:37:46 GMT",data/legal.html
+2026-12-25T19:10:53+00:00,www.constellium.com,GET,https://www.constellium.com/sitemap-0.xml,200,130288,"Fri, 25 Dec 2026 09:37:46 GMT",data/sitemap.xml
+2026-12-25T19:12:32+00:00,www.constellium.com,GET,https://www.constellium.com/news/voluntarily-transition-to-reporting-in-us-dollars-under-us-gaap,200,134816,"Fri, 25 Dec 2026 09:37:46 GMT",data/masked/gaap.html
+2026-12-25T19:12:43+00:00,www.constellium.com,GET,https://www.constellium.com/news/constellium-launches-notes-offering,200,130130,"Fri, 25 Dec 2026 09:37:46 GMT",data/masked/launch2017.html
+2026-12-25T19:12:54+00:00,www.constellium.com,GET,https://www.constellium.com/news/constellium-launches-ordinary-shares-and-notes-offerings,200,133767,"Fri, 25 Dec 2026 09:37:46 GMT",data/masked/launch2017b.html
+2026-12-25T19:13:06+00:00,www.constellium.com,GET,https://www.constellium.com/news/constellium-launches-proposed-senior-notes-offering-2024,200,131806,"Fri, 25 Dec 2026 09:37:46 GMT",data/masked/launch2024.html

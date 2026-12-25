@@ -1,0 +1,51 @@
+{
+ "frozen_on": "2026-12-26, before any page or report of a quarter from 2015 on was opened for its figures",
+ "figure": "Constellium's quarterly 'metal price lag' line, in millions of the currency the company reported in (euros up to the results for July to September 2024, US dollars from the results for October to December 2024). Sign: plus = the lag raised profit. In the company's table that leads from net income to Adjusted EBITDA the sign is the other way round (a gain is taken out), so it is flipped here.",
+ "definition_in_print": "Annual report for 2014, pages 74 and 75 of Quartr document 1795459: average value of product recorded in inventory (close to the spot price) less average value transferred out of inventory (weighted average metal cost in cost of sales), times the quantity sold in the period. Stock is carried at weighted average cost.",
+ "first_quarter_printed": "January to March 2013 (quarterly table, page 76 of the same document; it covers 2013 and 2014)",
+ "main_formula": {
+  "words": "For each month of the quarter: tonnes sold x (this month's metal price - weighted average cost of the stock). The stock cost is rolled forward month by month from January 2010: new cost = (n x old cost + this month's price) / (n + 1), where n = months of stock. Summed over the three months. Nothing is fitted.",
+  "tonnes": "shipments of the last reported quarter / 3, each month",
+  "months_of_stock": "inventories at the end of the last reported quarter / (cost of sales of that quarter / 3); the latest n is used for the whole roll. If the balance sheet of that quarter is not in a document we can open, the latest one that is (year-end stock over the year's monthly cost of sales).",
+  "two_metal_pots": "US pot: share u of the tonnes, priced in dollars at world price x (1 + US duty on aluminium). Rest: share 1 - u, priced in euros at world price / euro rate. Both turned into the reporting currency at each month's average ECB rate.",
+  "u": "share of revenue from customers in the United States in the latest annual report in print on the forecast day",
+  "duty": "general Section 232 rate paid by countries without an exemption, weighted by days in the month: 0 before 23 March 2018, 10% from then, 25% from 12 March 2025, 50% from 4 June 2025, nothing later found (searched 26 December 2026). Reason: the last tonne imported sets the US price, and that tonne pays the general rate. The start day is used, not the announcement day.",
+  "world_price": "World Bank monthly aluminium price (London Metal Exchange), dollars per tonne",
+  "left_out": "European and US delivery premiums other than the duty: no permitted timely source. This hurts where premiums moved by themselves (2014-2015, 2021-2022)."
+ },
+ "why_this_form": "It copies the company's own definition line by line. Same-month price because the text says stock is booked near the spot price.",
+ "side_versions_never_decide": {
+  "S1": "main without the US duty",
+  "S2": "main with every price one month older (metal is often billed at last month's average)",
+  "S3": "main x one number k, least squares through zero on all earlier quarters with a reported value and a main forecast (from 2013, at least 8)"
+ },
+ "simple_forecasts": {
+  "zero": "no lag",
+  "last_quarter": "the last reported lag",
+  "year_ago": "the lag of the same quarter a year ago",
+  "last_plus_change": "last quarter + (last quarter - the quarter before)",
+  "average_of_last_four": "average of the last four reported lags (named before the freeze at the suggestion of the main session)",
+  "price_change_slope": "b x last reported tonnes x (average world price this quarter - average last quarter), in the reporting currency, b by least squares through zero on all earlier quarters (at least 6). No stock days, no duty. This is the obvious version named in the task.",
+  "company_number": "any number the company gave for the lag of a quarter before the forecast day"
+ },
+ "hardest": "The simple forecast with the smallest average miss in money on the counted quarters outside 2020 to 2023. A company number exists for few quarters if any: then it is put in place of the hardest rival for those quarters and both counts are shown; the lower verdict stands.",
+ "information_only": "price_change_slope with the US duty in the price (shows what stock days bring once the duty is known); plain unfitted tonnes x price change; right signs; right direction against last quarter.",
+ "money_and_share": "Misses in millions of the reporting currency. Also each miss divided by the average absolute size of the reported line over the counted quarters of the same currency era. If the two views give different verdicts, the lower one stands.",
+ "currency_change": "For a dollar quarter, earlier euro first prints are turned into dollars at the ECB average rate of their own quarter. Recast dollar figures printed with later results are not used for the score.",
+ "accounting_change": "US rules (US GAAP) replaced international rules with the results for October to December 2024. Both carry stock at weighted average cost as far as we know; to be checked after the freeze. The line is used as first printed.",
+ "counted": "Quarters from October to December 2016 on, because the company's site holds results releases from that one on, so the first print can be read. Quarters from January 2015 to September 2016 come from annual reports or later comparisons (not first prints): scored and shown apart, with a combined count, but they do not decide. 2020 to 2023 is scored and shown apart. A quarter without a first print or without last quarter's tonnes is not counted.",
+ "forecast_day": "7 days after the quarter ends (the World Bank file comes out in the first days of the month, by its timetable; ECB rates are daily)",
+ "verdict_bar": "TEST_BRIEF_R4: at least 12 counted quarters outside 2020 to 2023, at least 70% won, at least 5 of the last 8 won, smaller average miss = worth building. Average miss at least 10% smaller and at least half won = build with caution. Otherwise skip.",
+ "seen_before_freeze": {
+  "2013Q1-2014Q4": "all eight values, in the document that holds the definition (not scored; used only to start b and k)",
+  "2026Q3": "-4 million dollars (task text)",
+  "2025Q3": "+39 million dollars (task text)",
+  "nine months 2026": "+222 million dollars (task text), so January to June 2026 = +226",
+  "nine months 2025": "+59 million dollars (task text), so January to June 2025 = +20",
+  "rule": "the score is also given without 2025Q1-Q3 and 2026Q1-Q3"
+ },
+ "also_known": "From memory, not from data: aluminium and the US premium rose in 2018 and in 2025, when the duties came. The duty term was chosen on the logic above, but with that knowledge.",
+ "early_announcement_check": "Titles of all 794 pages of the company's site: one early results notice, for October to December 2020 (in 2020 to 2023, not counted). Filing list at data.sec.gov read for dates. A search for company statements about the coming lag follows after the freeze.",
+ "kaiser": "A second test only if Kaiser Aluminum prints such a line by quarter for at least 12 quarters outside 2020 to 2023. It would get its own freeze.",
+ "versions_tried": "main + 3 side versions"
+}
