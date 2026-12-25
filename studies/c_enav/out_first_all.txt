@@ -1,0 +1,252 @@
+counted: 23 ['2017Q1', '2017Q2', '2017Q3', '2017Q4', '2018Q1', '2018Q2', '2018Q3', '2018Q4', '2019Q1', '2019Q2', '2019Q3', '2019Q4', '2024Q1', '2024Q2', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q3', '2025Q4', '2026Q1', '2026Q2', '2026Q3'] 
+hardest simple forecast on them: price_x_last_traffic 
+[ratio line kept on our computer: see results.md, Sources and terms]
+
+quarter  reported           MAIN             S1             S2             S3   last_quarter       year_ago year_ago_x_gro  avg_two_years     price_only price_x_last_t   price_x_plan price_x_guidan price_x_guidan price_x_compan   lead(days)
+2017Q1     111.5         -1.75%         -1.33%         -1.30%         -1.86%        +13.75%         -0.28%         +1.83%         -2.42%         -0.38%         +0.07%        +10.49%         +2.41%         +2.41%                15
+2017Q2     164.3         -0.52%         -1.57%         -0.24%         -0.78%        -32.14%         -6.07%         -5.80%         -6.26%         -6.16%         -7.06%         +4.07%         -3.53%         -2.70%                15
+2017Q3     202.7         -0.49%         -1.32%         +0.26%         -1.27%        -18.95%         -5.80%         +0.28%         -8.06%         -5.90%         -1.29%         +4.37%         -3.26%         -2.98%                19
+2017Q4     136.8         +0.77%         -1.99%         -0.68%         +1.37%        +48.16%         -7.30%         -1.59%         -8.26%         -7.40%         -2.89%         +2.70%         -4.80%         -6.95%                46
+2018Q1     120.5         -0.28%         -0.53%         +1.49%         -0.44%        +13.50%         -7.51%         -0.22%         -7.63%         -7.53%         -2.13%         +2.35%         -3.55%         -3.55%         -0.50% 19
+2018Q2     180.8         -0.46%         -0.47%         +0.06%         -1.24%        -33.32%         -9.12%         -1.74%        -11.87%         -9.14%         -2.26%         +0.56%         -5.23%         -5.89%                8
+2018Q3     223.4         -0.42%         -0.40%         +0.07%         +0.34%        -19.08%         -9.26%         -0.16%        -11.90%         -9.29%         -0.63%         +0.40%         -1.39%         -1.43%                19
+2018Q4     150.7         +0.74%         -0.42%         -0.03%         +0.14%        +48.27%         -9.20%         +0.07%        -12.51%         -9.22%         -0.32%         +0.47%         -1.32%         -2.87%                45
+2019Q1     124.1         +1.85%         +1.71%         +2.14%         +2.86%        +21.44%         -2.85%         +6.99%         -6.50%         -5.30%         +3.87%         -0.65%                                              20
+2019Q2     186.1         -0.46%         +1.71%         +0.00%         -1.68%        -33.31%         -2.84%         +0.01%         -7.27%         -5.29%         +1.72%         -0.64%                                              12
+2019Q3     230.9         -0.43%         +1.70%         -0.01%         +0.25%        -19.43%         -3.26%         -0.43%         -7.74%         -5.70%         +1.27%         -1.07%         +1.28%         +1.28%                19
+2019Q4     148.3         +0.66%         +1.62%         -0.08%         -0.11%        +55.70%         +1.59%         +5.01%         -3.08%         -0.97%         +6.80%         +3.89%         +6.36%         +5.71%                47
+2020Q1      94.3         -2.06%         -2.29%         -3.85%        +22.69%        +57.33%        +31.62%        +29.56%        +29.74%        +11.46%        +14.38%        +15.58%                                              19
+2020Q2      15.8         +9.72%         +7.70%        +10.22%         -2.85%       +498.43%      +1081.11%       +797.36%      +1064.36%       +900.22%       +776.81%       +937.20%                                              66
+2020Q3      76.6         -8.31%         -0.83%         -7.92%         -9.42%        -79.44%       +201.43%        -74.48%       +196.52%       +155.26%        -72.51%       +164.70%                                              18
+2020Q4      46.5         +1.70%         +0.19%         +1.03%         +4.10%        +64.75%       +218.95%         +5.81%       +221.50%       +170.10%         +4.93%       +180.09%                                              86
+2021Q1      30.1         +1.57%         +3.90%         +3.71%        -18.03%        +54.64%       +213.49%         -1.71%       +263.06%       +197.63%        +10.40%       +694.99%                                              18
+2021Q2      56.1         -2.01%         -7.20%        -10.69%         -6.60%        -46.37%        -71.90%        -91.04%        +79.98%        -73.32%        -90.69%        -28.75%                                              9
+2021Q3     135.0         -2.53%         -1.34%         +6.31%         -2.33%        -58.47%        -43.25%       +101.98%        +13.90%        -46.12%        +87.44%        +43.91%                                              17
+2021Q4     102.9         +0.59%         -2.42%         -1.09%         -3.06%        +31.21%        -54.80%        -20.36%         -5.33%        -57.09%        -21.43%        +14.61%                                              86
+2022Q1     100.5         +0.69%         -3.26%         -0.86%         -4.82%         +2.43%        -70.06%        -33.76%        -38.11%        -63.98%        -18.08%        -47.01%                                              17
+2022Q2     174.3         -0.64%         -1.91%         +1.40%        +18.74%        -42.37%        -67.84%         +7.44%        -79.40%        -61.30%         +3.94%        -43.07%                                              9
+2022Q3     225.7         -0.57%         +0.07%         +2.01%         +0.43%        -22.75%        -40.17%        +86.00%        -53.11%        -28.01%        +82.45%         +5.90%                                              21
+2022Q4     147.7         +0.52%         +0.00%         -0.06%         +2.38%        +52.73%        -30.36%        +16.40%        -49.44%        -16.21%        +16.48%        +23.26%                                              49
+2023Q1     123.5         -0.66%         -1.34%         -1.34%         +3.17%        +19.62%        -18.67%        +16.79%        -47.16%        -22.06%         -6.98%        -14.76%                                              16
+2023Q2     184.9         -0.04%         -0.75%         +0.60%         +0.36%        -33.19%         -5.71%        +15.94%        -37.69%         -9.63%        +14.38%         -1.18%                                              9
+2023Q3     228.5         -0.53%         -0.71%         +0.04%         -1.05%        -19.10%         -1.25%         +4.73%        -21.09%         -5.36%         +3.94%         +3.49%                                              20
+2023Q4     158.1         +0.80%         -0.44%         +0.27%         +1.43%        +44.57%         -6.53%         -5.34%        -20.72%        -10.42%         -6.01%         -2.03%                                              56
+2024Q1     127.9         -0.23%         -0.00%         +0.44%         +0.11%        +23.61%         -3.41%         +3.33%        -12.43%         -8.10%         +2.14%         -2.39%         -1.94%         -1.94%         +1.64% 19
+2024Q2     198.3         -0.38%         -0.34%         -0.34%         +0.01%        -35.52%         -6.78%         -3.48%         -9.44%        -11.30%         -3.49%         -5.79%         -5.36%         -5.77%         -0.75% 11
+2024Q3     241.0         -0.35%         -0.16%         +0.18%         -0.38%        -17.70%         -5.16%         +1.73%         -5.76%         -9.77%         +1.38%         -4.16%         -3.72%         -6.78%         -2.64% 20
+2024Q4     165.1         +0.64%         -0.32%         -0.16%         +0.70%        +45.95%         -4.26%         +0.95%         -7.39%         -8.91%         +0.79%         -3.25%         +0.93%         +0.88%         +0.02% 66
+2025Q1     149.7         +0.09%         +0.00%         +0.32%         +0.01%        +10.29%        -14.58%        -10.78%        -16.04%         -6.92%         +1.86%         -1.18%         -1.15%         -1.15%         -0.08% 19
+2025Q2     231.8         -0.38%         +0.00%         +0.00%         -1.10%        -35.42%        -14.45%         +0.15%        -17.35%         -6.78%         +0.15%         -1.03%         -1.00%         -1.24%         -0.16% 6
+2025Q3     273.3         -0.42%         -0.06%         -0.07%         -0.69%        -15.20%        -11.85%         +3.04%        -14.13%         -3.94%         +3.04%         +1.98%         +2.78%         +2.52%                18
+2025Q4     191.2         +0.27%         -0.43%         -0.36%         -0.39%        +43.00%        -13.63%         -2.02%        -15.47%         -5.88%         -2.08%         -0.08%         -0.05%         +0.80%                57
+2026Q1     159.8         +0.49%         -0.04%         +0.39%         -0.46%        +19.59%         -6.35%         +8.43%        -13.18%         -8.01%         -2.68%         -4.19%         -5.25%         -5.25%         -1.02% 17
+2026Q2     238.9         -0.52%         -0.18%         -0.14%         +0.52%        -33.10%         -2.98%         +3.59%         -9.99%         -4.70%         +3.56%         -0.75%         -0.80%         -1.74%         -1.85% 9
+2026Q3     291.8         -0.49%         -0.25%         -0.07%         -0.20%        -18.13%         -6.33%         -3.45%        -11.88%         -8.00%         -3.62%         -4.17%         -2.57%         -2.87%         -1.83% 18
+middle lead, days: 19  new quarters: 19.0  shortest: 6
+
+== ALL COUNTED: 23 quarters, 2017Q1 to 2026Q3
+  MAIN                             n=23  average miss  0.57%   MAIN on the same quarters  0.57%, wins 0 of 23
+  S1                               n=23  average miss  0.72%   MAIN on the same quarters  0.57%, wins 9 of 23
+  S2                               n=23  average miss  0.38%   MAIN on the same quarters  0.57%, wins 5 of 23
+  S3                               n=23  average miss  0.74%   MAIN on the same quarters  0.57%, wins 14 of 23
+  last_quarter                     n=23  average miss 28.46%   MAIN on the same quarters  0.57%, wins 23 of 23
+  year_ago                         n=23  average miss  6.73%   MAIN on the same quarters  0.57%, wins 22 of 23
+  year_ago_x_growth                n=23  average miss  2.83%   MAIN on the same quarters  0.57%, wins 17 of 23
+  avg_two_years                    n=23  average miss  9.85%   MAIN on the same quarters  0.57%, wins 23 of 23
+  price_only                       n=23  average miss  6.72%   MAIN on the same quarters  0.57%, wins 22 of 23
+  price_x_last_traffic             n=23  average miss  2.40%   MAIN on the same quarters  0.57%, wins 20 of 23
+  price_x_plan                     n=23  average miss  2.64%   MAIN on the same quarters  0.57%, wins 19 of 23
+  price_x_guidance                 n=21  average miss  2.79%   MAIN on the same quarters  0.51%, wins 20 of 21
+  price_x_guidance_rest            n=21  average miss  3.18%   MAIN on the same quarters  0.51%, wins 21 of 21
+  price_x_company_early_traffic    n=10  average miss  1.05%   MAIN on the same quarters  0.38%, wins 7 of 10
+  MAIN against price_x_last_traffic: won 20 of 23, 0.57% v 2.40%
+  S1 against price_x_last_traffic: won 19 of 23, 0.72% v 2.40%
+  S2 against price_x_last_traffic: won 22 of 23, 0.38% v 2.40%
+  S3 against price_x_last_traffic: won 21 of 23, 0.74% v 2.40%
+  company numbers put in (the closer one): MAIN won 19 of 23, 0.57% v 1.98%
+
+== new quarters alone: 12 quarters, 2017Q1 to 2019Q4
+  MAIN                             n=12  average miss  0.74%   MAIN on the same quarters  0.74%, wins 0 of 12
+  S1                               n=12  average miss  1.23%   MAIN on the same quarters  0.74%, wins 8 of 12
+  S2                               n=12  average miss  0.53%   MAIN on the same quarters  0.74%, wins 2 of 12
+  S3                               n=12  average miss  1.03%   MAIN on the same quarters  0.74%, wins 8 of 12
+  last_quarter                     n=12  average miss 29.75%   MAIN on the same quarters  0.74%, wins 12 of 12
+  year_ago                         n=12  average miss  5.42%   MAIN on the same quarters  0.74%, wins 11 of 12
+  year_ago_x_growth                n=12  average miss  2.01%   MAIN on the same quarters  0.74%, wins 7 of 12
+  avg_two_years                    n=12  average miss  7.79%   MAIN on the same quarters  0.74%, wins 12 of 12
+  price_only                       n=12  average miss  6.02%   MAIN on the same quarters  0.74%, wins 11 of 12
+  price_x_last_traffic             n=12  average miss  2.53%   MAIN on the same quarters  0.74%, wins 10 of 12
+  price_x_plan                     n=12  average miss  2.64%   MAIN on the same quarters  0.74%, wins 9 of 12
+  price_x_guidance                 n=10  average miss  3.31%   MAIN on the same quarters  0.65%, wins 10 of 10
+  price_x_guidance_rest            n=10  average miss  3.58%   MAIN on the same quarters  0.65%, wins 10 of 10
+  price_x_company_early_traffic    n= 1  average miss  0.50%   MAIN on the same quarters  0.28%, wins 1 of 1
+  MAIN against price_x_last_traffic: won 10 of 12, 0.74% v 2.53%
+  S1 against price_x_last_traffic: won 8 of 12, 1.23% v 2.53%
+  S2 against price_x_last_traffic: won 11 of 12, 0.53% v 2.53%
+  S3 against price_x_last_traffic: won 11 of 12, 1.03% v 2.53%
+  company numbers put in (the closer one): MAIN won 12 of 12, 0.74% v 2.83%
+
+== the old quarters: 11 quarters, 2024Q1 to 2026Q3
+  MAIN                             n=11  average miss  0.39%   MAIN on the same quarters  0.39%, wins 0 of 11
+  S1                               n=11  average miss  0.16%   MAIN on the same quarters  0.39%, wins 1 of 11
+  S2                               n=11  average miss  0.22%   MAIN on the same quarters  0.39%, wins 3 of 11
+  S3                               n=11  average miss  0.42%   MAIN on the same quarters  0.39%, wins 6 of 11
+  last_quarter                     n=11  average miss 27.04%   MAIN on the same quarters  0.39%, wins 11 of 11
+  year_ago                         n=11  average miss  8.16%   MAIN on the same quarters  0.39%, wins 11 of 11
+  year_ago_x_growth                n=11  average miss  3.72%   MAIN on the same quarters  0.39%, wins 10 of 11
+  avg_two_years                    n=11  average miss 12.10%   MAIN on the same quarters  0.39%, wins 11 of 11
+  price_only                       n=11  average miss  7.48%   MAIN on the same quarters  0.39%, wins 11 of 11
+  price_x_last_traffic             n=11  average miss  2.25%   MAIN on the same quarters  0.39%, wins 10 of 11
+  price_x_plan                     n=11  average miss  2.63%   MAIN on the same quarters  0.39%, wins 10 of 11
+  price_x_guidance                 n=11  average miss  2.32%   MAIN on the same quarters  0.39%, wins 10 of 11
+  price_x_guidance_rest            n=11  average miss  2.81%   MAIN on the same quarters  0.39%, wins 11 of 11
+  price_x_company_early_traffic    n= 9  average miss  1.11%   MAIN on the same quarters  0.40%, wins 6 of 9
+  MAIN against price_x_last_traffic: won 10 of 11, 0.39% v 2.25%
+  S1 against price_x_last_traffic: won 11 of 11, 0.16% v 2.25%
+  S2 against price_x_last_traffic: won 11 of 11, 0.22% v 2.25%
+  S3 against price_x_last_traffic: won 10 of 11, 0.42% v 2.25%
+  company numbers put in (the closer one): MAIN won 7 of 11, 0.39% v 1.05%
+
+== last 8: 8 quarters, 2024Q4 to 2026Q3
+  MAIN                             n= 8  average miss  0.41%   MAIN on the same quarters  0.41%, wins 0 of 8
+  S1                               n= 8  average miss  0.16%   MAIN on the same quarters  0.41%, wins 1 of 8
+  S2                               n= 8  average miss  0.19%   MAIN on the same quarters  0.41%, wins 2 of 8
+  S3                               n= 8  average miss  0.51%   MAIN on the same quarters  0.41%, wins 5 of 8
+  last_quarter                     n= 8  average miss 27.58%   MAIN on the same quarters  0.41%, wins 8 of 8
+  year_ago                         n= 8  average miss  9.31%   MAIN on the same quarters  0.41%, wins 8 of 8
+  year_ago_x_growth                n= 8  average miss  4.05%   MAIN on the same quarters  0.41%, wins 7 of 8
+  avg_two_years                    n= 8  average miss 13.18%   MAIN on the same quarters  0.41%, wins 8 of 8
+  price_only                       n= 8  average miss  6.64%   MAIN on the same quarters  0.41%, wins 8 of 8
+  price_x_last_traffic             n= 8  average miss  2.22%   MAIN on the same quarters  0.41%, wins 7 of 8
+  price_x_plan                     n= 8  average miss  2.08%   MAIN on the same quarters  0.41%, wins 7 of 8
+  price_x_guidance                 n= 8  average miss  1.81%   MAIN on the same quarters  0.41%, wins 7 of 8
+  price_x_guidance_rest            n= 8  average miss  2.06%   MAIN on the same quarters  0.41%, wins 8 of 8
+  price_x_company_early_traffic    n= 6  average miss  0.82%   MAIN on the same quarters  0.43%, wins 3 of 6
+  MAIN against price_x_last_traffic: won 7 of 8, 0.41% v 2.22%
+  S1 against price_x_last_traffic: won 8 of 8, 0.16% v 2.22%
+  S2 against price_x_last_traffic: won 8 of 8, 0.19% v 2.22%
+  S3 against price_x_last_traffic: won 7 of 8, 0.51% v 2.22%
+  company numbers put in (the closer one): MAIN won 4 of 8, 0.41% v 0.81%
+
+== without quarters seen beforehand: 18 quarters, 2017Q1 to 2026Q2
+  MAIN                             n=18  average miss  0.51%   MAIN on the same quarters  0.51%, wins 0 of 18
+  S1                               n=18  average miss  0.53%   MAIN on the same quarters  0.51%, wins 6 of 18
+  S2                               n=18  average miss  0.36%   MAIN on the same quarters  0.51%, wins 4 of 18
+  S3                               n=18  average miss  0.66%   MAIN on the same quarters  0.51%, wins 12 of 18
+  last_quarter                     n=18  average miss 28.14%   MAIN on the same quarters  0.51%, wins 18 of 18
+  year_ago                         n=18  average miss  7.67%   MAIN on the same quarters  0.51%, wins 17 of 18
+  year_ago_x_growth                n=18  average miss  2.73%   MAIN on the same quarters  0.51%, wins 13 of 18
+  avg_two_years                    n=18  average miss 10.56%   MAIN on the same quarters  0.51%, wins 18 of 18
+  price_only                       n=18  average miss  7.18%   MAIN on the same quarters  0.51%, wins 17 of 18
+  price_x_last_traffic             n=18  average miss  2.10%   MAIN on the same quarters  0.51%, wins 15 of 18
+  price_x_plan                     n=18  average miss  2.79%   MAIN on the same quarters  0.51%, wins 15 of 18
+  price_x_guidance                 n=18  average miss  2.69%   MAIN on the same quarters  0.51%, wins 17 of 18
+  price_x_guidance_rest            n=18  average miss  3.16%   MAIN on the same quarters  0.51%, wins 18 of 18
+  price_x_company_early_traffic    n= 9  average miss  0.96%   MAIN on the same quarters  0.37%, wins 6 of 9
+  MAIN against price_x_last_traffic: won 15 of 18, 0.51% v 2.10%
+  S1 against price_x_last_traffic: won 15 of 18, 0.53% v 2.10%
+  S2 against price_x_last_traffic: won 17 of 18, 0.36% v 2.10%
+  S3 against price_x_last_traffic: won 16 of 18, 0.66% v 2.10%
+  company numbers put in (the closer one): MAIN won 14 of 18, 0.51% v 1.72%
+
+== dated proof only: 6 quarters, 2018Q2 to 2025Q4
+  MAIN                             n= 6  average miss  0.69%   MAIN on the same quarters  0.69%, wins 0 of 6
+  S1                               n= 6  average miss  1.05%   MAIN on the same quarters  0.69%, wins 4 of 6
+  S2                               n= 6  average miss  0.45%   MAIN on the same quarters  0.69%, wins 2 of 6
+  S3                               n= 6  average miss  1.10%   MAIN on the same quarters  0.69%, wins 4 of 6
+  last_quarter                     n= 6  average miss 34.31%   MAIN on the same quarters  0.69%, wins 6 of 6
+  year_ago                         n= 6  average miss  6.55%   MAIN on the same quarters  0.69%, wins 6 of 6
+  year_ago_x_growth                n= 6  average miss  2.66%   MAIN on the same quarters  0.69%, wins 4 of 6
+  avg_two_years                    n= 6  average miss  9.35%   MAIN on the same quarters  0.69%, wins 6 of 6
+  price_only                       n= 6  average miss  5.98%   MAIN on the same quarters  0.69%, wins 6 of 6
+  price_x_last_traffic             n= 6  average miss  2.89%   MAIN on the same quarters  0.69%, wins 6 of 6
+  price_x_plan                     n= 6  average miss  1.04%   MAIN on the same quarters  0.69%, wins 3 of 6
+  price_x_guidance                 n= 4  average miss  3.26%   MAIN on the same quarters  0.45%, wins 3 of 4
+  price_x_guidance_rest            n= 4  average miss  3.46%   MAIN on the same quarters  0.45%, wins 4 of 4
+  MAIN against price_x_last_traffic: won 6 of 6, 0.69% v 2.89%
+  S1 against price_x_last_traffic: won 6 of 6, 1.05% v 2.89%
+  S2 against price_x_last_traffic: won 6 of 6, 0.45% v 2.89%
+  S3 against price_x_last_traffic: won 6 of 6, 1.10% v 2.89%
+  company numbers put in (the closer one): MAIN won 5 of 6, 0.69% v 3.00%
+
+wins, last 8 and one flipped quarter
+ALL COUNTED
+  simple: won 20 of 23 (87%), last 8: 7; lost: ['2017Q1', '2018Q4', '2025Q2']
+     one older win turned into a loss: 83%, last 8 7; one recent win turned: 83%, last 8 6; narrowest wins: 2024Q4 by 0.15 points, 2018Q3 by 0.21 points, 2017Q3 by 0.80 points
+  company number where given: won 19 of 23 (83%), last 8: 4; lost: ['2024Q4', '2025Q1', '2025Q2', '2025Q4']
+     one older win turned into a loss: 78%, last 8 4; one recent win turned: 78%, last 8 3; narrowest wins: 2018Q1 by 0.22 points, 2026Q2 by 0.28 points, 2024Q2 by 0.37 points
+  closest of company number and simple: won 17 of 23 (74%), last 8: 4; lost: ['2017Q1', '2018Q4', '2024Q4', '2025Q1', '2025Q2', '2025Q4']
+     one older win turned into a loss: 70%, last 8 4; one recent win turned: 70%, last 8 3; narrowest wins: 2018Q3 by 0.21 points, 2018Q1 by 0.22 points, 2026Q2 by 0.28 points
+new quarters alone
+  simple: won 10 of 12 (83%), last 8: 7; lost: ['2017Q1', '2018Q4']
+     one older win turned into a loss: 75%, last 8 7; one recent win turned: 75%, last 8 6; narrowest wins: 2018Q3 by 0.21 points, 2017Q3 by 0.80 points, 2019Q3 by 0.85 points
+  company number where given: won 12 of 12 (100%), last 8: 8; lost: []
+     one older win turned into a loss: 92%, last 8 8; one recent win turned: 92%, last 8 7; narrowest wins: 2018Q1 by 0.22 points, 2018Q4 by 0.58 points, 2017Q1 by 0.66 points
+  closest of company number and simple: won 10 of 12 (83%), last 8: 7; lost: ['2017Q1', '2018Q4']
+     one older win turned into a loss: 75%, last 8 7; one recent win turned: 75%, last 8 6; narrowest wins: 2018Q3 by 0.21 points, 2018Q1 by 0.22 points, 2017Q3 by 0.80 points
+the old quarters
+  simple: won 10 of 11 (91%), last 8: 7; lost: ['2025Q2']
+     one older win turned into a loss: 82%, last 8 7; one recent win turned: 82%, last 8 6; narrowest wins: 2024Q4 by 0.15 points, 2024Q3 by 1.03 points, 2025Q1 by 1.77 points
+  company number where given: won 7 of 11 (64%), last 8: 4; lost: ['2024Q4', '2025Q1', '2025Q2', '2025Q4']
+     one older win turned into a loss: 55%, last 8 4; one recent win turned: 55%, last 8 3; narrowest wins: 2026Q2 by 0.28 points, 2024Q2 by 0.37 points, 2026Q1 by 0.53 points
+  closest of company number and simple: won 7 of 11 (64%), last 8: 4; lost: ['2024Q4', '2025Q1', '2025Q2', '2025Q4']
+     one older win turned into a loss: 55%, last 8 4; one recent win turned: 55%, last 8 3; narrowest wins: 2026Q2 by 0.28 points, 2024Q2 by 0.37 points, 2026Q1 by 0.53 points
+without quarters seen beforehand
+  simple: won 15 of 18 (83%), last 8: 7; lost: ['2017Q1', '2018Q4', '2025Q2']
+     one older win turned into a loss: 78%, last 8 7; one recent win turned: 78%, last 8 6; narrowest wins: 2024Q4 by 0.15 points, 2018Q3 by 0.21 points, 2017Q3 by 0.80 points
+  company number where given: won 14 of 18 (78%), last 8: 4; lost: ['2024Q4', '2025Q1', '2025Q2', '2025Q4']
+     one older win turned into a loss: 72%, last 8 4; one recent win turned: 72%, last 8 3; narrowest wins: 2018Q1 by 0.22 points, 2026Q2 by 0.28 points, 2024Q2 by 0.37 points
+  closest of company number and simple: won 12 of 18 (67%), last 8: 4; lost: ['2017Q1', '2018Q4', '2024Q4', '2025Q1', '2025Q2', '2025Q4']
+     one older win turned into a loss: 61%, last 8 4; one recent win turned: 61%, last 8 3; narrowest wins: 2018Q3 by 0.21 points, 2018Q1 by 0.22 points, 2026Q2 by 0.28 points
+
+leave one out: ratio of MAIN's miss to the hardest's {'2017Q1': 0.21, '2017Q2': 0.26, '2017Q3': 0.23, '2017Q4': 0.24, '2018Q1': 0.24, '2018Q2': 0.24, '2018Q3': 0.23, '2018Q4': 0.23, '2019Q1': 0.22, '2019Q2': 0.24, '2019Q3': 0.23, '2019Q4': 0.26, '2024Q1': 0.24, '2024Q2': 0.25, '2024Q3': 0.24, '2024Q4': 0.23, '2025Q1': 0.24, '2025Q2': 0.23, '2025Q3': 0.24, '2025Q4': 0.24, '2026Q1': 0.24, '2026Q2': 0.24, '2026Q3': 0.24}
+with 1% random error, simple : middle wins 18.0 of 23  share of trials with 70% or more 0.9
+with 1% random error, company number : middle wins 16.0 of 23  share of trials with 70% or more 0.34
+
+######## with today's January 2018 value
+2018Q1 {'MAIN': '-2.98%', 'S1': '-3.22%', 'price_x_last_traffic': '-2.13%'}
+2018Q2 {'MAIN': '+2.30%', 'S1': '-0.47%', 'price_x_last_traffic': '-4.90%'}
+2019Q1 {'MAIN': '+1.85%', 'S1': '+4.53%', 'price_x_last_traffic': '+3.87%'}
+2019Q2 {'MAIN': '-0.46%', 'S1': '+1.71%', 'price_x_last_traffic': '+4.55%'}
+
+== ALL COUNTED, today's January 2018: 23 quarters, 2017Q1 to 2026Q3
+  MAIN                             n=23  average miss  0.77%   MAIN on the same quarters  0.77%, wins 0 of 23
+  S1                               n=23  average miss  0.96%   MAIN on the same quarters  0.77%, wins 9 of 23
+  S2                               n=23  average miss  0.74%   MAIN on the same quarters  0.77%, wins 6 of 23
+  S3                               n=23  average miss  1.00%   MAIN on the same quarters  0.77%, wins 13 of 23
+  last_quarter                     n=23  average miss 28.46%   MAIN on the same quarters  0.77%, wins 23 of 23
+  year_ago                         n=23  average miss  6.73%   MAIN on the same quarters  0.77%, wins 22 of 23
+  year_ago_x_growth                n=23  average miss  2.83%   MAIN on the same quarters  0.77%, wins 16 of 23
+  avg_two_years                    n=23  average miss  9.85%   MAIN on the same quarters  0.77%, wins 23 of 23
+  price_only                       n=23  average miss  6.72%   MAIN on the same quarters  0.77%, wins 22 of 23
+  price_x_last_traffic             n=23  average miss  2.63%   MAIN on the same quarters  0.77%, wins 19 of 23
+  price_x_plan                     n=23  average miss  2.60%   MAIN on the same quarters  0.77%, wins 16 of 23
+  price_x_guidance                 n=21  average miss  2.79%   MAIN on the same quarters  0.73%, wins 20 of 21
+  price_x_guidance_rest            n=21  average miss  2.85%   MAIN on the same quarters  0.73%, wins 19 of 21
+  price_x_company_early_traffic    n=10  average miss  1.05%   MAIN on the same quarters  0.65%, wins 6 of 10
+  MAIN against price_x_last_traffic: won 19 of 23, 0.77% v 2.63%
+  S1 against price_x_last_traffic: won 17 of 23, 0.96% v 2.63%
+  S2 against price_x_last_traffic: won 21 of 23, 0.74% v 2.63%
+  S3 against price_x_last_traffic: won 19 of 23, 1.00% v 2.63%
+  company numbers put in (the closer one): MAIN won 16 of 23, 0.77% v 1.90%
+
+== new quarters, today's January 2018: 12 quarters, 2017Q1 to 2019Q4
+  MAIN                             n=12  average miss  1.11%   MAIN on the same quarters  1.11%, wins 0 of 12
+  S1                               n=12  average miss  1.69%   MAIN on the same quarters  1.11%, wins 8 of 12
+  S2                               n=12  average miss  1.20%   MAIN on the same quarters  1.11%, wins 3 of 12
+  S3                               n=12  average miss  1.54%   MAIN on the same quarters  1.11%, wins 7 of 12
+  last_quarter                     n=12  average miss 29.75%   MAIN on the same quarters  1.11%, wins 12 of 12
+  year_ago                         n=12  average miss  5.42%   MAIN on the same quarters  1.11%, wins 11 of 12
+  year_ago_x_growth                n=12  average miss  2.01%   MAIN on the same quarters  1.11%, wins 6 of 12
+  avg_two_years                    n=12  average miss  7.79%   MAIN on the same quarters  1.11%, wins 12 of 12
+  price_only                       n=12  average miss  6.02%   MAIN on the same quarters  1.11%, wins 11 of 12
+  price_x_last_traffic             n=12  average miss  2.98%   MAIN on the same quarters  1.11%, wins 9 of 12
+  price_x_plan                     n=12  average miss  2.56%   MAIN on the same quarters  1.11%, wins 6 of 12
+  price_x_guidance                 n=10  average miss  3.31%   MAIN on the same quarters  1.11%, wins 10 of 10
+  price_x_guidance_rest            n=10  average miss  2.90%   MAIN on the same quarters  1.11%, wins 8 of 10
+  price_x_company_early_traffic    n= 1  average miss  0.50%   MAIN on the same quarters  2.98%, wins 0 of 1
+  MAIN against price_x_last_traffic: won 9 of 12, 1.11% v 2.98%
+  S1 against price_x_last_traffic: won 6 of 12, 1.69% v 2.98%
+  S2 against price_x_last_traffic: won 10 of 12, 1.20% v 2.98%
+  S3 against price_x_last_traffic: won 9 of 12, 1.54% v 2.98%
+  company numbers put in (the closer one): MAIN won 9 of 12, 1.11% v 2.68%

@@ -1,12 +1,12 @@
 # ENAV: quarterly en-route revenue from Italy's billed traffic (25 December 2026)
 
-**Verdict, updated later on 25 December 2026: build with caution** (23 counted quarters). See [Enlarged score](#enlarged-score-25-december-2026-evening). The first verdict and its numbers are kept below as they were.
+**Verdict, updated later on 25 December 2026: build with caution** (23 counted quarters): 4 of the last 8 won against ENAV's own numbers, where 5 are needed. Independently reviewed: see `review_all.md`. See [Enlarged score](#enlarged-score-25-december-2026-evening). The first verdict and its numbers are kept below as they were.
 
 **First verdict: too few quarters to judge** (11 counted, 12 needed). The forecast itself is very close. Against the simple forecasts it would meet the win and miss bars. Against ENAV's own guidance and early traffic remarks it won 7 of 11, or 6 to 9 depending on how some remarks are read. Only one quarter has dated proof that the last month was out in time. Independently reviewed: see `review.md`.
 
 **Question.** ENAV runs Italy's air traffic control. Airlines are billed for "service units" (distance flown combined with aircraft weight) at a fixed price per unit. Eurocontrol publishes both. Do they give ENAV's quarterly en-route revenue before the results?
 
-**Short answer: yes, to within 0.4% on average,** because it is nearly the invoice itself. The hardest simple forecast missed by 2.25%.
+**Short answer: yes, to within 0.6% on average** (0.57% over 23 quarters), because it is nearly the invoice itself. The hardest simple forecast missed by 2.40%. The table below is the first score, on 11 quarters.
 
 | Quarters | Our miss | Hardest simple forecast | Won | Company's own number, the closer one | Won |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@
 | Last 8 | 0.41% | 2.22% | 7 of 8 | 0.81% | 4 of 8 |
 | Without Q3 2026 (partly seen beforehand) | 0.38% | 2.12% | 9 of 10 | 0.97% | 6 of 10 |
 | 2021 to 2023 (not counted) | 0.93% | 30.2% | 12 of 12 | none collected | |
-| All 23 | 0.66% | 16.8% | 22 of 23 | | |
+| 2021 to 2023 and 2024 to 2026 together | 0.66% | 16.8% | 22 of 23 | | |
 
 - **Hardest simple forecast:** a year ago x change in the unit rate x last quarter's traffic growth.
 - **Others:** last quarter 27.0%, year ago 8.2%, year ago x latest growth 3.7%, two-year average 12.1%, rate change only 7.5%, rate x the regulator's traffic plan 2.6%.
@@ -26,7 +26,7 @@ Forecasts of a reported figure, not investment advice.
 
 The owner ruled that this project is private use, so ENAV's own 2016 to 2019 reports could be read. That adds 12 countable quarters, Q1 2017 to Q4 2019. **The formula, rivals, forecast date and bar did not change.**
 
-**Verdict: build with caution.** Not yet independently reviewed.
+**Verdict: build with caution.** Independently reviewed: see `review_all.md`.
 
 | Judged against | Won | Our miss | Its miss | Last 8 | Result under the bar |
 |---|---|---|---|---|---|
@@ -44,8 +44,10 @@ ENAV's own numbers count as a simple forecast, so the second line decides. It wo
 | Without the 5 seen beforehand | 0.51% | 2.10% | 15 of 18 | 1.72% | 14 of 18 |
 | Only the 6 with dated proof of posting | 0.69% | 2.89% | 6 | 3.00% | 5 |
 
+On those 6 the regulator's plan was the hardest (1.04%), and we won only 3.
+
 - **Hardest simple forecast:** still a year ago x price change x last quarter's traffic growth. The regulator's plan missed by 2.64% (we won 19), year ago x latest growth by 2.83% (we won 17).
-- **On the 12 new quarters alone, year ago x latest growth was harder:** 2.01%, and we won only 7 of 12. The rule picks the rival on all counted quarters, so it does not decide.
+- **On the 12 new quarters alone, year ago x latest growth was harder:** 2.01%, and we won only 7 of 12 (58%, under the 70% bar). The rule picks the rival on all counted quarters, so it does not decide.
 - **Beating both the simple forecast and ENAV's number in the same quarter:** 17 of 23 (74%), last 8: 4.
 - **One flipped quarter:** 19 of 23 (83%) against the simple forecast, last 8 at worst 6. With ENAV's numbers 18 of 23 (78%), last 8 at worst 3.
 - **Leaving out any one quarter** keeps our miss at 0.21 to 0.26 of the hardest simple forecast's.
@@ -59,7 +61,7 @@ ENAV guided to net revenue, not traffic, so there were few: 2.8% for 2017 and 3.
 
 ### A fault in Eurocontrol's file
 
-Today's monthly file shows January 2018 8.1% too low for Italy, and 7% to 11% too low for five other countries checked. The issues of July and October 2018 have the right value, and with it our 2018 total is within 0.01% of the one ENAV printed. We used the October 2018 issue for that month. This was decided before any 2018 revenue was read. With today's value instead: 19 of 23 at 0.77% against the simple forecast, 16 of 23 with ENAV's numbers. The verdict is the same.
+Today's monthly file shows January 2018 8.1% too low for Italy, and 5% to 18% too low for all 34 other zones compared. The issues of July and October 2018 have the right value, and with it our 2018 total is within 0.01% of the one ENAV printed. We used the October 2018 issue for that month. This was decided before any 2018 report was opened; Q1 2018 could be worked out from a Q1 2019 figure already seen. With today's value the hardest simple forecast becomes the regulator's plan, and we win 16 of 23 (69.6%, just under the bar) at 0.77% against 2.60%; with ENAV's numbers 14 of 23. The verdict is still caution.
 
 ### Timing of the new quarters
 
@@ -84,10 +86,11 @@ Today's monthly file shows January 2018 8.1% too low for Italy, and 7% to 11% to
 
 ### How it was done
 
-- **Order:** rules and scorer committed at 21:40:44 (`frozen_amendment.json`, `score_all.py`), first report downloaded at 21:41:06, figures committed at 21:51:34, one score at 21:51:43 (`out_first_all.txt`, unchanged). Only results-date notices were opened before the rules. Extra looks: `out_checks_all.txt`. `score.py` and its inputs were not touched.
+- **Order:** rules and scorer committed at 21:40:44 (`frozen_amendment.json`, `score_all.py`), first report downloaded at 21:41:06, figures committed at 21:51:34, one score at 21:51:43 (`out_first_all.txt`, unchanged). Only results-date notices and ENAV's lists of document and press-release titles were opened before the rules. Extra looks: `out_checks_all.txt`. `score.py` and its inputs were not touched.
 - **Figures:** the "route revenues" line of each report, all first prints, in `revenue_early.csv`. Every report printed it in full. The 2015 figures are comparatives from the 2016 reports and feed two rivals only.
 - **Seen beforehand:** all four 2019 quarters and Q3 2026.
 - **ENAV's terms** (read again today): content may not be copied "except for the possibility of storing them in memory on your computer or printing extracts from the pages of this Website, for personal, non-commercial, use only". The owner ruled this is private use. Its robots file does not bar these pages, and nothing was refused. "Deep linking is forbidden", so reports are named, not linked. They stay on our computer.
+- **Where the units come from:** 2016 and 2017 from Eurocontrol's issue of October 2018, 2015 from its issue of August 2017. Issues printed in 2017 show the same values within 0.4% in any month.
 - **Eurocontrol's older issues** came from the Internet Archive, whose terms were not read. It answered one search with "temporarily offline" (503); that search was not repeated. The files stay on our computer.
 
 ## The method
@@ -120,10 +123,11 @@ The ratio is about 0.9 because part of the price goes to other bodies. It has st
    | Q4 2025: 5.9% so far in place of 6.2% for the year | 8 | 5 |
 
 4. **Dated proof of posting is thin** (below).
+5. **First quarters are the weak spot.** The two largest misses are Q1 2017 (1.75%) and Q1 2019 (1.85%), when the new year's rate changed the share ENAV keeps. That share ran from 0.871 to 0.899 in 2016 to 2019, not only 0.892 to 0.914.
 
 **One unusual quarter.** Leaving out any single quarter keeps our miss at 0.15 to 0.18 of the hardest simple forecast's. The one loss is Q2 2025 (0.38% against 0.15%).
 
-## Why only 11 quarters
+## Before the owner's ruling: why only 11 quarters
 
 Quartr starts with Q1 2020. The 2018 and 2019 reports were not reachable in a permitted place:
 - **ENAV's site** limits copying to "personal, non-commercial, use only".
@@ -133,7 +137,7 @@ Quartr starts with Q1 2020. The 2018 and 2019 reports were not reachable in a pe
 
 2019 figures appear beside the 2020 ones, but without 2018 there is no year-ago rival. For information, the formula missed the last three quarters of 2019 by 0.4% to 0.7%.
 
-**Q4 2026 would be the 12th quarter** (results expected 25 March 2027). Another win would make 11 of 12 against the simple forecast, and 8 of 12 (67%) with company numbers in, on our reading of the remarks.
+**Q4 2026 would then have been the 12th quarter** (results expected 25 March 2027); it will now be the 24th. Another win would make 11 of 12 against the simple forecast, and 8 of 12 (67%) with company numbers in, on our reading of the remarks.
 
 **Live, with October and November only** (+5.0% on a year earlier): EUR 197m to 198m for the quarter, against 191.2m a year ago.
 
@@ -174,7 +178,7 @@ Eurocontrol bills in the middle of the next month. The six dated issues found ca
 
   > © European Organisation for the Safety of Air Navigation (EUROCONTROL) This data is published by the EUROCONTROL Aviation Intelligence Unit in the interest of the exchange of information. It may be copied in whole or in part providing that this copyright notice and disclaimer are included. The information may not be modified without prior written permission from the EUROCONTROL Aviation Intelligence Unit. The information does not necessarily reflect the official views or policy of EUROCONTROL, which makes no warranty, either implied or express, for the information contained in this document, including its accuracy, completeness or usefulness.
 
-  "May not be modified" could cover sums, so **Eurocontrol's units and rates are not published here**, monthly or quarterly. `rates.csv` and `periods.csv` stay on our computer; `periods_public.csv` has our forecasts in euros and the results only.
+  "May not be modified" could cover sums, so **Eurocontrol's units and rates are not published here**, monthly or quarterly. `rates.csv` and `periods.csv` stay on our computer; `periods_public.csv` has our forecasts in euros and the results only. The ratio lines were taken out of `out_first.txt` and `out_first_all.txt` later that day, because with ENAV's printed rate they let quarterly units be worked back; earlier versions remain in the repository's history. Nothing else in those files changed.
 - **Quartr**: ENAV's own figures and remarks, one link per value in `revenue.csv`, `guidance.csv` and `early_traffic.csv`. Early remarks are for flights, not service units, in four of nine quarters. "Slightly below 6%" was entered as 5.9%.
 - **Seen before the rules were fixed:** January to September 2026 en-route revenue, the 7% guidance for 2026, Q1 2019 revenue (a search summary), Italy's service units for 2024 to 2026, and all rates.
 - **Rule slips:** several Quartr calls were sent at once. That brought a 429, so three March slide decks were not read.

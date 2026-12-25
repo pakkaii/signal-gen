@@ -78,6 +78,7 @@ def main():
     first = not OUT.exists()
     with open(OUT, "a", newline="", encoding="utf-8") as h: w = csv.DictWriter(h, list(row)); first and w.writeheader(); w.writerow(row)
     print("SAVED", row)
+    print("Verdict of the test since the evening of 25 December 2026: build with caution (23 quarters; 20 won against the hardest simple forecast; 4 of the last 8 against ENAV's own numbers).")
 
 
 if __name__ == "__main__": main()
