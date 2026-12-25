@@ -1,0 +1,23 @@
+share_only_goodwill against last_quarter: won 13 of 15, 7.0% v 33.3%; last 8: 6 of 8, 11.7% v 42.6% -> worth building
+share_only_goodwill against guidance: won 14 of 15, 7.0% v 37.5%; last 8: 7 of 8, 11.7% v 45.6% -> worth building
+share_only_goodwill against plain_ratio: won 9 of 15, 7.0% v 86.7%; last 8: 6 of 8, 11.7% v 160.0% -> build with caution
+share_only_goodwill against share_only: won 2 of 15, 7.0% v 31.0%; last 8: 2 of 8, 11.7% v 56.7% -> skip
+share_only_goodwill against plain_ratio_goodwill: won 8 of 15, 7.0% v 9.6%; last 8: 5 of 8, 11.7% v 15.5% -> build with caution
+plain_ratio_goodwill against last_quarter: won 14 of 15, 9.6% v 33.3%; last 8: 7 of 8, 15.5% v 42.6% -> worth building
+plain_ratio_goodwill against guidance: won 14 of 15, 9.6% v 37.5%; last 8: 7 of 8, 15.5% v 45.6% -> worth building
+plain_ratio_goodwill against plain_ratio: won 3 of 15, 9.6% v 86.7%; last 8: 3 of 8, 15.5% v 160.0% -> skip
+plain_ratio_goodwill against share_only: won 8 of 15, 9.6% v 31.0%; last 8: 4 of 8, 15.5% v 56.7% -> build with caution
+plain_ratio_goodwill against share_only_goodwill: won 7 of 15, 9.6% v 7.0%; last 8: 3 of 8, 15.5% v 11.7% -> skip
+MAIN against last_quarter: won 13 of 15, 10.5% v 33.3%; last 8: 6 of 8, 16.8% v 42.6% -> worth building
+MAIN against guidance: won 12 of 15, 10.5% v 37.5%; last 8: 6 of 8, 16.8% v 45.6% -> worth building
+MAIN against plain_ratio: won 9 of 15, 10.5% v 86.7%; last 8: 5 of 8, 16.8% v 160.0% -> build with caution
+MAIN against share_only: won 9 of 15, 10.5% v 31.0%; last 8: 5 of 8, 16.8% v 56.7% -> build with caution
+MAIN against plain_ratio_goodwill: won 8 of 15, 10.5% v 9.6%; last 8: 4 of 8, 16.8% v 15.5% -> skip
+MAIN against share_only_goodwill: won 8 of 15, 10.5% v 7.0%; last 8: 4 of 8, 16.8% v 11.7% -> skip
+without the two goodwill quarters: MAIN against last_quarter: won 11 of 13, 10.5% v 31.7%; last 8: 6 of 8, 14.3% v 38.8% -> worth building | share_only_goodwill against last_quarter: won 11 of 13, 6.4% v 31.7%; last 8: 6 of 8, 9.2% v 38.8% -> worth building
+without the two goodwill quarters: MAIN against plain_ratio: won 7 of 13, 10.5% v 71.1%; last 8: 4 of 8, 14.3% v 113.3% -> build with caution | share_only_goodwill against plain_ratio: won 7 of 13, 6.4% v 71.1%; last 8: 5 of 8, 9.2% v 113.3% -> build with caution
+without the two goodwill quarters: MAIN against share_only: won 7 of 13, 10.5% v 6.4%; last 8: 4 of 8, 14.3% v 9.2% -> skip | share_only_goodwill against share_only: won 0 of 13, 6.4% v 6.4%; last 8: 0 of 8, 9.2% v 9.2% -> skip
+without the two goodwill quarters: MAIN against plain_ratio_goodwill: won 7 of 13, 10.5% v 9.3%; last 8: 4 of 8, 14.3% v 12.9% -> skip | share_only_goodwill against plain_ratio_goodwill: won 7 of 13, 6.4% v 9.3%; last 8: 5 of 8, 9.2% v 12.9% -> build with caution
+holding 0.7 MAIN against share_only_goodwill: won 6 of 15, 12.0% v 7.7%; last 8: 2 of 8, 19.5% v 13.0% -> skip
+holding 0.75 MAIN against share_only_goodwill: won 8 of 15, 10.5% v 7.0%; last 8: 4 of 8, 16.8% v 11.6% -> skip
+holding 0.8 MAIN against share_only_goodwill: won 8 of 15, 10.8% v 7.6%; last 8: 4 of 8, 17.4% v 12.7% -> skip
