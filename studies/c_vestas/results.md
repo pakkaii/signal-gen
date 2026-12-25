@@ -47,7 +47,7 @@ Four versions were tried, all fixed beforehand. Only the first decides.
 | No fit (b = 1) | 5.75 | 8 |
 | No steel | 2.94 | 8 |
 
-**What each step adds.** The backlog step brings the miss from 5.00 (newest price, no delay) to 2.94, but nearly all of that comes from the fit shrinking the signal. Against the same quarter a year ago the signal gains 0.04 points. Steel adds nothing. With last quarter as the base, the fit gave the signal no weight in almost every quarter.
+**What each step adds.** The backlog step brings the miss from 5.00 (newest price, no delay) to 2.94, but nearly all of that comes from the fit shrinking the signal. Against the same quarter a year ago the signal gains 0.04 points. Steel adds nothing. With last quarter as the base, the fit gave the signal no weight in any quarter but the first.
 
 **Is there anything left in the signal?** Looked at after the score (`checks.py`): its link with the margin's change on the year was +0.50 in 2014 to 2019 and -0.40 since 2024. It does not explain guidance's misses over all counted quarters (-0.03).
 
@@ -61,7 +61,7 @@ Four versions were tried, all fixed beforehand. Only the first decides.
 4. **The steel weight (0.15) and the price clauses from 2023** are judgement, not printed figures.
 5. **Guidance is a strong rival** because it comes from people who see each project's margin. Working out gross margin from it uses last year's fixed costs. In the last quarter of the year it missed by only 1.07 points.
 
-**One unusual quarter.** October to December 2024 (18.1%) is our worst counted miss but one: we said 11.4%, guidance 19.1%. Without it: 2.82 against 2.26, 11 of 34. Leaving out any single quarter keeps our miss between 2.77 and 3.01 and guidance's between 2.08 and 2.29. No single quarter changes the verdict.
+**One unusual quarter.** October to December 2024 (18.1%) is our third-worst counted miss: we said 11.4%, guidance 19.1%. Without it: 2.82 against 2.26, 11 of 34. Leaving out any single quarter keeps our miss between 2.77 and 3.01 and guidance's between 2.08 and 2.29. No single quarter changes the verdict.
 
 ## Timing
 
@@ -69,7 +69,7 @@ The forecast is dated the first day after the quarter ends. Everything used was 
 
 | Input | In print |
 |---|---|
-| Orders, backlog, sales, margin of the quarter before | 3 to 11 weeks before the forecast date, with the last report |
+| Orders, backlog, sales, margin of the quarter before | 6 to 9 weeks before the forecast date, with the last report |
 | Steel, two quarters back | about 8 weeks before |
 | Guidance | latest one printed before the forecast date |
 
