@@ -1,0 +1,9 @@
+counted  n 35  link of price signal with margin change on the year +0.28; with guidance's own miss -0.03; guidance too low on average by +0.87
+to 2019  n 24  link of price signal with margin change on the year +0.50; with guidance's own miss +0.48; guidance too low on average by +0.90
+2024 on  n 11  link of price signal with margin change on the year -0.40; with guidance's own miss -0.54; guidance too low on average by +0.80
+2020-23  n 16  link of price signal with margin change on the year +0.48; with guidance's own miss -0.06; guidance too low on average by -3.32
+lead, days: middle 37 range 28 50
+without 2024Q2 main 2.89 guidance 2.12 won 10 of 34
+without 2024Q4 main 2.82 guidance 2.26 won 11 of 34
+main against each simple forecast (counted): {'last': (17, 2.75), 'year_ago': (12, 2.98), 'last_plus_change': (24, 4.69), 'obvious': (25, 5.0), 'guidance': (11, 2.23)} main 2.94
+LIVE Oct-Dec 2026: {'main': 16.6, 'S1_last_quarter_base': 14.5, 'S2_no_fit': 24.9, 'S3_no_steel': 15.5, 'last': 14.5, 'year_ago': 15.1, 'last_plus_change': 12.1, 'obvious': 28.5, 'guidance': 15.0} {'b': 0.149, 'n': 55, 'x': 0.097, 'p': 1.172, 'lag': 7.691}
