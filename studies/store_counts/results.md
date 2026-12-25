@@ -1,5 +1,7 @@
 # Store counts from All The Places: does the weekly count forecast reported openings?
 
+> **Later correction ([source check of 25 December 2026](../SOURCE_CHECK_2026-12-25.md)):** Outback, Fastned and B&M are lowered to **too few quarters**. Each has only 11 quarters outside 2020 to 2023 and the rule needs 12. Their reported counts are all confirmed.
+
 > **Independent review, 22 November 2026:** ten chains recorded here as "worth building" were reviewed; three still pass (Outback, Fastned, B&M) and seven were downgraded. The "in step" filter described below used the reported figure of the quarter being forecast, which is hindsight, and the only simple forecast was "same openings as last quarter". See `studies/REVIEW_OF_PASSES.md`.
 
 ## Verdict

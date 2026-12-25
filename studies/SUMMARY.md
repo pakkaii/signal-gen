@@ -1,5 +1,7 @@
 # What the tests found (20 November 2026, store-count round 2 added the same day)
 
+> **Later change, 25 December 2026:** Airbus, Outback, Fastned and B&M are now "too few quarters". See the [source check](SOURCE_CHECK_2026-12-25.md).
+
 Seven tests were run on real, free data: the six market studies in `market_studies.md` and a store-count test. Each has its own folder with the scripts that downloaded the data, the analysis, and a `results.md` written in plain language. The result for each affected idea is now in the `test result` column of `ideas.csv`.
 
 | Test | Verdict | The key number | What it changes |

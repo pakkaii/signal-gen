@@ -2,7 +2,7 @@ against,view,forecast,wins,of,miss,rival
 bar,outside 2020-23,form,25,31,1.71436,6.42524
 bar,outside 2020-23,F_units,22,31,2.02253,6.42524
 bar,outside 2020-23,F_nofx,24,31,1.80138,6.42524
-bar,outside 2020-23,F_yago,23,31,2.06631,6.42524
+bar,outside 2020-23,F_yago,23,31,2.0668,6.42524
 bar,last 8,form,8,8,1.34873,4.10333
 bar,last 8,F_units,6,8,2.12033,4.10333
 bar,last 8,F_nofx,7,8,1.6514,4.10333
@@ -10,11 +10,11 @@ bar,last 8,F_yago,7,8,1.53026,4.10333
 bar,"outside, before last 8",form,17,23,1.84153,7.23287
 bar,"outside, before last 8",F_units,16,23,1.98851,7.23287
 bar,"outside, before last 8",F_nofx,17,23,1.85354,7.23287
-bar,"outside, before last 8",F_yago,16,23,2.25276,7.23287
+bar,"outside, before last 8",F_yago,16,23,2.25343,7.23287
 bar,"outside, not seen",form,25,31,1.71436,6.42524
 bar,"outside, not seen",F_units,22,31,2.02253,6.42524
 bar,"outside, not seen",F_nofx,24,31,1.80138,6.42524
-bar,"outside, not seen",F_yago,23,31,2.06631,6.42524
+bar,"outside, not seen",F_yago,23,31,2.0668,6.42524
 bar,"last 8, not seen",form,8,8,1.34873,4.10333
 bar,"last 8, not seen",F_units,6,8,2.12033,4.10333
 bar,"last 8, not seen",F_nofx,7,8,1.6514,4.10333
@@ -22,7 +22,7 @@ bar,"last 8, not seen",F_yago,7,8,1.53026,4.10333
 bar,all,form,41,47,2.01413,15.5874
 bar,all,F_units,38,47,2.42548,15.5874
 bar,all,F_nofx,40,47,2.11444,15.5874
-bar,all,F_yago,36,47,2.42083,15.5874
+bar,all,F_yago,36,47,2.42115,15.5874
 bar,2020-23,form,16,16,2.59494,33.339
 bar,2020-23,F_units,16,16,3.2062,33.339
 bar,2020-23,F_nofx,16,16,2.72099,33.339
@@ -30,19 +30,19 @@ bar,2020-23,F_yago,13,16,3.1077,33.339
 bar,"outside, no 2017 tax change",form,22,28,1.69946,6.3452
 bar,"outside, no 2017 tax change",F_units,19,28,2.04029,6.3452
 bar,"outside, no 2017 tax change",F_nofx,21,28,1.80834,6.3452
-bar,"outside, no 2017 tax change",F_yago,22,28,1.6399,6.3452
+bar,"outside, no 2017 tax change",F_yago,22,28,1.64045,6.3452
 bar,"outside, before 2025Q3",form,20,26,1.79673,6.82807
 bar,"outside, before 2025Q3",F_units,19,26,1.95231,6.82807
 bar,"outside, before 2025Q3",F_nofx,20,26,1.82588,6.82807
-bar,"outside, before 2025Q3",F_yago,19,26,2.04107,6.82807
+bar,"outside, before 2025Q3",F_yago,19,26,2.04165,6.82807
 bar,"outside, no excise year",form,21,26,1.56976,5.93578
 bar,"outside, no excise year",F_units,18,26,1.95538,5.93578
 bar,"outside, no excise year",F_nofx,20,26,1.69743,5.93578
-bar,"outside, no excise year",F_yago,20,26,1.73961,5.93578
+bar,"outside, no excise year",F_yago,20,26,1.7402,5.93578
 bar,before 2020,form,16,20,1.76345,7.77479
 bar,before 2020,F_units,15,20,2.02005,7.77479
 bar,before 2020,F_nofx,16,20,1.78001,7.77479
-bar,before 2020,F_yago,14,20,2.43552,7.77479
+bar,before 2020,F_yago,14,20,2.43628,7.77479
 bar,2024 on,form,9,11,1.6251,3.97152
 bar,2024 on,F_units,7,11,2.02704,3.97152
 bar,2024 on,F_nofx,8,11,1.84024,3.97152
@@ -50,7 +50,7 @@ bar,2024 on,F_yago,9,11,1.39502,3.97152
 S_growth,outside 2020-23,form,25,31,1.71436,6.42524
 S_growth,outside 2020-23,F_units,22,31,2.02253,6.42524
 S_growth,outside 2020-23,F_nofx,24,31,1.80138,6.42524
-S_growth,outside 2020-23,F_yago,23,31,2.06631,6.42524
+S_growth,outside 2020-23,F_yago,23,31,2.0668,6.42524
 S_growth,last 8,form,8,8,1.34873,4.10333
 S_growth,last 8,F_units,6,8,2.12033,4.10333
 S_growth,last 8,F_nofx,7,8,1.6514,4.10333
@@ -58,11 +58,11 @@ S_growth,last 8,F_yago,7,8,1.53026,4.10333
 S_growth,"outside, before last 8",form,17,23,1.84153,7.23287
 S_growth,"outside, before last 8",F_units,16,23,1.98851,7.23287
 S_growth,"outside, before last 8",F_nofx,17,23,1.85354,7.23287
-S_growth,"outside, before last 8",F_yago,16,23,2.25276,7.23287
+S_growth,"outside, before last 8",F_yago,16,23,2.25343,7.23287
 S_growth,"outside, not seen",form,25,31,1.71436,6.42524
 S_growth,"outside, not seen",F_units,22,31,2.02253,6.42524
 S_growth,"outside, not seen",F_nofx,24,31,1.80138,6.42524
-S_growth,"outside, not seen",F_yago,23,31,2.06631,6.42524
+S_growth,"outside, not seen",F_yago,23,31,2.0668,6.42524
 S_growth,"last 8, not seen",form,8,8,1.34873,4.10333
 S_growth,"last 8, not seen",F_units,6,8,2.12033,4.10333
 S_growth,"last 8, not seen",F_nofx,7,8,1.6514,4.10333
@@ -70,7 +70,7 @@ S_growth,"last 8, not seen",F_yago,7,8,1.53026,4.10333
 S_growth,all,form,41,47,2.01413,15.5874
 S_growth,all,F_units,38,47,2.42548,15.5874
 S_growth,all,F_nofx,40,47,2.11444,15.5874
-S_growth,all,F_yago,36,47,2.42083,15.5874
+S_growth,all,F_yago,36,47,2.42115,15.5874
 S_growth,2020-23,form,16,16,2.59494,33.339
 S_growth,2020-23,F_units,16,16,3.2062,33.339
 S_growth,2020-23,F_nofx,16,16,2.72099,33.339
@@ -78,19 +78,19 @@ S_growth,2020-23,F_yago,13,16,3.1077,33.339
 S_growth,"outside, no 2017 tax change",form,22,28,1.69946,6.3452
 S_growth,"outside, no 2017 tax change",F_units,19,28,2.04029,6.3452
 S_growth,"outside, no 2017 tax change",F_nofx,21,28,1.80834,6.3452
-S_growth,"outside, no 2017 tax change",F_yago,22,28,1.6399,6.3452
+S_growth,"outside, no 2017 tax change",F_yago,22,28,1.64045,6.3452
 S_growth,"outside, before 2025Q3",form,20,26,1.79673,6.82807
 S_growth,"outside, before 2025Q3",F_units,19,26,1.95231,6.82807
 S_growth,"outside, before 2025Q3",F_nofx,20,26,1.82588,6.82807
-S_growth,"outside, before 2025Q3",F_yago,19,26,2.04107,6.82807
+S_growth,"outside, before 2025Q3",F_yago,19,26,2.04165,6.82807
 S_growth,"outside, no excise year",form,21,26,1.56976,5.93578
 S_growth,"outside, no excise year",F_units,18,26,1.95538,5.93578
 S_growth,"outside, no excise year",F_nofx,20,26,1.69743,5.93578
-S_growth,"outside, no excise year",F_yago,20,26,1.73961,5.93578
+S_growth,"outside, no excise year",F_yago,20,26,1.7402,5.93578
 S_growth,before 2020,form,16,20,1.76345,7.77479
 S_growth,before 2020,F_units,15,20,2.02005,7.77479
 S_growth,before 2020,F_nofx,16,20,1.78001,7.77479
-S_growth,before 2020,F_yago,14,20,2.43552,7.77479
+S_growth,before 2020,F_yago,14,20,2.43628,7.77479
 S_growth,2024 on,form,9,11,1.6251,3.97152
 S_growth,2024 on,F_units,7,11,2.02704,3.97152
 S_growth,2024 on,F_nofx,8,11,1.84024,3.97152
@@ -146,7 +146,7 @@ S_guid,2024 on,F_yago,0,0,,
 S_last,outside 2020-23,form,29,31,1.71436,7.72595
 S_last,outside 2020-23,F_units,29,31,2.02253,7.72595
 S_last,outside 2020-23,F_nofx,29,31,1.80138,7.72595
-S_last,outside 2020-23,F_yago,28,31,2.06631,7.72595
+S_last,outside 2020-23,F_yago,27,31,2.0668,7.72595
 S_last,last 8,form,8,8,1.34873,7.56522
 S_last,last 8,F_units,8,8,2.12033,7.56522
 S_last,last 8,F_nofx,8,8,1.6514,7.56522
@@ -154,11 +154,11 @@ S_last,last 8,F_yago,7,8,1.53026,7.56522
 S_last,"outside, before last 8",form,21,23,1.84153,7.78186
 S_last,"outside, before last 8",F_units,21,23,1.98851,7.78186
 S_last,"outside, before last 8",F_nofx,21,23,1.85354,7.78186
-S_last,"outside, before last 8",F_yago,21,23,2.25276,7.78186
+S_last,"outside, before last 8",F_yago,20,23,2.25343,7.78186
 S_last,"outside, not seen",form,29,31,1.71436,7.72595
 S_last,"outside, not seen",F_units,29,31,2.02253,7.72595
 S_last,"outside, not seen",F_nofx,29,31,1.80138,7.72595
-S_last,"outside, not seen",F_yago,28,31,2.06631,7.72595
+S_last,"outside, not seen",F_yago,27,31,2.0668,7.72595
 S_last,"last 8, not seen",form,8,8,1.34873,7.56522
 S_last,"last 8, not seen",F_units,8,8,2.12033,7.56522
 S_last,"last 8, not seen",F_nofx,8,8,1.6514,7.56522
@@ -166,7 +166,7 @@ S_last,"last 8, not seen",F_yago,7,8,1.53026,7.56522
 S_last,all,form,42,47,2.01413,13.0574
 S_last,all,F_units,41,47,2.42548,13.0574
 S_last,all,F_nofx,42,47,2.11444,13.0574
-S_last,all,F_yago,39,47,2.42083,13.0574
+S_last,all,F_yago,38,47,2.42115,13.0574
 S_last,2020-23,form,13,16,2.59494,23.3872
 S_last,2020-23,F_units,12,16,3.2062,23.3872
 S_last,2020-23,F_nofx,13,16,2.72099,23.3872
@@ -174,19 +174,19 @@ S_last,2020-23,F_yago,11,16,3.1077,23.3872
 S_last,"outside, no 2017 tax change",form,26,28,1.69946,6.962
 S_last,"outside, no 2017 tax change",F_units,26,28,2.04029,6.962
 S_last,"outside, no 2017 tax change",F_nofx,26,28,1.80834,6.962
-S_last,"outside, no 2017 tax change",F_yago,25,28,1.6399,6.962
+S_last,"outside, no 2017 tax change",F_yago,24,28,1.64045,6.962
 S_last,"outside, before 2025Q3",form,24,26,1.79673,7.32437
 S_last,"outside, before 2025Q3",F_units,24,26,1.95231,7.32437
 S_last,"outside, before 2025Q3",F_nofx,24,26,1.82588,7.32437
-S_last,"outside, before 2025Q3",F_yago,24,26,2.04107,7.32437
+S_last,"outside, before 2025Q3",F_yago,23,26,2.04165,7.32437
 S_last,"outside, no excise year",form,24,26,1.56976,6.47013
 S_last,"outside, no excise year",F_units,24,26,1.95538,6.47013
 S_last,"outside, no excise year",F_nofx,24,26,1.69743,6.47013
-S_last,"outside, no excise year",F_yago,23,26,1.73961,6.47013
+S_last,"outside, no excise year",F_yago,22,26,1.7402,6.47013
 S_last,before 2020,form,19,20,1.76345,8.31741
 S_last,before 2020,F_units,19,20,2.02005,8.31741
 S_last,before 2020,F_nofx,19,20,1.78001,8.31741
-S_last,before 2020,F_yago,18,20,2.43552,8.31741
+S_last,before 2020,F_yago,17,20,2.43628,8.31741
 S_last,2024 on,form,10,11,1.6251,6.65056
 S_last,2024 on,F_units,10,11,2.02704,6.65056
 S_last,2024 on,F_nofx,10,11,1.84024,6.65056
@@ -194,7 +194,7 @@ S_last,2024 on,F_yago,10,11,1.39502,6.65056
 S_yearago,outside 2020-23,form,29,31,1.71436,15.4759
 S_yearago,outside 2020-23,F_units,29,31,2.02253,15.4759
 S_yearago,outside 2020-23,F_nofx,29,31,1.80138,15.4759
-S_yearago,outside 2020-23,F_yago,30,31,2.06631,15.4759
+S_yearago,outside 2020-23,F_yago,30,31,2.0668,15.4759
 S_yearago,last 8,form,8,8,1.34873,21.6992
 S_yearago,last 8,F_units,8,8,2.12033,21.6992
 S_yearago,last 8,F_nofx,8,8,1.6514,21.6992
@@ -202,11 +202,11 @@ S_yearago,last 8,F_yago,8,8,1.53026,21.6992
 S_yearago,"outside, before last 8",form,21,23,1.84153,13.3113
 S_yearago,"outside, before last 8",F_units,21,23,1.98851,13.3113
 S_yearago,"outside, before last 8",F_nofx,21,23,1.85354,13.3113
-S_yearago,"outside, before last 8",F_yago,22,23,2.25276,13.3113
+S_yearago,"outside, before last 8",F_yago,22,23,2.25343,13.3113
 S_yearago,"outside, not seen",form,29,31,1.71436,15.4759
 S_yearago,"outside, not seen",F_units,29,31,2.02253,15.4759
 S_yearago,"outside, not seen",F_nofx,29,31,1.80138,15.4759
-S_yearago,"outside, not seen",F_yago,30,31,2.06631,15.4759
+S_yearago,"outside, not seen",F_yago,30,31,2.0668,15.4759
 S_yearago,"last 8, not seen",form,8,8,1.34873,21.6992
 S_yearago,"last 8, not seen",F_units,8,8,2.12033,21.6992
 S_yearago,"last 8, not seen",F_nofx,8,8,1.6514,21.6992
@@ -214,7 +214,7 @@ S_yearago,"last 8, not seen",F_yago,8,8,1.53026,21.6992
 S_yearago,all,form,44,47,2.01413,21.3819
 S_yearago,all,F_units,44,47,2.42548,21.3819
 S_yearago,all,F_nofx,44,47,2.11444,21.3819
-S_yearago,all,F_yago,45,47,2.42083,21.3819
+S_yearago,all,F_yago,45,47,2.42115,21.3819
 S_yearago,2020-23,form,15,16,2.59494,32.8249
 S_yearago,2020-23,F_units,15,16,3.2062,32.8249
 S_yearago,2020-23,F_nofx,15,16,2.72099,32.8249
@@ -222,19 +222,19 @@ S_yearago,2020-23,F_yago,15,16,3.1077,32.8249
 S_yearago,"outside, no 2017 tax change",form,26,28,1.69946,15.3082
 S_yearago,"outside, no 2017 tax change",F_units,26,28,2.04029,15.3082
 S_yearago,"outside, no 2017 tax change",F_nofx,26,28,1.80834,15.3082
-S_yearago,"outside, no 2017 tax change",F_yago,27,28,1.6399,15.3082
+S_yearago,"outside, no 2017 tax change",F_yago,27,28,1.64045,15.3082
 S_yearago,"outside, before 2025Q3",form,24,26,1.79673,13.3423
 S_yearago,"outside, before 2025Q3",F_units,24,26,1.95231,13.3423
 S_yearago,"outside, before 2025Q3",F_nofx,24,26,1.82588,13.3423
-S_yearago,"outside, before 2025Q3",F_yago,25,26,2.04107,13.3423
+S_yearago,"outside, before 2025Q3",F_yago,25,26,2.04165,13.3423
 S_yearago,"outside, no excise year",form,26,26,1.56976,16.4734
 S_yearago,"outside, no excise year",F_units,26,26,1.95538,16.4734
 S_yearago,"outside, no excise year",F_nofx,26,26,1.69743,16.4734
-S_yearago,"outside, no excise year",F_yago,26,26,1.73961,16.4734
+S_yearago,"outside, no excise year",F_yago,26,26,1.7402,16.4734
 S_yearago,before 2020,form,18,20,1.76345,13.0726
 S_yearago,before 2020,F_units,18,20,2.02005,13.0726
 S_yearago,before 2020,F_nofx,18,20,1.78001,13.0726
-S_yearago,before 2020,F_yago,19,20,2.43552,13.0726
+S_yearago,before 2020,F_yago,19,20,2.43628,13.0726
 S_yearago,2024 on,form,11,11,1.6251,19.8455
 S_yearago,2024 on,F_units,11,11,2.02704,19.8455
 S_yearago,2024 on,F_nofx,11,11,1.84024,19.8455
@@ -242,7 +242,7 @@ S_yearago,2024 on,F_yago,11,11,1.39502,19.8455
 S_avg2y,outside 2020-23,form,31,31,1.71436,20.8772
 S_avg2y,outside 2020-23,F_units,30,31,2.02253,20.8772
 S_avg2y,outside 2020-23,F_nofx,31,31,1.80138,20.8772
-S_avg2y,outside 2020-23,F_yago,31,31,2.06631,20.8772
+S_avg2y,outside 2020-23,F_yago,31,31,2.0668,20.8772
 S_avg2y,last 8,form,8,8,1.34873,28.023
 S_avg2y,last 8,F_units,8,8,2.12033,28.023
 S_avg2y,last 8,F_nofx,8,8,1.6514,28.023
@@ -250,11 +250,11 @@ S_avg2y,last 8,F_yago,8,8,1.53026,28.023
 S_avg2y,"outside, before last 8",form,23,23,1.84153,18.3917
 S_avg2y,"outside, before last 8",F_units,22,23,1.98851,18.3917
 S_avg2y,"outside, before last 8",F_nofx,23,23,1.85354,18.3917
-S_avg2y,"outside, before last 8",F_yago,23,23,2.25276,18.3917
+S_avg2y,"outside, before last 8",F_yago,23,23,2.25343,18.3917
 S_avg2y,"outside, not seen",form,31,31,1.71436,20.8772
 S_avg2y,"outside, not seen",F_units,30,31,2.02253,20.8772
 S_avg2y,"outside, not seen",F_nofx,31,31,1.80138,20.8772
-S_avg2y,"outside, not seen",F_yago,31,31,2.06631,20.8772
+S_avg2y,"outside, not seen",F_yago,31,31,2.0668,20.8772
 S_avg2y,"last 8, not seen",form,8,8,1.34873,28.023
 S_avg2y,"last 8, not seen",F_units,8,8,2.12033,28.023
 S_avg2y,"last 8, not seen",F_nofx,8,8,1.6514,28.023
@@ -262,7 +262,7 @@ S_avg2y,"last 8, not seen",F_yago,8,8,1.53026,28.023
 S_avg2y,all,form,47,47,2.01413,25.3376
 S_avg2y,all,F_units,46,47,2.42548,25.3376
 S_avg2y,all,F_nofx,47,47,2.11444,25.3376
-S_avg2y,all,F_yago,47,47,2.42083,25.3376
+S_avg2y,all,F_yago,47,47,2.42115,25.3376
 S_avg2y,2020-23,form,16,16,2.59494,33.9798
 S_avg2y,2020-23,F_units,16,16,3.2062,33.9798
 S_avg2y,2020-23,F_nofx,16,16,2.72099,33.9798
@@ -270,19 +270,19 @@ S_avg2y,2020-23,F_yago,16,16,3.1077,33.9798
 S_avg2y,"outside, no 2017 tax change",form,28,28,1.69946,20.8783
 S_avg2y,"outside, no 2017 tax change",F_units,27,28,2.04029,20.8783
 S_avg2y,"outside, no 2017 tax change",F_nofx,28,28,1.80834,20.8783
-S_avg2y,"outside, no 2017 tax change",F_yago,28,28,1.6399,20.8783
+S_avg2y,"outside, no 2017 tax change",F_yago,28,28,1.64045,20.8783
 S_avg2y,"outside, before 2025Q3",form,26,26,1.79673,18.7317
 S_avg2y,"outside, before 2025Q3",F_units,25,26,1.95231,18.7317
 S_avg2y,"outside, before 2025Q3",F_nofx,26,26,1.82588,18.7317
-S_avg2y,"outside, before 2025Q3",F_yago,26,26,2.04107,18.7317
+S_avg2y,"outside, before 2025Q3",F_yago,26,26,2.04165,18.7317
 S_avg2y,"outside, no excise year",form,26,26,1.56976,21.9575
 S_avg2y,"outside, no excise year",F_units,25,26,1.95538,21.9575
 S_avg2y,"outside, no excise year",F_nofx,26,26,1.69743,21.9575
-S_avg2y,"outside, no excise year",F_yago,26,26,1.73961,21.9575
+S_avg2y,"outside, no excise year",F_yago,26,26,1.7402,21.9575
 S_avg2y,before 2020,form,20,20,1.76345,17.9744
 S_avg2y,before 2020,F_units,19,20,2.02005,17.9744
 S_avg2y,before 2020,F_nofx,20,20,1.78001,17.9744
-S_avg2y,before 2020,F_yago,20,20,2.43552,17.9744
+S_avg2y,before 2020,F_yago,20,20,2.43628,17.9744
 S_avg2y,2024 on,form,11,11,1.6251,26.155
 S_avg2y,2024 on,F_units,11,11,2.02704,26.155
 S_avg2y,2024 on,F_nofx,11,11,1.84024,26.155

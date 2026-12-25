@@ -1,5 +1,7 @@
 # Korean exporters, pooled deep test: does customs export data forecast reported revenue?
 
+> **Later note ([source check of 25 December 2026](../SOURCE_CHECK_2026-12-25.md)):** SK hynix's pass stands. Using only export figures that the Bank of Korea's calendar shows were already out, it won 22 of 23 quarters outside 2020 to 2023 and all of the last 8.
+
 Fourth test under version 2 of the protocol. South Korea publishes what it exports, by product, within two weeks of each month's end. This test asks whether that count forecasts the revenue of Korean exporters whose product can be picked out of the records: memory chips (SK hynix, Samsung's memory division), instant noodles (Samyang Foods), cosmetics (APR) and cars (Hyundai).
 
 ## Verdicts

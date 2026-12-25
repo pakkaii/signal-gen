@@ -1,4 +1,4 @@
-"""SK hynix quarterly revenue from its own newsroom (keyless WordPress JSON feed, robots.txt allows all).
+"""SK hynix quarterly revenue from its own newsroom (keyless WordPress JSON feed, no robots.txt: 404 on 25 December 2026).
 Saves data/skhynix_posts.json and writes skhynix_reported.csv (one row per results release).
 Run: .venv/Scripts/python -I studies/f_korea_exporters/get_skhynix.py"""
 import csv, html, json, pathlib, re, sys, time, urllib.parse, urllib.request

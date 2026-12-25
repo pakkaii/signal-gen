@@ -1,5 +1,7 @@
 # Boeing deep test: do price-weighted deliveries forecast Commercial Airplanes revenue?
 
+> **Later note ([source check of 25 December 2026](../SOURCE_CHECK_2026-12-25.md)):** the pass stands. It also holds with weights that need no list prices.
+
 ## Verdict
 
 **worth building:** price-weighted deliveries forecast Boeing's Commercial Airplanes revenue far better than either simple forecast, in every period tested. The forecaster named before the holdout (weighted deliveries times the average revenue per weighted delivery of the last four quarters) won 39 of 47 quarters (83%), 26 of 31 outside 2020 to 2023, 19 of 24 outside 2020 to 2023 and outside the flagged quarters, and 8 of 8 on the holdout, where its average miss was $190 million against $3,332 million for "same as a year ago" (and $1,882 million for "same as last quarter"). The lead is a median 15 days (8 to 22).
@@ -24,7 +26,7 @@
 - **Date each quarter's deliveries became public:** Boeing does not file its deliveries release with the SEC. The dates come from the news list of Boeing's investor site (robots file allows it with a 10-second delay): 45 of 48 found, 3 estimated at quarter end plus 10 days (Q3 2016, Q2 2018, Q4 2023) and marked in `deliveries.csv`. The delivery counts themselves are as printed in the earnings release, not the deliveries release (not compared line by line; the Q3 2019 earnings release footnotes one 777 that differs between the two).
 - **Military derivatives:** Boeing's 737 and 767 counts include aircraft handed to its own defence arm to become P-8 patrol aircraft and KC-46 tankers; the quarterly report shows them in brackets (Q3 2026: 1 of 124 737s, 6 of 10 767s). They stay in the count here, because segment revenue includes the sale to the defence arm.
 - **Airbus deliveries** (cross-check input): from `studies/c_airbus`, from Q3 2017.
-- **List prices:** outside source. The 747 and 767 figures were checked against Wikipedia's quotation of Boeing's price page; the 737, 777 and 787 figures were typed from the same 2019 list and not machine-checked.
+- **List prices:** outside source. The 747 and 767 figures were checked against Wikipedia's quotation of Boeing's price page; the 737, 777 and 787 figures were typed from memory of the same 2019 list. The 777 and 787 prices were checked later (25 December 2026); for the 737 only one variant was.
 
 ## First check: is the ratio steady?
 
@@ -99,7 +101,7 @@ Scripts: `get_data.py`, `analyse.py` (`--no-holdout` hides the last eight quarte
 Three reviewers were asked to break this result: one looked for use of data not yet public, one checked the figures against source documents, one judged the verdict against the protocol. All three ended at **worth building**, with high confidence. What they found:
 
 - **No use of future data.** The forecast was rebuilt independently and every headline number matched.
-- **Price weights are right and do not matter much.** The list prices for the 737, 777 and 787 typed from memory match public quotations. Varying every weight by 20 to 30% never failed a bar; the holdout miss moved between about $90m and $480m.
+- **Price weights are right and do not matter much.** The list prices for the 737, 777 and 787 typed from memory match public quotations for the 777 and 787; for the 737 only one variant was found. Varying every weight by 20 to 30% never failed a bar; the holdout miss moved between about $90m and $480m.
 - **Delivery counts were read from the earnings release, not the earlier deliveries release.** In the quarters spot-checked the two are identical, except Q3 2019, where the earnings release shows one fewer 777. That quarter is flagged and the effect is about $130m. A restatement in a recent quarter would matter by about $150m per large aircraft.
 - **The lead has a shorter minimum than stated.** Boeing pre-announced Commercial Airplanes revenue in the two 2024 strike quarters, so the lead was 3 and 9 days there, not 15 and 14. The median stays 15 days.
 - **The fair holdout statement is 7 of 8, with a miss of $190m against $1,882m** for "same as last quarter", which was the harder simple forecast on those quarters. "Same as a year ago" was distorted by the strike.

@@ -4,7 +4,9 @@
 Run: .venv/Scripts/python -I studies/f_korea_exporters/features.py   (after build_panel.py)
 Writes features.csv.
 
-Publication dates (not recorded by the sources, so assumed from their calendars, and saved in the file):
+Publication dates (not recorded by the sources: ASSUMED, and saved in the file). Checked on 25 December 2026: the Bank of Korea's
+calendar shows its trade indices came out about the end of the next month until April 2024 and on the 14th to 17th from July 2024.
+See ../SOURCE_CHECK_2026-12-25.md for the score on what was really out:
   customs value by product (HS code)   15th of the next month (Korea Customs Service detailed release)
   export price index (Bank of Korea)   15th of the next month
   export volume index (Bank of Korea)  last days of the next month (taken as the 28th)

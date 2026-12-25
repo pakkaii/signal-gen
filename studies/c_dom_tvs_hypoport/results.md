@@ -59,7 +59,8 @@ TVS could lose three more quarters and still pass. Dom could lose six overall, b
 
 - **TVS forecasts run low:** 23 of 31 quarters, and 7 of the last 8, probably because dearer models sell better each year.
 - **TVS, four quarters use figures printed a year later.** From July 2016 to June 2017 the releases included a sales tax (excise duty) that is not in the other quarters. We used the later net figures. The rule was written before scoring.
-- **TVS, March 2019 units** come from press copies of the company's release. They add up to its total but we have not seen the release.
+- **TVS, March 2019 units are unconfirmed.** They came from a web search summary of press copies, which we never opened, so our rule no longer lets them decide a quarter. Without the two quarters they touch (January to June 2019), TVS wins **23 of 29** (79%), miss 1.7% against 6.3%, last 8 all won. It still passes.
+- **TVS, September 2014 units were corrected** on 25 December 2026: the table held figures printed a year later. This moves one side version in two quarters of 2015 and nothing in the main score ([out_tvs_corrected.txt](out_tvs_corrected.txt); the first run is unchanged in out_tvs_first.txt).
 - **Dom, blocks sold to investors distort the average.** October to December 2024 was 26% too high after 300 flats went to one buyer. We count those 300 but leave out 97 similar flats in April to June 2025, because of how each notice was worded. The other way round it is still 28 of 31.
 - **Dom, the inputs were saved to the public record after scoring, not before.** The formula and scorer were saved first. File times show the inputs were finished 15 seconds before the score, but the record cannot prove it.
 - **Dom, the price source was changed before scoring:** Poland's central bank refused our script, so we used Eurostat's index.
@@ -86,3 +87,7 @@ Forecasts of October to December 2026 will be saved before the results by `forec
 - **Dom Development:** its [investor site](https://inwestor.domd.pl/) and Eurostat's house price index.
 - **TVS Motor:** its [press releases](https://www.tvsmotor.com/) and ECB exchange rates.
 - **Hypoport:** its [press releases and reports](https://www.hypoport.de/presse/).
+
+## Source check, 25 December 2026
+
+A second reader traced every scored figure back to a saved company document or to Quartr. All 59 Dom Development revenue figures and 55 flat counts, and all 56 TVS revenue figures, match. For TVS, 157 of 159 months of units match; the other two are described under Weak points. Both passes stand. One lapse was found: after Poland's central bank site answered with a bot page, our script asked it for another page and a file. The file was deleted unopened and never used.

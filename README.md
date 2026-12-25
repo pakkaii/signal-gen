@@ -2,9 +2,9 @@
 
 Can free, public data forecast a listed company's reported results before the company reports them?
 
-This repository holds 396 forecasting ideas built from a list of 3,175 sources (2,474 of data and 701 tools; nearly all free, and the 35 paid ones are listed for reference only), and the results of testing 214 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 45 companies and families. Every result first recorded as a pass was then reviewed independently, and 11 of 22 now stand: nine survived the review, and two were lowered and then restored by a re-test. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
+This repository holds 396 forecasting ideas built from a list of 3,175 sources (2,474 of data and 701 tools; nearly all free, and the 35 paid ones are listed for reference only), and the results of testing 214 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 45 companies and families. Every result first recorded as a pass was then reviewed independently, and 7 of 22 now stand. A [source check on 25 December](studies/SOURCE_CHECK_2026-12-25.md) confirmed those seven and lowered four others that had too few quarters. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
 
-Findings as of 24 December 2026. Nothing here is investment advice.
+Findings as of 25 December 2026. Nothing here is investment advice.
 
 ## Independent review, 22 November 2026
 
@@ -14,17 +14,19 @@ Every idea recorded as "passed" was given to independent reviewers whose job was
 - **Downgraded to caution or "too few quarters":** Volkswagen, Sands China, Okuma, CEZ, and seven store-count chains (Ross, Burlington, Dollarama, Accor, McDonald's Japan, Sweetgreen, Shake Shack).
 - **Why:** no test used data from its own future. The faults were a simple forecast that was too easy to beat, a store-count filter that dropped quarters with hindsight, and company disclosures the tests had missed (Ross announces openings by press release; CEZ's plants post output daily).
 
+**Later change, 25 December 2026:** Airbus, Outback, Fastned and B&M were lowered to "too few quarters" by the [source check](studies/SOURCE_CHECK_2026-12-25.md): each has 11 quarters outside 2020 to 2023 and the rule needs 12.
+
 The rest of this page gives the reviewed verdicts. Where a table shows a result that was first recorded as a pass, it says so.
 
 ## Findings in brief
 
-- **Eleven ideas pass, and they are all the same kind of signal:** a public count of the company's own activity, closely tied to the reported figure, with a ratio to the reported figure that moves only a few percent a quarter.
-  - Boeing's and Airbus's monthly deliveries by model, weighted by aircraft price, forecast their commercial aircraft revenue 15 to 20 days before results. Boeing won 39 of 47 quarters and Airbus 22 of 25, each against the harder simple forecast.
-  - Korea's monthly chip exports times SK hynix's ratio to them last quarter forecast its revenue: 33 of 38 quarters against the hardest simple forecast found, and 8 of the last 8.
-  - Scraped store counts forecast the openings later reported by Outback (13 of 14 quarters against "same quarter a year ago"), Fastned (11 of 13 against a four-quarter average) and B&M (10 of 13 against both).
+- **Seven ideas pass, and they are all the same kind of signal:** a public count of the company's own activity, closely tied to the reported figure, with a ratio to the reported figure that moves only a few percent a quarter.
+  - Boeing's monthly deliveries by model, weighted by aircraft price, forecast its commercial aircraft revenue about 15 days before results: 26 of 31 quarters outside 2020 to 2023 against the hardest simple forecast.
+  - Korea's monthly chip exports times SK hynix's ratio to them last quarter forecast its revenue: 22 of 23 quarters outside 2020 to 2023 against the hardest simple forecast found, and 8 of the last 8.
   - Eurocontrol's free daily flight counts forecast Ryanair's monthly guests (29 of 35 months from 2024 on, miss 0.58% against 2.14%) and Wizz Air's monthly seats (30 of 35, 0.63% against 3.17%), with the last three days of each month left out.
-  - Three companies' own sales notices forecast their revenue: TVS Motor's monthly motorbike sales (25 of 31 quarters, miss 1.7% against 6.4%), Dom Development's flats handed over (28 of 31, 8.0% against 31.0%), and Geely's monthly vehicle sales (25 of 30, but only 3 of the last 8 against a growth forecast).
-- **Store counts work for 3 of 58 chains, not 11.** The first test compared only with "same openings as last quarter" and dropped quarters where the scraped count disagreed with the reported one, which is hindsight. Seven of the ten reviewed passes were downgraded. The other 48 chains were tested the same way and not reviewed; their verdicts can only be weaker than recorded.
+  - Three companies' own sales notices forecast their revenue: TVS Motor's monthly motorbike sales (23 of 29 quarters, miss 1.7% against 6.3%), Dom Development's flats handed over (28 of 31, 8.0% against 31.0%), and Geely's monthly vehicle sales (25 of 30, but only 3 of the last 8 against a growth forecast).
+- **Four good records are one or two quarters short.** Airbus's deliveries (9 of 11) and scraped store counts for Outback (10 of 11), B&M (8 of 10) and Fastned (8 of 11) win often, but 12 quarters outside 2020 to 2023 are needed. Airbus also needs permission for its files.
+- **Store counts look promising for 3 of 58 chains, not 11.** The first test compared only with "same openings as last quarter" and dropped quarters where the scraped count disagreed with the reported one, which is hindsight. Seven of the ten reviewed passes were downgraded. The other 48 chains were tested the same way and not reviewed; their verdicts can only be weaker than recorded.
 - **Four other first passes were downgraded.** Volkswagen has 11 quarters outside 2020 to 2023 where the rule needs 12. Sands China and Okuma lost their win rate against "same as last quarter". CEZ's own power plants post nuclear output every working day, so that signal has no lead.
 - **Many tested ideas cut the average miss without winning reliably.** 95 of the 214 tested are recorded as "caution": typically the signal is closer on average but beats the simple forecast in fewer than 70% of quarters, or only in the 2020 to 2023 swings.
 - **Market-wide signals were mostly weak.** Five of the six market studies found little or no link, and the sixth explained the price level but not its timing. In four, most of the link came from the 2020 to 2023 crisis years or from one disaster year.
@@ -89,7 +91,7 @@ All The Places scrapes the store finders of about 7,200 chains every week and pu
 - The only simple forecast was "same openings as last quarter", which is easy to beat. The review added "same quarter a year ago" and "the average of the last four quarters".
 - A quarter was tested only if the scraped count was "in step" with the reported count for that same quarter. So a quarter was dropped exactly when the scraper turned out wrong.
 
-**The three chains that still pass**
+**The three chains that passed the November review** (lowered to "too few quarters" on 25 December; the scores below include 2022 and 2023)
 
 | Chain | Against "same openings as last quarter" | Against the harder simple forecasts | Days before the company reports |
 |---|---|---|---|
@@ -120,7 +122,7 @@ Full results by chain, as first recorded, are in [studies/store_counts/results.m
 
 | Company | Figure | Free signal | Verdict | Key numbers |
 |---|---|---|---|---|
-| Airbus | Commercial aircraft revenue | Its own monthly deliveries, weighted by model price | Worth building (confirmed on review) | Won 22 of 25 quarters against the harder simple forecast, "same as a year ago" (miss EUR 584m against 1,839m), and 6 of the last 8. The lead is 16 to 20 days, and every analyst reads the same file. |
+| Airbus | Commercial aircraft revenue | Its own monthly deliveries, weighted by model price | Too few quarters (lowered on 25 December 2026; it was a pass) | Won 22 of 25 quarters against the harder simple forecast, "same as a year ago" (miss EUR 584m against 1,839m), and 6 of the last 8. The lead is 16 to 20 days, and every analyst reads the same file. |
 | CEZ | Nuclear generation | Czech nuclear output from Energy-Charts | No lead (first recorded as worth building) | The signal matched in 33 of 34 quarters, but CEZ's own power-plant bulletins give year-to-date nuclear output every working day, so the company publishes the figure itself the morning the signal completes. |
 | PBF Energy | Refining margin per barrel | EIA crack spreads (the gap between fuel and crude prices) | Caution | Average miss 40% smaller, but won only 21 of 39 quarters. |
 | CF Industries | Urea selling price | World Bank urea price | Caution | Average miss 30% smaller, but won 20 of 36 quarters; it overshoots in US summers. |

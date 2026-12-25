@@ -1,5 +1,7 @@
 # Independent review of the passed ideas (22 November 2026)
 
+> **Later correction, 25 December 2026:** four of the six passes below that stood, or were thought to stand, are now "too few quarters": Airbus, Outback, Fastned and B&M. See the [source check](SOURCE_CHECK_2026-12-25.md).
+
 Every idea recorded as "worth building" was handed to independent reviewers whose job was to break the result. Each study had three reviewers with different tasks (the store-count study had four):
 
 1. **Future data:** trace exactly which inputs each forecast used and when each became public; look for any choice made with knowledge of the outcome.

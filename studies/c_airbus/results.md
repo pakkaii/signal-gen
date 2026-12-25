@@ -1,5 +1,7 @@
 # Airbus: do price-weighted deliveries forecast commercial aircraft revenue?
 
+> **Later correction ([source check of 25 December 2026](../SOURCE_CHECK_2026-12-25.md)):** lowered to **too few quarters**, and Airbus's site terms bar copying its files without a written agreement.
+
 ## Verdict
 
 **worth building:** the price-weighted delivery count beat the simple forecast in 23 of 25 tested quarters (and 15 of 17 outside 2020 to 2023 in the version that needs no fitting), with an average miss about a fifth of the simple forecast's. The edge is real but narrow: Airbus publishes the deliveries itself, everyone reads the same file, and the lead is about 20 days (about 40 for the fourth quarter).

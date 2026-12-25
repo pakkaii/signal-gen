@@ -1,5 +1,7 @@
 # Airbus deep test: can anything improve on price-weighted deliveries?
 
+> **Later correction ([source check of 25 December 2026](../SOURCE_CHECK_2026-12-25.md)):** lowered to **too few quarters** (11 outside 2020 to 2023; 12 are needed), and Airbus's site terms bar copying its files without a written agreement.
+
 ## Verdict
 
 **worth building:** the solo signal (price-weighted deliveries) passed the holdout on commercial aircraft revenue: 6 of the last 8 quarters won, with an average miss of 393 against 1,301 EUR million for the simple forecast, about 20 days before results (about 38 for the fourth quarter). Nothing added to it was reliably better, so the plain Stage 1 signal is the forecaster to build. One caveat: only 11 tested quarters fall outside 2020 to 2023 (9 won), one short of the 12 the rule asks for.
