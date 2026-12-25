@@ -1,0 +1,50 @@
+1. Revenue: 31 halves x 3 figures and dates re-read; differences from revenue.csv: none
+2. Updates: 65 files, 64 different; 56 quarters read. Row used is total retail sales value or revenue, never same-store: True
+   differences from the study's local table: none | basis: {'local': 42, 'not said': 10, 'hkd': 2} | not said: ['2013Q2', '2013Q3', '2013Q4', '2014Q1', '2014Q2', '2014Q3', '2014Q4', '2015Q1', '2015Q2', '2015Q3']
+3. Largest difference from the study's periods.csv, per cent: {'main': 0.0002, 'S_last': 0.0, 'S_yearago': 0.0, 'S_growth': 0.0002, 'S_avg2y': 0.0002, 'till_plain': 0.0002, 'carried': 0.0002, 'company': 0.0001}
+
+16 counted halves, main form against
+   S_avg2y                    14/16 (88%), 1.46 v 13.44, last 8 7 -> worth building; one win fewer (in the last 8) -> worth building
+   S_yearago                  14/16 (88%), 1.46 v 13.79, last 8 6 -> worth building; one win fewer (in the last 8) -> worth building
+   S_growth                   15/16 (94%), 1.46 v 15.73, last 8 8 -> worth building; one win fewer (in the last 8) -> worth building
+   S_last                     16/16 (100%), 1.46 v 25.05, last 8 8 -> worth building; one win fewer (in the last 8) -> worth building
+   till_plain                 11/16 (69%), 1.46 v 2.34, last 8 5 -> caution; one win fewer (in the last 8) -> caution
+   till_first_quarter_only    11/16 (69%), 1.46 v 5.03, last 8 5 -> caution; one win fewer (in the last 8) -> caution
+   carried                     8/16 (50%), 1.46 v 1.50, last 8 4 -> skip; one win fewer (in the last 8) -> skip
+company number where printed, otherwise
+   S_avg2y                    12/16 (75%), 1.46 v 11.65, last 8 5 -> worth building; one win fewer (in the last 8) -> caution
+   S_yearago                  13/16 (81%), 1.46 v 12.22, last 8 5 -> worth building; one win fewer (in the last 8) -> caution
+   S_growth                   13/16 (81%), 1.46 v 11.89, last 8 6 -> worth building; one win fewer (in the last 8) -> worth building
+   S_last                     14/16 (88%), 1.46 v 20.41, last 8 6 -> worth building; one win fewer (in the last 8) -> worth building
+   till_plain                 10/16 (62%), 1.46 v 2.34, last 8 4 -> caution; one win fewer (in the last 8) -> caution
+   the best of all four simple forecasts and the company number, half by half (hindsight, no rule asks for it): 10/16 (62%), 1.46 v 3.14, last 8 4 -> caution; one win fewer (in the last 8) -> caution
+all 27 halves: 24/27 (89%), 2.31 v 17.50, last 8 6 -> worth building; one win fewer (in the last 8) -> worth building | with company numbers: 20/27 (74%), 2.31 v 13.60, last 8 5 -> worth building; one win fewer (in the last 8) -> caution
+last 8 of the calendar:  6/8 (75%), 2.85 v 10.13, last 8 6 -> caution; one win fewer (in the last 8) -> caution | with company numbers:  5/8 (62%), 2.85 v 7.46, last 8 5 -> caution; one win fewer (in the last 8) -> caution
+
+Which halves count (rival = company number where printed, otherwise average of two years; hardest checked in each set)
+   as frozen                                      A S_avg2y: 14/16 (88%), 1.46 v 13.44, last 8 7 -> worth building; one win fewer (in the last 8) -> worth building
+                                                  B: 12/16 (75%), 1.46 v 11.65, last 8 5 -> worth building; one win fewer (in the last 8) -> caution
+   March 2024 in (it ends outside 2020 to 2023)   A S_avg2y: 15/17 (88%), 1.52 v 13.41, last 8 7 -> worth building; one win fewer (in the last 8) -> worth building
+                                                  B: 13/17 (76%), 1.52 v 11.73, last 8 5 -> worth building; one win fewer (in the last 8) -> caution
+   September 2013 and March 2014 in               A S_avg2y: 16/18 (89%), 1.33 v 14.89, last 8 7 -> worth building; one win fewer (in the last 8) -> worth building
+                                                  B: 12/18 (67%), 1.33 v 10.38, last 8 5 -> caution; one win fewer (in the last 8) -> caution
+   all three in                                   A S_avg2y: 17/19 (89%), 1.40 v 14.80, last 8 7 -> worth building; one win fewer (in the last 8) -> worth building
+                                                  B: 13/19 (68%), 1.40 v 10.52, last 8 5 -> caution; one win fewer (in the last 8) -> caution
+   without the two half-seen                      A S_avg2y: 12/14 (86%), 1.40 v 13.53, last 8 6 -> worth building; one win fewer (in the last 8) -> worth building
+                                                  B: 10/14 (71%), 1.40 v 11.49, last 8 4 -> caution; one win fewer (in the last 8) -> caution
+   March 2024 in, without the half-seen           A S_avg2y: 13/15 (87%), 1.48 v 13.50, last 8 7 -> worth building; one win fewer (in the last 8) -> worth building
+                                                  B: 11/15 (73%), 1.48 v 11.60, last 8 5 -> worth building; one win fewer (in the last 8) -> caution
+   halves with one quarter of growth only, applied to the whole half: September 2012 +8.9% (a year ago -6.1%; that base was not yet in print), March 2013 +6.3% (a year ago +2.2%): both lost
+
+Choices
+   the six quarters whose currency basis is not said, read as local currency: 12/16 (75%), 1.33 v 11.65, last 8 5 -> worth building; one win fewer (in the last 8) -> caution | against the simple forecast 14/16 (88%), 1.33 v 13.44, last 8 7 -> worth building; one win fewer (in the last 8) -> worth building
+   September 2019, other company numbers of the same evening: by region (low teens, high-teens drop) +0.78%; gold-loan loss HK$800m to 1,000m called about 3% of revenue: +1.58%; flat +0.57%; ours -0.65%
+   September 2024, by the edges of the 18% to 22% range: ['+3.05%', '-1.97%'] ours -1.72%
+   closest wins, points: {'2015-03': 0.94, '2017-03': 4.45, '2025-03': 5.3} | losses: {'2017-09': -2.25, '2019-09': -0.07, '2024-09': -1.18, '2026-03': -1.6}
+   0.5% random error: both bars with company numbers hold in 98% of 20,000 trials
+   1.0% random error: both bars with company numbers hold in 91% of 20,000 trials
+   1.5% random error: both bars with company numbers hold in 86% of 20,000 trials
+   2.0% random error: both bars with company numbers hold in 81% of 20,000 trials
+   signed error, last 8 of the calendar: {'2023-03': 4.6, '2023-09': 5.9, '2024-03': 2.6, '2024-09': -1.7, '2025-03': 1.5, '2025-09': 2.7, '2026-03': 2.9, '2026-09': 0.9}
+
+4. Updates with a sentence on the group's revenue, 2014 on: ['20200409', '20241022', '20241023']
