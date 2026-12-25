@@ -1,0 +1,50 @@
+== 1. REBUILD
+periods.csv: 440 values rebuilt, 0 differ, largest relative gap 3.5e-08; forecast dates, result dates and exclusions agree in all 22 halves
+score rows of out_first.txt (first prints): 464 values compared, 0 differ
+hardest on the counted halves: S_ratio
+no look ahead: every input printed on or before the forecast date: True ; months behind the ratio end before the half forecast begins
+
+== 2. EVERY ROW, MAIN FORM AGAINST THE EIGHT NAMED RIVALS AND FIVE OF MY OWN (X_, made after the score, information only)
+counted          form 1.57 | lowest named: S_ratio 5/13 1.573 v 1.503 | S_ratio 5/13 v 1.50, S_lcny 7/13 v 1.81, F_restlast 6/13 v 1.29, X_mean 4/13 v 1.32, X_avgrest 5/13 v 1.26, X_share_last 7/13 v 1.79, X_restgrow 7/13 v 1.58, X_restshare 5/13 v 1.60
+2015 to 2019     form 2.02 | lowest named: S_ratio 2/8 2.019 v 1.529 | S_ratio 2/8 v 1.53, S_lcny 4/8 v 2.04, F_restlast 2/8 v 0.98, X_mean 1/8 v 1.35, X_avgrest 1/8 v 1.34, X_share_last 2/8 v 1.38, X_restgrow 4/8 v 1.91, X_restshare 2/8 v 1.80
+2024 on          form 0.86 | lowest named: S_lcny 3/5 0.859 v 1.436 | S_ratio 3/5 v 1.46, S_lcny 3/5 v 1.44, F_restlast 4/5 v 1.78, X_mean 3/5 v 1.28, X_avgrest 4/5 v 1.13, X_share_last 5/5 v 2.44, X_restgrow 3/5 v 1.05, X_restshare 3/5 v 1.27
+last 8           form 1.17 | lowest named: S_lcny 5/8 1.172 v 1.802 | S_ratio 5/8 v 2.14, S_lcny 5/8 v 1.80, F_restlast 6/8 v 1.84, X_mean 5/8 v 1.86, X_avgrest 6/8 v 1.38, X_share_last 7/8 v 2.75, X_restgrow 4/8 v 1.25, X_restshare 5/8 v 1.69
+2020-23          form 0.98 | lowest named: S_lcny 4/8 0.979 v 1.371 | S_ratio 7/8 v 1.90, S_lcny 4/8 v 1.37, F_restlast 6/8 v 1.07, X_mean 5/8 v 1.60, X_avgrest 5/8 v 0.99, X_share_last 6/8 v 1.99, X_restgrow 1/8 v 0.67, X_restshare 4/8 v 1.32
+without 2026H1   form 1.53 | lowest named: S_ratio 5/12 1.530 v 1.510 | S_ratio 5/12 v 1.51, S_lcny 7/12 v 1.91, F_restlast 5/12 v 1.14, X_mean 4/12 v 1.35, X_avgrest 4/12 v 1.15, X_share_last 6/12 v 1.76, X_restgrow 7/12 v 1.55, X_restshare 5/12 v 1.71
+
+== 3. ONE HALF AT A TIME
+leaving one out: won [4, 5] of 12; miss ratio (0.963196471770576, '2017H2') (1.2912699547708357, '2024H2')
+smallest number of losses that must turn into wins for half of 13: 2 ; shift of all forecasts: {'-1.0%': '2/13 2.349 v 1.503', '+0.5%': '6/13 1.363 v 1.503', '+1.0%': '7/13 1.255 v 1.503', '+1.5%': '7/13 1.147 v 1.503', '+2.0%': '8/13 1.210 v 1.503'}
+pairs whose removal would give half won and a 10% smaller miss (only 11 left): []
+signed miss, main form: {'2015H2': 1.1, '2016H1': -2.9, '2017H1': -3.2, '2017H2': -1.8, '2018H1': -3.0, '2018H2': -2.4, '2019H1': -1.5, '2019H2': -0.3, '2024H1': 0.2, '2024H2': -0.3, '2025H1': 0.2, '2025H2': -1.5, '2026H1': -2.1}
+
+== 4. JULY TO DECEMBER 2016 AND JANUARY TO JUNE 2017
+property's part of the rest: 2015 0.62 , January to June 2016 0.46 (first is what the fixed cut used, second was in print in August 2016)
+group with property, year 2016: 306952.846 ; second half: 171968.9 ; its rest 14651.9 ; without property 6686.8
+                                                   side version 'rest at last half' with this base: 8/13 1.289 v 1.503, last 8 4/8 1.838 v 2.140
+as fixed                                           rest 3699, miss -3.19% | 2016H2 out: S_ratio 5/13 1.573 v 1.503 SKIP | in, as subtracted: S_ratio 6/14 1.799 v 1.853 SKIP | in, property in both: S_ratio 5/14 1.654 v 1.478 SKIP
+                                                   side version 'rest at last half' with this base: 7/13 1.589 v 1.503, last 8 4/8 1.838 v 2.140
+no cut                                             rest 9750, miss +1.05% | 2016H2 out: S_ratio 6/13 1.409 v 1.503 SKIP | in, as subtracted: S_ratio 7/14 1.646 v 1.853 NOT SKIP | in, property in both: S_ratio 6/14 1.501 v 1.478 SKIP
+                                                   side version 'rest at last half' with this base: 8/13 1.348 v 1.503, last 8 4/8 1.838 v 2.140
+less the property segment printed in August 2016   rest 5287, miss -2.08% | 2016H2 out: S_ratio 5/13 1.488 v 1.503 SKIP | in, as subtracted: S_ratio 6/14 1.719 v 1.853 SKIP | in, property in both: S_ratio 5/14 1.574 v 1.478 SKIP
+                                                   side version 'rest at last half' with this base: 8/13 1.360 v 1.503, last 8 4/8 1.838 v 2.140
+as restated in August 2017 (too late)              rest 5508, miss -1.92% | 2016H2 out: S_ratio 5/13 1.476 v 1.503 SKIP | in, as subtracted: S_ratio 6/14 1.708 v 1.853 SKIP | in, property in both: S_ratio 5/14 1.563 v 1.478 SKIP
+
+== 5. LENOVO, RATES, NEXT HALF
+four quarters less year total typed in checks.py, US$ m, largest: 0.8410000000003492
+Lenovo line in Legend's papers over dollars x ECB rate: {'2015H1': 0.9853, 'FY2015': 0.9897, '2016H1': 0.9981, 'FY2016': 0.9967, '2017H1': 1.0, 'FY2017': 1.0022, '2018H1': 1.0015, 'FY2018': 0.9969, '2019H1': 0.9973, 'FY2019': 0.9959, '2020H1': 0.9989, 'FY2020': 1.0048, '2021H1': 1.0009, 'FY2021': 1.0011, '2022H1': 0.9991, 'FY2022': 1.0011, '2023H1': 1.0021, 'FY2023': 0.9934, '2024H1': 0.9844, 'FY2024': 0.9886, '2025H1': 0.9902, 'FY2025': 0.9945, '2026H1': 1.0066}
+next half: July to September 205.2 bn; per US$1bn 6.72 bn, rates to 2026-12-22 ; rest a year ago 21.1 bn
+nine-month paper of 2015: twice the third quarter -5.81 %
+year-ago columns against first prints: 22 pairs; differ: [('FY2016', 'total'), ('2017H1', 'total')]
+Joyvio (17,414) and Levima (5,483) in the rest of the group, January to June 2026: 0.82
+January-to-March values in whole US$ millions (worked out from rounded figures): 12 of 13
+
+== 6. SAVED DOCUMENTS
+revenue.csv against my own reading of the 24 papers: 96 values, 0 differ
+dates and times against the exchange's title lists: 97 checked, 0 differ; Legend's own notice of Lenovo's results 1 to 34 minutes after Lenovo's
+lead, counted: [10, 11, 12, 13, 14, 14, 14, 34, 34, 35, 46, 53, 55] middle 14 ; first halves [10, 11, 12, 13, 14, 14, 14] ; second [34, 34, 35, 46, 53, 55]
+papers with the words 'discontinued operation' in the income statement text: ['FY2016', '2017H1', 'FY2017']
+Lenovo's dollars in the one saved notice (August 2026): 26,943 18,830 against 26942.766 18829.869
+page 2 of the paper for 2016: Revenue 306,953 309,826 ; Discontinued operations 12,207
+profit alerts: 11 , with the word revenue: 0
+notices on HKEXnews of quarterly reports of Joyvio and Levima: 22
