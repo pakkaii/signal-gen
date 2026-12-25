@@ -85,6 +85,11 @@ def r_co_even(k): x = remaining(k); return None if x is None else x / (5 - k[1])
 def r_co_next(k): return remaining(k)
 def r_co_even_upd(k): x, a = r_co_even(k), adj(k); return None if None in (x, a) else x + a
 def r_co_next_upd(k): x, a = remaining(k), adj(k); return None if None in (x, a) else x + a
+def r_co_half(k):                   # amendment 1: its printed April-September forecast (2011 to 2016 only), for quarters 1 and 2
+    r = R.get(prev(k))
+    if k[1] > 2 or not r or r["fcst_h1"] is None: return None
+    return r["fcst_h1"] / 2 if k[1] == 1 else r["fcst_h1"] - r["lag"]
+def r_co_half_upd(k): x, a = r_co_half(k), adj(k); return None if None in (x, a) else x + a
 def r_pricefit(k):                  # plain price change: BOTH the delay (1 to 6 months) and the slope chosen from the past
     best = None
     for d in range(1, 7):
@@ -99,7 +104,8 @@ VERSIONS = {"MAIN": main, "side: slope 1, nothing fitted": side_slope1, "side: 4
 RIVALS = {"last quarter": r_last, "year ago": r_yearago, "zero": r_zero, "average of last 4": r_avg4, "last + last change": r_trend,
           "company forecast, spread evenly": r_co_even, "company forecast, all in next quarter": r_co_next,
           "company forecast even, oil and yen updated": r_co_even_upd, "company forecast next, oil and yen updated": r_co_next_upd,
-          "price change, delay and slope fitted": r_pricefit}
+          "price change, delay and slope fitted": r_pricefit,
+          "company April-September forecast": r_co_half, "the same, oil and yen updated": r_co_half_upd}
 
 def counted():
     out = []
