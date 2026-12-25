@@ -1,0 +1,38 @@
+HINDSIGHT, simple OOCL formula against forecasts without OOCL: plain OOCL price with boxes
+  counted: 31 quarters, miss 5.73% against 6.61% (last quarter), won 16, last 8 won 5 -> caution
+  2015-2019: 20 quarters, miss 5.21% against 5.00% (average of last four), won 11, last 8 won 3 -> skip
+  2024 on: 11 quarters, miss 6.69% against 9.49% (last quarter), won 7, last 8 won 5 -> too few
+  2020-2023: 16 quarters, miss 6.70% against 9.95% (last plus last change), won 11, last 8 won 5 -> caution
+  without 2026Q3: 30 quarters, miss 5.55% against 5.97% (last quarter), won 15, last 8 won 5 -> skip
+   each left out: {'caution': 27, 'skip': 4}
+HINDSIGHT, simple OOCL formula against forecasts without OOCL: plain OOCL price
+  counted: 31 quarters, miss 6.39% against 6.61% (last quarter), won 12, last 8 won 5 -> skip
+  2015-2019: 20 quarters, miss 5.99% against 5.00% (average of last four), won 7, last 8 won 2 -> skip
+  2024 on: 11 quarters, miss 7.12% against 9.49% (last quarter), won 7, last 8 won 5 -> too few
+  2020-2023: 16 quarters, miss 7.64% against 9.95% (last plus last change), won 9, last 8 won 4 -> caution
+  without 2026Q3: 30 quarters, miss 6.19% against 5.97% (last quarter), won 11, last 8 won 5 -> skip
+   each left out: {'skip': 31}
+HINDSIGHT, simple OOCL formula against forecasts without OOCL: plain long-route price with boxes
+  counted: 31 quarters, miss 6.66% against 6.61% (last quarter), won 15, last 8 won 5 -> skip
+  2015-2019: 20 quarters, miss 6.20% against 5.00% (average of last four), won 7, last 8 won 2 -> skip
+  2024 on: 11 quarters, miss 7.51% against 9.49% (last quarter), won 7, last 8 won 5 -> too few
+  2020-2023: 16 quarters, miss 8.20% against 9.95% (last plus last change), won 10, last 8 won 3 -> caution
+  without 2026Q3: 30 quarters, miss 6.56% against 5.97% (last quarter), won 14, last 8 won 5 -> skip
+   each left out: {'skip': 31}
+MAIN without the quarter of the IMC purchase (2025Q1):
+  MAIN: 30 quarters, miss 6.87%, hardest rival "plain OOCL price with boxes" 5.83%, won 14, last 8 won 1, right direction 19 -> skip
+MAIN without 2024Q3:
+  MAIN: 30 quarters, miss 6.61%, hardest rival "plain OOCL price with boxes" 5.68%, won 14, last 8 won 1, right direction 18 -> skip
+MAIN, all 47 quarters:
+  MAIN: 47 quarters, miss 8.02%, hardest rival "plain OOCL price with boxes" 6.06%, won 21, last 8 won 1, right direction 32 -> skip
+MAIN by quarter of the year, average miss against the hardest rival:
+   Q1 8 4.4 5.1
+   Q2 8 5.2 5.3
+   Q3 8 9.5 4.3
+   Q4 7 9.5 8.7
+  link between forecast and true change on last quarter, MAIN: 0.34 on 31
+  link between forecast and true change on last quarter, B alone: 0.34 on 20
+  link between forecast and true change on last quarter, plain OOCL price with boxes: 0.70 on 31
+next quarter: plain OOCL price lag chosen 0 slope 0.66 -> needs the coming OOCL notice 
+next quarter: with boxes lag chosen 0 slope 0.73 -> needs the coming OOCL notice 
+next quarter simple forecasts, US$ thousand: last 241342.0 year ago 181226.0 average of four 196116.75
