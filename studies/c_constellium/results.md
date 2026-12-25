@@ -82,3 +82,5 @@ The month-older version would clear the 70% line. It was a side version, so it d
 - **Checks:** quarters add up to the printed year for 2013, 2014, 2016 to 2022 and, within rounding, 2023. 2025 differs by 13m because of the corrections. No figure was read from a slide.
 - **Weak spots:** five of the twelve US shares, and the history from October 2015 to September 2016, were read in the next year's comparison column. *Review, 26 December 2026: all five shares were found unchanged in the reports of their own years.* January to September 2015 is not available by quarter.
 - **Rule slip:** the company's home page and site map were opened before its legal notice.
+
+**Files kept locally (26 December 2026).** Some files named here hold publishers' figures under private-use terms and are not on GitHub; `.sha256` files give their fingerprints. Commit names quoted here may have changed: see [the list](../COMMIT_NAMES_2026-12-26.md).

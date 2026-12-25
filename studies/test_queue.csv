@@ -106,3 +106,18 @@ order,company,rank_when_queued,figure,signal,why it can be tested,status,verdict
 101,Matsuda Sangyo,idea stockpile round 2,Quarterly precious metals revenue,Metal prices x yen,World Bank and ECB,done,Not testable (needs permission or a 12th quarter),studies/c_matsuda,2026-12-25
 102,PrairieSky Royalty,idea stockpile round 1,Quarterly royalty revenue,Alberta oil and gas prices,Alberta government,done,Not testable (needs permission or a 12th quarter),studies/c_prairiesky,2026-12-25
 103,Legend Holdings,idea stockpile round 1,Half-year group revenue,Lenovo's earlier report x yuan rate,Quartr and HKEXnews,done,Skip (5 of 13),studies/c_legend,2026-12-26
+104,Evergreen Marine,idea stockpile round 5,Quarterly gross margin,Known revenue over moving costs,World Bank and Quartr,done,Skip (17 of 33),studies/c_evergreen_marine,2026-12-26
+105,Vestas Wind Systems,idea stockpile round 5,Quarterly gross margin,Old order prices less steel,Eurostat and Quartr,done,Skip (11 of 35),studies/c_vestas,2026-12-26
+106,Luk Fook and Chow Sang Sang,idea stockpile round 5,Half-year gross margin,Gold price by age of stock,World Bank and HKEXnews,done,Luk Fook caution (18 of 24); Chow Sang Sang skip (3 of 24),studies/c_luk_fook,2026-12-26
+107,Insteel Industries,idea stockpile round 5,Quarterly gross margin,Steel rod import price,US Census,done,Skip (14 of 28),studies/c_insteel,2026-12-26
+108,Constellium,idea stockpile round 5,Quarterly metal price lag,Aluminium price by age of stock,World Bank,done,Caution (15 of 24),studies/c_constellium,2026-12-26
+109,NVR,idea stockpile round 5,Quarterly homebuilding revenue,Backlog plus a rival and housing data,SEC and US Census,done,Skip (9 of 19),studies/c_nvr,2026-12-26
+110,Six European groups,idea stockpile round 5,Quarterly revenue,"Organic growth, currency, working days, purchases",ECB and Quartr,done,"Caution, lowest edge (91 of 161)",studies/c_revenue_bridge,2026-12-26
+111,CCU,idea stockpile round 5,Quarterly Argentine segment sales,Inflation and year-to-date rewriting,Argentine statistics,done,Skip (6 of 16),studies/c_argentina_reset,2026-12-26
+112,Osaka Gas,idea stockpile round 5,Quarterly gas time lag profit,Gas import prices through the billing rule,Japan Customs,done,Skip (26 of 46),studies/c_japan_city_gas,2026-12-26
+113,Japanese drug makers,idea stockpile round 5,Change in gross margin,State price cuts,Japan health ministry,done,Too few price cuts (3),studies/c_drug_price_list,2026-12-26
+114,Stock clock pool of ten firms,idea stockpile round 5,Gross margin,Price of the good by age of stock,World Bank and Statistics Canada,done,Skip (86 of 228),studies/c_stock_clock,2026-12-26
+115,"Lenovo, HP and Xiaomi",idea stockpile round 5,Quarterly gross margin,Memory chip prices,Bank of Japan,done,Skip (Lenovo 6 of 54),studies/c_memory_buyers,2026-12-26
+116,Expeditors,idea stockpile round 5,Quarterly ocean net revenue,OOCL and Kuehne+Nagel reports,HKEXnews and Quartr,done,Skip (13 of 31),studies/c_expeditors,2026-12-26
+117,Kimberly-Clark de Mexico,idea stockpile round 5,Quarterly gross margin,The peso,none,done,Too few quarters (11),studies/c_kimberly_clark_mexico,2026-12-26
+118,"Clas Ohlson, Kid and Europris",idea stockpile round 5,Quarterly gross margin,Old dollar rate,ECB,blocked,Not tested: waiting for the owner,studies/c_importers_clock,

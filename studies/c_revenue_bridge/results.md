@@ -98,3 +98,5 @@ Loomis includes Hermes in Peru, bought on 5 October 2026 (about SEK 290m in the 
 - **Quartr calls:** all six groups' quarterly figures were complete at about 245 calls, inside the frozen limit of 260. Deals and dates took the total to about 265.
 - **Rules broken:** two Quartr calls were once sent in one message, before the freeze. The last input commit and the first score are one second apart, against the project's advice, so the clock cannot show a pause between them. An input reading that departed from the frozen text ("other countries" as half euro) stood in one commit and was taken back before any score.
 - **Correction, 26 December 2026 (review):** two readings in the final inputs still depart from the frozen text. Loomis's "other countries" are euro, not US dollar; in dollars alone the gap is 9.9%, a skip. Deals are cut by print date, not by the first day owned as the frozen text says; the frozen cut alone gives 13.1%. With both frozen readings the gap is 11.9%, still caution.
+
+**Commit names quoted here may have changed on 26 December 2026:** see [the list](../COMMIT_NAMES_2026-12-26.md).

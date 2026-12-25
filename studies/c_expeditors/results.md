@@ -106,3 +106,5 @@ All from the independent review of 26 December 2026 (`review.md`). `out_first.tx
 4. **Expeditors' website terms** were described too mildly.
 
 Forecasts of a reported figure, not investment advice.
+
+**Commit names quoted here may have changed on 26 December 2026:** see [the list](../COMMIT_NAMES_2026-12-26.md).

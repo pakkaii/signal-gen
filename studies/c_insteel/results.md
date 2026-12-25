@@ -129,3 +129,5 @@ The December 2025 date is the web file's own. For the two 2018 and 2019 quarters
 - **Quarters before October 2015** are not counted: the annual reports we could read start with fiscal 2015.
 - **Seen before the rules were fixed:** quarterly margins from October 2024 to June 2025 and October 2025 to June 2026, and the yearly margins of fiscal 2023 to 2025. The yearly ones came from a highlights page opened while looking for the rod sentence; they give July to September 2025 away.
 - **Blocked:** usitc.gov refused the robots request (403). We made no other request there. It has reports on delivery times for imported rod.
+
+**Commit names quoted here may have changed on 26 December 2026:** see [the list](../COMMIT_NAMES_2026-12-26.md).

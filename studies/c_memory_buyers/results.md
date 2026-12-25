@@ -98,3 +98,5 @@ Forecasts of a reported figure, not investment advice.
 - **Company remarks** were searched for Lenovo only, by the words "gross margin", with one later search on memory costs. Quartr's transcripts may have gaps.
 - **Order:** rules (4c3cc8b), margins (e03a9f8), one run saved unchanged (`out_first.txt`, 16ed5e6), later looks in `checks.py`. Changes made while collecting, before scoring, are in `frozen_amendment.json`.
 - **Rule slips:** (1) the Bank's data site was opened in the same command as its robots file, before its notice was read; no data was fetched before that. (2) The rules, margins and score were committed within five minutes, the last two three seconds apart, so the commit times alone cannot prove the order.
+
+**Files kept locally (26 December 2026).** Some files named here hold publishers' figures under private-use terms and are not on GitHub; `.sha256` files give their fingerprints. Commit names quoted here may have changed: see [the list](../COMMIT_NAMES_2026-12-26.md).

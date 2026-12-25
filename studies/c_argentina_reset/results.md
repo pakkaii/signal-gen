@@ -94,3 +94,5 @@ Forecasts of a reported figure, not investment advice.
 - **Order of the 2018 correction:** the earlier text said "not hindsight". The files show the counted releases were open first, so that cannot be proved.
 - **Licence of the price feed:** the prices were downloaded before any licence had been read, because the government site was not answering. That broke the project's rule "if the terms cannot be read, stop". An earlier hand-over relied on a search summary; the licence above was read from the feed itself.
 - **Amendment A2** says the borrowed 2022 figures touch no counted quarter. They enter the first quarter of 2024, through the growth of the other countries.
+
+**Files kept locally (26 December 2026).** Some files named here hold publishers' figures under private-use terms and are not on GitHub; `.sha256` files give their fingerprints. Commit names quoted here may have changed: see [the list](../COMMIT_NAMES_2026-12-26.md).
