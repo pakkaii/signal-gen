@@ -70,7 +70,7 @@ By a rule fixed before any figure was seen: the most quarters with the lag print
 ## Sources and terms
 
 - Osaka Gas (Daigas group) results slides and figure tables, 66 releases; link and page for each figure in `lag.csv`. [Its terms](https://www.daigasgroup.com/policy/) allow personal use; documents stay local.
-- [Japan Customs](https://www.customs.go.jp/toukei/suii/html/time.htm) trade statistics, monthly LNG file, Public Data License 1.0 ([terms](https://www.customs.go.jp/kiyaku.htm)). Source: Trade Statistics of Japan (Ministry of Finance), processed by us.
+- [Japan Customs](https://www.customs.go.jp/toukei/suii/html/time.htm) trade statistics, monthly LNG file, Public Data License 1.0 ([terms](https://www.customs.go.jp/kyotsu/rules.htm)). Source: Trade Statistics of Japan (Ministry of Finance), processed by us.
 - European Central Bank yen and dollar rates.
 
 62 of the 66 lag figures were compared with the year-ago figure printed a year later; all agree within 0.1 billion yen. Some slide files were later replaced. The October 2026 correction concerns another line, not the lag.
