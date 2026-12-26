@@ -1,0 +1,36 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T14:30:28+00:00,www.investegate.co.uk,GET,https://www.investegate.co.uk/robots.txt,200,314,"Tue, 22 Dec 2026 15:11:46 GMT",
+2026-12-26T14:30:39+00:00,www.investegate.co.uk,GET,https://www.investegate.co.uk/terms-of-use,200,115887,,data/inv/terms.html
+2026-12-26T14:30:44+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/website-policies/html-sitemap/,200,396682,,data/caa/sitemap.html
+2026-12-26T14:31:08+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/Documents/Download/3946/89a4dcc0-87ca-4804-b5be-cec9ddea19cb/2643,200,6605987,,data/caa/2009.zip
+2026-12-26T14:31:23+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/Documents/Download/3946/89a4dcc0-87ca-4804-b5be-cec9ddea19cb/2644,200,8174537,,data/caa/2008.zip
+2026-12-26T14:31:35+00:00,quartr,CALL,search_companies Jet2,200,,,
+2026-12-26T14:31:52+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/Documents/Download/3946/89a4dcc0-87ca-4804-b5be-cec9ddea19cb/2646,200,4773756,,data/caa/2011.zip
+2026-12-26T14:32:05+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/Documents/Download/3946/89a4dcc0-87ca-4804-b5be-cec9ddea19cb/2647,200,4811656,,data/caa/2012.zip
+2026-12-26T14:32:17+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2015/,200,29936,,data/caa/y2015.html
+2026-12-26T14:32:28+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2015/march-2015/,200,38122,,data/caa/p201503.html
+2026-12-26T14:32:38+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/Documents/Download/4121/6eb11e8a-8797-4f0d-b382-65239744bda9/1568,200,12222,,data/caa/201503.csv
+2026-12-26T14:32:50+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2016/,200,29936,,data/caa/y2016.html
+2026-12-26T14:33:01+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2016/march-2016/,200,38886,,data/caa/p201603.html
+2026-12-26T14:33:13+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/Documents/Download/4106/b064c770-1d43-4499-8265-4aff88d007bd/2204,200,11539,,data/caa/201603.csv
+2026-12-26T14:33:24+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2017/,200,29936,,data/caa/y2017.html
+2026-12-26T14:33:36+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2017/march-2017/,200,36381,,data/caa/p201703.html
+2026-12-26T14:33:47+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/Documents/Download/4080/9f37f204-9dd1-47be-8493-607bdb834783/2378,200,3675,,data/caa/201703.csv
+2026-12-26T14:33:59+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2018/,200,29936,,data/caa/y2018.html
+2026-12-26T14:34:10+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2018/march-2018/,200,36368,,data/caa/p201803.html
+2026-12-26T14:34:22+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/Documents/Download/4047/f3a268be-1a37-4762-8f9c-69eb25e1e070/2552,200,3658,,data/caa/201803.csv
+2026-12-26T14:34:33+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2019/,200,29936,,data/caa/y2019.html
+2026-12-26T14:34:44+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2019/march-2019/,200,36373,,data/caa/p201903.html
+2026-12-26T14:34:55+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/Documents/Download/4051/b83666d3-4464-40d2-9d39-edeed789beb2/1783,200,4086,,data/caa/201903.csv
+2026-12-26T14:35:06+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2024/,200,29936,,data/caa/y2024.html
+2026-12-26T14:35:18+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2024/march-2024/,200,36410,,data/caa/p202403.html
+2026-12-26T14:35:29+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/Documents/Download/12031/4dfd44ba-ef09-4bdd-8803-e4e0ba4539bf/3975,200,4435,,data/caa/202403.csv
+2026-12-26T14:35:40+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2025/,200,29936,,data/caa/y2025.html
+2026-12-26T14:35:52+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2025/march-2025/,200,36410,,data/caa/p202503.html
+2026-12-26T14:36:03+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/Documents/Download/24013/45c17895-9476-4af0-be31-ad1252e5803a/4352,200,4464,,data/caa/202503.csv
+2026-12-26T14:36:14+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2026/,200,27829,,data/caa/y2026.html
+2026-12-26T14:36:26+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-2026/march-2026/,200,35637,,data/caa/p202603.html
+2026-12-26T14:36:37+00:00,www.caa.co.uk,GET,https://www.caa.co.uk/Documents/Download/26873/c3049e40-414d-4738-ab46-4e05e5d4ba7d/4744,200,4104,,data/caa/202603.csv
+2026-12-26T14:37:11+00:00,quartr,CALL,"list_documents 14741 to January 2024: titles and dates only (time approximate)",200,,,
+2026-12-26T14:37:11+00:00,quartr,CALL,"search_documents auditor wording in reports to 2019: no hits (time approximate)",200,,,
+2026-12-26T14:37:11+00:00,quartr,CALL,"search_documents approval wording in reports to 2019: no hits (time approximate)",200,,,
