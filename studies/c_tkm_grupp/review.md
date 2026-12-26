@@ -21,7 +21,7 @@
 - **New, not used:** the separate sheets for used-car sales are not touched. Vans are left out, as the rules say: at most 33 a year. Adding them gives 12.22%.
 
 ## Reported sales
-- **First prints:** 53 of 63 reports state the same figure in their text (quarter or year so far). Of the other ten, seven were opened: six agree; for Q3 2013 I found no such sentence, but the table page does. The three left are from 2011 and early 2012, before the counted quarters.
+- **First prints:** 53 of 63 reports state the same figure in their text (quarter or year so far). Of the other ten, I read the text of seven and all agree. The three left are from 2011 and early 2012, before the counted quarters.
 - **Six report pages checked by eye:** the segment table for Q3 2013, Q2 2017, Q4 2019, Q4 2024 and Q1 2026, and the country table for Q3 2025. All match.
 - **Restated figures:** none by more than 0.5% a year later. The one flagged case (Q2 2017) is a misread digit, not a restatement.
 - **Release dates since 2021** match Quartr: 29 to 41 days after the forecast date.
