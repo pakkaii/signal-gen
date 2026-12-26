@@ -3,7 +3,7 @@ import csv,os,sys
 sys.stdout.reconfigure(encoding="utf-8")
 F={r["quarter"]:float(r["tonnes_k"]) for r in csv.DictReader(open("figures.csv",encoding="utf-8")) if r["tonnes_k"]}
 C={r["month"]:float(r["kg"])/1e6 for r in csv.DictReader(open("customs.csv",encoding="utf-8"))}
-qs=[f"{y}Q{q}" for y in range(2013,2027) for q in range(1,5)]
+qs=[f"{y}Q{q}" for y in range(2011,2027) for q in range(1,5)]
 def back(q,n): return qs[qs.index(q)-n] if qs.index(q)-n>=0 else None
 def months(q): y,k=int(q[:4]),int(q[5]); return [f"{y}-{m:02d}" for m in range(3*k-2,3*k+1)]
 def cu(q):
@@ -31,7 +31,7 @@ T={q:fc(q) for q in qs if f(q)}
 if os.path.exists("plan.csv"):
     for r in csv.DictReader(open("plan.csv",encoding="utf-8")):
         if r["quarter"] in T: T[r["quarter"]]["R7_"+r["reading"]]=float(r["forecast"])
-ok=[q for q in T if T[q]["OURS"] is not None and all(T[q][d] is not None for d in DEC)]
+ok=[q for q in T if q>="2015" and T[q]["OURS"] is not None and all(T[q][d] is not None for d in DEC)]
 L19=[q for q in ok if q[:4]=="2019"]; COUNT=[q for q in ok if (q[:4]<"2019" and q[:4]>"2014") or q[:4]>"2023"]
 miss=lambda q,k:abs(T[q][k]/F[q]-1)*100
 def avg(Q,k): return sum(miss(q,k) for q in Q)/len(Q)
