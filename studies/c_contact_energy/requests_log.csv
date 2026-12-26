@@ -46,3 +46,6 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T14:39:51+00:00,contact.co.nz,GET,https://contact.co.nz/getContentAsset/82e0dce0-f5d4-4364-8bcd-4ba2310aeb06/a677e4b4-b3c2-492c-ae74-9399720288b8/fy21-annual-results-presentation.pdf?language=en,200,4513909,"Mon, 10 Feb 2025 09:45:32 GMT",data/res/fy21p.pdf
 2026-12-26T14:40:02+00:00,contact.co.nz,GET,https://contact.co.nz/getContentAsset/ba7265f2-04f6-42bc-b3d1-b45e99d8a94c/a677e4b4-b3c2-492c-ae74-9399720288b8/2022-interim-results-presentation.pdf?language=en,200,3269103,"Mon, 10 Feb 2025 09:41:08 GMT",data/res/hy22p.pdf
 2026-12-26T14:40:12+00:00,contact.co.nz,GET,https://contact.co.nz/getContentAsset/88fede9f-6dc1-4983-9f39-db00deaad1e9/a677e4b4-b3c2-492c-ae74-9399720288b8/fy22-annual-results-presentation.pdf?language=en,200,2733374,"Mon, 10 Feb 2025 09:45:34 GMT",data/res/fy22p.pdf
+2026-12-26T14:46:00+00:00,quartr,CALL,company search (Contact Energy = 17918),200,,,
+2026-12-26T14:47:00+00:00,quartr,CALL,events list since July 2015 (dates),200,,,
+2026-12-26T14:48:00+00:00,quartr,CALL,slide search for guidance wording in 17 investor presentations,200,,,
