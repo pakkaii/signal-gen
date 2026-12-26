@@ -81,6 +81,10 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | Meridian Energy | New Zealand energy margin (against the company's own profit guidance), NZ$ m | 2026H2 |  |  (middle of the full-year profit guidance, split as last year) |  |  |  | not saved yet | about 2027-02-24 |
 | Eternit | export tonnes (against the growth forecast), thousand tonnes | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-02 |
 | Eternit | export tonnes (side version, last quarter's gap added), thousand tonnes | 2026Q4 |  |  (half last quarter, half a year ago) |  |  |  | not saved yet | about 2027-03-02 |
+| Airports of Thailand | charge revenue (year-ago form), baht m | 2026Q4 |  |  (halfway between last quarter and a year ago, x total passengers x charge) |  |  |  | not saved yet | about 2027-02-12 |
+| Airports of Thailand | charge revenue (year-ago form, against international passengers only), baht m | 2026Q4 |  |  (a year ago x international passengers x charge) |  |  |  | not saved yet | about 2027-02-12 |
+| Airports of Thailand | charge revenue (departing passengers only), baht m | 2026Q4 |  |  (halfway between last quarter and a year ago, x total passengers x charge) |  |  |  | not saved yet | about 2027-02-12 |
+| Airports of Thailand | charge revenue (fixed formula), baht m | 2026Q4 |  |  (halfway between last quarter and a year ago, x total passengers x charge) |  |  |  | not saved yet | about 2027-02-12 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 
