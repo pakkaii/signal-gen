@@ -1,0 +1,83 @@
+{
+ "study": "Tegma (TGMA3, Sao Paulo): do Brazil's monthly counts of cars registered and exported tell the quarterly net revenue of its vehicle logistics division?",
+ "fixed_on": "2026-12-26, before any reported figure was listed and before any count was put beside a figure. Workbook layouts were looked at with every digit masked.",
+ "figure": "Vehicle logistics division ('Divisao de logistica automotiva'), net revenue ('Receita liquida'), thousand reais, quarter. Workbook sheet 'Auto', row 11, Q1 2012 to Q3 2026 (59 quarters). Miss = |forecast / reported - 1|, percent.",
+ "which_set_decides": {
+  "verdict_set": "First-printed figures, for every counted quarter. The company's own site lists a release for every quarter since 2007. Each release is searched for the workbook's figure: same figure (to the rounding printed) = first print confirmed; different = the release's figure replaces it; release unreadable = the workbook's figure stays and the quarter is listed.",
+  "shown_beside": [
+   "the same score on the workbook's figures alone",
+   "the 19 quarters 2018, 2019 and 2024 to Q3 2026"
+  ],
+  "why": "The rules ask for first prints. The coordinator suggested letting the workbook decide because first prints were thought to exist for 19 quarters only; the site's list gives them for all, so the stricter set is used. If the two sets give different verdicts, the lower one is the verdict."
+ },
+ "signal": {
+  "count": "C = new registrations of cars (central bank series 7384) + light vans (7385, page opened: 'Vendas de veiculos pelas concessionarias - Comerciais leves', source Fenabrave, the dealers' body) + exports of vehicles (1380, source Anfavea, the makers' body), summed over the quarter's three months.",
+  "vintage": "As served on 26 December 2026. First-printed counts are compared for 2024 to 2026 from the makers' monthly letters, as a check only."
+ },
+ "forecast_date": "The 20th of the month after the quarter ends (20 April, July, October, January). By then the dealers' body (first days of the month) and the makers' body (normally the first two weeks) have both published the quarter's last month. The central bank's own posting day is not used. In print too: last quarter's results. Every quarter must be 5 days or more before the release date.",
+ "main_formula": {
+  "words": "Year-ago revenue x growth in cars x latest growth in revenue per car. Growth in cars = C this quarter / C a year earlier. Latest growth in revenue per car = (R/C last quarter) / (R/C five quarters ago).",
+  "why": "Car sales are seasonal, so each quarter is compared with its own year-ago. Distance and price per km drift, so the newest yearly change in revenue per car is carried forward. Nothing is fitted.",
+  "not_a_blind_choice": "The need to carry revenue per car forward was seen by the earlier checker, who had worked out the yearly and quarterly changes of distance and revenue per km for 2017 to 2019 and 2024 to 2026. The checker's own main formula was B3 below; the coordinator's task named the present one. Neither had been scored. The quarters 2013 to 2017 were not part of that look and are scored on their own."
+ },
+ "side_versions": {
+  "S1": "main with revenue-per-car growth averaged over the last two quarters",
+  "S2": "main with Tegma's own table of the car market (registrations + exports, workbook sheet 'Dados Mercado') instead of the central bank's"
+ },
+ "grade_A_rivals_no_car_counts": {
+  "A1": "last quarter",
+  "A2": "year ago",
+  "A3": "year ago x latest yearly growth (same as last quarter x last year's step)",
+  "A4": "last quarter x usual season (geometric mean of the same step in up to 3 earlier years)",
+  "A5": "same, up to 5 earlier years",
+  "A6": "half year ago, half last quarter",
+  "A7": "average of the last four quarters",
+  "A8": "average of the same quarter in the last two years",
+  "A9": "year ago x growth of the last four quarters together",
+  "A10": "year ago x half the latest growth",
+  "A11": "A3 with working days (this quarter's yearly change in working days / last quarter's)",
+  "A12": "A4 with working days (step measured on revenue per working day)",
+  "A13": "A3 with diesel: x ((diesel this quarter / last) / (the same step a year ago)) ^ 0.35",
+  "A14": "A4 with diesel: x (diesel this quarter / last) ^ 0.35",
+  "A15": "average of A3 and A4",
+  "A16": "average of A1, A3 and A4",
+  "A17": "average of A1 and A4",
+  "A18": "average of A4 and A9",
+  "A19": "average of A11 and A12",
+  "notes": "Diesel: ANP monthly pump price, from 2013; 0.35 is our assumption for diesel's part of haulage cost, not a printed number; where the step has no data it is left out. Working days: Monday to Friday less national holidays, Carnival Monday and Tuesday, Good Friday and Corpus Christi.",
+  "company_outlook": "No sales guidance was found by the checker. Bank analysts' yearly group sales estimates, kept monthly in the workbook, pin only the last quarter and only for 2018, 2019, 2024 and 2025: (mean estimate in December's column - first nine months of group net revenue) x the division's share of group net revenue in the last quarter. Printed beside for those four; also A20 = A3 and A21 = A4 with that figure put in for those four."
+ },
+ "grade_B_shorter_forms": {
+  "B1": "cars only: year ago x growth in cars",
+  "B2": "revenue per car only: year ago x latest growth in revenue per car",
+  "B3": "last quarter x (C this quarter / C last quarter) (the checker's main)",
+  "B4": "main without exports",
+  "B5": "main without light vans",
+  "B6": "average of main and B3",
+  "B7": "year ago x growth in cars x half the latest growth in revenue per car"
+ },
+ "hardest_rival": "In each grade, the named rival with the smallest average miss on the counted quarters of the verdict set. It is then used in every cut.",
+ "counted_quarters": "Quarters ending outside 2020 to 2023, from Q2 2013 (first with five earlier quarters) to Q3 2026: 27 + 11 = 38. None is left out on purpose. The quarter forecast decides, not its base.",
+ "known_breaks_shown_without": {
+  "auto parts": "The division also carried auto parts logistics (until Q2 2016) and vehicle auctions (until Q4 2013). Cut: without Q1 2014 to Q4 2014 and Q3 2016 to Q2 2017.",
+  "truckers' strike of May 2018": "Cut: without Q2 and Q3 2018 and Q2 and Q3 2019.",
+  "each single quarter": "removed one at a time"
+ },
+ "verdict_rule": "Grade A decides. Under 12 counted: too few. At least 70% won, at least 5 of the last 8, smaller average miss: worth building (held at caution if one flipped win fails it). Average miss at least 10% smaller and at least half won: build with caution. Otherwise skip. Grade B is printed beside it.",
+ "seen_before_the_freeze": {
+  "by_scout_or_checker": [
+   "division revenue growth: Q3 2023, Q4 2023, Q1 2024, Q3 2024, Q4 2024, Q1 2025, Q3 2025, Q2 2026, year 2023",
+   "yearly change of distance and revenue per km: 2018, 2019, 2024 to Q3 2026"
+  ],
+  "by_tester": "No Tegma revenue. From the checker's note: medians of the changes, and that revenue per car rose on the year in 18 of 19 quarters. Seven single months of the car count.",
+  "scores_without": [
+   "2024Q1",
+   "2024Q3",
+   "2024Q4",
+   "2025Q1",
+   "2025Q3",
+   "2026Q2"
+  ],
+  "scores_on_quarters_not_looked_at": "2013Q2 to 2017Q4"
+ }
+}

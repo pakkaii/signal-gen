@@ -1,0 +1,29 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T14:38:56+00:00,ri.tegma.com.br,GET,https://ri.tegma.com.br/robots.txt,200,452,,
+2026-12-26T14:39:08+00:00,ri.tegma.com.br,GET,https://ri.tegma.com.br/servicos-de-ri/termos-e-condicoes-de-uso/,200,61832,,data/terms.html
+2026-12-26T14:39:20+00:00,ri.tegma.com.br,GET,https://ri.tegma.com.br/informacoes-financeiras/historico-de-resultados/,200,57750,,data/hist.html
+2026-12-26T14:39:29+00:00,apicatalog.mziq.com,GET,https://apicatalog.mziq.com/robots.txt,404,268,,
+2026-12-26T14:39:42+00:00,apicatalog.mziq.com,GET,https://apicatalog.mziq.com/filemanager/v2/d/280684e0-28e0-4165-99c5-8a10de86a40c/68c6331a-d9b0-7105-8bae-02285fed0057?origin=2,200,3369120,,data/serie.xlsx
+2026-12-26T14:39:44+00:00,ri.tegma.com.br,GET,https://ri.tegma.com.br/informacoes-financeiras/resultados-trimestrais/,200,61663,,data/quarterly.html
+2026-12-26T14:39:44+00:00,Quartr,CALL,search_companies,Tegma,,,
+2026-12-26T14:39:45+00:00,Quartr,CALL,list_documents 2024-2026,titles and dates only,,,
+2026-12-26T14:39:45+00:00,Quartr,CALL,list_documents to 2020-03,titles and dates only,,,
+2026-12-26T14:43:04+00:00,dadosabertos.bcb.gov.br,GET,https://dadosabertos.bcb.gov.br/robots.txt,200,123,,
+2026-12-26T14:43:17+00:00,apicatalog.mziq.com,POST,https://apicatalog.mziq.com/filemanager/company/280684e0-28e0-4165-99c5-8a10de86a40c/filter/categories/meta,200,62450,,data/catalogue.json
+2026-12-26T14:43:19+00:00,dadosabertos.bcb.gov.br,GET,https://dadosabertos.bcb.gov.br/dataset?q=vendas+concession%C3%A1rias+comerciais+leves,200,22260,,data/bcb_search.html
+2026-12-26T14:43:39+00:00,dadosabertos.bcb.gov.br,GET,https://dadosabertos.bcb.gov.br/dataset/7385-vendas-de-veiculos-pelas-concessionarias---comerciais-leves,200,34867,,data/bcb_7385.html
+2026-12-26T14:43:42+00:00,api.bcb.gov.br,GET,https://api.bcb.gov.br/dados/serie/bcdata.sgs.7384/dados?formato=json&dataInicial=01/01/2008&dataFinal=31/12/2026,200,8850,,data/sgs_7384.json
+2026-12-26T14:43:54+00:00,api.bcb.gov.br,GET,https://api.bcb.gov.br/dados/serie/bcdata.sgs.7385/dados?formato=json&dataInicial=01/01/2008&dataFinal=31/12/2026,200,8627,,data/sgs_7385.json
+2026-12-26T14:44:06+00:00,api.bcb.gov.br,GET,https://api.bcb.gov.br/dados/serie/bcdata.sgs.1380/dados?formato=json&dataInicial=01/01/2008&dataFinal=31/12/2026,200,8625,,data/sgs_1380.json
+2026-12-26T14:44:09+00:00,anfavea.com.br,GET,https://anfavea.com.br/robots.txt,404,2361,"Sun, 08 Mar 2026 18:21:02 GMT",
+2026-12-26T14:44:20+00:00,anfavea.com.br,GET,https://anfavea.com.br/,200,71,"Thu, 10 Sep 2026 19:13:47 GMT",data/anf_home.html
+2026-12-26T14:44:33+00:00,anfavea.com.br,GET,https://anfavea.com.br/site/,200,67321,,data/anf_site.html
+2026-12-26T14:44:45+00:00,anfavea.com.br,GET,https://anfavea.com.br/site/conteudos/carta-da-anfavea/,200,63841,,data/anf_cartas.html
+2026-12-26T14:45:06+00:00,www.anfavea.com.br,GET,https://www.anfavea.com.br/cartas/carta452.pdf,200,5490030,"Tue, 11 Feb 2025 03:09:25 GMT",data/letters/2024-01_452.pdf
+2026-12-26T14:45:20+00:00,www.anfavea.com.br,GET,https://www.anfavea.com.br/cartas/carta455.pdf,200,5988059,"Tue, 11 Feb 2025 03:09:29 GMT",data/letters/2024-04_455.pdf
+2026-12-26T14:45:34+00:00,www.anfavea.com.br,GET,https://www.anfavea.com.br/cartas/carta458.pdf,200,5984423,"Tue, 11 Feb 2025 03:09:32 GMT",data/letters/2024-07_458.pdf
+2026-12-26T14:45:48+00:00,www.anfavea.com.br,GET,https://www.anfavea.com.br/cartas/carta461.pdf,200,3794608,"Mon, 07 Oct 2024 14:37:35 GMT",data/letters/2024-10_461.pdf
+2026-12-26T14:46:02+00:00,www.anfavea.com.br,GET,https://www.anfavea.com.br/cartas/carta464.pdf,200,3791969,"Tue, 14 Jan 2025 17:46:39 GMT",data/letters/2025-01_464.pdf
+2026-12-26T14:46:15+00:00,www.anfavea.com.br,GET,https://www.anfavea.com.br/cartas/carta467.pdf,200,1507834,"Tue, 08 Apr 2025 14:01:40 GMT",data/letters/2025-04_467.pdf
+2026-12-26T14:46:29+00:00,www.anfavea.com.br,GET,https://www.anfavea.com.br/cartas/carta470.pdf,200,3833531,"Mon, 07 Jul 2025 13:52:55 GMT",data/letters/2025-07_470.pdf
+2026-12-26T14:46:43+00:00,www.anfavea.com.br,GET,https://www.anfavea.com.br/cartas/carta473.pdf,200,3740161,"Wed, 08 Oct 2025 13:49:51 GMT",data/letters/2025-10_473.pdf
