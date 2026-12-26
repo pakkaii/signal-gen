@@ -4,6 +4,8 @@
 
 **What is still useful:** the passenger count itself. Without it, the best simple forecast that exists for all 17 halves misses by 1.55%.
 
+**After the review (main session):** skip stands for the formula that was fixed. The review confirmed every figure. The plain sum (last half x total passengers x fare change) would earn "build with caution" against forecasts that ignore passengers: 0.63% against 1.55%, closer in 11 of 17. It was set up as a rival and not as a candidate, so it gets no verdict of its own here. Anyone who wants the number should use it.
+
 **Question.** Transport International Holdings (0062, Hong Kong) owns two city bus companies: KMB (The Kowloon Motor Bus Company) and Long Win (buses to the airport and North Lantau). The government sets their fares and publishes each company's passengers every month. Do the two together give half-year fare revenue (HK$3,878m in January to June 2026, about 92% of the group) before the results?
 
 | Halves | Our miss | Hardest simple forecast: last half x total passengers x fare | Won | Last half x fare change (no passenger count) | Won |
