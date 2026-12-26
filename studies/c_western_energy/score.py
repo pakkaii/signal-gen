@@ -36,7 +36,7 @@ class Lists:
     def __init__(self, last, floor=None):
         self.rigs, self.wells, self.count = defaultdict(set), {}, defaultdict(int)
         for run, act, con, rig, well in N:
-            if run > last or (floor and act < D(f"{act.year}-01-01") or floor and act.year not in floor):
+            if run > last or floor and (act.year not in floor or (act.year == floor[1] - 1 and act.month > 3)):
                 continue
             self.rigs[con, rig].add(act)
             self.wells[con, well] = min(self.wells.get((con, well), act), act)
