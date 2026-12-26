@@ -1,0 +1,34 @@
+named hardest                                                  n=38 ours  5.65 rival  8.51 won 27  last 8: 7
+without Q2-Q4 2013                                             n=35 ours  5.68 rival  8.25 won 25  last 8: 7
+without quarters whose growth base is 2020-2023 (2024Q1-2025Q1) n=33 ours  5.13 rival  8.32 won 24  last 8: 7
+
+All pairs and threes of named grade A rivals, smallest misses:
+A7 + A13 + A15                                                 n=38 ours  5.65 rival  8.52 won 28  last 8: 5
+A7 + A13 + A14                                                 n=38 ours  5.65 rival  8.52 won 26  last 8: 4
+A4 + A7 + A13                                                  n=38 ours  5.65 rival  8.54 won 26  last 8: 4
+A13 + A16                                                      n=38 ours  5.65 rival  8.54 won 27  last 8: 7
+
+Diesel weight in the hardest rival:
+weight 0                                                       n=38 ours  5.65 rival  8.76 won 27  last 8: 7
+weight 0.2                                                     n=38 ours  5.65 rival  8.60 won 26  last 8: 7
+weight 0.5                                                     n=38 ours  5.65 rival  8.53 won 27  last 8: 6
+weight 0.7                                                     n=38 ours  5.65 rival  8.60 won 26  last 8: 6
+weight 1                                                       n=38 ours  5.65 rival  8.90 won 25  last 8: 5
+
+Season step without steps that touch 2020 to 2023:
+last quarter x clean usual season                              n=38 ours  5.65 rival  9.52 won 29  last 8: 6
+average of that and the hardest                                n=38 ours  5.65 rival  8.71 won 28  last 8: 7
+
+The same diesel step given to our formula (our side version, after the fact):
+   miss 5.43, closer than the hardest rival 27
+
+Narrow calls (gap under 0.5 points): [('2019Q1', 'rival'), ('2016Q4', 'ours')]
+Our misses over 10%: [('2015Q2', 11), ('2016Q1', 10), ('2016Q2', -13), ('2019Q3', 16), ('2025Q1', 20), ('2026Q1', -11), ('2026Q3', 13)]  rival's: 15
+Change in yearly growth, cars against revenue, correlation: 0.78  average change in growth of revenue per car, points: 5.6
+
+Behind the seasons: yearly growth of cars wrong way? main against its shorter forms, last 8:
+B1 cars only                                                   n=38 ours  5.65 rival  8.25 won 25  last 8: 4
+B3 last quarter x change in cars                               n=38 ours  5.65 rival  6.03 won 19  last 8: 4
+B6 average of main and B3                                      n=38 ours  5.65 rival  5.47 won 18  last 8: 4
+
+Counts in hand for Q4 2026 (October + November), all vehicles counted: {'2025': 551287.0, '2026': 577046.0}

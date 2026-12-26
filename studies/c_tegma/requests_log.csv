@@ -91,3 +91,4 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T14:59:10+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/280684e0-28e0-4165-99c5-8a10de86a40c/ab058517-1d77-dcf4-475d-1f1620a75ed9?origin=2,200,2079706,,data/releases/2026Q1.pdf
 2026-12-26T14:59:24+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/280684e0-28e0-4165-99c5-8a10de86a40c/05426be5-e5da-c325-11f3-e43657441f2d?origin=2,200,1751725,,data/releases/2026Q2.pdf
 2026-12-26T14:59:27+00:00,filemanager-cdn.mziq.com,GET,https://filemanager-cdn.mziq.com/published/280684e0-28e0-4165-99c5-8a10de86a40c/102e83d5-a4a2-4354-99fd-0aec12a917b0,200,4233252,"Wed, 11 Nov 2026 13:05:03 GMT",data/releases/2026Q3.pdf
+2026-12-26T15:03:11+00:00,Quartr,CALL,read_document 1962638 pages 1-7,"Q1 2025 release: first print check, after the score",,,
