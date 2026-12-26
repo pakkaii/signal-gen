@@ -74,3 +74,5 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T13:42:00+00:00,data.sec.gov,COPY,company facts CIK0001287213 (fetched by the idea scout the same day; see studies/idea_scout/requests_log.csv),200,,,data/facts.json
 2026-12-26T13:42:00+00:00,www.ncei.noaa.gov,COPY,monthly station snowfall (fetched by the idea scout the same day; see studies/idea_scout/requests_log.csv),200,,,data/snow_gsom.csv
 2026-12-26T13:43:09+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/news-events/press-releases/detail/52/douglas-dynamics-announces-first-quarter-2018-results,200,146419,,data/ir/r52.html
+2026-12-26T13:43:52+00:00,www.ncei.noaa.gov,GET,https://www.ncei.noaa.gov/robots.txt,200,254,"Thu, 16 May 2024 19:35:09 GMT",data/ncei/robots.txt
+2026-12-26T13:44:03+00:00,www.ncei.noaa.gov,GET,"https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00094846,USW00014839,USW00014733&startDate=2026-10-01&endDate=2026-12-26&dataTypes=SNOW,TMAX&format=csv",200,9964,,data/ncei/daily.csv
