@@ -2,7 +2,7 @@
 
 Five agents each invented ideas alone, then attacked each other's lists and built new ones from the wreckage. 195 rough ideas and 55 worked-out ones became the 29 below; 20 named ideas were dropped. Figures marked press, search result, memory or estimate were not confirmed in a company document.
 
-**Update, 26 December: fourteen have been tried.** Old gold in the shop (1): caution at Luk Fook, skip at Chow Sang Sang. Metal price lag (11): caution. The known-part bridge (6): caution, at its lowest edge. The ship line's fixed bill (2), steel rod (3), the stock clock (4), city gas (7, at Osaka Gas), old order prices (8, at Vestas), Argentina's rewritten year (9), NVR (14), the freight relay (18) and memory chips (19): skip. Drug price list (5) and tissue and the peso (23): too few periods, not scored. The importer's clock (22) was started and stopped before any figure was read. The status column below is as first written; nothing else here is tested.
+**Update, 26 December: fifteen have been tried.** Old gold in the shop (1): caution at Luk Fook, skip at Chow Sang Sang. Metal price lag (11): caution. The known-part bridge (6): caution, at its lowest edge. The ship line's fixed bill (2), steel rod (3), the stock clock (4), city gas (7, at Osaka Gas), old order prices (8, at Vestas), Argentina's rewritten year (9), NVR (14), the freight relay (18), memory chips (19) and the importer's clock (22): skip. Drug price list (5) and tissue and the peso (23): too few periods, not scored. The status column below is as first written; nothing else here is tested.
 
 | # | Idea | Companies | Forecast | Signals | Status |
 |---|---|---|---|---|---|
