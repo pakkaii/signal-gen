@@ -1,0 +1,36 @@
+counted quarters: 32 | missing: []
+average miss, %: {'M': 5.04, 'R1': 5.08, 'R2': 11.49, 'R3': 6.09, 'R4': 7.5, 'R5': 5.72, 'R6': 3.98, 'S3': 7.93}
+COUNTED: n=32 | M miss 5.04 | rival R6 miss 3.98 | won 15 of 32
+LAST 8: n=8 | M miss 3.46 | rival R6 miss 4.61 | won 7 of 8 | own hardest there R6 4.61
+VERDICT BY THE BAR: skip
+2014Q4 to 2019Q4: n=21 | M miss 5.98 | rival R6 miss 3.83 | won 6 of 21 | own hardest there R6 3.83
+2024Q1 to 2026Q3: n=11 | M miss 3.24 | rival R6 miss 4.26 | won 9 of 11 | own hardest there R5 4.13
+without touched quarters: n=26 | M miss 5.29 | rival R6 miss 4.24 | won 14 of 26 | own hardest there R6 4.24
+without quarters seen beforehand (narrow): n=30 | M miss 5.27 | rival R6 miss 4.01 | won 13 of 30 | own hardest there R6 4.01
+without quarters seen beforehand (wide): n=24 | M miss 5.65 | rival R6 miss 4.25 | won 10 of 24 | own hardest there R6 4.25
+against plain rivals only (information): n=32 | M miss 5.04 | rival R1 miss 5.08 | won 13 of 32 | own hardest there R6 3.98
+  M against R1: won 13 of 32
+  M against R2: won 22 of 32
+  M against R3: won 16 of 32
+  M against R4: won 23 of 32
+  M against R5: won 18 of 32
+  M against R6: won 15 of 32
+petrol weight 0.3: n=32 | M miss 5.24 | rival R6 miss 4.08 | won 14 of 32 | own hardest there R6 4.08
+petrol weight 0.5: n=32 | M miss 4.88 | rival R6 miss 3.89 | won 17 of 32 | own hardest there R6 3.89
+last 1 price weeks missing: n=32 | M miss 5.13 | rival R6 miss 3.95 | won 14 of 32 | own hardest there R6 3.95
+last 2 price weeks missing: n=32 | M miss 5.12 | rival R6 miss 3.98 | won 14 of 32 | own hardest there R6 3.98
+last 4 price weeks missing: n=32 | M miss 5.06 | rival R6 miss 3.96 | won 14 of 32 | own hardest there R6 3.96
+side version S1: n=29 | S1 miss 5.48 | rival R6 miss 4.00 | won 12 of 29 | own hardest there R6 4.00
+   M on the same quarters: 5.07, won by S1 over M: 15 of 29
+side version S1, last 8: n=8 | S1 miss 3.21 | rival R6 miss 4.61 | won 5 of 8 | own hardest there R6 4.61
+side version S2: n=29 | S2 miss 5.39 | rival R6 miss 4.00 | won 14 of 29 | own hardest there R6 4.00
+   M on the same quarters: 5.07, won by S2 over M: 14 of 29
+side version S2, last 8: n=8 | S2 miss 2.00 | rival R6 miss 4.61 | won 6 of 8 | own hardest there R6 4.61
+side version S3: n=32 | S3 miss 7.93 | rival R6 miss 3.98 | won 9 of 32 | own hardest there R6 3.98
+   M on the same quarters: 5.04, won by S3 over M: 8 of 32
+side version S3, last 8: n=8 | S3 miss 4.09 | rival R6 miss 4.61 | won 5 of 8 | own hardest there R6 4.61
+leave one out: M miss 4.73 to 5.2 | ratio to rival 1.17 to 1.33
+signed last-8 misses of M: [-4.3, -1.5, -2.4, 1.4, 1.1, -0.2, 11.8, -5.0]
+all quarters with data, 2020 to 2023 included: n=32 | M miss 5.04 | rival R6 miss 3.98 | won 15 of 32 | own hardest there R6 3.98
+days from quarter end to release: min 57 middle 66 max 89
+days from Copec release to Quinenco release: min 0 middle 16 max 32 | under 5: ['2015Q1', '2015Q2', '2018Q1']
