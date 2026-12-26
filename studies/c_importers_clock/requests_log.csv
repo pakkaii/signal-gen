@@ -17,3 +17,6 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-25T20:59:35+00:00,www.lovisa.com,GET,https://www.lovisa.com/robots.txt,200,3704,,
 2026-12-25T21:00:01+00:00,mrpricegroup.com,GET,https://mrpricegroup.com/terms-and-conditions/,200,311821,,data/mrp/terms.html
 2026-12-25T21:01:06+00:00,investor.kid.no,GET,https://investor.kid.no/files/b4ec64a669655f4fcf3476548c09e685be20f4e9.pdf,200,1112463,,data/kid/ar2014.pdf
+2026-12-26T04:50:07+00:00,investor.kid.no,GET,https://investor.kid.no/files/9db232481ad422ac71b8d9769d473b38db61850d.pdf,200,5642376,,data/kid/prospectus.pdf
+2026-12-26T04:52:11+00:00,data-api.ecb.europa.eu,GET,https://data-api.ecb.europa.eu/robots.txt,200,5506,"Wed, 16 Dec 2026 16:27:03 GMT",
+2026-12-26T04:52:22+00:00,data-api.ecb.europa.eu,GET,https://data-api.ecb.europa.eu/robots.txt,200,5506,"Wed, 16 Dec 2026 16:27:03 GMT",
