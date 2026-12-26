@@ -1,8 +1,10 @@
 # Yamato Kogyo: can Nucor's filing tell a Japanese steelmaker's profit from its partners? (26 December 2026)
 
-**Verdict: build with caution.** Counted on 29 quarters, the forecast missed by 2.0 billion yen on average. The hardest rival, the company's own profit forecast, missed by 2.4 billion. Ours was closer in 16 of 29, which is only just over half. One of the checks below turns the verdict into a skip.
+**Verdict: skip** (changed from "build with caution" after the independent review). The company's own two printed forecasts, ordinary profit less operating profit, each less what is already done, missed by 1,875 million yen on 30 quarters. Ours missed by 1,959 and was closer in 16 of 30.
 
-> **Added by the review:** the scores below were rebuilt from the inputs and are right. The reviewer would still say **skip**. The company prints two forecasts, ordinary profit and operating profit. The gap between them, less what is already done, is the company's own forecast of almost exactly our line. This test did not score that plain version. On 30 quarters it missed by 1,875 against our 1,959. The reviewer found it after the score, so the verdict fixed by the rules is left standing above. See review.md.
+- **What the test first said.** Against the version of the company forecast it had named beforehand, ours missed by 2,024 against 2,390 on 29 quarters and was closer in 16. That passes the bar for "build with caution", at its lowest edge.
+- **Why it changed.** Our rules count company guidance wherever it pins the figure. The test left out the plainest way to read it. The reviewer found that after seeing the scores, which is a weakness, but it uses only printed numbers and was in print by our forecast date in every counted quarter.
+- **What remains true.** Nucor's figure does carry the information, about 82 days early. The company simply knows it too. See review.md.
 
 **Yamato Kogyo** (Tokyo, code 5444) makes steel beams. Much of its profit comes from companies it owns only in part. Its share of their profit is one printed line, **equity in earnings of affiliates**. That line is what we forecast.
 
@@ -14,7 +16,8 @@
 
 | | Quarters | Our miss | Rival's miss | Ours closer |
 |---|---|---|---|---|
-| **Against the company's own forecast (hardest)** | 29 | 2,024 | 2,390 | 16 of 29 |
+| Company forecast in its plainest form (added by the review; decides) | 30 | 1,959 | 1,875 | 16 of 30 |
+| Company forecast as the test had named it | 29 | 2,024 | 2,390 | 16 of 29 |
 | Last eight | 8 | 5,207 | 5,372 | 4 of 8 |
 | 2015 to 2019 | 18 | 737 | 1,061 | 11 of 18 |
 | 2024 on | 11 | 4,130 | 4,566 | 5 of 11 |
