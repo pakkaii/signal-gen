@@ -6,7 +6,8 @@ rd = lambda n: list(csv.DictReader(open(H / n, encoding="utf-8")))
 num = lambda x: float(x) if x not in ("", None) else None
 RR = rd("revenue.csv"); R = {r["quarter"]: float(r["royalty_musd"]) for r in RR}; REL = {r["quarter"]: r["release_date"] for r in RR}
 AB = {r["quarter"]: {k: (num(v) if k not in ("quarter", "release_date", "source") else v) for k, v in r.items()} for r in rd("abbvie.csv")}
-OUT = [dict(year=int(r["year"]), musd=float(r["musd"]), given=r["given_on"]) for r in rd("outlook.csv")]
+QOUT = {r["year"]: float(r["musd"]) for r in rd("outlook.csv") if "Q" in r["year"]}                  # outlook for one quarter (amendment 1)
+OUT = [dict(year=int(r["year"]), musd=float(r["musd"]), given=r["given_on"]) for r in rd("outlook.csv") if "Q" not in r["year"]]
 QS = [f"{y}Q{k}" for y in range(2015, 2028) for k in (1, 2, 3, 4)]
 def back(q, k=1): return QS[QS.index(q) - k]
 def inyear(q): return [f"{q[:4]}Q{k}" for k in range(1, int(q[-1]))]          # earlier quarters of the same calendar year
@@ -52,6 +53,7 @@ def forecasts(q):
         Y = g[-1]["musd"]; ly = [implied(f"{yr-1}Q{j}") for j in (1, 2, 3, 4)]
         f["A17"] = c((Y - ib) / (5 - k)); f["A18"] = c(Y * ly[k - 1] / sum(ly)); f["A19"] = c(Y / 4); f["A20"] = c((Y - ib) * ly[k - 1] / sum(ly[k - 1:]))
     else: f["A17"] = f["A18"] = f["A19"] = f["A20"] = f["A9"]
+    f["A21"] = c(QOUT[q]) if q in QOUT else f["A17"]                          # amendment 1
     # C: AbbVie's OLDER printed sales, the current release unopened
     sl, sy, s5 = S(l), S(y), S(back(q, 5)); f["C1"] = contract(sl, b); f["C2"] = contract(sy, b) if sy else f["C1"]
     f["C3"] = contract(sy * sl / s5, b) if sy and s5 else f["C1"]; f["C4"] = contract((sl + sy) / 2, b) if sy else f["C1"]

@@ -8,3 +8,15 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T14:35:56+00:00,quartr,TOOL,"read_document 271262, pages 95-96 (note 7 start)",200,,,
 2026-12-26T14:35:56+00:00,quartr,TOOL,"read_document 271262, page 97 (step table)",200,,,
 2026-12-26T14:35:56+00:00,quartr,TOOL,"read_document 271259: annual report 2023, page 56 (50 percent, whole royalty stays revenue)",200,,,
+2026-12-26T14:36:25+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001177648.json,200,145119,,data/subs.json
+2026-12-26T14:36:26+00:00,news.abbvie.com,GET,https://news.abbvie.com/2018-07-27-AbbVie-Reports-Second-Quarter-2018-Financial-Results,200,1080009,"Sat, 26 Dec 2026 14:36:27 GMT",data/abbv_2018Q2.html
+2026-12-26T14:36:36+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001177648.json,200,2350827,,data/facts.json
+2026-12-26T14:36:38+00:00,news.abbvie.com,GET,https://news.abbvie.com/2019-01-25-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2018-Financial-Results,200,1127635,"Sat, 26 Dec 2026 14:36:39 GMT",data/abbv_2018Q4.html
+2026-12-26T14:36:50+00:00,news.abbvie.com,GET,https://news.abbvie.com/2019-04-25-AbbVie-Reports-First-Quarter-2019-Financial-Results,200,964483,"Sat, 26 Dec 2026 14:36:51 GMT",data/abbv_2019Q1.html
+2026-12-26T14:37:01+00:00,news.abbvie.com,GET,https://news.abbvie.com/2019-07-26-AbbVie-Reports-Second-Quarter-2019-Financial-Results,200,1082660,"Sat, 26 Dec 2026 14:37:02 GMT",data/abbv_2019Q2.html
+2026-12-26T14:37:13+00:00,news.abbvie.com,GET,https://news.abbvie.com/2019-11-01-AbbVie-Reports-Third-Quarter-2019-Financial-Results,200,1091934,"Sat, 26 Dec 2026 14:37:14 GMT",data/abbv_2019Q3.html
+2026-12-26T14:37:25+00:00,news.abbvie.com,GET,https://news.abbvie.com/2020-02-07-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2019-Financial-Results,200,1111155,"Sat, 26 Dec 2026 14:37:26 GMT",data/abbv_2019Q4.html
+2026-12-26T14:37:37+00:00,news.abbvie.com,GET,https://news.abbvie.com/2020-05-01-AbbVie-Reports-First-Quarter-2020-Financial-Results,200,972001,"Sat, 26 Dec 2026 14:37:38 GMT",data/abbv_2020Q1.html
+2026-12-26T14:37:48+00:00,news.abbvie.com,GET,https://news.abbvie.com/2020-07-31-AbbVie-Reports-Second-Quarter-2020-Financial-Results,200,1456664,"Sat, 26 Dec 2026 14:37:49 GMT",data/abbv_2020Q2.html
+2026-12-26T14:38:01+00:00,news.abbvie.com,GET,https://news.abbvie.com/2020-10-30-AbbVie-Reports-Third-Quarter-2020-Financial-Results,200,2614700,"Sat, 26 Dec 2026 14:38:01 GMT",data/abbv_2020Q3.html
+2026-12-26T14:38:13+00:00,news.abbvie.com,GET,https://news.abbvie.com/2021-02-03-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2020-Financial-Results,200,2706935,"Sat, 26 Dec 2026 14:38:13 GMT",data/abbv_2020Q4.html
