@@ -18,7 +18,7 @@
 - The averages of three, four and six quarters were not named, against point 12 of the brief. None is harder than A5.
 
 ## 2. Reported revenue
-- **Documents checked:** 14 saved articles and releases, and three decks on Quartr (Q4 2024, Q4 2025, Q3 2026). All agree with `revenue.csv`. The quarters add up to the printed totals for 2023, 2024, 2025 and the first nine months of 2026.
+- **Documents checked:** 20 saved articles and releases, and three decks on Quartr (Q4 2024, Q4 2025, Q3 2026). All agree with `revenue.csv`. The quarters add up to the printed totals for 2023, 2024, 2025 and the first nine months of 2026.
 - **Definition:** the Q3 2026 deck prints 2019 profit and margin that fit the 2019 press figure. An advert business joined in 2022. No year-ago comparison crosses that date.
 - **Figures worked back:** four year-ago bases (April 2016 to March 2017) come from growth rates printed a year later. The original figures were in print in time, so neither side gains knowledge of the result. We cannot check whether they were restated.
 - **Without those four quarters:** 13 of 18 against the hardest named rival (now A6), 12 of 18 against the hardest mix. Caution.
