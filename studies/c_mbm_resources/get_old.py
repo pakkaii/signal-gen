@@ -8,7 +8,7 @@ def get(u, dest):
     return b if s == 200 else b''
 get(B + '/misc/slides/MBMR_SLIDES_Q4_2015.pdf', D / 'slides/Q4_2015.pdf')
 for y, u, x in csv.reader(open(D / 'list/quarterly.csv', encoding='utf8')):
-    if int(y) > 2014: continue
+    if int(y) > 2014 and "31/12/2014" not in x: continue
     d, m, yy = re.search(r'Ended (\d+)/(\d+)/(\d{4})', x).groups(); tag = f'{yy}Q{int(m)//3}' + ('A' if 'Amended' in x else '')
     t = get(B + u, D / f'old/{tag}.html').decode('utf8', 'replace')
     for i, a in enumerate(sorted({html.unescape(a) for a in re.findall(r'href="([^"]+\.pdf[^"]*)"', t, re.I)})):
