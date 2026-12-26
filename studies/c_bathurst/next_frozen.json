@@ -1,0 +1,8 @@
+{
+ "written": "26 December 2026, after the first test was scored. A new formula found in that test's checks. Only quarters reported after today count for it.",
+ "figure": "Bathurst Resources, export coal sales of the quarter, thousand tonnes, 100% basis, first print",
+ "formula": "total gross weight at 'Christchurch Seaport (Lyttelton)' of code 2701120000 (bituminous coal) + rows 'Confidential items' (9809000000) above 5,000 tonnes. Other coal codes (2701190000 and the rest) left out. No ratio.",
+ "missing_third_month": "if it is not out 5 or more days before the report: the first two months + the average of the 12 newest months of the same series",
+ "rivals_and_bar": "as in frozen_choices.json; at least 12 quarters of its own",
+ "stop_if": "the confidential marking spreads to other bulk goods at Lyttelton, or bituminous coal and confidential rows stop matching reported sales within 2%"
+}

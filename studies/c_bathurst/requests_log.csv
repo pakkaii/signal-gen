@@ -55,3 +55,7 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T15:35:26+00:00,www.bathurst.co.nz,GET,https://www.bathurst.co.nz/assets/reports/Q3-FY26-Webcast-Results-Presentation.pdf,200,3919335,"Tue, 27 Oct 2026 03:06:05 GMT",data/p/2026-05-12.pdf
 2026-12-26T15:35:38+00:00,www.bathurst.co.nz,GET,https://www.bathurst.co.nz/assets/reports/2024-11-05-September-2024-Quarterly-Presentation.pdf,200,3770294,"Tue, 27 Oct 2026 03:06:05 GMT",data/p/2024-11-06.pdf
 2026-12-26T15:35:49+00:00,www.bathurst.co.nz,GET,https://www.bathurst.co.nz/assets/reports/2025-05-02-March-2025-Quarterly-Presentation.pdf,200,3963007,"Tue, 27 Oct 2026 03:06:05 GMT",data/p/2025-05-02.pdf
+2026-12-26T15:25:00+00:00,quartr,TOOL,search_companies Bathurst Resources (time approximate),200,,,
+2026-12-26T15:26:00+00:00,quartr,TOOL,list_documents company 18376 (filing days),200,,,
+2026-12-26T15:35:00+00:00,quartr,TOOL,read_transcript 2225256 keyword search (Q1 FY26 webcast: any outlook for one quarter),200,,,
+2026-12-26T15:35:20+00:00,quartr,TOOL,read_transcript 3171686 keyword search (H1 FY26 webcast: any outlook for one quarter),200,,,
