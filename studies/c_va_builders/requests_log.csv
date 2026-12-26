@@ -1,0 +1,72 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T07:56:59+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/robots.txt,200,89,"Thu, 31 Oct 2013 22:30:28 GMT",data/terms/robots_benefits.txt
+2026-12-26T07:57:11+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/lender_statistics.asp,200,100412,,data/idx/lender_statistics.html
+2026-12-26T07:57:23+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/lender-statistics-qtr-reports-archive.asp,200,108555,,data/idx/archive.html
+2026-12-26T07:57:41+00:00,digital.va.gov,GET,https://digital.va.gov/robots.txt,200,1181,,data/terms/robots_digital.txt
+2026-12-26T07:58:26+00:00,digital.va.gov,GET,https://digital.va.gov/web-governance/standards-and-policies/web-policies/,200,1099558,,data/terms/web_policies.html
+2026-12-26T07:58:30+00:00,department.va.gov,GET,https://department.va.gov/robots.txt,200,3416,,data/terms/robots_department.txt
+2026-12-26T07:58:45+00:00,department.va.gov,GET,https://department.va.gov/copyright-policy/,200,1172994,,data/terms/copyright.html
+2026-12-26T07:59:08+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/1qtr_2016_purchase.pdf,200,362475,"Wed, 08 Jun 2016 15:18:02 GMT",data/va/2015Q4.pdf
+2026-12-26T07:59:20+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2qtr_2016_purchase.pdf,200,362153,"Tue, 07 Jun 2016 17:19:36 GMT",data/va/2016Q1.pdf
+2026-12-26T07:59:32+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/3qtr_2016_purchase.pdf,200,265662,"Fri, 04 Nov 2016 14:12:29 GMT",data/va/2016Q2.pdf
+2026-12-26T07:59:43+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/4qtr_2016_purchase.pdf,200,267595,"Fri, 04 Nov 2016 14:12:40 GMT",data/va/2016Q3.pdf
+2026-12-26T07:59:55+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/1qtr_2017_purchase.pdf,200,268412,"Wed, 25 Jan 2017 14:32:48 GMT",data/va/2016Q4.pdf
+2026-12-26T08:00:07+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2qtr_2017_purchase.pdf,200,485562,"Thu, 18 May 2017 13:12:55 GMT",data/va/2017Q1.pdf
+2026-12-26T08:00:20+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/3qtr_2017_purchase.pdf,200,612346,"Fri, 14 Jul 2017 14:57:36 GMT",data/va/2017Q2.pdf
+2026-12-26T08:00:32+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2017_4qtr_excel.xlsx,200,192578,"Wed, 04 Oct 2017 16:09:29 GMT",data/va/2017Q3.xlsx
+2026-12-26T08:00:43+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2018_1qtr_lender_loan_volume.xlsx,200,200021,"Tue, 09 Jan 2018 15:39:54 GMT",data/va/2017Q4.xlsx
+2026-12-26T08:00:55+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2018_2qtr_lender_loan_volume.xlsx,200,192107,"Thu, 26 Apr 2018 12:59:29 GMT",data/va/2018Q1.xlsx
+2026-12-26T08:01:06+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2018_3qtr_lender_loan_volume.xlsx,200,168870,"Wed, 10 Oct 2018 19:56:57 GMT",data/va/2018Q2.xlsx
+2026-12-26T08:01:18+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2018_4qtr_lender_loan_volume.xlsx,200,167993,"Tue, 09 Oct 2018 14:49:17 GMT",data/va/2018Q3.xlsx
+2026-12-26T08:01:30+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2019_1qtr_lender_loan_volume.xlsx,200,166574,"Wed, 09 Jan 2019 13:13:31 GMT",data/va/2018Q4.xlsx
+2026-12-26T08:01:42+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2019_2qtr_lender_loan_volume.xlsx,200,163678,"Tue, 09 Apr 2019 12:04:31 GMT",data/va/2019Q1.xlsx
+2026-12-26T08:01:53+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2019_3qtr_lender_loan_volume.xlsx,200,173701,"Mon, 01 Jul 2019 19:38:08 GMT",data/va/2019Q2.xlsx
+2026-12-26T08:02:05+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2019_4qtr_lender_loan_volume.xlsx,200,192310,"Thu, 03 Oct 2019 13:55:43 GMT",data/va/2019Q3.xlsx
+2026-12-26T08:02:17+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2020_1qtr_lender_loan_volume.xlsx,200,192175,"Thu, 16 Jan 2020 15:55:53 GMT",data/va/2019Q4.xlsx
+2026-12-26T08:02:28+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/fy23-q1-lender-loan-volume.xlsx,200,145759,"Wed, 18 Jan 2023 19:10:02 GMT",data/va/2022Q4.xlsx
+2026-12-26T08:02:39+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy23-january-lender-loan-volume.xlsx,200,88718,"Thu, 01 Jun 2023 17:08:21 GMT",data/va/2023-01.xlsx
+2026-12-26T08:02:51+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy23-february-lender-loan-volume.xlsx,200,85952,"Thu, 01 Jun 2023 17:08:21 GMT",data/va/2023-02.xlsx
+2026-12-26T08:03:02+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy23-march-lender-loan-volume.xlsx,200,92805,"Thu, 01 Jun 2023 17:08:21 GMT",data/va/2023-03.xlsx
+2026-12-26T08:03:14+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy23-april-lender-loan-volume.xlsx,200,94121,"Tue, 15 Aug 2023 18:20:07 GMT",data/va/2023-04.xlsx
+2026-12-26T08:03:25+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy23-may-lender-loan-volume.xlsx,200,93193,"Tue, 15 Aug 2023 18:20:07 GMT",data/va/2023-05.xlsx
+2026-12-26T08:03:37+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy23-june-lender-loan-volume.xlsx,200,97146,"Tue, 15 Aug 2023 18:20:08 GMT",data/va/2023-06.xlsx
+2026-12-26T08:03:49+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy23-july-lender-loan-volume.xlsx,200,97687,"Tue, 15 Aug 2023 18:20:08 GMT",data/va/2023-07.xlsx
+2026-12-26T08:04:00+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy23-august-lender-loan-volume.xlsx,200,98213,"Wed, 11 Oct 2023 15:07:13 GMT",data/va/2023-08.xlsx
+2026-12-26T08:04:12+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy23-september-lender-loan-volume.xlsx,200,96859,"Wed, 11 Oct 2023 15:07:13 GMT",data/va/2023-09.xlsx
+2026-12-26T08:04:24+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy24-october-lender-loan-volume.xlsx,200,94451,"Thu, 13 Feb 2025 17:23:58 GMT",data/va/2023-10.xlsx
+2026-12-26T08:04:35+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy24-november-lender-loan-volume.xlsx,200,94798,"Thu, 13 Feb 2025 17:23:58 GMT",data/va/2023-11.xlsx
+2026-12-26T08:04:47+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy24-december-lender-loan-volume.xlsx,200,89455,"Thu, 13 Feb 2025 17:23:59 GMT",data/va/2023-12.xlsx
+2026-12-26T08:04:58+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy24-January-lender-loan-volume.xlsx,200,96028,"Thu, 13 Feb 2025 17:23:59 GMT",data/va/2024-01.xlsx
+2026-12-26T08:05:10+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy24-february-lender-loan-volume.xlsx,200,99902,"Thu, 13 Feb 2025 17:23:59 GMT",data/va/2024-02.xlsx
+2026-12-26T08:05:21+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy24-march-lender-loan-volume.xlsx,200,101785,"Thu, 13 Feb 2025 17:23:58 GMT",data/va/2024-03.xlsx
+2026-12-26T08:05:33+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy24-april-lender-loan-volume.xlsx,200,103162,"Thu, 13 Feb 2025 17:23:59 GMT",data/va/2024-04.xlsx
+2026-12-26T08:05:44+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy24-may-lender-loan-volume.xlsx,200,105472,"Thu, 13 Feb 2025 17:23:58 GMT",data/va/2024-05.xlsx
+2026-12-26T08:05:56+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy24-june-lender-loan-volume.xlsx,200,103808,"Thu, 13 Feb 2025 17:23:58 GMT",data/va/2024-06.xlsx
+2026-12-26T08:06:07+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy24-july-lender-loan-volume.xlsx,200,105341,"Thu, 13 Feb 2025 17:23:59 GMT",data/va/2024-07.xlsx
+2026-12-26T08:06:19+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy24-august-lender-loan-volume.xlsx,200,107251,"Thu, 13 Feb 2025 17:23:59 GMT",data/va/2024-08.xlsx
+2026-12-26T08:06:30+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy24-september-lender-loan-volume.xlsx,200,110749,"Thu, 13 Feb 2025 17:23:58 GMT",data/va/2024-09.xlsx
+2026-12-26T08:06:42+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy25-october-lender-loan-volume.xlsx,200,115491,"Thu, 13 Feb 2025 17:23:59 GMT",data/va/2024-10.xlsx
+2026-12-26T08:06:53+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy25-november-lender-loan-volume.xlsx,200,126663,"Thu, 13 Feb 2025 17:23:58 GMT",data/va/2024-11.xlsx
+2026-12-26T08:07:05+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy25-december-lender-loan-volume.xlsx,200,124853,"Fri, 24 Jan 2025 18:58:56 GMT",data/va/2024-12.xlsx
+2026-12-26T08:07:16+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy25-january-lender-loan-volume.xlsx,200,120645,"Thu, 13 Feb 2025 17:24:03 GMT",data/va/2025-01.xlsx
+2026-12-26T08:07:28+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy25-february-lender-loan-volume.xlsx,200,113724,"Thu, 06 Mar 2025 16:01:56 GMT",data/va/2025-02.xlsx
+2026-12-26T08:07:39+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy25-march-lender-loan-volume.xlsx,200,117001,"Wed, 09 Apr 2025 16:01:05 GMT",data/va/2025-03.xlsx
+2026-12-26T08:07:51+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy25-april-lender-loan-volume.xlsx,200,120393,"Fri, 09 May 2025 17:53:38 GMT",data/va/2025-04.xlsx
+2026-12-26T08:08:02+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy25-may-lender-loan-volume.xlsx,200,120945,"Wed, 11 Jun 2025 17:17:39 GMT",data/va/2025-05.xlsx
+2026-12-26T08:08:14+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy25-june-lender-loan-volume.xlsx,200,118619,"Wed, 23 Jul 2025 15:05:34 GMT",data/va/2025-06.xlsx
+2026-12-26T08:08:26+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy25-july-lender-loan-volume.xlsx,200,116342,"Thu, 07 Aug 2025 11:48:50 GMT",data/va/2025-07.xlsx
+2026-12-26T08:08:38+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy25-august-lender-loan-volume.xlsx,200,115903,"Wed, 17 Sep 2025 19:42:56 GMT",data/va/2025-08.xlsx
+2026-12-26T08:08:50+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy25-September-lender-loan-volume.xlsx,200,117467,"Tue, 18 Nov 2025 21:32:10 GMT",data/va/2025-09.xlsx
+2026-12-26T08:09:01+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy26-October-lender-loan-volume.xlsx,200,121948,"Tue, 18 Nov 2025 21:32:10 GMT",data/va/2025-10.xlsx
+2026-12-26T08:09:13+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy26-november-lender-loan-volume.xlsx,200,116436,"Thu, 04 Dec 2025 19:54:32 GMT",data/va/2025-11.xlsx
+2026-12-26T08:09:25+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy26-december-lender-loan-volume.xlsx,200,123003,"Tue, 06 Jan 2026 17:33:55 GMT",data/va/2025-12.xlsx
+2026-12-26T08:09:36+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy26-january-lender-loan-volume.xlsx,200,117789,"Thu, 12 Feb 2026 18:04:56 GMT",data/va/2026-01.xlsx
+2026-12-26T08:09:48+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy26-february-lender-loan-volume.xlsx,200,114879,"Wed, 18 Mar 2026 12:57:59 GMT",data/va/2026-02.xlsx
+2026-12-26T08:09:59+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy26-march-lender-loan-volume.xlsx,200,122231,"Tue, 14 Apr 2026 17:48:08 GMT",data/va/2026-03.xlsx
+2026-12-26T08:10:11+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy26-apr-lender-loan-volume.xlsx,200,124499,"Fri, 15 May 2026 15:23:20 GMT",data/va/2026-04.xlsx
+2026-12-26T08:10:22+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy26-may-lender-loan-volume.xlsx,200,118350,"Fri, 05 Jun 2026 16:02:27 GMT",data/va/2026-05.xlsx
+2026-12-26T08:10:34+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy26-jun-lender-loan-volume.xlsx,200,122013,"Mon, 20 Jul 2026 15:05:01 GMT",data/va/2026-06.xlsx
+2026-12-26T08:10:45+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy26-july-lender-loan-volume.xlsx,200,119422,"Mon, 10 Aug 2026 20:16:00 GMT",data/va/2026-07.xlsx
+2026-12-26T08:10:57+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy26-aug-lender-loan-volume.xlsx,200,116145,"Tue, 08 Sep 2026 14:48:20 GMT",data/va/2026-08.xlsx
+2026-12-26T08:11:08+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/lender-statistics/fy26-sep-lender-loan-volume.xlsx,200,110345,"Fri, 09 Oct 2026 14:23:34 GMT",data/va/2026-09.xlsx
+2026-12-26T08:11:32+00:00,www.benefits.va.gov,GET,https://www.benefits.va.gov/HOMELOANS/documents/docs/2017_total_excel.xlsx,200,249709,"Wed, 04 Oct 2017 16:09:43 GMT",data/check/2017_total.xlsx

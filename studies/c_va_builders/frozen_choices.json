@@ -1,0 +1,80 @@
+{
+ "written": "26 December 2026, before any table of homes closed was made for this study and before any loan count was set beside a homes figure",
+ "question": "Do the veterans' department's counts of home purchase loans by each builder's own lending arm improve a forecast of the homes that builder hands over in the quarter?",
+ "figure": "Homes closed (settled, delivered) in the calendar quarter, whole company, as first printed in the results release",
+ "builders": {
+  "NVR": "NVR Mortgage and NVR Mortgage Finance",
+  "MHO": "M/I Homes: M/I Financial or MI Financial",
+  "CCS": "Century Communities: Inspire Home Loans",
+  "PHM": "PulteGroup: Pulte Mortgage",
+  "DHI": "D.R. Horton: DHI Mortgage",
+  "TMHC": "Taylor Morrison: Taylor Morrison Home Funding"
+ },
+ "builders_left_out": "Lennar, KB Home, Toll, Hovnanian (quarters do not match calendar quarters); Dream Finders, Smith Douglas, LGI, Meritage (too young or no arm in the files); Tri Pointe, MDC, Beazer (no longer listed or no arm found)",
+ "builders_before_2020": [
+  "NVR",
+  "DHI"
+ ],
+ "why_only_two_before_2020": "For M/I, Century and Pulte no quarterly document before 2020 is in the permitted sources (only yearly reports). Taylor Morrison's lending arm first shows in the file of July to September 2018 and it bought AV Homes in October 2018, so no clean four quarters exist before 2020.",
+ "main_formula": {
+  "step_1_starting_point_B": "Company forecast where one pins the quarter: middle of its forecast for the quarter; else the share of the opening backlog it says it will close (middle) x opening backlog; else, in the last quarter of its business year, the middle of the yearly forecast less the homes already closed. Where none of these: the average of (opening backlog x the year-ago quarter's closings per home in backlog) and (year-ago closings x latest yearly growth).",
+  "step_2_homes_implied_by_loans": "The loans of the arm in the quarter x (closings per loan over the four quarters before), corrected for the lag: a loan count is taken as (1 - lag) x this quarter's closings + lag x last quarter's closings. This is the latest printed relationship; it lets the arm's share and the veterans' share drift.",
+  "step_3_blend": "Forecast = B x (implied / B) ^ w, with w = S^2 / (S^2 + N^2). S = the size of the usual error of B, set beforehand. N^2 = (1/loans this quarter + 1/loans of the four quarters before) / (1 - lag)^2 + drift^2: counting chance plus a set allowance for drift. No weight is learned from results."
+ },
+ "constants": {
+  "lag": 0.2,
+  "lag_two_months": 0.3,
+  "drift": 0.05,
+  "spread_guided": 0.03,
+  "spread_unguided": 0.07,
+  "growth_spread": 0.1
+ },
+ "why_these_constants": {
+  "lag": "Loans count when guaranteed. Within a quarter the six arms' loans are spread about evenly over the three months (month_pattern.py, loan files of 2023 and 2024 only), while builders hand over most homes in the last month (from general knowledge, about 28, 31 and 41 percent). An even spread then means that nearly half of the last month's closings are counted in the next month, or about a fifth of the quarter.",
+  "drift": "Judgement: yearly and seasonal shifts in the veterans' share, the arm's share and the speed of paperwork.",
+  "spread_guided": "Company forecasts for a quarter are about plus or minus 3 percent (check_5.json).",
+  "spread_unguided": "The earlier NVR test missed homes by about 7 percent (studies/c_nvr/results.md).",
+  "growth_spread": "Judgement: usual yearly growth of closings, used only in side version S1."
+ },
+ "side_versions": {
+  "S1": "year-ago closings x (1 + a x yearly growth of the arm's loans), a = 0.10^2 / (0.10^2 + 1/loans now + 1/loans a year ago + 0.05^2): the plain form in the task",
+  "S2": "main with only the first two months' loans, monthly files only (before 2023: the same as main)",
+  "S3": "last quarter's closings x change of loans on the quarter before"
+ },
+ "rivals": [
+  "last quarter",
+  "year ago",
+  "year ago x latest growth",
+  "half year ago, half last quarter",
+  "opening backlog x year-ago quarter's share closed",
+  "opening backlog x last quarter's share closed",
+  "average of backlog and growth (the starting point of our formula where there is no company forecast)",
+  "company forecast, middle (quarter; share of backlog x backlog; year less done in the last quarter)",
+  "company forecast, top end",
+  "yearly company forecast less done, spread over the quarters left as last year",
+  "best available: company forecast where it pins the quarter, else the average of backlog and growth",
+  "best available with the spread yearly forecast used where only that exists",
+  "year ago x growth of new one-family homes completed (US less West, first months in print, studies/c_nvr/census.csv)",
+  "main formula with that national growth in place of the loans"
+ ],
+ "backlog_not_printed": "Where a builder did not print its backlog in homes, the growth forecast stands in for the backlog rivals.",
+ "hardest_rival": "The rival with the smallest average miss over the same counted builder-quarters, among those that exist for all of them. The main forecast is also judged against 'best available' in both forms. The verdict needs the bar against all three.",
+ "miss": "absolute (forecast / first printed closings - 1); a win is a strictly smaller miss",
+ "pools": "All counted builder-quarters; those with a company forecast that pins the quarter; those without.",
+ "bar": "Counted builder-quarters outside 2020 to 2023, by the quarter the figure reports. At least 12 quarter dates. Worth building: 70 percent won, 62.5 percent (5 of 8) won in the last 8 dates, smaller average miss. Caution: average miss at least 10 percent smaller and at least half won. Each must hold for builder-quarters and also when each date counts once (average miss of the builders on that date). Otherwise skip.",
+ "days_before_results": 5,
+ "in_print": "A loan file counts as in print from the 'last modified' date its server gives. The date saved inside a file only shows when it was made. All files used (the quarter and the four quarters before) must be posted at least 5 days before the builder first prints the figure. Where the third month's file is late but the first two are in time, the main forecast uses two months (lag 0.3). Quarters that fail are not counted; they are scored apart as information.",
+ "known_before_scoring_about_files": "The files for October 2015 to September 2016 were posted 3 to 5 months late; January to March 2017 on 18 May 2017; January to March 2018 on 26 April 2018; April to June 2018 on 10 October 2018 (made 11 July). The monthly files for October 2023 to November 2024 all carry 13 February 2025, so the four quarters of 2024 cannot be shown to be in print on time. June 2025 was posted on 23 July 2025, September 2025 on 18 November 2025 (government shutdown, or a later upload) and June 2026 on 20 July 2026, so most builders' quarters April to June 2025, July to September 2025 and April to June 2026 will rest on two months of loans. All others from January 2025 were in time.",
+ "results_dates": "First print of the figure. D.R. Horton, July to September 2018: preliminary notice of 9 October 2018.",
+ "missing_data": "A builder-quarter with a missing input is not scored. Nothing is estimated.",
+ "left_out": "2020 to 2023: not collected (task: files outside those years plus base quarters). Taylor Morrison ends with its last results as a listed company.",
+ "seen_beforehand": [
+  "NVR: homes settled for the third quarter of 2026 and the fourth of 2024, six yearly growth rates between 2024 and 2026 (check_5.json), the share of backlog settled in 2018, 2019 and 2024 to 2026 (studies/c_nvr/results.md), and the first quarter of 2013",
+  "M/I: third quarter of 2026 and nine yearly growth rates between 2024 and 2026 (check_5.json)",
+  "D.R. Horton, Taylor Morrison: yearly totals only",
+  "Loan counts of six arms for January to March 2019 and March 2026 (check_5.json)"
+ ],
+ "score_without_seen": "Pool without NVR and M/I.",
+ "code_check": "score.py was run once with invented closings (--test) to check the code; no real figure was used.",
+ "layout_check": "D.R. Horton releases were looked at with every digit masked (masked.py, make_dhi.py)."
+}
