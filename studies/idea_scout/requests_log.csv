@@ -4443,3 +4443,368 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T06:25:22+00:00,gibs.earthdata.nasa.gov,GET,https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/VIIRS_NOAA20_Thermal_Anomalies_375m_All/default/2021-09-28/500m/3/1/5.mvt,200,44701,,data/satellite/heat/NOAA20_3_5_1_2021-09-28.mvt
 2026-12-26T06:25:30+00:00,gibs.earthdata.nasa.gov,GET,https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/VIIRS_NOAA20_Thermal_Anomalies_375m_All/default/2021-09-29/500m/3/1/5.mvt,200,39945,,data/satellite/heat/NOAA20_3_5_1_2021-09-29.mvt
 2026-12-26T06:25:38+00:00,gibs.earthdata.nasa.gov,GET,https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/VIIRS_NOAA20_Thermal_Anomalies_375m_All/default/2021-09-30/500m/3/1/5.mvt,200,54551,,data/satellite/heat/NOAA20_3_5_1_2021-09-30.mvt
+2026-12-26T10:12:32+00:00,pas.gov.kh,GET,https://pas.gov.kh/robots.txt,200,111,,
+2026-12-26T10:12:40+00:00,pas.gov.kh,GET,https://pas.gov.kh/,200,304615,,
+2026-12-26T10:13:01+00:00,www.ppap.com.kh,GET,https://www.ppap.com.kh/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-26T10:13:02+00:00,www.ncsi.gov.om,GET,https://www.ncsi.gov.om/robots.txt,404,3000,,
+2026-12-26T10:13:11+00:00,www.ncsi.gov.om,GET,https://www.ncsi.gov.om/,200,500220,,
+2026-12-26T10:13:11+00:00,www.salalahport.com.om,GET,https://www.salalahport.com.om/robots.txt,200,22,"Fri, 04 Nov 2022 07:02:31 GMT",
+2026-12-26T10:13:19+00:00,www.salalahport.com.om,GET,https://www.salalahport.com.om/,200,43171,,
+2026-12-26T10:13:35+00:00,salalahport.com.om,GET,https://salalahport.com.om/robots.txt,200,22,"Fri, 04 Nov 2022 07:02:31 GMT",
+2026-12-26T10:13:43+00:00,salalahport.com.om,GET,https://salalahport.com.om/port-statistics,200,94830,,
+2026-12-26T10:13:43+00:00,pas.gov.kh,GET,https://pas.gov.kh/robots.txt,200,111,,
+2026-12-26T10:13:50+00:00,pas.gov.kh,GET,https://pas.gov.kh/en/page/statistics,200,150512,,
+2026-12-26T10:13:50+00:00,grenlec.com,GET,https://grenlec.com/robots.txt,403,3000,,
+2026-12-26T10:13:51+00:00,api.ncsi.gov.om,GET,https://api.ncsi.gov.om/robots.txt,404,817,,
+2026-12-26T10:14:04+00:00,www.pas.gov.kh,GET,https://www.pas.gov.kh/robots.txt,200,111,,
+2026-12-26T10:14:05+00:00,www.mast.is,GET,https://www.mast.is/robots.txt,200,213,"Thu, 12 Sep 2024 06:19:18 GMT",
+2026-12-26T10:14:06+00:00,api.ncsi.gov.om,GET,https://api.ncsi.gov.om/uploads/pdfs/monthly_statistical_bulletin__december_2026_1798007908.pdf,200,3920802,"Wed, 23 Dec 2026 06:38:28 GMT",
+2026-12-26T10:14:07+00:00,www.lottotech.mu,GET,https://www.lottotech.mu/robots.txt,200,117,"Sat, 26 Dec 2026 09:45:26 GMT",
+2026-12-26T10:14:16+00:00,www.lottotech.mu,GET,https://www.lottotech.mu/,200,123325,,
+2026-12-26T10:14:27+00:00,www.ppap.com.kh,GET,https://www.ppap.com.kh/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-26T10:14:28+00:00,uzex.uz,GET,https://uzex.uz/robots.txt,200,382,"Tue, 06 Jan 2026 07:41:06 GMT",
+2026-12-26T10:14:44+00:00,www.pas.gov.kh,GET,https://www.pas.gov.kh/en,200,268006,,
+2026-12-26T10:14:46+00:00,uzex.uz,GET,https://uzex.uz/en/News/uzex-weekly-digest-january-12-18,200,77818,,
+2026-12-26T10:14:55+00:00,www.sugef.fi.cr,GET,https://www.sugef.fi.cr/robots.txt,404,1641,,
+2026-12-26T10:14:56+00:00,www.sib.gob.gt,GET,https://www.sib.gob.gt/robots.txt,403,3000,,
+2026-12-26T10:14:57+00:00,www.superbancos.gob.pa,GET,https://www.superbancos.gob.pa/robots.txt,200,2141,"Sat, 21 Nov 2026 20:31:17 GMT",
+2026-12-26T10:14:59+00:00,www.cnbs.gob.hn,GET,https://www.cnbs.gob.hn/robots.txt,200,145,"Fri, 28 Apr 2023 22:40:34 GMT",
+2026-12-26T10:15:00+00:00,www.pas.gov.kh,GET,https://www.pas.gov.kh/en/page/statistics,200,150523,,
+2026-12-26T10:15:00+00:00,ssf.gob.sv,GET,https://ssf.gob.sv/robots.txt,200,168,,
+2026-12-26T10:15:01+00:00,www.bnm.md,GET,https://www.bnm.md/robots.txt,404,146,,
+2026-12-26T10:15:02+00:00,bank.gov.ua,GET,https://bank.gov.ua/robots.txt,200,165,"Wed, 23 Dec 2026 15:18:36 GMT",
+2026-12-26T10:15:04+00:00,nationalbank.kz,GET,https://nationalbank.kz/robots.txt,200,2428,"Thu, 24 Dec 2026 06:00:46 GMT",
+2026-12-26T10:15:06+00:00,salalahport.com.om,GET,https://salalahport.com.om/robots.txt,200,22,"Fri, 04 Nov 2022 07:02:31 GMT",
+2026-12-26T10:15:07+00:00,www.pas.gov.kh,GET,https://www.pas.gov.kh/en/page/statistics,200,150536,,
+2026-12-26T10:15:14+00:00,salalahport.com.om,GET,https://salalahport.com.om/quarterly-reports,200,76349,,
+2026-12-26T10:15:14+00:00,pas-placard.sgp1.cdn.digitaloceanspaces.com,GET,https://pas-placard.sgp1.cdn.digitaloceanspaces.com/robots.txt,404,243,,
+2026-12-26T10:15:14+00:00,www.pas.gov.kh,GET,https://www.pas.gov.kh/en/page/tariff,200,164676,,
+2026-12-26T10:15:16+00:00,www.mast.is,GET,https://www.mast.is/is/maelabord,404,3000,,
+2026-12-26T10:15:21+00:00,pas-placard.sgp1.cdn.digitaloceanspaces.com,GET,https://pas-placard.sgp1.cdn.digitaloceanspaces.com/pasweb/media/2026/10/0a115c5ad8fb450a90248eeedd2989d8/v1/medium.jpg,200,72392,"Sun, 25 Oct 2026 03:40:07 GMT",
+2026-12-26T10:15:24+00:00,www.pas.gov.kh,GET,https://www.pas.gov.kh/en/page/statistics,200,150523,,
+2026-12-26T10:15:26+00:00,www.lucelec.com,GET,https://www.lucelec.com/robots.txt,403,437,,
+2026-12-26T10:15:28+00:00,prlgroup.com.au,GET,https://prlgroup.com.au/robots.txt,200,173,,
+2026-12-26T10:15:29+00:00,www.baccredomatic.com,GET,https://www.baccredomatic.com/robots.txt,200,311,,
+2026-12-26T10:15:29+00:00,www.mast.is,GET,https://www.mast.is/is/fiskeldi,404,3000,,
+2026-12-26T10:15:30+00:00,erar.si,GET,https://erar.si/robots.txt,200,2021,"Wed, 04 Nov 2026 09:35:49 GMT",
+2026-12-26T10:15:31+00:00,www.kosaido.co.jp,GET,https://www.kosaido.co.jp/robots.txt,200,117,,
+2026-12-26T10:15:31+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/robots.txt,404,3000,"Thu, 15 Jan 2026 02:37:12 GMT",
+2026-12-26T10:15:34+00:00,www.nbs.rs,GET,https://www.nbs.rs/robots.txt,200,122,"Wed, 22 Jul 2026 11:10:13 GMT",
+2026-12-26T10:15:34+00:00,www.pgjhk.com,GET,https://www.pgjhk.com/robots.txt,404,505,,
+2026-12-26T10:15:35+00:00,portauthority.azurewebsites.net,GET,https://portauthority.azurewebsites.net/robots.txt,"ERR URLError(gaierror(11001, 'getaddrinfo failed'))",0,,
+2026-12-26T10:15:35+00:00,pas.gov.kh,GET,https://pas.gov.kh/robots.txt,200,111,,
+2026-12-26T10:15:42+00:00,pas.gov.kh,GET,https://pas.gov.kh/images/announces/uploads/2025/PAS-Fourth%20Quarterly%20Report%202025.pdf,200,1633228,"Sun, 25 Oct 2026 06:24:22 GMT",
+2026-12-26T10:15:43+00:00,salalahport.com.om,GET,https://salalahport.com.om/robots.txt,200,22,"Fri, 04 Nov 2022 07:02:31 GMT",
+2026-12-26T10:15:44+00:00,www.pas.gov.kh,GET,https://www.pas.gov.kh/en/page/statistics,200,150523,,
+2026-12-26T10:15:49+00:00,pas.gov.kh,GET,https://pas.gov.kh/robots.txt,200,111,,
+2026-12-26T10:15:54+00:00,salalahport.com.om,GET,https://salalahport.com.om/uploads/28b2b87d95464efd244ecdd24e9af5ed.pdf,200,1656816,"Sun, 22 Nov 2026 11:05:27 GMT",
+2026-12-26T10:15:57+00:00,pas.gov.kh,GET,https://pas.gov.kh/images/announces/uploads/2026/Second%20Quarterly%20Report%202026.pdf,200,2315811,"Sun, 25 Oct 2026 04:10:35 GMT",
+2026-12-26T10:16:01+00:00,salalahport.com.om,GET,https://salalahport.com.om/robots.txt,200,22,"Fri, 04 Nov 2022 07:02:31 GMT",
+2026-12-26T10:16:13+00:00,salalahport.com.om,GET,https://salalahport.com.om/uploads/4ccd6d33f74350873b3da56609427ad0.pdf,200,1692165,"Sun, 22 Nov 2026 11:05:27 GMT",
+2026-12-26T10:16:15+00:00,www.petrinex.ca,GET,https://www.petrinex.ca/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-26T10:16:37+00:00,www.petrinex.gov.ab.ca,GET,https://www.petrinex.gov.ab.ca/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-26T10:16:38+00:00,www1.aer.ca,GET,https://www1.aer.ca/robots.txt,404,1245,,
+2026-12-26T10:16:44+00:00,www.data.gov.bh,GET,https://www.data.gov.bh/robots.txt,200,845,,
+2026-12-26T10:16:45+00:00,www.lottotech.mu,GET,https://www.lottotech.mu/robots.txt,200,117,"Sat, 26 Dec 2026 09:45:26 GMT",
+2026-12-26T10:16:46+00:00,www1.aer.ca,GET,https://www1.aer.ca/ProductCatalogue/718.html,200,9673,"Mon, 14 Dec 2026 14:30:18 GMT",
+2026-12-26T10:16:47+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jsuikei/js-index.htm,200,30708,"Thu, 24 Dec 2026 05:00:13 GMT",
+2026-12-26T10:16:54+00:00,www.lottotech.mu,GET,https://www.lottotech.mu/loto/,200,117821,,
+2026-12-26T10:16:55+00:00,www.newsofbahrain.com,GET,https://www.newsofbahrain.com/robots.txt,200,2577,"Sat, 26 Dec 2026 03:01:39 GMT",
+2026-12-26T10:17:02+00:00,www.newsofbahrain.com,GET,https://www.newsofbahrain.com/en/article/port-traffic-rebounds-as-car-shipments-jump-67-pc,200,129923,,
+2026-12-26T10:17:10+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jsuikei/2026/js269v0000_1.csv,200,7180,"Thu, 29 Oct 2026 05:00:08 GMT",
+2026-12-26T10:17:17+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jsuikei/2026/js269v0000_2.csv,200,830,"Thu, 29 Oct 2026 05:00:08 GMT",
+2026-12-26T10:17:18+00:00,www.kosaido.co.jp,GET,https://www.kosaido.co.jp/ir/,200,56892,,
+2026-12-26T10:17:20+00:00,www.bnm.md,GET,https://www.bnm.md/bdi/pages/reports/drsb/DRSB1.xhtml?lang=en,200,229784,,
+2026-12-26T10:17:21+00:00,bank.gov.ua,GET,https://bank.gov.ua/en/statistic/supervision-statist,200,129511,,
+2026-12-26T10:17:21+00:00,www.data.gov.bh,GET,https://www.data.gov.bh/robots.txt,200,845,,
+2026-12-26T10:17:21+00:00,www.newsofbahrain.com,GET,https://www.newsofbahrain.com/robots.txt,200,2577,"Fri, 25 Dec 2026 14:20:39 GMT",
+2026-12-26T10:17:21+00:00,lucelec.com,GET,https://lucelec.com/robots.txt,403,437,,
+2026-12-26T10:17:29+00:00,lucelec.com,GET,https://lucelec.com/robots.txt,403,437,,
+2026-12-26T10:17:42+00:00,www.mtt.gov.bh,GET,https://www.mtt.gov.bh/robots.txt,200,2409,,
+2026-12-26T10:17:49+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jsuikei/2026/js269a0000.xlsx,200,53251,"Thu, 29 Oct 2026 05:00:07 GMT",
+2026-12-26T10:17:50+00:00,bank.gov.ua,GET,https://bank.gov.ua/files/stat/Inc_Exp_Banks_2026-12-01_eng.xlsx,200,176590,"Mon, 21 Dec 2026 14:31:09 GMT",
+2026-12-26T10:17:51+00:00,www.mtt.gov.bh,GET,https://www.mtt.gov.bh/pma-statistics,200,102334,,
+2026-12-26T10:17:51+00:00,www.apmterminals.com,GET,https://www.apmterminals.com/robots.txt,200,219,,
+2026-12-26T10:17:56+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jsuikei/2026/js26af0000.pdf,404,3000,"Thu, 15 Jan 2026 02:37:12 GMT",
+2026-12-26T10:17:57+00:00,www.superbancos.gob.pa,GET,https://www.superbancos.gob.pa/financiera-estadistica,404,3000,,
+2026-12-26T10:17:58+00:00,www.apmterminals.com,GET,https://www.apmterminals.com/en/bahrain/investors/investor-news/2025/251113-Financial-Highlights-for-Q3-2025,200,11032,,
+2026-12-26T10:17:59+00:00,ssf.gob.sv,GET,https://ssf.gob.sv/,200,176372,,
+2026-12-26T10:18:11+00:00,www.mtt.gov.bh,GET,https://www.mtt.gov.bh/robots.txt,200,2409,,
+2026-12-26T10:18:11+00:00,www.tetsudo.com,GET,https://www.tetsudo.com/robots.txt,200,656,"Thu, 14 Aug 2025 10:13:07 GMT",
+2026-12-26T10:18:11+00:00,data.rcc-acis.org,GET,https://data.rcc-acis.org/robots.txt,404,10,,
+2026-12-26T10:18:12+00:00,gibs.earthdata.nasa.gov,GET,https://gibs.earthdata.nasa.gov/robots.txt,404,58,,
+2026-12-26T10:18:12+00:00,data.jakarta.go.id,GET,https://data.jakarta.go.id/robots.txt,ERR RemoteDisconnected('Remote end closed connection without response'),0,,
+2026-12-26T10:18:13+00:00,satudata.jakarta.go.id,GET,https://satudata.jakarta.go.id/robots.txt,200,2091,"Sat, 26 Dec 2026 10:13:12 GMT",
+2026-12-26T10:18:14+00:00,www.ncei.noaa.gov,GET,https://www.ncei.noaa.gov/robots.txt,200,254,"Thu, 16 May 2024 21:13:57 GMT",
+2026-12-26T10:18:14+00:00,www.kinkisharyo.co.jp,GET,https://www.kinkisharyo.co.jp/robots.txt,404,196,,
+2026-12-26T10:18:18+00:00,bank.gov.ua,GET,https://bank.gov.ua/files/stat/aggregation_2026-11-01_eng.xlsx,200,164305,"Mon, 07 Dec 2026 16:21:14 GMT",
+2026-12-26T10:18:19+00:00,www.mtt.gov.bh,GET,https://www.mtt.gov.bh/sites/default/files/2026-01/PMA%20Monthly%20Reports%20Dec%202025.pdf,200,335634,"Sat, 17 Jan 2026 14:37:09 GMT",
+2026-12-26T10:18:26+00:00,www.mtt.gov.bh,GET,https://www.mtt.gov.bh/robots.txt,200,2409,,
+2026-12-26T10:18:27+00:00,satudata.jakarta.go.id,GET,https://satudata.jakarta.go.id/robots.txt,200,2091,"Sat, 26 Dec 2026 10:15:12 GMT",
+2026-12-26T10:18:28+00:00,data.rcc-acis.org,GET,https://data.rcc-acis.org/StnData?sid=ORDthr&sdate=2017-01-01&edate=2017-01-15&elems=snow&output=json,200,420,,
+2026-12-26T10:18:28+00:00,www.rcc-acis.org,GET,https://www.rcc-acis.org/,200,759,"Mon, 14 Apr 2025 18:34:11 GMT",
+2026-12-26T10:18:30+00:00,www.ncei.noaa.gov,GET,https://www.ncei.noaa.gov/pub/data/ghcn/daily/,200,5356,,
+2026-12-26T10:18:34+00:00,www.mtt.gov.bh,GET,https://www.mtt.gov.bh/sites/default/files/2024-10/pma_q3_2018_statistics.pdf,200,165606,"Tue, 22 Oct 2024 11:08:42 GMT",
+2026-12-26T10:18:35+00:00,www.lottotech.mu,GET,https://www.lottotech.mu/robots.txt,200,117,"Sat, 26 Dec 2026 09:45:26 GMT",
+2026-12-26T10:18:44+00:00,www.lottotech.mu,GET,https://www.lottotech.mu/terms-and-conditions/,200,107505,,
+2026-12-26T10:18:45+00:00,satudata.jakarta.go.id,GET,https://satudata.jakarta.go.id/open-data/detail?kategori=dataset&page_url=jumlah-kunjungan-wisatawan-ke-obyek-wisata-menurut-lokasi-di-provinsi-dki-jakarta&data_no=1,200,17887,"Sat, 26 Dec 2026 10:15:04 GMT",
+2026-12-26T10:19:12+00:00,bank.gov.ua,GET,https://bank.gov.ua/files/stat/Aggregation_eng.zip,200,16557408,"Mon, 07 Dec 2026 16:21:14 GMT",
+2026-12-26T10:19:12+00:00,pas-placard.sgp1.cdn.digitaloceanspaces.com,GET,https://pas-placard.sgp1.cdn.digitaloceanspaces.com/robots.txt,404,243,,
+2026-12-26T10:19:19+00:00,pas-placard.sgp1.cdn.digitaloceanspaces.com,GET,https://pas-placard.sgp1.cdn.digitaloceanspaces.com/pasweb/media/2026/10/5223b219e19a43be9c16bb321de2a27a/v1/medium.jpg,200,73671,"Sun, 25 Oct 2026 03:40:05 GMT",
+2026-12-26T10:19:23+00:00,report.bellevue.ch,GET,https://report.bellevue.ch/robots.txt,404,196,,
+2026-12-26T10:19:24+00:00,www.bellevue.ch,GET,https://www.bellevue.ch/robots.txt,200,31,"Fri, 18 Dec 2026 09:16:19 GMT",
+2026-12-26T10:19:24+00:00,www.bbbiotech.ch,GET,https://www.bbbiotech.ch/robots.txt,200,78,"Tue, 22 Dec 2026 06:07:53 GMT",
+2026-12-26T10:19:25+00:00,investor.cummins.com,GET,https://investor.cummins.com/robots.txt,404,3000,,
+2026-12-26T10:19:26+00:00,www.pzcussons.com,GET,https://www.pzcussons.com/robots.txt,200,79,"Fri, 12 Jun 2026 10:46:52 GMT",
+2026-12-26T10:19:26+00:00,fada.in,GET,https://fada.in/robots.txt,403,3000,,
+2026-12-26T10:19:26+00:00,www.hydro.com,GET,https://www.hydro.com/robots.txt,200,217,,
+2026-12-26T10:19:27+00:00,pas-placard.sgp1.cdn.digitaloceanspaces.com,GET,https://pas-placard.sgp1.cdn.digitaloceanspaces.com/pasweb/media/2026/10/1ed3a111acb14f0da930b86a2881571c/v1/medium.jpg,200,71306,"Sun, 25 Oct 2026 03:40:06 GMT",
+2026-12-26T10:19:32+00:00,www.ppa.com.ph,GET,https://www.ppa.com.ph/robots.txt,"ERR URLError(gaierror(11001, 'getaddrinfo failed'))",0,,
+2026-12-26T10:19:34+00:00,firms.modaps.eosdis.nasa.gov,GET,https://firms.modaps.eosdis.nasa.gov/robots.txt,200,1177,"Tue, 22 Dec 2026 04:20:00 GMT",
+2026-12-26T10:19:34+00:00,pas-placard.sgp1.cdn.digitaloceanspaces.com,GET,https://pas-placard.sgp1.cdn.digitaloceanspaces.com/pasweb/media/2026/10/c22466adc07c4e678276d76295a89bac/v1/medium.jpg,200,66130,"Sun, 25 Oct 2026 03:40:09 GMT",
+2026-12-26T10:19:34+00:00,trafikkdata.atlas.vegvesen.no,GET,https://trafikkdata.atlas.vegvesen.no/robots.txt,200,927,"Wed, 23 Dec 2026 14:35:16 GMT",
+2026-12-26T10:19:36+00:00,prlgroup.com.au,GET,https://prlgroup.com.au/sitemap_index.xml,200,1549,,
+2026-12-26T10:19:44+00:00,www.stockexchangeofmauritius.com,GET,https://www.stockexchangeofmauritius.com/robots.txt,200,5079,,
+2026-12-26T10:19:52+00:00,www.stockexchangeofmauritius.com,GET,https://www.stockexchangeofmauritius.com/media/12402/lottotech-ltd-abridged-unaudited-financial-statements-for-the-period-ended-31-march-2026.pdf,200,377575,"Wed, 08 Jul 2026 08:45:06 GMT",
+2026-12-26T10:19:53+00:00,ppa.com.ph,GET,https://ppa.com.ph/robots.txt,200,1586,"Fri, 02 Aug 2024 07:33:00 GMT",
+2026-12-26T10:20:00+00:00,report.bellevue.ch,GET,https://report.bellevue.ch/H12026/app/uploads/Half-year_report_2026.pdf,200,4604641,"Wed, 22 Jul 2026 16:38:25 GMT",
+2026-12-26T10:20:01+00:00,www.pzcussons.com,GET,https://www.pzcussons.com/wp-content/uploads/2026/04/PZCN-Q2-2026-Unaudited-Financials.pdf,200,759073,"Fri, 12 Jun 2026 10:50:27 GMT",
+2026-12-26T10:20:05+00:00,ssf.gob.sv,GET,https://ssf.gob.sv/servicios/estados-financieros/,200,142222,,
+2026-12-26T10:20:07+00:00,www.bnb.bg,GET,https://www.bnb.bg/robots.txt,200,16803,,
+2026-12-26T10:20:07+00:00,www.cms.gov,GET,https://www.cms.gov/robots.txt,200,1558,"Wed, 23 Dec 2026 18:04:23 GMT",
+2026-12-26T10:20:09+00:00,www.pzcussons.com,GET,https://www.pzcussons.com/news/half-year-results-fy26/,200,129395,"Sat, 26 Dec 2026 10:20:11 GMT",
+2026-12-26T10:20:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0910/2025091000637.pdf,200,12982326,"Wed, 10 Sep 2025 09:18:16 GMT",
+2026-12-26T10:20:15+00:00,investor.cummins.com,GET,https://investor.cummins.com/sec-filings/annual-reports/content/0000026172-26-000029/0000026172-26-000029.pdf,200,5905447,,
+2026-12-26T10:20:22+00:00,www.pas.gov.kh,GET,https://www.pas.gov.kh/en/vessel,200,774103,,
+2026-12-26T10:20:23+00:00,uzex.uz,GET,https://uzex.uz/en/pages/tariffs,200,68190,,
+2026-12-26T10:20:30+00:00,www.bnb.bg,GET,https://www.bnb.bg/BankSupervision/BSCreditInstitution/BSCIFinansReports/index.htm?toLang=_EN,200,16803,,
+2026-12-26T10:20:32+00:00,www.bnm.md,GET,https://www.bnm.md/bdi/pages/reports/drsb/DRSB1.xhtml?id=0&lang=en,200,229784,,
+2026-12-26T10:20:32+00:00,www.mhlw.go.jp,GET,https://www.mhlw.go.jp/robots.txt,200,169,"Sat, 02 Jun 2018 06:22:34 GMT",
+2026-12-26T10:20:40+00:00,services9.arcgis.com,GET,https://services9.arcgis.com/robots.txt,403,11,,
+2026-12-26T10:20:41+00:00,www.pgcb.gov.bd,GET,https://www.pgcb.gov.bd/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1000)'))",0,,
+2026-12-26T10:20:41+00:00,www.bbbiotech.ch,GET,https://www.bbbiotech.ch/_Resources/Persistent/f/5/4/a/f54aa25050c949164db5343100528d25dc744139/BB%20Biotech%20Q2%202026_en.pdf,200,1914941,"Thu, 23 Jul 2026 13:04:53 GMT",
+2026-12-26T10:20:42+00:00,ppa.com.ph,GET,https://ppa.com.ph/sites/default/files/qtr_stat/2024SummaryStatistics05152024_0.pdf,200,49757,"Thu, 11 Jun 2026 07:47:06 GMT",data/round7_E_ppa2024q1.pdf
+2026-12-26T10:20:42+00:00,static.cninfo.com.cn,GET,https://static.cninfo.com.cn/robots.txt,404,573,"Fri, 26 Aug 2011 08:39:42 GMT",
+2026-12-26T10:20:50+00:00,static.cninfo.com.cn,GET,https://static.cninfo.com.cn/finalpage/2025-07-03/1224066476.PDF,200,52483,"Wed, 02 Jul 2025 08:42:25 GMT",
+2026-12-26T10:21:00+00:00,bahrainbourse.com,GET,https://bahrainbourse.com/robots.txt,404,646,,
+2026-12-26T10:21:05+00:00,know.tour.go.kr,GET,https://know.tour.go.kr/robots.txt,"ERR URLError(gaierror(11002, 'getaddrinfo failed'))",0,,
+2026-12-26T10:21:13+00:00,www.mhlw.go.jp,GET,https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/m2024/dl/all0602.pdf,200,1278748,"Fri, 26 Jul 2024 06:00:42 GMT",
+2026-12-26T10:21:15+00:00,bahrainbourse.com,GET,https://bahrainbourse.com/NewAttachments/05032026115535/05032026115535_File1.pdf,200,5779129,"Thu, 05 Mar 2026 08:55:38 GMT",
+2026-12-26T10:21:16+00:00,www.mtt.gov.bh,GET,https://www.mtt.gov.bh/robots.txt,200,2409,,
+2026-12-26T10:21:16+00:00,www.bnb.bg,GET,https://www.bnb.bg/BankSupervision/index.htm?toLang=_EN,200,44585,,
+2026-12-26T10:21:21+00:00,www.pzcussons.com,GET,https://www.pzcussons.com/wp-content/uploads/2025/02/PZ-Cussons-FY25-Interim-Results-vF.pdf,200,357455,"Fri, 12 Jun 2026 10:51:44 GMT",
+2026-12-26T10:21:24+00:00,www.mtt.gov.bh,GET,https://www.mtt.gov.bh/pma-tariffs,200,67714,,
+2026-12-26T10:21:30+00:00,static.cninfo.com.cn,GET,https://static.cninfo.com.cn/finalpage/2025-07-03/1224066476.PDF,200,52483,"Wed, 02 Jul 2025 08:42:25 GMT",
+2026-12-26T10:21:38+00:00,static.cninfo.com.cn,GET,https://static.cninfo.com.cn/finalpage/2024-01-04/1218799483.PDF,200,166520,"Wed, 03 Jan 2024 07:44:56 GMT",
+2026-12-26T10:21:44+00:00,www.bnb.bg,GET,https://www.bnb.bg/BankSupervision/BSCreditInstitution/BSCIFinansReports/BSCIFRForeignBanks/index.htm?toLang=_EN,200,24426,,
+2026-12-26T10:21:44+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jsuikei/js-index.htm,200,30708,"Thu, 24 Dec 2026 05:00:13 GMT",
+2026-12-26T10:21:45+00:00,www.enel.com.co,GET,https://www.enel.com.co/robots.txt,200,326,"Fri, 29 Sep 2023 06:49:53 GMT",
+2026-12-26T10:21:45+00:00,vlfunds.com,GET,https://vlfunds.com/robots.txt,200,23,"Thu, 22 Jan 2026 19:26:13 GMT",
+2026-12-26T10:21:46+00:00,africanfinancials.com,GET,https://africanfinancials.com/robots.txt,200,2907,,
+2026-12-26T10:21:47+00:00,www.mtu.de,GET,https://www.mtu.de/robots.txt,200,315,"Mon, 21 Dec 2026 23:03:59 GMT",
+2026-12-26T10:21:47+00:00,www.synlait.com,GET,https://www.synlait.com/robots.txt,200,80,"Fri, 20 Dec 2024 02:28:34 GMT",
+2026-12-26T10:21:48+00:00,thea2milkcompany.com,GET,https://thea2milkcompany.com/robots.txt,200,996,,
+2026-12-26T10:21:48+00:00,www.aeoncredit.com.my,GET,https://www.aeoncredit.com.my/robots.txt,403,385,,
+2026-12-26T10:21:49+00:00,www.aeon.co.th,GET,https://www.aeon.co.th/robots.txt,200,347,"Wed, 30 Sep 2026 16:13:23 GMT",
+2026-12-26T10:22:01+00:00,www.bnb.bg,GET,https://www.bnb.bg/BankSupervision/BSCreditInstitution/BSCIFinansReports/BSCIFRForeignBanks/index.htm?forYear=2026&toLang=_EN,200,24921,,
+2026-12-26T10:22:01+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jsuikei/2026/js26afpress.pdf,200,397321,"Thu, 29 Oct 2026 05:00:08 GMT",
+2026-12-26T10:22:10+00:00,opendevelopmentcambodia.net,GET,https://opendevelopmentcambodia.net/robots.txt,404,153,,
+2026-12-26T10:22:10+00:00,www.enel.com.co,GET,https://www.enel.com.co/content/dam/enel-co/espa%C3%B1ol/accionistas_e_inversionistas/enel-colombia/boletines-y-reportes/2026/resultados-1s-2026.pdf,403,961,,
+2026-12-26T10:22:11+00:00,vlfunds.com,GET,https://vlfunds.com/,200,58489,,
+2026-12-26T10:22:15+00:00,tjj.huangshan.gov.cn,GET,https://tjj.huangshan.gov.cn/robots.txt,412,216,,
+2026-12-26T10:22:23+00:00,tjj.huangshan.gov.cn,GET,https://tjj.huangshan.gov.cn/,412,216,,
+2026-12-26T10:22:35+00:00,vlfunds.com,GET,https://vlfunds.com/terms_of_use,200,55128,,
+2026-12-26T10:22:44+00:00,vlfunds.com,GET,https://vlfunds.com/documents/factsheets/VLAAX_factsheet.pdf,200,128368,"Mon, 21 Dec 2026 19:23:38 GMT",
+2026-12-26T10:22:46+00:00,www.mtu.de,GET,https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-ag-publishes-nine-month-figures-and-a-more-precise-guidance/,200,454759,,
+2026-12-26T10:22:47+00:00,investor.cummins.com,GET,https://investor.cummins.com/,200,160876,,
+2026-12-26T10:22:48+00:00,www.bellevue.ch,GET,https://www.bellevue.ch/ch-en/private/legal-information,404,3000,,
+2026-12-26T10:22:49+00:00,firms.modaps.eosdis.nasa.gov,GET,https://firms.modaps.eosdis.nasa.gov/robots.txt,200,1177,"Tue, 22 Dec 2026 03:41:32 GMT",
+2026-12-26T10:22:55+00:00,www.mast.is,GET,https://www.mast.is/is/maelabord-fiskeldis,200,93354,,
+2026-12-26T10:22:56+00:00,www.superbancos.gob.pa,GET,https://www.superbancos.gob.pa/robots.txt,200,2141,"Sat, 21 Nov 2026 20:31:17 GMT",
+2026-12-26T10:22:57+00:00,www.egm.org.tr,GET,https://www.egm.org.tr/robots.txt,200,47,"Tue, 14 Apr 2026 10:19:10 GMT",
+2026-12-26T10:22:59+00:00,firms.modaps.eosdis.nasa.gov,GET,https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2019/viirs-snpp_2019_Iraq.csv,200,13917578,"Tue, 24 Jun 2025 17:53:29 GMT",data/round7_E/viirs-snpp_2019_Iraq.csv
+2026-12-26T10:23:01+00:00,www.spensiones.cl,GET,https://www.spensiones.cl/robots.txt,"ERR URLError(gaierror(11002, 'getaddrinfo failed'))",0,,
+2026-12-26T10:23:01+00:00,nia.gov.np,GET,https://nia.gov.np/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
+2026-12-26T10:23:04+00:00,www.superbancos.gob.pa,GET,https://www.superbancos.gob.pa/en/estadisticas-financieras/estado-resultado,200,37752,,
+2026-12-26T10:23:17+00:00,www.egm.org.tr,GET,https://www.egm.org.tr/,200,207840,,
+2026-12-26T10:23:17+00:00,opendevelopmentcambodia.net,GET,https://opendevelopmentcambodia.net/announcements/announcement-on-the-business-outcome-for-november-and-the-first-11-months-of-2025-unaudited-by-the-phnom-penh-autonomous-port/,504,167,,
+2026-12-26T10:23:24+00:00,opendevelopmentcambodia.net,GET,https://opendevelopmentcambodia.net/robots.txt,404,153,,
+2026-12-26T10:23:25+00:00,www.egm.org.tr,GET,https://www.egm.org.tr/bilgi-merkezi/istatistikler/bes-istatistikleri/bes-ozet-verileri/,200,52420,,
+2026-12-26T10:23:42+00:00,www.egm.org.tr,GET,https://www.egm.org.tr/bilgi-merkezi/istatistikler/,200,102613,,
+2026-12-26T10:23:50+00:00,www.egm.org.tr,GET,https://www.egm.org.tr/bilgi-merkezi/istatistikler/bes-istatistikleri/bes-ozet-verileri/,200,52420,,
+2026-12-26T10:23:58+00:00,firms.modaps.eosdis.nasa.gov,HEAD,https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2012/viirs-snpp_2012_Iraq.csv,200,0,"Tue, 24 Jun 2025 19:10:17 GMT",
+2026-12-26T10:24:06+00:00,firms.modaps.eosdis.nasa.gov,HEAD,https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2024/viirs-snpp_2024_Iraq.csv,200,0,"Tue, 24 Jun 2025 16:59:27 GMT",
+2026-12-26T10:24:14+00:00,firms.modaps.eosdis.nasa.gov,HEAD,https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2025/viirs-snpp_2025_Iraq.csv,200,0,"Sat, 10 Oct 2026 13:22:46 GMT",
+2026-12-26T10:24:18+00:00,disc.static.szse.cn,GET,https://disc.static.szse.cn/robots.txt,404,2218,,
+2026-12-26T10:24:26+00:00,irpages2.eqs.com,GET,https://irpages2.eqs.com/robots.txt,503,239,,
+2026-12-26T10:24:28+00:00,doclib.ngxgroup.com,GET,https://doclib.ngxgroup.com/robots.txt,404,656,,
+2026-12-26T10:24:28+00:00,disc.static.szse.cn,GET,https://disc.static.szse.cn/disc/disk01/finalpage/2018-01-10/5433ad99-c468-42d7-8d40-db9bfd3b0971.PDF,200,88083,"Wed, 28 Mar 2018 08:27:27 GMT",
+2026-12-26T10:24:28+00:00,ngxgroup.com,GET,https://ngxgroup.com/robots.txt,404,146,,
+2026-12-26T10:24:31+00:00,opendevelopmentcambodia.net,GET,https://opendevelopmentcambodia.net/news/phnom-penh-ports-august-8-month-revenue-sees-buoyant-rise/,504,167,,
+2026-12-26T10:24:34+00:00,www.arab-exchanges.org,GET,https://www.arab-exchanges.org/robots.txt,200,141999,,
+2026-12-26T10:24:35+00:00,www.tefas.gov.tr,GET,https://www.tefas.gov.tr/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-26T10:24:36+00:00,irpages2.eqs.com,GET,https://irpages2.eqs.com/download/companies/biotech/Quarterly%20Reports/CH0038389992-Q2-2017-EQ-D-00.pdf,200,4213947,"Sat, 20 May 2023 07:44:07 GMT",
+2026-12-26T10:24:43+00:00,www.arab-exchanges.org,GET,https://www.arab-exchanges.org/upload/8743websiteMonthly%20Report%20-%20December.pdf,200,9791972,"Wed, 07 Jan 2026 13:11:12 GMT",
+2026-12-26T10:25:42+00:00,www.umc.com,GET,https://www.umc.com/robots.txt,200,64,"Wed, 26 Aug 2020 07:30:28 GMT",
+2026-12-26T10:25:42+00:00,www.vis.com.tw,GET,https://www.vis.com.tw/robots.txt,403,118,,
+2026-12-26T10:25:42+00:00,www.ememory.com.tw,GET,https://www.ememory.com.tw/robots.txt,200,115,"Sat, 26 Dec 2026 08:20:05 GMT",
+2026-12-26T10:25:49+00:00,www.umc.com,GET,https://www.umc.com/en/IR/monthly_sales,403,3000,,
+2026-12-26T10:27:03+00:00,www.city.setagaya.lg.jp,GET,https://www.city.setagaya.lg.jp/robots.txt,404,3000,"Mon, 05 Jan 2026 00:10:03 GMT",
+2026-12-26T10:27:06+00:00,www.mtt.gov.bh,GET,https://www.mtt.gov.bh/pma-statistics,200,102334,,
+2026-12-26T10:27:11+00:00,www.city.setagaya.lg.jp,GET,https://www.city.setagaya.lg.jp/01110/5197.html,200,25209,"Thu, 24 Dec 2026 15:00:36 GMT",
+2026-12-26T10:27:37+00:00,www.apmterminals.com,GET,https://www.apmterminals.com/en/bahrain/investors/investor-news/2019/191105-financial-commentary-apm-terminals-bahrain-q3-2019-interim-financial-results,200,11028,,
+2026-12-26T10:27:45+00:00,www.ecseonline.com,GET,https://www.ecseonline.com/robots.txt,200,816,"Fri, 02 Apr 2021 14:17:12 GMT",
+2026-12-26T10:27:45+00:00,cms-cd.apmterminals.com,GET,https://cms-cd.apmterminals.com/bahrain/-/media/mainsite/africa-and-middle-east/Bahrain/investor-relations/apmtb-q3-fs-english.pdf?rev=99ac50ebfa474784ad83634e4d568251,200,3688101,,
+2026-12-26T10:27:50+00:00,www.city.setagaya.lg.jp,GET,https://www.city.setagaya.lg.jp/documents/5197/r8jinko-zougen.csv,200,2236,"Thu, 24 Dec 2026 15:00:36 GMT",
+2026-12-26T10:27:56+00:00,www.lottotech.mu,GET,https://www.lottotech.mu/wp-content/themes/lottotech/assets/dist/js/loto.js?ver=2.5.10,200,35575,"Wed, 14 Oct 2026 13:50:53 GMT",
+2026-12-26T10:27:57+00:00,www.arab-exchanges.org,GET,https://www.arab-exchanges.org/exchange/dubai-financial-market,200,135101,,
+2026-12-26T10:27:58+00:00,gemelnet.cma.gov.il,GET,https://gemelnet.cma.gov.il/robots.txt,"ERR URLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1000)'))",0,,
+2026-12-26T10:27:58+00:00,www.city.setagaya.lg.jp,GET,https://www.city.setagaya.lg.jp/robots.txt,404,3000,"Mon, 05 Jan 2026 00:10:03 GMT",
+2026-12-26T10:28:01+00:00,www.dfm.ae,GET,https://www.dfm.ae/en/the-exchange/statistics-reports/bulletins,429,3000,,
+2026-12-26T10:28:19+00:00,grenlec.com,GET,https://grenlec.com/robots.txt,403,3000,,
+2026-12-26T10:28:21+00:00,archive.ics.uci.edu,GET,https://archive.ics.uci.edu/dataset/1175,200,74673,,
+2026-12-26T10:28:24+00:00,www.city.setagaya.lg.jp,GET,https://www.city.setagaya.lg.jp/01110/5197.html,200,25209,"Thu, 24 Dec 2026 15:00:36 GMT",
+2026-12-26T10:28:26+00:00,salalahport.com.om,GET,https://salalahport.com.om/quarterly-reports,200,76349,,
+2026-12-26T10:28:43+00:00,www.city.setagaya.lg.jp,GET,https://www.city.setagaya.lg.jp/documents/5197/r8jinko-zougen.csv,200,2236,"Thu, 24 Dec 2026 15:00:36 GMT",
+2026-12-26T10:28:50+00:00,www.ecseonline.com,GET,https://www.ecseonline.com/documents/statements/forms/SLES/,200,71788,"Thu, 24 Dec 2026 20:04:37 GMT",
+2026-12-26T10:28:56+00:00,www.arab-exchanges.org,GET,https://www.arab-exchanges.org/exchange/dubai-financial-market,200,135101,,
+2026-12-26T10:28:58+00:00,firms.modaps.eosdis.nasa.gov,GET,https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2024/viirs-snpp_2024_Iraq.csv,200,11740260,"Tue, 24 Jun 2025 16:59:27 GMT",
+2026-12-26T10:29:08+00:00,data.mendeley.com,GET,https://data.mendeley.com/datasets/xx9dhmy9rj/2,200,143254,,
+2026-12-26T10:29:11+00:00,firms.modaps.eosdis.nasa.gov,GET,https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2025/viirs-snpp_2025_Iraq.csv,200,12066439,"Sat, 10 Oct 2026 13:22:46 GMT",
+2026-12-26T10:29:34+00:00,www.arab-exchanges.org,GET,https://www.arab-exchanges.org/exchange/dubai-financial-market&time=36500&aggregate=value&StartDate=2016-03-01&EndDate=2016-03-31,200,150637,,
+2026-12-26T10:29:50+00:00,qe.com.qa,GET,https://qe.com.qa/documents/20181/2eaf9e86-65b1-ee7b-d0dc-7e1924fdf10e,"ERR URLError(SSLCertVerificationError(1, ""[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'qe.",0,,
+2026-12-26T10:29:50+00:00,www.city.setagaya.lg.jp,GET,https://www.city.setagaya.lg.jp/01000/5451.html,200,26758,"Tue, 01 Dec 2026 01:15:13 GMT",
+2026-12-26T10:30:03+00:00,m.bvb.ro,GET,https://m.bvb.ro/robots.txt,"ERR URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)'))",0,,
+2026-12-26T10:30:03+00:00,www.dfm.ae,GET,https://www.dfm.ae/robots.txt,429,3000,,
+2026-12-26T10:30:08+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/robots.txt,404,3000,"Thu, 15 Jan 2026 02:37:12 GMT",
+2026-12-26T10:30:12+00:00,www.qe.com.qa,GET,https://www.qe.com.qa/documents/20181/2eaf9e86-65b1-ee7b-d0dc-7e1924fdf10e,200,96888,"Thu, 29 Feb 2024 11:15:09 GMT",
+2026-12-26T10:30:18+00:00,salalahport.com.om,GET,https://salalahport.com.om/press-releases,200,49825,,
+2026-12-26T10:30:20+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/robots.txt,200,55,"Sat, 26 Dec 2026 10:06:09 GMT",
+2026-12-26T10:30:27+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/019/872/202611.pdf,404,3000,"Mon, 22 Sep 2025 05:24:06 GMT",
+2026-12-26T10:30:28+00:00,www.set.or.th,GET,https://www.set.or.th/robots.txt,200,183,,
+2026-12-26T10:30:32+00:00,www.city.setagaya.lg.jp,GET,https://www.city.setagaya.lg.jp/documents/5388/r1toukeisyo.pdf,200,7850227,"Wed, 05 Jun 2024 01:39:39 GMT",
+2026-12-26T10:30:40+00:00,www.set.or.th,GET,https://www.set.or.th/en/market/statistics/market-statistics/trading-statistics,200,1939721,,
+2026-12-26T10:30:40+00:00,www.argaam.com,GET,https://www.argaam.com/robots.txt,202,0,,
+2026-12-26T10:30:41+00:00,www.arab-exchanges.org,GET,https://www.arab-exchanges.org/category/statistics,200,133304,,
+2026-12-26T10:30:48+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jsuikei/js-index.htm,200,30708,"Thu, 24 Dec 2026 05:00:13 GMT",
+2026-12-26T10:31:07+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/shisei/toukei/1003703/1003706/1003707.html,200,68357,"Sat, 26 Dec 2026 10:10:50 GMT",
+2026-12-26T10:31:10+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jsuikei/2026/js26av0000_3.csv,200,15273,"Thu, 29 Oct 2026 05:00:08 GMT",
+2026-12-26T10:31:14+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/707/ca0010f_20261221.csv,200,379923,"Wed, 09 Dec 2026 07:57:14 GMT",
+2026-12-26T10:31:22+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/homepage/site-policy.htm,200,33816,"Tue, 24 Mar 2026 08:28:39 GMT",
+2026-12-26T10:31:29+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jsuikei/js-index2.htm,200,41954,"Thu, 24 Dec 2026 05:00:13 GMT",
+2026-12-26T10:31:35+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/707/ca0010f_20261221.xlsx,200,409316,"Wed, 09 Dec 2026 07:56:33 GMT",
+2026-12-26T10:32:06+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jugoki/ju-index.htm,200,15016,"Mon, 23 Mar 2026 05:00:13 GMT",
+2026-12-26T10:32:44+00:00,www.bellevue.ch,GET,https://www.bellevue.ch/en/corporate-information/corporate-news,200,423064,,
+2026-12-26T10:32:49+00:00,www.qe.com.qa,GET,https://www.qe.com.qa/robots.txt,200,143,,
+2026-12-26T10:33:02+00:00,www.qe.com.qa,GET,https://www.qe.com.qa/investor-corner,200,928371,,
+2026-12-26T10:33:02+00:00,www.bellevue.ch,GET,https://www.bellevue.ch/_Resources/Persistent/9/5/5/a/955a618020da06b96dfac46440579a0352710efd/2017_BBN_Halbjahresbericht_en.pdf,200,531372,"Mon, 29 Sep 2025 07:10:37 GMT",
+2026-12-26T10:33:08+00:00,nairametrics.com,GET,https://nairametrics.com/?p=141964,200,135460,"Sat, 26 Dec 2026 10:33:09 GMT",
+2026-12-26T10:33:28+00:00,www.qe.com.qa,GET,https://www.qe.com.qa/brokers-trading-activities,200,246188,,
+2026-12-26T10:33:37+00:00,www.pzcussons.com,GET,https://www.pzcussons.com/wp-content/uploads/2019/08/PZC-FY19-Interim-Statement-to-30-November-2018-FINAL.pdf,200,643150,"Fri, 12 Jun 2026 10:53:32 GMT",
+2026-12-26T10:33:42+00:00,www.bellevue.ch,GET,https://www.bellevue.ch/_Resources/Persistent/4/b/f/c/4bfc4995918d428689fd824301158fb530054cef/20180718_BBN_ad%20hoc_HY%20Results_en.pdf,200,381193,"Mon, 29 Sep 2025 07:11:24 GMT",
+2026-12-26T10:33:55+00:00,www.bellevue.ch,GET,https://www.bellevue.ch/all-en/all/investor-relations/corporate-news/leadership-change-at-bellevue-group-ongoing-business-model-adjustments-expected-net-result-for-h1-significantly-lower-vs-prior-year,200,115496,,
+2026-12-26T10:34:17+00:00,www.bellevue.ch,GET,https://www.bellevue.ch/_Resources/Persistent/1/e/5/8/1e58b9fd71ca45edb4b7a8ca3acc623176d68320/2019_BBN_Halbjahresbericht_en.pdf,200,1058786,"Mon, 29 Sep 2025 07:10:56 GMT",
+2026-12-26T10:35:13+00:00,data.mendeley.com,GET,https://data.mendeley.com/robots.txt,200,363,,data/round7_check_grid_snow/mend_robots.txt
+2026-12-26T10:35:14+00:00,data.sec.gov,GET,https://data.sec.gov/robots.txt,404,301,,
+2026-12-26T10:35:14+00:00,erp.powergrid.gov.bd,GET,https://erp.powergrid.gov.bd/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
+2026-12-26T10:35:32+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001287213.json,200,2946363,,data/round7_check_grid_snow/facts.json
+2026-12-26T10:35:44+00:00,www.kosaido.co.jp,GET,https://www.kosaido.co.jp/robots.txt,200,117,,data/round7_check_funerals/k_robots.txt
+2026-12-26T10:35:44+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001287213.json,200,132101,,data/round7_check_grid_snow/subs.json
+2026-12-26T10:35:44+00:00,www.tear.co.jp,GET,https://www.tear.co.jp/robots.txt,200,110,,data/round7_check_funerals/t_robots.txt
+2026-12-26T10:35:45+00:00,www.rcc-acis.org,GET,https://www.rcc-acis.org/,200,759,"Mon, 14 Apr 2025 18:34:11 GMT",data/round7_check_grid_snow/acis_home.html
+2026-12-26T10:35:45+00:00,data.mendeley.com,GET,https://data.mendeley.com/datasets/xx9dhmy9rj/2,200,143254,,data/round7_check_grid_snow/mend_v2.html
+2026-12-26T10:35:46+00:00,tokyohakuzen.co.jp,GET,https://tokyohakuzen.co.jp/robots.txt,200,163413,,data/round7_check_funerals/h_robots.txt
+2026-12-26T10:35:55+00:00,www.kosaido.co.jp,GET,https://www.kosaido.co.jp/ir/,200,56892,,data/round7_check_funerals/k_ir.html
+2026-12-26T10:35:56+00:00,www.tear.co.jp,GET,https://www.tear.co.jp/company/ir/,200,26672,"Tue, 08 Sep 2026 00:47:43 GMT",data/round7_check_funerals/t_ir.html
+2026-12-26T10:36:07+00:00,www.kosaido.co.jp,GET,https://www.kosaido.co.jp/terms/,200,46848,,data/round7_check_funerals/k_terms.html
+2026-12-26T10:36:08+00:00,www.tear.co.jp,GET,https://www.tear.co.jp/company/ir/event/library.html,200,27299,"Mon, 16 Nov 2026 05:40:23 GMT",data/round7_check_funerals/t_lib.html
+2026-12-26T10:36:19+00:00,www.kosaido.co.jp,GET,https://www.kosaido.co.jp/ir/library/financials/,200,54377,,data/round7_check_funerals/k_fin.html
+2026-12-26T10:36:19+00:00,www.tear.co.jp,GET,https://www.tear.co.jp/company/ir/finance/tanshin.html,200,25411,"Mon, 14 Sep 2026 08:25:13 GMT",data/round7_check_funerals/t_tan.html
+2026-12-26T10:36:34+00:00,www.tear.co.jp,GET,https://www.tear.co.jp/company/ir/event/pdf/kessan/20261116kessan2.pdf,200,4338246,"Mon, 16 Nov 2026 05:40:23 GMT",data/round7_check_funerals/t_2026.pdf
+2026-12-26T10:36:45+00:00,www.tear.co.jp,GET,https://www.tear.co.jp/company/ir/event/pdf/kessan/20241115kessan.pdf,200,4494699,"Tue, 08 Sep 2026 00:53:33 GMT",data/round7_check_funerals/t_2024.pdf
+2026-12-26T10:36:46+00:00,www.cse.com.bd,GET,https://www.cse.com.bd/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
+2026-12-26T10:36:47+00:00,www.dsebd.org,GET,https://www.dsebd.org/robots.txt,200,129,,data/round7_check_grid_snow/dse_robots.txt
+2026-12-26T10:36:51+00:00,www.arab-exchanges.org,GET,https://www.arab-exchanges.org/robots.txt,200,141999,,data/round7_check_dfm/aex_robots.txt
+2026-12-26T10:37:01+00:00,www.dsebd.org,GET,https://www.dsebd.org/,200,1871505,,data/round7_check_grid_snow/dse_home.html
+2026-12-26T10:37:02+00:00,www.mendeley.com,GET,https://www.mendeley.com/robots.txt,403,3000,,
+2026-12-26T10:37:14+00:00,www.hokeniryo.metro.tokyo.lg.jp,GET,https://www.hokeniryo.metro.tokyo.lg.jp/robots.txt,200,722,,data/round7_check_funerals/hk_robots.txt
+2026-12-26T10:37:14+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/robots.txt,404,3000,"Thu, 15 Jan 2026 02:37:12 GMT",
+2026-12-26T10:37:17+00:00,www.arab-exchanges.org,GET,https://www.arab-exchanges.org/exchange/dubai-financial-market&time=36500&aggregate=value&StartDate=2015-01-01&EndDate=2026-12-26,200,6610649,,data/round7_check_dfm/aex_dfm_all.html
+2026-12-26T10:37:21+00:00,www.dsebd.org,GET,https://www.dsebd.org/terms,200,522420,,data/round7_check_grid_snow/dse_terms.html
+2026-12-26T10:37:22+00:00,archive.ics.uci.edu,GET,https://archive.ics.uci.edu/robots.txt,404,3000,,
+2026-12-26T10:37:26+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jsuikei/js-index2.htm,200,41954,"Thu, 24 Dec 2026 05:00:13 GMT",data/round7_check_funerals/tk_idx2.html
+2026-12-26T10:37:26+00:00,finance.logmi.jp,GET,https://finance.logmi.jp/robots.txt,200,102,"Fri, 18 Dec 2026 01:59:54 GMT",data/round7_check_funerals/lg_robots.txt
+2026-12-26T10:37:35+00:00,archive.ics.uci.edu,GET,https://archive.ics.uci.edu/dataset/1175,200,74673,,data/round7_check_grid_snow/uci.html
+2026-12-26T10:37:36+00:00,www.ncei.noaa.gov,GET,https://www.ncei.noaa.gov/robots.txt,200,254,"Thu, 16 May 2024 22:53:52 GMT",data/round7_check_grid_snow/ncei_robots.txt
+2026-12-26T10:37:37+00:00,www.rcc-acis.org,GET,https://www.rcc-acis.org/disclaimer.html,200,8135,"Thu, 16 Mar 2017 18:41:01 GMT",data/round7_check_grid_snow/acis_disc.html
+2026-12-26T10:37:42+00:00,finance.logmi.jp,GET,https://finance.logmi.jp/terms,200,79369,,data/round7_check_funerals/lg_terms.html
+2026-12-26T10:37:42+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jsuikei/js-index.htm,200,30708,"Thu, 24 Dec 2026 05:00:13 GMT",data/round7_check_funerals/tk_idx.html
+2026-12-26T10:37:44+00:00,www.hokeniryo.metro.tokyo.lg.jp,GET,https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/kasokentokai1_d2,200,2164671,"Wed, 03 Jun 2026 09:23:43 GMT",data/round7_check_funerals/hk_d2.pdf
+2026-12-26T10:37:51+00:00,archive.ics.uci.edu,GET,https://archive.ics.uci.edu/static/public/1175/pgcb+hourly+generation+dataset+(bangladesh).zip,200,7047306,,data/round7_check_grid_snow/uci_zip/pgcb.zip
+2026-12-26T10:37:53+00:00,www.ncei.noaa.gov,GET,"https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-month&stations=USW00094846,USW00094847,USW00014839,USW00014922,USW00014820,USW00014733,USW00014739,USW00014740,USW00094823,USW00013739,USW00094728,USW00014735&startDate=2000-10-01&endDate=2026-12-01&dataTypes=SNOW&units=standard&format=csv",200,113327,,data/round7_check_grid_snow/snow_gsom.csv
+2026-12-26T10:37:54+00:00,finance.logmi.jp,GET,https://finance.logmi.jp/articles/386340,200,181652,,data/round7_check_funerals/lg_kos.html
+2026-12-26T10:38:06+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jugoki/ju-index.htm,200,15016,"Mon, 23 Mar 2026 05:00:13 GMT",data/round7_check_funerals/tk_ju.html
+2026-12-26T10:38:07+00:00,www.kosaido.co.jp,GET,https://www.kosaido.co.jp/js/wll/WllIrLibrary.js,200,1544,"Fri, 28 Nov 2025 02:36:19 GMT",data/round7_check_funerals/k_wll.js
+2026-12-26T10:38:12+00:00,fs.uaecma.gov.ae,GET,https://fs.uaecma.gov.ae/robots.txt,404,1245,,
+2026-12-26T10:38:19+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jugoki/2018/ju18q10000.htm,200,36566,"Mon, 23 Mar 2026 05:00:15 GMT",data/round7_check_funerals/tk_ju18.html
+2026-12-26T10:38:20+00:00,www.tokyohakuzen.co.jp,GET,https://www.tokyohakuzen.co.jp/guide/ryokin/,200,560551,,data/round7_check_funerals/h_ryokin.html
+2026-12-26T10:38:24+00:00,ent.news,GET,https://ent.news/robots.txt,403,263,,
+2026-12-26T10:38:35+00:00,mondovisione.com,GET,https://mondovisione.com/robots.txt,200,298,"Sun, 15 Nov 2026 20:23:57 GMT",data/round7_check_dfm/mondo_robots.txt
+2026-12-26T10:38:40+00:00,www.dhakatribune.com,GET,https://www.dhakatribune.com/robots.txt,403,3000,,
+2026-12-26T10:38:47+00:00,www.wam.ae,GET,https://www.wam.ae/robots.txt,200,899,"Fri, 07 Aug 2026 10:17:05 GMT",data/round7_check_dfm/wam_robots.txt
+2026-12-26T10:38:51+00:00,www.dhakatribune.com,GET,https://www.dhakatribune.com/terms,403,3000,,
+2026-12-26T10:39:00+00:00,www.toukei.metro.tokyo.lg.jp,GET,https://www.toukei.metro.tokyo.lg.jp/jugoki/2018/ju18qv1600.csv,200,16191,"Thu, 15 Jan 2026 02:52:43 GMT",data/round7_check_funerals/tk_deaths2018.csv
+2026-12-26T10:39:01+00:00,www.city.nagoya.jp,GET,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/707/ca0010f_20261221.csv,200,379923,"Wed, 09 Dec 2026 07:57:14 GMT",data/round7_check_funerals/ngo.csv
+2026-12-26T10:39:20+00:00,mondovisione.com,GET,https://mondovisione.com/terms-and-conditions/,200,37524,,data/round7_check_dfm/mondo_terms.html
+2026-12-26T10:39:26+00:00,stockanalysis.com,GET,https://stockanalysis.com/robots.txt,200,247,,data/round7_check_grid_snow/sa_robots.txt
+2026-12-26T10:39:32+00:00,www.uaecma.gov.ae,GET,https://www.uaecma.gov.ae/robots.txt,200,77,"Mon, 31 Aug 2026 10:47:35 GMT",data/round7_check_dfm/cma_robots.txt
+2026-12-26T10:39:37+00:00,stockanalysis.com,GET,https://stockanalysis.com/terms-of-use/,200,70411,,data/round7_check_grid_snow/sa_terms.html
+2026-12-26T10:39:43+00:00,alramz.ae,GET,https://alramz.ae/robots.txt,200,1706,"Sun, 29 Nov 2026 14:33:30 GMT",data/round7_check_dfm/alramz_robots.txt
+2026-12-26T10:39:47+00:00,www.lottotech.mu,GET,https://www.lottotech.mu/robots.txt,200,117,"Sat, 26 Dec 2026 09:45:26 GMT",data/round7_check_partners/l_robots.txt
+2026-12-26T10:39:48+00:00,stockanalysis.com,GET,https://stockanalysis.com/quote/dse/POWERGRID/financials/?p=quarterly,200,210340,,data/round7_check_grid_snow/sa_pg.html
+2026-12-26T10:39:55+00:00,www.uaecma.gov.ae,GET,https://www.uaecma.gov.ae/en/terms-and-conditions,200,112740,,data/round7_check_dfm/cma_terms.html
+2026-12-26T10:40:00+00:00,www.lottotech.mu,GET,https://www.lottotech.mu/terms-and-conditions/,200,107505,,data/round7_check_partners/l_terms.html
+2026-12-26T10:40:13+00:00,www.lottotech.mu,GET,https://www.lottotech.mu/loto/,200,117821,,data/round7_check_partners/l_loto.html
+2026-12-26T10:40:24+00:00,www.uaecma.gov.ae,GET,https://www.uaecma.gov.ae/en/open-data/open-data-policy,200,111869,,data/round7_check_dfm/cma_policy.html
+2026-12-26T10:40:24+00:00,www.lottotech.mu,GET,https://www.lottotech.mu/wp-content/themes/lottotech/assets/dist/js/loto.js?ver=2.5.10,200,35575,"Wed, 14 Oct 2026 13:50:53 GMT",data/round7_check_partners/l_loto.js
+2026-12-26T10:40:35+00:00,www.uaecma.gov.ae,GET,https://www.uaecma.gov.ae/en/open-data/numbers-and-statistics,200,109298,,data/round7_check_dfm/cma_stats.html
+2026-12-26T10:40:47+00:00,www.uaecma.gov.ae,GET,https://www.uaecma.gov.ae/en/open-data/companies,200,112634,,data/round7_check_dfm/cma_companies.html
+2026-12-26T10:40:59+00:00,www.uaecma.gov.ae,GET,https://www.uaecma.gov.ae/en/open-data/numbers-and-statistics/the-numbers-and-statistics,200,145838,,data/round7_check_dfm/cma_nums.html
+2026-12-26T10:41:10+00:00,ngxgroup.com,GET,https://ngxgroup.com/terms-and-conditions/,200,415647,,data/round7_check_partners/n_terms.html
+2026-12-26T10:41:11+00:00,www.uaecma.gov.ae,GET,https://www.uaecma.gov.ae/en/open-data/licensed-companies,200,126166,,data/round7_check_dfm/cma_lic.html
+2026-12-26T10:41:22+00:00,www.pzcussons.com,GET,https://www.pzcussons.com/robots.txt,200,79,"Fri, 12 Jun 2026 10:46:52 GMT",data/round7_check_partners/p_robots.txt
+2026-12-26T10:41:34+00:00,www.pzcussons.com,GET,https://www.pzcussons.com/terms-and-conditions/,200,135531,"Sat, 26 Dec 2026 10:41:35 GMT",data/round7_check_partners/p_terms.html
+2026-12-26T10:41:45+00:00,nairametrics.com,GET,https://nairametrics.com/robots.txt,200,174,"Sat, 26 Dec 2026 10:41:47 GMT",data/round7_check_partners/m_robots.txt
+2026-12-26T10:41:51+00:00,mondovisione.com,GET,https://mondovisione.com/news/dubai-financial-market-launches-a-new-direct-deals-service-the-total-value-of-2016531/,200,22797,,data/round7_check_dfm/mondo_dd2016.html
+2026-12-26T10:41:57+00:00,www.bellevue.ch,GET,https://www.bellevue.ch/robots.txt,200,31,"Fri, 18 Dec 2026 09:16:19 GMT",data/round7_check_partners/b_robots.txt
+2026-12-26T10:42:02+00:00,mondovisione.com,GET,https://mondovisione.com/media-and-resources/news/dubai-financial-market-the-board-of-directors-proposes-cash-dividend-of-aed-200/,200,19399,,data/round7_check_dfm/mondo_fy2019.html
+2026-12-26T10:42:09+00:00,nairametrics.com,GET,https://nairametrics.com/,200,241474,"Sat, 26 Dec 2026 10:36:19 GMT",data/round7_check_partners/m_home.html
+2026-12-26T10:42:18+00:00,mondovisione.com,GET,https://mondovisione.com/news/dubai-financial-market-the-board-of-directors-proposes-cash-dividend-of-aed-200/,200,19360,,data/round7_check_dfm/mondo_fy2019b.html
+2026-12-26T10:42:22+00:00,www.bellevue.ch,GET,https://www.bellevue.ch/en/corporate-information/corporate-news,200,423064,,data/round7_check_partners/b_news.html
+2026-12-26T10:42:33+00:00,www.bbbiotech.ch,GET,https://www.bbbiotech.ch/robots.txt,200,78,"Tue, 22 Dec 2026 06:07:53 GMT",data/round7_check_partners/bb_robots.txt
+2026-12-26T10:42:40+00:00,arab-exchanges.org,GET,https://arab-exchanges.org/new/dubai-financial-market-company-posts-net-profit-of-aed-86-million-during-the-first-quarter-of-2016/,200,141999,,data/round7_check_dfm/aex_q12016.html
+2026-12-26T10:42:46+00:00,www.bbbiotech.ch,GET,https://www.bbbiotech.ch/,200,493643,,data/round7_check_partners/bb_home.html
+2026-12-26T10:42:51+00:00,www.mubasher.info,GET,https://www.mubasher.info/robots.txt,403,3000,,
+2026-12-26T10:43:04+00:00,www.dlalaholding.com,GET,https://www.dlalaholding.com/robots.txt,200,211,,data/round7_check_dfm/dlala_robots.txt
+2026-12-26T10:43:04+00:00,www.bellevue.ch,GET,https://www.bellevue.ch/all-en/all/terms-of-use,200,110435,,data/round7_check_partners/b_terms.html
+2026-12-26T10:42:00+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/robots.txt,200,37,,data/round7_main/ir.douglasdynamics.com.robots.txt
+2026-12-26T10:42:11+00:00,www.douglasdynamics.com,GET,https://www.douglasdynamics.com/robots.txt,200,181,,data/round7_main/www.douglasdynamics.com.robots.txt
+2026-12-26T10:42:26+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/,200,56199,,data/round7_main/ir_home.html
+2026-12-26T10:42:39+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/disclaimer,200,19093,,data/round7_main/ir_disc.html
+2026-12-26T10:42:49+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/privacy-policy,200,18826,,data/round7_main/ir_priv.html
+2026-12-26T10:43:03+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/news-events/press-releases,200,32367,,data/round7_main/ir_pr.html
+2026-12-26T10:43:15+00:00,nairametrics.com,GET,https://nairametrics.com/2016/01/27/pz-cussons-records-46-drop-in-profits/,200,134214,"Sat, 26 Dec 2026 10:43:17 GMT",data/round7_check_partners/m_2016.html
+2026-12-26T10:43:23+00:00,mondovisione.com,GET,https://mondovisione.com/media-and-resources/news/dubai-financial-market-net-profit-before-tax-amounted-to-aed-4432-million-as-tr-2026730/,200,26033,,data/round7_check_dfm/mondo_h12026.html
+2026-12-26T10:43:30+00:00,www.bbbiotech.ch,GET,https://www.bbbiotech.ch/all-en/all/disclaimer,200,370988,,data/round7_check_partners/bb_disc.html
+2026-12-26T10:43:35+00:00,www.dlalaholding.com,GET,https://www.dlalaholding.com/wp-content/uploads/2020/09/Dlala-Holding-Consol-English-June-2020.pdf,200,992884,"Tue, 22 Sep 2020 08:04:58 GMT",data/round7_check_dfm/dlala_h12020.pdf
+2026-12-26T10:43:41+00:00,nairametrics.com,GET,https://nairametrics.com/2015/01/29/press-release-pz-cussons-nigeria-plc-20142015-half-year-results/,200,133026,"Sat, 26 Dec 2026 10:43:43 GMT",data/round7_check_partners/m_2015.html
+2026-12-26T10:43:47+00:00,alramz.ae,GET,https://alramz.ae/sites/default/files/2026-08/ENFS%20Al%20Ramz%20Corporation%20Investment%20And%20Developmen.pdf,200,534274,"Wed, 19 Aug 2026 07:40:20 GMT",data/round7_check_dfm/alramz_h12026.pdf
+2026-12-26T10:44:11+00:00,nairametrics.com,GET,https://nairametrics.com/2019/01/29/pz-cussons-forecasts-huge-decline-in-profit/,200,138191,"Sat, 26 Dec 2026 10:44:13 GMT",data/round7_check_partners/m_2019f.html
+2026-12-26T10:44:23+00:00,www.bellevue.ch,GET,https://www.bellevue.ch/_Resources/Persistent/4/c/2/d/4c2d7d0d97bfb9350b12db04fbf8905193f358b0/2014_BBN_Halbjahresbericht_en.pdf,200,429860,"Mon, 29 Sep 2025 07:11:29 GMT",data/round7_check_partners/b_2014h.pdf
+2026-12-26T10:44:32+00:00,mondovisione.com,GET,https://mondovisione.com/news/the-board-of-directors-proposes-7-cash-dividend-dfm-company-net-profit-rises-1/,200,19352,,data/round7_check_dfm/mondo_fy2014.html
+2026-12-26T10:44:35+00:00,nairametrics.com,GET,https://nairametrics.com/?p=155150,200,138775,"Sat, 26 Dec 2026 10:44:37 GMT",data/round7_check_partners/m_h1_2018.html
+2026-12-26T10:44:48+00:00,www.bellevue.ch,GET,https://www.bellevue.ch/_Resources/Persistent/f/2/7/d/f27de5951913dc26fd03fdea10cf6965400d9cc2/2016_BBN_Halbjahresbericht_en.pdf,200,888586,"Mon, 29 Sep 2025 07:12:02 GMT",data/round7_check_partners/b_2016h.pdf
+2026-12-26T10:45:18+00:00,www.bbbiotech.ch,GET,https://www.bbbiotech.ch/_Resources/Persistent/f/c/8/c/fc8c02c13c1a6922113662827a7804db29b816d3/BION_GB2018_en.pdf,200,4533400,"Mon, 29 Sep 2025 18:06:22 GMT",data/round7_check_partners/bb_2018.pdf
+2026-12-26T10:45:29+00:00,www.stockexchangeofmauritius.com,GET,https://www.stockexchangeofmauritius.com/robots.txt,200,5079,,data/round7_check_partners/s_robots.txt
+2026-12-26T10:45:50+00:00,www.stockexchangeofmauritius.com,GET,https://www.stockexchangeofmauritius.com/,200,129284,,data/round7_check_partners/s_home.html
+2026-12-26T10:46:08+00:00,www.stockexchangeofmauritius.com,GET,https://www.stockexchangeofmauritius.com/disclaimer,200,61018,,data/round7_check_partners/s_disc.html
