@@ -76,3 +76,8 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T13:43:09+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/news-events/press-releases/detail/52/douglas-dynamics-announces-first-quarter-2018-results,200,146419,,data/ir/r52.html
 2026-12-26T13:43:52+00:00,www.ncei.noaa.gov,GET,https://www.ncei.noaa.gov/robots.txt,200,254,"Thu, 16 May 2024 19:35:09 GMT",data/ncei/robots.txt
 2026-12-26T13:44:03+00:00,www.ncei.noaa.gov,GET,"https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00094846,USW00014839,USW00014733&startDate=2026-10-01&endDate=2026-12-26&dataTypes=SNOW,TMAX&format=csv",200,9964,,data/ncei/daily.csv
+2026-12-26T13:49:31+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/news-events/press-releases/detail/121/douglas-dynamics-announces-first-quarter-2013-results,200,65998,,data/ir/r121.html
+2026-12-26T13:49:41+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/news-events/press-releases/detail/93/douglas-dynamics-announces-first-quarter-2015-results,200,60700,,data/ir/r93.html
+2026-12-26T13:49:52+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/news-events/press-releases/detail/39/douglas-dynamics-reports-first-quarter-2019-results,200,154040,,data/ir/r39.html
+2026-12-26T13:50:02+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/news-events/press-releases/detail/213/douglas-dynamics-reports-first-quarter-2024-results,200,167452,,data/ir/r213.html
+2026-12-26T13:50:12+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/news-events/press-releases/detail/244/douglas-dynamics-reports-record-first-quarter-2026-results,200,162107,,data/ir/r244.html

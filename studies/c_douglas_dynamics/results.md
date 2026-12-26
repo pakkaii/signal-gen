@@ -1,10 +1,15 @@
 # Douglas Dynamics: does snow falling now tell this quarter's snowplough sales? (26 December 2026)
 
-*Draft, not yet independently reviewed.*
+*Independently reviewed on 26 December 2026: skip confirmed (review.md). Lines marked "Correction" were added by the reviewer.*
 
 **Verdict: skip.** On 19 counted quarters our forecast missed net sales by 9.2% on average. The hardest forecast without snow missed by 11.3%, but ours was closer in only 9 of 19, and in 2 of the last 8. The smaller average miss comes from one quarter, January to March 2014. Without it the rival is ahead (9.3% against our 9.6%).
 
 It was close to the next grade: ten wins instead of nine would have made it "build with caution". The one-quarter dependence is the reason not to lean on that.
+
+**Correction, 26 December 2026 (review).** Three things were missing here:
+- **A harder forecast without snow was not named beforehand.** It takes October to December as last year's share of the top of the yearly outlook, instead of the top less nine months. It missed by 9.3%, and ours was closer in only 7 of 19. It was found after the score, so it does not set the verdict, but it makes the skip firmer.
+- **The skip depends on counting the top of the outlook as a forecast.** That was fixed before the score, so it stands. Against the hardest reading of the middle (last year's first-quarter share, purchases added back) ours was closer in 10 of 19, 9.2% against 11.7%. That would be "build with caution", and a skip again without January to March 2014 (9 of 18, 9.6% against 9.3%).
+- **Why 19 quarters and not 21.** January to March 2012 and October to December 2012 had only one and two earlier quarters to learn from; the rules asked for three. For the second, the company also printed the approximate sales on 8 January 2013, two days before our forecast date.
 
 ## The idea
 
@@ -92,6 +97,7 @@ For October to December 2026 the outlook implies $200 million to $235 million, m
 ## Order and slips
 
 - Rules and scorer 526f572, inputs ef8a3c9, first score e3ef1bb (out_first.txt, unchanged). out_after.txt was made after the score and decides nothing. Main formula plus three side versions and three shorter forms; no other versions were tried.
+- **Correction, 26 December 2026 (review):** the next line says no quarterly sales figure was seen. The script used to read the outlooks before the rules were fixed prints one, "approximately $28 million" for October to December 2012, from the January 2013 notice. That quarter is used for learning only and is not counted.
 - **Seen before the rules:** no quarterly sales figure. The brief said demand was weak after the mild winter of 2023-24. Headlines called October to December 2014 and 2025 and January to March 2026 record or strong. The nine-month sales of 2010 to 2026 had not been seen either.
 - **Missing:** the November 2011 and November 2012 releases are not on the site. The 2012 range comes from a later notice that quotes it, and is used for learning only.
 - **Slip:** times of the two Quartr calls in the log are approximate. The sales and snow files were copied from the idea scout's folder, fetched the same day.

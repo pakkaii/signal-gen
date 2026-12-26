@@ -1,0 +1,104 @@
+outlooks read again: found 27 of 30 | different from outlook.csv: {(2012, 4): (None, (160.0, 190.0)), (2026, 1): (None, (710.0, 760.0)), (2026, 4): (None, (770.0, 805.0))}
+sales different from reported.csv: {} | nine months: {}
+quarters or nine months later restated in the file: {}
+
+counted 19 ['2013Q1', '2013Q4', '2014Q1', '2014Q4', '2015Q1', '2015Q4', '2016Q1', '2016Q4', '2017Q1', '2017Q4', '2018Q1', '2018Q4', '2019Q1', '2019Q4', '2024Q1', '2024Q4', '2025Q1', '2025Q4', '2026Q1']
+cities in each counted reading: [12]
+  not counted 2010Q1 outlook None snow 0.25 earlier periods to learn from 0
+  not counted 2010Q4 outlook (175.0, 205.0) snow 0.32 earlier periods to learn from 0
+  not counted 2011Q1 outlook None snow 0.62 earlier periods to learn from 1
+  not counted 2011Q4 outlook None snow -0.69 earlier periods to learn from 1
+  not counted 2012Q1 outlook (160.0, 225.0) snow -0.51 earlier periods to learn from 1
+  not counted 2012Q4 outlook (160.0, 190.0) snow -0.34 earlier periods to learn from 2
+
+MAIN v top of the outlook, last year's share: skip: 9 of 19, 9.21% v 11.33%, last eight 2
+PERIOD  main    top     middle  actual | errors in $m: main, top, difference (minus = ours closer)
+2013Q1   15.780  13.143  15.816  14.141 |   1.639  0.998   0.641
+2013Q4   76.391  78.677  66.177  72.997 |   3.394  5.680  -2.286
+2014Q1   35.575  18.921  18.891  36.396 |   0.821 17.475 -16.654
+2014Q4   65.590  91.543  76.543 100.054 |  34.464  8.511  25.953
+2015Q1   51.115  55.498  46.225  53.890 |   2.775  1.608   1.168
+2015Q4  111.575 138.402 120.902 118.810 |   7.235 19.592 -12.357
+2016Q1   41.940  49.797  45.700  48.789 |   6.849  1.008   5.840
+2016Q4  135.729 163.875 136.375 130.143 |   5.586 33.732 -28.146
+2017Q1   82.547  91.184  85.352  72.248 |  10.299 18.936  -8.637
+2017Q4  138.207 163.042 138.042 137.969 |   0.238 25.073 -24.835
+2018Q1   83.498  81.387  82.389  83.964 |   0.466  2.577  -2.112
+2018Q4  136.481 162.758 140.258 151.825 |  15.344 10.933   4.411
+2019Q1   86.586  91.323  87.189  93.187 |   6.601  1.864   4.737
+2019Q4  130.210 148.588 128.588 160.298 |  30.088 11.710  18.378
+2024Q1  101.015  95.885 105.563  95.655 |   5.360  0.230   5.130
+2024Q4  156.488 175.045 160.045 143.549 |  12.939 31.496 -18.557
+2025Q1   96.580 109.367 100.817 115.067 |  18.487  5.700  12.787
+2025Q4  185.402 188.485 175.985 184.538 |   0.864  3.947  -3.083
+2026Q1  123.558 133.299 119.788 137.797 |  14.239  4.498   9.740
+
+EVERY READING OF THE OUTLOOK (main against each)
+  top, last-year share, added back           skip: 9 of 19, 9.21% v 11.33%, last eight 2
+  top, last-year share, as reported          skip: 9 of 19, 9.21% v 11.35%, last eight 2
+  middle, last-year share, added back        caution: 10 of 19, 9.21% v 11.67%, last eight 4
+  middle, 3-year share, added back           caution: 12 of 19, 9.21% v 11.88%, last eight 5
+  middle, last-year share, as reported       caution: 11 of 19, 9.21% v 12.55%, last eight 4
+  top, 3-year share, added back              caution: 12 of 19, 9.21% v 13.75%, last eight 3
+  middle, 3-year share, as reported          caution: 13 of 19, 9.21% v 15.69%, last eight 6
+  top, 3-year share, as reported             caution: 13 of 19, 9.21% v 16.60%, last eight 4
+  low, 3-year share, added back              worth building: 14 of 19, 9.21% v 18.08%, last eight 5
+  low, last-year share, added back           worth building: 15 of 19, 9.21% v 19.35%, last eight 5
+  low, last-year share, as reported          worth building: 16 of 19, 9.21% v 20.79%, last eight 5
+  low, 3-year share, as reported             worth building: 15 of 19, 9.21% v 22.22%, last eight 5
+  picked before each quarter by the past record   worth building: 16 of 19, 9.21% v 18.75%, last eight 7
+
+RIVALS NOBODY NAMED (made after the score, for information)
+  Q4 as last year's share of the top                 skip: 7 of 19, 9.21% v 9.29%, last eight 1
+  middle for Q4, top with last-year share for Q1     skip: 8 of 19, 9.21% v 9.62%, last eight 3
+  three quarters up the range, last-year share       skip: 9 of 19, 9.21% v 10.32%, last eight 2
+  three quarters up, 3-year share                    caution: 12 of 19, 9.21% v 11.72%, last eight 4
+  Q4 as last year's share of the middle              caution: 10 of 19, 9.21% v 12.34%, last eight 2
+  Q4 as usual share of the outlook middle, 3 years   caution: 10 of 19, 9.21% v 12.47%, last eight 3
+  half outlook middle, half year ago                 caution: 11 of 19, 9.21% v 12.89%, last eight 3
+  half outlook top, half year ago                    caution: 10 of 19, 9.21% v 13.06%, last eight 2
+  last quarter (added back) x usual step             caution: 13 of 19, 9.21% v 15.59%, last eight 4
+  middle x usual percent miss                        caution: 13 of 19, 9.21% v 16.12%, last eight 5
+  middle x usual percent miss, by season             worth building: 14 of 19, 9.21% v 18.39%, last eight 5
+  Q1 = middle less last year's other quarters        worth building: 15 of 19, 9.21% v 39.28%, last eight 7
+  last quarter with purchases added back             worth building: 15 of 19, 9.21% v 45.48%, last eight 7
+
+THE TWO QUARTERS THE IDEA CHECK EXPECTED (one or two learning periods only; information)
+  2012Q1 main 18.8 top 25.31 middle 18.8 actual 8.56 ours closer than top: True
+  2012Q4 main 62.15 top 78.17 middle 63.17 actual 28.2 ours closer than top: True
+  21 quarters: caution: 11 of 21, 19.76% v 28.01%, last eight 2
+  best outlook reading on the 21: (22.35, 'middle, 3-year share, added back')
+  with Q1 2012 only: caution: 10 of 20, 14.73% v 20.55%, last eight 2
+  each reading of the outlook on the 20 quarters with Q1 2012:
+      middle, 3-year share, added back | caution: 12 of 20, 14.73% v 17.27%, last eight 5
+      middle, last-year share, added back | caution: 11 of 20, 14.73% v 18.74%, last eight 4
+      middle, last-year share, as reported | caution: 12 of 20, 14.73% v 19.58%, last eight 4
+      top, last-year share, added back | caution: 10 of 20, 14.73% v 20.55%, last eight 2
+      unnamed: Q4 as last year's share of the top | skip: 8 of 20, 14.73% v 18.61%, last eight 1
+      unnamed: middle for Q4, top with last-year share for Q1 | skip: 9 of 20, 14.73% v 18.93%, last eight 3
+
+NEIGHBOURS OF THE CHOICES (after the score)
+  normal over 5 years                          skip: 8 of 19, 10.04% v 11.33%, last eight 1
+  normal over 7 years                          skip: 9 of 19, 10.28% v 11.33%, last eight 2
+  normal over 12 years                         skip: 9 of 19, 9.90% v 11.33%, last eight 2
+  normal over 15 years                         skip: 9 of 19, 9.75% v 11.33%, last eight 2
+  median city                                  skip: 8 of 19, 10.80% v 11.33%, last eight 2
+  total inches                                 caution: 10 of 19, 9.58% v 11.33%, last eight 2
+  no learning, $5m for double snow             skip: 8 of 19, 10.98% v 11.33%, last eight 1
+  no learning, $10m for double snow            skip: 9 of 19, 10.27% v 11.33%, last eight 2
+  no learning, $15m for double snow            skip: 9 of 19, 9.73% v 11.33%, last eight 2
+  no learning, $20m for double snow            skip: 9 of 19, 9.37% v 11.33%, last eight 1
+  only three years' share as reported in ours  skip: 8 of 19, 13.42% v 11.33%, last eight 2
+  last-year share in ours                      skip: 8 of 19, 9.94% v 11.33%, last eight 2
+  no purchases added back on either side       skip: 7 of 19, 13.70% v 11.35%, last eight 2
+  Dejana dated 18 July 2016                    skip: 9 of 19, 9.21% v 11.32%, last eight 2
+  both purchases 20% smaller                   skip: 8 of 19, 9.62% v 10.81%, last eight 2
+  both purchases 20% larger                    caution: 10 of 19, 9.06% v 11.83%, last eight 2
+
+LOOK-AHEAD TEST: every figure after each forecast date wiped, main worked out again
+  changed: []
+
+LEAVE ONE OUT, top of outlook kept: {'2013Q1': 'caution: 9 of 18', '2013Q4': 'skip: 8 of 18', '2014Q1': 'skip: 8 of 18', '2014Q4': 'caution: 9 of 18', '2015Q1': 'caution: 9 of 18', '2015Q4': 'skip: 8 of 18', '2016Q1': 'caution: 9 of 18', '2016Q4': 'skip: 8 of 18', '2017Q1': 'skip: 8 of 18', '2017Q4': 'skip: 8 of 18', '2018Q1': 'skip: 8 of 18', '2018Q4': 'caution: 9 of 18', '2019Q1': 'caution: 9 of 18', '2019Q4': 'caution: 9 of 18', '2024Q1': 'caution: 9 of 18', '2024Q4': 'skip: 8 of 18', '2025Q1': 'caution: 9 of 18', '2025Q4': 'skip: 8 of 18', '2026Q1': 'caution: 9 of 18'}
+without 2014Q1: skip: 8 of 18, 9.59% v 9.29%, last eight 2
+v middle with last-year share, without 2014Q1: skip: 9 of 18, 9.59% v 9.32%, last eight 4
+v middle without 2014Q1: skip: 11 of 18, 9.59% v 9.87%, last eight 5
