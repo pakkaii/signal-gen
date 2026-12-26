@@ -9,7 +9,7 @@
 ## What was tested
 
 - **The figure:** net generation (power sent out, after the plants' own use) of JSW Energy's coal, lignite and hydro plants, in million units (1 million units = 1 million kilowatt-hours). Wind and solar are left out because the daily report does not cover them.
-- **Share of the business:** these plants earned about 72% of the revenue of JSW's main subsidiaries in July to September 2026 and made 70% of its power. In April to June 2026 they earned about 75%.
+- **Share of the business:** these plants earned about 72% of the revenue of JSW's main companies, added up before eliminations, in July to September 2026 and made 70% of its power. In April to June 2026 they earned about 75%.
 - **The early data:** India's Central Electricity Authority counts each large plant's output every day.
 - **The rule:** this quarter's plant total x last quarter's ratio of reported output to plant total.
 - **The first check passed:** the slides from 2018 and 2026 both print output for each coal plant and for hydro as a whole.
@@ -36,13 +36,13 @@ Counted quarters are the 17 that end outside 2020 to 2023: July 2018 to December
 
 ## Why it failed
 
-- **Ratnagiri.** Until 2021 the report covered all 1,200 megawatts of this coal plant. The file for December 2021 covers 300. The rest still counts in JSW's figure. The coal ratio jumped from about 0.91 to between 1.24 and 1.43.
+- **Ratnagiri.** Until 2021 the report covered all 1,200 megawatts of this coal plant. The file for December 2021 covers 300. The rest still counts in JSW's figure. The coal ratio jumped from about 0.91 to between 1.24 and 1.43, then settled near 1.1 once the large Mahanadi plant joined in 2025.
 - **Season.** Hydro makes most of its power from June to September. With coal at about 1.3 and hydro at 0.99, the joint ratio swings with the monsoon, so last quarter's ratio is wrong each time the season turns. The misses show it: +10% and +11% in April to September 2024, then -10% in the next quarter.
 - **It worked before that.** In 2018 and 2019 the main rule missed by 1.3%.
 
 ## Timing
 
-- **Ready before the results:** each quarter-end file was last changed 0 to 9 days after the quarter. That was 16 to 45 days before the results (middle value 27), shown by the date the server gives for each file and the date on each set of slides.
+- **Ready before the results:** each quarter-end file was last changed 1 to 9 days after the quarter. That was 16 to 45 days before the results (middle value 27), shown by the date the server gives for each file and the date on each set of slides.
 - **Does the company say it first?** I found no monthly or early output notice in the 771 documents listed on its stock-exchange page, judged by title, or in one web search. The exchanges' own sites were not checked.
 
 ## What to do next
