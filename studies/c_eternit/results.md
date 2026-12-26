@@ -6,6 +6,12 @@
 - **The recent record is weak.** Since 2024 our miss is 13.5%, and one simple rival misses by 14.8% and was closer in 7 of 11 quarters. On those quarters alone this would be a skip.
 - **The mine may be closed by court order.** Any forecast holds only while it may ship.
 
+**Why it stays at caution after the review (decided by the main session).** The reviewer found a reading of the company's plan that the test had left out. It beats ours over the four quarters of 2025, by 12.6% against 13.1%, two wins each.
+
+- **What the rules say.** Our rules fixed beforehand lower the verdict if a listed plan reading beats ours. They list a printed growth rate put on the year-ago figure. We opened [the call](https://web.quartr.com/m/documents/4100946) again: managers gave a level of production, 180,000 tonnes, and no growth rate. So the listed reading does not apply, and the verdict stands.
+- **How this differs from Yamato Kogyo,** where a missed reading did change the verdict: that one used two printed forecasts and covered all 30 quarters. This one covers four.
+- **It is a close call.** A stricter reader would say skip. Expect a miss of 13% to 14% in live use, not 9%.
+
 Forecasts of a reported figure, not investment advice.
 
 ## The idea
