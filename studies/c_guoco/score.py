@@ -9,21 +9,31 @@ for r in csv.DictReader(io.StringIO(z.read(z.namelist()[0]).decode())):
 def add(p, k): y, m = map(int, p.split('-')); i = y * 12 + m - 1 + 6 * k; return f'{i // 12}-{i % 12 + 1:02d}'
 def rate(p, cur, months):
     y, m = map(int, p.split('-')); e = y * 12 + m; v = [x[cur] for d, x in FX.items() if e - months < d.year * 12 + d.month <= e]; return st.mean(v)
+ROWS = list(csv.DictReader(open(D / 'printed.csv', encoding='utf-8'))); PR = {(r['who'], r['period'], int(r['months'])): float(r['yearago_column_m']) for r in ROWS if r['yearago_column_m']}
 CUR = dict(guoco='HKD', property='HKD', rank='GBP', guocoland='SGD', gl='USD')
-V = {(r['who'], r['period'], int(r['months'])): float(r['value_m']) for r in csv.DictReader(open(D / 'printed.csv', encoding='utf-8'))}
+V = {(r['who'], r['period'], int(r['months'])): float(r['value_m']) for r in ROWS}
 def half(who, p, rp=None):
     """half-year in HK$ m; rp = use the average rates of this other half (for the form without the exchange step)"""
     c = CUR[who]; q = rp or p
     if (who, p, 6) in V: return V[who, p, 6] * rate(q, c, 6)
     if (who, p, 12) in V and (who, add(p, -1), 6) in V: return V[who, p, 12] * rate(q, c, 12) - V[who, add(p, -1), 6] * rate(add(q, -1), c, 6)
     return None
+def base(who, t, first=False):
+    """the part's half a year before t, from the year-ago columns of this year's notices (same definition as t); the older notice if there is none or it covers another length"""
+    b, c, l = add(t, -2), CUR[who], add(t, -1); old = half(who, b)
+    if first or old is None: return old
+    if (who, t, 6) in PR: v = PR[who, t, 6] * rate(b, c, 6)
+    elif (who, t, 12) in PR and (who, l, 6) in PR: v = PR[who, t, 12] * rate(b, c, 12) - PR[who, l, 6] * rate(add(b, -1), c, 6)
+    else: return old
+    return v if abs(v / old - 1) < .3 else old
 G = lambda p: half('guoco', p); JOIN = '2011-06'; OLD = '2018-06'
 def rank_in(p): return half('rank', p) if p > JOIN else 0.0
 def gl(p): return half('gl', p) or 0.0
 def forms(t):
     b = add(t, -2); l = add(t, -1); gt, rt, lt = half('guocoland', t), half('rank', t), gl(t)
     parts = lambda p, old: (half('property', p) if old and p <= OLD else half('guocoland', p)) + rank_in(p) + (gl(p) if lt else 0)
-    rem = G(b) - parts(b, True); F = {'MAIN': gt + rt + lt + rem}
+    bp = lambda first: (half('property', b) if b <= OLD else base('guocoland', t, first)) + (base('rank', t, first) if b > JOIN else 0) + ((base('gl', t, first) or 0) if lt else 0)
+    rem = G(b) - bp(False); F = {'MAIN': gt + rt + lt + rem, 'as first frozen: older notices for the base': gt + rt + lt + G(b) - bp(True)}
     F["side: scout's form"] = gt + rt + lt + G(b) - parts(b, False)
     F['side: property held flat under the old rule'] = (half('property', b) if t <= OLD else gt) + rt + lt + rem
     F['side: remainder of the last half'] = gt + rt + lt + G(l) - parts(l, True)
