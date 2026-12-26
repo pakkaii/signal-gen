@@ -32,10 +32,10 @@ The rebuilt score is the same: 47 of 81 months, average miss 19.2% against 28.2%
 | Only the 14 errors plain from their size put right | 19.3 | 45 | caution |
 | As used | 19.2 | 47 | caution |
 
-- The repair changed 32 of the 4,650 rows. I read the page text behind them. The old reader had taken whole-run totals of hit films, and one head count, as a weekend's yen.
+- The repair changed 32 of the 4,650 rows. I read the page text behind them. Of the 14 plain errors, eleven were whole-run totals taken as one weekend, two were head counts taken as yen, and one is a misprint on the page itself.
 - Putting back any single old amount gives caution in 30 cases and skip in two.
-- A few removals go too far. Four films of other distributors lost a real weekend amount because the page is misprinted or lacks the usual word. This is a small loss.
-- **Could it have used the results?** Git cannot rule it out. Toho's notices were on this computer from 15:14 UTC, and the repaired reader was committed at 16:26, together with the inputs and two minutes before the score. The changes themselves can all be justified from the page text, and the plain errors alone give the same word. I found no sign of tuning.
+- A few removals go too far. Three films of other distributors lost a real weekend amount because the page is misprinted or lacks the usual word. This is a small loss.
+- **Could it have used the results?** Git cannot rule it out. Of Toho's notices, 34 were on this computer before the rules were committed (18 of them for counted months; opened with amounts masked, by the tester's account), and all by 15:14 UTC. The repaired reader was committed at 16:26, together with the inputs and two minutes before the score. The changes themselves can all be justified from the page text, and the plain errors alone give the same word. I found no sign of tuning.
 - `frozen_amendment.json` leaves out some changes. They are listed in results.md.
 
 ## 3. Timing

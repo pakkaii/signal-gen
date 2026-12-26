@@ -4,7 +4,7 @@
 
 **Corrections by the reviewer, 27 December 2026:**
 
-1. **The repair of the page reader decides the verdict.** With the reader as first frozen, the same formula misses by 39.1% and wins 37 of 81, a skip. It had read whole-run totals of hit films as one weekend. Putting right only the 14 errors that are plain from their size gives 45 of 81 and 19.3%, again caution. The page texts support all 14.
+1. **The repair of the page reader decides the verdict.** With the reader as first frozen, the same formula misses by 39.1% and wins 37 of 81, a skip. It had mostly read whole-run totals of hit films as one weekend. Putting right only the 14 errors that are plain from their size gives 45 of 81 and 19.3%, again caution. The page texts support all 14.
 2. **The list of repairs in `frozen_amendment.json` is not complete.** It leaves out three changes to the reader: how an amount without named days is read, which words make it skip an amount, and that the word for box office must stand before the amount. It also leaves out a narrower way of matching titles to Toho's film lists.
 3. **Toho's wording changed.** From the February 2026 notice the figure covers only the Japanese films its department handles. Before that it covered all films the department handled. None of the ranked Toho titles since then is a foreign film, so the signal needs no change.
 4. **The next notice has a date:** Toho's November notice gives 13 January 2027.
@@ -100,7 +100,7 @@ The gap is wide because last December's takings were unusually large next to its
 ## Order of work and slips
 
 - **Commits (UTC, 26 December):** rules and scorer 14:42; inputs 16:26; first score 16:28.
-- Between the rules and the score, the page reader was repaired several times, using page text and, by the tester's account, never a reported figure (*reviewer: Toho's notices were already on this computer from 15:14 UTC, so git cannot prove it*). Most of the changes are in `frozen_amendment.json`. No formula or rival changed.
+- Between the rules and the score, the page reader was repaired several times, using page text and, by the tester's account, never a reported figure (*reviewer: 34 of Toho's notices were on this computer before the rules were committed, and all of them by 15:14 UTC, so git cannot prove it*). Most of the changes are in `frozen_amendment.json`. No formula or rival changed.
 - Toho's film list could not be read in ten notices of 2015-16. The distributor printed in the weekly comment was used instead.
 - Versions using the signal: 13, all fixed beforehand. `checks.py` came after the score.
 
