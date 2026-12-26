@@ -1,0 +1,148 @@
+## 1. Reported tonnes against the releases
+  2015 to 2018: 16 releases; export, home and total all in the text and export + home = total: 16 of 16
+  2013 and 2014 bars add to 122.0 133.0 printed 121.9 and 133.0
+  2022: adds to 194060, printed 194060, difference 0
+  2023: adds to 188813, printed 188813, difference 0
+  half 2024: adds to 79477, printed 79477, difference 0
+  nine months 2024: adds to 129798, printed 129798, difference 0
+  2024: adds to 166890, printed 166890, difference 0
+  2025: adds to 168952, printed 168951, difference 1
+  nine months 2025: adds to 130683, printed 130683, difference 0
+  nine months 2026: adds to 105705, printed 105704, difference 1
+  figures.csv rows with tonnes: 53 ; different from mine: []
+  customs months 149 ; same as customs.csv: True ; other towns: [('2014-12', 'São Bernardo do Campo - SP', '1')]
+  months with no row: ['2019-04', '2019-05', '2019-06', '2019-08', '2019-09', '2020-03']
+
+## 2. Scores from raw files
+counted
+  last quarter                                   n 27  ours  9.06%  rival 20.48%  ours closer 20 of 27
+  year ago                                       n 27  ours  9.06%  rival 21.99%  ours closer 18 of 27
+  year ago x latest growth                       n 27  ours  9.06%  rival 18.42%  ours closer 17 of 27
+  half and half                                  n 27  ours  9.06%  rival 18.16%  ours closer 17 of 27
+  last four                                      n 27  ours  9.06%  rival 20.07%  ours closer 17 of 27
+  same quarter, two years                        n 27  ours  9.06%  rival 25.73%  ours closer 22 of 27
+2015 to 2018
+  last quarter                                   n 16  ours  6.04%  rival 14.51%  ours closer 12 of 16
+  year ago                                       n 16  ours  6.04%  rival 25.25%  ours closer 11 of 16
+  year ago x latest growth                       n 16  ours  6.04%  rival 20.90%  ours closer 13 of 16
+  half and half                                  n 16  ours  6.04%  rival 17.83%  ours closer 12 of 16
+  last four                                      n 16  ours  6.04%  rival 17.16%  ours closer 10 of 16
+  same quarter, two years                        n 16  ours  6.04%  rival 30.01%  ours closer 15 of 16
+2024 on
+  last quarter                                   n 11  ours 13.46%  rival 29.16%  ours closer 8 of 11
+  year ago                                       n 11  ours 13.46%  rival 17.26%  ours closer 7 of 11
+  year ago x latest growth                       n 11  ours 13.46%  rival 14.80%  ours closer 4 of 11
+  half and half                                  n 11  ours 13.46%  rival 18.64%  ours closer 5 of 11
+  last four                                      n 11  ours 13.46%  rival 24.31%  ours closer 7 of 11
+  same quarter, two years                        n 11  ours 13.46%  rival 19.51%  ours closer 7 of 11
+last eight
+  last quarter                                   n  8  ours 13.93%  rival 34.69%  ours closer 7 of 8
+  year ago                                       n  8  ours 13.93%  rival 18.88%  ours closer 6 of 8
+  year ago x latest growth                       n  8  ours 13.93%  rival 16.34%  ours closer 3 of 8
+  half and half                                  n  8  ours 13.93%  rival 21.22%  ours closer 4 of 8
+  last four                                      n  8  ours 13.93%  rival 27.63%  ours closer 6 of 8
+  same quarter, two years                        n  8  ours 13.93%  rival 21.84%  ours closer 6 of 8
+counted plus early 2019
+  last quarter                                   n 28  ours 10.34%  rival 23.32%  ours closer 21 of 28
+  year ago                                       n 28  ours 10.34%  rival 24.35%  ours closer 19 of 28
+  year ago x latest growth                       n 28  ours 10.34%  rival 20.80%  ours closer 18 of 28
+  half and half                                  n 28  ours 10.34%  rival 20.87%  ours closer 18 of 28
+  last four                                      n 28  ours 10.34%  rival 21.98%  ours closer 18 of 28
+  same quarter, two years                        n 28  ours 10.34%  rival 27.06%  ours closer 23 of 28
+July 2021 to 2023
+  last quarter                                   n 10  ours  5.73%  rival 10.36%  ours closer 7 of 10
+  year ago                                       n 10  ours  5.73%  rival 16.98%  ours closer 7 of 10
+  year ago x latest growth                       n 10  ours  5.73%  rival 20.03%  ours closer 8 of 10
+  half and half                                  n 10  ours  5.73%  rival  7.90%  ours closer 6 of 10
+  last four                                      n 10  ours  5.73%  rival  7.35%  ours closer 6 of 10
+  same quarter, two years                        n  8  ours  6.76%  rival 28.50%  ours closer 7 of 8
+all 38 quarters:
+  last quarter                                   n 38  ours  9.13%  rival 19.91%  ours closer 28 of 38
+  year ago                                       n 38  ours  9.13%  rival 22.41%  ours closer 26 of 38
+  year ago x latest growth                       n 38  ours  9.13%  rival 20.59%  ours closer 26 of 38
+  half and half                                  n 38  ours  9.13%  rival 17.46%  ours closer 24 of 38
+  last four                                      n 38  ours  9.13%  rival 18.13%  ours closer 24 of 38
+  same quarter, two years                        n 36  ours  9.54%  rival 27.38%  ours closer 30 of 36
+  bar, counted: ('caution', 'half and half', 27, 9.06, 18.16, 17, 4)
+  bar, with early 2019: ('caution', 'year ago x latest growth', 28, 10.34, 20.8, 18, 3)
+  bar, all quarters: ('caution', 'half and half', 38, 9.13, 17.46, 24, 4)
+  2024 on, by the wording of the bar (11 quarters is under 12, so for information): ('too few', 'year ago x latest growth', 11, 13.46, 14.8, 4, 3)
+  last eight against the hardest rival of those eight: ('too few', 'year ago x latest growth', 8, 13.93, 16.34, 3, 3)
+  leave one quarter out: Counter({'caution': 27})
+  leave out 2015 ('caution', 'half and half', 23, 10.19, 17.3, 13, 4)
+  leave out 2016 ('caution', 'half and half', 23, 9.76, 18.74, 14, 4)
+  leave out 2017 ('caution', 'half and half', 23, 9.67, 18.13, 15, 4)
+  leave out 2018 ('caution', 'year ago x latest growth', 23, 8.73, 15.57, 14, 3)
+  leave out 2024 ('caution', 'half and half', 23, 8.74, 18.5, 15, 4)
+  leave out 2025 ('caution', 'half and half', 23, 8.36, 18.01, 15, 4)
+  leave out 2026 ('worth building', 'last quarter', 24, 8.03, 17.5, 17, 5)
+  direction against last quarter: 23 of 27
+  signed gaps since 2024, %: [('2024Q1', -23.0), ('2024Q2', 10.7), ('2024Q3', -2.9), ('2024Q4', 7.0), ('2025Q1', 6.3), ('2025Q2', -3.7), ('2025Q3', -19.7), ('2025Q4', 22.6), ('2026Q1', 26.2), ('2026Q2', -16.8), ('2026Q3', -9.1)]
+  July to Dec 2018 and Jan to Mar 2019: reported [25.8, 31.6, 15.8] customs [17.6, 29.7, 22.9] sums 73.2 70.2
+
+## 3. Rivals added by the review, AFTER the score
+counted - five hardest of 20
+  half year ago x latest growth + half half and half n 27  ours  9.06%  rival 16.15%  ours closer 16 of 27
+  half year ago + half year ago x latest growth  n 27  ours  9.06%  rival 16.73%  ours closer 16 of 27
+  half year ago x latest growth + half last four n 27  ours  9.06%  rival 16.93%  ours closer 18 of 27
+  average of the five rivals                     n 27  ours  9.06%  rival 17.06%  ours closer 16 of 27
+  half year ago x latest growth + half same quarter, two years n 27  ours  9.06%  rival 17.34%  ours closer 18 of 27
+2024 on - five hardest of 20
+  half year ago + half year ago x latest growth  n 11  ours 13.46%  rival 13.49%  ours closer 5 of 11
+  half year ago x latest growth + half same quarter, two years n 11  ours 13.46%  rival 14.75%  ours closer 6 of 11
+  last quarter x last year's step                n 11  ours 13.46%  rival 14.80%  ours closer 4 of 11
+  half year ago x latest growth + half half and half n 11  ours 13.46%  rival 15.64%  ours closer 5 of 11
+  year ago x growth of last four quarters        n 11  ours 13.46%  rival 15.79%  ours closer 6 of 11
+last eight - five hardest of 20
+  half year ago + half year ago x latest growth  n  8  ours 13.93%  rival 14.55%  ours closer 4 of 8
+  half year ago x latest growth + half same quarter, two years n  8  ours 13.93%  rival 16.21%  ours closer 4 of 8
+  last quarter x last year's step                n  8  ours 13.93%  rival 16.34%  ours closer 3 of 8
+  year ago x growth of last four quarters        n  8  ours 13.93%  rival 17.48%  ours closer 5 of 8
+  half year ago x latest growth + half half and half n  8  ours 13.93%  rival 17.72%  ours closer 4 of 8
+fewest wins for ours, counted: [(16, 'average of the five rivals'), (16, 'half year ago + half year ago x latest growth'), (16, 'half year ago x latest growth + half half and half'), (17, 'half and half')]
+Company plan of 12 March 2025 (45 a quarter, 180 for 2025)
+  45 a quarter                                   n  7  ours 14.92%  rival 30.39%  ours closer 4 of 7
+  45 a quarter, 2025 only                        n  4  ours 13.08%  rival 21.59%  ours closer 2 of 4
+  180 less done, spread evenly                   n  4  ours 13.08%  rival 21.77%  ours closer 3 of 4
+  180 less done, spread like 2024                n  4  ours 13.08%  rival 19.60%  ours closer 2 of 4
+  year ago x (180 / 2024 total)                  n  4  ours 13.08%  rival 12.58%  ours closer 2 of 4
+  same, carried into 2026                        n  7  ours 14.92%  rival 21.90%  ours closer 5 of 7
+  by quarter, plan growth on year ago against ours: [('2025Q1', 41.6, 32.2, 30.268), ('2025Q2', 44.1, 45.4, 47.158), ('2025Q3', 54.3, 42.8, 53.257), ('2025Q4', 40.0, 46.9, 38.269)]
+  same reading without Jan to Mar 2025           n  3  ours 15.35%  rival  4.29%  ours closer 1 of 3
+  year ago alone, 2025                           n  4  ours 13.08%  rival 12.32%  ours closer 2 of 4
+  half year ago, half 45, 2025                   n  4  ours 13.08%  rival 16.18%  ours closer 2 of 4
+  year ago x (170 / 2024 total)                  n  4  ours 13.08%  rival 11.61%  ours closer 2 of 4
+  year ago x (175 / 2024 total)                  n  4  ours 13.08%  rival 11.30%  ours closer 2 of 4
+  year ago x (180 / 2024 total)                  n  4  ours 13.08%  rival 12.58%  ours closer 2 of 4
+  year ago x (185 / 2024 total)                  n  4  ours 13.08%  rival 14.32%  ours closer 2 of 4
+  year ago x (190 / 2024 total)                  n  4  ours 13.08%  rival 16.06%  ours closer 1 of 4
+  mine capacity, 300 a year / 4 (Q4 2014 release) n 27  ours  9.06%  rival 161.87%  ours closer 27 of 27
+  June 2026 pace (7.524, 15.093, 14.764 printed 11 August 2026) for July to Sept 2026: 3 x May-June average = 44.8 reported 46.2, ours 42.0
+
+## 4. Timing and revised data
+  base printed after the 8th: 2018Q1 2018-04-27
+  lead: shortest (27, '2018Q1') middle (34, '2016Q2') longest (109, '2017Q4')
+  customs quarter off by a random 2% : our miss 9.1%, caution or better in 100% of tries
+  customs quarter off by a random 5% : our miss 10.0%, caution or better in 100% of tries
+  customs quarter off by a random 10% : our miss 12.5%, caution or better in 93% of tries
+  customs quarter off by a random 15% : our miss 15.4%, caution or better in 58% of tries
+  first prints too low by the same share every quarter: [(0, 9.1, 17), (2, 8.9, 17), (5, 9.9, 16), (10, 12.9, 16)]
+  third month missing, first two x 1.5: our miss 11.7 %
+
+## 5. Does revenue follow the tonnes, and is the segment big enough?
+  2015: share of group revenue 20.0%  revenue per tonne R$ 1844
+  2016: share of group revenue 16.2%  revenue per tonne R$ 1643
+  2017: share of group revenue 20.9%  revenue per tonne R$ 1284
+  2018: share of group revenue 27.1%  revenue per tonne R$ 1328
+  2024: share of group revenue 33.1%  revenue per tonne R$ 2305
+  2025: share of group revenue 32.2%  revenue per tonne R$ 2208
+  2026: share of group revenue 25.2%  revenue per tonne R$ 2091
+  quarters under 15%: [('2016Q4', 14.7)]
+  2015 to 2018: change on the quarter, tonnes against revenue: correlation 0.86, same direction 12 of 15
+  2024 on: change on the quarter, tonnes against revenue: correlation 0.97, same direction 10 of 10
+
+## 6. Next forecast
+  Oct + Nov 34.53 | plus last December 44.9 | plus the average of the two 51.8
+  rivals {'last quarter': 46.2, 'year ago': 38.3, 'year ago x latest growth': 33.2, 'half and half': 42.2, 'last four': 36.0, 'same quarter, two years': 37.7}
+  two-month forecast x 1.5 miss since 2024 16.0
+  two-month forecast + last year's third month miss since 2024 12.1
