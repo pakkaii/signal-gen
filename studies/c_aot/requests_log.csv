@@ -1,0 +1,45 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T08:41:16+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/robots.txt,200,973,"Fri, 25 Dec 2026 19:10:16 GMT",data/robots_investor.txt
+2026-12-26T08:41:19+00:00,www.airportthai.co.th,GET,https://www.airportthai.co.th/robots.txt,200,237,,data/robots_www.txt
+2026-12-26T08:41:28+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/home.html,200,46415,,data/inv_home.html
+2026-12-26T08:41:38+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/misc/20240520-aot-cookie-policy-th.pdf,200,174562,"Mon, 20 May 2024 07:14:42 GMT",data/cookie.pdf
+2026-12-26T08:41:44+00:00,www.airportthai.co.th,GET,https://www.airportthai.co.th/en/,200,222718,,data/www_home.html
+2026-12-26T08:41:57+00:00,www.airportthai.co.th,GET,https://www.airportthai.co.th/en/aot-airports-privacy-policy/,200,203165,,data/www_privacy.html
+2026-12-26T08:42:11+00:00,www.airportthai.co.th,GET,https://www.airportthai.co.th/policy-th/,200,206638,,data/www_policy.html
+2026-12-26T08:42:24+00:00,www.airportthai.co.th,GET,https://www.airportthai.co.th/sitemap/,404,3000,,
+2026-12-26T08:42:25+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/transport.html,200,40738,,data/inv_transport.html
+2026-12-26T08:42:35+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/transport_archive.html,200,190614,,data/inv_transport_archive.html
+2026-12-26T08:42:46+00:00,aot.listedcompany.com,GET,https://aot.listedcompany.com/robots.txt,200,973,"Fri, 25 Dec 2026 19:10:16 GMT",data/robots_listed.txt
+2026-12-26T08:42:47+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/highlights.html,200,46250,,data/inv_highlights.html
+2026-12-26T08:42:57+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/sitemap.xml,200,4940,"Fri, 25 Dec 2026 19:10:17 GMT",data/inv_sitemap.xml
+2026-12-26T08:43:08+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/financials.html,200,55791,,data/inv_financials.html
+2026-12-26T08:43:19+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/corporate_presentation.html,200,95773,,data/inv_corporate_presentation.html
+2026-12-26T08:43:29+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/analyst_meeting.html,200,42217,,data/inv_analyst_meeting.html
+2026-12-26T08:43:43+00:00,aot.listedcompany.com,GET,https://aot.listedcompany.com/misc/PRESN/20160518-aot-corporatepresentation6m2016-03.pdf,200,1344954,"Thu, 26 May 2016 03:42:20 GMT",data/pres/6m2016.pdf
+2026-12-26T08:43:53+00:00,aot.listedcompany.com,GET,https://aot.listedcompany.com/misc/PRESN/20140228-AOT-corpoatePresentation1Q14-01.pdf,200,717784,"Fri, 28 Feb 2014 04:36:27 GMT",data/pres/1q2014.pdf
+2026-12-26T08:44:21+00:00,aot.listedcompany.com,GET,https://aot.listedcompany.com/misc/statistic/2016/20161025-aot-traffic-fiscal-2016.xlsx,200,489522,"Tue, 25 Oct 2016 05:20:48 GMT",data/stat/fy2016.xlsx
+2026-12-26T08:44:32+00:00,aot.listedcompany.com,GET,https://aot.listedcompany.com/misc/statistic/2025/20251017-aot-traffic-fiscal-2025.xlsx,200,491396,"Fri, 17 Oct 2025 09:12:44 GMT",data/stat/fy2025.xlsx
+2026-12-26T08:44:42+00:00,aot.listedcompany.com,GET,https://aot.listedcompany.com/misc/statistic/2010/FY_2010_Sep.xls,200,685568,"Fri, 04 Feb 2011 05:00:52 GMT",data/stat/fy2010.xls
+2026-12-26T08:45:15+00:00,www.caat.or.th,GET,https://www.caat.or.th/robots.txt,403,3000,,
+2026-12-26T08:45:17+00:00,aot.listedcompany.com,GET,https://aot.listedcompany.com/misc/statistic/20140424-AOT-FiscalYear-Oct2013-Mar2014-EN-01.pdf,200,38374,"Thu, 24 Apr 2014 04:47:19 GMT",data/t/2014-03.pdf
+2026-12-26T08:45:27+00:00,aot.listedcompany.com,HEAD,https://aot.listedcompany.com/misc/statistic/2025/20260122-x.pdf,404,236,,
+2026-12-26T08:45:56+00:00,www.airportthai.co.th,GET,https://www.airportthai.co.th/en/air-transport-statistic/,200,171603,,data/www_ats.html
+2026-12-26T08:46:06+00:00,aot.listedcompany.com,GET,https://aot.listedcompany.com/misc/PRESN/20260814-aot-corporatepresentation9m2026.pdf,200,1033692,"Fri, 14 Aug 2026 09:19:26 GMT",data/pres/9m2026.pdf
+2026-12-26T08:46:17+00:00,aot.listedcompany.com,GET,https://aot.listedcompany.com/misc/PRESN/20260817-aot-analystmeetingpresentation9m2026.pdf,200,1221873,"Mon, 17 Aug 2026 10:18:10 GMT",data/pres/am9m2026.pdf
+2026-12-26T08:46:34+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/newsroom_set.html,200,48443,,data/inv_newsset.html
+2026-12-26T08:47:07+00:00,www.tatnews.org,GET,https://www.tatnews.org/robots.txt,200,929,,data/robots_tat.txt
+2026-12-26T08:47:17+00:00,www.tatnews.org,GET,https://www.tatnews.org/,200,443395,,data/tat_home.html
+2026-12-26T08:47:19+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/newsroom_set.html/year/2025,200,56608,,data/newsset_2025.html
+2026-12-26T08:47:30+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/newsroom_set.html/year/2024,200,51450,,data/newsset_2024.html
+2026-12-26T08:47:41+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/newsroom_set.html/year/2020,200,59261,,data/newsset_2020.html
+2026-12-26T08:47:48+00:00,www.tatnews.org,GET,https://www.tatnews.org/terms-and-conditions/,200,159977,,data/tat_terms.html
+2026-12-26T08:47:52+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/newsroom_set.html/year/2019,200,52314,,data/newsset_2019.html
+2026-12-26T08:48:02+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/newsroom_set.html/year/2018,200,51446,,data/newsset_2018.html
+2026-12-26T08:48:13+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/newsroom_set.html/year/2017,200,51772,,data/newsset_2017.html
+2026-12-26T08:48:24+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/newsroom_set.html/year/2016,200,52053,,data/newsset_2016.html
+2026-12-26T08:48:38+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/newsroom_set.html/year/2015,200,50416,,data/newsset_2015.html
+2026-12-26T08:48:55+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/newsroom_set.html/year/2014,200,56861,,data/newsset_2014.html
+2026-12-26T08:49:08+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/newsroom_set.html/year/2013,200,55730,,data/newsset_2013.html
+2026-12-26T08:49:19+00:00,investor.airportthai.co.th,GET,https://investor.airportthai.co.th/newsroom_set.html/year/2012,200,53214,,data/newsset_2012.html
+2026-12-26T08:49:49+00:00,www.tatnews.org,GET,https://www.tatnews.org/2026/05/airports-of-thailand-to-raise-international-passenger-service-charge-from-20-june-2026/,200,214962,,data/tat_psc.html
+2026-12-26T08:49:49+00:00,aot.listedcompany.com,GET,https://aot.listedcompany.com/misc/statistic/2025/20251017-aot-traffic-fiscal-2025-9m.pdf,200,71959,"Fri, 17 Oct 2025 09:12:44 GMT",data/t/try2025.pdf
