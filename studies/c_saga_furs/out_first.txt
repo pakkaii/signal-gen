@@ -1,0 +1,81 @@
+half     reported  forecast  miss%   year-ago  V/Vya  N/Nya  b    p    forecast date  release     lead
+2014H1      26.3      26.7    +1.4      41.6    0.53   0.88  0.72 0.18  2014-03-26  2014-06-25    91
+2014H2      23.5      23.0    -2.0      28.6    0.61   1.45  0.72 0.18  2014-09-22  2014-12-30    99
+2015H1      32.9      32.7    -0.5      26.3    1.32   1.20  0.61 0.24  2015-03-17  2015-06-24    99
+2015H2      25.6      26.2    +2.2      23.5    1.18   1.01  0.61 0.24  2015-09-21  2015-12-29    99
+2016H1      18.3      18.5    +0.7      32.9    0.38   0.85  0.65 0.23  2016-03-18  2016-06-28   102
+2016H2      24.7      21.0   -15.1      25.6    0.71   1.04  0.65 0.23  2016-09-23  2017-01-25   124
+2017H1      27.7      24.2   -12.8      18.3    1.63   0.95  0.53 0.32  2017-03-15  2017-06-29   106
+2017H2      25.0      25.6    +2.3      24.7    1.09   0.97  0.53 0.32  2017-09-20  2018-01-25   127
+2018H1      23.0      22.8    -0.6      27.7    0.71   0.93  0.53 0.32  2018-03-13  2018-06-27   106
+2018H2      22.8      20.9    -8.2      25.0    0.73   0.94  0.53 0.32  2018-09-18  2019-01-23   127
+2019H1      20.7      19.4    -6.1      23.0    0.80   0.85  0.53 0.32  2019-03-14  2019-06-27   105
+2019H2      24.0      24.5    +1.9      22.8    1.10   1.07  0.53 0.32  2019-09-20  2020-01-28   130
+2020H1*      9.7       9.9    +2.5      20.7    0.34   0.47  0.53 0.32  2020-04-14  2020-06-29    76
+2020H2*     18.5      17.4    -6.0      24.0    0.54   0.90  0.53 0.32  2020-09-16  2021-01-26   132
+2021H1*     21.0      24.3   +15.8       9.7    3.07   2.28  0.53 0.32  2021-03-10  2021-06-29   111
+2021H2*     29.9      36.4   +21.9      18.5    2.68   1.24  0.53 0.32  2021-09-16  2022-01-26   132
+2022H1*      9.3       8.1   -12.5      21.0    0.33   0.33  0.64 0.27  2022-04-27  2022-06-29    63
+2022H2*     29.5      30.8    +4.6      29.9    0.92   1.30  0.64 0.27  2022-09-13  2023-01-26   135
+2023H1*     19.8      31.7   +60.2       9.3    3.42   4.07  0.59 0.32  2023-03-15  2023-06-29   106
+2023H2*     26.8      27.6    +3.1      29.5    0.89   1.01  0.59 0.32  2023-09-13  2024-01-26   135
+2024H1      14.3      14.6    +2.4      19.8    0.75   0.67  0.56 0.36  2024-03-14  2024-06-27   105
+2024H2      26.8      28.1    +5.0      26.8    1.15   0.90  0.56 0.36  2024-09-11  2025-01-28   139
+2025H1      13.6      12.4    -9.1      14.3    0.87   0.83  0.65 0.31  2025-03-13  2025-06-26   105
+2025H2      28.7      26.0    -9.4      26.8    0.96   0.99  0.65 0.31  2025-09-15  2026-01-27   134
+2026H1      21.1      24.8   +17.7      13.6    2.29   1.31  0.58 0.25  2026-03-31  2026-06-25    86
+* ends in 2020 to 2023, not counted
+
+counted 17, last 8 2018H2 to 2026H1, all 25
+forecast  miss% counted / last 8 / all    MEUR counted   main formula wins counted / last 8 / all
+MAIN        5.7    7.5    9.0       1.33      
+S1          7.6   10.4   11.5       1.73       13/17 7/8 17/25
+S2         12.4   13.9   14.5       2.90       13/17 6/8 18/25
+A1         21.1   13.9   31.4       4.73       12/17 5/8 18/25
+A2         30.5   43.0   44.8       6.46       15/17 7/8 21/25
+A3         29.5   15.7   50.9       6.98       15/17 6/8 22/25
+A4         22.9   24.0   32.5       4.95       14/17 6/8 21/25
+A5         15.3   13.1   23.4       3.33        9/17 5/8 16/25
+A6         17.6   13.9   29.0       3.83       12/17 5/8 18/25
+A7         18.5   13.9   29.6       4.02       12/17 5/8 18/25
+A8         22.2   16.2   36.1       5.01       13/17 6/8 19/25
+A9         31.7   36.5   47.1       6.23       13/17 6/8 21/25
+A10        25.1   11.1   43.5       5.96       12/17 5/8 19/25
+A11        24.1   10.6   41.7       5.74       11/17 5/8 18/25
+A12        20.7   15.5   32.4       4.51       12/17 4/8 19/25
+A13        20.5   14.9   31.8       4.51       14/17 6/8 21/25
+B1         15.5   15.1   21.0       3.56       15/17 7/8 22/25
+B2         17.8    7.9   20.3       4.12       11/17 3/8 17/25
+B3          7.3    7.5    9.3       1.66        9/17 2/8 11/25
+B4         19.0   10.0   24.2       4.37       10/17 3/8 17/25
+B5          8.1    9.7   13.3       1.86       15/17 7/8 22/25
+B6         11.4   12.3   14.7       2.58       15/17 7/8 21/25
+B7          8.0    6.3   10.3       1.82        8/17 2/8 11/25
+B8          8.0    7.5   12.8       1.83       10/17 4/8 17/25
+B9         12.2   13.3   17.2       2.74       12/17 6/8 18/25
+
+GRADE A against A5: build with caution (9/17, last 8 5, miss 5.7 against 15.3)
+  one win flipped: skip (8/17, last 8 4, miss 5.7 against 15.3)
+GRADE B against B3: build with caution (9/17, last 8 2, miss 5.7 against 7.3)
+best shorter form B3 against A5: skip (8/17, last 8 5, miss 7.3 against 15.3)
+
+leave one out (grade A, hardest picked again):
+  without 2014H1 A5 build with caution (8/16, last 8 5, miss 6.0 against 12.6)
+  without 2014H2 A5 build with caution (8/16, last 8 5, miss 6.0 against 14.9)
+  without 2015H1 A5 build with caution (8/16, last 8 5, miss 6.1 against 16.1)
+  without 2015H2 A5 build with caution (9/16, last 8 5, miss 6.0 against 16.1)
+  without 2016H1 A5 build with caution (8/16, last 8 5, miss 6.0 against 12.4)
+  without 2016H2 A5 build with caution (9/16, last 8 5, miss 5.2 against 16.2)
+  without 2017H1 A5 build with caution (9/16, last 8 5, miss 5.3 against 15.8)
+  without 2017H2 A5 build with caution (9/16, last 8 5, miss 6.0 against 16.2)
+  without 2018H1 A5 build with caution (9/16, last 8 5, miss 6.1 against 16.2)
+  without 2018H2 A5 build with caution (8/16, last 8 4, miss 5.6 against 15.7)
+  without 2019H1 A5 build with caution (8/16, last 8 4, miss 5.7 against 14.8)
+  without 2019H2 A5 build with caution (9/16, last 8 5, miss 6.0 against 16.2)
+  without 2024H1 A5 build with caution (9/16, last 8 5, miss 5.9 against 16.1)
+  without 2024H2 A5 build with caution (8/16, last 8 4, miss 5.8 against 15.9)
+  without 2025H1 A5 build with caution (8/16, last 8 4, miss 5.5 against 14.7)
+  without 2025H2 A5 build with caution (9/16, last 8 5, miss 5.5 against 15.8)
+  without 2026H1 A5 build with caution (8/16, last 8 4, miss 5.0 against 14.1)
+without half-years whose own figure the scouts had seen: 8 left, wins 5, miss 4.3 against 15.5
+without half-years whose own or yearly figure they had seen: 4 left, wins 2, miss 5.8 against 5.2
