@@ -1,0 +1,43 @@
+{
+ "written_before": "any segment revenue was listed and any state figure was put beside it (26 December 2026)",
+ "figure": "Genting Malaysia (4715), quarterly revenue of the leisure and hospitality segment 'United States of America and Bahamas', RM million, individual quarter, as first printed in that quarter's own report",
+ "quarters_all": "Q1 2013 to Q4 2019 and Q1 2024 to Q3 2026 (39)",
+ "quarters_for_the_verdict": "years in which the segment was at least 15% of group revenue (decided by the main session before any figure): 2015, 2016, 2017 and Q1 2024 to Q3 2026 (23), less the two left out below = 21",
+ "left_out_of_the_verdict": {
+   "2025Q2": "Empire Resorts (Catskills and Hudson Valley) joined the segment part-way through May 2025. The exact day was not in the documents read. Public: Q1 2025 report approved 29 May 2025.",
+   "2026Q2": "New York turned from a machine hall paid by commission into a full casino on 28 April 2026 (note in the state's own file), and the year-ago quarter is the half-changed Q2 2025.",
+   "shown_as_well": "the score with both put back (23), and the score without any quarter touched by the two changes (Q2 2025 to Q3 2026, leaving 17)"
+ },
+ "signal": {
+   "source": "New York State Gaming Commission monthly files: Resorts World NYC (machines, to 27 April 2026), Nassau OTB machines at Resorts World, Resorts World NYC commercial casino (from 28 April 2026), Resorts World Catskills, Resorts World Hudson Valley",
+   "NY": "US dollars per quarter: everything the state pays the operator = agent commission + marketing allowance + capital award, both machine files (from 12 April 2019 all three are printed inside commission). From 28 April 2026 the commercial casino's total takings (GGR). Catskills total takings and Hudson Valley commission are added only while consolidated: from mid-May 2025 (half of May) on.",
+   "why_whole_commission": "The state's file says the commission is paid to the operator and that most operating costs, horse racing subsidies included, are paid out of it, so it is the operator's income before costs. Genting's 2025 annual report says gaming revenue is net house takings less service tax and rebates, with no deduction of casino tax, so full takings are used for the casinos. Neither document says outright how the New York commission is booked: unverified.",
+   "forecast_date": "the 20th day of the month after the quarter ends (20 April, 20 July, 20 October, 20 January). On 26 December 2026 the November 2026 figures were in files saved 8 to 11 December. For older months only today's files exist, so timing and later revision are not proven for them."
+ },
+ "currency": "ringgit per US dollar from the European Central Bank's daily history (MYR per euro / USD per euro), average of the days in the quarter; free step, given to rivals",
+ "main_formula": "[(segment a year ago / rate a year ago) - NY a year ago + NY this quarter] x rate this quarter. If NY a year ago is not smaller than the segment a year ago, use segment a year ago in dollars x NY growth x rate instead.",
+ "why_this_main": "New York is only part of the segment (Bimini, Miami, hotel and food are the rest). Adding the dollar change leaves the rest at last year's level and treats both breaks as additions, with no fitted share.",
+ "rivals_grade_A_no_state_data": {
+   "A1": "year ago, ringgit", "A2": "year ago with currency", "A3": "last quarter, ringgit", "A4": "last quarter with currency",
+   "A5": "year ago x latest yearly growth, ringgit", "A6": "the same in dollars, with currency (also equals last quarter x last year's step)",
+   "A7": "same quarter, average of last two years, with currency", "A8": "half year ago, half last quarter, with currency",
+   "A9": "last quarter x usual step of the last two years, with currency", "A10": "year ago x half the latest growth, with currency",
+   "A11": "year ago x growth of the last four quarters, with currency", "A12": "average of the last four quarters, with currency",
+   "A13": "average of A2, A4 and A6",
+   "A20-A24": "A2, A6, A7, A8, A13 knowing the announced changes: Q3 2025 = last quarter plus the last step grown to a full quarter; Q4 2025 and Q1 2026 = last quarter; Q3 2026 = last quarter plus the last step grown to a full quarter (64 of 91 days so far); all with currency. A20 also lifts year ago by 50/47 from Q2 2019 to Q1 2020 (new commission law).",
+   "A30-A34": "the same five, but simply last quarter with currency in Q3 2025 to Q3 2026",
+   "early_quarters": "where 2011 figures would be needed (2013), the forecast falls back to A2",
+   "company_guidance": "none in numbers known for this segment; will be looked for in the reports' outlook parts and reported"
+ },
+ "hardest": "the rival with the smallest average miss on the counted quarters",
+ "shorter_forms_grade_B": {
+   "B1": "year ago in dollars x NY growth, with currency", "B2": "main without the currency step (year ago in ringgit + NY change at last year's rate)",
+   "B3": "last quarter in dollars + NY change since last quarter, with currency", "B4": "main without the Nassau machines",
+   "B5": "main without Catskills and Hudson Valley", "B6": "NY growth alone in ringgit on last quarter: last quarter x NY change, with currency"
+ },
+ "side_versions": {"S1": "main with the first two months only (change scaled by 3/2)", "S2": "main with commission only, no marketing or capital money", "S3": "average of main and B3"},
+ "bar": "at least 12 counted quarters; worth building: 70% won, 5 of last 8, smaller miss; build with caution: miss at least 10% smaller and at least half won; otherwise skip. A pass that fails with one win flipped is held at caution. Verdict = grade A.",
+ "miss": "absolute percent difference from the reported figure",
+ "missing_data": "fewer than 12 of the counted quarters readable: stop. A quarter whose own, year-ago or last-quarter figure cannot be read is dropped and listed.",
+ "seen_before": "No ringgit revenue of the segment. The checker's note gave its share of group revenue for some quarters: Q4 2015, Q3 and Q4 2016, Q4 2017, Q4 2018, Q4 2019, Q4 2023, Q4 2024, Q3 2025, Q3 2026 and whole years, and comments such as 2019 +3% without currency. The state's files were looked at with numbers hidden. The score is also shown without the counted quarters in that list."
+}

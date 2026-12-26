@@ -1,0 +1,12 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T14:34:01+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/robots.txt,200,2141,"Tue, 08 Dec 2026 10:16:24 GMT",data/gaming_robots.txt
+2026-12-26T14:34:11+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/terms-use,404,3000,"Sat, 26 Dec 2026 14:34:13 GMT",
+2026-12-26T14:34:39+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/rwnyc-commercial-casino-revenue-monthly-excel,200,40958,"Fri, 11 Dec 2026 21:56:23 GMT",data/ny/rwnyc-commercial-casino-revenue-monthly-excel.xlsx
+2026-12-26T14:34:50+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/resorts-world-catskills-monthly-report-excel,200,230214,"Fri, 11 Dec 2026 21:53:28 GMT",data/ny/resorts-world-catskills-monthly-report-excel.xlsx
+2026-12-26T14:35:01+00:00,gaming.ny.gov,GET,https://gaming.ny.gov/resorts-world-hudson-valley-monthly-report-excel,200,137216,"Tue, 08 Dec 2026 20:13:18 GMT",data/ny/resorts-world-hudson-valley-monthly-report-excel.xlsx
+2026-12-26T14:35:12+00:00,gaming.ny.gov,HEAD,https://gaming.ny.gov/resorts-world-casino-nyc-monthly-report-excel,200,0,"Tue, 07 Jul 2026 20:52:48 GMT",
+2026-12-26T14:35:22+00:00,gaming.ny.gov,HEAD,https://gaming.ny.gov/nassau-otb-monthly-report-excel,200,0,"Tue, 19 May 2026 19:14:24 GMT",
+2026-12-26T14:36:10+00:00,www.gentingmalaysia.com,GET,https://www.gentingmalaysia.com/investor_relations/annual_reports,200,164928,"Fri, 11 Dec 2026 04:20:46 GMT",data/gm_ar.html
+2026-12-26T14:36:21+00:00,www.gentingmalaysia.com,GET,https://www.gentingmalaysia.com/assets/reports/2025/GENM_IAR_2025_v2.pdf?v=f8b7cbcc?v=f8b7cbcc,200,10558912,"Fri, 11 Dec 2026 04:18:20 GMT",data/ar/ar2025.pdf
+2026-12-26T14:36:35+00:00,www.gentingmalaysia.com,GET,https://www.gentingmalaysia.com/assets/reports/2016/pdfFile.pdf?v=7a46732c?v=7a46732c,200,5527258,"Fri, 11 Dec 2026 04:18:17 GMT",data/ar/ar2016.pdf
+2026-12-26T14:37:29+00:00,www.gentingmalaysia.com,GET,https://www.gentingmalaysia.com/assets/reports/quarterly/1-q2025/GENM-1Q25-Ann-Press-Release.pdf?v=e1597c78,200,436178,"Fri, 11 Dec 2026 04:18:23 GMT",data/reports/r2025Q1.pdf
