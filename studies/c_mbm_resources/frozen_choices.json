@@ -1,0 +1,46 @@
+{
+ "written": "26 December 2026, before any reported figure was put in a table and before any registration count by quarter was made. Every report was read with its numbers masked (masked.py).",
+ "company": "MBM Resources Berhad (5983, Kuala Lumpur). Sells Perodua cars (Daihatsu (Malaysia) and DMM Sales), Volvo and Volkswagen cars (Federal Auto), Daihatsu and Hino trucks; also makes wheels and other parts, and owns part of Perodua itself (profit share only, not in revenue).",
+ "figure": "Revenue of the Motor Trading segment for the single quarter (RM thousand), from the table 'Review of Group performance' in the company's quarterly report, as first printed. From some date the segment is called 'Motor Trading and Assembly'.",
+ "why_this_figure": "It was about 88% of group revenue in April to June 2015. It is the part a car register can see. Its name and meaning stay the same in the reports, while group revenue holds a one-off property sale in 2015 and drops an alloy wheel plant from June 2019. Group revenue ('Revenue' line, or 'Total from continuing operations' once that is what is printed) is scored in the same way as a SECOND figure. It cannot rescue or lower the verdict.",
+ "signal": "Cars registered in Malaysia by date and make, data.gov.my (CC BY 4.0), summed over the calendar quarter. Files copied from studies/c_tan_chong_motor/data.",
+ "weights": {"Perodua": 1.0, "Volvo": 20.0, "Volkswagen": 4.0},
+ "weights_note": "A guess from general knowledge, never changed: a Volvo costs about 5 times a Perodua and an average Volkswagen about 3 times, and the group is thought to sell a larger part of all Volvos (about 4 times its Perodua share) and Volkswagens (a little larger). The company prints only percentage changes by brand, not units. Left out: Mitsubishi (named as a Federal Auto brand up to 2019, small), Jaecoo (one dealership from August 2024), Daihatsu and Hino trucks (not in the car file; the few Daihatsu cars in it are private imports).",
+ "main_form": "W = weighted registrations of the quarter. forecast[p] = W[p] x (revenue[p-4] + ... + revenue[p-1]) / (W[p-4] + ... + W[p-1]). In words: this quarter's registrations times the group's revenue per registered car over the last four quarters. Nothing is fitted.",
+ "why_this_form": "Registrations already carry the season, so no year-ago step is needed. A car registered in the last days of a quarter may be booked in the next, which pushes revenue per car down in one quarter and up in the next; an average of four quarters damps that, while the last quarter alone repeats it with the wrong sign. The suggested form with three ratios (year ago x growth x latest growth in revenue per car) adds the noise of four quarters and is kept as a shorter-form rival. Cost: the average lags when the dealers' share of the brand moves.",
+ "grade_B_forms": {
+  "F_perodua": "main form counting Perodua only (no weights)",
+  "F_last": "revenue[p-1] x W[p] / W[p-1]",
+  "F_yago": "revenue[p-4] x W[p] / W[p-4]",
+  "F_yago_g": "revenue[p-4] x W[p] / W[p-4] x latest yearly growth of revenue per registered car (quarter p-1 on p-5)"
+ },
+ "grade_A_rivals": {
+  "S_last": "last quarter", "S_yearago": "same quarter a year ago", "S_growth": "year ago x latest yearly growth (the same as last quarter x last year's season)",
+  "S_avg2y": "average of the same quarter one and two years ago", "S_half": "half last quarter, half year ago",
+  "S_season": "last quarter x usual season (average step from the quarter before into this quarter over the last three years, as many as exist, at least two)",
+  "S_avg3": "average of the last three", "S_avg4": "average of the last four", "S_avg6": "average of the last six",
+  "S_avg4_season": "average of the last four x this quarter's usual share (year-ago quarter over the average of the four quarters it ends, and the same for two years ago, averaged)",
+  "S_yago_g4": "year ago x growth of the last four quarters on the four before",
+  "S_mix": "half S_growth, half S_avg4"
+ },
+ "guidance": "None. Every report says no profit forecast was issued, and no revenue target was found in the masked texts. The industry body's yearly forecast of all car sales is not a figure of the company.",
+ "whole_market_rivals": {
+  "note": "All makes together, the same four forms as ours with M (all cars registered) in place of W: M_avg4, M_last, M_yago, M_yago_g. Shown both ways: the verdict is worked out without them, because they use the same early file; then again with them among the rivals. If the second is lower, results.md says so in its first paragraph.",
+  "purpose": "They show whether knowing the make adds anything."
+ },
+ "hardest": "The rival with the smallest average miss on the counted quarters (outside 2020 to 2023), picked separately for each figure and for each grade.",
+ "forecast_date": "Quarter end + 10 days. The November 2026 file was stamped 10 December. Older publication dates are not recorded, so this is assumed. Only revenue whose report date is on or before the forecast date is used.",
+ "results_date": "The date of the company's announcement 'Quarterly Rpt On Consolidated Results' in its own list of announcements.",
+ "periods": "2014Q1 to 2026Q3 if the 2012 to 2014 reports give the segment by quarter; a later start only where a rival lacks a number. Counted: quarters outside 2020 to 2023. No quarter is left out for being odd.",
+ "missing": "A quarter not printed in its own report is taken from the next report's comparison column and flagged. Q4 is printed as a quarter; if not, year less nine months.",
+ "restated": "First-printed figures everywhere. If a later comparison column differs from the first print by more than 0.5%, it is listed, and the score is repeated with the restated year-ago figures that were in print on the forecast date.",
+ "bar": "Against the hardest: at least 12 counted quarters, at least 70% won, at least 5 of the last 8 won, smaller average miss = worth building. Average miss at least 10% smaller and at least half won = caution. Otherwise skip. If one win flipped fails 'worth building', it is held at caution. Fewer than 12 = too few.",
+ "also_shown": "last 8; all; before 2020; 2024 on; without quarters seen before; without the tax quarters (2015Q1, 2015Q2, 2018Q2 to 2018Q4); the score with each counted quarter removed; one win flipped.",
+ "seen": {
+  "figures": "From the idea note: motor trading RM328m of RM374m in 2015Q2, down 20.2% on the year (so 2014Q2 too).",
+  "words_only": "While checking brand names in masked reports I read words such as 'comparable', 'slight decline', 'improvement' on the segment for 2022Q2 to 2023Q2, 2023Q4, 2024Q4 to 2025Q3 and 2026Q1 to 2026Q3, and in one masked slide deck that 2015Q4 improved. No sizes.",
+  "registrations": "Yearly totals by make and by Perodua model, 2011 to 2026, were on screen. No quarterly count.",
+  "partly_seen_quarters": ["2014Q2", "2015Q2", "2015Q4", "2022Q2", "2022Q3", "2022Q4", "2023Q1", "2023Q2", "2023Q3", "2023Q4", "2024Q1", "2024Q2", "2024Q3", "2024Q4", "2025Q1", "2025Q2", "2025Q3", "2025Q4", "2026Q1", "2026Q2", "2026Q3"]
+ },
+ "slides": "The company's slide decks say they 'may not be reproduced or recorded without prior written permission of the Company'. One (Q4 2015) was downloaded before that line was read; it was only viewed masked and nothing from it is used. No other deck is opened."
+}
