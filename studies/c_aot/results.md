@@ -36,7 +36,7 @@ This forecasts a reported figure. It is not investment advice.
 | Year ago | 11.15% | 9.64% | 14.45% | 10.40% |
 | *Side version: same signal on the year-ago quarter* | *1.09%* | *0.98%* | *1.34%* | *1.39%* |
 
-Ours was closer than the hardest rival in 16 of 24 quarters to 2019 and 6 of 11 from 2024. The other three rivals did worse; see `out_first.txt`.
+Ours was closer than the hardest rival in 16 of 24 quarters to 2019 and 6 of 11 from 2024. The other four rivals also missed by more; see `out_first.txt`.
 
 ## What the split and the charge add
 
