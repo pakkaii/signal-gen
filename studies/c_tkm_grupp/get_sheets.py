@@ -5,7 +5,7 @@ b = (net.DATA / "stat.html").read_text(encoding="utf8")
 out = {}
 for h, t in re.findall(r'<a [^>]*href="([^"]+\.xlsx?)"[^>]*>(.*?)</a>', b, re.S):
     t = " ".join(re.sub("<[^>]+>", " ", html.unescape(t)).split())
-    m = re.match(r"(?i)infoleht\s*(\d\d)\s*(a|b)?\s*-\s*(20)?(\d\d)\b", t)
+    m = re.match(r"(?i)i?nfoleht\s*(\d\d)\s*(a|b)?\s*-\s*(20)?(\d\d)\b", t)
     if not m or m.group(2): continue
     k = f"20{m.group(4)}-{m.group(1)}"
     out.setdefault(k, []).append((h, t))
