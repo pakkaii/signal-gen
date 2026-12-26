@@ -1,0 +1,140 @@
+1. Raw lists: 2858 files, 41468 different notices, lines not read: 6
+   lines not read: ['204 A09H   1023466 Alberta Limited            12 09 Nov 2017 09:00:00 AM Red Deer       A0', '25734B 0Y52   Precision Drilling Corporation         144 28 Feb 2024 03:30:00 AM Bonnyvill', '06I 0Y52   Precision Drilling Corporation    144 18 Apr 2024 07:00:00 PM Bonnyville     00', '61 0Y52   Precision Drilling Corporation    185 22 Oct 2024 12:45:00 AM St. Albert     A04', '90 0Y55   Akita Drilling Ltd.                27 22 Oct 2024 06:15:00 AM Bonnyville     A28', '964 A09H   1023466 Alberta Limited                              231 20 Jun 2026 06:40:00 P']
+   names with 'Horizon': Counter({'Horizon Drilling Inc.': 2045})
+   lists whose printed run date is more than a day from the file's name: 17 [('SPUD0128.txt', '2017-01-30'), ('SPUD0514.txt', '2017-05-16'), ('SPUD0513.txt', '2017-05-16'), ('SPUD0512.txt', '2017-05-16'), ('SPUD0506.txt', '2017-05-08'), ('SPUD0923.txt', '2017-09-25'), ('SPUD1125.txt', '2022-11-25'), ('spud2024-01/SPUD0127.txt', '2023-01-27'), ('spud2024-11/SPUD1115.txt', '2023-11-15'), ('spud2024-11/SPUD1116.txt', '2023-11-16'), ('spud2024-11/SPUD1117.txt', '2023-11-17'), ('SPUD0421.txt', '2026-04-29')]
+
+2. The frozen rule rebuilt
+   Western our miss 6.16%; biggest gap to the tester's forecast 0.00%, to its industry forecast 0.19%
+   I1 year ago x growth in all Alberta rig-days                11.5%  won 15 of 19  last 8:  11.9%, 7   worth building
+   Ensign our miss 10.00%; biggest gap to the tester's forecast 0.00%, to its industry forecast 0.12%
+   I1 year ago x growth in all Alberta rig-days                 9.8%  won  6 of 14  last 8:   8.5%, 2   skip
+   Total our miss 9.93%; biggest gap to the tester's forecast 0.00%, to its industry forecast 0.19%
+   I1 year ago x growth in all Alberta rig-days                14.8%  won 11 of 17  last 8:  17.8%, 6   caution
+
+3. Rivals for Western: their miss, how often we won, the word (new ones made after the score)
+   no industry | last quarter                                  44.4%  won 17 of 19  last 8:  29.0%, 7   worth building
+   no industry | year ago                                      22.9%  won 15 of 19  last 8:  13.4%, 6   worth building
+   no industry | average of last 3 quarters                    35.1%  won 18 of 19  last 8:  21.0%, 7   worth building
+   no industry | average of last 4 quarters                    29.1%  won 19 of 19  last 8:  17.4%, 8   worth building
+   no industry | average of last 6 quarters                    33.8%  won 18 of 19  last 8:  19.2%, 7   worth building
+   no industry | average of 3 x usual season                   22.7%  won 15 of 19  last 8:  13.9%, 6   worth building
+   no industry | average of 4 x usual season                   28.4%  won 16 of 19  last 8:  16.4%, 6   worth building
+   no industry | average of 2 x usual season                   19.9%  won 14 of 19  last 8:  14.0%, 5   worth building
+   no industry | average of 4 x season of two years            18.4%  won 16 of 19  last 8:   9.0%, 6   worth building
+   no industry | rigs-running line                             24.0%  won 15 of 19  last 8:  17.0%, 5   worth building
+   no industry | half rigs line, half year ago x growth (N10)  16.3%  won 15 of 19  last 8:   8.3%, 5   worth building
+   no industry | half rigs line, half average of 4 x season    21.4%  won 17 of 19  last 8:  10.9%, 7   worth building
+   no industry | rigs line, year ago, growth: average          17.2%  won 18 of 19  last 8:   9.1%, 7   worth building
+   no industry | average of 4 x (rigs line / its last 4)       15.4%  won 14 of 19  last 8:  10.4%, 5   worth building
+   industry | I1                                               11.5%  won 15 of 19  last 8:  11.9%, 7   worth building
+   industry | I1 with the contractor's own rigs taken out      12.5%  won 15 of 19  last 8:  13.1%, 7   worth building
+   industry | I8 last quarter's share carried on               10.5%  won 13 of 19  last 8:   8.3%, 6   caution
+   industry | I6 I1 x last quarter's gap to the industry       17.6%  won 17 of 19  last 8:  12.5%, 7   worth building
+   industry | I1 x half of last quarter's gap                  16.0%  won 17 of 19  last 8:  10.0%, 7   worth building
+   industry | share: half a year ago, half last quarter         9.8%  won 14 of 19  last 8:   8.4%, 6   worth building
+   industry | I8 as the tester coded it (2018Q1 set to N3)     12.3%  won 14 of 19  last 8:   8.3%, 6   worth building
+   industry | share over last 2 quarters                        8.6%  won 12 of 19  last 8:   6.4%, 5   caution
+   industry | share over last 3 quarters                        9.1%  won 13 of 19  last 8:   6.5%, 6   caution
+   industry | share over last 4 quarters                        9.8%  won 15 of 19  last 8:   7.7%, 7   worth building
+   industry | average of last 3 x Alberta's growth             34.9%  won 19 of 19  last 8:  26.2%, 8   worth building
+   industry | average of last 4 x Alberta's growth             25.9%  won 18 of 19  last 8:  21.5%, 8   worth building
+   industry | average of last 6 x Alberta's growth             29.8%  won 19 of 19  last 8:  23.8%, 8   worth building
+   industry | half I1, half average of 4 x season              18.8%  won 16 of 19  last 8:  12.2%, 7   worth building
+   industry | half I1, half year ago x growth                  13.3%  won 15 of 19  last 8:  10.3%, 5   worth building
+   industry | half I1, half rigs line                          14.4%  won 14 of 19  last 8:  12.0%, 5   worth building
+   industry | I1, I8 and rigs line: average                    11.8%  won 15 of 19  last 8:   8.7%, 6   worth building
+   industry | I8 and rigs line: half each                      13.6%  won 13 of 19  last 8:   8.4%, 5   caution
+   industry | I1, I8, rigs line, growth: average               11.6%  won 16 of 19  last 8:   7.2%, 6   worth building
+   hindsight, best of all averages of two:
+   average of 4 x (rigs line /  + share over last 2 quarters    8.2%  won 12 of 19  last 8:   5.8%, 4   caution
+   average of 4 x (rigs line /  + share: half a year ago, half   8.4%  won 13 of 19  last 8:   6.3%, 6   caution
+   average of 4 x (rigs line /  + share over last 3 quarters    8.6%  won 12 of 19  last 8:   6.1%, 4   caution
+   average of 4 x (rigs line /  + share over last 4 quarters    8.7%  won 12 of 19  last 8:   6.2%, 5   caution
+   true western Canadian change in industry days (tester's list, printed on or after results day):
+   true industry change                                        11.2%  won 13 of 19  last 8:  12.4%, 6   caution
+   true change x last quarter's gap                            12.2%  won 13 of 19  last 8:  15.1%, 6   caution
+   half true change, half the same x last quarter's gap        10.2%  won 13 of 19  last 8:  10.8%, 6   caution
+   half true change, half rigs line                            13.4%  won 13 of 19  last 8:  10.9%, 5   caution
+   quarter: our miss, I1's miss, true change's miss, Alberta's growth on the list, true growth
+[19 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+
+4. The cap, and the first quarter of 2018
+   cap 10: our miss  8.2%; against I1 (30 days) won 14, worth building; against I1 with the same cap 12.1%, won 15, worth building
+   cap 15: our miss  6.2%; against I1 (30 days) won 15, worth building; against I1 with the same cap 11.8%, won 16, worth building
+   cap 20: our miss  6.0%; against I1 (30 days) won 14, worth building; against I1 with the same cap 11.7%, won 13, caution
+   cap 21: our miss  6.1%; against I1 (30 days) won 14, worth building; against I1 with the same cap 11.7%, won 13, caution
+   cap 25: our miss  6.1%; against I1 (30 days) won 13, caution; against I1 with the same cap 11.7%, won 13, caution
+   cap 30: our miss  6.2%; against I1 (30 days) won 15, worth building; against I1 with the same cap 11.5%, won 15, worth building
+   cap 35: our miss  6.7%; against I1 (30 days) won 14, worth building; against I1 with the same cap 11.4%, won 14, worth building
+   cap 40: our miss  7.0%; against I1 (30 days) won 13, caution; against I1 with the same cap 11.4%, won 14, worth building
+   cap 45: our miss  7.1%; against I1 (30 days) won 13, caution; against I1 with the same cap 11.5%, won 14, worth building
+   cap 60: our miss  8.2%; against I1 (30 days) won 12, caution; against I1 with the same cap 12.0%, won 13, caution
+   cap 90: our miss 10.8%; against I1 (30 days) won 9, skip; against I1 with the same cap 12.5%, won 10, caution
+   scorer before the fix, 2018Q1: ours +16.3%, industry +3.0%
+   whole score before the fix, against I1                      11.5%  won 15 of 19  last 8:  11.9%, 7   worth building
+[1 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+   cap 15 against I8                                           10.5%  won 15 of 19  last 8:   8.3%, 6   worth building
+   cap 20 against I8                                           10.5%  won 14 of 19  last 8:   8.3%, 5   worth building
+   cap 25 against I8                                           10.5%  won 14 of 19  last 8:   8.3%, 5   worth building
+   cap 30 against I8                                           10.5%  won 13 of 19  last 8:   8.3%, 6   caution
+   cap 40 against I8                                           10.5%  won 12 of 19  last 8:   8.3%, 5   caution
+   cap 45 against I8                                           10.5%  won 12 of 19  last 8:   8.3%, 5   caution
+
+5. When the monthly bundles were saved (dates inside the yearly files) and what was in them before each result
+[19 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+   ours from bundles only: miss 6.6%
+   bundles only: against I8 with all daily lists               10.5%  won 14 of 19  last 8:   8.3%, 6   worth building
+   bundles only: industry the same way                         10.6%  won 14 of 19  last 8:  11.2%, 7   worth building
+   bundles only: industry with all daily lists                 11.5%  won 14 of 19  last 8:  11.9%, 7   worth building
+   only the 13 quarters whose last bundle was out              13.3%  won 13 of 13  last 8:  11.8%, 8   worth building
+   day each daily file was saved, against its printed run date: {(2017, 'same or next day'): 365, (2018, 'same or next day'): 365, (2019, 'same or next day'): 365, (2022, 'same or next day'): 365, (2023, 'later'): 1, (2023, 'same or next day'): 363, (2024, 'later'): 8, (2024, 'same or next day'): 356, (2025, 'later'): 35, (2025, 'same or next day'): 331, (2026, 'later'): 92, (2026, 'same or next day'): 212}
+   run dates missing per counted year: {2017: 6, 2018: 0, 2019: 0, 2022: 0, 2023: 2, 2024: 6, 2025: 0, 2026: 9}
+
+6. Western against I1: flips, one quarter out, parts
+   2025Q3: +1.98% -2.37% (ours, I1)
+   I1 flips 0,1,2: ['worth building', 'worth building', 'caution'] | words with one quarter out: Counter({'worth building': 19})
+      one quarter out and one win flipped, not worth building in 0
+      closest wins (points): [(0.4, '2025Q3'), (1.1, '2018Q3'), (1.6, '2026Q1'), (4.2, '2026Q3'), (5.3, '2018Q4')]
+   I8 flips 0,1,2: ['caution', 'caution', 'caution'] | words with one quarter out: Counter({'caution': 13, 'worth building': 6})
+      one quarter out and one win flipped, not worth building in 19
+      closest wins (points): [(0.6, '2025Q3'), (2.5, '2024Q1'), (2.8, '2025Q1'), (3.4, '2025Q4'), (5.1, '2019Q3')]
+   half I1, half I8 flips 0,1,2: ['worth building', 'caution', 'caution'] | words with one quarter out: Counter({'worth building': 19})
+      one quarter out and one win flipped, not worth building in 14
+      closest wins (points): [(0.5, '2025Q3'), (3.7, '2026Q1'), (3.9, '2019Q1'), (4.3, '2026Q3'), (4.4, '2019Q3')]
+   2018-19 our miss 5.0%
+      I1                                                       10.1%  won  6 of 8  last 8:  10.1%, 6   too few
+   2024-26 our miss 7.0%
+      I1                                                       12.6%  won  9 of 11  last 8:  11.9%, 7   too few
+   without 2025Q4 our miss 6.3%
+      I1                                                       11.5%  won 14 of 18  last 8:  11.6%, 7   worth building
+   without 2024-25, 2026Q1, 2026Q3 (seen by the checker) our miss 5.0%
+      I1                                                       10.8%  won  7 of 9  last 8:  11.7%, 7   too few
+   second quarters our miss 14.2%
+      I1                                                        8.5%  won  2 of 5  last 8:   8.5%, 2   too few
+   other quarters our miss 3.3%
+      I1                                                       12.6%  won 13 of 14  last 8:  13.3%, 8   worth building
+
+7. Horizon rigs on the list, and days per rig (2025Q2 is the big miss)
+[4 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+   2017 different Horizon rig numbers: 28;   2018 different Horizon rig numbers: 28;   2019 different Horizon rig numbers: 19;   2022 different Horizon rig numbers: 18;   2023 different Horizon rig numbers: 20;   2024 different Horizon rig numbers: 20;   2025 different Horizon rig numbers: 19;   2026 different Horizon rig numbers: 18;
+   2024Q2 Horizon notices 48
+   2025Q2 Horizon notices 80
+
+8. Ensign and Total: the harder rivals
+   Ensign
+   industry | I8 last quarter's share carried on                5.4%  won  6 of 14  last 8:   7.2%, 4   skip
+   average of the same quarter in the last two years            5.7%  won  5 of 14  last 8:   6.0%, 2   skip
+   industry | share: half a year ago, half last quarter         5.9%  won  5 of 14  last 8:   5.3%, 2   skip
+   industry | share over last 2 quarters                        6.9%  won  6 of 14  last 8:   7.7%, 3   skip
+   industry | share over last 4 quarters                        7.3%  won  3 of 14  last 8:   7.3%, 2   skip
+   industry | share over last 3 quarters                        7.6%  won  6 of 14  last 8:   8.1%, 4   skip
+   Total
+   industry | I1 x half of last quarter's gap                  12.0%  won 10 of 17  last 8:  10.6%, 5   caution
+   industry | share: half a year ago, half last quarter        12.8%  won  9 of 17  last 8:  12.6%, 5   caution
+   industry | half I1, half year ago x growth                  13.1%  won 11 of 17  last 8:  12.5%, 6   caution
+   industry | share over last 4 quarters                       14.0%  won  8 of 17  last 8:  13.5%, 4   skip
+   industry | share over last 3 quarters                       14.8%  won 10 of 17  last 8:  11.6%, 4   caution
+   industry | share over last 2 quarters                       14.8%  won  9 of 17  last 8:  10.4%, 3   caution
+
+9. Against I8, without 2025Q4
+   I8                                                          10.7%  won 12 of 18  last 8:   8.8%, 6   caution
