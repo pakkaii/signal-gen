@@ -1,0 +1,78 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T14:46:56+00:00,www.bolancastings.com,GET,https://www.bolancastings.com/robots.txt,200,122,,data/rob_www.txt
+2026-12-26T14:47:02+00:00,bolancastings.com,GET,https://bolancastings.com/robots.txt,200,122,,data/rob_bare.txt
+2026-12-26T14:47:13+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-07-08/dec-07/dec_07.pdf,200,74498,"Thu, 04 Dec 2014 10:37:41 GMT",data/reports/2007Q4.pdf
+2026-12-26T14:47:24+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-07-08/Mar-08/Mar-08.pdf,200,68953,"Thu, 04 Dec 2014 10:38:21 GMT",data/reports/2008Q1.pdf
+2026-12-26T14:47:35+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-07-08/finalaccounts_08/final_accounts_08.pdf,200,1279746,"Thu, 04 Dec 2014 10:39:17 GMT",data/reports/2008Q2.pdf
+2026-12-26T14:47:46+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-08-09/sep-08/sep-08.pdf,200,69552,"Thu, 04 Dec 2014 10:39:02 GMT",data/reports/2008Q3.pdf
+2026-12-26T14:47:57+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-08-09/Mar-09/Mar-09.pdf,200,72054,"Thu, 04 Dec 2014 10:38:51 GMT",data/reports/2009Q1.pdf
+2026-12-26T14:48:08+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-09-10/sep-09/sep-09.pdf,200,226117,"Thu, 04 Dec 2014 10:39:41 GMT",data/reports/2009Q3.pdf
+2026-12-26T14:48:19+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-09-10/sep-09/dec_09.pdf,200,236752,"Thu, 04 Dec 2014 10:39:32 GMT",data/reports/2009Q4.pdf
+2026-12-26T14:48:31+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-09-10/finalaccounts_10/final_accounts_10.pdf,200,1177453,"Thu, 04 Dec 2014 10:40:26 GMT",data/reports/2010Q2.pdf
+2026-12-26T14:48:42+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-10-11/sep-10/sep-10.pdf,200,159668,"Thu, 04 Dec 2014 10:40:30 GMT",data/reports/2010Q3.pdf
+2026-12-26T14:48:53+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-10-11/dec-10/dec_10.pdf,200,162962,"Thu, 04 Dec 2014 10:40:00 GMT",data/reports/2010Q4.pdf
+2026-12-26T14:49:04+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-10-11/mar-11/Mar-11.pdf,200,164088,"Thu, 04 Dec 2014 10:40:13 GMT",data/reports/2011Q1.pdf
+2026-12-26T14:49:16+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-11-12/sep-11/sep-11.pdf,200,1373011,"Thu, 04 Dec 2014 10:42:19 GMT",data/reports/2011Q3.pdf
+2026-12-26T14:49:27+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-11-12/dec-11/dec_11.pdf,200,230850,"Thu, 04 Dec 2014 10:40:42 GMT",data/reports/2011Q4.pdf
+2026-12-26T14:49:38+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-12-13/sep-12/sep-12.pdf,200,230042,"Thu, 04 Dec 2014 10:45:30 GMT",data/reports/2012Q3.pdf
+2026-12-26T14:49:49+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-12-13/dec-12/dec_12.pdf,200,365364,"Thu, 04 Dec 2014 10:44:42 GMT",data/reports/2012Q4.pdf
+2026-12-26T14:50:00+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-12-13/mar-13/Mar-13.pdf,200,306280,"Thu, 04 Dec 2014 10:45:06 GMT",data/reports/2013Q1.pdf
+2026-12-26T14:50:11+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-13-14/sep-13/sep-13.pdf,200,209680,"Thu, 04 Dec 2014 10:46:19 GMT",data/reports/2013Q3.pdf
+2026-12-26T14:50:23+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-13-14/dec-13/dec_13.pdf,200,214537,"Thu, 04 Dec 2014 10:45:45 GMT",data/reports/2013Q4.pdf
+2026-12-26T14:50:40+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-13-14/finalaccounts_14/final_accounts_14.pdf,200,1658164,"Thu, 04 Dec 2014 10:47:31 GMT",data/reports/2014Q2.pdf
+2026-12-26T14:50:54+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-14-15/mar-15/Mar-15.pdf,200,830403,"Wed, 29 Apr 2015 07:24:34 GMT",data/reports/2015Q1.pdf
+2026-12-26T14:51:10+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-15-16/sep-15/sep-15.pdf,200,2319424,"Fri, 30 Oct 2015 04:29:17 GMT",data/reports/2015Q3.pdf
+2026-12-26T14:51:23+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-15-16/dec-15/Dec-15.pdf,200,1076534,"Fri, 26 Feb 2016 05:02:59 GMT",data/reports/2015Q4.pdf
+2026-12-26T14:51:37+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-15-16/finalaccounts_16/final_accounts_16.pdf,200,1982859,"Tue, 04 Oct 2016 03:22:37 GMT",data/reports/2016Q2.pdf
+2026-12-26T14:51:49+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-16-17/Mar-17/Mar-17.pdf,200,878679,"Thu, 27 Apr 2017 14:22:10 GMT",data/reports/2017Q1.pdf
+2026-12-26T14:52:06+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-16-17/june-17/annual-17.pdf,200,7389955,"Sat, 07 Oct 2017 04:46:43 GMT",data/reports/2017Q2.pdf
+2026-12-26T14:52:18+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-17-18/sep-17/sep-17.pdf,200,512754,"Thu, 26 Oct 2017 11:44:24 GMT",data/reports/2017Q3.pdf
+2026-12-26T14:52:29+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-17-18/dec-17/Dec-17.pdf,200,541459,"Tue, 27 Feb 2018 07:56:32 GMT",data/reports/2017Q4.pdf
+2026-12-26T14:52:39+00:00,propakistani.pk,GET,https://propakistani.pk/robots.txt,200,142,"Tue, 14 Apr 2026 20:54:36 GMT",data/rob_propk.txt
+2026-12-26T14:52:41+00:00,mettisglobal.news,GET,https://mettisglobal.news/robots.txt,200,148,"Tue, 15 Jul 2025 05:55:33 GMT",data/rob_mettis.txt
+2026-12-26T14:52:41+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-17-18/Mar-18/Mar-18.pdf,200,1241538,"Fri, 27 Apr 2018 11:35:56 GMT",data/reports/2018Q1.pdf
+2026-12-26T14:52:42+00:00,profit.pakistantoday.com.pk,GET,https://profit.pakistantoday.com.pk/robots.txt,200,233,"Sat, 26 Dec 2026 14:52:45 GMT",data/rob_profit.txt
+2026-12-26T14:52:51+00:00,propakistani.pk,GET,https://propakistani.pk/,200,349578,,data/pp_home.html
+2026-12-26T14:52:53+00:00,mettisglobal.news,GET,https://mettisglobal.news/,200,75972,,data/mg_home.html
+2026-12-26T14:52:53+00:00,profit.pakistantoday.com.pk,GET,https://profit.pakistantoday.com.pk/,200,213419,"Sat, 26 Dec 2026 14:52:26 GMT",data/pf_home.html
+2026-12-26T14:52:56+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-17-18/finalaccounts_18/final_accounts_18.pdf,200,7991531,"Mon, 01 Oct 2018 10:38:09 GMT",data/reports/2018Q2.pdf
+2026-12-26T14:53:01+00:00,propakistani.pk,GET,https://propakistani.pk/privacy-policy/,200,268893,"Sat, 26 Dec 2026 13:46:07 GMT",data/pp_priv.html
+2026-12-26T14:53:08+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-19-20/sep-19/sep-19.pdf,200,1658936,"Thu, 24 Oct 2019 07:07:05 GMT",data/reports/2019Q3.pdf
+2026-12-26T14:53:18+00:00,propakistani.pk,GET,https://propakistani.pk/2024/08/09/bolan-castings-ltd-to-halt-production-for-5-days-next-week/,200,284292,"Sat, 26 Dec 2026 14:53:21 GMT",data/stops/00.html
+2026-12-26T14:53:20+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-19-20/dec-19/Dec-19.pdf,200,955980,"Tue, 18 Feb 2020 09:48:55 GMT",data/reports/2019Q4.pdf
+2026-12-26T14:53:20+00:00,mettisglobal.news,GET,https://mettisglobal.news/millat-tractors-to-shut-down-its-manufacturing-plant-for-annual-maintenance,200,72185,,data/stops/01.html
+2026-12-26T14:53:21+00:00,profit.pakistantoday.com.pk,GET,https://profit.pakistantoday.com.pk/2025/07/11/bolan-castings-to-resume-production-on-july-14-after-positive-developments-in-tractor-market/,200,112057,"Sat, 26 Dec 2026 14:53:24 GMT",data/stops/02.html
+2026-12-26T14:53:30+00:00,propakistani.pk,GET,https://propakistani.pk/2024/08/23/bolan-castings-limited-halts-production-until-further-notice/,200,284449,"Sat, 26 Dec 2026 14:53:32 GMT",data/stops/03.html
+2026-12-26T14:53:31+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-19-20/Mar-20/Mar-20.pdf,200,734249,"Mon, 27 Apr 2020 02:54:09 GMT",data/reports/2020Q1.pdf
+2026-12-26T14:53:32+00:00,mettisglobal.news,GET,https://mettisglobal.news/millat-tractors-extends-the-date-to-restart-its-manufacturing-plant,200,72242,,data/stops/04.html
+2026-12-26T14:53:42+00:00,propakistani.pk,GET,https://propakistani.pk/2024/09/16/bolan-castings-ltd-resumes-production-after-3-weeks/,200,284080,"Sat, 26 Dec 2026 14:53:44 GMT",data/stops/05.html
+2026-12-26T14:53:42+00:00,profit.pakistantoday.com.pk,GET,https://profit.pakistantoday.com.pk/2020/04/14/millat-tractors-to-resume-production-operations-from-tomorrow,200,112664,"Sat, 26 Dec 2026 14:53:45 GMT",data/stops/06.html
+2026-12-26T14:53:43+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-19-20/finalaccounts_20/final_accounts_20.pdf,200,2414041,"Wed, 07 Oct 2020 04:15:51 GMT",data/reports/2020Q2.pdf
+2026-12-26T14:53:53+00:00,propakistani.pk,GET,https://propakistani.pk/2024/09/03/millat-tractors-to-resume-production-tomorrow/,200,268354,"Sat, 26 Dec 2026 14:53:55 GMT",data/stops/07.html
+2026-12-26T14:53:55+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-20-21/sep-20/sep-20.pdf,200,433267,"Mon, 26 Oct 2020 04:17:57 GMT",data/reports/2020Q3.pdf
+2026-12-26T14:53:55+00:00,mettisglobal.news,GET,https://mettisglobal.news/millat-tractors-resumes-production-operations-after-halt-of-15-days/,200,73471,,data/stops/08.html
+2026-12-26T14:54:04+00:00,propakistani.pk,GET,https://propakistani.pk/2023/01/13/pakistans-biggest-tractor-manufacturer-to-resume-operations-next-week/,200,272002,"Sat, 26 Dec 2026 14:54:07 GMT",data/stops/09.html
+2026-12-26T14:54:06+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-20-21/dec-20/Dec-20.pdf,200,810911,"Fri, 26 Feb 2021 09:30:22 GMT",data/reports/2020Q4.pdf
+2026-12-26T14:54:15+00:00,propakistani.pk,GET,https://propakistani.pk/2025/05/23/bolan-castings-extends-production-shutdown/,200,284013,"Sat, 26 Dec 2026 09:23:30 GMT",data/stops/10.html
+2026-12-26T14:54:16+00:00,profit.pakistantoday.com.pk,GET,https://profit.pakistantoday.com.pk/?p=172200,200,213437,"Sat, 26 Dec 2026 14:54:18 GMT",data/stops/11.html
+2026-12-26T14:54:18+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-20-21/Mar-21/Mar-21.pdf,200,541362,"Wed, 28 Apr 2021 06:14:44 GMT",data/reports/2021Q1.pdf
+2026-12-26T14:54:27+00:00,profit.pakistantoday.com.pk,GET,https://profit.pakistantoday.com.pk/?p=148611,200,213437,"Sat, 26 Dec 2026 14:54:29 GMT",data/stops/12.html
+2026-12-26T14:54:31+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-20-21/finalaccounts_21/final_accounts_21.pdf,200,3136765,"Mon, 04 Oct 2021 10:47:30 GMT",data/reports/2021Q2.pdf
+2026-12-26T14:54:42+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-21-22/sep-21/sep-21.pdf,200,516973,"Wed, 27 Oct 2021 09:13:58 GMT",data/reports/2021Q3.pdf
+2026-12-26T14:54:54+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-21-22/dec-21/Dec-21.pdf,200,662888,"Fri, 25 Feb 2022 04:20:49 GMT",data/reports/2021Q4.pdf
+2026-12-26T14:55:05+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-21-22/Mar-22/Mar-22.pdf,200,554536,"Wed, 27 Apr 2022 07:17:08 GMT",data/reports/2022Q1.pdf
+2026-12-26T14:55:18+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-21-22/finalaccounts_22/final_accounts_22.pdf,200,2112405,"Mon, 03 Oct 2022 04:41:07 GMT",data/reports/2022Q2.pdf
+2026-12-26T14:55:29+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-22-23/sep-22/sep-22.pdf,200,1414397,"Thu, 27 Oct 2022 10:22:45 GMT",data/reports/2022Q3.pdf
+2026-12-26T14:55:41+00:00,bolancastings.com,GET,http://bolancastings.com/PDF/accounts-22-23/dec-22/Dec-22.pdf,200,1507935,"Wed, 22 Feb 2023 10:35:53 GMT",data/reports/2022Q4.pdf
+2026-12-26T14:55:53+00:00,bolancastings.com,GET,https://bolancastings.com/PDF/accounts-22-23/Mar-23/Mar-23.pdf,200,1163908,"Wed, 19 Apr 2023 07:53:30 GMT",data/reports/2023Q1.pdf
+2026-12-26T14:56:06+00:00,bolancastings.com,GET,https://bolancastings.com/PDF/accounts-22-23/finalaccounts_23/final_accounts_23.pdf,200,2249729,"Wed, 04 Oct 2023 05:44:50 GMT",data/reports/2023Q2.pdf
+2026-12-26T14:56:18+00:00,www.bolancastings.com,GET,https://www.bolancastings.com//PDF/accounts-23-24/sep-23/sep-23.pdf,200,1197888,"Wed, 25 Oct 2023 06:39:13 GMT",data/reports/2023Q3.pdf
+2026-12-26T14:56:30+00:00,www.bolancastings.com,GET,https://www.bolancastings.com/PDF/accounts-23-24/dec-23/Dec-23.pdf,200,1229679,"Thu, 29 Feb 2024 05:35:25 GMT",data/reports/2023Q4.pdf
+2026-12-26T14:56:42+00:00,www.bolancastings.com,GET,https://www.bolancastings.com/PDF/accounts-23-24/Mar-24/Mar-24.pdf,200,1207146,"Fri, 26 Apr 2024 10:47:30 GMT",data/reports/2024Q1.pdf
+2026-12-26T14:56:56+00:00,bolancastings.com,GET,https://bolancastings.com/PDF/AR2024.pdf,200,7264108,"Tue, 01 Oct 2024 04:50:17 GMT",data/reports/2024Q2.pdf
+2026-12-26T14:57:08+00:00,www.bolancastings.com,GET,https://www.bolancastings.com/PDF/accounts-24-25/sep-24/sep-24.pdf,200,1315979,"Thu, 24 Oct 2024 09:12:36 GMT",data/reports/2024Q3.pdf
+2026-12-26T14:57:20+00:00,www.bolancastings.com,GET,https://www.bolancastings.com/PDF/accounts-24-25/Mar-25/Mar-25.pdf,200,1206672,"Fri, 25 Apr 2025 04:22:01 GMT",data/reports/2025Q1.pdf
+2026-12-26T14:57:32+00:00,www.bolancastings.com,GET,https://www.bolancastings.com/PDF/accounts-25-26/sep-25/sep-25.pdf,200,1112752,"Fri, 24 Oct 2025 04:22:31 GMT",data/reports/2025Q3.pdf
+2026-12-26T14:57:44+00:00,www.bolancastings.com,GET,https://www.bolancastings.com/PDF/accounts-25-26/dec-25/Dec-25.pdf,200,1357292,"Tue, 24 Feb 2026 08:48:04 GMT",data/reports/2025Q4.pdf
+2026-12-26T14:57:57+00:00,bolancastings.com,GET,https://bolancastings.com/PDF/AR2026.pdf,200,3460251,"Mon, 05 Oct 2026 11:35:11 GMT",data/reports/2026Q2.pdf
+2026-12-26T14:58:09+00:00,www.bolancastings.com,GET,https://www.bolancastings.com/PDF/accounts-26-27/sep-26/sep-26.pdf,200,1084136,"Fri, 23 Oct 2026 04:41:46 GMT",data/reports/2026Q3.pdf

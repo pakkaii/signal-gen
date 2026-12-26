@@ -1,0 +1,165 @@
+{
+ "written": "26 December 2026, before any Bolan net sales figure was put in a table or beside a tractor count by this tester. The reports were downloaded but looked at only with amounts masked.",
+ "figure": "Bolan Castings' quarterly net sales (Rs thousand) as first printed. July-September, October-December and January-March: the three-month column of that quarter's own accounts. April-June: the yearly figure in the annual report less the nine months in the March accounts. If a three-month column is missing or unreadable: the cumulative figure less the one before.",
+ "signal": "Millat (Massey Ferguson) tractors MADE per month, car makers' association PAMA, all three months of the quarter. Workbook to June 2026, November 2026 PDF after that. First prints are not kept, so later revisions cannot be ruled out.",
+ "main_formula": "(Bolan net sales of the last four quarters / Millat tractors made in those same four quarters) x Millat tractors made this quarter. Every past figure must have been authorised before the forecast date.",
+ "why": "About 90% of Bolan's sales are castings for Millat, so sales should follow tractors built. Four quarters, because one quarter's sales per tractor carries the swing in both firms' stocks. The checker proposed this form after reading the misses noted on 22 December, so the choice is not fully blind. Those misses covered July-September and October-December of 2014, 2016 and 2018 for 'year ago x tractor growth', not this form.",
+ "grade_B_shorter_forms": [
+  "B_yearago_x_made",
+  "B_last_x_made",
+  "B_main_sold"
+ ],
+ "grade_A_rivals": [
+  "A_last",
+  "A_yearago",
+  "A_yearago_x_lastgrowth",
+  "A_last_x_season",
+  "A_avg2y",
+  "A_avg4",
+  "A_avg4_x_season",
+  "A_avg3",
+  "A_avg3_x_season",
+  "A_avg6",
+  "A_avg6_x_season",
+  "A_avg2y_x_lastgrowth",
+  "A_yearago_x_growth4",
+  "A_half_last_yearago",
+  "A_half_avg4_yearago",
+  "A_half_avg4_last",
+  "A_half_avg4_avg2y",
+  "A_last|open_either",
+  "A_yearago|open_either",
+  "A_yearago_x_lastgrowth|open_either",
+  "A_last_x_season|open_either",
+  "A_avg2y|open_either",
+  "A_avg4|open_either",
+  "A_avg4_x_season|open_either",
+  "A_avg3|open_either",
+  "A_avg3_x_season|open_either",
+  "A_avg6|open_either",
+  "A_avg6_x_season|open_either",
+  "A_avg2y_x_lastgrowth|open_either",
+  "A_yearago_x_growth4|open_either",
+  "A_half_last_yearago|open_either",
+  "A_half_avg4_yearago|open_either",
+  "A_half_avg4_last|open_either",
+  "A_half_avg4_avg2y|open_either",
+  "A_last|open_bolan",
+  "A_yearago|open_bolan",
+  "A_yearago_x_lastgrowth|open_bolan",
+  "A_last_x_season|open_bolan",
+  "A_avg2y|open_bolan",
+  "A_avg4|open_bolan",
+  "A_avg4_x_season|open_bolan",
+  "A_avg3|open_bolan",
+  "A_avg3_x_season|open_bolan",
+  "A_avg6|open_bolan",
+  "A_avg6_x_season|open_bolan",
+  "A_avg2y_x_lastgrowth|open_bolan",
+  "A_yearago_x_growth4|open_bolan",
+  "A_half_last_yearago|open_bolan",
+  "A_half_avg4_yearago|open_bolan",
+  "A_half_avg4_last|open_bolan",
+  "A_half_avg4_avg2y|open_bolan"
+ ],
+ "grade_A_note": "Each rival plain, then with every past quarter turned into sales per open day and multiplied by this quarter's open days (days on which neither Bolan nor Millat was publicly shut; and Bolan alone). Season = median of the last three years for 'last quarter x season', the last two years for the averages x season. avg3, avg6 and their season forms were added on the coordinator's note (brief, point 12) before this file was committed. The company prints no number for a coming quarter, only a direction, so there is no guidance rival. Bolan's selling prices are not public.",
+ "hardest": "the rival with the smallest average percent miss on the counted quarters, over all 51 rivals. Picking the best of so many afterwards favours the rival; that is accepted.",
+ "public_stops": [
+  {
+   "who": "Millat",
+   "first_day": "2018-12-10",
+   "last_day": "2019-01-20",
+   "source": "Mettis Global 3 and 28 December 2018 (to 13 January); the last week from a search summary only"
+  },
+  {
+   "who": "Millat",
+   "first_day": "2019-12-11",
+   "last_day": "2020-01-20",
+   "source": "search summary only; page not opened (site barred)"
+  },
+  {
+   "who": "Millat",
+   "first_day": "2020-03-24",
+   "last_day": "2020-04-14",
+   "source": "Millat annual report 2020; Profit 14 April 2020"
+  },
+  {
+   "who": "Bolan",
+   "first_day": "2020-03-24",
+   "last_day": "2020-04-14",
+   "source": "Bolan annual report 2020 gives a lockdown stop without dates; Millat's dates assumed"
+  },
+  {
+   "who": "Millat",
+   "first_day": "2022-03-07",
+   "last_day": "2022-03-21",
+   "source": "Mettis Global 21 March 2022"
+  },
+  {
+   "who": "Millat",
+   "first_day": "2022-08-31",
+   "last_day": "2022-09-23",
+   "source": "search summary only; page not opened (site barred)"
+  },
+  {
+   "who": "Bolan",
+   "first_day": "2022-12-05",
+   "last_day": "2022-12-23",
+   "source": "search summary only; page not opened (site barred)"
+  },
+  {
+   "who": "Millat",
+   "first_day": "2023-01-06",
+   "last_day": "2023-01-15",
+   "source": "ProPakistani 13 January 2023"
+  },
+  {
+   "who": "Bolan",
+   "first_day": "2024-08-12",
+   "last_day": "2024-08-16",
+   "source": "ProPakistani 9 August 2024"
+  },
+  {
+   "who": "Millat",
+   "first_day": "2024-08-22",
+   "last_day": "2024-09-03",
+   "source": "ProPakistani 3 September 2024; first day from a search summary"
+  },
+  {
+   "who": "Bolan",
+   "first_day": "2024-08-26",
+   "last_day": "2024-09-17",
+   "source": "ProPakistani 23 August and 16 September 2024"
+  },
+  {
+   "who": "Bolan",
+   "first_day": "2025-04-28",
+   "last_day": "2025-07-13",
+   "source": "ProPakistani 23 May 2025; Profit 11 July 2025 (work resumed 14 July)"
+  }
+ ],
+ "public_stops_note": "Known stops from news pages and reports. Earlier or shorter stops (before 2018, single non-production days, a four-day week) were not found or not dated, nor was Bolan's stop of some weeks in the 2022 floods. The stops only help the rivals.",
+ "count_posted_day": 12,
+ "check_day": 15,
+ "least_lead_days": 5,
+ "lead": "day the board authorised the accounts (the result goes to the exchange that day) less the 12th of the month after quarter end. The 12th is an assumption: one posting is known, 12 December 2026. Shown again with the 15th.",
+ "left_out": "quarters ending in 2020 to 2023; quarters with under 5 days' lead; quarters where any forecast lacks history (the first years); quarters with a missing month of the count or no readable accounts. Nothing else. No estimate replaces a missing value.",
+ "bar": "at least 12 counted quarters. 70% won, 5 of the last 8 and a smaller average miss = worth building; average miss at least 10% smaller and at least half won = build with caution; otherwise skip.",
+ "cap": "BEST POSSIBLE VERDICT TODAY: build with caution. Seven of the last eight figures were seen by scouts or the checker, and at least 12 quarters were lined up with the count on 22 December, when the idea was dropped.",
+ "lined_up_on_22_December": [
+  "2013Q3",
+  "2013Q4",
+  "2014Q3",
+  "2014Q4",
+  "2015Q3",
+  "2015Q4",
+  "2016Q3",
+  "2016Q4",
+  "2017Q3",
+  "2017Q4",
+  "2018Q3",
+  "2018Q4"
+ ],
+ "seen_by_this_tester": "No Bolan quarterly sales figure. Seen in the checker's note: yearly net sales per tonne (2009, 2012, 2015, 2018, 2019, 2024, 2025), Millat's yearly share, the misses on 22 December for 6 quarters, the range of sales per tractor, and that Bolan's 2025 stop was for lack of orders. The old notes evening_E.md and challenge_E.md were not opened.",
+ "versions": "one main form and three shorter forms"
+}
