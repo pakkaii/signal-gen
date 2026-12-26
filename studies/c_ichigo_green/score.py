@@ -28,7 +28,7 @@ def ratio(st, m):
     return SUN[st, m] / mean(n)
 def S(m, how="mw"):
     if how == "nago": return ratio(47940, m)
-    w = MW if how == "mw" else {p: 1 for p in MW} if how == "equal" else SHARE[add(m, -12)] if how == "share" and add(m, -12) in SHARE else SHARE[m]
+    w = MW if how == "mw" else {p: 1 for p in MW} if how == "equal" else SHARE[add(m, -12)] if how == "share" and len(SHARE.get(add(m, -12), [])) == 15 else SHARE[m]
     return sum(w[p] * ratio(STATION[p], m) for p in MW) / sum(w[p] for p in MW)
 def sf(how, _c={}):
     def g(m):

@@ -1,3 +1,6 @@
-{"written": "26 December 2026, before the first score",
+{
+ "written": "26 December 2026, before the first score",
  "change": "Only where files lie and what is printed. The fund's site allows copies for private use only, so its tables (plans, outputs) stay in data/, which is not committed, and the scorer prints misses in percent instead of the outputs themselves. inputs_sha256.txt holds the fingerprints of the input files scored. No formula, rival, month or rule was changed.",
- "slip": "plans.csv (the fund's printed monthly plans) went into the first commit before this was noticed; it is removed here but stays in that commit's history."}
+ "slip": "plans.csv (the fund's printed monthly plans) went into the first commit before this was noticed; it is removed here but stays in that commit's history.",
+ "second_change": "The first run stopped with an error before any score was worked out (commit 56e9221 therefore holds an empty out_first.txt). Cause: side version S1 asked for the plan split of a year earlier in months when only 13 plants existed. It now uses that month's own split there. This touches past months used for learning in S1 only; the main formula and all rivals are as frozen."
+}
