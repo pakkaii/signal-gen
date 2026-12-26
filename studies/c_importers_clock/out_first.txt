@@ -1,0 +1,65 @@
+Gross margin, misses in percentage points; averages are the plain average of the firms' own averages
+
+COUNTED (outside 2020 to 2023)             n= 74 miss 1.066 rival 1.077 (plain dollar, on year ago, pooled fit) closer 36/74 last8 12/24 firms beating 0 -> skip
+all quarters                               n=118 miss 1.371 rival 1.344 (plain dollar, on year ago, own fit) closer 59/118 last8 12/24 firms beating 0 -> skip
+2020 to 2023 only                          n= 44 miss 1.881 rival 1.780 (plain dollar, on year ago, own fit) closer 20/44 last8 11/24 firms beating 0 -> skip
+2016 to 2019                               n= 44 miss 1.025 rival 1.040 (plain dollar, on year ago, pooled fit) closer 23/44 last8 12/24 firms beating 0 -> skip
+2024 on                                    n= 30 miss 1.114 rival 0.895 (average of last four) closer 17/30 last8 14/24 firms beating 0 -> skip
+
+Per firm, counted, against the firm's own hardest rival
+  clas      miss 1.106 rival 1.048 (plain dollar, on year ago, own fit) closer 13/24
+  kid       miss 1.265 rival 0.935 (average of last four) closer 14/23
+  europris  miss 0.828 rival 0.842 (plain dollar, on year ago, pooled fit) closer 10/27
+  sells in SEK: closer than the pool's hardest rival 14/24, miss 1.106 against 1.098
+  sells in NOK: closer than the pool's hardest rival 22/50, miss 1.046 against 1.066
+
+Every forecast, counted quarters: pool miss, miss per firm, how often the main formula was closer
+  main                                       1.066  clas 1.106  kid 1.265  europris 0.828
+  last quarter                               1.607  clas 1.633  kid 1.422  europris 1.767  45/74
+  year ago                                   1.096  clas 1.154  kid 1.252  europris 0.881  34/74
+  average of last four                       1.104  clas 1.193  kid 0.935  europris 1.184  46/74
+  year ago + latest change                   1.389  clas 1.462  kid 1.726  europris 0.978  45/74
+  year ago + half the latest change          1.111  clas 1.142  kid 1.311  europris 0.881  24/74
+  halfway last / average                     1.265  clas 1.262  kid 1.128  europris 1.404  41/74
+  last + last change                         2.943  clas 2.971  kid 2.435  europris 3.422  60/74
+  average of last four with season           1.295  clas 1.377  kid 1.516  europris 0.991  42/74
+  plain dollar, on year ago, own fit         1.083  clas 1.048  kid 1.346  europris 0.855  39/74
+  plain dollar, on year ago, pooled fit      1.077  clas 1.098  kid 1.290  europris 0.842  36/74
+  plain dollar, on last quarter, own fit     1.943  clas 1.958  kid 1.700  europris 2.172  48/74
+  plain dollar, on last quarter, pooled fit  1.915  clas 1.906  kid 1.752  europris 2.088  49/74
+  S1 no hedge, stock life + 60 days only     1.101  clas 1.131  kid 1.326  europris 0.845  29/74
+  S2 nothing carried over                    0.988  clas 1.042  kid 1.220  europris 0.704  32/74
+  S3 full effect, no price response          1.494  clas 1.205  kid 2.015  europris 1.260  45/74
+  flat stock age 3 months                    1.086  clas 1.110  kid 1.348  europris 0.800  22/74
+  flat stock age 4 months                    1.091  clas 1.111  kid 1.366  europris 0.795  23/74
+  flat stock age 5 months                    1.087  clas 1.113  kid 1.336  europris 0.814  23/74
+  flat stock age 6 months                    1.077  clas 1.097  kid 1.295  europris 0.839  28/74
+  main without the dollar                    1.091  clas 1.081  kid 1.311  europris 0.881  21/74
+  main without the krone sales term          1.070  clas 1.114  kid 1.270  europris 0.827  25/74
+  slope learned without 2020 to 2023         1.056  clas 1.078  kid 1.264  europris 0.826  12/74
+
+Right direction against a year ago: 42/71
+Right direction against last quarter: 58/74
+Company gave a number in 3 counted quarters; main closer in 1
+  with the company number in place of the hardest rival: closer 36/74, rival miss 1.045
+
+k by year end: 2015 0.27, 2016 0.26, 2017 0.27, 2018 0.27, 2019 0.24, 2020 0.19, 2021 0.15, 2022 0.06, 2023 0.00, 2024 0.00, 2025 0.00
+  clas      own stock months 4.4 to 4.8; days from forecast to results: shortest 26, middle 29.5
+  kid       own stock months 6.0 to 7.3; days from forecast to results: shortest 29, middle 38
+  europris  own stock months 4.9 to 6.0; days from forecast to results: shortest 2, middle 22
+
+Whole verdict rule with one piece left out
+  each quarter: {'skip': 51}; main miss 1.003 to 1.093, rival 1.014 to 1.100
+  each single result: {'skip': 74}; main miss 1.011 to 1.083, rival 1.022 to 1.095
+  each year: {'skip': 7}; main miss 0.947 to 1.129, rival 0.958 to 1.114
+     without 2016: 1.129 against 1.059 (year ago), 26/63, firms 0 -> skip
+     without 2017: 1.108 against 1.114 (plain dollar, on year ago, own fit), 34/65, firms 0 -> skip
+     without 2018: 1.028 against 1.004 (average of last four), 37/62, firms 1 -> skip
+     without 2019: 1.024 against 1.052 (plain dollar, on year ago, own fit), 33/62, firms 0 -> skip
+     without 2024: 0.947 against 0.958 (plain dollar, on year ago, own fit), 33/62, firms 0 -> skip
+     without 2025: 1.104 against 1.107 (plain dollar, on year ago, pooled fit), 30/64, firms 0 -> skip
+     without 2026: 1.118 against 1.110 (average of last four), 40/66, firms 0 -> skip
+  each firm: {'skip': 3}; main miss 0.967 to 1.185, rival 0.952 to 1.064
+     without clas: 1.046 against 1.060 (average of last four), 34/50, firms 0 -> skip
+     without europris: 1.185 against 1.064 (average of last four), 26/47, firms 0 -> skip
+     without kid: 0.967 against 0.952 (plain dollar, on year ago, own fit), 26/51, firms 0 -> skip
