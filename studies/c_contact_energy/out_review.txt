@@ -1,0 +1,96 @@
+1. 6 monthly reports read again, 116 numbers: 0 differ
+
+2. rebuild
+   hardest named beforehand                                        1.48% v  6.90%  won 11 of 13, last 8 7  worth building
+   found afterwards: average of last four halves                   1.48% v  6.78%  won  9 of 13, last 8 7  caution
+   largest gap to periods.csv, points: 0.05
+
+3. rivals: smooth averages of every length, with each reading of the outlook put in where in print
+   share; last 1 halves                                            1.48% v  7.65%  won 10 of 13, last 8 7  worth building
+   share; last 2 halves                                            1.48% v  7.33%  won 10 of 13, last 8 7  worth building
+   share; last 3 halves                                            1.48% v  6.83%  won  9 of 13, last 8 7  caution
+   share; last 4 halves                                            1.48% v  6.78%  won  9 of 13, last 8 7  caution
+   share; last 5 halves                                            1.48% v  7.23%  won 10 of 13, last 8 7  worth building
+   share; last 6 halves                                            1.48% v  7.71%  won 11 of 13, last 8 7  worth building
+   rest or half; last 1 halves                                     1.48% v  7.68%  won 10 of 13, last 8 7  worth building
+   rest or half; last 2 halves                                     1.48% v  7.35%  won 10 of 13, last 8 7  worth building
+   rest or half; last 3 halves                                     1.48% v  6.85%  won  9 of 13, last 8 7  caution
+   rest or half; last 4 halves                                     1.48% v  6.81%  won  9 of 13, last 8 7  caution
+   rest or half; last 5 halves                                     1.48% v  7.26%  won 10 of 13, last 8 7  worth building
+   rest or half; last 6 halves                                     1.48% v  7.73%  won 11 of 13, last 8 7  worth building
+   rest or share; last 1 halves                                    1.48% v  8.35%  won  9 of 13, last 8 6  caution
+   rest or share; last 2 halves                                    1.48% v  8.02%  won  9 of 13, last 8 6  caution
+   rest or share; last 3 halves                                    1.48% v  7.52%  won  8 of 13, last 8 6  caution
+   rest or share; last 4 halves                                    1.48% v  7.48%  won  8 of 13, last 8 6  caution
+   rest or share; last 5 halves                                    1.48% v  7.92%  won  9 of 13, last 8 6  caution
+   rest or share; last 6 halves                                    1.48% v  8.40%  won 10 of 13, last 8 6  worth building
+   last four halves alone, no outlook                              1.48% v 11.79%  won 11 of 13, last 8 8  worth building
+   other sensible ones
+   share; middle value of the last four                            1.48% v  6.81%  won  9 of 13, last 8 7  caution
+   share; 3/4 average of four + 1/4 last half                      1.48% v  6.86%  won  9 of 13, last 8 7  caution
+   same, half of next year's 480 for Jan-Jun 2019                  1.48% v  6.75%  won  9 of 13, last 8 7  caution
+   mean of two outlook readings; last four halves                  1.48% v  6.60%  won  9 of 13, last 8 7  caution
+   the later rival, half by half: ours, rival, won
+     Jan-Jun 2016   +1.0   -0.4  LOST  outlook
+     Jul-Dec 2016   -1.1   +0.4  LOST  average
+     Jan-Jun 2017   +2.6  +12.9  won  average
+     Jul-Dec 2017   +1.3   +8.5  won  average
+     Jan-Jun 2018   +3.0   +2.7  LOST  average
+     Jul-Dec 2018   +2.0  -15.6  won  average
+     Jan-Jun 2019   +0.6   +6.2  won  average
+     Jul-Dec 2019   +0.1  +19.6  won  outlook
+     Jan-Jun 2024   +0.4   +1.2  won  outlook
+     Jul-Dec 2024   +1.4   -6.6  won  outlook
+     Jan-Jun 2025   +1.8   +3.3  won  outlook
+     Jul-Dec 2025   +2.9   -1.3  LOST  outlook
+     Jan-Jun 2026   +1.1   -9.7  won  outlook
+
+4. fragility
+   without the five partly seen, named rival                       1.46% v  8.46%  won  7 of 8, last 8 7  too few
+   without the five partly seen, later rival                       1.46% v  8.27%  won  5 of 8, last 8 5  too few
+   named: leave one out -> {'Jan-Jun 2016': '11/12 worth building', 'Jul-Dec 2016': '10/12 worth building', 'Jan-Jun 2017': '10/12 worth building', 'Jul-Dec 2017': '10/12 worth building', 'Jan-Jun 2018': '10/12 worth building', 'Jul-Dec 2018': '10/12 worth building', 'Jan-Jun 2019': '10/12 worth building', 'Jul-Dec 2019': '10/12 worth building', 'Jan-Jun 2024': '10/12 worth building', 'Jul-Dec 2024': '10/12 worth building', 'Jan-Jun 2025': '10/12 worth building', 'Jul-Dec 2025': '11/12 worth building', 'Jan-Jun 2026': '10/12 worth building'}
+   later: leave one out -> {'Jan-Jun 2016': '9/12 worth building', 'Jul-Dec 2016': '9/12 worth building', 'Jan-Jun 2017': '8/12 caution', 'Jul-Dec 2017': '8/12 caution', 'Jan-Jun 2018': '9/12 worth building', 'Jul-Dec 2018': '8/12 caution', 'Jan-Jun 2019': '8/12 caution', 'Jul-Dec 2019': '8/12 caution', 'Jan-Jun 2024': '8/12 caution', 'Jul-Dec 2024': '8/12 caution', 'Jan-Jun 2025': '8/12 caution', 'Jul-Dec 2025': '9/12 worth building', 'Jan-Jun 2026': '8/12 caution'}
+
+5. carry-forward: bases that need care
+   Jul-Dec 2024 with the 8m write-off told in the June 2024 report put back: +3.3%
+   Jan-Jun 2024 as 663 less 334 (write-offs out of both): ours +3.2%, named rival +3.9%
+   both together, named rival                                      1.85% v  7.12%  won 11 of 13, last 8 7  worth building
+   both together, later rival                                      1.85% v  7.00%  won  9 of 13, last 8 7  caution
+   first-printed year-ago figures only, named rival                1.70% v  6.90%  won  9 of 13, last 8 5  caution
+   first-printed year-ago figures only, later rival                1.70% v  6.78%  won  8 of 13, last 8 5  caution
+
+6. what the sum leaves out: reported less plain sum, beside the company's own corporate cost (results slides), NZ$ m
+   Jul-Dec 2018  gap   +0.6   corporate cost -13   (sum less this, +13 bottled gas)
+   Jan-Jun 2019  gap  -12.8   corporate cost -13
+   Jul-Dec 2023  gap  -27.7   corporate cost -28
+   Jan-Jun 2024  gap  -23.5   corporate cost -23
+   Jul-Dec 2024  gap  -37.5   corporate cost -37
+   Jan-Jun 2025  gap  -35.0   corporate cost -36
+   Jul-Dec 2025  gap  -52.0   corporate cost -52
+   Jan-Jun 2026  gap  -40.6   corporate cost -41
+   our misses, NZ$ m: {'Jan-Jun 2016': 2.6, 'Jul-Dec 2016': -2.8, 'Jan-Jun 2017': 6.1, 'Jul-Dec 2017': 3.0, 'Jan-Jun 2018': 7.4, 'Jul-Dec 2018': 5.7, 'Jan-Jun 2019': 1.5, 'Jul-Dec 2019': 0.1, 'Jan-Jun 2024': 1.5, 'Jul-Dec 2024': 5.5, 'Jan-Jun 2025': 6.7, 'Jul-Dec 2025': 14.5, 'Jan-Jun 2026': 5.6}  mean 4.4
+   Jul-Dec 2025, Manawa cost printed in the report itself (19.2) in place of the year-ago 10: +1.1%
+
+7. days: the PDF's stamp, the date on the company's own list page, results
+   Jan-Jun 2016  stamp 2016-07-28  list 2016-07-27  (-1)  forecast 2016-08-01  results 2016-08-15  days 14, from the later of stamp and list + 1: 17
+   Jul-Dec 2016  stamp 2017-01-27  list 2016-12-31  (-27)  forecast 2017-01-31  results 2017-02-13  days 13, from the later of stamp and list + 1: 16
+   Jan-Jun 2017  stamp 2017-07-19  list 2017-07-19  (+0)  forecast 2017-07-23  results 2017-08-14  days 22, from the later of stamp and list + 1: 25
+   Jul-Dec 2017  stamp 2018-01-30  list 2018-01-30  (+0)  forecast 2018-02-03  results 2018-02-12  days 9, from the later of stamp and list + 1: 12
+   Jan-Jun 2018  stamp 2018-07-20  list 2018-07-20  (+0)  forecast 2018-07-24  results 2018-08-13  days 20, from the later of stamp and list + 1: 23
+   Jul-Dec 2018  stamp 2019-01-18  list 2019-01-18  (+0)  forecast 2019-01-22  results 2019-02-11  days 20, from the later of stamp and list + 1: 23
+   Jan-Jun 2019  stamp 2019-07-23  list 2019-07-26  (+3)  forecast 2019-07-27  results 2019-08-12  days 16, from the later of stamp and list + 1: 16
+   Jul-Dec 2019  stamp 2020-01-22  list 2020-01-22  (+0)  forecast 2020-01-26  results 2020-02-10  days 15, from the later of stamp and list + 1: 18
+   Jan-Jun 2020  stamp 2020-07-17  list 2020-07-17  (+0)  forecast 2020-07-21  results 2020-08-10  days 20, from the later of stamp and list + 1: 23  not counted
+   Jul-Dec 2020  stamp 2021-01-20  list 2021-01-21  (+1)  forecast 2021-01-24  results 2021-02-15  days 22, from the later of stamp and list + 1: 24  not counted
+   Jan-Jun 2021  stamp 2021-07-16  list 2021-07-19  (+3)  forecast 2021-07-20  results 2021-08-16  days 27, from the later of stamp and list + 1: 27  not counted
+   Jul-Dec 2021  stamp 2022-01-25  list 2022-01-25  (+0)  forecast 2022-01-29  results 2022-02-14  days 16, from the later of stamp and list + 1: 19  not counted
+   Jan-Jun 2022  stamp 2022-07-19  list 2022-07-20  (+1)  forecast 2022-07-23  results 2022-08-15  days 23, from the later of stamp and list + 1: 25  not counted
+   Jul-Dec 2022  stamp 2023-01-25  list 2023-01-26  (+1)  forecast 2023-01-29  results 2023-02-13  days 15, from the later of stamp and list + 1: 17  not counted
+   Jan-Jun 2023  stamp 2023-07-23  list 2023-07-24  (+1)  forecast 2023-07-27  results 2023-08-14  days 18, from the later of stamp and list + 1: 20  not counted
+   Jul-Dec 2023  stamp 2024-01-19  list 2024-01-24  (+5)  forecast 2024-01-23  results 2024-02-19  days 27, from the later of stamp and list + 1: 25  not counted   LISTED AFTER FORECAST DAY
+   Jan-Jun 2024  stamp 2024-07-19  list 2024-07-22  (+3)  forecast 2024-07-23  results 2024-08-19  days 27, from the later of stamp and list + 1: 27
+   Jul-Dec 2024  stamp 2025-01-23  list 2025-01-23  (+0)  forecast 2025-01-27  results 2025-02-17  days 21, from the later of stamp and list + 1: 24
+   Jan-Jun 2025  stamp 2025-07-18  list 2025-07-21  (+3)  forecast 2025-07-22  results 2025-08-18  days 27, from the later of stamp and list + 1: 27
+   Jul-Dec 2025  stamp 2026-01-21  list 2026-01-22  (+1)  forecast 2026-01-25  results 2026-02-16  days 22, from the later of stamp and list + 1: 24
+   Jan-Jun 2026  stamp 2026-07-20  list 2026-07-21  (+1)  forecast 2026-07-24  results 2026-08-10  days 17, from the later of stamp and list + 1: 19
+   counted halves: shortest 12 middle 23

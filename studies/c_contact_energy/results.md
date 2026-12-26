@@ -1,8 +1,8 @@
 # Contact Energy: half-year operating profit from its own monthly reports (26 December 2026)
 
-**Draft, not yet independently reviewed.**
+**Independently reviewed on 26 December 2026: the reviewer agrees with caution.** See `review.md`. Corrections from the review are marked below.
 
-**Verdict: build with caution.** By the rules fixed beforehand it passed: 11 of 13 half-years won, 1.5% average miss against 6.9%. But a slightly harder simple forecast, found after the score, leaves 9 wins of 13, and 10 are needed. I hold it at caution; a reviewer should decide.
+**Verdict: build with caution.** By the rules fixed beforehand it passed: 11 of 13 half-years won, 1.5% average miss against 6.9%. But a slightly harder simple forecast, found after the score, leaves 9 wins of 13, and 10 are needed. I hold it at caution. *(Review: that forecast is an ordinary one, so it decides. Averages of three or four halves both give 9 wins.)*
 
 **Question.** Contact is one of New Zealand's big power producers and retailers. Each month it prints volumes, prices and unit costs. Do the December and June reports, added up, give the half-year EBITDAF (operating profit before interest, tax, depreciation and value changes) before the results?
 
@@ -71,7 +71,7 @@ It came close in January to June 2025 (year less first half: 366 against a repor
 
 **Settled before the rules were fixed:**
 - **Which figure:** first print. "Underlying" where Contact prints it (2023 to 2025), because the table also leaves out one-off changes in a gas storage contract.
-- **New accounting standards:** restated year-ago figures were printed in the December 2017 report itself, so they were used.
+- **New accounting standards:** restated year-ago figures were printed in the December 2017 report itself, so they were used. *(Added in review: the same was done for January to June 2024, whose year-ago figure uses the July to December 2022 profit as restated in February 2024: 257, not 246.)*
 - **Bottled gas, sold 30 November 2018:** in the figure up to December 2018, out from January 2019, for us and for every rival.
 - **Manawa Energy, bought 11 July 2025:** in the table and the figure from that day. The outlook of August 2025 included it, so the rivals knew too.
 - **What the report covers:** all six or twelve months, every time.
@@ -80,7 +80,7 @@ It came close in January to June 2025 (year less first half: 366 against a repor
 
 ## Timing
 
-Forecast day = four days after the PDF was saved. Three 2025 and 2026 reports went online one to three days after saving. **Middle lead 20 days, shortest 9.**
+Forecast day = four days after the PDF was saved. Three 2025 and 2026 reports went online one to three days after saving. **Middle lead 20 days, shortest 9.** *(Correction, 26 December 2026: the company's own list of reports gives a date for each. Six counted reports were listed after they were saved, by one to three days, June 2019 on 26 July 2019. All were listed before our forecast day. One uncounted report, December 2023, was listed a day after it.)*
 
 | Half | Report saved | Results | Days | Reported, NZ$m | Our miss | Hardest named rival |
 |---|---|---|---|---|---|---|
@@ -103,8 +103,8 @@ These stamps come from the company. No outside record of the day of posting was 
 ## Doubts
 
 1. **Only 13 half-years.** One or two results decide between a pass and caution.
-2. **We were too high in 12 of 13 halves,** usually by 1% to 3%. Head-office cost tends to grow and the table does not show it.
-3. **A $9m write-off** was moved out of July to December 2023 a year later. By our fixed rule the older year-ago profit was used for July to December 2024. With the newer one our miss there is +3.6%, not +1.4%; still a win.
+2. **We were too high in 12 of 13 halves,** usually by 1% to 3%. Head-office cost tends to grow and the table does not show it. *(Added in review: since July 2018 the missing part equals the head-office cost in the results slides to within NZ$1m, bottled gas aside. It rose from 28 to 52 between July to December 2023 and the same half of 2025.)*
+3. **A $9m write-off** was moved out of July to December 2023 a year later. By our fixed rule the older year-ago profit was used for July to December 2024. With the newer one our miss there is +3.6%, not +1.4%; still a win. *(Correction, 26 December 2026: it touches January to June 2024 too. That 338 is a year without write-offs less a half with them. On one basis it is 329 and our miss is +3.2%, not +0.4%; still a win. The June 2024 report already told of $8m of write-offs. With both put right our average miss is 1.85%, wins unchanged.)*
 4. **One-off costs.** July to December 2025 carried $22m of Manawa costs. They sit in the gap we carry forward.
 5. **No analyst forecasts were compared,** and none of our rivals adjusts the outlook for rainfall.
 
@@ -114,7 +114,7 @@ These stamps come from the company. No outside record of the day of posting was 
 
 - **To beat:** NZ$500m (year ago); NZ$517m (outlook of NZ$1,045m for the year, split as last year); NZ$522m (half of it).
 - **So far:** over the five months to November the table adds up to NZ$58m more than a year earlier. If December matches last December, that points to about NZ$558m. This is a part-period look, not a saved forecast.
-- **Take care:** last year's $22m of Manawa costs should mostly not recur, which would add to it. The table has had a battery line since 2026; read it before the forecast. Show the ratio form beside the main one.
+- **Take care:** last year's $22m of Manawa costs should mostly not recur, which would add to it. *(Added in review: head-office cost was 52 in that half. The company's outlook for the year to June 2027 points to about 36 a half, so the fixed formula may come out about NZ$15m too low.)* The table has had a battery line since 2026; read it before the forecast. Show the ratio form beside the main one.
 
 ## Sources and terms
 
