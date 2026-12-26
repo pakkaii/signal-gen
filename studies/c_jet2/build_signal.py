@@ -17,7 +17,9 @@ for z in D.glob("20??.zip"):
     Z = zipfile.ZipFile(z)
     for n in Z.namelist():
         if n.lower().endswith("03_all_services_table.csv"): v, d, p = read(Z.read(n)); M[p] = (v, d)
-for f in D.glob("20????.csv"): v, d, p = read(f.read_bytes()); assert p == f.stem, (p, f); M[p] = (v, d)
+for f in D.glob("20????.csv"):
+    if b"JET2" not in f.read_bytes().upper(): print("no Jet2 row", f.stem); continue
+    v, d, p = read(f.read_bytes()); assert p == f.stem, (p, f); M[p] = (v, d)
 W = {"oct_mar": [(-1, 10), (-1, 11), (-1, 12), (0, 1), (0, 2), (0, 3)], "oct_feb": [(-1, 10), (-1, 11), (-1, 12), (0, 1), (0, 2)],
      "jan_mar": [(0, 1), (0, 2), (0, 3)], "mar": [(0, 3)], "apr_sep": [(-1, m) for m in range(4, 10)]}
 if __name__ == "__main__":
