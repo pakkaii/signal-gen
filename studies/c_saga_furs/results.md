@@ -1,6 +1,8 @@
 # Saga Furs: do auction-day totals forecast half-year turnover?
 
-*Draft, not yet independently reviewed. Tested 26 December 2026.*
+*Tested and independently reviewed on 26 December 2026.*
+
+**Final verdict (main session, 26 December 2026): skip, by a hair.** The reviewer joined two simple forecasts named beforehand: the average of two years, and the quarter already reported. Together they miss by 11.8%, and ours wins 8 of 17 where 9 are needed. That forecast was built after the scores, and one of its inputs is a stand-in for months the company never printed. Without the stand-in the result is 9 of 17, a caution that rests on a near tie. We record the lower of the two: stronger simple forecasts found later may lower a verdict, never raise it. The text below is the tester's, as first written.
 
 *Review, 26 December 2026: the reviewer disagrees and says **skip**. A harder forecast without the auctions had been left out; against it we win 8 of 17. See `review.md`.*
 

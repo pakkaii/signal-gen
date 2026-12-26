@@ -1,6 +1,8 @@
 # Idea stockpile, seventh round: billing counts, regulators' files and early partners (26 December 2026)
 
-Five agents, each with a different method, invented 193 rough ideas and worked out 45. They then attacked each other's lists and added new combinations. Four fresh agents, who had invented nothing, opened the real pages for ten leading ideas. **Nothing here has been tested.** The score is our guess, out of 10, at the chance of a useful result. Ideas that can be tested now come first, so the order does not follow the score alone.
+Five agents, each with a different method, invented 193 rough ideas and worked out 45. They then attacked each other's lists and added new combinations. Four fresh agents, who had invented nothing, opened the real pages for ten leading ideas. **The list was written before any of it was tested.** The score is our guess, out of 10, at the chance of a useful result. Ideas that can be tested now come first, so the order does not follow the score alone.
+
+**Update, 26 December, night: one has been tried.** Douglas Dynamics (1): skip, 9 of 19 quarters won. The table is as first written.
 
 **What the checking did.** Of the ten ideas given to a fresh checker, one came out ready to test: Douglas Dynamics, and only after the checker replaced the inventor's version with a better one. Dubai Financial Market has the best early data of the round, but its past accounts could not be read in a permitted place.
 
