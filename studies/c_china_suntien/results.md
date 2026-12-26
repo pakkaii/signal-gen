@@ -38,7 +38,7 @@ Fixed in `frozen_choices.json` before any output figure was tabled.
 
 ## The rivals
 
-23 forecasts without wind were named first. They include last year, averages of 2 and 3 years, recent growth, last month with the usual season, averages of the last 1 to 12 months, and mixes.
+25 forecasts without wind were named first. They include last year, averages of 2 and 3 years, recent growth, last month with the usual season, averages of the last 1 to 12 months, and mixes.
 
 The hardest uses a **free public count**: another wind company, China Longyuan, prints its own Hebei output each month. It was out five days before Suntien's notice in 13 of the 35 months, mostly quarter ends. In those 13 months the wind adds little: 7.8% against 8.1%. In the other 22 it adds more: 11.3% against 14.0%.
 
@@ -67,7 +67,7 @@ None reaches a pass. A live forecast should drop the growth step, or use two yea
 
 **Old quarters, beside the verdict:** from April 2017 to 2019 the formula (k fixed at 1.5) missed by 18.3%, **worse** than "same quarter last year" at 15.7%, and won 5 of 11. Farms were being added quickly then.
 
-**Was the wind in print?** NOAA's record became official in 2026, and the files for earlier months were written in February 2026. For 2024 and 2025 an investor would have used NOAA's older record, which I did not test.
+**Was the wind in print?** NOAA's record became official in March 2026 (from a search summary, not opened), and the files for earlier months were written in February 2026. For 2024 and 2025 an investor would have used NOAA's older record, which I did not test.
 
 ## Next live forecast
 
