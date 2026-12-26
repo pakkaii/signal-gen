@@ -113,7 +113,7 @@ From July 2025 most coal at Lyttelton moved to "Confidential items". Before any 
 ## Sources and terms
 
 - **Stats NZ,** overseas merchandise trade by code, country and port, and release pages; licensed CC BY 4.0. Files already on disk (saved 21 November 2026). `signal.csv` is our sum.
-- **Bathurst Resources,** bathurst.co.nz: 25 quarterly reports and 18 presentations, from its own list. There is no robots file (404). **No terms of use were found:** the home page, privacy policy and supplier terms were read. The footer has only a copyright line. Tables therefore stay on our computer, and no per-quarter misses are printed. `inputs_sha256.txt` fixes the tables.
+- **Bathurst Resources,** bathurst.co.nz: 30 quarterly reports and 18 presentations, from its own list. There is no robots file (404). **No terms of use were found:** the home page, privacy policy and supplier terms were read. The footer has only a copyright line. Tables therefore stay on our computer, and no per-quarter misses are printed. `inputs_sha256.txt` fixes the tables.
 - **NZ Coal & Carbon,** nzcoal.com: two pages. Robots allow it; only a privacy policy is linked.
 - **Quartr:** filing days, and two webcasts searched by keyword.
 - **Seen before the rules were fixed:** no tonnage by me. Ship counts for 11 quarters and several directions, listed in `frozen_choices.json`. The scout had seen December 2018, July to December 2018 and the year to June 2026.
