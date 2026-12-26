@@ -1,0 +1,73 @@
+month     miss%  A24 miss%  sunshine  strength  forecast date  notice      lead
+[101 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+* in 2020 to 2023, not counted
+
+counted 53, last 8 2026-04 to 2026-11, all 101
+forecast  miss% counted / last 8 / all    main formula wins counted / last 8 / all
+MAIN       2.85   2.73   3.26      
+S1         2.88   2.64   3.26       29/53 5/8 54/101
+S2         3.11   3.03   3.22       27/53 4/8 48/101
+A1         6.82   6.56   5.70       39/53 6/8 70/101
+A2         6.81   6.98   5.82       39/53 6/8 70/101
+A3         7.92   8.73   7.05       48/53 7/8 80/101
+A4         7.25   7.70   6.49       40/53 6/8 71/101
+A5         7.11   7.40   6.45       41/53 5/8 73/101
+A6         7.91   8.69   6.76       44/53 7/8 75/101
+A7         7.53   7.52   6.59       43/53 6/8 74/101
+A8         7.21   6.80   6.44       43/53 6/8 71/101
+A9         6.66   6.98   5.80       40/53 6/8 70/101
+A10        6.56   6.97   5.68       39/53 6/8 68/101
+A11        6.47   6.51   5.69       38/53 5/8 67/101
+A12        6.96   6.83   6.24       42/53 6/8 70/101
+A13        7.89   8.44   7.02       49/53 7/8 83/101
+A14        8.25   9.52   7.54       46/53 5/8 82/101
+A15        7.23   8.37   6.54       42/53 7/8 73/101
+A16       10.60  15.44  10.48       44/53 8/8 82/101
+A17        9.02   7.93   8.10       47/53 7/8 80/101
+A18        7.99   7.23   6.94       42/53 6/8 73/101
+A19        6.68   6.17   5.67       42/53 6/8 71/101
+A20        6.69   6.01   5.65       42/53 6/8 71/101
+A21        6.53   6.30   5.72       40/53 5/8 70/101
+A22        6.84   7.20   5.84       39/53 6/8 70/101
+A23        6.88   6.98   5.90       39/53 6/8 70/101
+A24        6.41   6.11   5.59       37/53 4/8 65/101
+A25        6.73   6.67   5.70       39/53 5/8 70/101
+A26        7.53   7.87   6.48       44/53 6/8 76/101
+A27        8.21   8.62   6.89       44/53 7/8 74/101
+A28        8.60  10.80   7.09       47/53 8/8 77/101
+A29        8.22   7.93   6.92       39/53 5/8 69/101
+A30        8.74   8.79   6.98       49/53 7/8 76/101
+A31        8.07   7.68   6.75       47/53 7/8 75/101
+A32        6.50   7.12   5.64       40/53 6/8 69/101
+A33        6.52   6.95   5.58       37/53 5/8 67/101
+A34        6.47   6.45   5.61       39/53 6/8 68/101
+A35        6.72   6.56   5.65       38/53 5/8 63/101
+A36        7.22   8.05   5.94       42/53 6/8 69/101
+A37        7.16   6.81   5.93       42/53 6/8 70/101
+A38        6.96   6.96   5.81       41/53 6/8 67/101
+A39        7.69   7.59   6.52       43/53 7/8 73/101
+A40        7.04   6.99   6.05       41/53 8/8 71/101
+A41       19.18  16.05  18.84       46/53 8/8 90/101
+A42       21.18  16.99  20.55       50/53 8/8 90/101
+A43       24.57  18.27  24.03       50/53 8/8 92/101
+B1         4.72   6.44   4.45       36/53 7/8 66/101
+B2         5.48   5.14   5.62       39/53 5/8 70/101
+B3         3.38   4.54   3.64       29/53 5/8 56/101
+B4         6.27   6.10   5.55       42/53 5/8 73/101
+B5         3.14   4.74   3.29       30/53 7/8 56/101
+B6         2.84   2.53   3.27       26/53 3/8 49/101
+B7         5.07   5.82   5.09       42/53 7/8 69/101
+B8         2.91   2.80   3.32       30/53 5/8 53/101
+
+GRADE A against A24: build with caution (37/53, last 8 4, miss 2.85 against 6.41)
+  one win flipped: build with caution (36/53, last 8 3, miss 2.85 against 6.41)
+GRADE B against B6: skip (26/53, last 8 3, miss 2.85 against 2.84)
+best shorter form B6 against A24: build with caution (39/53, last 8 4, miss 2.84 against 6.41)
+side version S1 against A24: worth building (38/53, last 8 5, miss 2.88 against 6.41)
+side version S2 against A24: build with caution (37/53, last 8 4, miss 3.11 against 6.41)
+leave one month out (hardest picked again): {('A24', 'build with caution'): 53}
+July 2018, whose direction the tester had seen: 52 months, against A24: 37 won, miss 2.77 against 6.51
+2018 and 2019 only: 18 months, against A24: 13 won, miss 2.92 against 6.89
+2024 on: 35 months, against A24: 24 won, miss 2.81 against 6.16
+months under the new plan left out: 48 months, against A24: 35 won, miss 2.96 against 6.67
+without months in cable_theft list: 48 months, against A24: 34 won, miss 2.82 against 6.43
