@@ -1,0 +1,43 @@
+{
+ "written": "26 December 2026, before any Jet2 or Dart Group notice was opened. Only the list of notices (titles and dates) had been read.",
+ "figure": "Passengers flown by Jet2 from October to March = full year to March (first printed, final results) less April to September (first printed, half-year report of that winter), millions. The most exact form printed is used. If a notice prints a rounded figure and that year's own annual report prints the same figure with more digits, the longer one is used.",
+ "signal": "UK Civil Aviation Authority, UK airline data, Table 03 All Services, row JET2.COM LTD, passenger operations, total passengers uplifted, summed over the months. Files as they stand today; their run stamps suggest first prints.",
+ "main_formula": "T = T_yearago x CAA passengers October to March / CAA passengers October to March a year earlier",
+ "why": "The regulator counts nearly the same passengers. The base is the same half a year earlier because the business is strongly seasonal, and a growth rate copes with a steady difference in definition (no-shows, staff, promotional seats). Nothing is fitted. This is close to bookkeeping.",
+ "forecast_date": "latest run date among the files used, plus 5 days as an allowance for publication. It must fall before the results date.",
+ "late_march_file": "If the March file's run date plus 5 days is not before the results date, October to February growth is used instead for that half. If that too is late, the half is not scored.",
+ "periods": "Halves ending March 2010 to 2026. Counted: 2010 to 2019 and 2024 to 2026 = 13. March 2009 is out: its file ran on 15 September 2009, results were on 30 July 2009.",
+ "lead_known_before_freeze_days": {"2010": 7, "2011": 7, "2012": 6, "2013": 22, "2014": 7, "2015": 28, "2016": 72, "2017": 14, "2018": 27, "2019": 27, "2024": 48, "2025": 37, "2026": 48},
+ "side_version": {"S1": "the main formula, but October to February growth wherever the March file ran fewer than 14 days before the results (known: 2010, 2011, 2012, 2014)"},
+ "how_the_outlook_is_read": {
+  "winter_seats_nov": "growth in percent of Jet2's seats on sale (or seat capacity, or flying programme if only that is given) for the winter, from the half-year report of that winter. Leisure airline only; whole winter. If two capacities are printed, their ratio. If a notice only gives a figure for a later summer, or words without a number, blank. If the half-year report has none, the newest earlier notice of the same calendar year that has one.",
+  "winter_seats_latest": "the same from the newest notice between the half-year report and the forecast date (February, March or April updates); blank if none",
+  "winter_load_change_pts": "the newest statement before the forecast date of how the winter load factor compares with the winter before, in points; blank if none",
+  "first_half_load_factor": "printed in the half-year report, percent",
+  "company_number_m": "any number or growth rate the company printed before the forecast date for passengers of the winter or of the full year (then less the first half); blank if none. A range at its middle, words like 'more than' at the number."
+ },
+ "grade_A_rivals_no_signal": {
+  "A1": "year ago", "A2": "year ago x first-half growth (the same as: this first half x last year's second-to-first-half ratio)", "A3": "year ago x (1 + winter seats, November)",
+  "A4": "year ago x (1 + winter seats, latest)", "A5": "A3 x first-half change in load factor", "A6": "A4 x latest stated winter load change, else first-half change",
+  "A7": "year ago x latest October to March growth", "A8": "two-year average", "A9": "average of A1 and A2", "A10": "average of A2 and A7", "A11": "average of A2 and A4",
+  "A12": "average of A7 and A4", "A13": "average of A2, A7 and A4", "A14": "average of A1 and A4", "A15": "average of A1 and A7", "A16": "average of A2 and A6",
+  "A17": "two-year average x first-half growth", "A18": "year ago plus last year's change", "A19": "company number where given, else A2", "A20": "company number where given, else A4",
+  "A21": "A1 x days in the half", "A22": "A2 x days", "A23": "A4 x days",
+  "A24": "A1 x days and Easter", "A25": "A2 x days and Easter", "A26": "A4 x days and Easter", "A27": "A11 x days and Easter", "A28": "A16 x days and Easter", "A29": "A6 x days and Easter", "A30": "A13 x days and Easter",
+  "A31": "A4 where a seat number was given, else A2", "A32": "A6 where a seat number was given, else A2",
+  "days_and_Easter": "days from 1 October to 31 March, plus one extra for each day of the Easter school holiday (9 days before to 7 days after Easter Sunday) that falls by 31 March, that is, holiday days carry twice the traffic. A rough guess fixed now, from the calendar alone.",
+  "missing": "a missing seat, load or growth number leaves that step at no change"
+ },
+ "grade_B_shorter_or_other_forms_with_signal": {
+  "B1": "October to February growth", "B2": "January to March growth", "B3": "March growth only", "B4": "the CAA count itself, no year-ago ratio", "B5": "this first half reported x CAA winter / CAA first half",
+  "B6": "last full year x CAA full-year growth, less the reported first half", "B7": "half the CAA growth"
+ },
+ "how_the_hardest_is_picked": "smallest average miss among the rivals of the grade on the counted halves",
+ "miss": "absolute difference as a percentage of the reported figure", "win": "main formula strictly closer; a tie is a loss",
+ "bar": "Grade A decides: at least 12 counted, 70 percent won, 5 of the last 8, smaller miss = worth building (held at caution if it fails with one win flipped); miss at least 10 percent smaller and at least half won = build with caution; otherwise skip.",
+ "definition_breaks": "If a notice says the way passengers are counted changed, or restates a year-ago passenger figure by more than 0.5 percent, the half stays in with first-printed figures, is marked, and the score is also shown without it and the half after it.",
+ "missing_data": "no figure is estimated. A half without its own or its year-ago reported figure is not scored.",
+ "seen_before_freeze": "From the scout's note: full year to March 2026 (20.83m), first-half growth of about 6 percent for that year, winter 2025/26 seats +7.7 percent (November) and +7.4 percent (February), about how far two simple forecasts missed that half (2 to 3 percent), first half to September 2014 (4.62m), and a 49 percent seat cut in winter 2008/09. The scout saw full-year figures for 2016 to 2018, 2025 and 2026; this tester did not see those for 2016 to 2018 or 2025. The CAA numbers had been downloaded but not printed.",
+ "also_printed": "last 8, all 17, all without 2021 and 2022, one win flipped, each counted half removed, without partly seen halves, without thin leads, without definition breaks",
+ "permission": "Investegate pages: permission from the operator reported by the owner, 26 December 2026"
+}

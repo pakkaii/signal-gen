@@ -7,12 +7,12 @@ OLD = HERE.parent / "idea_scout" / "data"
 for y in (2010, 2013, 2014):
     if not (D / f"{y}.zip").exists(): shutil.copy(OLD / "round8_check" / f"caa_{y}.zip", D / f"{y}.zip")
 Z = "/Documents/Download/3946/89a4dcc0-87ca-4804-b5be-cec9ddea19cb/"
-for y, n in ((2009, 2643), (2011, 2646), (2012, 2647)):      # links listed on the 1998-2014 page
+for y, n in ((2009, 2643), (2008, 2644), (2007, 2642), (2011, 2646), (2012, 2647)):      # links listed on the 1998-2014 page
     s, _, _ = fetch(B + Z + str(n), D / f"{y}.zip")
     if s != 200: sys.exit(f"stopped: {s}")
 M = "january february march april may june july august september october november december".split()
 P = "/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/uk-airline-data-"
-want = [(y, 3) for y in (2015, 2016, 2017, 2018, 2019, 2024, 2025, 2026)]      # March files only: the test stopped at the date check
+want = [(y, m) for y in range(2015, 2027) for m in (1, 2, 3, 10, 11, 12)] + [(y, m) for y in range(2015, 2027) for m in range(4, 10)]
 want = [w for w in want if w <= (2026, 10)]
 year = {}
 for y, m in want:
