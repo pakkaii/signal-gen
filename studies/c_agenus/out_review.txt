@@ -1,0 +1,70 @@
+1. REBUILD
+royalty: quarters checked against opened reports 20 | differing by more than $2,000: none
+exchange rate: largest gap to fx.csv 0.00000
+GSK: table lines read from saved releases 27 in 16 releases | not matching gsk.csv: none | issue dates differing: none
+counted 15: our miss 3.59, last 8 1.64
+  A1e, last quarter evened (hardest named beforehand)            miss  13.04  last 8   7.78  we won 15/15, last 8 8  worth building; one flipped: worth building
+lead in days: {'2018Q3': 6, '2018Q4': 36, '2019Q2': 15, '2019Q3': 5, '2024Q1': 6, '2024Q2': 8, '2024Q3': 13, '2024Q4': 34, '2025Q1': 12, '2025Q2': 12, '2025Q3': 12, '2025Q4': 40, '2026Q1': 12, '2026Q2': 9, '2026Q3': 8}
+counted release dates not on the SEC list of results notices: none
+
+2. HARDER RIVALS, made after the scores (none uses GSK's new sales)
+  51 built; the ten hardest by average miss:
+  half last, half average of 6 evened                            miss  11.85  last 8   7.38  we won 13/15, last 8 7  worth building; one flipped: worth building
+  half last, half last year's average x outlook evened           miss  12.01  last 8   6.36  we won 13/15, last 8 6  worth building; one flipped: worth building
+  half last, half last year's average x outlook evened, currency miss  12.60  last 8   5.80  we won 13/15, last 8 6  worth building; one flipped: worth building
+  last x usual season, 4 years evened                            miss  12.87  last 8   8.74  we won 13/15, last 8 6  worth building; one flipped: worth building
+  half last, half average of 6 evened, currency                  miss  12.88  last 8   7.74  we won 13/15, last 8 6  worth building; one flipped: worth building
+  half last, half average of 4 evened                            miss  13.03  last 8   7.00  we won 13/15, last 8 6  worth building; one flipped: worth building
+  last x usual season, 4 years evened, currency                  miss  13.24  last 8   8.24  we won 13/15, last 8 6  worth building; one flipped: worth building
+  last x GSK outlook (quarter of it) evened                      miss  13.44  last 8   7.87  we won 15/15, last 8 8  worth building; one flipped: worth building
+  half last, half average of 4 evened, currency                  miss  13.45  last 8   6.38  we won 14/15, last 8 7  worth building; one flipped: worth building
+  half last, half last x season (3 years) evened                 miss  13.48  last 8   7.89  we won 15/15, last 8 8  worth building; one flipped: worth building
+  the hardest on the last 8 alone:
+  half last, half last year's average x outlook evened, currency miss  12.60  last 8   5.80  we won 13/15, last 8 6  worth building; one flipped: worth building
+  half last, half last year's average x outlook                  miss  13.97  last 8   6.36  we won 13/15, last 8 6  worth building; one flipped: worth building
+  half last, half last year's average x outlook evened           miss  12.01  last 8   6.36  we won 13/15, last 8 6  worth building; one flipped: worth building
+  fewest wins for us:
+  last x usual season, 3 years evened, currency                  miss  15.65  last 8   7.18  we won 11/15, last 8 4  caution; one flipped: caution
+  the averages of brief point 12:
+  average of last 3                                              miss  17.25  last 8   7.99  we won 14/15, last 8 7  worth building; one flipped: worth building
+  average of last 4                                              miss  16.74  last 8  11.08  we won 14/15, last 8 7  worth building; one flipped: worth building
+  average of last 6                                              miss  16.80  last 8  13.31  we won 15/15, last 8 8  worth building; one flipped: worth building
+  average of last 3 evened                                       miss  15.78  last 8   7.99  we won 14/15, last 8 7  worth building; one flipped: worth building
+  average of last 4 evened                                       miss  15.69  last 8   9.11  we won 14/15, last 8 7  worth building; one flipped: worth building
+  average of last 6 evened                                       miss  15.75  last 8  11.94  we won 15/15, last 8 8  worth building; one flipped: worth building
+  words over all of them: {'worth building': 50, 'caution': 1, 'skip': 0} | with one win flipped: {'worth building': 50, 'caution': 1, 'skip': 0}
+
+3. FRAGILITY, against A1e and against the reviewer's hardest
+  A1e: each quarter out ['worth building'] | each pair out ['worth building']
+  half last, half average of 6 evened: each quarter out ['worth building'] | each pair out ['worth building']
+  left-out quarters put back, against A1e:
+  with January to March 2019                                     miss  14.59  last 8   7.78  we won 16/16, last 8 8  worth building; one flipped: worth building
+  with October to December 2019 as printed                       miss 223.29  last 8   7.78  we won 15/16, last 8 8  skip; one flipped: skip
+  ... with the milestone put back into the royalty               miss  13.54  last 8   7.78  we won 16/16, last 8 8  worth building; one flipped: worth building
+  both, milestone put back                                       miss  14.96  last 8   7.78  we won 17/17, last 8 8  worth building; one flipped: worth building
+  2019Q4: we 13.69 last quarter 12.204 year ago 5.36 printed 0.35 printed + milestone 15.45
+  as printed, average miss in $m: ours 1.33; last quarter evened 3.17; middle miss in percent: ours 3.0; last quarter evened 10.5;
+
+4. WHAT HAD BEEN SEEN
+  royalty of the quarter itself seen by scout, checker or tester: ['2018Q3', '2019Q2', '2019Q3', '2024Q1', '2025Q3', '2026Q1', '2026Q2', '2026Q3'] | in the last 8: ['2025Q3', '2026Q1', '2026Q2', '2026Q3']
+  unseen quarters 2018Q4 to 2025Q4                               miss  11.39  last 8  11.39  we won  7/7, last 8 7  too few; one flipped: too few
+  our own miss on the unseen 7: 2.07, on the seen 4.93; reviewer's hardest 10.29
+  the same, reviewer's hardest                                   miss  10.29  last 8  10.29  we won  6/7, last 8 6  too few; one flipped: too few
+  seen quarters                                                  miss  14.49  last 8  14.49  we won  8/8, last 8 8  too few; one flipped: too few
+  unseen among the last 8: ['2024Q4', '2025Q1', '2025Q2', '2025Q4'] won 4/4, miss 1.50 against 6.65
+  also taking out years whose total this tester had seen (2018, 2019, 2024, 2025): none left
+
+5. WHY THE FORMULA RAN HIGH: reported / formula
+[9 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+  January to June 2018: formula 7.60, less the $2.5m credit 5.10, printed 5.42
+  year 2018 with the credit taken off the formula: 0.948
+  booking test, same quarter                   miss 2018-19   8.89, 2024-26   1.67
+  booking test, one quarter late               miss 2018-19  22.13, 2024-26  12.26
+  booking test, half and half                  miss 2018-19   9.93, 2024-26   6.67
+  booking test, last quarter's exchange rate   miss 2018-19  11.95, 2024-26   2.66
+  booking test, one tenth late                 miss 2018-19   7.75, 2024-26   2.61
+  flat rate 1.80%: miss 7.63, last 8 8.92, beats A1e 9/15
+  flat rate 1.90%: miss 3.94, last 8 3.86, beats A1e 13/15
+  flat rate 1.95%: miss 3.08, last 8 1.75, beats A1e 15/15
+  flat rate 2.00%: miss 3.59, last 8 1.64, beats A1e 15/15
+  flat rate 2.10%: miss 8.21, last 8 6.27, beats A1e 11/15
