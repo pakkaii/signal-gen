@@ -1,0 +1,98 @@
+MAIN SCORE | lost to a lead under 5 days: ['2020-12-31']
+lead, days: smallest 8 middle 15.0 largest 26
+
+==== GROUP NET REVENUE, all rivals (DECIDES) ====
+scored 29, counted 14: 2019-06-30, 2019-09-30, 2019-12-31, 2024-03-31, 2024-06-30, 2024-09-30, 2024-12-31, 2025-03-31, 2025-06-30, 2025-09-30, 2025-12-31, 2026-03-31, 2026-06-30, 2026-09-30
+  MAIN   n=14  miss  0.47%  too high by -0.05%
+  S1     n=14  miss  0.89%  too high by -0.85%  ours there  0.47%  ours closer in 9
+  S2     n=14  miss  0.47%  too high by -0.21%  ours there  0.47%  ours closer in 7
+  S3     n=14  miss  0.41%  too high by -0.03%  ours there  0.47%  ours closer in 4
+  R1     n=14  miss  3.68%  too high by -0.96%  ours there  0.47%  ours closer in 12
+  R2     n=14  miss  3.70%  too high by -3.70%  ours there  0.47%  ours closer in 13
+  R3     n=14  miss  2.11%  too high by -0.37%  ours there  0.47%  ours closer in 12
+  R4     n=14  miss  3.28%  too high by -2.33%  ours there  0.47%  ours closer in 14
+  R5     n=14  miss  1.04%  too high by -0.24%  ours there  0.47%  ours closer in 11
+  R6     n=14  miss  1.03%  too high by -0.23%  ours there  0.47%  ours closer in 11
+  R7     n=14  miss  3.40%  too high by -1.20%  ours there  0.47%  ours closer in 12
+  R8     n=14  miss  4.53%  too high by -4.53%  ours there  0.47%  ours closer in 14
+  R9     n=14  miss  3.16%  too high by -2.86%  ours there  0.47%  ours closer in 14
+  G1     n=14  miss  2.44%  too high by -0.70%  ours there  0.47%  ours closer in 14
+  G2     n=14  miss  1.63%  too high by -1.58%  ours there  0.47%  ours closer in 13
+  T1     n=14  miss  0.88%  too high by +0.15%  ours there  0.47%  ours closer in 10
+  T2     n=14  miss  1.33%  too high by +0.88%  ours there  0.47%  ours closer in 12
+  T3     n=14  miss  3.35%  too high by +2.06%  ours there  0.47%  ours closer in 12
+hardest rival: T1 | by the numbers: worth building
+  counted                      n=14  ours  0.47%  T1  0.88%  won 10/14
+  last 8 counted               n= 8  ours  0.46%  T1  1.19%  won 7/8
+  2019                         n= 3  ours  0.71%  T1  0.61%  won 2/3
+  2024 on                      n=11  ours  0.40%  T1  0.95%  won 8/11
+  all scored                   n=29  ours  0.80%  T1  1.70%  won 21/29
+  2020 to 2023                 n=15  ours  1.11%  T1  2.47%  won 11/15
+  without 2026                 n=11  ours  0.47%  T1  0.95%  won 8/11
+  leaving out one quarter: {'build with caution against T1': (10, ''), 'worth building against T1': (4, ['2019-09-30', '2024-06-30', '2024-09-30', '2026-03-31'])}
+
+==== GROUP NET REVENUE, rivals without T-Mobile's report ====
+scored 29, counted 14: 2019-06-30, 2019-09-30, 2019-12-31, 2024-03-31, 2024-06-30, 2024-09-30, 2024-12-31, 2025-03-31, 2025-06-30, 2025-09-30, 2025-12-31, 2026-03-31, 2026-06-30, 2026-09-30
+  MAIN   n=14  miss  0.47%  too high by -0.05%
+  R1     n=14  miss  3.68%  too high by -0.96%  ours there  0.47%  ours closer in 12
+  R2     n=14  miss  3.70%  too high by -3.70%  ours there  0.47%  ours closer in 13
+  R3     n=14  miss  2.11%  too high by -0.37%  ours there  0.47%  ours closer in 12
+  R4     n=14  miss  3.28%  too high by -2.33%  ours there  0.47%  ours closer in 14
+  R5     n=14  miss  1.04%  too high by -0.24%  ours there  0.47%  ours closer in 11
+  R6     n=14  miss  1.03%  too high by -0.23%  ours there  0.47%  ours closer in 11
+  R7     n=14  miss  3.40%  too high by -1.20%  ours there  0.47%  ours closer in 12
+  R8     n=14  miss  4.53%  too high by -4.53%  ours there  0.47%  ours closer in 14
+  R9     n=14  miss  3.16%  too high by -2.86%  ours there  0.47%  ours closer in 14
+  G1     n=14  miss  2.44%  too high by -0.70%  ours there  0.47%  ours closer in 14
+  G2     n=14  miss  1.63%  too high by -1.58%  ours there  0.47%  ours closer in 13
+hardest rival: R6 | by the numbers: worth building
+  counted                      n=14  ours  0.47%  R6  1.03%  won 11/14
+  last 8 counted               n= 8  ours  0.46%  R6  0.94%  won 6/8
+  2019                         n= 3  ours  0.71%  R6  1.12%  won 3/3
+  2024 on                      n=11  ours  0.40%  R6  1.01%  won 8/11
+  all scored                   n=29  ours  0.80%  R6  3.52%  won 22/29
+  2020 to 2023                 n=15  ours  1.11%  R6  5.84%  won 11/15
+  without 2026                 n=11  ours  0.47%  R6  1.10%  won 9/11
+  leaving out one quarter: {'worth building against R6': (13, ''), 'worth building against R5': (1, ['2025-12-31'])}
+
+==== UNITED STATES SEGMENT, all rivals ====
+scored 29, counted 14: 2019-06-30, 2019-09-30, 2019-12-31, 2024-03-31, 2024-06-30, 2024-09-30, 2024-12-31, 2025-03-31, 2025-06-30, 2025-09-30, 2025-12-31, 2026-03-31, 2026-06-30, 2026-09-30
+  U_MAIN n=14  miss  0.13%  too high by -0.03%
+  U1     n=14  miss  4.25%  too high by -1.08%  ours there  0.13%  ours closer in 13
+  U2     n=14  miss  5.03%  too high by -4.79%  ours there  0.13%  ours closer in 14
+  U3     n=14  miss  3.02%  too high by -0.34%  ours there  0.13%  ours closer in 13
+  U4     n=14  miss  4.21%  too high by -2.93%  ours there  0.13%  ours closer in 14
+  U5     n=14  miss  1.48%  too high by -0.26%  ours there  0.13%  ours closer in 14
+  U6     n=14  miss  3.85%  too high by -1.42%  ours there  0.13%  ours closer in 14
+  U7     n=14  miss  0.27%  too high by +0.01%  ours there  0.13%  ours closer in 11
+  U8     n=14  miss  0.33%  too high by -0.32%  ours there  0.13%  ours closer in 7
+  U9     n=14  miss  4.19%  too high by +0.91%  ours there  0.13%  ours closer in 14
+hardest rival: U7 | by the numbers: worth building
+  counted                      n=14  ours  0.13%  U7  0.27%  won 11/14
+  last 8 counted               n= 8  ours  0.14%  U7  0.14%  won 5/8
+  2019                         n= 3  ours  0.06%  U7  0.58%  won 3/3
+  2024 on                      n=11  ours  0.15%  U7  0.19%  won 8/11
+  all scored                   n=29  ours  0.67%  U7  0.65%  won 23/29
+  2020 to 2023                 n=15  ours  1.17%  U7  0.99%  won 12/15
+  without 2026                 n=11  ours  0.13%  U7  0.32%  won 9/11
+  leaving out one quarter: {'worth building against U7': (13, ''), 'skip against U8': (1, ['2019-09-30'])}
+
+==== UNITED STATES SEGMENT, rivals without T-Mobile's report ====
+scored 29, counted 14: 2019-06-30, 2019-09-30, 2019-12-31, 2024-03-31, 2024-06-30, 2024-09-30, 2024-12-31, 2025-03-31, 2025-06-30, 2025-09-30, 2025-12-31, 2026-03-31, 2026-06-30, 2026-09-30
+  U_MAIN n=14  miss  0.13%  too high by -0.03%
+  U1     n=14  miss  4.25%  too high by -1.08%  ours there  0.13%  ours closer in 13
+  U2     n=14  miss  5.03%  too high by -4.79%  ours there  0.13%  ours closer in 14
+  U3     n=14  miss  3.02%  too high by -0.34%  ours there  0.13%  ours closer in 13
+  U4     n=14  miss  4.21%  too high by -2.93%  ours there  0.13%  ours closer in 14
+  U5     n=14  miss  1.48%  too high by -0.26%  ours there  0.13%  ours closer in 14
+  U6     n=14  miss  3.85%  too high by -1.42%  ours there  0.13%  ours closer in 14
+hardest rival: U5 | by the numbers: worth building
+  counted                      n=14  ours  0.13%  U5  1.48%  won 14/14
+  last 8 counted               n= 8  ours  0.14%  U5  1.36%  won 8/8
+  2019                         n= 3  ours  0.06%  U5  1.32%  won 3/3
+  2024 on                      n=11  ours  0.15%  U5  1.53%  won 11/11
+  all scored                   n=29  ours  0.67%  U5  5.35%  won 26/29
+  2020 to 2023                 n=15  ours  1.17%  U5  8.96%  won 12/15
+  without 2026                 n=11  ours  0.13%  U5  1.56%  won 11/11
+  leaving out one quarter: {'worth building against U5': (14, '')}
+right direction against last quarter: 13 of 14
