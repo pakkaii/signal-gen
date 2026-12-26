@@ -1,0 +1,167 @@
+1. INPUTS READ AGAIN
+  DIFFERS from data/units.csv: 2008-07 workbook 1597 1583 | tester 29785 30234 (the tester took the year's total for July 2008)
+  months: 233 | every other month equal to data/units.csv
+  figure found in its own file: 76 of 77; printed again a year later: 72 of 73; not found: ['2007Q3 own', '2008Q1 a year later']
+  total less the total before = the quarter, except: none
+
+2. THE FROZEN SCORE, REBUILT
+  counted                                              29/47  mean  21.3 v  37.9  middle  19.4 v  19.1  caution  [A half last+ya|either]
+  last 8, same rival                                    4/8  mean  29.4 v  34.0  middle  16.7 v  12.4  caution (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  last 8, hardest on the last 8                         5/8  mean  29.4 v  26.8  middle  16.7 v  12.5  skip (under 12 quarters, rule applied anyway)  [A last x season|bolan]
+  before the last 8                                    27/39  mean  19.6 v  38.2  middle  19.4 v  24.7  caution  [A half 4+2y|either]
+  all quarters                                         35/63  mean  20.4 v  31.9  middle  16.6 v  17.3  caution  [A half last+ya|either]
+  without the 12 seen                                  19/35  mean  20.5 v  31.6  middle  20.6 v  16.9  caution  [A half last+ya|either]
+  without the 12 seen, hardest picked again            19/35  mean  20.5 v  31.6  middle  20.6 v  16.9  caution  [A half last+ya|either]
+  neither seen nor last 8, picked again                15/27  mean  17.9 v  30.8  middle  20.6 v  17.3  caution  [A half last+ya|either]
+  shorter form B sold                                  31/47  mean  21.3 v  23.7  middle  19.4 v  16.6  caution  [B sold]
+  shorter form B yearago                               30/47  mean  21.3 v  28.6  middle  19.4 v  23.8  caution  [B yearago]
+  shorter form B last                                  30/47  mean  21.3 v  30.8  middle  19.4 v  20.3  caution  [B last]
+
+3. IS THE GAIN CARRIED BY A FEW QUARTERS?
+  gain in mean miss 16.6 points; share from the best quarters: 2011Q3 25%, 2015Q4 23%, 2013Q3 16%, 2025Q3 13%, 2014Q1 9%, 2016Q4 5%
+  drop the 1 quarters that help us most: +2011Q3       28/46  mean  21.0 v  33.8  middle  18.0 v  18.7  caution  [A half last+ya|either]
+  drop the 2 quarters that help us most: +2015Q4       27/45  mean  19.8 v  28.9  middle  16.6 v  18.4  caution  [A half last+ya|either]
+  drop the 3 quarters that help us most: +2013Q3       24/44  mean  19.2 v  25.6  middle  16.1 v  18.4  caution  [A half 4+last|either]
+  drop the 4 quarters that help us most: +2025Q3       23/43  mean  19.6 v  23.7  middle  16.6 v  16.5  caution  [A half 4+last|either]
+  drop the 5 quarters that help us most: +2014Q1       22/42  mean  19.9 v  22.4  middle  18.0 v  16.4  caution  [A half 4+last|either]
+  drop the 6 quarters that help us most: +2016Q4       23/41  mean  20.0 v  21.7  middle  19.4 v  16.9  skip  [A half last+ya|either]
+  drop the 7 quarters that help us most: +2019Q2       22/40  mean  20.0 v  20.9  middle  18.0 v  16.9  skip  [A half last+ya|either]
+  drop the 8 quarters that help us most: +2012Q3       19/39  mean  19.9 v  19.2  middle  16.6 v  16.3  skip  [A half 4+last|either]
+  drop the 9 quarters that help us most: +2016Q3       18/38  mean  20.1 v  19.0  middle  18.0 v  16.0  skip  [A half 4+last|either]
+  drop the 10 quarters that help us most: +2017Q3      17/37  mean  20.6 v  19.3  middle  19.4 v  16.3  skip  [A half 4+last|either]
+  drop the 11 quarters that help us most: +2016Q2      16/36  mean  21.1 v  19.1  middle  20.3 v  16.0  skip  [A half 4+last|either]
+  drop the 12 quarters that help us most: +2012Q2      15/35  mean  21.6 v  19.0  middle  21.1 v  15.7  skip  [A half 4+last|either]
+  drop the rival's 1 worst                             28/46  mean  20.1 v  33.2  middle  18.0 v  18.7  caution  [A half last+ya|either]
+  drop the rival's 2 worst                             27/45  mean  19.8 v  28.9  middle  16.6 v  18.4  caution  [A half last+ya|either]
+  drop the rival's 3 worst                             24/44  mean  19.2 v  25.6  middle  16.1 v  18.4  caution  [A half 4+last|either]
+  drop the rival's 4 worst                             23/43  mean  19.6 v  23.7  middle  16.6 v  16.5  caution  [A half 4+last|either]
+  drop the rival's 5 worst                             25/42  mean  17.8 v  22.3  middle  16.1 v  17.1  caution  [A half last+ya|either]
+  drop the rival's 6 worst                             24/41  mean  18.1 v  20.9  middle  16.6 v  16.9  caution  [A half last+ya|either]
+  drop the rival's 8 worst                             20/39  mean  17.8 v  18.3  middle  15.7 v  16.3  skip  [A half 4+last|either]
+  drop the rival's 10 worst                            18/37  mean  17.6 v  17.5  middle  15.7 v  15.7  skip  [A half 4+last|either]
+  drop the 2 worst by either forecast                  27/45  mean  19.8 v  28.9  middle  16.6 v  18.4  caution  [A half last+ya|either]
+  drop the 4 worst by either forecast                  23/43  mean  19.6 v  23.7  middle  16.6 v  16.5  caution  [A half 4+last|either]
+  drop the 6 worst by either forecast                  24/41  mean  18.1 v  20.9  middle  16.6 v  16.9  caution  [A half last+ya|either]
+  drop the 8 worst by either forecast                  21/39  mean  16.5 v  18.9  middle  15.7 v  16.3  caution  [A half 4+last|either]
+  misses capped at 100%                                27/47  mean  21.3 v  29.9  middle  19.4 v  21.8  caution  [A half 4+last|either]
+    last 8 capped at 100%, the rival of the line above  3/8  mean  29.4 v  29.7  middle  16.7 v  15.0  skip (under 12 quarters, rule applied anyway)  [A half 4+last|either]
+  misses capped at 75%                                 26/47  mean  20.8 v  27.1  middle  19.4 v  21.8  caution  [A half 4+last|either]
+    last 8 capped at 75%, the rival of the line above   3/8  mean  27.1 v  26.6  middle  16.7 v  15.0  skip (under 12 quarters, rule applied anyway)  [A half 4+last|either]
+  misses capped at 50%                                 26/47  mean  19.3 v  23.6  middle  19.4 v  21.8  caution  [A half 4+last|either]
+    last 8 capped at 50%, the rival of the line above   3/8  mean  21.5 v  21.2  middle  16.7 v  15.0  skip (under 12 quarters, rule applied anyway)  [A half 4+last|either]
+  misses capped at 40%                                 25/47  mean  18.4 v  21.8  middle  19.4 v  21.8  caution  [A half 4+last|either]
+    last 8 capped at 40%, the rival of the line above   3/8  mean  19.0 v  18.7  middle  16.7 v  15.0  skip (under 12 quarters, rule applied anyway)  [A half 4+last|either]
+  misses capped at 30%                                 25/47  mean  16.8 v  19.1  middle  19.4 v  22.8  caution  [A avg6|either]
+    last 8 capped at 30%, the rival of the line above   3/8  mean  16.3 v  20.5  middle  16.7 v  24.8  skip (under 12 quarters, rule applied anyway)  [A avg6|either]
+  output within 25% of its last-four average           15/24  mean  18.8 v  21.4  middle  18.0 v  15.8  caution  [A avg4]
+  output further away than that                        15/23  mean  24.0 v  51.1  middle  22.0 v  29.4  caution  [A 2y|either]
+    of these: output fell over 25%                      9/15  mean  30.1 v  62.9  middle  27.5 v  34.4  caution  [A 2y|either]
+    of these: output rose over 25%                      4/8  mean  12.5 v  12.3  middle  12.9 v  10.1  skip (under 12 quarters, rule applied anyway)  [A last]
+  one quarter out at a time: {'caution': 47}
+  two quarters out at a time (same rival): {'caution': 1081}
+  block 2011Q1 to 2012Q4                                5/8  mean  20.5 v  52.2  middle  23.3 v  26.3  caution (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  block 2013Q1 to 2014Q4                                7/8  mean  17.1 v  48.0  middle  17.4 v  25.6  worth building  [A half last+ya|either]
+  block 2015Q1 to 2016Q4                                6/8  mean  27.3 v  56.1  middle  18.9 v  30.4  worth building  [A half last+ya|either]
+  block 2017Q1 to 2018Q4                                3/8  mean  15.6 v  16.4  middle  16.6 v  13.9  skip (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  block 2019Q1 to 2024Q4                                4/8  mean  27.0 v  26.7  middle  17.8 v  15.9  skip (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  8-quarter runs that would pass the caution rule (same rival): 31 of 40
+
+4. HARDER RIVALS WITHOUT A TRACTOR COUNT (not frozen)
+  new average                                          29/47  mean  21.3 v  36.3  middle  19.4 v  19.6  caution  [A +geo last,ya|either]
+    its last 8                                          4/8  mean  29.4 v  31.4  middle  16.7 v  11.5  skip (under 12 quarters, rule applied anyway)  [A +geo last,ya|either]
+  new average                                          31/47  mean  21.3 v  36.6  middle  19.4 v  24.6  caution  [A +harm4|either]
+    its last 8                                          3/8  mean  29.4 v  29.3  middle  16.7 v  14.4  skip (under 12 quarters, rule applied anyway)  [A +harm4|either]
+  new average                                          31/47  mean  21.3 v  36.8  middle  19.4 v  27.4  caution  [A +harm8|either]
+    its last 8                                          3/8  mean  29.4 v  35.4  middle  16.7 v  24.7  skip (under 12 quarters, rule applied anyway)  [A +harm8|either]
+  new average                                          32/47  mean  21.3 v  36.8  middle  19.4 v  25.5  caution  [A +geo last,ya,2y|either]
+    its last 8                                          4/8  mean  29.4 v  36.9  middle  16.7 v  26.9  caution (under 12 quarters, rule applied anyway)  [A +geo last,ya,2y|either]
+  new average                                          27/47  mean  21.3 v  37.0  middle  19.4 v  22.0  caution  [A +median8|either]
+    its last 8                                          3/8  mean  29.4 v  40.0  middle  16.7 v  31.5  skip (under 12 quarters, rule applied anyway)  [A +median8|either]
+  new average                                          30/47  mean  21.3 v  37.3  middle  19.4 v  23.6  caution  [A +geo4|either]
+    its last 8                                          3/8  mean  29.4 v  31.7  middle  16.7 v  17.7  skip (under 12 quarters, rule applied anyway)  [A +geo4|either]
+  new average                                          31/47  mean  21.3 v  37.4  middle  19.4 v  26.5  caution  [A +geo8|either]
+    its last 8                                          4/8  mean  29.4 v  39.8  middle  16.7 v  30.3  caution (under 12 quarters, rule applied anyway)  [A +geo8|either]
+  new average                                          30/47  mean  21.3 v  37.4  middle  19.4 v  20.3  caution  [A +third last,ya,avg4|either]
+    its last 8                                          4/8  mean  29.4 v  32.6  middle  16.7 v  14.1  skip (under 12 quarters, rule applied anyway)  [A +third last,ya,avg4|either]
+  best of 6105 half-and-half pairs, picked with hindsight:
+  +median8|either + +lower of last,ya|either           30/47  mean  21.3 v  33.7  middle  19.4 v  21.4  caution  [A pair]
+    its last 8                                          3/8  mean  29.4 v  27.9  middle  16.7 v  16.1  skip (under 12 quarters, rule applied anyway)  [A pair]
+  +median8|either + +lower of last,ya|bolan            31/47  mean  21.3 v  33.7  middle  19.4 v  21.4  caution  [A pair]
+    its last 8                                          3/8  mean  29.4 v  26.6  middle  16.7 v  16.1  skip (under 12 quarters, rule applied anyway)  [A pair]
+  +lower of last,ya + +median8|either                  34/47  mean  21.3 v  34.2  middle  19.4 v  22.7  worth building  [A pair]
+    its last 8                                          5/8  mean  29.4 v  26.4  middle  16.7 v  20.7  skip (under 12 quarters, rule applied anyway)  [A pair]
+  named rivals only: half 4+ya|either + half 4+last|either 29/47  mean  21.3 v  37.4  middle  19.4 v  20.1  caution  [A pair]
+  best so far                                          30/47  mean  21.3 v  39.9  middle  19.4 v  19.7  caution  [A best so far]
+    its last 8                                          4/8  mean  29.4 v  34.0  middle  16.7 v  12.4  caution (under 12 quarters, rule applied anyway)  [A best so far]
+  hardest, own bias removed                            35/47  mean  21.3 v  41.9  middle  19.4 v  23.1  worth building  [A hardest, own bias removed]
+    its last 8                                          5/8  mean  29.4 v  36.6  middle  16.7 v  15.6  caution (under 12 quarters, rule applied anyway)  [A hardest, own bias removed]
+  shading the hardest rival down by a fixed share (hindsight; low forecasts are punished less by a percent miss):
+  rival x 0.9, ours unchanged                          31/47  mean  21.3 v  34.2  middle  19.4 v  23.9  caution  [A shade]
+      ours shaded the same way: 21.3, wins 25
+  rival x 0.85, ours unchanged                         29/47  mean  21.3 v  33.8  middle  19.4 v  27.7  caution  [A shade]
+      ours shaded the same way: 22.4, wins 25
+  rival x 0.8, ours unchanged                          31/47  mean  21.3 v  34.6  middle  19.4 v  29.4  caution  [A shade]
+      ours shaded the same way: 24.0, wins 26
+  rival x 0.75, ours unchanged                         31/47  mean  21.3 v  35.6  middle  19.4 v  33.8  caution  [A shade]
+      ours shaded the same way: 27.0, wins 27
+  rival x 0.7, ours unchanged                          34/47  mean  21.3 v  37.4  middle  19.4 v  35.1  worth building  [A shade]
+      ours shaded the same way: 30.6, wins 24
+
+5. SALES-TAX DATES (Bolan's own reviews; all in force before the forecast date)
+  tax effect learned from earlier changes              26/47  mean  21.3 v  36.0  middle  19.4 v  16.7  caution  [A tax learned]
+    its last 8                                          4/8  mean  29.4 v  34.0  middle  16.7 v  12.4  caution (under 12 quarters, rule applied anyway)  [A tax learned]
+  tax effect fitted with hindsight (0.55, 1.25)        26/47  mean  21.3 v  31.4  middle  19.4 v  16.9  caution  [A tax fitted]
+  quarters outside the tax windows                     16/30  mean  22.5 v  28.9  middle  16.1 v  15.5  caution  [A half 4+last|either]
+  quarters inside them                                 11/17  mean  19.2 v  46.2  middle  22.0 v  27.4  caution  [A 2y]
+
+6. DAY THE COUNT APPEARS
+  day 10, five days' lead                              29/47  mean  21.3 v  37.9  middle  19.4 v  19.1  caution  [A half last+ya|either]
+    its last 8                                          4/8  mean  29.4 v  34.0  middle  16.7 v  12.4  caution (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  day 12, five days' lead                              29/47  mean  21.3 v  37.9  middle  19.4 v  19.1  caution  [A half last+ya|either]
+    its last 8                                          4/8  mean  29.4 v  34.0  middle  16.7 v  12.4  caution (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  day 14, five days' lead                              26/46  mean  21.2 v  37.5  middle  18.0 v  21.1  caution  [A half 4+last|either]
+    its last 8                                          3/8  mean  29.4 v  30.6  middle  16.7 v  15.0  skip (under 12 quarters, rule applied anyway)  [A half 4+last|either]
+  day 15, five days' lead                              27/44  mean  20.9 v  38.2  middle  16.1 v  18.7  caution  [A half last+ya|either]
+    its last 8                                          4/8  mean  28.3 v  34.2  middle  16.7 v  12.7  caution (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  day 16, five days' lead                              27/44  mean  20.9 v  38.2  middle  16.1 v  18.7  caution  [A half last+ya|either]
+    its last 8                                          4/8  mean  28.3 v  34.2  middle  16.7 v  12.7  caution (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  day 17, five days' lead                              26/43  mean  21.3 v  36.6  middle  16.6 v  18.4  caution  [A half last+ya|either]
+    its last 8                                          4/8  mean  27.9 v  21.2  middle  16.7 v  12.4  skip (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  day 18, five days' lead                              25/42  mean  21.8 v  37.1  middle  18.0 v  18.7  caution  [A half last+ya|either]
+    its last 8                                          4/8  mean  28.5 v  21.5  middle  16.7 v  12.4  skip (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  day 20, five days' lead                              19/34  mean  22.1 v  41.9  middle  18.0 v  22.8  caution  [A half 4+last|either]
+    its last 8                                          5/8  mean  29.5 v  26.6  middle  16.3 v  21.1  skip (under 12 quarters, rule applied anyway)  [A half 4+last|either]
+  lost on the 15th: ['2012Q3', '2013Q1', '2026Q3']
+
+7. STOPS KNOWN ONLY FROM SEARCH SUMMARIES
+  removed whole: [('Millat', '2019-12-11'), ('Millat', '2022-08-31'), ('Bolan', '2022-12-05')]
+  whole stops removed                                  30/47  mean  21.3 v  38.7  middle  19.4 v  20.2  caution  [A half last+ya|either]
+    its last 8                                          4/8  mean  29.4 v  32.8  middle  16.7 v  12.4  caution (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  no stops at all                                      32/47  mean  21.3 v  42.2  middle  19.4 v  22.2  caution  [A half last+ya]
+    its last 8                                          5/8  mean  29.4 v  43.1  middle  16.7 v  12.9  caution (under 12 quarters, rule applied anyway)  [A half last+ya]
+  stops of 2024 and 2025 only                          30/47  mean  21.3 v  39.3  middle  19.4 v  21.5  caution  [A half last+ya|bolan]
+    its last 8                                          4/8  mean  29.4 v  32.8  middle  16.7 v  12.4  caution (under 12 quarters, rule applied anyway)  [A half last+ya|bolan]
+
+8. OTHER CHECKS
+  the July 2008 slip touches only the four-quarter windows of 2008Q4 to 2009Q3; first scored quarter 2011Q1
+  sales per tractor made, Rs thousand, July 2008 mended: 35 (2007Q4) to 154 (2023Q2); average change from quarter to quarter 28%
+  early quarters dropped only for lack of rival history  3/5  mean  12.1 v  12.7  middle   7.9 v   8.5  skip (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  counted plus those                                   32/52  mean  20.4 v  35.5  middle  16.1 v  17.8  caution  [A half last+ya|either]
+    ['2009Q4', '2010Q1', '2010Q2', '2010Q3', '2010Q4']
+  our miss: within 10% in 16 of 47, over 20% in 23, over 30% in 10; rival within 10% in 8, over 50% in 9, ours over 50% in 3
+  rival's misses over 50%: [('2015Q4', 255, 78), ('2011Q3', 226, 33), ('2013Q3', 168, 44), ('2025Q3', 109, 4), ('2024Q4', 86, 94), ('2014Q1', 79, 6), ('2012Q3', 56, 27), ('2019Q2', 55, 21), ('2016Q4', 53, 14)]
+  right direction against a year ago: ours 40, hardest rival 35, always the commoner side 25 of 47
+  right direction against last quarter: ours 38, hardest rival 34, always the commoner side 25 of 47
+  chance of 29 or more of 47 by coin toss: 7%
+  signed error, middle: -0.7 ours; 5.3 rival
+  last 8 without 2025Q3:
+                                                        3/7  mean  33.0 v  23.3  middle  21.3 v  12.1  skip (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  last 8 without 2024Q4:
+                                                        4/7  mean  20.2 v  26.6  middle  12.1 v  12.1  caution (under 12 quarters, rule applied anyway)  [A half last+ya|either]
+  2025Q3, hardest rival with and without the shut-down step: 109 11 | ours 4
+  quarters with output over 25% down: [('2011Q3', 33, 226), ('2011Q4', 3, 17), ('2013Q1', 22, 34), ('2013Q3', 44, 168), ('2014Q1', 6, 79), ('2015Q3', 36, 8), ('2015Q4', 78, 255), ('2018Q4', 28, 40), ('2019Q1', 15, 6), ('2019Q3', 49, 17), ('2019Q4', 8, 17), ('2024Q3', 22, 13), ('2025Q2', 70, 12), ('2025Q3', 4, 109), ('2026Q3', 32, 11)]
+    same, frozen hardest rival                          9/15  mean  30.1 v  67.5  middle  27.5 v  17.3  caution  [A half last+ya|either]
+    output over 25% up, frozen hardest rival            6/8  mean  12.5 v  23.0  middle  12.9 v  20.3  worth building  [A half last+ya|either]
+    output within 25%, frozen hardest rival            14/24  mean  18.8 v  24.4  middle  18.0 v  18.3  caution  [A half last+ya|either]
+  as a warning light: output over 25% under its last-four average 15 times, sales then under their own last-four average 14 times, by over 10% 12; output over 25% above 8 times, sales above 8; other quarters: sales under in 11 of 24
+  right side of the last-four average: ours 40 of 47, frozen hardest rival 28, year ago alone 24, best named rival 31 [A last]; in the 23 big moves: ours 22, rival 16, best named 18
