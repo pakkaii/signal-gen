@@ -1,0 +1,22 @@
+M v hardest: 3.14% v 1.82%, closer in 9 of 26, last 8 2 -> skip
+M v hardest forecast that uses no company outlook (R5b): 3.14% v 2.26%, closer in 9 of 26, last 8 3 -> skip
+S2 v hardest: 1.94% v 1.82%, closer in 13 of 26, last 8 2 -> skip
+S2 v R5b: 1.94% v 2.26%, closer in 12 of 26, last 8 5 -> skip
+B7 v hardest: 1.81% v 1.82%, closer in 14 of 26, last 8 2 -> skip
+B7 v R5b: 1.81% v 2.26%, closer in 14 of 26, last 8 4 -> caution
+
+Weights with hindsight (litres per flight, domestic = 1): how good could any weighting have been?
+best of 70 : [('2.20%', '9/26', 1, 'skip', (2, 0, 1)), ('2.25%', '12/26', 3, 'skip', (3, 0, 1)), ('2.52%', '11/26', 2, 'skip', (5, 0, 1)), ('2.55%', '10/26', 2, 'skip', (1, 0, 1))]
+any that would pass or reach caution: []
+
+Without one calendar year:
+  2015 skip 2.97 v 1.73
+  2016 skip 3.41 v 1.93
+  2017 skip 3.32 v 1.58
+  2018 skip 3.33 v 1.96
+  2019 skip 3.28 v 1.82
+  2024 skip 2.66 v 1.86
+  2025 skip 3.00 v 1.83
+
+The four quarters left out, airport totals from presentations (only the first was in time: 13 February 2026 against 26 February):
+[5 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
