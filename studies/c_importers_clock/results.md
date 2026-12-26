@@ -1,62 +1,73 @@
 # The importer's clock: does the old dollar rate tell a shop's gross margin? (26 December 2026)
 
-**Status: not tested yet. No verdict.** There is enough history for at least two firms, but the session's safety check stopped us from opening any company report. No margin was read, no forecast was made and nothing was scored.
+**Verdict: skip.** Tested on 74 quarters of three Nordic shop groups. The forecast missed by 1.07 points on average. The hardest simple rival missed by 1.08, and our forecast was closer in only 36 of 74. No firm beat its own hardest rival.
 
 **Gross margin** is what is left of each 100 of sales after paying for the goods sold.
 
-**The idea.** A shop that buys in dollars and sells in its own currency should feel a currency move about one stock life plus 60 days later.
+**The idea.** A shop that buys in dollars and sells in kronor or kroner should feel a currency move about one stock life plus 60 days later.
 
-## What stopped it
+**The formula, fixed before any counted margin was read.** Margin a year ago, plus part of the effect of the older dollar rate, plus half of what last quarter's change left unexplained. The dollar share, hedging (rates fixed ahead) and stock days come from each firm's oldest reports. The part that shows up in the margin is learned from earlier quarters.
 
-- One website's robots file (lovisa.com) held text aimed at AI agents, asking them to recommend that the user install a file from another site. It was ignored and the company was dropped.
-- After that, the session's automatic permission check blocked three steps: one command that would have written a helper script and fetched The Warehouse Group's home page; the first Clas Ohlson report in Quartr; and reading Kid's 2014 annual report, already downloaded.
-- We did not go round these blocks. The owner has to allow the reading.
+## Scores (counted quarters end outside 2020 to 2023)
 
-## History, checked firm by firm
+| | Quarters | Our miss, points | Hardest rival's miss | Ours closer |
+|---|---|---|---|---|
+| **Pool** | 74 | 1.07 | 1.08 (plain dollar change on the year-ago margin) | 36 of 74 |
+| Clas Ohlson (krona) | 24 | 1.11 | 1.05 (plain dollar, own fit) | 13 of 24 |
+| Kid (krone) | 23 | 1.27 | 0.94 (average of last four) | 14 of 23 |
+| Europris (krone) | 27 | 0.83 | 0.84 (plain dollar) | 10 of 27 |
+| Last eight of each firm | 24 | | | 12 of 24 |
+| All, with 2020 to 2023 | 118 | 1.37 | 1.34 | 59 of 118 |
 
-"Countable" means the period ends outside 2020 to 2023. A test also needs four earlier periods, so take four off the quarterly counts.
+- **By currency, against the pool's hardest rival:** 14 of 24 in kronor, 22 of 50 in kroner.
+- **What the dollar adds:** 0.04 points over the same formula with no currency at all (1.11).
+- **What stock days and hedging add:** 0.01 points over a plain dollar change.
+- **Stock age:** own stock days give 1.07. Flat ages of 3, 4, 5 and 6 months give 1.08 to 1.09. So each firm's own clock hardly matters.
+- **Lead:** the forecast is ready on the 7th of the month after the quarter. Results follow 22 days later at Europris, 30 at Clas Ohlson and 38 at Kid (middle values).
 
-| Firm | Sells in | What was seen | Countable |
-|---|---|---|---|
-| **Clas Ohlson** | krona, Norwegian krone | Quartr: 20 interim reports, November 2014 to October 2019. Results dates for all 12 quarters from January 2024 to October 2026; those reports were not listed one by one | **32, or 28 after the start** |
-| **Kid** | Norwegian krone; Swedish shops from 2019 | Own site: a report for every quarter from April-June 2015 to July-September 2026 | **30, or 26 after the start** |
-| **Europris** | Norwegian krone | Quartr starts with January-March 2015. Only the first six quarters were looked up | up to 31, or 27, if unbroken |
-| Dollarama | Canadian dollar | Quartr starts with the quarter to about April 2020 | at most 12 |
-| LPP | zloty and others | Quartr starts with the results of April 2021 | at most 12 |
-| Seria | yen | Quartr starts with April-June 2023. The queue note said mid 2018: wrong | 11 |
-| Nitori | yen | Quartr starts in mid 2020 | 11 |
-| Björn Borg | krona | Quartr: yearly to 2019, quarters from 2020 | 11 |
-| Forus | Chilean peso | Quartr: quarters from January-March 2023 | at most 11 |
-| Truworths | rand, pound | Quartr: yearly reports 2011 to 2022, half-years only from July-December 2022. The queue note said half-years from before 2016: wrong | 5 half-years |
-| Mr Price | rand | Quartr: half-years from April-September 2022 | at most 6 half-years |
-| KMD Brands (Kathmandu) | New Zealand and Australian dollar | Quartr: first-half results from 2021 | at most 6 half-years |
-| Universal Store, Nick Scali | Australian dollar | Quartr: first-half results from 2021 (Nick Scali also yearly from 2004) | at most 5 half-years |
-| Dunelm | pound | Quartr: first-half results from 2021 | at most 5 half-years |
+## Why it fails
 
-KappAhl and CCC were not found in Quartr. Byggmax and H&M were not checked for history.
+- **Shops change their prices.** The learned share of the currency effect was about a quarter until 2019, then fell to zero from 2023. Since then the formula has made no use of the dollar.
+- **One unusual period did this.** In 2020 to 2023 margins moved against the formula. Kid's reports blame dear freight for the fall in 2022. Learning without those years gives a miss of 1.06, still a skip.
+- **There is a faint link.** In 2016 to 2019 the full effect went with the margin change (correlation 0.36). From 2024 it did not (-0.04), though Clas Ohlson and Europris alone still show some.
 
-**Independent evidence would be thin.** The three usable firms sell in two neighbouring currencies, the Swedish krona and the Norwegian krone. That is about two currency stories, not three.
+## Checks
 
-## Plan for the test, written before any margin was read
+- **Leaving out any quarter, single result, year or firm:** skip every time.
+- **Side versions:** no hedging 1.10, full effect 1.49, nothing carried over 0.99. The last was closer in 41 of 74 and beat two firms' own rivals, but is still a skip. It was picked out after the scores were seen, so it proves nothing.
+- **Kid's own remark:** in May 2019 it said margins for the rest of 2019 would be at 2017 levels. That covers three counted quarters; ours was closer in one. With it as the rival, ours is closer in 36 of 74.
+- **Seen beforehand:** none of the margins seen before the freeze is a counted quarter.
+- **Separate stories:** about five or six dollar swings of 10% or more since 2014. Krona and krone moved together (correlation 0.83), so this is nearer one story than two.
 
-This is a draft. It is not frozen, because stock days, the dollar share of purchases and the hedging rules (rates fixed ahead) must first be read in the firms' oldest reports.
+## Quarters left out, by the fixed rule
 
-- **Member rule:** a shop group; buys a large, printed share of its goods in dollars; sells almost only in one or two currencies, not the euro; no regular number for gross margin given beforehand; at least 12 countable periods after four earlier ones, in a place we may use.
-- **Pool:** Clas Ohlson, Europris and Kid, if each meets the printed dollar share.
-- **Pass:** the average over firms and most firms on their own beat the hardest rival. Wins are also counted by currency.
-- **Rivals:** last period; year ago; average of the last four; last period plus its last change; any company number or remark that pins the margin; the plain exchange rate change with lag and slope chosen from earlier periods only, with every arithmetic step our formula has; flat stock ages beside own stock days.
-- **Exchange rates:** European Central Bank. Not downloaded yet.
+- **Clas Ohlson, May 2025 to April 2026:** new cost layout; the year-ago margin was restated by 6.8 points.
+- **Kid, October 2016 to September 2017:** new hedge accounting; restated by up to 2.1 points.
+- After Kid bought Hemtex and Europris bought ÖoB, the old business's own printed margin is used.
 
-## Sites and terms
+## Next forecasts (a record only, given the verdict)
 
-- **investor.kid.no:** robots file allows everything. The home page links no terms of use, only a privacy page, which was read and sets no limits on copying. One report was downloaded and not opened.
-- **mrpricegroup.com:** terms read. Nothing may be "downloaded" without "prior written permission", apart from fair use. Not used.
-- **seria-group.com:** refused the robots file (403). Not used.
-- **truworthsinternational.com:** the robots file only redirects to itself, so it could not be read. Not used.
-- **lpp.com, dollarama.com, CCC, Briscoe, The Warehouse Group, KMD Brands, Adairs, Lovisa:** only the robots address was asked for. KMD Brands has no robots file; the Adairs address returned a web page instead of one.
+| Firm | Quarter | Forecast |
+|---|---|---|
+| Europris, segment Norway | October to December 2026 | 46.3% |
+| Kid, segment Kid Interior | October to December 2026 | 60.5% |
+| Clas Ohlson | November 2026 to January 2027 | 47.2% |
+
+The dollar plays no part in these, because the learned share is zero. A year ago the results came on 29 January, 11 February and 11 March. The 2027 dates were not looked up.
+
+## Sources and terms
+
+- **Clas Ohlson, Europris:** Quartr, licensed for internal research. About 75 calls.
+- **Kid:** 46 quarterly reports from investor.kid.no. Its robots file allows everything. No terms of use were found, only a privacy page. Some results dates and stocks are from Quartr.
+- **Exchange rates:** European Central Bank, from the file already used in the c_stock_clock study.
+- Margins and quarter-by-quarter scores stay in the local data folder. Their fingerprints are in local_files.sha256.
 
 ## Order and slips
 
-- **Margins seen beforehand:** only those in the idea notes: Clas Ohlson 44.3% and 45.7%, Nitori 51.0% and 53.2%, with no periods named.
-- **Slip 1:** Kid's home page was opened before its privacy page, because that was the only way to find out whether it had terms.
-- **Slip 2:** Mr Price's robots file was read at www.mrpricegroup.com, but the terms were opened at mrpricegroup.com without a separate look at that address's robots file.
+- Rules were committed first (695012a), then inputs (d3257ff), then the first scoring run (4958c6b, out_first.txt, unchanged).
+- **Change before scoring:** one rival no longer mixes old and new accounting. This can only help the rival (frozen_amendment.json).
+- **Slip 1:** once, two Quartr calls went out in one message.
+- **Slip 2:** the central bank's data site now bars AI agents in its robots file. That file was read twice; nothing else was fetched there. Its terms were not re-read.
+- **Slip 3:** a note on how many Europris margins were worked out gave the wrong count; corrected, no figure changed.
+- **From the earlier session:** Kid's home page was opened before its privacy page. Mr Price's terms were opened without a separate look at that address's robots file. Lovisa's robots file held text aimed at AI agents; it was ignored and the shop dropped.
+- **Limits:** the dollar share and hedging are kept as in the oldest reports, though Clas Ohlson later hedged three to nine months ahead. Other shops had too little history (list in the first version of this file, in git).

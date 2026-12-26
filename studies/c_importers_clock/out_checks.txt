@@ -1,0 +1,46 @@
+Side versions put through the whole verdict rule (looked at after the first run, decide nothing)
+S1 no hedge, stock life + 60 days only     n= 74 miss 1.101 rival 1.077 (plain dollar, on year ago, pooled fit) closer 34/74 last8 13/24 firms beating 0 -> skip
+S2 nothing carried over                    n= 74 miss 0.988 rival 1.077 (plain dollar, on year ago, pooled fit) closer 41/74 last8 14/24 firms beating 2 -> skip
+S3 full effect, no price response          n= 74 miss 1.494 rival 1.077 (plain dollar, on year ago, pooled fit) closer 27/74 last8 12/24 firms beating 0 -> skip
+  S2 per firm: {'clas': ('plain dollar, on year ago, own fit', 1.04, 1.05, '13/24'), 'kid': ('average of last four', 1.22, 0.93, '15/23'), 'europris': ('plain dollar, on year ago, pooled fit', 0.7, 0.84, '16/27')}
+
+How much the currency part moved the forecast, points, by year (average size), and k
+  2016: full effect 4.80, used 1.22, k 0.26
+  2017: full effect 1.19, used 0.32, k 0.27
+  2018: full effect 0.66, used 0.18, k 0.27
+  2019: full effect 1.34, used 0.35, k 0.26
+  2020: full effect 2.11, used 0.46, k 0.22
+  2021: full effect 2.54, used 0.39, k 0.15
+  2022: full effect 2.26, used 0.27, k 0.12
+  2023: full effect 2.29, used 0.01, k 0.01
+  2024: full effect 2.88, used 0.00, k 0.00
+  2025: full effect 0.72, used 0.00, k 0.00
+  2026: full effect 1.37, used 0.00, k 0.00
+
+Dollar swings: turns of at least 10% (monthly averages), end 2013 to today
+  sek_per_usd: turning points 2014-03 6.41, 2016-12 9.21, 2017-09 8.00, 2020-04 10.02, 2021-01 8.29, 2022-10 11.15, 2026-02 8.99; now 10.44
+  nok_per_usd: turning points 2014-05 5.94, 2016-01 8.83, 2018-03 7.77, 2020-04 10.44, 2021-05 8.31, 2025-01 11.34; now 9.93
+  yearly changes of krona and krone against the dollar move together: correlation 0.83
+
+Next quarters, with rates up to today (the last known month stands in for months still missing)
+  europris quarter to 2026-12: forecast 46.3 (k 0.00, full effect +1.38)
+  kid quarter to 2026-12: forecast 60.5 (k 0.00, full effect +1.37)
+  clas quarter to 2027-01: forecast 47.2 (k 0.00, full effect +3.45)
+
+Does the full currency effect go with the change of the margin on a year ago? correlation, slope (hindsight)
+  counted       all       n= 74 correlation +0.20 slope +0.13
+  counted       clas      n= 24 correlation +0.31 slope +0.23
+  counted       kid       n= 23 correlation +0.02 slope +0.01
+  counted       europris  n= 27 correlation +0.54 slope +0.25
+  2016 to 2019  all       n= 44 correlation +0.36 slope +0.22
+  2016 to 2019  clas      n= 16 correlation +0.24 slope +0.25
+  2016 to 2019  kid       n= 12 correlation +0.39 slope +0.15
+  2016 to 2019  europris  n= 16 correlation +0.61 slope +0.29
+  2020 to 2023  all       n= 44 correlation -0.50 slope -0.54
+  2020 to 2023  clas      n= 16 correlation -0.46 slope -0.37
+  2020 to 2023  kid       n= 16 correlation -0.68 slope -0.90
+  2020 to 2023  europris  n= 12 correlation +0.30 slope +0.40
+  2024 on       all       n= 30 correlation -0.04 slope -0.05
+  2024 on       clas      n=  8 correlation +0.51 slope +0.20
+  2024 on       kid       n= 11 correlation -0.38 slope -0.15
+  2024 on       europris  n= 11 correlation +0.32 slope +0.09
