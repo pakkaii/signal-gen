@@ -1,6 +1,7 @@
 """score.py [folder]: scores the frozen rules once. Inputs (from this folder, or a test folder):
-revenue.csv (month, value_myen, notice_date), cinemas.csv (month, value_myen, notice_date),
-data/weeks.csv (page, posted, week_end, rank, title, dist, we, tot), data/titles.csv (title, toho 1/0)."""
+data/revenue.csv (month, value_myen, notice_date), data/cinemas.csv (the same),
+data/weeks.csv (page, posted, week_end, rank, title, dist, we, tot), data/titles.csv (title, toho 1/0).
+Misses month by month go to data/by_month.txt only (kept local), never to the screen."""
 import csv, datetime as dt, math, pathlib, statistics as st, sys
 import numpy as np
 from scipy.optimize import nnls
@@ -8,9 +9,9 @@ sys.stdout.reconfigure(encoding="utf-8")
 H = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent)
 rd = lambda n: list(csv.DictReader(open(H / n, encoding="utf-8")))
 D = dt.date.fromisoformat; DAY = dt.timedelta(1)
-R = {r["month"]: float(r["value_myen"]) for r in rd("revenue.csv")}
-NOT = {r["month"]: D(r["notice_date"]) for r in rd("revenue.csv")}
-CIN = {r["month"]: (float(r["value_myen"]), D(r["notice_date"])) for r in rd("cinemas.csv")}
+R = {r["month"]: float(r["value_myen"]) for r in rd("data/revenue.csv")}
+NOT = {r["month"]: D(r["notice_date"]) for r in rd("data/revenue.csv")}
+CIN = {r["month"]: (float(r["value_myen"]), D(r["notice_date"])) for r in rd("data/cinemas.csv")}
 TOHO = {r["title"]: r["toho"] == "1" for r in rd("data/titles.csv")}
 def mm(m, k):                                   # month k months later
     y, a = divmod(int(m[:4]) * 12 + int(m[5:]) - 1 + k, 12); return f"{y}-{a + 1:02d}"
@@ -18,7 +19,7 @@ def days(m):
     a = D(m + "-01"); b = D(mm(m, 1) + "-01"); return [a + DAY * i for i in range((b - a).days)]
 P = {}                                          # Sunday -> page
 for r in rd("data/weeks.csv"):
-    p = D(r["posted"]); sun = p - DAY * (p.isoweekday() % 7 or 7)        # last Sunday strictly before the posting day
+    p = D(r["posted"]); sun = D(r["week_end"])
     q = P.setdefault(sun, {"posted": p, "page": r["page"], "f": {}})
     if q["page"] == r["page"]: q["f"][int(r["rank"])] = (r["title"], float(r["we"]) / 1e6 if r["we"] else None)
 SUN = sorted(P)
@@ -132,13 +133,13 @@ if __name__ == "__main__":
     yen = lambda n, ms: mean([abs(F[m][n] - R[m]) for m in ms])
     win = lambda n, r, ms: sum(abs(F[m][n] - R[m]) < abs(F[m][r] - R[m]) for m in ms)
     names = list(F[CNT[0]]); A = [n for n in names if n[0] == "A"]; B = [n for n in names if n[0] == "B"]
-    if "--table" in sys.argv or len(sys.argv) == 1:
-        print("month    forecast date   used to   notice     lead   miss% (signed)   hardest rival's miss%")
+    bm = open(H / "data" / "by_month.txt", "w", encoding="utf-8")
+    print("month    forecast date   used to   notice     lead   miss% (signed)   hardest rival's miss%", file=bm)
     hA, hB = (min(X, key=lambda n: miss(n, CNT)) for X in (A, B))
     for m in CNT:
         c = NOT[m] - DAY * 5; u = max(P[s]["posted"] for s in SUN if P[s]["posted"] <= c)
-        print(f"{m}  {c}  {u}  {NOT[m]}  {(NOT[m]-u).days:3d}  {100*(F[m]['MAIN']/R[m]-1):+7.1f}  {100*(F[m][hA]/R[m]-1):+7.1f}")
-    E1, E2, L8 = [m for m in CNT if m < "2020"], [m for m in CNT if m > "2020"], CNT[-8:]
+        print(f"{m}  {c}  {u}  {NOT[m]}  {(NOT[m]-u).days:3d}  {100*(F[m]['MAIN']/R[m]-1):+7.1f}  {100*(F[m][hA]/R[m]-1):+7.1f}", file=bm)
+    bm.close(); E1, E2, L8 = [m for m in CNT if m < "2020"], [m for m in CNT if m > "2020"], CNT[-8:]
     print(f"\ncounted {len(CNT)}; 2016-19 {len(E1)}; 2024-26 {len(E2)}; last 8 {L8[0]} to {L8[-1]}")
     print("forecast  miss% counted / 2016-19 / 2024-26 / last 8   million yen   main formula's wins, same order")
     for n in names:

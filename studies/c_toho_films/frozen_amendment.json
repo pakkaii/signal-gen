@@ -1,0 +1,11 @@
+{
+ "26 December 2026, before the first score, no monthly amount seen": [
+  "score.py reads revenue.csv and cinemas.csv from data/ and writes the misses month by month to data/by_month.txt. Toho's and Kogyo Tsushinsha's terms allow personal use only, so tables stay on this computer and only their fingerprints are published. No formula, rival or rule changed.",
+  "parse_weeks.py: 'N days' counts as a weekend only up to four days (a film's total over 111 days had been read as a weekend). titles.py also reads the film lists of the 2020 to 2025 notices.",
+  "Four Evangelion reruns of 2025-26 are marked 'not Toho' by hand: Khara alone is named for them; Toho's notices list the 2021 releases.",
+  "The week of a page is the Sunday its own printed dates name; two holiday pages (after Golden Week 2019 and New Year 2020) were posted more than a week late. The posting date still decides whether a page may be used.",
+  "The page reader drops a printed weekend amount that is more than five times that of a better-placed film or more than the film's own total (two misprints on the site, one of them for a Toho film, 19 February 2024).",
+  "Two films share one title (Let Me Eat Your Pancreas, 2017 Toho, 2018 Aniplex) and were told apart by year. One film with a one-character title (Kubi) was marked by hand as Toho's.",
+  "Films of Toho's video division (now TOHO NEXT) count only where Toho's own monthly notice lists them (three titles in 2025)."
+ ]
+}
