@@ -1,0 +1,105 @@
+1. Loans: 63 files read again, 361 counts; different from va_counts.csv: []
+   smaller NVR name (NVR Mortgage Finance) by file, to 2017: {'2015Q4': 0, '2016Q1': 0, '2016Q2': 0, '2016Q3': 0, '2016Q4': 0, '2017Q1': 23, '2017Q2': 19, '2017Q3': 38, '2017Q4': 29}
+   year to September 2017: the department's own year file less the four quarter files: {'NVR': 24, 'MHO': 0, 'PHM': 0, 'DHI': 0}
+2. D.R. Horton: closings (in a sentence) and backlog found in each saved release, except: []
+
+3. The score, rebuilt
+   counted                                         n 57 ours 5.05% | national in the formula 4.35% won 24 last8 17/42 | start 4.75% won 27 | by date 4.64% v 3.97% won 5/16, last8 2 SKIP
+   counted, against the starting point             n 57 ours 5.05% | start                   4.75% won 27 last8 22/42 | start 4.75% won 27 | by date 4.64% v 4.24% won 5/16, last8 3 SKIP
+   with guidance                                   n 34 ours 4.06% | guidance top            3.19% won 14 last8 13/27 | start 3.74% won 18 | by date 3.95% v 2.89% won 5/15, last8 4 SKIP
+   without guidance                                n 23 ours 6.53% | national in the formula 5.49% won  8 last8 5/15 | start 6.26% won  9 | by date 5.94% v 4.94% won 6/16, last8 3 SKIP
+   left out (late files)                           n 31 ours 6.02% | start, yearly forecast spread 5.40% won 15 last8 15/31 | start 6.39% won 17 | by date 5.31% v 4.49% won 3/8, last8 3 SKIP
+   counted and left out                            n 88 ours 5.39% | start, yearly forecast spread 4.98% won 42 last8 23/46 | start 5.33% won 44 | by date 4.98% v 4.40% won 8/23, last8 4 SKIP
+      national in the formula              4.35%
+      (control) year ago in the formula    4.39%
+      start                                4.75%
+      start, yearly forecast spread        4.75%
+      backlog and growth                   6.08%
+      growth                               6.15%
+      year ago                             7.52%
+      backlog, last share                  7.82%
+      half and half                        8.32%
+      national growth                      8.47%
+      backlog, year-ago share              11.61%
+      last quarter                         13.27%
+   forecasts more than 1 home from forecasts.csv: [] | counted flags differ: 0
+   national figure at least 5 days before results: True
+
+4. One change at a time (all chosen after the score)
+   no shrinkage: loans alone                       n 57 ours 18.27% | start                   4.75% won 12 last8 8/42 | start 4.75% won 12 | by date 14.91% v 4.24% won 1/16, last8 0 SKIP
+   fixed weight 0.05                               n 57 ours 4.51% | national in the formula 4.58% won 32 last8 22/42 | start 4.75% won 33 | by date 4.03% v 4.12% won 10/16, last8 5 SKIP
+   fixed weight 0.1                                n 57 ours 4.49% | national in the formula 4.42% won 29 last8 19/42 | start 4.75% won 32 | by date 3.95% v 4.00% won 9/16, last8 4 SKIP
+   fixed weight 0.15                               n 57 ours 4.72% | national in the formula 4.30% won 29 last8 19/42 | start 4.75% won 28 | by date 4.05% v 3.92% won 7/16, last8 2 SKIP
+   fixed weight 0.3                                n 57 ours 6.15% | national in the formula 4.28% won 21 last8 13/42 | start 4.75% won 21 | by date 5.18% v 3.92% won 5/16, last8 1 SKIP
+   fixed weight 0.5                                n 57 ours 9.03% | start                   4.75% won 18 last8 13/42 | start 4.75% won 18 | by date 7.59% v 4.24% won 3/16, last8 0 SKIP
+   shift of the loan month 0 (two months 0.1)      n 57 ours 4.99% | national in the formula 4.33% won 23 last8 15/42 | start 4.75% won 26 | by date 4.41% v 3.99% won 7/16, last8 3 SKIP
+   shift of the loan month 0.1 (two months 0.2)    n 57 ours 5.03% | national in the formula 4.34% won 22 last8 15/42 | start 4.75% won 25 | by date 4.52% v 3.98% won 6/16, last8 2 SKIP
+   shift of the loan month 0.3 (two months 0.4)    n 57 ours 5.11% | national in the formula 4.36% won 23 last8 18/42 | start 4.75% won 22 | by date 4.77% v 3.96% won 6/16, last8 3 SKIP
+   shift of the loan month 0.4 (two months 0.5)    n 57 ours 5.19% | national in the formula 4.39% won 23 last8 18/42 | start 4.75% won 21 | by date 4.90% v 3.97% won 6/16, last8 3 SKIP
+   base: same quarter a year ago                   n 57 ours 4.38% | national in the formula 4.39% won 27 last8 22/42 | start 4.75% won 33 | by date 4.11% v 3.97% won 5/16, last8 4 SKIP
+   drift allowance 0                               n 57 ours 6.22% | national in the formula 4.73% won 22 last8 15/42 | start 4.75% won 22 | by date 5.89% v 4.31% won 5/16, last8 2 SKIP
+   drift allowance 0.1                             n 57 ours 4.42% | national in the formula 4.35% won 30 last8 21/42 | start 4.75% won 30 | by date 3.88% v 3.93% won 9/16, last8 4 SKIP
+   spread of the start 0.02 and 0.05               n 57 ours 4.52% | national in the formula 4.41% won 30 last8 21/42 | start 4.75% won 29 | by date 3.97% v 3.98% won 10/16, last8 4 SKIP
+   spread of the start 0.05 and 0.1                n 57 ours 6.76% | national in the formula 4.52% won 20 last8 13/42 | start 4.75% won 21 | by date 6.29% v 4.20% won 4/16, last8 2 SKIP
+   without NVR                                     n 41 ours 4.80% | national in the formula 4.51% won 20 last8 16/34 | start 4.89% won 22 | by date 4.32% v 4.17% won 8/15, last8 4 SKIP
+   without MHO                                     n 50 ours 4.59% | national in the formula 3.70% won 20 last8 13/35 | start 3.95% won 23 | by date 4.40% v 3.58% won 5/16, last8 2 SKIP
+   without CCS                                     n 50 ours 4.72% | national in the formula 4.11% won 22 last8 15/35 | start 4.49% won 23 | by date 4.44% v 3.83% won 5/16, last8 2 SKIP
+   without PHM                                     n 50 ours 5.41% | national in the formula 4.72% won 22 last8 15/35 | start 5.07% won 22 | by date 4.91% v 4.24% won 5/16, last8 2 SKIP
+   without DHI                                     n 42 ours 5.53% | national in the formula 4.65% won 16 last8 13/34 | start 5.35% won 22 | by date 5.04% v 4.14% won 6/16, last8 3 SKIP
+   without TMHC                                    n 52 ours 5.30% | national in the formula 4.49% won 20 last8 13/37 | start 4.89% won 23 | by date 4.83% v 4.10% won 5/16, last8 2 SKIP
+   without 2017Q2                                  n 55 ours 5.16% | national in the formula 4.43% won 23 last8 17/42 | start 4.85% won 26 | by date 4.80% v 4.11% won 5/15, last8 2 SKIP
+   without 2017Q3                                  n 55 ours 5.08% | national in the formula 4.48% won 24 last8 17/42 | start 4.83% won 26 | by date 4.65% v 4.19% won 5/15, last8 2 SKIP
+   without 2017Q4                                  n 55 ours 5.02% | national in the formula 4.38% won 23 last8 17/42 | start 4.76% won 27 | by date 4.54% v 4.00% won 5/15, last8 2 SKIP
+   without 2018Q3                                  n 56 ours 5.10% | national in the formula 4.41% won 24 last8 17/42 | start 4.80% won 27 | by date 4.78% v 4.19% won 5/15, last8 2 SKIP
+   without 2018Q4                                  n 55 ours 5.14% | national in the formula 4.33% won 22 last8 17/42 | start 4.89% won 27 | by date 4.76% v 3.92% won 4/15, last8 2 SKIP
+   without 2019Q1                                  n 55 ours 5.05% | national in the formula 4.22% won 22 last8 17/42 | start 4.71% won 26 | by date 4.60% v 3.72% won 4/15, last8 2 SKIP
+   without 2019Q2                                  n 55 ours 5.07% | national in the formula 4.32% won 23 last8 17/42 | start 4.76% won 26 | by date 4.63% v 3.89% won 4/15, last8 2 SKIP
+   without 2019Q3                                  n 55 ours 5.09% | national in the formula 4.41% won 24 last8 17/42 | start 4.74% won 26 | by date 4.67% v 4.07% won 5/15, last8 2 SKIP
+   without 2019Q4                                  n 55 ours 5.10% | national in the formula 4.37% won 23 last8 16/42 | start 4.80% won 26 | by date 4.68% v 3.99% won 5/15, last8 2 SKIP
+   without 2025Q1                                  n 51 ours 4.90% | national in the formula 4.32% won 21 last8 14/38 | start 4.72% won 24 | by date 4.52% v 3.93% won 5/15, last8 2 SKIP
+   without 2025Q2                                  n 51 ours 5.08% | national in the formula 4.15% won 20 last8 13/38 | start 4.65% won 23 | by date 4.62% v 3.84% won 4/15, last8 1 SKIP
+   without 2025Q3                                  n 51 ours 5.20% | national in the formula 4.55% won 22 last8 15/38 | start 4.85% won 23 | by date 4.69% v 4.06% won 5/15, last8 2 SKIP
+   without 2025Q4                                  n 51 ours 4.84% | national in the formula 4.41% won 24 last8 17/38 | start 4.64% won 25 | by date 4.49% v 3.98% won 5/15, last8 2 SKIP
+   without 2026Q1                                  n 51 ours 4.97% | national in the formula 4.00% won 22 last8 15/38 | start 4.44% won 23 | by date 4.56% v 3.75% won 4/15, last8 1 SKIP
+   without 2026Q2                                  n 52 ours 5.12% | national in the formula 4.38% won 21 last8 14/39 | start 4.81% won 24 | by date 4.66% v 3.97% won 5/15, last8 2 SKIP
+   without 2026Q3                                  n 52 ours 4.96% | national in the formula 4.39% won 22 last8 15/39 | start 4.76% won 26 | by date 4.55% v 3.98% won 5/15, last8 2 SKIP
+   D.R. Horton only                                n 15 ours 3.71% | guidance top            2.41% won  5 last8 4/8 | start 3.09% won  5 | by date 3.71% v 2.41% won 5/15, last8 4 SKIP
+   without NVR and M/I                             n 34 ours 4.06% | guidance top            3.19% won 14 last8 13/27 | start 3.74% won 18 | by date 3.95% v 2.89% won 5/15, last8 4 SKIP
+   three full months only                          n 41 ours 5.23% | national in the formula 4.41% won 16 last8 10/30 | start 4.87% won 17 | by date 4.39% v 4.01% won 5/14, last8 3 SKIP
+
+5. If every file had been on time (all three months, every quarter)
+   all quarters, three months                      n 88 ours 5.30% | start, yearly forecast spread 4.98% won 41 last8 22/46 | start 5.33% won 43 | by date 4.91% v 4.40% won 8/23, last8 4 SKIP
+   2024 to 2026 only                               n 64 ours 5.70% | national in the formula 5.56% won 31 last8 19/46 | start 6.08% won 34 | by date 5.65% v 5.51% won 6/11, last8 4 SKIP
+   2024 only                                       n 24 ours 6.45% | start, yearly forecast spread 6.17% won 12 last8 12/24 | start 7.45% won 14 | by date 6.45% v 6.17% won 2/4, last8 2 SKIP
+
+5b. Two changes at once: the best of a small table (information; picked after the score)
+   base year, drift 0.1, spreads 0.03 0.07         n 57 ours 4.36% | national in the formula 4.41% won 30 last8 24/42 | start 4.75% won 34 | by date 3.96% v 3.97% won 6/16, last8 4 SKIP
+   base four, drift 0.15, spreads 0.03 0.07        n 57 ours 4.37% | national in the formula 4.47% won 33 last8 23/42 | start 4.75% won 33 | by date 3.84% v 4.00% won 10/16, last8 4 SKIP
+   base year, drift 0.05, spreads 0.03 0.07        n 57 ours 4.38% | national in the formula 4.39% won 27 last8 22/42 | start 4.75% won 33 | by date 4.11% v 3.97% won 5/16, last8 4 SKIP
+   base year, drift 0.05, spreads 0.02 0.05        n 57 ours 4.40% | national in the formula 4.48% won 31 last8 25/42 | start 4.75% won 34 | by date 3.97% v 4.02% won 6/16, last8 4 SKIP
+
+6. NVR's smaller name is not in the five oldest files (top 300 lenders only)
+   before 2020 the main NVR name only              n 57 ours 5.37% | national in the formula 4.40% won 22 last8 17/42 | start 4.75% won 27 | by date 5.14% v 4.05% won 3/16, last8 2 SKIP
+   24 loans a quarter added to those files         n 57 ours 5.02% | national in the formula 4.35% won 24 last8 17/42 | start 4.75% won 27 | by date 4.58% v 3.97% won 6/16, last8 2 SKIP
+
+7. What the hardest rival owes to the national count
+   against year ago in the same formula, no count  n 57 ours 5.05% | (control) year ago in the formula 4.39% won 25 last8 16/42 | start 4.75% won 27 | by date 4.64% v 4.36% won 7/16, last8 2 SKIP
+   census.csv against the saved releases, sums that differ: []
+   yearly growth, first prints on both sides (tester) / year-ago last month as reprinted in the new release:
+      2017Q2:+9.8%/+9.4% 2017Q3:+1.0%/+0.8% 2017Q4:+2.0%/+2.5% 2018Q3:+13.6%/+10.9% 2018Q4:-2.8%/-3.6% 2019Q1:-0.8%/+0.4% 2019Q2:+9.0%/+11.1% 2019Q3:+9.1%/+7.9% 2019Q4:+11.9%/+12.4% 2025Q1:-2.5%/-2.5% 2025Q2:-9.6%/-10.3% 2025Q3:+2.1%/+1.5% 2025Q4:+3.1%/+3.1% 2026Q1:+2.5%/-3.1% 2026Q2:-8.2%/-11.5% 2026Q3:-17.8%/-17.0%
+   rival with the reprinted year-ago month         n 57 ours 5.05% | national in the formula 4.39% won 24 last8 17/42 | start 4.75% won 27 | by date 4.64% v 4.01% won 6/16, last8 3 SKIP
+
+8. Paired test on dates (one number per date: our miss less the rival's)
+   against national in the formula: mean +0.66%, t 1.4 on 16 dates
+   against start: mean +0.40%, t 1.5 on 16 dates
+
+9. D.R. Horton cut its July to September 2017 forecast in mid-September (call of 9 November 2017: about 85% of backlog); the test used 88% to 90%
+   D.R. Horton 2017Q3: homes 13165, start 12887, ours 12993
+   counted, newest forecast used                   n 57 ours 5.03% | national in the formula 4.39% won 25 last8 17/42 | start 4.75% won 27 | by date 4.60% v 4.04% won 5/16, last8 2 SKIP
+   with guidance, newest forecast used             n 34 ours 4.02% | guidance top            3.15% won 14 last8 13/27 | start 3.72% won 18 | by date 3.88% v 2.79% won 5/15, last8 4 SKIP
+   D.R. Horton only, newest forecast used          n 15 ours 3.64% | guidance top            2.31% won  5 last8 4/8 | start 3.06% won  5 | by date 3.64% v 2.31% won 5/15, last8 4 SKIP
+   2017 to 2019, newest forecast used              n 17 ours 4.03% | backlog and growth      3.48% won  8 last8 7/15 | start 3.55% won  6 | by date 3.94% v 3.39% won 2/9, last8 1 SKIP
+   counted and left out, newest forecast used      n 88 ours 5.38% | start, yearly forecast spread 4.98% won 42 last8 23/46 | start 5.33% won 44 | by date 4.96% v 4.39% won 8/23, last8 4 SKIP
+
+10. Other claims in results.md, counted quarters
+   loans grew faster than homes 38 of 57; correlation 0.25; right side of the start 35; average weight 0.23; two months used 16; homes above the guidance middle 25

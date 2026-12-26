@@ -54,6 +54,8 @@ Taylor Morrison is the only small lead. It rests on five quarters and a loan wei
 | Last quarter times the change in loans | 18.07% | 9 of 57 |
 | Loans alone (information only) | 15.43% | 11 of 57 |
 
+*Corrected by the review:* the first, third and last rows count all three months of loans even in the 16 builder-quarters where the third month was posted too late. This flatters them. With only the files in print, "loans alone" misses by 18.27%.
+
 ## Why it fails
 
 - **The veterans' share does not hold still.** Loans grew faster than homes in 39 of the 57. At M/I Homes, loans per 100 homes went from 6.3 in 2024 to 8.4 in 2025. At PulteGroup they went from 6.1 in 2023 to 8.2 in 2026. A change in who buys looks just like a change in homes closed.
@@ -61,6 +63,7 @@ Taylor Morrison is the only small lead. It rests on five quarters and a loan wei
 - **The counts are small and uneven.** Pulte's arm has about 500 loans a quarter, M/I's under 200. Chance alone moves such counts by 4% to 8%.
 - **The builders already know more.** Their own forecasts miss by 3.7% at the middle. They were too low in 25 of 34 quarters, so the top end is better still.
 - **There is a faint hint.** The loans pointed to the right side of the starting point in 35 of 57. Moving only 5% or 10% of the way would have cut the miss from 4.75% to about 4.5%. That was found after the score, and still loses to the national count, so it proves nothing.
+- *Corrected by the review:* **the hardest rival does not win because of the national count.** With last year's quarter in its place, and no count at all, the same formula misses by 4.39%, almost the same as 4.35%. The gain comes from leaning towards last year's quarter.
 
 ## What one odd quarter does
 
@@ -104,6 +107,8 @@ The date is the "last modified" date the government server gives for each file. 
 
 ## Limits
 
+- *Corrected by the review:* **NVR's second lending name is missing from the five oldest files** (October 2015 to December 2016). They list only the 300 largest lenders. The department's file for the year to September 2017 shows 24 more NVR loans than the four quarter files. Adding 24 to each old file changes our miss from 5.05% to 5.02%.
+- *Corrected by the review:* **one D.R. Horton forecast was not the newest.** In mid-September 2017 it cut its July to September forecast to about 85% of backlog, as its call of 9 November 2017 says. The test used the July forecast, 88% to 90%. With the newer one our miss is 5.03%, the hardest rival's 4.39%, and ours is closer in 25 of 57. Other changes between results days were not searched for.
 - Only NVR and D.R. Horton could be tested before 2020. For the others, no permitted source had quarterly reports that old, or the lending arm was too new.
 - The 16 dates are fewer than they look: seven of them (2025 and 2026) hold 40 of the 57 builder-quarters.
 - **Century, January to March 2025:** the company only said deliveries would be "similar to" a year earlier (2,358). This was taken as its forecast, before scoring.
@@ -122,7 +127,7 @@ The date is the "last modified" date the government server gives for each file. 
 
 ## Order and slips
 
-- Rules and scorer first (b4d6655), then inputs (2621cb6), then the first score (f3f9319, out_first.txt). Nothing was changed after it. The later checks are in checks.py and checks_out.txt.
+- Rules and scorer first (b4d6655), then inputs (2621cb6), then the first score (f3f9319, out_first.txt). Nothing was changed after it. *Corrected by the review:* the inputs and the score were committed one second apart, so git alone does not show that the inputs were settled first. Quartr calls are not in the requests log. The later checks are in checks.py and checks_out.txt.
 - **Slip 1:** Quartr calls should go out one at a time. Twice they went out together: three list requests once, and two call transcripts once. Quartr refused nothing.
 - **Slip 2:** the saved D.R. Horton releases came from www.sec.gov, before that site was barred to us. They were reused and nothing new was fetched there.
 - **Slip 3:** two rows of old NVR figures (2013) were seen before the rules were fixed. They are not in the test.
