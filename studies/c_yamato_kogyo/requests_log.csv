@@ -1,0 +1,24 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T06:31:35+00:00,www.yamatokogyo.co.jp,GET,/robots.txt,200,122,,data/robots_yamato.txt
+2026-12-26T06:31:46+00:00,www.yamatokogyo.co.jp,GET,/wp-sitemap.xml,200,566,,data/sitemap.xml
+2026-12-26T06:31:56+00:00,www.yamatokogyo.co.jp,GET,/wp-sitemap-posts-page-1.xml,200,1962,,data/sitemap_pages.xml
+2026-12-26T06:32:07+00:00,www.yamatokogyo.co.jp,GET,/,200,81053,,data/home.html
+2026-12-26T06:32:17+00:00,www.yamatokogyo.co.jp,GET,/terms/,200,38870,,data/terms.html
+2026-12-26T06:32:34+00:00,www.yamatokogyo.co.jp,GET,/ir/library/summary.php,200,33619,,data/lib_summary.html
+2026-12-26T06:32:45+00:00,www.yamatokogyo.co.jp,GET,/ir/library/report.php,200,33861,,data/lib_report.html
+2026-12-26T06:32:55+00:00,www.yamatokogyo.co.jp,GET,/ir/library/briefing.php,200,33543,,data/lib_briefing.html
+2026-12-26T06:33:06+00:00,www.yamatokogyo.co.jp,GET,/js/irjs/XJ_irlib_results.js,200,98168,"Fri, 29 Mar 2024 09:10:00 GMT",data/irlib_results.js
+2026-12-26T06:34:33+00:00,www.xj-storage.jp,GET,https://www.xj-storage.jp/robots.txt,200,26,"Thu, 19 Jul 2018 09:16:46 GMT",data/robots_xj.txt
+2026-12-26T06:34:46+00:00,www.yamatokogyo.co.jp,GET,/ir/,200,35233,,data/ir.html
+2026-12-26T06:34:56+00:00,www.yamatokogyo.co.jp,GET,/ir/highlight/,200,44605,,data/highlight.html
+2026-12-26T06:35:07+00:00,www.yamatokogyo.co.jp,GET,/en/,200,85712,,data/en.html
+2026-12-26T06:35:17+00:00,www.yamatokogyo.co.jp,GET,/wp-sitemap-posts-news-1.xml,200,14626,,data/news.xml
+2026-12-26T06:35:27+00:00,www.yamatokogyo.co.jp,GET,/ir/library/annual.php,200,34789,,data/annual.html
+2026-12-26T06:35:38+00:00,www.yamatokogyo.co.jp,GET,/ir/library/notice.php,200,33381,,data/notice.html
+2026-12-26T06:36:47+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/180824.pdf,200,2860263,"Fri, 20 May 2022 01:44:31 GMT",data/pdf/180824.pdf
+2026-12-26T06:36:58+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/y100tenpu1.pdf,200,511628,"Thu, 30 May 2019 15:00:00 GMT",data/pdf/y100tenpu1.pdf
+2026-12-26T06:37:09+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/2104301.pdf,200,361055,"Fri, 30 Apr 2021 05:02:00 GMT",data/pdf/2104301.pdf
+2026-12-26T06:37:19+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/2108021.pdf,200,425019,"Mon, 02 Aug 2021 04:07:16 GMT",data/pdf/2108021.pdf
+2026-12-26T06:37:31+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/220214a.pdf,200,1688827,"Fri, 20 May 2022 01:44:12 GMT",data/pdf/220214a.pdf
+2026-12-26T06:37:42+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/220818b.pdf,200,1761111,"Thu, 18 Aug 2022 06:07:19 GMT",data/pdf/220818b.pdf
+2026-12-26T06:38:43+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000073309/us-gaap/NetIncomeLossAttributableToNoncontrollingInterest.json,200,33678,,data/nucor.json

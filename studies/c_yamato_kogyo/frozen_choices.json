@@ -1,0 +1,57 @@
+{
+ "frozen_on": "2026-12-26, before any reported equity income was listed or put beside the signal",
+ "company": "Yamato Kogyo (Tokyo 5444). Year ends 31 March.",
+ "figure": "Equity in earnings of affiliates in one quarter, million yen: the printed total for the year so far, less the printed total one quarter earlier. First-printed values. A loss is a negative number.",
+ "what_was_read_first": {
+  "delay": "Report for the year to March 2021 (file 2104301.pdf), amounts masked by a script: the US, Bahrain and Saudi affiliates' January to December goes into Yamato's year to March. Notes for the year to March 2019 (y100tenpu1.pdf): the affiliates' own closing day is 31 December and those accounts are used as they are. So Yamato's April to June holds the affiliates' January to March, and so on.",
+  "who_is_in_the_line": "Year to March 2019: Nucor-Yamato Steel (49%), Arkansas Steel Associates, three companies in Bahrain and Saudi Arabia (SULB group). Added later: a Vietnamese mill (from the end of March 2020) and a Korean mill (from September 2020, until then a subsidiary). The Thai mill is a subsidiary and is not in the line.",
+  "tax": "Nucor-Yamato is a partnership, so both Nucor's line and Yamato's share are before the partners' own income tax."
+ },
+ "signal": {
+  "N": "Nucor's net income attributable to noncontrolling interests, US dollars, for the calendar quarter that ends three months before Yamato's quarter. First-filed values from data.sec.gov. October to December = first-filed year less first-filed nine months.",
+  "FX": "Average yen per dollar over the same calendar quarter, from the ECB's daily rates (yen per euro / dollars per euro). Yamato's own printed rate is not used: it comes out with the result itself."
+ },
+ "main_formula": {
+  "words": "Equity income = Nucor's partner line x yen per dollar + what the other affiliates usually bring.",
+  "exact": "E(t) = N(t) x FX(t) + median over the last four quarters in print of [E(j) - N(j) x FX(j)]",
+  "nothing_fitted": "The weight on Nucor's line is 1, because the partner's share in the partnership IS the line. No number is learned except the median.",
+  "why_the_median_of_four": "The remainder is the other affiliates less the California Steel partner (see below). Both are noisy, and the Middle East affiliates booked large single losses. The last quarter alone would carry such a loss forward as if it came every quarter. A median of four drops one bad quarter by itself, without anyone deciding which loss is special, and still follows recent levels.",
+  "california_steel": "From February 2022 Nucor's line also holds the 49% owner of California Steel. Treatment decided now: weight stays 1 and the remainder absorbs its usual size with a minus sign. Its movement from quarter to quarter is left in as an error and is not corrected. Side version S1 shows what a smaller weight does."
+ },
+ "side_versions_never_decide": {
+  "S1": "Weight 0.8 on Nucor's line from January to March 2022 on (both in the forecast and in the remainder), 1 before. 0.8 is a judgement of Nucor-Yamato's part of the line: about 2.4m tonnes of beams with a wide margin against about 2m tonnes at a mill that rolls bought slabs with a thin one. Not from a printed figure.",
+  "S2": "The remainder of the last quarter alone in place of the median of four.",
+  "S3": "Named single losses handled: a loss at an affiliate counts as named only if the company printed its amount in yen. It is taken out of the past quarters that feed the remainder, and it is added to the forecast only if the amount for that quarter was announced on or before the forecast date."
+ },
+ "forecast_date": "The later of (a) the day Nucor's 10-Q or 10-K was filed and (b) the day Yamato's previous quarter came out. Only figures in print by then are used. Nucor's own results release is about two weeks earlier; the filing day is used because it is what the data file proves.",
+ "rivals": {
+  "R1": "last quarter", "R2": "year ago", "R3": "year ago x latest growth (E(t-1)/E(t-5)); if either is zero or negative, year ago + latest change",
+  "R4": "year ago + latest change (E(t-1) - E(t-5))", "R5": "half year ago, half last quarter", "R6": "average of the last four", "R7": "median of the last four",
+  "R8": "last quarter moved by the yen alone", "R9": "our formula with no Nucor: median of the last four in dollars x this quarter's yen",
+  "R10": "last quarter x change of the steel price x change of the yen", "R11": "last quarter + k x change of the steel price in yen, k by least squares through zero on all earlier quarters in print (at least six, otherwise k = 0)",
+  "steel_price": "No free US steel price series is in the project. Stand-in: Statistics Canada table 18-10-0266, hot-rolled iron or steel products, turned into dollars, quarter average of the same calendar quarter as the signal (studies/c_stock_clock/prices.csv). Today's version, which can only help the rival.",
+  "G1": "company forecast: ordinary profit still to come less last quarter's operating profit",
+  "G2": "company forecast: ordinary profit still to come less last quarter's (ordinary profit - equity income), so other income is counted too",
+  "G3": "company forecast: ordinary profit still to come less operating profit still to come (both forecast) less last quarter's other income",
+  "company_forecast_rule": "April to June: half of the half-year forecast. July to September: half-year forecast less the first quarter. October to December: half of (year forecast less first half). January to March: year forecast less nine months. With no half-year forecast: a quarter of the year forecast, then a third of the year forecast less the first quarter. The newest forecast in print the day BEFORE Yamato reports is used, although our own forecast is made earlier. So the company's number gets the later date."
+ },
+ "hardest": "The one rival with the smallest average miss on the counted quarters. A rival (the company forecast, or one that needs older quarters) that exists in fewer quarters is compared on the quarters it has; if there are at least 12 and it beats every other rival there, it is the hardest and the verdict must hold against it on those quarters.",
+ "counted": "Yamato quarters that end on 31 March 2015 or later and outside 2020 to 2023, by the end of the quarter in which Yamato books the figure. So the last counted one before the gap is October to December 2019 (US July to September 2019) and the first after it is January to March 2024 (US October to December 2023). Shown as information: the cut by the US quarter.",
+ "left_out": "None beforehand. A quarter is left out only if its total, or the total one quarter earlier, cannot be read in a permitted document, or if a paper of the time shows a different delay from three months. Any such quarter is listed with the reason. No quarter is left out for its size or for a one-off loss.",
+ "missing_data": "The median takes whatever quarters are in print out of the last four, at least one. A quarter of the year to March 2015 whose own report cannot be found is taken from the year-ago column of the next year's report, and counts as in print only from that later day.",
+ "bar": "At least 12 counted quarters. Closer in 70% and in 5 of the last 8, and a smaller average miss = worth building. Average miss at least 10% smaller and closer in at least half = build with caution. Otherwise skip.",
+ "scores_shown": ["counted", "last 8 counted", "2015 to 2019 and 2024 on apart", "all including 2020 to 2023", "without US calendar 2018 (partly seen by a checker)", "without every seen quarter", "leaving out each quarter in turn", "right direction against last quarter", "steps still to come: median-of-four history with no Nucor (R9) shows what Nucor adds"],
+ "information_only": {
+  "ordinary_profit": "forecast = main forecast + last quarter's (ordinary profit - equity income); rivals: last quarter, year ago, company forecast still to come",
+  "line_without_named_losses": "main and rivals scored on equity income with named losses taken out, if the company names any in yen"
+ },
+ "seen_before_the_freeze": {
+  "by_an_earlier_checker": ["Nucor's line for the whole years 2017 and 2018", "Yamato's equity income for April to June 2018 and for the nine months to December 2018 (and the quarter April to June 2017 in the same table)", "nine months to December 2025: 34.5bn yen; losses of 25.9bn within the nine months to December 2024 and 4.9bn in April to June 2025; the last seven quarters run from -13.8bn to +17.1bn", "April to June 2026: about 20.6bn (another agent, second-hand)"],
+  "by_the_tester": ["the checker's notes above, as text", "a search summary with sales, operating profit and net profit of April to June 2021 (not a counted quarter, not the figure)", "from memory, unverified: Nucor's line was high in 2021 to 2023 and lower after"],
+  "none_lined_up": "Nobody had put more than calendar 2018 of the two lines side by side."
+ },
+ "sources": {
+  "yamato": "Company files on its own host (robots file allows them; terms read 26 December 2026: use is allowed as far as it does not infringe the company's rights, and a link to its site needs its approval, so documents are named by file name, not linked). From July 2023 also Quartr, under the owner's standing permission. The company's list of files sits on xj-storage.jp, whose robots file bars every robot: not used.",
+  "local_only": "Yamato's figures stay in the ignored data folder; fingerprints are committed."
+ }
+}
