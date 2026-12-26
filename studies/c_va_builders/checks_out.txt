@@ -1,0 +1,108 @@
+1. By date
+2017Q2 NVR,DHI                               n  2 ours 2.16% | main with national com 2.01% won 1 | best available 1.99% won 1
+2017Q3 NVR,DHI                               n  2 ours 4.44% | main with national com 0.68% won 0 | best available 2.69% won 1
+2017Q4 NVR,DHI                               n  2 ours 6.08% | main with national com 3.52% won 1 | best available 4.60% won 0
+2018Q3 NVR                                   n  1 ours 2.50% | main with national com 0.78% won 0 | best available 1.91% won 0
+2018Q4 NVR,DHI                               n  2 ours 2.81% | main with national com 4.84% won 2 | best available 1.09% won 0
+2019Q1 NVR,DHI                               n  2 ours 5.26% | main with national com 7.79% won 2 | best available 6.06% won 1
+2019Q2 NVR,DHI                               n  2 ours 4.76% | main with national com 5.21% won 1 | best available 4.42% won 1
+2019Q3 NVR,DHI                               n  2 ours 4.08% | main with national com 2.57% won 0 | best available 5.05% won 1
+2019Q4 NVR,DHI                               n  2 ours 3.94% | main with national com 3.81% won 1 | best available 3.55% won 1
+2025Q1 NVR,MHO,CCS,PHM,DHI,TMHC              n  6 ours 6.38% | main with national com 4.57% won 3 | best available 5.02% won 3
+2025Q2 NVR,MHO,CCS,PHM,DHI,TMHC              n  6 ours 4.88% | main with national com 6.04% won 4 | best available 5.61% won 4
+2025Q3 NVR,MHO,CCS,PHM,DHI,TMHC              n  6 ours 3.84% | main with national com 2.64% won 2 | best available 3.90% won 4
+2025Q4 NVR,MHO,CCS,PHM,DHI,TMHC              n  6 ours 6.90% | main with national com 3.82% won 0 | best available 5.73% won 2
+2026Q1 NVR,MHO,CCS,PHM,DHI,TMHC              n  6 ours 5.80% | main with national com 7.31% won 2 | best available 7.42% won 4
+2026Q2 NVR,MHO,CCS,PHM,DHI                   n  5 ours 4.35% | main with national com 4.05% won 3 | best available 4.12% won 3
+2026Q3 NVR,MHO,CCS,PHM,DHI                   n  5 ours 5.99% | main with national com 3.95% won 2 | best available 4.69% won 1
+
+2. One date left out
+without 2017Q2                               n 55 ours 5.16% | main with national com 4.43% won 23 | best available 4.85% won 26
+without 2017Q3                               n 55 ours 5.08% | main with national com 4.48% won 24 | best available 4.83% won 26
+without 2017Q4                               n 55 ours 5.02% | main with national com 4.38% won 23 | best available 4.76% won 27
+without 2018Q3                               n 56 ours 5.10% | main with national com 4.41% won 24 | best available 4.80% won 27
+without 2018Q4                               n 55 ours 5.14% | main with national com 4.33% won 22 | best available 4.89% won 27
+without 2019Q1                               n 55 ours 5.05% | main with national com 4.22% won 22 | best available 4.71% won 26
+without 2019Q2                               n 55 ours 5.07% | main with national com 4.32% won 23 | best available 4.76% won 26
+without 2019Q3                               n 55 ours 5.09% | main with national com 4.41% won 24 | best available 4.74% won 26
+without 2019Q4                               n 55 ours 5.10% | main with national com 4.37% won 23 | best available 4.80% won 26
+without 2025Q1                               n 51 ours 4.90% | main with national com 4.32% won 21 | best available 4.72% won 24
+without 2025Q2                               n 51 ours 5.08% | main with national com 4.15% won 20 | best available 4.65% won 23
+without 2025Q3                               n 51 ours 5.20% | main with national com 4.55% won 22 | best available 4.85% won 23
+without 2025Q4                               n 51 ours 4.84% | main with national com 4.41% won 24 | best available 4.64% won 25
+without 2026Q1                               n 51 ours 4.97% | main with national com 4.00% won 22 | best available 4.44% won 23
+without 2026Q2                               n 52 ours 5.12% | main with national com 4.38% won 21 | best available 4.81% won 24
+without 2026Q3                               n 52 ours 4.96% | main with national com 4.39% won 22 | best available 4.76% won 26
+
+3. One builder left out
+without NVR                                  n 41 ours 4.80% | main with national com 4.51% won 20 | best available 4.89% won 22
+without MHO                                  n 50 ours 4.59% | main with national com 3.70% won 20 | best available 3.95% won 23
+without CCS                                  n 50 ours 4.72% | main with national com 4.11% won 22 | best available 4.49% won 23
+without PHM                                  n 50 ours 5.41% | main with national com 4.72% won 22 | best available 5.07% won 22
+without DHI                                  n 42 ours 5.53% | main with national com 4.65% won 16 | best available 5.35% won 22
+without TMHC                                 n 52 ours 5.30% | main with national com 4.49% won 20 | best available 4.89% won 23
+
+4. National figure: days between its release and the results
+   later than 5 days before: []
+only where the national figure was 5 days early n 57 ours 5.05% | main with national com 4.35% won 24 | best available 4.75% won 27
+
+5. Lead in days (results date less the day the last input was posted)
+   smallest, median, largest 7 16 48
+   two months used: 16 of 57
+   2017Q2 NVR:7d/3m DHI:12d/3m
+   2017Q3 NVR:15d/3m DHI:36d/3m
+   2017Q4 NVR:16d/3m DHI:22d/3m
+   2018Q3 NVR:8d/3m
+   2018Q4 NVR:16d/3m DHI:16d/3m
+   2019Q1 NVR:13d/3m DHI:16d/3m
+   2019Q2 NVR:18d/3m DHI:29d/3m
+   2019Q3 NVR:15d/3m DHI:40d/3m
+   2019Q4 NVR:12d/3m DHI:11d/3m
+   2025Q1 NVR:13d/3m MHO:14d/3m CCS:14d/3m PHM:13d/3m DHI:8d/3m TMHC:14d/3m
+   2025Q2 NVR:42d/2m MHO:42d/2m CCS:42d/2m PHM:41d/2m DHI:41d/2m TMHC:42d/2m
+   2025Q3 NVR:35d/2m MHO:35d/2m CCS:35d/2m PHM:34d/2m DHI:41d/2m TMHC:35d/2m
+   2025Q4 NVR:22d/3m MHO:22d/3m CCS:22d/3m PHM:23d/3m DHI:14d/3m TMHC:36d/3m
+   2026Q1 NVR:8d/3m MHO:8d/3m CCS:8d/3m PHM:9d/3m DHI:7d/3m TMHC:8d/3m
+   2026Q2 NVR:48d/2m MHO:9d/3m CCS:47d/2m PHM:47d/2m DHI:46d/2m
+   2026Q3 NVR:13d/3m MHO:12d/3m CCS:19d/3m PHM:13d/3m DHI:20d/3m
+
+6. Yearly growth of loans against yearly growth of homes, counted builder-quarters
+   correlation 0.27; loans grew faster than homes in 39 of 57; median gap 4.1%
+   NVR gap by quarter 2017Q2:+9% 2017Q3:+3% 2017Q4:-5% 2018Q3:-8% 2018Q4:+28% 2019Q1:-19% 2019Q2:+11% 2019Q3:+20% 2019Q4:-4% 2025Q1:+15% 2025Q2:-2% 2025Q3:+13% 2025Q4:+3% 2026Q1:-5% 2026Q2:+2% 2026Q3:-12%
+   MHO gap by quarter 2025Q1:+40% 2025Q2:+29% 2025Q3:+49% 2025Q4:+13% 2026Q1:-4% 2026Q2:+12% 2026Q3:-21%
+   CCS gap by quarter 2025Q1:+6% 2025Q2:+3% 2025Q3:+4% 2025Q4:-35% 2026Q1:+19% 2026Q2:-3% 2026Q3:+27%
+   PHM gap by quarter 2025Q1:+7% 2025Q2:+23% 2025Q3:+15% 2025Q4:+18% 2026Q1:+19% 2026Q2:+2% 2026Q3:+10%
+   DHI gap by quarter 2017Q2:+3% 2017Q3:-2% 2017Q4:-22% 2018Q4:-4% 2019Q1:-8% 2019Q2:-19% 2019Q3:-9% 2019Q4:+30% 2025Q1:+3% 2025Q2:+6% 2025Q3:+19% 2025Q4:+13% 2026Q1:-14% 2026Q2:+1% 2026Q3:+4%
+   TMHC gap by quarter 2025Q1:+2% 2025Q2:+20% 2025Q3:+51% 2025Q4:+18% 2026Q1:+44%
+   loans per 100 homes, year by year:
+   NVR 2016: 11.4 2017: 11.7 2018: 11.9 2019: 12.2 2023: 10.2 2024: 9.1 2025: 9.8 2026: 9.6
+   MHO 2023: 6.0 2024: 6.3 2025: 8.4 2026: 8.4
+   CCS 2023: 9.9 2024: 10.2 2025: 9.4 2026: 12.0
+   PHM 2023: 6.1 2024: 6.3 2025: 7.4 2026: 8.2
+   DHI 2016: 11.5 2017: 10.3 2018: 10.2 2019: 9.9 2023: 12.7 2024: 13.3 2025: 14.7 2026: 13.9
+   TMHC 2023: 4.8 2024: 4.1 2025: 5.2
+
+7. Does the loan count point the right way from the starting point B?
+   right side: 35 of 57
+   with company forecast 21 of 34
+   without 14 of 23
+   homes above the company forecast's middle: 25 of 34
+
+8. Other weights on the loan count (share w of the distance between start and loans)
+   w 0: average miss 4.75%
+   w 0.05: average miss 4.51%
+   w 0.1: average miss 4.49%
+   w 0.2: average miss 5.10%
+   w 0.3: average miss 6.15%
+   w 0.5: average miss 9.03%
+   weights used: average 0.23 by builder {'NVR': 0.42, 'MHO': 0.24, 'CCS': 0.07, 'PHM': 0.11, 'DHI': 0.2, 'TMHC': 0.05}
+
+9. Largest misses of ours
+   MHO 2025Q1 homes 1976 ours 2295 start 2193 loans alone 2632 16.1%
+   MHO 2025Q4 homes 2301 ours 1991 start 2043 loans alone 1843 13.5%
+   MHO 2026Q1 homes 1914 ours 1665 start 1653 loans alone 1705 13.0%
+   CCS 2026Q1 homes 2013 ours 2252 start 2200 loans alone 2911 11.9%
+   NVR 2025Q3 homes 5639 ours 6286 start 5423 loans alone 8053 11.5%
+   CCS 2025Q4 homes 3030 ours 2687 start 2768 loans alone 1841 11.3%
+   MHO 2025Q2 homes 2348 ours 2102 start 1952 loans alone 3026 10.5%
+   NVR 2025Q4 homes 5668 ours 5148 start 5447 loans alone 4779 9.2%
