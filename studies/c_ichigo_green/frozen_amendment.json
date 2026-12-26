@@ -1,0 +1,3 @@
+{"written": "26 December 2026, before the first score",
+ "change": "Only where files lie and what is printed. The fund's site allows copies for private use only, so its tables (plans, outputs) stay in data/, which is not committed, and the scorer prints misses in percent instead of the outputs themselves. inputs_sha256.txt holds the fingerprints of the input files scored. No formula, rival, month or rule was changed.",
+ "slip": "plans.csv (the fund's printed monthly plans) went into the first commit before this was noticed; it is removed here but stays in that commit's history."}

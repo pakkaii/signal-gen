@@ -1,4 +1,4 @@
-"""Scores the frozen rules once. Inputs: output.csv, plans.csv, plants.csv (from the notices), data/sun.csv (weather office)."""
+"""Scores the frozen rules once. Inputs: data/output.csv, data/plans.csv, data/plants.csv (from the notices), data/sun.csv (weather office)."""
 import csv, datetime as dt, pathlib, sys
 import numpy as np
 sys.stdout.reconfigure(encoding="utf-8")
@@ -15,11 +15,11 @@ STATION = {"桐生奥沢": 47624, "元紋別": 47435, "室蘭八丁平": 47423, 
 MW = {"桐生奥沢": 1.33, "元紋別": 1.40, "室蘭八丁平": 1.24, "遠軽清川": 1.12, "伊予中山町出渕": 1.23, "中標津緑ヶ丘": 1.93, "安平遠浅": 1.16,
       "豊頃": 1.02, "名護二見": 8.44, "遠軽東町": 1.24, "高松国分寺町新居": 2.43, "都城安久町": 1.44, "豊川御津町佐脇浜": 1.80, "山口秋穂西": 1.24, "山口佐山": 2.35}
 BREAK = {47784: "2012-10"}                                  # the office's own red line: only months after it make the normal
-O, DATE, SIZE = ({r["month"]: f(r[c]) for r in rd("output.csv")} for c, f in (("output_kwh", float), ("notice_date", str), ("mw", float)))
-PLAN = {r["month"]: float(r["plan_kwh"]) for r in rd("plans.csv")}      # as first printed for that fund year
-PRINT = {r["month"]: r["in_print"] for r in rd("plans.csv")}
+O, DATE, SIZE = ({r["month"]: f(r[c]) for r in rd("data/output.csv")} for c, f in (("output_kwh", float), ("notice_date", str), ("mw", float)))
+PLAN = {r["month"]: float(r["plan_kwh"]) for r in rd("data/plans.csv")}      # as first printed for that fund year
+PRINT = {r["month"]: r["in_print"] for r in rd("data/plans.csv")}
 SHARE = {}
-for r in rd("plants.csv"): SHARE.setdefault(r["month"], {})[r["plant"]] = float(r["plan_kwh"])
+for r in rd("data/plants.csv"): SHARE.setdefault(r["month"], {})[r["plant"]] = float(r["plan_kwh"])
 SUN = {(int(r["station"]), r["month"]): float(r["hours"]) for r in rd("data/sun.csv") if "]" not in r["mark"]}
 
 def ratio(st, m):
@@ -103,9 +103,9 @@ if __name__ == "__main__":
     win = lambda a, b, hs: sum(abs(F[m][a] - O[m]) < abs(F[m][b] - O[m]) for m in hs)
     names = list(F[ALL[0]]); A = [n for n in names if n[0] == "A"]; B = [n for n in names if n[0] == "B"]; L8 = CNT[-8:]
     hA, hB = (min(X, key=lambda n: miss(n, CNT)) for X in (A, B))
-    print(f"month     output MWh  forecast  miss%  {hA} miss%  sunshine  strength  forecast date  notice      lead")
+    print(f"month     miss%  {hA} miss%  sunshine  strength  forecast date  notice      lead")
     for m in ALL:
-        print(f"{m}{' ' if m in CNT else '*'} {O[m]/1000:10.1f} {F[m]['MAIN']/1000:9.1f} {100*(F[m]['MAIN']/O[m]-1):+6.1f} {100*(F[m][hA]/O[m]-1):+9.1f} {sf('mw')(m):9.2f} {FK[m][1]:9.2f}  {day(m)}     {DATE[m]} {(dt.date.fromisoformat(DATE[m])-dt.date.fromisoformat(day(m))).days:4d}")
+        print(f"{m}{' ' if m in CNT else '*'} {100*(F[m]['MAIN']/O[m]-1):+6.1f} {100*(F[m][hA]/O[m]-1):+9.1f} {sf('mw')(m):9.2f} {FK[m][1]:9.2f}  {day(m)}     {DATE[m]} {(dt.date.fromisoformat(DATE[m])-dt.date.fromisoformat(day(m))).days:4d}")
     print("* in 2020 to 2023, not counted\n")
     print(f"counted {len(CNT)}, last 8 {L8[0]} to {L8[-1]}, all {len(ALL)}\nforecast  miss% counted / last 8 / all    main formula wins counted / last 8 / all")
     for n in names:

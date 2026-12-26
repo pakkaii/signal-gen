@@ -38,10 +38,10 @@ for r in N:
         if len(pl) != int(n) or abs(sum(num(x[2]) for x in pl) - vals[0]) > 15 or abs(sum(num(x[3]) for x in pl) - vals[1]) > 15:   # each plant is rounded down
             bad.append((m, "plants", len(pl), "plan gap", sum(num(x[2]) for x in pl) - vals[0], "output gap" , "small" if abs(sum(num(x[3]) for x in pl) - vals[1]) <= 15 else "large"))
         plants += [(m, *x) for x in pl]
-w = csv.writer(open(H / "plans.csv", "w", newline="", encoding="utf-8")); w.writerow(["month", "plan_kwh", "in_print"]); w.writerows([k, *plan[k]] for k in sorted(plan))
+w = csv.writer(open(H / "data/plans.csv", "w", newline="", encoding="utf-8")); w.writerow(["month", "plan_kwh", "in_print"]); w.writerows([k, *plan[k]] for k in sorted(plan))
 print("notices read", len(own), "| months with a plan", len(plan)); print("oddities:", *bad, sep="\n  "); print("plans changed later:", seenplan)
 print("names", sorted({x[1] for x in plants})); print("sizes", sorted({(x[1], x[2]) for x in plants})); print("fleet", sorted({(v[1], v[2]) for v in own.values()}))
 for y in range(2017, 2028): print("fund year", y, "plan", sum(plan[k][0] for k in plan if int(k[:4]) + (int(k[5:]) >= 7) == y), sum(1 for k in plan if int(k[:4]) + (int(k[5:]) >= 7) == y))
 if "--all" in sys.argv:
-    w = csv.writer(open(H / "output.csv", "w", newline="", encoding="utf-8")); w.writerow(["month", "notice_date", "plants", "mw", "plan_in_own_notice", "output_kwh", "link"]); w.writerows([m, *own[m]] for m in sorted(own))
-    w = csv.writer(open(H / "plants.csv", "w", newline="", encoding="utf-8")); w.writerow(["month", "plant", "mw", "plan_kwh", "output_kwh"]); w.writerows((m, a, b, num(c), num(d)) for m, a, b, c, d in plants)
+    w = csv.writer(open(H / "data/output.csv", "w", newline="", encoding="utf-8")); w.writerow(["month", "notice_date", "plants", "mw", "plan_in_own_notice", "output_kwh", "link"]); w.writerows([m, *own[m]] for m in sorted(own))
+    w = csv.writer(open(H / "data/plants.csv", "w", newline="", encoding="utf-8")); w.writerow(["month", "plant", "mw", "plan_kwh", "output_kwh"]); w.writerows((m, a, b, num(c), num(d)) for m, a, b, c, d in plants)
