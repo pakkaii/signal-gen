@@ -1,0 +1,8 @@
+== company.csv 12
+[5 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+best averaged pairs (miss, our wins): [(8.11, 9, 'A31', 'A32'), (8.26, 8, 'A16', 'A32'), (8.53, 8, 'A11', 'A32'), (8.61, 9, 'A6', 'A31')] fewest wins: (7, 'A14', 'A32') pairs leaving us under 6 wins: 0 of 496
+rounding redrawn 2000 times: wins {6: 3, 7: 231, 8: 600, 9: 714, 10: 400, 11: 52} share reaching 9 wins 0.583 share at least 6 wins and a tenth smaller miss 1.0
+== company_alt.csv 12
+[5 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+best averaged pairs (miss, our wins): [(7.64, 9, 'A2', 'A31'), (7.65, 8, 'A22', 'A31'), (7.7, 10, 'A9', 'A31'), (7.84, 10, 'A25', 'A31')] fewest wins: (7, 'A3', 'A22') pairs leaving us under 6 wins: 0 of 496
+rounding redrawn 2000 times: wins {6: 8, 7: 76, 8: 441, 9: 659, 10: 615, 11: 167, 12: 34} share reaching 9 wins 0.7375 share at least 6 wins and a tenth smaller miss 1.0
