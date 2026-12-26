@@ -79,7 +79,7 @@ October to December 2026. The December registrations should be out around 10 Jan
 - **Registrations:** [data.gov.my](https://data.gov.my/data-catalogue/registration_transactions_car), Road Transport Department Malaysia, CC BY 4.0. Files reused from the Tan Chong test and summed by us.
 - **Revenue and dates:** the company's own [quarterly reports](https://mbmr.listedcompany.com/financials.html) and list of announcements. The [terms](https://mbmr.com.my/terms-of-use/) say the information "may not be reproduced without our prior consent except for private use (non-commercial)". The owner ruled this is private use. Reports and ringgit tables stay local; only scores are published. The robots file allows general scripts. 98 requests, 10 seconds apart, none refused.
 - **Presentations are not used.** They say they may not be "reproduced or recorded without prior written permission". One was downloaded before I read that line, seen only with numbers masked, and deleted.
-- **A slip:** `revenue.csv` was in one local commit (c555ef6) before I took it out in the next (7c8f703). It is still in the local history. The owner should decide what to do about it before any push.
+- **A slip:** `revenue.csv`, with the company's figures, went into the local commit c555ef6. My first attempt to take it out (7c8f703) did not work; it was removed in the commit after 4958ad8. It is still in the local history. The owner should decide what to do about it before any push.
 
 ## Order of work (UTC, 26 December 2026)
 
@@ -87,7 +87,7 @@ October to December 2026. The December registrations should be out around 10 Jan
 |---|---|---|
 | Rules and scorer | a34780f | 15:19 |
 | Inputs | c555ef6 | 15:32 |
-| Figures taken out of the public record | 7c8f703 | 15:32 |
+| Failed attempt to take the figures out | 7c8f703 | 15:32 |
 | First score, once, unchanged | 2c65788 | 15:33 |
 
 **Versions tried:** before the score, one main formula, four shorter ones and four whole-market ones. After it, the second figure and ten looks in `checks.py`. First output: `out_first.txt`; later: `out_motor_restated.txt`, `out_group_first.txt`, `out_group_restated.txt`, `out_checks.txt`.
