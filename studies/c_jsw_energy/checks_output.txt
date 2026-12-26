@@ -1,0 +1,21 @@
+rivals: 79
+1. What each form would have been graded, had it been the main one (after the fact):
+   MAIN              8/17, last 8 3/8, miss 4.33 v 4.10: skip; fewest wins v any rival 41%
+      without the partly seen quarter 2025Q2: 8/16, 3.88 v 3.74
+   V_class           10/17, last 8 5/8, miss 2.73 v 4.10: build with caution; fewest wins v any rival 56%
+      without the partly seen quarter 2025Q2: 9/16, 2.36 v 3.74
+   V_ratnagiri_held  11/17, last 8 7/8, miss 1.62 v 4.10: build with caution; fewest wins v any rival 59%
+      without the partly seen quarter 2025Q2: 10/16, 1.71 v 3.74
+2. Reported / station sum, by class (why one joint ratio fails):
+   2018Q2 2021Q3 lowest {'thermal': 0.88, 'hydro': 0.98, 'joint': 0.91} highest {'thermal': 0.93, 'hydro': 1.0, 'joint': 0.96}
+   2021Q4 2024Q4 lowest {'thermal': 1.25, 'hydro': 0.97, 'joint': 1.14} highest {'thermal': 1.43, 'hydro': 1.02, 'joint': 1.39}
+   2025Q1 2026Q3 lowest {'thermal': 1.09, 'hydro': 0.99, 'joint': 1.06} highest {'thermal': 1.24, 'hydro': 1.0, 'joint': 1.22}
+3. Quarter-to-quarter change in the ratio (average size, %), counted quarters:
+   2018Q3 2019Q4 {'thermal': 0.7, 'hydro': 0.5, 'joint': 1.3}
+   2024Q1 2026Q3 {'thermal': 4.5, 'hydro': 1.0, 'joint': 5.8}
+4. Direction against a year ago (counted):
+   MAIN: right in 15 of 17
+   V_class: right in 17 of 17
+   V_ratnagiri_held: right in 17 of 17
+   R_mix_avg4_cap+avg2y_cap: right in 14 of 17
+5. Average miss 2024 to 2026 (11 quarters): {'MAIN': np.float64(5.99), 'V_class': np.float64(3.87), 'V_ratnagiri_held': np.float64(2.15), 'R_mix_avg4_cap+avg2y_cap': np.float64(4.51)}
