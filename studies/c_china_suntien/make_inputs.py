@@ -2,7 +2,7 @@
 Prints only checks, never a figure. Run after the rules are committed."""
 import csv, json, pathlib, re, subprocess
 H = pathlib.Path(__file__).resolve().parent; D = H / 'data'; LD = H.parent / 'c_longyuan/data'
-def text(f): return subprocess.run(['pdftotext', '-layout', str(f), '-'], capture_output=True).stdout.decode('utf-8', 'replace').replace('\u2212', '-').replace('\u2013', '-').replace('\ufffd', '-')
+def text(f): return subprocess.run(['pdftotext', '-table', str(f), '-'], capture_output=True).stdout.decode('utf-8', 'replace').replace('\u2212', '-').replace('\u2013', '-').replace('\ufffd', '-')
 N = r'-?\(?\d[\d,]*\.?\d*\)?'
 def nums(s): return [float(x.replace(',', '').replace('(', '-').replace(')', '')) for x in re.findall(N, s)]
 hand = json.load(open(H / 'data/hand.json')) if (H / 'data/hand.json').exists() else {}
@@ -12,10 +12,11 @@ for p, i in sorted(idx.items()):
     if p in hand: R[p] = dict(zip(('mwh', 'yoy', 'ytd', 'ytdyoy'), hand[p])); continue
     L = text(D / i['file']).split('\n')
     a = next((n for n, l in enumerate(L) if re.match(r'\s*Wind power( business| generation)?\s', l, re.I) and len(nums(l)) >= 2), None)
-    h = next((l for l in L[a:a + 12] if re.match(r'\s*(Including:?\s*)?Hebei', l, re.I)), None) if a is not None else None
+    h = next((l for l in L[a:a + 12] if re.match(r'\s*((Including|Among which|which):?\s*)?Hei?bei', l, re.I)), None) if a is not None else next((l for l in L if re.match(r'\s*(which:)?\s*Hebei\s', l) and len(nums(l)) == 6), None)
     v = nums(h) if h else []
     if len(v) == 2 and p[5:] == '01': v = v + v
-    if len(v) != 4: bad.append((p, len(v), re.sub(r'\d', '#', h or 'no line')[:110].strip())); continue
+    if len(v) == 6: v = [v[0], v[2], v[3], v[5], v[1]]        # notices to early 2020 also print the year-ago figure
+    if len(v) not in (4, 5): bad.append((p, len(v), re.sub(r'\d', '#', h or 'no line')[:110].strip())); continue
     R[p] = dict(zip(('mwh', 'yoy', 'ytd', 'ytdyoy'), v))
 print('notices', len(idx), 'read', len(R)); [print('  not read:', b) for b in bad]
 rows = []; dif = []
@@ -57,3 +58,5 @@ for p, i in sorted(LX.items()):
     out.append([p, i['date'], v[0], v[1], v[3], v[4], i['link']])
 with open(D / 'longyuan.csv', 'w', newline='', encoding='utf-8') as f: w = csv.writer(f); w.writerow('period,notice_date,hebei_mwh,hebei_yearago,hebei_ytd,hebei_ytd_yearago,link'.split(',')); w.writerows(out)
 print('Longyuan months read', len(out), [o[0] for o in out])
+import hashlib
+json.dump({n: hashlib.sha256((D / n).read_bytes().replace(b'\r\n', b'\n')).hexdigest() for n in ('hebei.csv', 'longyuan.csv')}, open(H / 'fingerprints.json', 'w'), indent=1)
