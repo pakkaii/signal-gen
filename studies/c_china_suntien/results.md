@@ -1,16 +1,23 @@
 # China Suntien Green Energy: monthly wind power output in Hebei from NOAA's open wind record (26 December 2026)
 
-Draft, not yet independently reviewed.
+**Independently reviewed 26 December 2026: verdict lowered from "build with caution" to skip, facts corrected below** ([review](review.md)).
 
-**Verdict: build with caution, and a weak one.** Over 35 months the wind forecast missed by 10.0%, against 11.8% for the hardest forecast without wind, and won 22 of 35 (63%; a pass needs 70%). It has been worse than that rival in the last 8 months: 3 won, 12.3% against 10.9%.
+**Verdict: skip, narrowly.** Over 35 months the wind forecast missed by 10.0%. **Correction (review, 26 December 2026):** the draft said "build with caution", because the hardest of 25 forecasts named beforehand missed by 11.8% and we won 22 of 35. But a plain one was left out: half of the hardest and half of the second hardest. It misses by **10.8%** and we win only **17 of 35**. Caution needs a miss 10% smaller (ours is 8%) and at least half the months.
 
-**It hangs on a thread.** After the score I tried eight more mixes of the simple forecasts. One of them missed by 10.62%, and against that one the verdict would be skip. It was built with hindsight, so the verdict stays, but a reviewer may see it differently.
+**This is a close call.** The mix was put together after the score, and most other mixes leave caution standing (8 of 300 pairs give skip). But the test's own rules asked for such joins to be named beforehand. The best of the tester's eight later mixes missed by 10.62%.
+
+**Three more warnings:**
+
+- **It has faded.** In the last 8 months we won 3, with 12.3% against 10.9% for the hardest named forecast. Since November 2024 it is 13 of 25, 10.8% against 11.1%.
+- **For 26 of the 35 months NOAA's wind file is dated after the forecast date,** so it was probably not in print yet. **Correction (review):** this includes January and April 2026, not only 2024 and 2025. In the 9 months when it was there we won 4, 12.1% against 10.5%. An older NOAA record existed then; it was not tested.
+- **It failed in the older quarters.** From April 2017 to 2019 it missed by 18.3%, worse than "same quarter last year" at 15.7%, and won 5 of 11.
 
 **Question.** China Suntien (0956 Hong Kong, 600956 Shanghai) owns wind farms, mostly in Hebei, the province around Beijing. Each month it says how much power they made. Can anyone who looks at the wind know that number first?
 
-| Period | Our miss | Hardest rival's miss | Won |
+| Period | Our miss | Hardest named rival's miss | Won |
 |---|---|---|---|
 | **All 35 months, January 2024 to November 2026** | **10.0%** | **11.8%** | **22 of 35** |
+| The same against the plain mix (review) | 10.0% | 10.8% | 17 of 35 |
 | Last 8 | 12.3% | 10.9% | 3 of 8 |
 | 2024 | 9.0% | 12.1% | 9 of 12 |
 | 2025 | 9.8% | 13.0% | 8 of 12 |
@@ -40,7 +47,7 @@ Fixed in `frozen_choices.json` before any output figure was tabled.
 
 25 forecasts without wind were named first. They include last year, averages of 2 and 3 years, recent growth, last month with the usual season, averages of the last 1 to 12 months, and mixes.
 
-The hardest uses a **free public count**: another wind company, China Longyuan, prints its own Hebei output each month. It was out five days before Suntien's notice in 13 of the 35 months, mostly quarter ends. In those 13 months the wind adds little: 7.8% against 8.1%. In the other 22 it adds more: 11.3% against 14.0%.
+The hardest of these uses a **free public count**: another wind company, China Longyuan, prints its own Hebei output each month. It was out five days before Suntien's notice in 13 of the 35 months, mostly quarter ends. In those 13 months the wind adds little: 7.8% against 8.1%. In the other 22 it adds more: 11.3% against 14.0%.
 
 China's national wind output is printed mid-month, too late for most months. It was not tested.
 
@@ -59,19 +66,19 @@ No. **Without the growth step the formula is better** (9.4%).
 | Side: last two years as base | 8.9% | 22 | 4 |
 | Side: growth of 12 months | 9.2% | 21 | 5 |
 
-None reaches a pass. A live forecast should drop the growth step, or use two years as the base.
+None reaches a pass. A fresh test should drop the growth step, or use two years as the base.
 
 ## Main doubt
 
-**Switch-offs.** The grid can order farms to stop, and wind cannot show it. The big misses fit that, though I could not prove it: 36% too high in February 2024, 30% too high in August 2026. Others went the other way (23% too low in October 2026). Leaving out any single month keeps the verdict at caution.
+**Switch-offs.** The grid can order farms to stop, and wind cannot show it. The big misses fit that, though I could not prove it: 36% too high in February 2024, 30% too high in August 2026. Others went the other way (23% too low in October 2026). Leaving out any single month keeps caution against the hardest named forecast. Against the plain mix it is skip in 29 of 35 cases.
 
 **Old quarters, beside the verdict:** from April 2017 to 2019 the formula (k fixed at 1.5) missed by 18.3%, **worse** than "same quarter last year" at 15.7%, and won 5 of 11. Farms were being added quickly then.
 
-**Was the wind in print?** NOAA's record became official in March 2026 (from a search summary, not opened), and the files for earlier months were written in February 2026. For 2024 and 2025 an investor would have used NOAA's older record, which I did not test.
+**Was the wind in print?** NOAA's record became official in March 2026 (from a search summary, not opened), and the files for January 2021 to December 2025 were written on 10 February 2026. **Correction (review, 26 December 2026):** January 2026's file is dated 6 March and April 2026's 7 May, both after their forecast dates. Until then an investor would have used NOAA's older record, a coarser map, which was not tested.
 
-## Next live forecast
+## Next month to watch
 
-December 2026. The wind is complete about 2 January 2027. The notice covers the whole fourth quarter and is likely between mid and late January (the last three came on 24 to 29 January). Take off October and November to get December.
+With a verdict of skip this is something to watch, not a forecast to rely on. December 2026. The wind is complete about 2 January 2027. The notice covers the whole fourth quarter and is likely between mid and late January (the last three came on 24 to 29 January). Take off October and November to get December.
 
 ## Checks
 
@@ -86,3 +93,5 @@ December 2026. The wind is complete about 2 January 2027. The notice covers the 
 - **[NOAA CORe](https://www.cpc.ncep.noaa.gov/products/CORe/archive.html):** "The analyses from CORe are in the public domain" (NOAA's guide). 139 requests, 65 MB, 10 seconds apart.
 - **[HKEXnews](https://www.hkexnews.hk/):** permission reported by the owner on 21 December 2026, not seen by us. 102 requests, 10 seconds apart. Notices and output tables stay on our computer; `fingerprints.json` proves which tables were scored.
 - **Farm sizes and revenue:** annual reports 2019 and 2025. Positions of counties on the map are from general knowledge.
+
+Forecasts of a reported figure, not investment advice.

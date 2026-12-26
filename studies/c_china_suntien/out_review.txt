@@ -1,0 +1,77 @@
+1. INPUTS
+  notices read again with another page layout: same 79 | different 8 | my reader found no line: ['2017-03', '2017-06', '2017-09 differs', '2017-12 differs', '2018-03 differs', '2018-06', '2018-09 differs', '2018-12 differs', '2019-12 differs', '2022-10 differs', '2022-11 differs', '2024-07']
+  quarter-end months by subtraction equal to the file: 25 of 25
+  notice date equals the date in the link: 91 of 91
+  wind index built again from the saved map files: months 131 | largest difference 0.000005 | weights add to 3551.85 MW
+  Longyuan notice in print five days before Suntien: 13 of 35
+
+2. FROZEN SCORE, own code
+  rivals 25 | hardest: Longyuan x extra growth, else 2 years x growth of 12
+  all 35                                                             n 35  won 22  9.99 v 11.80  (15.3% smaller)  caution
+  last 8                                                             n  8  won  3  12.35 v 10.86  (-13.8% smaller)  too few
+  2024                                                               n 12  won  9  8.98 v 12.10  (25.8% smaller)  worth building
+  2025                                                               n 12  won  8  9.80 v 12.99  (24.5% smaller)  caution
+  2026                                                               n 11  won  5  11.30 v 10.16  (-11.2% smaller)  too few
+  without quarter-end months                                         n 24  won 15  11.25 v 13.40  (16.0% smaller)  caution
+  quarter-end months (by subtraction)                                n 11  won  7  7.24 v 8.30  (12.8% smaller)  too few
+  from November 2024 on                                              n 25  won 13  10.83 v 11.06  (2.1% smaller)  skip
+  second grade, against no growth step                               n 35  won 20  9.99 v 9.39  (-6.4% smaller)  skip
+  each month removed: {'caution': 35} | our miss smaller by 10% to 20%
+  any two removed: {'skip': 31, 'caution': 564} of 595
+  wins that can flip before under half are won: 4 (18 of 35 is the least that is at least half)
+
+3. HARDER FORECASTS WITHOUT WIND (made after the score). Under 11.10 our 10% margin fails; under 18 won also fails
+  the two hardest named: Longyuan x extra growth, else 2 years x growth of 12 | 3 years
+  PLAIN MIX: half of each                                            n 35  won 17  9.99 v 10.83  (7.7% smaller)  skip
+    its last 8                                                       n  8  won  3  12.35 v 10.71  (-15.3% smaller)  too few
+  half hardest, half Longyuan, else 2 years x growth of 12           n 35  won 20  9.99 v 11.80  (15.3% smaller)  caution
+  half hardest, half 3 years x growth of 3                           n 35  won 19  9.99 v 10.62  (5.9% smaller)  skip
+  half hardest, half 2 years x growth of 12                          n 35  won 20  9.99 v 11.08  (9.8% smaller)  skip
+  half hardest, half half last year x growth of 12, half 2 years x growth of 12 n 35  won 18  9.99 v 11.33  (11.8% smaller)  caution
+  average of the 3 hardest named                                     n 35  won 18  9.99 v 11.22  (10.9% smaller)  caution
+  average of the 4 hardest named                                     n 35  won 19  9.99 v 10.92  (8.5% smaller)  skip
+  average of the 5 hardest named                                     n 35  won 19  9.99 v 11.00  (9.2% smaller)  skip
+  average of the 6 hardest named                                     n 35  won 18  9.99 v 11.13  (10.3% smaller)  caution
+  average of the 8 hardest named                                     n 35  won 20  9.99 v 11.43  (12.6% smaller)  caution
+  average of the 10 hardest named                                    n 35  won 19  9.99 v 11.60  (13.8% smaller)  caution
+  average of the 25 hardest named                                    n 35  won 22  9.99 v 14.06  (28.9% smaller)  caution
+  all half-and-half pairs of the 25 named: 300 | miss under the line 5 | under 18 won 5 | either 8 | best 10.62
+     10.62, won 19: 3 years x growth of 3 + Longyuan x extra growth, else 2 years x growth of 12
+     10.83, won 17: 3 years + Longyuan x extra growth, else 2 years x growth of 12
+     11.03, won 17: 2 years x growth of 3 + Longyuan x extra growth, else 2 years x growth of 12
+     11.08, won 20: 2 years x growth of 12 + Longyuan x extra growth, else 2 years x growth of 12
+     11.08, won 19: 3 years x growth of 3 + Longyuan, else 2 years x growth of 12
+     11.63, won 16: 3 years x growth of 3 + Longyuan, else last year x growth of 12
+     12.40, won 17: last year x growth of 12 + 3 years x growth of 3
+     12.68, won 17: last year x growth of 6 + 3 years x growth of 3
+  joins: years 1 to 3, growth over 0, 1, 3, 4, 6, 12 months, alone or as the fallback to Longyuan: 51 | fail 3
+     Longyuan x extra growth, else 3 year(s) x growth of 4           n 35  won 20  9.99 v 10.85  (8.0% smaller)  skip
+     Longyuan x extra growth, else 3 year(s) x growth of 6           n 35  won 21  9.99 v 10.92  (8.5% smaller)  skip
+     Longyuan x extra growth, else 2 year(s) x growth of 6           n 35  won 21  9.99 v 10.98  (9.0% smaller)  skip
+  weight 0.3 hardest, 0.7 average of 3 years                         n 35  won 19  9.99 v 11.11  (10.1% smaller)  caution
+  weight 0.4 hardest, 0.6 average of 3 years                         n 35  won 17  9.99 v 10.93  (8.6% smaller)  skip
+  weight 0.6 hardest, 0.4 average of 3 years                         n 35  won 18  9.99 v 10.91  (8.4% smaller)  skip
+  weight 0.7 hardest, 0.3 average of 3 years                         n 35  won 18  9.99 v 11.11  (10.1% smaller)  caution
+  No hindsight: before each month, average the k named rivals with the best record so far, counted from January 2024 only (so the first choices rest on very few months; January 2024 itself uses the three-year average)
+  best 1 so far                                                      n 35  won 23  9.99 v 14.80  (32.5% smaller)  caution
+  best 2 so far                                                      n 35  won 20  9.99 v 13.12  (23.9% smaller)  caution
+  best 3 so far                                                      n 35  won 19  9.99 v 12.59  (20.6% smaller)  caution
+  best 4 so far                                                      n 35  won 17  9.99 v 12.79  (21.9% smaller)  skip
+  best 5 so far                                                      n 35  won 18  9.99 v 11.97  (16.5% smaller)  caution
+  plain mix, each month removed: {'skip': 29, 'caution': 6} | caution without ['2024-12', '2025-03', '2025-04', '2025-05', '2026-06', '2026-08']
+  months drawn again at random, share reaching caution or better, against the hardest named: 66% | our miss smaller at all: 86%
+  months drawn again at random, share reaching caution or better, against the plain mix: 34% | our miss smaller at all: 70%
+  information only: side version, two years as base, v plain mix     n 35  won 21  8.92 v 10.83  (17.6% smaller)  caution
+  information only: no growth step, v plain mix                      n 35  won 19  9.39 v 10.83  (13.2% smaller)  caution
+  information only: half ours, half plain mix, v plain mix           n 35  won 21  8.64 v 10.83  (20.2% smaller)  caution
+
+4. WAS THE WIND FILE IN PRINT? (date the server gives each monthly file, against the forecast date)
+  file dated after the forecast date: 26 of 35: 2024-01 to 2026-04 | exceptions: ['2026-01', '2026-04']
+  dated by the forecast date: ['2026-02', '2026-03', '2026-05', '2026-06', '2026-07', '2026-08', '2026-09', '2026-10', '2026-11']
+  months whose file was there                                        n  9  won  4  12.07 v 10.51  (-14.8% smaller)  too few
+  months whose file was not                                          n 26  won 18  9.27 v 12.24  (24.2% smaller)  caution
+  months whose file was there, v plain mix                           n  9  won  4  12.07 v 11.67  (-3.4% smaller)  too few
+  lead in days, all months: 4 to 28 middle 8
+
+5. OLD QUARTERS (April 2017 to 2019), exponent 1.5
+  quarters 11 | ours 18.29, same quarter last year 15.67 | won 5
