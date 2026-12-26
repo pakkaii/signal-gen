@@ -12,7 +12,7 @@
 
 **Doubts about my own finding.** I built this rival after seeing the scores. Its second year uses September to November 2012 in place of August to October, because the company never printed the latter. Without that second year the rival misses by 12.4% and we win 9 of 17. Skip is as thin as caution was: dropping any one of our nine losses brings caution back.
 
-The auctions do carry information. Our miss is half the rival's or less in every version. What fails is winning half the time.
+The auctions do carry information. On the 17 half-years our miss is less than half the rival's, even against the harder one. What fails is winning half the time.
 
 ## May to October 2024, to the last digit
 
@@ -58,7 +58,7 @@ The rule goes by the day the half ends, and was frozen. It is applied correctly 
 
 ## Timing
 
-- Rules, inputs and first score are separate commits in the right order, but only two minutes and 25 seconds apart. The reports were already saved before the freeze. That they were unread rests on the tester's word.
+- Rules, inputs and first score are separate commits in the right order, but close together: two minutes, then 25 seconds. The reports were already saved before the freeze. That they were unread rests on the tester's word.
 - **Dates before October 2022 are not proven by the site.** Page numbers of the 42 older notices run backwards in time in one block, so they were loaded together, probably in autumn 2022. For the date we have the exchange-release date and clock time in each text, always one hour from the page stamp. Later reports print the same values. This is good evidence, not proof. No outside copy was checked.
 
 ## Access and files
