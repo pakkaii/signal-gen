@@ -1,0 +1,95 @@
+1. months read 237 | rows of signal.csv that differ from my own sums or run dates: 0
+2. company.csv against the saved notices: year, full year, first half, results date the same
+   2008 found | found | True
+   2009 NOT FOUND | found | True
+   2010 found | found | True
+   2011 found | found | True
+   2012 found | found | True
+   2013 found | found | True
+   2014 found | found | True
+   2015 found | NOT FOUND | True
+   2016 found | found | True
+   2017 found | found | True
+   2018 found | found | True
+   2019 found | found | True
+   2020 found | found | True
+   2021 found | found | True
+   2022 found | found | True
+   2023 found | found | True
+   2024 found | found | True
+   2025 found | found | True
+   2026 found | found | True
+3. counted halves 12 [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2024, 2025, 2026]
+   frozen score, hardest A32: 8/12, last 8 6, 5.45 against 8.38 -> caution
+   second set of figures, hardest A11: 9/12, last 8 7, 4.36 against 8.28 -> worth building
+   all 32 rivals, counted / last 8: A1 13.66/14.82 A2 11.28/8.39 A3 9.83/10.52 A4 9.77/10.43 A5 9.80/9.99 A6 9.58/9.66 A7 20.68/15.42 A8 18.39/19.52 A9 12.41/11.51 A10 15.39/11.03 A11 9.98/8.59 A12 15.14/12.80 A13 13.46/10.74 A14 10.83/11.30 A15 15.53/12.66 A16 9.48/8.32 A17 14.25/12.37 A18 20.34/13.48 A19 11.62/7.82 A20 9.83/10.05 A21 13.75/14.81 A22 11.39/8.39 A23 9.86/10.42 A24 14.22/15.14 A25 12.43/9.48 A26 11.37/12.22 A27 11.54/10.65 A28 11.31/10.35 A29 11.01/11.88 A30 14.81/12.94 A31 8.47/7.94 A32 8.38/7.47
+   count alone: miss 4.12, last 8 2.11; formula 2024 to 2026 0.43, count alone 1.67
+   count alone against A32: 7/12, last 8 6, 4.12 against 8.38 -> caution
+   formula against count alone: 7/12, last 8 5, 5.45 against 4.12 -> skip
+4. the count of halves
+   allowance 5 days, October to February used in 0, hardest A32: 8/12, last 8 6, 5.45 against 8.38 -> caution
+   allowance 6 days, October to February used in 1, hardest A32: 8/12, last 8 6, 5.29 against 8.38 -> caution
+   allowance 7 days, October to February used in 4, hardest A32: 9/12, last 8 7, 5.02 against 8.38 -> worth building
+   allowance 10 days, October to February used in 4, hardest A32: 9/12, last 8 7, 5.02 against 8.38 -> worth building
+   allowance 14 days, October to February used in 5, hardest A32: 9/12, last 8 7, 5.09 against 8.38 -> worth building
+   allowance 21 days, October to February used in 5, hardest A32: 8/11, last 8 7, 5.45 against 7.51 -> too few
+   October to February in every half, hardest A32: 7/12, last 8 6, 5.43 against 8.38 -> caution
+   shortest lead with October to February: 16 days from run to results
+   if March [2019] had been counted (its files are too late), hardest A32: 8/13, last 8 6, 5.75 against 8.05 -> caution
+      2019: ours 9%, A32 4%, won False
+   if March [2009] had been counted (its files are too late), hardest A32: 9/13, last 8 6, 6.49 against 10.63 -> caution
+      2009: ours 19%, A32 38%, won True
+   if March [2009, 2019] had been counted (its files are too late), hardest A32: 9/14, last 8 6, 6.70 against 10.16 -> caution
+      2009: ours 19%, A32 38%, won True
+      2019: ours 9%, A32 4%, won False
+   without 2010, hardest A32: 8/11, last 8 6, 4.44 against 8.74 -> too few
+      same, second set, hardest A31: 10/11, last 8 7, 3.26 against 8.75 -> too few
+   without 2010 and 2011 (charter), hardest A32: 8/10, last 8 6, 4.06 against 9.17 -> too few
+      same, second set, hardest A32: 9/10, last 8 7, 2.56 against 7.74 -> too few
+   without 2010 to 2013 (first half to 0.1m), hardest A32: 6/8, last 8 6, 2.02 against 7.47 -> too few
+      same, second set, hardest A32: 7/8, last 8 7, 2.03 against 7.66 -> too few
+   without 2010 to 2014, hardest A19: 6/7, last 8 6, 1.89 against 8.02 -> too few
+      same, second set, hardest A19: 6/7, last 8 6, 1.99 against 8.14 -> too few
+   without four thin leads, hardest A2: 6/8, last 8 6, 1.69 against 7.61 -> too few
+      same, second set, hardest A32: 7/8, last 8 7, 2.12 against 8.05 -> too few
+5. partly seen halves
+   in the last 8: 5
+   without full years seen by the checker, first set, hardest A4: 4/7, last 8 4, 7.68 against 6.41 -> too few
+         against A32: 4/7, last 8 4, 7.68 against 9.20 -> too few
+   without full years seen by the checker, second set, hardest A14: 4/7, last 8 4, 5.72 against 4.38 -> too few
+         against A32: 6/7, last 8 6, 5.72 against 10.02 -> too few
+         October to February, hardest A4: 5/7, last 8 5, 7.60 against 6.41 -> too few
+   in the last 8: 6
+   without and 2015 (first half seen), first set, hardest A4: 3/6, last 8 3, 8.76 against 6.67 -> too few
+         against A32: 3/6, last 8 3, 8.76 against 7.75 -> too few
+   without and 2015 (first half seen), second set, hardest A14: 3/6, last 8 3, 6.47 against 4.30 -> too few
+         against A32: 5/6, last 8 5, 6.47 against 8.71 -> too few
+         October to February, hardest A4: 4/6, last 8 4, 8.46 against 6.67 -> too few
+6. harder rivals, first set then second set
+   avg3: 11/12, last 8 8, 5.45 against 22.53 -> worth building
+   avg4: 11/12, last 8 8, 5.45 against 24.89 -> worth building
+   avg6: 11/12, last 8 8, 5.45 against 27.00 -> worth building
+   avg3 x h1: 9/12, last 8 7, 5.45 against 15.98 -> worth building
+   seats and load, else avg3 x h1: 8/12, last 8 5, 5.45 against 10.13 -> caution
+   seats and load, else year ago: 8/12, last 8 6, 5.45 against 9.58 -> caution
+   seats and load, else half of h1 growth: 8/12, last 8 6, 5.45 against 9.03 -> caution
+   seats and load, else h1 and last winter growth: 9/12, last 8 6, 5.45 against 10.60 -> worth building
+   mean of seats+load and h1 growth where given, else h1: 8/12, last 8 6, 5.45 against 8.98 -> caution
+   joins of 2: 820, words {'worth building': 735, 'caution': 85}, fewest wins 7, smallest miss 8.01 ('A32', 'mean of seats+load and h1 growth where given, else h1')
+   joins of 3: 10660, words {'worth building': 9698, 'caution': 962}, fewest wins 7, smallest miss 8.08 ('seats and load, else avg3 x h1', 'seats and load, else h1 and last winter growth', 'mean of seats+load and h1 growth where given, else h1')
+   no single forecast can do this, for scale: best of 32 in each half, miss 3.02
+   avg3: 11/12, last 8 8, 4.36 against 23.46 -> worth building
+   avg4: 10/12, last 8 8, 4.36 against 25.74 -> worth building
+   avg6: 10/12, last 8 8, 4.36 against 27.87 -> worth building
+   avg3 x h1: 11/12, last 8 7, 4.36 against 17.77 -> worth building
+   seats and load, else avg3 x h1: 10/12, last 8 6, 4.36 against 10.70 -> worth building
+   seats and load, else year ago: 10/12, last 8 7, 4.36 against 10.12 -> worth building
+   seats and load, else half of h1 growth: 10/12, last 8 7, 4.36 against 9.57 -> worth building
+   seats and load, else h1 and last winter growth: 11/12, last 8 7, 4.36 against 11.08 -> worth building
+   mean of seats+load and h1 growth where given, else h1: 9/12, last 8 6, 4.36 against 7.98 -> worth building
+   joins of 2: 820, words {'worth building': 768, 'caution': 52}, fewest wins 7, smallest miss 7.64 ('A2', 'A31')
+   joins of 3: 10660, words {'worth building': 9981, 'caution': 679}, fewest wins 7, smallest miss 7.43 ('A10', 'A17', 'A31')
+   no single forecast can do this, for scale: best of 32 in each half, miss 2.71
+7. fragility
+   one half left out: wins of 11 [7, 7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8] | hardest then ['A31', 'A32', 'A6'] | our miss at most 78% of the rival's
+   halves drawn again 5000 times against A32 (last-8 rule ignored): {'caution': 2265, 'skip': 782, 'worth building': 1953}
