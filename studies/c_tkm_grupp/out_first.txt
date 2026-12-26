@@ -1,0 +1,55 @@
+dropped: []
+scored 55 counted 39 2013Q1 to 2026Q3
+
+GRADE A, no registrations
+   A11 latest growth with known purchase      miss  11.28   ours closer 22 of 39
+   A9 year ago x half latest growth           miss  11.60   ours closer 18 of 39
+   A3 year ago x latest growth                miss  11.61   ours closer 22 of 39
+   A5 last quarter x usual step               miss  12.16   ours closer 19 of 39
+   A6 half and half                           miss  12.62   ours closer 22 of 39
+   A10 main without the signal                miss  12.92   ours closer 19 of 39
+   A8 average of last four                    miss  13.86   ours closer 26 of 39
+   A1 last quarter                            miss  14.53   ours closer 20 of 39
+   A4 year ago x growth of last four          miss  14.59   ours closer 23 of 39
+   A2 year ago                                miss  17.31   ours closer 25 of 39
+   A7 same quarter, two-year average          miss  23.58   ours closer 33 of 39
+  hardest: A11 latest growth with known purchase
+   counted                                n=39  ours  12.10  rival  11.28  won 22
+   last 8                                 n= 8  ours  16.03  rival  19.85  won 6
+   all                                    n=55  ours  12.92  rival  14.65  won 32
+   2020 to 2023                           n=16  ours  14.92  rival  22.87  won 10
+   2013 to 2019                           n=28  ours  11.33  rival   8.72  won 14
+   2024 on                                n=11  ours  14.07  rival  17.81  won 8
+   without quarters seen before           n=35  ours  10.93  rival  10.74  won 20
+   without 2013Q1-Q2 (Viking purchase)    n=37  ours  12.40  rival  11.70  won 21
+   without 2024Q4-2025Q4 (car tax)        n=34  ours  11.89  rival  10.19  won 18
+   without 2026 (rebound, purchase)       n=36  ours  11.43  rival  10.41  won 20
+   VERDICT: skip | with one win flipped: skip | single quarters whose removal changes it: []
+
+GRADE B, shorter forms
+   B4 last quarter x Kia change               miss   9.25   ours closer 15 of 39
+   B5 main, all makes                         miss  10.94   ours closer 15 of 39
+   B2 main, half and half                     miss  11.35   ours closer 19 of 39
+   B3 main, rest at year ago                  miss  14.69   ours closer 24 of 39
+   B6 year ago x all-makes growth             miss  18.88   ours closer 22 of 39
+   B1 year ago x Kia growth                   miss  21.58   ours closer 25 of 39
+  hardest: B4 last quarter x Kia change
+   counted                                n=39  ours  12.10  rival   9.25  won 15
+   last 8                                 n= 8  ours  16.03  rival  16.00  won 4
+   all                                    n=55  ours  12.92  rival   9.95  won 23
+   2020 to 2023                           n=16  ours  14.92  rival  11.66  won 8
+   2013 to 2019                           n=28  ours  11.33  rival   7.62  won 10
+   2024 on                                n=11  ours  14.07  rival  13.39  won 5
+   without quarters seen before           n=35  ours  10.93  rival   8.46  won 14
+   without 2013Q1-Q2 (Viking purchase)    n=37  ours  12.40  rival   9.45  won 14
+   without 2024Q4-2025Q4 (car tax)        n=34  ours  11.89  rival   8.67  won 12
+   without 2026 (rebound, purchase)       n=36  ours  11.43  rival   8.29  won 14
+   VERDICT: skip | with one win flipped: skip | single quarters whose removal changes it: []
+
+SIDE VERSIONS against A11 latest growth with known purchase
+   S2 acceleration                            n=39 miss  12.27  rival  11.28  closer 17
+   S3 main with known purchase                n=39 miss  11.85  rival  11.28  closer 22
+   S1 full quarter (not proven in time)       n=39 miss  10.86  rival  11.28  closer 19
+
+Closer quarter by quarter (1 = ours): 2013Q1:0 2013Q2:1 2013Q3:1 2013Q4:0 2014Q1:0 2014Q2:0 2014Q3:0 2014Q4:1 2015Q1:0 2015Q2:0 2015Q3:0 2015Q4:0 2016Q1:1 2016Q2:0 2016Q3:1 2016Q4:0 2017Q1:1 2017Q2:1 2017Q3:0 2017Q4:0 2018Q1:1 2018Q2:1 2018Q3:1 2018Q4:1 2019Q1:1 2019Q2:1 2019Q3:1 2019Q4:0 2020Q1:1 2020Q2:1 2020Q3:1 2020Q4:1 2021Q1:1 2021Q2:1 2021Q3:1 2021Q4:0 2022Q1:1 2022Q2:0 2022Q3:0 2022Q4:0 2023Q1:0 2023Q2:0 2023Q3:1 2023Q4:1 2024Q1:1 2024Q2:1 2024Q3:0 2024Q4:1 2025Q1:1 2025Q2:0 2025Q3:1 2025Q4:1 2026Q1:1 2026Q2:0 2026Q3:1
+Estonian part s, first, middle, last:  0.73 0.61 0.55
