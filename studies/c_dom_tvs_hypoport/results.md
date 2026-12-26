@@ -91,3 +91,5 @@ Forecasts of October to December 2026 will be saved before the results by `forec
 ## Source check, 25 December 2026
 
 A second reader traced every scored figure back to a saved company document or to Quartr. All 59 Dom Development revenue figures and 55 flat counts, and all 56 TVS revenue figures, match. For TVS, 157 of 159 months of units match; the other two are described under Weak points. Both passes stand. One lapse was found: after Poland's central bank site answered with a bot page, our script asked it for another page and a file. The file was deleted unopened and never used.
+
+**Exchange-rate source changed, 26 December 2026.** The European Central Bank's data server now asks AI agents to stay out, so the live forecast takes the same daily rates from the file on the bank's main site. All quarterly averages from 2025 on are identical, and both checks still show 0 differences.

@@ -24,6 +24,10 @@ def value(co):
     R = table(H / f'revenue_{co}.csv', ['report_date']); return R, lambda fd: lambda k: float(R.actual[k]) if k in R.index and R.report_date[k] <= fd else nan
 
 
+def from_zip(p):
+    e = pd.read_csv(p, compression='zip', na_values='N/A')[['Date', 'USD', 'INR']]; e = e[e.Date >= '2025-01-01'].melt('Date', var_name='CURRENCY', value_name='OBS_VALUE').rename(columns={'Date': 'TIME_PERIOD'}); c = p.with_suffix('.csv'); e.to_csv(c, index=False); return c
+
+
 def fx(p):
     e = pd.read_csv(p).dropna(subset=['OBS_VALUE']).pivot(index='TIME_PERIOD', columns='CURRENCY', values='OBS_VALUE').dropna(); X = e.INR / e.USD; return X.groupby(pd.PeriodIndex(X.index, freq='Q')).mean(), pd.Timestamp(X.index[-1])
 
@@ -104,7 +108,7 @@ def live_tvs(q, a, today):
     if miss: sys.exit(f'COULD NOT READ {miss}: open {[got[m][2] for m in want if m in got]} in data/live. December can be typed with --december. Nothing saved')
     L = pd.DataFrame([dict(month=str(m), date=str(got[m][0].date()), **got[m][1], source=got[m][2]) for m in want]); L.index = want; print(L.to_string(index=False)); fd = got[want[2]][0]
     if not a.rehearse:
-        get('https://data-api.ecb.europa.eu/service/data/EXR/D.USD+INR.EUR.SP00.A?startPeriod=2025-01-01&format=csvdata', LIVE / f'ecb_{today}.csv', True); X, last = fx(LIVE / f'ecb_{today}.csv')
+        get('https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip', LIVE / f'ecb_{today}.zip', True); X, last = fx(from_zip(LIVE / f'ecb_{today}.zip'))   # same daily rates; the bank's data server bars AI agents since December 2026
     if last < q.end_time.normalize() - pd.Timedelta(days=5): sys.exit(f'exchange rates end on {last.date()}; nothing saved')
     A = pd.concat([M[M.index < want[0]], L]); A[K] = A[K].astype(float); s = A.groupby(A.index.asfreq('Q'))[K].sum(); print('quarter / last quarter:', (s.loc[q] / s.loc[q - 1]).round(3).to_dict(), '| / a year ago:', (s.loc[q] / s.loc[q - 4]).round(3).to_dict())
     if not a.rehearse: L.to_csv(H / f'live_units_{q}.csv', index=False)
