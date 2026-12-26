@@ -1,5 +1,7 @@
 # Meridian Energy: half-year energy margin from its own monthly reports (26 December 2026)
 
+**Later note (26 December 2026): the pass stands on the signal.** The plain sum of the monthly table does nearly as well as our formula. See the [recheck](../recheck_passes/findings/meridian.md).
+
 **Verdict: worth building** against the simple forecasts (14 counted half-years; 12 won, or 11 with the company's own 2013 forecast put in; 7 of the last 8). **Against the plain sum of the same table: caution** (7 of 14, 0.78% against 1.08%). The value is in the table, not in our formula: its last step is not proven to help. Independently reviewed: see `review.md`.
 
 **Question.** Meridian runs most of New Zealand's large hydro stations. Each month it prints volumes and average prices for everything it generates, buys and sells. Do the December and June reports give the half-year energy margin before the results?

@@ -1,5 +1,7 @@
 # Eurocontrol's daily flight files, investigated again (16 December 2026)
 
+**Later note (26 December 2026): the passes for Ryanair guests and Wizz Air seats stand on the signal.** For Ryanair, guests a year ago x growth in flights does as well as our formula. See the rechecks of [Ryanair](../recheck_passes/findings/ryanair.md) and [Wizz Air](../recheck_passes/findings/wizz_air.md).
+
 **Question.** The November tests marked this source down because the last one to three days of a month can be missing when a company reports. The owner ruled that this is not a reason to discount a source. So: how good are the forecasts when the last days are left out, and is the source itself sound?
 
 **Short answer.** The source is better than November recorded. It is normally updated every morning, weekends and holidays included; it keeps its history back to January 2020 (with 2019 for comparison); and it covers 59 airports as well as about 50 airline groups. With the last three days of each month left out, the forecasts for Ryanair guests and Wizz Air seats still meet every bar. After three independent reviews both are recorded as **worth building**.

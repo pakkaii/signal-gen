@@ -1,5 +1,7 @@
 # COSCO SHIPPING Holdings: quarterly revenue from its subsidiary OOIL's early update (25 December 2026)
 
+**Later note (26 December 2026): lowered to "build with caution".** A simple forecast left out here, last quarter's revenue x the days in the quarter, was beaten in 19 of 28 quarters; a pass needs 20. OOCL's figure still cuts the miss to a third. See the [recheck](../recheck_passes/findings/cosco.md). Columns that let OOCL's own revenue be worked out were taken out of the two public score tables the same day.
+
 Checked by one independent reviewer, who rebuilt it from the original papers and kept the verdict: see [review.md](review.md).
 
 **Question.** COSCO SHIPPING Holdings (1919 Hong Kong, 601919 Shanghai) is a container shipping line with some ports. Its listed subsidiary OOIL (0316 Hong Kong) runs the OOCL brand and prints OOCL's quarterly revenue early. Does that give the parent's revenue before the parent reports?

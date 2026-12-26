@@ -1,5 +1,7 @@
 # Dom Development, TVS Motor and Hypoport: revenue from their own early volume notices (24 December 2026)
 
+**Later note (26 December 2026): Dom Development is lowered to "build with caution"; TVS Motor stands.** Given the rise in flat prices, "same quarter a year ago" won 4 of the last 8 against our Dom formula, one too many. Without our price step the flat count does better (29 of 31, and 7 of the last 8), but that version was picked knowing its score. See the rechecks of [Dom](../recheck_passes/findings/dom_development.md) and [TVS](../recheck_passes/findings/tvs_motor.md).
+
 **Question.** Shortly after each quarter, a Polish flat builder says how many flats it handed over, an Indian motorbike maker how many it sold, and a German mortgage platform how many loans ran through it. Do those counts give revenue before the results?
 
 **Short answer: worth building for TVS Motor and Dom Development. Caution for Hypoport.**

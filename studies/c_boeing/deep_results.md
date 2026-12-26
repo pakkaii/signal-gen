@@ -1,5 +1,7 @@
 # Boeing deep test: do price-weighted deliveries forecast Commercial Airplanes revenue?
 
+**Later note (26 December 2026): the pass stands on the signal, against stronger simple forecasts (26 of 31).** Our list prices and four-quarter average add nothing sure: counting each wide-body as two does as well. See the [recheck](../recheck_passes/findings/boeing.md).
+
 > **Later note ([source check of 25 December 2026](../SOURCE_CHECK_2026-12-25.md)):** the pass stands. It also holds with weights that need no list prices.
 
 ## Verdict

@@ -1,5 +1,7 @@
 # Geely, China Eastern, Air China and Cathay Pacific: revenue from their own monthly notices (23 December 2026)
 
+**Later note (26 December 2026): Geely is lowered to "build with caution".** Once simple forecasts know the working days and the usual season, ours won 18 of 30 periods and only 1 of the last 8. See the [recheck](../recheck_passes/findings/geely.md).
+
 **Question.** Each month Geely (a Chinese carmaker) publishes how many vehicles it sold, and the three airlines publish how much passenger and cargo traffic they carried. Do those counts give revenue before the results?
 
 **Short answer: worth building for Geely, with one warning. Caution for China Eastern and Air China. Skip Cathay.**

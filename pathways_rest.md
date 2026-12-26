@@ -847,27 +847,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 143. SK hynix (000660) — quarterly revenue
-*Exposure: Medium. Lead: Useful (about 22 days).*
-
-**Data to collect.** South Korea's monthly semiconductor export value from Korea Customs Service trade data, the 10-day and 20-day counts from Korea trade ministry releases, and SK hynix's quarterly revenue.
-
-**Build steps.**
-1. Download monthly chip export value from 2000; the detail is in Korean, so use a browser translator.
-2. Sum the three months of each quarter and compute year-on-year change.
-3. Fit revenue growth to export growth.
-4. Log each 10-day and 20-day count and divide by the working days it covers before comparing with last year.
-5. Track revenue divided by exports each quarter, because the figure is shared with Samsung.
-
-**First one-day test.** Plot year-on-year export growth against revenue growth for 20 quarters.
-
-**What would prove it wrong.** Revenue divided by exports moves by more than a tenth of its level in most quarters, so the split between the two makers swamps the signal.
-
-**Simple forecast to beat.** Revenue equals last quarter's.
-
----
-
-## 147. Whitbread (WTB) — Premier Inn UK sales and RevPAR growth
+## 146. Whitbread (WTB) — Premier Inn UK sales and RevPAR growth
 *Exposure: Medium. Lead: Short (0 to 5 days for the official bundle; search is live).*
 
 **Data to collect.** Weekly footfall, card spending on travel and flight counts from ONS real-time indicators (UK), search interest in 'Premier Inn' from Google Trends, and Premier Inn UK accommodation sales and RevPAR growth (revenue per available room) from each trading update.
@@ -887,7 +867,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 148. Whitehaven Coal (WHC) — quarterly managed coal sales and realised price
+## 147. Whitehaven Coal (WHC) — quarterly managed coal sales and realised price
 *Exposure: Medium. Lead: Short (about 18 days).*
 
 **Data to collect.** Daily bulk-carrier calls and estimated export tonnes at Newcastle and Gladstone from IMF PortWatch, the monthly Australian coal price from World Bank Pink Sheet, and Whitehaven's quarterly managed coal sales and realised price (the average price it actually received).
@@ -907,7 +887,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 149. Xiaomi (1810) — quarterly smartphone shipments
+## 148. Xiaomi (1810) — quarterly smartphone shipments
 *Exposure: Medium. Lead: Short (about 19 to 35 days).*
 
 **Data to collect.** The research firms' estimates of Xiaomi's quarterly shipments from IDC smartphone market share and Counterpoint Research, and Xiaomi's own reported smartphone shipments.
@@ -927,7 +907,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 152. Nexon (3659) — revenue from Western PC and console games
+## 151. Nexon (3659) — revenue from Western PC and console games
 *Exposure: Weak. Lead: Long (about 41 days).*
 
 **Data to collect.** Monthly average players at once for ARC Raiders and The First Descendant from Steam Charts and Steam Web API, hours watched on Twitch from SullyGnome, and whatever revenue Nexon gives for these games each quarter.
@@ -947,7 +927,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 153. Nintendo (7974) — Switch 2 console unit sales
+## 152. Nintendo (7974) — Switch 2 console unit sales
 *Exposure: Weak. Lead: Useful (about 36 days).*
 
 **Data to collect.** Weekly console units sold in Japan from Famitsu sales (via Gematsu), and worldwide Switch 2 unit sales by quarter from Nintendo sales data.
@@ -968,7 +948,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 155. Cheniere Energy (LNG) — LNG cargoes exported
+## 154. Cheniere Energy (LNG) — LNG cargoes exported
 *Exposure: Strong. Lead: Useful (about 35 days).*
 
 **Data to collect.** Ship positions near the Sabine Pass and Corpus Christi terminals from the MarineCadastre vessel traffic (US) archive and the live AISStream feed, port calls from IMF PortWatch, and Cheniere's quarterly count of cargoes of LNG (gas chilled to a liquid for shipping), 184 in Q2 2026.
@@ -988,7 +968,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 157. Dutch Bros (BROS) — new shop openings and total shops
+## 156. Dutch Bros (BROS) — new shop openings and total shops
 *Exposure: Strong. Lead: Useful (about 35 days).*
 
 **Data to collect.** The weekly count of Dutch Bros shops from All The Places, which reads the company's own store finder, and the shops opened and total shops in each quarterly results release.
@@ -1008,7 +988,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 162. PLS (PLS) — realised price for spodumene concentrate
+## 161. PLS (PLS) — realised price for spodumene concentrate
 *Exposure: Strong. Lead: Useful (about 28 days).*
 
 **Data to collect.** The Chinese spot price of lithium carbonate (a refined lithium chemical) from SMM metal prices and Trading Economics commodities, and the quarterly realised price PLS reports for spodumene concentrate (lithium ore sold to refiners).
@@ -1028,7 +1008,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 166. Venture Global (VG) — LNG cargoes exported
+## 165. Venture Global (VG) — LNG cargoes exported
 *Exposure: Strong. Lead: Long (about 41 days).*
 
 **Data to collect.** Ship positions near the Calcasieu Pass and Plaquemines terminals from the MarineCadastre vessel traffic (US) archive and the live AISStream feed, Plaquemines port calls from IMF PortWatch, and the quarterly count of cargoes of LNG (gas chilled to a liquid for shipping), 124 in Q3 2026.
@@ -1048,7 +1028,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 173. GrainCorp (GNC) — grain received for the season
+## 172. GrainCorp (GNC) — grain received for the season
 *Exposure: Strong. Lead: Long (about 30 days before the first harvest update).*
 
 **Data to collect.** Crop greenness (a satellite measure of healthy plant cover) for New South Wales, Victoria and Queensland from NASA GLAM and USDA Crop Explorer, rainfall from Open-Meteo, the El Nino outlook from NOAA ENSO Diagnostic Discussion, and GrainCorp's yearly grain receivals.
@@ -1068,7 +1048,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 177. Orsted (ORSTED) — quarterly offshore generation and wind speed
+## 176. Orsted (ORSTED) — quarterly offshore generation and wind speed
 *Exposure: Strong. Lead: Useful (about 36 days).*
 
 **Data to collect.** Hourly wind speed at each farm's coordinates from Copernicus Climate Data Store, farm locations and capacity from EMODnet Human Activities, offshore wind output by country from ENTSO-E Transparency Platform as a cross-check, and Orsted's quarterly offshore generation in GWh (a unit of electricity produced) and average wind speed.
@@ -1088,7 +1068,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 178. Polestar (PSNY) — quarterly retail sales volume
+## 177. Polestar (PSNY) — quarterly retail sales volume
 *Exposure: Strong. Lead: Short (about 8 days).*
 
 **Data to collect.** New registrations of Polestar models from RDW open data (Netherlands), daily, KBA new registrations (Germany) and OFV registration statistics (Norway), monthly, with EU-EVs as a cross-check only, and Polestar's quarterly retail sales volume.
@@ -1109,7 +1089,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 180. Sonos (SONO) — quarterly revenue and gross margin
+## 179. Sonos (SONO) — quarterly revenue and gross margin
 *Exposure: Strong. Lead: Useful (about 38 days).*
 
 **Data to collect.** Amazon price history for Sonos's main speakers from camelcamelcamel and Keepa, the count of US sea shipments from ImportYeti, new device approvals from FCC ID search, and quarterly revenue and gross margin (the share of sales left after the cost of making the goods).
@@ -1129,7 +1109,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 182. Vale (VALE3) — quarterly iron ore sales
+## 181. Vale (VALE3) — quarterly iron ore sales
 *Exposure: Strong. Lead: Useful (about 20 to 25 days).*
 
 **Data to collect.** Monthly iron ore export tonnes for the states of Para, Maranhao and Espirito Santo from Comex Stat (Brazil), calls by bulk carriers (ships that carry loose cargo such as ore) at Tubarao and Itaqui from IMF PortWatch, and Vale's quarterly iron ore sales in tonnes.
@@ -1149,7 +1129,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 185. ADP (ADP) — US pays per control growth
+## 184. ADP (ADP) — US pays per control growth
 *Exposure: Medium. Lead: Useful (about 23 days).*
 
 **Data to collect.** Monthly US private payroll employment from BLS data, the monthly jobs estimate from Revelio Labs public labor statistics, daily tax withheld from pay from US Treasury Fiscal Data, and ADP's pays per control growth (the change in the number of employees paid at existing clients) for each quarter.
@@ -1169,7 +1149,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 186. AutoZone (AZO) — domestic same-store sales growth
+## 185. AutoZone (AZO) — domestic same-store sales growth
 *Exposure: Medium. Lead: Useful (about 24 days for weather).*
 
 **Data to collect.** Daily high and low temperatures for US cities from Copernicus Climate Data Store and Open-Meteo, miles driven from FHWA Traffic Volume Trends, pump prices from AAA gas prices, and AutoZone's domestic same-store sales growth (growth at shops open in both periods).
@@ -1189,7 +1169,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 189. Capcom (9697) — launch-quarter unit sales of a new game
+## 188. Capcom (9697) — launch-quarter unit sales of a new game
 *Exposure: Medium. Lead: Useful (about 27 days or more).*
 
 **Data to collect.** For each launch: peak and average players in the launch month from Steam Charts, hours watched from SullyGnome, the review score from OpenCritic, page views from Wikipedia Pageviews Analysis, Japanese boxed sales from Famitsu sales (via Gematsu), and the units Capcom reports for the title in its launch quarter.
@@ -1209,7 +1189,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 194. Hyundai Motor (005380) — monthly global vehicle sales
+## 193. Hyundai Motor (005380) — monthly global vehicle sales
 *Exposure: Medium. Lead: Short (about 10 days for the 20-day count).*
 
 **Data to collect.** South Korea's car export value for the first 10 and 20 days of each month from Korea Customs Service trade data, full-month car exports from Korea trade ministry releases, and Hyundai's monthly global vehicle sales.
@@ -1229,7 +1209,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 195. Kioxia Holdings (285A) — quarterly revenue
+## 194. Kioxia Holdings (285A) — quarterly revenue
 *Exposure: Medium. Lead: Useful (about 30 days).*
 
 **Data to collect.** Micron's reported flash-memory revenue and price change each fiscal quarter through SEC EDGAR APIs, price notes from TrendForce press centre, spot prices from DRAMeXchange, and Kioxia's quarterly revenue. Flash memory is the storage chip used in phones and data centres.
@@ -1250,7 +1230,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 197. Lululemon (LULU) — quarterly gross margin
+## 196. Lululemon (LULU) — quarterly gross margin
 *Exposure: Medium. Lead: Useful (about 32 days).*
 
 **Data to collect.** The number of sale and markdown emails Lululemon sent each fiscal quarter and the depth of discount they advertise, counted from Milled, and the company's quarterly gross margin (the share of sales left after the cost of goods).
@@ -1270,7 +1250,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 199. MongoDB (MDB) — Atlas revenue growth
+## 198. MongoDB (MDB) — Atlas revenue growth
 *Exposure: Medium. Lead: Useful (about 32 days).*
 
 **Data to collect.** Daily downloads of the official MongoDB library for Python from PyPI Stats, the JavaScript library's download chart from npm trends, and the reported growth of Atlas (its cloud database service), about 29% in the quarter ended 31 Jul 2026.
@@ -1290,7 +1270,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 200. Nike (NKE) — Nike Brand footwear revenue
+## 199. Nike (NKE) — Nike Brand footwear revenue
 *Exposure: Medium. Lead: Useful (about 21 days, plus the factory-to-shelf lead).*
 
 **Data to collect.** Monthly sales of the listed Asian factories that make Nike's shoes from Taiwan MOPS and HKEXnews (Hong Kong), Nike's US sea-shipment count from ImportYeti, and Nike Brand footwear revenue each quarter.
@@ -1310,7 +1290,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 201. Pop Mart (9992) — quarterly revenue growth
+## 200. Pop Mart (9992) — quarterly revenue growth
 *Exposure: Medium. Lead: Useful (about 27 days).*
 
 **Data to collect.** Search interest in "Labubu" and "Pop Mart" outside China from Google Trends, page views from Wikipedia Pageviews Analysis, resale prices of new releases from StockX, the app's chart rank from Apple RSS feed generator, and the growth range Pop Mart gives each quarter.
@@ -1328,6 +1308,26 @@ These ideas have a pathway, but the first test is weaker than the others for the
 **What would prove it wrong.** Search and reported growth move in the same direction in fewer than 8 of 12 quarters.
 
 **Simple forecast to beat.** Growth equals last quarter's range.
+
+---
+
+## 203. SK hynix (000660) — quarterly revenue
+*Exposure: Medium. Lead: Useful (about 22 days).*
+
+**Data to collect.** South Korea's monthly semiconductor export value from Korea Customs Service trade data, the 10-day and 20-day counts from Korea trade ministry releases, and SK hynix's quarterly revenue.
+
+**Build steps.**
+1. Download monthly chip export value from 2000; the detail is in Korean, so use a browser translator.
+2. Sum the three months of each quarter and compute year-on-year change.
+3. Fit revenue growth to export growth.
+4. Log each 10-day and 20-day count and divide by the working days it covers before comparing with last year.
+5. Track revenue divided by exports each quarter, because the figure is shared with Samsung.
+
+**First one-day test.** Plot year-on-year export growth against revenue growth for 20 quarters.
+
+**What would prove it wrong.** Revenue divided by exports moves by more than a tenth of its level in most quarters, so the split between the two makers swamps the signal.
+
+**Simple forecast to beat.** Revenue equals last quarter's.
 
 ---
 
