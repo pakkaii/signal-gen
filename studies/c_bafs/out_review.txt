@@ -1,0 +1,71 @@
+== 1. Flight counts: workbooks against flights.csv
+cells compared 172 | quarters 43 | equal 136 | largest gap 0.46% | over 0.5%: []
+
+== 2. Company figures: each looked for in its own report
+reports read 35 | figure printed in its own report: 31 | only the year to date printed: ['2016-12-31', '2017-12-31', '2018-12-31', '2019-12-31'] | neither: []
+results dates against the list of exchange notices: compared 46 different []
+targets and early months: server's date later than the date used: [('20150317-bafs-4q2014oppday.pdf', '2015-03-17', '2022-08-22'), ('20160304-bafs-oppday-4q2015.pdf', '2016-03-04', '2022-08-22'), ('20170310-bafs-oppday-4q2016.pdf', '2017-03-10', '2022-08-22'), ('20170526-bafs-oppday-1q2017.pdf', '2017-05-26', '2022-08-22'), ('20181217-bafs-oppday-3q2018.pdf', '2018-12-17', '2022-08-22'), ('20181217-bafs-oppday-3q2018.pdf', '2018-12-17', '2022-08-22'), ('20190830-bafs-oppday-2q2019.pdf', '2019-08-30', '2022-08-22'), ('20191129-bafs-oppday-3q2019.pdf', '2019-11-29', '2022-08-22'), ('bafs-mdna-fy2025-en.pdf', '2026-02-26', '2026-03-26'), ('20260604-bafs-oppday-1q2026.pdf', '2026-06-04', '2026-06-05')]
+
+== 3. Score
+counted 26 2015-03-31 to 2025-09-30 | left out ['2019-03-31', '2025-12-31', '2026-03-31', '2026-06-30', '2026-09-30']
+days before results: 9 18 37
+the last eight counted: ['2019-12-31', '2024-03-31', '2024-06-30', '2024-09-30', '2024-12-31', '2025-03-31', '2025-06-30', '2025-09-30']
+OUR FORMULA                                                         3.14% | hardest 1.82% | closer 9/26, last 8 2/8 | skip
+-- without flights
+half target less done, half growth                                  1.82% | hardest 1.82% | closer 0/26, last 8 0/8 | skip
+half yearly target x pattern, half growth                           1.82% | hardest 1.82% | closer 6/26, last 8 1/8 | skip
+yearly target x pattern                                             1.98% | hardest 1.82% | closer 12/26, last 8 4/8 | skip
+target less done                                                    2.40% | hardest 1.82% | closer 7/26, last 8 4/8 | skip
+early months x days                                                 2.10% | hardest 1.82% | closer 14/26, last 8 4/8 | skip
+last quarter x season                                               2.26% | hardest 1.82% | closer 11/26, last 8 1/8 | skip
+year ago x growth                                                   2.69% | hardest 1.82% | closer 11/26, last 8 3/8 | skip
+year ago                                                            6.41% | hardest 1.82% | closer 5/26, last 8 0/8 | skip
+last quarter                                                        5.49% | hardest 1.82% | closer 4/26, last 8 1/8 | skip
+average of last 3                                                   5.41% | hardest 1.82% | closer 5/26, last 8 0/8 | skip
+average of last 4                                                   4.98% | hardest 1.82% | closer 9/26, last 8 1/8 | skip
+average of last 6                                                   6.07% | hardest 1.82% | closer 6/26, last 8 1/8 | skip
+-- harder ones nobody named (cannot raise a verdict)
+hardest, with the 8% and 8.7% growth the 2015 decks also print      1.84% | hardest 1.82% | closer 1/26, last 8 0/8 | skip
+half target less done, half last quarter x season                   1.82% | hardest 1.82% | closer 15/26, last 8 4/8 | skip
+half yearly pattern, half last quarter x season                     1.79% | hardest 1.82% | closer 16/26, last 8 4/8 | skip
+thirds: target less done, growth, season                            1.83% | hardest 1.82% | closer 15/26, last 8 3/8 | skip
+early months averaged with the hardest                              1.84% | hardest 1.82% | closer 3/26, last 8 3/8 | skip
+half growth, half last quarter x season                             2.29% | hardest 1.82% | closer 11/26, last 8 3/8 | skip
+-- other flight forms
+Suvarnabhumi flights, all alike                                     1.81% | hardest 1.82% | closer 14/26, last 8 2/8 | skip
+both airports, all alike                                            2.75% | hardest 1.82% | closer 9/26, last 8 3/8 | skip
+ours x last quarter's drift                                         1.94% | hardest 1.82% | closer 13/26, last 8 2/8 | skip
+Suvarnabhumi flights x last quarter's drift                         1.78% | hardest 1.82% | closer 16/26, last 8 2/8 | skip
+ours, counts from the year-end workbooks                            3.13% | hardest 1.82% | closer 9/26, last 8 2/8 | skip
+half Suvarnabhumi flights, half last quarter x season               1.31% | hardest 1.82% | closer 17/26, last 8 4/8 | caution
+half Suvarnabhumi flights, half hardest                             1.41% | hardest 1.82% | closer 19/26, last 8 3/8 | caution
+half ours, half hardest                                             1.73% | hardest 1.82% | closer 15/26, last 8 3/8 | skip
+-- the same against the best without a company outlook (last quarter x season)
+Suvarnabhumi flights, all alike                                     1.81% | hardest 2.26% | closer 14/26, last 8 4/8 | caution
+ours x last quarter's drift                                         1.94% | hardest 2.26% | closer 12/26, last 8 5/8 | skip
+half Suvarnabhumi flights, half last quarter x season               1.31% | hardest 2.26% | closer 19/26, last 8 7/8 | worth building
+-- neighbours of the three weights: 150 sets, miss from 2.60% to 3.76%; verdicts ['skip']; best at (20, 6, 6)
+   wider set with hindsight, 120 weightings; best three (Suvarnabhumi international, domestic, Don Mueang international, domestic): [('1.81%', ('skip', 14, 2), (1, 1, 0, 0)), ('2.20%', ('skip', 9, 1), (2, 1, 0, 1)), ('2.25%', ('skip', 12, 3), (3, 1, 0, 1))] | any above skip: 0
+
+== 4. Firmness
+one quarter removed: {'skip'} | any two removed: {'skip'}
+January to March 2019 added, at the date in the file name           3.09% | hardest 1.75% | closer 9/27, last 8 2/8 | skip
+   Suvarnabhumi flights alone, same                                 1.83% | hardest 1.75% | closer 14/27, last 8 2/8 | skip
+with 2014                                                           3.03% | hardest 2.29% | closer 12/30, last 8 2/8 | skip
+quarters above a year ago: 26 of 26 | our formula said 'above': 25 | average lean +1.4%
+both quarters of early 2024 read more than 9% high: True
+the weights as litres per departure give the printed level (not used by the formula) to within 15%: True
+
+== 5. The four quarters left out, airport totals from the airport company's presentations, for information
+average miss: all flights 1.00% | Suvarnabhumi 1.54% | hardest 1.78% | last quarter x season 4.31%
+30 quarters, Suvarnabhumi flights v hardest                         1.78% | hardest 1.81% | closer 17/30, last 8 4/8 | skip
+30 quarters, Suvarnabhumi flights v last quarter x season           1.78% | hardest 2.53% | closer 17/30, last 8 5/8 | caution
+30 quarters, all flights v hardest                                  2.51% | hardest 1.81% | closer 12/30, last 8 4/8 | skip
+30 quarters, half Suvarnabhumi flights, half hardest                1.39% | hardest 1.81% | closer 22/30, last 8 4/8 | caution
+30 quarters, half Suvarnabhumi flights, half season, v hardest      1.52% | hardest 1.81% | closer 18/30, last 8 2/8 | caution
+   the same v last quarter x season                                 1.52% | hardest 2.53% | closer 22/30, last 8 7/8 | worth building
+average miss in the four alone: half Suvarnabhumi flights with hardest 1.22% | with last quarter x season 2.92%
+
+== 6. Second figure, service revenue
+half target less done 24 2.78% v 2.04% ('skip', 11, 3)
+half yearly pattern 24 2.78% v 2.04% ('skip', 11, 3)

@@ -1,12 +1,16 @@
 # Bangkok Aviation Fuel Services: litres pumped, from flight counts (26 December 2026)
 
-*Draft, not yet independently reviewed.*
+*Independently reviewed on 26 December 2026: skip confirmed, no score changed. Lines marked "Corrected" come from [that review](review.md).*
 
 **Verdict: skip.** Our flight formula missed the quarterly litres by 3.14% on average. The best forecast made without any flight count missed by 1.82%. Ours was closer in only 9 of 26 quarters, and in 2 of the last 8.
 
+**Corrected: "the last 8" is not recent.** It is October to December 2019 and the seven quarters from January 2024 to September 2025. The four newest quarters, October 2025 to September 2026, are not in the score.
+
 **Second figure, service revenue: skip.** 2.78% against 2.04%, closer in 11 of 24 and 3 of the last 8.
 
-Flights do track fuel: the formula called the right side of a year ago in 25 of 26 quarters. But the company's litres are so regular, and its yearly target so good, that a plain forecast is already within 2%. The flight count did not improve on that.
+The company's litres are so regular, and its yearly target so good, that a plain forecast is already within 2%. Our flight formula did not improve on that.
+
+**Corrected:** this page first said that calling the right side of a year ago in 25 of 26 quarters shows that flights track fuel. It does not. Litres rose in all 26, so always saying "up" scores 26.
 
 ## What was tested
 
@@ -52,10 +56,11 @@ Where the company had printed no target or early month, those rows use "last qua
 ## Firmness
 
 - Leaving out any one quarter, any one calendar year, or the one counted quarter partly seen beforehand (July to September 2016): still skip. One win flipped: still skip.
-- **Even with hindsight, no weighting helped.** Of 70 sets of weights tried after the scores, the best missed by 2.20% and none reached caution.
+- **Even with hindsight, no weighting reached caution.** Of 70 sets tried after the scores, the best missed by 2.20%. *Corrected: none of the 70 left out Don Mueang's domestic flights. With those at nothing, the best of 120 sets is plain Suvarnabhumi flights, 1.81%, still skip.*
 - Adding 2014, whose litres could only be read in later reports: 3.03% against 2.29%, closer in 12 of 30, skip.
 - **Against rivals that ignore the company's own outlook** (2.26%), our formula still loses, 9 of 26.
 - **One hint, found after the scores.** Counting all Suvarnabhumi flights alike missed by 1.81% and would reach caution against rivals without the company's outlook. Against the hardest rival it is a tie (14 of 26, 2 of the last 8). It is one of 11 flight forms, so it proves nothing.
+- **Added by the review, also after the scores.** The average of plain Suvarnabhumi flights and the hardest forecast missed by 1.41% against 1.82%, closer in 19 of 26 but 3 of the last 8. That is caution at best. Flights may add a little to the company's outlook, but it cannot change this verdict.
 
 ## What the company prints early
 
@@ -65,7 +70,7 @@ Where the company had printed no target or early month, those rows use "last qua
 
 ## Timing
 
-- Flight files came out 9 to 37 days before results, 18 in the middle. Dates come from the file names, checked against the server's dates. Results dates come from the company's list of exchange notices.
+- Flight files came out 9 to 37 days before results, 18 in the middle. Dates come from the file names, checked against the server's dates. *Corrected: this holds for the flight files. The company's decks up to 2019 were all put on the server again in August 2022, so the dates of its older targets rest on the file names.* Results dates come from the company's list of exchange notices.
 - **January to March 2019 is left out:** the file on the site was last changed on 15 May 2019, after results on 8 May.
 - **October 2025 to September 2026 is left out:** the files stopped, and past dates of the dashboard that replaced them cannot be proved. For information, total flights from later presentations missed those four quarters by 1.3%, 0.1%, 1.8% and 0.8%. Only the first was in print in time (13 February 2026, results 26 February).
 
@@ -79,7 +84,7 @@ October to December 2026. Airports of Thailand's dashboard should show December 
 
 ## Sources and terms
 
-- **www.bafsthai.com** and its file host hub.optiwise.io: robots files allow what was read. Terms: "You are permitted to browse this site and to reproduce extracts [...] for non-commercial and personal use only." The owner ruled this is private use. The company's figures stay in `data/`, which is not published; `input_fingerprints.txt` holds their fingerprints. No separate terms page of the file host was looked for.
+- **www.bafsthai.com** and its file host hub.optiwise.io: robots files allow what was read. Terms: "You are permitted to browse this site and to reproduce extracts [...] for non-commercial and personal use only." The owner ruled this is private use. The company's tables stay in `data/`, which is not published; `input_fingerprints.txt` holds their fingerprints. *Corrected: some output files still hold more than scores (misses by quarter and one quarter's litres). They must be taken out before anything is published; see the review.* No separate terms page of the file host was looked for.
 - **Airports of Thailand** files: reused from [that study](../c_aot/results.md), nothing downloaded again. See its note on terms.
 - **Not used:** the 2013 and 2014 reports sit on a third company's viewer whose terms were not found.
 - **Not done:** rivals with tourist arrivals. No ready monthly file for the whole period was found. International passengers at the two airports stand in, and missed by 6.57%.
