@@ -22,3 +22,146 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T06:37:31+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/220214a.pdf,200,1688827,"Fri, 20 May 2022 01:44:12 GMT",data/pdf/220214a.pdf
 2026-12-26T06:37:42+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/220818b.pdf,200,1761111,"Thu, 18 Aug 2022 06:07:19 GMT",data/pdf/220818b.pdf
 2026-12-26T06:38:43+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0000073309/us-gaap/NetIncomeLossAttributableToNoncontrollingInterest.json,200,33678,,data/nucor.json
+2026-12-26T06:40:32+00:00,www.yamatokogyo.co.jp,GET,/yamato/yamato1/investors/jjfin.html,200,33451,,data/jjfin.html
+2026-12-26T06:40:42+00:00,www.yamatokogyo.co.jp,GET,/yamato/yamato1/investors/koukoku.html,200,33381,,data/koukoku.html
+2026-12-26T06:40:53+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/2402062.pdf,200,1945021,"Tue, 06 Feb 2024 01:28:07 GMT",data/pdf/2402062.pdf
+2026-12-26T06:41:04+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/220523b.pdf,200,1774585,"Wed, 01 Jun 2022 01:37:17 GMT",data/pdf/220523b.pdf
+2026-12-26T06:41:33+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/A1603.pdf,200,2409217,"Mon, 11 Jul 2016 15:00:00 GMT",data/pdf/A1603.pdf
+2026-12-26T06:41:44+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/A1803.pdf,200,494561,"Wed, 01 Aug 2018 15:00:00 GMT",data/pdf/A1803.pdf
+2026-12-26T06:41:55+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/A1903.pdf,200,829786,"Tue, 24 Sep 2019 15:00:00 GMT",data/pdf/A1903.pdf
+2026-12-26T06:42:07+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/A1503.pdf,200,2327728,"Tue, 30 Jun 2015 15:00:00 GMT",data/pdf/A1503.pdf
+2026-12-26T06:42:18+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/A1703.pdf,200,2556820,"Mon, 23 Oct 2017 15:00:00 GMT",data/pdf/A1703.pdf
+2026-12-26T06:42:45+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/180810.pdf,200,0,"Thu, 09 Aug 2018 15:00:00 GMT",
+2026-12-26T06:42:55+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/180813.pdf,404,0,,
+2026-12-26T06:43:05+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/180814.pdf,404,0,,
+2026-12-26T06:43:16+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/181113.pdf,404,0,,
+2026-12-26T06:43:26+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/181114.pdf,200,0,"Tue, 13 Nov 2018 15:00:00 GMT",
+2026-12-26T06:43:36+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190213.pdf,404,0,,
+2026-12-26T06:43:46+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190214.pdf,200,0,"Wed, 13 Feb 2019 15:00:00 GMT",
+2026-12-26T06:43:57+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/170810.pdf,200,0,"Wed, 09 Aug 2017 15:00:00 GMT",
+2026-12-26T06:44:07+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/170814.pdf,404,0,,
+2026-12-26T06:44:17+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160812.pdf,404,0,,
+2026-12-26T06:44:27+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160810.pdf,200,0,"Tue, 09 Aug 2016 15:00:00 GMT",
+2026-12-26T06:44:38+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150813.pdf,404,0,,
+2026-12-26T06:44:48+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150814.pdf,404,0,,
+2026-12-26T06:44:58+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/1807311.pdf,404,0,,
+2026-12-26T06:45:08+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/1907311.pdf,404,0,,
+2026-12-26T06:45:19+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/1904261.pdf,404,0,,
+2026-12-26T06:45:29+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/1804271.pdf,404,0,,
+2026-12-26T06:45:39+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/180731.pdf,200,0,"Mon, 30 Jul 2018 15:00:00 GMT",
+2026-12-26T06:45:49+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/1901311.pdf,404,0,,
+2026-12-26T06:46:00+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/181031.pdf,404,0,,
+2026-12-26T06:46:10+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/140731.pdf,200,0,"Tue, 09 Jun 2015 15:00:00 GMT",
+2026-12-26T06:46:20+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/141031.pdf,404,0,,
+2026-12-26T06:46:31+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/141030.pdf,404,0,,
+2026-12-26T06:46:41+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/141029.pdf,404,0,,
+2026-12-26T06:46:51+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/141028.pdf,404,0,,
+2026-12-26T06:47:02+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150130.pdf,200,0,"Tue, 09 Jun 2015 15:00:00 GMT",
+2026-12-26T06:47:12+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150430.pdf,404,0,,
+2026-12-26T06:47:22+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150428.pdf,404,0,,
+2026-12-26T06:47:32+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150427.pdf,404,0,,
+2026-12-26T06:47:43+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150731.pdf,404,0,,
+2026-12-26T06:47:53+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150730.pdf,404,0,,
+2026-12-26T06:48:03+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150729.pdf,404,0,,
+2026-12-26T06:48:13+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/151030.pdf,404,0,,
+2026-12-26T06:48:24+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/151029.pdf,404,0,,
+2026-12-26T06:48:34+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/151028.pdf,200,0,"Tue, 27 Oct 2015 15:00:00 GMT",
+2026-12-26T06:48:44+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160129.pdf,404,0,,
+2026-12-26T06:48:54+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160128.pdf,404,0,,
+2026-12-26T06:49:05+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160201.pdf,404,0,,
+2026-12-26T06:49:15+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160127.pdf,404,0,,
+2026-12-26T06:49:25+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160428.pdf,404,0,,
+2026-12-26T06:49:36+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160427.pdf,404,0,,
+2026-12-26T06:49:46+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160502.pdf,404,0,,
+2026-12-26T06:49:56+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160426.pdf,404,0,,
+2026-12-26T06:50:06+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160729.pdf,200,0,"Thu, 28 Jul 2016 15:00:00 GMT",
+2026-12-26T06:50:17+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/161031.pdf,200,0,"Sun, 30 Oct 2016 15:00:00 GMT",
+2026-12-26T06:50:27+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/170131.pdf,200,0,"Mon, 30 Jan 2017 15:00:00 GMT",
+2026-12-26T06:50:37+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/170428.pdf,200,0,"Thu, 27 Apr 2017 15:00:00 GMT",
+2026-12-26T06:50:47+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/170731.pdf,200,0,"Sun, 30 Jul 2017 15:00:00 GMT",
+2026-12-26T06:50:58+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/171031.pdf,404,0,,
+2026-12-26T06:51:08+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/171030.pdf,404,0,,
+2026-12-26T06:51:18+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/171027.pdf,404,0,,
+2026-12-26T06:51:28+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/180131.pdf,200,0,"Sun, 04 Feb 2018 15:00:00 GMT",
+2026-12-26T06:51:39+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/180427.pdf,404,0,,
+2026-12-26T06:51:49+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/180426.pdf,404,0,,
+2026-12-26T06:51:59+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/180425.pdf,404,0,,
+2026-12-26T06:52:10+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/181031.pdf,404,0,,
+2026-12-26T06:52:20+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/181030.pdf,200,0,"Mon, 29 Oct 2018 15:00:00 GMT",
+2026-12-26T06:52:30+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190131.pdf,200,0,"Wed, 30 Jan 2019 15:00:00 GMT",
+2026-12-26T06:52:40+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190426.pdf,404,0,,
+2026-12-26T06:52:51+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190425.pdf,404,0,,
+2026-12-26T06:53:01+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190424.pdf,404,0,,
+2026-12-26T06:53:11+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190731.pdf,404,0,,
+2026-12-26T06:53:21+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190730.pdf,404,0,,
+2026-12-26T06:53:32+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190729.pdf,404,0,,
+2026-12-26T06:53:42+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/191031.pdf,404,0,,
+2026-12-26T06:53:52+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/191030.pdf,404,0,,
+2026-12-26T06:54:03+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/191029.pdf,404,0,,
+2026-12-26T06:54:13+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/200131.pdf,404,0,,
+2026-12-26T06:54:23+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/200130.pdf,404,0,,
+2026-12-26T06:54:33+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/200129.pdf,404,0,,
+2026-12-26T06:54:44+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/200430.pdf,200,0,"Wed, 29 Apr 2020 15:00:00 GMT",
+2026-12-26T06:56:15+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/140731.pdf,200,510216,"Tue, 09 Jun 2015 15:00:00 GMT",data/pdf/140731.pdf
+2026-12-26T06:56:25+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/150130.pdf,200,505008,"Tue, 09 Jun 2015 15:00:00 GMT",data/pdf/150130.pdf
+2026-12-26T06:56:36+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/151028.pdf,200,269658,"Tue, 27 Oct 2015 15:00:00 GMT",data/pdf/151028.pdf
+2026-12-26T06:56:47+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/160729.pdf,200,533266,"Thu, 28 Jul 2016 15:00:00 GMT",data/pdf/160729.pdf
+2026-12-26T06:56:57+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/161031.pdf,200,526340,"Sun, 30 Oct 2016 15:00:00 GMT",data/pdf/161031.pdf
+2026-12-26T06:57:08+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/170131.pdf,200,516568,"Mon, 30 Jan 2017 15:00:00 GMT",data/pdf/170131.pdf
+2026-12-26T06:57:19+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/170428.pdf,200,605383,"Thu, 27 Apr 2017 15:00:00 GMT",data/pdf/170428.pdf
+2026-12-26T06:57:29+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/170731.pdf,200,213513,"Sun, 30 Jul 2017 15:00:00 GMT",data/pdf/170731.pdf
+2026-12-26T06:57:40+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/180131.pdf,200,227595,"Sun, 04 Feb 2018 15:00:00 GMT",data/pdf/180131.pdf
+2026-12-26T06:57:51+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/180731.pdf,200,235344,"Mon, 30 Jul 2018 15:00:00 GMT",data/pdf/180731.pdf
+2026-12-26T06:58:01+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/181030.pdf,200,219455,"Mon, 29 Oct 2018 15:00:00 GMT",data/pdf/181030.pdf
+2026-12-26T06:58:12+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/190131.pdf,200,233665,"Wed, 30 Jan 2019 15:00:00 GMT",data/pdf/190131.pdf
+2026-12-26T06:58:22+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/200430.pdf,200,140374,"Wed, 29 Apr 2020 15:00:00 GMT",data/pdf/200430.pdf
+2026-12-26T06:58:33+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/141027.pdf,404,0,,
+2026-12-26T06:58:43+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/141105.pdf,404,0,,
+2026-12-26T06:58:53+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/141104.pdf,404,0,,
+2026-12-26T06:59:03+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150424.pdf,404,0,,
+2026-12-26T06:59:14+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150423.pdf,404,0,,
+2026-12-26T06:59:24+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150501.pdf,404,0,,
+2026-12-26T06:59:34+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150508.pdf,404,0,,
+2026-12-26T06:59:44+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150728.pdf,404,0,,
+2026-12-26T06:59:55+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150727.pdf,404,0,,
+2026-12-26T07:00:05+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150803.pdf,404,0,,
+2026-12-26T07:00:15+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150724.pdf,404,0,,
+2026-12-26T07:00:26+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160126.pdf,404,0,,
+2026-12-26T07:00:36+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160125.pdf,404,0,,
+2026-12-26T07:00:46+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160122.pdf,404,0,,
+2026-12-26T07:00:56+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160202.pdf,404,0,,
+2026-12-26T07:01:07+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160425.pdf,404,0,,
+2026-12-26T07:01:17+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160422.pdf,404,0,,
+2026-12-26T07:01:27+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160421.pdf,404,0,,
+2026-12-26T07:01:38+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/171026.pdf,404,0,,
+2026-12-26T07:01:48+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/171025.pdf,404,0,,
+2026-12-26T07:01:58+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/171101.pdf,404,0,,
+2026-12-26T07:02:08+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/171024.pdf,404,0,,
+2026-12-26T07:02:19+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/180424.pdf,404,0,,
+2026-12-26T07:02:29+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/180501.pdf,200,0,"Mon, 30 Apr 2018 15:00:00 GMT",
+2026-12-26T07:02:39+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190423.pdf,404,0,,
+2026-12-26T07:02:49+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190507.pdf,404,0,,
+2026-12-26T07:03:00+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190508.pdf,404,0,,
+2026-12-26T07:03:10+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190510.pdf,404,0,,
+2026-12-26T07:03:20+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190801.pdf,200,0,"Wed, 31 Jul 2019 15:00:00 GMT",
+2026-12-26T07:03:31+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/191028.pdf,404,0,,
+2026-12-26T07:03:41+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/191101.pdf,200,0,"Thu, 31 Oct 2019 15:00:00 GMT",
+2026-12-26T07:03:51+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/200128.pdf,404,0,,
+2026-12-26T07:04:01+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/200203.pdf,200,0,"Sun, 02 Feb 2020 15:00:00 GMT",
+2026-12-26T07:04:12+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/141114.pdf,200,0,"Tue, 09 Jun 2015 15:00:00 GMT",
+2026-12-26T07:04:22+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150812.pdf,404,0,,
+2026-12-26T07:04:32+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/150811.pdf,200,0,"Mon, 10 Aug 2015 15:00:00 GMT",
+2026-12-26T07:04:42+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/160212.pdf,200,0,"Thu, 11 Feb 2016 15:00:00 GMT",
+2026-12-26T07:04:53+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/171114.pdf,200,0,"Mon, 13 Nov 2017 15:00:00 GMT",
+2026-12-26T07:05:03+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/190809.pdf,200,0,"Thu, 08 Aug 2019 15:00:00 GMT",
+2026-12-26T07:05:13+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/191114.pdf,200,0,"Wed, 13 Nov 2019 15:00:00 GMT",
+2026-12-26T07:05:23+00:00,www.yamatokogyo.co.jp,HEAD,/yamato/pdf/200214.pdf,200,0,"Thu, 13 Feb 2020 15:00:00 GMT",
+2026-12-26T07:05:35+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/191114a.pdf,200,3968617,"Fri, 20 May 2022 01:44:26 GMT",data/pdf/191114a.pdf
+2026-12-26T07:06:42+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/180501.pdf,200,628684,"Mon, 30 Apr 2018 15:00:00 GMT",data/pdf/180501.pdf
+2026-12-26T07:06:53+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/190801.pdf,200,226005,"Wed, 31 Jul 2019 15:00:00 GMT",data/pdf/190801.pdf
+2026-12-26T07:07:03+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/191101.pdf,200,227686,"Thu, 31 Oct 2019 15:00:00 GMT",data/pdf/191101.pdf
+2026-12-26T07:07:14+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/200203.pdf,200,244240,"Sun, 02 Feb 2020 15:00:00 GMT",data/pdf/200203.pdf
+2026-12-26T07:07:24+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/141114.pdf,200,121122,"Tue, 09 Jun 2015 15:00:00 GMT",data/pdf/141114.pdf
+2026-12-26T07:07:35+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/150811.pdf,200,111072,"Mon, 10 Aug 2015 15:00:00 GMT",data/pdf/150811.pdf
+2026-12-26T07:07:46+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/160212.pdf,200,123092,"Thu, 11 Feb 2016 15:00:00 GMT",data/pdf/160212.pdf
+2026-12-26T07:07:56+00:00,www.yamatokogyo.co.jp,GET,/yamato/pdf/171114.pdf,200,128427,"Mon, 13 Nov 2017 15:00:00 GMT",data/pdf/171114.pdf
