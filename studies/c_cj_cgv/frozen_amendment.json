@@ -1,0 +1,9 @@
+{
+ "written": "26 December 2026, after the reported figures were collected and before any signal was set beside them or any score was run",
+ "1_periods_found": "22 counted quarters: 2017Q2 to 2019Q4 (11) and 2024Q1 to 2026Q3 (11). Before 2017Q2 no article was found in a permitted place. 2016Q2 to 2017Q1 are used only as year-ago bases, worked back from printed growth rates.",
+ "2_restated_base": "2018Q4 was first printed as 2,512; the 2019Q4 article's growth of 5.5 percent implies 2,433. When the lower figure was first in print is not known, so the first print is the base, as frozen. checks.py repeats the score with 2,433 as the base of 2019Q4.",
+ "3_company_own_result_decks_2009_on": "all are listed on corp.cgv.co.kr, but the files sit on cdn.cgv.co.kr, whose robots file shuts out scripts that it does not name. None was opened. Press articles were used instead.",
+ "4_advert_business": "an article says an advert business joined the Korean line in the third quarter of 2022. The quarters of 2023 all include it, so no counted quarter compares across the break. Only the two-year-average rivals (A4, A8, A9) touch 2022.",
+ "5_price_check": "company price growth in price.csv; 2026Q1 not found (the deck was refused by the rate limit). Rule unchanged: a gap above 3 points marks the quarter.",
+ "rules_changed": "none"
+}
