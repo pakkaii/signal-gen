@@ -1,0 +1,54 @@
+{
+ "written": "26 December 2026, before any reported half-year turnover from November 2013 onwards was opened by this tester",
+ "figure": "Saga Furs group net turnover for the half-year (November to April, reported late June; May to October, reported 29 December to 28 January), in million euros, as first printed",
+ "periods": "25 half-years ending April 2014 to April 2026. The company moved to this calendar on 1 November 2013. The year-ago figures for the first two were printed on 26 March 2014.",
+ "counted": "half-years ending outside calendar 2020 to 2023: April 2014 to October 2019 (12) and April 2024 to April 2026 (5) = 17",
+ "signal": {
+  "V": "euro value of sales at the auctions that closed in the half, from the closing notice of each auction (Cision newsroom of the company, dated). Private sales count only if they had their own dated notice in the half.",
+  "N": "pelts sold (mink, fox, finnraccoon; karakul and sable left out), thousands, from the same notices. Sold = the number the notice says was sold; else offered x the share it says was sold ('almost 100 percent' = all, 'a good half' = 55 percent, 'about half' = 50, 'just under 60' = 60, 'a fifth' = 20, 'a third' = 33, 'under 10' = 10); else, if no share is given, all that was offered.",
+  "b, p": "buyers' fees and producers' fees as shares of turnover, for the newest full financial year whose shares were in print by the forecast date in a document this tester can read (yearly bulletin text on Cision to January 2017; Quartr copies of the bulletins from January 2022). If a bulletin does not print them, or cannot be read, the last printed shares stay. If a bulletin prints euros, divide by turnover. If it prints only the total of fees, split it as in the last printed shares.",
+  "timing": "The company states that fees are booked in the period in which the pelts are sold (notice of 9 June 2016), so each auction counts in the half it closed in."
+ },
+ "main_formula": "T = T_yearago x [ b x V/V_yearago + p x N/N_yearago + (1 - b - p) ]",
+ "why": "Buyers pay a fee that is mostly a percentage of the price, producers' fees follow the number of pelts (in 2011/12 and 2012/13 they were about 1.49 and 1.37 euros a pelt while the value of sales rose 41 percent), and pelting services, breeding animals and catering do not depend on the auctions. Nothing is fitted. The turnover is strongly seasonal between halves in price and pelt mix, so the base is the same half a year earlier.",
+ "forecast_date": "the date of the closing notice of the half's last auction; for the first half-year (April 2014) 26 March 2014, when the year-ago figure was printed",
+ "side_versions": {
+  "S1": "main formula with the shares of December 2013 (72 / 18 / 10 percent) kept for every half-year",
+  "S2": "main formula with b and p as in the main one, but the last half as base: T_last x [b V/V_last + p N/N_last + rest]"
+ },
+ "grade_A_rivals_no_signal": {
+  "A1": "same half a year ago",
+  "A2": "last half",
+  "A3": "year ago x growth of the latest reported half on its own year-ago half",
+  "A4": "half year ago and half last half",
+  "A5": "average of the same half in the last two years (year ago alone until two exist in print)",
+  "A6": "quarter already reported inside the half (only 2014 and 2015 have them) + the year-ago figure for the rest; otherwise year ago. The two reports that came out up to nine days after the forecast date are allowed, in the rival's favour",
+  "A7": "year ago x growth of that already reported quarter; otherwise year ago",
+  "A8": "company outlook. It never gives a number for turnover, only words against last year's total (below, above, clearly below). Reading: last financial year's total less the first half, for second halves whose half-year report compares turnover with last year's total (2020 to 2025); the 2021 report compares with 2018/19, so that year's total is used there. Otherwise year ago",
+  "A9": "auction calendar: year ago x number of auctions in the half / number a year earlier",
+  "A10": "pelts on offer, announced before each sale: year ago x offered / offered a year earlier (year ago if a number is missing)",
+  "A11": "the same with the fee split: year ago x [(b+p) x offered growth + rest]",
+  "A12": "dollar rate: pelts are priced in dollars. year ago x (average euros per dollar from the start of the half to the forecast date / the same days a year earlier)",
+  "A13": "the same with the fee split: year ago x [b x dollar growth + 1 - b]"
+ },
+ "grade_B_shorter_forms": {
+  "B1": "value only, in full: year ago x V growth",
+  "B2": "pelts only, in full: year ago x N growth",
+  "B3": "no pelts, producers' share held flat: year ago x [b V growth + 1 - b]",
+  "B4": "no value: year ago x [p N growth + 1 - p]",
+  "B5": "no flat part: year ago x [b V growth + p N growth]/(b+p)",
+  "B6": "one share for both fees, all on value: year ago x [(b+p) V growth + rest]",
+  "B7": "no fee shares at all: year ago x half of (V growth + 1)",
+  "B8": "no fee shares: year ago x average of V growth and N growth",
+  "B9": "last half's ratio: V x T_last / V_last"
+ },
+ "how_the_hardest_is_picked": "smallest average miss among the named rivals of the grade on the counted half-years",
+ "miss": "absolute difference as a percentage of the reported figure; also printed in million euros",
+ "win": "main formula strictly closer; a tie is a loss",
+ "bar": "grade A decides: at least 12 counted, 70 percent won, at least 5 of the last 8, smaller miss = worth building (held at caution if it fails with one win flipped); miss at least 10 percent smaller and at least half won = build with caution; otherwise skip",
+ "missing_data": "a half without both V and N for itself and its year-ago half is not scored; no figure is estimated",
+ "left_out": "none. Half-years ending in 2020 to 2023 are scored but not counted",
+ "also_printed": "last 8 counted, all 25, each counted half removed in turn, one win flipped, without half-years seen before",
+ "seen_before_by_this_tester": "September 2011 to October 2013 only: 60.1, 71.1 and 78.5 million for the old years, and the quarters of 2012/13 (12.809, 28.758, 21.389, 7.253). Used as year-ago figures, not as targets. Headlines and masked text also showed words such as 'turnover was at last year's level' for May to October 2017 and 'turnover larger than estimated' for 2024/25. All auction values and pelt numbers were read before this file was written.",
+ "seen_before_by_the_scouts": "first halves of 2014/15, 2015/16, 2016/17, 2023/24, 2024/25, 2025/26; the year 2018/19; yearly totals for 2014 to 2017. Not told to this tester as numbers. That 46 and 59 percent of turnover were buyers' fees in two recent halves, and that 13 to 22 percent is other services, was told."
+}
