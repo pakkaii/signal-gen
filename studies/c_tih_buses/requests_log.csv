@@ -87,3 +87,5 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T08:54:07+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0320/2025032000933.pdf,200,1169129,"Thu, 20 Mar 2025 10:10:36 GMT",data/results/20250320.pdf
 2026-12-26T08:54:17+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0821/2025082100787.pdf,200,266976,"Thu, 21 Aug 2025 10:19:08 GMT",data/results/20250821.pdf
 2026-12-26T08:54:27+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0319/2026031900964.pdf,200,397936,"Thu, 19 Mar 2026 10:25:58 GMT",data/results/20260319.pdf
+2026-12-26T09:04:14+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/robots.txt,200,299,"Thu, 24 Oct 2013 11:09:23 GMT",
+2026-12-26T09:04:24+00:00,api.data.gov.hk,GET,https://api.data.gov.hk/robots.txt,403,42,,

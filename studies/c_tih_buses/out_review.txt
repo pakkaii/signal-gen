@@ -1,0 +1,174 @@
+1. FIGURES
+  29 halves read from 30 reports; differ from revenue.csv: none
+  figures reprinted changed a year later: [('2017FY', {'KMB': (6649.4, 6688.3), 'LWB': (460.4, 466.7)})]
+
+2. SAME NUMBERS AS score.py?
+  271 forecasts compared, largest gap HK$0.000m; made by only one of the two: []
+  government count less the company's own yearly count, million journeys, largest gap: 0.1
+  months that differ between dated copies and today's file: [('LWB', 2020, 3)]
+
+3. EVERY FORECAST, counted halves (miss, ours on the same halves, ours closer, plain on the same, plain closer)
+  plain, average                          0.55%   ours 0.66%  7/17   plain 0.63%  9/17
+  ours, average                           0.56%   ours 0.66%  9/17   plain 0.63%  9/17
+  plain                                   0.63%   ours 0.66%  6/17   plain 0.63%  0/17
+  ours                                    0.66%   ours 0.66%  0/17   plain 0.63% 11/17
+  ours, year ago                          0.74%   ours 0.66% 10/17   plain 0.63% 11/17
+  plain, year ago                         0.76%   ours 0.66% 10/17   plain 0.63% 13/17
+  last x total pass.                      0.90%   ours 0.66%  7/17   plain 0.63%  4/17
+  last x fare x average season            1.30%   ours 0.66% 13/17   plain 0.63% 14/17
+  half and half x fare                    1.42%   ours 0.66% 13/17   plain 0.63% 12/17
+  year ago x last pass. growth x fare     1.53%   ours 0.69% 10/16   plain 0.67% 10/16
+  last x fare                             1.55%   ours 0.66% 11/17   plain 0.63% 11/17
+  year ago x total pass.                  1.64%   ours 0.66% 14/17   plain 0.63% 15/17
+  last half                               1.67%   ours 0.66% 12/17   plain 0.63% 12/17
+  half and half                           1.74%   ours 0.66% 16/17   plain 0.63% 15/17
+  year ago x fare                         1.77%   ours 0.66% 15/17   plain 0.63% 15/17
+  last x fare x last year's season        2.01%   ours 0.66% 16/17   plain 0.63% 17/17
+  year ago x latest growth                2.16%   ours 0.66% 15/17   plain 0.63% 16/17
+  year ago                                2.42%   ours 0.66% 17/17   plain 0.63% 17/17
+  average of two years                    4.45%   ours 0.66% 17/17   plain 0.63% 16/17
+
+4. THE FOUR SCORES
+  ours  v hardest frozen rival (plain)           0.66% v 0.63% (-4% smaller), won 6 of 17, last eight 3 (0.60% v 0.58%) -> skip
+  ours  v hardest without passengers (last x fare) 0.66% v 1.55% (+58% smaller), won 11 of 17, last eight 5 (0.60% v 1.41%) -> CAUTION
+  plain v hardest other frozen rival              0.63% v 0.76% (+17% smaller), won 13 of 17, last eight 7 (0.58% v 0.81%) -> WORTH BUILDING
+  plain v ours                                    0.63% v 0.66% (+4% smaller), won 11 of 17, last eight 5 (0.58% v 0.60%) -> skip
+  plain v hardest without passengers (last x fare) 0.63% v 1.55% (+59% smaller), won 11 of 17, last eight 5 (0.58% v 1.41%) -> CAUTION
+  same, against no-passenger rivals the review adds:
+    ours   v half and half x fare               0.66% v 1.42% (+54% smaller), won 13 of 17, last eight 7 (0.60% v 1.45%) -> WORTH BUILDING
+    plain  v half and half x fare               0.63% v 1.42% (+56% smaller), won 12 of 17, last eight 7 (0.58% v 1.45%) -> WORTH BUILDING
+    ours   v last x fare x last year's season   0.66% v 2.01% (+67% smaller), won 16 of 17, last eight 8 (0.60% v 2.35%) -> WORTH BUILDING
+    plain  v last x fare x last year's season   0.63% v 2.01% (+69% smaller), won 17 of 17, last eight 8 (0.58% v 2.35%) -> WORTH BUILDING
+    ours   v last x fare x average season       0.66% v 1.30% (+49% smaller), won 13 of 17, last eight 7 (0.60% v 1.33%) -> WORTH BUILDING
+    plain  v last x fare x average season       0.63% v 1.30% (+51% smaller), won 14 of 17, last eight 7 (0.58% v 1.33%) -> WORTH BUILDING
+    ours, year ago   v last x fare 0.74% v 1.55% (+52% smaller), won 12 of 17, last eight 5 (0.72% v 1.41%) -> WORTH BUILDING
+    ours, average    v last x fare 0.56% v 1.55% (+64% smaller), won 13 of 17, last eight 7 (0.50% v 1.41%) -> WORTH BUILDING
+    plain, year ago  v last x fare 0.76% v 1.55% (+51% smaller), won 10 of 17, last eight 4 (0.81% v 1.41%) -> CAUTION
+    plain, average   v last x fare 0.55% v 1.55% (+64% smaller), won 13 of 17, last eight 7 (0.50% v 1.41%) -> WORTH BUILDING
+    ours, average v plain  0.56% v 0.63% (+12% smaller), won 8 of 17, last eight 4 (0.50% v 0.58%) -> skip
+    ours, average v plain, average 0.56% v 0.55% (-1% smaller), won 8 of 17, last eight 4 (0.50% v 0.50%) -> skip
+
+5. TIMING
+  2024H1 copy 20240726-1658: newest month (2024, 5), forecast 2024-08-05, results 2024-08-15
+  2024H2 copy 20250301-1356: newest month (2024, 12), forecast 2025-03-05, results 2025-03-20
+  2025H1 copy 20250730-1405: newest month (2025, 5), forecast 2025-08-05, results 2025-08-21
+  2025H2 copy 20260227-1658: newest month (2025, 12), forecast 2026-03-05, results 2026-03-19
+  2026H1 copy 20261029-2247: newest month (2026, 8), forecast 2026-08-05, results 2026-08-20
+  last archive copy before each forecast date since 2020: [('2020-08-05', '20200729-2357'), ('2021-03-05', '20210302-1535'), ('2021-08-05', '20210729-1557'), ('2022-03-05', '20220302-1421'), ('2022-08-05', '20220727-1457'), ('2023-03-05', '20230228-1408'), ('2023-08-05', '20230802-1457'), ('2024-03-05', '20240130-1458'), ('2024-08-05', '20240726-1658'), ('2025-03-05', '20250301-1356'), ('2025-08-05', '20250730-1405'), ('2026-03-05', '20260227-1658')]
+  months between the copy's date and its newest month's end (days): [('20200317-1741', 77), ('20200729-2357', 59), ('20210302-1535', 61), ('20210729-1557', 59), ('20220302-1421', 61), ('20220727-1457', 57), ('20230228-1408', 59), ('20230802-1457', 63), ('20240130-1458', 61), ('20240726-1658', 56), ('20250301-1356', 60), ('20250730-1405', 60), ('20260227-1658', 58), ('20260629-1450', 60), ('20261029-2247', 59)]
+  shortest gap from forecast to results: 10 days; first revenue known before each forecast: True
+  one month less where the date is not proven
+    ours  v plain            0.68% v 0.66% (-3% smaller), won 8 of 17, last eight 3 (0.62% v 0.60%) -> skip
+    ours  v last x fare      0.68% v 1.55% (+56% smaller), won 12 of 17, last eight 6 (0.62% v 1.41%) -> WORTH BUILDING
+    plain v plain, year ago  0.66% v 0.79% (+17% smaller), won 13 of 17, last eight 7 (0.60% v 0.84%) -> WORTH BUILDING
+    plain v last x fare      0.66% v 1.55% (+57% smaller), won 11 of 17, last eight 5 (0.60% v 1.41%) -> CAUTION
+  one month less everywhere
+    ours  v plain            0.67% v 0.65% (-3% smaller), won 8 of 17, last eight 3 (0.59% v 0.57%) -> skip
+    ours  v last x fare      0.67% v 1.55% (+57% smaller), won 12 of 17, last eight 6 (0.59% v 1.41%) -> WORTH BUILDING
+    plain v plain, year ago  0.65% v 0.82% (+21% smaller), won 13 of 17, last eight 7 (0.57% v 0.90%) -> WORTH BUILDING
+    plain v last x fare      0.65% v 1.55% (+58% smaller), won 12 of 17, last eight 6 (0.57% v 1.41%) -> WORTH BUILDING
+  two months less everywhere
+    ours  v plain            0.99% v 0.94% (-5% smaller), won 7 of 17, last eight 3 (1.06% v 0.97%) -> skip
+    ours  v last x fare      0.99% v 1.55% (+36% smaller), won 11 of 17, last eight 5 (1.06% v 1.41%) -> CAUTION
+    plain v plain, year ago  0.94% v 1.17% (+19% smaller), won 10 of 17, last eight 4 (0.97% v 1.22%) -> CAUTION
+    plain v last x fare      0.94% v 1.55% (+39% smaller), won 12 of 17, last eight 6 (0.97% v 1.41%) -> WORTH BUILDING
+
+6. ONE CHANGE AT A TIME
+  missing month = average day so far
+    ours  v plain            0.66% v 0.64% (-4% smaller), won 6 of 17, last eight 3 (0.55% v 0.53%) -> skip
+    ours  v last x fare      0.66% v 1.55% (+57% smaller), won 11 of 17, last eight 5 (0.55% v 1.41%) -> CAUTION
+    plain v plain, year ago  0.64% v 0.81% (+21% smaller), won 13 of 17, last eight 7 (0.53% v 0.82%) -> WORTH BUILDING
+    plain v last x fare      0.64% v 1.55% (+59% smaller), won 12 of 17, last eight 6 (0.53% v 1.41%) -> WORTH BUILDING
+  June known (hindsight)
+    ours  v plain            0.64% v 0.62% (-2% smaller), won 8 of 17, last eight 4 (0.55% v 0.56%) -> skip
+    ours  v last x fare      0.64% v 1.55% (+59% smaller), won 12 of 17, last eight 6 (0.55% v 1.41%) -> WORTH BUILDING
+    plain v plain, year ago  0.62% v 0.80% (+22% smaller), won 12 of 17, last eight 6 (0.56% v 0.81%) -> WORTH BUILDING
+    plain v last x fare      0.62% v 1.55% (+60% smaller), won 12 of 17, last eight 6 (0.56% v 1.41%) -> WORTH BUILDING
+  today's passenger file throughout
+    ours  v plain            0.66% v 0.63% (-4% smaller), won 6 of 17, last eight 3 (0.60% v 0.58%) -> skip
+    ours  v last x fare      0.66% v 1.55% (+58% smaller), won 11 of 17, last eight 5 (0.60% v 1.41%) -> CAUTION
+    plain v plain, year ago  0.63% v 0.76% (+17% smaller), won 13 of 17, last eight 7 (0.58% v 0.81%) -> WORTH BUILDING
+    plain v last x fare      0.63% v 1.55% (+59% smaller), won 11 of 17, last eight 5 (0.58% v 1.41%) -> CAUTION
+  fare rises before help from the toll fund
+    ours  v plain            0.61% v 0.59% (-4% smaller), won 6 of 17, last eight 3 (0.50% v 0.48%) -> skip
+    ours  v last x fare      0.61% v 1.59% (+62% smaller), won 11 of 17, last eight 5 (0.50% v 1.51%) -> CAUTION
+    plain v plain, year ago  0.59% v 0.64% (+8% smaller), won 11 of 17, last eight 5 (0.48% v 0.55%) -> skip
+    plain v last x fare      0.59% v 1.59% (+63% smaller), won 11 of 17, last eight 5 (0.48% v 1.51%) -> CAUTION
+  1.07% rise for KMB on 20 January 2019
+    ours  v plain            0.64% v 0.59% (-9% smaller), won 5 of 17, last eight 2 (0.56% v 0.49%) -> skip
+    ours  v last x fare      0.64% v 1.57% (+59% smaller), won 12 of 17, last eight 6 (0.56% v 1.46%) -> WORTH BUILDING
+    plain v plain, year ago  0.59% v 0.67% (+12% smaller), won 12 of 17, last eight 6 (0.49% v 0.60%) -> WORTH BUILDING
+    plain v last x fare      0.59% v 1.57% (+63% smaller), won 12 of 17, last eight 6 (0.49% v 1.46%) -> WORTH BUILDING
+  no fare change at all
+    ours  v plain            0.91% v 0.90% (-1% smaller), won 7 of 17, last eight 3 (1.04% v 1.02%) -> skip
+    ours  v last x fare      0.91% v 1.67% (+46% smaller), won 11 of 17, last eight 4 (1.04% v 1.33%) -> CAUTION
+    plain v plain, year ago  0.90% v 1.64% (+45% smaller), won 13 of 17, last eight 7 (1.02% v 2.16%) -> WORTH BUILDING
+    plain v last x fare      0.90% v 1.67% (+46% smaller), won 11 of 17, last eight 4 (1.02% v 1.33%) -> CAUTION
+  2016 as restated (all of it put in July to December, as base only; not in print until March 2018)
+    ours  v plain            0.55% v 0.52% (-4% smaller), won 6 of 16, last eight 3 (0.60% v 0.58%) -> skip
+    ours  v last x fare      0.55% v 1.53% (+64% smaller), won 11 of 16, last eight 5 (0.60% v 1.41%) -> CAUTION
+    plain v plain, year ago  0.52% v 0.73% (+28% smaller), won 13 of 16, last eight 7 (0.58% v 0.81%) -> WORTH BUILDING
+    plain v last x fare      0.52% v 1.53% (+66% smaller), won 11 of 16, last eight 5 (0.58% v 1.41%) -> CAUTION
+    January to June 2017 then misses by -0.06% instead of -1.29%; its own figure is reprinted unchanged in August 2018: True
+  without all of 2019
+    ours  v plain            0.68% v 0.63% (-8% smaller), won 4 of 15, last eight 1 (0.59% v 0.51%) -> skip
+    ours  v last x fare      0.68% v 1.66% (+59% smaller), won 10 of 15, last eight 6 (0.59% v 1.69%) -> CAUTION
+    plain v plain, year ago  0.63% v 0.72% (+13% smaller), won 11 of 15, last eight 7 (0.51% v 0.74%) -> WORTH BUILDING
+    plain v last x fare      0.63% v 1.66% (+62% smaller), won 10 of 15, last eight 6 (0.51% v 1.69%) -> CAUTION
+  without July to December 2019
+    ours  v plain            0.67% v 0.64% (-5% smaller), won 5 of 16, last eight 2 (0.56% v 0.52%) -> skip
+    ours  v last x fare      0.67% v 1.58% (+57% smaller), won 10 of 16, last eight 5 (0.56% v 1.47%) -> CAUTION
+    plain v plain, year ago  0.64% v 0.73% (+12% smaller), won 12 of 16, last eight 7 (0.52% v 0.73%) -> WORTH BUILDING
+    plain v last x fare      0.64% v 1.58% (+60% smaller), won 10 of 16, last eight 5 (0.52% v 1.47%) -> CAUTION
+  2014 to 2019
+    ours  v plain            0.61% v 0.61% (+0% smaller), won 5 of 12, last eight 3 (0.59% v 0.60%) -> skip
+    ours  v last x fare      0.61% v 1.66% (+63% smaller), won 8 of 12, last eight 6 (0.59% v 1.70%) -> CAUTION
+    plain v plain, year ago  0.61% v 0.73% (+15% smaller), won 9 of 12, last eight 6 (0.60% v 0.66%) -> WORTH BUILDING
+    plain v last x fare      0.61% v 1.66% (+63% smaller), won 8 of 12, last eight 6 (0.60% v 1.70%) -> CAUTION
+  2024 on
+    ours  v plain            0.75% v 0.67% (-13% smaller), won 1 of 5, last eight 1 (0.75% v 0.67%) -> too few
+    ours  v last x fare      0.75% v 1.28% (+41% smaller), won 3 of 5, last eight 3 (0.75% v 1.28%) -> too few
+    plain v plain, year ago  0.67% v 0.85% (+21% smaller), won 4 of 5, last eight 4 (0.67% v 0.85%) -> too few
+    plain v last x fare      0.67% v 1.28% (+48% smaller), won 3 of 5, last eight 3 (0.67% v 1.28%) -> too few
+  January to June
+    ours  v plain            0.68% v 0.68% (+0% smaller), won 4 of 9, last eight 4 (0.75% v 0.75%) -> too few
+    ours  v last x fare      0.68% v 1.05% (+35% smaller), won 5 of 9, last eight 4 (0.75% v 0.96%) -> too few
+    plain v plain, year ago  0.68% v 0.65% (-5% smaller), won 6 of 9, last eight 5 (0.75% v 0.61%) -> too few
+    plain v last x fare      0.68% v 1.05% (+35% smaller), won 5 of 9, last eight 4 (0.75% v 0.96%) -> too few
+  July to December
+    ours  v plain            0.63% v 0.58% (-9% smaller), won 2 of 8, last eight 2 (0.63% v 0.58%) -> too few
+    ours  v last x fare      0.63% v 2.11% (+70% smaller), won 6 of 8, last eight 6 (0.63% v 2.11%) -> too few
+    plain v plain, year ago  0.58% v 0.90% (+36% smaller), won 7 of 8, last eight 7 (0.58% v 0.90%) -> too few
+    plain v last x fare      0.58% v 2.11% (+73% smaller), won 6 of 8, last eight 6 (0.58% v 2.11%) -> too few
+  without January to June 2026 (seen)
+    ours  v plain            0.69% v 0.67% (-3% smaller), won 6 of 16, last eight 3 (0.59% v 0.58%) -> skip
+    ours  v last x fare      0.69% v 1.60% (+57% smaller), won 10 of 16, last eight 5 (0.59% v 1.51%) -> CAUTION
+    plain v plain, year ago  0.67% v 0.78% (+14% smaller), won 12 of 16, last eight 7 (0.58% v 0.83%) -> WORTH BUILDING
+    plain v last x fare      0.67% v 1.60% (+58% smaller), won 10 of 16, last eight 5 (0.58% v 1.51%) -> CAUTION
+  any one half left out:
+    ours v plain: verdicts {'skip': 17}, lead -7% to -3%, won 5 to 6 of 16; not the usual one: []
+    ours v last x fare: verdicts {'CAUTION': 17}, lead +50% to +63%, won 10 to 11 of 16; not the usual one: []
+    plain v plain, year ago: verdicts {'WORTH BUILDING': 17}, lead +11% to +26%, won 12 to 13 of 16; not the usual one: []
+    plain v last x fare: verdicts {'CAUTION': 17}, lead +52% to +64%, won 10 to 11 of 16; not the usual one: []
+  largest gap between ours and plain: 0.24% | halves decided by under 0.05 points: 6
+  halves drawn again at random, 20,000 times: {'ours v plain, 10% smaller': '0%', 'ours v last x fare, 10% smaller': '99%', 'ours v last x fare, 10% smaller and half won': '90%', 'ours v last x fare, 70% won': '41%'}
+
+7. HALF BY HALF: miss in points, + = too high
+  half     ours  plain  last x fare  half&half x fare  average season
+  2014H1   -0.09   -0.08   +1.77   +0.72   -0.35
+  2014H2   +1.44   +1.29   +0.27   +1.16   +3.19
+  2015H1   -1.13   -1.14   +0.12   +0.26   -1.80
+  2015H2   -0.02   -0.06   -4.17   -4.11   -2.40
+  2016H1   -0.42   -0.37   +1.78   -0.35   +0.43
+  2016H2   +1.14   +1.09   -3.12   -2.26   -1.13
+  2017H1   -1.29   -1.34   +0.24   -1.33   -0.97
+  2017H2   +0.74   +0.69   -2.06   -1.94   +0.33
+  2018H1   +0.09   +0.05   +1.47   +0.42   +0.76
+  2018H2   +0.13   -0.03   -3.59   -2.88   -0.48
+  2019H1   -0.52   -0.76   -0.31   -2.10   -1.45
+  2019H2   -0.36   -0.49   +1.03   +0.88   +4.08
+  2024H1   +1.10   +0.99   +0.77   -1.23   +0.29
+  2024H2   +0.56   +0.45   -2.34   -1.96   -0.79
+  2025H1   -1.30   -1.34   +2.27   +1.08   +1.76
+  2025H2   +0.64   +0.52   -0.27   +0.86   +1.40
+  2026H1   +0.16   +0.05   +0.72   +0.58   -0.43

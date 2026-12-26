@@ -55,20 +55,20 @@ KMB is about 92% of the fare revenue. Long Win grows faster and charges more per
 
 By company, our average miss is 0.68% for KMB and 1.38% for Long Win. Last half x fare misses Long Win by 4.26%.
 
-Compared only with forecasts that ignore the passenger count, our miss is less than half as large. Even then we win 11 of 17 (65%), short of the 70% needed. The gain is large for July to December (0.63% against 2.11%) and small for January to June (0.68% against 1.05%).
+Compared only with forecasts that ignore the passenger count, our miss is less than half as large. Even then we win 11 of 17 (65%), short of the 70% needed for "worth building". *Added by the review:* on the project's bar that is "build with caution", for our formula and for the plain sum alike. A harder forecast without passengers was left out: half last half, half year ago, x fare change. It misses by 1.42%, and we win 13 of 17. The gain is large for July to December (0.63% against 2.11%) and small for January to June (0.68% against 1.05%).
 
 ## Timing
 
 - **Forecast dates:** 5 August and 5 March. Results followed 10 to 19 days later (middle 14).
 - **June is never used.** It is filled with last June x growth per day in January to May. This moves the forecast by up to about 0.4% for KMB.
-- **Proof.** For 6 of the 17 halves a dated copy or file stamp shows the newest month was out: July to December 2017 and 2019, and the four from January 2024 to December 2025. The other 11 rest on the usual timetable (about 59 days after the month ends). See `vintages.csv`.
+- **Proof.** For 6 of the 17 halves a dated copy or file stamp shows the newest month was out: July to December 2017 and 2019, and the four from January 2024 to December 2025. The other 11 rest on the usual timetable (about 59 days after the month ends). See `vintages.csv`. *Added by the review:* the dated copies are 56 to 63 days behind the month they show, and our dates allow 64 to 66, so the margin is only a few days. For one uncounted date, 5 March 2024, no saved copy shows December in time. For January to June 2026 the archive has a gap from 29 June to 29 October.
 - **Later still.** With one more month missing the misses are 0.67% and 0.65%; with two, 0.99% and 0.94%.
 - **Revisions.** Between dated copies since March 2020 only one month changed (Long Win, March 2020, 0.04%).
 
 ## Doubts
 
 1. **11 of 17 dates are assumed.** Taking another month away does not change the verdict.
-2. **The 2016 figures were restated** in March 2018 (fare revenue up HK$45m, no reason found). We do not know if January to June 2017 is on the old or new basis. Without the four halves this touches: 0.61% against 0.58%, won 5 of 13.
+2. **The 2016 figures were restated** in March 2018 (fare revenue up HK$45m, no reason found). *Corrected by the review:* January to June 2017 is very probably on the new basis, because the company reprinted it unchanged in August 2018. So one step, from late 2016 to early 2017, mixes the two. Putting the whole HK$45m in the base would cut our miss for that half from 1.29% to 0.06%. The verdict does not change. Without the four halves this touches: 0.61% against 0.58%, won 5 of 13.
 3. **A seasonal lean.** We are too high in 6 of 8 July to December halves and too low in 6 of 9 January to June halves.
 4. **January 2019.** Fares rose on the harbour routes KMB shares with other companies. We left this out, as decided beforehand. Adding it (at most about 1% of KMB's revenue) would move our January to June 2019 miss from 0.5% too low to 0.5% too high.
 5. **The HK$2 fare scheme for the elderly** changed in April 2026 (day unverified). Only one half has seen it.
@@ -85,7 +85,7 @@ First-printed values, in `printed.csv` with page and link. July to December is t
 - **Fares:** government [press releases](https://www.info.gov.hk/gia/general/today.htm), linked in `fares.csv`. The [GovHK terms](https://www.gov.hk/en/about/copyright.htm) allow personal use of text; the press release site's own terms page was not found. One background paper of [The Legislative Council](https://www.legco.gov.hk) (personal use allowed) confirms the last rises before 2019.
 - **Fare revenue:** [HKEXnews](https://www.hkexnews.hk/), with the owner-reported written permission of 21 December 2026, not seen by us. Quartr was not used.
 
-**Slips:** one GovHK page was opened before its robots file was read, and the GovHK terms were read in full only after the press releases were fetched. Two requests to the archive had a wrong date and were corrected.
+**Slips:** one GovHK page was opened before its robots file was read, and the GovHK terms were read in full only after the press releases were fetched. Two requests to the archive had a wrong date and were corrected. *Added by the review:* the robots files of The Legislative Council and of the DATA.GOV.HK archive, and the terms of both, were not read in this test (all but the archive's robots file had been read for other tests days before). The archive's robots address answers 403. Results papers and archive copies were fetched from two sites at the same time.
 
 ## Next
 
