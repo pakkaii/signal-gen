@@ -1,0 +1,45 @@
+Later rivals without makes: average miss counted, last 8; quarters our formula wins
+  last + half the last change         14.99  12.52   27/32, last 8 7/8
+  last x (last / one before)          18.61  16.82   28/32, last 8 8/8
+  half last, half average of 4        15.17  14.29   23/32, last 8 6/8
+  last, half moved by market          15.57   9.15   28/32, last 8 6/8
+  last, quarter moved by market       14.61  10.11   27/32, last 8 7/8
+  last, half the usual season         16.28  13.99   26/32, last 8 7/8
+  median of all named rivals          17.00  14.92   25/32, last 8 5/8
+  average of last and median          14.80  12.94   24/32, last 8 6/8
+
+Hardest rival on the last 8 only:
+  main against M_last                          27/32   6.21 v  17.51   last 8 6/8   5.16 v   7.23
+
+Other shares moved by cars (0.75 is the rule):
+  share 0.25                                   27/32   9.97 v  13.74   last 8 7/8   8.92 v  11.45
+  share 0.5                                    27/32   6.90 v  13.74   last 8 7/8   6.78 v  11.45
+  share 0.6                                    27/32   6.34 v  13.74   last 8 7/8   5.92 v  11.45
+  share 0.75                                   25/32   6.21 v  13.74   last 8 7/8   5.16 v  11.45
+  share 0.9                                    24/32   6.99 v  13.74   last 8 7/8   5.36 v  11.45
+  share 1                                      23/32   8.18 v  13.74   last 8 7/8   6.26 v  11.45
+
+Without quarters that lean on the three reports missing from the site, or on assumed dates
+  main                                         20/25   6.15 v  13.88   last 8 7/8   5.16 v  11.45
+
+Price weights and segment form:
+  S_weights                                    27/32   5.63 v  13.74   last 8 7/8   5.50 v  11.45
+  S_segment                                    18/25   6.62 v  12.82   last 8 7/8   5.02 v  11.45
+  B_lastratio                                  23/32   5.84 v  13.74   last 8 6/8   4.54 v  11.45
+
+Part of the quarter only (this quarter scaled up by the last four quarters' usual share reached by then):
+  last day missing                             24/32   6.47 v  13.74   last 8 7/8   5.49 v  11.45
+  last 3 days missing                          25/32   7.02 v  13.74   last 8 7/8   6.78 v  11.45
+  last 5 days missing                          26/32   6.85 v  13.74   last 8 7/8   7.23 v  11.45
+  last 10 days missing                         24/32   7.51 v  13.74   last 8 7/8   6.81 v  11.45
+  about two months only                        23/32   8.67 v  13.74   last 8 6/8   8.71 v  11.45
+  about one month only                         15/32  12.79 v  13.74   last 8 2/8  14.73 v  11.45
+
+[1 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+
+[1 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+
+Main form too high in 15 of 32 counted quarters; last 8: 6
+quarters where revenue moved 15% or more: 10 won 10 miss 8.0 v 27.0
+
+November 2026 cars, by make: {'Mazda': 946, 'Xpeng': 10} ; November 2025: {'Kia': 22, 'Mazda': 1396, 'Xpeng': 193}
