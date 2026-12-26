@@ -14,3 +14,96 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T14:37:21+00:00,www.aer.ca,GET,https://www.aer.ca/prd/data/wells/spud2026-06.zip,200,52844,"Fri, 10 Jul 2026 17:02:15 GMT",data/aer/2026-06.zip
 2026-12-26T14:37:33+00:00,www.aer.ca,GET,https://www.aer.ca/prd/data/wells/spud2026-07.zip,200,56626,"Tue, 25 Aug 2026 17:21:20 GMT",data/aer/2026-07.zip
 2026-12-26T14:37:45+00:00,www.aer.ca,GET,https://www.aer.ca/prd/data/wells/spud2026-10.zip,200,59770,"Mon, 30 Nov 2026 22:10:27 GMT",data/aer/2026-10.zip
+2026-12-26T14:39:29+00:00,westernenergy.com,GET,https://westernenergy.com/robots.txt,200,115,,
+2026-12-26T14:39:40+00:00,westernenergy.com,GET,https://westernenergy.com/legal-information/,200,209478,,data/wes_terms.html
+2026-12-26T14:39:43+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/robots.txt,200,256,,
+2026-12-26T14:40:06+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/privacy-policy/,200,122228,"Fri, 25 Dec 2026 15:14:01 GMT",data/esi_privacy.html
+2026-12-26T14:40:08+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-march-31-2017-mda-final.pdf,200,373357,"Wed, 08 Apr 2026 20:18:48 GMT",data/reports/wes_2017Q1.pdf
+2026-12-26T14:40:10+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2016/04/Q22017.pdf,200,619266,"Thu, 26 Nov 2026 11:28:37 GMT",data/reports/tot_2017Q2.pdf
+2026-12-26T14:40:18+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2017-EESI-FIRST-QUARTER-REPORTS.pdf,200,426817,"Mon, 02 Nov 2026 17:39:49 GMT",data/reports/esi_2017Q1.pdf
+2026-12-26T14:40:19+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-q2-2017-mda-final.pdf,200,406380,"Wed, 08 Apr 2026 20:18:52 GMT",data/reports/wes_2017Q2.pdf
+2026-12-26T14:40:22+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2017/11/Q32017.pdf,200,1098814,"Thu, 26 Nov 2026 11:28:35 GMT",data/reports/tot_2017Q3.pdf
+2026-12-26T14:40:29+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wrg-q3-2017-mda-final.pdf,200,410439,"Wed, 08 Apr 2026 20:18:56 GMT",data/reports/wes_2017Q3.pdf
+2026-12-26T14:40:29+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2017-EESI-SECOND-QUARTER-REPORTS.pdf,200,267164,"Mon, 02 Nov 2026 17:39:48 GMT",data/reports/esi_2017Q2.pdf
+2026-12-26T14:40:34+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2018/03/Q42017.pdf,200,1341317,"Thu, 26 Nov 2026 11:28:35 GMT",data/reports/tot_2017Q4.pdf
+2026-12-26T14:40:39+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-december-31-2017-mda-v3.0-final.pdf,200,427926,"Wed, 08 Apr 2026 20:18:45 GMT",data/reports/wes_2017Q4.pdf
+2026-12-26T14:40:41+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2017-EESI-THIRD-QUARTER-REPORT.pdf,200,250828,"Mon, 02 Nov 2026 17:39:49 GMT",data/reports/esi_2017Q3.pdf
+2026-12-26T14:40:46+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2018/05/TotalQ12018.pdf,200,1033150,"Thu, 26 Nov 2026 11:28:36 GMT",data/reports/tot_2018Q1.pdf
+2026-12-26T14:40:50+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/q1-2018-mda.pdf,200,637238,"Wed, 08 Apr 2026 20:14:23 GMT",data/reports/wes_2018Q1.pdf
+2026-12-26T14:40:53+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2017-EESI-ANNUAL-REPORT.pdf,200,2271156,"Mon, 02 Nov 2026 17:39:49 GMT",data/reports/esi_2017Q4.pdf
+2026-12-26T14:40:59+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2018/08/TotalQ22018.pdf,200,1131074,"Thu, 26 Nov 2026 11:28:39 GMT",data/reports/tot_2018Q2.pdf
+2026-12-26T14:41:00+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wrg-q2-2018-mda.pdf,200,393013,"Wed, 08 Apr 2026 20:14:31 GMT",data/reports/wes_2018Q2.pdf
+2026-12-26T14:41:05+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2018-EESI-FIRST-QUARTER-REPORTS.pdf,200,1716570,"Mon, 02 Nov 2026 17:39:53 GMT",data/reports/esi_2018Q1.pdf
+2026-12-26T14:41:10+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wrg-december-31-2018-mda.pdf,200,410049,"Wed, 08 Apr 2026 20:14:27 GMT",data/reports/wes_2018Q4.pdf
+2026-12-26T14:41:11+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2019/05/TotalQ12019.pdf,200,1061846,"Thu, 26 Nov 2026 11:28:37 GMT",data/reports/tot_2019Q1.pdf
+2026-12-26T14:41:17+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2018-EESI-SECOND-QUARTER-REPORTS.pdf,200,236945,"Mon, 02 Nov 2026 17:39:54 GMT",data/reports/esi_2018Q2.pdf
+2026-12-26T14:41:20+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wrg-march-31-2019-mda-final.pdf,200,343046,"Wed, 08 Apr 2026 19:53:02 GMT",data/reports/wes_2019Q1.pdf
+2026-12-26T14:41:23+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2019/09/TotalQ22019.pdf,200,1162021,"Thu, 26 Nov 2026 11:28:37 GMT",data/reports/tot_2019Q2.pdf
+2026-12-26T14:41:29+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2019-EESI-FIRST-QUARTER-REPORT.pdf,200,258271,"Mon, 02 Nov 2026 17:39:49 GMT",data/reports/esi_2019Q1.pdf
+2026-12-26T14:41:30+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wrg-q2-2019-mda.pdf,200,375009,"Wed, 08 Apr 2026 19:53:04 GMT",data/reports/wes_2019Q2.pdf
+2026-12-26T14:41:35+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2019/11/TotalQ32019.pdf,200,1203790,"Thu, 26 Nov 2026 11:28:36 GMT",data/reports/tot_2019Q3.pdf
+2026-12-26T14:41:40+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2019-EESI-SECOND-QUARTER-REPORT.pdf,200,251306,"Mon, 02 Nov 2026 17:39:54 GMT",data/reports/esi_2019Q2.pdf
+2026-12-26T14:41:41+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-september-30-2019-mda-sedar.pdf,200,367457,"Wed, 08 Apr 2026 19:52:54 GMT",data/reports/wes_2019Q3.pdf
+2026-12-26T14:41:48+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2023/05/TotalQ1-2023.pdf,200,1026624,"Thu, 26 Nov 2026 11:28:37 GMT",data/reports/tot_2023Q1.pdf
+2026-12-26T14:41:51+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-december-31-2019-mda-sedar.pdf,200,383008,"Wed, 08 Apr 2026 19:52:43 GMT",data/reports/wes_2019Q4.pdf
+2026-12-26T14:41:52+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2019-EESI-THIRD-QUARTER-REPORT.pdf,200,1530454,"Mon, 02 Nov 2026 17:39:55 GMT",data/reports/esi_2019Q3.pdf
+2026-12-26T14:42:00+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2023/08/Total-Q2-2023.pdf,200,1108960,"Thu, 26 Nov 2026 11:28:37 GMT",data/reports/tot_2023Q2.pdf
+2026-12-26T14:42:01+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-march-31-2023-mda-sedar.pdf,200,328620,"Wed, 08 Apr 2026 18:29:53 GMT",data/reports/wes_2023Q1.pdf
+2026-12-26T14:42:04+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2019-EESI-ANNUAL-REPORT.pdf,200,514019,"Mon, 02 Nov 2026 17:39:54 GMT",data/reports/esi_2019Q4.pdf
+2026-12-26T14:42:11+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-june-30-2023-mda-sedar.pdf,200,337003,"Wed, 08 Apr 2026 18:29:50 GMT",data/reports/wes_2023Q2.pdf
+2026-12-26T14:42:12+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2023/11/Total-Q3-2023.pdf,200,1117565,"Thu, 26 Nov 2026 11:28:36 GMT",data/reports/tot_2023Q3.pdf
+2026-12-26T14:42:16+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2023-EESI-FIRST-QUARTER-REPORT.pdf,200,804365,"Mon, 02 Nov 2026 17:39:43 GMT",data/reports/esi_2023Q1.pdf
+2026-12-26T14:42:21+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-september-30-2023-mda-sedar.pdf,200,347558,"Wed, 08 Apr 2026 18:29:57 GMT",data/reports/wes_2023Q3.pdf
+2026-12-26T14:42:24+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2024/03/Total2023AR.pdf,200,1387704,"Thu, 26 Nov 2026 11:28:35 GMT",data/reports/tot_2023Q4.pdf
+2026-12-26T14:42:28+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2023-EESI-SECOND-QUARTER-REPORT.pdf,200,997784,"Mon, 02 Nov 2026 17:39:44 GMT",data/reports/esi_2023Q2.pdf
+2026-12-26T14:42:31+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-december-31-2023-mda-sedar.pdf,200,344866,"Wed, 08 Apr 2026 18:29:46 GMT",data/reports/wes_2023Q4.pdf
+2026-12-26T14:42:37+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2024/05/Total-2024-Q1.pdf,200,1037670,"Thu, 26 Nov 2026 11:28:37 GMT",data/reports/tot_2024Q1.pdf
+2026-12-26T14:42:40+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2023-EESI-THIRD-QUARTER-REPORT.pdf,200,254230,"Mon, 02 Nov 2026 17:39:43 GMT",data/reports/esi_2023Q3.pdf
+2026-12-26T14:42:42+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-march-31-2024-mda-sedar.pdf,200,361446,"Wed, 08 Apr 2026 18:22:47 GMT",data/reports/wes_2024Q1.pdf
+2026-12-26T14:42:49+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2024/08/Total2024Q2.pdf,200,1124980,"Thu, 26 Nov 2026 11:28:35 GMT",data/reports/tot_2024Q2.pdf
+2026-12-26T14:42:52+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2023-EESI-ANNUAL-REPORT.pdf,200,2140213,"Mon, 02 Nov 2026 17:39:44 GMT",data/reports/esi_2023Q4.pdf
+2026-12-26T14:42:52+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-june-30-2024-mda-sedar.pdf,200,351905,"Wed, 08 Apr 2026 18:22:40 GMT",data/reports/wes_2024Q2.pdf
+2026-12-26T14:43:01+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2024/11/Total2024Q3.pdf,200,1134506,"Thu, 26 Nov 2026 11:28:35 GMT",data/reports/tot_2024Q3.pdf
+2026-12-26T14:43:03+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-september-30-2024-mda-sedar.pdf,200,357059,"Wed, 08 Apr 2026 18:22:50 GMT",data/reports/wes_2024Q3.pdf
+2026-12-26T14:43:04+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2024-EESI-FIRST-QUARTER-REPORT.pdf,200,798736,"Mon, 02 Nov 2026 17:39:44 GMT",data/reports/esi_2024Q1.pdf
+2026-12-26T14:43:13+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-december-31-2024-mda-sedar.pdf,200,347844,"Wed, 08 Apr 2026 18:22:34 GMT",data/reports/wes_2024Q4.pdf
+2026-12-26T14:43:14+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2025/05/Total2025Q1may8.pdf,200,1488056,"Thu, 26 Nov 2026 11:28:37 GMT",data/reports/tot_2025Q1.pdf
+2026-12-26T14:43:16+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2024-EESI-SECOND-QUARTER-REPORT.pdf,200,1184754,"Mon, 02 Nov 2026 17:39:45 GMT",data/reports/esi_2024Q2.pdf
+2026-12-26T14:43:23+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-march-31-2025-mda-sedar.pdf,200,1016794,"Wed, 08 Apr 2026 18:16:38 GMT",data/reports/wes_2025Q1.pdf
+2026-12-26T14:43:26+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2025/08/TotalQ22025.pdf,200,1689858,"Thu, 26 Nov 2026 11:28:37 GMT",data/reports/tot_2025Q2.pdf
+2026-12-26T14:43:28+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2024-EESI-THIRD-QUARTER-REPORT.pdf,200,828222,"Mon, 02 Nov 2026 17:39:45 GMT",data/reports/esi_2024Q3.pdf
+2026-12-26T14:43:34+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-june-30-2025-mda-sedar.pdf,200,412037,"Wed, 08 Apr 2026 18:15:50 GMT",data/reports/wes_2025Q2.pdf
+2026-12-26T14:43:39+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2025/11/TotalQ32025.pdf,200,1718792,"Thu, 26 Nov 2026 11:28:37 GMT",data/reports/tot_2025Q3.pdf
+2026-12-26T14:43:40+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2024-EESI-ANNUAL-REPORT.pdf,200,1524972,"Mon, 02 Nov 2026 17:39:45 GMT",data/reports/esi_2024Q4.pdf
+2026-12-26T14:43:44+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-september-30-2025-mda-sedar.pdf,200,411342,"Wed, 08 Apr 2026 18:15:10 GMT",data/reports/wes_2025Q3.pdf
+2026-12-26T14:43:51+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2026/03/Total2025AR.pdf,200,1984751,"Thu, 26 Nov 2026 11:28:35 GMT",data/reports/tot_2025Q4.pdf
+2026-12-26T14:43:52+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2025-EESI-FIRST-QUARTER-REPORT.pdf,200,1036820,"Mon, 02 Nov 2026 17:39:46 GMT",data/reports/esi_2025Q1.pdf
+2026-12-26T14:43:54+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-december-31-2025-mda-sedar.pdf,200,1047799,"Wed, 08 Apr 2026 18:14:19 GMT",data/reports/wes_2025Q4.pdf
+2026-12-26T14:44:04+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2026/05/TotalQ12026.pdf,200,1318967,"Thu, 26 Nov 2026 11:28:37 GMT",data/reports/tot_2026Q1.pdf
+2026-12-26T14:44:04+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2025-EESI-SECOND-QUARTER-REPORT.pdf,200,945175,"Mon, 02 Nov 2026 17:39:46 GMT",data/reports/esi_2025Q2.pdf
+2026-12-26T14:44:05+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/05/wesc-march-31-2026-mda-final.pdf,200,354537,"Fri, 08 May 2026 20:06:44 GMT",data/reports/wes_2026Q1.pdf
+2026-12-26T14:44:15+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/07/WESC-June-30-2026-MDA-V3.0-FINAL.pdf,200,319439,"Tue, 28 Jul 2026 22:13:06 GMT",data/reports/wes_2026Q2.pdf
+2026-12-26T14:44:16+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2025-EESI-THIRD-QUARTER-REPORT.pdf,200,1244607,"Mon, 02 Nov 2026 17:39:46 GMT",data/reports/esi_2025Q3.pdf
+2026-12-26T14:44:16+00:00,www.totalenergy.ca,GET,https://www.totalenergy.ca/wp-content/uploads/2026/08/TotalQ22026.pdf,200,1399419,"Thu, 26 Nov 2026 11:28:38 GMT",data/reports/tot_2026Q2.pdf
+2026-12-26T14:44:25+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/10/WESC-September-30-2026-MDA-V3.0-final.pdf,200,318232,"Wed, 28 Oct 2026 22:07:04 GMT",data/reports/wes_2026Q3.pdf
+2026-12-26T14:44:28+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2026-EESI-FIRST-QUARTER-REPORT.pdf,200,905053,"Mon, 02 Nov 2026 17:39:47 GMT",data/reports/esi_2026Q1.pdf
+2026-12-26T14:44:40+00:00,www.ensignenergy.com,GET,https://www.ensignenergy.com/wp-content/uploads/2026/11/2026-EESI-SECOND-QUARTER-REPORT.pdf,200,941560,"Mon, 02 Nov 2026 17:39:50 GMT",data/reports/esi_2026Q2.pdf
+2026-12-26T14:46:52+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wrg-q4-2016-mda.pdf,200,658025,"Thu, 09 Apr 2026 22:08:15 GMT",data/reports/wes_2016Q4.pdf
+2026-12-26T14:47:02+00:00,westernenergy.com,GET,https://westernenergy.com/wp-content/uploads/2026/04/wesc-december-31-2022-mda-sedar.pdf,200,411422,"Wed, 08 Apr 2026 18:34:30 GMT",data/reports/wes_2022Q4.pdf
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,search_companies,,,,Ensign id
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,list_events 11979,,,,dates of calls
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,search_documents,,,,"rigs active in Canada, calls 2023 on"
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,search_documents,,,,"same, breakup"
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,search_documents,,,,"same, named events"
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,read_transcript 58385,,,,rigs running
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,read_transcript 67452,,,,rigs running
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,read_transcript 87287,,,,rigs running
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,read_transcript 123820,,,,rigs running
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,read_transcript 123820,,,,"second query, first missed the line"
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,read_transcript 173046,,,,rigs running
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,read_transcript 191222,,,,no match
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,read_transcript 191222,,,,rigs running
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,read_transcript 191222,,,,looking for a number
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,read_transcript 345510,,,,rigs running
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,read_transcript 404178,,,,rigs running
+2026-12-26T14:49:58+00:00,Quartr (logged by hand afterwards),CALL,read_transcript 586492,,,,rigs running
