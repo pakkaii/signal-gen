@@ -6,6 +6,14 @@
 
 This forecasts a reported figure. It is not investment advice.
 
+**Corrected by the review: two simpler forecasts do as well as ours, and this page did not show them.** Either one, counted as a rival, turns the verdict to **skip**. See `review.md`.
+
+| Simpler forecast | Miss | Ours (2.40%) closer |
+|---|---|---|
+| Halfway between year ago and last quarter, each x total passengers **x change in charge** (left out of the rivals) | 2.38% | 15 of 35 |
+| Last quarter x international passengers alone (in `out_first.txt`, not counted as a rival) | 2.96% | 15 of 35 |
+| The same x change in the international charge | 2.31% | 15 of 35 |
+
 ## What was tested
 
 - **The figure:** the **passenger service charge**, a fixed legal fee each departing passenger pays inside the ticket price. It was 43% of sales in the year to September 2026.
@@ -58,6 +66,8 @@ The published counts add arrivals and departures, but only departures pay. More 
 
 A new charge applies only to tickets issued from its first day. Assuming travellers book 30 days ahead on average (my guess, not a published fact), the miss is 2.27%. It was within about 1% in both 2026 quarters with the new charge.
 
+**Corrected by the review:** that looks like luck. On the year-ago quarter, which has no seasonal error, the same ticket rule reads 3.9% and 5.8% too low. Charging everyone by day of travel is only 0.8% and 1.4% too high. So few travellers seem to have paid the old charge after 20 June 2026.
+
 ## The company's own forecasts
 
 Only two were found, both from February 2026, covering three quarters:
@@ -67,17 +77,22 @@ Only two were found, both from February 2026, covering three quarters:
 
 Forecasts given only to the press for 2024 and 2025 were not collected.
 
+**Corrected by the review: there was a third.** On 2 February 2026 [The Nation](https://www.nationthailand.com/business/economy/40062001) quoted the president: 130 to 135 million passengers in 2026, up 3% to 6%. Its headline was on a page this test had saved. Year ago x the middle of that range x change in charge missed by 0.2%, 7.5% and 8.3% on the same three quarters. Ours missed by 4.9%, 3.8% and 2.6%. It does not change the verdict.
+
+**Also:** the 125.95 million is labelled "Feb 2026", but the oldest saved paper showing it is from May 2026. Its use for January to March rests on that label.
+
 ## Lead
 
 The count came out 14 to 39 days before the results, 23 in the middle. Dates come from the file names, checked against the server's own dates, and from the company's list of exchange notices (`pax.csv`, `psc.csv`).
 
-**From October 2025 the company shows traffic only on a dashboard.** For those four quarters I took the counts from later presentations and assumed the 25th of the next month. On 26 December 2026 the dashboard was marked November, which fits. Without those four the verdict is the same (2.34% against 2.99%).
+**From October 2025 the company shows traffic only on a dashboard.** For those four quarters I took the counts from later presentations and assumed the 25th of the next month. **Corrected by the review:** the page read on 26 December 2026 says "Fiscal Year Air Traffic 2026 (November)". Fiscal 2026 ended in September, so this may mean November 2025. It proves nothing about how fast the counts appear. Without those four the verdict is the same (2.34% against 2.99%).
 
 ## Checks
 
 - **Leaving out any one quarter:** caution every time.
 - **Leaving out a whole year:** skip without 2014 or without 2024, otherwise caution. So the verdict is not firm.
 - **To 2019 alone:** skip. Halfway between year ago and last quarter was slightly better (2.13%).
+- **Without the last month's count (added by the review):** 2.80% against 3.49%, closer in 24 of 35. The year-ago side version: 1.72%, closer in 27 of 35. So the result does not need the last month.
 - **1% random error in every count:** caution in 246 of 300 tries, skip in 29.
 - **January to March 2019 is not counted.** The file on the site is a third version, saved two days after the results. With it: 2.47% against 3.16%, closer in 19 of 36, still caution.
 
