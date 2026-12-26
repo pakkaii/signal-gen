@@ -2,13 +2,13 @@
 
 **Question.** Deutsche Telekom of Germany owns most of T-Mobile US and counts all of its sales as its own. T-Mobile US reports first, in dollars. Does that report, turned into euros, give Deutsche Telekom's group revenue before Deutsche Telekom reports?
 
-**Verdict: build with caution.** Outside 2020 to 2023 the forecast missed group revenue by **0.47%** on average. The hardest simple rival missed by **0.88%**. Ours was closer in **10 of 14** quarters and in **7 of the last 8**. That just meets the bar for "worth building" (10 were needed). The rule fixed beforehand holds a pass at caution when one win going the other way would break it, and here it would.
+**Verdict: skip, by a hair** (changed from "build with caution" after the review). A plainer sum from the same report does as well as our formula: T-Mobile in euros, plus last year's rest of the group at its latest growth. It missed by **0.52%** against our **0.47%**. Ours was closer in **8 of 14** quarters. Caution needs a miss 10% smaller; ours is 9.9% smaller.
 
-**Why it stays at caution after the review (decided by the main session).** The reviewer found that a plainer sum had been left out: T-Mobile in euros with no ratio, plus last year's rest at its latest growth. It missed by 0.52% against our 0.47%, and ours was closer in 8 of 14. Caution needs a miss 10% smaller, and ours is 9.9% smaller. **Read strictly against that sum, this formula would be a skip.**
-
-- **What decides it.** The plainer sum uses the same early report. It beats the best forecast without that report (0.96%) in 10 of 14 quarters. So the report does give the figure early; only our extra step adds nothing that can be shown. In earlier tests (Meridian, Luk Fook, Constellium) a plainer use of the same signal, found late or named as a second line, capped the verdict but did not turn it into a skip. We keep to that.
-- **It was a slip not to show it.** The sum was in the tester's checks after the score but missing from this page.
-- **For any live use, take the plainer sum.**
+- **What the test first said.** The hardest rival it had named missed by 0.88%, and ours was closer in 10 of 14 and 7 of the last 8. That gave "build with caution".
+- **Why it changed.** The rules fixed beforehand say that simpler uses of the same report count and must be beaten. This one was left out of the list. It stood in the tester's later checks but not on this page. The reviewer raised it after the scores.
+- **A correction by the main session.** We first kept caution after the review. The Hong Kong bus test, finished the same day, failed by the very same rule because its rival had been named beforehand. A missing rival should not earn a better verdict, so this one is a skip too.
+- **What remains true.** T-Mobile's report does show the group's revenue about 15 days early. The plainer sum beats the best forecast without that report (0.96%) in 10 of 14 quarters. Anyone who wants the number should use the plainer sum.
+- **How firm is it?** Not very. Leaving out one quarter gives skip in 8 cases and caution in 6. About 20 older quarters on the company's own site could settle it, if permission comes.
 
 **A pass proves an accounting link, not a discovery.** T-Mobile US is about two thirds of the group. Anyone can read its report, divide by the euro rate and add last year's figure for the rest. Analysts very likely do. We did not see their forecasts.
 
@@ -86,7 +86,7 @@ Our miss is 9.9% smaller than the first one's; "caution" needs 10%. So the ratio
 
 This is near-perfect because it is almost the same number twice. T-Mobile prints no range for total revenue in the papers we opened, only for revenue from services; its own site was not used.
 
-## Why only caution
+## Why not better
 
 - **The rest of the group makes nearly all the miss:** 0.47% of group revenue, against 0.08% from the United States part. We have no signal for it.
 - **Growing the rest matters, but not always.** Leaving it flat misses by 0.89%, yet that version was closer in 5 of 14 quarters and in 4 of the last 8. If it counted as a rival, ours would win 9 of 14, which is caution too.
