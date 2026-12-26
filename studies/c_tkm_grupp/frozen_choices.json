@@ -1,0 +1,58 @@
+{
+ "study": "TKM Grupp (Estonia): do new Kia registrations in Estonia tell the quarterly revenue of its car trade segment?",
+ "fixed_on": "2026-12-26, before any reported segment figure was tabled and before any count was put beside a figure",
+ "figure": "Car trade segment, external revenue (sales to outsiders), thousand euros, quarter column of the segment note, as first printed in that quarter's interim report. Miss = |forecast / reported - 1|, in percent.",
+ "signal": "New passenger cars (category M1, including M1G) of the make KIA first registered in Estonia, per month, from the Transport Administration's monthly sheet (Infoleht), sheet of new vehicles. Total market = the same count for all makes.",
+ "forecast_date": "The 10th of the third month of the quarter. In print by then: the sheets of the quarter's first two months, and all reports up to last quarter's. The third month is never used by the main formula.",
+ "main_formula": {
+  "words": "Year-ago revenue x [ s x (Kia registrations in the quarter's first two months / the same two months a year earlier) + (1 - s) x (last quarter's yearly growth of the segment's revenue) ]",
+  "s": "Estonian part of the segment: 1 - (group external revenue from clients in Latvia and Lithuania / segment external revenue), over the last four reported quarters, kept between 0 and 1. The group sells little but cars in Latvia and Lithuania, so their whole revenue is counted as cars.",
+  "why": "The signal sees Estonia only. So Estonia's part follows it and the unseen rest keeps its latest growth. The same two months a year earlier are used because car sales are seasonal. Nothing is fitted.",
+  "known_weak_points": "Service, parts and used cars do not follow registrations; importer sales to outside dealers come before registration; no cap on the growth ratio."
+ },
+ "side_versions": {
+  "S1_full_quarter": "main formula with all three months; NOT proven in print on time",
+  "S2_acceleration": "year ago x latest growth x (Kia growth in the first two months / Kia growth over the whole last quarter) ^ s",
+  "S3_purchase": "main formula plus the known purchase step of rival A11"
+ },
+ "grade_A_rivals_no_registrations": {
+  "A1": "last quarter",
+  "A2": "year ago",
+  "A3": "year ago x latest growth (last quarter / its year-ago)",
+  "A4": "year ago x growth of the last four quarters together",
+  "A5": "last quarter x usual seasonal step (geometric mean of the same step in up to three earlier years)",
+  "A6": "half year ago, half last quarter",
+  "A7": "average of the same quarter in the last two years",
+  "A8": "average of the last four quarters",
+  "A9": "year ago x half the latest growth",
+  "A10": "main formula with the signal taken out: year ago x [s + (1 - s) x latest growth]",
+  "A11": "A3 with the known purchase added. On 7 January 2026 the company said buying two Skoda dealers would lift the segment's turnover by almost a third; completed 11 March 2026. Growth gets + 0.33 x (share of this quarter owned - share of last quarter owned): Q1 2026 owned 21 of 90 days, Q2 2026 all. No change in other quarters."
+ },
+ "company_outlook": "No numeric outlook for the segment was found in the four reports looked at with digits masked (Q3 2012, Q2 2015, Q3 2019, Q3 2026). The only number about the future is the purchase statement, used in A11. If a numeric outlook shows up while collecting, it is added as a rival in an amendment.",
+ "grade_B_rivals_shorter_forms_using_registrations": {
+  "B1": "year ago x Kia growth, first two months (s = 1)",
+  "B2": "main with s = 0.5 always",
+  "B3": "year ago x [s x Kia growth + (1 - s)] (rest held at year ago)",
+  "B4": "last quarter x [s x (Kia per month in the first two months / Kia per month last quarter) + (1 - s)]",
+  "B5": "main with all makes instead of Kia",
+  "B6": "year ago x all-makes growth, first two months"
+ },
+ "hardest_rival": "Within each grade: the named rival with the smallest average miss on the counted quarters. The same rival is then used for every other cut.",
+ "counted_quarters": "Quarters that end outside 2020 to 2023, from Q1 2013 to Q3 2026, as far as inputs exist. No quarter is left out on purpose. A quarter lacking an input is dropped for all forecasts and listed.",
+ "accounting": "First-printed values throughout. If a report prints a year-ago value that differs by more than 2% from the first print, it is listed; the restated value was printed only with the result itself, so it is not usable.",
+ "odd_periods_to_remove_one_at_a_time": {
+  "note": "first and last quarter of each period",
+  "viking_purchase": ["2012Q3", "2013Q2"],
+  "car_tax": ["2024Q4", "2025Q4"],
+  "tax_rebound": ["2026Q1", "2026Q3"],
+  "skoda_purchase": ["2026Q1", "2026Q3"]
+ },
+ "verdict_rule": "Grade A decides. Counted quarters under 12: too few. At least 70% won, at least 5 of the last 8, smaller average miss: worth building (held at caution if one flipped win fails it). Average miss at least 10% smaller and at least half won: build with caution. Otherwise skip. Grade B is printed beside it.",
+ "seen_before_the_freeze": {
+  "segment_revenue_by_scouts": ["Q2 2025", "Q3 2025", "Q2 2026", "first half 2026 (so also Q1 2026)", "years 2022 and 2023 and parts of them"],
+  "by_tester": ["segment revenue for the year 2024 (in the company's notice of 7 January 2026)", "group revenue Q3 2025, Q3 2026 and year 2025"],
+  "counts": "all-makes table of the September 2026 sheet, top rows; no Kia count",
+  "score_without": ["2025Q2", "2025Q3", "2026Q1", "2026Q2"]
+ },
+ "geography": "Estonia only. Lithuania's page lists only the five biggest makes; Latvia's site timed out for the scouts."
+}
