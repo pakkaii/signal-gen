@@ -4,6 +4,12 @@
 
 **Verdict: build with caution.** Outside 2020 to 2023 the forecast missed group revenue by **0.47%** on average. The hardest simple rival missed by **0.88%**. Ours was closer in **10 of 14** quarters and in **7 of the last 8**. That just meets the bar for "worth building" (10 were needed). The rule fixed beforehand holds a pass at caution when one win going the other way would break it, and here it would.
 
+**Why it stays at caution after the review (decided by the main session).** The reviewer found that a plainer sum had been left out: T-Mobile in euros with no ratio, plus last year's rest at its latest growth. It missed by 0.52% against our 0.47%, and ours was closer in 8 of 14. Caution needs a miss 10% smaller, and ours is 9.9% smaller. **Read strictly against that sum, this formula would be a skip.**
+
+- **What decides it.** The plainer sum uses the same early report. It beats the best forecast without that report (0.96%) in 10 of 14 quarters. So the report does give the figure early; only our extra step adds nothing that can be shown. In earlier tests (Meridian, Luk Fook, Constellium) a plainer use of the same signal, found late or named as a second line, capped the verdict but did not turn it into a skip. We keep to that.
+- **It was a slip not to show it.** The sum was in the tester's checks after the score but missing from this page.
+- **For any live use, take the plainer sum.**
+
 **A pass proves an accounting link, not a discovery.** T-Mobile US is about two thirds of the group. Anyone can read its report, divide by the euro rate and add last year's figure for the rest. Analysts very likely do. We did not see their forecasts.
 
 | Quarters | Our miss | Hardest rival | Ours closer |
