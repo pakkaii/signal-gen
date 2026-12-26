@@ -84,11 +84,13 @@ The hardest rival over the counted quarters is "half last quarter, half a year a
 
 ## Next forecast: October to December 2026
 
+**Set up on 26 December 2026.** `forecast_live.py` works it out with the same formula, and the [scoreboard](../scoreboard/SCOREBOARD.md) will show it against the result. A side version is saved beside it: customs tonnes plus last quarter's gap. It was thought of after the test, so its record starts here.
+
 - **The real forecast is due about 8 January 2027,** when December is out. It will be the three customs months added up.
 - **So far:** October and November were 34,500 tonnes at customs (19,900 and 14,600).
 - **Provisional range: 45,000 to 52,000 tonnes.** The low end takes last December for the missing month. The high end takes the average of October and November. Such two-month forecasts missed by 12 to 16% since 2024. They were tried after the score, so treat them as a rough guide. *Added by the review:* with misses of that size, 39,000 to 60,000 is a fair outside range.
 - **Rivals today:** last quarter 46,200; year ago 38,300; half and half 42,200; year ago x latest growth 33,200.
-- **Results** are expected on 2 March 2027 (date from the idea notes, not checked again).
+- **Results** are expected on 2 March 2027 (Quartr's calendar).
 
 ## The court ruling of September 2026
 

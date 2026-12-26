@@ -4,7 +4,7 @@ Built 2026-12-26 by `scoreboard.py`; do not edit by hand. How a win is counted: 
 
 No main forecast has been scored yet.
 
-## Main forecasts (32)
+## Main forecasts (33)
 
 These count toward the joint test and, over time, toward each verdict.
 
@@ -42,6 +42,7 @@ These count toward the joint test and, over time, toward each verdict.
 | COSCO SHIPPING Holdings | group revenue, RMB m | 2026Q4 |  |  (last quarter) |  |  |  | not saved yet | about 2027-03-20 |
 | ENAV | en-route revenue as billed, EUR m | 2026Q4 |  |  (a year ago x new rate x last quarter's traffic growth) |  |  |  | not saved yet | about 2027-03-25 |
 | Meridian Energy | New Zealand energy margin (July to December), NZ$ m | 2026H2 |  |  (same as last half) |  |  |  | not saved yet | about 2027-02-24 |
+| Eternit | export tonnes, thousand tonnes | 2026Q4 |  |  (half last quarter, half a year ago) |  |  |  | not saved yet | about 2027-03-02 |
 
 ## Other forecasts
 
@@ -78,6 +79,8 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | ENAV | en-route revenue as billed (side version, year-ago ratio), EUR m | 2026Q4 |  |  (a year ago x new rate x last quarter's traffic growth) |  |  |  | not saved yet | about 2027-03-25 |
 | Meridian Energy | New Zealand energy margin (against the plain sum of the same table), NZ$ m | 2026H2 |  |  (plain sum of Meridian's monthly table) |  |  |  | not saved yet | about 2027-02-24 |
 | Meridian Energy | New Zealand energy margin (against the company's own profit guidance), NZ$ m | 2026H2 |  |  (middle of the full-year profit guidance, split as last year) |  |  |  | not saved yet | about 2027-02-24 |
+| Eternit | export tonnes (against the growth forecast), thousand tonnes | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-02 |
+| Eternit | export tonnes (side version, last quarter's gap added), thousand tonnes | 2026Q4 |  |  (half last quarter, half a year ago) |  |  |  | not saved yet | about 2027-03-02 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 
