@@ -1,0 +1,74 @@
+{
+ "study": "Douglas Dynamics (PLOW): does US snowfall in a quarter forecast whole-company net sales for October-December and January-March?",
+ "frozen_on": "2026-12-26, before any reported quarterly sales figure was listed or put beside a snowfall figure",
+ "figure": "Net sales, whole company, US dollars million, first-printed. Fourth quarter = year less nine months, both from their first filing. Source: data.sec.gov company facts, first filing date of each period.",
+ "cheap_stop": {
+  "found": "The November sales outlook is wide: $30-55 million between low and high until 2019, $25-40 million in 2021-2025, on a whole year of $175-660 million. Against one quarter that is far more than 3% either side (the 2019 range alone is $20 million either side of the middle). No November 2020 sales outlook. The company says in its November releases that the outlook assumes average snowfall in the fourth quarter.",
+  "judgement": "Continue. The outlook leaves room, and its stated assumption (average snow) tells us what the signal should correct."
+ },
+ "main_formula": {
+  "words": "Forecast = what the company's own outlook implies for the quarter if snow is average, plus dollars for the snow that actually fell.",
+  "formula": "F = Base + B x S",
+  "Base_Q4": "middle of the November yearly outlook less nine months already reported",
+  "Base_Q1": "middle of the February/March yearly outlook x the first quarter's share of the year, averaged over the last three years (two if only two exist), with purchased businesses added back (see purchases)",
+  "S": "average over 12 cities of (snow in the quarter / the city's normal for that quarter) - 1, equal weight. Normal = average of the same quarter in the ten years before, only years in the file (from October 2000; Minneapolis from October 2004), at least five.",
+  "B": "least squares through zero of (actual - Base) on S over earlier periods only, fourth and first quarters pooled, periods ending in 2020-2023 left out of the learning, at least three earlier periods, never below zero. No starting guess.",
+  "why_this_form": "The company says demand in the season follows snowfall and that its outlook assumes average snow, so the gap from the outlook is the thing snow should explain. Dollars rather than percent because the businesses bought later (truck fitting) do not depend on snow, so a percent effect would shrink with every purchase while a dollar effect on ploughs and spreaders would not. Through zero because average snow should mean no correction."
+ },
+ "cities": "Chicago, Detroit, Milwaukee, Minneapolis, Cleveland, Buffalo, Boston, Hartford, Pittsburgh, Philadelphia, New York, Albany (airport or main station). The 2014 annual report confirms the company watches 66 cities in 26 snow-belt states, 1980 on, but does not name them.",
+ "purchases": {
+  "TrynEx, 6 May 2013": "no sales figure was printed in the announcement ($26 million price): no adjustment",
+  "Henderson, 31 December 2014": "$76 million a year (printed 24 November 2014)",
+  "Dejana, mid-July 2016": "$145 million a year (printed 16 June 2016)",
+  "Venco Venturo, 3 November 2025": "no sales figure printed: no adjustment",
+  "treatment": "'Added back' means: a quarter before the purchase gets a quarter of that yearly sales figure (by days not owned), as if the business sold evenly through the year. Used only once the purchase is completed. Used in our formula and in every rival that uses past quarters; those rivals are also scored on plain reported figures."
+ },
+ "side_versions": {
+  "S1_percent": "F = Base x (1 + b x S), b learned the same way",
+  "S2_total_inches": "S = total inches in the 12 cities / total normal - 1 (the company adds up inches)",
+  "S3_own_B": "B learned separately for fourth and first quarters (at least three earlier periods of that season; until then the pooled one)"
+ },
+ "grade_A_rivals_no_signal": [
+  "outlook low / middle / high: Q4 = outlook less nine months; Q1 = outlook x usual share. Each of the three with four ways of taking the share: last three years or last year, purchases added back or as reported (12 rivals)",
+  "outlook middle plus the average earlier miss in dollars (pooled; and by season)",
+  "year ago (as reported; purchases added back)",
+  "average of the same quarter in the last two years (added back)",
+  "last quarter",
+  "half year ago, half last quarter",
+  "last quarter x the usual step from that quarter to this one, last three years (added back)",
+  "year ago x latest quarter's growth on its year-ago (as reported; added back)",
+  "year ago x growth of the last four quarters on the four before (as reported; added back)"
+ ],
+ "grade_B_shorter_forms": [
+  "no outlook: year ago (added back) + B x (S - S a year ago)",
+  "no normal: Base + B x (S - S a year ago)",
+  "no learning: Base x (1 + 0.25 x S), a round number",
+  "S1, S2 and S3 above are printed here too"
+ ],
+ "hardest_rival": "smallest average percent miss on the counted periods among the grade A rivals. As a stricter check, not deciding: the best rival of each season put together.",
+ "miss": "absolute (forecast / actual - 1), percent",
+ "counted_periods": "Q4 and Q1 quarters ending outside 2020-2023 that have an outlook, a snow reading and at least three earlier learning periods: expected Q4 2013-2019, 2024, 2025 and Q1 2013-2019, 2024-2026 = 19.",
+ "left_out": {
+  "Q4 2011": "no November 2011 release on the company site",
+  "Q1 2011": "the March 2011 outlook gave profit only, no sales",
+  "Q4 2010, Q1 2012, Q4 2012": "used for learning only (fewer than three earlier periods)",
+  "Q4 2020": "no sales outlook in November 2020",
+  "2020-2023": "scored but not counted (house rule)"
+ },
+ "outlook_note": "The November 2012 release is not on the company site. Its range is taken from the 8 January 2013 notice, which quotes the prior outlook. That period is for learning only.",
+ "cut_off": {
+  "Q4": "10 January after the quarter: December snowfall from the daily station file is out within days; the November release is out",
+  "Q1": "10 April: March snowfall and the February/March release are out",
+  "limit": "the date each snow file was first posted is not recorded, so the lead is assumed, not measured. A version with the third month set to normal shows what an earlier forecast (about a month sooner) would give."
+ },
+ "verdict_bar": "Grade A on counted periods. Worth building: at least 12 periods, 70% won, 5 of last 8, smaller average miss. A pass that fails with one win flipped is held at caution. Caution: miss at least 10% smaller and at least half won. Otherwise skip. Fewer than 12 = too few.",
+ "already_seen": {
+  "no quarterly sales figure of the company was seen": true,
+  "told in the brief": "snow far below average in winter 2023-24 and weak demand after: Q1 2024 and Q4 2024 count as seen",
+  "hints from release headlines and masked text": "Q4 2014 'record', Q4 2025 'strong', Q1 2026 'record'; Q4 2012 below the outlook with little snow (learning only)",
+  "general knowledge": "the tester knew that sales fell sharply in 2012 after a mild winter",
+  "scores_without": ["Q1 2024 and Q4 2024", "those two and the three hinted quarters"]
+ },
+ "also_printed": ["fourth and first quarters separately", "last 8 counted", "all scored periods with 2020-2023", "each counted period left out in turn", "one win flipped", "learning that includes 2020-2023", "each city left out", "third month set to normal", "side of the outlook middle called correctly"],
+ "versions_tried_before_freeze": 0
+}
