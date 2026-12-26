@@ -1,0 +1,10 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T14:34:05+00:00,news.abbvie.com,GET,https://news.abbvie.com/robots.txt,200,844035,"Sat, 26 Dec 2026 10:44:41 GMT",data/robots_abbvie.txt
+2026-12-26T14:35:56+00:00,quartr,TOOL,search_companies Enanta (11256),200,,,
+2026-12-26T14:35:56+00:00,quartr,TOOL,"search_documents royalty steps, four searches, 11256",200,,,
+2026-12-26T14:35:56+00:00,quartr,TOOL,"list_documents 11256, two calls: 2016-2020 and 2023-2026, titles and dates (one sent together with a search: rule slip)",200,,,
+2026-12-26T14:35:56+00:00,quartr,TOOL,"read_document 271262: annual report 2021, page 62 (reset; yearly revenue seen)",200,,,
+2026-12-26T14:35:56+00:00,quartr,TOOL,"read_document 271262, pages 86-88 (accounting notes)",200,,,
+2026-12-26T14:35:56+00:00,quartr,TOOL,"read_document 271262, pages 95-96 (note 7 start)",200,,,
+2026-12-26T14:35:56+00:00,quartr,TOOL,"read_document 271262, page 97 (step table)",200,,,
+2026-12-26T14:35:56+00:00,quartr,TOOL,"read_document 271259: annual report 2023, page 56 (50 percent, whole royalty stays revenue)",200,,,

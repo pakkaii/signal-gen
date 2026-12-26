@@ -1,0 +1,36 @@
+{
+ "written": "26 December 2026, before any single quarter's royalty of Enanta, or any Mavyret sales figure, was opened by this tester",
+ "figure": "Enanta Pharmaceuticals' royalty revenue for a calendar quarter, in million US dollars, as first printed. The whole royalty: Enanta records 100 percent of it after the April 2023 sale of 54.5 percent of the payments (annual report for 2023, page 56). Milestones and licence income are left out.",
+ "periods": "calendar quarters 2018Q3 to 2026Q3 except 2019Q4 (Enanta reported one day before AbbVie). Enanta's own year ends in September, so calendar Q4 is its first quarter.",
+ "counted": "quarters outside 2020 to 2023 with Mavyret's own line in AbbVie's release: 2018Q3 to 2019Q3 (5) and 2024Q1 to 2026Q3 (11) = 16",
+ "contract_as_opened": {
+  "source": "Enanta annual report for the year to September 2021, note 7 (Quartr document 271262, page 97); annual report for 2023, page 56 (document 271259)",
+  "steps": "10 percent up to $500m, 12 to $750m, 14 to $1,000m, 17 to $2,500m, 20 above, on cumulative calendar-year net sales ALLOCATED to the protease inhibitor",
+  "share": "50 percent of the net sales of the two-drug tablet Mavyret/Maviret",
+  "reset": "each 1 January, product by product",
+  "possible_reductions": "for third-party licences, no patent cover in a country, or generics; no amounts are printed, so none is assumed"
+ },
+ "main_formula": "royalty = steps(0.5 x Mavyret sales, year to date) - steps(0.5 x (year to date less the quarter)); both sales numbers from AbbVie's release for that quarter. Nothing is fitted.",
+ "why": "The contract gives the whole sum. A correction by last quarter's ratio (which helped in the Genmab test) is a side version, because no reduction is printed here and a ratio would add rounding noise.",
+ "forecast_date": "the day of AbbVie's results release",
+ "side_versions": {"S1": "main x last quarter's (royalty / contract sum)", "S2": "main x average of that ratio over the last four quarters available", "S3": "main + Viekira, the older drug, at 37.5 percent of its printed sales through its own steps (Enanta gave 30 and 45 percent for its two forms)"},
+ "grade_A_rivals_no_AbbVie_sales": {
+  "A1": "last quarter", "A2": "year ago", "A3": "year ago x latest yearly growth (the same sum as last quarter x last year's season)", "A4": "last quarter x average season of the last two years",
+  "A5": "half A1 half A2", "A6": "half A1 half A3", "A7": "half A2 half A3", "A8": "year ago x growth of the last four quarters together",
+  "A9": "reset-aware: work back from Enanta's own royalties to the sales they imply, hold last quarter's implied sales flat, put them through the steps",
+  "A10": "the same with year-ago implied sales", "A11": "the same with year-ago implied sales x latest growth", "A12": "the same with last quarter x two-year average season of implied sales",
+  "A13": "half A9 half A10 (sales averaged)", "A14": "half A9 half A11", "A15": "half A10 half A11", "A16": "average implied sales of the last four quarters",
+  "A17": "AbbVie's own yearly sales outlook for Mavyret or HCV, newest given before the release day, less implied sales to date, spread evenly over the quarters left", "A18": "outlook x last year's share of this quarter", "A19": "a quarter of the outlook", "A20": "outlook less sales to date, spread by last year's pattern",
+  "note": "A17 to A20 equal A9 where no yearly outlook in numbers was in print. Outlooks are looked for after this commit, in AbbVie's results calls. A range is taken at its middle, 'about' at the number. Enanta itself gives no revenue outlook."
+ },
+ "group_C_AbbVies_older_sales": {"C1": "last quarter's printed sales held flat, through the steps", "C2": "year-ago printed sales", "C3": "year-ago x latest growth", "C4": "half C1 half C2", "C5": "half C1 half C3", "role": "they use AbbVie figures already three months old, not the new one. The verdict is on group A as the task says; a stricter grade with A and C together is printed and shown near the top if it is lower."},
+ "grade_B_shorter_forms": {"B1": "flat rate: royalties / sales of the last four quarters x this quarter's sales", "B2": "last quarter's rate x sales", "B3": "year-ago rate x sales (B1 if year-ago sales were never printed)", "B4": "half B2 half B3", "B5": "lowest step only: 5 percent of sales", "B6": "steps on all sales, not half", "B7": "steps without the January reset: the three quarters before count as the year so far"},
+ "how_the_hardest_is_picked": "smallest average percentage miss among the named rivals of the group on the counted quarters",
+ "miss": "absolute difference as a percentage of the reported royalty; also in million dollars", "win": "main formula strictly closer; a tie is a loss",
+ "bar": "grade A decides: at least 12 counted, 70 percent won, at least 5 of the last 8, smaller miss = worth building (held at caution if it fails with one win flipped); miss at least 10 percent smaller and at least half won = build with caution; otherwise skip",
+ "missing_data": "AbbVie's sales: first-printed quarter and year-to-date columns. If a quarter had no Mavyret line, its sales come from the year-ago column of the next year's release, only for rivals. A forecast for a quarter without both columns is not made.",
+ "royalties_2016_to_2018H1": "used only as rivals' history. Milestones named in the annual reports are taken out of the quarter in which they were booked.",
+ "also_printed": "last 8, all quarters, each counted quarter removed in turn, one win flipped, without the four quarters whose yearly total was seen, without 2018Q3 (that the step table was in print by 2 November 2018 is known only from a search summary of a June 2018 report), by calendar quarter",
+ "seen_before_by_this_tester": "Enanta's revenue for the years to September 2019 ($205.197m), 2020 ($122.473m) and 2021 ($97.074m), and that the average rate was about 13, 13 and 11 percent in them: the first year covers 2018Q4 to 2019Q3 together. No single quarter. No Mavyret sales. Enanta's royalty was never put beside a sales figure.",
+ "seen_before_by_the_scout": "yearly revenue for the years to September 2021, 2022, 2023, 2025, 2026 and older; no single quarter's revenue. Mavyret sales for 2025Q4 and 2026Q1. Numbers not told to this tester."
+}
