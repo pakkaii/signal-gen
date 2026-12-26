@@ -1,0 +1,106 @@
+counted 32 2014Q4 2026Q3 | left out: []
+MAIN, counted quarters                         n 32 ours  5.04 | R6 last quarter x price      3.98 | wins 15, last eight 7 | skip
+    R1 last quarter               5.08   ours wins 13
+    R2 year ago                  11.49   ours wins 22
+    R3 year ago x latest growth   6.09   ours wins 16
+    R4 half and half              7.50   ours wins 23
+    R5 year ago x price           5.72   ours wins 18
+    R6 last quarter x price       3.98   ours wins 15
+quarter  ours  signed  R5  R6
+2014Q4   4.3   -4.3   2.2   3.3
+2015Q1   4.6   -4.6   2.6   1.9
+2015Q2   5.0   +5.0   2.3   9.3
+2015Q3  10.8  +10.8  13.3   9.4
+2015Q4  11.6  -11.6   0.2  14.5
+2016Q1   3.3   -3.3   3.0   5.1
+2016Q2   6.8   -6.8   9.6   1.9
+2016Q3  10.5  -10.5  19.1   2.2
+2016Q4  14.7  +14.7   7.2   1.9
+2017Q1  10.7  +10.7   2.7   5.0
+2017Q2   5.5   -5.5   2.9   3.7
+2017Q3   2.9   -2.9   5.7   5.0
+2017Q4   0.1   -0.1   5.8   2.0
+2018Q1   4.7   -4.7  10.2   0.1
+2018Q2   4.1   +4.1   6.6   0.2
+2018Q3   6.7   +6.7   0.3   1.4
+2018Q4   3.8   -3.8   4.1   5.7
+2019Q1   5.5   -5.5   9.4   5.4
+2019Q2   1.0   -1.0  10.3   0.8
+2019Q3   2.8   -2.8  12.8   1.5
+2019Q4   6.3   +6.3   7.3   0.2
+2024Q1   1.6   +1.6   3.7   3.8
+2024Q2   5.3   +5.3   1.4   2.4
+2024Q3   0.9   -0.9   0.5   3.8
+2024Q4   4.3   -4.3   3.8   6.0
+2025Q1   1.5   -1.5   5.3   2.2
+2025Q2   2.4   -2.4   7.5   0.0
+2025Q3   1.4   +1.4   6.3   2.5
+2025Q4   1.1   +1.1   5.2   4.9
+2026Q1   0.2   -0.2   5.3   2.0
+2026Q2  11.8  +11.8   5.9  11.9
+2026Q3   5.0   -5.0   0.5   7.4
+
+Price table against prices.csv, largest gap: 0.004990138066887084
+largest weekly station price moves since July 2013: [('61%', '2026-03-30', 'diesel'), ('31%', '2026-03-30', '93'), ('31%', '2026-03-30', '95'), ('31%', '2026-03-30', '97'), ('11%', '2026-07-13', 'diesel'), ('9%', '2026-11-23', 'diesel')]
+comparative differs from first print: []
+
+-- cuts --
+without touched quarters                       n 26 ours  5.29 | R6 last quarter x price      4.24 | wins 14, last eight 7 | skip
+without seen quarters, narrow                  n 30 ours  5.27 | R6 last quarter x price      4.01 | wins 13, last eight 7 | skip
+without seen quarters, wide                    n 24 ours  5.65 | R6 last quarter x price      4.25 | wins 10, last eight 5 | skip
+2014 to 2019                                   n 21 ours  5.98 | R6 last quarter x price      3.83 | wins  6, last eight 1 | skip
+2024 to 2026                                   n 11 ours  3.24 | R5 year ago x price          4.13 | wins  6, last eight 5 | too few
+without the derived quarter 2017Q4             n 31 ours  5.20 | R6 last quarter x price      4.04 | wins 14, last eight 7 | skip
+without any quarter that uses 2017Q4           n 28 ours  5.26 | R6 last quarter x price      4.07 | wins 13, last eight 7 | skip
+against R1 to R4 only, information             n 32 ours  5.04 | R1 last quarter              5.08 | wins 13, last eight 6 | skip
+drop one quarter, verdicts not skip []
+drop one year, verdicts not skip   []
+
+-- one change at a time --
+petrol weight 0.0                              n 32 ours  6.00 | R6 last quarter x price      4.53 | wins 10, last eight 5 | skip
+petrol weight 0.1                              n 32 ours  5.71 | R6 last quarter x price      4.32 | wins 11, last eight 5 | skip
+petrol weight 0.2                              n 32 ours  5.45 | R6 last quarter x price      4.20 | wins 12, last eight 5 | skip
+petrol weight 0.3                              n 32 ours  5.24 | R6 last quarter x price      4.08 | wins 14, last eight 6 | skip
+petrol weight 0.4                              n 32 ours  5.04 | R6 last quarter x price      3.98 | wins 15, last eight 7 | skip
+petrol weight 0.5                              n 32 ours  4.88 | R6 last quarter x price      3.89 | wins 17, last eight 7 | skip
+petrol weight 0.6                              n 32 ours  4.73 | R6 last quarter x price      3.82 | wins 16, last eight 6 | skip
+petrol weight 0.7                              n 32 ours  4.60 | R6 last quarter x price      3.77 | wins 16, last eight 6 | skip
+petrol weight 0.8                              n 32 ours  4.50 | R6 last quarter x price      3.71 | wins 16, last eight 6 | skip
+petrol weight 0.9                              n 32 ours  4.42 | R6 last quarter x price      3.66 | wins 16, last eight 6 | skip
+petrol weight 1.0                              n 32 ours  4.38 | R6 last quarter x price      3.62 | wins 17, last eight 6 | skip
+weeks split by day                             n 32 ours  5.14 | R6 last quarter x price      4.01 | wins 14, last eight 6 | skip
+last 1 weeks of the forecast quarter unread    n 32 ours  5.13 | R6 last quarter x price      3.95 | wins 14, last eight 6 | skip
+last 2 weeks of the forecast quarter unread    n 32 ours  5.12 | R6 last quarter x price      3.98 | wins 14, last eight 6 | skip
+last 4 weeks of the forecast quarter unread    n 32 ours  5.06 | R6 last quarter x price      3.96 | wins 14, last eight 6 | skip
+other: half M, half last quarter x price       n 32 ours  4.25 | R6 last quarter x price      3.98 | wins 15, last eight 7 | skip
+other: half of the latest litre growth         n 32 ours  4.60 | R6 last quarter x price      3.98 | wins 12, last eight 4 | skip
+pass-through 0.6 (all forecasts alike)         n 32 ours  3.58 | R6 last quarter x price      3.29 | wins 17, last eight 6 | skip
+pass-through 0.7 (all forecasts alike)         n 32 ours  3.59 | R6 last quarter x price      3.26 | wins 18, last eight 7 | skip
+pass-through 0.8 (all forecasts alike)         n 32 ours  3.92 | R6 last quarter x price      3.42 | wins 17, last eight 6 | skip
+pass-through 0.9 (all forecasts alike)         n 32 ours  4.44 | R6 last quarter x price      3.62 | wins 15, last eight 6 | skip
+pass-through 1.1 (all forecasts alike)         n 32 ours  5.67 | R6 last quarter x price      4.40 | wins 14, last eight 6 | skip
+pass-through 1.2 (all forecasts alike)         n 32 ours  6.31 | R6 last quarter x price      4.82 | wins 13, last eight 5 | skip
+
+-- side versions --
+Copec at least 5 days ahead: 29 | late: [('2015Q1', 4), ('2015Q2', 0), ('2018Q1', 4)]
+S1 with Copec                                  n 29 ours  5.48 | R6 last quarter x price      4.00 | wins 12, last eight 5 | skip
+S2 Copec only                                  n 29 ours  5.39 | R6 last quarter x price      4.00 | wins 14, last eight 6 | skip
+S3 refinery                                    n 32 ours  7.93 | R6 last quarter x price      3.98 | wins  9, last eight 5 | skip
+lead in days from quarter end + 10: 47 52.5 79
+
+-- added after reading score.py and results.md --
+litre growth averaged over two quarters        n 32 ours  5.71 | R6 last quarter x price      3.98 | wins 13, last eight 6 | skip
+base: mean litres of the last four quarters    n 31 ours  4.86 | R6 last quarter x price      3.98 | wins 10, last eight 2 | skip
+possible harder rival, half R5 and half R6, both price-adjusted: miss 4.41, ours closer in 18
+2024 to 2026 against R5 year ago x price 4.13, ours closer in 6 of 11
+2024 to 2026 against R6 last quarter x price 4.26, ours closer in 9 of 11
+release delay, days from quarter end: min, true middle, max 57 62.5 89 | sorted [57, 57, 58, 58, 58, 58, 59, 59, 59, 59, 59, 59, 59, 59, 59, 59, 66, 67, 67, 68, 69, 71, 72, 73, 86, 86, 86, 88, 89, 89, 89, 89]
+four quarters added up 2014 2176804
+four quarters added up 2015 1697628
+four quarters added up 2016 1691434
+four quarters added up 2017 1888725
+four quarters added up 2018 2276313
+four quarters added up 2019 2570312
+four quarters added up 2023 4803814
+four quarters added up 2024 4853764
+four quarters added up 2025 4956791

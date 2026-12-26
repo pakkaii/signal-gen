@@ -52,7 +52,7 @@ No company guidance for Enex's sales was found.
 
 - **Enex's litres jump.** They fell 17% in July to September 2015, then rose 28% a year later. The 2016 releases credit new mining contracts for part of the rise. Our formula carries last quarter's growth forward, so each jump gives two bad forecasts: one when it comes and one when it drops out a year later. October to December 2016 was missed by 15% and the next quarter by 11%.
 - **Last quarter already holds the new level of litres.** That is why "last quarter × price change" does better. The season turned out to matter less than the contracts.
-- **It has looked better since 2024,** when litres moved more smoothly. That is only 11 quarters, below our minimum of 12, and we noticed it after scoring. It doesn't change the verdict.
+- **It has looked better since 2024,** when litres moved more smoothly. That is only 11 quarters, below our minimum of 12, and we noticed it after scoring. It doesn't change the verdict. (Added by the review: the 9 wins of 11 are against last quarter × price change. In those years the hardest simple rule was a year ago × price change, with a 4.1% miss, and ours was closer in only 6 of 11.)
 
 ## Does the fuel price help at all?
 
@@ -76,7 +76,7 @@ Copec sells the most fuel in Chile. Its litres did not foretell Enex's contracts
 
 ## How early the forecast is ready
 
-- **Prices only:** we allow 10 days after the quarter for the price file. Results came 47 to 79 days after that, usually about 56.
+- **Prices only:** we allow 10 days after the quarter for the price file. Results came 47 to 79 days after that; the middle value is 52.5 days (corrected by the review; this said "usually about 56").
 - **With Copec's litres:** 19 to 32 days since 2024. From 2014 to 2019 it was 0 to 21 days. Three quarters failed our five-day minimum and were not scored.
 - **Proof of timing:** releases by both companies carry their dates. The commission's price file dated 9 December 2026 runs to the week of 30 November. We cannot prove when older prices were posted. Leaving out the last one, two or four weeks of prices changes the miss by less than 0.1 point.
 
@@ -94,8 +94,8 @@ Leaving out any single quarter gives us a miss of 4.7% to 5.2%, always at least 
 ## Sources and terms
 
 - **Sales:** Quiñenco's own releases on quinenco.cl. Its robots file first bars, then allows, the folder that holds them. We followed the allowance, as earlier checkers did, and its 10-second wait. No terms of use were found.
-- **October to December 2017:** no release file was found. The figure is the full year in the audited accounts (approved 29 March 2018) less the three printed quarters. The release a year later prints the same number.
-- **No restatements:** every year-ago figure matches its first printing.
+- **October to December 2017:** no release file was found. The figure is the full year in the audited accounts (approved 29 March 2018) less the three printed quarters. The release a year later prints the same number. (Added by the review: the copy on the site was saved on 13 April 2018, three days after the date of the next forecast. So we have no proof that this sales figure was public in time for that one forecast. Without the four quarters that use the figure, the misses are 5.3% and 4.1%, still a skip.)
+- **No restatements:** every year-ago figure matches its first printing, wherever we hold both (33 of 41 rows; added by the review).
 - **Fuel prices:** National Energy Commission (Comisión Nacional de Energía), cne.cl. The robots file is open. No terms were linked on the page we used. The weekly table stays local; prices.csv holds only our quarterly averages.
 - **Copec's litres:** Empresas Copec's quarterly releases, through the file service its investor page uses. That service has no robots file. No terms were found.
 - **Not needed:** ENAP's price page (its robots file is open; no page was opened) and any exchange rate.
@@ -104,7 +104,7 @@ Leaving out any single quarter gives us a miss of 4.7% to 5.2%, always at least 
 
 - Rules and scorer were committed first (7b0b3f7), then inputs (d7acf6f), then the first score (b66a270, out_first.txt, unchanged). No formula or rule was changed afterwards. A separate recalculation from the tables agrees (out_after_checks.txt).
 - **Seen before the rules were fixed:** July to September 2017 in full, growth for the first nine months of 2017, the 2025 total and January to March 2026. The 2012 and 2013 figures were read on purpose, to settle the tax question; they are not counted.
-- **For the owner to know:** the company's year selector sits behind an address its robots file bars, so it was not called. We used the site's public file index instead, which the robots file does not bar. One form of that request gave a server error; another form worked.
+- **For the owner to know:** the company's year selector sits behind an address its robots file bars, so it was not called. We used the site's public file index instead, which the robots file does not bar. One form of that request gave a server error; another form worked. (Added by the review: the selector posts to /wp-admin/, which is barred. The index is at /wp-json/, which no line bars. The form that failed was a site search. The file bars the site's `?s=` searches; this address was written differently and so was not covered, but it was close to the intent. See review.md.)
 - **Slip 1:** seven file addresses were guessed, a little more than the handful allowed.
 - **Slip 2:** the Quiñenco and Copec downloads ran at the same time. They are different hosts, each with its own 10-second wait, but the rule was one host at a time.
 - About 88 requests went to quinenco.cl. Quartr was used twice, only to find the company and list its releases.
