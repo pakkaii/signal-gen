@@ -1,0 +1,10 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T15:37:45+00:00,ri.eucatex.com.br,GET,https://ri.eucatex.com.br/robots.txt,404,103,,
+2026-12-26T15:37:57+00:00,ri.eucatex.com.br,GET,https://ri.eucatex.com.br/show.aspx?idCanal=yG3i/SReQ1oIVxHlkMWAaw==,200,49177,,data/terms.html
+2026-12-26T15:38:08+00:00,www.eucatex.com.br,GET,https://www.eucatex.com.br/robots.txt,200,386,"Mon, 07 Dec 2026 12:51:13 GMT",data/robots_www.txt
+2026-12-26T15:38:19+00:00,www.eucatex.com.br,GET,https://www.eucatex.com.br/sobre-a-eucatex/termos-de-uso,200,13582,,data/terms.html
+2026-12-26T15:39:51+00:00,Quartr,CALL,search_companies,Eucatex,,,
+2026-12-26T15:39:52+00:00,Quartr,CALL,list_documents 20577,titles and dates 2022 to 2026,,,
+2026-12-26T15:39:52+00:00,Quartr,CALL,list_documents 20577 to 2020,titles and dates 2018 to 2020,,,
+2026-12-26T15:39:52+00:00,Quartr,CALL,read_document 4110701 pages 58-67,"layout of the sales note, Q1 2018 accounts",,,
+2026-12-26T15:39:53+00:00,Quartr,CALL,read_document 3829210 pages 61-64,"layout of the sales note, Q3 2023 accounts",,,

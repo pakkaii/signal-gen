@@ -1,0 +1,32 @@
+{
+ "study": "Eucatex (EUCA3, EUCA4, Sao Paulo): do Brazil's customs records of fibreboard exported from Salto and Botucatu tell its quarterly export revenue in reais?",
+ "fixed_on": "2026-12-26, before the figures were put in a table, before any customs row was put beside a figure and before any 2024 to 2026 report was opened by the tester.",
+ "source_of_figures": "Quartr only (owner's standing permission). Eucatex's own conditions forbid copying without written consent, so its site and the scout's copies of its files are not used. Quartr starts with the accounts of Q1 2018.",
+ "figure": "'Mercado externo' (foreign market) inside gross sales, consolidated, in the note 'Receita operacional liquida' of the quarterly accounts, thousand reais. The line was seen in the accounts of Q1 2018 and of Q3 2023 in the same form. Not used: net revenue of the export segment (starts later). Q4 = the year less the first nine months, both as first printed. Year-ago and older bases: first print where that report is on Quartr; for 2017 and 2022 the comparative column of the next year's accounts. If the line is missing in a 2024 to 2026 report, the quarter is left out and listed, and nothing else is put in its place.",
+ "miss": "|forecast / reported - 1|, percent",
+ "signal": "Comex Stat, exports by town of the exporter, heading 4411 (fibreboard), dollars FOB by month, each month x that month's average dollar rate (Banco Central series 3698). As served on 26 December 2026; older versions are not to be had.",
+ "botucatu": "Counted from September 2018 only. Eucatex took over Duratex's Botucatu hardboard plant; trade press (EUWID, September 2018) gives 31 August 2018 as the closing date. Duratex kept another Botucatu works until about November 2018, whose exports cannot be told apart.",
+ "forecast_date": "The 10th of the month after the quarter ends. Customs data for a month are out about the 8th of the next. The dollar rate and last quarter's results are in print by then.",
+ "main_formula": "Year-ago export revenue x (customs value in reais this quarter / a year earlier), counting the towns Eucatex owned in each month.",
+ "why": "Plain and unfitted. Exports are compared with the same season; the swap shows up as real growth because Eucatex gained those exports.",
+ "side_versions": {
+  "S1": "the same with the three-month window two months earlier (voyage plus time in the stock of the US arm)",
+  "S2": "year-ago export revenue + change in customs value in reais (other exports taken as unchanged)"
+ },
+ "rivals": "Grade A, no customs count: A1 to A32 in score.py: year ago, last quarter, averages of 3, 4 and 6, usual season, two-year average, each plain, with the dollar's change, and most with latest growth; combinations; A30 to A32 switch to 'last quarter x dollar' for Q3 2025 to Q2 2026, because the 50% US tariff began on 6 August 2025 and everybody knew it. W1 to W3 use Brazil's whole fibreboard exports, which is a customs count too: the verdict is shown with and without them; the main verdict is grade A without them. Grade B: B1 to B8, shorter or joined forms that use the towns' count.",
+ "latest_growth_gap": "For 2018 the growth of the quarter before cannot be worked out from Quartr; the dollar's own yearly change stands in. Averages use the quarters to hand. The cut '2019 and 2024 on' shows the score where every rival has its history.",
+ "hardest": "smallest average miss on the counted quarters",
+ "counted": "Quarters outside 2020 to 2023 with a year-ago base: Q1 2018 to Q4 2019 and Q1 2024 to Q3 2026, 19 at most. None left out on purpose. Bases may lie in 2022 and 2023.",
+ "gates": {
+  "1": "The line is printed the same way for 12 or more counted quarters, and exports are 15% or more of net revenue on average over 2018 and 2019. Below 12: too few, stop. Share below 15%: stop as too small.",
+  "2": "How far 'year ago x dollar' misses on 2018 and 2019. Under about 8%: little room; say so and carry on."
+ },
+ "verdict_rule": "Grade A decides. Under 12 counted: too few. At least 70% won, at least 5 of the last 8, smaller average miss: worth building, but held at caution if one flipped win fails it or if it does not hold without the quarters scouts saw. Average miss at least 10% smaller and at least half won: build with caution. Otherwise skip.",
+ "seen_before": {
+  "scout": "Export revenue of Q1 2026 and its yearly change (so Q1 2025 too), group revenue of two 2026 quarters; an 'about a quarter' share for Q3 2026. The scout printed monthly tonnes and yearly dollars of the two towns and noticed that they look smaller than export revenue.",
+  "coordinator": "the -8.4% yearly change of Q1 2026 stands in the notes, so the tester has read it",
+  "tester": "the accounts' figures for Q1 2017, Q1 2018, Q3 2022 and Q3 2023 and the nine months of 2022 and 2023, while looking for the line. Quartr sends whole pages, so digits cannot be masked. No customs row was looked at.",
+  "to_be_seen_at_the_gates": "all of 2018 and 2019, before the inputs are committed. No customs number will be opened then."
+ },
+ "order": "rules and scorer; gates on 2018 and 2019; customs inputs committed; only then the reports of 2023 to 2026; fingerprint of the local figure table committed; one score."
+}
