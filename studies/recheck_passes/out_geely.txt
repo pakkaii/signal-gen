@@ -1,0 +1,111 @@
+largest difference from the recorded forecasts (share): {'actual': '4.8e-06', 'form': '3.7e-06', 'S_last': '4.8e-06', 'S_yearago': '4.8e-06', 'S_growth': '4.3e-06', 'S_avg2y': '4.3e-06', 'F_all': '4.7e-06', 'F_yago': '4.7e-06', 'F_yago_g': '4.0e-06'}
+recorded score: (25, 30, 5.77, 12.41, 7, 7.14, 11.78) 
+reproduced    : (25, 30, np.float64(5.77), np.float64(12.41), 7, np.float64(7.14), np.float64(11.78))
+
+== GRADE A, forecasts without the signal: main formula against each
+                                                                                all counted                   last 8                  2024 on   grade
+A7         the same x working days                                    18/30   5.77 v  11.14     1/8    7.14 v   6.52     3/10   6.38 v   6.93   caution
+A6         last period; quarters x last year's step                   21/30   5.77 v  11.25     3/8    7.14 v   6.43     5/10   6.38 v   7.30   caution
+A1         last period x working days                                 19/30   5.77 v  11.85     3/8    7.14 v  10.33     4/10   6.38 v   9.05   caution
+S_last     last period                                                25/30   5.77 v  12.41     7/8    7.14 v  11.78     9/10   6.38 v  10.80   worth building
+A4         year ago x latest growth x working days                    20/30   5.77 v  15.81     1/8    7.14 v   6.52     3/10   6.38 v   6.93   caution
+S_growth   year ago x latest growth                                   22/30   5.77 v  15.93     3/8    7.14 v   6.43     5/10   6.38 v   7.30   caution
+A2         last period x usual step                                   21/30   5.77 v  15.94     2/8    7.14 v   5.98     4/10   6.38 v   6.95   caution
+A3         year ago x working days                                    28/30   5.77 v  22.74     8/8    7.14 v  23.02    10/10   6.38 v  21.66   worth building
+S_yearago  year ago                                                   28/30   5.77 v  22.78     8/8    7.14 v  22.56    10/10   6.38 v  21.73   worth building
+S_avg2y    average of one and two years ago                           29/30   5.77 v  27.95     8/8    7.14 v  31.26    10/10   6.38 v  26.39   worth building
+A5         one and two years ago x working days                       28/30   5.77 v  28.04     8/8    7.14 v  32.11     9/10   6.38 v  26.47   worth building
+
+== GRADE B, shorter forms: main formula against each
+                                                                                all counted                   last 8                  2024 on   grade
+F_all      B1 joint ventures not left out                           4/30   5.77 v   5.32 (4/9 no ties)  1/8    7.14 v   5.22 (1/2 no ties)  1/10   6.38 v   4.71 (1/4 no ties)   skip
+B2         only Lynk & Co left in                                   4/30   5.77 v   5.32 (4/9 no ties)  1/8    7.14 v   5.22 (1/2 no ties)  1/10   6.38 v   4.71 (1/4 no ties)   skip
+B3         only Livan left in                                       0/30   5.77 v   5.77 (0/0 no ties)  0/8    7.14 v   7.14 (0/0 no ties)  0/10   6.38 v   6.38 (0/0 no ties)   skip
+F_yago     B4 year ago x growth in vehicles                           19/28   5.82 v   7.96     6/8    7.14 v  11.12     7/9    6.88 v  10.43   caution
+
+== shown only, not counted: main formula against each
+                                                                                all counted                   last 8                  2024 on   grade
+F_yago_g   year ago x latest change per vehicle (longer)              13/27   5.86 v   6.69     4/8    7.14 v   8.26     4/9    6.88 v   7.42   skip
+
+grade A: hardest on all counted periods A7 (the same x working days) -> caution; hardest before the last 8 A1 (last period x working days) -> caution; COUNTS: CAUTION
+grade A without A6 and A7: hardest on all counted periods A1 (last period x working days) -> caution; hardest before the last 8 A1 (last period x working days) -> caution; COUNTS: CAUTION
+grade B: hardest on all counted periods F_all (B1 joint ventures not left out) -> skip; hardest before the last 8 B3 (only Livan left in) -> skip; COUNTS: SKIP
+
+== ALSO SHOWN, best shorter form: B1 joint ventures not left out against each
+                                                                                all counted                   last 8                  2024 on   grade
+A7         the same x working days                                    19/30   5.32 v  11.14     2/8    5.22 v   6.52     4/10   4.71 v   6.93   caution
+A6         last period; quarters x last year's step                   21/30   5.32 v  11.25     3/8    5.22 v   6.43     5/10   4.71 v   7.30   caution
+A1         last period x working days                                 20/30   5.32 v  11.85     4/8    5.22 v  10.33     5/10   4.71 v   9.05   caution
+S_last     last period                                                25/30   5.32 v  12.41     7/8    5.22 v  11.78     9/10   4.71 v  10.80   worth building
+A4         year ago x latest growth x working days                    21/30   5.32 v  15.81     2/8    5.22 v   6.52     4/10   4.71 v   6.93   caution
+S_growth   year ago x latest growth                                   22/30   5.32 v  15.93     3/8    5.22 v   6.43     5/10   4.71 v   7.30   caution
+A2         last period x usual step                                   21/30   5.32 v  15.94     2/8    5.22 v   5.98     4/10   4.71 v   6.95   caution
+A3         year ago x working days                                    28/30   5.32 v  22.74     8/8    5.22 v  23.02    10/10   4.71 v  21.66   worth building
+S_yearago  year ago                                                   28/30   5.32 v  22.78     8/8    5.22 v  22.56    10/10   4.71 v  21.73   worth building
+S_avg2y    average of one and two years ago                           29/30   5.32 v  27.95     8/8    5.22 v  31.26    10/10   4.71 v  26.39   worth building
+A5         one and two years ago x working days                       28/30   5.32 v  28.04     8/8    5.22 v  32.11     9/10   4.71 v  26.47   worth building
+best shorter form F_all against no-signal forecasts: ('A7', 'caution', 'A1', 'caution', 'caution')
+
+every form against the hardest no-signal forecast (its own hardest, same rule):
+main formula                             v the same x working days                       18/30   5.77 v  11.14     1/8    7.14 v   6.52     3/10   6.38 v   6.93   caution
+B1 joint ventures not left out           v the same x working days                       19/30   5.32 v  11.14     2/8    5.22 v   6.52     4/10   4.71 v   6.93   caution
+only Lynk & Co left in                   v the same x working days                       19/30   5.32 v  11.14     2/8    5.22 v   6.52     4/10   4.71 v   6.93   caution
+only Livan left in                       v the same x working days                       18/30   5.77 v  11.14     1/8    7.14 v   6.52     3/10   6.38 v   6.93   caution
+B4 year ago x growth in vehicles         v the same x working days                       15/28   7.96 v  11.20     2/8   11.12 v   6.52     3/9   10.43 v   7.20   caution
+leave one period out, grade A, main formula: {'caution': 30} {}
+leave one period out, grade A, B1 joint ventures not left out: {'caution': 30} {}
+leave one period out, grade A, only Lynk & Co left in: {'caution': 30} {}
+leave one period out, grade A, only Livan left in: {'caution': 30} {}
+leave one period out, grade A, B4 year ago x growth in vehicles: {'caution': 30} {}
+leave one period out, grade A without A6 and A7, main formula: {'caution': 30} {}
+leave one period out, grade A without A6 and A7, B1 joint ventures not left out: {'caution': 30} {}
+leave one period out, grade A without A6 and A7, only Lynk & Co left in: {'caution': 30} {}
+leave one period out, grade A without A6 and A7, only Livan left in: {'caution': 30} {}
+leave one period out, grade A without A6 and A7, B4 year ago x growth in vehicles: {'caution': 30} {}
+
+error of each forecast, % of actual (counted periods)
+quarter    actual  form %  F_all %   A7 %
+ 2010H1   9235.73   -8.30    -8.30 -16.20
+ 2010H2  10863.66   -4.64    -4.64 -10.80
+ 2011H1  10537.96    0.19     0.19  -1.74
+ 2011H2  10426.97   -1.48    -1.48   5.21
+ 2012H1  11177.33   -0.26    -0.26  -9.65
+ 2012H2  13450.58   -2.44    -2.44 -14.20
+ 2013H1  14854.98   -8.60    -8.60 -13.02
+ 2013H2  13852.59   16.36    16.36  12.51
+ 2014H1  10158.35  -10.74   -10.74  29.97
+ 2014H2  11580.01    8.10     8.10  -7.96
+ 2015H1  13806.81   -8.33    -8.33 -20.06
+ 2015H2  16331.45  -13.56   -13.56 -11.30
+ 2016H1  18089.27   -1.81    -1.81 -13.24
+ 2016H2  35632.30  -12.08   -12.08 -47.58
+ 2017H1  39423.65   -1.22    -1.22 -12.46
+ 2017H2  53337.07   -1.03    -0.20 -24.28
+ 2018H1  53708.60    0.69     6.26  -3.06
+ 2018H2  52886.53   -6.95    -2.74   4.86
+ 2019H1  47558.62    0.38    -1.30   6.82
+ 2019H2  49842.63    2.13     3.94   0.11
+ 2024Q2  54990.45   -4.77    -4.01  12.65
+ 2024Q3  60378.55    1.89     1.31  -4.52
+ 2024Q4  72510.27    7.06     7.12  -7.03
+ 2025Q1  72495.00   17.91     2.49 -10.92
+ 2025Q2  77789.73   -6.60    -6.60  -0.35
+ 2025Q3  89192.27   -5.90    -5.90  -1.17
+ 2025Q4 105755.20   -5.31    -5.31  -1.83
+ 2026Q1  83776.00    4.81     4.81  28.24
+ 2026Q2  89824.31   -6.18    -6.18   0.08
+ 2026Q3  98963.69    3.35     3.35   2.49
+
+half-years and quarters apart (counted periods):
+half-years to 2019        main formula                     {'last period': '16/20   5.47 v  13.22', 'year ago x latest growth': '17/20   5.47 v  20.24', 'last period x usual step': '17/20   5.47 v  20.44', 'year ago x latest growth x working days': '17/20   5.47 v  20.25'}
+half-years to 2019        B1 joint ventures not left out   {'last period': '16/20   5.63 v  13.22', 'year ago x latest growth': '17/20   5.63 v  20.24', 'last period x usual step': '17/20   5.63 v  20.44', 'year ago x latest growth x working days': '17/20   5.63 v  20.25'}
+quarters from April 2024  main formula                     {'last period': '9/10   6.38 v  10.80', 'year ago x latest growth': '5/10   6.38 v   7.30', 'last period x usual step': '4/10   6.38 v   6.95', 'year ago x latest growth x working days': '3/10   6.38 v   6.93'}
+quarters from April 2024  B1 joint ventures not left out   {'last period': '9/10   4.71 v  10.80', 'year ago x latest growth': '5/10   4.71 v   7.30', 'last period x usual step': '4/10   4.71 v   6.95', 'year ago x latest growth x working days': '4/10   4.71 v   6.93'}
+
+ADDED AFTER THE SCORES: does it hang on how days are counted? Last period x days, counted another way
+calendar days                        main formula: 25/30   5.77 v  12.23, last 8 5/8    7.14 v  11.20 worth building | B1 joint ventures not left out: 24/30   5.32 v  12.23, last 8 5/8    5.22 v  11.20 worth building
+weekdays, holidays not removed       main formula: 23/30   5.77 v  12.04, last 8 5/8    7.14 v  10.97 worth building | B1 joint ventures not left out: 23/30   5.32 v  12.04, last 8 6/8    5.22 v  10.97 worth building
+Monday to Saturday less holidays     main formula: 22/30   5.77 v  11.97, last 8 5/8    7.14 v  10.60 worth building | B1 joint ventures not left out: 23/30   5.32 v  11.97, last 8 6/8    5.22 v  10.60 worth building
+weekdays less holidays (as listed)   main formula: 19/30   5.77 v  11.85, last 8 3/8    7.14 v  10.33 caution | B1 joint ventures not left out: 20/30   5.32 v  11.85, last 8 4/8    5.22 v  10.33 caution
+working days by period: {'2010H1': 122, '2010H2': 128, '2011H1': 122, '2011H2': 127, '2012H1': 123, '2012H2': 127, '2013H1': 122, '2013H2': 128, '2014H1': 122, '2014H2': 128, '2015H1': 122, '2015H2': 128, '2016H1': 123, '2016H2': 127, '2017H1': 123, '2017H2': 126, '2018H1': 123, '2018H2': 127, '2019H1': 122, '2019H2': 128, '2024Q2': 62, '2024Q3': 65, '2024Q4': 63, '2025Q1': 59, '2025Q2': 61, '2025Q3': 66, '2025Q4': 62, '2026Q1': 59, '2026Q2': 61, '2026Q3': 65}
+periods won against last period but not against last period x working days: [('2014H2', 8.1, 12.28, 7.96), ('2015H2', 13.56, 15.46, 11.3), ('2019H2', 2.13, 4.58, 0.11), ('2024Q2', 4.77, 4.87, 3.31), ('2025Q2', 6.6, 6.81, 3.65), ('2025Q3', 5.9, 12.78, 5.64), ('2026Q2', 6.18, 6.73, 3.57), ('2026Q3', 3.35, 9.24, 3.28)]

@@ -20,7 +20,7 @@ def views(P): d = P[P.out]; return {'all counted': d, 'last 8': d.tail(8), '2024
 def cell(r): return f"{r['w']:>3}/{r['n']:<3}{r['a']:6.2f} v{r['b']:7.2f}" + (f" ({r['w']}/{r['differ']} no ties)" if r['differ'] < r['n'] else '')
 def table(P, a, names, label, title):
     print(f'\n== {title}: {label[a]} against each\n{"":66}' + ''.join(f'{v:>25}' for v in views(P)) + '   grade')
-    for s in sorted(names, key=lambda s: rec(P[P.out], a, s)['b']): print(f'{s:9}{label[s]:57}' + ''.join(f'{cell(rec(d, a, s)):>25}' for d in views(P).values()) + '   ' + grade(P[P.out], a, s))
+    for s in sorted(names, key=lambda s: rec(P[P.out], a, s)['b']): print(f'{s:11}{label[s]:55}' + ''.join(f'{cell(rec(d, a, s)):>25}' for d in views(P).values()) + '   ' + grade(P[P.out], a, s))
 def report(P, A, B, label, extra={}, drops={}):
     P = P.reset_index(drop=True); P['i'] = P.index; d = P[P.out]
     assert P[['form'] + A].notna().all().all(), P[['quarter'] + A][P[A].isna().any(axis=1)]
@@ -30,8 +30,10 @@ def report(P, A, B, label, extra={}, drops={}):
     for n, x in sets.items():
         h1, g1, h2, g2, g = both(d, 'form', x); print(f'{n}: hardest on all counted periods {h1} ({label[h1]}) -> {g1}; hardest before the last 8 {h2} ({label[h2]}) -> {g2}; COUNTS: {g.upper()}')
     best = min(B, key=lambda s: miss(d.dropna(subset=B), s).mean()); table(P, best, A, label, 'ALSO SHOWN, best shorter form'); print(f'best shorter form {best} against no-signal forecasts: {both(d, best, A)}')
+    print('\nevery form against the hardest no-signal forecast (its own hardest, same rule):')
+    for s in ['form'] + B: h1, g1, h2, g2, g = both(d, s, A); print(f'{label[s]:40} v {label[h1]:42}' + ''.join(f'{cell(rec(e, s, h1)):>25}' for e in views(P).values()) + f'   {g}')
     for n, x in {'grade A': A, **{f'grade A without {n}': [s for s in A if s not in y] for n, y in drops.items()}}.items():
-        for f in ('form', best):
+        for f in ['form'] + B:
             res = [(q, both(d[d.quarter != q], f, x)) for q in d.quarter]; c = pd.Series([r[1][4] for r in res]).value_counts().to_dict()
             print(f'leave one period out, {n}, {label[f]}: {c}', {q: r[4] for q, r in res if r[4] != both(d, f, x)[4]})
     sh = d[['quarter', 'actual']].copy(); hA, hB = hardest(d, 'form', A), hardest(d, 'form', B)

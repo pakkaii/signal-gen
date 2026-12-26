@@ -1,0 +1,238 @@
+REPRODUCTION
+  source check, 25 December: won 22/23, miss 1223 v 3180 (last quarter's change again [plain]); last 8: 8 | recorded 22/23, 1,223 v 3,180, 8
+  first test, points of growth: won 30/38, 9.4 v 28.3; outside 2020-23 19/23, 8.9 v 32.4; last 8 7 | recorded 30/38, 9.4 v 28.3; 19/23, 8.9 v 32.4; 7
+  largest gap between that file and the formula rebuilt here: 0.00 points
+
+Main formula's miss in percent: 6.1%. Percentages after each grade are the rival's own miss.
+
+GRADE A, against every forecast without the signal, KRW bn (main formula's miss 1223, 23 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  last quarter [DRAM prices]                                         1879    13/23     5/8     6/12  caution  (8.9%)
+  last quarter [chip prices]                                         2025    13/23     5/8     7/12  caution  (9.0%)
+  average of last four [DRAM prices]                                 2363    17/23     4/8     8/12  caution  (12.0%)
+  halfway: year ago and last quarter [DRAM prices]                   2477    17/23     5/8     9/12  WORTH BUILDING  (12.0%)
+  halfway: year ago and last quarter [chip prices]                   2761    15/23     7/8     8/12  caution  (12.7%)
+  last quarter's change again [won-dollar rate]                      2762    21/23     7/8    10/12  WORTH BUILDING  (14.3%)
+  average of last four [chip prices]                                 2788    18/23     7/8     9/12  WORTH BUILDING  (13.0%)
+  last quarter's change again [DRAM prices]                          2832    20/23     6/8    10/12  WORTH BUILDING  (14.0%)
+  last quarter's change again [chip prices]                          2906    22/23     8/8    11/12  WORTH BUILDING  (13.1%)
+  last quarter's change again [plain]                                3180    22/23     8/8    11/12  WORTH BUILDING  (15.8%)
+  last yearly growth again [chip prices]                             3390    16/23     7/8    10/12  caution  (14.6%)
+  year ago [DRAM prices]                                             3525    19/23     7/8    11/12  WORTH BUILDING  (18.5%)
+  last yearly growth again [DRAM prices]                             3547    18/23     6/8    10/12  WORTH BUILDING  (13.9%)
+  year ago [chip prices]                                             4001    19/23     8/8    10/12  WORTH BUILDING  (20.0%)
+  last yearly growth again [plain]                                   4033    19/23     6/8     9/12  WORTH BUILDING  (17.8%)
+  last yearly growth again [won-dollar rate]                         4036    17/23     6/8     9/12  WORTH BUILDING  (17.8%)
+  last quarter [days]                                                4667    20/23     8/8    11/12  WORTH BUILDING  (15.3%)
+  last quarter [plain]                                               4767    21/23     8/8    11/12  WORTH BUILDING  (15.8%)
+  last quarter [won-dollar rate]                                     4861    19/23     8/8    11/12  WORTH BUILDING  (15.9%)
+  halfway: year ago and last quarter [won-dollar rate]               8127    21/23     7/8    11/12  WORTH BUILDING  (29.3%)
+  halfway: year ago and last quarter [plain]                         8157    22/23     8/8    12/12  WORTH BUILDING  (28.6%)
+  average of last four [won-dollar rate]                             8588    20/23     7/8    10/12  WORTH BUILDING  (30.3%)
+  average of last four [plain]                                       8646    21/23     8/8    11/12  WORTH BUILDING  (29.7%)
+  year ago [won-dollar rate]                                        11752    22/23     8/8    12/12  WORTH BUILDING  (45.3%)
+  year ago [plain]                                                  11880    22/23     8/8    12/12  WORTH BUILDING  (44.2%)
+  year ago [days]                                                   11885    22/23     8/8    12/12  WORTH BUILDING  (44.2%)
+  -> hardest: last quarter [DRAM prices]: caution
+  -> below the bar against: last quarter [chip prices]; last yearly growth again [chip prices]; halfway: year ago and last quarter [chip prices]; last quarter [DRAM prices]; average of last four [DRAM prices]
+
+GRADE B, against its own shorter forms, KRW bn (main formula's miss 1223, 23 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  B2 no won conversion (dollar exports)                              1139    13/23     6/8     7/12  skip  (6.3%)
+  B6 two months scaled up, no comparison with a year ago             1293    11/23     2/8     4/12  skip  (6.3%)
+  B4 first two months in every quarter                               1745     7/23     7/8     7/12  skip  (6.8%)
+  B5 first month in every quarter                                    2213    16/23     6/8     8/12  caution  (8.4%)
+  B1 no ratio update (year ago x won export growth)                  3679    19/23     8/8    11/12  WORTH BUILDING  (15.4%)
+  B3 neither (year ago x dollar export growth)                       4116    19/23     8/8    11/12  WORTH BUILDING  (15.7%)
+  B7 ratio of Oct-Dec 2016, never changed                            6829    18/23     8/8    11/12  WORTH BUILDING  (18.9%)
+  -> hardest: B2 no won conversion (dollar exports): skip
+  -> below the bar against: B2 no won conversion (dollar exports); B4 first two months in every quarter; B5 first month in every quarter; B6 two months scaled up, no comparison with a year ago
+
+SHOWN APART: Micron, and the version with months that were not out (main formula's miss 1223, 23 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  for information: all three months in every quarter                 1168     4/23     0/8     0/12  skip  (5.5%)
+  for information: customs dollars to 2025, then the index           1198    11/23     3/8     5/12  skip  (6.2%)
+  last quarter x Micron's change                                     1956    14/23     6/8     8/12  caution  (7.5%)
+  year ago x Micron's growth                                         2704    15/23     5/8     8/12  caution  (8.9%)
+  -> hardest: for information: all three months in every quarter: skip
+  -> below the bar against: year ago x Micron's growth; last quarter x Micron's change; for information: customs dollars to 2025, then the index; for information: all three months in every quarter
+  Micron filings later than 3 days before SK hynix reported: 1 of 23 | missing: 0
+
+BEST SHORTER FORM (B2 no won conversion (dollar exports)) against every forecast without the signal (main formula's miss 1139, 23 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  last quarter [DRAM prices]                                         1879    14/23     4/8     6/12  caution  (8.9%)
+  last quarter [chip prices]                                         2025    12/23     4/8     6/12  caution  (9.0%)
+  average of last four [DRAM prices]                                 2363    15/23     4/8     8/12  caution  (12.0%)
+  halfway: year ago and last quarter [DRAM prices]                   2477    17/23     5/8     9/12  WORTH BUILDING  (12.0%)
+  halfway: year ago and last quarter [chip prices]                   2761    15/23     6/8     8/12  caution  (12.7%)
+  last quarter's change again [won-dollar rate]                      2762    19/23     6/8     8/12  WORTH BUILDING  (14.3%)
+  average of last four [chip prices]                                 2788    19/23     7/8    10/12  WORTH BUILDING  (13.0%)
+  last quarter's change again [DRAM prices]                          2832    20/23     6/8    10/12  WORTH BUILDING  (14.0%)
+  last quarter's change again [chip prices]                          2906    19/23     7/8    10/12  WORTH BUILDING  (13.1%)
+  last quarter's change again [plain]                                3180    22/23     8/8    11/12  WORTH BUILDING  (15.8%)
+  last yearly growth again [chip prices]                             3390    17/23     7/8    10/12  WORTH BUILDING  (14.6%)
+  year ago [DRAM prices]                                             3525    18/23     6/8    10/12  WORTH BUILDING  (18.5%)
+  last yearly growth again [DRAM prices]                             3547    17/23     5/8     9/12  WORTH BUILDING  (13.9%)
+  year ago [chip prices]                                             4001    18/23     7/8     9/12  WORTH BUILDING  (20.0%)
+  last yearly growth again [plain]                                   4033    19/23     7/8    10/12  WORTH BUILDING  (17.8%)
+  last yearly growth again [won-dollar rate]                         4036    18/23     7/8    10/12  WORTH BUILDING  (17.8%)
+  last quarter [days]                                                4667    18/23     8/8    11/12  WORTH BUILDING  (15.3%)
+  last quarter [plain]                                               4767    18/23     8/8    11/12  WORTH BUILDING  (15.8%)
+  last quarter [won-dollar rate]                                     4861    19/23     8/8    11/12  WORTH BUILDING  (15.9%)
+  halfway: year ago and last quarter [won-dollar rate]               8127    21/23     7/8    11/12  WORTH BUILDING  (29.3%)
+  halfway: year ago and last quarter [plain]                         8157    22/23     8/8    12/12  WORTH BUILDING  (28.6%)
+  average of last four [won-dollar rate]                             8588    20/23     7/8    10/12  WORTH BUILDING  (30.3%)
+  average of last four [plain]                                       8646    20/23     7/8    10/12  WORTH BUILDING  (29.7%)
+  year ago [won-dollar rate]                                        11752    22/23     8/8    12/12  WORTH BUILDING  (45.3%)
+  year ago [plain]                                                  11880    22/23     8/8    12/12  WORTH BUILDING  (44.2%)
+  year ago [days]                                                   11885    22/23     8/8    12/12  WORTH BUILDING  (44.2%)
+  -> hardest: last quarter [DRAM prices]: caution
+  -> below the bar against: last quarter [chip prices]; halfway: year ago and last quarter [chip prices]; last quarter [DRAM prices]; average of last four [DRAM prices]
+
+EVERY SHORTER FORM against the hardest forecast without the signal (last quarter [DRAM prices], 1879)
+  MAIN                                                             1223  won 13/23, last 8 5  caution
+  B1 no ratio update (year ago x won export growth)                3679  won 7/23, last 8 1  skip
+  B2 no won conversion (dollar exports)                            1139  won 14/23, last 8 4  caution
+  B3 neither (year ago x dollar export growth)                     4116  won 8/23, last 8 1  skip
+  B4 first two months in every quarter                             1745  won 13/23, last 8 4  skip
+  B5 first month in every quarter                                  2213  won 13/23, last 8 4  skip
+  B6 two months scaled up, no comparison with a year ago           1293  won 14/23, last 8 5  caution
+  B7 ratio of Oct-Dec 2016, never changed                          6829  won 9/23, last 8 0  skip
+  for information: customs dollars to 2025, then the index         1198  won 13/23, last 8 5  caution
+  for information: all three months in every quarter               1168  won 15/23, last 8 5  caution
+
+TIMING CHECK, added after the scores: price rivals using only the months the export formula used
+  last quarter [DRAM prices], two months then three: 1893; main won 14/23, last 8 5: caution
+  last quarter [chip prices], two months then three: 2032; main won 13/23, last 8 5: caution
+
+BY WINDOW, hardest rival picked again in each
+  all counted (23 periods)
+    A, main against no signal                    MAIN: 1223 v 1879, won 13/23 | rival: last quarter [DRAM prices]
+    B, main against shorter forms                MAIN: 1223 v 1139, won 13/23 | rival: B2 no won conversion (dollar exports)
+    best shorter form against no signal          B2 no won conversion (dollar exports): 1139 v 1879, won 14/23 | rival: last quarter [DRAM prices]
+    main against Micron                          MAIN: 1223 v 1956, won 14/23 | rival: last quarter x Micron's change
+  last 8 (8 periods)
+    A, main against no signal                    MAIN: 2307 v 3861, won 5/8 | rival: last quarter [DRAM prices]
+    B, main against shorter forms                MAIN: 2307 v 2074, won 6/8 | rival: B2 no won conversion (dollar exports)
+    best shorter form against no signal          B2 no won conversion (dollar exports): 2074 v 3861, won 4/8 | rival: last quarter [DRAM prices]
+    main against Micron                          MAIN: 2307 v 4372, won 6/8 | rival: last quarter x Micron's change
+  2024 on (11 periods)
+    A, main against no signal                    MAIN: 1970 v 3093, won 6/11 | rival: last quarter [DRAM prices]
+    B, main against shorter forms                MAIN: 1970 v 1783, won 7/11 | rival: B2 no won conversion (dollar exports)
+    best shorter form against no signal          B2 no won conversion (dollar exports): 1783 v 3093, won 6/11 | rival: last quarter [DRAM prices]
+    main against Micron                          MAIN: 1970 v 3537, won 8/11 | rival: last quarter x Micron's change
+  2017 to 2019 (12 periods)
+    A, main against no signal                    MAIN: 539 v 744, won 6/12 | rival: last quarter [chip prices]
+    B, main against shorter forms                MAIN: 539 v 516, won 7/12 | rival: B6 two months scaled up, no comparison with a year ago
+    best shorter form against no signal          B2 no won conversion (dollar exports): 548 v 744, won 6/12 | rival: last quarter [chip prices]
+    main against Micron                          MAIN: 539 v 499, won 7/12 | rival: year ago x Micron's growth
+  the same in percent of revenue
+  all counted (23 periods)
+    A, main against no signal                    MAIN: 6.1 v 8.9, won 13/23 | rival: last quarter [DRAM prices]
+    B, main against shorter forms                MAIN: 6.1 v 6.3, won 13/23 | rival: B2 no won conversion (dollar exports)
+    best shorter form against no signal          B2 no won conversion (dollar exports): 6.3 v 8.9, won 14/23 | rival: last quarter [DRAM prices]
+    main against Micron                          MAIN: 6.1 v 7.5, won 14/23 | rival: last quarter x Micron's change
+  last 8 (8 periods)
+    A, main against no signal                    MAIN: 4.9 v 8.6, won 5/8 | rival: last quarter [DRAM prices]
+    B, main against shorter forms                MAIN: 4.9 v 4.9, won 2/8 | rival: B6 two months scaled up, no comparison with a year ago
+    best shorter form against no signal          B2 no won conversion (dollar exports): 5.5 v 8.6, won 4/8 | rival: last quarter [DRAM prices]
+    main against Micron                          MAIN: 4.9 v 9.0, won 6/8 | rival: last quarter x Micron's change
+  2024 on (11 periods)
+    A, main against no signal                    MAIN: 5.4 v 8.2, won 6/11 | rival: last quarter [DRAM prices]
+    B, main against shorter forms                MAIN: 5.4 v 5.7, won 7/11 | rival: B2 no won conversion (dollar exports)
+    best shorter form against no signal          B2 no won conversion (dollar exports): 5.7 v 8.2, won 6/11 | rival: last quarter [DRAM prices]
+    main against Micron                          MAIN: 5.4 v 9.0, won 8/11 | rival: last quarter x Micron's change
+  2017 to 2019 (12 periods)
+    A, main against no signal                    MAIN: 6.7 v 8.9, won 6/12 | rival: last quarter [chip prices]
+    B, main against shorter forms                MAIN: 6.7 v 6.2, won 7/12 | rival: B6 two months scaled up, no comparison with a year ago
+    best shorter form against no signal          B2 no won conversion (dollar exports): 6.9 v 8.9, won 6/12 | rival: last quarter [chip prices]
+    main against Micron                          MAIN: 6.7 v 6.2, won 7/12 | rival: year ago x Micron's growth
+
+IN PERCENT OF REVENUE instead of won (check, not the grade)
+
+no signal, and Micron (main formula's miss 6.1, 23 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  last quarter x Micron's change                                      7.5    14/23     6/8     8/12  caution
+  year ago x Micron's growth                                          8.9    15/23     5/8     8/12  caution
+  last quarter [DRAM prices]                                          8.9    13/23     5/8     6/12  caution
+  last quarter [chip prices]                                          9.0    13/23     5/8     7/12  caution
+  average of last four [DRAM prices]                                 12.0    17/23     4/8     8/12  caution
+  halfway: year ago and last quarter [DRAM prices]                   12.0    17/23     5/8     9/12  WORTH BUILDING
+  halfway: year ago and last quarter [chip prices]                   12.7    15/23     7/8     8/12  caution
+  average of last four [chip prices]                                 13.0    18/23     7/8     9/12  WORTH BUILDING
+  last quarter's change again [chip prices]                          13.1    22/23     8/8    11/12  WORTH BUILDING
+  last yearly growth again [DRAM prices]                             13.9    18/23     6/8    10/12  WORTH BUILDING
+  last quarter's change again [DRAM prices]                          14.0    20/23     6/8    10/12  WORTH BUILDING
+  last quarter's change again [won-dollar rate]                      14.3    21/23     7/8    10/12  WORTH BUILDING
+  last yearly growth again [chip prices]                             14.6    16/23     7/8    10/12  caution
+  last quarter [days]                                                15.3    20/23     8/8    11/12  WORTH BUILDING
+  last quarter's change again [plain]                                15.8    22/23     8/8    11/12  WORTH BUILDING
+  last quarter [plain]                                               15.8    21/23     8/8    11/12  WORTH BUILDING
+  last quarter [won-dollar rate]                                     15.9    19/23     8/8    11/12  WORTH BUILDING
+  last yearly growth again [plain]                                   17.8    19/23     6/8     9/12  WORTH BUILDING
+  last yearly growth again [won-dollar rate]                         17.8    17/23     6/8     9/12  WORTH BUILDING
+  year ago [DRAM prices]                                             18.5    19/23     7/8    11/12  WORTH BUILDING
+  year ago [chip prices]                                             20.0    19/23     8/8    10/12  WORTH BUILDING
+  halfway: year ago and last quarter [plain]                         28.6    22/23     8/8    12/12  WORTH BUILDING
+  halfway: year ago and last quarter [won-dollar rate]               29.3    21/23     7/8    11/12  WORTH BUILDING
+  average of last four [plain]                                       29.7    21/23     8/8    11/12  WORTH BUILDING
+  average of last four [won-dollar rate]                             30.3    20/23     7/8    10/12  WORTH BUILDING
+  year ago [plain]                                                   44.2    22/23     8/8    12/12  WORTH BUILDING
+  year ago [days]                                                    44.2    22/23     8/8    12/12  WORTH BUILDING
+  year ago [won-dollar rate]                                         45.3    22/23     8/8    12/12  WORTH BUILDING
+  -> hardest: last quarter x Micron's change: caution
+  -> below the bar against: last quarter [chip prices]; last yearly growth again [chip prices]; halfway: year ago and last quarter [chip prices]; last quarter [DRAM prices]; average of last four [DRAM prices]; year ago x Micron's growth; last quarter x Micron's change
+
+shorter forms (main formula's miss 6.1, 23 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  B2 no won conversion (dollar exports)                               6.3    13/23     6/8     7/12  skip
+  B6 two months scaled up, no comparison with a year ago              6.3    11/23     2/8     4/12  skip
+  B4 first two months in every quarter                                6.8     7/23     7/8     7/12  skip
+  B5 first month in every quarter                                     8.4    16/23     6/8     8/12  caution
+  B1 no ratio update (year ago x won export growth)                  15.4    19/23     8/8    11/12  WORTH BUILDING
+  B3 neither (year ago x dollar export growth)                       15.7    19/23     8/8    11/12  WORTH BUILDING
+  B7 ratio of Oct-Dec 2016, never changed                            18.9    18/23     8/8    11/12  WORTH BUILDING
+  -> hardest: B2 no won conversion (dollar exports): skip
+  -> below the bar against: B2 no won conversion (dollar exports); B4 first two months in every quarter; B5 first month in every quarter; B6 two months scaled up, no comparison with a year ago
+
+ONE QUARTER LEFT OUT
+  grade A: grades when one period is left out: {'caution': 23}; hardest rivals met: {'last quarter [DRAM prices]': 23}
+     fewest wins 12/22 without 2017Q3; fewest of the last 8: 4
+     periods that change it: none
+  grade B: grades when one period is left out: {'skip': 23}; hardest rivals met: {'B2 no won conversion (dollar exports)': 22, 'B6 two months scaled up, no comparison with a year ago': 1}
+     fewest wins 11/22 without 2026Q3; fewest of the last 8: 2
+     periods that change it: none
+  B2 no won conversion (dollar exports) against no signal: grades when one period is left out: {'caution': 22, 'skip': 1}; hardest rivals met: {'last quarter [DRAM prices]': 23}
+     fewest wins 13/22 without 2017Q3; fewest of the last 8: 4
+     periods that change it: 2026Q3: skip
+  grade A if Micron counted: grades when one period is left out: {'caution': 23}; hardest rivals met: {'last quarter [DRAM prices]': 20, "last quarter x Micron's change": 3}
+     fewest wins 12/22 without 2017Q3; fewest of the last 8: 4
+     periods that change it: none
+
+Redrawn histories in which the main formula has the smaller miss: against last quarter [DRAM prices]: 92%; against B2 no won conversion (dollar exports): 43%
+
+QUARTER BY QUARTER, signed miss in percent
+          actual  MAIN  B2 no won conversion (dollar exports)  last quarter [DRAM prices]  year ago x Micron's growth  last quarter x Micron's change
+2017Q1    6290.0   3.1                                    3.0                        -2.1                       -11.5                             0.4
+2017Q2    6690.0   4.3                                    6.2                         2.0                         9.8                            10.1
+2017Q3    8100.0  -6.8                                   -6.5                       -14.7                         0.9                            -8.7
+2017Q4    9030.0  -1.8                                   -1.7                        -3.3                        -1.9                            -2.8
+2018Q1    8720.0   2.0                                    6.2                         7.2                         6.0                             8.4
+2018Q2   10370.0  -9.4                                   -9.4                       -14.6                       -13.7                           -10.3
+2018Q3   11420.0   2.8                                   -1.1                        -5.4                        -3.4                             2.2
+2018Q4    9940.0  12.5                                   12.8                         7.3                         7.6                             8.3
+2019Q1    6770.0   4.9                                    5.5                        15.8                         7.2                             8.0
+2019Q2    6450.0  16.0                                   11.7                       -12.7                         6.7                           -10.7
+2019Q3    6840.0  -3.6                                   -5.8                       -20.9                         2.6                            -1.8
+2019Q4    6930.0 -13.8                                  -12.3                        -9.1                        -2.8                             2.7
+2024Q1   12430.0   4.4                                    2.2                         7.9                       -32.7                            12.7
+2024Q2   16423.3 -13.1                                  -14.7                       -10.6                       -15.8                            -8.7
+2024Q3   17573.1  -2.9                                   -1.8                        -2.3                         3.2                             5.3
+2024Q4   19767.0  -1.1                                   -4.1                       -12.2                        11.4                             2.8
+2025Q1   17639.1  -3.4                                   -7.1                        12.2                         6.5                             7.8
+2025Q2   22232.0  -5.5                                   -1.8                       -21.0                         3.1                           -11.6
+2025Q3   24448.9   3.7                                    4.7                        -0.7                         7.1                             9.3
+2025Q4   32826.7  -9.5                                  -13.6                         1.0                        -2.1                            -6.1
+2026Q1   52576.3  -7.2                                   -8.1                        -2.2                         0.2                            10.3
+2026Q2   79318.7  -1.2                                   -3.6                         1.9                        33.8                            18.1
+2026Q3  104615.5  -7.3                                   -1.3                       -17.7                        14.9                            -6.1

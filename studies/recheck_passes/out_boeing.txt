@@ -1,0 +1,104 @@
+forecasts rebuilt; largest gap to the saved ones (rounded to $1m): 0.5
+recorded (26, 31, 7, 572, 1998)  rebuilt (26, 31, 7, 572, 1998)  same: True
+
+A. FORECASTS WITHOUT THE SIGNAL ($m)
+   last quarter x usual season                                    n=31  miss      1794  MAIN 572  won 26/31, last 8 8  -> worth building
+   last quarter x working days                                    n=31  miss      1904  MAIN 572  won 25/31, last 8 7  -> worth building
+   average of last four quarters                                  n=31  miss      1935  MAIN 572  won 26/31, last 8 8  -> worth building
+   average of last four quarters x working days                   n=31  miss      1936  MAIN 572  won 25/31, last 8 8  -> worth building
+   last quarter                                                   n=31  miss      1998  MAIN 572  won 26/31, last 8 7  -> worth building
+   year ago x latest growth (= last quarter x season)             n=31  miss      2210  MAIN 572  won 27/31, last 8 8  -> worth building
+   year ago x latest growth x working days                        n=31  miss      2212  MAIN 572  won 27/31, last 8 8  -> worth building
+   average of same quarter in two years                           n=28  miss      2341  MAIN 601  won 22/28, last 8 8  -> worth building
+   year ago                                                       n=31  miss      2363  MAIN 572  won 26/31, last 8 8  -> worth building
+   year ago x working days                                        n=31  miss      2378  MAIN 572  won 27/31, last 8 8  -> worth building
+
+B. SHORTER FORMS OF OUR FORMULA
+   no average: last year's revenue x weighted growth              n=31  miss       556  MAIN 572  won 18/31, last 8 6  -> skip
+   no price list: wide-body = 2                                   n=31  miss       606  MAIN 572  won 17/31, last 8 5  -> skip
+   no price weights: plain count                                  n=31  miss       786  MAIN 572  won 21/31, last 8 5  -> caution
+   no average: last quarter's ratio                               n=31  miss       800  MAIN 572  won 18/31, last 8 6  -> caution
+   no weights, no average: last year's revenue x count growth     n=31  miss       857  MAIN 572  won 22/31, last 8 8  -> worth building
+   no weights, no average: count, last ratio                      n=31  miss      1051  MAIN 572  won 23/31, last 8 7  -> worth building
+
+Swapped or added steps (shown, not graded)
+   swap: drift-adjusted ratio                                     n=31  miss       823  MAIN 572  won 21/31, last 8 6  -> caution
+
+RESULT
+
+Grade A: MAIN  against  last quarter x usual season
+   all counted  miss 572 v 1794 $m, won 26 of 31  ->  worth building
+   last 8       miss 190 v 1917 $m, won 8 of 8
+   2024 on      miss 192 v 2013 $m, won 11 of 11
+   lost: 2016Q1, 2017Q3, 2017Q4, 2018Q1, 2018Q3 ; narrowest wins: [('2017Q1', 35), ('2019Q4', 85), ('2025Q3', 124)]
+
+Grade B: MAIN  against  no average: last year's revenue x weighted growth
+   all counted  miss 572 v 556 $m, won 18 of 31  ->  skip
+   last 8       miss 190 v 373 $m, won 6 of 8
+   2024 on      miss 192 v 308 $m, won 7 of 11
+   lost: 2016Q1, 2016Q3, 2016Q4, 2017Q3, 2017Q4, 2018Q3, 2019Q1, 2019Q2, 2019Q3, 2024Q1, 2024Q3, 2026Q1, 2026Q3 ; narrowest wins: [('2024Q2', 14), ('2024Q4', 23), ('2015Q3', 26)]
+
+Best shorter form: no average: last year's revenue x weighted growth  against  last quarter x usual season
+   all counted  miss 556 v 1794 $m, won 24 of 31  ->  worth building
+   last 8       miss 373 v 1917 $m, won 7 of 8
+   2024 on      miss 308 v 2013 $m, won 10 of 11
+   lost: 2015Q2, 2016Q1, 2017Q1, 2018Q1, 2018Q3, 2019Q4, 2025Q2 ; narrowest wins: [('2026Q2', 31), ('2025Q3', 42), ('2016Q4', 349)]
+
+Every shorter form against the hardest forecast without the signal
+   last quarter x usual season                                    n=31  miss      1794  no average: last year's revenue x weighted growth 556  won 24/31, last 8 7  -> worth building
+   last quarter x usual season                                    n=31  miss      1794  no price list: wide-body = 2 606  won 25/31, last 8 8  -> worth building
+   last quarter x usual season                                    n=31  miss      1794  no price weights: plain count 786  won 22/31, last 8 7  -> worth building
+   last quarter x usual season                                    n=31  miss      1794  no average: last quarter's ratio 800  won 24/31, last 8 7  -> worth building
+   last quarter x usual season                                    n=31  miss      1794  no weights, no average: last year's revenue x count growth 857  won 20/31, last 8 4  -> caution
+   last quarter x usual season                                    n=31  miss      1794  no weights, no average: count, last ratio 1051  won 19/31, last 8 5  -> caution
+
+FRAGILITY
+   grade A: leaving out any one period, grade stays 'worth building' in 31 of 31; wins 25 to 26 of 30; wins that must flip to lose it: 4
+   grade A, hardest rival picked again each time: {'worth building': 31}
+   grade B: leaving out any one period, grade stays 'skip' in 31 of 31; wins 17 to 18 of 30
+   best shorter form: leaving out any one period, grade stays 'worth building' in 31 of 31; wins 23 to 24 of 30; wins that must flip to lose it: 3
+   other rivals giving a lower grade: A []  B []
+
+CASE: grade A = worth building; grade B = skip; best shorter form without our extra step = worth building  ->  signal works, extra steps do not earn their place
+
+WITHOUT THE TWO QUARTERS WHOSE REVENUE BOEING GAVE EARLY (2024Q3, 2024Q4)
+
+Grade A: MAIN  against  last quarter x usual season
+   all counted  miss 582 v 1677 $m, won 24 of 29  ->  worth building
+   last 8       miss 117 v 1380 $m, won 8 of 8
+   2024 on      miss 137 v 1683 $m, won 9 of 9
+   lost: 2016Q1, 2017Q3, 2017Q4, 2018Q1, 2018Q3 ; narrowest wins: [('2017Q1', 35), ('2019Q4', 85), ('2025Q3', 124)]
+
+Grade B: MAIN  against  no average: last year's revenue x weighted growth
+   all counted  miss 582 v 568 $m, won 17 of 29  ->  skip
+   last 8       miss 117 v 300 $m, won 6 of 8
+   2024 on      miss 137 v 290 $m, won 6 of 9
+   lost: 2016Q1, 2016Q3, 2016Q4, 2017Q3, 2017Q4, 2018Q3, 2019Q1, 2019Q2, 2019Q3, 2024Q1, 2026Q1, 2026Q3 ; narrowest wins: [('2024Q2', 14), ('2015Q3', 26), ('2015Q4', 72)]
+
+WITHOUT THE DISTORTED QUARTERS (the study's list: grounding, 787 halts, accident, strike)
+
+Grade A: MAIN  against  last quarter x usual season
+   all counted  miss 353 v 1157 $m, won 19 of 24  ->  worth building
+   last 8       miss 117 v 1380 $m, won 8 of 8
+   2024 on      miss 117 v 1380 $m, won 8 of 8
+   lost: 2016Q1, 2017Q3, 2017Q4, 2018Q1, 2018Q3 ; narrowest wins: [('2017Q1', 35), ('2025Q3', 124), ('2016Q4', 126)]
+
+Grade B: MAIN  against  no average: last year's revenue x weighted growth
+   all counted  miss 353 v 376 $m, won 16 of 24  ->  skip
+   last 8       miss 117 v 300 $m, won 6 of 8
+   2024 on      miss 117 v 300 $m, won 6 of 8
+   lost: 2016Q1, 2016Q3, 2016Q4, 2017Q3, 2017Q4, 2018Q3, 2026Q1, 2026Q3 ; narrowest wins: [('2024Q2', 14), ('2015Q3', 26), ('2015Q4', 72)]
+   average misses of the shorter forms there: {'MAIN': 353, 'no price weights: plain count': 608, 'no price list: wide-body = 2': 426, "no average: last quarter's ratio": 467, "no average: last year's revenue x weighted growth": 376, 'no weights, no average: count, last ratio': 792, "no weights, no average: last year's revenue x count growth": 636}
+
+ADDED AFTER THE SCORES: the year-ago revenue as it stood a year earlier. The study takes it from the same release as the result, so changes made later slip in.
+   known: last year x weighted growth                             n=31  miss       726  MAIN 572  won 21/31, last 8 6  -> caution
+   known: last year x count growth                                n=31  miss      1067  MAIN 572  won 24/31, last 8 8  -> worth building
+   year-ago figures changed by more than $1m in: ['2017Q3', '2017Q4', '2018Q1', '2018Q2', '2018Q3', '2018Q4', '2019Q1', '2019Q2', '2019Q3', '2019Q4']
+
+Grade B if that form is set aside: MAIN  against  no price list: wide-body = 2
+   all counted  miss 572 v 606 $m, won 17 of 31  ->  skip
+   last 8       miss 190 v 235 $m, won 5 of 8
+   2024 on      miss 192 v 230 $m, won 7 of 11
+   lost: 2015Q1, 2015Q2, 2015Q3, 2015Q4, 2016Q2, 2016Q4, 2018Q3, 2019Q1, 2019Q2, 2019Q4, 2024Q3, 2025Q1, 2025Q4, 2026Q2 ; narrowest wins: [('2016Q3', 2), ('2025Q3', 17), ('2024Q2', 43)]
+   that grade B: leaving out any one period, grade stays 'skip' in 30 of 31; changes for {'2019Q2': 'caution'}; wins 16 to 17 of 30
+   wide-body = 2 against the hardest without deliveries: leaving out any one period, grade stays 'worth building' in 31 of 31; wins 24 to 25 of 30; wins that must flip to lose it: 4

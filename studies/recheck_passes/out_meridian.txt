@@ -1,0 +1,122 @@
+recorded (12, 14, 7, 0.78, 7.04)  rebuilt (12, 14, 7, 0.78, 7.04)  same: True
+('average of the last two halves' is the same forecast as 'average of last half and year ago')
+halves of 14 in which taking a line out changes the forecast at all: {'main formula without household and business sales': 14, 'main formula without smelter and contract sales': 14, 'main formula without generation': 14, 'main formula without hedges': 14, 'main formula without cost to supply': 14, 'main formula without close-outs': 12, 'main formula without demand response payments': 3, 'main formula without battery cost': 2, 'plain sum without hedges': 14, 'plain sum without close-outs': 13, 'plain sum without demand response payments': 3}
+
+A. FORECASTS WITHOUT THE SIGNAL (%)
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  MAIN 0.78  won 11/14, last 8 7  -> worth building
+   last half                                                      n=14  miss      7.04  MAIN 0.78  won 12/14, last 8 7  -> worth building
+   last half x days                                               n=14  miss      7.06  MAIN 0.78  won 13/14, last 8 8  -> worth building
+   last half x days, company forecast of 2013 put in              n=14  miss      7.08  MAIN 0.78  won 13/14, last 8 8  -> worth building
+   last half x usual season, company forecast of 2013 put in      n=14  miss      8.19  MAIN 0.78  won 12/14, last 8 7  -> worth building
+   average of last half and year ago x days                       n=14  miss      8.27  MAIN 0.78  won 13/14, last 8 7  -> worth building
+   average of last half and year ago, company forecast of 2013 put in n=14  miss      8.37  MAIN 0.78  won 13/14, last 8 8  -> worth building
+   average of last half and year ago                              n=14  miss      8.48  MAIN 0.78  won 14/14, last 8 8  -> worth building
+   last half x usual season                                       n=14  miss      8.62  MAIN 0.78  won 13/14, last 8 7  -> worth building
+   year ago x latest growth x days                                n=14  miss     10.10  MAIN 0.78  won 14/14, last 8 8  -> worth building
+   year ago x latest growth                                       n=14  miss     10.16  MAIN 0.78  won 14/14, last 8 8  -> worth building
+   average of two years x days                                    n=14  miss     10.86  MAIN 0.78  won 12/14, last 8 8  -> worth building
+   average of two years                                           n=14  miss     10.90  MAIN 0.78  won 12/14, last 8 8  -> worth building
+   year ago x days                                                n=14  miss     12.53  MAIN 0.78  won 14/14, last 8 8  -> worth building
+   year ago                                                       n=14  miss     12.69  MAIN 0.78  won 14/14, last 8 8  -> worth building
+
+B. SHORTER FORMS OF OUR FORMULA
+   main formula without battery cost                              n=14  miss   private  MAIN 0.78  won  1/14, last 8 1  -> skip
+   plain sum (last step taken out)                                n=14  miss      1.08  MAIN 0.78  won  7/14, last 8 4  -> caution
+   main formula without close-outs                                n=14  miss      1.27  MAIN 0.78  won  7/14, last 8 3  -> caution
+   main formula without demand response payments                  n=14  miss   private  MAIN 0.78  won  3/14, last 8 3  -> skip
+   plain sum without close-outs                                   n=14  miss   private  MAIN 0.78  won  9/14, last 8 4  -> caution
+   plain sum without demand response payments                     n=14  miss   private  MAIN 0.78  won  8/14, last 8 5  -> caution
+   plain sum without close-outs and demand payments               n=14  miss      2.75  MAIN 0.78  won  9/14, last 8 4  -> caution
+   main formula without household and business sales              n=14  miss      4.57  MAIN 0.78  won 12/14, last 8 8  -> worth building
+   main formula without smelter and contract sales                n=14  miss      5.36  MAIN 0.78  won 13/14, last 8 8  -> worth building
+   customer sales x latest ratio                                  n=14  miss      5.94  MAIN 0.78  won 14/14, last 8 8  -> worth building
+   one line: year ago x growth in generation                      n=14  miss      9.11  MAIN 0.78  won 13/14, last 8 8  -> worth building
+   main formula without hedges                                    n=14  miss      9.57  MAIN 0.78  won 11/14, last 8 7  -> worth building
+   plain sum without hedges                                       n=14  miss     12.07  MAIN 0.78  won 12/14, last 8 8  -> worth building
+   one line: generation x price, latest ratio                     n=14  miss     27.57  MAIN 0.78  won 14/14, last 8 8  -> worth building
+   main formula without generation                                n=14  miss     31.49  MAIN 0.78  won 14/14, last 8 8  -> worth building
+   one line: generation x price, year-ago ratio                   n=14  miss     36.39  MAIN 0.78  won 14/14, last 8 8  -> worth building
+   main formula without cost to supply                            n=14  miss     43.67  MAIN 0.78  won 14/14, last 8 8  -> worth building
+
+Swapped or added steps (shown, not graded)
+   swap: ratio in place of difference                             n=14  miss      0.81  MAIN 0.78  won  9/14, last 8 5  -> skip
+   swap: difference of a year ago                                 n=14  miss      0.76  MAIN 0.78  won  6/14, last 8 4  -> skip
+   swap: year ago x growth in the sum                             n=14  miss      0.85  MAIN 0.78  won  8/14, last 8 5  -> skip
+
+RESULT
+
+Grade A: MAIN  against  last half, company forecast of 2013 put in
+   all counted  miss 0.78 v 6.95 %, won 11 of 14  ->  worth building
+   last 8       miss 0.83 v 9.73 %, won 7 of 8
+   2024 on      miss 0.62 v 12.87 %, won 4 of 4
+   lost: 2015H2, 2018H1, 2020H1 ; narrowest wins: [('2016H2', 1.8), ('2024H2', 2.5), ('2019H1', 2.98)]
+
+Grade B: MAIN  against  main formula without battery cost
+   won 1 of 14, last 8 1  ->  skip   (misses not shown: the line could be worked back)
+
+Best shorter form: main formula without battery cost  against  last half, company forecast of 2013 put in
+   won 11 of 14, last 8 7  ->  worth building   (misses not shown: the line could be worked back)
+
+Every shorter form against the hardest forecast without the signal
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  main formula without battery cost private  won 11/14, last 8 7  -> worth building
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  plain sum (last step taken out) 1.08  won 11/14, last 8 7  -> worth building
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  main formula without close-outs 1.27  won 10/14, last 8 6  -> worth building
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  main formula without demand response payments private  won 11/14, last 8 7  -> worth building
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  plain sum without close-outs private  won 11/14, last 8 7  -> worth building
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  plain sum without demand response payments private  won 11/14, last 8 7  -> worth building
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  plain sum without close-outs and demand payments 2.75  won 11/14, last 8 7  -> worth building
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  main formula without household and business sales 4.57  won 10/14, last 8 6  -> worth building
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  main formula without smelter and contract sales 5.36  won  7/14, last 8 4  -> caution
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  customer sales x latest ratio 5.94  won  8/14, last 8 6  -> caution
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  one line: year ago x growth in generation 9.11  won  6/14, last 8 4  -> skip
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  main formula without hedges 9.57  won  8/14, last 8 3  -> skip
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  plain sum without hedges 12.07  won  6/14, last 8 2  -> skip
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  one line: generation x price, latest ratio 27.57  won  3/14, last 8 2  -> skip
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  main formula without generation 31.49  won  2/14, last 8 1  -> skip
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  one line: generation x price, year-ago ratio 36.39  won  2/14, last 8 1  -> skip
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  main formula without cost to supply 43.67  won  1/14, last 8 1  -> skip
+
+FRAGILITY
+   grade A: leaving out any one period, grade stays 'worth building' in 14 of 14; wins 10 to 11 of 13; wins that must flip to lose it: 2
+   grade A, hardest rival picked again each time: {'worth building': 14}
+   grade B: leaving out any one period, grade stays 'skip' in 14 of 14; wins 0 to 1 of 13
+   best shorter form: leaving out any one period, grade stays 'worth building' in 14 of 14; wins 10 to 11 of 13; wins that must flip to lose it: 2
+   other rivals giving a lower grade: A []  B []
+
+CASE: grade A = worth building; grade B = skip; best shorter form without our extra step = worth building  ->  signal works, extra steps do not earn their place
+
+THE SAME, LEAVING ASIDE LINES THAT DID NOT EXIST IN MOST HALVES (added after the scores)
+
+Grade B: MAIN  against  plain sum (last step taken out)
+   all counted  miss 0.78 v 1.08 %, won 7 of 14  ->  caution
+   last 8       miss 0.83 v 0.91 %, won 4 of 8
+   2024 on      miss 0.62 v 1.31 %, won 3 of 4
+   lost: 2016H1, 2017H1, 2017H2, 2018H2, 2019H1, 2020H1, 2026H2 ; narrowest wins: [('2016H2', 0.06), ('2018H1', 0.32), ('2019H2', 0.35)]
+   that grade B: leaving out any one period, grade stays 'caution' in 7 of 14; changes for {'2015H2': 'skip', '2016H2': 'skip', '2018H1': 'skip', '2019H2': 'skip', '2024H2': 'skip', '2025H2': 'skip', '2026H1': 'skip'}; wins 6 to 7 of 13; wins that must flip to lose it: 1
+
+Best shorter form: plain sum (last step taken out)  against  last half, company forecast of 2013 put in
+   all counted  miss 1.08 v 6.95 %, won 11 of 14  ->  worth building
+   last 8       miss 0.91 v 9.73 %, won 7 of 8
+   2024 on      miss 1.31 v 12.87 %, won 4 of 4
+   lost: 2015H2, 2018H1, 2020H1 ; narrowest wins: [('2024H2', 1.08), ('2016H2', 1.74), ('2019H1', 3.12)]
+   best shorter form: leaving out any one period, grade stays 'worth building' in 14 of 14; wins 10 to 11 of 13; wins that must flip to lose it: 2
+
+The plain sum against every forecast without the table
+   last half, company forecast of 2013 put in                     n=14  miss      6.95  plain sum (last step taken out) 1.08  won 11/14, last 8 7  -> worth building
+   last half                                                      n=14  miss      7.04  plain sum (last step taken out) 1.08  won 11/14, last 8 7  -> worth building
+   last half x days                                               n=14  miss      7.06  plain sum (last step taken out) 1.08  won 13/14, last 8 8  -> worth building
+   last half x days, company forecast of 2013 put in              n=14  miss      7.08  plain sum (last step taken out) 1.08  won 13/14, last 8 8  -> worth building
+   last half x usual season, company forecast of 2013 put in      n=14  miss      8.19  plain sum (last step taken out) 1.08  won 13/14, last 8 8  -> worth building
+   average of last half and year ago x days                       n=14  miss      8.27  plain sum (last step taken out) 1.08  won 12/14, last 8 7  -> worth building
+   average of last half and year ago, company forecast of 2013 put in n=14  miss      8.37  plain sum (last step taken out) 1.08  won 12/14, last 8 7  -> worth building
+   average of last half and year ago                              n=14  miss      8.48  plain sum (last step taken out) 1.08  won 12/14, last 8 7  -> worth building
+   last half x usual season                                       n=14  miss      8.62  plain sum (last step taken out) 1.08  won 14/14, last 8 8  -> worth building
+   year ago x latest growth x days                                n=14  miss     10.10  plain sum (last step taken out) 1.08  won 14/14, last 8 8  -> worth building
+   year ago x latest growth                                       n=14  miss     10.16  plain sum (last step taken out) 1.08  won 14/14, last 8 8  -> worth building
+   average of two years x days                                    n=14  miss     10.86  plain sum (last step taken out) 1.08  won 12/14, last 8 8  -> worth building
+   average of two years                                           n=14  miss     10.90  plain sum (last step taken out) 1.08  won 12/14, last 8 8  -> worth building
+   year ago x days                                                n=14  miss     12.53  plain sum (last step taken out) 1.08  won 13/14, last 8 8  -> worth building
+   year ago                                                       n=14  miss     12.69  plain sum (last step taken out) 1.08  won 13/14, last 8 8  -> worth building
+
+main formula against plain sum without January to June 2015 (stand-in lines): 6 of 13, 0.72 v 0.74 -> skip
+2020 to 2023, not counted: main 0.52, plain sum 0.84, main closer in 6 of 8

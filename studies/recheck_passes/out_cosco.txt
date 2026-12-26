@@ -1,0 +1,164 @@
+==============================================================================================================
+WITH THE CORRECTED 2014 BASE FIGURES (the write-up's tables)
+recorded (21, 28, 6, 2.9, 9.66)  rebuilt (21, 28, 6, 2.9, 9.66)  same: True
+
+A. FORECASTS WITHOUT THE SIGNAL (%)
+   last quarter x freight index x rate, on the share              n= 8  miss      7.77  MAIN 2.91  won  4/8, last 8 4  -> too few   (miss alone 5, too few)
+   last quarter x freight index on the share                      n= 8  miss      8.10  MAIN 2.91  won  4/8, last 8 4  -> too few   (miss alone 5, too few)
+   last quarter x days                                            n=28  miss      9.05  MAIN 2.90  won 19/28, last 8 7  -> caution   (miss alone 23, worth building)
+   last quarter x days x rate on the share                        n=28  miss      9.10  MAIN 2.90  won 21/28, last 8 7  -> worth building   (miss alone 24, worth building)
+   last quarter x usual season                                    n=28  miss      9.32  MAIN 2.90  won 20/28, last 8 6  -> worth building   (miss alone 24, worth building)
+   freight index, best build (10 quarters)                        n=10  miss      9.51  MAIN 3.15  won  6/10, last 8 5  -> too few   (miss alone 7, too few)
+   last quarter x rate on the share                               n=28  miss      9.56  MAIN 2.90  won 22/28, last 8 7  -> worth building   (miss alone 26, worth building)
+   last quarter x rate                                            n=28  miss      9.59  MAIN 2.90  won 22/28, last 8 7  -> worth building   (miss alone 26, worth building)
+   last quarter x usual season x rate on the share                n=28  miss      9.66  MAIN 2.90  won 20/28, last 8 6  -> worth building   (miss alone 24, worth building)
+   last quarter                                                   n=28  miss      9.66  MAIN 2.90  won 21/28, last 8 6  -> worth building   (miss alone 25, worth building)
+   average of last four quarters                                  n=25  miss     10.35  MAIN 2.77  won 19/25, last 8 6  -> worth building   (miss alone 21, worth building)
+   average of last four quarters x rate                           n=25  miss     10.41  MAIN 2.77  won 19/25, last 8 6  -> worth building   (miss alone 21, worth building)
+   year ago x latest growth                                       n=28  miss     13.21  MAIN 2.90  won 22/28, last 8 8  -> worth building   (miss alone 26, worth building)
+   year ago x latest growth x rate                                n=28  miss     13.25  MAIN 2.90  won 22/28, last 8 8  -> worth building   (miss alone 26, worth building)
+   last quarter x its own latest growth x rate                    n=27  miss     14.05  MAIN 2.65  won 21/27, last 8 8  -> worth building   (miss alone 24, worth building)
+   year ago x rate                                                n=28  miss     14.34  MAIN 2.90  won 21/28, last 8 7  -> worth building   (miss alone 25, worth building)
+   last quarter x its own latest growth                           n=27  miss     14.38  MAIN 2.65  won 21/27, last 8 8  -> worth building   (miss alone 24, worth building)
+   year ago                                                       n=28  miss     14.53  MAIN 2.90  won 22/28, last 8 8  -> worth building   (miss alone 26, worth building)
+   average of two years                                           n=19  miss     14.80  MAIN 2.75  won 15/19, last 8 6  -> worth building   (miss alone 16, worth building)
+   average of two years x rate                                    n=19  miss     16.70  MAIN 2.75  won 15/19, last 8 6  -> worth building   (miss alone 16, worth building)
+
+B. SHORTER FORMS OF OUR FORMULA
+   no share: all moves with OOCL                                  n=28  miss      3.04  MAIN 2.90  won 14/28, last 8 4  -> skip   (miss alone 16, skip)
+   no currency step                                               n=28  miss      3.30  MAIN 2.90  won 13/28, last 8 6  -> skip   (miss alone 17, caution)
+   no share, no currency step                                     n=28  miss      3.35  MAIN 2.90  won 13/28, last 8 6  -> skip   (miss alone 17, caution)
+   OOCL's price per box only                                      n=28  miss      4.65  MAIN 2.90  won 15/28, last 8 4  -> caution   (miss alone 19, caution)
+   only OOCL's own part moves                                     n=16  miss      7.94  MAIN 2.69  won 12/16, last 8 6  -> worth building   (miss alone 13, worth building)
+   OOCL's box count only                                          n=28  miss      8.39  MAIN 2.90  won 20/28, last 8 6  -> worth building   (miss alone 24, worth building)
+
+Swapped or added steps (shown, not graded)
+   swap: year ago x OOCL yearly growth x drift                    n=24  miss      3.49  MAIN 2.84  won 11/24, last 8 5  -> skip   (miss alone 12, caution)
+
+RESULT
+
+Grade A: MAIN  against  last quarter x days
+   all counted  miss 2.90 v 9.05 %, won 19 of 28 (miss alone 23)  ->  caution
+   last 8       miss 3.00 v 12.25 %, won 7 of 8 (miss alone 7)
+   2024 on      miss 3.21 v 13.66 %, won 10 of 11 (miss alone 10)
+   lost: 2015Q1, 2015Q2, 2016Q3 (closer, no lead), 2017Q1 (closer, no lead), 2017Q3, 2018Q1 (closer, no lead), 2019Q1 (closer, no lead), 2019Q4, 2025Q1 ; narrowest wins: [('2026Q1', 1.45), ('2015Q3', 1.71), ('2019Q2', 1.75)]
+
+Grade B: MAIN  against  no share: all moves with OOCL
+   all counted  miss 2.90 v 3.04 %, won 14 of 28 (miss alone 16)  ->  skip
+   last 8       miss 3.00 v 2.96 %, won 4 of 8 (miss alone 4)
+   2024 on      miss 3.21 v 3.22 %, won 6 of 11 (miss alone 6)
+   lost: 2015Q1, 2015Q2, 2015Q3, 2016Q3, 2017Q1 (closer, no lead), 2017Q3, 2018Q1 (closer, no lead), 2018Q4, 2019Q1, 2024Q3, 2024Q4, 2025Q2, 2025Q3, 2025Q4 ; narrowest wins: [('2026Q1', 0.01), ('2019Q4', 0.09), ('2017Q4', 0.23)]
+
+Best shorter form: no share: all moves with OOCL  against  last quarter x days
+   all counted  miss 3.04 v 9.05 %, won 20 of 28 (miss alone 24)  ->  worth building
+   last 8       miss 2.96 v 12.25 %, won 7 of 8 (miss alone 7)
+   2024 on      miss 3.22 v 13.66 %, won 10 of 11 (miss alone 10)
+   lost: 2015Q2, 2016Q3 (closer, no lead), 2017Q1 (closer, no lead), 2017Q3, 2018Q1 (closer, no lead), 2019Q1 (closer, no lead), 2019Q4, 2025Q1 ; narrowest wins: [('2015Q1', 0.46), ('2019Q2', 1.38), ('2026Q1', 1.44)]
+
+Every shorter form against the hardest forecast without the signal
+   last quarter x days                                            n=28  miss      9.05  no share: all moves with OOCL 3.04  won 20/28, last 8 7  -> worth building   (miss alone 24, worth building)
+   last quarter x days                                            n=28  miss      9.05  no currency step 3.30  won 20/28, last 8 6  -> worth building   (miss alone 22, worth building)
+   last quarter x days                                            n=28  miss      9.05  no share, no currency step 3.35  won 21/28, last 8 6  -> worth building   (miss alone 24, worth building)
+   last quarter x days                                            n=28  miss      9.05  OOCL's price per box only 4.65  won 18/28, last 8 7  -> caution   (miss alone 20, worth building)
+   last quarter x days                                            n=16  miss     10.73  only OOCL's own part moves 7.94  won 14/16, last 8 8  -> worth building   (miss alone 15, worth building)
+   last quarter x days                                            n=28  miss      9.05  OOCL's box count only 8.39  won 12/28, last 8 3  -> skip   (miss alone 14, skip)
+
+FRAGILITY
+   grade A: leaving out any one period, grade stays 'caution' in 19 of 28; changes for {'2015Q1': 'worth building', '2015Q2': 'worth building', '2016Q3': 'worth building', '2017Q1': 'worth building', '2017Q3': 'worth building', '2018Q1': 'worth building', '2019Q1': 'worth building', '2019Q4': 'worth building', '2025Q1': 'worth building'}; wins 18 to 19 of 27; wins that must flip to lose it: 6
+   grade A, hardest rival picked again each time: {'worth building': 13, 'caution': 15}
+   grade B: leaving out any one period, grade stays 'skip' in 28 of 28; wins 13 to 14 of 27
+   best shorter form: leaving out any one period, grade stays 'worth building' in 28 of 28; wins 19 to 20 of 27; wins that must flip to lose it: 1
+   other rivals giving a lower grade: A ['last quarter x freight index on the share', 'last quarter x freight index x rate, on the share', 'freight index, best build (10 quarters)']  B []
+
+CASE: grade A = caution; grade B = skip; best shorter form without our extra step = worth building  ->  pass is wrong
+
+Same-evening quarters, counted as lost: ['2016Q3', '2017Q1', '2018Q1', '2019Q1']
+main formula and best shorter form apart by, on average: 0.47% of revenue; largest 2.37%; since 2019 at most 0.93%
+
+
+
+==============================================================================================================
+FIRST RUN, WITHOUT THAT CORRECTION
+recorded (21, 28, 6, 3.5, 10.27)  rebuilt (21, 28, 6, 3.5, 10.27)  same: True
+
+A. FORECASTS WITHOUT THE SIGNAL (%)
+   last quarter x freight index x rate, on the share              n= 8  miss      7.77  MAIN 2.91  won  4/8, last 8 4  -> too few   (miss alone 5, too few)
+   last quarter x freight index on the share                      n= 8  miss      8.10  MAIN 2.91  won  4/8, last 8 4  -> too few   (miss alone 5, too few)
+   freight index, best build (10 quarters)                        n=10  miss      9.51  MAIN 3.15  won  6/10, last 8 5  -> too few   (miss alone 7, too few)
+   last quarter x days                                            n=28  miss      9.65  MAIN 3.50  won 19/28, last 8 7  -> caution   (miss alone 23, worth building)
+   last quarter x days x rate on the share                        n=28  miss      9.70  MAIN 3.50  won 21/28, last 8 7  -> worth building   (miss alone 24, worth building)
+   last quarter x rate on the share                               n=28  miss     10.17  MAIN 3.50  won 22/28, last 8 7  -> worth building   (miss alone 26, worth building)
+   last quarter x rate                                            n=28  miss     10.21  MAIN 3.50  won 22/28, last 8 7  -> worth building   (miss alone 26, worth building)
+   last quarter                                                   n=28  miss     10.27  MAIN 3.50  won 21/28, last 8 6  -> worth building   (miss alone 25, worth building)
+   average of last four quarters                                  n=25  miss     11.40  MAIN 3.44  won 19/25, last 8 6  -> worth building   (miss alone 21, worth building)
+   average of last four quarters x rate                           n=25  miss     11.48  MAIN 3.44  won 19/25, last 8 6  -> worth building   (miss alone 21, worth building)
+   last quarter x usual season                                    n=28  miss     11.55  MAIN 3.50  won 19/28, last 8 6  -> caution   (miss alone 23, worth building)
+   last quarter x usual season x rate on the share                n=28  miss     11.83  MAIN 3.50  won 19/28, last 8 6  -> caution   (miss alone 23, worth building)
+   year ago x latest growth x rate                                n=28  miss     14.56  MAIN 3.50  won 21/28, last 8 8  -> worth building   (miss alone 25, worth building)
+   year ago x latest growth                                       n=28  miss     14.62  MAIN 3.50  won 21/28, last 8 8  -> worth building   (miss alone 25, worth building)
+   year ago x rate                                                n=28  miss     15.64  MAIN 3.50  won 21/28, last 8 7  -> worth building   (miss alone 25, worth building)
+   last quarter x its own latest growth x rate                    n=27  miss     15.79  MAIN 3.27  won 21/27, last 8 8  -> worth building   (miss alone 24, worth building)
+   year ago                                                       n=28  miss     15.81  MAIN 3.50  won 22/28, last 8 8  -> worth building   (miss alone 26, worth building)
+   last quarter x its own latest growth                           n=27  miss     16.11  MAIN 3.27  won 22/27, last 8 8  -> worth building   (miss alone 25, worth building)
+   average of two years                                           n=19  miss     17.12  MAIN 2.75  won 15/19, last 8 6  -> worth building   (miss alone 16, worth building)
+   average of two years x rate                                    n=19  miss     19.13  MAIN 2.75  won 15/19, last 8 6  -> worth building   (miss alone 16, worth building)
+
+B. SHORTER FORMS OF OUR FORMULA
+   no share: all moves with OOCL                                  n=28  miss      3.63  MAIN 3.50  won 14/28, last 8 4  -> skip   (miss alone 16, skip)
+   no currency step                                               n=28  miss      3.89  MAIN 3.50  won 13/28, last 8 6  -> skip   (miss alone 17, caution)
+   no share, no currency step                                     n=28  miss      3.94  MAIN 3.50  won 13/28, last 8 6  -> skip   (miss alone 17, caution)
+   OOCL's price per box only                                      n=28  miss      5.26  MAIN 3.50  won 15/28, last 8 4  -> caution   (miss alone 19, caution)
+   only OOCL's own part moves                                     n=16  miss      7.94  MAIN 2.69  won 12/16, last 8 6  -> worth building   (miss alone 13, worth building)
+   OOCL's box count only                                          n=28  miss      8.98  MAIN 3.50  won 20/28, last 8 6  -> worth building   (miss alone 24, worth building)
+
+Swapped or added steps (shown, not graded)
+   swap: year ago x OOCL yearly growth x drift                    n=24  miss      5.13  MAIN 3.54  won 12/24, last 8 5  -> caution   (miss alone 13, caution)
+
+RESULT
+
+Grade A: MAIN  against  last quarter x days
+   all counted  miss 3.50 v 9.65 %, won 19 of 28 (miss alone 23)  ->  caution
+   last 8       miss 3.00 v 12.25 %, won 7 of 8 (miss alone 7)
+   2024 on      miss 3.21 v 13.66 %, won 10 of 11 (miss alone 10)
+   lost: 2015Q1, 2015Q2, 2016Q3 (closer, no lead), 2017Q1 (closer, no lead), 2017Q3, 2018Q1 (closer, no lead), 2019Q1 (closer, no lead), 2019Q4, 2025Q1 ; narrowest wins: [('2026Q1', 1.45), ('2015Q3', 1.71), ('2019Q2', 1.75)]
+
+Grade B: MAIN  against  no share: all moves with OOCL
+   all counted  miss 3.50 v 3.63 %, won 14 of 28 (miss alone 16)  ->  skip
+   last 8       miss 3.00 v 2.96 %, won 4 of 8 (miss alone 4)
+   2024 on      miss 3.21 v 3.22 %, won 6 of 11 (miss alone 6)
+   lost: 2015Q1, 2015Q2, 2015Q3, 2016Q3, 2017Q1 (closer, no lead), 2017Q3, 2018Q1 (closer, no lead), 2018Q4, 2019Q1, 2024Q3, 2024Q4, 2025Q2, 2025Q3, 2025Q4 ; narrowest wins: [('2026Q1', 0.01), ('2019Q4', 0.09), ('2017Q4', 0.23)]
+
+Best shorter form: no share: all moves with OOCL  against  last quarter x days
+   all counted  miss 3.63 v 9.65 %, won 20 of 28 (miss alone 24)  ->  worth building
+   last 8       miss 2.96 v 12.25 %, won 7 of 8 (miss alone 7)
+   2024 on      miss 3.22 v 13.66 %, won 10 of 11 (miss alone 10)
+   lost: 2015Q2, 2016Q3 (closer, no lead), 2017Q1 (closer, no lead), 2017Q3, 2018Q1 (closer, no lead), 2019Q1 (closer, no lead), 2019Q4, 2025Q1 ; narrowest wins: [('2015Q1', 0.52), ('2019Q2', 1.38), ('2026Q1', 1.44)]
+
+Every shorter form against the hardest forecast without the signal
+   last quarter x days                                            n=28  miss      9.65  no share: all moves with OOCL 3.63  won 20/28, last 8 7  -> worth building   (miss alone 24, worth building)
+   last quarter x days                                            n=28  miss      9.65  no currency step 3.89  won 20/28, last 8 6  -> worth building   (miss alone 22, worth building)
+   last quarter x days                                            n=28  miss      9.65  no share, no currency step 3.94  won 21/28, last 8 6  -> worth building   (miss alone 24, worth building)
+   last quarter x days                                            n=28  miss      9.65  OOCL's price per box only 5.26  won 18/28, last 8 7  -> caution   (miss alone 20, worth building)
+   last quarter x days                                            n=16  miss     10.73  only OOCL's own part moves 7.94  won 14/16, last 8 8  -> worth building   (miss alone 15, worth building)
+   last quarter x days                                            n=28  miss      9.65  OOCL's box count only 8.98  won 12/28, last 8 3  -> skip   (miss alone 14, skip)
+
+FRAGILITY
+   grade A: leaving out any one period, grade stays 'caution' in 19 of 28; changes for {'2015Q1': 'worth building', '2015Q2': 'worth building', '2016Q3': 'worth building', '2017Q1': 'worth building', '2017Q3': 'worth building', '2018Q1': 'worth building', '2019Q1': 'worth building', '2019Q4': 'worth building', '2025Q1': 'worth building'}; wins 18 to 19 of 27; wins that must flip to lose it: 6
+   grade A, hardest rival picked again each time: {'worth building': 10, 'caution': 18}
+   grade B: leaving out any one period, grade stays 'skip' in 28 of 28; wins 13 to 14 of 27
+   best shorter form: leaving out any one period, grade stays 'worth building' in 28 of 28; wins 19 to 20 of 27; wins that must flip to lose it: 1
+   other rivals giving a lower grade: A ['last quarter x freight index on the share', 'last quarter x freight index x rate, on the share', 'freight index, best build (10 quarters)']  B []
+
+CASE: grade A = caution; grade B = skip; best shorter form without our extra step = worth building  ->  pass is wrong
+
+Same-evening quarters, counted as lost: ['2016Q3', '2017Q1', '2018Q1', '2019Q1']
+main formula and best shorter form apart by, on average: 0.47% of revenue; largest 2.37%; since 2019 at most 0.93%
+
+
+ADDED AFTER THE SCORES (corrected base figures, against last quarter x days)
+   quarters with a lead only              won 19 of 24, last 8 7, 2.91 v 9.49  ->  worth building
+   without the half-seen 2026Q3           won 18 of 27, last 8 7, 2.97 v 8.66  ->  caution
+   OOIL inside the group (from 2018Q4)    won 13 of 16, last 8 7, 2.69 v 10.73  ->  worth building
+   before OOIL joined                     won 6 of 12, last 8 4, 3.18 v 6.81  ->  caution
+   how the wins moved from "last quarter": lost now, won before ['2015Q1', '2015Q2', '2017Q3'] ; won now, lost before ['2026Q1']
+   by how much, in points: {'2015Q1': 0.27, '2015Q2': 0.44, '2017Q3': 0.57, '2019Q4': 1.73, '2025Q1': 4.52}

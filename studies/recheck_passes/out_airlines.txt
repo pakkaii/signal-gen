@@ -1,0 +1,389 @@
+
+============================== Ryanair guests ==============================
+REPRODUCTION (2024 on; last 12; all since 2020)
+  got 29/35 0.58 v 2.14 (growth, min 29) | recorded 29/35 0.58 v 2.14
+  got 10/12 0.36 v 1.38 (growth, min 9) | recorded 10/12 0.36 v 1.38
+  got 70/79 7.30 v 19.43 (last, min 63) | recorded 70/79 7.30 v 19.43
+  largest gap between the study's forecasts and this script's own, 2024 on: 2.2e-16
+  Easter effect learned (whole month inside the fortnight v none): +7% first month, +6% last month, from 94 to 127 past months; with weekdays: Easter +6%, Friday to Monday +1%
+
+GRADE A, against every forecast without the signal, percent (main formula's miss 0.58, 35 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  last month's yearly growth again [plain]                           2.14    29/35     7/8    10/12  WORTH BUILDING
+  average growth of last three months [plain]                        2.30    30/35     7/8     9/12  WORTH BUILDING
+  year ago x growth of last four months together [plain]             2.34    31/35     8/8    10/12  WORTH BUILDING
+  last month's yearly growth again [days]                            2.46    29/35     7/8    10/12  WORTH BUILDING
+  last month's yearly growth again [days, Easter]                    2.56    31/35     8/8    12/12  WORTH BUILDING
+  last month's yearly growth again [days, Easter, weekdays]          2.59    30/35     7/8    11/12  WORTH BUILDING
+  average growth of last three months [days]                         2.63    29/35     7/8     9/12  WORTH BUILDING
+  year ago x growth of last four months together [days]              2.67    30/35     8/8    10/12  WORTH BUILDING
+  average growth of last three months [days, Easter]                 2.81    30/35     7/8     9/12  WORTH BUILDING
+  average growth of last three months [days, Easter, weekdays]       2.82    30/35     7/8     9/12  WORTH BUILDING
+  year ago x growth of last four months together [days, Easter]      2.86    32/35     8/8    11/12  WORTH BUILDING
+  last month x usual change into this month (two years) [plain]      2.87    28/35     6/8    10/12  WORTH BUILDING
+  year ago x growth of last four months together [days, Easter, weekdays]     2.88    31/35     8/8    10/12  WORTH BUILDING
+  year ago x half of last month's growth [plain]                     2.98    32/35     7/8    11/12  WORTH BUILDING
+  year ago x half of last month's growth [days]                      2.99    32/35     7/8    11/12  WORTH BUILDING
+  year ago x half of last month's growth [days, Easter]              3.14    33/35     7/8    11/12  WORTH BUILDING
+  year ago x half of last month's growth [days, Easter, weekdays]     3.15    33/35     7/8    11/12  WORTH BUILDING
+  last month x usual change into this month (two years) [days]       3.22    28/35     6/8    10/12  WORTH BUILDING
+  last month x usual change into this month (two years) [days, Easter, weekdays]     3.26    26/35     6/8    10/12  WORTH BUILDING
+  last month x usual change into this month (two years) [days, Easter]     3.27    27/35     6/8    10/12  WORTH BUILDING
+  same as a year ago [days, Easter]                                  5.56    34/35     7/8    11/12  WORTH BUILDING
+  same as a year ago [days, Easter, weekdays]                        5.56    34/35     7/8    11/12  WORTH BUILDING
+  same as a year ago [days]                                          5.57    34/35     7/8    11/12  WORTH BUILDING
+  same as a year ago [plain]                                         5.58    34/35     7/8    11/12  WORTH BUILDING
+  same as last month [days]                                          9.28    33/35     7/8    11/12  WORTH BUILDING
+  same as last month [days, Easter]                                  9.28    33/35     7/8    11/12  WORTH BUILDING
+  same as last month [days, Easter, weekdays]                        9.29    33/35     7/8    11/12  WORTH BUILDING
+  average of the last two years [days, Easter, weekdays]             9.51    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [days, Easter]                       9.51    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [days]                               9.52    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [plain]                              9.52    35/35     8/8    12/12  WORTH BUILDING
+  same as last month [plain]                                        10.24    34/35     7/8    11/12  WORTH BUILDING
+  average of last four months [days]                                18.35    34/35     8/8    12/12  WORTH BUILDING
+  average of last four months [days, Easter]                        18.35    34/35     8/8    12/12  WORTH BUILDING
+  average of last four months [days, Easter, weekdays]              18.36    34/35     8/8    12/12  WORTH BUILDING
+  average of last four months [plain]                               19.80    35/35     8/8    12/12  WORTH BUILDING
+  -> hardest: last month's yearly growth again [plain]: WORTH BUILDING
+  -> below the bar against: none
+
+GRADE B, against its own shorter forms, percent (main formula's miss 0.58, 35 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  B1 no change in guests per flight (year ago x flight growth)       0.56    18/35     3/8     6/12  skip
+  B3 last month's change only, no averaging                          0.60    21/35     5/8     7/12  skip
+  B4 fill-in without the last 14 days' growth                        0.73    21/35     4/8     7/12  caution
+  B6 no fill-in, no change (year ago x growth on same dates)         0.95    22/35     3/8     7/12  caution
+  B5 no fill-in (same dates), change in guests per flight kept       0.99    20/35     3/8     7/12  caution
+  B2 no season (flights x last month's guests per flight)            1.09    24/35     7/8    10/12  caution
+  -> hardest: B1 no change in guests per flight (year ago x flight growth): skip
+  -> below the bar against: B1 no change in guests per flight (year ago x flight growth); B2 no season (flights x last month's guests per flight); B3 last month's change only, no averaging; B4 fill-in without the last 14 days' growth; B5 no fill-in (same dates), change in guests per flight kept; B6 no fill-in, no change (year ago x growth on same dates)
+
+BEST SHORTER FORM (B1 no change in guests per flight (year ago x flight growth)) against every forecast without the signal (main formula's miss 0.56, 35 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  last month's yearly growth again [plain]                           2.14    28/35     6/8     9/12  WORTH BUILDING
+  average growth of last three months [plain]                        2.30    29/35     7/8     9/12  WORTH BUILDING
+  year ago x growth of last four months together [plain]             2.34    31/35     8/8    10/12  WORTH BUILDING
+  last month's yearly growth again [days]                            2.46    28/35     6/8     9/12  WORTH BUILDING
+  last month's yearly growth again [days, Easter]                    2.56    32/35     8/8    12/12  WORTH BUILDING
+  last month's yearly growth again [days, Easter, weekdays]          2.59    31/35     7/8    11/12  WORTH BUILDING
+  average growth of last three months [days]                         2.63    30/35     7/8     9/12  WORTH BUILDING
+  year ago x growth of last four months together [days]              2.67    30/35     8/8    10/12  WORTH BUILDING
+  average growth of last three months [days, Easter]                 2.81    30/35     7/8     9/12  WORTH BUILDING
+  average growth of last three months [days, Easter, weekdays]       2.82    30/35     7/8     9/12  WORTH BUILDING
+  year ago x growth of last four months together [days, Easter]      2.86    31/35     8/8    10/12  WORTH BUILDING
+  last month x usual change into this month (two years) [plain]      2.87    29/35     6/8    10/12  WORTH BUILDING
+  year ago x growth of last four months together [days, Easter, weekdays]     2.88    31/35     8/8    10/12  WORTH BUILDING
+  year ago x half of last month's growth [plain]                     2.98    32/35     7/8    11/12  WORTH BUILDING
+  year ago x half of last month's growth [days]                      2.99    31/35     7/8    11/12  WORTH BUILDING
+  year ago x half of last month's growth [days, Easter]              3.14    31/35     7/8    11/12  WORTH BUILDING
+  year ago x half of last month's growth [days, Easter, weekdays]     3.15    31/35     7/8    11/12  WORTH BUILDING
+  last month x usual change into this month (two years) [days]       3.22    29/35     6/8    10/12  WORTH BUILDING
+  last month x usual change into this month (two years) [days, Easter, weekdays]     3.26    28/35     6/8    10/12  WORTH BUILDING
+  last month x usual change into this month (two years) [days, Easter]     3.27    29/35     6/8    10/12  WORTH BUILDING
+  same as a year ago [days, Easter]                                  5.56    33/35     7/8    11/12  WORTH BUILDING
+  same as a year ago [days, Easter, weekdays]                        5.56    33/35     7/8    11/12  WORTH BUILDING
+  same as a year ago [days]                                          5.57    33/35     7/8    11/12  WORTH BUILDING
+  same as a year ago [plain]                                         5.58    33/35     7/8    11/12  WORTH BUILDING
+  same as last month [days]                                          9.28    33/35     7/8    11/12  WORTH BUILDING
+  same as last month [days, Easter]                                  9.28    33/35     7/8    11/12  WORTH BUILDING
+  same as last month [days, Easter, weekdays]                        9.29    33/35     7/8    11/12  WORTH BUILDING
+  average of the last two years [days, Easter, weekdays]             9.51    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [days, Easter]                       9.51    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [days]                               9.52    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [plain]                              9.52    35/35     8/8    12/12  WORTH BUILDING
+  same as last month [plain]                                        10.24    34/35     7/8    11/12  WORTH BUILDING
+  average of last four months [days]                                18.35    34/35     8/8    12/12  WORTH BUILDING
+  average of last four months [days, Easter]                        18.35    34/35     8/8    12/12  WORTH BUILDING
+  average of last four months [days, Easter, weekdays]              18.36    34/35     8/8    12/12  WORTH BUILDING
+  average of last four months [plain]                               19.80    35/35     8/8    12/12  WORTH BUILDING
+  -> hardest: last month's yearly growth again [plain]: WORTH BUILDING
+  -> below the bar against: none
+
+EVERY SHORTER FORM against the hardest without the signal (last month's yearly growth again [plain], 2.14)
+  MAIN                                                            0.58  won 29/35, last 8 7  WORTH BUILDING
+  B1 no change in guests per flight (year ago x flight growth)    0.56  won 28/35, last 8 6  WORTH BUILDING
+  B2 no season (flights x last month's guests per flight)         1.09  won 22/35, last 8 5  caution
+  B3 last month's change only, no averaging                       0.60  won 25/35, last 8 4  caution
+  B4 fill-in without the last 14 days' growth                     0.73  won 24/35, last 8 5  caution
+  B5 no fill-in (same dates), change in guests per flight kept    0.99  won 27/35, last 8 7  WORTH BUILDING
+  B6 no fill-in, no change (year ago x growth on same dates)      0.95  won 27/35, last 8 7  WORTH BUILDING
+
+BY WINDOW, hardest rival picked again in each
+  all counted (2024 on) (35 periods)
+    A, main against no signal                    MAIN: 0.58 v 2.14, won 29/35 | rival: last month's yearly growth again [plain]
+    B, main against shorter forms                MAIN: 0.58 v 0.56, won 18/35 | rival: B1 no change in guests per flight (year ago x flight growth)
+    best shorter form against no signal          B1 no change in guests per flight (year ago x flight growth): 0.56 v 2.14, won 28/35 | rival: last month's yearly growth again [plain]
+  last 8 (8 periods)
+    A, main against no signal                    MAIN: 0.33 v 1.11, won 7/8 | rival: last month's yearly growth again [days]
+    B, main against shorter forms                MAIN: 0.33 v 0.31, won 3/8 | rival: B6 no fill-in, no change (year ago x growth on same dates)
+    best shorter form against no signal          B1 no change in guests per flight (year ago x flight growth): 0.31 v 1.11, won 6/8 | rival: last month's yearly growth again [days]
+  last 12 (12 periods)
+    A, main against no signal                    MAIN: 0.36 v 1.38, won 10/12 | rival: last month's yearly growth again [days]
+    B, main against shorter forms                MAIN: 0.36 v 0.36, won 6/12 | rival: B1 no change in guests per flight (year ago x flight growth)
+    best shorter form against no signal          B1 no change in guests per flight (year ago x flight growth): 0.36 v 1.38, won 9/12 | rival: last month's yearly growth again [days]
+  without the last 12 (23 periods)
+    A, main against no signal                    MAIN: 0.70 v 2.54, won 19/23 | rival: last month's yearly growth again [plain]
+    B, main against shorter forms                MAIN: 0.70 v 0.67, won 12/23 | rival: B1 no change in guests per flight (year ago x flight growth)
+    best shorter form against no signal          B1 no change in guests per flight (year ago x flight growth): 0.67 v 2.54, won 19/23 | rival: last month's yearly growth again [plain]
+
+HARDER CHECK, not graded: Easter and weekday sizes chosen afterwards to suit each forecast best
+  average growth of last three months                     2.45 (Easter -5%, Friday to Monday +28%); main won 30/35, last 8 8, last 12 11: WORTH BUILDING
+  last month's yearly growth again                        2.46 (Easter +0%, Friday to Monday +0%); main won 29/35, last 8 7, last 12 10: WORTH BUILDING
+  year ago x growth of last four months together          2.51 (Easter -5%, Friday to Monday +28%); main won 29/35, last 8 6, last 12 10: WORTH BUILDING
+  year ago x half of last month's growth                  2.99 (Easter +0%, Friday to Monday +0%); main won 32/35, last 8 7, last 12 11: WORTH BUILDING
+
+ONE MONTH LEFT OUT
+  grade A: grades when one period is left out: {'WORTH BUILDING': 35}; hardest rivals met: {"last month's yearly growth again [plain]": 35}
+     fewest wins 28/34 without 2024-01; fewest of the last 8: 6
+     periods that change it: none
+  grade B: grades when one period is left out: {'skip': 35}; hardest rivals met: {'B1 no change in guests per flight (year ago x flight growth)': 34, "B3 last month's change only, no averaging": 1}
+     fewest wins 17/34 without 2024-01; fewest of the last 8: 3
+     periods that change it: none
+  B1 no change in guests per flight (year ago x flight growth) against no signal: grades when one period is left out: {'WORTH BUILDING': 35}; hardest rivals met: {"last month's yearly growth again [plain]": 35}
+     fewest wins 27/34 without 2024-01; fewest of the last 8: 5
+     periods that change it: none
+
+Redrawn histories in which the main formula has the smaller miss: against last month's yearly growth again [plain]: 100%; against B1 no change in guests per flight (year ago x flight growth): 41%
+
+Without the special rule for thin months: all since 2020 65/79 13.84 v 19.43 (last, min 62) | 2024 on 29/35 0.58 v 2.14 (growth, min 29)
+
+WHOLE MONTH COUNTED, added after the scores
+  main                                          0.52; main won 0/35, last 8 0; against last month's yearly growth again [plain]: won 31/35, last 8 7
+  year ago x flight growth                      0.49; main won 17/35, last 8 3; against last month's yearly growth again [plain]: won 30/35, last 8 7
+  flights x last month's figure per flight      1.10; main won 26/35, last 8 7; against last month's yearly growth again [plain]: won 23/35, last 8 4
+  all since 2020, three days left out, special rule kept: year ago x flight growth 12.53, main 7.30, main won 42 and tied 13 of 79
+
+MONTH BY MONTH, signed miss in percent
+         MAIN  B1 no change in guests per flight (year ago x flight growth)  last month's yearly growth again [plain]  actual
+2024-01  1.35                                                          2.10                                      5.13    12.2
+2024-02 -0.30                                                          0.85                                     -1.27    11.1
+2024-03 -0.89                                                          0.38                                     -2.98    13.6
+2024-04  0.60                                                          1.36                                     -0.17    17.3
+2024-05 -0.19                                                          0.45                                     -2.74    18.9
+2024-06 -1.01                                                         -0.32                                      0.23    19.3
+2024-07 -0.10                                                          0.30                                      2.68    20.2
+2024-08 -0.18                                                         -0.20                                     -0.41    20.5
+2024-09 -0.76                                                         -0.87                                     -1.19    19.1
+2024-10  0.25                                                          0.08                                      2.57    18.3
+2024-11 -0.38                                                         -0.65                                     -3.68    13.0
+2024-12 -2.69                                                         -3.02                                      2.12    13.6
+2025-01 -1.16                                                         -1.94                                      7.05    12.4
+2025-02  1.41                                                         -0.15                                    -10.46    12.6
+2025-03  0.91                                                         -0.80                                      2.92    15.0
+2025-04  1.09                                                         -0.15                                      4.27    18.3
+2025-05  0.53                                                         -0.20                                      2.00    19.6
+2025-06  0.42                                                         -0.15                                      0.58    19.9
+2025-07  0.55                                                          0.17                                      0.62    20.7
+2025-08 -0.20                                                         -0.32                                      0.04    21.0
+2025-09 -0.04                                                         -0.10                                      0.85    19.4
+2025-10 -0.79                                                         -0.78                                     -3.19    19.2
+2025-11  0.23                                                          0.01                                     -1.16    13.8
+2025-12 -0.12                                                         -0.29                                     -0.44    14.5
+2026-01  0.31                                                          0.07                                      4.10    12.7
+2026-02 -0.51                                                         -0.68                                     -2.97    13.3
+2026-03 -0.66                                                         -0.77                                      0.21    15.8
+2026-04 -0.06                                                         -0.31                                     -0.12    19.3
+2026-05  0.35                                                          0.16                                     -0.14    20.7
+2026-06  0.45                                                          0.20                                     -0.86    21.2
+2026-07 -0.61                                                         -0.61                                     -0.67    22.2
+2026-08 -0.08                                                         -0.21                                      1.45    22.2
+2026-09  0.09                                                         -0.09                                      2.03    20.1
+2026-10  0.16                                                         -0.10                                      2.54    19.4
+2026-11 -0.86                                                         -0.83                                      1.04    13.8
+
+============================== Wizz seats ==============================
+REPRODUCTION (2024 on; last 12; all since 2020)
+  got 30/35 0.63 v 3.17 (growth, min 30) | recorded 30/35 0.63 v 3.17
+  got 11/12 0.56 v 3.44 (growth, min 11) | recorded 11/12 0.56 v 3.44
+  got 82/82 1.89 v 38.72 (last, min 73) | recorded 82/82 1.89 v 38.72
+  largest gap between the study's forecasts and this script's own, 2024 on: 2.2e-16
+  Easter effect learned (whole month inside the fortnight v none): +7% first month, +6% last month, from 94 to 127 past months; with weekdays: Easter +6%, Friday to Monday +1%
+
+GRADE A, against every forecast without the signal, percent (main formula's miss 0.63, 35 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  last month's yearly growth again [days, Easter, weekdays]          3.00    31/35     8/8    11/12  WORTH BUILDING
+  last month's yearly growth again [days, Easter]                    3.01    31/35     8/8    11/12  WORTH BUILDING
+  last month's yearly growth again [days]                            3.16    30/35     8/8    11/12  WORTH BUILDING
+  last month's yearly growth again [plain]                           3.17    30/35     8/8    11/12  WORTH BUILDING
+  last month x usual change into this month (two years) [days, Easter, weekdays]     3.77    29/35     7/8    10/12  WORTH BUILDING
+  last month x usual change into this month (two years) [days, Easter]     3.79    30/35     7/8    10/12  WORTH BUILDING
+  last month x usual change into this month (two years) [days]       3.81    32/35     7/8    10/12  WORTH BUILDING
+  last month x usual change into this month (two years) [plain]      3.97    32/35     7/8    10/12  WORTH BUILDING
+  average growth of last three months [days, Easter, weekdays]       4.34    35/35     8/8    12/12  WORTH BUILDING
+  average growth of last three months [days, Easter]                 4.35    35/35     8/8    12/12  WORTH BUILDING
+  average growth of last three months [days]                         4.37    35/35     8/8    12/12  WORTH BUILDING
+  average growth of last three months [plain]                        4.38    35/35     8/8    12/12  WORTH BUILDING
+  year ago x growth of last four months together [plain]             4.66    32/35     8/8    11/12  WORTH BUILDING
+  year ago x growth of last four months together [days]              4.67    33/35     8/8    11/12  WORTH BUILDING
+  year ago x growth of last four months together [days, Easter, weekdays]     4.70    34/35     8/8    12/12  WORTH BUILDING
+  year ago x growth of last four months together [days, Easter]      4.72    34/35     8/8    12/12  WORTH BUILDING
+  year ago x half of last month's growth [days, Easter, weekdays]     5.19    31/35     8/8    12/12  WORTH BUILDING
+  year ago x half of last month's growth [days, Easter]              5.20    32/35     8/8    12/12  WORTH BUILDING
+  year ago x half of last month's growth [plain]                     5.39    33/35     8/8    12/12  WORTH BUILDING
+  year ago x half of last month's growth [days]                      5.39    33/35     8/8    12/12  WORTH BUILDING
+  same as last month [days, Easter, weekdays]                        5.86    33/35     8/8    11/12  WORTH BUILDING
+  same as last month [days]                                          5.86    32/35     8/8    11/12  WORTH BUILDING
+  same as last month [days, Easter]                                  5.86    33/35     8/8    11/12  WORTH BUILDING
+  same as last month [plain]                                         7.99    35/35     8/8    12/12  WORTH BUILDING
+  average of last four months [days]                                 8.20    35/35     8/8    12/12  WORTH BUILDING
+  average of last four months [days, Easter]                         8.34    34/35     8/8    12/12  WORTH BUILDING
+  average of last four months [days, Easter, weekdays]               8.34    34/35     8/8    12/12  WORTH BUILDING
+  average of last four months [plain]                                9.12    33/35     8/8    11/12  WORTH BUILDING
+  same as a year ago [plain]                                         9.79    34/35     8/8    12/12  WORTH BUILDING
+  same as a year ago [days]                                          9.80    34/35     8/8    12/12  WORTH BUILDING
+  same as a year ago [days, Easter, weekdays]                        9.81    35/35     8/8    12/12  WORTH BUILDING
+  same as a year ago [days, Easter]                                  9.81    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [plain]                             14.58    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [days]                              14.61    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [days, Easter, weekdays]            14.62    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [days, Easter]                      14.62    35/35     8/8    12/12  WORTH BUILDING
+  -> hardest: last month's yearly growth again [days, Easter, weekdays]: WORTH BUILDING
+  -> below the bar against: none
+
+GRADE B, against its own shorter forms, percent (main formula's miss 0.63, 35 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  B4 counted days scaled up, no year-ago weekdays                    0.81    23/35     6/8    10/12  caution
+  B2 seats per flight of December 2023, never changed                0.92    22/35     8/8    10/12  caution
+  B1 year-ago seats per flight (year ago x flight growth)            1.19    25/35     7/8     8/12  WORTH BUILDING
+  B3 fill-in without the last 14 days' growth                        1.23    24/35     8/8    12/12  caution
+  B5 no fill-in (year ago x growth on same dates)                    1.33    25/35     7/8     8/12  WORTH BUILDING
+  -> hardest: B4 counted days scaled up, no year-ago weekdays: caution
+  -> below the bar against: B2 seats per flight of December 2023, never changed; B3 fill-in without the last 14 days' growth; B4 counted days scaled up, no year-ago weekdays
+
+FOR INFORMATION (main formula's miss 0.63, 35 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  for information: the longer Ryanair formula                        0.86    26/35     6/8     8/12  WORTH BUILDING
+  -> hardest: for information: the longer Ryanair formula: WORTH BUILDING
+  -> below the bar against: none
+
+BEST SHORTER FORM (B4 counted days scaled up, no year-ago weekdays) against every forecast without the signal (main formula's miss 0.81, 35 periods)
+                                                                     miss  main won  last 8  last 12  grade of the main formula against it
+  last month's yearly growth again [days, Easter, weekdays]          3.00    32/35     8/8    11/12  WORTH BUILDING
+  last month's yearly growth again [days, Easter]                    3.01    31/35     8/8    11/12  WORTH BUILDING
+  last month's yearly growth again [days]                            3.16    31/35     8/8    11/12  WORTH BUILDING
+  last month's yearly growth again [plain]                           3.17    31/35     8/8    11/12  WORTH BUILDING
+  last month x usual change into this month (two years) [days, Easter, weekdays]     3.77    28/35     7/8    10/12  WORTH BUILDING
+  last month x usual change into this month (two years) [days, Easter]     3.79    28/35     7/8    10/12  WORTH BUILDING
+  last month x usual change into this month (two years) [days]       3.81    29/35     7/8    10/12  WORTH BUILDING
+  last month x usual change into this month (two years) [plain]      3.97    28/35     7/8     9/12  WORTH BUILDING
+  average growth of last three months [days, Easter, weekdays]       4.34    33/35     8/8    11/12  WORTH BUILDING
+  average growth of last three months [days, Easter]                 4.35    33/35     8/8    11/12  WORTH BUILDING
+  average growth of last three months [days]                         4.37    33/35     8/8    11/12  WORTH BUILDING
+  average growth of last three months [plain]                        4.38    33/35     8/8    11/12  WORTH BUILDING
+  year ago x growth of last four months together [plain]             4.66    31/35     8/8    11/12  WORTH BUILDING
+  year ago x growth of last four months together [days]              4.67    32/35     8/8    11/12  WORTH BUILDING
+  year ago x growth of last four months together [days, Easter, weekdays]     4.70    32/35     8/8    11/12  WORTH BUILDING
+  year ago x growth of last four months together [days, Easter]      4.72    32/35     8/8    11/12  WORTH BUILDING
+  year ago x half of last month's growth [days, Easter, weekdays]     5.19    30/35     8/8    12/12  WORTH BUILDING
+  year ago x half of last month's growth [days, Easter]              5.20    30/35     8/8    12/12  WORTH BUILDING
+  year ago x half of last month's growth [plain]                     5.39    31/35     8/8    12/12  WORTH BUILDING
+  year ago x half of last month's growth [days]                      5.39    31/35     8/8    12/12  WORTH BUILDING
+  same as last month [days, Easter, weekdays]                        5.86    33/35     8/8    11/12  WORTH BUILDING
+  same as last month [days]                                          5.86    31/35     7/8    10/12  WORTH BUILDING
+  same as last month [days, Easter]                                  5.86    33/35     8/8    11/12  WORTH BUILDING
+  same as last month [plain]                                         7.99    34/35     7/8    11/12  WORTH BUILDING
+  average of last four months [days]                                 8.20    32/35     8/8    10/12  WORTH BUILDING
+  average of last four months [days, Easter]                         8.34    31/35     8/8    10/12  WORTH BUILDING
+  average of last four months [days, Easter, weekdays]               8.34    31/35     8/8    10/12  WORTH BUILDING
+  average of last four months [plain]                                9.12    31/35     8/8    11/12  WORTH BUILDING
+  same as a year ago [plain]                                         9.79    33/35     8/8    12/12  WORTH BUILDING
+  same as a year ago [days]                                          9.80    33/35     8/8    12/12  WORTH BUILDING
+  same as a year ago [days, Easter, weekdays]                        9.81    34/35     8/8    12/12  WORTH BUILDING
+  same as a year ago [days, Easter]                                  9.81    34/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [plain]                             14.58    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [days]                              14.61    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [days, Easter, weekdays]            14.62    35/35     8/8    12/12  WORTH BUILDING
+  average of the last two years [days, Easter]                      14.62    35/35     8/8    12/12  WORTH BUILDING
+  -> hardest: last month's yearly growth again [days, Easter, weekdays]: WORTH BUILDING
+  -> below the bar against: none
+
+EVERY SHORTER FORM against the hardest without the signal (last month's yearly growth again [days, Easter, weekdays], 3.00)
+  MAIN                                                            0.63  won 31/35, last 8 8  WORTH BUILDING
+  B1 year-ago seats per flight (year ago x flight growth)         1.19  won 25/35, last 8 6  WORTH BUILDING
+  B2 seats per flight of December 2023, never changed             0.92  won 27/35, last 8 6  WORTH BUILDING
+  B3 fill-in without the last 14 days' growth                     1.23  won 28/35, last 8 5  WORTH BUILDING
+  B4 counted days scaled up, no year-ago weekdays                 0.81  won 32/35, last 8 8  WORTH BUILDING
+  B5 no fill-in (year ago x growth on same dates)                 1.33  won 24/35, last 8 5  caution
+
+BY WINDOW, hardest rival picked again in each
+  all counted (2024 on) (35 periods)
+    A, main against no signal                    MAIN: 0.63 v 3.00, won 31/35 | rival: last month's yearly growth again [days, Easter, weekdays]
+    B, main against shorter forms                MAIN: 0.63 v 0.81, won 23/35 | rival: B4 counted days scaled up, no year-ago weekdays
+    best shorter form against no signal          B4 counted days scaled up, no year-ago weekdays: 0.81 v 3.00, won 32/35 | rival: last month's yearly growth again [days, Easter, weekdays]
+  last 8 (8 periods)
+    A, main against no signal                    MAIN: 0.42 v 3.27, won 7/8 | rival: last month x usual change into this month (two years) [days, Easter, weekdays]
+    B, main against shorter forms                MAIN: 0.42 v 0.67, won 6/8 | rival: B4 counted days scaled up, no year-ago weekdays
+    best shorter form against no signal          B4 counted days scaled up, no year-ago weekdays: 0.67 v 3.27, won 7/8 | rival: last month x usual change into this month (two years) [days, Easter, weekdays]
+  last 12 (12 periods)
+    A, main against no signal                    MAIN: 0.56 v 3.15, won 10/12 | rival: last month x usual change into this month (two years) [days]
+    B, main against shorter forms                MAIN: 0.56 v 0.95, won 10/12 | rival: B4 counted days scaled up, no year-ago weekdays
+    best shorter form against no signal          B4 counted days scaled up, no year-ago weekdays: 0.95 v 3.15, won 10/12 | rival: last month x usual change into this month (two years) [days]
+  without the last 12 (23 periods)
+    A, main against no signal                    MAIN: 0.67 v 2.77, won 20/23 | rival: last month's yearly growth again [days, Easter, weekdays]
+    B, main against shorter forms                MAIN: 0.67 v 0.74, won 13/23 | rival: B4 counted days scaled up, no year-ago weekdays
+    best shorter form against no signal          B4 counted days scaled up, no year-ago weekdays: 0.74 v 2.77, won 21/23 | rival: last month's yearly growth again [days, Easter, weekdays]
+
+HARDER CHECK, not graded: Easter and weekday sizes chosen afterwards to suit each forecast best
+  last month's yearly growth again                        3.03 (Easter +5%, Friday to Monday +0%); main won 30/35, last 8 8, last 12 11: WORTH BUILDING
+  last month x usual change into this month (two years)   3.80 (Easter +5%, Friday to Monday +0%); main won 30/35, last 8 7, last 12 10: WORTH BUILDING
+  average growth of last three months                     4.34 (Easter +11%, Friday to Monday +28%); main won 35/35, last 8 8, last 12 12: WORTH BUILDING
+  year ago x growth of last four months together          4.54 (Easter -14%, Friday to Monday +0%); main won 33/35, last 8 8, last 12 11: WORTH BUILDING
+
+ONE MONTH LEFT OUT
+  grade A: grades when one period is left out: {'WORTH BUILDING': 35}; hardest rivals met: {"last month's yearly growth again [days, Easter, weekdays]": 35}
+     fewest wins 30/34 without 2024-01; fewest of the last 8: 7
+     periods that change it: none
+  grade B: grades when one period is left out: {'caution': 35}; hardest rivals met: {'B4 counted days scaled up, no year-ago weekdays': 35}
+     fewest wins 22/34 without 2024-01; fewest of the last 8: 6
+     periods that change it: none
+  B4 counted days scaled up, no year-ago weekdays against no signal: grades when one period is left out: {'WORTH BUILDING': 35}; hardest rivals met: {"last month's yearly growth again [days, Easter, weekdays]": 35}
+     fewest wins 31/34 without 2024-01; fewest of the last 8: 7
+     periods that change it: none
+
+Redrawn histories in which the main formula has the smaller miss: against last month's yearly growth again [days, Easter, weekdays]: 100%; against B4 counted days scaled up, no year-ago weekdays: 96%
+
+Without the special rule for thin months: all since 2020 82/82 2.30 v 38.72 (last, min 73) | 2024 on 30/35 0.63 v 3.17 (growth, min 30)
+
+WHOLE MONTH COUNTED, added after the scores
+  main                                          0.47; main won 0/35, last 8 0; against last month's yearly growth again [days, Easter, weekdays]: won 32/35, last 8 8
+  year ago x flight growth                      1.12; main won 29/35, last 8 8; against last month's yearly growth again [days, Easter, weekdays]: won 25/35, last 8 6
+  flights x last month's figure per flight      0.47; main won 0/35, last 8 0; against last month's yearly growth again [days, Easter, weekdays]: won 32/35, last 8 8
+
+MONTH BY MONTH, signed miss in percent
+         MAIN  B4 counted days scaled up, no year-ago weekdays  last month's yearly growth again [days, Easter, weekdays]   actual
+2024-01 -0.05                                             1.09                                                       2.04  5783.43
+2024-02 -2.27                                            -0.84                                                       3.45  4872.08
+2024-03  1.77                                             0.23                                                       3.81  5260.66
+2024-04  0.70                                             0.65                                                       8.56  5438.48
+2024-05  0.92                                             0.79                                                       1.03  5638.82
+2024-06  0.23                                            -0.27                                                       0.72  5786.61
+2024-07 -0.17                                            -0.24                                                       1.02  6334.66
+2024-08  0.13                                             0.11                                                      -0.13  6500.71
+2024-09 -0.18                                            -0.16                                                      -4.86  6276.13
+2024-10  1.28                                             1.94                                                       1.17  6056.36
+2024-11 -1.21                                            -1.13                                                       5.31  5291.24
+2024-12 -0.68                                            -1.22                                                       1.46  5853.74
+2025-01  0.33                                             1.03                                                      -2.31  5734.92
+2025-02 -1.03                                            -0.99                                                      -7.08  5019.94
+2025-03 -0.59                                            -1.29                                                      -1.96  5614.73
+2025-04  0.68                                             0.63                                                      -0.14  6057.08
+2025-05  0.43                                             0.09                                                      -0.43  6201.06
+2025-06  0.02                                            -0.10                                                      -0.42  6387.65
+2025-07 -0.47                                            -0.70                                                       2.22  6837.91
+2025-08 -0.12                                            -0.18                                                      -3.65  7289.05
+2025-09  1.17                                             1.44                                                       4.11  6753.62
+2025-10 -0.04                                             0.62                                                      -4.72  6846.50
+2025-11 -0.94                                            -1.22                                                       3.16  5794.97
+2025-12 -0.33                                            -0.64                                                      -5.92  6810.60
+2026-01 -0.03                                             0.43                                                       5.39  6338.66
+2026-02 -0.86                                            -1.27                                                       2.01  5437.03
+2026-03 -2.11                                            -3.73                                                       0.03  6124.49
+2026-04  0.01                                             0.12                                                     -12.75  7458.31
+2026-05 -0.65                                            -0.96                                                      -0.99  7774.68
+2026-06 -0.66                                            -1.03                                                      -1.70  8141.40
+2026-07  0.59                                             0.16                                                      -2.18  8914.67
+2026-08  0.10                                             0.03                                                       4.42  9097.78
+2026-09  0.02                                             0.20                                                      -0.39  8459.00
+2026-10  0.55                                             1.22                                                       2.65  8361.19
+2026-11 -0.76                                            -1.61                                                       2.88  6876.95

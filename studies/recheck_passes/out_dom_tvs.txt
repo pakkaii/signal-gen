@@ -5,55 +5,67 @@ reproduced    : ('S_yearago', 28, 31, np.float64(8.04), np.float64(31.04), 6, np
 
 == GRADE A, forecasts without the signal: main formula against each
                                                                                 all counted                   last 8                  2024 on   grade
-A3       year ago x prices                                            25/31   8.04 v  30.34     4/8   10.00 v  17.39     7/11   9.65 v  20.25   caution
-S_yearagoyear ago                                                     28/31   8.04 v  31.04     6/8   10.00 v  18.35     9/11   9.65 v  20.68   worth building
-A5       one and two years ago x prices                               26/31   8.04 v  31.45     6/8   10.00 v  20.68     8/11   9.65 v  20.39   worth building
-S_avg2y  average of one and two years ago                             27/31   8.04 v  31.64     5/8   10.00 v  19.42     8/11   9.65 v  19.88   worth building
-A7       last four x usual share                                      27/31   8.04 v  34.10     7/8   10.00 v  23.54     9/11   9.65 v  22.86   worth building
-A7p      last four x usual share x prices                             26/31   8.04 v  35.01     6/8   10.00 v  25.96     8/11   9.65 v  24.70   worth building
-A6       average of last four                                         24/31   8.04 v  40.13     6/8   10.00 v  26.31     8/11   9.65 v  24.14   worth building
-A6p      average of last four x prices                                24/31   8.04 v  40.83     7/8   10.00 v  29.43     8/11   9.65 v  25.76   worth building
-S_growth year ago x latest growth                                     28/31   8.04 v  50.57     7/8   10.00 v  28.44     9/11   9.65 v  28.50   worth building
-A4       year ago x latest growth x prices                            29/31   8.04 v  50.99     7/8   10.00 v  28.87    10/11   9.65 v  29.41   worth building
-A2       last quarter x usual step                                    26/31   8.04 v  57.44     6/8   10.00 v  31.57     9/11   9.65 v  34.63   worth building
-A2p      last quarter x usual step x prices                           26/31   8.04 v  58.03     6/8   10.00 v  31.84     9/11   9.65 v  35.42   worth building
-S_last   last quarter                                                 30/31   8.04 v  78.06     8/8   10.00 v  46.14    10/11   9.65 v  40.69   worth building
-A1       last quarter x prices                                        30/31   8.04 v  78.79     8/8   10.00 v  47.69    10/11   9.65 v  42.60   worth building
+A3         year ago x prices                                          25/31   8.04 v  30.34     4/8   10.00 v  17.39     7/11   9.65 v  20.25   caution
+S_yearago  year ago                                                   28/31   8.04 v  31.04     6/8   10.00 v  18.35     9/11   9.65 v  20.68   worth building
+A5         one and two years ago x prices                             26/31   8.04 v  31.45     6/8   10.00 v  20.68     8/11   9.65 v  20.39   worth building
+S_avg2y    average of one and two years ago                           27/31   8.04 v  31.64     5/8   10.00 v  19.42     8/11   9.65 v  19.88   worth building
+A7         last four x usual share                                    27/31   8.04 v  34.10     7/8   10.00 v  23.54     9/11   9.65 v  22.86   worth building
+A7p        last four x usual share x prices                           26/31   8.04 v  35.01     6/8   10.00 v  25.96     8/11   9.65 v  24.70   worth building
+A6         average of last four                                       24/31   8.04 v  40.13     6/8   10.00 v  26.31     8/11   9.65 v  24.14   worth building
+A6p        average of last four x prices                              24/31   8.04 v  40.83     7/8   10.00 v  29.43     8/11   9.65 v  25.76   worth building
+S_growth   year ago x latest growth                                   28/31   8.04 v  50.57     7/8   10.00 v  28.44     9/11   9.65 v  28.50   worth building
+A4         year ago x latest growth x prices                          29/31   8.04 v  50.99     7/8   10.00 v  28.87    10/11   9.65 v  29.41   worth building
+A2         last quarter x usual step                                  26/31   8.04 v  57.44     6/8   10.00 v  31.57     9/11   9.65 v  34.63   worth building
+A2p        last quarter x usual step x prices                         26/31   8.04 v  58.03     6/8   10.00 v  31.84     9/11   9.65 v  35.42   worth building
+S_last     last quarter                                               30/31   8.04 v  78.06     8/8   10.00 v  46.14    10/11   9.65 v  40.69   worth building
+A1         last quarter x prices                                      30/31   8.04 v  78.79     8/8   10.00 v  47.69    10/11   9.65 v  42.60   worth building
 
 == GRADE B, shorter forms: main formula against each
                                                                                 all counted                   last 8                  2024 on   grade
-F_nopriceB1 no price step                                             14/31   8.04 v   7.56     2/8   10.00 v   6.42     5/11   9.65 v   8.44   skip
-B4       year ago x growth in flats                                   17/31   8.04 v   9.42     3/8   10.00 v   5.37     6/11   9.65 v  10.24   caution
-B2       last quarter per flat, with prices                           21/31   8.04 v  11.00     5/8   10.00 v  12.28     6/11   9.65 v  11.74   caution
-F_lastflatB3 last quarter per flat, no prices                          21/31   8.04 v  11.06     5/8   10.00 v  11.91     6/11   9.65 v  12.01   caution
-B5       year ago x growth in flats x prices                          19/31   8.04 v  11.53     6/8   10.00 v  15.50     8/11   9.65 v  15.48   caution
+F_noprice  B1 no price step                                           14/31   8.04 v   7.56     2/8   10.00 v   6.42     5/11   9.65 v   8.44   skip
+B4         year ago x growth in flats                                 17/31   8.04 v   9.42     3/8   10.00 v   5.37     6/11   9.65 v  10.24   caution
+B2         last quarter per flat, with prices                         21/31   8.04 v  11.00     5/8   10.00 v  12.28     6/11   9.65 v  11.74   caution
+F_lastflat B3 last quarter per flat, no prices                        21/31   8.04 v  11.06     5/8   10.00 v  11.91     6/11   9.65 v  12.01   caution
+B5         year ago x growth in flats x prices                        19/31   8.04 v  11.53     6/8   10.00 v  15.50     8/11   9.65 v  15.48   caution
 
 == shown only, not counted: main formula against each
                                                                                 all counted                   last 8                  2024 on   grade
-F_yago   year ago per flat x its latest change (longer)               23/31   8.04 v  14.39     6/8   10.00 v  13.08     7/11   9.65 v  11.77   worth building
+F_yago     year ago per flat x its latest change (longer)             23/31   8.04 v  14.39     6/8   10.00 v  13.08     7/11   9.65 v  11.77   worth building
 
 grade A: hardest on all counted periods A3 (year ago x prices) -> caution; hardest before the last 8 A3 (year ago x prices) -> caution; COUNTS: CAUTION
 grade B: hardest on all counted periods F_noprice (B1 no price step) -> skip; hardest before the last 8 F_noprice (B1 no price step) -> skip; COUNTS: SKIP
 
 == ALSO SHOWN, best shorter form: B1 no price step against each
                                                                                 all counted                   last 8                  2024 on   grade
-A3       year ago x prices                                            29/31   7.56 v  30.34     7/8    6.42 v  17.39    10/11   8.44 v  20.25   worth building
-S_yearagoyear ago                                                     29/31   7.56 v  31.04     7/8    6.42 v  18.35    10/11   8.44 v  20.68   worth building
-A5       one and two years ago x prices                               28/31   7.56 v  31.45     8/8    6.42 v  20.68    10/11   8.44 v  20.39   worth building
-S_avg2y  average of one and two years ago                             26/31   7.56 v  31.64     6/8    6.42 v  19.42     7/11   8.44 v  19.88   worth building
-A7       last four x usual share                                      29/31   7.56 v  34.10     8/8    6.42 v  23.54    10/11   8.44 v  22.86   worth building
-A7p      last four x usual share x prices                             29/31   7.56 v  35.01     8/8    6.42 v  25.96    10/11   8.44 v  24.70   worth building
-A6       average of last four                                         26/31   7.56 v  40.13     8/8    6.42 v  26.31     9/11   8.44 v  24.14   worth building
-A6p      average of last four x prices                                25/31   7.56 v  40.83     8/8    6.42 v  29.43     9/11   8.44 v  25.76   worth building
-S_growth year ago x latest growth                                     27/31   7.56 v  50.57     7/8    6.42 v  28.44     9/11   8.44 v  28.50   worth building
-A4       year ago x latest growth x prices                            27/31   7.56 v  50.99     7/8    6.42 v  28.87     9/11   8.44 v  29.41   worth building
-A2       last quarter x usual step                                    27/31   7.56 v  57.44     6/8    6.42 v  31.57     9/11   8.44 v  34.63   worth building
-A2p      last quarter x usual step x prices                           26/31   7.56 v  58.03     6/8    6.42 v  31.84     9/11   8.44 v  35.42   worth building
-S_last   last quarter                                                 30/31   7.56 v  78.06     8/8    6.42 v  46.14    10/11   8.44 v  40.69   worth building
-A1       last quarter x prices                                        30/31   7.56 v  78.79     8/8    6.42 v  47.69    10/11   8.44 v  42.60   worth building
+A3         year ago x prices                                          29/31   7.56 v  30.34     7/8    6.42 v  17.39    10/11   8.44 v  20.25   worth building
+S_yearago  year ago                                                   29/31   7.56 v  31.04     7/8    6.42 v  18.35    10/11   8.44 v  20.68   worth building
+A5         one and two years ago x prices                             28/31   7.56 v  31.45     8/8    6.42 v  20.68    10/11   8.44 v  20.39   worth building
+S_avg2y    average of one and two years ago                           26/31   7.56 v  31.64     6/8    6.42 v  19.42     7/11   8.44 v  19.88   worth building
+A7         last four x usual share                                    29/31   7.56 v  34.10     8/8    6.42 v  23.54    10/11   8.44 v  22.86   worth building
+A7p        last four x usual share x prices                           29/31   7.56 v  35.01     8/8    6.42 v  25.96    10/11   8.44 v  24.70   worth building
+A6         average of last four                                       26/31   7.56 v  40.13     8/8    6.42 v  26.31     9/11   8.44 v  24.14   worth building
+A6p        average of last four x prices                              25/31   7.56 v  40.83     8/8    6.42 v  29.43     9/11   8.44 v  25.76   worth building
+S_growth   year ago x latest growth                                   27/31   7.56 v  50.57     7/8    6.42 v  28.44     9/11   8.44 v  28.50   worth building
+A4         year ago x latest growth x prices                          27/31   7.56 v  50.99     7/8    6.42 v  28.87     9/11   8.44 v  29.41   worth building
+A2         last quarter x usual step                                  27/31   7.56 v  57.44     6/8    6.42 v  31.57     9/11   8.44 v  34.63   worth building
+A2p        last quarter x usual step x prices                         26/31   7.56 v  58.03     6/8    6.42 v  31.84     9/11   8.44 v  35.42   worth building
+S_last     last quarter                                               30/31   7.56 v  78.06     8/8    6.42 v  46.14    10/11   8.44 v  40.69   worth building
+A1         last quarter x prices                                      30/31   7.56 v  78.79     8/8    6.42 v  47.69    10/11   8.44 v  42.60   worth building
 best shorter form F_noprice against no-signal forecasts: ('A3', 'worth building', 'A3', 'worth building', 'worth building')
+
+every form against the hardest no-signal forecast (its own hardest, same rule):
+main formula                             v year ago x prices                             25/31   8.04 v  30.34     4/8   10.00 v  17.39     7/11   9.65 v  20.25   caution
+B1 no price step                         v year ago x prices                             29/31   7.56 v  30.34     7/8    6.42 v  17.39    10/11   8.44 v  20.25   worth building
+last quarter per flat, with prices       v year ago x prices                             22/31  11.00 v  30.34     4/8   12.28 v  17.39     7/11  11.74 v  20.25   caution
+B3 last quarter per flat, no prices      v year ago x prices                             22/31  11.06 v  30.34     4/8   11.91 v  17.39     7/11  12.01 v  20.25   caution
+year ago x growth in flats               v year ago x prices                             28/31   9.42 v  30.34     7/8    5.37 v  17.39    10/11  10.24 v  20.25   worth building
+year ago x growth in flats x prices      v year ago x prices                             23/31  11.53 v  30.34     3/8   15.50 v  17.39     6/11  15.48 v  20.25   caution
 leave one period out, grade A, main formula: {'caution': 27, 'worth building': 4} {'2024Q4': 'worth building', '2025Q1': 'worth building', '2026Q1': 'worth building', '2026Q2': 'worth building'}
 leave one period out, grade A, B1 no price step: {'worth building': 31} {}
+leave one period out, grade A, last quarter per flat, with prices: {'caution': 27, 'worth building': 4} {'2024Q4': 'worth building', '2025Q1': 'worth building', '2025Q3': 'worth building', '2026Q2': 'worth building'}
+leave one period out, grade A, B3 last quarter per flat, no prices: {'caution': 27, 'worth building': 4} {'2024Q4': 'worth building', '2025Q1': 'worth building', '2025Q3': 'worth building', '2026Q2': 'worth building'}
+leave one period out, grade A, year ago x growth in flats: {'worth building': 31} {}
+leave one period out, grade A, year ago x growth in flats x prices: {'caution': 31} {}
 
 error of each forecast, % of actual (counted periods)
 quarter  actual  form %  F_noprice %   A3 %
@@ -89,6 +101,17 @@ quarter  actual  form %  F_noprice %   A3 %
  2026Q2  599.95   -5.26        -9.86   2.14
  2026Q3  960.97    2.80        -0.59 -21.32
 
+ADDED AFTER THE SCORES: does it hang on the price lag? main formula (its own lag kept) and B1 against year ago x prices lagged k quarters
+k =  2  main  26/31   8.04 v  30.35   6/8   10.00 v  17.44 worth building | B1  28/31   7.56 v  30.35   6/8    6.42 v  17.44 worth building
+k =  3  main  27/31   8.04 v  30.67   6/8   10.00 v  18.56 worth building | B1  28/31   7.56 v  30.67   6/8    6.42 v  18.56 worth building
+k =  4  main  27/31   8.04 v  30.66   6/8   10.00 v  19.33 worth building | B1  29/31   7.56 v  30.66   6/8    6.42 v  19.33 worth building
+k =  5  main  27/31   8.04 v  30.41   6/8   10.00 v  19.07 worth building | B1  28/31   7.56 v  30.41   7/8    6.42 v  19.07 worth building
+k =  6  main  25/31   8.04 v  30.34   4/8   10.00 v  17.39 caution | B1  29/31   7.56 v  30.34   7/8    6.42 v  17.39 worth building
+k =  7  main  26/31   8.04 v  30.39   5/8   10.00 v  17.61 worth building | B1  29/31   7.56 v  30.39   7/8    6.42 v  17.61 worth building
+k =  8  main  25/31   8.04 v  30.38   5/8   10.00 v  16.43 worth building | B1  27/31   7.56 v  30.38   7/8    6.42 v  16.43 worth building
+k =  9  main  27/31   8.04 v  30.37   6/8   10.00 v  15.80 worth building | B1  28/31   7.56 v  30.37   7/8    6.42 v  15.80 worth building
+k = 10  main  27/31   8.04 v  30.94   6/8   10.00 v  16.91 worth building | B1  28/31   7.56 v  30.94   7/8    6.42 v  16.91 worth building
+
 
 ============================== TVS MOTOR ==============================
 largest difference from the recorded forecasts (share): {'actual': '0.0e+00', 'form': '3.3e-06', 'S_last': '0.0e+00', 'S_yearago': '0.0e+00', 'S_growth': '3.6e-06', 'S_avg2y': '2.2e-06', 'F_units': '3.7e-06', 'F_nofx': '4.5e-06'}
@@ -97,60 +120,78 @@ reproduced    : ('S_growth', 25, 31, np.float64(1.71), np.float64(6.43), 8, np.f
 
 == GRADE A, forecasts without the signal: main formula against each
                                                                                 all counted                   last 8                  2024 on   grade
-A3f      last quarter x usual step x rupee                            25/31   1.71 v   5.81     6/8    1.35 v   3.45     8/11   1.63 v   3.55   worth building
-A3       last quarter x usual step                                    25/31   1.71 v   5.88     6/8    1.35 v   3.75     8/11   1.63 v   3.83   worth building
-A5b      year ago x latest growth x rupee x days                      24/31   1.71 v   6.30     7/8    1.35 v   4.22     9/11   1.63 v   4.18   worth building
-A5f      year ago x latest growth x rupee                             25/31   1.71 v   6.35     7/8    1.35 v   3.92     8/11   1.63 v   3.84   worth building
-A5d      year ago x latest growth x working days                      26/31   1.71 v   6.36     8/8    1.35 v   4.41    10/11   1.63 v   4.31   worth building
-S_growth year ago x latest growth                                     25/31   1.71 v   6.43     8/8    1.35 v   4.10     9/11   1.63 v   3.97   worth building
-A2       last quarter x working days                                  28/31   1.71 v   7.22     8/8    1.35 v   7.61    10/11   1.63 v   6.57   worth building
-A1       last quarter x rupee                                         29/31   1.71 v   7.64     8/8    1.35 v   7.27    10/11   1.63 v   6.42   worth building
-S_last   last quarter                                                 29/31   1.71 v   7.73     8/8    1.35 v   7.57    10/11   1.63 v   6.65   worth building
-A4f      year ago x rupee                                             29/31   1.71 v  14.98     8/8    1.35 v  20.80    11/11   1.63 v  19.14   worth building
-A4b      year ago x rupee x working days                              30/31   1.71 v  15.04     8/8    1.35 v  20.80    11/11   1.63 v  19.04   worth building
-S_yearagoyear ago                                                     29/31   1.71 v  15.48     8/8    1.35 v  21.70    11/11   1.63 v  19.85   worth building
-A4d      year ago x working days                                      30/31   1.71 v  15.53     8/8    1.35 v  21.69    11/11   1.63 v  19.74   worth building
-A6       one and two years ago x rupee                                31/31   1.71 v  20.31     8/8    1.35 v  27.09    11/11   1.63 v  25.23   worth building
-S_avg2y  average of one and two years ago                             31/31   1.71 v  20.88     8/8    1.35 v  28.02    11/11   1.63 v  26.16   worth building
+A3f        last quarter x usual step x rupee                          25/31   1.71 v   5.81     6/8    1.35 v   3.45     8/11   1.63 v   3.55   worth building
+A3         last quarter x usual step                                  25/31   1.71 v   5.88     6/8    1.35 v   3.75     8/11   1.63 v   3.83   worth building
+A5b        year ago x latest growth x rupee x days                    24/31   1.71 v   6.30     7/8    1.35 v   4.22     9/11   1.63 v   4.18   worth building
+A5f        year ago x latest growth x rupee                           25/31   1.71 v   6.35     7/8    1.35 v   3.92     8/11   1.63 v   3.84   worth building
+A5d        year ago x latest growth x working days                    26/31   1.71 v   6.36     8/8    1.35 v   4.41    10/11   1.63 v   4.31   worth building
+S_growth   year ago x latest growth                                   25/31   1.71 v   6.43     8/8    1.35 v   4.10     9/11   1.63 v   3.97   worth building
+A2         last quarter x working days                                28/31   1.71 v   7.22     8/8    1.35 v   7.61    10/11   1.63 v   6.57   worth building
+A1         last quarter x rupee                                       29/31   1.71 v   7.64     8/8    1.35 v   7.27    10/11   1.63 v   6.42   worth building
+S_last     last quarter                                               29/31   1.71 v   7.73     8/8    1.35 v   7.57    10/11   1.63 v   6.65   worth building
+A4f        year ago x rupee                                           29/31   1.71 v  14.98     8/8    1.35 v  20.80    11/11   1.63 v  19.14   worth building
+A4b        year ago x rupee x working days                            30/31   1.71 v  15.04     8/8    1.35 v  20.80    11/11   1.63 v  19.04   worth building
+S_yearago  year ago                                                   29/31   1.71 v  15.48     8/8    1.35 v  21.70    11/11   1.63 v  19.85   worth building
+A4d        year ago x working days                                    30/31   1.71 v  15.53     8/8    1.35 v  21.69    11/11   1.63 v  19.74   worth building
+A6         one and two years ago x rupee                              31/31   1.71 v  20.31     8/8    1.35 v  27.09    11/11   1.63 v  25.23   worth building
+S_avg2y    average of one and two years ago                           31/31   1.71 v  20.88     8/8    1.35 v  28.02    11/11   1.63 v  26.16   worth building
 
 == GRADE B, shorter forms: main formula against each
                                                                                 all counted                   last 8                  2024 on   grade
-B2       electric counts as 1                                       8/31   1.71 v   1.78 (8/11 no ties)     6/8    1.35 v   1.67     8/11   1.63 v   1.80   skip
-F_nofx   B1 no currency step                                          18/31   1.71 v   1.80     6/8    1.35 v   1.65     7/11   1.63 v   1.84   skip
-B3       three-wheelers count as 1                                    17/31   1.71 v   1.88     4/8    1.35 v   1.54     4/11   1.63 v   1.68   skip
-B4       all weights 1, currency kept                                 21/31   1.71 v   1.94     7/8    1.35 v   1.86     8/11   1.63 v   1.84   caution
-F_units  B5 plain units                                               18/31   1.71 v   2.02     5/8    1.35 v   2.12     6/11   1.63 v   2.03   caution
-B6       three-wheelers left out                                      19/31   1.71 v   2.09     5/8    1.35 v   1.79     5/11   1.63 v   1.79   caution
-B7       home two-wheelers only                                       24/31   1.71 v   3.04     7/8    1.35 v   2.74     9/11   1.63 v   2.69   worth building
-B8       year ago x weighted growth                                   22/31   1.71 v   3.24     5/8    1.35 v   2.42     6/11   1.63 v   2.14   worth building
+B2         electric counts as 1                                     8/31   1.71 v   1.78 (8/11 no ties)     6/8    1.35 v   1.67     8/11   1.63 v   1.80   skip
+F_nofx     B1 no currency step                                        18/31   1.71 v   1.80     6/8    1.35 v   1.65     7/11   1.63 v   1.84   skip
+B3         three-wheelers count as 1                                  17/31   1.71 v   1.88     4/8    1.35 v   1.54     4/11   1.63 v   1.68   skip
+B4         all weights 1, currency kept                               21/31   1.71 v   1.94     7/8    1.35 v   1.86     8/11   1.63 v   1.84   caution
+F_units    B5 plain units                                             18/31   1.71 v   2.02     5/8    1.35 v   2.12     6/11   1.63 v   2.03   caution
+B6         three-wheelers left out                                    19/31   1.71 v   2.09     5/8    1.35 v   1.79     5/11   1.63 v   1.79   caution
+B7         home two-wheelers only                                     24/31   1.71 v   3.04     7/8    1.35 v   2.74     9/11   1.63 v   2.69   worth building
+B8         year ago x weighted growth                                 22/31   1.71 v   3.24     5/8    1.35 v   2.42     6/11   1.63 v   2.14   worth building
 
 == shown only, not counted: main formula against each
                                                                                 all counted                   last 8                  2024 on   grade
-F_yago   year ago x latest change per vehicle (longer)                20/31   1.71 v   2.07     5/8    1.35 v   1.53     6/11   1.63 v   1.40   caution
+F_yago     year ago x latest change per vehicle (longer)              20/31   1.71 v   2.07     5/8    1.35 v   1.53     6/11   1.63 v   1.40   caution
 
 grade A: hardest on all counted periods A3f (last quarter x usual step x rupee) -> worth building; hardest before the last 8 A3 (last quarter x usual step) -> worth building; COUNTS: WORTH BUILDING
 grade B: hardest on all counted periods B2 (electric counts as 1) -> skip; hardest before the last 8 B2 (electric counts as 1) -> skip; COUNTS: SKIP
 
 == ALSO SHOWN, best shorter form: electric counts as 1 against each
                                                                                 all counted                   last 8                  2024 on   grade
-A3f      last quarter x usual step x rupee                            25/31   1.78 v   5.81     6/8    1.67 v   3.45     8/11   1.80 v   3.55   worth building
-A3       last quarter x usual step                                    26/31   1.78 v   5.88     7/8    1.67 v   3.75     9/11   1.80 v   3.83   worth building
-A5b      year ago x latest growth x rupee x days                      24/31   1.78 v   6.30     7/8    1.67 v   4.22     9/11   1.80 v   4.18   worth building
-A5f      year ago x latest growth x rupee                             25/31   1.78 v   6.35     7/8    1.67 v   3.92     8/11   1.80 v   3.84   worth building
-A5d      year ago x latest growth x working days                      25/31   1.78 v   6.36     7/8    1.67 v   4.41     9/11   1.80 v   4.31   worth building
-S_growth year ago x latest growth                                     24/31   1.78 v   6.43     7/8    1.67 v   4.10     8/11   1.80 v   3.97   worth building
-A2       last quarter x working days                                  28/31   1.78 v   7.22     8/8    1.67 v   7.61    10/11   1.80 v   6.57   worth building
-A1       last quarter x rupee                                         29/31   1.78 v   7.64     8/8    1.67 v   7.27    10/11   1.80 v   6.42   worth building
-S_last   last quarter                                                 29/31   1.78 v   7.73     8/8    1.67 v   7.57    10/11   1.80 v   6.65   worth building
-A4f      year ago x rupee                                             29/31   1.78 v  14.98     8/8    1.67 v  20.80    11/11   1.80 v  19.14   worth building
-A4b      year ago x rupee x working days                              30/31   1.78 v  15.04     8/8    1.67 v  20.80    11/11   1.80 v  19.04   worth building
-S_yearagoyear ago                                                     29/31   1.78 v  15.48     8/8    1.67 v  21.70    11/11   1.80 v  19.85   worth building
-A4d      year ago x working days                                      30/31   1.78 v  15.53     8/8    1.67 v  21.69    11/11   1.80 v  19.74   worth building
-A6       one and two years ago x rupee                                31/31   1.78 v  20.31     8/8    1.67 v  27.09    11/11   1.80 v  25.23   worth building
-S_avg2y  average of one and two years ago                             31/31   1.78 v  20.88     8/8    1.67 v  28.02    11/11   1.80 v  26.16   worth building
+A3f        last quarter x usual step x rupee                          25/31   1.78 v   5.81     6/8    1.67 v   3.45     8/11   1.80 v   3.55   worth building
+A3         last quarter x usual step                                  26/31   1.78 v   5.88     7/8    1.67 v   3.75     9/11   1.80 v   3.83   worth building
+A5b        year ago x latest growth x rupee x days                    24/31   1.78 v   6.30     7/8    1.67 v   4.22     9/11   1.80 v   4.18   worth building
+A5f        year ago x latest growth x rupee                           25/31   1.78 v   6.35     7/8    1.67 v   3.92     8/11   1.80 v   3.84   worth building
+A5d        year ago x latest growth x working days                    25/31   1.78 v   6.36     7/8    1.67 v   4.41     9/11   1.80 v   4.31   worth building
+S_growth   year ago x latest growth                                   24/31   1.78 v   6.43     7/8    1.67 v   4.10     8/11   1.80 v   3.97   worth building
+A2         last quarter x working days                                28/31   1.78 v   7.22     8/8    1.67 v   7.61    10/11   1.80 v   6.57   worth building
+A1         last quarter x rupee                                       29/31   1.78 v   7.64     8/8    1.67 v   7.27    10/11   1.80 v   6.42   worth building
+S_last     last quarter                                               29/31   1.78 v   7.73     8/8    1.67 v   7.57    10/11   1.80 v   6.65   worth building
+A4f        year ago x rupee                                           29/31   1.78 v  14.98     8/8    1.67 v  20.80    11/11   1.80 v  19.14   worth building
+A4b        year ago x rupee x working days                            30/31   1.78 v  15.04     8/8    1.67 v  20.80    11/11   1.80 v  19.04   worth building
+S_yearago  year ago                                                   29/31   1.78 v  15.48     8/8    1.67 v  21.70    11/11   1.80 v  19.85   worth building
+A4d        year ago x working days                                    30/31   1.78 v  15.53     8/8    1.67 v  21.69    11/11   1.80 v  19.74   worth building
+A6         one and two years ago x rupee                              31/31   1.78 v  20.31     8/8    1.67 v  27.09    11/11   1.80 v  25.23   worth building
+S_avg2y    average of one and two years ago                           31/31   1.78 v  20.88     8/8    1.67 v  28.02    11/11   1.80 v  26.16   worth building
 best shorter form B2 against no-signal forecasts: ('A3f', 'worth building', 'A3', 'worth building', 'worth building')
+
+every form against the hardest no-signal forecast (its own hardest, same rule):
+main formula                             v last quarter x usual step x rupee             25/31   1.71 v   5.81     6/8    1.35 v   3.45     8/11   1.63 v   3.55   worth building
+B1 no currency step                      v last quarter x usual step x rupee             26/31   1.80 v   5.81     6/8    1.65 v   3.45     8/11   1.84 v   3.55   worth building
+electric counts as 1                     v last quarter x usual step x rupee             25/31   1.78 v   5.81     6/8    1.67 v   3.45     8/11   1.80 v   3.55   worth building
+three-wheelers count as 1                v last quarter x usual step x rupee             24/31   1.88 v   5.81     6/8    1.54 v   3.45     8/11   1.68 v   3.55   worth building
+all weights 1, currency kept             v last quarter x usual step x rupee             24/31   1.94 v   5.81     6/8    1.86 v   3.45     8/11   1.84 v   3.55   worth building
+B5 plain units                           v last quarter x usual step x rupee             22/31   2.02 v   5.81     4/8    2.12 v   3.45     6/11   2.03 v   3.55   caution
+three-wheelers left out                  v last quarter x usual step x rupee             23/31   2.09 v   5.81     5/8    1.79 v   3.45     7/11   1.79 v   3.55   worth building
+home two-wheelers only                   v last quarter x usual step x rupee             19/31   3.04 v   5.81     4/8    2.74 v   3.45     6/11   2.69 v   3.55   caution
+year ago x weighted growth               v last quarter x usual step x rupee             21/31   3.24 v   5.81     6/8    2.42 v   3.45     8/11   2.14 v   3.55   caution
 leave one period out, grade A, main formula: {'worth building': 31} {}
+leave one period out, grade A, B1 no currency step: {'worth building': 31} {}
 leave one period out, grade A, electric counts as 1: {'worth building': 31} {}
+leave one period out, grade A, three-wheelers count as 1: {'worth building': 31} {}
+leave one period out, grade A, all weights 1, currency kept: {'worth building': 31} {}
+leave one period out, grade A, B5 plain units: {'caution': 27, 'worth building': 4} {'2025Q1': 'worth building', '2025Q2': 'worth building', '2026Q1': 'worth building', '2026Q2': 'worth building'}
+leave one period out, grade A, three-wheelers left out: {'worth building': 31} {}
+leave one period out, grade A, home two-wheelers only: {'caution': 31} {}
+leave one period out, grade A, year ago x weighted growth: {'caution': 21, 'worth building': 10} {'2015Q2': 'worth building', '2015Q3': 'worth building', '2015Q4': 'worth building', '2016Q1': 'worth building', '2017Q4': 'worth building', '2018Q3': 'worth building', '2019Q4': 'worth building', '2024Q1': 'worth building', '2025Q2': 'worth building', '2026Q1': 'worth building'}
 
 error of each forecast, % of actual (counted periods)
 quarter   actual  form %  B2 %  A3f %

@@ -31,6 +31,11 @@ lab = Sl | dict(F_noprice='B1 no price step', B2='last quarter per flat, with pr
     A2='last quarter x usual step', A2p='last quarter x usual step x prices', A3='year ago x prices', A4='year ago x latest growth x prices', A5='one and two years ago x prices', A6='average of last four', A6p='average of last four x prices', A7='last four x usual share', A7p='last four x usual share x prices')
 C.report(P, ['S_last', 'S_yearago', 'S_growth', 'S_avg2y', 'A1', 'A2', 'A2p', 'A3', 'A4', 'A5', 'A6', 'A6p', 'A7', 'A7p'], ['F_noprice', 'B2', 'F_lastflat', 'B4', 'B5'], lab, extra=dict(F_yago='year ago per flat x its latest change (longer)'))
 
+print('\nADDED AFTER THE SCORES: does it hang on the price lag? main formula (its own lag kept) and B1 against year ago x prices lagged k quarters')
+P['p'] = pd.PeriodIndex(P.quarter, freq='Q')
+for k in range(2, 11):
+    P['x'] = [y * N[p - k] / N[p - k - 4] if p - k - 4 in N.index else y for y, p in zip(P.S_yearago, P.p)]; o = P[P.out].assign(i=lambda d: d.index); print(f'k = {k:2}  main', *(C.cell(C.rec(v, 'form', 'x')) for v in (o, o.tail(8))), C.grade(o, 'form', 'x'), '| B1', *(C.cell(C.rec(v, 'F_noprice', 'x')) for v in (o, o.tail(8))), C.grade(o, 'F_noprice', 'x'))
+
 print('\n\n' + '=' * 30, 'TVS MOTOR', '=' * 30)
 R = quarters('revenue_tvs.csv', ['event_date', 'report_date']); M = pd.read_csv(O / 'tvs_units.csv', parse_dates=['date']); M.index = pd.PeriodIndex(M.month, freq='M'); M['ev'] = M.ev.fillna(0); g = M.groupby(M.index.asfreq('Q')); U = g[['two_dom', 'ev', 'two_exp', 'three']].sum()[g.size() == 3]
 e = pd.read_csv(O / 'data/ecb_inr_usd.csv').dropna(subset=['OBS_VALUE']).pivot(index='TIME_PERIOD', columns='CURRENCY', values='OBS_VALUE').dropna(); X = e.INR / e.USD; X = X.groupby(pd.PeriodIndex(X.index, freq='Q')).mean()
