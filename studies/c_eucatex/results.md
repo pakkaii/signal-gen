@@ -1,6 +1,6 @@
 # Eucatex: do Brazil's customs records tell its export revenue? (26 December 2026)
 
-*Draft, not yet independently reviewed.*
+*Independently reviewed on 26 December 2026 ([review.md](review.md)): skip agreed, no score changed. Additions are marked as corrections.*
 
 **Verdict: skip.** On 19 counted quarters the customs formula missed by 32.2% on average. The hardest simple forecast without customs data, the average of the last three quarters adjusted for the dollar, missed by 7.6%. Ours was closer in 5 of 19 and in none of the last 8. No single quarter changes this, and every other way we tried of using the customs count also lost.
 
@@ -30,6 +30,8 @@ Year-ago export revenue x growth in customs value. Customs value is each month's
 | Without two quarters scouts had seen | 17 | not printed | not printed | 5 |
 | Without four quarters touched by the plant swap | 15 | not printed | not printed | 3 |
 | Without the four quarters after the US tariff | 15 | not printed | not printed | 5 |
+
+*Correction (review, 26 December 2026):* the plant-swap cut leaves in October to December 2019, whose year-ago customs count was still inflated by the seller's exports from Botucatu. Leaving out that quarter and October to December 2018 instead: closer in 5 of 17, none of the last 8, still skip.
 
 Each cut gives skip, or too few quarters where it holds under 12. "Not printed" averages would let a reader work out the misses of a few single quarters.
 
@@ -71,6 +73,8 @@ Each cut gives skip, or too few quarters where it holds under 12. "Not printed" 
 - **The two towns do not hold all of the exports, and the part they hold keeps changing.** Customs value divided by reported export revenue moved by about 20% from one year to the next in a typical quarter. That is as much as export revenue itself moved (19%).
 - **The count is not blind.** Its yearly growth and that of export revenue moved together to a fair degree (correlation 0.51; 1 is a perfect match). But it swings too widely, so it makes a simple forecast worse.
 - **Likely reasons, not proven:** goods wait in the US arm's stock before they are booked as sold; other products and other towns or product codes also count as exports. Moving the window two months earlier did not help.
+- *Correction (review, 26 December 2026):* other wood goods from the two towns (particle board, plywood, doors and joinery; headings 4410, 4412, 4418) are too small to explain the gap. Adding them gives a miss of 32.5%, closer in 4 of 19.
+- *Correction (review, 26 December 2026):* the towns' share of export revenue was about 70% in 2017 to 2019, leaving out October to December 2018, and about 60 to 65% in 2022 to 2025. It fell to about 35% in 2026. Fibreboard dollars from the two towns fell sharply after September 2025 while reported exports held up. No other town shows a matching rise. The cause is not known.
 - **Export revenue is smooth.** The average of three quarters in dollars already gets within 8%.
 
 ## Timing
@@ -106,6 +110,7 @@ October to December 2026: customs complete about 8 January 2027; results on 11 M
 - **Slip:** the first two commits are under a minute apart by the computer's clock, against our own rule.
 - **Slip:** we opened one wrong page of the investor site (its list of analysts) before reading the conditions, because the scout's notes gave that address as the conditions page. The copies made here were deleted.
 - **Slip:** the first rules commit quoted a press figure for one quarter's change. It was removed from the file later.
+- *Correction (review, 26 December 2026):* the times of the Quartr calls in requests_log.csv were written in batches, so they do not show when each page was opened. The order above rests on the commits and the tester's word.
 - **After the score,** the scorer was changed only to hide averages that give away single quarters. No printed score changed.
 - **Customs:** Comex Stat, Brazil's trade ministry. Its robots file allows all; we did not read separate terms. Files came from an earlier download in this project. **Dollar:** Banco Central do Brasil, series 3698.
 - **Kept local:** the company's figures (fingerprint in local_files.sha256) and all results by quarter.

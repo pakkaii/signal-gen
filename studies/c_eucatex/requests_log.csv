@@ -45,3 +45,4 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T15:43:43+00:00,Quartr,CALL,read_document 5022399 page 67,sales note Q3 2026 (wrong page),,,
 2026-12-26T15:43:43+00:00,Quartr,CALL,read_document 5022399 page 66,sales note Q3 2026,,,
 2026-12-26T15:43:43+00:00,Quartr,CALL,read_document 4110694 pages 1-4,"date of the plant swap, Q3 2018 release",,,
+2026-12-26T15:55:00+00:00,api-comexstat.mdic.gov.br,POST,https://api-comexstat.mdic.gov.br/cities,200,4250946,,data/review_wood.json

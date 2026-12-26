@@ -1,0 +1,41 @@
+1. REBUILD
+main formula, plant swap October 2018                          n=19 miss  32.2 rival   7.6 closer  5 last 8 0 skip
+   last eight: ours 36.3 rival 7.1
+plant swap September 2018 (as first frozen)                    n=19 miss  34.0 rival   7.6 closer  4 last 8 0 skip
+half main, half last quarter x dollar                          n=19 miss  17.1 rival   7.6 closer  5 last 8 0 skip
+   rival average of last 4 x dollar                 7.7  last 8   6.9
+   rival average of last 6 x dollar                 8.6  last 8   8.3
+   rival last quarter x dollar                      8.7  last 8  10.5
+   rival year ago x dollar                         11.7  last 8  11.2
+   rival year ago                                  16.6  last 8  13.9
+   removing one quarter changes the word: 0 times
+
+2. CUSTOMS ROWS
+   rows repeated for one town, heading and month: 0 | months without a Salto or Botucatu row: 0
+   customs.csv differs from the raw files in 0 cells
+   2017 to 2019: towns' fibreboard dollars / reported export revenue in dollars about 70%; with 4410, 4412 and 4418 too about 70%
+   2022 to 2023: towns' fibreboard dollars / reported export revenue in dollars about 60%; with 4410, 4412 and 4418 too about 60%
+   2024 to 2025: towns' fibreboard dollars / reported export revenue in dollars about 65%; with 4410, 4412 and 4418 too about 65%
+   2026 to 2026: towns' fibreboard dollars / reported export revenue in dollars about 35%; with 4410, 4412 and 4418 too about 40%
+   quarters of 2017 to 2019 whose share is over twice the median: 1 (October to December 2018, when Botucatu still held the seller's exports)
+   towns whose fibreboard dollars grew most, October 2025 to September 2026 against the year before ($m): [('Lages - SC', 7.9), ('Itapetininga - SP', 6.6), ('Araucária - PR', 3.4), ('Glorinha - RS', 2.2), ('Jaguariaíva - PR', 1.0)]
+   Salto and Botucatu over the same time ($m): -32.4 -7.8
+
+3. CUTS
+   without October to December 2018 and 2019 (mixed-up plant): n=17 closer 5 last 8 0 skip
+   2018 and 2019 without those two: closer 4 of 6
+
+4. OTHER FORMS, AFTER THE FACT (cannot change the verdict)
+with 4410, 4412 and 4418 added                                 n=19 miss  32.5 rival   7.6 closer  4 last 8 0 skip
+window one month earlier                                       n=19 miss  33.4 rival   7.6 closer  4 last 8 1 skip
+window three months earlier                                    n=19 miss  26.0 rival   7.6 closer  6 last 8 3 skip
+six months of customs growth                                   n=19 miss  27.1 rival   7.6 closer  4 last 8 0 skip
+twelve months of customs growth                                n=19 miss  22.4 rival   7.6 closer  1 last 8 0 skip
+rival x (six months' customs growth) to the power 0.25         n=19 miss   8.2 rival   7.6 closer 11 last 8 3 skip
+rival x (customs / average of 4 quarters) to the power 0.1     n=19 miss   7.8 rival   7.6 closer  7 last 8 5 skip
+rival x (customs / average of 4 quarters) to the power 0.25    n=19 miss   9.4 rival   7.6 closer  6 last 8 4 skip
+rival x (last quarter's customs / average of 4) to the power 0.25 n=19 miss   7.6 rival   7.6 closer 10 last 8 2 skip
+three quarters in, last three out: customs x average share     n=19 miss  31.1 rival   7.6 closer  2 last 8 1 skip
+half of that, half rival                                       n=19 miss  17.7 rival   7.6 closer  3 last 8 2 skip
+   correlation, change on last quarter without the dollar, revenue against customs, windows 0, 1, 2, 3 months earlier: [0.26, 0.14, 0.35, 0.14]
+   correlation, yearly growth in reais, customs against revenue: 0.53 | without the two mixed-up quarters: 0.66
