@@ -1,0 +1,20 @@
+counted                                                    29/47  21.3 v 37.9  median 19.4 v 19.1  build with caution  [A_half_last_yearago|open_either]
+without the rival's 1 worst: 2015Q4                        28/46  20.1 v 33.2  median 18.0 v 18.7  build with caution  [A_half_last_yearago|open_either]
+without the rival's 2 worst: 2015Q4,2011Q3                 27/45  19.8 v 28.9  median 16.6 v 18.4  build with caution  [A_half_last_yearago|open_either]
+without the rival's 3 worst: 2015Q4,2011Q3,2013Q3          24/44  19.2 v 25.6  median 16.1 v 18.4  build with caution  [A_half_avg4_last|open_either]
+without the rival's 4 worst: 2015Q4,2011Q3,2013Q3,2025Q3   23/43  19.6 v 23.7  median 16.6 v 16.5  build with caution  [A_half_avg4_last|open_either]
+without the rival's 5 worst: 2015Q4,2011Q3,2013Q3,2025Q3,2 25/42  17.8 v 22.3  median 16.1 v 17.1  build with caution  [A_half_last_yearago|open_either]
+without our two worst: 2024Q4,2015Q4                       28/45  18.4 v 32.0  median 16.6 v 18.4  build with caution  [A_half_last_yearago|open_either]
+miss in rupees over average sales: 19.0% v 27.1% [A_half_last_yearago|open_either]; wins 29/47
+miss in logs: 20.5 v 30.1 [A_avg6|open_either]
+plant stops ignored: A_half_last_yearago 32/47 21.3 v 42.2; last 8 5/8
+right direction against a year ago: 40 of 47
+live: Rs 95.9 thousand per tractor made over the last four quarters; four-quarter sales Rs 1786m
+sales per tractor by quarter, Rs thousand: 11 to 154; steadiness: average change from quarter to quarter 33%
+last eight, sales per tractor: ['2024Q3 143', '2024Q4 62', '2025Q1 130', '2025Q2 61', '2025Q3 88', '2025Q4 82', '2026Q1 93', '2026Q2 93', '2026Q3 130']
+  if December makes 0: Rs 470m
+  if December makes 1500: Rs 614m
+  if December makes 2300: Rs 691m
+  if December makes 3500: Rs 806m
+stops known only from search summaries left out            30/47  21.3 v 39.3  median 19.4 v 21.5  build with caution  [A_half_last_yearago|open_either]
+last 8, hardest picked on the last 8                       5/8  29.4 v 28.7  median 16.7 v 17.2  too few quarters  [A_last_x_season|open_bolan]
