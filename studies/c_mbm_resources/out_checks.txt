@@ -1,0 +1,15 @@
+against the average of the last four quarters, miss 6.61
+main form (Volvo 20, Volkswagen 4)             24 of 35  miss 4.54; last 8 6, 2.76; 2024 on 7 of 11, 2.97
+weights Volvo 5, Volkswagen 3                  25 of 35  miss 4.61; last 8 6, 3.10; 2024 on 9 of 11, 2.95
+weights Volvo 10, Volkswagen 4                 23 of 35  miss 4.61; last 8 6, 2.97; 2024 on 8 of 11, 2.96
+weights Volvo 10, Volkswagen 2                 24 of 35  miss 4.60; last 8 6, 3.01; 2024 on 8 of 11, 2.96
+weights Volvo 30, Volkswagen 4                 23 of 35  miss 4.81; last 8 6, 3.01; 2024 on 7 of 11, 3.30
+weights Volvo 20, Volkswagen 8                 21 of 35  miss 5.03; last 8 6, 2.76; 2024 on 7 of 11, 3.00
+weights Volvo 20, Volkswagen 0                 20 of 35  miss 5.24; last 8 6, 2.82; 2024 on 8 of 11, 2.98
+80% of revenue moves with registrations        26 of 35  miss 4.39; last 8 7, 2.31; 2024 on 8 of 11, 2.68
+60% of revenue moves with registrations        26 of 35  miss 4.67; last 8 7, 2.82; 2024 on 8 of 11, 3.08
+40% of revenue moves with registrations        27 of 35  miss 5.13; last 8 8, 3.67; 2024 on 9 of 11, 3.73
+makes the group does not sell                  13 of 35  miss 8.62; last 8 5, 4.07; 2024 on 7 of 11, 3.72
+correlation with revenue against its last four, counted: brands sold 0.74 ; other makes 0.28
+forecast minus reported, average % by quarter of the year, counted: {1: np.float64(-0.5), 2: np.float64(1.4), 3: np.float64(-1.7), 4: np.float64(3.8)}
+forecast too high in 18 of 35
