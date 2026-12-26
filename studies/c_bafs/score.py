@@ -3,7 +3,9 @@ import calendar, csv, datetime as dt, pathlib, sys
 sys.stdout.reconfigure(encoding="utf-8")
 H = pathlib.Path(__file__).resolve().parent
 D = dt.date.fromisoformat
-def rows(n): return list(csv.DictReader(open(H / n, encoding="utf-8"))) if (H / n).exists() else []
+def rows(n):
+    f = H / n if (H / n).exists() else H / "data" / n                                # company figures are kept local, in data/
+    return list(csv.DictReader(open(f, encoding="utf-8"))) if f.exists() else []
 W = {"bkk_int": 34000, "dmk_int": 10000, "bkk_dom": 4000, "dmk_dom": 4000}          # litres per flight, our estimate
 W2 = {"bkk_int": 28000, "dmk_int": 28000, "bkk_dom": 4000, "dmk_dom": 4000}
 START, SEEN = [D("2015-03-31")], {D("2016-09-30"), D("2026-09-30")}
