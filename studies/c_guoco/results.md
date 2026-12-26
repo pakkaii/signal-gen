@@ -1,6 +1,6 @@
 # Guoco Group: half-year revenue from its listed subsidiaries Rank and GuocoLand (26 December 2026)
 
-*Draft, not yet independently reviewed.*
+*Independently reviewed on 27 December 2026: verdict agreed, no score changed ([review.md](review.md)). Lines marked "Correction" were added then.*
 
 **Verdict: build with caution.** Over 16 half-years our sum missed Guoco's revenue by 13.1% on average. The best forecast without the subsidiaries' results missed by 19.4%. We were closer in 11 of 16; a pass needs 12.
 
@@ -56,8 +56,8 @@ The scout counted 15. It had not opened the list for 2020, so it missed July to 
 | Last year x latest growth | 49.6% | 44.9% | 11 |
 
 - **On the last 8 alone "last half" was the hardest** (10.4% against our 4.0%; we won 6 of 8).
-- **Rank's trading updates:** HKEXnews holds only one for a counted half. We used Rank's actual result in their place, which helps the rival. It was still not close.
-- **Mixes:** all 120 half-and-half pairs of single rivals leave at least "caution".
+- **Rank's trading updates:** HKEXnews holds only one for a counted half. We used Rank's actual result in their place, which helps the rival. It was still not close. *Correction, 27 December 2026: each of those results was in print 6 to 46 days before Guoco's report. But it is one of the new results our own sum uses, so it is not a rival "without the subsidiaries' results". Taking it out changes nothing: the average of the last 6 halves stays the hardest.*
+- **Mixes:** all 120 half-and-half pairs of single rivals leave at least "caution". *Correction, 27 December 2026: one of them (half the average of the last 2, half the average of the last 6) leaves only 8 wins of 16, the fewest that "caution" allows. No mix misses by less than 19.4%.*
 - **Later look:** 8 more rivals thought of after the score also leave "caution". The best, the middle value of the last 5 halves, missed by 17.1%.
 
 ## Second grade: do our extra steps help?
@@ -84,11 +84,11 @@ The scout counted 15. It had not opened the list for 2020, so it missed July to 
 - Leaving out any one half-year never drops it below "caution". With one win flipped (10 of 16) it is still "caution".
 - Direction against last year: right in 15 of 16.
 - One half carried the largest miss, for us and for the rivals: finished flats were booked all at once.
-- **A cap was set beforehand.** Search summaries had shown revenue for the year to June 2026 and its growth, and growth for July to December 2025. So "caution" was the best possible verdict. The score alone gives "caution" too.
+- **A cap was set beforehand.** Search summaries had shown revenue for the year to June 2026 and its growth, and growth for July to December 2025. *Correction, 27 December 2026: the scout's note lists the figure for July to December 2025 as seen too, not only its growth. The same 4 halves are affected.* So "caution" was the best possible verdict. The score alone gives "caution" too.
 
 ## Did Guoco print the total earlier?
 
-Not that we found. Its list of notices has no profit warning or group revenue guidance by title. Eight of its short notices on Rank or GuocoLand were opened, with digits hidden. They give the subsidiary's figures and no group total. The other such notices were not opened.
+Not that we found. Its list of notices has no profit warning or group revenue guidance by title. Eight of its short notices on Rank or GuocoLand were opened, with digits hidden. They give the subsidiary's figures and no group total. The other such notices were not opened. *Added 27 December 2026: the reviewer opened three more of Guoco's own notices (July 2018, two; February 2026). None gives group revenue.*
 
 ## Main doubt
 
