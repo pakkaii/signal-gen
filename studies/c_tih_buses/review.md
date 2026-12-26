@@ -43,7 +43,7 @@ The first two are harder than last half x fare, yet we beat them more often. Aga
 ## The other checks
 
 1. **Revenue: no errors.** All 29 halves match the 30 reports, with second halves as year less first half. All are as first printed. For 2016 the test used the first-printed 6,649.4 and 460.4, not the restated 6,688.3 and 466.7. That is right under the rules.
-2. **The 2016 change.** January to June 2017 was reprinted unchanged in August 2018, so it is very probably on the new basis while its starting point is on the old one. This may explain our second-largest miss: 1.29% would become 0.06% if the whole difference sat in July to December 2016. No verdict changes.
+2. **The 2016 change.** January to June 2017 was reprinted unchanged in August 2018, so it is very probably on the new basis while its starting point is on the old one. This may explain our third-largest miss: 1.29% would become 0.06% if the whole difference sat in July to December 2016. No verdict changes.
 3. **Passengers: right.** The government's yearly totals agree with the company's own printed counts within 0.1 million journeys, wherever I found one. Between dated copies one month changed, by 0.04%.
 4. **Fares: right.** Dates, sizes and companies match the press releases. The 2021 rate of 5.8% covers only routes KMB runs alone; that year is not counted. Rates before help from the toll fund give 0.61% against 0.59%, still a skip.
 5. **Order of work: sound.** Rules and scorer were committed first, then inputs, then the score. The rules, scorer and first output were never changed. All but six results papers were downloaded after the rules. The test says five of those six were opened with numbers hidden and one not at all. I cannot prove that.
