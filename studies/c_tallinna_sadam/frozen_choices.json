@@ -1,0 +1,23 @@
+{
+ "fixed": "before any segment revenue was put in a table or set beside a count. Reports were read with digits hidden.",
+ "figure": "AS Tallinna Sadam, revenue of the Passenger harbours segment for the single quarter, EUR thousand, first print: total segment revenue in the segment note (year to date) less the year to date printed in the report before.",
+ "main": "[year-ago vessel dues x growth in calls + year-ago passenger fees x growth in passengers + other lines at the year-ago level] x leftover growth of the last reported quarter (its revenue / the same sum worked out for it). Lines are those of the segment.",
+ "calls": "passenger vessels (incl. Ro-Pax) + 8 x cruise vessels, group total, quarterly key figures file. Ferries calling at Muuga (cargo segment) cannot be taken out.",
+ "why_8": "price lists of 2024 and 2026: cruise about 70,000 GT x 0.50 to 0.56 EUR x about 0.65 after repeat discounts = about EUR 25,000 a call; regular ferry about 40,000 GT x 0.18 x about 0.42 after yearly volume discounts (0/20/40/75%) = about EUR 3,000. Ship sizes and average discounts are our own round estimates.",
+ "passengers": "total passengers through the harbours, same file. Island ferries are not in it.",
+ "growth": "both sides of every growth come from the same key figures file (it prints the year-ago quarter).",
+ "base": "newest version in print before the forecast day: the comparative of the next year's report if out, else the quarter's own report. Segment lines and totals always from the same version.",
+ "sides": ["S1: counts x change in the published fees instead of leftover growth", "S2: half of the leftover growth", "S3: year ago x growth in passengers, whole segment"],
+ "grade_B": ["no leftover step", "passengers on the whole segment x leftover", "calls part only", "passenger part only", "a cruise call counts as one", "S3"],
+ "grade_A_rivals": "all names starting r_ in score.py: year ago; x latest growth (the same as last quarter x last year's season step); x half growth; last quarter; averages of the last 2, 3, 4, 6 with season (year ago x growth of those quarters together); plain averages of the last 3, 4, 6; average of two years, also x growth and x fees; own growth of a year ago again; last quarter x two-year season; year ago x published fees, x days, x both; growth with days; average of four with season x days; halves of every pair among the seven core ones. Where older quarters are not in print, the average uses those that are.",
+ "guidance": "no revenue outlook was found in the reports read with digits hidden. The 2018 prospectus expected revenue per passenger to fall by a low single-digit percentage in 2018 and to be stable in 2019: that is a statement per passenger, so it needs the counts and is no rival without them.",
+ "fees": "from the company's lists of 1 April 2024, July 2026 and January 2027. Regular ferries: 0.1782 to 0.1855 EUR/GT and 1.575 to 1.6391 EUR a passenger, both +4.1% between April 2024 and mid 2026; taken as two equal steps on 1 April 2025 and 1 April 2026 (the 2024 and 2027 steps are on 1 April); the split is unverified. Cruise: 0.496 (2024), 0.542 (2025), 0.561 (2026). No list for 2018, 2019 or 2023 was found: 2019 and 2024 taken as unchanged. The year-ago shares of the lines weigh them.",
+ "hardest": "smallest average miss among the r_ rivals on the counted quarters",
+ "forecast_day": "day stamped in the key figures file + 4 days",
+ "results_day": "time stamp of the report file at the Nasdaq Baltic exchange",
+ "counted": "Q1 to Q4 2019, Q1 2024 to Q3 2026: 15",
+ "left_out": {"Q2, Q3, Q4 2018": "the segment was not reported in 2017; the year-ago quarters were first printed in the very reports to be forecast. The prospectus has only years and the first quarter.", "2020 to 2023": "project rule"},
+ "seen_before": {"2019Q1, 2025Q1, 2026Q3": "partly seen: direction words by the checker; Q1 2019 figures were printed by the checker's script. 12 are left without them.", "words": "while looking for fee changes with digits hidden I read sentences saying that the segment's revenue or its dues rose in 2025 and in the first nine months of 2026; no sizes", "prospectus": "segment passenger fees for 2015 to 2017, Q1 2017, Q1 2018 and vessel dues of Q1 2017 and Q1 2018: older than every counted quarter"},
+ "bar": "grade A decides: 70% won, 5 of the last 8, smaller miss = worth building; miss 10% smaller and half won = caution; else skip; under 12 = too few. A pass that fails with one win flipped is held at caution.",
+ "missing": "a quarter without a count or figure is not scored and is named"
+}
