@@ -1,0 +1,26 @@
+{
+ "fixed": "before any reported figure was put in a table or set beside the signal",
+ "figure": "Contact Energy, half-year EBITDAF in NZ$ m as first printed in the results documents. Where Contact prints an 'underlying' figure (year to June 2023, half to December 2023, year to June 2024, year to June 2025) that is used; it leaves out one-off changes in the Ahuroa gas storage contract provision, as the monthly table does. Otherwise the headline figure. January to June = first-printed year less first-printed first half.",
+ "bottled_gas": "Sold 30 November 2018. The figure is the whole company, bottled gas included, up to July to December 2018; from January to June 2019 it is continuing operations, for the figure, the base and every rival. The table never included bottled gas.",
+ "main": "Forecast = S this half + (reported EBITDAF of the same half a year earlier - S of that half). S of the year-ago half is the comparative column of the same report, so both are in the same layout.",
+ "S_old_form_to_June_2018": "(netback - cost of energy) x total electricity and gas (and, in 2016, steam) sales. The December 2017 report says both are divided by total retail sales and both include head-office cost.",
+ "S_new_form_from_December_2018": "[(customer netback - energy cost) x mass market sales] + [(contracted + steam sales) x net revenue] - [output x unit generation cost] + [(spot sales + acquired generation) x price received] - [spot-exposed purchases x price paid]. The company's sheet of January 2019 prints this sum. The line for gains on market derivatives is outside EBITDAF and is left out.",
+ "January_to_June": "twelve months in the June report less six months in the December report, block by block. For January to June 2016 there is no December 2015 report on the site: six months = seven months to January 2016 less January 2016.",
+ "why_year_ago": "The comparative column has the same layout, and bottled gas is seasonal. Fixed by the checker's note before any figure was read.",
+ "base_basis": "Newest print of the year-ago figure before the forecast date, so restated comparatives are used when in print (new accounting standards: December 2017 report; derivative reclassification: results of February 2024; write-offs: results of February 2025).",
+ "forecast_date": "Four days after the PDF's own saved stamp (two files show posting one to three days after saving). June 2019 has no stamp: the last date printed inside it (23 July 2019) is used instead.",
+ "side_versions_cannot_decide": ["S1: gap of the last half", "S2: ratio in place of difference", "S3: plain sum, nothing carried"],
+ "grade_A_rivals": {
+  "no_signal": ["year ago", "last half", "year ago x latest growth", "year ago x half the latest growth", "average of same half one and two years ago", "that average x latest growth", "average of year ago and last half", "last half x season", "year ago x growth in Contact's output (also public from the regulator)", "year ago x power price", "year ago x half the price change", "year ago x output x price", "last half x price change"],
+  "guidance_readings": ["g_mid: H1 = guidance x last year's first-half share; H2 = guidance less first half reported", "g_low, g_high: bottom and top of a range", "g_first: the number given at the start of the year", "g_share: split by last year's share in both halves", "g_half: H1 = half of guidance", "g_beat: guidance x last year's beat, then as g_mid", "g_share_beat", "g_normal: uses the company's own normal first half where printed"],
+  "combinations": "each guidance reading where guidance was in print, otherwise each no-signal rival; also the average of a guidance reading with year ago, and with year ago x growth",
+  "wording_as_guidance": "February 2016: 'we don't expect our EBITDAF for FY16 to be materially different to FY15' counts as guidance equal to FY15."
+ },
+ "hardest": "smallest average miss on the counted halves among ALL grade A rivals and combinations. This picks the best of more than 100, which is harsh on us on purpose.",
+ "grade_B": ["plain sum", "ratio", "gap of last half", "year ago + change in the retail part only", "year ago + change in the wholesale part only", "year ago + change in output x (price - unit cost) only"],
+ "bar": "Grade A decides. 12 or more counted halves, 70% won, 5 of last 8, smaller miss = worth building (held at caution if one flipped win breaks it); miss 10% smaller and half won = build with caution; otherwise skip; fewer than 12 = too few.",
+ "counted": "halves ending outside 2020 to 2023: 2016H2 to 2020H1 and 2024H2 to 2026H2 (13). 2016H1 is out: its report was saved after the results.",
+ "missing_data": "a half with any missing line, figure or proof of date is left out; if fewer than 12 remain, stop",
+ "figures_seen_before": "From the checker's note, section 1: EBITDAF of the years to June 2024 (663), 2025 (774) and 2026 (1,011), a rough 330 for July to December 2023, and rough misses of guidance for the five halves from January 2024; also that July to December 2016 was up 3% and that the years 2014 to 2018 moved 1% to 11%. So the five halves from January 2024 are partly seen; the score is also given without them. Results documents were downloaded and read with every digit hidden, for wording and layout only.",
+ "versions": "1 main, 3 side"
+}
