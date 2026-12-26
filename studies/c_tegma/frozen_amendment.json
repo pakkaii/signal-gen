@@ -1,0 +1,6 @@
+{
+ "written": "2026-12-26, before the first score, while the inputs were collected",
+ "1_accounting_change": "From Q1 2013 joint ventures are no longer counted line by line. Tegma's Q1 2013 release restates 2012 for this. The 2012 figures printed in 2012 are 13% to 17% above the restated ones. The frozen text would put the old 2012 prints beside the new 2013 ones. 2012 is never scored, only used as a base, so the restated 2012 figures (the workbook's) are used in the verdict set. The score with the old 2012 prints is shown ('score.py asprinted'), and the score without Q2 to Q4 2013 is worked out in checks.py after the first score.",
+ "2_sets_are_the_same": "Every release from Q1 2013 on prints the workbook's figure, to the rounding used (six from Q4 2015 to Q1 2017 print whole millions; read by eye from page pictures). So the first-print set and the workbook set are the same numbers from 2013 on. There is no separate workbook verdict.",
+ "3_scorer": "score.py: one line changed so that it also accepts the word 'asprinted'. No formula changed."
+}

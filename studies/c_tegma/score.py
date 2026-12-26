@@ -3,7 +3,7 @@ score.py          verdict set (first prints);   score.py workbook   the workbook
 import csv, datetime as dt, math, pathlib, sys
 H = pathlib.Path(__file__).resolve().parent
 sys.stdout.reconfigure(encoding="utf-8")
-SET = "workbook" if "workbook" in sys.argv else "first"
+SET = next((s for s in ("workbook", "asprinted") if s in sys.argv), "first")
 def rows(f): return list(csv.DictReader(open(H / f, encoding="utf-8")))
 qs = [f"{y}Q{q}" for y in range(2009, 2028) for q in range(1, 5)]
 def back(q, n): return qs[qs.index(q) - n]
