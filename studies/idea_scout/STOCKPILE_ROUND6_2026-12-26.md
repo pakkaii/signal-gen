@@ -4,7 +4,7 @@ Ten agents split all 3,190 sources in the source list between them and invented 
 
 28 ideas are listed; 17 were checked by a separate agent. Figures come from the checkers' notes and some rest on search results only.
 
-**Update, 26 December: three have been tried.** Yamato Kogyo (1): skip, because the company's own forecast already holds what Nucor's report shows. Quinenco (3): skip, because a simple rule with the same fuel price does better. Yakult (4): too few quarters, not scored. The table is as first written.
+**Update, 26 December: five have been tried.** Eternit: build with caution, a weak one. US home builders: skip. Yamato Kogyo (1): skip, because the company's own forecast already holds what Nucor's report shows. Quinenco (3): skip, because a simple rule with the same fuel price does better. Yakult (4): too few quarters, not scored. The table is as first written.
 
 **What the checking did.** It cut almost every score. Most ideas their inventors rated strong fell to between 1 and 5. Only Yamato Kogyo kept a high score.
 
