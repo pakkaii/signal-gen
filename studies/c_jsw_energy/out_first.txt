@@ -1,0 +1,51 @@
+Misses in percent of the reported figure (forecast less reported):
+quarter    release  lead_days ratio_from  MAIN  V_class  V_ratnagiri_held  B_yearago_ratio  R_mix_avg4_cap+avg2y_cap
+[30 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+
+GRADE A. Hardest no-signal forecast on the 17 counted quarters: R_mix_avg4_cap+avg2y_cap
+MAIN              counted (outside 2020-23)    8/17  miss 4.33% v 4.10% (R_mix_avg4_cap+avg2y_cap)
+MAIN              last 8                       3/8  miss 4.91% v 5.57% (R_mix_avg4_cap+avg2y_cap)
+MAIN              all                          14/28  miss 5.04% v 4.63% (R_mix_avg4_cap+avg2y_cap)
+MAIN              first 6 (2018-19)            5/6  miss 1.30% v 3.34% (R_mix_avg4_cap+avg2y_cap)
+MAIN              without 2025Q1, 2025Q2       8/15  miss 3.90% v 3.80% (R_mix_avg4_cap+avg2y_cap)
+   hardest on the last 8 alone: R_class_avg6_season_cap 4/8 miss 4.88%
+V_class           counted (outside 2020-23)    10/17  miss 2.73% v 4.10% (R_mix_avg4_cap+avg2y_cap)
+V_class           last 8                       5/8  miss 3.63% v 5.57% (R_mix_avg4_cap+avg2y_cap)
+V_class           all                          16/28  miss 3.21% v 4.63% (R_mix_avg4_cap+avg2y_cap)
+V_class           first 6 (2018-19)            4/6  miss 0.64% v 3.34% (R_mix_avg4_cap+avg2y_cap)
+V_class           without 2025Q1, 2025Q2       9/15  miss 2.11% v 3.80% (R_mix_avg4_cap+avg2y_cap)
+   hardest on the last 8 alone: R_class_avg6_season_cap 4/8 miss 4.88%
+V_ratnagiri_held  counted (outside 2020-23)    11/17  miss 1.62% v 4.10% (R_mix_avg4_cap+avg2y_cap)
+V_ratnagiri_held  last 8                       7/8  miss 1.51% v 5.57% (R_mix_avg4_cap+avg2y_cap)
+V_ratnagiri_held  all                          18/28  miss 3.28% v 4.63% (R_mix_avg4_cap+avg2y_cap)
+V_ratnagiri_held  first 6 (2018-19)            4/6  miss 0.64% v 3.34% (R_mix_avg4_cap+avg2y_cap)
+V_ratnagiri_held  without 2025Q1, 2025Q2       9/15  miss 1.77% v 3.80% (R_mix_avg4_cap+avg2y_cap)
+   hardest on the last 8 alone: R_class_avg6_season_cap 7/8 miss 4.88%
+B_yearago_ratio   counted (outside 2020-23)    5/14  miss 6.15% v 4.01% (R_mix_avg4_cap+avg2y_cap)
+B_yearago_ratio   last 8                       2/8  miss 8.66% v 5.57% (R_mix_avg4_cap+avg2y_cap)
+B_yearago_ratio   all                          9/25  miss 8.03% v 4.64% (R_mix_avg4_cap+avg2y_cap)
+B_yearago_ratio   first 6 (2018-19)            2/3  miss 0.72% v 2.15% (R_mix_avg4_cap+avg2y_cap)
+B_yearago_ratio   without 2025Q1, 2025Q2       5/12  miss 4.79% v 3.62% (R_mix_avg4_cap+avg2y_cap)
+   hardest on the last 8 alone: R_class_avg6_season_cap 2/8 miss 4.88%
+VERDICT (grade A, main): skip | with one win flipped: skip
+  main against each of the ten hardest: [('R_mix_avg4_cap+avg2y_cap', 8, 17, 4.1), ('R_mix_avg3_cap+avg2y_cap', 7, 17, 4.25), ('R_mix_avg4_cap+yearago_cap', 8, 17, 4.34), ('R_mix_half_cap+avg2y_cap', 8, 17, 4.42), ('R_mix_half_cap+yearago_cap', 7, 17, 4.5), ('R_mix_avg6_cap+avg2y_cap', 9, 17, 4.51), ('R_class_avg6_season_cap', 7, 16, 4.52), ('R_mix_avg3_cap+yearago_cap', 10, 17, 4.75), ('R_mix_avg6_cap+yearago_cap', 9, 17, 4.82), ('R_class_yearago_cap', 9, 17, 5.17)]
+GRADE B (shorter forms using the station file): {'B_raw_sum': (16, 17, 11.47), 'B_avg4_ratio': (9, 17, 4.23), 'B_yearago_ratio': (7, 14, 6.15)}
+  verdict B: skip B_avg4_ratio
+Leave one quarter out (wins/of, our miss, rival miss):
+   2018Q3 6 / 16 4.57 v 4.25 R_mix_avg3_cap+avg2y_cap
+   2018Q4 7 / 16 4.50 v 4.13 R_mix_avg4_cap+avg2y_cap
+   2019Q1 7 / 16 4.60 v 3.80 R_mix_avg4_cap+avg2y_cap
+   2019Q2 7 / 16 4.51 v 4.17 R_mix_avg4_cap+avg2y_cap
+   2019Q3 8 / 16 4.52 v 4.34 R_mix_avg4_cap+avg2y_cap
+   2019Q4 6 / 15 4.69 v 4.05 R_class_avg6_season_cap
+   2024Q1 8 / 16 4.24 v 4.19 R_mix_avg4_cap+avg2y_cap
+   2024Q2 8 / 16 3.98 v 4.24 R_mix_avg4_cap+avg2y_cap
+   2024Q3 8 / 16 3.94 v 4.32 R_mix_avg4_cap+avg2y_cap
+   2024Q4 8 / 16 3.97 v 4.20 R_mix_avg4_cap+avg2y_cap
+   2025Q1 8 / 16 4.37 v 4.18 R_mix_avg4_cap+avg2y_cap
+   2025Q2 8 / 16 3.88 v 3.74 R_mix_avg4_cap+avg2y_cap
+   2025Q3 7 / 16 4.40 v 4.06 R_mix_avg4_cap+avg2y_cap
+   2025Q4 8 / 16 4.44 v 4.20 R_mix_avg4_cap+avg2y_cap
+   2026Q1 7 / 16 4.51 v 3.76 R_mix_avg4_cap+avg2y_cap
+   2026Q2 7 / 16 4.51 v 3.67 R_mix_avg4_cap+avg2y_cap
+   2026Q3 8 / 16 4.29 v 4.26 R_mix_avg4_cap+avg2y_cap
