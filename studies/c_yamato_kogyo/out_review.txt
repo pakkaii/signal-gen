@@ -1,0 +1,145 @@
+signal.csv against my rebuild, differences: none
+counted 31
+main v R1 last quarter                               n 31  closer 19 (61%)  last 8 6  miss   1995 v   3206 (+38%)  median   873 v   918
+main v R2 year ago                                   n 30  closer 22 (73%)  last 8 7  miss   2059 v   4439 (+54%)  median   876 v  1852
+main v R3 year ago x growth                          n 30  closer 27 (90%)  last 8 8  miss   2059 v   6708 (+69%)  median   876 v  2509
+main v R4 year ago + latest change                   n 30  closer 25 (83%)  last 8 8  miss   2059 v   5970 (+66%)  median   876 v  2241
+main v R5 half and half                              n 30  closer 21 (70%)  last 8 7  miss   2059 v   3609 (+43%)  median   876 v  1661
+main v R6 average of four                            n 31  closer 19 (61%)  last 8 6  miss   1995 v   3089 (+35%)  median   873 v  1377
+main v R7 median of four                             n 31  closer 19 (61%)  last 8 6  miss   1995 v   2930 (+32%)  median   873 v  1601
+main v R8 last, moved by yen                         n 31  closer 20 (65%)  last 8 6  miss   1995 v   3248 (+39%)  median   873 v  1002
+main v R9 no Nucor                                   n 31  closer 20 (65%)  last 8 6  miss   1995 v   2871 (+31%)  median   873 v  1623
+main v R10 last x steel x yen                        n 31  closer 19 (61%)  last 8 5  miss   1995 v   3139 (+36%)  median   873 v  1183
+main v G1                                            n 29  closer 16 (55%)  last 8 4  miss   2024 v   2390 (+15%)  median   873 v  1408
+main v G2                                            n 29  closer 21 (72%)  last 8 6  miss   2024 v   3272 (+38%)  median   873 v  1800
+main v G3                                            n 29  closer 19 (66%)  last 8 6  miss   2024 v   2819 (+28%)  median   873 v  1314
+
+THE 29 QUARTERS: figures in data/review_detail.txt (kept local) (gain = company forecast's miss less ours, million yen)
+total gain 10636; the three best quarters give 10478: ['2026-06-30', '2024-09-30', '2026-09-30']; closest calls: [(3, '2017-03-31'), (35, '2024-03-31'), (36, '2019-12-31'), (143, '2016-09-30'), (185, '2015-09-30')]
+
+LEAVE OUT ONE QUARTER
+  margin from 10.1% (2026-06-30) to 21.5%; wins 15 to 16 of 28
+
+LEAVE OUT ONE YEAR TO MARCH
+without the year to March 2016                       n 26  closer 15 (58%)  last 8 4  miss   2171 v   2553 (+15%)  median   876 v  1447
+      -> caution
+without the year to March 2017                       n 25  closer 12 (48%)  last 8 4  miss   2260 v   2521 (+10%)  median   878 v  1408
+      -> skip
+without the year to March 2018                       n 25  closer 14 (56%)  last 8 4  miss   2271 v   2685 (+15%)  median   878 v  1717
+      -> caution
+without the year to March 2019                       n 25  closer 15 (60%)  last 8 4  miss   2200 v   2676 (+18%)  median   856 v  1486
+      -> caution
+without the year to March 2020                       n 26  closer 13 (50%)  last 8 4  miss   2133 v   2464 (+13%)  median   814 v   731
+      -> caution
+without the year to March 2024                       n 28  closer 16 (57%)  last 8 4  miss   2089 v   2470 (+15%)  median   876 v  1447
+      -> caution
+without the year to March 2025                       n 25  closer 13 (52%)  last 8 3  miss   1148 v   1322 (+13%)  median   856 v   704
+      -> caution
+without the year to March 2026                       n 25  closer 16 (64%)  last 8 6  miss   1746 v   2493 (+30%)  median   856 v  1408
+      -> caution
+without the year to March 2027                       n 27  closer 14 (52%)  last 8 3  miss   2166 v   2315 (+6%)  median   878 v   758
+      -> skip
+
+OTHER CUTS
+without the two loss quarters                        n 27  closer 15 (56%)  last 8 4  miss   1098 v   1414 (+22%)  median   856 v   758
+      -> caution
+without them and the quarter after each              n 25  closer 14 (56%)  last 8 4  miss   1088 v   1428 (+24%)  median   856 v   758
+      -> caution
+2015 to 2019                                         n 18  closer 11 (61%)  last 8 4  miss    737 v   1061 (+31%)  median   864 v   646
+      -> caution
+2024 on                                              n 11  closer  5 (45%)  last 8 4  miss   4130 v   4566 (+10%)  median  1870 v  2644
+      -> skip
+last 8                                               n  8  closer  4 (50%)  last 8 4  miss   5207 v   5372 (+3%)  median  3157 v  2466
+      -> skip
+
+THE COMPANY FORECAST REPAIRED (papers already in data/, and stronger readings)
+0 as scored                                          n 29  closer 16 (55%)  last 8 4  miss   2024 v   2390 (+15%)  median   873 v  1408
+1 with the 3 forecasts found in the study's own papers n 30  closer 17 (57%)  last 8 4  miss   1959 v   2404 (+19%)  median   864 v  1447
+      -> caution
+2 as 1, and January 2016 forecast ASSUMED kept       n 31  closer 17 (55%)  last 8 4  miss   1995 v   2359 (+15%)  median   873 v  1408
+      -> caution
+3 as 1, rival also told of the June 2025 loss        n 30  closer 17 (57%)  last 8 4  miss   1959 v   2287 (+14%)  median   864 v  1336
+      -> caution
+4 as 3, and ours told too                            n 30  closer 18 (60%)  last 8 5  miss   1819 v   2287 (+20%)  median   806 v  1336
+      -> caution
+company forecast, mid op                             n 30  closer 19 (63%)  last 8 4  miss   1959 v   2387 (+18%)  median   864 v  1418
+      -> caution
+company forecast, mid op, mid other                  n 30  closer 20 (67%)  last 8 4  miss   1959 v   3131 (+37%)  median   864 v  1888
+      -> caution
+company forecast, forecast op                        n 30  closer 16 (53%)  last 8 5  miss   1959 v   1875 (-4%)  median   864 v   698
+      -> skip
+company forecast, forecast op, mid other             n 30  closer 16 (53%)  last 8 4  miss   1959 v   2445 (+20%)  median   864 v  1406
+      -> caution
+company forecast, last op, mid other                 n 30  closer 19 (63%)  last 8 4  miss   1959 v   2893 (+32%)  median   864 v  1460
+      -> caution
+company forecast, year-ago op                        n 29  closer 20 (69%)  last 8 6  miss   2024 v   2606 (+22%)  median   873 v  1684
+      -> caution
+
+SIMPLE BLENDS
+half last quarter, half company                      n 30  closer 16 (53%)  last 8 5  miss   1959 v   2604 (+25%)  median   864 v  1050
+      -> caution
+half middle of four, half company                    n 30  closer 18 (60%)  last 8 5  miss   1959 v   2331 (+16%)  median   864 v  1157
+      -> caution
+last, middle of four, company                        n 30  closer 19 (63%)  last 8 6  miss   1959 v   2609 (+25%)  median   864 v  1106
+      -> caution
+half last, half company (mid op)                     n 30  closer 18 (60%)  last 8 5  miss   1959 v   2583 (+24%)  median   864 v   938
+      -> caution
+half no-Nucor formula, half company                  n 30  closer 16 (53%)  last 8 4  miss   1959 v   2319 (+16%)  median   864 v  1145
+      -> caution
+ours half and half with company, against company     n 30  closer 21 (70%)  last 8 5  miss   1952 v   2404 (+19%)  median   864 v  1447
+
+WHAT NUCOR ADDS: the same formula with no Nucor
+counted: v no Nucor, dollars                         n 31  closer 20 (65%)  last 8 6  miss   1995 v   2871 (+31%)  median   873 v  1623
+2015 to 2019: v no Nucor, dollars                    n 20  closer 12 (60%)  last 8 5  miss    822 v   1184 (+31%)  median   864 v  1201
+2024 on: v no Nucor, dollars                         n 11  closer  8 (73%)  last 8 6  miss   4130 v   5939 (+30%)  median  1870 v  4587
+without the two loss quarters: v no Nucor, dollars   n 29  closer 18 (62%)  last 8 5  miss   1132 v   1864 (+39%)  median   856 v  1563
+counted: v no Nucor, yen                             n 31  closer 19 (61%)  last 8 6  miss   1995 v   2930 (+32%)  median   873 v  1601
+  change in Nucor's line against change in Yamato's, 29 quarters without the big loss and the next: correlation 0.74, same direction 22
+
+THE 2017 ACCOUNTING YEAR ON ONE BASIS (January to March 2017 less the nine months as restated a year later)
+one basis for that quarter                           n 29  closer 15 (52%)  last 8 4  miss   2046 v   2383 (+14%)  median   878 v  1408
+      -> caution
+
+CHANCE
+  redrawn 20,000 times: smaller miss 87%, 'caution' reached 58%
+
+CALIFORNIA STEEL: weight on Nucor's line from January to March 2022 on
+  weight 1: miss 1995 (31), 4130 (2024 on)
+  weight 0.9: miss 1971 (31), 4060 (2024 on)
+  weight 0.8: miss 1996 (31), 4132 (2024 on)
+  weight 0.7: miss 2034 (31), 4239 (2024 on)
+  weight 0.6: miss 2082 (31), 4374 (2024 on)
+  weight 0.5: miss 2170 (31), 4623 (2024 on)
+
+LIVE: October to December 2026
+  Nucor 154m filed 2026-11-10, yen 159.29, product 24530; middle bridge 1798; forecast 26329
+  company: 24714 still to come less 670 = 24044
+  misses since 2024, smallest first: [52, 143, 198, 316, 584, 1870, 3258, 4444, 4488, 5521, 24551]
+  weights .8 and .6 give 24620 23446
+
+THE PLAIN READING THE TEST LEFT OUT (P): the company's own ordinary profit forecast less its own operating profit forecast, each less what is done
+P: all 30                                            n 30  closer 16 (53%)  last 8 5  miss   1959 v   1875 (-4%)  median   864 v   698
+      -> skip
+P: the test's own 29 quarters                        n 29  closer 15 (52%)  last 8 5  miss   2024 v   1876 (-8%)  median   873 v   661
+      -> skip
+P: 2015 to 2019                                      n 19  closer  9 (47%)  last 8 4  miss    702 v    610 (-15%)  median   856 v   464
+      -> skip
+P: 2024 on                                           n 11  closer  7 (64%)  last 8 5  miss   4130 v   4060 (-2%)  median  1870 v  1447
+      -> skip
+P: without the two loss quarters                     n 28  closer 14 (50%)  last 8 4  miss   1061 v    838 (-27%)  median   806 v   658
+      -> skip
+P: without them and the quarter after each           n 26  closer 13 (50%)  last 8 4  miss   1049 v    863 (-21%)  median   806 v   695
+      -> skip
+P: last 8                                            n  8  closer  5 (62%)  last 8 5  miss   5207 v   4960 (-5%)  median  3157 v  1200
+      -> skip
+P: without the year to March 2017                    n 26  closer 15 (58%)  last 8 5  miss   2176 v   2102 (-4%)  median   876 v   762
+      -> skip
+P: figures exactly as the test had them              n 29  closer 16 (55%)  last 8 5  miss   2024 v   1903 (-6%)  median   873 v   661
+      -> skip
+  leave out one quarter: margin (-0.186, 15, '2024-12-31') to (0.032, 16, '2025-12-31') ; caution in 0 of 30
+P against no Nucor                                   n 30  closer 19 (63%)  last 8 6  miss   1875 v   2919 (+36%)  median   698 v  1625
+P against G1 (repaired)                              n 30  closer 21 (70%)  last 8 5  miss   1875 v   2404 (+22%)  median   698 v  1447
+ours half and half with P, against P                 n 30  closer 17 (57%)  last 8 5  miss   1828 v   1875 (+2%)  median   722 v   698
+ours half and half with P, against ours              n 30  closer 14 (47%)  last 8 3  miss   1828 v   1959 (+7%)  median   722 v   864
+  was the forecast in print by our forecast date in every counted quarter? True
+  live P: 24714 - 988 = 23726

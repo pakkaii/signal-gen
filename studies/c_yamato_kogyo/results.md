@@ -2,6 +2,8 @@
 
 **Verdict: build with caution.** Counted on 29 quarters, the forecast missed by 2.0 billion yen on average. The hardest rival, the company's own profit forecast, missed by 2.4 billion. Ours was closer in 16 of 29, which is only just over half. One of the checks below turns the verdict into a skip.
 
+> **Added by the review:** the scores below were rebuilt from the inputs and are right. The reviewer would still say **skip**. The company prints two forecasts, ordinary profit and operating profit. The gap between them, less what is already done, is the company's own forecast of almost exactly our line. This test did not score that plain version. On 30 quarters it missed by 1,875 against our 1,959. The reviewer found it after the score, so the verdict fixed by the rules is left standing above. See review.md.
+
 **Yamato Kogyo** (Tokyo, code 5444) makes steel beams. Much of its profit comes from companies it owns only in part. Its share of their profit is one printed line, **equity in earnings of affiliates**. That line is what we forecast.
 
 **The idea.** The biggest of these companies is Nucor-Yamato Steel in the United States. The American steelmaker Nucor owns 51% and Yamato 49%. Nucor's filings print the profit that belongs to its partners. Yamato books the same quarter three months later. So Nucor prints a large part of Yamato's line first.
@@ -22,7 +24,7 @@
 | Against our formula with no Nucor | 31 | 1,995 | 2,871 | 20 of 31 |
 | Against last quarter's figure | 31 | 1,995 | 3,206 | 19 of 31 |
 
-- **The hardest rival** is the profit the company still expects, less last quarter's operating profit. It gets the newest forecast in print the day before the results, about 12 weeks after ours is made. It exists for 29 of the 31 counted quarters.
+- **The hardest rival** is the profit the company still expects, less last quarter's operating profit. It exists for 29 of the 31 counted quarters. *Corrected by the review:* this line said the company's number came about 12 weeks after ours. In fact every forecast used here was printed with the previous results, on or before our own forecast date. The company's number has no head start.
 - **Direction:** ours called up or down correctly in 23 of 29.
 - **Lead:** 57 to 89 days before Yamato reports, 82 in the middle. All 31 Nucor figures were filed first.
 - **Versions tried:** the main one and three side versions. Average misses on 31 quarters: 1,995 for the main one; 1,996 with a smaller weight on Nucor from 2022; 3,023 with last quarter's bridge alone; 1,943 with named losses taken out. The side versions do not decide.
@@ -42,6 +44,8 @@
 | Leave out any single quarter | | | | same every time |
 | Leave out the year to March 2017, when a partner's stock accounting changed | 2,260 | 2,521 | 12 of 25 | **skip** |
 | Leave out four quarters whose half-year company forecast was not found | 2,287 | 2,572 | 13 of 25 | same |
+| *Added by the review:* leave out the two newest quarters (year to March 2027) | 2,166 | 2,315 | 14 of 27 | **skip** |
+| *Added by the review:* company's ordinary profit forecast less its operating profit forecast (30 quarters) | 1,959 | 1,875 | 16 of 30 | **skip** |
 | Leave out the 2024 to 2025 Middle East losses and the quarter after each | 1,088 | 1,428 | 14 of 25 | same |
 | Company forecast less the middle operating profit of four quarters | 2,024 | 2,342 | 18 of 29 | same |
 
@@ -54,20 +58,21 @@ Redrawing the 29 quarters at random, our average miss stays smaller in 87% of dr
 - **Forecast date:** 10 November 2026, when Nucor's quarterly report was filed.
 - **Inputs:** Nucor's partner line for July to September, 154 million dollars; 159.29 yen per dollar; bridge of plus 1.8 billion yen.
 - **What rivals say:** company forecast 24.0 billion; last quarter repeated 21.2 billion.
-- **Expected error:** since 2024 half of the misses were under 1.9 billion. The largest, apart from the Middle East loss, was 5.5 billion.
+- **Expected error:** since 2024 half of the misses were under 1.9 billion. The largest, apart from the Middle East loss, was 5.5 billion. *Added by the review:* a fair outside range is 21 to 32 billion. The company's two forecasts, one less the other, give 23.7 billion.
 - **Ordinary profit, for information:** 29.1 billion yen.
-- **What changed:** the Middle East partner no longer appears in the [list of affiliates of 2 November 2026](https://web.quartr.com/m/sources/s44200282801), so that kind of loss should not return. The buyer paid early, at a [discount of 20 million dollars](https://web.quartr.com/m/sources/s47626353829). We do not know which line holds that cost. No later notice was found on Quartr.
+- **What changed:** the Middle East partner no longer appears in the [list of affiliates of 2 November 2026](https://web.quartr.com/m/sources/s44200282801), so that kind of loss should not return. The buyer paid early, at a [discount of 20 million dollars](https://web.quartr.com/m/sources/s47626353829). *Corrected by the review:* that cost is a one-off loss booked below ordinary profit, so it does not touch our line ([same paper, page 5](https://web.quartr.com/m/sources/s66668158315)). No later notice was found on Quartr.
 
 ## Data limits
 
 - **The three-month delay is confirmed for the older years.** Yamato's annual reports for the years to March 2015, 2016, 2017 and 2018 say its overseas companies' January to December goes into its April to March year.
 - **Figures are as first printed.** Results notices, filed quarterly reports and annual reports for 2014 to 2019; Quartr from 2023; company fact books for 2020 to 2023. The equity total for the nine months to December 2023 comes from the next year's notice; a fact book of February 2024 agrees within 1 million yen.
 - **Assumed release dates:** two counted quarters (January to March 2015, October to December 2015) and most of 2020 to 2023. They are month-end guesses.
-- **Company forecasts:** two counted quarters have none, because the papers were not found. For four more only the full-year forecast was found, which makes that rival a little weaker than it should be. Forecast changes made between results days were not searched for.
+- **Company forecasts:** two counted quarters have none, because the papers were not found. For four more only the full-year forecast was found, which makes that rival a little weaker than it should be. *Corrected by the review:* three of these six gaps could be filled from papers already in the data folder. With them the comparison has 30 quarters: 1,959 against 2,404, ours closer in 17. Forecast changes between results days: for 18 of the 30 quarters the papers themselves show there was none. The other 12 could not be checked.
 - **Steel price rival:** no free US price series is in the project, so a Statistics Canada series stands in.
 
 ## Slips
 
+- *Added by the review:* 112 guessed file names were tried on the company's own site, 10 seconds apart; 83 did not exist. None was refused.
 - Two Quartr calls were once sent together, against the one-at-a-time rule. All others were single.
 - A web search summary showed sales and profit for April to June 2021 before the rules were fixed. That quarter is not counted.
 - Web searches after the rules were fixed also showed some figures, and files on a barred host, which were not opened.
