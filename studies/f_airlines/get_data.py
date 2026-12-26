@@ -89,6 +89,7 @@ def wizz():
     (wizzair.com answers scripts with a bot check). Investegate: robots file allows /company/ and /announcement/;
     terms of use allow downloading extracts for personal, non-commercial reference (see source_notes.md).
     List pages are walked newest first until October 2022 is reached (capped at 14 pages)."""
+    raise SystemExit('Investegate is closed to scripts since 26 December 2026 (new terms); do not run this part again')
     base = "https://www.investegate.co.uk/company/WIZZ"
     seen = set()
     for n in range(1, 15):

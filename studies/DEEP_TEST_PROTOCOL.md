@@ -201,7 +201,7 @@ Besides the average miss, report for every forecaster:
 
 - **Missing the last days of a period does not discount a source.** If the signal covers most of a month or quarter but its last one to three days are not public before the release, test the forecast on the days that are. A short or uncertain gap at the end is not by itself a reason for "no lead", "caution" or "skip".
 - **How to apply it:** make the forecast from the days public at fixed points before the release (for example with the last 1, 3, 5 and 10 days of the period left out), comparing the same days a year earlier, and report the record at each point. A result that holds with the last three or more days left out has a real lead even if the file is sometimes a few days late.
-- **Investegate may be read by script for Wizz Air's stock-exchange notices** (asked and allowed for Wizz Air; ask again for another company) (personal reference only: the pages are not republished, only the figures and dates are used).
+- **Investegate is closed to scripts since 26 December 2026.** Its new terms ban automated reading and building datasets without the operator's written permission. This also ends the earlier leave for Wizz Air's notices; figures already collected stay as they are.
 
 ### Rules added after the Eurocontrol re-test (16 December 2026)
 
