@@ -1,0 +1,60 @@
+counted months 35 | rivals left out because a month is missing: []
+GRADE A: caution | hardest: Longyuan Hebei growth x our extra growth this year, else average of 2 years x growth of 12 | won 22 of 35 | miss 9.99 v 11.80 | last 8 won 3 miss 12.35 v 10.86
+
+Every forecast without wind: miss %, main won against it, last 8 miss
+  Longyuan Hebei growth x our extra growth this year, else average of 2 years x growth of 12       11.80  22   10.86
+  average of 3 years                                                                               12.05  23   12.15
+  Longyuan Hebei growth if in print, else average of 2 years x growth of 12                        12.29  22   13.13
+  average of 3 years x growth of last 3                                                            12.31  19   10.87
+  average of 2 years x growth of last 12                                                           12.31  23   11.11
+  half last year x growth of 12, half average of 2 years x growth of 12                            12.52  20   11.12
+  average of 2 years                                                                               12.99  20   13.90
+  Longyuan Hebei growth if in print, else last year x growth of 12                                 13.67  21   13.27
+  half last year x growth of 3, half average of 2 years                                            13.68  20   13.04
+  average of 2 years x growth of last 3                                                            13.75  23   10.78
+  same month last year                                                                             14.02  22   13.71
+  last year x growth of last 12                                                                    14.23  22   11.38
+  last year x growth of last 6                                                                     14.32  21   10.58
+  Longyuan Hebei growth if in print, else last year                                                14.47  22   14.61
+  last month x usual season, 3 years                                                               15.79  23   15.91
+  half last year, half last month                                                                  15.86  24   17.48
+  last year x printed farm size growth                                                             16.40  25   15.96
+  last year x growth of last 3                                                                     17.71  24   15.45
+  last month x usual season, 2 years                                                               17.94  26   16.86
+  average of last 1                                                                                22.77  26   26.84
+  last year x growth of last 1                                                                     23.62  28   23.94
+  average of last 3                                                                                31.65  28   35.78
+  average of last 12                                                                               34.20  27   43.25
+  average of last 4                                                                                34.87  29   41.69
+  average of last 6                                                                                39.50  29   47.77
+
+Forms with wind: miss %, won v hardest, last 8 miss, last 8 won, main won against it
+  MAIN                                       9.99  22   12.35  3   0
+  side: exponent 1.5                        10.05  21   12.76  3  21
+  side: two years as base                    8.92  22   10.85  4  14
+  side: growth of 12 months                  9.24  21   11.37  5  16
+  B: no growth step                          9.39  21   13.24  3  20
+  B: exponent 1                             10.18  22   12.20  4  15
+  B: growth not corrected for wind          14.10  17   14.83  4  22
+  B: plain box, no farm weights             11.91  20   14.26  3  23
+GRADE B: skip against B: no growth step 20
+
+Views
+  without quarter-end months     n 24 won 15 miss 11.25 v 13.40 caution
+  quarter-end months only        n 11 won  7 miss 7.24 v 8.30 too few
+  Longyuan in print              n 13 won  8 miss 7.77 v 8.08 skip
+  Longyuan not in print          n 22 won 14 miss 11.30 v 13.99 caution
+  2024                           n 12 won  9 miss 8.98 v 12.10 worth building
+  2025                           n 12 won  8 miss 9.80 v 12.99 caution
+  2026                           n 11 won  5 miss 11.30 v 10.16 too few
+  direction v last year: 27 of 35
+  leave one month out, grades: {'caution': 35}
+
+month  notice  exponent(months learned from)  main error %  hardest error %  won
+[35 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+
+Old quarters, exponent fixed at 1.5: 11 miss 18.29
+  last year                    miss 15.67  won 5
+  last year x latest growth    miss 22.17  won 7
+  last quarter                 miss 36.23  won 10
+  half and half                miss 18.94  won 9
