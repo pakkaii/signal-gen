@@ -1,8 +1,12 @@
 # TKM Grupp: do new Kia registrations in Estonia tell its car sales? (26 December 2026)
 
-*Draft, not yet independently reviewed.*
+*Independently reviewed on 26 December 2026: skip confirmed (review.md). Lines marked "Correction" were added by the reviewer.*
 
 **Verdict: skip.** On 39 counted quarters our fixed formula missed by 12.1% on average. The hardest simple forecast, which uses no registrations, missed by 11.3%. Ours was closer in 22 of 39. It did better in the last eight quarters (6 of 8), but not over the whole record.
+
+**Correction, 26 December 2026 (review).**
+- **The purchase date came one day too late.** The Skoda dealers were bought on 11 March 2026. Our forecast date for that quarter is 10 March. So the size of the step was public (7 January), but not the 21 days owned. Without that step in Q1 2026 the hardest simple forecast misses by 11.4% instead of 11.3%. The verdict is the same.
+- **Harder simple forecasts exist.** The average of three named ones (last quarter; last quarter with the usual season; latest growth with the purchase) misses by 10.9%. Ours is closer in 20 of 39. It was found after the scores, so it does not set the verdict, but it makes the skip firmer.
 
 **A plainer use of the same data did better** (9.3%, closer in 21 of 39 than the hardest simple forecast). It was named before scoring as a comparison, not as the main formula, so it cannot change the verdict. It is worth writing down for the next quarters (see below).
 
@@ -19,7 +23,7 @@ Year-ago sales, split in two parts:
 1. **The Estonian part** moves with Kia registrations in the quarter's first two months, against the same two months a year earlier.
 2. **The rest** (Latvia, Lithuania) keeps the growth seen last quarter.
 
-The Estonian share comes from the company's own sales by country, over the last four quarters. It fell from 73% to 55%. The quarter's third month is not used, because its sheet can come out only days before the results.
+The Estonian share comes from the company's own sales by country, over the last four quarters. It fell from 73% to 55%. (Correction, review: the share is uneven. Since 2020 the printed Latvian sales jump every third quarter, so Estonia's part is 23% to 44% then and 39% to 72% in other quarters. The company's figures are copied correctly; the reports do not say why.) The quarter's third month is not used, because its sheet can come out only days before the results.
 
 ## Scores (average miss, in percent of the reported figure)
 
@@ -56,7 +60,7 @@ So this grade is also a skip: our extra steps did not earn their place.
 
 ## Why it falls short
 
-- **Small counts.** Estonia registers 50 to 200 Kias a month. A few fleet orders move the yearly growth a lot.
+- **Small counts.** Estonia mostly registers 50 to 200 Kias a month (correction, review: the full range is 31 to 238). A few fleet orders move the yearly growth a lot.
 - **Too much is unseen.** About 45% of car sales are now in Latvia and Lithuania. Skoda, used cars and repairs are not in the count either.
 - **The year-ago base is shaky.** In 2013 to 2019 yearly Kia growth hardly went with yearly sales growth (correlation 0.27; 1 would be a perfect match). The change from one quarter to the next went with it much better (0.84).
 - **Our misses lean low,** by 6% on average. The largest were Q4 2013 (-32%), Q2 2026 (-31%) and Q4 2014 (+29%).
@@ -75,7 +79,7 @@ Last quarter's sales, moved by Kia registrations per month in the first two mont
 ## Lead and timing
 
 - **Lead: 29 to 41 days.** The forecast date is the 10th of the quarter's third month. Since 2021, results came 29 to 34 days later, and 37 to 41 days later for the fourth quarter (dates from Quartr).
-- **Proof:** the sheets' own save dates. For 36 of the 39 counted quarters the second month's file was last saved by the 10th. Not proven for three: Q1 2018 (date unreadable), Q2 2019 (saved 8 July) and Q3 2024 (saved 19 September). Without them: ours 12.2%, rival 11.8%. A few year-ago sheets were saved again later.
+- **Proof:** the sheets' own save dates. For 36 of the 39 counted quarters the second month's file was last saved by the 10th. Not proven for three: Q1 2018 (date unreadable), Q2 2019 (saved 8 July) and Q3 2024 (saved 19 September). Without them: ours 12.2%, rival 11.8%. A few year-ago sheets were saved again later. (Correction, review: a save date is not a publication date. The site's own date for the February 2026 sheet is 17 March 2026, a week after the forecast date, so Q1 2026 is not fully proven either. For the other second-month sheets of 2024 to 2026, except August 2024, the site's date is in time.)
 - **Results before 2021:** the exact days were not looked up. The reports cannot come before the quarter ends, 20 days after our forecast date.
 - **Early figures from the company:** none found on its reports page. A search of the text of all 63 reports for the car business found remarks on new models, but no numbers for coming sales.
 
@@ -94,7 +98,7 @@ Scouts had seen the segment's sales for Q2 2025, Q3 2025, Q2 2026, the first hal
 ## Checks and slips
 
 - **Reading the reports:** segment sales add up to the group total in each, and the quarters add up to the printed year totals. Ten quarters from 2010 to mid-2012, and Q2 2017, were read by eye because of table layout.
-- **Reading the sheets:** two separate tables in each sheet give the same Kia count, apart from four months where one table is broken (October 2017, March and April 2019, June 2024) and a few sheets that hold only one table.
+- **Reading the sheets:** two separate tables in each sheet give the same Kia count, apart from five months where one table is broken (October 2017, January 2018, March and April 2019, June 2024; correction, review: January 2018 was missing here, its count is right) and a few sheets that hold only one table.
 - **Order:** rules ccc8b2c, inputs 2b58aba, first score 2226da6. Four reports were opened before the rules, with digits masked. The other 59 were fetched after them.
 - **Slip:** home pages were opened before the terms at three sites, to find the link to them.
 - **Slip:** the Quartr calls were logged together afterwards, so their times are not exact.

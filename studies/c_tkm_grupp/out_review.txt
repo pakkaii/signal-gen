@@ -1,0 +1,69 @@
+1. SHEETS: 182 read; months where detail list, list by make and the table do not all agree: 4
+   ('2017-10', 'table', 119, 2150, 'review', {'kia': 0, 'all': 2, 'vans': 4, 'list': 119})
+   ('2018-01', 'table', 153, 2504, 'review', {'kia': 0, 'all': 2, 'vans': 1, 'list': 153})
+   ('2019-03', 'table', 124, 2335, 'review', {'kia': 0, 'all': 2, 'vans': 1, 'list': 124})
+   ('2019-04', 'table', 139, 2587, 'review', {'kia': 0, 'all': 2, 'vans': 1, 'list': 139})
+   Kia vans (N1) by year, not in the count: {2012: 0, 2013: 8, 2014: 8, 2015: 33, 2016: 14, 2017: 16, 2018: 4, 2019: 2, 2020: 0, 2021: 0, 2022: 0, 2023: 0, 2024: 2, 2025: 1, 2026: 4}
+   first or second month saved after the forecast date (or unreadable): [('2012-01', '2013-01-03'), ('2012-02', '2013-01-04'), ('2012-07', '2012-11-26'), ('2012-08', '2012-11-26'), ('2018-02', '?OverflowError'), ('2019-05', '2019-07-08'), ('2024-08', '2024-09-19')]
+
+2. REPORTED SALES against the sentences of the management report: agree 53 of 63 | of these, the quarter itself: 48
+   no matching sentence: [('2011Q1', [3.8, 3.8, [0.2]]), ('2011Q2', [5.1, 9.0, []]), ('2012Q1', [6.1, 6.1, []]), ('2013Q3', [11.9, 33.9, []]), ('2015Q2', [16.0, 28.3, []]), ('2015Q3', [17.3, 45.6, []]), ('2016Q2', [23.2, 41.4, []]), ('2016Q4', [19.3, 82.6, [1.6]]), ('2018Q3', [28.1, 90.7, [1.2, 2.5, 3.8, 7.2]]), ('2024Q4', [51.2, 200.8, []])]
+
+3. SCORE. counted 39 | 2013-19: 28 | 2024 on: 11 | 2020-23 not counted: 16 | from 2015: 31
+   A1    14.53  ours closer 20   same as out_first.txt
+   A2    17.31  ours closer 25   same as out_first.txt
+   A3    11.61  ours closer 22   same as out_first.txt
+   A4    14.59  ours closer 23   same as out_first.txt
+   A5    12.16  ours closer 19   same as out_first.txt
+   A6    12.62  ours closer 22   same as out_first.txt
+   A7    23.58  ours closer 33   same as out_first.txt
+   A8    13.86  ours closer 26   same as out_first.txt
+   A9    11.60  ours closer 18   same as out_first.txt
+   A10   12.92  ours closer 19   same as out_first.txt
+   A11   11.28  ours closer 22   same as out_first.txt
+   B1    21.58  ours closer 25   same as out_first.txt
+   B2    11.35  ours closer 19   same as out_first.txt
+   B3    14.69  ours closer 24   same as out_first.txt
+   B4     9.25  ours closer 15   same as out_first.txt
+   B5    10.94  ours closer 15   same as out_first.txt
+   B6    18.88  ours closer 22   same as out_first.txt
+   GRADE A, against A11:  12.10 v  11.28  won 22/39, last 8 6/8 (miss 16.03 v 19.85)  skip
+   all quarters:  12.92 v  14.65  won 32/55, last 8 6/8 (miss 16.03 v 19.85)  build with caution
+   GRADE B, against B4:   12.10 v   9.25  won 15/39, last 8 4/8 (miss 16.03 v 16.00)  skip
+   against each other A rival: {'A1': 'build with caution', 'A2': 'build with caution', 'A3': 'skip', 'A4': 'build with caution', 'A5': 'skip', 'A6': 'skip', 'A7': 'worth building', 'A8': 'build with caution', 'A9': 'skip', 'A10': 'skip'}
+
+4. PURCHASE. Completion (11 March 2026) came one day after the forecast date for Q1 2026 (10 March), so 21 days of 90 could not be known then.
+   A11 with no step in Q1 2026:  12.10 v  11.41  won 22/39, last 8 6/8 (miss 16.03 v 20.49)  skip
+   2026Q1 reported 55814 {'main': 65358, 'A3': 30426, 'A11': 33300, 'M1 main, purchase step as in A11': 68232, 'M2 main, purchase kept while year-ago lacks it': 68232, 'B4': 49274, 'W1 B4 with the purchase step': 52148}
+   2026Q2 reported 76180 {'main': 52683, 'A3': 67498, 'A11': 78916, 'M1 main, purchase step as in A11': 64101, 'M2 main, purchase kept while year-ago lacks it': 65817, 'B4': 44731, 'W1 B4 with the purchase step': 56149}
+   2026Q3 reported 73429 {'main': 64184, 'A3': 89022, 'A11': 89022, 'M1 main, purchase step as in A11': 64184, 'M2 main, purchase kept while year-ago lacks it': 73682, 'B4': 80135, 'W1 B4 with the purchase step': 80135}
+
+5. ADDED IN REVIEW, 39 counted quarters
+   R1 A9 with the purchase step                    11.08   main against it:  12.10 v  11.08  won 18/39, last 8 4/8 (miss 16.03 v 16.74)  skip
+   R2 A6 with the purchase step                    12.11   main against it:  12.10 v  12.11  won 21/39, last 8 3/8 (miss 16.03 v 15.56)  skip
+   R3 A5 with the purchase step                    11.98   main against it:  12.10 v  11.98  won 19/39, last 8 5/8 (miss 16.03 v 17.28)  skip
+   R4 half last quarter, half A11                  10.94   main against it:  12.10 v  10.94  won 17/39, last 8 4/8 (miss 16.03 v 18.98)  skip
+   R5 half A5, half A11                            11.19   main against it:  12.10 v  11.19  won 19/39, last 8 5/8 (miss 16.03 v 18.52)  skip
+   R6 average of A1, A5, A11                       10.86   main against it:  12.10 v  10.86  won 20/39, last 8 5/8 (miss 16.03 v 18.60)  skip
+   hardest of all: R6 average of A1, A5, A11
+   M1 main, purchase step as in A11               against A11:  11.85 v  11.28  won 22/39, last 8 6/8 (miss 14.80 v 19.85)  skip
+   M2 main, purchase kept while year-ago lacks it against A11:  11.48 v  11.28  won 22/39, last 8 6/8 (miss 12.99 v 19.85)  skip
+   M3 main, Kia vans added                        against A11:  12.22 v  11.28  won 22/39, last 8 6/8 (miss 15.97 v 19.85)  skip
+   M4 main, s = 0.4                               against A11:   9.61 v  11.28  won 23/39, last 8 6/8 (miss 11.27 v 19.85)  build with caution
+   M5 main, s = 0.6                               against A11:  13.31 v  11.28  won 22/39, last 8 6/8 (miss 22.18 v 19.85)  skip
+   verdict changes when one quarter is removed: []
+   start in 2015 (31 quarters or so):  11.20 v  11.94  won 19/31, last 8 6/8 (miss 16.03 v 19.85)  skip
+
+6. ESTONIAN PART, single quarters by number of the quarter, 2020 on: {1: [0.59, 0.63, 0.66, 0.65, 0.67, 0.61, 0.72], 2: [0.59, 0.66, 0.62, 0.66, 0.63, 0.6, 0.71], 3: [0.41, 0.3, 0.28, 0.23, 0.24, 0.24, 0.44], 4: [0.43, 0.53, 0.51, 0.57, 0.52, 0.39]}
+   share used by the formula: {'2013Q1': 0.73, '2016Q1': 0.64, '2019Q4': 0.61, '2024Q1': 0.52, '2026Q3': 0.55}
+
+7. WATCH ITEM (B4). Information only: picked after the scores as the best of six
+   B4 against A11:   9.25 v  11.28  won 21/39, last 8 5/8 (miss 16.00 v 19.85)  build with caution
+   B4 against R4 half last quarter, half A11:   9.25 v  10.94  won 26/39, last 8 6/8 (miss 16.00 v 18.98)  build with caution
+   B4 against R6 average of A1, A5, A11:   9.25 v  10.86  won 21/39, last 8 5/8 (miss 16.00 v 18.60)  build with caution
+   B4 given the purchase step too, against A11:   8.73 v  11.28  won 21/39, last 8 5/8 (miss 13.48 v 19.85)  build with caution
+   wins that can flip before it falls to skip: 1
+   B4 with one win flipped: at most 20 of 39; half is 19.5
+   grade with one quarter removed: {'build with caution': 39}
+   Q4 2026 forecasts, thousand euros: {'B4': 57067, 'main': 40051, 'A11': 58139, 'A3': 58139, 'A1': 73429, 'A5': 65717, 'R4 half last quarter, half A11': 65784} | Estonian part 0.581 | Kia per month against last quarter 0.616
+   sheets used: {'2026-10': (58, '2026-12-07'), '2026-11': (48, '2026-12-04'), '2026-07': (77, '2026-08-07'), '2026-08': (88, '2026-09-04'), '2026-09': (93, '2026-10-06')}
