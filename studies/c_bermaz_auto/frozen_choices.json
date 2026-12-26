@@ -1,0 +1,65 @@
+{
+ "written": "26 December 2026 (UTC), before any reported revenue was listed and before any registration count was set beside revenue. The reports were downloaded first and read only for accounting notes, brand dates, layouts and report dates, with amounts masked (masked.py).",
+ "company": "Bermaz Auto Berhad (BAUTO, 5248, Bursa Malaysia; Berjaya Auto until 2016). Year ends 30 April. Quarters end in July, October, January and April, and are named here by their last month.",
+ "figure": "Group revenue of the three months (RM thousand), the 'GROUP REVENUE' or 'Revenue' line of the statement of profit or loss, 'quarter ended' column, as first printed (the first version of the October 2023 report, not the amended one). Group and not the Malaysia segment, because group revenue is the headline and is printed for single quarters; the segment is printed for the year to date only. The Philippines (about 15% in 2019, about 7% in 2026, from an earlier note) cannot be seen by the signal and is part of the risk.",
+ "signal": "Cars registered in Malaysia by date and maker, data.gov.my (CC BY 4.0), files of December 2026 on disk in studies/c_tan_chong_motor/data/. U = cars of the brands sold by the group's subsidiaries in the three months.",
+ "brands": {
+  "rule": "A brand counts only while a subsidiary (consolidated, so in group revenue) distributes it. Assemblers held as associates (Mazda Malaysia, Kia Malaysia, Inokom) are not in group revenue; the cars they build count when the group's distributor sells them. A brand sold by an associate would not count.",
+  "Mazda": "whole period. Models sold officially: 2, 3, 5, 6, 8, Biante, BT-50, CX-3, CX-30, CX-5, CX-60, CX-7, CX-8, CX-80, CX-9, MX-5, MX-30, RX-8. Private imports under Japanese names (Atenza, Axela, Demio, Premacy, MPV, RX-7, Fighter and others) are left out.",
+  "Peugeot": "1 February 2021 to 30 November 2023. Awarded 1 December 2020 to an associate, which became a 55% subsidiary early in 2021 (report of 10 March 2021); vehicles sold 'up to 30 November 2023' (report of 13 March 2024).",
+  "Kia": "1 April 2021 (stake in the distributor, Dinamikjaya Motors) to 28 November 2025 (agreements ended). All models.",
+  "Xpeng": "14 March 2024 (award) to 16 November 2026 (operations ceased). All models.",
+  "Deepal": "Distributor since late 2024, but no Deepal appears in the register.",
+  "Citroen, DS": "after-sales only: not counted."
+ },
+ "main_formula": "F = 0.75 x U[p] x (R[p-1]+R[p-2]+R[p-3]+R[p-4]) / (U[p-1]+U[p-2]+U[p-3]+U[p-4]) + 0.25 x R[p-1]. In words: three quarters of revenue is this quarter's cars times the average revenue per car of the last four quarters; the last quarter of it stays at last quarter's level.",
+ "why": "(a) Average of four quarters: DEEP_TEST_PROTOCOL.md asks for a smoothed ratio where the ratio moves more than about 5% a quarter, and earlier notes say it moves 15% to 25% a year; invoices to dealers come before registration, so one quarter's ratio carries stock swings. (b) 25% held: the Philippines (7% to 15%) and service and parts (a guess of about 10%) do not move with new cars. 0.75 is the share fixed in the twin test of Tan Chong Motor. It was not fitted here, but earlier notes on this company (see 'seen') say cars swing more than revenue, so the score without the seen quarters matters. (c) Nothing else is added: no price weights in the main form, because they did little in the twin.",
+ "shorter_forms_grade_B": {
+  "B_all": "U[p] x average revenue per car of the last four quarters (nothing held)",
+  "B_lastratio": "R[p-1] x (0.75 x U[p]/U[p-1] + 0.25) (last quarter's ratio; the Tan Chong form)",
+  "B_plain": "R[p-1] x U[p]/U[p-1]",
+  "B_yago": "R[p-4] x U[p]/U[p-4]",
+  "B_mazda": "main form with Mazda only in every quarter"
+ },
+ "side_versions": {
+  "S_scout": "R[p-4] x U[p]/U[p-4] x latest yearly growth in revenue per car, (R[p-1]/R[p-5]) / (U[p-1]/U[p-5])",
+  "S_weights": "main form with each car weighted by a rough price (below, from general knowledge, never looked up)",
+  "S_segment": "Malaysia segment by the average of four quarters, nothing held, plus last quarter's Philippines revenue. Quarters by subtraction from the year-to-date segment note. Scored where the note exists."
+ },
+ "price_weights_RM_thousand": {
+  "Mazda": {"2": 90, "3": 140, "5": 150, "6": 180, "8": 200, "Biante": 150, "BT-50": 120, "CX-3": 130, "CX-30": 155, "CX-5": 155, "CX-60": 230, "CX-7": 180, "CX-8": 200, "CX-80": 260, "CX-9": 290, "MX-5": 260, "MX-30": 200, "RX-8": 200},
+  "Kia": {"Carnival": 220, "Cerato": 110, "EV6": 300, "EV9": 350, "Forte": 90, "Niro": 230, "Picanto": 50, "Rio": 80, "Seltos": 120, "Sorento": 220, "Sportage": 160, "Stinger": 300, "other": 120},
+  "Peugeot": {"2008": 125, "208": 90, "3008": 160, "5008": 175, "308": 130, "408": 160, "508": 170, "other": 140},
+  "Xpeng": {"G6": 170, "X9": 280}
+ },
+ "grade_A_rivals_no_cars": {
+  "A_last": "last quarter", "A_yago": "same quarter a year ago", "A_growth": "year ago x latest yearly growth (the same as last quarter x last year's step between the two seasons)",
+  "A_season2": "last quarter x the average of the last two years' steps between the two seasons", "A_avg3": "average of the last three quarters", "A_avg4": "of the last four", "A_avg6": "of the last six",
+  "A_avg2y": "average of the same quarter one and two years ago", "A_half": "half last quarter, half year ago", "A_half_growth": "half last quarter, half A_growth", "A_avg4_yago": "half average of four, half year ago", "A_mix": "average of A_last, A_yago, A_growth and A_avg4"
+ },
+ "grade_A_rivals_whole_market": {
+  "note": "T = all new cars in the same register, every maker. A public count without the make, also announced by the industry association. Kept in grade A, and the verdict is also shown without them.",
+  "M_last": "R[p-1] x T[p]/T[p-1]", "M_yago": "R[p-4] x T[p]/T[p-4]", "M_growth": "M_yago x (R[p-1]/R[p-5]) / (T[p-1]/T[p-5])", "M_avg4": "T[p] x sum of last four R / sum of last four T",
+  "M_main": "our main form with T in place of U", "M_half": "half M_last, half M_yago", "M_half_last": "half M_avg4, half last quarter"
+ },
+ "guidance": "The reports are searched for a revenue or sales target after the freeze. Where one gives a number that pins the quarter's revenue it becomes a rival; where there is none the averages of three, four and six quarters stand as the fallback.",
+ "hardest": "The grade A rival with the smallest average miss on the counted quarters. All rivals, market ones included, for the verdict; the verdict without the market ones is printed beside it.",
+ "missing_history": "A rival that needs a year not in print uses the one year that is (A_avg2y becomes A_yago; A_season2 becomes A_growth).",
+ "forecast_date": "Quarter end + 11 days. On 10 December 2026 the files ran to 30 November. Older posting dates are not recorded: assumed. A revenue figure is used only if its print date is on or before the forecast date.",
+ "vintage": "The register is today's copy; what it showed at the time, and when the open file first went online, is not known.",
+ "periods": "Quarters ended January 2015 to October 2026. The first report is for January 2014 and the year-ago columns give 2013, so January 2015 is the first quarter with five earlier quarters in print. Counted: quarters ended before 1 January 2020 or after 31 December 2023 (January 2015 to October 2019, 20; January 2024 to October 2026, 12; 32 in all). Nothing else is left out.",
+ "odd_quarters_kept_in_the_count": {
+  "2015-04, 2015-07": "start of the goods and services tax, 1 April 2015",
+  "2018-07, 2018-10": "tax holiday June to August 2018, then sales tax from 1 September",
+  "2024-07": "unsold Peugeots handed back to Stellantis: revenue without registrations (reported in December 2024)",
+  "2026-01": "unsold Kias bought back by Kia Sales Malaysia: the same",
+  "use": "Scored with each one, and all of them, taken out, for information."
+ },
+ "seen": {
+  "by_earlier_scouts": "Units were set beside revenue for five quarters (notes of 18 and 24 December): July 2019, October 2019, April 2026, July 2026, October 2026. Their year-ago quarters (July 2018, October 2018, April 2025, July 2025, October 2025) were read as the base. The 18 December scout compared revenue per car for July and October 2026.",
+  "by_this_tester": "Percent changes from those notes: cars +19%, +50%, +19% in the three quarters of 2026, with revenue rising less (Malaysia about +17% in July 2026); cars -7.5% with revenue up in July 2019; cars -52% with revenue -34% in October 2019. Revenue per car fell in the last year. From masked reports: direction words for October 2025, January 2026, July 2026 and October 2026. No revenue amount.",
+  "score_without": ["2019-07", "2019-10", "2026-04", "2026-07", "2026-10"],
+  "score_without_wide": ["2018-07", "2018-10", "2019-07", "2019-10", "2025-04", "2025-07", "2025-10", "2026-01", "2026-04", "2026-07", "2026-10"]
+ },
+ "verdict": "Grade A. At least 12 counted quarters, 70% won, 5 of the last 8 won, smaller average miss, real lead: worth building. Miss at least 10% smaller and at least half won: caution. Otherwise skip. A pass that fails with one win flipped is held at caution. Grade B is printed beside it and does not change it. Side versions never rescue a verdict."
+}
