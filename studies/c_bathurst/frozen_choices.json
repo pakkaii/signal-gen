@@ -1,0 +1,28 @@
+{
+ "fixed": "before any reported tonnage was tabled or set beside customs weights. Reports were read with digits hidden (masked.py).",
+ "figure": "Bathurst Resources, export coal sales of the quarter in thousand tonnes, 100% basis (Stockton, BT Mining), first print in the quarterly report's table; if a single quarter is missing, year to date less the quarters before.",
+ "main": "coal weight through Lyttelton in the quarter x (reported sales / coal weight, summed over the last four reported quarters in print). Third month used only if it was out 5 or more days before the report; else the first two months + the average of the 12 newest months. No fitting.",
+ "why_ratio": "Bathurst is not the only shipper: NZ Coal & Carbon (Roa/Rajah, New Creek, Echo) says on its own site that its coal goes through Lyttelton. Customs weight is therefore too high by an unknown share, and four quarters even out cargoes that straddle a quarter end. If no ratio is in print: 1.",
+ "customs_rule": "NZ port 'Christchurch Seaport (Lyttelton)', total gross weight: every row with code 2701 (coal), all months, plus from July 2025 every row 'Confidential items' (9809000000) above 5,000 tonnes (one country, one month). Fixed from customs files only: before July 2025 the largest such row was 620 tonnes; from July 2025 the large ones weigh 36,700 to 84,200 tonnes, the size of a coal cargo, go to countries that also took coal, and the coal code nearly empties at the same time. Their value is hidden, so nothing in the file proves that they are coal: an inference. The rule separates by size, not by goods.",
+ "customs_version": "files saved 21 November 2026, revised data, not first prints. Months to July 2026 are marked Final, later ones Provisional.",
+ "counted": "quarters ended Mar 2019 to Dec 2019 and Mar 2024 to Sep 2026: 15",
+ "left_out": {"2018Q4": "the quarter before (Sep 2018) was first printed in the very report to be forecast, so there is no last quarter, no average and no ratio. The scout had also seen its tonnage.", "2020 to 2023": "project rule"},
+ "gate": "15 counted, 12 needed: passed. 10 use three months, 5 use two (Mar 2019, Jun 2019, Dec 2019, Dec 2024, Dec 2025).",
+ "grade_A_rivals": "all r_ names in score.py: last quarter; averages of 3, 4, 6; year ago (else average of 4), with latest, half and pooled growth; two same quarters; average of 4 with season; yearly export forecast newest in print less what is sold, shared over the quarters left, else a simple average, year ago or last quarter; a quarter of the yearly forecast; any outlook for the single quarter; last quarter, year ago and averages + the cargo named as moved in the last report; halves of every pair of eight core ones.",
+ "guidance_rule": "newest yearly export sales forecast, budget or target in thousand tonnes printed by the forecast day in a quarterly report or in the presentations on file. A forecast given in Mt is used as printed. If the report only says that a cargo moved out of the year without a number, nothing is changed.",
+ "moved_cargo_rule": "from the last quarterly report: 'sales were behind (ahead of) forecast by X kt due to changes to the shipping plan / a shipment moved' gives +X (-X). If a cargo is named as slipped without a size, the average cargo of that quarter (sales / number of ships) is used. If neither, 0. No number for a cut caused by the tunnel closure, because that coal is not coming next quarter.",
+ "grade_B": "plain weight without the ratio; ratio of the last quarter; of eight quarters; two months x 1.5 where the third is missing; two months always; coal code only; year ago x growth in weight",
+ "side": "export revenue = forecast tonnes x last quarter's revenue per tonne. Customs value is hidden from July 2025, so it cannot be used.",
+ "hardest": "smallest average miss among the r_ rivals on the counted quarters",
+ "miss": "absolute (forecast / first-printed figure - 1), average over quarters",
+ "forecast_day": "report day less 5 days",
+ "bar": "grade A decides: 70% won, 5 of the last 8, smaller miss = worth building; miss 10% smaller and half won = caution; else skip; under 12 = too few.",
+ "cap": "BEST POSSIBLE VERDICT: BUILD WITH CAUTION. While reading with digits hidden I saw the number of ships written as a word ('five export shipments') for at least 7 of the last 8 quarters and for 4 of the others. Ships x a usual cargo gives most of the tonnage, so these quarters count as partly seen.",
+ "seen_before": {
+  "by the scout, digits not shown to me": "Oct-Dec 2018, Jul-Dec 2018 and the year to June 2026 export tonnes; export revenue for the same",
+  "ship counts in words": {"2019Q2": 6, "2019Q3": 8, "2019Q4": 6, "2024Q3": 3, "2024Q4": 4, "2025Q1": 6, "2025Q2": 7, "2025Q3": 5, "2025Q4": 5, "2026Q1": 5, "2026Q2": 7},
+  "directions in words": "Sep 2026 sales below the year before; Mar 2019 lower because a shipment slipped to the next quarter; Dec 2024 behind forecast; Mar 2025 ahead; Jun 2025, Sep 2025, Dec 2025, Mar 2026 behind; a March 2026 cargo moved to April; the year to June 2026 one cargo short; tunnel closed Jun 2024 to Jan 2025",
+  "customs weights": "single rows from January 2024 and confidential rows from July 2025 were printed while the confidential rule was made",
+  "tonnages": "none seen by me"
+ }
+}
