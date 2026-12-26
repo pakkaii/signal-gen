@@ -1,0 +1,61 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T06:33:09+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/robots.txt,200,1282,"Thu, 02 Oct 2025 16:50:01 GMT",data/robots/quinenco.txt
+2026-12-26T06:33:21+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/en/,200,82789,"Fri, 25 Dec 2026 16:20:02 GMT",data/web/q_home_en.html
+2026-12-26T06:33:32+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/en/results-and-reports/,200,91963,"Fri, 25 Dec 2026 16:06:44 GMT",data/web/q_results_en.html
+2026-12-26T06:33:46+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/sitemap_index.xml,200,915,,data/web/q_sitemap.xml
+2026-12-26T06:33:57+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/documentos-sitemap.xml,200,133604,,data/web/q_documentos-sitemap.xml
+2026-12-26T06:34:09+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/documentos-sitemap2.xml,200,47450,,data/web/q_documentos-sitemap2.xml
+2026-12-26T06:34:22+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/en/documentos/1q-2015/,200,62867,,data/web/q_t_1q15en.html
+2026-12-26T06:34:33+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/documentos/1q-2015-2/,200,63182,"Fri, 25 Dec 2026 16:24:06 GMT",data/web/q_t_1q15.html
+2026-12-26T06:34:52+00:00,www.quinenco.cl,GET,"https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&search=CONSOLIDATED&_fields=id,date,modified,source_url,title",500,2676,,
+2026-12-26T06:35:18+00:00,www.quinenco.cl,HEAD,https://www.quinenco.cl/wp-content/uploads/2017/07/2Q2015_QUINENCO_CONSOLIDATED.pdf,200,0,"Mon, 10 Jul 2017 22:00:24 GMT",
+2026-12-26T06:35:29+00:00,www.quinenco.cl,HEAD,https://www.quinenco.cl/wp-content/uploads/2017/07/1Q2015_QUINENCO_CONSOLIDATED.pdf,200,0,"Mon, 10 Jul 2017 21:59:54 GMT",
+2026-12-26T06:35:40+00:00,www.quinenco.cl,HEAD,https://www.quinenco.cl/wp-content/uploads/2017/07/3Q2015_QUINENCO_CONSOLIDATED.pdf,200,0,"Mon, 10 Jul 2017 22:00:56 GMT",
+2026-12-26T06:35:52+00:00,www.quinenco.cl,HEAD,https://www.quinenco.cl/wp-content/uploads/2017/07/1Q2016_QUINENCO_CONSOLIDATED.pdf,404,0,,
+2026-12-26T06:36:03+00:00,www.quinenco.cl,HEAD,https://www.quinenco.cl/wp-content/uploads/2017/07/4Q2014_QUINENCO_CONSOLIDATED.pdf,404,0,,
+2026-12-26T06:36:26+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/en/investor-relations/financial-statements/?categoria=24,200,62553,"Fri, 25 Dec 2026 21:17:47 GMT",data/web/q_oldindex.html
+2026-12-26T06:36:37+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/page-sitemap.xml,200,9819,,data/web/q_pagemap.xml
+2026-12-26T06:37:03+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&after=2017-07-10T00:00:00&before=2017-07-12T00:00:00,200,225934,,
+2026-12-26T06:37:18+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=1&after=2017-07-10T00:00:00&before=2017-07-12T00:00:00,200,225934,,data/web/media_a_1.json
+2026-12-26T06:37:32+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=2&after=2017-07-10T00:00:00&before=2017-07-12T00:00:00,200,276013,,data/web/media_a_2.json
+2026-12-26T06:37:46+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=3&after=2017-07-10T00:00:00&before=2017-07-12T00:00:00,200,273275,,data/web/media_a_3.json
+2026-12-26T06:38:00+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=1&after=2017-07-12T00:00:00&before=2020-12-31T00:00:00,200,159720,,data/web/media_b_1.json
+2026-12-26T06:38:15+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=1&after=2025-07-01T00:00:00&before=2025-09-15T00:00:00,200,192140,,data/web/media_c_1.json
+2026-12-26T06:38:29+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=2&after=2025-07-01T00:00:00&before=2025-09-15T00:00:00,200,198324,,data/web/media_c_2.json
+2026-12-26T06:38:43+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=3&after=2025-07-01T00:00:00&before=2025-09-15T00:00:00,200,203145,,data/web/media_c_3.json
+2026-12-26T06:38:57+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=4&after=2025-07-01T00:00:00&before=2025-09-15T00:00:00,200,195621,,data/web/media_c_4.json
+2026-12-26T06:39:10+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=5&after=2025-07-01T00:00:00&before=2025-09-15T00:00:00,200,88210,,data/web/media_c_5.json
+2026-12-26T06:39:24+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=1&after=2017-07-12T00:00:00&before=2019-12-31T00:00:00,200,162914,,data/web/media_d_1.json
+2026-12-26T06:39:39+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=2&after=2017-07-12T00:00:00&before=2019-12-31T00:00:00,200,290222,,data/web/media_d_2.json
+2026-12-26T06:39:54+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=3&after=2017-07-12T00:00:00&before=2019-12-31T00:00:00,200,248402,,data/web/media_d_3.json
+2026-12-26T06:40:08+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=4&after=2017-07-12T00:00:00&before=2019-12-31T00:00:00,200,231592,,data/web/media_d_4.json
+2026-12-26T06:40:21+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=5&after=2017-07-12T00:00:00&before=2019-12-31T00:00:00,200,173625,,data/web/media_d_5.json
+2026-12-26T06:40:35+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=1&after=2025-07-01T00:00:00&before=2025-07-24T00:00:00,200,212087,,data/web/media_e_1.json
+2026-12-26T06:40:48+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=2&after=2025-07-01T00:00:00&before=2025-07-24T00:00:00,200,9707,,data/web/media_e_2.json
+2026-12-26T06:41:02+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=1&after=2020-01-01T00:00:00&before=2020-04-15T00:00:00,200,40956,,data/web/media_f_1.json
+2026-12-26T06:41:16+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=1&after=2017-07-12T00:00:00&before=2017-10-12T00:00:00,200,275287,,data/web/media_g_1.json
+2026-12-26T06:41:30+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=2&after=2017-07-12T00:00:00&before=2017-10-12T00:00:00,200,304309,,data/web/media_g_2.json
+2026-12-26T06:41:45+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=3&after=2017-07-12T00:00:00&before=2017-10-12T00:00:00,200,212616,,data/web/media_g_3.json
+2026-12-26T06:41:59+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=4&after=2017-07-12T00:00:00&before=2017-10-12T00:00:00,200,76710,,data/web/media_g_4.json
+2026-12-26T06:42:13+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=1&after=2018-04-30T00:00:00&before=2018-08-01T00:00:00,200,244900,,data/web/media_h_1.json
+2026-12-26T06:42:25+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-json/wp/v2/media?per_page=100&page=2&after=2018-04-30T00:00:00&before=2018-08-01T00:00:00,400,172,,
+2026-12-26T06:42:37+00:00,www.quinenco.cl,HEAD,https://www.quinenco.cl/wp-content/uploads/2018/04/4Q2017-QUINENCO-CONSOLIDATED.pdf,404,0,,
+2026-12-26T06:42:49+00:00,www.quinenco.cl,HEAD,https://www.quinenco.cl/wp-content/uploads/2018/04/4T-2017-Quinenco-consolidado.pdf,404,0,,
+2026-12-26T06:43:01+00:00,www.quinenco.cl,HEAD,https://www.quinenco.cl/wp-content/uploads/2018/05/4Q2017-QUINENCO-CONSOLIDATED.pdf,404,0,,
+2026-12-26T06:43:02+00:00,www.enap.cl,GET,https://www.enap.cl/robots.txt,200,24,"Tue, 21 Jul 2026 19:59:00 GMT",data/robots/enap.txt
+2026-12-26T06:43:06+00:00,www.cne.cl,GET,https://www.cne.cl/robots.txt,200,113,,data/robots/cne.txt
+2026-12-26T06:43:08+00:00,www.sii.cl,GET,https://www.sii.cl/robots.txt,404,1634,"Thu, 13 Feb 2025 17:58:12 GMT",
+2026-12-26T06:43:26+00:00,www.cne.cl,GET,https://www.cne.cl/estadisticas/hidrocarburo/,200,52692,,data/web/cne_hidro.html
+2026-12-26T06:43:39+00:00,www.cne.cl,GET,https://www.cne.cl/wp-content/uploads/2026/12/Precios_de_paridad-_jueves-diciembre-10.xlsx,200,870391,"Wed, 09 Dec 2026 12:35:40 GMT",data/cne/paridad.xlsx
+2026-12-26T06:43:52+00:00,www.cne.cl,GET,https://www.cne.cl/wp-content/uploads/2026/12/precios_margenes_semanales_rm-2026-11-30.xlsx,200,1280591,"Wed, 09 Dec 2026 13:37:36 GMT",data/cne/margen_rm.xlsx
+2026-12-26T06:44:05+00:00,www.cne.cl,GET,https://www.cne.cl/wp-content/uploads/2026/12/precios_comb_liquidos_en_el_pais-2026-12-07.xlsx,200,333716,"Wed, 09 Dec 2026 12:33:42 GMT",data/cne/liquidos.xlsx
+2026-12-26T06:44:17+00:00,www.cne.cl,GET,https://www.cne.cl/wp-content/uploads/2026/04/estructura_precios_combustibles.xlsx,200,117893,"Wed, 15 Apr 2026 16:44:16 GMT",data/cne/estructura.xlsx
+2026-12-26T06:45:23+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-content/uploads/2017/07/Memoria_Quinenco_2013_ing.pdf,200,13111432,"Tue, 11 Jul 2017 16:16:54 GMT",data/q/ar2013.pdf
+2026-12-26T06:45:52+00:00,investor.empresascopec.cl,GET,https://investor.empresascopec.cl/robots.txt,200,485,,data/robots/copec.txt
+2026-12-26T06:46:04+00:00,investor.empresascopec.cl,GET,https://investor.empresascopec.cl/,200,74514,,data/web/copec_home.html
+2026-12-26T06:46:16+00:00,investor.empresascopec.cl,GET,https://investor.empresascopec.cl/informacion-financiera/planillas-interactivas/,200,60031,,data/web/copec_plan.html
+2026-12-26T06:46:28+00:00,investor.empresascopec.cl,GET,https://investor.empresascopec.cl/informacion-financiera/centro-de-resultados/,200,61633,,data/web/copec_res.html
+2026-12-26T06:47:25+00:00,apicatalog.mziq.com,GET,https://apicatalog.mziq.com/robots.txt,404,268,,
+2026-12-26T06:47:26+00:00,api.mziq.com,GET,https://api.mziq.com/robots.txt,404,268,,
+2026-12-26T06:47:37+00:00,apicatalog.mziq.com,POST,https://apicatalog.mziq.com/filemanager/company/2c7d0209-3b35-4923-b572-0641f3455454/filter/categories/meta,200,129128,,data/copec/catalogue.json
+2026-12-26T06:47:52+00:00,www.quinenco.cl,GET,https://www.quinenco.cl/wp-content/uploads/2017/07/3Q2013_Quinenco_Consolidated.pdf,200,523598,"Mon, 10 Jul 2017 21:48:58 GMT",data/q/3Q2013.pdf

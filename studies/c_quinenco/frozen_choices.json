@@ -1,0 +1,66 @@
+{
+ "study": "Quinenco (Santiago): quarterly sales of its fuel chain Enex",
+ "written": "2026-12-26, before any release covering a counted quarter was opened and before any price was set beside a sales figure",
+ "figure": {
+  "line": "Enex consolidated sales for the quarter, million Chilean pesos, as first printed in Quinenco's quarterly release (Enex table and sentence).",
+  "settled": "The line is printed in the 2013 release opened for layout, and search results show it for 2017 and 2025 to 2026. If it turns out missing for so many quarters that fewer than 12 remain, consolidated industrial revenue replaces it.",
+  "fourth_quarter_2017": "No release file was found. Figure = full-year 2017 Enex sales from the first 2017 annual document less the nine months printed in the July to September 2017 release (or the sum of the three quarters). Cross-check with the comparative printed a year later.",
+  "tax_note": "2013 (not counted): sales of 1,757,693 million pesos on 3,023 thousand cubic metres = 581 pesos a litre, with gross profit of 42. Station prices before VAT averaged 656 (petrol) and 518 (diesel); refinery parity about 400. So sales include the special fuel tax and exclude VAT."
+ },
+ "counted": {
+  "quarters": "October to December 2014 through October to December 2019, and January to March 2024 through July to September 2026: 21 + 11 = 32 at most. Cut by the quarter the figure reports.",
+  "why_start": "Enex bought Terpel's Chilean stations on 27 June 2013. The first quarter whose needed inputs (one, four and five quarters earlier) all come after that is October to December 2014.",
+  "left_out": "Only quarters with a missing input. None is dropped for size of miss.",
+  "touched_by_purchases": {
+   "Road Ranger truck stops, US, bought late 2018": ["2018Q4", "2019Q1", "2019Q2", "2019Q3", "2019Q4"],
+   "sale of 61 stations in September and October 2013": ["2014Q4"],
+   "others": "Paraguay and any later purchase: to be listed from the releases, as a note only"
+  },
+  "handling": "Touched quarters stay in. The score without them is also shown."
+ },
+ "price": {
+  "source": "Chile's energy commission (CNE), weekly file 'margen bruto semanal para combustibles en Santiago', sheet 'Serie Historica': average station prices in Santiago, pesos per litre, tax included.",
+  "basket": "P = 0.4 x mean of petrol 93, 95 and 97 + 0.6 x diesel. Weights fixed on logic: Enex sells petrol and diesel at stations and mostly diesel to industry. VAT is constant and drops out of every ratio.",
+  "quarter_value": "Mean of the weekly readings whose Monday falls in the quarter; weeks marked n/d are skipped; at least 75% of weeks needed.",
+  "pass_through": "Fixed at 1, because station prices already contain the fuel tax, the state price stabiliser and the seller's margin, as sales do. Nothing is fitted.",
+  "in_print": "Weekly. The newest file, dated 9 December 2026, runs to the week of 30 November. Forecast date is set at 10 days after quarter end. Old publication dates cannot be proven, so the score is repeated with the last 1, 2 and 4 weeks left out."
+ },
+ "main_formula": {
+  "name": "M",
+  "text": "Sales a year ago x (P now / P a year ago) x (last quarter's printed sales growth on its own year-ago quarter / growth of P over the same span).",
+  "logic": "The last bracket is Enex's latest growth in litres and mix. The same formula is also: last quarter x price change x the seasonal step in litres seen a year ago. It follows recent levels and keeps the season (summer driving, winter heating).",
+  "growth_columns": "Last quarter's growth uses both columns of the same release, so an accounting change there is like for like."
+ },
+ "side_versions": {
+  "S1_with_copec": "M x (Copec's Chilean litre growth this quarter / Copec's Chilean litre growth last quarter), growth written as 1 + g. Named forecaster for the short lead. Side versions never rescue the verdict.",
+  "S2_copec_only": "Sales a year ago x (P now / P a year ago) x Copec's Chilean litre growth this quarter.",
+  "S3_refinery": "As M, with the price ratio 1 + 0.69 x (refinery parity ratio - 1); parity basket 0.4 petrol, 0.6 diesel, same file. 0.69 = 2013 parity of 400 over Enex's 581 pesos a litre."
+ },
+ "copec": {
+  "source": "Empresas Copec's quarterly press release, investor site; litres sold in Chile by Copec, this year and year ago, from the same release.",
+  "in_print": "Counts only if the Copec release is dated at least 5 days before Quinenco's. Date from inside the release, else the site's own publication date."
+ },
+ "rivals": {
+  "R1": "last quarter",
+  "R2": "year ago",
+  "R3": "year ago x latest growth",
+  "R4": "half year ago, half last quarter",
+  "R5": "year ago x price change on the year (same P)",
+  "R6": "last quarter x price change on the quarter (same P)",
+  "guidance": "Scored if any release pins Enex's sales; none known."
+ },
+ "hardest_rival": "The rival with the smallest average miss on the counted quarters. The verdict is judged against it.",
+ "miss": "Absolute difference between forecast and reported figure, as % of the reported figure. A win is a strictly smaller miss.",
+ "missing_data": "A year-ago or latest figure must have been in print by the forecast date (10 days after quarter end). If a restated year-ago figure was in print by then, it replaces the first-printed one.",
+ "bar": "At least 12 counted quarters; at least 70% won, at least 5 of the last 8 won and a smaller average miss = worth building. Average miss at least 10% smaller and at least half won = build with caution. Otherwise skip.",
+ "checks_named_now": ["without touched quarters", "without quarters seen beforehand", "2014 to 2019 and 2024 to 2026 apart", "leave out any one quarter", "petrol weight 0.3 and 0.5", "last 1, 2 and 4 weeks of prices missing", "sign of the last eight misses", "against R1 to R4 only, for information", "all quarters including 2020 to 2023, if those releases are read"],
+ "seen_before_the_freeze": {
+  "2017Q3": "472,102 million pesos, +10.2%, 963 thousand cubic metres, +5.7% (search summary while looking for files)",
+  "2017 first nine months": "+11% (same search)",
+  "2025 full year": "4,956,790 million pesos, +2.1% (idea file)",
+  "2026Q1": "1,254 billion pesos, litres +9.1% (idea file)",
+  "2020Q1, not counted": "+9.8% (idea file)",
+  "2012, 2013 and 2013Q3, not counted": "read for layout and the tax question",
+  "drop_lists": {"narrow": ["2017Q3", "2026Q1"], "wide": ["2017Q1", "2017Q2", "2017Q3", "2025Q1", "2025Q2", "2025Q3", "2025Q4", "2026Q1"]}
+ }
+}
