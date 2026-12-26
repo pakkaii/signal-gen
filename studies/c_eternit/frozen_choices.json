@@ -1,0 +1,47 @@
+{
+ "written": "26 December 2026, before any reported tonnes were put in a table and before any customs amount was printed",
+ "gate": "OPEN. All 16 releases of 2015 to 2018 have a chart 'Vendas (mil t)' for chrysotile with a separate part 'Mercado Externo' (exports), in thousand tonnes with one decimal. Checked with every digit masked. 16 + 11 = 27 countable quarters.",
+ "figure": "Export tonnes of chrysotile sold in the quarter, thousand tonnes, as first printed in that quarter's own earnings release (Portuguese version on the company's site). 2015 to 2018: the export part of the sales chart. From 2021: the export tonnes of the chrysotile section; since January 2019 all sales are exports. If the same release gives the figure twice, the more exact one is used (table in tonnes before text in rounded thousands).",
+ "sales_policy_read_first": [
+  "2015 accounts: a sale counts when risks and rewards of ownership have passed to the buyer.",
+  "2018, 2020 and 2025 accounts: a sale counts when the contract's duty to the buyer is met. No port or freight term is named.",
+  "2025 accounts: currency locks keep 'the exchange rate of the date the goods were shipped' (data do embarque). Q4 2025 release: a new logistics plan 'cut the lead time of shipments'. Q3 2026 release: revenue reflects 'the pace of shipments'. All three point to sales being booked at or about shipment, the same event customs counts."
+ ],
+ "main_formula": "Export tonnes = customs kilos of code 2524 in the three months of the quarter / 1,000,000. Nothing learned, no shift.",
+ "why_this_one": "Customs net kilos and the company's tonnes are the same goods in the same unit, from one mine and one exporter, so over time the ratio must be one. A ratio learned from last quarter would carry a cut-off error into the next quarter with the wrong sign: goods cleared in March and sold in April raise the April quarter and lower the March quarter. The project's note prefers last quarter's ratio only when two forms are equally sensible; here they are not. It is also the plainest use of the row, so no plainer customs rival exists.",
+ "side_versions": {
+  "S1_last_ratio": "customs tonnes x last quarter's (reported / customs). The same as last quarter x customs change on the quarter.",
+  "S2_four_ratio": "customs tonnes x (reported / customs, summed over the last four reported quarters).",
+  "S3_half_month_later": "customs counted half a month later: half of the month before the quarter + first two months + half of the last month."
+ },
+ "rivals": {
+  "R1": "last quarter",
+  "R2": "year ago",
+  "R3": "year ago x latest growth (last quarter / the same quarter a year before it)",
+  "R4": "half year ago, half last quarter",
+  "R5": "average of the last four quarters",
+  "R6": "average of the same quarter in the last two years (needs two printed years; if the hardest rival has fewer quarters than ours, ours is also shown on the same quarters)",
+  "R7": "the company's own plan: any number for export, sales or output tonnes covering the quarter that was printed or said before the forecast date. Readings, each its own rival: the number alone; a year or half-year less what is done, spread evenly over the quarters left; a growth range at its middle on the year-ago figure; always the newest version in print. None was found in the releases with digits masked; the calls on Quartr are searched after this freeze."
+ },
+ "information_only": {"I1": "year ago x customs growth on the year. It uses our signal, so it does not decide the verdict, but it is shown (rule 12)."},
+ "hardest_rival": "the one of R1 to R5 (and R6 or R7 if they cover all counted quarters) with the smallest average miss on the counted quarters. R6 or R7 on fewer quarters: compared with ours on the same quarters, and if ours loses there on average miss, the verdict goes down one step.",
+ "miss": "absolute (forecast / reported - 1), in per cent. A win is a strictly smaller miss.",
+ "counted_quarters": "quarters reported that end outside 2020 to 2023: January to March 2015 to October to December 2018 (16), and January to March 2024 to July to September 2026 (11). Quarter = the quarter the figure reports.",
+ "left_out": {
+  "2019 Q1": "The mine stopped on 11 February 2019 and the company said so then. The plain rivals cannot know a stop, so counting it would hand us a free win. Shown separately if export tonnes are printed.",
+  "2019 Q2 and Q3": "Mine shut, about no sales; a percentage miss has no meaning.",
+  "2019 Q4": "One-off sale of leftover stock; no tonnes printed, and the quarter before is about zero."
+ },
+ "2020_to_2023": "Scored for information where tonnes are printed and all rivals exist.",
+ "in_print": "Customs: forecast date is the 8th of the month after the quarter (the service updated October 2026 on 6 November and November 2026 on 4 December; for old quarters the date is a timetable, not proof). Company: the release of the quarter before must be dated before the forecast date.",
+ "missing_data": "A month with no customs row counts as zero exports. A missing reported base means that rival is not computed; a quarter counts only if ours and R1 to R5 all exist.",
+ "values_are_todays": "Customs amounts are today's revised ones, not first prints.",
+ "bar": "At least 12 counted; 70% won, 5 of the last 8 won and smaller average miss = worth building. Average miss at least 10% smaller and at least half won = build with caution. Otherwise skip.",
+ "seen_before_the_freeze": [
+  "Q3 2026: 46,200 tonnes (-13% on the year), revenue R$95.5m (-14%), nine-month tonnes -19%, from the idea notes. This also gives Q3 2025 tonnes and the size of the nine months of 2025 and 2026 in relation to each other.",
+  "No other reported tonnes and no customs amount. The scout noted that customs rows are 100% Minacu and which months are filled.",
+  "Words seen with digits masked, for example 'Q4 2023 down on rain in December', 'yearly stop in January 2024'."
+ ],
+ "also_scored_without": "Q3 2026 and Q3 2025",
+ "home_sales_2015_2018": "The customs row counts only exports, so the export part of the chart is the match. Totals are not used."
+}
