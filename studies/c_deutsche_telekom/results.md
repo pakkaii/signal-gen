@@ -33,7 +33,7 @@ Fixed and committed before any Deutsche Telekom report was opened. Nothing is fi
 | The same, with the euro rate put in | 1.03% to 1.04% |
 | **T-Mobile's report as well (ours)** | **0.47%** |
 
-- **The euro rate alone brings half the gain** over plain growth, and it is free to everyone.
+- **The euro rate alone brings about two thirds of the gain** over plain growth, and it is free to everyone.
 - **T-Mobile's report brings about 0.6 points more.** Against the hardest rival that does not use it, ours was closer in 11 of 14 and 6 of the last 8.
 - **The report gave the right side** of what the best reader without it would expect in 13 of 14 quarters.
 
@@ -85,7 +85,7 @@ This is near-perfect because it is almost the same number twice. T-Mobile prints
 - **October to December 2025 was our worst counted one (1.3% too low).** The rest of the group grew about 3% after shrinking slightly the quarter before.
 - **April to September 2020 (not counted):** we were 3.5% too low, then 4.9% too high. T-Mobile had just bought Sprint. The ratio jumped from 1.01 to 1.08 for one quarter and back, and our rule carries a jump forward. The next large purchase could do the same.
 - **July 2021 to June 2022 (not counted):** four quarters were later reprinted about 1% lower after a change in how resold software is booked. We used first prints.
-- **None of the 14 counted quarters rests on a restated figure.** For each, the year-ago figure printed beside the result equals the one we used.
+- **None of the 14 counted quarters rests on a restated figure.** For the 11 since 2024, the year-ago figure printed beside the result equals its own first print. For the three in 2019, see the 2018 check under Sources.
 
 ## Lead: middle 15 days, shortest 8, longest 26
 
@@ -100,7 +100,7 @@ T-Mobile's figure is not out yet; last time it was filed on 11 February. Until t
 
 **Group (million euros) = T-Mobile's dollars (million) ÷ 1.104 × 0.999 + 11,264**
 
-- **Stand-in today: about 34.9 billion euros.** It assumes T-Mobile grows 7.4% again, to 26.1 billion dollars. That is probably a little high: a year ago the quarter already held all of the UScellular purchase, while July to September 2025 held only part.
+- **Stand-in today: about 34.9 billion euros.** It assumes T-Mobile grows 7.4% again, to 26.1 billion dollars. That is probably a little high: the purchase of UScellular in the summer of 2025 still lifted the July to September growth, but was already fully in the last quarter of 2025 (its date is from memory).
 - **Each 0.1 billion dollars more or less** moves it by 0.09 billion euros.
 - The euro rate is the average to 23 December and must be updated.
 
@@ -108,7 +108,7 @@ T-Mobile's figure is not out yet; last time it was filed on 11 February. Until t
 
 - **2014 to 2018 is missing.** We aimed for it. Quartr has Deutsche Telekom's quarterly papers only from January to March 2019 on. January to March 2019 itself could not be forecast, because the growth of the rest needs older quarters.
 - **The company's own site was left alone.** Its robots file allows reading, and its disclaimer sets no limits. But its "terms of use for media content" cover "publications" and "website text", allow them only for journalism, and say: "Any use beyond these Terms of Use requires the prior written consent". Whether that covers the investor spreadsheets is unclear.
-- **To add up to 18 quarters:** the owner could rule on this, or ask Deutsche Telekom's investor relations.
+- **To add about 20 quarters:** the owner could rule on this, or ask Deutsche Telekom's investor relations.
 - **The analysts' average forecast** sits on the same site, so it was not opened or scored.
 - **The company's report site** (report.telekom.com) could not be opened safely: its security certificate failed the check.
 
