@@ -77,7 +77,8 @@ def main():
         for n, Q in {"counted": Q0, "last 8": Q0[-8:], "2018 and 2019": [q for q in Q0 if q < "2020"], "2024 on": [q for q in Q0 if q > "2023Z"],
                      "2019 and 2024 on (full history)": [q for q in Q0 if q >= "2019"], "without quarters scouts saw": [q for q in Q0 if q not in seen],
                      "without four quarters touched by the swap": [q for q in Q0 if not "2018Q3" <= q <= "2019Q2"], "without tariff year": [q for q in Q0 if not "2025Q3" <= q <= "2026Q2"]}.items():
-            print(f"   {n:42s} n={len(Q):2d}  ours {avg(Q, 'main'):6.1f}  rival {avg(Q, k):6.1f}  won {wins(Q, k):2d}  {judge(Q, k)}")
+            f = lambda k: "     -" if 0 < len(Q0) - len(Q) < 5 and "--detail" not in sys.argv else f"{avg(Q, k):6.1f}"     # added after the first score: averages that would give away a few quarters are not printed
+            print(f"   {n:42s} n={len(Q):2d}  ours {f('main')}  rival {f(k)}  won {wins(Q, k):2d}  {judge(Q, k)}")
         w, l8 = wins(Q0, k), wins(Q0[-8:], k)
         rem = [judge([x for x in Q0 if x != q], k) for q in Q0]
         print("   VERDICT:", judge(Q0, k), "| one win flipped:", verdict(w - 1, len(Q0), max(0, l8 - 1), avg(Q0, "main"), avg(Q0, k)), "| single quarters whose removal changes it:", sum(v != judge(Q0, k) for v in rem))
