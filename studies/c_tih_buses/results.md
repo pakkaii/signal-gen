@@ -1,6 +1,8 @@
 # KMB and Long Win buses: half-year fare revenue from the government's passenger count (26 December 2026)
 
-**Verdict: skip.** The forecast is accurate (average miss 0.66%), but keeping the two bus companies apart adds nothing. Last half's revenue x growth in total passengers x fare change does as well (0.63%). We were closer in 6 of 17 halves; the bar needs at least half, and a miss 10% smaller.
+**Verdict: build with caution** (settled 26 December 2026, evening). By [the owner's decision](../recheck_passes/RULES.md), a verdict judges the early data: our formula against the best forecast made without the passenger count. That is last half's revenue x fare change, which misses by 1.55%, against our 0.66%. Ours was closer in **11 of 17** half-years; a pass needs 12. The text below was written before the decision. Its finding stands: keeping the two bus companies apart adds nothing, so use the plain sum of all passengers.
+
+**Verdict on our exact formula: skip.** The forecast is accurate (average miss 0.66%), but keeping the two bus companies apart adds nothing. Last half's revenue x growth in total passengers x fare change does as well (0.63%). We were closer in 6 of 17 halves; the bar needs at least half, and a miss 10% smaller.
 
 **What is still useful:** the passenger count itself. Without it, the best simple forecast that exists for all 17 halves misses by 1.55%.
 

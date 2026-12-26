@@ -4,6 +4,8 @@ Five agents each invented ideas alone, then attacked each other's lists and buil
 
 **Update, 26 December: fifteen have been tried.** Old gold in the shop (1): caution at Luk Fook, skip at Chow Sang Sang. Metal price lag (11): caution. The known-part bridge (6): caution, at its lowest edge. The ship line's fixed bill (2), steel rod (3), the stock clock (4), city gas (7, at Osaka Gas), old order prices (8, at Vestas), Argentina's rewritten year (9), NVR (14), the freight relay (18), memory chips (19) and the importer's clock (22): skip. Drug price list (5) and tissue and the peso (23): too few periods, not scored. The status column below is as first written; nothing else here is tested.
 
+**Later that evening:** Evergreen Marine (2) moved from skip to caution and the known-part bridge (6) from caution to skip, when the owner decided that a verdict judges the early data. See [the audit](../recheck_passes/findings/older_tests.md).
+
 | # | Idea | Companies | Forecast | Signals | Status |
 |---|---|---|---|---|---|
 | 1 | Old gold in the shop | Luk Fook, Chow Sang Sang (Chow Tai Fook as a side check) | Half-year gross margin | 4 | Ready to test |

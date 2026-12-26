@@ -1,8 +1,10 @@
 # Legend Holdings: half-year group revenue from Lenovo's earlier reports (25 December 2026)
 
+**Verdict: build with caution** (changed 26 December 2026). By [the owner's decision](../recheck_passes/RULES.md), a verdict judges the early data, not our exact formula: against the best forecast made without Lenovo's newest report, ours missed by 1.57% against 3.97% and was closer in 9 of 13 half-years; a pass needs 10. Use the plainer sum described below. See the [audit](../recheck_passes/findings/older_tests.md).
+
 **Question.** Legend Holdings (3396 Hong Kong) consolidates Lenovo, which made up 89% to 95% of its revenue in the counted halves. Lenovo reports first, in US dollars. Does Lenovo's revenue, turned into yuan, plus the rest of the group, give Legend's revenue before Legend reports?
 
-**Verdict: skip.** Lenovo's report does pin Legend's revenue to within about 1.6%. But our formula is no better than the plainest sum anyone can do with that report. Outside 2020 to 2023 it won **5 of 13** half-years against the hardest simple forecast, and its average miss was **1.57%** against **1.50%**. It did better in the last 8 halves (5 of 8, 1.17% against 2.14%), but the bar needs both.
+**Verdict on our exact formula: skip.** Lenovo's report does pin Legend's revenue to within about 1.6%. But our formula is no better than the plainest sum anyone can do with that report. Outside 2020 to 2023 it won **5 of 13** half-years against the hardest simple forecast, and its average miss was **1.57%** against **1.50%**. It did better in the last 8 halves (5 of 8, 1.17% against 2.14%), but the bar needs both.
 
 | Half-years | Our miss | Hardest simple forecast | Won |
 |---|---|---|---|

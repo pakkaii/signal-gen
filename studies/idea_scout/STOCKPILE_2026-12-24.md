@@ -31,6 +31,8 @@ Order chosen by hand: a company's own count, a price or tariff that is public, e
 
 **Update, 26 December, evening: three more, twenty-three in all.** Transport International (7), Airports of Thailand (14) and Deutsche Telekom (39): skip. In each, a plainer use of the same data did as well as our formula. A side version for the airports is under forward test.
 
+**Later that evening:** Porsche SE, Legend, Transport International, Airports of Thailand and Deutsche Telekom moved from skip to caution, when the owner decided that a verdict judges the early data. See [the audit](../recheck_passes/findings/older_tests.md).
+
 **Suggested first run, side by side: 1, 2 and 3.** For GAC, Longyuan and Datang I confirmed that the volume notices are on HKEXnews in both 2015 and 2026 (Datang's were quarterly in 2015). Chow Tai Fook's are there too.
 
 ## Things to know before choosing

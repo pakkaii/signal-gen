@@ -1,8 +1,10 @@
 # Deutsche Telekom: group revenue from T-Mobile US's earlier report (26 December 2026)
 
+**Verdict: build with caution** (settled 26 December 2026, evening). By [the owner's decision](../recheck_passes/RULES.md), a verdict judges the early data: our formula against the best forecast made without T-Mobile's report. That forecast uses the company's own growth range and misses by 0.96%, against our 0.47%. Ours was closer in **10 of 14** quarters and 7 of the last 8. That just meets the bar for "worth building", but this test's own rules hold a verdict at caution when one more loss would break it. The text below was written before the decision. Its finding stands: our ratio step does not earn its place, so use the plainer sum.
+
 **Question.** Deutsche Telekom of Germany owns most of T-Mobile US and counts all of its sales as its own. T-Mobile US reports first, in dollars. Does that report, turned into euros, give Deutsche Telekom's group revenue before Deutsche Telekom reports?
 
-**Verdict: skip, by a hair** (changed from "build with caution" after the review). A plainer sum from the same report does as well as our formula: T-Mobile in euros, plus last year's rest of the group at its latest growth. It missed by **0.52%** against our **0.47%**. Ours was closer in **8 of 14** quarters. Caution needs a miss 10% smaller; ours is 9.9% smaller.
+**Verdict on our exact formula: skip, by a hair** (changed from "build with caution" after the review). A plainer sum from the same report does as well as our formula: T-Mobile in euros, plus last year's rest of the group at its latest growth. It missed by **0.52%** against our **0.47%**. Ours was closer in **8 of 14** quarters. Caution needs a miss 10% smaller; ours is 9.9% smaller.
 
 - **What the test first said.** The hardest rival it had named missed by 0.88%, and ours was closer in 10 of 14 and 7 of the last 8. That gave "build with caution".
 - **Why it changed.** The rules fixed beforehand say that simpler uses of the same report count and must be beaten. This one was left out of the list. It stood in the tester's later checks but not on this page. The reviewer raised it after the scores.

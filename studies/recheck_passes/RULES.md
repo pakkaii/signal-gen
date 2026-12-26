@@ -27,3 +27,4 @@
 - The verdict is still worked out on the main formula fixed before scoring, never on a version picked afterwards.
 - It is applied to Deutsche Telekom, the Hong Kong buses and Airports of Thailand, and to any older test whose verdict was decided by a simpler use of its own signal.
 - Known when this was written: grade A for Airports of Thailand (26 of 35) and the buses (11 of 17). Deutsche Telekom's had not been worked out.
+- **A published price is always a free step, even where it is the idea's only early input** (main session, 26 December 2026, decided after seeing what it does to the grades). Anyone can put a public price into a simple rule, and SK hynix lost its pass on that reading. So Osaka Gas stays skip and Luk Fook stays caution. The other reading would have raised both.

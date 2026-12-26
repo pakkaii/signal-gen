@@ -1,6 +1,8 @@
 # Evergreen Marine, Yang Ming, Wan Hai: gross margin from known revenue (26 December 2026)
 
-**Verdict: skip.** On Evergreen, the company that decides, our formula won 17 of 33 quarters and missed by more than the hardest simple forecast (3.86 points against 3.26). Wan Hai looked better, but on too few quarters.
+**Verdict: build with caution** (changed 26 December 2026). By [the owner's decision](../recheck_passes/RULES.md), a verdict judges the early data, not our exact formula: against the best forecast made without the early revenue, ours missed by 3.86 points of margin against 4.93 and was closer in 20 of 33 quarters. Less sure than the others: no freight price index is saved, so that forecast could not be tried. See the [audit](../recheck_passes/findings/older_tests.md).
+
+**Verdict on our exact formula: skip.** On Evergreen, the company that decides, our formula won 17 of 33 quarters and missed by more than the hardest simple forecast (3.86 points against 3.26). Wan Hai looked better, but on too few quarters.
 
 **Question.** Taiwanese firms publish each month's revenue by the 10th of the next month. Ship lines' costs move slowly. Can last quarter's costs, moved by the oil price and the dollar, over the known revenue give the gross margin before the report?
 

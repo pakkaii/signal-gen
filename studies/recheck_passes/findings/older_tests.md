@@ -1,6 +1,6 @@
 # Older tests under the owner's rule (26 December 2026)
 
-**Four skips rise to caution: Porsche SE, Legend Holdings, Evergreen Marine, Osaka Gas. One caution falls to skip: the six European groups.** Getlink and Luk Fook could rise to worth building, but I advise leaving both at caution.
+**Settled by the main session: three skips rise to caution (Porsche SE, Legend Holdings, Evergreen Marine) and one caution falls to skip (the six European groups). Osaka Gas stays skip; Getlink and Luk Fook stay caution.** A published price is always a free step, as it was for SK hynix (see `RULES.md`). The table and text below are the auditor's, written before that was settled: they list Osaka Gas as a fourth rise.
 
 All 131 company folders were looked at. In 16 tests the deciding rival used the signal, in whole or in part; four more were borderline. The list was committed before scoring: `lists/older_tests.md`. Every recorded score was reproduced first. Code: `older_tests.py`; output: `out_older_tests.txt`.
 

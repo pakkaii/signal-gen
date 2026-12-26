@@ -1,6 +1,8 @@
 # Airports of Thailand: charge revenue from its own passenger counts (26 December 2026)
 
-**Verdict: skip for the chosen formula, by a hair** (changed from "build with caution" after the review). **The signal itself looks strong and is under forward test.**
+**Verdict: build with caution** (settled 26 December 2026, evening). By [the owner's decision](../recheck_passes/RULES.md), a verdict judges the early data: our formula against the best forecast made without the passenger count. That is a year ago x latest growth x change in the charge, which misses by 6.48%, against our 2.40%. Ours was closer in **26 of 35** quarters but only 4 of the last 8; a pass needs 5. The text below was written before the decision. Its finding stands: our formula is no better than simpler uses of the same counts. The better year-ago forms are under forward test.
+
+**Verdict on our exact formula: skip, by a hair** (changed from "build with caution" after the review). **The signal itself looks strong and is under forward test.**
 
 - **What the test first said.** Our formula missed by 2.40% on average over 35 quarters, against 3.05% for the hardest rival it had named. Ours was closer in 22 of 35 and in 4 of the last 8. That gave "build with caution".
 - **Why it changed.** One named rival, halfway between a year ago and last quarter, times total passengers, was never given the change in the legal charge, which everyone knew. With it, that rival misses by 2.38% and ours is closer in only 15 of 35. The reviewer found this after the scores. Deutsche Telekom, tested the same day, became a skip for the same reason, and the rule must be the same for all.

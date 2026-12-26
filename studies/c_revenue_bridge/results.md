@@ -1,6 +1,8 @@
 # Known parts of next quarter's revenue: six groups (26 December 2026)
 
-**Verdict: caution, and only just.** The pool misses by 2.63% against 2.96% for the hardest simple forecast, 11% less; the frozen rule asks for 10%. In the last eight quarters it is slightly worse than that rival (2.02% against 1.96%). The idea works as arithmetic, but a short formula with the same currency and calendar step does nearly as well. Independently reviewed on 26 December 2026 (`review.md`): the numbers reproduce, and the verdict stays caution at its lowest edge.
+**Verdict: skip** (changed 26 December 2026). Working days are free to know. Once the simple forecast has them too, it misses by 2.70% against our 2.63%, and ours was closer in 83 of 161; caution needs a miss 10% smaller. See the [audit](../recheck_passes/findings/older_tests.md).
+
+**First verdict: caution, and only just.** The pool misses by 2.63% against 2.96% for the hardest simple forecast, 11% less; the frozen rule asks for 10%. In the last eight quarters it is slightly worse than that rival (2.02% against 1.96%). The idea works as arithmetic, but a short formula with the same currency and calendar step does nearly as well. Independently reviewed on 26 December 2026 (`review.md`): the numbers reproduce, and the verdict stays caution at its lowest edge.
 
 **Question.** When a quarter ends, exchange rates, the calendar and finished company purchases are all known. If only underlying growth is carried forward from last quarter, does revenue follow, some 27 days before the report?
 

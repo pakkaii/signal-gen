@@ -17,6 +17,8 @@
 | [Geely](findings/geely.md) | 18 of 30, 5.8% / 11.1% | 1 | caution | skip | **caution** |
 | [SK hynix](findings/sk_hynix.md) | 13 of 23, KRW 1,223bn / 1,879bn | 5 | caution | skip | **caution** |
 
-**No study passes grade B.** In every case some simpler use of the same data comes too close for our extra steps to count as proven. What the label should then be is still open; until it is settled, the five keep the grade of their signal.
+**No study passes grade B.** In every case some simpler use of the same data comes too close for our extra steps to count as proven. The owner decided the same evening that a verdict judges the early data (grade A), so the five stand.
 
 **A caution about this recheck.** Trying many rivals after the fact makes it easier to find one that wins by luck. COSCO and Dom Development miss the bar by one win. Geely's hardest rival could partly be foreseen, though it also fails against the next one. Nobody outside the project has checked this recheck.
+
+**The same rule was then applied to all older tests:** six skips rose to caution and one caution fell to skip. See [the audit](findings/older_tests.md) and the end of [RULES.md](RULES.md).

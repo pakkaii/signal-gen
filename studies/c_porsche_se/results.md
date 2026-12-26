@@ -1,8 +1,10 @@
 # Porsche SE: quarterly profit share from Volkswagen (25 December 2026)
 
+**Verdict: build with caution** (changed 26 December 2026). By [the owner's decision](../recheck_passes/RULES.md), a verdict judges the early data, not our exact formula: against the best forecast made without Volkswagen's report, ours missed by 10.5% against 31.5% and was closer in 11 of 15 quarters and 5 of the last 8. That meets the bar for "worth building", but one lost quarter would break it, so it is held at caution. Use the simpler sum described below. See the [audit](../recheck_passes/findings/older_tests.md).
+
 Independently reviewed: see `review.md`. The reviewer rebuilt the score exactly and agrees.
 
-**Verdict: skip the formula as designed.** It was closer than every forecast that ignores Volkswagen's result, but an even simpler sum with the same input was closer still. That sum is Volkswagen's profit x the share Porsche SE owns, with goodwill write-downs added back. It averaged a 7.0% miss against our 10.5%.
+**Verdict on our exact formula: skip.** It was closer than every forecast that ignores Volkswagen's result, but an even simpler sum with the same input was closer still. That sum is Volkswagen's profit x the share Porsche SE owns, with goodwill write-downs added back. It averaged a 7.0% miss against our 10.5%.
 
 **Question.** Porsche SE owns about 32% of Volkswagen and books that share of its profit. Volkswagen reports about two weeks earlier. Does its profit give Porsche SE's "result from ongoing at-equity accounting, thereof Volkswagen AG"?
 
