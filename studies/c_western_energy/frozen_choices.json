@@ -1,0 +1,68 @@
+{
+ "written": "26 December 2026, before any report was opened for its day figures and before any signal was set beside a figure",
+ "question": "Does Alberta's daily drilling list (ST49, which names the drilling contractor) forecast the operating days a contractor reports for Canada, before it reports them?",
+ "figure": {
+  "Western": "Operating Days, contract drilling, Canada, three months (spud to rig release; not 'Billable Days')",
+  "Ensign": "Drilling operating days, Canada, three months ('between spud to rig release')",
+  "Total": "Operating days, contract drilling, Canada, three months. 2018 and 2019: spud to release. 2023 on: drilling and paid standby days. No year-on-year pair mixes the two"
+ },
+ "main_formula": "days(q) = reported days(q-4) x S(q) / S(q-4). S = the contractor's rig-days inside the quarter: every notice (all types) opens a spell for that contractor name and rig number, which ends at the rig's next notice or after 30 days, whichever is first",
+ "why_this_form": "The figure is strongly seasonal, so the year-ago quarter is the anchor. Spells turn starts into days without any fitted number. Nothing is fitted.",
+ "names": {
+  "Western": [["Horizon Drilling Inc.", null]],
+  "Ensign": [["Ensign Drilling Inc.", null], ["Trinidad Drilling Ltd.", "2018-11-27"]],
+  "Total": [["Savanna Drilling Corp.", "2017-04-05"], ["Chinook Drilling Inc.", null]]
+ },
+ "names_notes": "Date = first day whose rig-days count for the owner. Trinidad: 'Effective Acquisition Date' in Ensign's 2018 report. Savanna: April 2017 from memory, day unverified, matters to no counted base quarter (first base is 2017Q3). Chinook as Total's own rigs: unverified. Nabors' Canadian rigs (bought by Ensign in 2021) have no notices under that name in 2022 or later. Citadel (bought by Ensign in 2026) works in the United States and has no notices after 2018. Service-rig arms are left out. A rig renamed from Trinidad to Ensign can be counted twice for up to 30 days; accepted.",
+ "in_print": "Release date = date the company gives for its results (Western: its news list; Ensign and Total: the date printed in the report, never later than the release). Forecast date = the day before. Only lists whose printed run date is before the forecast date are used, for both quarters.",
+ "activity_date_rule": "An activity date later than the run date by more than 1 day, or earlier by more than 45 days, is taken as a typing error and replaced by the run date",
+ "file_edge": "The lists start on 1 January 2017, so spells begun in December 2016 are missing. For 2018Q1 alone both quarters are counted from notices dated 1 January or later of their own year. 2023Q1 uses the 2022 file.",
+ "quarters": {
+  "Western": "2018Q1-2019Q4, 2024Q1-2026Q3 = 19 counted",
+  "Ensign": "same 19; counted 14: 2018Q4 to 2019Q4 left out because Trinidad's fleet joined and rivals that ignore a public purchase would lose for a silly reason. Score on all 19 shown as information",
+  "Total": "2018Q3-2019Q4, 2024Q1-2026Q3 = 17, information only (Canadian drilling under 15% of revenue in most years)"
+ },
+ "never_tested": "2020 to 2023 (quarter the figure reports). 2017 has no year-ago list.",
+ "missing": "A quarter with no readable reported figure is not counted. A rival that lacks an input in a quarter takes rival N3's forecast there. First-printed figures; for 2016 and 2022 the comparatives printed in the 2017 and 2023 reports.",
+ "grade_A_rivals_without_industry": {
+  "N1": "last quarter",
+  "N2": "year ago",
+  "N3": "year ago x latest yearly growth (the same as last quarter x last year's seasonal step)",
+  "N4": "last quarter x usual season (average seasonal step of the last two years)",
+  "N5": "half year ago, half last quarter",
+  "N6": "average of the same quarter in the last two years",
+  "N7": "half N2, half N3",
+  "N8": "year ago x (rigs running now, as the company said when it gave the previous results / the same statement a year earlier). Western: the 'Currently, N of Western's drilling rigs are operating' line, Canada and US together. Ensign: Canadian rigs active, said on the results call. Total: none known",
+  "N9": "Ensign only: average of (Canadian rigs active now, number expected for the quarter where the call gives one) x days in the quarter",
+  "N10": "half N3, half N8"
+ },
+ "grade_A_rivals_with_industry": {
+  "note": "Industry = all contractors together in the same Alberta list, same spell rule, same cut-off. It is a stand-in for any public rig count. The Baker Hughes Canadian count refused our script (403 on robots) and the drillers' association table did too, so neither is used.",
+  "I1": "year ago x growth in Alberta rig-days",
+  "I2": "year ago x growth in Alberta wells started",
+  "I3": "half I1, half N3",
+  "I4": "half I1, half N8",
+  "I5": "average of I1, N3 and N8",
+  "I6": "year ago x growth in Alberta rig-days x the company's latest growth relative to Alberta's",
+  "I7": "half I1, half I6",
+  "I8": "last quarter x change in Alberta rig-days since last quarter"
+ },
+ "hardest": "Smallest average miss on the counted quarters. The verdict uses the hardest of ALL grade A rivals, industry included. The result against the hardest without industry is printed beside it.",
+ "grade_B": {
+  "B1": "wells started instead of rig-days (distinct wells with a first notice in the quarter)",
+  "B2": "last quarter instead of year ago: reported(q-1) x S(q)/S(q-1)",
+  "B3": "no 30-day cap",
+  "B4": "number of notices, no spells",
+  "cap15": "cap 15 days (sensitivity)",
+  "cap45": "cap 45 days (sensitivity)"
+ },
+ "partial": "Information: the main formula with the last 10 and the last 30 days of both quarters left out",
+ "miss": "absolute (forecast - reported) / reported",
+ "bar": "At least 12 counted quarters. Worth building: 70% won, 5 of the last 8 won, smaller average miss, and still so with one win flipped (else caution). Caution: average miss at least 10% smaller and at least half won. Otherwise skip. Each company has its own verdict on its own quarters; no pool lifts a company.",
+ "already_seen": {
+  "Western": ["2025Q4: the checker's note says days rose 19% while the industry fell 6%", "rigs running: 18 on 25 February 2026, 19 in the Q3 2026 release (rival inputs, not the figure)"],
+  "Ensign": ["2026Q3: up eight percent, spelled out in words that our digit mask did not hide; also 'roughly 50 rigs' in the checker's note", "full year 2025 down three percent (words)", "call counts in the checker's note (rival inputs)"],
+  "Total": ["none by this tester"]
+ },
+ "score_without_seen": {"Western": ["2025Q4"], "Ensign": ["2026Q3"], "Total": []}
+}
