@@ -1,0 +1,33 @@
+{
+ "written": "26 December 2026, before any quarterly list of Agenus's royalty was opened by this tester and before any GSK sales figure was opened",
+ "figure": "Agenus's 'non-cash royalty revenue related to the sale of future royalties' for a calendar quarter, million US dollars, as first printed. October to December = year less the first nine months, if not printed.",
+ "contract_as_opened": {
+  "products": "GSK preventive vaccines that contain Agenus's ingredient QS-21: Shingrix (shingles) and, since 2023, Arexvy (RSV). A GSK malaria vaccine is also covered; its sales are tiny and are left out.",
+  "rate": "'generally' 2 percent of net sales, flat, no steps and no yearly reset, for 10 years after the first commercial sale of a resulting GSK product, triggered in 2017 (annual reports for 2019 page 8 to 2025 page 149)",
+  "discount": "none named in the passages read",
+  "lag": "none: the policy note books royalties 'when the related sales occur' (2018 report page 70 to 2025 report page 127), so the same quarter",
+  "currency": "Agenus says foreign exchange moves the royalty; no conversion rule is printed. Quarter-average daily rate assumed.",
+  "milestones": "two one-off sales milestones came 'through the royalty payments from GSK': $15.1m in 2019Q4, $25.3m in 2022Q2. The first was booked on its own line and appears to be taken OUT of the royalty line (30.4 + 15.1 is about 2 percent of a year's sales). So 2019Q4's royalty line is not 2 percent of that quarter's sales."
+ },
+ "main_formula": "royalty = 2 percent x (Shingrix + Arexvy worldwide sales for the quarter in pounds, first printed in GSK's release) x average dollars per pound over the quarter (ECB daily rates)",
+ "why": "The contract is one flat rate, with no steps, no named discount and no lag, so the whole sum is printed. The other candidate, last quarter's ratio, is weaker here on logic: it needs a clean quarter before, and 2023Q4 (royalty above 2 percent of any plausible sales, probably a catch-up for Arexvy) and 2019Q4 are not clean. In the sister test the contract named a discount in words; here none was found. The ratio forms are side versions.",
+ "forecast_date": "the day of GSK's results release",
+ "side_versions": {"S1": "main x last quarter's (royalty / contract sum); the same sum as last quarter's royalty x growth of dollar sales", "S2": "main x average of that ratio over the last four quarters", "S3": "main x middle value of that ratio over the last four quarters"},
+ "grade_A_rivals_no_GSK_sales": {
+  "A1": "last quarter", "A2": "year ago", "A3": "year ago x latest yearly growth", "A4": "last quarter x usual season (last two years)", "A5": "half A1 half A2", "A6": "half A1 half A3", "A7": "half A2 half A3",
+  "A8": "year ago x growth of the last four quarters together", "A9": "average of the last four quarters", "A10": "year ago x GSK's own outlook for vaccine sales growth that year (middle of the range, newest in print before the release)", "A11": "half A1 half A10",
+  "tags": "each also with c = worked in pounds and turned back at this quarter's rate, e = history evened (milestones put back; 2023Q3 and 2023Q4 averaged), ce = both",
+  "A12": "GSK's own yearly outlook for Shingrix sales, less sales to date, spread evenly over the quarters left, x 2 percent x rate", "A13": "a quarter of that outlook",
+  "fallbacks": "not enough history, or a nil quarter in it: last quarter. No outlook in numbers: A3."},
+ "group_C_GSKs_older_sales": {"C1": "last quarter's sales through the contract", "C2": "year-ago sales", "C3": "each vaccine's year-ago sales x its latest growth", "C4": "half C1 half C2", "C5": "half C1 half C3", "C6": "C2 x GSK's vaccine outlook", "role": "the verdict is on group A as the task says; a stricter grade with A and C together is printed, and shown near the top if lower"},
+ "grade_B_shorter_forms": {"B1": "Shingrix alone", "B2": "last quarter's exchange rate", "B3": "last quarter's royalty x growth of sales in pounds", "B4": "year-ago ratio x contract sum", "B5": "last quarter's royalty x growth of Shingrix alone, with currency"},
+ "how_the_hardest_is_picked": "smallest average percentage miss among the named rivals of the group on the counted quarters",
+ "miss": "absolute difference as a percentage of the reported royalty; also in million dollars", "win": "main formula strictly closer; a tie is a loss",
+ "counted": "2018Q3 to 2026Q3, outside 2020 to 2023, GSK at least one day earlier, royalty at least one third of total revenue",
+ "left_out": {"2018Q1": "nil", "2018Q2": "no quarter before it", "2019Q1": "royalty about 11 percent of revenue (Gilead's payment)", "2019Q4": "the $15.1m milestone was taken out of the line; scored and shown, and also counted in a side check"},
+ "bar": "grade A decides: at least 12 counted, 70 percent won, at least 5 of the last 8, smaller miss = worth building (held at caution if it fails with one win flipped); miss at least 10 percent smaller and at least half won = build with caution; otherwise skip",
+ "missing_data": "a quarter without its own printed sales line for Shingrix is not scored. Arexvy blank = 0 before its launch. GSK figures are first-printed; the quarter before 2018Q3 comes from the nine-month column.",
+ "seen_before_by_this_tester": "Agenus royalty for the years 2018 (17.3), 2019 (30.4), 2021 (44.4), 2022 (45.3), 2023 (114.6), 2024 (101.0), 2025 (108.6); quarters 2018Q2 (5.4), 2022Q3 (9.2), 2023Q1 (19.1), 2023Q3 (20.4), 2023Q4 (53.0), 2024Q1 (27.8); total revenue 2018Q2 to Q4, 2019Q1. Shares by quarter from the checker's note. GSK: Shingrix GBP 1.28bn for nine months of 2019 (quoted by Agenus).",
+ "an_early_look_to_own_up_to": "While settling the odd quarters this tester set remembered GSK sales beside the yearly totals for 2018, 2019 and 2023 and beside 2023Q1, Q3 and Q4. The match with 2 percent was close for 2019 with the milestone put back (about 98 to 99 percent), poor for 2018 (about 83 percent, near a missing first quarter), and in 2023 fitted only if Arexvy's first quarter was booked one quarter late. No single counted quarter was compared. The main formula had been suggested by the checker before that.",
+ "seen_before_by_others": "an earlier agent saw GSK's 2024 sales. The score is shown without 2024 too."
+}
