@@ -52,3 +52,4 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T14:42:34+00:00,quartr,TOOL,search_documents 11256: step table is in every annual report from November 2018 to November 2026,200,,,
 2026-12-26T14:42:37+00:00,news.abbvie.com,GET,https://news.abbvie.com/2026-10-30-AbbVie-Reports-Third-Quarter-2026-Financial-Results,200,1130156,"Sat, 26 Dec 2026 12:35:12 GMT",data/abbv_2026Q3.html
 2026-12-26T14:45:51+00:00,quartr,TOOL,list_events 11256: next results date,200,,,
+2026-12-26T14:51:00+00:00,quartr,TOOL,"reviewer: 14 calls (time approximate): search_companies; list_documents 11256 twice; read 3957736, 1789767, 2789537, 271264 p107-108, 271268 p54-57, 59-62, 63-64; searches for AbbVie outlook since 2024, Enanta royalty guidance, step table, quarterly table",200,,,

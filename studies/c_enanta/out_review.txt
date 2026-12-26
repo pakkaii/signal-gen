@@ -1,0 +1,48 @@
+differences from the tester's revenue.csv and abbvie.csv (values and dates): none ; 44 royalties, 33 releases
+Enanta not later than AbbVie: [('2019Q4', '2020-02-07', '2020-02-06'), ('2022Q4', '2023-02-09', '2023-02-07')]
+
+quarter   sales   AbbVie      Enanta (time filed, UTC)  days  royalty   main    miss%   A9 miss%  B3 miss%
+[16 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+
+ties (counted): [('2018Q3', 'S2 (named beforehand)')]
+
+main formula against each rival | one win flipped | without each quarter in turn: verdicts seen, fewest wins
+B3 sales x year-ago rate                                2/12, last 8 0, 2.94 against 1.45: skip | skip | ['skip', 'too few'], 1/15
+A9 last quarter's implied sales                         14/16, last 8 7, 2.47 against 10.73: worth building | worth building | ['worth building'], 13/15
+A16 mean of last four                                   13/16, last 8 6, 2.47 against 11.34: worth building | worth building | ['worth building'], 12/15
+R1 last x season 1 year                                 12/16, last 8 7, 2.47 against 10.45: worth building | caution | ['worth building'], 11/15
+R2 last x season 3 years                                12/16, last 8 7, 2.47 against 9.76: worth building | caution | ['worth building'], 11/15
+R3 last x season, all years since 2018                  13/16, last 8 7, 2.47 against 10.29: worth building | worth building | ['worth building'], 12/15
+R4 last x half of the 3-year season                     13/16, last 8 7, 2.47 against 9.84: worth building | worth building | ['worth building'], 12/15
+R5 last x half of the all-years season                  14/16, last 8 7, 2.47 against 10.51: worth building | worth building | ['worth building'], 13/15
+R6 mean of last two                                     16/16, last 8 8, 2.47 against 11.38: worth building | worth building | ['worth building'], 15/15
+R7 half last, half mean of four                         14/16, last 8 6, 2.47 against 9.75: worth building | worth building | ['worth building'], 13/15
+R8 year ago x growth of last four                       16/16, last 8 8, 2.47 against 19.98: worth building | worth building | ['worth building'], 15/15
+R9 half last, half (year ago x growth of last four)     14/16, last 8 6, 2.47 against 13.28: worth building | worth building | ['worth building'], 13/15
+R10 mean of four x growth trend                         12/16, last 8 5, 2.47 against 11.11: worth building | caution | ['worth building'], 11/15
+R11 third each: last, mean of four, year ago x growth   15/16, last 8 7, 2.47 against 12.37: worth building | worth building | ['worth building'], 14/15
+R12 mean of four x growth trend x all-years season      14/16, last 8 6, 2.47 against 11.30: worth building | worth building | ['worth building'], 13/15
+R13 R9, half outlook where one was given                14/16, last 8 6, 2.47 against 11.05: worth building | worth building | ['worth building'], 13/15
+R15 outlook where given, else R9                        14/16, last 8 6, 2.47 against 8.83: worth building | worth building | ['worth building'], 13/15
+R14 half last, half outlook where given                 15/16, last 8 7, 2.47 against 10.27: worth building | worth building | ['worth building'], 14/15
+R16 outlook where given, else R7                        14/16, last 8 6, 2.47 against 8.68: worth building | worth building | ['worth building'], 13/15
+R17 outlook where given, else R2                        14/16, last 8 7, 2.47 against 9.54: worth building | worth building | ['worth building'], 13/15
+R18 outlook where given, else R4                        14/16, last 8 7, 2.47 against 9.38: worth building | worth building | ['worth building'], 13/15
+R19 half outlook half R2 where given, else R2           14/16, last 8 7, 2.47 against 9.53: worth building | worth building | ['worth building'], 13/15
+R20 half last x season 3 years, half mean of four       14/16, last 8 7, 2.47 against 8.82: worth building | worth building | ['worth building'], 13/15
+R21 outlook where given, else R20                       14/16, last 8 7, 2.47 against 7.99: worth building | worth building | ['worth building'], 13/15
+R22 half last x season 3 years, half (year ago x growth of last four) 13/16, last 8 6, 2.47 against 12.87: worth building | worth building | ['worth building'], 12/15
+R23 outlook where given, else R22                       13/16, last 8 6, 2.47 against 8.66: worth building | worth building | ['worth building'], 12/15
+C1d last printed sales, discount off                    14/15, last 8 7, 2.56 against 10.81: worth building | worth building | ['worth building'], 13/15
+S2 (named beforehand)                                   2/16, last 8 0, 2.47 against 0.88: skip | skip | ['skip'], 1/15
+
+smallest miss without AbbVie's sales: counted R21 outlook where given, else R20; last 8 R20 half last x season 3 years, half mean of four (8.98)
+smallest-miss rival chosen with hindsight in every quarter (no one could do this): 8 of 16 won by the main formula
+two odd quarters removed at a time, against R21 outlook where given, else R20 : ['worth building']
+2018Q3 out: 13/15, last 8 7, 2.56 against 8.41: worth building | 2018Q3 to 2019Q3 out: 9/11, last 8 7, 2.98 against 9.46: too few
+
+B3 against the main formula: 2/12, last 8 0, 2.94 against 1.45: skip (quarters with a printed year-ago figure only)
+B3 against R21 outlook where given, else R20 : 12/12, last 8 8, 1.45 against 9.48: worth building | S2 against R21 outlook where given, else R20 : 15/16, last 8 7, 0.88 against 7.99: worth building
+sales alone: size of the royalty change from the quarter before, average 15.5% ; what is left after the main formula 2.5%; after S2 0.9%
+
+2022Q4 if it were scored: [('MAI', 23.21), ('R21', 33.11)] reported 22.585

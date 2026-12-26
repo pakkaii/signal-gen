@@ -1,13 +1,14 @@
 # Enanta: quarterly royalty from AbbVie's Mavyret sales (26 December 2026)
 
-**Draft, not yet independently reviewed.**
+**Independently reviewed on 26 December 2026: verdict confirmed.** See [review.md](review.md). Corrections are marked.
 
-**Verdict: worth building on the numbers, but it is contract arithmetic.** The method fixed in advance beat the hardest forecast without AbbVie's sales in **14 of 16 quarters** and 7 of the last 8. Its average miss was **2.5% against 10.7%**. The verdict holds with one win flipped (13 of 16).
+**Verdict: worth building. AbbVie's sales figure is the signal, and it works. Our own extra steps do not earn their place (grade B: skip), and the sum is contract arithmetic that anyone can do.** The method fixed in advance beat the hardest forecast without AbbVie's sales in **14 of 16 quarters** and 7 of the last 8. Its average miss was **2.5% against 10.7%**. The verdict holds with one win flipped (13 of 16).
 
 - **How much is arithmetic: almost all of it.** AbbVie prints the sales, and Enanta prints the contract. We only multiply. Nothing is estimated.
 - **What an investor can still learn:** Enanta's figure 5 to 26 days early (12 is typical). Any other reader of AbbVie's release can do the same sum that morning. We did not compare it with analysts' forecasts.
 - **The money is small.** The royalty is about $13m to $19m a quarter, and 54.5% of the cash goes to a pension fund that bought it in 2023.
-- **Simpler versions that also use AbbVie's sales do as well or better** (grade B below).
+- **Simpler versions that also use AbbVie's sales do as well or better** (grade B below). Losing to them does not lower a verdict under the owner's rule of 26 December 2026.
+- **Added by the reviewer:** the hardest rival it could build without AbbVie's new sales missed by 8.0%. Our method still won 14 of 16, and 7 of the last 8.
 
 ## The idea
 
@@ -48,10 +49,12 @@ A win means a smaller miss. "Counted" means outside 2020 to 2023: July 2018 to S
 
 | Shorter version | Miss, counted | Miss, last 8 | Our wins |
 |---|---|---|---|
-| Sales x the rate paid a year ago | 5.2% | 0.4% | 6 of 16, 0 of the last 8 |
+| Sales x the rate paid a year ago* | 5.2% | 0.4% | 6 of 16, 0 of the last 8 |
 | Sales x last quarter's rate | 14.1% | 8.9% | 10 of 16 |
 | Sales x average rate of the last four quarters | 11.8% | 6.3% | 16 of 16 |
 | Lowest step only (5% of sales) | 11.0% | 5.4% | 6 of 16 |
+
+*Correction (26 December 2026): where no year-ago sales figure had been printed, this row uses a stand-in. On the 12 quarters with a printed one, our method won 2.
 
 **Why we lose there:** our method ran too high in 14 of 16 quarters, by 2% to 5% lately. In February 2023 [Enanta said](https://web.quartr.com/m/sources/s327948897718334664989) that certain contractual discounts, about 2% of AbbVie's reported sales, come off first. We read this after the rules were fixed and left the method alone.
 
@@ -61,7 +64,7 @@ A win means a smaller miss. "Counted" means outside 2020 to 2023: July 2018 to S
 
 - **Each quarter removed in turn:** always worth building, with 12 to 14 wins of 15.
 - **Without the four quarters whose yearly total was seen beforehand:** 11 of 12, 2.8% against 12.5%.
-- **Without July to September 2018:** 13 of 15. That the step table was in print by then is known only from a search summary.
+- **Without July to September 2018:** 13 of 15. That the step table was in print by then is known only from a search summary. Correction (26 December 2026): the 50% share and the January reset are proven, in the [annual report of December 2017](https://web.quartr.com/m/sources/s76074581080). The step rates are not.
 - **Since 2024 only:** 10 of 11, too few to judge alone.
 - **October to December is the weak spot:** 1 win of 3. A9 holds sales flat, and sales barely moved in those three quarters.
 - **Direction:** we called the rise or fall from the quarter before in 16 of 16; A9 did in 10.
@@ -77,7 +80,7 @@ A win means a smaller miss. "Counted" means outside 2020 to 2023: July 2018 to S
 
 - **Order (UTC, 26 December 2026):** rules and scorer 14:35:57; one rival added 14:38 (AbbVie's outlook for a single quarter, see `frozen_amendment.json`); inputs 14:43; first score 14:44 (`out_first.txt`, unchanged). `checks.py` came later. The steps are only minutes apart.
 - **Enanta's figures:** company facts on data.sec.gov. July to September is the year less nine months. Every year adds up to its printed royalty total. One-off payments were taken out of four quarters; none is a counted quarter. Release dates are its 8-K filing dates.
-- **AbbVie's figures:** 34 releases on news.abbvie.com, one at a time; the release for April to June 2018 has no Mavyret line. Dates come from Quartr's calendar. We assume each release came out on the day of the call.
+- **AbbVie's figures:** 34 releases on news.abbvie.com, one at a time; the release for April to June 2018 has no Mavyret line. Dates come from Quartr's calendar. Correction (26 December 2026): this is no assumption. Each of the 33 releases used prints the same date in its first line.
 - **AbbVie's terms** (www.abbvie.com, read from a copy saved the same evening): use is allowed for "informational and non-commercial or personal use only". The owner ruled this is private use. Saved pages stay local; `abbvie.csv` holds single figures with their source.
 - **robots.txt:** the file on www.abbvie.com allows these pages. The news site returns an ordinary web page instead of a robots file, so it states no rule.
 - **Seen before the freeze:** Enanta's revenue for the years to September 2019, 2020 and 2021; no single quarter. The scout had seen other yearly totals and two quarters of Mavyret sales.
