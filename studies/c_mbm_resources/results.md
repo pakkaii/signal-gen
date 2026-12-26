@@ -87,8 +87,8 @@ October to December 2026. The December registrations should be out around 10 Jan
 - **Registrations:** [data.gov.my](https://data.gov.my/data-catalogue/registration_transactions_car), Road Transport Department Malaysia, CC BY 4.0. Files reused from the Tan Chong test and summed by us.
 - **Revenue and dates:** the company's own [quarterly reports](https://mbmr.listedcompany.com/financials.html) and list of announcements. The [terms](https://mbmr.com.my/terms-of-use/) say the information "may not be reproduced without our prior consent except for private use (non-commercial)". The owner ruled this is private use. Reports and ringgit tables stay local; only scores are published. The robots file allows general scripts. 98 requests, 10 seconds apart, none refused.
 - **Presentations are not used.** They say they may not be "reproduced or recorded without prior written permission". One was downloaded before I read that line, seen only with numbers masked, and deleted.
-- **A slip:** `revenue.csv`, with the company's figures, went into the local commit c555ef6. My first attempt to take it out (7c8f703) did not work; it was removed in the commit after 4958ad8. It is still in the local history. The owner should decide what to do about it before any push.
-- **Still in the tracked files (review):** `make_revenue.py` holds 11 quarters of segment revenue, typed in. The percentages by quarter in `out_first.txt` and the three other score files let anyone with one published figure rebuild the whole series, within about 0.2% from 2018 on. To be settled before any push.
+- **A slip:** `revenue.csv`, with the company's figures, went into an early local commit. Settled on 27 December 2026: they were taken out of this folder and of its earlier commits before publishing. The full files stay on our computer.
+- **Found in review:** `make_revenue.py` held 11 quarters of segment revenue, typed in, and the percentages by quarter in four score files let anyone rebuild the series. Settled on 27 December 2026: they were taken out of this folder and of its earlier commits before publishing. The full files stay on our computer.
 
 ## Order of work (UTC, 26 December 2026)
 
@@ -104,3 +104,5 @@ October to December 2026. The December registrations should be out around 10 Jan
 **Versions tried:** before the score, one main formula, four shorter ones and four whole-market ones. After it, the second figure and ten looks in `checks.py`. First output: `out_first.txt`; later: `out_motor_restated.txt`, `out_group_first.txt`, `out_group_restated.txt`, `out_checks.txt`.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

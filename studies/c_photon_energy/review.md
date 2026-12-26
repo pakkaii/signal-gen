@@ -87,7 +87,7 @@ So it would work at the month's end, without waiting for the 5th.
 
 - Worded as asked: reported by the owner, 26 December 2026, not seen. `frozen_choices.json` adds private use by script; `results.md` said neither, now added. Downloads ran about 11 seconds apart, after the permission.
 - All five committed versions were searched for 615 monthly and year-to-date figures: **none found.** `signal.csv` holds only sunshine, and `out_first.txt` only totals.
-- **To drop when the history is rewritten:**
+- **To drop when the history is rewritten:** (done on 27 December 2026)
   1. `later_checks_out.txt`, line "worst five misses": signed misses of five single months. `later_checks.py` prints that line, so it must go there too.
   2. To be careful: the typed plant sizes in `make_signal.py` and `frozen_choices.json`, and the quarterly Czech output in the first version of `results.md` (commit `efe7f1b`). These are company facts, not monthly output.
 

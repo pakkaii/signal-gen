@@ -121,6 +121,8 @@ From July 2025 most coal at Lyttelton moved to "Confidential items". Before any 
 - **Quartr:** filing days, and two webcasts searched by keyword.
 - **Seen before the rules were fixed:** no tonnage by me. Ship counts for 11 quarters and several directions, listed in `frozen_choices.json`. The scout had seen December 2018, July to December 2018 and the year to June 2026.
 
-**Slips.** (1) The first score was committed with per-quarter misses, which together with the public customs weights give the company's table away. The file is now trimmed (reviewer: its "leave one out" lines still give the size of each miss to about 1.5 points), but the old version stays in the local history (commit 2604550). Settle this before any push. (2) Inputs and first score were committed 46 seconds apart. (3) Two pages of nzcoal.com were opened after its robots file but before looking for terms.
+**Slips.** (1) The first score was committed with per-quarter misses, which together with the public customs weights give the company's table away. The file was trimmed, and the old version was taken out of the history before publishing. (2) Inputs and first score were committed 46 seconds apart. (3) Two pages of nzcoal.com were opened after its robots file but before looking for terms.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

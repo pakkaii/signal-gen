@@ -25,7 +25,7 @@
 - Three early figures, not two, came from later slides. None touches a counted quarter's score for the main rule.
 - The log gives one time range for all six Quartr calls (14:47 to 15:06), and it starts before the rules were saved at 15:02. So the log does not prove that the last two quarters were read after that, as the frozen file promises.
 - Rules, inputs and score came within seven minutes. The order is right but the gap is short.
-- `misses.csv` and the public plant table together let a reader work out quarter-to-quarter growth in the reported figure, though not its level. The owner may want to know this, given the site's terms.
+- `misses.csv` and the public plant table together let a reader work out quarter-to-quarter growth in the reported figure, though not its level. The owner may want to know this, given the site's terms. Settled on 27 December 2026: they were taken out of this folder and of its earlier commits before publishing. The full files stay on our computer.
 
 ## Remaining doubts
 

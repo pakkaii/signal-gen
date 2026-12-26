@@ -85,3 +85,5 @@ Millat reported before Bolan for April to June 2011 and 2012; without those two,
 The first two are only 51 seconds apart, closer than the brief wants. The reports had been downloaded before the rules were fixed, but were looked at only with amounts masked. The extra averages (three and six quarters) were added before the rules were committed.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

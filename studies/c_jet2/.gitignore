@@ -1,2 +1,8 @@
 data/
 __pycache__/
+# company or publisher tables: kept on our computer only
+company.csv
+company_alt.csv
+outlook.csv
+notices.csv
+signal.csv

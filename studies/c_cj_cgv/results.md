@@ -54,7 +54,7 @@ Counted: April 2017 to December 2019 (11 quarters) and January 2024 to September
 
 - **Tickets are about two thirds of cinema sales.** When the market fell by a third in early 2025, CGV's revenue fell by only 27% to 29%. Holding a third of the line steady captures this. The main formula ran too low by 11% to 15% in those quarters.
 - **The share of showings is not the share of sales.** CGV's own sites fell from about 29% of all showings in 2024 to 26% in 2026 because it closed sites. Over 2024 its share of tickets did not fall: 47.9% to 48.9% (the company's figures). The move in the share pointed the right way in 13 of 22 quarters, close to a coin toss.
-[1 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+- **Prices do not match in 2024.** CGV's own average ticket price fell much more than the KOBIS average in all four quarters of 2024. KOBIS may count some discounts differently; we did not find the reason.
 - **The state's coupons** (from July 2025) left a gap of 1.2 points or less in 2025 and 1.4 to 3.3 points in 2026 (January to March 2026 was not checked).
 
 ## Checks
@@ -75,7 +75,7 @@ Counted: April 2017 to December 2019 (11 quarters) and January 2024 to September
 
 **October to December 2026.** Takings are complete on KOBIS by about 2 January 2027. CGV reported this quarter on 3 February in 2026 and 7 February in 2025, so early February is likely; no date was found.
 
-[1 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+Up to 25 December, national takings were well below last year's in all three months. If the last six days keep December's pace, the quarter is down by about a quarter:
 
 | Forecast | Billion won | Against a year ago |
 |---|---|---|
@@ -110,4 +110,5 @@ The text above is left as written, except the status line at the top. The first 
 - **Averages left out (correction).** The brief asked for averages of the last three, four and six quarters to be named before the freeze. They were not. The reviewer scored them: all are weaker than A5.
 - **KOBIS terms (addition).** The checker found that the copyright policy of the Korean Film Council, KOBIS's parent, asks users to consult it before using unmarked material. The owner reports that permission.
 - **Restated base (correction).** `checks.py` uses the lower October to December 2018 figure as a target too, not only as a base, as the amendment said. With it as a base only, the count is the same, 16 of 22.
-
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

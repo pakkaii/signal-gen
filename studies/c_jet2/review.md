@@ -59,7 +59,7 @@ Numbers come from `review.py` (own code, does not use `score.py` or `build_signa
 - **Investegate:** permission is reported by the owner, 26 December 2026, for Jet2's and Wizz Air's old notices only. `results.md` says so, and that nobody here has seen it. Its extent (publishing figures?) is not recorded.
 - **CAA:** no licence, no terms and no ban found. The draft says so. "Our own sums" are half-year totals of a public table, not a new figure.
 
-Nothing was removed and history was not rewritten. All of it is in commits not yet pushed. To drop or blank before any push:
+Nothing was removed and history was not rewritten. All of it is in commits not yet pushed. To drop or blank before any push: **Later:** all of it was taken out on 27 December 2026, before publishing.
 
 | File | Commits | What it gives away | Advice |
 |---|---|---|---|

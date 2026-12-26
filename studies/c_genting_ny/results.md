@@ -118,3 +118,5 @@ No ringgit figure of the segment. A checker's note gave its share of group reven
 - **Versions tried:** 1 main, 23 simple forecasts, 6 shorter forms and 3 side versions before the score; 4 more after it (out_checks.txt).
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

@@ -126,3 +126,5 @@ These stamps come from the company. No outside record of the day of posting was 
 - **Rule slips:** for contact.co.nz we relied on the robots file and terms read an hour earlier by the scout. For the Electricity Authority one page was opened before the copyright page was read, and robots requests were chained with the next page. Nothing was refused.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

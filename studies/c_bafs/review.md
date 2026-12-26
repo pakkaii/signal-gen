@@ -55,6 +55,8 @@ The company allows personal use only, and the airport tables are to stay local. 
 - **`out_checks.txt`:** the last line prints one past quarter's litres. The lines above it give signed misses for four quarters, and `checks.py` holds the flight totals behind them. Together they give the litres back.
 - **`out_first.txt`:** three lines headed "quarter, M's miss". With `flights.csv` and the formula they give each quarter's growth, except for the sign of the miss.
 - **`flights.csv`:** 43 quarters of flights and passengers by airport. Move it to `data/`; the scorer already looks there.
+
+Settled on 27 December 2026: they were taken out of this folder and of its earlier commits before publishing. The full files stay on our computer.
 - **`checks.py`:** 16 airport totals typed in.
 
 ## Remaining doubts

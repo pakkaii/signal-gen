@@ -108,3 +108,5 @@ Scouts had seen the division's growth for Q3 and Q4 2023, Q1, Q3 and Q4 2024, Q1
 - **Slip:** the first Quartr calls were logged together afterwards.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

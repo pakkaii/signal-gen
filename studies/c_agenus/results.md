@@ -88,7 +88,7 @@ A win means a smaller miss. "Counted" means outside 2020 to 2023: July 2018 to S
 - **Early look, before the rules were fixed:** while settling the odd quarters, this tester set remembered GSK sales beside Agenus's yearly totals for 2018, 2019 and 2023 and beside three quarters of 2023. No single counted quarter was compared. The formula had already been suggested by the checker.
 - **Agenus's figures:** 10-Q and 10-K reports, read on Quartr. October to December is the year less nine months. Release dates and total revenue come from data.sec.gov.
 - **GSK's figures:** 34 releases from its [results list](https://www.gsk.com/en-gb/investors/quarterly-results/), one at a time. Quarters add up to the printed totals in every year. July to September 2023 is worked out from the year, because we did not find that release. Issue dates are printed in the releases; that quarter's comes from GSK's list.
-- **GSK's terms:** "You may read, view, print, download and copy the material on this website for your personal and non-commercial use", with the source named. The owner ruled this is private use. The sales table stays local; `gsk_hash.txt` fixes it. Added on review: GSK's combined sales can still be worked out from the published forecasts and exchange rates. © GSK group of companies, all rights reserved.
+- **GSK's terms:** "You may read, view, print, download and copy the material on this website for your personal and non-commercial use", with the source named. The owner ruled this is private use. The sales table stays local; `gsk_hash.txt` fixes it. The review found that GSK's combined sales could be worked out from the forecasts by quarter, so those lines were taken out before publishing. © GSK group of companies, all rights reserved.
 - **Exchange rate:** the ECB's daily reference rates.
 - **GSK's outlooks** were turned from words into numbers (`outlook.csv`). None in numbers was found for Shingrix after 2018. The outlooks for 2020 to 2022 were not looked for.
 - **Rule slips:** twice, two Quartr calls went out in one message, and some went out with other tools. One call was refused (429, too many requests). It was not repeated; other reports gave that figure.
@@ -100,3 +100,5 @@ A win means a smaller miss. "Counted" means outside 2020 to 2023: July 2018 to S
 For sales of S million pounds, the forecast is **0.0263 x S** million dollars, at the average rate up to 23 December ($1.317). Sales of 1,100 give $29.0m. Without GSK's sales, "last quarter" says $25.4m. A year ago it was $31.1m.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

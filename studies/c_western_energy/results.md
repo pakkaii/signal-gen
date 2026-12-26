@@ -94,7 +94,7 @@ The figure is days, not dollars. Canadian days times revenue per day came to abo
 
 - **Drilling lists:** Alberta Energy Regulator, ST49, www.aer.ca. The regulator is the source; this is not an official version and is not endorsed by it. Its terms say content is meant for "personal and public non-commercial (educational) use" and may be reproduced if the regulator is named. The lists stay local.
 - **Western's reports:** westernenergy.com. Its terms permit users to "download the materials on the Site for personal or non-commercial use". The owner ruled this project is private use.
-- **Ensign's and Total's reports:** their own sites. We found no copying terms on either. Links and pages are in `reported.csv`.
+- **Ensign's and Total's reports:** their own sites. We found no copying terms on either. Links and pages are in `reported.csv`, which stays on our computer.
 - **Ensign's calls:** Quartr, for the rigs-running lines only (`rigs_running.csv`).
 - **Refused:** rigcount.bakerhughes.com (403 on its robots file). We stopped there.
 
@@ -114,3 +114,5 @@ The figure is days, not dollars. Canadian days times revenue per day came to abo
 - **Versions tried:** one main formula, four shorter forms, two other caps and two part-quarter cuts, on three companies. The extra checks (`checks.py`) came after the score.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

@@ -69,7 +69,7 @@ April 2017 to 2019: 18.3% against 15.7% for "same quarter last year", 5 of 11 wo
 
 - Permission is reported by the owner and not seen, and `results.md` says so.
 - **No output figure of Suntien or Longyuan is in this folder's git history.** The fingerprints match the local tables.
-- `out_first.txt` prints percentage misses by month. They do not show the output or its growth. With the public wind file someone could try to work back, but the notices are public anyway.
+- `out_first.txt` prints percentage misses by month. They do not show the output or its growth. With the public wind file someone could try to work back, but the notices are public anyway. **Later:** the main session took the monthly misses out before publishing, to be safe.
 - Earlier studies were looser: `c_longyuan` publishes its revenue table with links, and `manual_volumes.json` there holds typed output for three months although its results say the output table stays local. For the main session to look at.
 - Order: rules, inputs and score are separate commits and were never changed. Inputs and score are 58 seconds apart, less than the brief wants. The notices were on disk before the freeze, read with digits hidden on the tester's word.
 

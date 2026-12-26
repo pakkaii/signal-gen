@@ -95,3 +95,5 @@ With a verdict of skip this is something to watch, not a forecast to rely on. De
 - **Farm sizes and revenue:** annual reports 2019 and 2025. Positions of counties on the map are from general knowledge.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

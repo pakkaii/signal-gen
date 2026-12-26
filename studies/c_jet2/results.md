@@ -110,7 +110,7 @@ Only the list of notices (titles and dates) had been read before the rules were 
 
 ## Sources and terms
 
-- **CAA**, "UK airline data", Table 03, All Services: [caa.co.uk](https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/). Credit: UK Civil Aviation Authority. No robots file. We looked again, including its site map, and found no licence, no terms of reuse and no ban. Its tables stay on our computer; `signal.csv` holds our own sums.
+- **CAA**, "UK airline data", Table 03, All Services: [caa.co.uk](https://www.caa.co.uk/data-and-analysis/uk-aviation-market/airlines/uk-airline-data/). Credit: UK Civil Aviation Authority. No robots file. We looked again, including its site map, and found no licence, no terms of reuse and no ban. Its tables stay on our computer; so does `signal.csv`, our own sums.
 - **Investegate**, for Jet2's and Dart Group's own notices: **permission reported by the owner, 26 December 2026**, from the operator, Investor Meet Company (IMC). We have not seen it. It is needed, because the terms forbid using "any robot, spider, scraper, data mining tool, automated system, or other manual or automatic device to access, monitor, copy, or harvest data from the Platform without IMC's express prior written permission". We stopped on reading that and went on only after the permission was reported. Pages stay local; only figures, dates and links are used. The site never refused us.
 - **Quartr:** annual reports, for passengers in the years to March 2009 and 2011.
 
@@ -119,3 +119,5 @@ Only the list of notices (titles and dates) had been read before the rules were 
 Versions using the signal: 9 (the main formula, one side version, seven other forms), all fixed beforehand, on two sets of company figures. `checks.py` came after the score and changes nothing.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

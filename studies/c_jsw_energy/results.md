@@ -70,7 +70,7 @@ Counted quarters are the 17 that end outside 2020 to 2023: July 2018 to December
 - **Company slides:** jswenergy.in. Its terms: visitors "may not reproduce, copy, or redistribute content or code in any form without written permission from the Company except for purely personal uses." The owner ruled this is private use. The script fetched 114 addresses there, 10 seconds apart: 36 results pages, 34 sets of slides, 34 press releases, 7 notices and 3 others. The reported figures stay on this computer, and only scores are published.
 - **The last two quarters** came from Quartr, [April to June 2026](https://web.quartr.com/m/documents/3874200) and [July to September 2026](https://web.quartr.com/m/documents/4275862). JSW's site keeps those slides on a file store whose robots address refused us (403), so nothing was downloaded from it. That address was the only one tried there.
 
-**Files:** `frozen_choices.json`, `score.py`, `out_first.txt`, `scores.csv`, `misses.csv`, `checks.py`, `checks_output.txt`, `stations.py`, `extra.py`, `capacity.csv`.
+**Files:** `frozen_choices.json`, `score.py`, `out_first.txt`, `scores.csv`, `misses.csv` (kept on our computer), `checks.py`, `checks_output.txt`, `stations.py`, `extra.py`, `capacity.csv`.
 
 ## Corrections (independent review, 26 December 2026)
 
@@ -79,3 +79,5 @@ Counted quarters are the 17 that end outside 2020 to 2023: July 2018 to December
 - The better side version is now worded as a candidate for new quarters. No score or verdict changed.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

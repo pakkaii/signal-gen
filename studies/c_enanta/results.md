@@ -81,7 +81,7 @@ A win means a smaller miss. "Counted" means outside 2020 to 2023: July 2018 to S
 - **Order (UTC, 26 December 2026):** rules and scorer 14:35:57; one rival added 14:38 (AbbVie's outlook for a single quarter, see `frozen_amendment.json`); inputs 14:43; first score 14:44 (`out_first.txt`, unchanged). `checks.py` came later. The steps are only minutes apart.
 - **Enanta's figures:** company facts on data.sec.gov. July to September is the year less nine months. Every year adds up to its printed royalty total. One-off payments were taken out of four quarters; none is a counted quarter. Release dates are its 8-K filing dates.
 - **AbbVie's figures:** 34 releases on news.abbvie.com, one at a time; the release for April to June 2018 has no Mavyret line. Dates come from Quartr's calendar. Correction (26 December 2026): this is no assumption. Each of the 33 releases used prints the same date in its first line.
-- **AbbVie's terms** (www.abbvie.com, read from a copy saved the same evening): use is allowed for "informational and non-commercial or personal use only". The owner ruled this is private use. Saved pages stay local; `abbvie.csv` holds single figures with their source.
+- **AbbVie's terms** (www.abbvie.com, read from a copy saved the same evening): use is allowed for "informational and non-commercial or personal use only". The owner ruled this is private use. Saved pages and the sales table (`abbvie.csv`) stay local.
 - **robots.txt:** the file on www.abbvie.com allows these pages. The news site returns an ordinary web page instead of a robots file, so it states no rule.
 - **Seen before the freeze:** Enanta's revenue for the years to September 2019, 2020 and 2021; no single quarter. The scout had seen other yearly totals and two quarters of Mavyret sales.
 - **Rule slips:** a few times two Quartr calls, or a Quartr call and another tool, went out in one message. None was refused. AbbVie's page addresses were built from its fixed pattern and the call dates, not taken from a list; all worked. The frozen file wrongly says no royalty reduction is printed.
@@ -96,3 +96,5 @@ A win means a smaller miss. "Counted" means outside 2020 to 2023: July 2018 to S
 If sales repeat last quarter's $265m, that gives $15.0m and $14.6m. A9 says $14.3m; a year ago it was $18.6m. Check first that Enanta has not reported already.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

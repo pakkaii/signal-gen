@@ -1,2 +1,6 @@
 data/
 __pycache__/
+# company or publisher tables: kept on our computer only
+reported.csv
+rigs_running.csv
+scores.csv

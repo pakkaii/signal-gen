@@ -5,7 +5,7 @@ import csv, itertools, json, pathlib, re, subprocess, sys
 sys.stdout.reconfigure(encoding='utf-8')
 H = pathlib.Path(__file__).resolve().parent; D = H / 'data'
 IDX = {i['period']: i for i in json.load(open(D / 'index.json', encoding='utf-8')) if i['kind'] == 'monthly'}
-MANUAL = json.load(open(H / 'manual_volumes.json', encoding='utf-8')) if (H / 'manual_volumes.json').exists() else {}
+MANUAL = json.load(open(D / 'manual_volumes.json', encoding='utf-8')) if (D / 'manual_volumes.json').exists() else {}
 BIG = r'(?<![\d,.])\d{1,3}(?:,\d{3})+(?![\d,])'
 
 

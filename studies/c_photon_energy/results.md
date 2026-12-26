@@ -85,3 +85,5 @@ Forms scored: the fixed one, 2 side versions (11.6% and 11.7%), 10 shorter ones 
 **Slips:** before permission came, the home page, site maps and list of reports were read before the site's terms. The first score followed the inputs by under a minute.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

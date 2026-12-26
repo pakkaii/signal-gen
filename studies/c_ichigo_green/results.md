@@ -85,13 +85,15 @@ When the simple forecast is already close, sunshine adds nothing. When it is bad
 
 **Slips**
 - The first run crashed before giving any score, so commit `56e9221` holds an empty file. The mend touched one side version only (`frozen_amendment.json`).
-- The fund's plan table went into the first commit, though its site allows private copies only. It is now removed but stays in that commit's history, which has not been pushed.
+- The fund's plan table went into the first local commit, though its site allows private copies only. Settled on 27 December 2026: they were taken out of this folder and of its earlier commits before publishing. The full files stay on our computer.
 
 ## Sources and terms
 
 - **Sunshine:** Japan Meteorological Agency website, monthly tables by station (`www.data.jma.go.jp/stats/etrn/`), processed by us. Its terms (Public Data License 1.0) allow use with credit. There is no robots file.
 - **Output and plans:** the fund's monthly notices, linked in `notices.csv`. There is no robots file. Its terms allow copying only for private use ("私的使用"); the owner ruled this is private use. Tables stay local; `inputs_sha256.txt` holds their fingerprints.
-- *(Added in review.)* Still in the committed files: the 15 panel sizes, typed into `score.py`, and two single monthly figures in `out_checks.txt`.
+- *(Added in review.)* Still in the committed files: the 15 panel sizes, typed into `score.py`, as printed on the fund's public pages. Two monthly figures in `out_checks.txt` were taken out before publishing.
 - Nothing refused us. Quartr was not used.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*

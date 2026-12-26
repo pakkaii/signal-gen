@@ -146,3 +146,5 @@ Nine versions were scored; the verdict uses only the first. **Counting the added
 - **Revenue, brand dates and results dates:** Bermaz Auto's [quarterly reports](https://www.bauto.com.my/investor.php?check=bursa). Its terms say content "may not be reproduced without our prior consent". Permission reported by the owner, 26 December 2026, for private use; we have not seen it. Reports and the revenue table stay local (`revenue_sha256.txt` holds the table's hash). The changes by quarter in `out_first.txt` would let someone nearly rebuild the table from one published figure (found by the review; for the owner to decide before a push). The site has no robots file (404). 53 reports are listed; 50 were readable.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*
