@@ -30,7 +30,7 @@ It is still the plain average of the last 6 half-years.
 
 - **The last part came out 5 to 33 days before Guoco,** 14 days or more in 13 of 16. June 2019 is the shortest: 5.03 days by the clock.
 - **The date rule gives the same 16 half-years** when worked out again. Asking for 6 days leaves 15 (10 won), asking for 10 leaves 13 (9 won). Both are caution.
-- **No early group total found.** I read the title of every notice Guoco issued between the end of each counted half and its report, leaving out routine returns. There is no profit warning. I opened three of the unclear ones (two on the 2018 buy-out offer, one of February 2026): no group revenue.
+- **No early group total found.** I read the title of every notice Guoco issued between the end of each counted half and its report, leaving out routine returns and the results notices. There is no profit warning. I opened three of the unclear ones (two on the 2018 buy-out offer, one of February 2026): no group revenue.
 - **Guoco does pass on its subsidiaries' figures** the same day or the next. That is our input, not a leak of the total. Its July 2025 notice also gave Rank's yearly revenue five weeks before Rank's own results.
 
 ## 4. Seen beforehand
@@ -46,7 +46,7 @@ It is still the plain average of the last 6 half-years.
 - **Fair to both sides.** The base now comes from figures in print on the forecast date. Guoco's own year-ago columns match its older notices in 32 of 32 cases, so the rivals had nothing to restate.
 - **It hardly matters.** Eight forecasts move, one by more than 1%, none by 3%. As first frozen: 13.2%, 11 won, caution.
 - **Order:** it was made after the inputs had been read, and before any score, as the file says. Inputs were committed 50 seconds later.
-- **First prints:** 88 of 95 figures were found again by script on a revenue line of the saved notice. The other seven are scans. I looked at four of them by eye. The other three agree with the year-ago column printed a year later.
+- **First prints:** 88 of 95 figures were found again by script on a revenue line of the saved notice. The other seven are scans. I looked at five of them by eye. The other two agree with the year-ago column printed a year later.
 
 ## 6. 2020 to 2023
 
