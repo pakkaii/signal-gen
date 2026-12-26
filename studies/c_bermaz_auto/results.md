@@ -121,6 +121,8 @@ Nine versions were scored; the verdict uses only the first. **Counting the added
 
 ## Next live forecast
 
+**Set up on 27 December 2026.** `forecast_live.py` works it out with the tested formula, and the [scoreboard](../scoreboard/SCOREBOARD.md) will show it against the result. The simpler form is saved beside it.
+
 - **Quarter:** November 2026 to January 2027.
 - **Data:** about 10 January 2027 for the first two months, about 10 February for all three.
 - **Results:** about 9 to 16 March 2027, going by past years.

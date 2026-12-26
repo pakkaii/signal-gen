@@ -86,8 +86,11 @@ This grade is a skip. The car count carries the result, and several ways of usin
 
 ## Next live forecast
 
+**Set up on 27 December 2026.** `forecast_live.py` works it out with the tested formula, and the [scoreboard](../scoreboard/SCOREBOARD.md) will show it against the result. The plainest form is saved beside it. Results are expected on 10 March 2027 (Quartr's calendar).
+
 - **Period:** October to December 2026. Counts complete by mid-January 2027; forecast on 20 January; results in March 2027 if the usual timing holds (9 March in 2026).
 - **Warning:** the earlier check says Tegma has bought Transcopa and agreed to buy ABC Cargas. Revenue from either would not be in the car count. Find out what is included, and from when, before using the forecast.
+- **Checked on 27 December 2026:** Transcopa closed on 30 November and belongs to the *other* division, Integrated Logistics ([call of 1 December](https://web.quartr.com/m/sources/s334995992181382146632)), so it does not touch our figure. ABC Cargas (R$187m of revenue in 2025) would, but it was signed only on 27 November and still needs the competition authority's approval ([notice](https://web.quartr.com/m/sources/s65742025247)). The forecast task checks this again.
 
 ## Seen before the rules were fixed
 

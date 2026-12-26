@@ -84,11 +84,15 @@ The figure is days, not dollars. Canadian days times revenue per day came to abo
 
 ## Next live forecast (Western)
 
+**Set up on 27 December 2026.** `forecast_live.py` works it out with the tested formula, and the [scoreboard](../scoreboard/SCOREBOARD.md) will show it against the result. The daily lists are saved every two days from 27 December 2026 (19 December onward are in hand).
+
+**The list changed more than we knew.** Since 2 November 2026 the driller's name is typed freely: "Horizon Drilling" instead of "Horizon Drilling Inc.", "Ensign 535", "ensign drilling". The tested rule looked for the exact old name and would have found almost nothing. The live script counts any name that starts with the word "Horizon". On every older quarter this gives the same count as before.
+
 - **Period:** Q4 2026. **Results:** probably late February 2027 (the last two were on 25 and 26 February).
 - **Formula:** 1,177 days x Horizon's rig-days in Q4 2026 / Q4 2025.
 - **Data out:** the November and December bundles, last year by 6 January. October alone stands at 14% below a year ago, against 4% above for all Alberta. That is one month and not a forecast.
 - **New risk** *(added in review)*: from 2 November 2026 the regulator changed the activity types on the list and added finer ones. More notices per well would lengthen the count against last year. Check notices per well before using a Q4 2026 forecast.
-- Each daily file stays on the site for about a week. No schedule was set up.
+- Each daily file stays on the site for about a week.
 
 ## Sources and terms
 

@@ -54,6 +54,6 @@ for k, s in __import__('importlib').reload(sources).SOURCES.items():          # 
     if s.get('keep') : continue
     for p in sorted((R/k).glob('*'))[-3:]:
         if p.suffix in ('.gz', '.xlsx'): b = gzip.open(p).read() if p.suffix == '.gz' else p.read_bytes(); w = s['check'](b) or (s['check_item'](p.name.rsplit('_', 1)[0], b) if 'check_item' in s else ''); w and check(f'{k} {p.name}: {w}', False)
-p = next((R/'eurocontrol_airlines_full').glob('*.xlsx'), None)
-if p: b = sources.airline_table(p.read_bytes()).decode().splitlines(); check(f'airline table: {len(b)-1} rows', len(b) > 1000)
+p = max((R/'eurocontrol_airlines_full').glob('*.xlsx'), default=None)
+if p: sources.today = lambda: dt.date.fromisoformat(p.stem[-10:]); b = sources.airline_table(p.read_bytes()).decode().splitlines(); check(f'airline table: {len(b)-1} rows', len(b) > 1000)
 print('\nall passed' if not n[0] else f'\n{n[0]} FAILED'); sys.exit(bool(n[0]))

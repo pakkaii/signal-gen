@@ -4,7 +4,7 @@ Built 2026-12-27 by `scoreboard.py`; do not edit by hand. How a win is counted: 
 
 No main forecast has been scored yet.
 
-## Main forecasts (33)
+## Main forecasts (39)
 
 These count toward the joint test and, over time, toward each verdict.
 
@@ -43,6 +43,12 @@ These count toward the joint test and, over time, toward each verdict.
 | ENAV | en-route revenue as billed, EUR m | 2026Q4 |  |  (a year ago x new rate x last quarter's traffic growth) |  |  |  | not saved yet | about 2027-03-25 |
 | Meridian Energy | New Zealand energy margin (July to December), NZ$ m | 2026H2 |  |  (same as last half) |  |  |  | not saved yet | about 2027-02-24 |
 | Eternit | export tonnes, thousand tonnes | 2026Q4 |  |  (half last quarter, half a year ago) |  |  |  | not saved yet | about 2027-03-02 |
+| Enanta | royalty from AbbVie, US$ m | 2026Q4 |  |  (last quarter's drug sales through the contract) |  |  |  | not saved yet | about 2027-02-08 |
+| Contact Energy | operating profit (July to December), NZ$ m | 2026H2 |  |  (company's outlook, split as last year) |  |  |  | not saved yet | about 2027-02-15 |
+| Western Energy Services | drilling days in Canada, days | 2026Q4 |  |  (last quarter x change in all Alberta's rig-days) |  |  |  | not saved yet | about 2027-02-26 |
+| Tegma | vehicle logistics revenue, R$ thousand | 2026Q4 |  |  (a year ago x latest growth, with diesel prices) |  |  |  | not saved yet | about 2027-03-10 |
+| Bermaz Auto | group revenue (November to January), RM thousand | 2027-01 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-03-12 |
+| CJ CGV | cinema revenue in Korea, hundred million won | 2026Q4 |  |  (mix of a year ago, last quarter and latest growth) |  |  |  | not saved yet | about 2027-02-05 |
 
 ## Other forecasts
 
@@ -85,6 +91,10 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | Airports of Thailand | charge revenue (year-ago form, against international passengers only), baht m | 2026Q4 |  |  (a year ago x international passengers x charge) |  |  |  | not saved yet | about 2027-02-12 |
 | Airports of Thailand | charge revenue (departing passengers only), baht m | 2026Q4 |  |  (halfway between last quarter and a year ago, x total passengers x charge) |  |  |  | not saved yet | about 2027-02-12 |
 | Airports of Thailand | charge revenue (fixed formula), baht m | 2026Q4 |  |  (halfway between last quarter and a year ago, x total passengers x charge) |  |  |  | not saved yet | about 2027-02-12 |
+| Enanta | royalty from AbbVie (with the usual discount), US$ m | 2026Q4 |  |  (last quarter's drug sales through the contract) |  |  |  | not saved yet | about 2027-02-08 |
+| Tegma | vehicle logistics revenue (last quarter x change in cars), R$ thousand | 2026Q4 |  |  (a year ago x latest growth, with diesel prices) |  |  |  | not saved yet | about 2027-03-10 |
+| Bermaz Auto | group revenue (November to January), plainer form, RM thousand | 2027-01 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-03-12 |
+| CJ CGV | cinema revenue in Korea (simplest version), hundred million won | 2026Q4 |  |  (mix of a year ago, last quarter and latest growth) |  |  |  | not saved yet | about 2027-02-05 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 

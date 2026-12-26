@@ -179,6 +179,11 @@ def cpkc_volumes():
     raise ValueError('no weekly volumes file in the download list')
 
 
+def alberta_list(b):
+    """Western Energy test (studies/c_western_energy): Alberta's drilling list for one day of the week."""
+    return '' if re.search(rb'Run Date:\s*\d\d \w{3} \d{4}', b) and b'DRILLING' in b.upper() else 'not a drilling list'
+
+
 SOURCES = {
     # --- every day: the old values disappear
     'norway_cars': dict(every=1, check=js(lambda x: len(x['data']['personbiler']['brands']) > 5), urls=lambda: [('ofv_export', 'https://ofv.no/api/statistikk/export.json')]),
@@ -191,6 +196,8 @@ SOURCES = {
     'cpkc_miles': dict(every=1, check=lambda b: '' if len(cpkc_items(b)) > 400 and all(a.get('Type') == 'Weekly Metrics - Miles' for a in cpkc_items(b)) else 'unexpected feed',
                        urls=lambda: [('weekly_miles_feed', CPKC_FEED.format('Weekly%20Metrics%20-%20Miles'))]),
     'cpkc_volumes': dict(every=1, check=workbook, ext='xlsx', urls=cpkc_volumes),
+    # --- every two days: the regulator keeps seven files, one per weekday, and writes over them a week later (its terms allow personal and non-commercial use if it is named)
+    'alberta_drilling': dict(every=2, check=alberta_list, ext='txt', urls=lambda: [(f, f'https://www.aer.ca/data/wells/{f}.txt') for f in ('SPUDMon', 'SPUDTue', 'SPUDWed', 'SPUDThu', 'SPUDFri', 'SPUDSAT', 'SPUDSun')]),
     # --- every three days
     'us_refinery_heat': dict(every=3, check=text('latitude,longitude', 'acq_date'), keep=near_refinery, ext='csv', urls=lambda: [(n, f'https://firms.modaps.eosdis.nasa.gov/data/active_fire/{f}') for n, f in (
         ('noaa20', 'noaa-20-viirs-c2/csv/J1_VIIRS_C2_USA_contiguous_and_Hawaii_7d.csv'), ('noaa21', 'noaa-21-viirs-c2/csv/J2_VIIRS_C2_USA_contiguous_and_Hawaii_7d.csv'))]),

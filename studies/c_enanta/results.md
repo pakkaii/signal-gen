@@ -88,6 +88,8 @@ A win means a smaller miss. "Counted" means outside 2020 to 2023: July 2018 to S
 
 ## Next live forecast
 
+**Set up on 27 December 2026.** `forecast_live.py` works it out with the tested formula, and the [scoreboard](../scoreboard/SCOREBOARD.md) will show it against the result. The version with the discount (S2) is saved beside it.
+
 **October to December 2026.** AbbVie is due on 3 February 2027 and Enanta on 8 February (Quartr's calendar). For Mavyret sales of S million dollars above $89m:
 
 - fixed method: 0.06 x S - 0.89

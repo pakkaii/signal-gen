@@ -110,6 +110,8 @@ These stamps come from the company. No outside record of the day of posting was 
 
 ## Next
 
+**Set up on 27 December 2026.** `forecast_live.py` works it out with the tested formula, and the [scoreboard](../scoreboard/SCOREBOARD.md) will show it against the result. The battery line was read in the November report: battery output is already part of the total output the formula uses, so nothing needs adding.
+
 **July to December 2026.** The report is due about 20 January 2027; results are expected on 15 February 2027 ([Quartr's calendar](https://web.quartr.com/m/events/729085)).
 
 - **To beat:** NZ$500m (year ago); NZ$517m (outlook of NZ$1,045m for the year, split as last year); NZ$522m (half of it).

@@ -73,6 +73,8 @@ Counted: April 2017 to December 2019 (11 quarters) and January 2024 to September
 
 ## Next live forecast
 
+**Set up on 27 December 2026.** `forecast_live.py` works it out with the tested formula, and the [scoreboard](../scoreboard/SCOREBOARD.md) will show it against the result. The simplest version (N11) is saved beside it. Results are expected on 5 February 2027 (Quartr's calendar).
+
 **October to December 2026.** Takings are complete on KOBIS by about 2 January 2027. CGV reported this quarter on 3 February in 2026 and 7 February in 2025, so early February is likely; no date was found.
 
 Up to 25 December, national takings were well below last year's in all three months. If the last six days keep December's pace, the quarter is down by about a quarter:
