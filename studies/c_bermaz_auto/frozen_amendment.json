@@ -1,0 +1,7 @@
+{
+ "written": "26 December 2026, after the revenue table was read and before any score.",
+ "formula_and_rules": "unchanged",
+ "reports_missing": "Three listed reports (October 2016, January 2017, April 2017) answer 404 on the company's site. Their revenue is the year-ago column a year later, and their print date is assumed to be the latest day seen for that season (13 December, 16 March, 18 June). Those quarters are still scored.",
+ "segment": "No segment split can be read for October 2016 to April 2017, nor before April 2014, so S_segment has fewer quarters. The split shows the Philippines at about 30% of revenue in the year to January 2018, far more than the 15% the rules assumed. Nothing was changed for it.",
+ "tables": "revenue.csv holds the company's figures and stays local (permission is for private use); its hash is in revenue_sha256.txt."
+}
