@@ -1,0 +1,38 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T14:47:26+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/robots.txt,200,23,"Fri, 17 Jan 2020 00:20:07 GMT",data/kobis_robots.txt
+2026-12-26T14:47:37+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do,200,56265,,data/chain_page.html
+2026-12-26T14:47:52+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2016-08-03&endDate=2016-08-03,200,81415,,data/chain_try.html
+2026-12-26T14:48:03+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do,200,45186,,data/monthly.html
+2026-12-26T14:48:37+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2018,200,52966,,data/m18.html
+2026-12-26T14:48:43+00:00,corp.cgv.co.kr,GET,https://corp.cgv.co.kr/robots.txt,200,1404,"Fri, 11 Dec 2026 07:39:08 GMT",data/cgv_robots.txt
+2026-12-26T14:48:49+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2026,200,52945,,data/month/2026.html
+2026-12-26T14:48:53+00:00,corp.cgv.co.kr,GET,https://corp.cgv.co.kr/,200,38414,,data/cgv_home.html
+2026-12-26T14:49:02+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2025,200,52934,,data/month/2025.html
+2026-12-26T14:49:04+00:00,corp.cgv.co.kr,GET,https://corp.cgv.co.kr/com/serviceTerms/legalInformation?lang=kr,200,38395,,data/cgv_legal.html
+2026-12-26T14:49:15+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2024,200,52935,,data/month/2024.html
+2026-12-26T14:49:27+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2023,200,52937,,data/month/2023.html
+2026-12-26T14:49:38+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2022,200,52930,,data/month/2022.html
+2026-12-26T14:49:51+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2021,200,52901,,data/month/2021.html
+2026-12-26T14:50:01+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2020,200,52897,,data/month/2020.html
+2026-12-26T14:50:14+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2019,200,52973,,data/month/2019.html
+2026-12-26T14:50:27+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2018,200,52966,,data/month/2018.html
+2026-12-26T14:50:38+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2017,200,52967,,data/month/2017.html
+2026-12-26T14:50:47+00:00,corp.cgv.co.kr,GET,https://corp.cgv.co.kr/bir/irData/3?lang=kr&pcd=019&cd=024,200,40335,,data/ir/3.html
+2026-12-26T14:50:49+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2016,200,52960,,data/month/2016.html
+2026-12-26T14:50:59+00:00,corp.cgv.co.kr,GET,https://corp.cgv.co.kr/_next/static/chunks/app/(hpm)/bir/irData/%5Bid%5D/page-7c3aad466faa535d.js,200,6365,"Fri, 11 Dec 2026 07:39:08 GMT",data/ir/page.js
+2026-12-26T14:51:01+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2015,200,52948,,data/month/2015.html
+2026-12-26T14:51:04+00:00,api-corp.cgv.co.kr,GET,https://api-corp.cgv.co.kr/robots.txt,404,77,,
+2026-12-26T14:51:12+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-09-25&endDate=2026-09-26,200,107797,,data/chain/2026-09-26.html
+2026-12-26T14:51:14+00:00,api-corp.cgv.co.kr,GET,https://api-corp.cgv.co.kr/oms/cim/bhp/board/searchBoardBhpDtl?locale=kr&coinrDivCd=03&listCount=10&coinrNo=3,200,759,,
+2026-12-26T14:51:23+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-09-18&endDate=2026-09-19,200,107887,,data/chain/2026-09-19.html
+2026-12-26T14:51:28+00:00,cdn.cgv.co.kr,GET,https://cdn.cgv.co.kr/robots.txt,200,817,,
+2026-12-26T14:51:34+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-09-11&endDate=2026-09-12,200,107836,,data/chain/2026-09-12.html
+2026-12-26T14:51:39+00:00,cdn.cgv.co.kr,GET,https://cdn.cgv.co.kr/robots.txt,200,817,,data/cdn_robots.txt
+2026-12-26T14:51:45+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-09-04&endDate=2026-09-05,200,107834,,data/chain/2026-09-05.html
+2026-12-26T14:51:56+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-08-28&endDate=2026-08-29,200,108075,,data/chain/2026-08-29.html
+2026-12-26T14:52:08+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-08-21&endDate=2026-08-22,200,108162,,data/chain/2026-08-22.html
+2026-12-26T14:52:19+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-08-14&endDate=2026-08-15,200,108176,,data/chain/2026-08-15.html
+2026-12-26T14:52:30+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-08-07&endDate=2026-08-08,200,108012,,data/chain/2026-08-08.html
+2026-12-26T14:52:41+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-07-31&endDate=2026-08-01,200,107893,,data/chain/2026-08-01.html
+2026-12-26T14:52:53+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-07-24&endDate=2026-07-25,200,107797,,data/chain/2026-07-25.html
+2026-12-26T14:53:04+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-07-17&endDate=2026-07-18,200,107829,,data/chain/2026-07-18.html
