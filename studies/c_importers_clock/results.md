@@ -37,7 +37,7 @@
 - **Side versions:** no hedging 1.10, full effect 1.49, nothing carried over 0.99. The last was closer in 41 of 74 and beat two firms' own rivals, but is still a skip. It was picked out after the scores were seen, so it proves nothing.
 - **Kid's own remark:** in May 2019 it said margins for the rest of 2019 would be at 2017 levels. That covers three counted quarters; ours was closer in one. With it as the rival, ours is closer in 36 of 74.
 - **Seen beforehand:** none of the margins seen before the freeze is a counted quarter.
-- **Separate stories:** about five or six dollar swings of 10% or more since 2014. Krona and krone moved together (correlation 0.83), so this is nearer one story than two.
+- **Separate stories:** six dollar swings of 10% or more against the krone since 2014, seven against the krona. Krona and krone moved together (correlation 0.83), so this is nearer one story than two.
 
 ## Quarters left out, by the fixed rule
 
