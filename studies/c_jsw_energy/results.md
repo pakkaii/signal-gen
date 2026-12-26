@@ -1,6 +1,6 @@
 # JSW Energy: does India's daily plant report forecast its generation?
 
-*Draft, not yet independently reviewed. 26 December 2026.*
+*26 December 2026. Independently reviewed the same day: verdict unchanged (`review.md`). Corrections are listed at the end.*
 
 **Verdict: skip.** The rule fixed beforehand won 8 of 17 quarters. It missed by 4.3% on average, against 4.1% for the best simple forecast. The plant report does follow JSW's output closely. The rule failed because it used one ratio for coal and hydro plants together, and that ratio broke in October 2021, when the report stopped covering three quarters of one large plant. I wrote that weakness down before scoring. Two side versions that avoid it did better, but a side version cannot rescue a verdict.
 
@@ -33,6 +33,7 @@ Counted quarters are the 17 that end outside 2020 to 2023: July 2018 to December
 - **Second grade** (against shorter rules that also use the plant report): skip. Using the average ratio of the last four quarters did slightly better, 4.2% against 4.3%.
 - **No single quarter changes the verdict.** Taking out any one leaves the main rule at 6 to 8 wins.
 - **Had either of the first two side versions been the main rule,** it would have been graded build with caution. The better one was one win short of the 70% bar. This was worked out after the scores.
+- **The better side version is not better everywhere.** Over all 28 quarters it missed by 3.3%, no better than the simpler one (3.2%). In 2022 and 2023 it missed by 4.5%, against 1.9% for the simpler one. *(Added in review.)*
 
 ## Why it failed
 
@@ -48,7 +49,9 @@ Counted quarters are the 17 that end outside 2020 to 2023: July 2018 to December
 ## What to do next
 
 - **Do not build the main rule.**
-- **The version worth watching** is the one that keeps coal and hydro apart and holds Ratnagiri at last quarter's figure. The 17 quarters are used up, so it needs new ones. Fix it now and score it on the next quarters as they come.
+- **A candidate to fix now, not a result.** Its 11 of 17 was seen before anyone chose it, so those quarters cannot count for it. *(Reworded in review.)*
+  - **The rule:** Ratnagiri's last reported output, plus the other coal plants' total x their last ratio, plus the hydro total x its last ratio.
+  - **The test:** October to December 2026 is the first quarter that can count. Rivals and the pass mark must be written down before then. Twelve new quarters, the usual minimum, run to July to September 2029.
 - **Next quarter:** October to December 2026. The plant file should be out by about 3 January 2027. JSW reported the same quarter on 23 January last year. No schedule was set up.
 
 ## Method and limits
@@ -57,15 +60,22 @@ Counted quarters are the 17 that end outside 2020 to 2023: July 2018 to December
 - **Bought plants** count from the first day JSW owned them: Mahanadi from 6 March 2025, Maruti (listed as Bandakhar) from 6 August 2026. The file of the day before gave the opening reading. Utkal shows no output before JSW bought it in December 2022. Kutehr and Tidong count from their first output.
 - **Partly seen before the rules were fixed:** a search summary gave the whole group's output for April to June 2025. Without that quarter the main rule won 8 of 16 (3.9% against 3.7%).
 - **Left out:** October to December 2017, which needs other files and was not needed to reach 12. January to March 2020 has no plant file.
-- **Two early figures were not printed at the time in the form used** (April to June 2017 and 2021). They only feed the simple forecasts or the uncounted years.
+- **Three early figures were not printed at the time in the form used** (April to June 2017, April to June 2021 and October to December 2021). The last two come from the next year's slides: one set is missing from JSW's site, and for the other the site links the wrong file. They only feed the simple forecasts or the uncounted years.
+- **One plant date is early.** Utkal's second unit is counted from 15 January 2025, when it was joined to the grid. JSW's later slides say it was commissioned in March 2025. With a March date the main rule wins 9 or 10 of 17 and both misses are about 4.3%. The verdict is still skip. *(Found in review.)*
 - **Unverified:** the exact start date of Tidong, taken from a notice's title and file name.
 
 ## Sources and terms
 
 - **Plant data:** Central Electricity Authority of India, daily generation report, npp.gov.in (no robots file; no terms page found). Quarter-end files were copied from `studies/c_adani_power`; two single days were downloaded.
-- **Company slides:** jswenergy.in. Its terms: visitors "may not reproduce, copy, or redistribute content or code in any form without written permission from the Company except for purely personal uses." The owner ruled this is private use. The reported figures stay on this computer, and only scores are published.
-- **The last two quarters** came from Quartr, [April to June 2026](https://web.quartr.com/m/documents/3874200) and [July to September 2026](https://web.quartr.com/m/documents/4275862). JSW's site keeps those slides on a file store whose robots address refused us (403), so nothing was downloaded from it.
+- **Company slides:** jswenergy.in. Its terms: visitors "may not reproduce, copy, or redistribute content or code in any form without written permission from the Company except for purely personal uses." The owner ruled this is private use. The script fetched 114 addresses there, 10 seconds apart: 36 results pages, 34 sets of slides, 34 press releases, 7 notices and 3 others. The reported figures stay on this computer, and only scores are published.
+- **The last two quarters** came from Quartr, [April to June 2026](https://web.quartr.com/m/documents/3874200) and [July to September 2026](https://web.quartr.com/m/documents/4275862). JSW's site keeps those slides on a file store whose robots address refused us (403), so nothing was downloaded from it. That address was the only one tried there.
 
 **Files:** `frozen_choices.json`, `score.py`, `out_first.txt`, `scores.csv`, `misses.csv`, `checks.py`, `checks_output.txt`, `stations.py`, `extra.py`, `capacity.csv`.
+
+## Corrections (independent review, 26 December 2026)
+
+- Three early figures, not two, were not printed at the time in the form used.
+- Added: the early date for Utkal's second unit, the better side version's weak years, and the full count of downloads from JSW's site.
+- The better side version is now worded as a candidate for new quarters. No score or verdict changed.
 
 Forecasts of a reported figure, not investment advice.

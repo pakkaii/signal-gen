@@ -123,3 +123,5 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26 (by hand; between 14:47 and 15:06 UTC),quartr,CALL,read_document 4275862 p33-42 (July-September 2026 net generation),200,,,
 2026-12-26 (by hand; between 14:47 and 15:06 UTC),quartr,CALL,search_documents Maruti purchase date,200,,,
 2026-12-26 (by hand; between 14:47 and 15:06 UTC),quartr,CALL,read_document 3696790 p18 (Maruti purchase date),200,,,
+2026-12-26 (by hand; review),quartr,CALL,read_document 4275862 p37-41 (review: July-September 2026 generation),200,,,
+2026-12-26 (by hand; review),quartr,CALL,read_document 4275862 p33-36 (review: revenue by company),200,,,

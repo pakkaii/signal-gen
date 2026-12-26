@@ -1,0 +1,43 @@
+1. Station files read again: 34 quarter ends; largest gap to the committed table, all plants of a quarter added: 0.00 million units
+   Ratnagiri megawatts covered: {'2018Q1': 1200.0, '2021Q2': 1200.0, '2021Q3': 1200.0, '2021Q4': 300.0, '2026Q3': 300.0}
+2. Slides on disk (date on the first page; thermal total, hydro and Ratnagiri all found on the generation pages; before 2020 the four plants and the grand total):
+    2018Q2 date ok | figures ok
+    2018Q3 date ok | figures ok
+    2018Q4 date ok | figures ok
+    2019Q1 date ok | figures ok
+    2019Q2 date ok | figures ok
+    2019Q3 date ok | figures ok
+    2019Q4 date ok | figures ok
+    2023Q4 date ok | figures ok
+    2024Q1 date ok | figures ok
+    2024Q2 date ok | figures ok
+    2024Q3 date ok | figures ok
+    2024Q4 date ok | figures ok
+    2025Q1 date ok | figures ok
+    2025Q2 date ok | figures ok
+    2025Q3 date ok | figures ok
+    2025Q4 date ok | figures ok
+    2026Q1 date ok | figures ok
+   decks fully matched: 17
+3. Timing: file dates equal to the server dates in the download log: True; changed 1 to 9 days after the quarter; counted quarters 17, lead 16 to 45 days, middle 27
+4. Score, own code, against coal at the last four quarters' load and hydro at the last two years' same quarter:
+   main rule | counted 8/17, 4.33% v 4.10% | last8 3/8, 4.91% v 5.57% | first6 5/6, 1.30% v 3.34% | y2024on 3/11, 5.99% v 4.51% | all 14/28, 5.04% v 4.63% | y2022_23 5/8, 4.96% v 6.94%
+   coal and hydro apart | counted 10/17, 2.73% v 4.10% | last8 5/8, 3.63% v 5.57% | first6 4/6, 0.64% v 3.34% | y2024on 6/11, 3.87% v 4.51% | all 16/28, 3.21% v 4.63% | y2022_23 5/8, 1.95% v 6.94%
+   the same, Ratnagiri held | counted 11/17, 1.62% v 4.10% | last8 7/8, 1.51% v 5.57% | first6 4/6, 0.64% v 3.34% | y2024on 7/11, 2.15% v 4.51% | all 18/28, 3.28% v 4.63% | y2022_23 6/8, 4.54% v 6.94%
+   largest gap to misses.csv: main 0.05, held 0.05 points
+5. Other forecasts without the plant report (own family, 60: coal lags x hydro lags):
+   last 3 + three years         main 5/14, 5.10% v 3.62% | held 11/14, 1.75% v 3.62% | the study rival on the same quarters 4.01%
+   last 4 + three years         main 6/14, 5.10% v 3.79% | held 10/14, 1.75% v 3.79% | the study rival on the same quarters 4.01%
+   last 5 + three years         main 7/14, 5.10% v 3.85% | held 12/14, 1.75% v 3.85% | the study rival on the same quarters 4.01%
+   last 3 + year ago + three years main 6/14, 5.10% v 3.88% | held 9/14, 1.75% v 3.88% | the study rival on the same quarters 4.01%
+   last 2 + three years         main 5/14, 5.10% v 4.01% | held 11/14, 1.75% v 4.01% | the study rival on the same quarters 4.01%
+   Late-starting capacity: rival when every plant counts only from the first of the NEXT quarter: 11/17, 4.33% v 5.18%
+   Utkal's second unit counted from 2025-03-01 in place of 15 January: 10/17, 4.33% v 4.32%
+   Utkal's second unit counted from 2025-03-31 in place of 15 January: 10/17, 4.33% v 4.47%
+6. Verdict word:
+   main skip | each quarter left out: ['skip']
+   split build with caution | each quarter left out: ['build with caution']
+   held build with caution | each quarter left out: ['build with caution']
+7. Ratnagiri: average share of reported coal output 2024-26 29%; quarter-to-quarter change in its reported output, average size 8%
+   reported / station output at Ratnagiri: to September 2021 0.91 to 0.92; October to December 2021 10.9
+   coal ratio without Ratnagiri: before October 2021 0.85 to 0.94; since 0.90 to 0.98
