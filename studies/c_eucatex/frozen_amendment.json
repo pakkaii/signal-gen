@@ -1,0 +1,7 @@
+{
+ "written": "2026-12-26, after the figures were read and before any customs number was looked at or any forecast worked out",
+ "1_swap_month": "The frozen rules count Botucatu from September 2018, on the trade press date of 31 August 2018. Eucatex's own release for Q3 2018 (Quartr document 4110694, page 4) says it concluded the swap in October 2018 and that the first lines started under it in early October. The company's statement is the better evidence, so Botucatu now counts from October 2018. The frozen version is scored beside it (score.py own=2018-09).",
+ "2_misprint": "The foreign-market line for Q1 2024 was printed exactly twice too high in the Q1 2024 accounts (and again as the comparison a year later). The half-year figure of August 2024 less the second quarter gives exactly half of it, and the export segment's net revenue in the same Q1 2024 accounts agrees with the lower figure. The lower figure is used, as target and as base. The score with the misprint is shown beside it (score.py asprinted).",
+ "3_second_quarter_of_2023": "Not read from its own accounts. Taken from the comparison column a year later, which equals nine months less the two other quarters as first printed. Q2 2022: nine months less two quarters.",
+ "if_they_differ": "If a version gives another verdict, the lower one is the verdict."
+}

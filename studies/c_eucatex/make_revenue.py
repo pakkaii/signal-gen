@@ -19,3 +19,6 @@ for q in (f"{y}Q{i}" for y in (2018, 2023, 2024, 2025) for i in (1, 2, 3)):     
     if q in o and n in p and o[q] != p[n]: print("restated a year later:", q)
 print(len(R), "quarters:", " ".join(sorted(R)))
 print("sha256", hashlib.sha256((H / "data/revenue.csv").read_bytes().replace(b"\r\n", b"\n")).hexdigest())
+with open(H / "data/revenue_asprinted.csv", "w", newline="") as f:                          # Q1 2024 as first printed (twice too high)
+    w = csv.writer(f); w.writerow(["quarter", "export_kbrl", "how"])
+    for q in sorted(R): w.writerow([q, p["2025Q1"] if q == "2024Q1" else R[q], how[q]])

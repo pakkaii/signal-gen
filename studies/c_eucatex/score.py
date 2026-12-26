@@ -7,7 +7,7 @@ qs = [f"{y}Q{q}" for y in range(2014, 2028) for q in range(1, 5)]
 def back(q, n): return qs[qs.index(q) - n]
 CU = {r["month"]: {k: float(v) for k, v in r.items() if k != "month"} for r in rows("customs.csv")}
 FX = {r["month"]: float(r["reais_per_dollar"]) for r in rows("dollar.csv")}
-OWN = "2018-09"                      # first full month after the plant swap
+OWN = next((a[4:] for a in sys.argv if a.startswith("own=")), "2018-10")   # first month after the plant swap (amendment 1; frozen: 2018-09)
 def months(q, lag=0):
     a = int(q[:4]) * 12 + 3 * int(q[5]) - 3 - lag
     return [f"{(a + i) // 12}-{(a + i) % 12 + 1:02d}" for i in range(3)]
@@ -57,7 +57,7 @@ def forecasts(q, R):
     S = {"S1 window two months earlier": Y * gy(lag=2), "S2 year ago plus change in customs value": Y + (V(q) - V(y)) / 1000}
     return main, A, W, B, S
 def main():
-    R = {r["quarter"]: float(r["export_kbrl"]) for r in rows("data/revenue.csv")}
+    R = {r["quarter"]: float(r["export_kbrl"]) for r in rows("data/revenue_asprinted.csv" if "asprinted" in sys.argv else "data/revenue.csv")}
     al = [q for q in qs if q in R and "2018Q1" <= q <= "2026Q3" and back(q, 1) in R and back(q, 4) in R]
     Q0 = [q for q in al if not "2020" <= q[:4] <= "2023"]; T = {}
     for q in al:
