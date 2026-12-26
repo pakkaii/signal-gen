@@ -1,6 +1,6 @@
 # Live forecast scoreboard
 
-Built 2026-12-26 by `scoreboard.py`; do not edit by hand. How a win is counted: [RULES.md](RULES.md). These are forecasts of reported figures, not investment advice.
+Built 2026-12-27 by `scoreboard.py`; do not edit by hand. How a win is counted: [RULES.md](RULES.md). These are forecasts of reported figures, not investment advice.
 
 No main forecast has been scored yet.
 

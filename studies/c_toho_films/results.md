@@ -105,3 +105,5 @@ The gap is wide because last December's takings were unusually large next to its
 - Versions using the signal: 13, all fixed beforehand. `checks.py` came after the score.
 
 Forecasts of a reported figure, not investment advice.
+---
+*Note, 27 December 2026: before publishing, tables and lines that show a company's own figures period by period were taken out of tonight's folders and commits. They stay on our computer. No score changed. Commit ids quoted in these pages are the ones on our computer; [this list](../commit_ids_2026-12-26.csv) gives the published ones.*
