@@ -1,0 +1,56 @@
+PER QUARTER signed miss, percent
+                  M      S1      S2      S3      R6     R7b   ratio booked/computed, all heads
+2013-12-31     1.82    1.82   -2.12   -0.51    0.05    3.88    0.794
+2014-03-31    -4.67   -4.67   -0.13    0.33    5.51   -1.33    0.833
+2014-06-30     1.90    1.90    0.43    0.32    9.32    4.52    0.818
+2014-09-30     2.75    2.75    1.62    1.46    9.95    2.64    0.796
+2014-12-31    -0.93   -0.93   -1.12   -2.51    3.37   -2.34    0.803
+2015-03-31    -4.57   -4.57   -1.01   -0.83    0.10   -4.45    0.842
+2015-06-30     0.33    0.33   -2.54   -0.63   -3.58    0.68    0.839
+2015-09-30     3.35    3.35   -1.97    2.37   -1.49    4.86    0.812
+2015-12-31     0.95    0.95   -0.11   -0.86    2.63    1.74    0.804
+2016-03-31    -4.47   -4.47   -0.01   -0.97    0.02   -6.89    0.842
+2016-06-30    -0.86   -0.86   -1.20   -1.25   -0.08    0.58    0.849
+2016-09-30     2.33    2.33   -2.17    1.75   -2.20    2.64    0.830
+2016-12-31     3.10    3.10   -0.08    0.92    2.87    7.01    0.805
+2017-03-31    -4.42   -4.42   -0.02   -1.21    2.22   -7.47    0.842
+2017-06-30     1.35    1.35    2.20    0.32    1.87    0.24    0.831
+2017-09-30     1.35    1.35    1.22    1.32   -0.21    0.54    0.820
+2017-12-31     0.46    0.46   -1.37   -1.06   -5.72    1.10    0.816
+2018-03-31    -3.81   -3.81   -0.75   -1.29   -3.64   -5.44    0.848
+2018-06-30     0.93    0.93   -1.16    0.84   -1.86    2.10    0.841
+2018-09-30     3.14    3.14    0.59    2.42    0.24    2.69    0.815
+2018-12-31     0.74    0.74    0.87   -1.45    0.45    1.32    0.809
+2019-06-30     1.48    1.48    0.45    0.44   -1.53    2.69    0.837
+2019-09-30     2.86    2.86    0.18    2.61   -3.60    0.53    0.814
+2019-12-31     0.46    0.46   -0.10   -1.38   -4.05    0.85    0.810
+2024-03-31    -4.18   -4.18   -2.28   -0.77  -13.20   -7.95    0.879
+2024-06-30     1.59   -0.36   -0.78    0.93   -7.41    1.74    0.865
+2024-09-30     2.12    4.02   -0.55    1.69   -4.75    1.49    0.847
+2024-12-31     1.85    1.94    1.25   -0.14   -3.00    1.80    0.832
+2025-03-31    -4.48   -4.48    0.93   -0.10    0.77   -4.15    0.871
+2025-06-30     3.46    3.46    2.78    0.13    5.32    6.34    0.842
+2025-09-30     1.95    1.95    2.60    0.06    5.51    1.67    0.826
+2025-12-31     0.10    0.10    0.85       -    2.48   -1.11    0.825
+2026-03-31    -4.85   -4.85    0.46       -    1.47   -5.09    0.867
+2026-06-30     3.79   -1.05    0.78       -   -1.02    3.76    0.835
+2026-09-30     2.61   -0.00    1.44       -    0.31    3.18    0.814
+all counted                                                M  2.40% v R7b  3.05%  closer 22/35, last 8 4/8  -> caution
+with January-March 2019 added                              M  2.47% v R6  3.16%  closer 19/36, last 8 4/8  -> caution
+to 2019                                                    M  2.21% v R10  2.13%  closer 10/24, last 8 4/8  -> skip
+from 2024                                                  M  2.82% v R7b  3.48%  closer 6/11, last 8 4/8  -> caution
+without quarters touched by a charge step                  M  2.38% v R10  2.70%  closer 17/32, last 8 7/8  -> caution
+without assumed traffic dates                              M  2.34% v R10  2.99%  closer 17/31, last 8 8/8  -> caution
+hardest chosen on quarters before the last eight           M  2.40% v R10  3.67%  closer 20/35, last 8 7/8  -> caution
+against R7, total heads only                               M  2.40% v R7  3.73%  closer 22/35, last 8 4/8  -> caution
+against R6                                                 M  2.40% v R6  3.19%  closer 19/35, last 8 4/8  -> caution
+leave one quarter out: Counter({'caution': 35})
+leave one calendar year out: {2013: 'caution', 2014: 'skip', 2015: 'caution', 2016: 'caution', 2017: 'caution', 2018: 'caution', 2019: 'caution', 2024: 'skip', 2025: 'caution', 2026: 'caution'}
+by quarter end, M average signed miss: {3: -4.43, 6: 1.55, 9: 2.5, 12: 0.95}
+SIDE VERSIONS (never decide)
+S1 tickets issued from the day                             S1  2.27% v R7b  3.05%  closer 23/35, last 8 5/8  -> caution
+S2 same signal on the year-ago quarter                     S2  1.09% v R7b  3.05%  closer 29/35, last 8 7/8  -> building
+S2 against R6                                              S2  1.09% v R6  3.19%  closer 25/35, last 8 6/8  -> building
+S3 departing heads from workbooks                          S3  1.06% v R7b  3.02%  closer 23/31, last 8 6/8  -> building
+S3, September quarters only (workbook in print)            S3  1.71% v R7b  2.13%  closer 5/8, last 8 5/8  -> caution
+1% noise in every count, 300 draws: {'caution': 246, 'skip': 29, 'building': 25} average M miss 2.58

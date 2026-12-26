@@ -1,0 +1,8 @@
+{"written_on": "2026-12-26, after the first score, before any October to December 2026 revenue exists",
+ "why": "Side version S2 (same signal on the year-ago quarter) missed by 1.09% against 2.40% for the main formula. It was named before the score but was not the chosen formula, so it needs fresh quarters.",
+ "forward_formula": "S2: charge revenue of the same quarter a year ago x computed charge now / computed charge a year ago (all passengers / 2 x legal charge in force each day, international and domestic apart).",
+ "second_formula": "Main formula M, unchanged. S1 (new charge only on tickets issued from its first day) is shown beside it.",
+ "rivals": "The same list as in frozen_choices.json; R6 and R7b were the hard ones.",
+ "first_quarter": "October to December 2026. Input: the company's traffic page (dashboard), read once December is shown, about 25 January 2027. Results are expected on 12 February 2027 (Quartr date). Save the forecast at least 5 days before.",
+ "decide_after": "Four fresh quarters: S2 must be closer than the hardest rival in at least 3 of 4, with a smaller average miss, and still meet the full bar on all counted quarters.",
+ "warning": "Tickets bought before 20 June 2026 kept the old charge, so July to September 2026 was booked a little below the computed figure. For July to September 2027 S2 may therefore read low. Do not adjust it afterwards."}
