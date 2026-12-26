@@ -22,7 +22,7 @@ Rule 2 of the brief was in force before the rules were frozen: rivals must get e
 - The project changed Deutsche Telekom to skip for the same reason. The same treatment here gives skip.
 - **How firm is it?** Against the halfway rival it is skip whichever quarter or year is left out. The two misses are equal for practical purposes. The point is that the split and last quarter's ratio earn nothing over it.
 
-**I found the halfway rival after the scores.** I tried 12 extra forecasts, plus two readings of a newspaper report. Five of the 12 beat the hardest named rival, and each would give skip. Three of those five use the split or the year-ago side version, so they are closer to our own idea than to a rival.
+**I found the halfway rival after the scores.** I tried 12 extra forecasts, plus two readings of a newspaper report. Five of the 12 beat the hardest named rival, and each would give skip. Four of those five use the international and domestic counts apart, so they are closer to our own idea. The halfway rival is not.
 
 ## The key question: year ago, without the split
 
