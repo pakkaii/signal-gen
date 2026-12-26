@@ -1,0 +1,73 @@
+dropped: []
+scored 39 | at 15% or more 23 | counted 21 2015Q1 to 2026Q3
+
+GRADE A, no state data
+   A24 A13, knowing the changes               miss   4.42   ours closer 14 of 21   | all 39:   6.05, 23
+   A23 A8, knowing the changes                miss   4.66   ours closer 13 of 21   | all 39:   6.31, 23
+   A21 A6, knowing the changes                miss   5.10   ours closer 12 of 21   | all 39:   7.08, 24
+   A20 A2, knowing the changes                miss   5.38   ours closer 17 of 21   | all 39:   6.83, 26
+   A34 A13, last quarter in changes           miss   5.80   ours closer 15 of 21   | all 39:   6.79, 24
+   A6 year ago x latest growth                miss   6.00   ours closer 12 of 21   | all 39:   7.31, 24
+   A33 A8, last quarter in changes            miss   6.05   ours closer 14 of 21   | all 39:   7.05, 24
+   A9 last quarter x usual step               miss   6.33   ours closer 13 of 21   | all 39:   7.41, 24
+   A31 A6, last quarter in changes            miss   6.48   ours closer 13 of 21   | all 39:   7.82, 25
+   A22 A7, knowing the changes                miss   6.72   ours closer 14 of 21   | all 39:   7.83, 25
+   A30 A2, last quarter in changes            miss   6.76   ours closer 18 of 21   | all 39:   7.63, 29
+   A13 average of A2, A4, A6                  miss   6.82   ours closer 16 of 21   | all 39:   7.35, 25
+   A4 last quarter                            miss   7.57   ours closer 13 of 21   | all 39:   8.15, 23
+   A10 year ago x half latest growth          miss   7.82   ours closer 14 of 21   | all 39:   8.17, 26
+   A11 year ago x growth of last four         miss   7.97   ours closer 15 of 21   | all 39:   8.02, 26
+   A32 A7, last quarter in changes            miss   8.10   ours closer 15 of 21   | all 39:   8.58, 26
+   A3 last quarter, ringgit                   miss   8.31   ours closer 15 of 21   | all 39:   8.68, 25
+   A5 year ago x latest growth, ringgit       miss   8.56   ours closer 14 of 21   | all 39:   8.90, 26
+   A8 half year ago, half last quarter        miss   8.63   ours closer 16 of 21   | all 39:   8.59, 26
+   A12 average of last four                   miss  10.25   ours closer 15 of 21   | all 39:   9.22, 25
+   A2 year ago                                miss  12.56   ours closer 20 of 21   | all 39:  11.05, 31
+   A7 same quarter, two-year average          miss  14.44   ours closer 17 of 21   | all 39:  12.43, 28
+   A1 year ago, ringgit                       miss  16.47   ours closer 18 of 21   | all 39:  14.24, 33
+  hardest: A24 A13, knowing the changes
+   counted                                n=21  ours   4.46  rival   4.42  won 14
+   last 8                                 n= 8  ours   5.01  rival   4.78  won 5
+   with the two left-out quarters         n=23  ours   4.97  rival   7.09  won 16
+   all 39                                 n=39  ours   4.94  rival   6.05  won 23
+   2015 to 2017                           n=12  ours   4.21  rival   4.00  won 8
+   2024 on                                n= 9  ours   4.80  rival   4.98  won 6
+   without Q2 2025 to Q3 2026             n=17  ours   3.47  rival   3.76  won 13
+   without Q3 2026                        n=20  ours   4.30  rival   4.40  won 14
+   without quarters partly seen           n=14  ours   4.56  rival   3.50  won 8
+   2013, 2014, 2018, 2019 (under 15%)     n=16  ours   4.89  rival   4.56  won 7
+   all 39 without the changes             n=33  ours   4.16  rival   4.15  won 20
+   VERDICT: skip | with one win flipped: skip | single quarters whose removal changes it: ['2015Q2', '2015Q3', '2016Q1', '2017Q3', '2025Q4', '2026Q1', '2026Q3']
+  hardest on last 8: A24 A13, knowing the changes, miss 4.78, ours 5.01, ours closer 5 of 8
+  hardest on without the changes: A13 average of A2, A4, A6, miss 3.76, ours 3.47, ours closer 13 of 17
+  hardest on all 39: A24 A13, knowing the changes, miss 6.05, ours 4.94, ours closer 23 of 39
+
+GRADE B, shorter forms
+   B3 last quarter + NY change                miss   4.25   ours closer 12 of 21   | all 39:   4.75, 23
+   B6 last quarter x NY change                miss   4.40   ours closer 13 of 21   | all 39:   4.68, 24
+   B1 year ago x NY growth                    miss   4.46   ours closer 0 of 21   | all 39:   4.94, 0
+   B4 main without Nassau                     miss   6.46   ours closer 9 of 21   | all 39:   5.76, 14
+   B2 main without currency                   miss   7.98   ours closer 14 of 21   | all 39:   7.54, 25
+   B5 main without Catskills, Hudson          miss   8.78   ours closer 3 of 21   | all 39:   7.63, 5
+  hardest: B3 last quarter + NY change
+   counted                                n=21  ours   4.46  rival   4.25  won 12
+   last 8                                 n= 8  ours   5.01  rival   3.12  won 2
+   with the two left-out quarters         n=23  ours   4.97  rival   4.46  won 13
+   all 39                                 n=39  ours   4.94  rival   4.75  won 23
+   2015 to 2017                           n=12  ours   4.21  rival   4.94  won 9
+   2024 on                                n= 9  ours   4.80  rival   3.34  won 3
+   without Q2 2025 to Q3 2026             n=17  ours   3.47  rival   4.36  won 12
+   without Q3 2026                        n=20  ours   4.30  rival   4.38  won 12
+   without quarters partly seen           n=14  ours   4.56  rival   3.96  won 9
+   2013, 2014, 2018, 2019 (under 15%)     n=16  ours   4.89  rival   5.17  won 10
+   all 39 without the changes             n=33  ours   4.16  rival   4.76  won 22
+   VERDICT: skip | with one win flipped: skip | single quarters whose removal changes it: []
+
+SIDE VERSIONS against A24 A13, knowing the changes
+   S1 main, first two months                  miss   4.32  rival   4.42  closer 10 of 21
+   S2 main, commission only                   miss   4.67  rival   4.42  closer 13 of 21
+   S3 average of main and B3                  miss   3.44  rival   4.42  closer 14 of 21
+
+Closer quarter by quarter (1 = ours): 2013Q1:0 2013Q2:0 2013Q3:1 2013Q4:0 2014Q1:1 2014Q2:0 2014Q3:1 2014Q4:1 2015Q1:1 2015Q2:0 2015Q3:0 2015Q4:1 2016Q1:0 2016Q2:1 2016Q3:1 2016Q4:1 2017Q1:1 2017Q2:1 2017Q3:0 2017Q4:1 2018Q1:1 2018Q2:1 2018Q3:0 2018Q4:0 2019Q1:0 2019Q2:0 2019Q3:0 2019Q4:1 2024Q1:1 2024Q2:1 2024Q3:1 2024Q4:1 2025Q1:1 2025Q2:1 2025Q3:1 2025Q4:0 2026Q1:0 2026Q2:1 2026Q3:0
+Average signed miss of ours, counted: -2.4
+NY as a part of the year-ago segment, lowest, middle, highest: 1.0 1.15 1.32
