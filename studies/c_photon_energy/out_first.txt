@@ -1,0 +1,76 @@
+counted months 82 2016-01 to 2026-11 | left out, size moved: ['2026-09'] | derived from year-to-date: ['2022-09'] | no forecast: []
+MAIN miss 11.6%, by volume 10.3%
+-- GRADE A: no sunshine
+    12.1%  by volume  10.6%  main closer in 46 of 82  average of all same months
+    12.4%  by volume  10.6%  main closer in 36 of 82  mix: projection x last 12 months' result + average of all same months + last 3 months x usual season
+    12.5%  by volume  10.7%  main closer in 41 of 82  mix: projection x last 12 months' result + average of all same months
+    12.5%  by volume  10.7%  main closer in 40 of 82  mix: projection x last 12 months' result + all same months x last 12 months' level
+    12.5%  by volume  10.7%  main closer in 44 of 82  mix: projection x last 12 months' result + average of all same months + last 3 months x usual season + same month last year
+    12.5%  by volume  10.8%  main closer in 38 of 82  mix: projection x last 12 months' result + average of 5 same months + last 3 months x usual season
+    12.5%  by volume  10.7%  main closer in 40 of 82  all same months x last 12 months' level
+    12.7%  by volume  11.0%  main closer in 41 of 82  mix: projection x last 12 months' result + average of 5 same months
+    12.7%  by volume  11.1%  main closer in 47 of 82  average of 5 same months
+    12.8%  by volume  11.0%  main closer in 41 of 82  mix: projection x last 12 months' result + average of 3 same months + last 3 months x usual season
+    12.8%  by volume  11.0%  main closer in 38 of 82  mix: projection x last 12 months' result + average of 3 same months
+    12.9%  by volume  11.1%  main closer in 41 of 82  mix: average of all same months + last 3 months x usual season
+    13.1%  by volume  11.5%  main closer in 46 of 82  average of 4 same months
+    13.1%  by volume  11.3%  main closer in 41 of 82  mix: projection x last 12 months' result + last 3 months x usual season
+    13.2%  by volume  11.3%  main closer in 46 of 82  mix: average of 5 same months + last 3 months x usual season
+    13.4%  by volume  11.3%  main closer in 44 of 82  mix: projection x last 12 months' result + same month last year
+    13.5%  by volume  11.3%  main closer in 49 of 82  mix: average of all same months + same month last year
+    13.6%  by volume  11.7%  main closer in 48 of 82  average of 3 same months
+    13.6%  by volume  11.6%  main closer in 43 of 82  mix: average of 3 same months + last 3 months x usual season
+    14.4%  by volume  12.2%  main closer in 49 of 82  3 same months x last 12 months' level
+    14.5%  by volume  12.3%  main closer in 49 of 82  average of 2 same months
+    14.8%  by volume  12.4%  main closer in 52 of 82  projection x last 12 months' result
+    15.0%  by volume  13.0%  main closer in 49 of 82  last 3 months x usual season
+    15.6%  by volume  12.3%  main closer in 48 of 82  last year's projection
+    15.9%  by volume  13.0%  main closer in 50 of 82  same month last year
+    17.5%  by volume  14.7%  main closer in 51 of 82  last year x growth of last 12 months
+    21.2%  by volume  15.7%  main closer in 50 of 82  half last month, half last year
+    23.9%  by volume  20.7%  main closer in 57 of 82  last year x latest growth
+    35.3%  by volume  24.9%  main closer in 61 of 82  same as last month
+    66.3%  by volume  41.5%  main closer in 68 of 82  average of last 3 months
+    81.2%  by volume  49.2%  main closer in 70 of 82  average of last 4 months
+   100.2%  by volume  58.9%  main closer in 76 of 82  average of last 6 months
+-- GRADE B: shorter forms that use sunshine
+     4.2%  by volume   3.6%  main closer in 16 of 82  all same months x sun, two slopes
+     5.7%  by volume   4.4%  main closer in 24 of 82  last year x change in sunshine, textbook slope
+     6.1%  by volume   5.3%  main closer in 26 of 82  3 same months x sun, two slopes
+     9.5%  by volume   8.9%  main closer in 39 of 82  last 3 months x season x sun, two slopes
+    11.8%  by volume  10.8%  main closer in 49 of 82  one slope all year
+    12.2%  by volume  10.6%  main closer in 51 of 82  national sunshine
+    12.3%  by volume   9.3%  main closer in 53 of 82  no trailing result
+    12.3%  by volume  11.1%  main closer in 46 of 82  national sunshine, one slope
+    14.7%  by volume  14.1%  main closer in 50 of 82  straight ratio, no slope
+    16.9%  by volume  15.4%  main closer in 54 of 82  last year x change in sunshine
+-- side versions
+    11.6%  by volume   9.6%  main closer in 42 of 82  trailing result cleaned of its own sunshine
+    11.7%  by volume  10.3%  main closer in 50 of 82  slope from the textbook light rule, nothing learned
+== GRADE A, hardest: average of all same months
+   counted: 46 of 82; miss 11.6% against 12.1%; median 10.1% against 9.0%
+   last 8: 5 of 8; miss 5.5% against 6.9%; median 4.1% against 7.4%
+   VERDICT skip | one win flipped: skip
+   2016 to 2019: 24 of 48; miss 15.8% against 14.0%; median 15.6% against 12.0%
+   2024 on: 22 of 34; miss 5.8% against 9.5%; median 5.3% against 6.6%
+   April to September: 21 of 41; miss 9.4% against 9.1%; median 8.6% against 7.3%
+   October to March: 25 of 41; miss 13.9% against 15.2%; median 11.9% against 12.4%
+   without months partly seen: 34 of 64; miss 11.5% against 11.6%; median 10.1% against 9.2%
+   without the rival's 3 worst months: 43 of 79; miss 11.1% against 11.2%; median 10.0% against 8.8%
+   our miss / rival's miss with any one month removed: 0.93 (without 2017-11) to 0.99 (without 2026-02)
+   all months incl. 2020 to 2023 and left-out: 78 of 131; miss 11.0% against 12.1%
+== GRADE B, hardest: all same months x sun, two slopes
+   counted: 16 of 82; miss 11.6% against 4.2%; median 10.1% against 3.1%
+   last 8: 2 of 8; miss 5.5% against 2.3%; median 4.1% against 2.2%
+   VERDICT skip | one win flipped: skip
+   2016 to 2019: 8 of 48; miss 15.8% against 5.0%; median 15.6% against 3.9%
+   2024 on: 8 of 34; miss 5.8% against 3.0%; median 5.3% against 2.5%
+   April to September: 10 of 41; miss 9.4% against 3.5%; median 8.6% against 2.5%
+   October to March: 6 of 41; miss 13.9% against 4.8%; median 11.9% against 3.4%
+   without months partly seen: 12 of 64; miss 11.5% against 4.0%; median 10.1% against 3.5%
+   without the rival's 3 worst months: 15 of 79; miss 11.2% against 3.7%; median 10.0% against 2.8%
+   our miss / rival's miss with any one month removed: 2.70 (without 2019-05) to 2.92 (without 2017-01)
+   all months incl. 2020 to 2023 and left-out: 23 of 131; miss 11.0% against 4.1%
+direction: right side of last year's same month in 68 of 82
+newest slopes: all months together 0.63 {'Apr-Sep': 0.46, 'Oct-Mar': 0.71}
+lead in days from the 5 th: shortest 4 middle 7.0 longest 14 of 82 dated
