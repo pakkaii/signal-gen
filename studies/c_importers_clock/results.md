@@ -1,6 +1,6 @@
 # The importer's clock: does the old dollar rate tell a shop's gross margin? (26 December 2026)
 
-**Verdict: skip.** Tested on 74 quarters of three Nordic shop groups. The forecast missed by 1.07 points on average. The hardest simple rival missed by 1.08, and our forecast was closer in only 36 of 74. No firm beat its own hardest rival.
+**Verdict: skip.** Tested on 74 quarters of three Nordic shop groups. The forecast missed by 1.07 points on average. The hardest simple rival missed by 1.08, and our forecast was closer in only 36 of 74. No firm beat its own hardest rival under the fixed rule (Europris had the smaller miss, but was closer in only 10 of 27). An independent review rebuilt the scores and agrees (review.md; its corrections are marked below).
 
 **Gross margin** is what is left of each 100 of sales after paying for the goods sold.
 
@@ -34,15 +34,17 @@
 ## Checks
 
 - **Leaving out any quarter, single result, year or firm:** skip every time.
-- **Side versions:** no hedging 1.10, full effect 1.49, nothing carried over 0.99. The last was closer in 41 of 74 and beat two firms' own rivals, but is still a skip. It was picked out after the scores were seen, so it proves nothing.
-- **Kid's own remark:** in May 2019 it said margins for the rest of 2019 would be at 2017 levels. That covers three counted quarters; ours was closer in one. With it as the rival, ours is closer in 36 of 74.
-- **Seen beforehand:** none of the margins seen before the freeze is a counted quarter.
+- **Side versions:** no hedging 1.10, full effect 1.49, nothing carried over 0.99. The last was closer in 41 of 74 and beat two firms' own rivals, but is still a skip. It was picked out after the scores were seen, so it proves nothing. *Added by the review:* with the left-out quarters counted (see below) its miss is 1.05 against 1.03, so even that small lead goes.
+- **Kid's own remark:** in May 2019 it said margins for the rest of 2019 would be at 2017 levels. That covers three counted quarters; ours was closer in one. With it in the rival's place, ours is closer in 36 of 74 and the rival's miss falls from 1.08 to 1.05, below ours.
+- **Seen beforehand:** none of the margins seen before the freeze is a counted quarter. *Added by the review:* the two Clas Ohlson figures without a period in the idea notes are the quarter May to July 2025 and its restated year-ago figure. So the idea was partly suggested by a quarter that the rule leaves out.
+- **A stronger plain rival (added by the review):** halfway between the year-ago margin and the average of the last four misses by 0.96. It was not named beforehand, so it does not decide, but it points the same way.
 - **Separate stories:** six dollar swings of 10% or more against the krone since 2014, seven against the krona. Krona and krone moved together (correlation 0.83), so this is nearer one story than two.
 
 ## Quarters left out, by the fixed rule
 
 - **Clas Ohlson, May 2025 to April 2026:** new cost layout; the year-ago margin was restated by 6.8 points.
 - **Kid, October 2016 to September 2017:** new hedge accounting; restated by up to 2.1 points.
+- **Correction by the review, 26 December 2026:** seven of these eight quarters could have been forecast fairly. Clas Ohlson printed all four year-ago margins on the new layout on 12 June 2025, before the first of these forecasts. Kid printed its restated 2016 quarters on 13 February 2017, in time for three. Leaving them out follows the fixed rule, but it was not forced by missing figures. **With the seven counted: our miss 1.05, hardest rival 1.03, ours closer in 38 of 81 (14 of 28 in kronor, 24 of 53 in kroner). Still a skip.**
 - After Kid bought Hemtex and Europris bought ÖoB, the old business's own printed margin is used.
 
 ## Next forecasts (a record only, given the verdict)
@@ -64,8 +66,8 @@ The dollar plays no part in these, because the learned share is zero. A year ago
 
 ## Order and slips
 
-- Rules were committed first (695012a), then inputs (d3257ff), then the first scoring run (4958c6b, out_first.txt, unchanged).
-- **Change before scoring:** one rival no longer mixes old and new accounting. This can only help the rival (frozen_amendment.json).
+- Rules were committed first (695012a), then inputs (d3257ff), then the first scoring run (4958c6b, out_first.txt, unchanged). The request log shows the first Kid report covering a counted period was fetched eight seconds after the rules. For the Quartr reports there is no log, so their order rests on the tester's word. The score followed the inputs by 28 seconds.
+- **Change before scoring, but after the margins were collected:** one rival no longer mixes old and new accounting (frozen_amendment.json). It helped that rival (miss 1.30 instead of 1.43), which is not the hardest one either way.
 - **Slip 1:** once, two Quartr calls went out in one message.
 - **Slip 2:** the central bank's data site now bars AI agents in its robots file. That file was read twice; nothing else was fetched there. Its terms were not re-read.
 - **Slip 3:** a note on how many Europris margins were worked out gave the wrong count; corrected, no figure changed.

@@ -1,0 +1,124 @@
+1. Rebuild. Misses in percentage points, plain average of the firms' averages
+  counted quarters                             1.066 against 1.077 (plain dollar on year ago, pooled), closer 36/74, last eights 12/24, firms 0 -> skip
+  all quarters                                 1.371 against 1.344 (plain dollar on year ago, own), closer 59/118, last eights 12/24, firms 0 -> skip
+  2016 to 2019                                 1.025 against 1.040 (plain dollar on year ago, pooled), closer 23/44, last eights 12/24, firms 0 -> skip
+  2024 on                                      1.114 against 0.895 (average of last four), closer 17/30, last eights 14/24, firms 0 -> skip
+     clas      1.106 against 1.048 (plain dollar on year ago, own), closer 13/24
+     europris  0.828 against 0.842 (plain dollar on year ago, pooled), closer 10/27
+     kid       1.265 against 0.935 (average of last four), closer 14/23
+
+2. Every forecast on the counted quarters: pool, clas, europris, kid; how often the main formula is closer
+ tester's versions
+  main                                         1.066  1.106 0.828 1.265
+  S1 no hedge                                  1.101  1.131 0.845 1.326  29/74
+  S2 nothing carried                           0.988  1.042 0.704 1.220  32/74
+  S3 full effect                               1.494  1.205 1.260 2.015  45/74
+  no dollar                                    1.091  1.081 0.881 1.311  21/74
+  no krone term                                1.070  1.114 0.827 1.270  25/74
+  slope without 2020-23                        1.056  1.078 0.826 1.264  12/74
+  flat age 3                                   1.086  1.110 0.800 1.348  22/74
+  flat age 4                                   1.091  1.111 0.795 1.366  23/74
+  flat age 5                                   1.087  1.113 0.814 1.336  23/74
+  flat age 6                                   1.077  1.097 0.839 1.295  28/74
+ tester's rivals
+  last quarter                                 1.607  1.633 1.767 1.422  45/74
+  year ago                                     1.096  1.154 0.881 1.252  34/74
+  average of last four                         1.104  1.193 1.184 0.935  46/74
+  year ago + latest change                     1.389  1.462 0.978 1.726  45/74
+  year ago + half the latest change            1.111  1.142 0.881 1.311  24/74
+  halfway last / average                       1.265  1.262 1.404 1.128  41/74
+  last + last change                           2.943  2.971 3.422 2.435  60/74
+  average of last four with season             1.295  1.377 0.991 1.516  42/74
+  plain dollar on year ago, own                1.083  1.048 0.855 1.346  39/74
+  plain dollar on year ago, pooled             1.077  1.098 0.842 1.290  36/74
+  plain dollar on last quarter, own            1.943  1.958 2.172 1.700  48/74
+  plain dollar on last quarter, pooled         1.915  1.906 2.088 1.752  49/74
+ my extra rivals
+  halfway year ago / average of last four      0.964  0.973 0.925 0.992  35/74
+  average of year ago and two years ago        1.146  1.204 0.957 1.276  37/74
+  plain dollar on year ago, own, no carry      1.121  1.004 0.843 1.518  37/74
+  plain dollar on year ago, pooled, no carry   1.003  1.041 0.756 1.213  28/74
+ my variants after the fact
+  carry a quarter                              0.979  1.029 0.756 1.153  30/74
+  carry all                                    1.390  1.453 1.016 1.702  46/74
+  nothing carried, slope without 2020-23       1.007  1.056 0.704 1.262  34/74
+  slope fixed at 0.25                          1.047  1.064 0.836 1.241  32/74
+  slope fixed at 0.35                          1.066  1.056 0.848 1.294  38/74
+  nothing carried, slope 0.35                  1.057  1.091 0.696 1.383  32/74
+  start value 0.35 at weight 0                 1.065  1.097 0.840 1.258  22/74
+  start value 0.35 at weight 24                1.070  1.108 0.828 1.274  23/74
+
+3. By currency, against the pool's hardest rival
+  krona            14/24, same miss in 0
+  krone            22/50, same miss in 0
+  krone: Kid       12/23, same miss in 0
+  krone: Europris  10/27, same miss in 0
+
+4. The rival changed after the figures were in: before 1.426 after 1.295 | quarters touched [('clas', '2026-07'), ('clas', '2026-10'), ('europris', '2022-03'), ('europris', '2022-06'), ('europris', '2022-09'), ('europris', '2022-12'), ('kid', '2017-12'), ('kid', '2018-03'), ('kid', '2018-06'), ('kid', '2018-09')]
+
+5. Whole verdict rule for other versions (after the fact, decide nothing)
+  S1 no hedge                                  1.101 against 1.077 (plain dollar on year ago, pooled), closer 34/74, last eights 13/24, firms 0 -> skip
+  S2 nothing carried                           0.988 against 1.077 (plain dollar on year ago, pooled), closer 41/74, last eights 14/24, firms 2 -> skip
+  S3 full effect                               1.494 against 1.077 (plain dollar on year ago, pooled), closer 27/74, last eights 12/24, firms 0 -> skip
+  slope without 2020-23                        1.056 against 1.077 (plain dollar on year ago, pooled), closer 41/74, last eights 16/24, firms 0 -> skip
+  carry a quarter                              0.979 against 1.077 (plain dollar on year ago, pooled), closer 39/74, last eights 14/24, firms 2 -> skip
+  carry all                                    1.390 against 1.077 (plain dollar on year ago, pooled), closer 23/74, last eights 7/24, firms 0 -> skip
+  nothing carried, slope without 2020-23       1.007 against 1.077 (plain dollar on year ago, pooled), closer 41/74, last eights 15/24, firms 1 -> skip
+  slope fixed at 0.25                          1.047 against 1.077 (plain dollar on year ago, pooled), closer 41/74, last eights 16/24, firms 0 -> skip
+  slope fixed at 0.35                          1.066 against 1.077 (plain dollar on year ago, pooled), closer 39/74, last eights 16/24, firms 0 -> skip
+  nothing carried, slope 0.35                  1.057 against 1.077 (plain dollar on year ago, pooled), closer 42/74, last eights 15/24, firms 1 -> skip
+  start value 0.35 at weight 0                 1.065 against 1.077 (plain dollar on year ago, pooled), closer 37/74, last eights 12/24, firms 0 -> skip
+  start value 0.35 at weight 24                1.070 against 1.077 (plain dollar on year ago, pooled), closer 35/74, last eights 12/24, firms 0 -> skip
+ the same, when every rival may also drop the carry
+  main                                         1.066 against 0.964 (halfway year ago / average of last four), closer 35/74, last eights 7/24, firms 0 -> skip
+  S2 nothing carried                           0.988 against 0.964 (halfway year ago / average of last four), closer 41/74, last eights 14/24, firms 0 -> skip
+  nothing carried, slope without 2020-23       1.007 against 0.964 (halfway year ago / average of last four), closer 38/74, last eights 12/24, firms 0 -> skip
+  nothing carried, slope 0.35                  1.057 against 0.964 (halfway year ago / average of last four), closer 34/74, last eights 10/24, firms 1 -> skip
+ the same, rivals without any dollar
+  main                                         1.066 against 1.096 (year ago), closer 34/74, last eights 9/24, firms 0 -> skip
+  S2 nothing carried                           0.988 against 1.096 (year ago), closer 29/74, last eights 0/24, firms 2 -> skip
+  nothing carried, slope without 2020-23       1.007 against 1.096 (year ago), closer 43/74, last eights 12/24, firms 2 -> skip
+  nothing carried, slope 0.35                  1.057 against 1.096 (year ago), closer 42/74, last eights 12/24, firms 2 -> skip
+
+6. Leaving out one piece at a time, whole rule
+  each result: 74 cases, words ['skip'], ratio of misses 0.977 to 1.026
+  each year: 7 cases, words ['skip'], ratio of misses 0.974 to 1.066
+  each firm: 3 cases, words ['skip'], ratio of misses 0.988 to 1.114
+
+7. A fairer reading: quarters after the accounting changes counted too, wherever the firm's own restated year-ago figures were in print on the forecast day (needs the local list of restated margins)
+  main, counted quarters                       1.052 against 1.026 (plain dollar on year ago, pooled), closer 38/81, last eights 10/24, firms 0 -> skip
+  main, all quarters                           1.340 against 1.309 (plain dollar on year ago, own), closer 62/125, last eights 10/24, firms 0 -> skip
+     clas      1.103 against 1.013 (plain dollar on year ago, own), closer 13/28
+     europris  0.813 against 0.803 (plain dollar on year ago, pooled), closer 10/27
+     kid       1.240 against 0.886 (average of last four), closer 14/26
+     krona: 14/28
+     krone: 24/53
+  S1 no hedge                                  1.084 against 1.026 (plain dollar on year ago, pooled), closer 32/81, last eights 10/24, firms 0 -> skip
+  S2 nothing carried                           1.052 against 1.026 (plain dollar on year ago, pooled), closer 41/81, last eights 12/24, firms 1 -> skip
+  S3 full effect                               1.511 against 1.026 (plain dollar on year ago, pooled), closer 28/81, last eights 9/24, firms 0 -> skip
+  slope without 2020-23                        1.047 against 1.026 (plain dollar on year ago, pooled), closer 41/81, last eights 11/24, firms 0 -> skip
+  carry a quarter                              1.003 against 1.026 (plain dollar on year ago, pooled), closer 42/81, last eights 11/24, firms 1 -> skip
+  carry all                                    1.328 against 1.026 (plain dollar on year ago, pooled), closer 27/81, last eights 8/24, firms 0 -> skip
+  nothing carried, slope without 2020-23       1.060 against 1.026 (plain dollar on year ago, pooled), closer 40/81, last eights 12/24, firms 1 -> skip
+  slope fixed at 0.25                          1.039 against 1.026 (plain dollar on year ago, pooled), closer 41/81, last eights 13/24, firms 0 -> skip
+  slope fixed at 0.35                          1.061 against 1.026 (plain dollar on year ago, pooled), closer 40/81, last eights 13/24, firms 0 -> skip
+  nothing carried, slope 0.35                  1.154 against 1.026 (plain dollar on year ago, pooled), closer 38/81, last eights 11/24, firms 1 -> skip
+  start value 0.35 at weight 0                 1.051 against 1.026 (plain dollar on year ago, pooled), closer 37/81, last eights 10/24, firms 0 -> skip
+  start value 0.35 at weight 24                1.057 against 1.026 (plain dollar on year ago, pooled), closer 38/81, last eights 10/24, firms 0 -> skip
+  misses of the rivals: last quarter 1.633, year ago 1.115, average of last four 1.096, year ago + latest change 1.321, year ago + half the latest change 1.088, halfway last / average 1.277, last + last change 3.023, average of last four with season 1.254, plain dollar on year ago, own 1.051, plain dollar on year ago, pooled 1.026, plain dollar on last quarter, own 1.977, plain dollar on last quarter, pooled 1.942, halfway year ago / average of last four 0.975, average of year ago and two years ago 1.162, plain dollar on year ago, own, no carry 1.125, plain dollar on year ago, pooled, no carry 0.998
+  the 7 added quarters: right direction on a year ago, full effect 2; misses: main 1.22, full effect 1.81, year ago 1.44, plain dollar pooled 0.94
+     clas: main 1.28, full effect 1.26, year ago 2.03, last quarter 2.60
+     kid: main 1.14, full effect 2.55, year ago 0.67, last quarter 0.90
+  leaving out one result: ['skip'] one year: ['skip']
+  slope at the end of 2025 and in November 2026: 0 0
+  Clas Ohlson from 2024, 12 quarters: correlation of full effect and margin change +0.39
+  without the quarter named in the idea notes  1.049 against 1.026 (plain dollar on year ago, pooled), closer 38/80, last eights 11/24, firms 0 -> skip
+
+8. Other claims
+  2016 to 2019: correlation of full effect and margin change +0.36
+  2024 on: correlation of full effect and margin change -0.04
+  slope learned by the end of each year: 2015 0.27, 2016 0.26, 2017 0.27, 2018 0.27, 2019 0.24, 2020 0.19, 2021 0.15, 2022 0.06, 2023 0.00, 2024 0.00, 2025 0.00
+  middle lead in days: {'clas': 29.5, 'kid': 38, 'europris': 22}
+  Kid's remark in place of the hardest rival: ours closer 36/74, misses 1.066 against 1.045
+  sek_per_usd: swings of at least 10% since the end of 2013: 7
+  nok_per_usd: swings of at least 10% since the end of 2013: 6
