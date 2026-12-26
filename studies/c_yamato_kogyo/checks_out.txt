@@ -1,0 +1,29 @@
+--- company forecast with a smoothed bridge (G4 whole gap, G5 operating profit, G6 other items)
+counted                                        G1  n=29 main   2024 rival   2390 ( +15% smaller) won 16/29, last 8 4/8
+counted                                        G4  n=29 main   2024 rival   2992 ( +32% smaller) won 18/29, last 8 4/8
+counted                                        G5  n=29 main   2024 rival   2342 ( +14% smaller) won 18/29, last 8 4/8
+counted                                        G6  n=29 main   2024 rival   2468 ( +18% smaller) won 16/29, last 8 4/8
+--- without the four quarters whose half-year company forecast was not found
+counted, those four out                        G1  n=25 main   2287 rival   2572 ( +11% smaller) won 13/25, last 8 4/8
+counted, those four out                        G4  n=25 main   2287 rival   3366 ( +32% smaller) won 16/25, last 8 4/8
+counted, those four out                        R9  n=27 main   2235 rival   3159 ( +29% smaller) won 17/27, last 8 6/8
+counted, those four out                        R7  n=27 main   2235 rival   3215 ( +30% smaller) won 17/27, last 8 6/8
+--- without the year of the 2016 accounting change
+counted, that year out                         G1  n=25 main   2260 rival   2521 ( +10% smaller) won 12/25, last 8 4/8
+counted, that year out                         R9  n=27 main   2210 rival   3153 ( +30% smaller) won 17/27, last 8 6/8
+--- without the Middle East loss of 2024-25 and the quarter after each
+counted, those four out                        G1  n=25 main   1088 rival   1428 ( +24% smaller) won 14/25, last 8 4/8
+counted, those four out                        G4  n=25 main   1088 rival   2128 ( +49% smaller) won 16/25, last 8 5/8
+counted, those four out                        R9  n=27 main   1125 rival   1733 ( +35% smaller) won 16/27, last 8 5/8
+counted, those four out                        R7  n=27 main   1125 rival   1830 ( +39% smaller) won 15/27, last 8 5/8
+counted, those four out                        R11 n=27 main   1125 rival   1334 ( +16% smaller) won 15/27, last 8 5/8
+--- typical (middle) miss
+  MAIN     873   middle quarter's figure   4070
+  G1      1408   middle quarter's figure   4070
+  R9      1623   middle quarter's figure   4070
+  R1       918   middle quarter's figure   4070
+  redrawing the 29 quarters at random: our average miss is smaller than G1's in 87% of draws
+  share of our total miss from the three worst quarters: 59 %
+--- signal in print: 31 of 31 counted; smallest gap Nucor filing to Yamato release 57 days; assumed release dates among counted: 2
+--- does Nucor's change point the right way for Yamato's change, quarter on quarter?
+  same direction in 24 of 31
