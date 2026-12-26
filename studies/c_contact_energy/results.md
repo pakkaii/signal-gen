@@ -80,7 +80,7 @@ It came close in January to June 2025 (year less first half: 366 against a repor
 
 ## Timing
 
-Forecast day = four days after the PDF was saved. Three 2025 and 2026 reports went online one to three days after saving. **Middle lead 20 days, shortest 9.** *(Correction, 26 December 2026: the company's own list of reports gives a date for each. Six counted reports were listed after they were saved, by one to three days, June 2019 on 26 July 2019. All were listed before our forecast day. One uncounted report, December 2023, was listed a day after it.)*
+Forecast day = four days after the PDF was saved. Three 2025 and 2026 reports went online one to three days after saving. **Middle lead 20 days, shortest 9.** *(Correction, 26 December 2026: the company's own list of reports gives a date for each. Five counted reports were listed after they were saved, by one to three days, June 2019 on 26 July 2019. All were listed before our forecast day. One uncounted report, December 2023, was listed a day after it.)*
 
 | Half | Report saved | Results | Days | Reported, NZ$m | Our miss | Hardest named rival |
 |---|---|---|---|---|---|---|
