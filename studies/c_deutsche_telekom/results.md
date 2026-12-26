@@ -58,7 +58,16 @@ Fixed and committed before any Deutsche Telekom report was opened. Nothing is fi
 
 The rivals that use T-Mobile's report count, because they read the same report on the same day.
 
-**Company guidance.** It gives amounts for operating profit and cash flow, never for revenue. For revenue it prints growth ranges over several years: 1% to 2% a year until 2024, then about 4% a year from October 2024. The yearly outlooks we found use only words, such as "slight increase".
+**Company guidance.** It gives amounts for operating profit and cash flow, never for revenue. For revenue it prints growth ranges over several years: 1% to 2% a year until 2024, then about 4% a year from October 2024. **Corrected by the review:** the October 2024 paper also prints a range for revenue outside the United States, 2.5% to 3% a year. It was read but not named as a rival (see "Why only caution"). The yearly outlooks we found use only words, such as "slight increase".
+
+**Added by the review: the rival that was left out.** T-Mobile's sales in euros, with no ratio, plus last year's rest at its latest growth. It is our formula without one small step.
+
+| Left-out simple forecast | Miss | Ours closer | Last 8 |
+|---|---|---|---|
+| T-Mobile in euros + rest at its latest growth | 0.52% | 8 of 14 | 4 of 8 |
+| T-Mobile in euros + last year's rest, plain addition | 0.89% | 11 of 14 | 5 of 8 |
+
+Our miss is 9.9% smaller than the first one's; "caution" needs 10%. So the ratio step adds almost nothing. The first line was already in `out_checks.txt`, but these results did not mention it. See `review.md`.
 
 **Side versions** (never decide): rest of the group flat 0.89%; ratio of a year ago 0.47%; ratio of the last annual report 0.41%. So one main form and three side forms were tried.
 
@@ -75,7 +84,7 @@ This is near-perfect because it is almost the same number twice. T-Mobile prints
 
 - **The rest of the group makes nearly all the miss:** 0.47% of group revenue, against 0.08% from the United States part. We have no signal for it.
 - **Growing the rest matters, but not always.** Leaving it flat misses by 0.89%, yet that version was closer in 5 of 14 quarters and in 4 of the last 8. If it counted as a rival, ours would win 9 of 14, which is caution too.
-- **Using the company's own growth range for the rest** misses by 0.61% and splits the wins 7 to 7. This was tried after the score, so it proves nothing, but it shows how thin the margin over a careful reader is.
+- **Using the company's own growth range for the rest** misses by 0.61% and splits the wins 7 to 7. (Corrected by the review: the range for business outside the United States was in print for only 9 of the 14 quarters; there it misses by 0.56%, ours by 0.47%, and ours was closer in 4 of 9. For the other 5 the test used the whole group's 1% to 2%.) This was tried after the score, so it proves nothing, but it shows how thin the margin over a careful reader is.
 - **Leaving out one quarter:** still "worth building" in 4 cases, caution in 10, never skip.
 - **Four wins were by less than 0.25 points.** With 0.25% of random error added, the result is caution or better in 98% of tries; with 0.5%, in 82%.
 - **Only 14 quarters, and only three before 2020.**
@@ -100,7 +109,7 @@ T-Mobile's figure is not out yet; last time it was filed on 11 February. Until t
 
 **Group (million euros) = T-Mobile's dollars (million) ÷ 1.104 × 0.999 + 11,264**
 
-- **Stand-in today: about 34.9 billion euros.** It assumes T-Mobile grows 7.4% again, to 26.1 billion dollars. That is probably a little high: the purchase of UScellular in the summer of 2025 still lifted the July to September growth, but was already fully in the last quarter of 2025 (its date is from memory).
+- **Stand-in today: about 34.9 billion euros.** It assumes T-Mobile grows 7.4% again, to 26.1 billion dollars. That is probably a little high: the purchase of UScellular in the summer of 2025 still lifted the July to September growth, but was already fully in the last quarter of 2025 (its date is from memory; the review found the purchase, and that of Metronet, confirmed as completed in 2025 in the company's report for January to September 2026).
 - **Each 0.1 billion dollars more or less** moves it by 0.09 billion euros.
 - The euro rate is the average to 23 December and must be updated.
 
@@ -128,4 +137,4 @@ T-Mobile's figure is not out yet; last time it was filed on 11 February. Until t
 - **Before the rules were fixed,** the scorer was tried on made-up group figures with T-Mobile's real dollars. That showed how predictable T-Mobile's own growth is. No rule changed afterwards.
 - **Seen beforehand:** the United States share for January to September 2026 (65.7%). Without 2026: 0.47% against 0.95%, 8 of 11.
 - **From memory:** the day of the company's 2018 investor event, where the first growth range was set (24 May 2018, unverified). The range itself was read in 2021 slides. It only matters for the three quarters of 2019.
-- **Not yet reviewed** by a second reader.
+- **Reviewed** by a second reader on 26 December 2026: see `review.md`.

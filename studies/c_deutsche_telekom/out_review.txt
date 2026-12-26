@@ -1,0 +1,81 @@
+signal.csv against my rebuild: rows that differ: []
+counted 14 ['2019 Q2', '2019 Q3', '2019 Q4', '2024 Q1', '2024 Q2', '2024 Q3', '2024 Q4', '2025 Q1', '2025 Q2', '2025 Q3', '2025 Q4', '2026 Q1', '2026 Q2', '2026 Q3']
+lead days [8, 8, 10, 13, 13, 14, 15, 15, 15, 20, 21, 21, 22, 26] | dropped: [('2020 Q4', 3)]
+quarters where the wait is for our own previous report, not T-Mobile: []
+T-Mobile filed / Deutsche Telekom reported, days after quarter end:
+   [('2019 Q2', '2019-07-26', '2019-08-08'), ('2019 Q3', '2019-10-28', '2019-11-07'), ('2019 Q4', '2020-02-06', '2020-02-19'), ('2024 Q1', '2024-04-26', '2024-05-16'), ('2024 Q2', '2024-07-31', '2024-08-08'), ('2024 Q3', '2024-10-23', '2024-11-14'), ('2024 Q4', '2025-01-31', '2025-02-26'), ('2025 Q1', '2025-04-24', '2025-05-15'), ('2025 Q2', '2025-07-23', '2025-08-07'), ('2025 Q3', '2025-10-23', '2025-11-13'), ('2025 Q4', '2026-02-11', '2026-02-26'), ('2026 Q1', '2026-04-28', '2026-05-13'), ('2026 Q2', '2026-07-23', '2026-08-06'), ('2026 Q3', '2026-10-28', '2026-11-05')]
+
+1. scores, counted quarters
+  OURS 0.467%  last 8 0.462%  2019 0.71%  2024 on 0.40%  2020-23 1.11%
+  last quarter                                   3.677%  ours closer 12/14 | last 8 4.43% 7/8 | 2020-23 5.03% | worth building | too high -0.96%
+  year ago                                       3.699%  ours closer 13/14 | last 8 3.46% 7/8 | 2020-23 7.90% | worth building | too high -3.70%
+  year ago x growth                              2.111%  ours closer 12/14 | last 8 2.35% 7/8 | 2020-23 6.64% | worth building | too high -0.37%
+  T1 T-Mobile x last share                       0.879%  ours closer 10/14 | last 8 1.19% 7/8 | 2020-23 2.47% | caution (held) | too high +0.15%
+  T2 year ago x T-Mobile growth, euros           1.331%  ours closer 12/14 | last 8 1.27% 7/8 | 2020-23 7.31% | worth building | too high +0.88%
+  R6 no report, parts + rate                     1.035%  ours closer 11/14 | last 8 0.94% 6/8 | 2020-23 5.84% | worth building | too high -0.23%
+  R5 no report, growth + rate                    1.038%  ours closer 11/14 | last 8 0.94% 6/8 | 2020-23 5.24% | worth building | too high -0.24%
+  P1 T-Mobile in euros + last year's rest        0.891%  ours closer 11/14 | last 8 0.59% 5/8 | 2020-23 1.25% | caution (held) | too high -0.80%
+  P2 year ago + change in T-Mobile's euros       0.996%  ours closer  9/14 | last 8 0.60% 3/8 | 2020-23 1.48% | caution | too high -0.99%
+  P3 T-Mobile in euros + rest at latest growth   0.518%  ours closer  8/14 | last 8 0.49% 4/8 | 2020-23 0.79% | skip | too high -0.01%
+  S1 ratio, last year's rest                     0.885%  ours closer  9/14 | last 8 0.60% 4/8 | 2020-23 1.45% | caution | too high -0.85%
+  P4 last quarter + change in T-Mobile's euros   1.165%  ours closer 13/14 | last 8 1.20% 8/8 | 2020-23 1.75% | worth building | too high -0.36%
+
+2. rivals built from the company's range outside the United States
+  Q1 ratio, rest at company range                0.609%  ours closer  7/14 | last 8 0.62% 4/8 | caution
+  Q2 T-Mobile in euros, rest at company range    0.652%  ours closer  8/14 | last 8 0.65% 4/8 | caution
+  Q3 no report, rest at company range            0.956%  ours closer 10/14 | last 8 0.89% 7/8 | caution (held)
+  Q4 T-Mobile in euros, half growth              0.549%  ours closer  8/14 | last 8 0.46% 4/8 | caution
+  only the 9 quarters where that range was really in print: ours 0.47%  Q1 0.56% (4)  Q2 0.60% (4)
+
+3. is the simplest use of the report better than doing without it?
+  P1 T-Mobile in euros + last year's rest        0.89% against R6 no report, parts + rate 1.03%, closer 8/14, last 8 6/8: caution
+  P1 T-Mobile in euros + last year's rest        0.89% against Q3 no report, rest at company range 0.96%, closer 8/14, last 8 6/8: skip
+  P3 T-Mobile in euros + rest at latest growth   0.52% against R6 no report, parts + rate 1.03%, closer 10/14, last 8 6/8: caution (held)
+  P3 T-Mobile in euros + rest at latest growth   0.52% against Q3 no report, rest at company range 0.96%, closer 10/14, last 8 6/8: caution (held)
+  T1 T-Mobile x last share                       0.88% against R6 no report, parts + rate 1.03%, closer 9/14, last 8 4/8: caution
+  T1 T-Mobile x last share                       0.88% against Q3 no report, rest at company range 0.96%, closer 8/14, last 8 4/8: skip
+  P2 year ago + change in T-Mobile's euros       1.00% against R6 no report, parts + rate 1.03%, closer 9/14, last 8 7/8: skip
+  P2 year ago + change in T-Mobile's euros       1.00% against Q3 no report, rest at company range 0.96%, closer 8/14, last 8 6/8: skip
+
+4. one change at a time (counted; last 8)
+  ratio: last quarter                            n=14 miss 0.47% last 8 0.46% | against T1 10/14 caution (held) | against R6 11/14
+  ratio: two quarters ago                        n=14 miss 0.46% last 8 0.40% | against T1 10/14 caution (held) | against R6 10/14
+  ratio: year ago                                n=14 miss 0.47% last 8 0.42% | against T1 7/14 caution | against R6 11/14
+  ratio: average of last four                    n=14 miss 0.46% last 8 0.42% | against T1 9/14 caution | against R6 10/14
+  ratio: last full year                          n=14 miss 0.50% last 8 0.44% | against T1 8/14 caution | against R6 9/14
+  ratio: none (1.000)                            n=14 miss 0.52% last 8 0.49% | against T1 9/14 caution | against R6 10/14
+  rest: latest growth                            n=14 miss 0.47% last 8 0.46% | against T1 10/14 caution (held) | against R6 11/14
+  rest: flat                                     n=14 miss 0.89% last 8 0.60% | against T1 5/14 skip | against R6 9/14
+  rest: half the latest growth                   n=14 miss 0.52% last 8 0.41% | against T1 8/14 caution | against R6 11/14
+  rest: mean of last two growths                 n=13 miss 0.45% last 8 0.50% | against T1 10/13 caution (held) | against R6 9/13
+  rest: same as last quarter                     n=14 miss 1.17% last 8 1.20% | against T1 4/14 skip | against R6 6/14
+
+5. leave one quarter out, against T1, R6, P1, P3 (all four read the same way)
+  T1 T-Mobile x last share                       {'caution': (10, ''), 'caution (held)': (4, ['2019 Q3', '2024 Q2', '2024 Q3', '2026 Q1'])}
+  R6 no report, parts + rate                     {'caution (held)': (11, ''), 'worth building': (3, ['2024 Q3', '2025 Q2', '2026 Q3'])}
+  P1 T-Mobile in euros + last year's rest        {'caution (held)': (11, ''), 'worth building': (3, ['2024 Q4', '2025 Q1', '2025 Q4'])}
+  S1 ratio, last year's rest                     {'caution': (14, '')}
+  P3 T-Mobile in euros + rest at latest growth   {'skip': (8, ''), 'caution': (6, '')}
+  Q1 ratio, rest at company range                {'skip': (7, ''), 'caution': (7, '')}
+
+6. each quarter, miss in % (minus = too low): ours, T1, R6, P1, P3, Q1; growth of the rest used / real
+  2019 Q2 -0.42 -0.74 +0.61 -1.77 -0.62 -0.83 | +2.4% / +3.1%
+  2019 Q3 +0.83 +0.02 +1.50 -0.96 +0.55 +0.06 | +3.1% / +1.4%
+  2019 Q4 -0.88 +1.07 -1.26 -1.82 -1.17 -0.81 | +1.4% / +3.2%
+  2024 Q1 -0.04 -0.42 +0.83 -1.14 +0.19 -0.85 | +3.9% / +3.7%
+  2024 Q2 -0.15 +0.14 -2.31 -1.28 -0.02 -0.91 | +3.7% / +4.6%
+  2024 Q3 +0.53 -0.41 -0.43 -0.79 +0.81 -0.12 | +4.6% / +2.9%
+  2024 Q4 +0.53 +2.78 -0.79 -0.22 +0.76 +0.48 | +2.9% / +0.8%
+  2025 Q1 +0.30 +0.76 +0.53 +0.08 +0.35 +0.95 | +0.8% / +0.2%
+  2025 Q2 +0.20 -2.54 -0.13 +0.28 +0.35 +1.09 | +0.2% / -0.4%
+  2025 Q3 -0.03 -0.07 -1.18 +0.24 +0.11 +1.07 | -0.4% / -0.4%
+  2025 Q4 -1.29 +1.50 -2.50 -1.05 -1.17 -0.27 | -0.4% / +3.0%
+  2026 Q1 +0.49 +0.25 +0.76 -0.57 +0.43 +0.41 | +3.0% / +1.7%
+  2026 Q2 -0.30 -0.95 +1.41 -0.87 -0.29 +0.05 | +1.7% / +2.9%
+  2026 Q3 -0.55 +0.66 -0.25 -1.39 -0.42 -0.61 | +2.9% / +4.5%
+  redrawing the 14 quarters: lead over T1 T-Mobile x last share: 0.07 to 0.81 points (90% range), above zero 98%
+  redrawing the 14 quarters: lead over R6 no report, parts + rate: 0.29 to 0.86 points (90% range), above zero 100%
+  redrawing the 14 quarters: lead over P3 T-Mobile in euros + rest at latest growth: -0.02 to 0.13 points (90% range), above zero 87%
+
+7. T-Mobile's report date moved: how many days ahead the rate was already full: always, T-Mobile files after the quarter ends: True
+8. January to March 2019, information: S1 -1.40%  P1 -1.35%  T1 +1.15%
