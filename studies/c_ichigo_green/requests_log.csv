@@ -162,3 +162,8 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T14:56:09+00:00,www.ichigo-green.co.jp,GET,https://www.ichigo-green.co.jp/ir/news/p_news_file/file/IchigoGreen_20261105_Production_Data_JPN.pdf,200,221576,"Thu, 05 Nov 2026 06:33:00 GMT",data/pdf/20261105.pdf
 2026-12-26T14:56:20+00:00,www.ichigo-green.co.jp,GET,https://www.ichigo-green.co.jp/ir/news/p_news_file/file/IchigoGreen_20261203_Production_Data_JPN.pdf,200,215393,"Thu, 03 Dec 2026 06:33:00 GMT",data/pdf/20261203.pdf
 2026-12-26T14:56:31+00:00,www.ichigo-green.co.jp,GET,https://www.ichigo-green.co.jp/ir/news/p_news_file/file/IchigoGreen_20240229_Cable_Theft_JPN.pdf,200,193695,"Thu, 29 Feb 2024 06:03:00 GMT",data/pdf/20240229_other.pdf
+2026-12-26T15:05:56+00:00,www.data.jma.go.jp,GET,https://www.data.jma.go.jp/stats/etrn/view/10daily_s1.php?prec_no=91&block_no=47940&year=2024&month=&day=&view=,200,44637,,data/review_nago_10d_2024.html
+2026-12-26T15:07:10+00:00,www.data.jma.go.jp,GET,https://www.data.jma.go.jp/stats/etrn/view/10daily_s1.php?prec_no=91&block_no=47940&year=2018&month=&day=&view=,200,44599,,data/review_nago_10d_2018.html
+2026-12-26T15:07:21+00:00,www.data.jma.go.jp,GET,https://www.data.jma.go.jp/stats/etrn/view/10daily_s1.php?prec_no=91&block_no=47940&year=2019&month=&day=&view=,200,44654,,data/review_nago_10d_2019.html
+2026-12-26T15:07:31+00:00,www.data.jma.go.jp,GET,https://www.data.jma.go.jp/stats/etrn/view/10daily_s1.php?prec_no=91&block_no=47940&year=2025&month=&day=&view=,200,44629,,data/review_nago_10d_2025.html
+2026-12-26T15:07:41+00:00,www.data.jma.go.jp,GET,https://www.data.jma.go.jp/stats/etrn/view/10daily_s1.php?prec_no=91&block_no=47940&year=2026&month=&day=&view=,200,44552,,data/review_nago_10d_2026.html

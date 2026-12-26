@@ -1,6 +1,6 @@
 # Ichigo Green: does sunshine forecast monthly solar output?
 
-*Draft, not yet independently reviewed. Tested 26 December 2026.*
+*Tested and independently reviewed 26 December 2026. The reviewer agrees with the verdict (`review.md`).*
 
 ## Verdict
 
@@ -53,8 +53,9 @@ When the simple forecast is already close, sunshine adds nothing. When it is bad
 - Joining any two rivals (looked at afterwards) gives 6.3% at best. It does not lower the verdict.
 
 **Main doubts**
-1. **Lead.** The forecast needs the month's last day, so it is made on the 1st. The notice came 2 days later in 18 counted months, 3 to 4 days later in 24, and 5 to 8 in 11. We did not test leaving out the last few days.
+1. **Lead.** The forecast needs the month's last day, so it is made on the 1st. The notice came 2 days later in 18 counted months, 3 to 4 days later in 24, and 5 to 8 in 11. *(Added in review: with the last 1, 2 or 3 days set to normal at every station, simulated misses are about 3.0, 3.1 and 3.3%, and the verdict stays caution or better in every run. That would make the forecast up to 3 days earlier. Real daily sunshine was not on disk, so this is a simulation.)*
 2. The weather office may correct sunshine later. We used today's values.
+   The fund's files may also have been replaced: 53 of 119 carry a server date later than the notice, 44 of them the same day in October 2020. No month was printed differently in a later notice of the same fund year. *(Added in review.)*
 3. The dates on which past sunshine values appeared follow the office's normal next-day timetable. We did not see dated proof for each month.
 
 ## What it is worth
@@ -62,11 +63,12 @@ When the simple forecast is already close, sunshine adds nothing. When it is bad
 - Power prices are fixed, so output drives the plants' sales. But if rent falls below a floor, the operator tops it up.
 - By fund year, output moved only 0.2% to 3.1%. Good and bad months cancel out.
 - Results come twice a year, after the monthly notices have already given the output. The forecast adds nothing there.
+- *(Added in review.)* In an average month, the better forecast is closer by about 0.3% of one year's output.
 - The fund's site shows each plant's output for the day. Someone saving it daily would need no forecast.
 
 ## Known troubles, named before scoring
 
-- **Nago** (29% of size): failing panels. Output has slid from about 103% of plan in 2018 to 96% in 2026. The 12-month ratio follows it with a delay.
+- **Nago** (29% of size): failing panels. Its own output has slid from 105% of plan in 2018 to 77% in the year to June 2026; for all 15 plants together, from 103% to 96%. *(Corrected in review: the first version gave the all-plant figures as if they were Nago's.)* The 12-month ratio follows it with a delay.
 - **Switch-offs by grid companies:** Miyakonojo in Kyushu since 2018, now all regions. In May 2026 Miyakonojo had 16 such days. They are printed only afterwards.
 - **Kiryu:** cable theft, February 2024, called very slight. Without February to June 2024: 34 of 48.
 
@@ -89,6 +91,7 @@ When the simple forecast is already close, sunshine adds nothing. When it is bad
 
 - **Sunshine:** Japan Meteorological Agency website, monthly tables by station (`www.data.jma.go.jp/stats/etrn/`), processed by us. Its terms (Public Data License 1.0) allow use with credit. There is no robots file.
 - **Output and plans:** the fund's monthly notices, linked in `notices.csv`. There is no robots file. Its terms allow copying only for private use ("私的使用"); the owner ruled this is private use. Tables stay local; `inputs_sha256.txt` holds their fingerprints.
+- *(Added in review.)* Still in the committed files: the 15 panel sizes, typed into `score.py`, and two single monthly figures in `out_checks.txt`.
 - Nothing refused us. Quartr was not used.
 
 Forecasts of a reported figure, not investment advice.

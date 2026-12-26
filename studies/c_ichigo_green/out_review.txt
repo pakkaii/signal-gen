@@ -1,0 +1,73 @@
+1. NOTICES READ AGAIN FROM THE PDF FILES
+  date differs: []
+  notices 120; printed date equals the listed date in 120, no readable date in 0; month named in the text in 120
+  first-printed output equals the tester's in 120 of 120; plan equals in 127 of 127
+  months printed again in later notices of the same fund year: 109; changed later: {} (percent)
+  file stamps on the fund's server: {'other date': 53, 'no stamp': 1, 'file stamp on the notice date': 66}
+    stamped 2020-10-05, long after the notice (all files moved at once?): 44, of which counted months 18; other later stamps: {'2020-09': '2020-11-02', '2020-10': '2020-11-06', '2021-06': '2021-08-13', '2022-08': '2022-11-02', '2022-09': '2022-11-02', '2024-04': '2024-06-28', '2024-07': '2024-09-02', '2025-06': '2025-07-24', '2025-08': '2025-10-02'}
+  plants per notice: {13: 1, 9: 1, 15: 113} | same 15 names and sizes in every month from 2017-07: True
+  plant lines add up to the total (within 15 kWh, rounding) in 114 of 115
+
+2. SCORE REBUILT
+  counted 53 all 101
+  ours against A24: build with caution 37/53 last 8 4 2.85 against 6.41
+  all months: 65/101, 3.26 against 5.59; last 8 miss 2.73 against 6.11
+  largest gap to the tester's printed monthly misses: 0.05 points (rounding is 0.05)
+  one win flipped: build with caution 36/53 last 8 3 2.85 against 6.41
+  one loss turned into a win: worth building 38/53 last 8 5 2.85 against 6.41
+  each month removed: {'build with caution': 53}
+  closest calls (ours minus rival, points): {'2025-08': -0.1, '2024-01': 0.2, '2019-06': 0.2, '2024-08': 0.5, '2019-04': -0.5, '2025-11': -0.6, '2019-03': 0.7, '2026-10': 0.7}
+
+3. TIMING
+  days from the 1st to the notice: {2: 18, 3: 7, 4: 17, 5: 3, 6: 3, 7: 3, 8: 2}
+  Nago by ten-day blocks (real, 5 pages): 53 of 53 counted months; blocks add up to the monthly figure in 53
+  REAL: the last 8 to 11 days at Nago (29% of size) unknown and set to normal, other stations full: build with caution 39/53 last 8 4 2.93 against 6.41
+  size of the real surprise in Nago's last block: 0.129 of a month's normal; the square-root rule used below would give 0.131
+  SIMULATED: last 1 days unknown at every station, set to normal: miss 3.00, wins 35 to 41 (middle 38), last 8 4 to 6; at least caution in 100% of runs, worth building in 48%
+  SIMULATED: last 2 days unknown at every station, set to normal: miss 3.14, wins 35 to 41 (middle 38), last 8 4 to 6; at least caution in 100% of runs, worth building in 48%
+  SIMULATED: last 3 days unknown at every station, set to normal: miss 3.28, wins 34 to 41 (middle 38), last 8 4 to 6; at least caution in 100% of runs, worth building in 41%
+  SIMULATED: last 10 days unknown at every station, set to normal: miss 4.18, wins 30 to 38 (middle 34), last 8 3 to 6; at least caution in 100% of runs, worth building in 8%
+
+4. STATIONS (looks after the score; they cannot raise the verdict)
+  Toyokawa from Omaezaki instead of Irago: build with caution 37/53 last 8 4 2.87 against 6.41
+  Abira from Muroran instead of Tomakomai: build with caution 37/53 last 8 4 2.86 against 6.41
+  both Engaru plants from Nemuro: worth building 38/53 last 8 5 2.93 against 6.41
+  Iyo from Takamatsu: build with caution 38/53 last 8 4 2.82 against 6.41
+  Takamatsu from Matsuyama: build with caution 37/53 last 8 5 2.90 against 6.41
+  Nakashibetsu from Obihiro: build with caution 36/53 last 8 4 2.83 against 6.41
+  Kiryu from Irago (far): build with caution 38/53 last 8 4 2.77 against 6.41
+  normal over 5 years instead of 10: worth building 40/53 last 8 5 3.50 against 6.41
+  normal over 7 years instead of 10: worth building 39/53 last 8 6 3.19 against 6.41
+  without Obihiro: build with caution 37/53 last 8 4 2.85 against 6.41
+  without Nemuro: build with caution 35/53 last 8 4 2.92 against 6.41
+  without Muroran: build with caution 37/53 last 8 4 2.85 against 6.41
+  without Tomakomai: build with caution 36/53 last 8 4 2.87 against 6.41
+  without Monbetsu: build with caution 35/53 last 8 4 3.07 against 6.41
+  without Maebashi: build with caution 38/53 last 8 4 2.77 against 6.41
+  without Irago: worth building 39/53 last 8 5 2.86 against 6.41
+  without Yamaguchi: worth building 38/53 last 8 5 3.40 against 6.41
+  without Miyakonojo: build with caution 37/53 last 8 4 3.00 against 6.41
+  without Matsuyama: build with caution 36/53 last 8 4 2.94 against 6.41
+  without Takamatsu: worth building 38/53 last 8 5 3.10 against 6.41
+  without Nago: build with caution 37/53 last 8 3 3.35 against 6.41
+  sunshine, five years after March 2021 against five before, percent: {'Obihiro': 3.1, 'Nemuro': 0.1, 'Muroran': 5.6, 'Tomakomai': 3.4, 'Monbetsu': 6.8, 'Maebashi': 4.8, 'Irago': 2.2, 'Yamaguchi': 3.0, 'Miyakonojo': 4.2, 'Matsuyama': 1.4, 'Takamatsu': 2.2, 'Nago': 0.9}
+
+5. HARDER RIVALS WITHOUT SUNSHINE (named here, after the score)
+  same month's ratio over 3 years and last 24 months' ratio, weights learned from earlier months: build with caution 37/53 last 8 4 2.85 against 6.39
+  A24 moved by last month's own miss, strength learned: worth building 41/53 last 8 5 2.85 against 6.73
+  each plant alone: half last 24 months' ratio, half 3-year average, added up: build with caution 39/53 last 8 4 2.85 against 6.64
+  same months' 3-year average moved by the size of the last 24 months' slide: worth building 41/53 last 8 6 2.85 against 7.07
+  A24, but last year's same month alone from March to May (switch-off season): build with caution 40/53 last 8 4 2.85 against 6.47
+  fund's plan, last 24 months' ratio and 3-year average, a third each: worth building 40/53 last 8 5 2.85 against 6.41
+  half A24, half same month last year: worth building 44/53 last 8 6 2.85 against 6.88
+  6-year average scaled by last 24 months' ratio / all earlier ratio: build with caution 40/53 last 8 4 2.85 against 7.67
+
+6. SWITCH-OFFS
+  notices that mention switch-offs by the grid company: 89 first 2018-10 | counted months among them: 41
+  months 03/04/05 ours 3.0 rival 6.8, won 8/12, average signed miss +0.8
+  months 12/01/02 ours 4.6 rival 6.2, won 7/12, average signed miss +2.5
+  spring 2026 signed miss: [-3.0, 6.2, 5.4]
+
+7. WORTH
+  Nago alone, output as percent of the plan printed beside it: 2018 105.0 | July 2025 to June 2026 77.0 (the 103 and 96 percent in results.md are for all 15 plants)
+  what the better forecast saves in an average month, as a share of a year's output: 0.31 percent
