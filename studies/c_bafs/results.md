@@ -41,7 +41,7 @@ Flights do track fuel: the formula called the right side of a year ago in 25 of 
 
 Where the company had printed no target or early month, those rows use "last quarter x usual season". Averages of the last three and six missed by 5.41% and 6.07%. All other rivals are in `out_first.txt`.
 
-**Grade B is also skip.** Six of our shorter forms or side versions did better than the main formula. The weights made it worse than simply counting flights.
+**Grade B is also skip.** Five of the ten other flight forms did better than the main formula. Our weights did worse than simply counting flights.
 
 ## Why it fails
 
@@ -60,7 +60,7 @@ Where the company had printed no target or early month, those rows use "last qua
 ## What the company prints early
 
 - **No regular monthly notice** was found in its reports, decks or list of exchange notices.
-- **But since 2023 its investor-day decks give part of the next quarter away.** Two to four weeks after results they show the volume to date, including one or two newer months (April, July, October, or January and February). That covers a third to two thirds of the quarter and came out weeks before the flight files. It is counted as a rival above.
+- **But since 2023 its investor-day decks give part of the next quarter away.** One to four weeks after results they show the volume to date, including one or two newer months (April, July, October, or January and February). That covers a third to two thirds of the quarter and came out weeks before the flight files. It is counted as a rival above.
 - The deck of 29 November 2024 exists only as a video and was not used.
 
 ## Timing
