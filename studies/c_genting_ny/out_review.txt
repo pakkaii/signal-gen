@@ -1,0 +1,46 @@
+1. NEW YORK: 186 months, 5 files each; largest difference from the tester's table US$ 1 in a month; months more than US$1,000 apart: 0
+2. RATES: 64 quarters, largest difference 0.0001%
+3. FIGURES: the press-release sentence on the US and Bahamas gives the same figure in 40 of 51 reports: 2012Q4 2013Q1 2013Q2 2013Q4 2014Q1 2014Q2 2014Q3 2014Q4 2015Q1 2015Q2 2015Q3 2017Q2 2017Q3 2017Q4 2018Q1 2018Q2 2018Q3 2018Q4 2019Q1 2019Q2 2019Q3 2019Q4 2022Q1 2022Q2 2022Q3 2022Q4 2023Q1 2023Q2 2023Q3 2023Q4 2024Q1 2024Q2 2024Q3 2024Q4 2025Q1 2025Q2 2025Q3 2025Q4 2026Q1 2026Q2
+   results day found in 47 reports; not in: ['2012Q1', '2012Q2', '2012Q3', '2013Q3']
+   the others, figure present in the report's own tables: {'2015Q4': True, '2016Q1': True, '2016Q2': True, '2016Q3': True, '2016Q4': True, '2017Q1': True, '2026Q3': True}
+   the same figure is printed again a year later in 42 of 42; not found: []
+4. FORMULA: back-up rule used in 39 of 39; New York as a part of the year-ago segment, lowest 1.001, highest 1.324
+   ours against each rival (same frozen formula):
+   A24 frozen hardest (mean of 3, knowing the changes)  21: 4.46 v 4.42, 14/21 skip | last 8: 5.01 v 4.78, 5/8  | 23: 4.97 v 7.09, 16/23 build with caution | 39: 4.94 v 6.05, 23/39 build with caution | one win flipped: skip | removal changes it: ['2015Q2', '2015Q3', '2016Q1', '2017Q3', '2025Q4', '2026Q1', '2026Q3']
+   A23 half year ago, half last quarter, knowing        21: 4.46 v 4.66, 13/21 skip | last 8: 5.01 v 5.12, 5/8  | 23: 4.97 v 7.31, 15/23 build with caution | 39: 4.94 v 6.31, 23/39 build with caution | one win flipped: skip | removal changes it: ['2015Q3', '2016Q1', '2026Q1']
+   R1 A24 with the right month (June, not mid-May)      21: 4.46 v 3.86, 13/21 skip | last 8: 5.01 v 3.31, 4/8  | 23: 4.97 v 6.57, 15/23 build with caution | 39: 4.94 v 5.75, 22/39 build with caution | one win flipped: skip | removal changes it: none
+   R2 A24 with Empire's printed June revenue x 3        21: 4.46 v 3.88, 13/21 skip | last 8: 5.01 v 3.36, 4/8  | 23: 4.97 v 6.59, 15/23 build with caution | 39: 4.94 v 5.76, 22/39 build with caution | one win flipped: skip | removal changes it: none
+   R3 half last quarter, half growth, printed           21: 4.46 v 4.31, 10/21 skip | last 8: 5.01 v 3.25, 2/8  | 23: 4.97 v 6.98, 12/23 build with caution | 39: 4.94 v 6.02, 18/39 skip | one win flipped: skip | removal changes it: none
+   M2 average of last 2                                 21: 4.46 v 9.69, 15/21 worth building | last 8: 5.01 v 13.29, 6/8  | 23: 4.97 v 12.04, 17/23 worth building | 39: 4.94 v 9.28, 26/39 build with caution | one win flipped: build with caution | removal changes it: none
+   M3 average of last 3                                 21: 4.46 v 10.33, 17/21 worth building | last 8: 5.01 v 15.85, 7/8  | 23: 4.97 v 12.62, 19/23 worth building | 39: 4.94 v 9.37, 27/39 build with caution | one win flipped: worth building | removal changes it: none
+   M4 average of last 4                                 21: 4.46 v 10.25, 15/21 worth building | last 8: 5.01 v 17.54, 6/8  | 23: 4.97 v 12.63, 17/23 worth building | 39: 4.94 v 9.22, 25/39 build with caution | one win flipped: build with caution | removal changes it: none
+   M6 average of last 6                                 21: 4.46 v 11.73, 17/21 worth building | last 8: 5.01 v 20.41, 7/8  | 23: 4.97 v 14.25, 19/23 worth building | 39: 4.94 v 10.42, 28/39 worth building | one win flipped: worth building | removal changes it: none
+   M2k average of last 2, knowing (frozen)              21: 4.46 v 7.00, 14/21 build with caution | last 8: 5.01 v 6.23, 5/8  | 23: 4.97 v 9.44, 16/23 build with caution | 39: 4.94 v 7.74, 25/39 build with caution | one win flipped: build with caution | removal changes it: ['2015Q2', '2015Q4', '2016Q1', '2017Q3', '2025Q4', '2026Q1', '2026Q3']
+   M3k average of last 3, knowing (frozen)              21: 4.46 v 6.45, 15/21 worth building | last 8: 5.01 v 5.66, 5/8  | 23: 4.97 v 8.94, 17/23 worth building | 39: 4.94 v 7.20, 25/39 build with caution | one win flipped: build with caution | removal changes it: none
+   M4k average of last 4, knowing (frozen)              21: 4.46 v 5.54, 12/21 build with caution | last 8: 5.01 v 5.19, 3/8  | 23: 4.97 v 8.11, 14/23 build with caution | 39: 4.94 v 6.55, 22/39 build with caution | one win flipped: build with caution | removal changes it: none
+   M6k average of last 6, knowing (frozen)              21: 4.46 v 6.02, 14/21 build with caution | last 8: 5.01 v 5.43, 4/8  | 23: 4.97 v 8.54, 16/23 build with caution | 39: 4.94 v 7.05, 25/39 build with caution | one win flipped: build with caution | removal changes it: ['2024Q4', '2025Q4', '2026Q1', '2026Q3']
+   M2p average of last 2, knowing (printed)             21: 4.46 v 6.46, 13/21 build with caution | last 8: 5.01 v 4.81, 4/8  | 23: 4.97 v 8.94, 15/23 build with caution | 39: 4.94 v 7.45, 24/39 build with caution | one win flipped: build with caution | removal changes it: none
+   M3p average of last 3, knowing (printed)             21: 4.46 v 5.91, 14/21 build with caution | last 8: 5.01 v 4.25, 4/8  | 23: 4.97 v 8.44, 16/23 build with caution | 39: 4.94 v 6.91, 24/39 build with caution | one win flipped: build with caution | removal changes it: ['2025Q3', '2025Q4', '2026Q1', '2026Q3']
+   M4p average of last 4, knowing (printed)             21: 4.46 v 5.01, 11/21 build with caution | last 8: 5.01 v 3.78, 2/8  | 23: 4.97 v 7.62, 13/23 build with caution | 39: 4.94 v 6.26, 21/39 build with caution | one win flipped: skip | removal changes it: ['2015Q1', '2015Q2', '2016Q2', '2016Q3', '2016Q4', '2017Q1', '2017Q2', '2017Q4', '2024Q1', '2024Q2', '2025Q1']
+   M6p average of last 6, knowing (printed)             21: 4.46 v 5.48, 13/21 build with caution | last 8: 5.01 v 4.01, 3/8  | 23: 4.97 v 8.05, 15/23 build with caution | 39: 4.94 v 6.76, 24/39 build with caution | one win flipped: build with caution | removal changes it: none
+   ours with Catskills and Hudson Valley from June 2025 (the right month):
+   A24 frozen hardest (mean of 3, knowing the changes)  21: 4.46 v 4.42, 14/21 skip | last 8: 5.01 v 4.78, 5/8  | 23: 4.71 v 7.09, 16/23 build with caution | 39: 4.78 v 6.05, 23/39 build with caution | one win flipped: skip | removal changes it: ['2015Q2', '2015Q3', '2016Q1', '2017Q3', '2025Q4', '2026Q1', '2026Q3']
+   R1 A24 with the right month (June, not mid-May)      21: 4.46 v 3.86, 13/21 skip | last 8: 5.01 v 3.31, 4/8  | 23: 4.71 v 6.57, 15/23 build with caution | 39: 4.78 v 5.75, 22/39 build with caution | one win flipped: skip | removal changes it: none
+   R2 A24 with Empire's printed June revenue x 3        21: 4.46 v 3.88, 13/21 skip | last 8: 5.01 v 3.36, 4/8  | 23: 4.71 v 6.59, 15/23 build with caution | 39: 4.78 v 5.76, 22/39 build with caution | one win flipped: skip | removal changes it: none
+   the planned swap run anyway, back-up rule off (never named before the scores, so it cannot set a verdict):
+   A24 frozen hardest (mean of 3, knowing the changes)  21: 3.89 v 4.42, 15/21 worth building | last 8: 3.75 v 4.78, 6/8  | 23: 4.28 v 7.09, 17/23 worth building | 39: 4.81 v 6.05, 24/39 build with caution | one win flipped: build with caution | removal changes it: none
+   R1 A24 with the right month (June, not mid-May)      21: 3.89 v 3.86, 14/21 skip | last 8: 3.75 v 3.31, 5/8  | 23: 4.28 v 6.57, 16/23 build with caution | 39: 4.81 v 5.75, 23/39 build with caution | one win flipped: skip | removal changes it: ['2015Q2', '2015Q3', '2016Q1', '2017Q3', '2025Q3', '2026Q1', '2026Q3']
+   R2 A24 with Empire's printed June revenue x 3        21: 3.89 v 3.88, 14/21 skip | last 8: 3.75 v 3.36, 5/8  | 23: 4.28 v 6.59, 16/23 build with caution | 39: 4.81 v 5.76, 23/39 build with caution | one win flipped: skip | removal changes it: ['2015Q2', '2015Q3', '2016Q1', '2017Q3', '2025Q3', '2026Q1', '2026Q3']
+   the same with June:
+   R1 A24 with the right month (June, not mid-May)      21: 3.89 v 3.86, 14/21 skip | last 8: 3.75 v 3.31, 5/8  | 23: 4.07 v 6.57, 16/23 build with caution | 39: 4.69 v 5.75, 23/39 build with caution | one win flipped: skip | removal changes it: ['2015Q2', '2015Q3', '2016Q1', '2017Q3', '2025Q3', '2026Q1', '2026Q3']
+   17 quarters before the changes, ours 3.47; rivals: A24 frozen hardest (mean of 3, k 3.76; A23 half year ago, half last qua 4.05; M4 average of last 4 5.14; M6 average of last 6 5.72; M3 average of last 3 6.26; M2 average of last 2 6.94
+[6 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+   other choices of the two left-out quarters, against A24:
+   only Q2 2025 back: 4.42 v 4.94, 15/22, build with caution
+      against R1: 4.42 v 4.40, 14/22, skip
+   only Q2 2026 back: 5.04 v 6.69, 15/22, build with caution
+      against R1: 5.04 v 6.16, 14/22, build with caution
+5. BOOKING 2025Q3: Catskills takings + Hudson Valley commission in the state's files are 82% of Empire's printed revenue
+5. BOOKING 2025Q4: Catskills takings + Hudson Valley commission in the state's files are 84% of Empire's printed revenue
+   June 2025: 83%
+   Q3 2026, first full casino quarter: the state's sum is 92% of the segment; the Queens casino alone 80%

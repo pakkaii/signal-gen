@@ -1,13 +1,15 @@
 # Genting Malaysia: do New York's casino reports tell its US revenue early? (26 December 2026)
 
-*Draft, not yet independently reviewed.*
+*Independently reviewed on 26 December 2026 ([review.md](review.md)): skip confirmed, by a clearer margin than first written.*
 
-**Verdict: skip, by a very small margin.** On 21 counted quarters our fixed formula missed by 4.5% on average. The hardest simple forecast, which uses no New York data, missed by 4.4%. Ours was closer in 14 of 21 (67%; the bar is 70%).
+**Verdict: skip.** On 21 counted quarters our fixed formula missed by 4.5% on average. The hardest simple forecast named beforehand, which uses no New York data, missed by 4.4%. Ours was closer in 14 of 21 (67%; the bar is 70%).
+
+**Correction (review, 26 December 2026): the margin is not very small.** That simple forecast assumed the Catskills casinos joined in mid-May 2025. Genting's own Q2 2025 report (28 August 2025) says the purchase closed on 31 May and that they count from June. It also prints their revenue for that month. With the right month the simple forecast misses by **3.9%**, and ours is closer in **13 of 21** (4 of the last 8). Our own miss on the 21 does not change. No single quarter removed changes this skip.
 
 **Three things to know before using this verdict:**
 
-1. **Two left-out quarters decide it.** Before scoring, I left out Q2 2025 and Q2 2026, because the business changed part-way through each. With both put back, ours misses by 5.0% against 7.1% and wins 16 of 23. By the usual bar that would be "build with caution". In those two quarters the state's files are at their most useful: the simple forecast was 54% too low in Q2 2026, ours 17%.
-2. **The formula I meant to test never ran.** I planned to swap only New York's part of the revenue. It needed New York's payments to be smaller than the whole segment. They were as large or larger in all 39 quarters, so the back-up rule written beforehand was used every time: year-ago revenue x growth in New York's payments. The likely reason is that Genting books only the part it keeps, after the horse racing payments.
+1. **Two left-out quarters decide it.** Before scoring, I left out Q2 2025 and Q2 2026, because the business changed part-way through each. With both put back, ours misses by 5.0% against 7.1% and wins 16 of 23. By the usual bar that would be "build with caution". (Correction: with the right month, 4.7% against 6.6% and 15 of 23, the same word. It rests on Q2 2026 alone: with only Q2 2025 put back it is 4.4% against 4.4%, a skip.) The rule was fixed before any figure, so the verdict follows the 21. In those two quarters the state's files are at their most useful: the simple forecast was 54% too low in Q2 2026, ours 17% (10% with the right month).
+2. **The formula I meant to test never ran.** I planned to swap only New York's part of the revenue. It needed New York's payments to be smaller than the whole segment. They were as large or larger in all 39 quarters, so the back-up rule written beforehand was used every time: year-ago revenue x growth in New York's payments. The likely reason is that Genting books only the part it keeps, after the horse racing payments. (Added in review: the swap can still be calculated without the back-up rule. It misses by 3.9% and is closer in 15 of 21 against the 4.4% rival, but in 14 of 21 against the corrected 3.9% one, which is a skip. It was not named before the scores, so it proves nothing either way.)
 3. **How much is plain arithmetic?** Little for the exact figure. The state publishes most of what the segment earns, but Genting does not say how it books it, and Bimini, Miami, hotels and food are not in the files. An investor can still learn the size of the New York jump about a month before the report.
 
 **The company.** Genting Malaysia (Kuala Lumpur, 4715) runs casinos in Malaysia, Britain, the United States and the Bahamas. The US part is mainly Resorts World in Queens, New York. Until April 2026 it was a hall of state lottery machines, and the state paid the operator a commission.
@@ -18,13 +20,15 @@
 
 - the Queens hall and the Nassau machines inside it (both files are needed);
 - all takings of the Queens casino from 28 April 2026;
-- Resorts World Catskills and Hudson Valley from mid-May 2025, when they joined the segment (the exact day was not found).
+- Resorts World Catskills and Hudson Valley from mid-May 2025. **Correction:** they joined on 31 May 2025 and count from June, as the Q2 2025 report says. This changes our forecast only in the two left-out quarters.
 
 ## Scores (average miss, in percent of the reported figure)
 
 | Quarters | Number | Ours | Hardest without New York data | Ours closer |
 |---|---|---|---|---|
 | **Counted** | 21 | 4.5 | 4.4 | 14 |
+| **Counted, rival corrected in review** | 21 | 4.5 | 3.9 | 13 |
+| Last eight, rival corrected in review | 8 | 5.0 | 3.3 | 4 |
 | Last eight | 8 | 5.0 | 4.8 | 5 |
 | With the two left-out quarters | 23 | 5.0 | 7.1 | 16 |
 | All, 2013 to 2019 and 2024 to Q3 2026 | 39 | 4.9 | 6.1 | 23 |
@@ -36,7 +40,8 @@
 
 - **The hardest simple forecast** is an average of three: year ago, last quarter, and year ago x latest growth, all with the exchange rate. In the quarters after an announced change it uses last quarter instead, scaled up to a full quarter. It was named before scoring.
 - **The next two** missed by 4.7% and 5.1%. Plain "year ago with currency" missed by 12.6%, and ours beat it in 20 of 21.
-- **One win flipped:** still a skip. **One quarter removed:** taking out any one of seven quarters (such as Q3 2026 or Q2 2015) changes the verdict. So this is close to a tie, not a clear failure.
+- **One win flipped:** still a skip. **One quarter removed:** taking out any one of seven quarters (such as Q3 2026 or Q2 2015) changes the verdict. So against this rival it is close to a tie. Against the corrected one, none does.
+- **Averages of the last three and six quarters** should have been named beforehand and were not. Scored in review, they are weaker (they miss by 10.3% and 11.7%, or 6.45% and 6.02% when they know the changes).
 
 ## Second grade: our formula against its own shorter forms
 
@@ -51,13 +56,13 @@
 
 This grade is a skip too. The Nassau, Catskills and Hudson Valley files do earn their place on average. (In quarters where a step changes nothing the two forms tie, and a tie is not counted as closer.)
 
-**Side versions, against the 4.4% rival:** first two months only 4.3% (closer in 10); commission without marketing and capital money 4.7% (13); average of ours and "last quarter + change" 3.4% (14, and 6 of the last 8).
+**Side versions, against the 4.4% rival:** first two months only 4.3%, which is really the planned swap without the back-up rule, not our main formula (closer in 10); commission without marketing and capital money 4.7% (13); average of ours and "last quarter + change" 3.4% (14, and 6 of the last 8).
 
 ## Looked at after the scores, so not proof
 
 - **The part the operator keeps.** The state prints the legal split. Counting only the operator's own part, New York is 70% to 90% of the segment, and the planned swap works. It misses by 4.1% on the 21 quarters (closer in 14) and 4.2% against 7.1% on the 23 (closer in 16).
 - **Averaging that with "last quarter + change"** gives 3.3% (closer in 13 of 21).
-- None of these forms reaches 70% of the 21 quarters. The best would be "build with caution", and they were picked after seeing scores.
+- None of these four forms reaches 70% of the 21 quarters. The best would be "build with caution", and they were picked after seeing scores. (Added in review: the plain swap without the back-up rule does reach 71% against the first rival, see point 2 at the top.)
 - **Our misses lean low** lately: -8% to -10% in Q3 2025 to Q3 2026, apart from Q2 2026 (-17%). A growth rate fits badly when a new business is added on top.
 
 ## Why it falls short
@@ -65,6 +70,12 @@ This grade is a skip too. The Nassau, Catskills and Hudson Valley files do earn 
 - **The old hall was steady.** Revenue moved slowly in 2013 to 2019, so last quarter and last year already said most of it.
 - **The rest is unseen.** Bimini, Miami, hotels and food are not in the state's files.
 - **The big gain came in a few quarters**, around the two changes.
+
+## What a newcomer can take from this (added in review)
+
+- **What Genting books.** Until April 2026 the state's payments were larger than all of Genting's US and Bahamas revenue, so Genting cannot have booked them whole. It probably books its own share, after the part that goes to horse racing. As a full casino since 28 April 2026 it seems to book all takings: in Q3 2026 the state's files add up to 92% of the segment.
+- **The lesson.** Before using public data, check that it measures the same thing the company books. A size check on one old quarter outside the count (2012, say) would have shown the problem before the rules were fixed.
+- **What would make this testable.** Wait for clean quarters of the full casino. Year-ago comparisons are clean from Q3 2027, so twelve of them would be complete with Q2 2030. A change on last quarter is clean from Q4 2026, so twelve by Q3 2029. Fix beforehand: the swap with full takings, no back-up rule, and the simple forecasts above.
 
 ## Lead and timing
 
@@ -103,6 +114,7 @@ No ringgit figure of the segment. A checker's note gave its share of group reven
 - **How New York is booked:** the two annual reports do not say. My reading was that the whole payment is revenue; the figures suggest it is not.
 - **Order (UTC, 26 December 2026):** rules a2ff672 at 14:38, inputs 1b5885e at 14:54, first score a1ee296 at 14:55. Four quarterly reports (Q4 2012, Q4 2017, Q1 2025, Q3 2026) and two annual reports were opened before the rules, with digits masked.
 - **Slip:** one guessed address on the state's site (a terms page) did not exist.
+- **Slips found in review:** the wrong joining month, though the right one was in reports already saved; no averages of three and six quarters; the swap without the back-up rule not shown.
 - **Versions tried:** 1 main, 23 simple forecasts, 6 shorter forms and 3 side versions before the score; 4 more after it (out_checks.txt).
 
 Forecasts of a reported figure, not investment advice.
