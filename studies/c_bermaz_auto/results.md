@@ -1,8 +1,10 @@
 # Bermaz Auto: revenue from Malaysia's public car register (26 December 2026)
 
-**Draft, not yet independently reviewed.**
+**Independently reviewed 26 December 2026: verdict lowered one step, facts corrected below** ([review](review.md)).
 
-**Verdict: worth building.** Counting the group's cars in Malaysia's public register gave a miss of 6.2%, against 13.7% for the best simple forecast ("same as last quarter"). It won **25 of 32** counted quarters and 7 of the last 8, usually 31 days before the results.
+**Verdict: build with caution, close to worth building.** The numbers pass every bar. The cap comes from what had been seen: our own earlier notes had set revenue beside car counts for 3 of the last 8 quarters, and for 6 with the year-ago quarters they were compared with. Eneva and Adani Power were held at caution with 3 of 8 seen. **Correction (review, 26 December 2026):** the draft said "worth building".
+
+Counting the group's cars in Malaysia's public register gave a miss of 6.2%, against 13.7% for the best simple forecast ("same as last quarter"). It won **25 of 32** counted quarters and 7 of the last 8, usually 31 days before the results.
 
 **But our exact formula does not earn its extra step.** Last quarter's revenue per car did slightly better than our four-quarter average (5.8% against 6.2%, second grade: skip). The register is what works, not our refinement.
 
@@ -14,7 +16,12 @@
 | 2024 on | 11 of 12 | 4.7% | 12.5% |
 | 2020 to 2023 (not counted) | 12 of 16 | 5.9% | 23.9% |
 
-A pass needs 23 of 32 and 5 of the last 8. With one or two wins flipped it still passes; with three it does not.
+A pass needs 23 of 32 and 5 of the last 8. With one or two wins flipped the numbers still pass; with three they do not.
+
+**Two more warnings from the review:**
+
+- **The open file is young.** Its catalogue entry was first added on 25 May 2024, so 22 of the 32 quarters ended before it. On the 10 that ended after it, we won 9, 5.2% against 13.3%.
+- **One harder rival would also give "build with caution".** A forecast that learns from past quarters how revenue follows the whole car market misses by 12.4% to 13.0%, and we won only 21 or 22 of 32. It does not decide the verdict by itself: before 2020 it had learned that revenue falls when the market grows. If it may not do that, we won 24 of 32.
 
 ## The question
 
@@ -36,9 +43,11 @@ Fixed in `frozen_choices.json` before any revenue figure was listed. Nothing is 
 | Brand | Counted | Why |
 |---|---|---|
 | Mazda | whole period | official models only, 233 private imports left out |
-| Peugeot | 1 February 2021 to 30 November 2023 | awarded to an associate in December 2020, which became a 55% subsidiary early in 2021 |
+| Peugeot | 1 February 2021 to 30 November 2023 | awarded to an associate in December 2020, which became a 55% subsidiary on 8 June 2021 (corrected) |
 | Kia | 1 April 2021 to 28 November 2025 | stake in the distributor, then the agreements ended |
 | XPeng | 14 March 2024 to 16 November 2026 | award, then operations ceased |
+
+**Correction, 26 December 2026 (review):** this page said "early in 2021". By our own rule Peugeot should count only from 8 June 2021. No counted quarter changes. In 2020 to 2023 our miss would be 5.7% instead of 5.9%.
 
 The factories that assemble Mazda and Kia are associates, so their sales are not in group revenue. Deepal was also awarded, but none appears in the register.
 
@@ -57,7 +66,7 @@ Nineteen forecasts that do not use the make were named beforehand. The hardest i
 | Same quarter a year ago | 25.0% | 30.7% | 25 of 32 |
 
 - On the last 8 quarters alone the hardest was last quarter x market growth. Ours still won 6 of 8, 5.2% against 7.2%.
-- Eight more rivals were tried after the score. None beat "same as last quarter" on the counted quarters.
+- Eight more rivals were tried after the score. None beat "same as last quarter" on the counted quarters. **Correction (review, 26 December 2026):** rivals that learn the market's effect from past quarters do; see the warnings at the top.
 - No report gives a revenue or sales target, so there is no company forecast to beat.
 
 ## Second grade: do our steps earn their place?
@@ -105,8 +114,8 @@ Nine versions were scored; the verdict uses only the first. **Counting the added
 
 - **Cheaper cars fool it.** It was 16% too high in April and July 2026, when revenue per car fell. It was too high in 6 of the last 8 quarters. Rough model prices cut those two misses to 13% and 11%.
 - **The Philippines is not in the count.** It was about 7% of revenue lately but about 30% in the nine months to January 2018, more than the rules assumed.
-- **The register is today's copy.** Later corrections cannot be seen, and we cannot show when the open file first went online. Older forecasts may not have been possible on the day.
-- **The 11-day delay is assumed for older quarters.** The shortest lead is 26 days, so a delay about two weeks longer would not matter.
+- **The register is today's copy.** Later corrections cannot be seen. **Correction (review, 26 December 2026):** the site's public change log dates the first entry to 25 May 2024. Forecasts for quarters before that could not have come from this file, unless an earlier copy existed elsewhere. The makers' association had counts by make then, and the company quoted them.
+- **The 11-day delay is assumed for older quarters.** Since July 2024 the last month was posted 6 to 12 days after quarter end, twice on day 12 (added by the review). The shortest lead is 26 days, so a delay about two weeks longer would not matter.
 - **Three reports (October 2016, January and April 2017) are gone from the company's site (404).** Their revenue comes from the next year's reports and their dates are assumed.
 - **Not checked:** whether the exchange, the parent group or the press gives this revenue earlier. The exchange's site is barred to us.
 
@@ -127,13 +136,13 @@ Nine versions were scored; the verdict uses only the first. **Counting the added
 | First score, unchanged (`out_first.txt`) | 15:01:21 | 083e9b7 |
 
 - **Rule broken:** inputs and first score were committed about 20 seconds apart, in the same minute. The rules ask for real time between them. The order is right, and neither the rules nor the scorer changed.
-- **Seen beforehand:** no revenue amount. Earlier notes gave percent changes for five quarters: July and October 2019, and April, July and October 2026. The last two are the ones the 18 December scout compared. Direction words were also seen for October 2025 and January 2026. That cars swing more than revenue was therefore known when the 75% was kept.
-- The reports were downloaded before the rules were fixed, but read only with amounts masked.
+- **Seen beforehand, by this tester:** no revenue amount. **Correction (review, 26 December 2026):** our scouts of 18 December had read amounts, with car counts, for April, July and October of 2025 and 2026, and July and October of 2018 and 2019. They had also opened the report that prints January 2025 and January 2026. Without the first ten we won 17 of 22 (5.4% against 14.1%); without all twelve, 15 of 20 (5.8% against 14.2%). Earlier notes gave percent changes for five quarters: July and October 2019, and April, July and October 2026. The last two are the ones the 18 December scout compared. Direction words were also seen for October 2025 and January 2026. That cars swing more than revenue was therefore known when the 75% was kept.
+- The reports were read only with amounts masked until the rules were fixed. **Correction (review, 26 December 2026):** this page said all were downloaded before the rules. The last 12 requests came after them.
 - **Checks:** in all 34 quarters where it can be tested, our quarters add up exactly to the printed year to date.
 
 ## Sources
 
 - **Cars:** [data.gov.my](https://data.gov.my/data-catalogue/registration_transactions_car), Road Transport Department Malaysia, CC BY 4.0. Added up by us; no new download.
-- **Revenue, brand dates and results dates:** Bermaz Auto's [quarterly reports](https://www.bauto.com.my/investor.php?check=bursa). Its terms say content "may not be reproduced without our prior consent". Permission reported by the owner, 26 December 2026, for private use; we have not seen it. Reports and the revenue table stay local (`revenue_sha256.txt` holds the table's hash). The site has no robots file (404). 53 reports are listed; 50 were readable.
+- **Revenue, brand dates and results dates:** Bermaz Auto's [quarterly reports](https://www.bauto.com.my/investor.php?check=bursa). Its terms say content "may not be reproduced without our prior consent". Permission reported by the owner, 26 December 2026, for private use; we have not seen it. Reports and the revenue table stay local (`revenue_sha256.txt` holds the table's hash). The changes by quarter in `out_first.txt` would let someone nearly rebuild the table from one published figure (found by the review; for the owner to decide before a push). The site has no robots file (404). 53 reports are listed; 50 were readable.
 
 Forecasts of a reported figure, not investment advice.

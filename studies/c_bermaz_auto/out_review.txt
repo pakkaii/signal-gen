@@ -1,0 +1,132 @@
+1. REGISTER counted again
+  quarters where our cars differ from registrations.csv: 0 ; whole market: 0 of 63
+  exact double rows are kept (one row is one car); Deepal rows: 0 ; official Mazda filter drops 233
+  Peugeots December 2023 to February 2024 (left out by the rule): 118 ; Kias after 28 November 2025: 1298
+
+2. REVENUE read again from 49 reports
+  quarters differing from revenue.csv: []
+  print dates differing: []
+  figures reprinted differently a year later: {} of 42
+  the year with three missing reports: our four quarters against the yearly total printed a year later: -0.030%
+
+3. SCORE against last quarter: won, our miss, its miss
+  counted         25/32  6.21  13.74
+  last 8          7/8  5.16  11.45
+  2015 to 2019    14/20  7.12  14.48
+  2024 to 2026    11/12  4.70  12.49
+  2020 to 2023    12/16  5.93  23.91
+  verdict word: worth building
+
+4. HARDER RIVALS without the make
+                                                              counted  last 8  we won         word
+  last quarter                                                    13.74  11.45   25/32  7/8  worth building
+  last x market growth                                            17.51   7.23   27/32  6/8  worth building
+  last x growth, market by its power 0.25                         14.60  10.07   28/32  7/8  worth building
+  power 0.5                                                       15.56   9.10   28/32  6/8  worth building
+  power 0.75                                                      16.53   8.15   27/32  6/8  worth building
+  last x usual season, every year in print                        19.84  11.67   26/32  7/8  worth building
+  the same, half strength                                         15.86  11.26   25/32  7/8  worth building
+  last x market growth less the market's usual season             17.27  11.49   26/32  6/8  worth building
+  last x market growth x own season less market season            20.82  10.45   25/32  7/8  worth building
+  market and season step, half strength                           16.47  10.71   23/32  7/8  worth building
+  year ago x latest growth                                        19.58  13.59   27/32  6/8  worth building
+  half last, half (last x market)                                 15.57   9.15   28/32  6/8  worth building
+  half (last x market), half (year ago x latest growth)           16.42   8.39   24/32  5/8  worth building
+  thirds: last, last x market, year ago x latest growth           15.33   9.00   24/32  5/8  worth building
+  quarters: those and the average of three                        15.20  10.52   23/32  5/8  worth building
+  half last, half average of three                                15.00  13.36   26/32  6/8  worth building
+  half last, half (year ago x market)                             17.85  17.51   25/32  6/8  worth building
+  average of two                                                  16.75  14.98   26/32  6/8  worth building
+  average of three                                                17.76  16.02   25/32  6/8  worth building
+  average of four                                                 18.36  18.00   25/32  4/8  caution
+  average of six                                                  19.87  25.39   24/32  6/8  worth building
+  tax holiday quarters: last x market; otherwise last             15.31  11.45   25/32  7/8  worth building
+  tax holiday quarters: year ago x market; otherwise last         13.84  11.45   24/32  7/8  worth building
+  January quarters: year ago x latest growth; otherwise last      16.49  11.77   26/32  7/8  worth building
+  2015 to 2023 last; from 2024 last x market (hindsight)          13.12   7.23   24/32  6/8  worth building
+  whichever of these had done best so far (no hindsight)          15.32   9.10   25/32  6/8  worth building
+  Fitted with full hindsight on the 32 counted quarters themselves (nobody could have used these; a ceiling):
+    market                                                        13.23  13.58   20/32  7/8  caution
+    market, season                                                12.89  14.68   21/32  7/8  caution
+    market, season, latest growth, average, last change, constant  11.97   9.04   21/32  4/8  caution
+  Learned from earlier quarters only (coefficients by least squares or least absolute miss, last quarter used until enough quarters are in):
+    season only; squares; from 8 quarters                         13.63  11.57   25/32  7/8  worth building
+    season only; squares; from 12 quarters                        13.64  11.57   25/32  7/8  worth building
+    season only; squares; from 8; no effect below zero            13.73  11.45   25/32  7/8  worth building
+    season only; absolute; from 8 quarters                        13.83  11.42   23/32  7/8  worth building
+    season only; absolute; from 12 quarters                       13.91  11.42   23/32  7/8  worth building
+    season only; absolute; from 8; no effect below zero           13.83  11.42   23/32  7/8  worth building
+    market; squares; from 8 quarters                              12.86   9.10   21/32  6/8  caution
+    market; squares; from 12 quarters                             12.98   9.10   22/32  6/8  caution
+    market; squares; from 8; no effect below zero                 13.37   9.10   24/32  6/8  worth building
+    market; absolute; from 8 quarters                             12.90   9.00   21/32  6/8  caution
+    market; absolute; from 12 quarters                            12.97   9.00   22/32  6/8  caution
+    market; absolute; from 8; no effect below zero                13.36   9.00   24/32  6/8  worth building
+    market, season; squares; from 8 quarters                      12.66   9.38   21/32  6/8  caution
+    market, season; squares; from 12 quarters                     12.78   9.38   22/32  6/8  caution
+    market, season; squares; from 8; no effect below zero         13.38   9.13   24/32  6/8  worth building
+    market, season; absolute; from 8 quarters                     12.36   8.57   21/32  6/8  caution
+    market, season; absolute; from 12 quarters                    12.56   8.57   22/32  6/8  caution
+    market, season; absolute; from 8; no effect below zero        13.32   8.57   24/32  6/8  worth building
+    market, latest growth; squares; from 8 quarters               12.72   8.98   21/32  6/8  caution
+    market, latest growth; squares; from 12 quarters              12.83   8.98   22/32  6/8  caution
+    market, latest growth; squares; from 8; no effect below zero  13.37   8.98   24/32  6/8  worth building
+    market, latest growth; absolute; from 8 quarters              12.84   9.05   22/32  6/8  caution
+    market, latest growth; absolute; from 12 quarters             12.98   9.05   22/32  6/8  caution
+    market, latest growth; absolute; from 8; no effect below zero  13.36   8.94   24/32  6/8  worth building
+  market effect it learned (1 = revenue moves one for one with the market): {'2017-01': -0.44, '2018-01': -0.57, '2019-01': -0.7, '2020-01': -0.68, '2020-10': 0.33, '2022-01': 0.49, '2024-01': 0.5, '2026-10': 0.51}
+  Uses other makes, not ours (information only):
+    last x growth of all foreign makes but ours                   19.50   9.58   28/32  6/8  worth building
+    last x growth of Toyota, Honda, Nissan, Mitsubishi            20.13   8.91   27/32  6/8  worth building
+  hardest on the counted quarters, market allowed: (13.74, 'last quarter') ; not allowed: (13.74, 'last quarter')
+  hardest on the last 8, market allowed: (7.23, 'last x market growth') ; not allowed: (11.26, 'the same, half strength')
+  quarters after the last holiday quarter only (2024 on), hardest: (10.86, '2015 to 2023 last; from 2024 last x market (hindsight)') we win 10 of 12
+
+5. FRAGILITY against last quarter
+  without the five seen: 22/27  5.41 v 14.43
+  each quarter removed in turn: wins 24 to 25 of 31; words {'worth building'}
+  one, two, three, four wins flipped: ['worth building', 'worth building', 'caution', 'caution']
+  narrowest wins (points): [('2024-04', 0.01), ('2018-04', 0.09), ('2016-07', 1.52), ('2017-10', 2.06), ('2026-10', 4.46)]
+  2016-10 (report missing) moved -5%: won 26/32
+  2016-10 (report missing) moved +5%: won 26/32
+  2017-01 (report missing) moved -5%: won 26/32
+  2017-01 (report missing) moved +5%: won 25/32
+  2017-04 (report missing) moved -5%: won 25/32
+  2017-04 (report missing) moved +5%: won 25/32
+  without quarters touching the three missing reports: 20/25  6.15 v 13.88
+  brands:
+    Mazda only                                             24/32 7.38   last 8 6/8 10.16   worth building   2020-23 11/16 8.29
+    Peugeot from 8 June 2021, when it became a subsidiary  25/32 6.21   last 8 7/8 5.16   worth building   2020-23 12/16 5.72
+    Peugeot to 28 February 2024                            25/32 6.23   last 8 7/8 5.09   worth building   2020-23 12/16 5.93
+    every Mazda, private imports too                       25/32 6.20   last 8 7/8 5.16   worth building   2020-23 12/16 5.93
+    no XPeng                                               25/32 6.79   last 8 7/8 7.86   worth building   2020-23 12/16 5.93
+    Kia to 31 January 2026                                 25/32 6.24   last 8 7/8 5.31   worth building   2020-23 12/16 5.93
+    all four makes at all times                            21/32 8.34   last 8 6/8 7.10   caution   2020-23 12/16 7.24
+  share moved by cars: {0.5: (27, 6.9), 0.6: (27, 6.34), 0.7: (26, 6.17), 0.75: (25, 6.21), 0.8: (25, 6.44), 0.9: (24, 6.99), 1: (23, 8.18)}
+  simpler form (last quarter's ratio) against last quarter: 23/32 5.84; last 8 6/8; our form against it 13/32
+
+6. WAS THE COUNT IN PRINT?
+  The catalogue entry for this file was first added on 25 May 2024 (public change log of data.gov.my, GitHub). First update naming the quarter's last month, days after quarter end, days before results:
+   {'2024-07': (6, 36), '2024-10': (10, 32), '2025-01': (10, 30), '2025-04': (12, 31), '2025-07': (10, 32), '2025-10': (11, 29), '2026-01': (10, 30), '2026-04': (10, 32), '2026-07': (9, 32), '2026-10': (12, 27)}
+  quarters that ended after the file was open: 9/10  5.19 v 13.32; v last x market 8/10 10.31; quarters before: 16/22
+  Growth in Mazdas on the year before, as the company printed it at the time (from the makers' association) / in today's register, %:
+    2018-01 to 2018-04: 47 / 57
+    2018-01 to 2018-07: 43 / 44
+    2018-01 to 2018-10: 59 / 61
+    2018-01 to 2018-12: 67 / 65
+    the same without the BT-50 pick-up: [55, 43, 61, 66]
+  Whole market, today's register as % of the association's total printed at the time (its total includes vans, trucks and pick-ups):
+    2018-01 to 2018-12: 101.7
+    2019-01 to 2019-12: 101.4
+    2020-01 to 2020-10: 106.2
+    2022-01 to 2022-12: 103.3
+    2023-01 to 2023-12: 104.1
+    2024-01 to 2024-12: 104.8
+    2025-01 to 2025-12: 106.0
+    2026-01 to 2026-10: 106.4
+  Mazdas a year in today's register: {2013: 9303, 2014: 11470, 2015: 14403, 2016: 12494, 2017: 9772, 2018: 16080, 2019: 11473, 2020: 12193, 2021: 10717, 2022: 14505, 2023: 19590, 2024: 14777, 2025: 9579}
+
+7. SEEN BEFORE THE RULES (dates from idea_scout notes and request log)
+  forecast quarters compared with car counts: 3 of the last 8 seen; unseen counted 22/27  5.41 v 14.43; unseen in the last 8 5/5  1.62 v 11.84
+  and their year-ago quarters, also with car counts: 6 of the last 8 seen; unseen counted 17/22  5.40 v 14.05; unseen in the last 8 2/2  1.63 v 13.00
+  and quarters printed in a report opened on 18 December: 8 of the last 8 seen; unseen counted 15/20  5.78 v 14.15; unseen in the last 8 0/0
