@@ -1,0 +1,32 @@
+main: median miss 15.7, average signed -3.7, over 40%: 8, too high in 32, last 8 signed +3.2
+A11: median miss 18.1
+MAIN against A11: wins 47, last 8 4, miss 19.2
+S1 against A11: wins 57, last 8 5, miss 14.3
+B5 against A11: wins 51, last 8 5, miss 15.8
+S2 against A11: wins 51, last 8 5, miss 15.8
+
+any two simple forecasts joined (average or geometric mean), chosen with hindsight:
+  A5 with A17b (average): miss 26.7, main wins 44/81, last 8 4; Friday-week side version wins 52
+  A5b with A17d (geometric): miss 26.8, main wins 44/81, last 8 4; Friday-week side version wins 53
+  A5b with A17c (geometric): miss 26.9, main wins 43/81, last 8 3; Friday-week side version wins 53
+  A5b with A17b (geometric): miss 27.1, main wins 43/81, last 8 3; Friday-week side version wins 52
+  A5 with A17b (geometric): miss 27.2, main wins 44/81, last 8 4; Friday-week side version wins 53
+  A5b with A17d (average): miss 27.2, main wins 44/81, last 8 5; Friday-week side version wins 55
+  fewest wins for the main formula against any of the 1056 pairs: 41
+
+other cut-offs (days before the notice): miss, wins against A11
+   3: main 19.1, 46; Friday weeks 14.3, 57
+   5: main 19.2, 47; Friday weeks 14.3, 57
+   7: main 19.2, 47; Friday weeks 14.3, 57
+  10: main 19.9, 47; Friday weeks 14.5, 56
+  14: main 20.6, 46; Friday weeks 15.5, 53
+
+leads: [7, 7, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11]
+average signed miss by calendar month: {1: -13, 2: 6, 3: -2, 4: 31, 5: -15, 6: -9, 7: 29, 8: -15, 9: -11, 10: -23, 11: -26, 12: 4}
+27 biggest moves: main 16.7, A11 41.6, wins 21; other 54: 20.4, 21.5, wins 26
+right side of last year (up or down): 66 of 81; A11: 55
+
+December 2026, pages to 2026-12-21: main 28,836 million yen; Friday weeks 29,084; year ago x growth of S 43,845
+
+share of all reported takings in the counted months: weekend sums with gaps filled 50%, weekend yen actually printed 37%
+Friday-week side version against A11: 57/81, last 8 5, miss 14.3 against 28.2 ; against B5: 44/81, last 8 4, miss 14.3 against 15.8
