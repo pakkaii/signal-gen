@@ -1,6 +1,14 @@
 # Toho: do weekly film rankings forecast its monthly box-office takings?
 
-*Draft, not yet independently reviewed. Tested 26 December 2026.*
+*Tested 26 December 2026. Independently reviewed 27 December 2026 (`review.md`): build with caution stands.*
+
+**Corrections by the reviewer, 27 December 2026:**
+
+1. **The repair of the page reader decides the verdict.** With the reader as first frozen, the same formula misses by 39.1% and wins 37 of 81, a skip. It had read whole-run totals of hit films as one weekend. Putting right only the 14 errors that are plain from their size gives 45 of 81 and 19.3%, again caution. The page texts support all 14.
+2. **The list of repairs in `frozen_amendment.json` is not complete.** It leaves out three changes to the reader: how an amount without named days is read, which words make it skip an amount, and that the word for box office must stand before the amount. It also leaves out a narrower way of matching titles to Toho's film lists.
+3. **Toho's wording changed.** From the February 2026 notice the figure covers only the Japanese films its department handles. Before that it covered all films the department handled. None of the ranked Toho titles since then is a foreign film, so the signal needs no change.
+4. **The next notice has a date:** Toho's November notice gives 13 January 2027.
+5. **Release calendar:** that rival was built from titles that reached the top ten, not from a printed calendar. The averages of the last three, four and six months, which the brief asks for, were not named. They miss by 63% to 65%, so nothing changes.
 
 ## Verdict
 
@@ -67,7 +75,7 @@ A side version fixed beforehand counts Friday to Thursday instead. It missed by 
 
 ## When the pages were in print
 
-The newest page used was posted 7 to 11 days before Toho's notice, usually 8 or 9. Notice dates come from Toho's own news list, and page dates from the page addresses. Neither has been checked against an outside record.
+The newest page used was posted 7 to 11 days before Toho's notice, usually 8 or 9. Notice dates come from Toho's own news list, and page dates from the page addresses. Neither has been checked against an outside record. *(Reviewer, 27 December 2026: the date printed on each of the 465 pages agrees with its address.)*
 
 Waiting until three days before the notice changes nothing. Stopping 14 days before gives a miss of 20.6%.
 
@@ -75,7 +83,7 @@ Toho also announces when a single hit passes a round sum. That is an early discl
 
 ## Next live forecast
 
-**December 2026.** Toho's notice is likely around 12 to 14 January 2027, judging by past years. With pages up to 21 December:
+**December 2026.** Toho's notice is due on 13 January 2027 (*corrected 27 December 2026; it said "likely around 12 to 14 January"*). With pages up to 21 December:
 
 - our formula: about **28.8 billion yen**
 - Friday-to-Thursday version: about 29.1 billion
@@ -92,7 +100,7 @@ The gap is wide because last December's takings were unusually large next to its
 ## Order of work and slips
 
 - **Commits (UTC, 26 December):** rules and scorer 14:42; inputs 16:26; first score 16:28.
-- Between the rules and the score, the page reader was repaired several times, using page text and never a reported figure. The changes are in `frozen_amendment.json`. No formula or rival changed.
+- Between the rules and the score, the page reader was repaired several times, using page text and, by the tester's account, never a reported figure (*reviewer: Toho's notices were already on this computer from 15:14 UTC, so git cannot prove it*). Most of the changes are in `frozen_amendment.json`. No formula or rival changed.
 - Toho's film list could not be read in ten notices of 2015-16. The distributor printed in the weekly comment was used instead.
 - Versions using the signal: 13, all fixed beforehand. `checks.py` came after the score.
 

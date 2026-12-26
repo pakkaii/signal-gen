@@ -1,0 +1,45 @@
+1. REBUILD
+ main 19.2 22.8 14.4 14.9 | Friday weeks 14.3 | year ago x growth of S 15.8
+ same misses as out_first.txt, rival by rival: 31 of 31 agree; differ: []
+ hardest A11
+ grade A: 47/81, last 8 4, 19.2 against 28.2: caution
+ grade B: 28/81, last 8 1, 19.2 against 15.8: skip
+ Friday weeks: 57/81, last 8 5, 14.3 against 28.2: worth building
+ the 2020 to 2023 months among the counted: 0 ; pages for 2020-02 to 2022-12: 1
+ without the ten months seen: 40/71, last 8 4, 19.8 against 27.3: caution ; seen among last 8: 0
+ one month removed, words: Counter({'caution': 81})
+
+2. HARDER RIVALS WITHOUT THE RANKINGS' YEN (they may lower the verdict, never raise it)
+ named rivals: 465 half-and-half pairs; hardest A5 + A17b, 26.7; 44/81, last 8 4, 19.2 against 26.7: caution; fewest wins 42; pairs that would make it skip 0
+  new: calendar count on A11 | 45/81, last 8 4, 19.2 against 27.2: caution
+  new: calendar, series apart, on A11 | 47/81, last 8 4, 19.2 against 27.8: caution
+  new: calendar count on A21 | 49/81, last 8 4, 19.2 against 28.3: caution
+  new: calendar against usual, on A11 | 47/81, last 8 5, 19.2 against 28.4: caution
+  new: calendar, series apart, on A21 | 48/81, last 8 6, 19.2 against 28.9: caution
+  new: calendar against usual, on A21 | 49/81, last 8 5, 19.2 against 29.4: caution
+  the brief's smoother average, last 3 | 64/81, last 8 6, 19.2 against 64.7: worth building
+  the brief's smoother average, last 4 | 66/81, last 8 5, 19.2 against 63.2: worth building
+  the brief's smoother average, last 6 | 64/81, last 8 6, 19.2 against 65.1: worth building
+ named rivals and the three smoother averages: 561 half-and-half pairs; hardest A5 + A17b, 26.7; 44/81, last 8 4, 19.2 against 26.7: caution; fewest wins 42; pairs that would make it skip 0
+ named and all new rivals: 1485 half-and-half pairs; hardest A17b + calendar, series apart, on A5, 25.8; 44/81, last 8 4, 19.2 against 25.8: caution; fewest wins 38; pairs that would make it skip 4
+ the same, Friday weeks: 1485 half-and-half pairs; hardest A17b + calendar, series apart, on A5, 25.8; 54/81, last 8 5, 14.3 against 25.8: caution; fewest wins 48; pairs that would make it skip 0
+
+3. TIMING
+ newest page used, days before the notice: {7: 4, 8: 40, 9: 24, 10: 8, 11: 5}
+ days of the month left after the newest page's Sunday, most: 3
+ pages whose printed date differs from the address or the table: 0 of 465
+ films known only from comments already posted (no notice's list used at all): 45/81, last 8 4, 19.4 against 28.2: caution | Friday weeks 57/81, last 8 5, 14.6 against 28.2: worth building
+ titles that are Toho's only through a notice: 7 ; months where the strict list changes the forecast by more than 1 percent: 10
+
+4. THE READER BEFORE ITS REPAIR (files of the first commit, run on the same saved pages)
+ rows 4650 then 4650; weekend amounts that differ 32, of which removed 17, added 11
+ old reader: 37/81, last 8 1, 39.1 against 28.2: skip | Friday weeks 44/81, last 8 1, 35.4 against 28.2: skip
+ months the repair moved closer / further (over 1 percent): 46 / 18
+ of the 32 changed amounts, plain errors by size alone (1 billion yen or more, or under 1 million): 14
+  only those put right, all other repairs undone: 45/81, last 8 4, 19.3 against 28.2: caution | Friday weeks 57/81, last 8 5, 14.6 against 28.2: worth building
+  words with one old amount put back: {'caution': 30, 'skip': 2}
+
+5. TOHO'S FIGURES, read again from the PDFs with other code
+ notices whose first amount before the growth rate agrees: 165 of 165 ; other: [] ; from a later notice: ['2018-02', '2020-05']
+ counted months without a figure: 0
+ from February 2026 the notice counts Japanese films only; ranked Toho titles since then: 27
