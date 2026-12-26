@@ -6,3 +6,55 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T08:40:27+00:00,www.telekom.com,GET,https://www.telekom.com/en/general/terms-of-use-for-media-content,200,138633,"Fri, 25 Dec 2026 01:06:54 GMT",data/site/terms-of-use-for-media-content.html
 2026-12-26T08:40:40+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001283699.json,200,4551659,,data/tmus_facts.json
 2026-12-26T08:41:16+00:00,report.telekom.com,GET,https://report.telekom.com/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
+2026-12-26 before the rules,quartr,CALL,search for the company,ok,,,by hand
+2026-12-26 before the rules,quartr,CALL,list of documents (titles and dates),ok,,,by hand
+2026-12-26 before the rules,quartr,CALL,list of documents (titles and dates),ok,,,by hand
+2026-12-26 before the rules,quartr,CALL,list of documents (titles and dates),ok,,,by hand
+2026-12-26 before the rules,quartr,CALL,list of documents (titles and dates),ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4190205 all pages: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4190203 p5-7: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4190199 p5-7: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4190191 p5-8: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 106009 p3-5: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 106009 p14: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 106009 p13: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 106279 p15-16: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 107135 p15: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 107135 p13: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4190170 p6-8: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4190165 p5-6: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4190152 p6-7: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4190151 p6-7: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4190149 p6-7: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4190149 p5: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4190145 p5-7: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189912 p6-7: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189912 p5: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189906 p5-7: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 117036 p5-7: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189885 p4-6: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189879 p5-7: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189876 p5-7: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189871 p3-5: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189869 p3-5: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189865 p3-4: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189833 p3-4: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189822 p5-7: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189822 p8: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189782 p3-4: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189772 p3-4: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189760 p5-8: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 4189757 all pages: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 2931425 p28-39: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 3319593 p4-6: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 3319593 p3: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 3669097 p12-13: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 3669097 p16-17: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 3687914 p17: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 3687914 p18: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,document 3687914 p19: reported revenue,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,word search: revenue growth ambition of the group,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,4189843 all pages (Capital Markets Day 2024 release),ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,4189844 all pages (Investor Day 2026 release),ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,word search: yearly net revenue outlook,ok,,,by hand
+2026-12-26 after the rules,quartr,CALL,"table of past figures 2013 to April 2019 (years only, no quarters)",ok,,,by hand
