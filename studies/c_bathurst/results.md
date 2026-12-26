@@ -1,6 +1,6 @@
 # Bathurst Resources: export coal sales from New Zealand's customs weights (26 December 2026)
 
-**Draft, not yet independently reviewed.**
+**Independently reviewed on 26 December 2026: skip confirmed (`review.md`).** Corrections by the reviewer are marked.
 
 **Verdict: skip, for the formula fixed beforehand.** It was closer than the hardest simple forecast in 9 of 15 quarters (11 needed for a pass). Its average miss was 17.4% against 17.9%, too small a gain even for "build with caution".
 
@@ -8,7 +8,7 @@
 
 **Question.** Bathurst Resources (ASX: BRL) sells coal abroad from its Stockton mine, held through a 65% joint venture. The coal leaves New Zealand through the port of Lyttelton. Does the customs weight there give the quarter's export sales, in thousand tonnes, before the company reports them?
 
-**Is it plain bookkeeping?** Largely, once the right customs line is used: customs weighs the same ships that the company counts. An investor can still learn the figure early, by about 7 to 10 days, but not for the December quarter.
+**Is it plain bookkeeping?** Largely, once the right customs line is used: customs weighs the same ships that the company counts. An investor can still learn the figure early, by about 5 to 10 days (corrected by the reviewer; it said 7 to 10), but not for the December quarter.
 
 ## Scores
 
@@ -58,7 +58,9 @@ Customs files split coal by type. Bathurst's sales match **bituminous coal (code
 
 If this had been the main formula: 10 of 15 won, 11.4% against 17.9%. With three months in print: 9 of 10, 1.5% against 13.7%. With two months: 0 of 5, 31.3% against 14.1%. So **the finding is useful only when the third month is out in time.**
 
-2020 and 2021 were not checked. In 2019 the split did not work well; the reason is unknown.
+~~2020 and 2021 were not checked. In 2019 the split did not work well; the reason is unknown.~~
+
+**Correction (reviewer, 26 December 2026):** September 2020 to December 2021 has now been checked (five quarters; June 2021 is not on file): all five within 1 thousand tonnes. That makes 24 of 24 since September 2020. Before that, two pairs of quarters differ by exactly one cargo, which the company counted in the neighbouring quarter. March 2019 stays unexplained.
 
 ## The confidential rows
 
@@ -103,7 +105,8 @@ From July 2025 most coal at Lyttelton moved to "Confidential items". Before any 
 1. **The good line was found after the results.** The match is too exact for luck, but how early the first print is right was not tested: the files are today's revised version.
 2. **Customs classes can change,** as in July 2025.
 3. **December quarters stay blind,** because the customs month comes out around the day of the report.
-4. **Webcasts were barely checked.** Two were searched for an outlook on a single quarter; none was found. Two presentations (November 2024, May 2025) are pictures and were not read.
+4. **Correction (reviewer, 26 December 2026):** the report of April 2022 does give an outlook for the next quarter; `inputs_notes.json` says no report does. That quarter is not counted, so no score changes.
+5. **Webcasts were barely checked.** Two were searched for an outlook on a single quarter; none was found. Two presentations (November 2024, May 2025) are pictures and were not read.
 
 ## Next
 
@@ -118,6 +121,6 @@ From July 2025 most coal at Lyttelton moved to "Confidential items". Before any 
 - **Quartr:** filing days, and two webcasts searched by keyword.
 - **Seen before the rules were fixed:** no tonnage by me. Ship counts for 11 quarters and several directions, listed in `frozen_choices.json`. The scout had seen December 2018, July to December 2018 and the year to June 2026.
 
-**Slips.** (1) The first score was committed with per-quarter misses, which together with the public customs weights give the company's table away. The file is now trimmed, but the old version stays in the local history (commit 2604550). Settle this before any push. (2) Inputs and first score were committed 46 seconds apart. (3) Two pages of nzcoal.com were opened after its robots file but before looking for terms.
+**Slips.** (1) The first score was committed with per-quarter misses, which together with the public customs weights give the company's table away. The file is now trimmed (reviewer: its "leave one out" lines still give the size of each miss to about 1.5 points), but the old version stays in the local history (commit 2604550). Settle this before any push. (2) Inputs and first score were committed 46 seconds apart. (3) Two pages of nzcoal.com were opened after its robots file but before looking for terms.
 
 Forecasts of a reported figure, not investment advice.
