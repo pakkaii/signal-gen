@@ -2,6 +2,8 @@
 
 *Draft, not yet independently reviewed. Tested 26 December 2026.*
 
+*Review, 26 December 2026: the reviewer disagrees and says **skip**. A harder forecast without the auctions had been left out; against it we win 8 of 17. See `review.md`.*
+
 ## Verdict
 
 **Build with caution, and only just.** Our forecast missed half-year turnover by 5.7% on average. The hardest simple forecast that ignores the auctions missed by 15.3%. But ours was closer in only 9 of 17 half-years, and 8 would mean skip. One of the nine, May to October 2024, was really a tie: 28.149 against 28.150 million euros, with 26.8 reported.
@@ -34,7 +36,7 @@ Average miss, as a percentage of reported turnover:
 | Year ago × latest growth | 29.5 | 15.7 | 50.9 | 15 / 6 / 22 |
 | Last half | 30.5 | 43.0 | 44.8 | 15 / 7 / 21 |
 
-All 13 rivals are in `out_first.txt`. The company never gave a number for turnover in advance.
+All 13 rivals are in `out_first.txt`. The company gave no number for turnover before any of our forecast dates. *(Corrected 26 December 2026: this said "never". On 5 January 2024 it put 2022/23 turnover at a little over 46 million euros, three weeks before the report. No score changes.)*
 
 **Second grade: does the full formula beat shorter ones using the same signal?** Not clearly. The best shorter form ignores pelt counts and missed by 7.3%. Ours was closer in 9 of 17, but only 2 of the last 8. That shorter form alone would grade skip (8 of 17).
 
