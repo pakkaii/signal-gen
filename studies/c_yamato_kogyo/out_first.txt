@@ -1,0 +1,75 @@
+
+==== EQUITY INCOME AS PRINTED (million yen) ====
+scored quarters 50, counted 31: 2015-03-31 to 2026-09-30
+  MAIN  n=31  miss    1995  main on the same quarters    1995  main closer in -
+  S1    n=31  miss    1996  main on the same quarters    1995  main closer in 5
+  S2    n=31  miss    3023  main on the same quarters    1995  main closer in 17
+  S3    n=31  miss    1943  main on the same quarters    1995  main closer in 6
+  R1    n=31  miss    3206  main on the same quarters    1995  main closer in 19
+  R2    n=30  miss    4439  main on the same quarters    2059  main closer in 22
+  R3    n=30  miss    6708  main on the same quarters    2059  main closer in 27
+  R4    n=30  miss    5970  main on the same quarters    2059  main closer in 25
+  R5    n=30  miss    3609  main on the same quarters    2059  main closer in 21
+  R6    n=31  miss    3089  main on the same quarters    1995  main closer in 19
+  R7    n=31  miss    2930  main on the same quarters    1995  main closer in 19
+  R8    n=31  miss    3248  main on the same quarters    1995  main closer in 20
+  R9    n=31  miss    2871  main on the same quarters    1995  main closer in 20
+  R10   n=31  miss    3139  main on the same quarters    1995  main closer in 19
+  R11   n=31  miss    3159  main on the same quarters    1995  main closer in 18
+  G1    n=29  miss    2390  main on the same quarters    2024  main closer in 16
+  G2    n=29  miss    3272  main on the same quarters    2024  main closer in 21
+  G3    n=29  miss    2819  main on the same quarters    2024  main closer in 19
+hardest rival: G1 | VERDICT: build with caution
+counted                                    n=29  main    2024  G1    2390  won 16/29
+last 8 counted                             n= 8  main    5207  G1    5372  won 4/8
+2015 to 2019                               n=18  main     737  G1    1061  won 11/18
+2024 on                                    n=11  main    4130  G1    4566  won 5/11
+all, with 2020 to 2023                     n=32  main    2025  G1    2234  won 16/32
+2020 to 2023 only                          n= 3  main    2039  G1     720  won 0/3
+before 2015                                n= 1  main     445  G1     434  won 0/1
+cut by the US quarter                      n=29  main    2078  G1    2437  won 16/29
+without US calendar 2018                   n=25  main    2200  G1    2676  won 15/25
+without every seen quarter                 n=16  main     901  G1    1326  won 11/16
+leave one quarter out: {'build with caution against G1': (31, '')}
+right direction against last quarter: 23 of 29
+lead in days: smallest 57 middle 82 largest 89
+
+==== INFORMATION: WITHOUT NAMED LOSSES (million yen) ====
+scored quarters 50, counted 31: 2015-03-31 to 2026-09-30
+  MAIN  n=31  miss    1045  main on the same quarters    1045  main closer in -
+  S1    n=31  miss     958  main on the same quarters    1045  main closer in 4
+  S2    n=31  miss    1421  main on the same quarters    1045  main closer in 18
+  S3    n=31  miss    1224  main on the same quarters    1045  main closer in 6
+  R1    n=31  miss    1292  main on the same quarters    1045  main closer in 18
+  R2    n=30  miss    2416  main on the same quarters    1077  main closer in 21
+  R3    n=30  miss    2328  main on the same quarters    1077  main closer in 23
+  R4    n=30  miss    2000  main on the same quarters    1077  main closer in 21
+  R5    n=30  miss    1729  main on the same quarters    1077  main closer in 20
+  R6    n=31  miss    1687  main on the same quarters    1045  main closer in 19
+  R7    n=31  miss    1779  main on the same quarters    1045  main closer in 17
+  R8    n=31  miss    1346  main on the same quarters    1045  main closer in 18
+  R9    n=31  miss    1767  main on the same quarters    1045  main closer in 19
+  R10   n=31  miss    1316  main on the same quarters    1045  main closer in 18
+  R11   n=31  miss    1281  main on the same quarters    1045  main closer in 17
+  G1    n=29  miss    1352  main on the same quarters    1008  main closer in 16
+  G2    n=29  miss    2824  main on the same quarters    1008  main closer in 21
+  G3    n=29  miss    2514  main on the same quarters    1008  main closer in 20
+hardest rival: R11 | VERDICT: build with caution
+counted                                    n=31  main    1045  R11    1281  won 17/31
+last 8 counted                             n= 8  main    1466  R11    1399  won 4/8
+2015 to 2019                               n=20  main     822  R11    1101  won 11/20
+2024 on                                    n=11  main    1451  R11    1608  won 6/11
+all, with 2020 to 2023                     n=47  main    1332  R11    1679  won 28/47
+2020 to 2023 only                          n=16  main    1889  R11    2450  won 11/16
+before 2015                                n= 3  main     626  R11    1117  won 3/3
+cut by the US quarter                      n=31  main    1088  R11    1242  won 16/31
+without US calendar 2018                   n=27  main    1064  R11    1360  won 16/27
+without every seen quarter                 n=18  main     915  R11    1094  won 11/18
+leave one quarter out: {'build with caution against R11': (20, ''), 'build with caution against R1': (1, ['2016-03-31']), 'build with caution against G1': (8, ''), 'skip against R11': (1, ['2024-09-30']), 'skip against R1': (1, ['2026-06-30'])}
+right direction against last quarter: 23 of 31
+
+==== INFORMATION: ORDINARY PROFIT (million yen) ====
+  main              n=31 miss    2452  main there    2452  main closer in 0
+  last quarter      n=31 miss    3470  main there    2452  main closer in 23
+  year ago          n=30 miss    4949  main there    2494  main closer in 23
+  company forecast  n=29 miss    2789  main there    2427  main closer in 16
