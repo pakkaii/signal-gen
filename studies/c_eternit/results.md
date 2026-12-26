@@ -28,7 +28,7 @@ Forecasts of a reported figure, not investment advice.
 | 2015 to 2018 | 16 | 6.0% | 17.8% | 12 of 16 |
 | 2024 on | 11 | 13.5% | 18.6% | 5 of 11 |
 | Last 8 | 8 | 13.9% | 21.2% | 4 of 8 |
-| 2021 to 2023 (not counted) | 10 | 5.7% | 7.9% | 6 of 10 |
+| July 2021 to 2023 (not counted) | 10 | 5.7% | 7.9% | 6 of 10 |
 | All, with early 2019 | 38 | 9.1% | 17.5% | 24 of 38 |
 
 The hardest rival over the counted quarters is "half last quarter, half a year ago". The rule for choosing it was fixed beforehand.
@@ -51,7 +51,7 @@ The hardest rival over the counted quarters is "half last quarter, half a year a
 
 ## Why it works, and why not better
 
-- **Over a year it is nearly exact.** Customs was within about 2% of the reported tonnes in 2015 to 2017 and 2022 to 2025. It was 3% low in 2021 and 8% low in 2018.
+- **Over a year it is nearly exact.** Customs was within about 2% of the reported tonnes in 2015 to 2017 and 2022 to 2025. It was 3% low in 2021, 8% low in 2018 and is 4% low so far in 2026.
 - **Over a quarter the date matters.** Goods booked in one quarter can appear at customs in another. July to September 2025: 53,300 tonnes reported, 42,800 at customs. The next quarter it was the other way round: 38,300 and 46,900.
 - **These gaps grew.** In 2015 to 2017 they were at most 2,400 tonnes. Since 2024 five of the eleven were above 5,000. The company blames ship space, rain, longer stops for repairs and customers who now buy quarter by quarter.
 - **The accounts do not settle the cut-off.** They say a sale counts when the duty to the buyer is met. They name no port or freight term. Remarks on currency locks and "the pace of shipments" point to the shipping date.
@@ -97,7 +97,7 @@ The hardest rival over the counted quarters is "half last quarter, half a year a
 ## Data and terms
 
 - **Customs:** Comex Stat, Brazil's trade ministry. The amounts are **today's revised ones, not first prints**, so the real forecasts may have been worse. One extra request was made for 2014.
-- **Company:** 48 releases, four sets of accounts and the results list from ri.eternit.com.br. The site has no robots file (404). Its terms, read first, say the content belongs to Eternit or its licensors and contain no ban on scripts or copying. Calls and some notes: Quartr.
+- **Company:** 49 releases, five sets of accounts and the results list from ri.eternit.com.br. The site has no robots file (404). Its terms, read first, say the content belongs to Eternit or its licensors and contain no ban on scripts or copying. Calls and some notes: Quartr.
 - **Typed figures** add up to the printed year totals in all ten years checked (within 0.1 thousand tonnes). They are in `figures.csv` with links and pages.
 
 ## Order and slips
