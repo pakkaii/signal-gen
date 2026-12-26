@@ -1,0 +1,14 @@
+{
+ "written": "26 December 2026, after the company's figures were read and before any CAA number was added up, printed or set beside them. The verdict stays with the frozen rules and company.csv; company_alt.csv is a second score shown beside it.",
+ "why": "The early figures are coarser and less consistent than expected. First halves up to September 2013 are printed to 0.1 million only. The full years to March 2010 and 2011 are printed as scheduled AND charter passengers, the first halves as scheduled only. So the reported winter figure can be wrong by about 0.1 million, on about 1 million, in the early years.",
+ "company_alt.csv": {"2011": "full year 3.4m, the annual report's own passenger number (scheduled; 3.6m includes charter)", "2012": "full year 4.27m, printed a year later", "2014": "first half 4.11m, the sum of the parts printed a year later", "2015": "first half 4.62m, printed a year later"},
+ "definition_break": "marked for March 2010 and 2011 (charter passengers in the full year only); in company_alt.csv only for 2010",
+ "readings_of_the_rules": {
+  "2009_full_year": "no passenger number in the results notice; taken from the annual report of August 2009, in print long before the forecast date of June 2010",
+  "2009_first_half": "not printed in December 2008; first printed as the year-ago figure in November 2009",
+  "2015_first_half": "sum of the two printed parts, 4.61m; the text rounds to 4.6m",
+  "winter_seats_2022": "both winters were compared with 2019/20, so the ratio 0.89 / 0.50 is used (year not counted)",
+  "winter_season": "Jet2's winter season seems to start in November (it printed 3.9m winter passengers for 2023/24, against 5.75m for October to March), so its seat growth does not cover October"
+ },
+ "no_other_change": "score.py and build_signal.py are as frozen; run_alt.py runs score.py on the second file"
+}
