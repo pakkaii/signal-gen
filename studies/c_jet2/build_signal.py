@@ -26,6 +26,8 @@ if __name__ == "__main__":
     with open(H / "signal.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow("half_ending_march window passengers latest_run_date".split())
         for y in range(2008, 2027):
+            gone = [f"{y + a}{m:02d}" for a, m in W["oct_mar"] if f"{y + a}{m:02d}" not in M]
+            if gone: print("half left out, no Jet2 row in", y, gone); continue
             for k, ms in W.items():
                 ks = [f"{y + a}{m:02d}" for a, m in ms]; miss = [x for x in ks if x not in M]
                 if miss: print("missing", y, k, miss); continue

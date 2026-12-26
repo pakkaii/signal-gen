@@ -16,5 +16,6 @@
   "winter_season": "Jet2's winter season seems to start in November (it printed 3.9m winter passengers for 2023/24, against 5.75m for October to March), so its seat growth does not cover October"
  },
  "no_other_change": "score.py and build_signal.py are as frozen; run_alt.py runs score.py on the second file",
- "january_2021": "Added 26 December 2026 before the first score: the CAA file for January 2021 has no Jet2 row (no flights). Under the frozen rule nothing is filled in, so the halves to March 2021 and 2022 are not scored. Neither is counted anyway. build_signal.py now skips such a file instead of stopping."
+ "january_2021": "Added 26 December 2026 before the first score: the CAA file for January 2021 has no Jet2 row (no flights). Under the frozen rule nothing is filled in, so the halves to March 2021 and 2022 are not scored. Neither is counted anyway. build_signal.py now skips such a file instead of stopping. The whole half to March 2021 is left out of signal.csv.",
+ "march_2019": "Added before the first score: the CAA files for January and February 2019 that stand on the site today were run on 3 and 12 July 2019, the second one a day after the results (11 July 2019). Earlier prints may have existed but cannot be shown. The frozen rule (run dates of all files used must fall before the results) therefore leaves this half out. 12 counted halves remain, exactly the minimum."
 }
