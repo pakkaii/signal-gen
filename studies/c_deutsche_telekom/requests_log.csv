@@ -1,0 +1,8 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T08:39:53+00:00,www.telekom.com,GET,https://www.telekom.com/robots.txt,200,167,"Mon, 31 Aug 2026 16:10:24 GMT",data/site/robots.txt
+2026-12-26T08:40:01+00:00,www.telekom.com,GET,https://www.telekom.com/en,200,223613,"Sat, 26 Dec 2026 08:00:21 GMT",data/site/home.html
+2026-12-26T08:40:10+00:00,www.telekom.com,GET,https://www.telekom.com/en/general/legal-notice,200,132142,"Fri, 25 Dec 2026 01:01:18 GMT",data/site/legal-notice.html
+2026-12-26T08:40:18+00:00,www.telekom.com,GET,https://www.telekom.com/en/general/disclaimer,200,135849,"Fri, 25 Dec 2026 02:02:22 GMT",data/site/disclaimer.html
+2026-12-26T08:40:27+00:00,www.telekom.com,GET,https://www.telekom.com/en/general/terms-of-use-for-media-content,200,138633,"Fri, 25 Dec 2026 01:06:54 GMT",data/site/terms-of-use-for-media-content.html
+2026-12-26T08:40:40+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001283699.json,200,4551659,,data/tmus_facts.json
+2026-12-26T08:41:16+00:00,report.telekom.com,GET,https://report.telekom.com/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,

@@ -1,0 +1,88 @@
+{
+ "frozen_on": "2026-12-26, before any Deutsche Telekom report, slide or release was opened. Only the list of documents (titles and dates) had been read.",
+ "company": "Deutsche Telekom (DTE, Frankfurt). Reports in euros, calendar quarters.",
+ "figure": "DECIDES: group net revenue of one quarter, million euros, as first printed. BESIDE IT, NOT DECIDING: total revenue of the United States segment in the same quarter, million euros, as first printed.",
+ "signal": {
+  "T": "T-Mobile US total revenue in US dollars for the same quarter, first-filed value from data.sec.gov (tags SalesRevenueNet, Revenues, RevenueFromContractWithCustomerExcludingAssessedTax joined). October to December = the filed quarter, or first-filed year less first-filed nine months.",
+  "FX": "US dollars per euro: plain average of the European Central Bank's daily reference rates in the quarter.",
+  "TE": "T / FX, T-Mobile's revenue in euros."
+ },
+ "main_formula": {
+  "words": "United States part = T-Mobile's dollars at the quarter's average rate x last quarter's printed ratio. Rest of the group = the same quarter a year ago x the rest's latest yearly growth. Group = the two added.",
+  "exact": "US(t) = TE(t) x US(t-1)/TE(t-1). REST(q) = G(q) - US(q). REST(t) = REST(t-4) x REST(t-1)/RESTc(t-5), where RESTc is the year-ago column printed in the same document as quarter t-1, so growth is like for like. G(t) = US(t) + REST(t).",
+  "why_the_last_ratio": "The ratio carries accounting differences (US rules against international rules) that change slowly. The newest ratio picks up a rule change after one quarter. It is not known to be seasonal.",
+  "why_growth_on_the_rest": "The rest is mostly monthly phone and broadband bills in Germany and Europe. It is mildly seasonal, so the year-ago quarter is the base, and such growth lasts from one quarter to the next. A flat rest lags whenever the rest grows. This was seen in the Legend Holdings test, so growth is chosen here on logic, before any figure was read.",
+  "nothing_fitted": true
+ },
+ "side_versions_never_decide": {
+  "S1": "Rest flat: REST(t) = REST(t-4). The same as year-ago group revenue plus the United States part's change.",
+  "S2": "Ratio of the same quarter a year ago in place of last quarter's.",
+  "S3": "Ratio from the newest annual report in print (United States segment for the year / T-Mobile's year in euros) used for every quarter, with REST(q) = G(q) - ratio x TE(q). Needs no quarterly segment figure."
+ },
+ "forecast_date": "The later of the day T-Mobile's 10-Q or 10-K was filed and the day Deutsche Telekom printed the previous quarter. The gap to the results must be at least 5 days, otherwise the quarter is not counted.",
+ "rivals": {
+  "R1": "last quarter",
+  "R2": "year ago",
+  "R3": "year ago x latest growth: G(t-4) x G(t-1)/Gc(t-5), both from the same document",
+  "R4": "half year ago, half last quarter",
+  "R5": "year ago x latest growth, with the yearly change of the euro rate put in for the known United States share w = US(t-4)/G(t-4): G(t-4) x [G(t-1)/Gc(t-5)] x [1 + w x (FX(t-4)/FX(t) - 1)] / [1 + w1 x (FX(t-5)/FX(t-1) - 1)], w1 = USc(t-5)/Gc(t-5)",
+  "R6": "both parts at their own latest growth, the United States part in dollars: US(t-4) x FX(t-4) x [US(t-1) x FX(t-1)] / [USc(t-5) x FX(t-5)] / FX(t) + the same REST(t) as in our formula. Our formula with T-Mobile's report taken out",
+  "R7": "last quarter with the United States part moved by the rate alone",
+  "R8": "year ago with the United States part moved by the rate alone",
+  "R9": "half R7, half R8",
+  "T1": "plain sum with T-Mobile's report: TE(t) x G(t-1)/TE(t-1)",
+  "T2": "plain sum with T-Mobile's report: G(t-4) x TE(t)/TE(t-4)",
+  "T3": "T2 with no currency: G(t-4) x T(t)/T(t-4)",
+  "G1": "company growth range for group NET revenue (yearly, or several years as growth per year), at its middle: G(t-4) x (1 + middle)",
+  "G2": "G1 with the United States part moved by the rate",
+  "G3": "the same as G1 with a range for group SERVICE revenue, where only that is printed",
+  "G4": "G3 with the rate",
+  "G5": "a printed yearly amount of group revenue less the quarters already done, spread over the quarters left by last year's pattern",
+  "G6": "G5 spread evenly",
+  "guidance_rule": "Newest range in print on the forecast date that covers the quarter's year. Words without a number (increase, slight increase, stable) do not pin the figure and are not scored; they are listed. A forecast of operating profit says nothing about revenue by itself and is not turned into one.",
+  "consensus": "The company posts an analyst consensus on its own site. Not scored: see sources."
+ },
+ "do_T1_to_T3_count": "Yes. They use the same report on the same day as we do and are simpler. If one of them is the hardest, our formula must beat it. The result against the hardest rival WITHOUT T-Mobile's report (R and G) is shown beside it, because it answers a different question: is there anything in the report that a reader without it does not have.",
+ "hardest": "The one rival with the smallest average miss in percent of the printed figure on the counted quarters. A rival available in only some quarters counts if it has at least 12 of them and is compared there.",
+ "united_states_rivals": {
+  "U1": "last quarter",
+  "U2": "year ago",
+  "U3": "year ago x latest growth",
+  "U4": "half and half",
+  "U5": "R6's United States part",
+  "U6": "last quarter moved by the rate",
+  "U7": "T-Mobile in euros with no ratio",
+  "U8": "year ago x T-Mobile's growth in euros",
+  "U9": "year ago x T-Mobile's growth in dollars",
+  "guidance": "T-Mobile's own growth range for TOTAL revenue, if the newest results in a permitted document hold one"
+ },
+ "counted": "Quarters that END outside 2020 to 2023 and can be forecast from documents we may read. Expected: April to June 2019 to October to December 2019 (3) and January to March 2024 to July to September 2026 (11), so 14.",
+ "why_not_2014_to_2018": "Quartr holds Deutsche Telekom's quarterly documents from January to March 2019 on. For 2014 to 2018 it has only annual reports. The company's own site has a press-use page whose terms allow its publications and website text only for journalism and ask for written consent for anything else, so no figures were downloaded there. report.telekom.com could not be reached (its security certificate could not be checked).",
+ "early_quarters_for_information": "If Quartr's table of past figures has quarterly group revenue for 2014 to 2018, S3 and the rivals are scored on it, with the United States part taken as annual ratio x TE wherever a quarterly segment figure is needed. Information only: segment figures missing, no first-print check.",
+ "left_out": "January to March 2019: the growth of the rest needs October to December 2017 and 2018 in quarters, which no permitted document shows. No other quarter is left out beforehand. Any other quarter is left out only if a figure cannot be read, with the reason.",
+ "accounting_and_scope": "Nothing is adjusted for: the Sprint merger (April 2020, not counted), T-Mobile Netherlands (sold 2022, not counted), purchases by T-Mobile US in 2025 (inside its dollars), the lease rule of 2019 and the revenue rule of 2018 (before the first forecast). Side check: list every year-ago figure that a later document prints differently, and score again with the restated figure wherever it was in print before the forecast date.",
+ "missing_data": "The year-ago quarters of 2018 are read from the year-ago column of the 2019 documents, because the 2018 documents are not on Quartr. Check: do the four add up to the year 2018 as printed in February 2019? If they do, nothing was restated and the value was in print in time. October to December = the quarter printed in the results release; if not printed, year less nine months.",
+ "bar": "At least 12 counted. Closer in 70% and in 5 of the last 8 and a smaller average miss = worth building. Average miss at least 10% smaller and closer in at least half = build with caution. Otherwise skip. With a pass, one win going the other way must still leave the bar met, or the verdict is held at caution.",
+ "scores_shown": [
+  "counted",
+  "last 8",
+  "2019",
+  "2024 on",
+  "all with 2020 to 2023",
+  "2020 to 2023",
+  "each quarter left out in turn",
+  "without quarters seen beforehand",
+  "steps: R6 against our formula shows what T-Mobile's report adds"
+ ],
+ "seen_before_the_freeze": [
+  "the idea row: the United States was 65.7% of group net revenue in January to September 2026",
+  "from memory, unverified and not looked up: group revenue is somewhat under 30 billion euros a quarter in recent years; the euro rose in 2025",
+  "T-Mobile's dollar figures were downloaded and tabulated but not printed on screen; the euro rates were seen",
+  "score.py was tried once on made-up figures (a made-up rest of 10 billion and a made-up ratio) with T-Mobile's real dollars and the real euro rates. So it was seen how well T-Mobile's own past growth predicts its next quarter (about 1.5% off). No rule was changed after that."
+ ],
+ "sources": {
+  "deutsche_telekom": "Quartr, owner's standing permission for a company's own past figures, one call per message. Figures stay in the ignored data folder; document numbers and fingerprints are committed.",
+  "signal": "data.sec.gov; ECB file eurofxref-hist.zip saved on 23 December 2026 by another study.",
+  "not_used": "t-mobile.com (refused us), www.sec.gov, data-api.ecb.europa.eu, telekom.com beyond its terms pages"
+ }
+}
