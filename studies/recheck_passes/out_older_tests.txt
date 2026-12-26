@@ -1,0 +1,355 @@
+
+######## Porsche SE, profit share from Volkswagen (miss scaled by the last four quarters): 15 counted, 2019Q1 to 2026Q3
+recorded score, reproduced against "share_only_goodwill":
+     8/15   10.539 v   7.016%   last 8: 4/8  16.833 v  11.692   SKIP
+-- without the signal
+   half last, half year ago                                   11/15   10.539 v  31.513%   last 8: 5/8  16.833 v  39.331   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   last_quarter                                               13/15   10.539 v  33.313%   last 8: 6/8  16.833 v  42.591   WORTH BUILDING
+   last quarter x change in share owned                       13/15   10.539 v  33.427%   last 8: 6/8  16.833 v  42.604   WORTH BUILDING
+   average of last four                                        9/15   10.539 v  35.609%   last 8: 4/8  16.833 v  44.186   CAUTION
+   guidance                                                   12/15   10.539 v  37.471%   last 8: 6/8  16.833 v  45.602   WORTH BUILDING
+   year_ago_x_growth                                          13/15   10.539 v  38.369%   last 8: 6/8  16.833 v  36.147   WORTH BUILDING
+   year_ago                                                   15/15   10.539 v  42.434%   last 8: 8/8  16.833 v  56.678   WORTH BUILDING
+   last quarter + usual change of season                      14/15   10.539 v  43.620%   last 8: 7/8  16.833 v  50.504   WORTH BUILDING
+   avg_two_years                                              15/15   10.539 v  45.861%   last 8: 8/8  16.833 v  56.571   WORTH BUILDING
+   => hardest: half last, half year ago:  11/15   10.539 v  31.513%   last 8: 5/8  16.833 v  39.331   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+      leaving out one period, hardest chosen again: {'WORTH BUILDING': 15}
+
+######## Legend Holdings, half-year revenue: 13 counted, 2015H2 to 2026H1
+recorded score, reproduced against "S_ratio":
+     5/13    1.573 v   1.503%   last 8: 4/8   1.069 v   1.292   SKIP
+-- without the signal, Lenovo's earlier quarter allowed (decides)
+   S_early                                                     9/13    1.573 v   3.973%   last 8: 6/8   1.069 v   2.121   CAUTION
+   earlier Lenovo quarter in dollars x rate of the whole half 10/13    1.573 v   4.318%   last 8: 6/8   1.069 v   2.410   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   S_growth                                                   13/13    1.573 v   6.836%   last 8: 8/8   1.069 v   6.661   WORTH BUILDING
+   last half x usual season                                   11/11    1.503 v   6.978%   last 8: 8/8   1.069 v   7.276   too few
+   last half x usual season x rate                            10/11    1.503 v   7.705%   last 8: 7/8   1.069 v   7.595   too few
+   year ago x latest growth, rate corrected                   12/13    1.573 v   8.098%   last 8: 7/8   1.069 v   7.209   WORTH BUILDING
+   S_fx                                                       12/13    1.573 v  11.008%   last 8: 8/8   1.069 v  13.019   WORTH BUILDING
+   S_yearago                                                  13/13    1.573 v  11.176%   last 8: 8/8   1.069 v  14.193   WORTH BUILDING
+   S_last                                                     13/13    1.573 v  13.589%   last 8: 8/8   1.069 v  11.466   WORTH BUILDING
+   => hardest: S_early:   9/13    1.573 v   3.973%   last 8: 6/8   1.069 v   2.121   CAUTION
+      leaving out one period, hardest chosen again: {'CAUTION': 9, 'WORTH BUILDING': 4}
+-- the other reading, without Lenovo's earlier quarter
+   S_growth                                                   13/13    1.573 v   6.836%   last 8: 8/8   1.069 v   6.661   WORTH BUILDING
+   last half x usual season                                   11/11    1.503 v   6.978%   last 8: 8/8   1.069 v   7.276   too few
+   last half x usual season x rate                            10/11    1.503 v   7.705%   last 8: 7/8   1.069 v   7.595   too few
+   year ago x latest growth, rate corrected                   12/13    1.573 v   8.098%   last 8: 7/8   1.069 v   7.209   WORTH BUILDING
+   S_fx                                                       12/13    1.573 v  11.008%   last 8: 8/8   1.069 v  13.019   WORTH BUILDING
+   S_yearago                                                  13/13    1.573 v  11.176%   last 8: 8/8   1.069 v  14.193   WORTH BUILDING
+   S_last                                                     13/13    1.573 v  13.589%   last 8: 8/8   1.069 v  11.466   WORTH BUILDING
+   => hardest: S_growth:  13/13    1.573 v   6.836%   last 8: 8/8   1.069 v   6.661   WORTH BUILDING
+      leaving out one period, hardest chosen again: {'WORTH BUILDING': 13}
+
+######## MTR, half-year Hong Kong rail revenue: 20 counted, 2012H1 to 2026H1
+recorded score, reproduced against "last_x_total_passengers":
+    12/20    1.498 v   1.876%   last 8: 6/8   1.719 v   2.659   CAUTION
+-- without the signal
+   year ago x fare + new line, by days                        12/20    1.498 v   3.638%   last 8: 6/8   1.719 v   6.047   CAUTION
+   year_ago_x_fare                                            13/20    1.498 v   3.873%   last 8: 7/8   1.719 v   6.635   CAUTION
+   last half x fare                                           16/20    1.498 v   4.173%   last 8: 6/8   1.719 v   5.160   WORTH BUILDING
+   year ago x latest growth, fare corrected                   13/20    1.498 v   4.280%   last 8: 7/8   1.719 v   8.529   CAUTION
+   year_ago_x_growth                                          15/20    1.498 v   4.437%   last 8: 7/8   1.719 v   8.569   WORTH BUILDING
+   year ago x latest growth + new line, by days               15/20    1.498 v   4.538%   last 8: 7/8   1.719 v   8.820   WORTH BUILDING
+   last half x usual season                                   15/20    1.498 v   4.652%   last 8: 7/8   1.719 v   9.091   WORTH BUILDING
+   last_half                                                  16/20    1.498 v   4.892%   last 8: 6/8   1.719 v   5.090   WORTH BUILDING
+   last half x usual season x fare                            16/20    1.498 v   5.698%   last 8: 7/8   1.719 v   9.891   WORTH BUILDING
+   year_ago                                                   19/20    1.498 v   5.893%   last 8: 8/8   1.719 v   7.465   WORTH BUILDING
+   avg_two_years                                              20/20    1.498 v   9.529%   last 8: 8/8   1.719 v  12.685   WORTH BUILDING
+   => hardest: year ago x fare + new line, by days:  12/20    1.498 v   3.638%   last 8: 6/8   1.719 v   6.047   CAUTION
+      leaving out one period, hardest chosen again: {'CAUTION': 20}
+
+######## Getlink, quarterly Shuttle revenue: 23 counted, 2016Q3 to 2026Q3
+recorded score, reproduced against "all_vehicles":
+    17/23    1.605 v   2.899%   last 8: 6/8   1.832 v   2.701   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+-- without the signal
+   year ago x latest growth x leap day                        18/23    1.605 v   3.094%   last 8: 7/8   1.832 v   3.689   WORTH BUILDING
+   year_ago_x_growth                                          18/23    1.605 v   3.145%   last 8: 7/8   1.832 v   3.830   WORTH BUILDING
+   year_ago                                                   19/23    1.605 v   3.197%   last 8: 6/8   1.832 v   2.927   WORTH BUILDING
+   year ago x pound x latest growth x leap day                17/23    1.605 v   3.235%   last 8: 7/8   1.832 v   2.918   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   year_ago_fx_x_growth                                       17/23    1.605 v   3.332%   last 8: 7/8   1.832 v   3.189   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   avg_two_years                                              20/23    1.605 v   3.364%   last 8: 7/8   1.832 v   2.932   WORTH BUILDING
+   last quarter x usual season x pound                        14/23    1.605 v   3.407%   last 8: 6/8   1.832 v   4.204   CAUTION
+   year ago, pound, last quarter's growth per vehicle         18/23    1.605 v   3.783%   last 8: 6/8   1.832 v   2.610   WORTH BUILDING
+   year ago, pound, average growth of last four               16/23    1.605 v   3.985%   last 8: 5/8   1.832 v   2.899   CAUTION
+   year_ago_fx                                                21/23    1.605 v   4.191%   last 8: 6/8   1.832 v   2.611   WORTH BUILDING
+   year ago x pound x leap day                                21/23    1.605 v   4.336%   last 8: 6/8   1.832 v   2.748   WORTH BUILDING
+   two-year average with the pound                            18/23    1.605 v   5.012%   last 8: 6/8   1.832 v   3.078   WORTH BUILDING
+   last_quarter                                               20/23    1.605 v  18.790%   last 8: 7/8   1.832 v  25.020   WORTH BUILDING
+   => hardest: year ago x latest growth x leap day:  18/23    1.605 v   3.094%   last 8: 7/8   1.832 v   3.689   WORTH BUILDING
+      leaving out one period, hardest chosen again: {'WORTH BUILDING': 22, 'CAUTION': 1}
+-- checks added after the score: they are shown, they do not decide
+   year ago x half the latest growth                          16/23    1.605 v   2.725%   last 8: 6/8   1.832 v   2.954   CAUTION
+   year ago x average of last two growths                     15/23    1.605 v   3.196%   last 8: 4/8   1.832 v   3.403   CAUTION
+   halfway, year ago x growth with and without the pound      16/23    1.605 v   3.202%   last 8: 7/8   1.832 v   3.509   CAUTION
+   year ago, pound, half the latest growth                    17/23    1.605 v   3.185%   last 8: 6/8   1.832 v   2.461   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   2016 to 2019, year ago x latest growth x leap day          9/12 1.22 v 2.82%
+   2016 to 2019, year ago x pound x latest growth x leap day  8/12 1.22 v 3.34%
+   2016 to 2019, year_ago_fx                                  12/12 1.22 v 5.38%
+   2024 on, year ago x latest growth x leap day          9/11 2.03 v 3.39%
+   2024 on, year ago x pound x latest growth x leap day  9/11 2.03 v 3.12%
+   2024 on, year_ago_fx                                  9/11 2.03 v 2.89%
+
+######## China Merchants Port, 13 half-years with proven dates (the record): 13 counted, 2016-H1 to 2026-H1
+recorded score, reproduced against "S_headlast":
+    10/13    3.085 v   7.309%   last 8: 6/8   2.527 v   6.292   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+-- without the signal
+   last half x days x yuan                                    10/13    3.085 v   5.911%   last 8: 6/8   2.527 v   5.187   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   last half x yuan                                           10/13    3.085 v   6.102%   last 8: 6/8   2.527 v   5.175   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   last half x usual season x yuan                            10/13    3.085 v   6.598%   last 8: 5/8   2.527 v   6.914   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   last half x days                                           12/13    3.085 v   7.637%   last 8: 7/8   2.527 v   7.044   WORTH BUILDING
+   S_last                                                     11/13    3.085 v   7.671%   last 8: 6/8   2.527 v   6.603   WORTH BUILDING
+   last half x usual season                                    8/13    3.085 v   8.045%   last 8: 5/8   2.527 v   8.574   CAUTION
+   year ago x yuan                                            12/13    3.085 v   8.184%   last 8: 7/8   2.527 v   7.588   WORTH BUILDING
+   last and year ago, halfway                                 12/13    3.085 v   8.354%   last 8: 7/8   2.527 v   7.940   WORTH BUILDING
+   two-year average                                           11/13    3.085 v   8.667%   last 8: 7/8   2.527 v   8.671   WORTH BUILDING
+   year ago x latest growth, yuan corrected                   10/13    3.085 v   8.791%   last 8: 6/8   2.527 v  10.443   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   S_yearago                                                  11/13    3.085 v   9.463%   last 8: 7/8   2.527 v   9.295   WORTH BUILDING
+   S_growth                                                   11/13    3.085 v  11.346%   last 8: 6/8   2.527 v  13.167   WORTH BUILDING
+   => hardest: last half x days x yuan:  10/13    3.085 v   5.911%   last 8: 6/8   2.527 v   5.187   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+      leaving out one period, hardest chosen again: {'WORTH BUILDING': 13}
+-- the study's own mixing rule for the parent's quarterly report (it replaces the hardest only if closer on those halves)
+   hardest, with the parent (S_pseq) in its place from 2019   10/13    3.085 v   6.701%   last 8: 6/8   2.527 v   6.471   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   hardest, with the parent (S_pyoy) in its place from 2019    8/13    3.085 v  10.852%   last 8: 4/8   2.527 v  13.215   CAUTION
+   => hardest: hardest, with the parent (S_pseq) in its place from 2019:  10/13    3.085 v   6.701%   last 8: 6/8   2.527 v   6.471   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+      leaving out one period, hardest chosen again: {'WORTH BUILDING': 13}
+      halves with a parent report: 7; misses there: ours 2.84, last half x days x yuan 3.55, S_pyoy 12.73 (we won 3), S_pseq 5.02 (we won 5)
+
+######## China Merchants Port, all 21 half-years: 21 counted, 2012-H1 to 2026-H1
+recorded score, reproduced against "S_headlast":
+    15/21    2.581 v   5.797%   last 8: 6/8   2.527 v   6.292   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+-- without the signal
+   last half x days x yuan                                    15/21    2.581 v   4.511%   last 8: 6/8   2.527 v   5.187   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   last half x yuan                                           16/21    2.581 v   4.952%   last 8: 6/8   2.527 v   5.175   WORTH BUILDING
+   last half x days                                           17/21    2.581 v   5.575%   last 8: 7/8   2.527 v   7.044   WORTH BUILDING
+   S_last                                                     15/21    2.581 v   5.868%   last 8: 6/8   2.527 v   6.603   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   year ago x latest growth, yuan corrected                   13/21    2.581 v   6.195%   last 8: 6/8   2.527 v  10.443   CAUTION
+   last and year ago, halfway                                 19/21    2.581 v   6.474%   last 8: 7/8   2.527 v   7.940   WORTH BUILDING
+   year ago x yuan                                            19/21    2.581 v   6.673%   last 8: 7/8   2.527 v   7.588   WORTH BUILDING
+   last half x usual season x yuan                            17/21    2.581 v   6.734%   last 8: 5/8   2.527 v   6.914   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   last half x usual season                                   13/21    2.581 v   7.525%   last 8: 5/8   2.527 v   8.574   CAUTION
+   S_yearago                                                  17/21    2.581 v   7.685%   last 8: 7/8   2.527 v   9.295   WORTH BUILDING
+   S_growth                                                   17/21    2.581 v   8.196%   last 8: 6/8   2.527 v  13.167   WORTH BUILDING
+   two-year average                                           19/21    2.581 v   8.876%   last 8: 7/8   2.527 v   8.671   WORTH BUILDING
+   => hardest: last half x days x yuan:  15/21    2.581 v   4.511%   last 8: 6/8   2.527 v   5.187   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+      leaving out one period, hardest chosen again: {'WORTH BUILDING': 21}
+-- the study's own mixing rule for the parent's quarterly report (it replaces the hardest only if closer on those halves)
+   hardest, with the parent (S_pseq) in its place from 2019   15/21    2.581 v   5.000%   last 8: 6/8   2.527 v   6.471   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   hardest, with the parent (S_pyoy) in its place from 2019   13/21    2.581 v   7.569%   last 8: 4/8   2.527 v  13.215   CAUTION
+   => hardest: hardest, with the parent (S_pseq) in its place from 2019:  15/21    2.581 v   5.000%   last 8: 6/8   2.527 v   6.471   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+      leaving out one period, hardest chosen again: {'WORTH BUILDING': 21}
+      halves with a parent report: 7; misses there: ours 2.84, last half x days x yuan 3.55, S_pyoy 12.73 (we won 3), S_pseq 5.02 (we won 5)
+
+######## Evergreen Marine, gross margin: 33 counted, 2014Q2 to 2026Q3
+recorded score, reproduced against "part_moving":
+    17/33    3.856 v   3.257 points   last 8: 5/8   3.100 v   3.400   SKIP
+-- without the signal
+   costs moving partly with revenue guessed from the season   20/33    3.856 v   4.931 points   last 8: 6/8   3.100 v   6.962   CAUTION
+   last margin + usual change of season                       21/33    3.856 v   5.195 points   last 8: 7/8   3.100 v   5.955   CAUTION
+   the same with oil                                          20/33    3.856 v   5.552 points   last 8: 6/8   3.100 v   7.963   CAUTION
+   last_quarter                                               20/33    3.856 v   5.764 points   last 8: 7/8   3.100 v   8.649   CAUTION
+   last margin, oil on costs, revenue unchanged               22/33    3.856 v   6.478 points   last 8: 7/8   3.100 v   9.983   CAUTION
+   last_plus_change                                           22/33    3.856 v   6.832 points   last 8: 8/8   3.100 v  12.730   CAUTION
+   average of last four                                       22/33    3.856 v   7.232 points   last 8: 8/8   3.100 v   9.400   CAUTION
+   year_ago                                                   25/33    3.856 v   9.833 points   last 8: 8/8   3.100 v  14.468   WORTH BUILDING
+   => hardest: costs moving partly with revenue guessed from the season:  20/33    3.856 v   4.931 points   last 8: 6/8   3.100 v   6.962   CAUTION
+      leaving out one period, hardest chosen again: {'CAUTION': 33}
+
+######## Expeditors, ocean net revenue (as first scored): 31 counted, 2015Q1 to 2026Q3
+recorded score, reproduced against "plain OOCL price with boxes":
+    14/31    7.071 v   5.735%   last 8: 1/8  11.922 v   6.578   SKIP
+-- without the signal
+   last quarter x usual season                                13/31    7.071 v   5.163%   last 8: 2/8  11.922 v   5.010   SKIP
+   halfway, last and average of four                          16/31    7.071 v   6.437%   last 8: 2/8  11.922 v   8.177   SKIP
+   last quarter                                               14/31    7.071 v   6.614%   last 8: 2/8  11.922 v   8.408   SKIP
+   average of last four                                       16/31    7.071 v   7.773%   last 8: 2/8  11.922 v  11.470   SKIP
+   last plus last change                                      19/31    7.071 v   9.451%   last 8: 5/8  11.922 v  14.201   CAUTION
+   year ago x latest growth                                   17/31    7.071 v   9.613%   last 8: 3/8  11.922 v  14.002   CAUTION
+   same quarter, two-year average                             16/31    7.071 v  11.426%   last 8: 1/8  11.922 v   4.795   CAUTION
+   year ago                                                   23/31    7.071 v  11.641%   last 8: 6/8  11.922 v  17.913   WORTH BUILDING
+   => hardest: last quarter x usual season:  13/31    7.071 v   5.163%   last 8: 2/8  11.922 v   5.010   SKIP
+      leaving out one period, hardest chosen again: {'SKIP': 31}
+
+######## Osaka Gas, time lag profit: 46 counted, 2011-04..06 to 2026-07..09
+recorded score, reproduced against "price change, delay and slope fitted":
+    26/46   32.567 v  35.059 x100m yen   last 8: 4/8  21.938 v  22.166   SKIP
+-- without the signal
+   company forecast next, oil and yen updated                 25/46   32.567 v  43.660 x100m yen   last 8: 7/8  21.938 v  48.017   CAUTION
+   company forecast even, oil and yen updated                 28/46   32.567 v  50.513 x100m yen   last 8: 8/8  21.938 v  47.139   CAUTION
+   company forecast, all in next quarter                      29/46   32.567 v  54.174 x100m yen   last 8: 7/8  21.938 v  84.125   CAUTION
+   company forecast, spread evenly                            27/46   32.567 v  57.821 x100m yen   last 8: 7/8  21.938 v  70.375   CAUTION
+   learned rule on crude oil in yen, extra delay learned      30/46   32.567 v  57.988 x100m yen   last 8: 8/8  21.938 v  95.850   CAUTION
+   learned rule on crude oil in yen                           29/46   32.567 v  61.962 x100m yen   last 8: 7/8  21.938 v  89.183   CAUTION
+   the same, oil and yen updated                              10/12   25.521 v  54.615 x100m yen   last 8: 7/8  20.705 v  60.373   WORTH BUILDING
+   zero                                                       33/46   32.567 v  72.543 x100m yen   last 8: 6/8  21.938 v  57.000   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   company April-September forecast                           10/12   25.521 v  57.958 x100m yen   last 8: 7/8  20.705 v  62.750   WORTH BUILDING
+   average of last 4                                          39/46   32.567 v  79.875 x100m yen   last 8: 8/8  21.938 v  60.094   WORTH BUILDING
+   last quarter                                               37/46   32.567 v  85.435 x100m yen   last 8: 8/8  21.938 v  54.875   WORTH BUILDING
+   year ago                                                   42/46   32.567 v 110.978 x100m yen   last 8: 7/8  21.938 v  75.875   WORTH BUILDING
+   last + last change                                         35/46   32.567 v 120.391 x100m yen   last 8: 4/8  21.938 v  68.125   CAUTION
+   => hardest: company forecast next, oil and yen updated:  25/46   32.567 v  43.660 x100m yen   last 8: 7/8  21.938 v  48.017   CAUTION
+      on part of the periods: company April-September forecast:  10/12   25.521 v  57.958 x100m yen   last 8: 7/8  20.705 v  62.750   WORTH BUILDING
+      on part of the periods: the same, oil and yen updated:  10/12   25.521 v  54.615 x100m yen   last 8: 7/8  20.705 v  60.373   WORTH BUILDING
+      leaving out one period, hardest chosen again: {'CAUTION': 46}
+   the same without October to December 2013, which had no lead: 25/45 32.39 v 44.62
+
+######## Luk Fook, half-year gross margin: 24 counted, 2011-03 to 2026-09
+recorded score, reproduced against "O2":
+    18/24    1.213 v   1.523 points   last 8: 6/8   1.386 v   2.111   WORTH BUILDING
+-- without the signal (the gold price is the signal)
+   last half, company number in its place                     18/24    1.213 v   2.424 points   last 8: 8/8   1.386 v   4.033   WORTH BUILDING
+   S_last                                                     18/24    1.213 v   2.424 points   last 8: 8/8   1.386 v   4.033   WORTH BUILDING
+   average of last two                                        17/24    1.213 v   2.460 points   last 8: 8/8   1.386 v   4.367   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   average of last four                                       18/24    1.213 v   2.685 points   last 8: 7/8   1.386 v   4.848   WORTH BUILDING
+   S_yearago                                                  18/24    1.213 v   2.787 points   last 8: 7/8   1.386 v   4.700   WORTH BUILDING
+   two-year average                                           19/24    1.213 v   3.001 points   last 8: 8/8   1.386 v   5.310   WORTH BUILDING
+   S_trend                                                    20/24    1.213 v   3.386 points   last 8: 7/8   1.386 v   4.850   WORTH BUILDING
+   => hardest: last half, company number in its place:  18/24    1.213 v   2.424 points   last 8: 8/8   1.386 v   4.033   WORTH BUILDING
+      leaving out one period, hardest chosen again: {'WORTH BUILDING': 21, 'CAUTION': 3}
+-- the other reading: the gold price is a free step
+   gold rule, delay and slope learned (own rebuild)           13/24    1.213 v   1.412 points   last 8: 6/8   1.386 v   2.134   CAUTION
+   O2                                                         18/24    1.213 v   1.523 points   last 8: 6/8   1.386 v   2.111   WORTH BUILDING
+   O1                                                         17/24    1.213 v   2.165 points   last 8: 7/8   1.386 v   3.379   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   last half, company number in its place                     18/24    1.213 v   2.424 points   last 8: 8/8   1.386 v   4.033   WORTH BUILDING
+   S_last                                                     18/24    1.213 v   2.424 points   last 8: 8/8   1.386 v   4.033   WORTH BUILDING
+   average of last two                                        17/24    1.213 v   2.460 points   last 8: 8/8   1.386 v   4.367   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   average of last four                                       18/24    1.213 v   2.685 points   last 8: 7/8   1.386 v   4.848   WORTH BUILDING
+   S_yearago                                                  18/24    1.213 v   2.787 points   last 8: 7/8   1.386 v   4.700   WORTH BUILDING
+   two-year average                                           19/24    1.213 v   3.001 points   last 8: 8/8   1.386 v   5.310   WORTH BUILDING
+   S_trend                                                    20/24    1.213 v   3.386 points   last 8: 7/8   1.386 v   4.850   WORTH BUILDING
+   => hardest: gold rule, delay and slope learned (own rebuild):  13/24    1.213 v   1.412 points   last 8: 6/8   1.386 v   2.134   CAUTION
+      leaving out one period, hardest chosen again: {'CAUTION': 22, 'SKIP': 2}
+
+######## Chow Sang Sang, half-year gross margin: 24 counted, 2010-12 to 2026-06
+recorded score, reproduced against "O2":
+     3/24    3.469 v   1.875 points   last 8: 1/8   4.064 v   1.696   SKIP
+-- without the signal (the gold price is the signal)
+   average of last two                                         7/24    3.469 v   1.810 points   last 8: 1/8   4.064 v   1.780   SKIP
+   S_yearago                                                  10/24    3.469 v   2.063 points   last 8: 5/8   4.064 v   2.318   SKIP
+   average of last four                                        7/24    3.469 v   2.065 points   last 8: 2/8   4.064 v   2.623   SKIP
+   S_last                                                      7/24    3.469 v   2.254 points   last 8: 1/8   4.064 v   1.833   SKIP
+   last half, company number in its place                      7/24    3.469 v   2.254 points   last 8: 1/8   4.064 v   1.833   SKIP
+   two-year average                                           11/24    3.469 v   2.300 points   last 8: 5/8   4.064 v   2.880   SKIP
+   S_trend                                                    18/24    3.469 v   4.189 points   last 8: 6/8   4.064 v   4.016   WORTH BUILDING
+   => hardest: average of last two:   7/24    3.469 v   1.810 points   last 8: 1/8   4.064 v   1.780   SKIP
+      leaving out one period, hardest chosen again: {'SKIP': 24}
+-- the other reading: the gold price is a free step
+   gold rule, delay and slope learned (own rebuild)            4/24    3.469 v   1.368 points   last 8: 1/8   4.064 v   1.772   SKIP
+   average of last two                                         7/24    3.469 v   1.810 points   last 8: 1/8   4.064 v   1.780   SKIP
+   O2                                                          3/24    3.469 v   1.875 points   last 8: 1/8   4.064 v   1.696   SKIP
+   S_yearago                                                  10/24    3.469 v   2.063 points   last 8: 5/8   4.064 v   2.318   SKIP
+   average of last four                                        7/24    3.469 v   2.065 points   last 8: 2/8   4.064 v   2.623   SKIP
+   S_last                                                      7/24    3.469 v   2.254 points   last 8: 1/8   4.064 v   1.833   SKIP
+   last half, company number in its place                      7/24    3.469 v   2.254 points   last 8: 1/8   4.064 v   1.833   SKIP
+   two-year average                                           11/24    3.469 v   2.300 points   last 8: 5/8   4.064 v   2.880   SKIP
+   O1                                                          7/24    3.469 v   2.350 points   last 8: 1/8   4.064 v   1.964   SKIP
+   S_trend                                                    18/24    3.469 v   4.189 points   last 8: 6/8   4.064 v   4.016   WORTH BUILDING
+   => hardest: gold rule, delay and slope learned (own rebuild):   4/24    3.469 v   1.368 points   last 8: 1/8   4.064 v   1.772   SKIP
+      leaving out one period, hardest chosen again: {'SKIP': 24}
+
+######## Constellium, metal price lag: 24 counted, 2016Q4 to 2026Q3
+recorded score, reproduced against "price slope":
+    15/24    8.372 v  16.846m   last 8: 7/8   9.335 v  34.937   CAUTION
+-- without the signal (the aluminium price is the signal)
+   last quarter                                               17/24    8.372 v  24.596m   last 8: 8/8   9.335 v  47.912   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   last four                                                  16/24    8.372 v  24.778m   last 8: 8/8   9.335 v  49.458   CAUTION
+   zero                                                       18/24    8.372 v  25.458m   last 8: 7/8   9.335 v  52.750   WORTH BUILDING
+   half last, half year ago                                   17/24    8.372 v  26.229m   last 8: 8/8   9.335 v  53.874   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   last + usual change of season                              19/24    8.372 v  27.285m   last 8: 7/8   9.335 v  47.689   WORTH BUILDING
+   year ago                                                   18/24    8.372 v  30.862m   last 8: 8/8   9.335 v  59.836   WORTH BUILDING
+   last + change                                              14/24    8.372 v  33.296m   last 8: 5/8   9.335 v  59.013   CAUTION
+   => hardest: last quarter:  17/24    8.372 v  24.596m   last 8: 8/8   9.335 v  47.912   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+      leaving out one period, hardest chosen again: {'CAUTION': 17, 'WORTH BUILDING': 7}
+
+######## Quinenco, sales of Enex: 32 counted, 2014Q4 to 2026Q3
+recorded score, reproduced against "R6":
+    15/32    5.039 v   3.976%   last 8: 7/8   3.463 v   4.606   SKIP
+-- without the signal (the fuel price is the signal)
+   R1                                                         13/32    5.039 v   5.081%   last 8: 6/8   3.463 v   5.361   SKIP
+   last quarter x usual season                                15/31    5.149 v   5.687%   last 8: 7/8   3.463 v   6.181   SKIP
+   R3                                                         16/32    5.039 v   6.085%   last 8: 8/8   3.463 v   7.864   CAUTION
+   R4                                                         23/32    5.039 v   7.495%   last 8: 7/8   3.463 v   5.535   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   R2                                                         22/32    5.039 v  11.493%   last 8: 6/8   3.463 v   7.576   CAUTION
+   => hardest: R1:  13/32    5.039 v   5.081%   last 8: 6/8   3.463 v   5.361   SKIP
+      on part of the periods: last quarter x usual season:  15/31    5.149 v   5.687%   last 8: 7/8   3.463 v   6.181   SKIP
+      leaving out one period, hardest chosen again: {'SKIP': 32}
+-- the other reading: the fuel price is a free step
+   R6                                                         15/32    5.039 v   3.976%   last 8: 7/8   3.463 v   4.606   SKIP
+   R1                                                         13/32    5.039 v   5.081%   last 8: 6/8   3.463 v   5.361   SKIP
+   last quarter x usual season                                15/31    5.149 v   5.687%   last 8: 7/8   3.463 v   6.181   SKIP
+   R5                                                         18/32    5.039 v   5.721%   last 8: 5/8   3.463 v   4.982   CAUTION
+   R3                                                         16/32    5.039 v   6.085%   last 8: 8/8   3.463 v   7.864   CAUTION
+   R4                                                         23/32    5.039 v   7.495%   last 8: 7/8   3.463 v   5.535   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   R2                                                         22/32    5.039 v  11.493%   last 8: 6/8   3.463 v   7.576   CAUTION
+   => hardest: R6:  15/32    5.039 v   3.976%   last 8: 7/8   3.463 v   4.606   SKIP
+      on part of the periods: last quarter x usual season:  15/31    5.149 v   5.687%   last 8: 7/8   3.463 v   6.181   SKIP
+      leaving out one period, hardest chosen again: {'SKIP': 32}
+
+######## Six European groups, quarterly revenue (pool)
+   R3_constant_fx        91/161 2.63 v 2.96% (-11.0%), groups beaten 4 of 6; last 8 quarters 23/48 2.02 v 1.96   CAUTION
+   R3 + working days     83/161 2.63 v 2.70% (-2.7%), groups beaten 3 of 6; last 8 quarters 26/48 2.02 v 1.96   SKIP
+
+######## Importers (Clas Ohlson, Kid, Europris), gross margin: 74 counted, average of the firms' averages, points
+   halfway, year ago and average of four         36/74 1.066 v 0.964
+   plain dollar, on year ago, pooled fit         36/74 1.066 v 1.077   uses the dollar rate (the signal)
+   plain dollar, on year ago, own fit            39/74 1.066 v 1.083   uses the dollar rate (the signal)
+   year ago                                      34/74 1.066 v 1.096
+   average of last four                          46/74 1.066 v 1.104
+   year ago + half the latest change             24/74 1.066 v 1.111
+   halfway last / average                        41/74 1.066 v 1.265
+   average of last four with season              42/74 1.066 v 1.295
+   year ago + latest change                      45/74 1.066 v 1.389
+   last quarter                                  46/74 1.066 v 1.607
+   plain dollar, on last quarter, pooled fit     49/74 1.066 v 1.915   uses the dollar rate (the signal)
+   plain dollar, on last quarter, own fit        48/74 1.066 v 1.943   uses the dollar rate (the signal)
+   last + last change                            60/74 1.066 v 2.943
+
+######## Stock clock, ten firms: 228 counted, points
+   price_lag_year                                86/228 2.41 v 1.78   uses the price (the signal)
+   last                                          91/228 2.41 v 1.85
+   price_gap_year                                85/228 2.41 v 1.92   uses the price (the signal)
+   avg_year                                      102/228 2.41 v 2.00
+   avg4                                          109/228 2.41 v 2.24
+   year_ago                                      120/228 2.41 v 2.46
+   trend                                         127/228 2.41 v 2.69
+
+######## Weichai, forklift segment (last 8 here = last 8 counted halves; the study used the calendar): 15 counted, 2015H1 to 2026H1
+recorded score, reproduced against "S_kqfx":
+    11/15    1.109 v   1.871%   last 8: 5/8   1.504 v   1.770   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+-- KION's earlier quarter allowed (decides)
+   S_kqfx                                                     11/15    1.109 v   1.871%   last 8: 5/8   1.504 v   1.770   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   S_guid                                                     11/15    1.109 v   3.011%   last 8: 5/8   1.504 v   3.554   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   S_fx                                                       13/15    1.109 v   4.677%   last 8: 6/8   1.504 v   4.151   WORTH BUILDING
+   S_kq                                                       13/15    1.109 v   5.224%   last 8: 6/8   1.504 v   2.608   WORTH BUILDING
+   S_last                                                     13/15    1.109 v   5.532%   last 8: 7/8   1.504 v   4.309   WORTH BUILDING
+   S_growth                                                   14/15    1.109 v   6.537%   last 8: 7/8   1.504 v   4.722   WORTH BUILDING
+   S_yearago                                                  14/15    1.109 v   7.473%   last 8: 7/8   1.504 v   5.394   WORTH BUILDING
+   => hardest: S_kqfx:  11/15    1.109 v   1.871%   last 8: 5/8   1.504 v   1.770   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+      leaving out one period, hardest chosen again: {'WORTH BUILDING': 15}
+-- without KION's earlier quarter
+   S_guid                                                     11/15    1.109 v   3.011%   last 8: 5/8   1.504 v   3.554   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   S_fx                                                       13/15    1.109 v   4.677%   last 8: 6/8   1.504 v   4.151   WORTH BUILDING
+   S_last                                                     13/15    1.109 v   5.532%   last 8: 7/8   1.504 v   4.309   WORTH BUILDING
+   S_growth                                                   14/15    1.109 v   6.537%   last 8: 7/8   1.504 v   4.722   WORTH BUILDING
+   S_yearago                                                  14/15    1.109 v   7.473%   last 8: 7/8   1.504 v   5.394   WORTH BUILDING
+   => hardest: S_guid:  11/15    1.109 v   3.011%   last 8: 5/8   1.504 v   3.554   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+      leaving out one period, hardest chosen again: {'WORTH BUILDING': 15}
+
+######## ENAV, quarterly en-route revenue: 23 counted, 2017Q1 to 2026Q3
+recorded score, reproduced against "hardest, ENAV's guidance and remarks in its place":
+    19/23    0.569 v   1.975%   last 8: 4/8   0.412 v   0.808   CAUTION
+-- ENAV's own numbers, both readings
+   hardest, ENAV's guidance and remarks in its place          19/23    0.569 v   1.975%   last 8: 4/8   0.412 v   0.808   CAUTION
+   hardest, ENAV's yearly guidance alone in its place         22/23    0.569 v   2.705%   last 8: 7/8   0.412 v   1.776   WORTH BUILDING
+   => hardest: hardest, ENAV's guidance and remarks in its place:  19/23    0.569 v   1.975%   last 8: 4/8   0.412 v   0.808   CAUTION
+      leaving out one period, hardest chosen again: {'CAUTION': 19, 'WORTH BUILDING': 4}
+-- simple forecasts
+   price_x_last_traffic                                       20/23    0.569 v   2.396%   last 8: 7/8   0.412 v   2.223   WORTH BUILDING
+   price_x_plan                                               19/23    0.569 v   2.636%   last 8: 7/8   0.412 v   2.078   WORTH BUILDING
+   year_ago_x_growth                                          17/23    0.569 v   2.831%   last 8: 7/8   0.412 v   4.053   WORTH BUILDING (one flipped period fails it: held at CAUTION)
+   price_only                                                 22/23    0.569 v   6.721%   last 8: 8/8   0.412 v   6.643   WORTH BUILDING
+   year_ago                                                   22/23    0.569 v   6.733%   last 8: 8/8   0.412 v   9.305   WORTH BUILDING
+   avg_two_years                                              23/23    0.569 v   9.850%   last 8: 8/8   0.412 v  13.178   WORTH BUILDING
+   last_quarter                                               23/23    0.569 v  28.458%   last 8: 8/8   0.412 v  27.583   WORTH BUILDING
+   => hardest: price_x_last_traffic:  20/23    0.569 v   2.396%   last 8: 7/8   0.412 v   2.223   WORTH BUILDING
+      leaving out one period, hardest chosen again: {'WORTH BUILDING': 23}
