@@ -1,0 +1,78 @@
+1. REBUILD
+  counted: 38 2013Q2 to 2026Q3 | frozen says 27 + 11 = 38
+  A3 year ago x latest growth                                  ours  5.65 rival  8.76  won 27/38  last 8: 7  worth building
+  A4 last quarter x usual season                               ours  5.65 rival  9.58  won 30/38  last 8: 6  worth building
+  A13 A3 with diesel 0.35                                      ours  5.65 rival  8.51  won 27/38  last 8: 7  worth building
+  revenue.csv against the workbook, differences: []
+  counts.csv against the central bank files, differences: 0
+
+2. HARDER RIVALS WITHOUT CAR COUNTS (all after the score)
+  A13                                                          ours  5.65 rival  8.51  won 27/38  last 8: 7  worth building
+  average of A13 and season-adjusted last quarter              ours  5.65 rival  8.51  won 27/38  last 8: 6  worth building
+  A3                                                           ours  5.65 rival  8.76  won 27/38  last 8: 7  worth building
+  A3 less last quarter's own miss, half                        ours  5.65 rival  8.81  won 26/38  last 8: 7  caution
+  growth trend: latest growth plus half its last change        ours  5.65 rival  8.82  won 26/38  last 8: 7  caution
+  average of A13 and A4 with diesel                            ours  5.65 rival  8.89  won 29/38  last 8: 7  worth building
+  A3 with change in inflation                                  ours  5.65 rival  8.95  won 27/38  last 8: 6  worth building
+  A4 with diesel 0.35                                          ours  5.65 rival  9.44  won 29/38  last 8: 6  worth building
+  A3 a quarter of the way back to inflation                    ours  5.65 rival  9.48  won 26/38  last 8: 5  caution
+  A4                                                           ours  5.65 rival  9.58  won 30/38  last 8: 6  worth building
+  same gap, grown with diesel                                  ours  5.65 rival  9.61  won 27/38  last 8: 6  worth building
+  year ago + last quarter's yearly gap in reais                ours  5.65 rival  9.69  won 26/38  last 8: 6  caution
+  season-adjusted last quarter with inflation                  ours  5.65 rival  9.82  won 25/38  last 8: 6  caution
+  season-adjusted last quarter                                 ours  5.65 rival  9.87  won 30/38  last 8: 7  worth building
+  year ago x average growth of last 2                          ours  5.65 rival 10.88  won 29/38  last 8: 6  worth building
+  A3 half way back to inflation                                ours  5.65 rival 11.59  won 30/38  last 8: 6  worth building
+  season-adjusted average of last 3                            ours  5.65 rival 11.71  won 30/38  last 8: 5  worth building
+  year ago x average growth of last 3                          ours  5.65 rival 12.34  won 32/38  last 8: 7  worth building
+  season-adjusted average of last 3, today's prices            ours  5.65 rival 12.47  won 31/38  last 8: 5  worth building
+  season-adjusted average of last 4                            ours  5.65 rival 12.69  won 30/38  last 8: 5  worth building
+  season-adjusted average of last 4, today's prices            ours  5.65 rival 13.57  won 31/38  last 8: 6  worth building
+  year ago x average growth of last 4                          ours  5.65 rival 13.78  won 32/38  last 8: 6  worth building
+  plain average of last 4                                      ours  5.65 rival 14.43  won 32/38  last 8: 6  worth building
+  year ago x average growth of last 6                          ours  5.65 rival 15.17  won 32/38  last 8: 5  worth building
+  plain average of last 3                                      ours  5.65 rival 15.48  won 32/38  last 8: 8  worth building
+  season-adjusted average of last 6                            ours  5.65 rival 15.99  won 31/38  last 8: 6  worth building
+  season-adjusted average of last 6, today's prices            ours  5.65 rival 17.47  won 32/38  last 8: 5  worth building
+  plain average of last 6                                      ours  5.65 rival 17.83  won 33/38  last 8: 7  worth building
+  year ago x inflation                                         ours  5.65 rival 19.08  won 33/38  last 8: 6  worth building
+  best averages of two or three of these 29 (4060 tried):
+  A3 less last quarter's own miss, half + plain average of las ours  5.65 rival  7.76  won 23/38  last 8: 2  caution
+  growth trend: latest growth plus half its last change + plai ours  5.65 rival  7.77  won 23/38  last 8: 2  caution
+  A3 less last quarter's own miss, half + plain average of las ours  5.65 rival  7.82  won 24/38  last 8: 3  caution
+  A3 less last quarter's own miss, half + plain average of las ours  5.65 rival  7.84  won 23/38  last 8: 2  caution
+  fewest wins for ours against any with a miss under 9.5: 22 of 38, rival miss 8.01 A3 less last quarter's own miss, half + growth trend: latest growth plus half its last change + season-adjusted last quarter
+  oracle check: diesel weight best in hindsight: (8.5, 0.4) | rival must reach 6.27 for skip
+
+3. THE FORMULA CHOICE
+  main, 2013 to 2017                                           ours  5.04 rival  9.36  won 15/19  last 8: 6  worth building
+  main, 2013 to 2016 (no quarter of the look)                  ours  5.48 rival  9.82  won 12/15  last 8: 6  worth building
+  main, 2018 and 2019                                          ours  4.63 rival  4.15  won 3/8  last 8: 3  too few
+  main, 2024 on                                                ours  7.43 rival 10.20  won 9/11  last 8: 7  too few
+  main, 2018, 2019, 2024 on                                    ours  6.25 rival  7.65  won 12/19  last 8: 7  caution
+  the checker's own main formula (last quarter x change in cars) ours  6.03 rival  8.51  won 23/38  last 8: 4  caution
+    same, 2013 to 2017                                         ours  5.49 rival  9.36  won 14/19  last 8: 4  caution
+
+4. TIMING AND THE COUNT
+  first two months of the quarter only                         ours  6.08 rival  8.51  won 24/38  last 8: 5  caution
+  count first printed 1% too low every time                    ours  5.70 rival  8.51  won 27/38  last 8: 6  worth building
+  count first printed 1% too high every time                   ours  5.71 rival  8.51  won 27/38  last 8: 7  worth building
+  December exports, first print against today: 2013: +7.1% (whole quarter's count +0.27%), 2016: -5.8% (whole quarter's count -0.54%), 2018: +0.0% (whole quarter's count +0.00%), 2019: +0.0% (whole quarter's count +0.00%)
+
+5. HOW FRAGILE
+  0 wins flipped: 27/38 = 71.1% worth building
+  1 wins flipped: 26/38 = 68.4% caution
+  2 wins flipped: 25/38 = 65.8% caution
+  8 wins flipped: 19/38 = 50.0% caution
+  9 wins flipped: 18/38 = 47.4% skip
+  one quarter removed: words {'worth building'} | wins from 70.3% | ours 5.25 to 5.79 | rival 7.99 to 8.73
+  two quarters removed: {'worth building': 352, 'caution': 351, 'skip': 0}
+  without Q2 to Q4 2013 (2012 bases)                           ours  5.68 rival  8.25  won 25/35  last 8: 7  worth building
+  without Q2 2013 to Q1 2014 (any 2012 figure used)            ours  5.70 rival  8.19  won 24/34  last 8: 7  worth building
+  the 19 on Quartr: caution | one flipped caution | two caution | three skip | one removed: {'caution'}
+  narrow calls (gap under 0.5 points): [('2016Q4', 'ours'), ('2019Q1', 'rival')]
+
+6. GRADE B
+  against the average of main and B3                           ours  5.65 rival  5.47  won 18/38  last 8: 4  skip
+  against B3                                                   ours  5.65 rival  6.03  won 19/38  last 8: 4  skip
+  B6 against the hardest rival                                 ours  5.47 rival  8.51  won 26/38  last 8: 5  caution

@@ -1,8 +1,10 @@
 # Tegma: do Brazil's car counts tell its vehicle logistics revenue? (26 December 2026)
 
-*Draft, not yet independently reviewed.*
+*Independently reviewed on 26 December 2026: verdict confirmed ([review.md](review.md)). Lines marked "Correction" were added by the reviewer.*
 
 **Verdict: build with caution.** On 38 counted quarters our fixed formula missed by 5.7% on average. The hardest simple forecast without car counts missed by 8.5%. Ours was closer in 27 of 38 (71%) and in 7 of the last 8. That passes the bar for "worth building" by a single quarter: with one win flipped it is 68%, below the 70% needed. Our rules hold such a case at caution. One of the 27 wins (Q4 2016) was by less than half a point.
+
+**Second grade: skip.** Shorter formulas that also use the car count do as well as ours. The verdict is about the early data, not about our exact formula. *(Correction, 26 December 2026: moved up beside the verdict.)*
 
 **The company.** Tegma moves new cars by truck from Brazil's factories and ports to dealers. It hauls roughly a quarter of the cars sold in Brazil or exported.
 
@@ -21,6 +23,8 @@ Year-ago revenue x growth in cars x latest growth in revenue per car.
 
 **This was not a blind choice.** An earlier checker had seen that distance and price move revenue a lot, so the task named a formula that carries them forward. The checker had looked at 2017 to 2019 and 2024 to 2026. On the 19 quarters from 2013 to 2017, outside that look, ours did better still: 5.0% against 9.4%, closer in 15.
 
+*Correction (26 December 2026):* 2017 was inside that look, for distance, so the clean years are 2013 to 2016: 5.5% against 9.8%, closer in 12 of 15. The checker had also seen the typical size of distance changes since 2010, but not by quarter. The checker's own main formula was "last quarter x change in cars". Ours was its second form, "shown only", until the task made it the main one. With the checker's choice the score is 23 of 38 (6.0% against 8.5%), also caution.
+
 ## Scores (average miss, percent of the reported figure)
 
 | Quarters | Number | Ours | Hardest without counts | Ours closer |
@@ -29,6 +33,7 @@ Year-ago revenue x growth in cars x latest growth in revenue per car.
 | Last eight | 8 | 7.8 | 11.4 | 7 |
 | All, Q2 2013 to Q3 2026 | 54 | 7.7 | 18.3 | 37 |
 | 2013 to 2019 | 27 | 4.9 | 7.8 | 18 |
+| 2018 and 2019 *(Correction: added)* | 8 | 4.6 | 4.2 | 3 |
 | 2024 on | 11 | 7.4 | 10.2 | 9 |
 | 2018, 2019 and 2024 on (the 19 on Quartr) | 19 | 6.3 | 7.7 | 12 |
 | Without six quarters whose growth scouts had seen | 32 | 5.1 | 8.2 | 23 |
@@ -68,14 +73,14 @@ This grade is a skip. The car count carries the result, and several ways of usin
 ## Lead and timing
 
 - **Lead: 13 to 24 days** for the first three quarters of the year and **48 to 71 days** for the fourth. The forecast date is the 20th of the month after the quarter ends.
-- **Proof of the count's date is partial.** The makers' monthly letters carry save dates between the 7th and the 15th for eight quarters: Q3 2024 to Q3 2026, except Q1 2026. That one and the three before Q3 2024 were saved again later. Before 2024 we rely on the usual timetable.
-- **Revisions:** we used the counts as served today. The first-printed exports we could compare since 2024 were mostly within 4%, once 7% (March 2024). That compares one month per quarter. Exports are about a sixth of the count. Older first prints were not checked.
+- **Proof of the count's date is partial.** The makers' monthly letters carry save dates between the 7th and the 15th for eight quarters: Q3 2024 to Q3 2026, except Q1 2026. That one and the three before Q3 2024 were saved again later. Before 2024 we rely on the usual timetable. *Correction (26 December 2026): the reviewer opened four older January letters. They were made on 6 January 2014, 4 January 2017, 7 January 2019 and 7 January 2020, so December's count was out about two weeks before our forecast date. March, June and September before 2024 remain unchecked.*
+- **Revisions:** we used the counts as served today. The first-printed exports we could compare since 2024 were mostly within 4%, once 7% (March 2024). That compares one month per quarter. Exports are about a sixth of the count. Older first prints were not checked. *Correction (26 December 2026): December exports were later changed by +7% (2013), -6% (2016) and 0% (2018, 2019). That is about half a percent of the quarter's count at most.*
 - **Results dates** come from the releases, the company's list and Quartr (release_dates.csv).
 
 ## The figures used
 
 - **Source:** Tegma's own workbook, 59 quarters. We decided beforehand that first prints set the verdict, and opened all 59 releases on its site.
-- **From Q1 2013 on, every release prints the workbook's figure** to its rounding. Six (Q4 2015 to Q1 2017) print whole millions and were read by eye. One was compared with Quartr's copy and matched. So the workbook and the first prints give the same score.
+- **From Q1 2013 on, every release prints the workbook's figure** to its rounding. Six (Q4 2015 to Q1 2017) print whole millions and were read by eye. One was compared with Quartr's copy and matched. *Correction (26 December 2026): the company's file for Q3 2019 is a reissue dated 31 March 2020, not the first print. The original of 7 November 2019 ([Quartr](https://web.quartr.com/m/documents/4073126)) prints the same 299.8 million, so no score changes.* So the workbook and the first prints give the same score.
 - **2012 is the exception.** An accounting change in 2013 took joint ventures out of revenue, and Tegma restated 2012. We use the restated 2012 figures, as a base only. This was written down before the score (frozen_amendment.json).
 - **That choice matters.** With the old 2012 prints ours is closer in 26 of 38 (5.6% against 8.1%), which is caution outright. Leaving out Q2 to Q4 2013 gives 25 of 35.
 

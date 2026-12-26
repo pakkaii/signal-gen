@@ -92,3 +92,11 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T14:59:24+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/280684e0-28e0-4165-99c5-8a10de86a40c/05426be5-e5da-c325-11f3-e43657441f2d?origin=2,200,1751725,,data/releases/2026Q2.pdf
 2026-12-26T14:59:27+00:00,filemanager-cdn.mziq.com,GET,https://filemanager-cdn.mziq.com/published/280684e0-28e0-4165-99c5-8a10de86a40c/102e83d5-a4a2-4354-99fd-0aec12a917b0,200,4233252,"Wed, 11 Nov 2026 13:05:03 GMT",data/releases/2026Q3.pdf
 2026-12-26T15:03:11+00:00,Quartr,CALL,read_document 1962638 pages 1-7,"Q1 2025 release: first print check, after the score",,,
+2026-12-26T15:06:30+00:00,api.bcb.gov.br,GET,https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/2011&dataFinal=31/12/2026,200,7081,,data/review/ipca.json
+2026-12-26T15:06:33+00:00,www.anfavea.com.br,GET,https://www.anfavea.com.br/cartas/carta332.pdf,200,2993515,"Wed, 21 Oct 2015 18:58:58 GMT",data/review/carta332.pdf
+2026-12-26T15:06:47+00:00,www.anfavea.com.br,GET,https://www.anfavea.com.br/cartas/carta368.pdf,200,2768263,"Thu, 05 Jan 2017 14:13:38 GMT",data/review/carta368.pdf
+2026-12-26T15:07:00+00:00,www.anfavea.com.br,GET,https://www.anfavea.com.br/cartas/carta392.pdf,200,937198,"Tue, 08 Jan 2019 13:23:45 GMT",data/review/carta392.pdf
+2026-12-26T15:07:13+00:00,www.anfavea.com.br,GET,https://www.anfavea.com.br/cartas/carta404.pdf,200,2153964,"Tue, 07 Jan 2020 14:03:00 GMT",data/review/carta404.pdf
+2026-12-26T15:09:34+00:00,Quartr,CALL,search_companies,Tegma (review),,,
+2026-12-26T15:09:34+00:00,Quartr,CALL,list_documents 2019-10 to 2020-04,titles and dates (review),,,
+2026-12-26T15:09:34+00:00,Quartr,CALL,read_document 4073126 pages 1-8,original Q3 2019 release (review; logged afterwards),,,
