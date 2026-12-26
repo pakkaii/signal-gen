@@ -1,0 +1,81 @@
+figure: motor, values: first
+not scored: []
+51 quarters, 2014Q1 to 2026Q3; counted (outside 2020 to 2023): 35; lead days shortest 38, median 45
+
+average miss %, counted / last 8 / all
+  form             4.54   2.76   5.47
+  F_perodua        5.18   3.28   6.12
+  F_last           5.55   3.56   7.21
+  F_yago           6.95   4.31   7.00
+  F_yago_g         8.02   6.44   8.54
+  S_last           9.09  11.22  13.97
+  S_yearago        8.76   4.71  16.31
+  S_growth        11.12   8.43  21.11
+  S_avg2y          9.78   4.15  17.42
+  S_half           7.23   7.10  12.81
+  S_season        10.78  12.73  17.08
+  S_avg3           6.71   8.50  14.62
+  S_avg4           6.61   6.66  14.28
+  S_avg6           7.55   7.67  14.14
+  S_avg4_season    7.41   6.07  16.24
+  S_yago_g4        8.67   6.75  20.77
+  S_mix            7.80   6.27  16.38
+  M_avg4           6.37   2.79   6.50
+  M_last           6.41   2.72   6.74
+  M_yago           9.62   3.53   9.29
+  M_yago_g         9.21   4.25   8.89
+
+== GRADE A (no registrations): hardest S_avg4 -> caution: 24 of 35 won, miss 4.54 v 6.61; last 8 6 won, 2.76 v 6.66
+   one win flipped: caution ; one win of the last 8 flipped: caution
+   counted                    24 of 35    4.54 v   6.61
+   last 8                      6 of 8     2.76 v   6.66
+   all                        38 of 51    5.47 v  14.28
+   before 2020                17 of 24    5.26 v   6.91
+   2024 on                     7 of 11    2.97 v   5.97
+   2020 to 2023               14 of 16    7.50 v  31.04
+   counted, not seen          14 of 21    5.01 v   6.38
+   counted, no tax quarters   20 of 30    4.25 v   6.17
+   each counted quarter removed in turn: {'caution v S_avg4': 20, 'caution v S_avg3': ['2014Q2', '2024Q2', '2024Q4', '2026Q1'], 'worth building v S_avg4': 11}
+   against every rival, counted: S_last 26/35; S_yearago 29/35; S_growth 27/35; S_avg2y 26/35; S_half 22/35; S_season 26/35; S_avg3 23/35; S_avg4 24/35; S_avg6 26/35; S_avg4_season 25/35; S_yago_g4 25/35; S_mix 22/35
+
+== GRADE A with whole-market registrations among the rivals: hardest M_avg4 -> caution: 21 of 35 won, miss 4.54 v 6.37; last 8 3 won, 2.76 v 2.79
+   one win flipped: caution ; one win of the last 8 flipped: caution
+   counted                    21 of 35    4.54 v   6.37
+   last 8                      3 of 8     2.76 v   2.79
+   all                        29 of 51    5.47 v   6.50
+   before 2020                18 of 24    5.26 v   8.16
+   2024 on                     3 of 11    2.97 v   2.45
+   2020 to 2023                8 of 16    7.50 v   6.78
+   counted, not seen          17 of 21    5.01 v   8.58
+   counted, no tax quarters   18 of 30    4.25 v   5.86
+   each counted quarter removed in turn: {'caution v M_avg4': 19, 'caution v M_last': 13, 'caution v S_avg4': ['2015Q2', '2025Q4'], 'caution v S_avg3': ['2026Q1']}
+   against every rival, counted: S_last 26/35; S_yearago 29/35; S_growth 27/35; S_avg2y 26/35; S_half 22/35; S_season 26/35; S_avg3 23/35; S_avg4 24/35; S_avg6 26/35; S_avg4_season 25/35; S_yago_g4 25/35; S_mix 22/35; M_avg4 21/35; M_last 18/35; M_yago 25/35; M_yago_g 26/35
+
+== GRADE B (our own shorter forms): hardest F_perodua -> skip: 17 of 35 won, miss 4.54 v 5.18; last 8 5 won, 2.76 v 3.28
+   one win flipped: skip ; one win of the last 8 flipped: skip
+   counted                    17 of 35    4.54 v   5.18
+   last 8                      5 of 8     2.76 v   3.28
+   all                        25 of 51    5.47 v   6.12
+   before 2020                11 of 24    5.26 v   6.13
+   2024 on                     6 of 11    2.97 v   3.11
+   2020 to 2023                8 of 16    7.50 v   8.18
+   counted, not seen          10 of 21    5.01 v   5.82
+   counted, no tax quarters   14 of 30    4.25 v   4.37
+   each counted quarter removed in turn: {'caution v F_perodua': 17, 'skip v F_perodua': 17, 'caution v F_last': ['2017Q4']}
+   against every rival, counted: F_perodua 17/35; F_last 21/35; F_yago 25/35; F_yago_g 28/35
+
+== shorter forms and whole-market forms against S_avg4
+   F_perodua    23 of 35, miss 5.18 v 6.61, last 8 6 -> caution
+   F_last       18 of 35, miss 5.55 v 6.61, last 8 4 -> caution
+   F_yago       16 of 35, miss 6.95 v 6.61, last 8 5 -> skip
+   F_yago_g     16 of 35, miss 8.02 v 6.61, last 8 4 -> skip
+   M_avg4       16 of 35, miss 6.37 v 6.61, last 8 4 -> skip
+   M_last       17 of 35, miss 6.41 v 6.61, last 8 5 -> skip
+   M_yago       12 of 35, miss 9.62 v 6.61, last 8 4 -> skip
+   M_yago_g     13 of 35, miss 9.21 v 6.61, last 8 4 -> skip
+
+direction against last quarter: 29 of 35; whole market 26
+
+(columns with ringgit amounts removed; percentages are forecast against reported)
+quarter  lead  form %  S_avg4 %  M_avg4 % won
+[51 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
