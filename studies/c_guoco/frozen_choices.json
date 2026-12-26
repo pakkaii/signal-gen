@@ -1,0 +1,40 @@
+{
+ "figure": "Guoco Group (Hong Kong 53): consolidated revenue of the half-year, HK$ million, first printed. The line is 'Revenue', not 'Turnover' (which adds share sale proceeds). First half (July to December) as printed. Second half (January to June) = first-printed full year less first-printed first half.",
+ "nature": "Adding-up: the parts are consolidated subsidiaries. A good score mostly shows that the sum works; what an investor learns is the total 5 to 33 days early.",
+ "counted": ["2011-12","2012-12","2013-12","2014-12","2015-12","2016-12","2017-12","2018-06","2018-12","2019-06","2019-12","2024-06","2024-12","2025-06","2025-12","2026-06"],
+ "count_rule": "Half-years that end outside 2020 to 2023 and where the last of the parts (Rank, GuocoLand, and GL while listed) was on HKEXnews at least 5 days before Guoco's own notice. Decided on dates alone. The scout counted 15; it had not opened the 2020 list, so it missed July to December 2019 (17 days). June halves of 2012 to 2017 fall out (1 or 2 days). December 2023 falls out by period.",
+ "scout_15": "without 2019-12, shown as wins and verdict only",
+ "main": "Guoco(t) = GuocoLand(t) in HK$ + Rank(t) in HK$ + GL(t) in HK$ (while listed) + remainder of the same half a year before. No fitting.",
+ "conversion": "Average of the ECB daily rates over the period printed. Because Guoco's second half is a full year less a first half, each part is converted the same way: full year x full-year average rate less first half x first-half average rate.",
+ "remainder": {
+  "base half ended after 30 June 2018": "Guoco total less GuocoLand, Rank and GL (while listed), each converted as above",
+  "base half ended 30 June 2018 or before": "Guoco total less Guoco's own printed property segment revenue from outside customers, less Rank and GL. Why: until June 2018 Guoco booked Singapore flats only when the building was finished, while GuocoLand booked them stage by stage (note on geography in every Guoco notice). The gap between the two is timing and turns round later, so last year's gap must not be carried forward.",
+  "Rank before it joined": "Rank has been a subsidiary since 7 June 2011, so for December 2011 nothing is taken off the December 2010 base for Rank",
+  "GL after it left the Singapore exchange in 2021": "stays inside the remainder"
+ },
+ "known_weakness": "For halves up to June 2018 the parts do not add up by design (different booking rule for Singapore flats). GuocoLand's notices do not print revenue on the other rule. Nothing can repair this without fitting, so these halves are scored as they are. In December 2018 and June 2019 both follow the same rule.",
+ "side_versions": {
+  "side: scout's form": "remainder always total less parts, also across the old booking rule",
+  "side: property held flat under the old rule": "for halves up to June 2018, last year's printed property segment instead of GuocoLand; main formula afterwards",
+  "side: remainder of the last half": "remainder taken from the half just before instead of a year before"
+ },
+ "grade_B_forms": ["no remainder", "no GL (last year's GL stays in the remainder)", "no exchange step (this half's parts at last year's average rates)", "only GuocoLand changes", "only Rank changes", "last year's group revenue x growth of the parts together"],
+ "rivals": {
+  "history": "Guoco's own half-years, like for like: Rank's half is added to the halves before it joined (from the comparison columns of its first two notices; for January to June 2011 157/181 of it, as it was consolidated from 7 June). History starts June 2010; an average uses as many halves as exist.",
+  "single": ["same half last year", "last year x latest growth", "last year x growth of the last two halves", "last year at this half's exchange rates (property segment by the Singapore dollar, the rest by the pound)", "the same x latest growth", "last half", "average of 2, 3, 4 same halves", "average of 2, 3 same halves at this half's exchange rates (all by half pound, half Singapore dollar)", "average of the last 2, 3, 4, 6 halves", "Rank's trading update, property and the rest flat"],
+  "trading_update_stand_in": "HKEXnews holds only one Rank trading update for a counted half (July 2025). In its place Rank's actual result is used, that is, a perfect trading update. This helps the rival. It is kept in grade A and the grade is also shown without it.",
+  "joins": ["half last year, half last half", "half last year, half average of 3 same halves", "half last year, half average of the last 4 halves", "half last year at exchange rates, half average of 2 same halves", "half last year x latest growth, half last year", "half last year x latest growth, half average of 3 same halves", "half Rank stand-in, half average of 2 same halves", "half Rank stand-in, half average of the last 4 halves", "half of the hardest and half of the second hardest single rival"],
+  "same_thing": "last half x usual season equals last year x latest growth",
+  "company_guidance": "none seen in the list of notices",
+  "hardest": "the smallest average miss over all counted halves, among singles and joins"
+ },
+ "cutoff": "5 days before Guoco's notice; every input above was in print by then",
+ "bar": "worth building: at least 70% won, at least 5 of the last 8, smaller miss. Caution: miss at least 10% smaller and at least half won. Otherwise skip. Fewer than 12: too few.",
+ "cap": "Best possible verdict is caution. Of the last 8 halves, 4 were partly seen by the scout: revenue and its growth for the year to June 2026 and for July to December 2025, which also give the year to June 2025. GuocoLand's year to June 2026 was set beside the group's total.",
+ "seen_before_freeze": {
+  "by the scout, in search summaries": ["Guoco revenue and turnover, year to June 2026, with growth", "Guoco revenue and turnover growth, July to December 2025", "Guoco turnover, year to June 2025", "GuocoLand revenue, year to June 2026"],
+  "by the tester, in notices with digits hidden (direction words only)": ["group revenue up or down: Dec 2010, June 2011 (year), Dec 2012, Dec 2015, Dec 2016, June 2017 (year), Dec 2017, June 2019 (year), Dec 2025", "Rank up in Dec 2025, slightly down in Dec 2017"]
+ },
+ "partly_seen_periods": ["2024-12", "2025-06", "2025-12", "2026-06"],
+ "privacy": "Company tables, per-half misses and leave-one-out averages stay in data/. Committed output holds totals and win counts only."
+}
