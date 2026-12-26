@@ -19,3 +19,11 @@
 - **Grade A holds and grade B is lower:** the signal works but our extra steps do not earn their place. How such a case is labelled is a choice about meaning, not about numbers. It is put to the owner, and the same answer is then used for these nine and for Deutsche Telekom, the Hong Kong buses and Airports of Thailand.
 - **Both hold:** the pass is confirmed.
 - Everything found here comes after the scores and is said to.
+
+## The owner's decision (26 December 2026, after the scores of the nine)
+
+**A verdict judges the early data, not our exact formula.** It is grade A: the fixed main formula against the hardest forecast that does not use the signal, with every free step given to that forecast. Grade B is printed beside it and says whether our extra steps earn their place. When they do not, the live forecast should use the simplest version that works.
+
+- The verdict is still worked out on the main formula fixed before scoring, never on a version picked afterwards.
+- It is applied to Deutsche Telekom, the Hong Kong buses and Airports of Thailand, and to any older test whose verdict was decided by a simpler use of its own signal.
+- Known when this was written: grade A for Airports of Thailand (26 of 35) and the buses (11 of 17). Deutsche Telekom's had not been worked out.
