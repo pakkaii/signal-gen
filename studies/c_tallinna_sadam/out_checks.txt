@@ -1,0 +1,52 @@
+1. single quarter in the text table against note difference (EUR thousand)
+   2019Q1 found;   2019Q2 found;   2019Q3 found;   2019Q4 found;   2024Q1 found;   2024Q2 found;   2024Q3 found;   2024Q4 found;   2025Q1 found;   2025Q2 found;   2025Q3 found;   2025Q4 found;   2026Q1 found;   2026Q2 found;   2026Q3 found;
+2. first print against the comparative a year later, %
+   [('2018Q1', 0.0), ('2018Q2', 0.0), ('2018Q3', 0.0), ('2018Q4', -0.0), ('2023Q1', 0.0), ('2023Q2', 0.0), ('2023Q3', 0.0), ('2023Q4', 0.0), ('2024Q1', 0.0), ('2024Q2', 0.0), ('2024Q3', 0.0), ('2024Q4', 0.0), ('2025Q1', 0.0), ('2025Q2', 0.0), ('2025Q3', 0.0)]
+   dues: [('2018Q2', 0.0), ('2018Q3', 0.0), ('2018Q4', 0.0), ('2023Q1', 0.0), ('2023Q2', 0.0), ('2023Q3', 0.0), ('2023Q4', 0.0), ('2024Q1', 0.0), ('2024Q2', 0.0), ('2024Q3', 0.0), ('2024Q4', 0.0), ('2025Q1', 0.0), ('2025Q2', 0.0), ('2025Q3', 0.0)]
+3. weight of a cruise call: main, then counts x fee
+  weight 1: main                                             2.44% v 3.26%, won 7, last 8 3
+  weight 1: counts x fee                                     2.53% v 3.26%, won 8, last 8 4
+  weight 4: main                                             2.03% v 3.26%, won 11, last 8 6
+  weight 4: counts x fee                                     2.00% v 3.26%, won 9, last 8 4
+  weight 6: main                                             2.04% v 3.26%, won 10, last 8 6
+  weight 6: counts x fee                                     1.83% v 3.26%, won 10, last 8 5
+  weight 8: main                                             2.18% v 3.26%, won 9, last 8 6
+  weight 8: counts x fee                                     1.79% v 3.26%, won 11, last 8 6
+  weight 10: main                                            2.33% v 3.26%, won 9, last 8 6
+  weight 10: counts x fee                                    1.78% v 3.26%, won 11, last 8 6
+  weight 12: main                                            2.49% v 3.26%, won 8, last 8 5
+  weight 12: counts x fee                                    1.81% v 3.26%, won 11, last 8 7
+  weight 16: main                                            2.94% v 3.26%, won 7, last 8 5
+  weight 16: counts x fee                                    1.96% v 3.26%, won 12, last 8 7
+4. the fee step taken all in April 2025, or all in April 2026: rival, main, S1
+  all 2025: main                                             2.18% v 3.29%, won 7, last 8 4
+  all 2025: S1                                               1.69% v 3.29%, won 11, last 8 6
+  all 2026: main                                             2.18% v 3.25%, won 9, last 8 6
+  all 2026: S1                                               1.99% v 3.25%, won 10, last 8 5
+  steps on 1 January: main                                   2.18% v 3.19%, won 9, last 8 6
+  steps on 1 January: S1                                     1.87% v 3.19%, won 10, last 8 5
+5. rivals not named beforehand
+  MAIN v mean of year_ago_x_fee+avg_two_years+avg_last_4_with_season 2.18% v 3.21%, won 9, last 8 6
+  S1_counts_x_published_fee v mean of year_ago_x_fee+avg_two_years+avg_last_4_with_season 1.79% v 3.21%, won 11, last 8 6
+  B_calls_part_only v mean of year_ago_x_fee+avg_two_years+avg_last_4_with_season 2.36% v 3.21%, won 10, last 8 6
+  MAIN v mean of year_ago_x_fee+avg_two_years+year_ago_x_growth 2.18% v 3.18%, won 10, last 8 6
+  S1_counts_x_published_fee v mean of year_ago_x_fee+avg_two_years+year_ago_x_growth 1.79% v 3.18%, won 12, last 8 6
+  B_calls_part_only v mean of year_ago_x_fee+avg_two_years+year_ago_x_growth 2.36% v 3.18%, won 10, last 8 6
+  MAIN v mean of year_ago+avg_two_years+avg_last_4_with_season+year_ago_x_fee 2.18% v 3.33%, won 9, last 8 6
+  S1_counts_x_published_fee v mean of year_ago+avg_two_years+avg_last_4_with_season+year_ago_x_fee 1.79% v 3.33%, won 11, last 8 7
+  B_calls_part_only v mean of year_ago+avg_two_years+avg_last_4_with_season+year_ago_x_fee 2.36% v 3.33%, won 10, last 8 6
+  MAIN v mean of year_ago_x_fee+avg_last_3_with_season       2.18% v 3.13%, won 9, last 8 5
+  S1_counts_x_published_fee v mean of year_ago_x_fee+avg_last_3_with_season 1.79% v 3.13%, won 11, last 8 5
+  B_calls_part_only v mean of year_ago_x_fee+avg_last_3_with_season 2.36% v 3.13%, won 8, last 8 4
+  MAIN v mean of avg_last_3_with_season+avg_two_years        2.18% v 3.67%, won 9, last 8 6
+  S1_counts_x_published_fee v mean of avg_last_3_with_season+avg_two_years 1.79% v 3.67%, won 11, last 8 6
+  B_calls_part_only v mean of avg_last_3_with_season+avg_two_years 2.36% v 3.67%, won 11, last 8 7
+6. does each count move with its own line? growth in count and in line, year on year, %
+   dues with weighted calls 0.75; fees with passengers 0.92; whole segment with calls 0.75
+[1 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+7. right side of the year-ago figure: 13 of 15
+   five biggest moves ['2026Q3', '2025Q2', '2019Q1', '2024Q3', '2024Q1'] won 4
+8. Q2 to Q4 2018, with year-ago figures only printed later (not a fair test): main, no leftover, year ago, %
+[3 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+9. next quarter, Q4 2026: benchmarks, EUR million
+[1 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
