@@ -1,0 +1,95 @@
+counted 19 ['2013Q1', '2013Q4', '2014Q1', '2014Q4', '2015Q1', '2015Q4', '2016Q1', '2016Q4', '2017Q1', '2017Q4', '2018Q1', '2018Q4', '2019Q1', '2019Q4', '2024Q1', '2024Q4', '2025Q1', '2025Q4', '2026Q1']
+
+GRADE A: rivals without snow, average miss on counted periods
+   11.33  outlook high, last-year share, added back
+   11.35  outlook high, last-year share, as reported
+   11.67  outlook middle, last-year share, added back
+   11.88  outlook middle, 3-year share, added back
+   12.55  outlook middle, last-year share, as reported
+   13.75  outlook high, 3-year share, added back
+   14.88  last quarter x usual step
+   15.69  outlook middle, 3-year share, as reported
+   16.58  year ago x latest growth, added back
+   16.60  outlook high, 3-year share, as reported
+   17.11  year ago x latest growth, as reported
+   17.73  outlook middle + usual miss, by season
+   17.89  year ago, added back
+   18.08  outlook low, 3-year share, added back
+   18.80  same quarter, last two years
+   19.35  outlook low, last-year share, added back
+   20.58  year ago x four-quarter growth, as reported
+   20.79  outlook low, last-year share, as reported
+   21.30  outlook middle + usual miss
+   21.51  year ago, as reported
+   21.88  year ago x four-quarter growth, added back
+   22.08  half year ago, half last quarter
+   22.22  outlook low, 3-year share, as reported
+   44.87  last quarter
+  not scorable on every counted period: []
+
+Hardest: outlook high, last-year share, added back
+MAIN v hardest (VERDICT)                       skip                won 9/19  miss 9.21% v 11.33%  last 8: 2 won, 9.68% v 6.13%
+one win flipped: skip (8/19, last eight 1)
+main v plain outlook middle (what snow adds)   build with caution  won 12/19  miss 9.21% v 11.88%  last 8: 5 won, 9.68% v 10.72%
+
+GRADE B: shorter forms and side versions
+    9.09  S3 own B by season
+    9.58  S2 total inches
+   11.31  no learning (0.25)
+   12.05  no normal
+   16.17  S1 percent
+   16.68  no outlook
+main v best shorter form (S3 own B by season)  skip                won 8/19  miss 9.21% v 9.09%  last 8: 5 won, 9.68% v 9.66%
+  no outlook v hardest                         skip                won 9/19  miss 16.68% v 11.33%  last 8: 2 won, 11.28% v 6.13%
+  no normal v hardest                          skip                won 7/19  miss 12.05% v 11.33%  last 8: 1 won, 10.71% v 6.13%
+  no learning (0.25) v hardest                 skip                won 9/19  miss 11.31% v 11.33%  last 8: 2 won, 10.20% v 6.13%
+  S1 percent v hardest                         skip                won 7/19  miss 16.17% v 11.33%  last 8: 2 won, 14.09% v 6.13%
+  S2 total inches v hardest                    build with caution  won 10/19  miss 9.58% v 11.33%  last 8: 2 won, 9.51% v 6.13%
+  S3 own B by season v hardest                 build with caution  won 10/19  miss 9.09% v 11.33%  last 8: 2 won, 9.66% v 6.13%
+
+BY SEASON
+Oct-Dec: n 9, main 9.78%, pooled hardest 12.83% won 6, season's own hardest 9.22% (outlook middle, 3-year share, added back) won 5, plain outlook middle 9.22%
+Jan-Mar: n 10, main 8.69%, pooled hardest 9.99% won 3, season's own hardest 9.99% (outlook high, last-year share, added back) won 3, plain outlook middle 14.28%
+main v best rival of each season joined        skip                won 8/19  miss 9.21% v 9.62%  last 8: 3 won, 9.68% v 6.75%
+
+CHECKS
+all scored periods 26
+  v hardest on all: outlook middle, 3-year share, added back build with caution  won 16/26  miss 10.97% v 13.67%  last 8: 6 won, 13.08% v 15.75%
+  v the counted hardest                        build with caution  won 16/26  miss 10.97% v 15.80%  last 8: 5 won, 13.08% v 16.49%
+without Q1 2024, Q4 2024: outlook high, last   skip                won 8/17  miss 9.43% v 11.36%  last 8: 3 won, 7.94% v 6.01%
+without all five hinted: outlook middle, 3-    build with caution  won 8/14  miss 8.22% v 11.62%  last 8: 4 won, 8.91% v 8.88%
+  leave one out -> build with caution 9 ['2013Q1 9/18 9.07v11.21', '2014Q4 10/18 7.81v11.01', '2016Q1 9/18 8.94v11.85', '2018Q4 9/18 9.16v11.56', '2019Q1 9/18 9.33v11.85', '2019Q4 9/18 8.68v11.22', '2024Q1 9/18 9.41v11.95', '2025Q1 9/18 8.83v11.69', '2026Q1 9/18 9.14v11.78']
+  leave one out -> skip 10 ['2013Q4 8/18 9.46v11.53', '2014Q1 8/18 9.59v9.29', '2015Q1 8/18 9.43v11.12', '2015Q4 8/18 9.38v11.05', '2016Q4 8/18 9.48v10.52', '2017Q1 8/18 8.93v10.51', '2017Q4 8/18 9.71v10.95', '2018Q1 8/18 9.69v11.79', '2024Q4 8/18 9.22v10.74', '2025Q4 8/18 9.69v11.84']
+learning with 2020-2023 too                    skip                won 8/19  miss 9.11% v 11.33%  last 8: 1 won, 9.44% v 6.13%
+third month set to normal                      skip                won 8/19  miss 8.25% v 11.33%  last 8: 2 won, 9.26% v 6.13%
+each city left out, main's miss: {'Albany': 9.42, 'Boston': 8.95, 'Buffalo': 9.73, 'Chicago': 9.44, 'Cleveland': 9.44, 'Detroit': 9.31, 'Hartford': 9.01, 'Milwaukee': 9.13, 'Minneapolis': 9.58, 'New York': 9.96, 'Philadelphia': 10.0, 'Pittsburgh': 8.86}
+right side of the outlook middle: 13 of 19 ; actual above it: 12
+correlation of snow with the gap from the outlook, counted: 0.47
+
+PERIOD  snow%   B     base   main   rival  actual | main% rival% base% | release  days after cut-off
+2013Q1      -0   27.1    15.8   15.8   13.1    14.1 |   11.6   -7.1   11.8 | 2013-05-06 26
+2013Q4      38   27.1    66.2   76.4   78.7    73.0 |    4.6    7.8   -9.3 | 2014-03-10 59
+2014Q1      67   25.0    18.9   35.6   18.9    36.4 |   -2.3  -48.0  -48.1 | 2014-05-05 25
+2014Q4     -43   25.5    76.5   65.6   91.5   100.1 |  -34.4   -8.5  -23.5 | 2015-03-11 60
+2015Q1      36   13.7    46.2   51.1   55.5    53.9 |   -5.2    3.0  -14.2 | 2015-05-04 24
+2015Q4     -65   14.4   120.9  111.6  138.4   118.8 |   -6.1   16.5    1.8 | 2016-03-07 57
+2016Q1     -32   11.8    45.7   41.9   49.8    48.8 |  -14.0    2.1   -6.3 | 2016-05-09 29
+2016Q4      -6   10.7   136.4  135.7  163.9   130.1 |    4.3   25.9    4.8 | 2017-03-06 55
+2017Q1     -26   10.9    85.4   82.5   91.2    72.2 |   14.3   26.2   18.1 | 2017-05-08 28
+2017Q4       1   12.2   138.0  138.2  163.0   138.0 |    0.2   18.2    0.1 | 2018-02-26 47
+2018Q1       9   12.2    82.4   83.5   81.4    84.0 |   -0.6   -3.1   -1.9 | 2018-05-07 27
+2018Q4     -31   12.2   140.3  136.5  162.8   151.8 |  -10.1    7.2   -7.6 | 2019-02-25 46
+2019Q1      -6    9.9    87.2   86.6   91.3    93.2 |   -7.1   -2.0   -6.4 | 2019-05-06 26
+2019Q4      17    9.7   128.6  130.2  148.6   160.3 |  -18.8   -7.3  -19.8 | 2020-02-24 45
+2020Q1*    -59   12.1    88.7   81.6   96.2    68.2 |   19.6   41.0   30.1 | 2020-05-04 24
+2021Q1*    -18   12.1    83.0   80.8   80.2   103.3 |  -21.8  -22.4  -19.7 | 2021-05-03 23
+2021Q4*    -63   12.1   156.5  148.9  176.5   152.9 |   -2.7   15.4    2.3 | 2022-02-21 42
+2022Q1*      2   12.1    99.2   99.4  120.2   102.6 |   -3.1   17.2   -3.3 | 2022-05-02 22
+2022Q4*    -15   12.1   158.7  157.0  173.7   159.8 |   -1.8    8.7   -0.7 | 2023-02-20 41
+2023Q1*    -34   12.1   108.2  104.1  113.2    82.5 |   26.1   37.2   31.1 | 2023-05-01 21
+2023Q4*    -78   12.1   191.1  181.6  206.1   134.2 |   35.3   53.5   42.3 | 2024-02-26 47
+2024Q1     -38   12.1   105.6  101.0   95.9    95.7 |    5.6    0.2   10.4 | 2024-04-29 19
+2024Q4     -27   13.0   160.0  156.5  175.0   143.5 |    9.0   21.9   11.5 | 2025-02-24 45
+2025Q1     -29   14.5   100.8   96.6  109.4   115.1 |  -16.1   -5.0  -12.4 | 2025-05-05 25
+2025Q4      77   12.3   176.0  185.4  188.5   184.5 |    0.5    2.1   -4.6 | 2026-02-23 44
+2026Q1      31   12.1   119.8  123.6  133.3   137.8 |  -10.3   -3.3  -13.1 | 2026-05-04 24
