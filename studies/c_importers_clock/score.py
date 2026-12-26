@@ -102,7 +102,7 @@ def halfway(f, q): a = avg4(f, q); return None if a is None else (a + last(f, q)
 def last_chg(f, q): return 2 * last(f, q) - gm(f, q - 6) if gm(f, q - 6) is not None else None
 def avg4_season(f, q):
     a, v = avg4(f, q), [gm(f, q - i) for i in (12, 15, 18, 21)]
-    return half_chg(f, q) if a is None or None in v else a + v[0] - st.mean(v)
+    return half_chg(f, q) if a is None or None in v or D[f][q - 12]["broken"] else a + v[0] - st.mean(v)  # amendment 1
 
 
 def z(f, q, lag, back):
