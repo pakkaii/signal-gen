@@ -1,0 +1,40 @@
+1. Main formula rewritten: miss 9.99
+
+2. Grade against each of the five best forecasts without wind
+  Longyuan Hebei growth x our extra growth this year, else average of 2 years x growth of 12   won 22, miss 15% smaller, last 8 won 3
+  average of 3 years                                                                           won 23, miss 17% smaller, last 8 won 4
+  Longyuan Hebei growth if in print, else average of 2 years x growth of 12                    won 22, miss 19% smaller, last 8 won 5
+  average of 3 years x growth of last 3                                                        won 19, miss 19% smaller, last 8 won 3
+  average of 2 years x growth of last 12                                                       won 23, miss 19% smaller, last 8 won 3
+
+3. Obvious mixes not named beforehand (the verdict would fall to skip if one missed by less than 11.10)
+  average of 3 years x growth of last 6                                  miss 11.47, main won 19, main miss 13% smaller, last 8 miss 9.02
+  average of 3 years x (growth of 12 v the year before)                  miss 11.45, main won 22, main miss 13% smaller, last 8 miss 10.34
+  half average of 3 years, half last year x growth of 12                 miss 12.13, main won 19, main miss 18% smaller, last 8 miss 11.50
+  half average of 3 years, half average of 3 years x growth of 3         miss 11.71, main won 19, main miss 15% smaller, last 8 miss 10.99
+  average of 3 years, each weighted 3-2-1                                miss 12.47, main won 19, main miss 20% smaller, last 8 miss 12.99
+  Longyuan x extra growth, else average of 3 years                       miss 12.03, main won 24, main miss 17% smaller, last 8 miss 11.92
+  Longyuan x extra growth, else average of 3 years x growth of last 3    miss 11.53, main won 20, main miss 13% smaller, last 8 miss 9.58
+  half of the line above, half average of 3 years                        miss 10.62, main won 18, main miss 6% smaller, last 8 miss 10.34
+
+4. Does the wind see the farms? yearly change in output against yearly change in the index (logs)
+  counted            correlation 0.82, months 35
+  2024               correlation 0.85, months 12
+  2025               correlation 0.78, months 12
+  2026               correlation 0.86, months 11
+  Aug 2021 to 2023   correlation 0.76, months 29
+
+5. Lead: days from the wind being complete (month end + 2) to the notice
+  ordinary months      4 to 18, middle 7.0
+  quarter-end months   11 to 28, middle 26
+
+[1 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+  forecasts too high: 15 of 35; average signed miss +0.4%; last 8 -0.9%
+  without 2024-02: won 22 of 34, miss 9.24 v 11.18
+  without 2026-08: won 22 of 34, miss 9.40 v 11.79
+  without 2026-10: won 21 of 34, miss 9.62 v 11.12
+
+7. Quarters 2024 on, sum of the three monthly forecasts, for scale:
+  miss 4.24 v 6.02 over 11 quarters
+
+8. Main and hardest averaged: miss 9.19; side version two years as base, against the hardest: see out_first.txt
