@@ -121,3 +121,6 @@ order,company,rank_when_queued,figure,signal,why it can be tested,status,verdict
 116,Expeditors,idea stockpile round 5,Quarterly ocean net revenue,OOCL and Kuehne+Nagel reports,HKEXnews and Quartr,done,Skip (13 of 31),studies/c_expeditors,2026-12-26
 117,Kimberly-Clark de Mexico,idea stockpile round 5,Quarterly gross margin,The peso,none,done,Too few quarters (11),studies/c_kimberly_clark_mexico,2026-12-26
 118,"Clas Ohlson, Kid and Europris",idea stockpile round 5,Quarterly gross margin,Old dollar rate,ECB,done,Skip (36 of 74),studies/c_importers_clock,2026-12-26
+119,Yamato Kogyo,idea stockpile round 6,Quarterly share of affiliates' profit,Nucor's profit owed to partners,data.sec.gov and Quartr,done,Skip (16 of 30),studies/c_yamato_kogyo,2026-12-26
+120,Quinenco,idea stockpile round 6,Quarterly fuel sales of Enex,Station fuel prices,cne.cl,done,Skip (15 of 32),studies/c_quinenco,2026-12-26
+121,Yakult Honsha,idea stockpile round 6,Quarterly overseas sales,Lagged exchange rates,ECB,done,Too few quarters (11),studies/c_yakult,2026-12-26

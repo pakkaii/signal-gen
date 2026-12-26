@@ -1,8 +1,10 @@
 # Idea stockpile, sixth round: every source, new methods and satellite pictures (26 December 2026)
 
-Ten agents split all 3,190 sources in the source list between them and invented 449 rough ideas and 116 worked-out ones. They then attacked each other's lists, and three of them went on with the methods that had worked best. Fresh agents who had invented nothing opened the real pages for the leading ideas. **No idea here has been tested against past results.** The score is a checker's guess at the chance of beating simple forecasts; only 9 of 247 finished tests have passed, so a 7 is still no promise.
+Ten agents split all 3,190 sources in the source list between them and invented 449 rough ideas and 116 worked-out ones. They then attacked each other's lists, and three of them went on with the methods that had worked best. Fresh agents who had invented nothing opened the real pages for the leading ideas. **The list was written before any of it was tested; see the update below.** The score is a checker's guess at the chance of beating simple forecasts; only 9 of 247 finished tests have passed, so a 7 is still no promise.
 
 28 ideas are listed; 17 were checked by a separate agent. Figures come from the checkers' notes and some rest on search results only.
+
+**Update, 26 December: three have been tried.** Yamato Kogyo (1): skip, because the company's own forecast already holds what Nucor's report shows. Quinenco (3): skip, because a simple rule with the same fuel price does better. Yakult (4): too few quarters, not scored. The table is as first written.
 
 **What the checking did.** It cut almost every score. Most ideas their inventors rated strong fell to between 1 and 5. Only Yamato Kogyo kept a high score.
 
