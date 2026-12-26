@@ -1,0 +1,69 @@
+{
+ "written": "26 December 2026, before any monthly output figure of the fund was read or tabulated by this tester",
+ "figure": "Total monthly power output (kWh) of Ichigo Green Infrastructure's solar plants, as first printed in the fund's monthly notice",
+ "periods": "120 notices, December 2016 to November 2026. 13 plants to June 2017, 15 plants since July 2017.",
+ "scored": "July 2018 (first month with a full 12 months of the 15 plants behind it) to November 2026 = 101 months",
+ "counted": "months outside calendar 2020 to 2023: July 2018 to December 2019 (18) and January 2024 to November 2026 (35) = 53. The month the power was made decides.",
+ "forecast_date": "the first day of the next month, when the weather office shows sunshine to the last day of the month (daily values appear next day). A month whose notice came fewer than 2 days after that is left out. All 120 notices came on the 3rd to the 11th, so none is.",
+ "signal": "Japan Meteorological Agency, monthly sunshine hours, the long table on each station's page (monthly_s3, one page per station)",
+ "stations": {
+  "rule": "nearest office that still has a real sunshine meter. The satellite estimate that replaced 656 small stations' meters on 2 March 2021 is not used at all, so the break does not matter.",
+  "map": {"Kiryu": "Maebashi", "Monbetsu": "Monbetsu", "Engaru (two plants)": "Monbetsu", "Muroran": "Muroran", "Nakashibetsu": "Nemuro", "Abira": "Tomakomai", "Toyokoro": "Obihiro", "Iyo": "Matsuyama", "Nago": "Nago", "Takamatsu": "Takamatsu", "Miyakonojo": "Miyakonojo", "Toyokawa": "Irago", "Yamaguchi (two plants)": "Yamaguchi"},
+  "normal": "average of the same calendar month in the ten years before; Yamaguchi only from November 2012, after the office's own red break line. Values marked ')' (nearly complete) are used, ']' (incomplete) are not.",
+  "S": "average over the 15 plants, weighted by panel size (MW), of sunshine in the month / normal"
+ },
+ "plan": {
+  "P": "the fund's own plan for the month (middle case, 'P50'), printed for all 12 months of a fund year (July to June) in the first notice of that year, in early August. For August to June it is in print on the forecast date. For July it is not: the plan of last July x the last yearly step of the plan (0.995 while only one year exists).",
+  "new_plan": "from July 2026 the fund uses a new plan based on its last three years' results. For ratios to stay comparable, the main formula carries the old plan on: plan of the same month a year earlier x the last yearly step of the old plan. The new plan is itself a rival (A1, A22)."
+ },
+ "main_formula": "Output = P x L x [1 + k (S - 1)]. L = average over the last 12 months of (output / plan) / [1 + k (S - 1)]. k = slope / intercept of a straight line of output/plan on (S - 1) over all months from July 2017 to the month before, held between 0 and 1.",
+ "why": "The plan carries the season and the slow wear of the panels; L carries lasting gaps such as Nago's panel fault and grid switch-offs; sunshine carries the weather of the month. Cloudy days still give power, so k should be below 1. Weight by panel size because that is known and fixed.",
+ "side_versions": {
+  "S1": "the same, but plants weighted by their share of the plan for that calendar month (the split printed a year earlier)",
+  "S2": "average output of the same month in the last three years, each divided by its own [1 + k (S - 1)], x this month's [1 + k (S - 1)]"
+ },
+ "grade_A_rivals_no_sunshine": {
+  "A1": "the plan, newest version in print (July: last July's x yearly step)",
+  "A2": "plan x average output/plan of the last 12 months",
+  "A3": "same month last year",
+  "A4": "average of the same month, last 2 years (13-plant months scaled up by panel size; as many years as exist)",
+  "A5": "the same, 3 years", "A6": "the same, 5 years",
+  "A7": "plan x average output/plan of the same month, last 2 years", "A8": "the same, 3 years",
+  "A9": "half A2 and half A3", "A10": "half A2 and half A4", "A11": "half A2 and half A5",
+  "A12": "A5 with wear of 0.5% a year", "A13": "A3 with wear",
+  "A14": "same month last year x (last 12 months / the 12 before)",
+  "A15": "A5 x (output/plan of the last 12 months / of the last 36)",
+  "A16": "same month last year x latest month's growth on the year",
+  "A17": "plan x last month's output/plan", "A18": "last 3 months'", "A19": "last 24 months'", "A20": "last 36 months'",
+  "A21": "half A2 and half A8",
+  "A22": "A2, but from August 2026 the new plan x average output/new plan since it began",
+  "A23": "A2 with 29/28 in leap-year Februaries",
+  "A24": "half A19 and half A5", "A25": "half A1 and half A2",
+  "A26": "average of the same month, last 4 years", "A27": "last 6 years", "A28": "all earlier years",
+  "A29": "last 3 months x usual season (this calendar month's average over all earlier years / the same average for those 3 months)", "A30": "last 4 months x usual season", "A31": "last 6 months x usual season",
+  "A32 to A38": "half the plan (A1) and half, in turn: same month last year; 2-year; 3-year; 4-year; all-years average; last 3 months x season; last 6 months x season",
+  "A39": "plan x last 4 months' output/plan", "A40": "last 6 months'",
+  "A41 to A43": "plain average of the last 3, 4 and 6 months"
+ },
+ "grade_B_shorter_forms": {
+  "B1": "no L: plan x [1 + k (S - 1)]", "B2": "no learned slope: k = 1", "B3": "L not cleared of past sunshine",
+  "B4": "sunshine at Nago only", "B5": "all 15 plants weighted alike",
+  "B6": "no plan: same month last year, cleared of its sunshine, x this month's",
+  "B7": "average of 3 same months x [1 + k (S - 1)], past not cleared",
+  "B8": "same month last year x [1 + k (S / S a year ago - 1)]"
+ },
+ "how_the_hardest_is_picked": "smallest average miss among the named rivals of the grade on the counted months",
+ "miss": "absolute difference as a percentage of the reported output", "win": "main formula strictly closer; a tie is a loss",
+ "bar": "grade A decides: at least 12 counted, 70 percent won, at least 5 of the last 8, smaller miss = worth building (held at caution if it fails with one win flipped); miss at least 10 percent smaller and at least half won = build with caution; otherwise skip",
+ "missing_data": "nothing is estimated; a month without sunshine at a station would stop the scorer",
+ "left_out": "none among the counted months",
+ "known_troubles_named_beforehand": {
+  "Miyakonojo (1.44 MW, 4.9% of size)": "in Kyushu Electric's area, switched off by the grid company on some days. The notices say so from November 2018 on, with the days, after the fact.",
+  "Nago (8.44 MW, 29%)": "panels losing power through a voltage fault; no date of repair",
+  "Kiryu (1.33 MW, 4.5%)": "cable theft announced 29 February 2024; part of the plant stopped, called very slight by the fund. Size too small to adjust.",
+  "treatment": "no adjustment in the main formula; L takes them up with a delay. The score is also printed without February to June 2024."
+ },
+ "corrected_values": "the weather office may correct past sunshine later; the table holds today's values, not those first shown",
+ "seen_before": "No output figure. Seen: the checker's summary (typical gap to plan 6.1% in July 2017 to May 2018 and 6.4% in the year to June 2026, yearly output moving 0.2 to 3.1%, Nago 22.8% under plan in the year to June 2026). From layouts with digits hidden: the sign of the gap to plan for each month from July 2017 to May 2018 and for July 2018 (above plan, sunny). July 2018 is the only counted one; the score is also printed without it. Plans were read before the freeze (plans.csv); they are the fund's forecast, not results.",
+ "also_printed": "last 8, all 101, leave one month out, one win flipped, 2018 and 2019 alone, 2024 on, without the months under the new plan"
+}
