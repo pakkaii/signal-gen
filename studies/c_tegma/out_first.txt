@@ -1,0 +1,82 @@
+SET: first | scored 54 counted 38 2013Q2 to 2026Q3
+
+GRADE A, no car counts
+   A13 A3 with diesel                     miss   8.51   last 8  11.41   ours closer 27 of 38
+   A3 year ago x latest growth            miss   8.76   last 8  12.17   ours closer 27 of 38
+   A15 average of A3, A4                  miss   8.93   last 8  11.76   ours closer 26 of 38
+   A11 A3 with working days               miss   8.99   last 8  12.68   ours closer 28 of 38
+   A16 average of A1, A3, A4              miss   9.06   last 8  10.55   ours closer 25 of 38
+   A19 average of A11, A12                miss   9.16   last 8  12.36   ours closer 31 of 38
+   A14 A4 with diesel                     miss   9.44   last 8  10.78   ours closer 29 of 38
+   A12 A4 with working days               miss   9.58   last 8  12.04   ours closer 30 of 38
+   A4 last quarter x usual season         miss   9.58   last 8  11.35   ours closer 30 of 38
+   A20 A3, analysts in Q4                 miss   9.91   last 8  17.07   ours closer 27 of 38
+   A5 same, up to 5 years                 miss  10.28   last 8  16.18   ours closer 29 of 38
+   A21 A4, analysts in Q4                 miss  10.58   last 8  15.41   ours closer 29 of 38
+   A17 average of A1, A4                  miss  10.62   last 8  12.15   ours closer 28 of 38
+   A10 year ago x half latest growth      miss  10.66   last 8   9.26   ours closer 31 of 38
+   A18 average of A4, A9                  miss  10.92   last 8  11.29   ours closer 28 of 38
+   A6 half year ago, half last            miss  13.19   last 8  13.28   ours closer 27 of 38
+   A9 year ago x four-quarter growth      miss  13.97   last 8  15.29   ours closer 32 of 38
+   A7 average of last four                miss  14.43   last 8  14.94   ours closer 32 of 38
+   A1 last quarter                        miss  15.62   last 8  18.34   ours closer 30 of 38
+   A2 year ago                            miss  18.05   last 8  15.65   ours closer 33 of 38
+   A8 same quarter, two-year average      miss  23.88   last 8  22.86   ours closer 33 of 38
+  hardest: A13 A3 with diesel
+   counted                                n=38  ours   5.65  rival   8.51  won 27
+   last 8                                 n= 8  ours   7.80  rival  11.41  won 7
+   all, 2020 to 2023 too                  n=54  ours   7.69  rival  18.34  won 37
+   2020 to 2023 only                      n=16  ours  12.54  rival  41.71  won 10
+   2013 to 2017 (not looked at before)    n=19  ours   5.04  rival   9.36  won 15
+   2018, 2019, 2024 on (the 19)           n=19  ours   6.25  rival   7.65  won 12
+   2013 to 2019                           n=27  ours   4.92  rival   7.82  won 18
+   2024 on                                n=11  ours   7.43  rival  10.20  won 9
+   without quarters seen before           n=32  ours   5.10  rival   8.23  won 23
+   without auto parts / auction breaks    n=30  ours   6.42  rival   8.23  won 19
+   without strike quarters                n=34  ours   5.40  rival   8.67  won 26
+   only Q1                                n= 9  ours   7.59  rival  10.41  won 5
+   only Q2                                n=10  ours   5.36  rival   9.97  won 9
+   only Q3                                n=10  ours   5.64  rival   8.39  won 7
+   only Q4                                n= 9  ours   4.02  rival   5.10  won 6
+   VERDICT: worth building | with one win flipped: build with caution | single quarters whose removal changes it: []
+
+GRADE B, shorter forms
+   B6 average of main and B3              miss   5.47   last 8   6.89   ours closer 18 of 38
+   B7 half the growth per car             miss   5.61   last 8   5.71   ours closer 19 of 38
+   B5 main without light vans             miss   5.68   last 8   7.99   ours closer 17 of 38
+   B3 last quarter x change in cars       miss   6.03   last 8   6.19   ours closer 19 of 38
+   B4 main without exports                miss   6.38   last 8   8.58   ours closer 21 of 38
+   B1 cars only                           miss   8.25   last 8   7.16   ours closer 25 of 38
+   B2 revenue per car only                miss  13.55   last 8   9.75   ours closer 32 of 38
+  hardest: B6 average of main and B3
+   counted                                n=38  ours   5.65  rival   5.47  won 18
+   last 8                                 n= 8  ours   7.80  rival   6.89  won 4
+   all, 2020 to 2023 too                  n=54  ours   7.69  rival   6.55  won 23
+   2020 to 2023 only                      n=16  ours  12.54  rival   9.13  won 5
+   2013 to 2017 (not looked at before)    n=19  ours   5.04  rival   4.94  won 9
+   2018, 2019, 2024 on (the 19)           n=19  ours   6.25  rival   5.99  won 9
+   2013 to 2019                           n=27  ours   4.92  rival   4.91  won 13
+   2024 on                                n=11  ours   7.43  rival   6.84  won 5
+   without quarters seen before           n=32  ours   5.10  rival   4.85  won 15
+   without auto parts / auction breaks    n=30  ours   6.42  rival   6.18  won 14
+   without strike quarters                n=34  ours   5.40  rival   5.48  won 17
+   only Q1                                n= 9  ours   7.59  rival   7.32  won 3
+   only Q2                                n=10  ours   5.36  rival   4.83  won 4
+   only Q3                                n=10  ours   5.64  rival   5.30  won 6
+   only Q4                                n= 9  ours   4.02  rival   4.52  won 5
+   VERDICT: skip | with one win flipped: skip | single quarters whose removal changes it: []
+
+SIDE VERSIONS and grade B forms against A13 A3 with diesel
+   S1 growth per car over two quarters    miss   6.51  closer than rival 22  last 8: 5
+   S2 Tegma's own market table            miss   5.75  closer than rival 26  last 8: 7
+   B1 cars only                           miss   8.25  closer than rival 21  last 8: 6
+   B2 revenue per car only                miss  13.55  closer than rival 11  last 8: 5
+   B3 last quarter x change in cars       miss   6.03  closer than rival 23  last 8: 4
+   B4 main without exports                miss   6.38  closer than rival 20  last 8: 5
+   B5 main without light vans             miss   5.68  closer than rival 26  last 8: 7
+   B6 average of main and B3              miss   5.47  closer than rival 26  last 8: 5
+   B7 half the growth per car             miss   5.61  closer than rival 24  last 8: 6
+
+Analysts' figure, last quarters only: ['2018Q4', '2019Q4', '2024Q4', '2025Q4'] miss 15.04, ours 2.06, closer 3 of 4
+Lean of ours, mean signed miss: 0.56
+Closer quarter by quarter (1 = ours): 2013Q2:1 2013Q3:1 2013Q4:0 2014Q1:1 2014Q2:1 2014Q3:1 2014Q4:1 2015Q1:1 2015Q2:1 2015Q3:0 2015Q4:1 2016Q1:0 2016Q2:1 2016Q3:1 2016Q4:1 2017Q1:1 2017Q2:1 2017Q3:1 2017Q4:0 2018Q1:0 2018Q2:1 2018Q3:0 2018Q4:1 2019Q1:0 2019Q2:0 2019Q3:0 2019Q4:1 2020Q1:1 2020Q2:1 2020Q3:1 2020Q4:0 2021Q1:0 2021Q2:1 2021Q3:1 2021Q4:0 2022Q1:0 2022Q2:1 2022Q3:1 2022Q4:1 2023Q1:1 2023Q2:1 2023Q3:0 2023Q4:0 2024Q1:0 2024Q2:1 2024Q3:1 2024Q4:0 2025Q1:1 2025Q2:1 2025Q3:1 2025Q4:1 2026Q1:1 2026Q2:1 2026Q3:1
