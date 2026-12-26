@@ -29,6 +29,8 @@ Order chosen by hand: a company's own count, a price or tariff that is public, e
 
 **Update, 26 December: nine more, twenty in all. Meridian Energy (18): worth building, almost all bookkeeping. Weichai Power (24), Getlink (31) and MTR (19): caution. Yamato (10), Porsche SE (17) and Legend Holdings (44): skip. Avanza (22) and PrairieSky (25): not testable without permission.** Numbers are ranks in the full list below.
 
+**Update, 26 December, evening: three more, twenty-three in all.** Transport International (7), Airports of Thailand (14) and Deutsche Telekom (39): skip. In each, a plainer use of the same data did as well as our formula. A side version for the airports is under forward test.
+
 **Suggested first run, side by side: 1, 2 and 3.** For GAC, Longyuan and Datang I confirmed that the volume notices are on HKEXnews in both 2015 and 2026 (Datang's were quarterly in 2015). Chow Tai Fook's are there too.
 
 ## Things to know before choosing

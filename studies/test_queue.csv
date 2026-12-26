@@ -126,3 +126,6 @@ order,company,rank_when_queued,figure,signal,why it can be tested,status,verdict
 121,Yakult Honsha,idea stockpile round 6,Quarterly overseas sales,Lagged exchange rates,ECB,done,Too few quarters (11),studies/c_yakult,2026-12-26
 122,Eternit,idea stockpile round 6,Quarterly export tonnes of chrysotile,Customs tonnes of the mine's town,comexstat.mdic.gov.br,done,Caution (17 of 27),studies/c_eternit,2026-12-26
 123,US home builders with a lending arm,idea stockpile round 6,Homes closed in the quarter,Veterans' home loans by lender,www.benefits.va.gov,done,Skip (24 of 57),studies/c_va_builders,2026-12-26
+124,Airports of Thailand,idea stockpile round 1,Quarterly passenger charge revenue,Own passengers x legal charge,investor.airportthai.co.th,done,Skip by a hair (15 of 35); side version under forward test,studies/c_aot,2026-12-26
+125,Transport International Holdings,idea stockpile round 1,Half-year bus fare revenue,Government passenger counts x fares,data.gov.hk,done,Skip (6 of 17),studies/c_tih_buses,2026-12-26
+126,Deutsche Telekom,idea stockpile round 1,Quarterly group revenue,T-Mobile US report x euro rate,data.sec.gov and ECB,done,Skip by a hair (8 of 14),studies/c_deutsche_telekom,2026-12-26
