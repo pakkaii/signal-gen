@@ -1,0 +1,41 @@
+{
+ "written": "2026-12-26, before any fare revenue figure was listed. Five results announcements were opened with every number masked (masked.py) to check the layout. The passenger tables were checked for columns and coverage only.",
+ "company": "Transport International Holdings (0062 Hong Kong), owner of The Kowloon Motor Bus Company (KMB) and Long Win Bus Company (LWB).",
+ "figure": "Fare revenue of KMB plus fare revenue of LWB in the half-year, HK$ million, as first printed in the text of the results announcement ('fare revenue for ... was HK$... million'). January to June from the interim results; July to December = first-printed full year less first-printed January to June. Cross-check: the revenue note's line 'Fare revenue from franchised public bus services'.",
+ "gate": "Passengers by operator: every month from January 2013 (Transport Department table 2.1, open CSV listed on DATA.GOV.HK). Fare revenue by operator is printed in five announcements opened with numbers masked (June 2013 half, years 2013, 2018 and 2023, June 2026 half); a sixth (June 2016 half) was downloaded but not opened. 17 halves can be counted. Gate passed.",
+ "main_formula": "For each operator apart: passengers in the half x last half's fare revenue per passenger x (average approved fare level this half / average level last half). Add KMB and LWB. Nothing fitted.",
+ "why_last_half": "As the task describes it. Fares, monthly passes, concessions and route mix drift, and the last half carries the newest state. The season (school holidays, summer airport traffic) speaks for a year ago; that is S1. In the MTR test the average of the two did best, so S2 is the one to watch, but it cannot decide.",
+ "side_versions": {
+  "S1": "The same with the same half a year ago as the base.",
+  "S2": "Average of MAIN and S1.",
+  "S3": "MAIN with KMB's passengers weighted: a cross-harbour journey (table 2.3) counts 2, any other 1. The 2 is a guess from general knowledge of fares, never changed. LWB as in MAIN. Table 2.3 is read from today's file; the missing month is filled in the same way."
+ },
+ "fare_level": "Approved overall average rate of the operator, from the day it starts, weighted by days. KMB: +4.9% 17 March 2013, +3.9% 6 July 2014, +5.8% 4 April 2021, +3.9% 18 June 2023, +4.3% 5 January 2025. LWB: +4.2% 18 June 2023; its 2021 application was refused; its last rise before that was May 2011. Rates are those passengers pay, after help from the Toll Exemption Fund. On 20 January 2019 only the cross-harbour routes KMB shares with Citybus and New World First Bus went up (about 7.0% and 5.6%); no rate for KMB as a whole was given and the extra money goes to the fund, so MAIN has no step then. Its effect is a check afterwards, not part of the score. Same on 2 January 2022 (not counted anyway). All rises were announced before the forecast dates that use them.",
+ "forecast_date": "5 August for January to June (results came from 15 August on); 5 March for July to December (results came from 15 March on).",
+ "months_in_hand": "January to June: January to May; June is never used. July to December: all six months. Checked against the DATA.GOV.HK archive of table 2.1, which starts in March 2020: the newest month in the last copy saved on or before the forecast date is used if it is older than this rule. Where two archive copies are more than 45 days apart around the forecast date, and for all halves before the archive starts, a month is taken as public 62 days after it ends (as in the Cross-Harbour study, which measured 56 to 59 days for October to December 2017 from file stamps); those halves are marked 'by timetable'.",
+ "vintage": "From January to June 2020 on, passengers (this half's and the base half's) are read from the archive copy used. For earlier halves the first archive copy (17 March 2020) is used. In an archive gap the next copy is used.",
+ "missing_month": "Same month a year ago x growth in passengers per day over the months in hand (per day, so 29 February does no harm), operator by operator.",
+ "simple_forecasts": {
+  "last_half": "last half's revenue",
+  "last_x_fare": "last half x fare change",
+  "year_ago": "same half a year ago",
+  "year_ago_x_growth": "year ago x last half's growth on a year earlier",
+  "half_and_half": "half last half, half year ago",
+  "avg_two_years": "average of the same half in the last two years",
+  "year_ago_x_fare": "year ago x fare change only",
+  "year_ago_x_passengers": "year ago x growth in total passengers, KMB and LWB together (same months in hand)",
+  "year_ago_x_passengers_x_fare": "the same x fare change",
+  "last_x_passengers": "last half x change in total passengers",
+  "last_x_passengers_x_fare": "the same x fare change: our formula without keeping the two operators apart",
+  "year_ago_x_last_passenger_growth_x_fare": "year ago x last half's yearly growth in total passengers x fare change (the growth the company itself had already printed)",
+  "guidance": "Any statement by the company, in print by the forecast date, that gives a number for fare revenue. The titles of all notices since 2009 and the masked text of the notices of 2013 to 2016, 2024 and 2026 were read: the profit warnings (July and November 2026) give ranges for profit only, and the outlook texts opened give no number for fare revenue. The other announcements' texts are searched when the inputs are collected; anything found goes in guidance.csv before the score."
+ },
+ "fare_change_on_total": "KMB's and LWB's fare steps weighted by the base half's revenue.",
+ "shown_only": "avg_x_passengers_x_fare: average of last_x_passengers_x_fare and year_ago_x_passengers_x_fare. It is the plain counterpart of S2, shown beside S2, and is not a rival of MAIN because MAIN does no averaging.",
+ "hardest_rival": "The simple forecast with the smallest average miss on the counted halves. One rival (year_ago_x_last_passenger_growth_x_fare) cannot exist for January to June 2014; it is compared with MAIN on the other 16, and rivals are ranked by miss relative to MAIN's on the same halves.",
+ "counted_halves": "January to June 2014 to July to December 2019 (12) and January to June 2024 to January to June 2026 (5): 17, by the half the figure reports. July to December 2013 is shown but not counted, because the passenger table starts in January 2013 and the year-ago rivals need July to December 2012. 2020 to 2023 is shown and not counted. The unrest of July to December 2019 is counted: passengers see it. The change of the HK$2 scheme for the elderly (3 April 2026, unverified day) is counted: the government pays the operator the difference, so revenue per passenger should move little. Route swaps with other operators are counted: both passengers and revenue move.",
+ "also_shown": "Last 8 counted; 2014 to 2019; 2024 on; January to June and July to December apart; without July to December 2019; without January to June 2026 (seen); each half left out in turn; last month always missing; last two months missing; halves with proven dates.",
+ "verdict_bar": "Against the hardest rival on the counted halves: at least 12 halves, 70% won, 5 of the last 8 won, smaller average miss = worth building. Average miss at least 10% smaller and at least half won = build with caution. Otherwise skip. Side versions never rescue a verdict.",
+ "seen_before_the_freeze": "January to June 2026: KMB HK$3,543.5m, LWB HK$334.6m (in the task), and that group revenue had moved about 1%. June 2026 passengers: KMB 74,642 thousand, LWB 4,258 thousand. In the masked texts, directions but no sizes: KMB and LWB up in January to June 2013, in 2013, 2018 and 2023; in January to June 2026 KMB down, LWB up. No forecast was computed.",
+ "versions": "1 main, 3 side versions"
+}

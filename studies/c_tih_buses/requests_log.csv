@@ -1,0 +1,49 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T08:39:34+00:00,www.td.gov.hk,GET,https://www.td.gov.hk/robots.txt,404,1420,"Thu, 13 Aug 2026 03:47:36 GMT",
+2026-12-26T08:39:41+00:00,www.td.gov.hk,GET,https://www.td.gov.hk/en/important_notices/index.html,200,7529,"Wed, 01 Apr 2026 10:19:23 GMT",data/notices.html
+2026-12-26T08:40:01+00:00,www.td.gov.hk,GET,https://www.td.gov.hk/datagovhk_tis/mttd-csv/en/mttd_dataspec_eng.pdf,200,363121,"Mon, 26 Oct 2026 06:15:46 GMT",data/csv/mttd_dataspec_eng.pdf
+2026-12-26T08:40:11+00:00,www.td.gov.hk,GET,https://www.td.gov.hk/datagovhk_tis/mttd-csv/en/table21_eng.csv,200,131641,"Thu, 19 Nov 2026 10:06:50 GMT",data/csv/table21_eng.csv
+2026-12-26T08:40:21+00:00,www.td.gov.hk,GET,https://www.td.gov.hk/datagovhk_tis/mttd-csv/en/table21s_eng.csv,200,133547,"Thu, 19 Nov 2026 10:06:50 GMT",data/csv/table21s_eng.csv
+2026-12-26T08:40:32+00:00,www.td.gov.hk,GET,https://www.td.gov.hk/datagovhk_tis/mttd-csv/en/table22_eng.csv,200,323046,"Thu, 19 Nov 2026 10:06:50 GMT",data/csv/table22_eng.csv
+2026-12-26T08:40:42+00:00,www.td.gov.hk,GET,https://www.td.gov.hk/datagovhk_tis/mttd-csv/en/table23_eng.csv,200,99009,"Fri, 27 Nov 2026 07:35:39 GMT",data/csv/table23_eng.csv
+2026-12-26T08:40:53+00:00,www.td.gov.hk,GET,https://www.td.gov.hk/datagovhk_tis/mttd-csv/en/DATA_LAST_REVISION_DATE_eng.csv,200,37,"Fri, 27 Nov 2026 07:35:27 GMT",data/csv/DATA_LAST_REVISION_DATE_eng.csv
+2026-12-26T08:41:09+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/robots.txt,404,2057,"Sat, 15 Jul 2023 18:06:22 GMT",
+2026-12-26T08:41:20+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=00062&market=SEHK,200,600,,data/prefix.txt
+2026-12-26T08:41:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=102&documentType=-1&fromDate=20090101&toDate=20261226&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,460154,,data/list.json
+2026-12-26T08:41:35+00:00,api.data.gov.hk,GET,https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=https%3A%2F%2Fwww.td.gov.hk%2Fdatagovhk_tis%2Fmttd-csv%2Fen%2Ftable21_eng.csv&start=20180101&end=20261226,400,81,,
+2026-12-26T08:41:45+00:00,api.data.gov.hk,GET,https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=https%3A%2F%2Fwww.td.gov.hk%2Fdatagovhk_tis%2Fmttd-csv%2Fen%2Ftable23_eng.csv&start=20180101&end=20261226,400,81,,
+2026-12-26T08:42:02+00:00,api.data.gov.hk,GET,https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=https%3A%2F%2Fwww.td.gov.hk%2Fdatagovhk_tis%2Fmttd-csv%2Fen%2Ftable21_eng.csv&start=20180101&end=20261223,200,30466,,data/versions_table21_eng.csv.json
+2026-12-26T08:42:19+00:00,api.data.gov.hk,GET,https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=https%3A%2F%2Fwww.td.gov.hk%2Fdatagovhk_tis%2Fmttd-csv%2Fen%2Ftable23_eng.csv&start=20180101&end=20261223,200,30466,,data/versions_table23_eng.csv.json
+2026-12-26T08:42:35+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0815/ltn20130815833.pdf,200,207592,"Thu, 15 Aug 2013 09:49:15 GMT",data/results/20130815.pdf
+2026-12-26T08:42:45+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0324/ltn20140324637.pdf,200,230768,"Mon, 24 Mar 2014 10:15:16 GMT",data/results/20140324.pdf
+2026-12-26T08:42:55+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0818/ltn20160818621.pdf,200,200330,"Thu, 18 Aug 2016 09:54:15 GMT",data/results/20160818.pdf
+2026-12-26T08:43:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0321/ltn20190321462.pdf,200,274356,"Thu, 21 Mar 2019 09:40:15 GMT",data/results/20190321.pdf
+2026-12-26T08:43:16+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0321/2024032101134.pdf,200,296115,"Thu, 21 Mar 2024 13:08:07 GMT",data/results/20240321.pdf
+2026-12-26T08:43:26+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0820/2026082000856.pdf,200,313573,"Thu, 20 Aug 2026 10:04:13 GMT",data/results/20260820.pdf
+2026-12-26T08:44:19+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/1030/ltn20131030194.pdf,200,50360,"Wed, 30 Oct 2013 08:16:15 GMT",data/notices/20131030.pdf
+2026-12-26T08:44:30+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0106/ltn20140106539.pdf,200,52187,"Mon, 06 Jan 2014 08:17:15 GMT",data/notices/20140106.pdf
+2026-12-26T08:44:40+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0214/ltn20140214382.pdf,200,57406,"Fri, 14 Feb 2014 09:22:15 GMT",data/notices/20140214.pdf
+2026-12-26T08:44:50+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/1223/ltn20141223176.pdf,200,51994,"Tue, 23 Dec 2014 08:16:15 GMT",data/notices/20141223.pdf
+2026-12-26T08:45:00+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0426/ltn20160426848.pdf,200,156562,"Tue, 26 Apr 2016 09:59:15 GMT",data/notices/20160426.pdf
+2026-12-26T08:45:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0812/2024081201338.pdf,200,324649,"Mon, 12 Aug 2024 14:57:47 GMT",data/notices/20240812.pdf
+2026-12-26T08:45:21+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0813/2024081201338.pdf,200,324649,"Tue, 13 Aug 2024 04:01:06 GMT",data/notices/20240813.pdf
+2026-12-26T08:45:31+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0416/2026041600510.pdf,200,240560,"Thu, 16 Apr 2026 08:45:49 GMT",data/notices/20260416.pdf
+2026-12-26T08:45:41+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0713/2026071300362.pdf,200,144549,"Mon, 13 Jul 2026 09:10:13 GMT",data/notices/20260713.pdf
+2026-12-26T08:45:51+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700798.pdf,200,264081,"Fri, 27 Nov 2026 09:33:17 GMT",data/notices/20261127.pdf
+2026-12-26T08:45:56+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/robots.txt,200,299,"Thu, 24 Oct 2013 11:09:23 GMT",
+2026-12-26T08:46:03+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/gia/general/notices.htm,404,3000,"Thu, 12 Sep 2019 07:18:35 GMT",
+2026-12-26T08:46:10+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/gia/general/today.htm,200,17557,"Sat, 26 Dec 2026 04:30:51 GMT",data/gia_today.html
+2026-12-26T08:46:17+00:00,www.gov.hk,GET,https://www.gov.hk/en/about/disclaimer.htm,200,4766,,data/gov_disclaimer.html
+2026-12-26T08:46:34+00:00,www.gov.hk,GET,https://www.gov.hk/robots.txt,200,149,"Mon, 26 Sep 2016 03:12:15 GMT",
+2026-12-26T08:46:41+00:00,www.gov.hk,GET,https://www.gov.hk/en/about/copyright.htm,200,89025,,data/gov_copyright.html
+2026-12-26T08:47:00+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/gia/general/201104/19/P201104190164.htm,200,6877,"Mon, 18 Apr 2011 16:01:00 GMT",data/fares/P201104190164.htm
+2026-12-26T08:47:11+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/gia/general/201302/19/P201302190441_print.htm,200,5850,"Mon, 18 Feb 2013 16:01:00 GMT",data/fares/P201302190441_print.htm
+2026-12-26T08:47:21+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/gia/general/201406/10/P201406100536.htm,200,8743,"Mon, 09 Jun 2014 16:01:00 GMT",data/fares/P201406100536.htm
+2026-12-26T08:47:31+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/gia/general/201901/08/P2019010800351.htm,200,19569,"Tue, 16 Mar 2021 08:10:13 GMT",data/fares/P2019010800351.htm
+2026-12-26T08:47:41+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/gia/general/202103/16/P2021031600477.htm,200,18440,"Tue, 16 Mar 2021 08:03:25 GMT",data/fares/P2021031600477.htm
+2026-12-26T08:47:51+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/gia/general/202112/30/P2021123000226.htm,200,12236,"Thu, 30 Dec 2021 03:00:54 GMT",data/fares/P2021123000226.htm
+2026-12-26T08:48:02+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/gia/general/202305/30/P2023053000399.htm,200,18888,"Tue, 30 May 2023 07:33:48 GMT",data/fares/P2023053000399.htm
+2026-12-26T08:48:12+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/gia/general/202412/17/P2024121700500.htm,200,19843,"Thu, 02 Jan 2025 10:00:06 GMT",data/fares/P2024121700500.htm
+2026-12-26T08:48:22+00:00,www.info.gov.hk,GET,https://www.info.gov.hk/gia/general/202611/18/P2026111800164.htm,200,14020,"Wed, 18 Nov 2026 09:55:06 GMT",data/fares/P2026111800164.htm
+2026-12-26T08:48:23+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr2024/english/panels/tp/papers/tp20241122cb3-879-5-e.pdf,200,951623,"Wed, 27 Nov 2024 01:28:14 GMT",data/fares/tp20241122cb3-879-5-e.pdf
+2026-12-26T08:48:33+00:00,www.legco.gov.hk,GET,https://www.legco.gov.hk/yr18-19/english/panels/tp/papers/tp20190215cb4-519-5-e.pdf,200,108637,"Fri, 08 Feb 2019 10:07:33 GMT",data/fares/tp20190215cb4-519-5-e.pdf
