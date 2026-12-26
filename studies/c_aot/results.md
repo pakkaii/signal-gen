@@ -1,8 +1,10 @@
 # Airports of Thailand: charge revenue from its own passenger counts (26 December 2026)
 
-**Verdict: build with caution.** The forecast missed by 2.4% on average over 35 quarters. The hardest simple rival missed by 3.1%. Ours was closer in 22 of 35 (63%), under the 70% needed for "worth building", and in only 4 of the last 8.
+**Verdict: skip for the chosen formula, by a hair** (changed from "build with caution" after the review). **The signal itself looks strong and is under forward test.**
 
-**A side version did much better: 1.1%, closer in 29 of 35.** It was written down before scoring but was not the chosen formula, so it cannot decide. It is now under forward test.
+- **What the test first said.** Our formula missed by 2.40% on average over 35 quarters, against 3.05% for the hardest rival it had named. Ours was closer in 22 of 35 and in 4 of the last 8. That gave "build with caution".
+- **Why it changed.** One named rival, halfway between a year ago and last quarter, times total passengers, was never given the change in the legal charge, which everyone knew. With it, that rival misses by 2.38% and ours is closer in only 15 of 35. The reviewer found this after the scores. Deutsche Telekom, tested the same day, became a skip for the same reason, and the rule must be the same for all.
+- **The side version did much better: 1.09%, closer than the hardest named rival in 29 of 35** and than the halfway rival in 24 of 35. It applies the same signal to the quarter a year ago. It was written down before scoring but was not the chosen formula, so it earns no verdict here. It needs fresh quarters.
 
 This forecasts a reported figure. It is not investment advice.
 
