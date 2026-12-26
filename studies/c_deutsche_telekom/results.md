@@ -1,0 +1,131 @@
+# Deutsche Telekom: group revenue from T-Mobile US's earlier report (26 December 2026)
+
+**Question.** Deutsche Telekom of Germany owns most of T-Mobile US and counts all of its sales as its own. T-Mobile US reports first, in dollars. Does that report, turned into euros, give Deutsche Telekom's group revenue before Deutsche Telekom reports?
+
+**Verdict: build with caution.** Outside 2020 to 2023 the forecast missed group revenue by **0.47%** on average. The hardest simple rival missed by **0.88%**. Ours was closer in **10 of 14** quarters and in **7 of the last 8**. That just meets the bar for "worth building" (10 were needed). The rule fixed beforehand holds a pass at caution when one win going the other way would break it, and here it would.
+
+**A pass proves an accounting link, not a discovery.** T-Mobile US is about two thirds of the group. Anyone can read its report, divide by the euro rate and add last year's figure for the rest. Analysts very likely do. We did not see their forecasts.
+
+| Quarters | Our miss | Hardest rival | Ours closer |
+|---|---|---|---|
+| **Outside 2020 to 2023** | **0.47%** | **0.88%** | **10 of 14** |
+| April to December 2019 | 0.71% | 0.61% | 2 of 3 |
+| 2024 on | 0.40% | 0.95% | 8 of 11 |
+| **Last 8** (October 2024 to September 2026) | **0.46%** | **1.19%** | **7 of 8** |
+| 2020 to 2023 (not counted) | 1.11% | 2.47% | 11 of 15 |
+
+Forecasts of a reported figure, not investment advice.
+
+## The formula
+
+Fixed and committed before any Deutsche Telekom report was opened. Nothing is fitted.
+
+**Group = United States part + rest of the group**
+
+- **United States part:** T-Mobile's dollars ÷ average dollars per euro in the quarter × the ratio seen last quarter. The ratio is the printed segment divided by T-Mobile's dollars in euros. It is close to 1; the two sets of accounting rules differ slightly.
+- **Rest of the group** (Germany, Europe, business customers): the same quarter a year ago × its latest yearly growth.
+
+## How much comes from T-Mobile's report?
+
+| What the reader knows | Average miss |
+|---|---|
+| Year ago × latest growth, nothing else | 2.11% |
+| The same, with the euro rate put in | 1.03% to 1.04% |
+| **T-Mobile's report as well (ours)** | **0.47%** |
+
+- **The euro rate alone brings half the gain** over plain growth, and it is free to everyone.
+- **T-Mobile's report brings about 0.6 points more.** Against the hardest rival that does not use it, ours was closer in 11 of 14 and 6 of the last 8.
+- **The report gave the right side** of what the best reader without it would expect in 13 of 14 quarters.
+
+## All rivals (14 counted quarters)
+
+| Simple forecast | Miss | Ours closer |
+|---|---|---|
+| **T-Mobile in euros × last quarter's group-to-T-Mobile ratio** | **0.88%** | **10** |
+| Year ago, each part at its own latest growth, euro rate put in | 1.03% | 11 |
+| Year ago × latest growth, euro rate put in for the United States share | 1.04% | 11 |
+| Year ago × T-Mobile's growth in euros | 1.33% | 12 |
+| Company's growth range, with the euro rate | 1.63% | 13 |
+| Year ago × latest growth | 2.11% | 12 |
+| Company's growth range | 2.44% | 14 |
+| Half and half, moved by the rate | 3.16% | 14 |
+| Half year ago, half last quarter | 3.28% | 14 |
+| Year ago × T-Mobile's growth in dollars | 3.35% | 12 |
+| Last quarter moved by the rate | 3.40% | 12 |
+| Last quarter | 3.68% | 12 |
+| Year ago | 3.70% | 13 |
+| Year ago moved by the rate | 4.53% | 14 |
+
+The rivals that use T-Mobile's report count, because they read the same report on the same day.
+
+**Company guidance.** It gives amounts for operating profit and cash flow, never for revenue. For revenue it prints growth ranges over several years: 1% to 2% a year until 2024, then about 4% a year from October 2024. The yearly outlooks we found use only words, such as "slight increase".
+
+**Side versions** (never decide): rest of the group flat 0.89%; ratio of a year ago 0.47%; ratio of the last annual report 0.41%. So one main form and three side forms were tried.
+
+## The United States segment on its own (does not decide)
+
+| | Our miss | Hardest rival | Ours closer |
+|---|---|---|---|
+| All rivals | 0.13% | 0.27% (T-Mobile in euros, no ratio) | 11 of 14 |
+| Rivals without T-Mobile's report | 0.13% | 1.48% | 14 of 14 |
+
+This is near-perfect because it is almost the same number twice. T-Mobile prints no range for total revenue in the papers we opened, only for revenue from services; its own site was not used.
+
+## Why only caution
+
+- **The rest of the group makes nearly all the miss:** 0.47% of group revenue, against 0.08% from the United States part. We have no signal for it.
+- **Growing the rest matters, but not always.** Leaving it flat misses by 0.89%, yet that version was closer in 5 of 14 quarters and in 4 of the last 8. If it counted as a rival, ours would win 9 of 14, which is caution too.
+- **Using the company's own growth range for the rest** misses by 0.61% and splits the wins 7 to 7. This was tried after the score, so it proves nothing, but it shows how thin the margin over a careful reader is.
+- **Leaving out one quarter:** still "worth building" in 4 cases, caution in 10, never skip.
+- **Four wins were by less than 0.25 points.** With 0.25% of random error added, the result is caution or better in 98% of tries; with 0.5%, in 82%.
+- **Only 14 quarters, and only three before 2020.**
+
+## Odd quarters
+
+- **October to December 2025 was our worst counted one (1.3% too low).** The rest of the group grew about 3% after shrinking slightly the quarter before.
+- **April to September 2020 (not counted):** we were 3.5% too low, then 4.9% too high. T-Mobile had just bought Sprint. The ratio jumped from 1.01 to 1.08 for one quarter and back, and our rule carries a jump forward. The next large purchase could do the same.
+- **July 2021 to June 2022 (not counted):** four quarters were later reprinted about 1% lower after a change in how resold software is booked. We used first prints.
+- **None of the 14 counted quarters rests on a restated figure.** For each, the year-ago figure printed beside the result equals the one we used.
+
+## Lead: middle 15 days, shortest 8, longest 26
+
+- **T-Mobile's side:** the day its quarterly or yearly report was filed, from the regulator's data file (`signal.csv`). Its press release may come earlier; we did not check.
+- **Deutsche Telekom's side:** the date of its results (`documents.csv`).
+- **No counted quarter was lost** to the five-day rule. One in 2020 was (3 days).
+- **Does Deutsche Telekom say it earlier?** Quartr lists no paper between the two dates in any counted quarter.
+
+## Next forecast: October to December 2026, results due 25 February 2027
+
+T-Mobile's figure is not out yet; last time it was filed on 11 February. Until then the formula has one gap:
+
+**Group (million euros) = T-Mobile's dollars (million) ÷ 1.104 × 0.999 + 11,264**
+
+- **Stand-in today: about 34.9 billion euros.** It assumes T-Mobile grows 7.4% again, to 26.1 billion dollars. That is probably a little high: a year ago the quarter already held all of the UScellular purchase, while July to September 2025 held only part.
+- **Each 0.1 billion dollars more or less** moves it by 0.09 billion euros.
+- The euro rate is the average to 23 December and must be updated.
+
+## Quarters we could not use
+
+- **2014 to 2018 is missing.** We aimed for it. Quartr has Deutsche Telekom's quarterly papers only from January to March 2019 on. January to March 2019 itself could not be forecast, because the growth of the rest needs older quarters.
+- **The company's own site was left alone.** Its robots file allows reading, and its disclaimer sets no limits. But its "terms of use for media content" cover "publications" and "website text", allow them only for journalism, and say: "Any use beyond these Terms of Use requires the prior written consent". Whether that covers the investor spreadsheets is unclear.
+- **To add up to 18 quarters:** the owner could rule on this, or ask Deutsche Telekom's investor relations.
+- **The analysts' average forecast** sits on the same site, so it was not opened or scored.
+- **The company's report site** (report.telekom.com) could not be opened safely: its security certificate failed the check.
+
+## Sources and terms
+
+- **Deutsche Telekom:** 31 quarters read on Quartr under the owner's standing permission. Its figures stay in the local data folder; page and document numbers are in `documents.csv`, fingerprints in `local_files.sha256`.
+- **October to December 2025:** the release on Quartr has empty tables. The group figure is from the results slides. The United States figure is the year (as printed in May 2026) less nine months.
+- **The four 2018 quarters** come from the 2019 papers. They add up to the 2018 total printed in February 2019, so nothing had been restated.
+- **T-Mobile US:** data.sec.gov, first-filed values, two revenue labels joined. Where both exist they agree exactly.
+- **Euro rate:** European Central Bank daily rates, from the file saved by an earlier study.
+
+## Order and slips
+
+- Rules and scorer 084bab4, inputs 584243c, first score bec24c3 (`out_first.txt`, unchanged). No amendment was needed.
+- **Slip 1:** the call for the first report went out in the same message as the commit of the rules. It was queued behind it, but Quartr keeps no log we can show.
+- **Slip 2:** requests to telekom.com were 7 seconds or more apart; the brief asks for 10 on new hosts.
+- **Before the rules were fixed,** the scorer was tried on made-up group figures with T-Mobile's real dollars. That showed how predictable T-Mobile's own growth is. No rule changed afterwards.
+- **Seen beforehand:** the United States share for January to September 2026 (65.7%). Without 2026: 0.47% against 0.95%, 8 of 11.
+- **From memory:** the day of the company's 2018 investor event, where the first growth range was set (24 May 2018, unverified). The range itself was read in 2021 slides. It only matters for the three quarters of 2019.
+- **Not yet reviewed** by a second reader.
