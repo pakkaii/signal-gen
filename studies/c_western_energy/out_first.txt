@@ -1,0 +1,129 @@
+
+===== Western: 19 counted quarters 
+quarter reported   main  miss | I1 miss | N10 miss | release, days after quarter end
+[19 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+fallback to N3: {'N8': ['2026Q2'], 'N9': ['2018Q1', '2018Q2', '2018Q3', '2018Q4', '2019Q1', '2019Q2', '2019Q3', '2019Q4', '2024Q1', '2024Q2', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q3', '2025Q4', '2026Q1', '2026Q2', '2026Q3'], 'N10': ['2026Q2'], 'I6': ['2018Q1'], 'I7': ['2018Q1'], 'I8': ['2018Q1']}
+GRADE A, industry allowed: worth building | miss    6.2%  rival I1   11.5%  won 15 of 19 | one win flipped: worth building
+GRADE A, no industry     : worth building | miss    6.2%  rival N10   16.3%  won 15 of 19
+GRADE B                  : worth building | miss    6.2%  rival B4   11.7%  won 16 of 19
+last 8                   : miss    7.3%  rival I1   11.9%  won 7 of 8 | no industry miss    7.3%  rival N10    8.3%  won 5 of 8
+without seen quarters    : miss    6.3%  rival I1   11.5%  won 14 of 18
+all scored quarters      : miss    6.2%  rival I1   11.5%  won 15 of 19
+before 2020 | after 2023 : miss    5.0%  rival I1   10.0%  won 6 of 8 | miss    7.0%  rival I1   12.6%  won 9 of 11
+each quarter removed     : no change
+every forecast: miss, main's wins against it
+   MAIN    miss    6.2% | last 8 7.3%
+   N1      miss    6.2%  rival N1   44.4%  won 17 of 19 | last 8 29.0%
+   N2      miss    6.2%  rival N2   22.9%  won 15 of 19 | last 8 13.4%
+   N3      miss    6.2%  rival N3   20.0%  won 17 of 19 | last 8 17.7%
+   N4      miss    6.2%  rival N4   24.4%  won 15 of 19 | last 8 11.3%
+   N5      miss    6.2%  rival N5   27.7%  won 15 of 19 | last 8 16.1%
+   N6      miss    6.2%  rival N6   26.5%  won 17 of 19 | last 8 11.6%
+   N7      miss    6.2%  rival N7   19.1%  won 16 of 19 | last 8 13.0%
+   N8      miss    6.2%  rival N8   24.0%  won 15 of 19 | last 8 17.0%
+   N9      miss    6.2%  rival N9   20.0%  won 17 of 19 | last 8 17.7%
+   N10     miss    6.2%  rival N10   16.3%  won 15 of 19 | last 8 8.3%
+   I1      miss    6.2%  rival I1   11.5%  won 15 of 19 | last 8 11.9%
+   I2      miss    6.2%  rival I2   15.4%  won 15 of 19 | last 8 15.6%
+   I3      miss    6.2%  rival I3   13.3%  won 15 of 19 | last 8 10.3%
+   I4      miss    6.2%  rival I4   13.9%  won 13 of 19 | last 8 10.8%
+   I5      miss    6.2%  rival I5   12.8%  won 14 of 19 | last 8 7.6%
+   I6      miss    6.2%  rival I6   14.6%  won 17 of 19 | last 8 12.5%
+   I7      miss    6.2%  rival I7   13.2%  won 17 of 19 | last 8 10.1%
+   I8      miss    6.2%  rival I8   12.3%  won 14 of 19 | last 8 8.3%
+   B1      miss    6.2%  rival B1   12.1%  won 17 of 19 | last 8 15.0%
+   B2      miss    6.2%  rival B2   11.9%  won 16 of 19 | last 8 9.8%
+   B3      miss    6.2%  rival B3   26.2%  won 16 of 19 | last 8 11.6%
+   B4      miss    6.2%  rival B4   11.7%  won 16 of 19 | last 8 13.6%
+   cap15   miss    6.2%  rival cap15    6.2%  won 11 of 19 | last 8 8.4%
+   cap45   miss    6.2%  rival cap45    7.1%  won 14 of 19 | last 8 6.5%
+   less10  miss    6.2%  rival less10    7.7%  won 14 of 19 | last 8 8.1%
+   less30  miss    6.2%  rival less30   10.6%  won 15 of 19 | last 8 9.0%
+   partial less10 miss    7.7%  rival I1   11.5%  won 14 of 19
+   partial less30 miss   10.6%  rival I1   11.5%  won 10 of 19
+
+===== Ensign: 14 counted quarters 
+quarter reported   main  miss | N6 miss | N6 miss | release, days after quarter end
+[19 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+fallback to N3: {'N8': ['2018Q1', '2018Q2', '2018Q3', '2018Q4', '2019Q1', '2019Q2', '2019Q3', '2019Q4'], 'N9': ['2018Q1', '2018Q2', '2018Q3', '2018Q4', '2019Q1', '2019Q2', '2019Q3', '2019Q4'], 'N10': ['2018Q1', '2018Q2', '2018Q3', '2018Q4', '2019Q1', '2019Q2', '2019Q3', '2019Q4'], 'I6': ['2018Q1'], 'I7': ['2018Q1'], 'I8': ['2018Q1']}
+GRADE A, industry allowed: skip | miss   10.0%  rival N6    5.7%  won 5 of 14 | one win flipped: skip
+GRADE A, no industry     : skip | miss   10.0%  rival N6    5.7%  won 5 of 14
+GRADE B                  : build with caution | miss   10.0%  rival B2   11.9%  won 9 of 14
+last 8                   : miss   11.1%  rival N6    6.0%  won 2 of 8 | no industry miss   11.1%  rival N6    6.0%  won 2 of 8
+without seen quarters    : miss   10.3%  rival N6    5.9%  won 5 of 13
+all scored quarters      : miss   10.0%  rival N6   10.7%  won 9 of 19
+before 2020 | after 2023 : miss   13.1%  rival N6    6.0%  won 1 of 3 | miss    9.2%  rival N6    5.6%  won 4 of 11
+each quarter removed     : no change
+every forecast: miss, main's wins against it
+   MAIN    miss   10.0% | last 8 11.1%
+   N1      miss   10.0%  rival N1   34.8%  won 10 of 14 | last 8 23.1%
+   N2      miss   10.0%  rival N2   11.9%  won 9 of 14 | last 8 8.4%
+   N3      miss   10.0%  rival N3   12.1%  won 6 of 14 | last 8 7.3%
+   N4      miss   10.0%  rival N4   10.5%  won 6 of 14 | last 8 6.4%
+   N5      miss   10.0%  rival N5   17.9%  won 10 of 14 | last 8 11.6%
+   N6      miss   10.0%  rival N6    5.7%  won 5 of 14 | last 8 6.0%
+   N7      miss   10.0%  rival N7   10.0%  won 7 of 14 | last 8 6.1%
+   N8      miss   10.0%  rival N8   11.6%  won 8 of 14 | last 8 6.6%
+   N9      miss   10.0%  rival N9   23.4%  won 13 of 14 | last 8 22.8%
+   N10     miss   10.0%  rival N10   10.2%  won 4 of 14 | last 8 6.2%
+   I1      miss   10.0%  rival I1    9.8%  won 6 of 14 | last 8 8.5%
+   I2      miss   10.0%  rival I2   14.9%  won 8 of 14 | last 8 14.0%
+   I3      miss   10.0%  rival I3    7.8%  won 7 of 14 | last 8 4.4%
+   I4      miss   10.0%  rival I4    6.5%  won 2 of 14 | last 8 3.9%
+   I5      miss   10.0%  rival I5    7.5%  won 5 of 14 | last 8 4.2%
+   I6      miss   10.0%  rival I6    9.4%  won 5 of 14 | last 8 5.5%
+   I7      miss   10.0%  rival I7    9.6%  won 5 of 14 | last 8 5.9%
+   I8      miss   10.0%  rival I8    9.0%  won 7 of 14 | last 8 7.2%
+   B1      miss   10.0%  rival B1   23.5%  won 12 of 14 | last 8 27.7%
+   B2      miss   10.0%  rival B2   11.9%  won 9 of 14 | last 8 11.2%
+   B3      miss   10.0%  rival B3   17.1%  won 9 of 14 | last 8 8.5%
+   B4      miss   10.0%  rival B4   19.6%  won 11 of 14 | last 8 26.1%
+   cap15   miss   10.0%  rival cap15   11.0%  won 10 of 14 | last 8 14.9%
+   cap45   miss   10.0%  rival cap45    9.4%  won 6 of 14 | last 8 9.7%
+   less10  miss   10.0%  rival less10   10.1%  won 6 of 14 | last 8 11.4%
+   less30  miss   10.0%  rival less30   10.3%  won 10 of 14 | last 8 12.5%
+   partial less10 miss   10.1%  rival N6    5.7%  won 4 of 14
+   partial less30 miss   10.3%  rival N6    5.7%  won 2 of 14
+
+===== Total: 17 counted quarters (information only)
+quarter reported   main  miss | I7 miss | N4 miss | release, days after quarter end
+[17 lines left out: they show, or give away, a company's own figures period by period. The full file stays on our computer.]
+fallback to N3: {'N6': ['2018Q3', '2018Q4', '2019Q1'], 'N8': ['2018Q3', '2018Q4', '2019Q1', '2019Q2', '2019Q3', '2019Q4', '2024Q1', '2024Q2', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q3', '2025Q4', '2026Q1', '2026Q2', '2026Q3'], 'N9': ['2018Q3', '2018Q4', '2019Q1', '2019Q2', '2019Q3', '2019Q4', '2024Q1', '2024Q2', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q3', '2025Q4', '2026Q1', '2026Q2', '2026Q3'], 'N10': ['2018Q3', '2018Q4', '2019Q1', '2019Q2', '2019Q3', '2019Q4', '2024Q1', '2024Q2', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q3', '2025Q4', '2026Q1', '2026Q2', '2026Q3']}
+GRADE A, industry allowed: build with caution | miss    9.9%  rival I7   12.0%  won 10 of 17 | one win flipped: build with caution
+GRADE A, no industry     : build with caution | miss    9.9%  rival N4   15.4%  won 11 of 17
+GRADE B                  : skip | miss    9.9%  rival B2    8.4%  won 6 of 17
+last 8                   : miss    8.0%  rival I7   10.9%  won 5 of 8 | no industry miss    8.0%  rival N4   10.8%  won 5 of 8
+without seen quarters    : miss    9.9%  rival I7   12.0%  won 10 of 17
+all scored quarters      : miss    9.9%  rival I7   12.0%  won 10 of 17
+before 2020 | after 2023 : miss   14.0%  rival I7   13.1%  won 3 of 6 | miss    7.7%  rival I7   11.4%  won 7 of 11
+each quarter removed     : {'2019Q1': 'skip'}
+every forecast: miss, main's wins against it
+   MAIN    miss    9.9% | last 8 8.0%
+   N1      miss    9.9%  rival N1   43.0%  won 16 of 17 | last 8 31.2%
+   N2      miss    9.9%  rival N2   23.3%  won 13 of 17 | last 8 21.6%
+   N3      miss    9.9%  rival N3   16.4%  won 10 of 17 | last 8 11.1%
+   N4      miss    9.9%  rival N4   15.4%  won 11 of 17 | last 8 10.8%
+   N5      miss    9.9%  rival N5   24.3%  won 11 of 17 | last 8 16.3%
+   N6      miss    9.9%  rival N6   26.6%  won 13 of 17 | last 8 20.5%
+   N7      miss    9.9%  rival N7   16.3%  won 10 of 17 | last 8 14.5%
+   N8      miss    9.9%  rival N8   16.4%  won 10 of 17 | last 8 11.1%
+   N9      miss    9.9%  rival N9   16.4%  won 10 of 17 | last 8 11.1%
+   N10     miss    9.9%  rival N10   16.4%  won 10 of 17 | last 8 11.1%
+   I1      miss    9.9%  rival I1   14.8%  won 11 of 17 | last 8 17.8%
+   I2      miss    9.9%  rival I2   19.2%  won 10 of 17 | last 8 22.5%
+   I3      miss    9.9%  rival I3   13.0%  won 11 of 17 | last 8 12.5%
+   I4      miss    9.9%  rival I4   13.0%  won 11 of 17 | last 8 12.5%
+   I5      miss    9.9%  rival I5   13.8%  won 10 of 17 | last 8 11.2%
+   I6      miss    9.9%  rival I6   15.4%  won 11 of 17 | last 8 10.4%
+   I7      miss    9.9%  rival I7   12.0%  won 10 of 17 | last 8 10.9%
+   I8      miss    9.9%  rival I8   17.6%  won 12 of 17 | last 8 12.5%
+   B1      miss    9.9%  rival B1   14.7%  won 9 of 17 | last 8 13.6%
+   B2      miss    9.9%  rival B2    8.4%  won 6 of 17 | last 8 7.9%
+   B3      miss    9.9%  rival B3   31.9%  won 15 of 17 | last 8 22.3%
+   B4      miss    9.9%  rival B4   13.9%  won 8 of 17 | last 8 12.5%
+   cap15   miss    9.9%  rival cap15    9.7%  won 9 of 17 | last 8 8.0%
+   cap45   miss    9.9%  rival cap45    9.3%  won 9 of 17 | last 8 9.8%
+   less10  miss    9.9%  rival less10   10.6%  won 9 of 17 | last 8 8.4%
+   less30  miss    9.9%  rival less30   11.8%  won 11 of 17 | last 8 9.5%
+   partial less10 miss   10.6%  rival I7   12.0%  won 8 of 17
+   partial less30 miss   11.8%  rival I7   12.0%  won 8 of 17
