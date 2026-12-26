@@ -395,3 +395,8 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T15:28:23+00:00,opendata.chmi.cz,GET,https://opendata.chmi.cz/meteorology/climate/recent/data/monthly/03/mly-0-20000-0-11710-202603.json,200,9288,"Sun, 03 May 2026 15:22:27 GMT",data/sun/r_11710_03.json
 2026-12-26T15:28:34+00:00,opendata.chmi.cz,GET,https://opendata.chmi.cz/meteorology/climate/recent/data/monthly/02/mly-0-20000-0-11710-202602.json,200,9304,"Thu, 16 Apr 2026 12:47:00 GMT",data/sun/r_11710_02.json
 2026-12-26T15:28:44+00:00,opendata.chmi.cz,GET,https://opendata.chmi.cz/meteorology/climate/recent/data/monthly/01/mly-0-20000-0-11710-202601.json,200,9323,"Thu, 16 Apr 2026 12:37:03 GMT",data/sun/r_11710_01.json
+2026-12-26T15:40:33+00:00,opendata.chmi.cz,GET,https://opendata.chmi.cz/meteorology/climate/historical/data/daily/,200,202890,,data/stn/hist_daily.html
+2026-12-26T15:41:42+00:00,opendata.chmi.cz,GET,https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-20000-0-11546.json,200,24839165,"Fri, 04 Sep 2026 08:38:00 GMT",data/sun/d_11546.json
+2026-12-26T15:43:50+00:00,opendata.chmi.cz,GET,https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-20000-0-11628.json,200,60825882,"Fri, 04 Sep 2026 08:43:00 GMT",data/sun/d_11628.json
+2026-12-26T15:46:27+00:00,opendata.chmi.cz,GET,https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-20000-0-11774.json,200,65817429,"Fri, 04 Sep 2026 08:48:00 GMT",data/sun/d_11774.json
+2026-12-26T15:49:07+00:00,opendata.chmi.cz,GET,https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-20000-0-11518.json,200,72395671,"Fri, 04 Sep 2026 08:32:00 GMT",data/sun/d_11518.json

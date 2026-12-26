@@ -1,0 +1,57 @@
+1. SUNSHINE INDEX rebuilt from raw files: months 179 | largest gap to signal.csv 0.00005
+2. REPORTED TABLE: 161 reports; result/projection off its printed percentage: 0 | year-to-date not equal to last one plus this month: 25 (largest 0.86% of the month)
+3. FIXED FORMULA against the average of all same months (hardest without sunshine)
+   counted: 46 of 82; 11.64% against 12.14%
+   last 8: 5 of 8; 5.49% against 6.91%
+   2016 to 2019: 24 of 48; 15.79% against 13.97%
+   2024 on: 22 of 34; 5.78% against 9.55%
+   word: skip | months taken out one at a time: {'skip': 82, 'caution': 0, 'worth building': 0} | caution needs 10.9%
+4. SHORTER FORM (usual month x learned sunshine), same rival
+   counted: 64 of 82; 4.15% against 12.14%
+   last 8: 6 of 8; 2.28% against 6.91%
+   2016 to 2019: 39 of 48; 5.00% against 13.97%
+   2024 on: 25 of 34; 2.95% against 9.55%
+   2020 to 2023, not counted: 40 of 48; 3.93% against 12.16%
+   April to September: 30 of 41; 3.49% against 9.07%
+   October to March: 34 of 41; 4.81% against 15.21%
+   miss by year: {2016: '7.3%', 2017: '5.9%', 2018: '4.0%', 2019: '2.8%', 2024: '3.1%', 2025: '3.1%', 2026: '2.6%'}
+   the bar's word, had it been the fixed one (it was not): worth building | without any one month: {'worth building'}
+   learned effect Apr-Sep: 0.34 to 0.53, newest 0.51; earlier months behind the first one: 11
+   learned effect Oct-Mar: 0.59 to 0.74, newest 0.61; earlier months behind the first one: 9
+   effect to use live, Oct-Mar: 0.607
+   effect to use live, Apr-Sep: 0.512
+5. LEAK TEST: output from the month on, and sunshine after it, replaced by random numbers: forecasts that moved: 0 of 82
+   sunshine files altered at random by 2% per station and month (stands in for later rewriting): miss 4.0% to 4.3%, wins 63 to 66
+   sunshine files altered at random by 5% per station and month (stands in for later rewriting): miss 3.9% to 4.5%, wins 64 to 70
+   sunshine files altered at random by 10% per station and month (stands in for later rewriting): miss 4.3% to 5.0%, wins 61 to 70
+6. LAST DAYS MISSING. Daily files for 4 stations, 76% of the plant size, to December 2025; daily sums equal the monthly value within 0.01 h a day in 608 of 608
+   last  0 days set to normal: 58 of 72; 4.4% against 12.5% | 2016-19 5.1%, 2024-25 3.0%
+   last  1 days set to normal: 59 of 72; 4.7% against 12.5% | 2016-19 5.4%, 2024-25 3.4%
+   last  2 days set to normal: 58 of 72; 5.1% against 12.5% | 2016-19 5.6%, 2024-25 4.1%
+   last  3 days set to normal: 56 of 72; 5.6% against 12.5% | 2016-19 6.0%, 2024-25 4.9%
+   last  5 days set to normal: 54 of 72; 6.3% against 12.5% | 2016-19 6.2%, 2024-25 6.3%
+   last 10 days set to normal: 51 of 72; 7.3% against 12.5% | 2016-19 7.4%, 2024-25 7.1%
+7. HARDER RIVALS WITHOUT SUNSHINE (made after the score)
+   12.3% | fixed formula closer in 41 | shorter form closer in 64, last 8: 6 | 2024 on: 9.5%, 25 of 34 | usual month x half of the last 12 months' surprise
+   12.4% | fixed formula closer in 42 | shorter form closer in 65, last 8: 5 | 2024 on: 9.9%, 24 of 34 | same months, newer years weigh more
+   12.7% | fixed formula closer in 48 | shorter form closer in 68, last 8: 6 | 2024 on: 10.2%, 27 of 34 | middle of all same months
+   12.7% | fixed formula closer in 46 | shorter form closer in 65, last 8: 6 | 2024 on: 9.7%, 25 of 34 | usual month x last month's surprise, share learned
+   12.7% | fixed formula closer in 47 | shorter form closer in 67, last 8: 6 | 2024 on: 10.0%, 26 of 34 | learned mix of usual month, last year and projection
+   13.1% | fixed formula closer in 45 | shorter form closer in 65, last 8: 7 | 2024 on: 9.6%, 25 of 34 | usual month x half of the last 3 months' surprise
+   15.7% | fixed formula closer in 54 | shorter form closer in 70, last 8: 7 | 2024 on: 17.9%, 30 of 34 | projection x that month's usual result against it
+8. NEIGHBOURS OF THE SHORTER FORM (they change nothing)
+   4.0%, 64 of 82, last 8 6; 2024 on 3.2% | one effect all year
+   4.6%, 63 of 82, last 8 5; 2024 on 3.2% | national sunshine
+   5.0%, 64 of 82, last 8 5; 2024 on 4.8% | usual = last 5 years
+   6.1%, 60 of 82, last 8 6; 2024 on 5.6% | usual = last 3 years
+   4.1%, 65 of 82, last 8 6; 2024 on 3.2% | normal sunshine over 7 years
+   4.8%, 61 of 82, last 8 6; 2024 on 3.4% | normal sunshine over 13 years
+   4.3%, 66 of 82, last 8 6; 2024 on 3.2% | without station 11628
+   4.5%, 66 of 82, last 8 6; 2024 on 3.4% | without station 11546
+   4.1%, 66 of 82, last 8 6; 2024 on 2.9% | without station 11692
+   4.2%, 63 of 82, last 8 6; 2024 on 3.0% | without station 11723
+   4.3%, 63 of 82, last 8 6; 2024 on 3.0% | without station 11710
+   4.4%, 63 of 82, last 8 6; 2024 on 3.4% | without station 11518
+   4.3%, 65 of 82, last 8 6; 2024 on 2.8% | without station 11774
+   3.0%, 68 of 82, last 8 6; 2024 on 2.8% | normal sunshine = the same years as the usual output
+9. COMMITTED FILES, all 5 versions of this folder, holding any of the 615 monthly or year-to-date figures: none
