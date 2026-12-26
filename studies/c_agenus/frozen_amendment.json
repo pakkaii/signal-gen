@@ -1,0 +1,9 @@
+{
+ "written": "26 December 2026, after the reported royalties and GSK's sales were collected, before any score",
+ "found_no_change_to_rules_or_scorer": [
+  "The second milestone ($25.25m) was also taken out of the royalty line: 17.3m in 2022Q2 and 7.9m in 2022Q3. The line fell to 0.1m in 2022Q2. A percentage miss there and in 2019Q4 is meaningless, so the 'all quarters' averages of score.py will be useless. checks.py will give them without 2019Q4, 2022Q2 and 2022Q3. None of the three is counted.",
+  "Agenus's 2022 report says the milestone 'was paid through royalties received from GSK'. This confirms the reading in the frozen file.",
+  "2023Q3: GSK's own release for that quarter was not in the lists; its sales are the year less six months less the fourth quarter. Not a counted quarter.",
+  "GSK's outlook in numbers for Shingrix sales was found only for 2018 (two versions). For vaccine sales growth it was found for 2023 to 2026; 2020 to 2022 were not looked for (not counted). Words were turned into numbers so: high single-digit 7, low double-digit 12, mid-teens 15, low single-digit 1 to 3, low to mid single-digit 1 to 6, stable 0.",
+  "GSK's sales table stays local because its terms allow personal, non-commercial use only; gsk_hash.txt fixes the file. The two sales columns are cut from the published copy of the first score."]
+}

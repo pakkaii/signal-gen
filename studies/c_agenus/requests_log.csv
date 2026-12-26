@@ -1,0 +1,94 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T14:51:56+00:00,www.gsk.com,GET,https://www.gsk.com/robots.txt,200,81,,
+2026-12-26T14:52:08+00:00,www.gsk.com,GET,https://www.gsk.com/en-gb/terms-of-use/,200,392381,,data/gsk_terms.html
+2026-12-26T14:52:26+00:00,www.gsk.com,GET,https://www.gsk.com/en-gb/investors/quarterly-results/?p=1&ps=10,200,525137,,data/gsk_list_1.html
+2026-12-26T14:52:38+00:00,www.gsk.com,GET,https://www.gsk.com/en-gb/investors/quarterly-results/?p=2&ps=10,200,531429,,data/gsk_list_2.html
+2026-12-26T14:52:49+00:00,www.gsk.com,GET,https://www.gsk.com/en-gb/investors/quarterly-results/?p=3&ps=10,200,531726,,data/gsk_list_3.html
+2026-12-26T14:53:00+00:00,www.gsk.com,GET,https://www.gsk.com/en-gb/investors/quarterly-results/?p=4&ps=10,200,533608,,data/gsk_list_4.html
+2026-12-26T14:53:12+00:00,www.gsk.com,GET,https://www.gsk.com/en-gb/investors/quarterly-results/?p=5&ps=10,200,519032,,data/gsk_list_5.html
+2026-12-26T14:53:23+00:00,www.gsk.com,GET,https://www.gsk.com/en-gb/investors/quarterly-results/?p=6&ps=10,200,518264,,data/gsk_list_6.html
+2026-12-26T14:53:35+00:00,www.gsk.com,GET,https://www.gsk.com/en-gb/investors/quarterly-results/?p=7&ps=10,200,524366,,data/gsk_list_7.html
+2026-12-26T14:53:45+00:00,www.gsk.com,GET,https://www.gsk.com/media/lolpnryc/fy-2019-results-announcement.pdf,200,675209,"Wed, 14 May 2025 11:28:16 GMT",data/gsk_fy-2019-results-announcement.pdf
+2026-12-26T14:53:55+00:00,www.gsk.com,GET,https://www.gsk.com/media/nh1lqmbg/fy-2020-results-announcement.pdf,200,1648428,"Tue, 03 Jun 2025 15:36:01 GMT",data/gsk_fy-2020-results-announcement.pdf
+2026-12-26T14:54:02+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001098972.json,200,160267,,data/subs.json
+2026-12-26T14:54:05+00:00,www.gsk.com,GET,https://www.gsk.com/media/e0qfgqpe/fy-2021-results-announcement.pdf,200,1136583,"Wed, 14 May 2025 11:20:37 GMT",data/gsk_fy-2021-results-announcement.pdf
+2026-12-26T14:54:12+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001098972/us-gaap/Revenues.json,200,20790,,data/rev.json
+2026-12-26T14:54:15+00:00,www.gsk.com,GET,https://www.gsk.com/media/vhklmn0j/fy-2022-results-announcement.pdf,200,2261420,"Wed, 14 May 2025 14:34:01 GMT",data/gsk_fy-2022-results-announcement.pdf
+2026-12-26T14:54:23+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyconcept/CIK0001098972/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json,200,20739,,data/rev2.json
+2026-12-26T14:54:25+00:00,www.gsk.com,GET,https://www.gsk.com/media/ojjdqldk/fy-2023-results-announcement.pdf,200,964779,"Wed, 14 May 2025 11:30:59 GMT",data/gsk_fy-2023-results-announcement.pdf
+2026-12-26T14:54:36+00:00,www.gsk.com,GET,https://www.gsk.com/media/slrhnzie/fy-2024-results-announcement.pdf,200,874349,"Wed, 14 May 2025 14:33:50 GMT",data/gsk_fy-2024-results-announcement.pdf
+2026-12-26T14:54:46+00:00,www.gsk.com,GET,https://www.gsk.com/media/g0lnid23/fy-2025-results-announcement.pdf,200,1007889,"Wed, 04 Feb 2026 07:02:04 GMT",data/gsk_fy-2025-results-announcement.pdf
+2026-12-26T14:54:56+00:00,www.gsk.com,GET,https://www.gsk.com/media/xt1jkcny/q1-2020-results-announcement.pdf,200,611998,"Tue, 03 Jun 2025 15:37:51 GMT",data/gsk_q1-2020-results-announcement.pdf
+2026-12-26T14:55:06+00:00,www.gsk.com,GET,https://www.gsk.com/media/mbcb5shq/q1-2021-results-announcement.pdf,200,762371,"Wed, 14 May 2025 14:33:31 GMT",data/gsk_q1-2021-results-announcement.pdf
+2026-12-26T14:55:16+00:00,www.gsk.com,GET,https://www.gsk.com/media/s3mfopyo/q1-2023-results-announcement.pdf,200,1043766,"Tue, 03 Jun 2025 15:36:46 GMT",data/gsk_q1-2023-results-announcement.pdf
+2026-12-26T14:55:26+00:00,www.gsk.com,GET,https://www.gsk.com/media/2r3hmcsz/q1-2024-results-announcement.pdf,200,805907,"Tue, 03 Jun 2025 15:33:12 GMT",data/gsk_q1-2024-results-announcement.pdf
+2026-12-26T14:55:36+00:00,www.gsk.com,GET,https://www.gsk.com/media/lwfjtr0d/q1-2025-results-announcement.pdf,200,799615,"Tue, 03 Jun 2025 15:35:46 GMT",data/gsk_q1-2025-results-announcement.pdf
+2026-12-26T14:55:46+00:00,www.gsk.com,GET,https://www.gsk.com/media/hpgfxwxv/q1-2026-results-announcement.pdf,200,875547,"Wed, 29 Apr 2026 06:01:08 GMT",data/gsk_q1-2026-results-announcement.pdf
+2026-12-26T14:55:57+00:00,www.gsk.com,GET,https://www.gsk.com/media/bp3bux5t/q1-results-2023-a4-v6.pdf,200,91667,"Tue, 03 Jun 2025 15:34:03 GMT",data/gsk_q1-results-2023-a4-v6.pdf
+2026-12-26T14:56:07+00:00,www.gsk.com,GET,https://www.gsk.com/media/dz5jt0ks/q2-2020-results-announcement.pdf,200,1053561,"Wed, 14 May 2025 11:20:33 GMT",data/gsk_q2-2020-results-announcement.pdf
+2026-12-26T14:56:17+00:00,www.gsk.com,GET,https://www.gsk.com/media/xfdlg5xo/q2-2021-results-announcement.pdf,200,1226735,"Wed, 14 May 2025 14:34:13 GMT",data/gsk_q2-2021-results-announcement.pdf
+2026-12-26T14:56:28+00:00,www.gsk.com,GET,https://www.gsk.com/media/xmvkaasv/q2-2022-results-announcement.pdf,200,1585344,"Wed, 14 May 2025 14:34:15 GMT",data/gsk_q2-2022-results-announcement.pdf
+2026-12-26T14:56:38+00:00,www.gsk.com,GET,https://www.gsk.com/media/zxeosnt1/q2-2023-results-announcement.pdf,200,1385194,"Wed, 14 May 2025 14:34:26 GMT",data/gsk_q2-2023-results-announcement.pdf
+2026-12-26T14:56:48+00:00,www.gsk.com,GET,https://www.gsk.com/media/3l1n3kdv/q2-2024-results-announcement.pdf,200,1107985,"Wed, 14 May 2025 12:32:41 GMT",data/gsk_q2-2024-results-announcement.pdf
+2026-12-26T14:56:58+00:00,www.gsk.com,GET,https://www.gsk.com/media/zhfdbsly/q2-2025-results-announcement.pdf,200,1148502,"Wed, 30 Jul 2025 06:03:19 GMT",data/gsk_q2-2025-results-announcement.pdf
+2026-12-26T14:57:08+00:00,www.gsk.com,GET,https://www.gsk.com/media/jayh41pz/q2-2026-results-announcement.pdf,200,1057729,"Thu, 30 Jul 2026 09:56:37 GMT",data/gsk_q2-2026-results-announcement.pdf
+2026-12-26T14:57:19+00:00,www.gsk.com,GET,https://www.gsk.com/media/ks3daeq4/q3-2020-results-announcement.pdf,200,989782,"Wed, 14 May 2025 11:27:42 GMT",data/gsk_q3-2020-results-announcement.pdf
+2026-12-26T14:57:29+00:00,www.gsk.com,GET,https://www.gsk.com/media/s0moflea/q3-2021-results-announcement.pdf,200,1145398,"Wed, 14 May 2025 14:33:47 GMT",data/gsk_q3-2021-results-announcement.pdf
+2026-12-26T14:57:39+00:00,www.gsk.com,GET,https://www.gsk.com/media/ccsbzkzu/q3-2022-results-announcement.pdf,200,1551755,"Wed, 14 May 2025 11:19:22 GMT",data/gsk_q3-2022-results-announcement.pdf
+2026-12-26T14:57:49+00:00,www.gsk.com,GET,https://www.gsk.com/media/ymchlx2f/q3-2024-results-announcement.pdf,200,1024986,"Wed, 14 May 2025 14:34:20 GMT",data/gsk_q3-2024-results-announcement.pdf
+2026-12-26T14:57:59+00:00,www.gsk.com,GET,https://www.gsk.com/media/snycbnpn/q3-2025-results-announcement.pdf,200,1034235,"Wed, 29 Oct 2025 07:01:22 GMT",data/gsk_q3-2025-results-announcement.pdf
+2026-12-26T14:58:09+00:00,www.gsk.com,GET,https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf,200,916774,"Wed, 28 Oct 2026 07:03:27 GMT",data/gsk_q3-2026-results-announcement.pdf
+2026-12-26T14:58:19+00:00,www.gsk.com,GET,https://www.gsk.com/media/40cjbpkg/q3-results-2023-a4-v6.pdf,200,92585,"Wed, 14 May 2025 12:32:57 GMT",data/gsk_q3-results-2023-a4-v6.pdf
+2026-12-26T14:58:31+00:00,www.gsk.com,GET,https://www.gsk.com/en-gb/investors/quarterly-results/?p=8&ps=10,200,522959,,data/gsk_list_8.html
+2026-12-26T14:58:43+00:00,www.gsk.com,GET,https://www.gsk.com/en-gb/investors/quarterly-results/?p=9&ps=10,200,526775,,data/gsk_list_9.html
+2026-12-26T14:58:54+00:00,www.gsk.com,GET,https://www.gsk.com/en-gb/investors/quarterly-results/?p=10&ps=10,200,525239,,data/gsk_list_10.html
+2026-12-26T14:59:04+00:00,www.gsk.com,GET,https://www.gsk.com/media/jp3bjyd1/fy-2018-results-announcement.pdf,200,972284,"Wed, 14 May 2025 11:26:16 GMT",data/gsk_fy-2018-results-announcement.pdf
+2026-12-26T14:59:14+00:00,www.gsk.com,GET,https://www.gsk.com/media/qzjlvef4/q1-2018-results-announcement.pdf,200,1326698,"Tue, 03 Jun 2025 15:36:35 GMT",data/gsk_q1-2018-results-announcement.pdf
+2026-12-26T14:59:24+00:00,www.gsk.com,GET,https://www.gsk.com/media/nk4l10vh/q1-2019-results-announcement.pdf,200,396656,"Tue, 03 Jun 2025 15:36:04 GMT",data/gsk_q1-2019-results-announcement.pdf
+2026-12-26T14:59:34+00:00,www.gsk.com,GET,https://www.gsk.com/media/lpjdko1c/q1-2022-announcement.pdf,200,916780,"Wed, 14 May 2025 14:33:29 GMT",data/gsk_q1-2022-announcement.pdf
+2026-12-26T14:59:44+00:00,www.gsk.com,GET,https://www.gsk.com/media/bjzmlll1/q2-2019-results-announcement.pdf,200,709271,"Wed, 14 May 2025 12:37:31 GMT",data/gsk_q2-2019-results-announcement.pdf
+2026-12-26T14:59:55+00:00,www.gsk.com,GET,https://www.gsk.com/media/st1p33ej/q3-2018-results-announcement.pdf,200,1206913,"Wed, 14 May 2025 14:33:51 GMT",data/gsk_q3-2018-results-announcement.pdf
+2026-12-26T15:00:05+00:00,www.gsk.com,GET,https://www.gsk.com/media/hdifpnr0/q3-2019-results-announcement.pdf,200,961386,"Wed, 14 May 2025 11:23:29 GMT",data/gsk_q3-2019-results-announcement.pdf
+2026-12-26T15:02:38+00:00,www.gsk.com,GET,https://www.gsk.com/media/20oj0jkg/q2-2018-results-and-rd-update-announcement.pdf,200,1048786,"Wed, 14 May 2025 11:12:19 GMT",data/gsk_q2-2018-results-and-rd-update-announcement.pdf
+2026-12-26T15:02:48+00:00,www.gsk.com,GET,https://www.gsk.com/media/e5qmxfks/fy-2018-results-transcript.pdf,200,354843,"Wed, 14 May 2025 11:20:45 GMT",data/gsk_fy-2018-results-transcript.pdf
+2026-12-26T15:02:58+00:00,www.gsk.com,GET,https://www.gsk.com/media/1wlmdrjf/q1-2019-results-transcript.pdf,200,110567,"Tue, 03 Jun 2025 15:33:04 GMT",data/gsk_q1-2019-results-transcript.pdf
+2026-12-26T15:03:08+00:00,www.gsk.com,GET,https://www.gsk.com/media/01gh4gba/q2-2019-results-transcript.pdf,200,188940,"Wed, 14 May 2025 14:33:24 GMT",data/gsk_q2-2019-results-transcript.pdf
+2026-12-26T14:48 (about),Quartr,CALL,search_companies Agenus,200,,,
+2026-12-26T14:48 (about),Quartr,CALL,search_documents contract words (no hits),200,,,
+2026-12-26T14:48 (about),Quartr,CALL,search_documents contract words,200,,,
+2026-12-26T14:49 (about),Quartr,CALL,read_document 275626 p120-121 royalty sale note 2019,200,,,
+2026-12-26T14:49 (about),Quartr,CALL,search_documents booking policy,200,,,
+2026-12-26T14:49 (about),Quartr,CALL,read_document 337699 p162-163 royalty sale note 2023,200,,,
+2026-12-26T14:49 (about),Quartr,CALL,search_documents licence terms (refused: too many words),refused,,,
+2026-12-26T14:49 (about),Quartr,CALL,search_documents licence terms,200,,,
+2026-12-26T14:50 (about),Quartr,CALL,search_documents booking timing,200,,,
+2026-12-26T14:50 (about),Quartr,CALL,search_documents booking policy words,200,,,
+2026-12-26T14:50 (about),Quartr,CALL,search_documents second milestone,200,,,
+2026-12-26T14:50 (about),Quartr,CALL,read_document 337699 p101 why 2023 rose,200,,,
+2026-12-26T14:51 (about),Quartr,CALL,search_documents Q3 2023 royalty wording,200,,,
+2026-12-26T14:52 (about),Quartr,CALL,list_documents 2018 to 2022,200,,,
+2026-12-26T14:52 (about),Quartr,CALL,list_documents 2022 to 2026,200,,,
+2026-12-26T14:52 (about),Quartr,CALL,read_document 2140115 p4,200,,,
+2026-12-26T14:52 (about),Quartr,CALL,read_document 2140093 p4,200,,,
+2026-12-26T14:52 (about),Quartr,CALL,read_document 2140103 p4,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 2140093 p5,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 2140103 p5,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 2140218 p5,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 2140218 p4,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 2140225 p4,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 275623 p116-117,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 457337 p4,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 457335 p4,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 457334 p4,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 457334 p5,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 457331 p5,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 1779403 p5,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 1866343 release Q4 2024,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 1871300 p152,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,read_document 1939606 p5,200,,,
+2026-12-26T14:53 (about),Quartr,CALL,"read_document 2071515 p4 REFUSED 429, not repeated",429,,,
+2026-12-26T14:59 (about),Quartr,CALL,read_document 2259657 p4-5,200,,,
+2026-12-26T14:59 (about),Quartr,CALL,read_document 1939606 p4,200,,,
+2026-12-26T14:59 (about),Quartr,CALL,read_document 3095040 p158,200,,,
+2026-12-26T14:59 (about),Quartr,CALL,read_document 3967182 p5,200,,,
+2026-12-26T14:59 (about),Quartr,CALL,read_document 3688193 p5,200,,,
