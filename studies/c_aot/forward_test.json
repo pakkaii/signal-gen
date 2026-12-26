@@ -15,5 +15,12 @@
   ],
   "rule": "Both join the rival list. S2 must be closer than the hardest rival of the whole list in at least 3 of 4 fresh quarters.",
   "input": "The dashboard's month label carries no year, so check that December 2026 is meant. Look for any new charge on transfer passengers before saving."
+ },
+ "dashboard_read_2026-12-26": {
+  "what": "The company's public traffic dashboard, opened in a browser and read by eye. It showed October and November 2026, with a printed update date of 1 December 2026, international and domestic apart, arrivals and departures apart, months from October 2024 on. Its totals for fiscal 2026 match pax.csv (international October to December 2025 exactly; the others to within 300 passengers).",
+  "input_from_now": "December is expected in the first days of January 2027, not about 25 January. Type the three months into dashboard.csv (Grand Total and Departure columns), then run forecast_live.py 2026Q4 once. Replaces the 'input' line above about a missing year: the table names the month and year (Oct26, Nov26).",
+  "second_form": "DEP: revenue a year ago x (departing passengers x charge now) / (the same a year ago), transfers left out. Named after the scores and before any October to December 2026 result. In 8 past quarters it missed by 0.43% (dep_check.py), but that is not a fair test, because it is not known what the dashboard showed at the time. It starts its own count: at least 3 of 4 fresh quarters against the hardest simple forecast.",
+  "known_weakness": "Tickets sold before 20 June 2026 carry the old charge. That made April to June and July to September 2026 come in 1.3% and 1.8% below DEP. If any are left in October to December, both forms read slightly high. Not adjusted.",
+  "hardest_rival": "International passengers only (1.35% on the past) and halfway (2.38%). This quarter the first is likely to read high, because the domestic charge did not rise. So a win against it alone says little; both are shown."
  }
 }

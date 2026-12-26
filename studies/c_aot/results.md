@@ -98,18 +98,13 @@ The count came out 14 to 39 days before the results, 23 in the middle. Dates com
 - **1% random error in every count:** caution in 246 of 300 tries, skip in 29.
 - **January to March 2019 is not counted.** The file on the site is a third version, saved two days after the results. With it: 2.47% against 3.16%, closer in 19 of 36, still caution.
 
-## Next forecast: October to December 2026
+## Next forecast: October to December 2026 (rewritten later on 26 December)
 
-It needs December's passengers, due about 25 January 2027. Results are expected on 12 February. Run `forecast_live.py` with the two counts. What-if cases, in million baht:
+**The dashboard was opened and answers the open questions.** It shows October and November 2026 with an update date of 1 December, so December should be there in the first days of January. That would be about five weeks before the results on 12 February, more than the 25 January assumed above. It also shows departing passengers by month.
 
-| Passengers | Main formula | Side version, year-ago |
-|---|---|---|
-| Same as a year ago | 10,254 | 10,391 |
-| Down as in July to September | 10,037 | 10,171 |
+**Departures look like the better count.** Only departing passengers pay. On the dashboard's count, which leaves transfers out, revenue was 93.7% to 93.9% of departures x charge in nine quarters running, to March 2026. After the June 2026 rise it was 92.6% and 92.1%, probably because tickets sold earlier carried the old charge. The year-ago form on departures missed by 0.43% over 8 quarters, against 1.39% for all passengers. This was worked out after the scores and is not a fair test: we do not know what the dashboard showed at the time.
 
-A year ago the figure was 7,026. `forward_test.json` fixes how the side version will be judged: at least 3 of 4 fresh quarters.
-
-**To improve it:** see whether the dashboard shows departing passengers by month. If it does, the best version becomes usable in time.
+**Forward test.** `forecast_live.py` saves both year-ago forms, the main formula and the simple forecasts once December is in. An early look, assuming December grows like October and November: about 10,090 million baht on all passengers, against 7,026 a year ago. Almost all of the rise is the higher charge.
 
 ## Sources and terms
 
