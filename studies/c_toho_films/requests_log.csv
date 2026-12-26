@@ -1,0 +1,108 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-26T14:31:55+00:00,www.kogyotsushin.com,GET,https://www.kogyotsushin.com/robots.txt,404,236,,
+2026-12-26T14:32:06+00:00,www.kogyotsushin.com,GET,https://www.kogyotsushin.com/terms.php,200,11798,,data/terms.html
+2026-12-26T14:32:17+00:00,www.kogyotsushin.com,GET,https://www.kogyotsushin.com/archives/topics/t8/,200,47540,,data/t8/index.html
+2026-12-26T14:32:35+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/robots.txt,200,219,"Fri, 21 Aug 2026 07:20:04 GMT",
+2026-12-26T14:32:36+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/201603/,200,42044,,data/lists/201603.html
+2026-12-26T14:32:46+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/term_of_use/,200,90510,,data/toho_terms.html
+2026-12-26T14:32:54+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/201603/28200113.php,200,33991,,data/t8/201603/28200113.html
+2026-12-26T14:32:56+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/,200,92182,,data/toho_irnews.html
+2026-12-26T14:33:05+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/201608/,200,40189,,data/lists/201608.html
+2026-12-26T14:33:07+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/common/js/news-list2.js,200,22445,"Fri, 20 Nov 2026 07:01:50 GMT",data/newslist.js
+2026-12-26T14:33:16+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/201608/29190434.php,200,33291,,data/t8/201608/29190434.html
+2026-12-26T14:33:17+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/years.json,200,387,"Thu, 26 Nov 2026 01:14:04 GMT",data/news/years.json
+2026-12-26T14:33:27+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/201702/,200,42529,,data/lists/201702.html
+2026-12-26T14:33:28+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2016.json,200,32774,"Thu, 26 Nov 2026 01:13:44 GMT",data/news/2016.json
+2026-12-26T14:33:38+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/201702/27184441.php,200,34416,,data/t8/201702/27184441.html
+2026-12-26T14:33:40+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2015.json,200,29067,"Thu, 26 Nov 2026 01:13:46 GMT",data/news/2015.json
+2026-12-26T14:33:49+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/201709/,200,41816,,data/lists/201709.html
+2026-12-26T14:33:50+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2017.json,200,26965,"Thu, 26 Nov 2026 01:13:41 GMT",data/news/2017.json
+2026-12-26T14:34:00+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/201709/25183830.php,200,34527,,data/t8/201709/25183830.html
+2026-12-26T14:34:01+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2018.json,200,23601,"Thu, 26 Nov 2026 01:13:40 GMT",data/news/2018.json
+2026-12-26T14:34:10+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/201711/,200,41092,,data/lists/201711.html
+2026-12-26T14:34:11+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2019.json,200,22981,"Thu, 26 Nov 2026 01:13:36 GMT",data/news/2019.json
+2026-12-26T14:34:21+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/201711/27190447.php,200,34711,,data/t8/201711/27190447.html
+2026-12-26T14:34:21+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2020.json,200,28362,"Thu, 26 Nov 2026 01:13:33 GMT",data/news/2020.json
+2026-12-26T14:34:32+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2021.json,200,27265,"Thu, 26 Nov 2026 01:13:30 GMT",data/news/2021.json
+2026-12-26T14:34:32+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/201805/,200,41230,,data/lists/201805.html
+2026-12-26T14:34:42+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2022.json,200,30926,"Thu, 26 Nov 2026 01:13:26 GMT",data/news/2022.json
+2026-12-26T14:34:43+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/201805/28182807.php,200,34456,,data/t8/201805/28182807.html
+2026-12-26T14:34:53+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2023.json,200,26557,"Thu, 26 Nov 2026 01:13:23 GMT",data/news/2023.json
+2026-12-26T14:34:53+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/201812/,200,43579,,data/lists/201812.html
+2026-12-26T14:35:03+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2024.json,200,28889,"Thu, 26 Nov 2026 01:13:21 GMT",data/news/2024.json
+2026-12-26T14:35:04+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/201812/25171404.php,200,34838,,data/t8/201812/25171404.html
+2026-12-26T14:35:14+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2025.json,200,30835,"Thu, 26 Nov 2026 01:13:19 GMT",data/news/2025.json
+2026-12-26T14:35:15+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/201910/,200,39323,,data/lists/201910.html
+2026-12-26T14:35:24+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2026.json,200,31423,"Fri, 18 Dec 2026 09:07:45 GMT",data/news/2026.json
+2026-12-26T14:35:27+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/201910/28170612.php,200,34471,,data/t8/201910/28170612.html
+2026-12-26T14:35:38+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/202402/,200,41737,,data/lists/202402.html
+2026-12-26T14:35:38+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2013.json,200,23137,"Thu, 26 Nov 2026 01:13:50 GMT",data/news/2013.json
+2026-12-26T14:35:48+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202402/26153133.php,200,34651,,data/t8/202402/26153133.html
+2026-12-26T14:35:49+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/news/json/2014.json,200,22434,"Thu, 26 Nov 2026 01:13:49 GMT",data/news/2014.json
+2026-12-26T14:35:59+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/202408/,200,42243,,data/lists/202408.html
+2026-12-26T14:36:00+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/938f26e56b8894df8538195bf079161d27807c74a6ebf49cc87656a490ac3d0e.pdf,200,406978,"Thu, 06 Aug 2026 05:24:44 GMT",data/distribution/2015-06_2015-07-07.pdf
+2026-12-26T14:36:10+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202408/26154307.php,200,34591,,data/t8/202408/26154307.html
+2026-12-26T14:36:10+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/eed74425866338e9c3ce01fcf833c11365ffe03f49c85c7fc9375e337b514c3d.pdf,200,465772,"Thu, 06 Aug 2026 05:25:53 GMT",data/distribution/2026-03_2026-04-09.pdf
+2026-12-26T14:36:21+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/202411/,200,44198,,data/lists/202411.html
+2026-12-26T14:36:32+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202411/25152130.php,200,34508,,data/t8/202411/25152130.html
+2026-12-26T14:36:37+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/860df6702a455291debcd6261252d07739f7ad37c63cefcf347fdce0334553d9.pdf,200,398070,"Thu, 06 Aug 2026 05:24:42 GMT",data/distribution/2014-12_2015-01-13.pdf
+2026-12-26T14:36:43+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/202504/,200,40182,,data/lists/202504.html
+2026-12-26T14:36:48+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/0cd014a11543d2976ec091c3d077f6ac156187788a31544ffa1e3b9603f80614.pdf,200,7496,"Thu, 06 Aug 2026 05:24:43 GMT",data/distribution/2015-01_2015-02-12.pdf
+2026-12-26T14:36:53+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202504/28153414.php,200,34863,,data/t8/202504/28153414.html
+2026-12-26T14:36:59+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/0d73438499bc29d5f480bb282081d75818ec14ef890b24b31d8415a493707421.pdf,200,402642,"Thu, 06 Aug 2026 05:24:43 GMT",data/distribution/2015-02_2015-03-10.pdf
+2026-12-26T14:37:04+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/202509/,200,38999,,data/lists/202509.html
+2026-12-26T14:37:09+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/7cc7cb7a9f47e89be94e87420ce86da096a0ebcb3ecd26951f1446656f61e51f.pdf,200,405037,"Thu, 06 Aug 2026 05:24:43 GMT",data/distribution/2015-03_2015-04-10.pdf
+2026-12-26T14:37:15+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202509/29153910.php,200,34023,,data/t8/202509/29153910.html
+2026-12-26T14:37:20+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/502e757c352e06642529037a7fc44135ec2a802e47e754cebadd0ae2834c2578.pdf,200,407412,"Thu, 06 Aug 2026 05:24:43 GMT",data/distribution/2015-04_2015-05-14.pdf
+2026-12-26T14:37:26+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/202601/,200,39787,,data/lists/202601.html
+2026-12-26T14:37:31+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/85dbd97b56a94176d00c20e1418fa93c99593c07e8300fb56b87e0a0605e547b.pdf,200,406462,"Thu, 06 Aug 2026 05:24:44 GMT",data/distribution/2015-05_2015-06-09.pdf
+2026-12-26T14:37:37+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202601/26153510.php,200,34099,,data/t8/202601/26153510.html
+2026-12-26T14:37:41+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/b336f0ab13d7ddb686eae38de6c7128d3fbe39c5cb2be9d54e7ddf6db7d619f4.pdf,200,8236,"Thu, 06 Aug 2026 05:24:44 GMT",data/distribution/2015-07_2015-08-11.pdf
+2026-12-26T14:37:47+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/202606/,200,39361,,data/lists/202606.html
+2026-12-26T14:37:51+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/e6a128e30068eb9f0a5eeea1b37b2a6fe568c12416d9b85cb0b36c007f4818f8.pdf,200,8278,"Thu, 06 Aug 2026 05:24:44 GMT",data/distribution/2015-08_2015-09-09.pdf
+2026-12-26T14:37:58+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202606/29154410.php,200,34542,,data/t8/202606/29154410.html
+2026-12-26T14:38:02+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/c5a8fd1333704871e37622bcbe1c7e1ec9c0c5f2c0246dbf0cd055fbbbf5e3b1.pdf,200,8284,"Thu, 06 Aug 2026 05:24:45 GMT",data/distribution/2015-09_2015-10-13.pdf
+2026-12-26T14:38:09+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/202610/,200,39809,,data/lists/202610.html
+2026-12-26T14:38:12+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/99412f81ead8503a33559cb18b7fb35b7ec56912ede7ce9f5aa34ca71724a5d2.pdf,200,8330,"Thu, 06 Aug 2026 05:24:45 GMT",data/distribution/2015-10_2015-11-12.pdf
+2026-12-26T14:38:20+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202610/26155157.php,200,34728,,data/t8/202610/26155157.html
+2026-12-26T14:38:23+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/c852aa1e27d3a0ed6391f90816d25747af9f14302a4b01af65902f8b1b4752b2.pdf,200,8168,"Thu, 06 Aug 2026 05:24:45 GMT",data/distribution/2015-11_2015-12-10.pdf
+2026-12-26T14:38:33+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/1897ea0f448c6b2bbdb3b33c4b68d5fc9c606da5674d41598c09f38b27de806f.pdf,200,8587,"Thu, 06 Aug 2026 05:24:45 GMT",data/distribution/2015-12_2016-01-14.pdf
+2026-12-26T14:38:44+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/f6c210ec032573857edd93ad820e5a9f2f64d4e67013d503e4049f5a89b647c3.pdf,200,7984,"Thu, 06 Aug 2026 05:24:46 GMT",data/distribution/2016-01_2016-02-09.pdf
+2026-12-26T14:38:50+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/index_2.php,200,48103,,data/t8/index_2.html
+2026-12-26T14:38:54+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/3ed6ee628e7b9bd9c749d45942fdda73a354d3f09daa74b04912abc7b162fae4.pdf,200,7912,"Thu, 06 Aug 2026 05:24:46 GMT",data/distribution/2016-02_2016-03-10.pdf
+2026-12-26T14:39:01+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/index_3.php,200,47416,,data/t8/index_3.html
+2026-12-26T14:39:05+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/ba5ce1ee00042296ac08ed9da08da25f6f0b43284a71cdbc242c76f320c93e59.pdf,200,8053,"Thu, 06 Aug 2026 05:24:46 GMT",data/distribution/2016-03_2016-04-12.pdf
+2026-12-26T14:39:12+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/index_4.php,200,47068,,data/t8/index_4.html
+2026-12-26T14:39:15+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/1f081f28b3968b501874ad0d61a6c11e94f85345339d66237b0b8bde98f0d401.pdf,200,407143,"Thu, 06 Aug 2026 05:24:46 GMT",data/distribution/2016-04_2016-05-12.pdf
+2026-12-26T14:39:22+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/index_5.php,200,47584,,data/t8/index_5.html
+2026-12-26T14:39:26+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/4105e9399d39f4443fab473e06cb78b267c52d2f185453df9377b212f884e747.pdf,200,405477,"Thu, 06 Aug 2026 05:24:47 GMT",data/distribution/2016-05_2016-06-08.pdf
+2026-12-26T14:39:33+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/index_6.php,200,46703,,data/t8/index_6.html
+2026-12-26T14:39:37+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/5cd89160c17a9ac38e5ad8f476ceec34fcfc1a83994c6e42e9246c21d3f1f854.pdf,200,404260,"Thu, 06 Aug 2026 05:24:47 GMT",data/distribution/2016-06_2016-07-13.pdf
+2026-12-26T14:39:44+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/index_7.php,200,46979,,data/t8/index_7.html
+2026-12-26T14:39:48+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/9a537b50c2dea681c852bb3fd2c71ccca1fe24826c0d7d80cdc7256ceab598b3.pdf,200,406214,"Thu, 06 Aug 2026 05:24:47 GMT",data/distribution/2016-07_2016-08-09.pdf
+2026-12-26T14:39:55+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/index_8.php,200,48065,,data/t8/index_8.html
+2026-12-26T14:39:58+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/5a6df7b3ba9ffe718d68c95b047d6e6567706a40043c53136ed802e9c93e5fd9.pdf,200,241550,"Thu, 06 Aug 2026 05:24:47 GMT",data/distribution/2016-08_2016-09-13.pdf
+2026-12-26T14:40:05+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/index_9.php,200,46919,,data/t8/index_9.html
+2026-12-26T14:40:09+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/91ba33d37cb7df22f2686a1132350a1e939b23d2eb772341e19ac2603b574a09.pdf,200,237301,"Thu, 06 Aug 2026 05:24:48 GMT",data/distribution/2016-09_2016-10-12.pdf
+2026-12-26T14:40:16+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/index_10.php,200,46413,,data/t8/index_10.html
+2026-12-26T14:40:20+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/1e3ff4cbc57b86642ac2213e50163d3a7ceefab8f1834742ff69d80f9b5fc863.pdf,200,283235,"Thu, 06 Aug 2026 05:24:48 GMT",data/distribution/2016-10_2016-11-14.pdf
+2026-12-26T14:40:27+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/index_11.php,200,45789,,data/t8/index_11.html
+2026-12-26T14:40:31+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/ed6429e562dd4a0858bf5efbf4ed386aa43b2ec2f4b66b9e63e5a01a1d8e66ed.pdf,200,237853,"Thu, 06 Aug 2026 05:24:48 GMT",data/distribution/2016-11_2016-12-15.pdf
+2026-12-26T14:40:38+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202612/21153507.php,200,34241,,data/t8/202612/21153507.html
+2026-12-26T14:40:41+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/b7ebe11ad6602aae52eb7b9f43f058af2c326888013ed7ae8d90e239a0c7c474.pdf,200,246381,"Thu, 06 Aug 2026 05:24:48 GMT",data/distribution/2016-12_2017-01-12.pdf
+2026-12-26T14:40:51+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202612/14152822.php,200,34028,,data/t8/202612/14152822.html
+2026-12-26T14:40:52+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/ee2ac6cb7203d1666c6bebcdb506b7e58462902f5c2e75761240e9aa87096d0e.pdf,200,183256,"Thu, 06 Aug 2026 05:24:49 GMT",data/distribution/2017-01_2017-02-15.pdf
+2026-12-26T14:41:02+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202612/07155025.php,200,34349,,data/t8/202612/07155025.html
+2026-12-26T14:41:02+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/738d0a5281c39e51467cefbcbada96ce272049c53e4e60457cdb6313292d64d6.pdf,200,191685,"Thu, 06 Aug 2026 05:24:49 GMT",data/distribution/2017-02_2017-03-09.pdf
+2026-12-26T14:41:12+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202611/30153535.php,200,34116,,data/t8/202611/30153535.html
+2026-12-26T14:41:13+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/54c9d486f9e7347366f3c301ee5b1a042b381f02944205916e5fc64412a5eaf7.pdf,200,185459,"Thu, 06 Aug 2026 05:24:49 GMT",data/distribution/2017-03_2017-04-11.pdf
+2026-12-26T14:41:23+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202611/24153558.php,200,34344,,data/t8/202611/24153558.html
+2026-12-26T14:41:24+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/12b2cf846276394c5fc0c6d704b34a73f02f2d2e086b2f1b7821cf76bb206e5a.pdf,200,178055,"Thu, 06 Aug 2026 05:24:49 GMT",data/distribution/2017-04_2017-05-17.pdf
+2026-12-26T14:41:34+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202611/16153720.php,200,34433,,data/t8/202611/16153720.html
+2026-12-26T14:41:34+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/a7a3c06ef80602fec1706caa26b1ce4cfb46971ffc6187f9353167b239653f56.pdf,200,195953,"Thu, 06 Aug 2026 05:24:50 GMT",data/distribution/2017-05_2017-06-13.pdf
+2026-12-26T14:41:45+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202611/09154117.php,200,34803,,data/t8/202611/09154117.html
+2026-12-26T14:41:45+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/c143b2d72a1456cfa50e2c1e7cbfc4cfd1f7708161906460d06cda2d88d72c01.pdf,200,195623,"Thu, 06 Aug 2026 05:24:50 GMT",data/distribution/2017-06_2017-07-11.pdf
+2026-12-26T14:41:56+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/b5b5c8816d91a89ac23ae90f42753c23a62df1400826f509e8efc1b0334f0280.pdf,200,191659,"Thu, 06 Aug 2026 05:24:50 GMT",data/distribution/2017-07_2017-08-09.pdf
+2026-12-26T14:41:56+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202611/02154314.php,200,34171,,data/t8/202611/02154314.html
+2026-12-26T14:42:06+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/e6528919cae18093eae4d066144c75513875cfad9460e55f6ca9b115210fdcc1.pdf,200,192129,"Thu, 06 Aug 2026 05:24:51 GMT",data/distribution/2017-08_2017-09-12.pdf
+2026-12-26T14:42:06+00:00,www.kogyotsushin.com,GET,http://www.kogyotsushin.com/archives/topics/t8/202610/19154229.php,200,34755,,data/t8/202610/19154229.html
