@@ -71,3 +71,6 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T13:38:28+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/news-events/press-releases/detail/100/douglas-dynamics-announces-acquisition-of-henderson,200,29743,,data/ir/r100.html
 2026-12-26T13:38:39+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/news-events/press-releases/detail/120/douglas-dynamics-announces-acquisition-of-assets-of-trynex,200,33471,,data/ir/r120.html
 2026-12-26T13:38:49+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/news-events/press-releases/detail/238/douglas-dynamics-acquires-the-assets-of-venco-venturo,200,29730,,data/ir/r238.html
+2026-12-26T13:42:00+00:00,data.sec.gov,COPY,company facts CIK0001287213 (fetched by the idea scout the same day; see studies/idea_scout/requests_log.csv),200,,,data/facts.json
+2026-12-26T13:42:00+00:00,www.ncei.noaa.gov,COPY,monthly station snowfall (fetched by the idea scout the same day; see studies/idea_scout/requests_log.csv),200,,,data/snow_gsom.csv
+2026-12-26T13:43:09+00:00,ir.douglasdynamics.com,GET,https://ir.douglasdynamics.com/news-events/press-releases/detail/52/douglas-dynamics-announces-first-quarter-2018-results,200,146419,,data/ir/r52.html
