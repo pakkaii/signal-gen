@@ -1,0 +1,140 @@
+1. REGISTER counted again
+  quarters that differ from registrations.csv: {'Perodua': 0, 'Volvo': 0, 'Volkswagen': 0, 'all makes': 0} of 63
+  Perodua as % of all cars: 2014-19 34 ; 2024 on 41
+  part of the weighted count, %: 2014-19 {'Perodua': 81, 'Volvo': 8, 'Volkswagen': 10} ; 2024 on {'Perodua': 90, 'Volvo': 8, 'Volkswagen': 2}
+
+2. SEGMENT FIGURES against 60 reports, by a second route
+  first print not found as a number in its own report: []
+  sum of the year's first prints stands in the same report as a year-to-date figure: 41 of 41; not found (nearest number, % off): []
+  date printed at the foot of the report against the date used, where different (days): {'2020Q1': 1} ; no date found: []
+
+3. SCORE
+  largest difference from the tester's forecasts, %: ours 0.0 ; average of four 0.0 ; whole market 0.0
+  against average of the last four: caution
+    counted                24 of 35  4.54 v 6.61
+    last 8                  6 of 8  2.76 v 6.66
+    before 2020            17 of 24  5.26 v 6.91
+    2024 on                 7 of 11  2.97 v 5.97
+    counted, no tax quarters 20 of 30  4.25 v 6.17
+    all 51                 38 of 51  5.47 v 14.28
+  against whole market, same formula: caution
+    counted                21 of 35  4.54 v 6.37
+    last 8                  3 of 8  2.76 v 2.79
+    before 2020            18 of 24  5.26 v 8.16
+    2024 on                 3 of 11  2.97 v 2.45
+    counted, no tax quarters 18 of 30  4.25 v 5.86
+    all 51                 29 of 51  5.47 v 6.50
+
+4. HARDER RIVALS without registrations
+                                                                  counted last 8 2024on  we won: counted, last 8, 2024 on; word
+  last                                                                9.09  11.22  10.98   26/35  6/8   9/11  worth building
+  year ago                                                            8.76   4.71   5.42   29/35  6/8   9/11  worth building
+  year ago x latest growth                                           11.12   8.43   7.39   27/35  8/8  10/11  worth building
+  average of same quarter, two years                                  9.78   4.15   5.52   26/35  6/8   9/11  worth building
+  half last, half year ago                                            7.23   7.10   5.90   22/35  5/8   6/11  caution
+  average of 2                                                        8.11  10.52  10.18   25/35  7/8  10/11  worth building
+  average of 3                                                        6.71   8.50   7.41   23/35  7/8   8/11  caution
+  average of 4                                                        6.61   6.66   5.97   24/35  6/8   7/11  caution
+  average of 5                                                        6.98   6.97   6.08   24/35  6/8   8/11  caution
+  average of 6                                                        7.55   7.67   6.87   26/35  6/8   8/11  worth building
+  average of 8                                                        8.11   6.25   5.98   26/35  5/8   8/11  worth building
+  middle two of the last four                                         6.64   5.77   5.74   25/35  5/8   7/11  worth building
+  smoothed, weight 0.3 on the latest                                  7.04   7.37   6.65   25/35  6/8   8/11  worth building
+  smoothed, weight 0.5                                                7.09   8.09   7.65   23/35  6/8   9/11  caution
+  average of 4 x usual season, all years                              7.76   5.90   5.02   24/35  7/8   8/11  caution
+  the same, half strength                                             6.72   5.02   4.52   23/35  4/8   6/11  caution
+  average of 4 with half of the latest growth                         6.45   6.54   5.87   23/35  5/8   6/11  caution
+  average of 4 x growth of that average                               6.62   6.43   5.77   22/35  4/8   5/11  caution
+  half average of 4, half year ago                                    7.09   4.41   4.18   24/35  4/8   5/11  caution
+  half average of 4, half two-year average                            7.45   4.60   4.72   23/35  4/8   5/11  caution
+  half average of 4, half year ago x latest growth                    7.80   6.27   5.60   22/35  5/8   7/11  caution
+  last four quarters without tax rush, slump or closure               7.09   6.66   5.70   23/35  6/8   7/11  caution
+  learned season                                                      7.44   5.43   4.68   24/35  6/8   7/11  caution
+  learned season, pulled to zero                                      6.95   5.49   4.76   24/35  5/8   6/11  caution
+  learned season and Eid                                              7.10   3.73   3.26   23/35  4/8   5/11  caution
+  learned season and Eid, pulled to zero                              6.63   4.23   3.60   23/35  4/8   5/11  caution
+  learned Eid only                                                    6.94   5.23   4.12   23/35  5/8   5/11  caution
+  Tax holidays with sizes known only afterwards (June to August 2018 up, April to June 2015 down; quarters after them judged without them):
+      2018Q2, Q3 up 5%, 2015Q2 down 10%, else average of 4            6.14   6.66   5.97   23/35  6/8   7/11  caution
+      the same on the averages without odd quarters                   6.48   6.66   5.70   22/35  6/8   7/11  caution
+      2018Q2, Q3 up 10%, 2015Q2 down 20%, else average of 4           5.87   6.66   5.97   23/35  6/8   7/11  caution
+      the same on the averages without odd quarters                   6.03   6.66   5.70   22/35  6/8   7/11  caution
+      2018Q2, Q3 up 15%, 2015Q2 down 30%, else average of 4           6.28   6.66   5.97   22/35  6/8   7/11  caution
+      the same on the averages without odd quarters                   6.44   6.66   5.70   21/35  6/8   7/11  caution
+  Best of 2324 averages of one to three of these, picked with hindsight: middle two of the last four + the same, half strength + average of 4 x growth of that average
+      that mix                                                        6.35   5.38   5.08   23/35  4/8   6/11  caution
+  A rival needs a miss below 5.04 to turn caution into skip. Mixes that reach it: 0; mixes we beat in fewer than half: 0 of the best 300
+
+5. RIVALS THAT COUNT ALL CARS, no make
+                                                                  counted last 8 2024on  we won: counted, last 8, 2024 on; word
+  average of 4, 100% of it moving with all cars                       6.37   2.79   2.45   21/35  3/8   3/11  caution
+  average of 4, 90% of it moving with all cars                        6.13   2.75   2.49   19/35  3/8   3/11  caution
+  average of 4, 80% of it moving with all cars                        5.96   2.96   2.72   18/35  4/8   4/11  caution
+  average of 4, 75% of it moving with all cars                        5.89   3.07   2.83   19/35  5/8   5/11  caution
+  average of 4, 70% of it moving with all cars                        5.84   3.18   2.95   19/35  5/8   5/11  caution
+  average of 4, 60% of it moving with all cars                        5.77   3.51   3.25   19/35  5/8   5/11  caution
+  average of 4, 50% of it moving with all cars                        5.75   3.90   3.61   19/35  4/8   5/11  caution
+  average of 4, 40% of it moving with all cars                        5.83   4.29   3.96   21/35  4/8   5/11  caution
+  average of 4, 30% of it moving with all cars                        5.97   4.81   4.41   21/35  4/8   5/11  caution
+  last quarter x all cars                                             6.41   2.72   2.46   18/35  2/8   2/11  caution
+  last quarter, 75% moving with all cars                              6.33   4.02   4.00   23/35  5/8   7/11  caution
+  half average of 4, half average of 4 x all cars / their average of 4 (= 50%)  5.75   3.90   3.61   19/35  4/8   5/11  caution
+  learned strength of all cars                                        5.63   2.78   2.52   19/35  3/8   3/11  caution
+  learned strength of all cars and season                             7.31   3.31   2.97   22/35  5/8   5/11  caution
+  learned strength of all cars, season and Eid                        7.47   3.11   2.73   21/35  4/8   4/11  caution
+  strength that did best so far (0% to 100%)                          5.59   2.75   2.49   19/35  3/8   3/11  caution
+  Best of 4525 averages of one to three, all cars allowed, picked with hindsight: average of 5 + last quarter x all cars
+      that mix                                                        5.13   3.70   3.30   17/35  5/8   6/11  skip
+  Mixes that would turn caution into skip: by miss 0, by wins 17 of 4525
+  Like for like: our cars and all cars at the same strength (we won, our miss, their miss, last 8, 2024 on, word):
+    100%: 21/35  4.54 v 6.37  last 8 3  2.76 v 2.79;  2024 on 3/11  2.97 v 2.45  caution
+    90%: 23/35  4.45 v 6.13  last 8 5  2.54 v 2.75;  2024 on 5/11  2.82 v 2.49  caution
+    80%: 22/35  4.39 v 5.96  last 8 5  2.31 v 2.96;  2024 on 5/11  2.68 v 2.72  caution
+    75%: 23/35  4.46 v 5.89  last 8 5  2.44 v 3.07;  2024 on 5/11  2.78 v 2.83  caution
+    70%: 22/35  4.53 v 5.84  last 8 5  2.57 v 3.18;  2024 on 5/11  2.88 v 2.95  caution
+    60%: 21/35  4.67 v 5.77  last 8 4  2.82 v 3.51;  2024 on 4/11  3.08 v 3.25  caution
+    50%: 22/35  4.85 v 5.75  last 8 5  3.17 v 3.90;  2024 on 5/11  3.35 v 3.61  caution
+  Against the average of 4: all cars at 100%: 16/35, 6.37, last 8 4 skip; all cars at 75%: 18/35, 5.89, last 8 4 caution; all cars at 60%: 20/35, 5.77, last 8 6 caution; all cars at 50%: 20/35, 5.75, last 8 6 caution
+  2024 on, every rival with a smaller miss than ours: [(2.45, 'all cars 100%'), (2.83, 'all cars 75%')]
+  2024 on, all cars less ours: -0.53 points; redrawing the 11 quarters gives -1.72 to +0.96
+  before 2020: +2.90 points; +0.98 to +4.83
+  correlation with revenue against its last four, before 2020 / 2024 on: our cars 0.66 0.92 ; Perodua 0.49 0.9 ; all cars 0.29 0.94 ; makes not sold 0.1 0.88
+
+6. WEIGHTS (Volvo, Volkswagen) against the average of 4
+  72 pairs: wins 17 to 25, miss 4.54 to 5.80, last 8 4 to 7; words {'caution': 58, 'worth building': 12, 'skip': 2} ; against all cars: wins 16 to 22 {'caution': 67, 'skip': 5} ; 2024 on wins 2 to 5 of 11
+  every make at 1: (25.0, 4.84, 6.0, 'worth building', 20.0, 'caution', 5.0)
+  pairs that meet every mark: [(0, 1), (0, 2), (0, 3), (1, 1), (1, 2), (1, 3), (5, 1), (5, 2), (5, 3), (15, 3), (15, 4), (20, 3)]
+
+7. FRAGILITY
+  wins flipped, against average of 4: {0: 'caution', 1: 'caution', 6: 'caution', 7: 'skip'} ; against all cars: {0: 'caution', 1: 'caution', 3: 'caution', 4: 'skip'}
+  one quarter removed, against average of 4 (rival held fixed): {'caution': 24, 'worth building': 11}
+  one quarter removed, against all cars (rival held fixed): {'caution': 35}
+  closest quarters against the average of 4 (points, + we won): [('2024Q1', -0.05), ('2016Q2', 0.08), ('2025Q3', 0.25), ('2014Q2', 0.33), ('2015Q3', -0.35), ('2024Q4', 0.67)]
+  past fourth quarters as reprinted in the next report (in print by then): 24/35 4.45 v 6.69, last 8 6 caution; against all cars 21/35 v 6.30
+  results in days after the forecast date: shortest 38 , median 45
+  forecast date 5 days after quarter end: earlier results still all in print: True , all before the results: True
+  forecast date 15 days after quarter end: earlier results still all in print: True , all before the results: True
+  forecast date 20 days after quarter end: earlier results still all in print: True , all before the results: True
+  open file: first added 25 May 2024. Last month of the quarter first posted, days after quarter end / days before results: {'2024Q2': (4, 55), '2024Q3': (12, 44), '2024Q4': (7, 51), '2025Q1': (10, 46), '2025Q2': (11, 48), '2025Q3': (10, 47), '2025Q4': (10, 48), '2026Q1': (2, 53), '2026Q2': (10, 48), '2026Q3': (10, 46)}
+  quarters ended after the file was open: 7/10 2.96 v 6.26; against all cars 3/10 2.96 v 2.57; quarters before: 17/25
+  seen: 2015Q2 and 2026Q3 (set beside Perodua sales); without them 22/33 4.32 v 6.24; of the last 8, unseen 5/7
+  seen: those, 2026Q2, 2015Q1 (their bases) and 2026Q1 (in the nine-month sum); without them 21/30 4.29 v 6.22; of the last 8, unseen 4/5
+  seen: those and all of 2016 (press figures, quarters not named); without them 17/26 4.66 v 6.26; of the last 8, unseen 4/5
+  the "20.2% fall" quoted for April to June 2015 is on the quarter before, not on the year: True True
+
+8. WHAT THE TRACKED FILES GIVE AWAY
+  make_revenue.py holds typed segment revenue for 11 quarters: ['2022Q3', '2022Q4', '2023Q3', '2023Q4', '2024Q1', '2024Q2', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q3']
+  out_first.txt percentages plus those typed figures rebuild the segment: 2014: middle error 1.57%, largest 4.73%, 2015 to 2017: middle error 0.06%, largest 1.03%, 2018 on: middle error 0.03%, largest 0.08%
+  the same with one published figure only (2015Q2): 2014: middle error 1.57%, largest 4.62%, 2015 to 2017: middle error 0.16%, largest 0.91%, 2018 on: middle error 0.12%, largest 0.20%
+  out_group_first.txt with one published group figure (2015Q2): 2014: middle error 0.83%, largest 2.87%, 2015 to 2017: middle error 0.03%, largest 0.59%, 2018 on: middle error 0.04%, largest 0.13%
+  review.py                  exact figures inside: 0
+  results.md                 exact figures inside: 0
+  out_checks.txt             exact figures inside: 0
+  checks.py                  exact figures inside: 0
+  requests_log.csv           exact figures inside: 0
+  frozen_choices.json        exact figures inside: 0
+  out_first.txt              exact figures inside: 0
+  out_group_first.txt        exact figures inside: 0
+  out_motor_restated.txt     exact figures inside: 0
+  out_group_restated.txt     exact figures inside: 0
+  make_revenue.py            exact figures inside: 9

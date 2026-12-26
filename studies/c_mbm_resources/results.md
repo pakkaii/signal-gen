@@ -1,10 +1,16 @@
 # MBM Resources: car dealer revenue from Malaysia's public car register (26 December 2026)
 
-**Draft, not yet independently reviewed.**
+**Independently reviewed 26 December 2026: caution agreed, every score rebuilt with no difference, facts corrected below** ([review](review.md)).
 
 **Question.** MBM Resources (5983, Kuala Lumpur) sells Perodua, Volvo and Volkswagen cars. A government file lists every car registered in Malaysia, by make. Does counting those makes give the company's quarterly car revenue before it reports?
 
-**Short answer: caution.** The count cuts the average miss by about a third and won 24 of 35 quarters. A pass needs 25, so it is one short. A second warning: since 2024, counting all cars of every make has done slightly better than counting the group's own makes. Knowing the make has added nothing lately.
+**Verdict: build with caution.** The count cuts the average miss by about a third and won 24 of 35 quarters. A pass needs 25, and our own rule asks for one win to spare, so 26.
+
+**Since 2024, knowing the make has shown no gain.** Counting all cars of every make missed by 2.5%, ours by 3.0%, and ours was closer in only 3 of 11 quarters. Eleven quarters are too few to say the make is useless. Before 2020 it clearly helped (5.3% against 8.2%). The verdict is caution with or without all cars among the rivals.
+
+**Correction (review, 26 December 2026):** the draft said "adds nothing lately" and "one short" of a pass.
+
+**The open file is young.** It was first added to the government site on 25 May 2024, so 25 of the 35 quarters ended before it. On the 10 that ended after it, we won 7, 3.0% against 6.3%.
 
 | | Won | Our miss | "Average of the last four quarters" misses by |
 |---|---|---|---|
@@ -22,7 +28,7 @@ Fixed in `frozen_choices.json` before any reported figure was put in a table. No
 
 - **Figure:** revenue of the Motor Trading segment for the quarter, as first printed. It is 82% to 90% of group revenue and keeps the same meaning throughout. Group revenue includes a one-off property sale in 2015 and drops a wheel plant in 2019, so it is only a second figure here.
 - **Forecast:** this quarter's registrations x the segment's revenue per registered car over the last four quarters.
-- **Weights:** a Perodua counts 1, a Volvo 20, a Volkswagen 4. These are guesses about price and about the group's share of each make. The company prints only percentage changes by make, not units.
+- **Weights:** a Perodua counts 1, a Volvo 20, a Volkswagen 4. These are guesses about price and about the group's share of each make. The company prints percentage changes by make. **Correction (review, 26 December 2026):** the draft said it prints no units. Its reports for April to June 2022 and for the year 2022 do give the group's total cars sold, but not by make.
 - **Forecast date:** ten days after the quarter ends. The company reports 38 to 49 days later, usually 45.
 - **Quarters:** January 2014 to September 2026, 51 in all, 35 outside 2020 to 2023. None was left out.
 
@@ -36,18 +42,19 @@ Fixed in `frozen_choices.json` before any reported figure was put in a table. No
 | Perodua only, no weights | 5.2% | 17 of 35 | 3.3% | 5 of 8 |
 
 - **Against the whole market the grade is also caution,** but since 2024 we won only 3 of 11 (3.0% against 2.5%).
-- **The whole-market count works largely because Perodua is about 40% of it.** Counting only makes the group does not sell misses by 8.6%, worse than no signal. This was looked at after the score.
+- **Why the whole market works.** Perodua was 34% of all cars in 2014 to 2019 and 41% since 2024. Counting only makes the group does not sell misses by 8.6% over all 35 quarters, worse than no signal. But since 2024 even that count beats the simple average (3.7% against 6.0%): lately all makes have moved together. This was looked at after the score. **Correction (review, 26 December 2026):** the draft gave 40% throughout and did not say that other makes also track revenue lately.
 - **Second grade, against our own shorter formulas: skip.** Our weights cut the average miss a little but did not win more often than counting Perodua alone. A live forecast could use Perodua only.
 - The three-ratio form suggested at the start (a year ago x growth in registrations x latest growth in revenue per car) missed by 8.0%, worse than no signal.
 
 ## How fragile is it?
 
-- **One more win would have met every mark.** One fewer leaves it at caution.
-- **Taking out any single counted quarter:** 24 times still caution, 11 times "worth building". Never skip.
+- **One more win would not have been enough.** **Correction (review, 26 December 2026):** the draft said it would meet every mark. The frozen rule holds a result at caution if one flipped win undoes the pass. One to six fewer wins also leave it at caution.
+- **Taking out any single counted quarter:** 24 times still caution, 11 times 70% or more, before the rule of one win to spare. Never skip.
 - **Without the quarters around the 2015 and 2018 tax changes:** 20 of 30, 4.3% against 6.2%.
 - **Without quarters I had seen something about:** 14 of 21, 5.0% against 6.4%.
 - **Group revenue instead of the segment:** 23 of 35, 5.8% against 8.4%, last 8: 5. Also caution.
-- **Other weights, tried afterwards:** 20 to 25 of 35, miss 4.6% to 5.2%.
+- **Other weights, tried afterwards:** 20 to 25 of 35, miss 4.6% to 5.2%. In the review's 72 pairs: 17 to 25 wins, 4.5% to 5.8%. Every car at 1 gives 25 of 35, 4.8%.
+- **Harder rivals, tried by the review:** none changes the verdict (see the review). The hardest without registrations is 6.4%, with all cars 5.6%.
 - **Letting only 80% of revenue move with registrations, tried afterwards:** 26 of 35, 4.4%, 7 of the last 8. That would meet the marks, but it was chosen after seeing the score and does not count. It is a fair idea to fix now and test on new quarters. The Tan Chong test pointed the same way.
 
 ## Where it goes wrong
@@ -62,15 +69,16 @@ October to December 2026. The December registrations should be out around 10 Jan
 
 ## Weak points
 
-- **The register is today's copy.** Later corrections cannot be seen, and we cannot show that this file was public in earlier years. The ten-day delay comes from one file stamp.
+- **The register is today's copy.** Later corrections cannot be seen, and the file was first posted on 25 May 2024 (public change log of data.gov.my). Since then the last month of each quarter came 2 to 12 days after quarter end, twice a day or two later than we assumed. That is still at least 44 days before the results.
 - **Others can do this too.** The car industry association publishes sales by make each month.
 - **Five of the 51 segment figures were read by eye** (2023Q3, 2024Q3 to 2025Q2), because table rows are shifted in the text of those reports. Each matches a sentence in the same report. The figures for 2011Q4 and 2012Q1, used only as inputs, come from later reports.
 - **Fourth-quarter figures are often revised** in later reports, mostly by 1% to 5%, and by 10% for 2012. First prints are used. The planned rerun with restated year-ago figures leaves our score and the hardest rival's unchanged, because neither uses them.
-- **Effects of Lunar New Year and Eid were not tried** as a separate rival.
+- **Effects of Eid and the tax holidays were not named as rivals beforehand,** though the idea note asked for them. The review tried them: no change.
 
 ## What was seen before the rules were fixed
 
-- The idea note gave the segment's revenue for April to June 2015 and its fall on the year.
+- The idea note gave the segment's revenue for April to June 2015 and its fall. **Correction (review, 26 December 2026):** that fall (20.2%) is on the quarter before, not on the year. So the second quarter partly seen is January to March 2015, not April to June 2014. The frozen file has the same mistake and is left as it was.
+- **Our own earlier notes had seen more** (review). On 23 December a scout noted group revenue for July to September 2026 and its growth beside Perodua's sales growth, and the nine-month total. That is 1 of the last 8 set beside car sales, 2 with the quarter it was compared with. Without these and the 2015 quarters: 21 of 30, 4.3% against 6.2%.
 - While checking brand names in reports with the numbers masked, I read words such as "slight decline" for many quarters from 2022 on. All 21 affected quarters are listed in the frozen file.
 - Yearly registrations by make were on screen. No quarterly count was.
 
@@ -80,6 +88,7 @@ October to December 2026. The December registrations should be out around 10 Jan
 - **Revenue and dates:** the company's own [quarterly reports](https://mbmr.listedcompany.com/financials.html) and list of announcements. The [terms](https://mbmr.com.my/terms-of-use/) say the information "may not be reproduced without our prior consent except for private use (non-commercial)". The owner ruled this is private use. Reports and ringgit tables stay local; only scores are published. The robots file allows general scripts. 98 requests, 10 seconds apart, none refused.
 - **Presentations are not used.** They say they may not be "reproduced or recorded without prior written permission". One was downloaded before I read that line, seen only with numbers masked, and deleted.
 - **A slip:** `revenue.csv`, with the company's figures, went into the local commit c555ef6. My first attempt to take it out (7c8f703) did not work; it was removed in the commit after 4958ad8. It is still in the local history. The owner should decide what to do about it before any push.
+- **Still in the tracked files (review):** `make_revenue.py` holds 11 quarters of segment revenue, typed in. The percentages by quarter in `out_first.txt` and the three other score files let anyone with one published figure rebuild the whole series, within about 0.2% from 2018 on. To be settled before any push.
 
 ## Order of work (UTC, 26 December 2026)
 
@@ -89,6 +98,8 @@ October to December 2026. The December registrations should be out around 10 Jan
 | Inputs | c555ef6 | 15:32 |
 | Failed attempt to take the figures out | 7c8f703 | 15:32 |
 | First score, once, unchanged | 2c65788 | 15:33 |
+
+**A slip in the order:** two commits fell in the same minute, and the score came 75 seconds after the inputs. The rules came first. The reports from 2015 on were already on disk by then and read only with numbers masked.
 
 **Versions tried:** before the score, one main formula, four shorter ones and four whole-market ones. After it, the second figure and ten looks in `checks.py`. First output: `out_first.txt`; later: `out_motor_restated.txt`, `out_group_first.txt`, `out_group_restated.txt`, `out_checks.txt`.
 
