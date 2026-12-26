@@ -2,61 +2,86 @@
 
 *Draft, not yet independently reviewed.*
 
-**Verdict: not testable yet. The company's website needs a ruling from the owner, or the company's permission.** Its monthly reports are the only place found so far with the figure to forecast. Its terms ask for written approval for any use "which is not allowed", without saying what is allowed. No monthly report was opened, no sunshine was downloaded and no forecast was made. **This says nothing about whether the idea works.**
+**Verdict: skip, for the formula fixed beforehand.** It was closer than the best forecast without sunshine in 46 of 82 months, with an average miss of 11.6% against 12.1%. A pass needs 58 wins, and caution needs a miss at least 10% smaller.
 
-**The question.** Photon Energy (Warsaw, ticker PEN) owns solar plants and prints each month how much power they made, with a subtotal for Czechia. Can Czech sunshine give that subtotal before the report, which comes 10 to 17 days after the month ends?
+**But the sunshine itself is very good, and the fault lies in our formula.** A simpler form, also named before scoring, missed by **4.2%** and was closer in **64 of 82** months. We may not swap it in after seeing the scores, so it does not change the verdict. It deserves a fresh test on new months.
 
-## Gap 1, the sunshine data: closed
+**The question.** Photon Energy (Warsaw, ticker PEN) prints each month how much power its Czech solar plants made. Czech sunshine hours are public in the first days of the next month, usually a week or more earlier. Do they give the output?
 
-The Czech weather office (CHMI) has a [licence page](https://www.chmi.cz/vylou%C4%8Den%C3%AD-odpov%C4%9Bdnosti), linked at the foot of its site. It says its products "available on these web pages" are under Creative Commons 4.0 CC-BY: they may be shared and changed if CHMI is named as the source (our translation).
+## Scores
 
-- The robots file of www.chmi.cz blocks only search and staff pages for scripts like ours. opendata.chmi.cz has none (404).
-- One small gap: the page speaks of "these web pages", and the data sits on the sister server opendata.chmi.cz, which carries no licence note. No ban was found.
-- CHMI's own [description](https://opendata.chmi.cz/meteorology/climate/Klimatologicka_data_popis.pdf) says monthly files for a finished month are loaded at the start of the next month, and rewritten two months later after checks. So a past test would use checked figures, not the first ones.
+Miss = average gap between forecast and reported output, in percent. Counted months: 2016 to 2019 and January 2024 to November 2026.
 
-## Gap 2, the monthly reports: open
+| Months | Fixed formula | Best without sunshine | Closer in | Simpler sunshine form (later look) | Closer in |
+|---|---|---|---|---|---|
+| **Counted** | **11.6%** | **12.1%** | **46 of 82** | 4.2% | 64 of 82 |
+| Last 8 | 5.5% | 6.9% | 5 of 8 | 2.3% | 6 of 8 |
+| 2016 to 2019 | 15.8% | 14.0% | 24 of 48 | 5.0% | 39 of 48 |
+| 2024 on | 5.8% | 9.5% | 22 of 34 | 3.0% | 25 of 34 |
+| Without months partly seen | 11.5% | 11.6% | 34 of 64 | 4.0% | 50 of 64 |
+| Also without April 2025 on (signs seen) | 13.3% | 12.1% | 22 of 48 | 4.4% | 37 of 48 |
 
-**The company's own site.** The robots file sets no limits. The [reports page](https://ir.photonenergy.com/reports) lists the monthly reports, the newest for November 2026. The [terms](https://ir.photonenergy.com/privacy-policy) say:
+- **Best without sunshine (grade A):** the plain average of the same calendar month in all earlier years.
+- **Grade B, against shorter forms that use sunshine:** skip. The best of them is the simpler form above; the fixed formula was closer in only 16 of 82 months.
+- **Weighted by volume,** so that dark winter months count less: 10.3% against 10.6%.
+- **Any one month removed:** our miss stays between 0.93 and 0.99 of the rival's. One win flipped: still skip.
+- **Direction:** the fixed formula was on the right side of last year's month in 68 of 82.
 
-> "The contents published on the Website are protected by copyright or any other Intellectual Property law. Each use of the contents and information on the Website which is not allowed shall require the prior written approval of Photon Energy N.V. or respective owners of the copyright."
+## Why the fixed formula failed
 
-- It does not mention scripts and is not a plain ban. It may only repeat what copyright law says anyway.
-- It has no exception for private use, so the owner's private-use ruling of 25 December does not clearly cover it.
-- Two earlier tests met similar wording. PrairieSky's was left for a ruling. Expeditors' was judged afterwards to need the company's agreement. We took the same strict reading here.
+It was: last year's own projection for the month x last 12 months' output over projection x a sunshine effect.
 
-**Quartr.** It has no monthly reports. It has 11 quarterly reports, from January to March 2024 up to July to September 2026. One was opened ([January to March 2024](https://web.quartr.com/m/documents/1968751)):
+**The company's projection had the wrong shape over the year until 2020.** It was too low for February, March and the autumn. In 2020 and 2021 the company changed it, by up to 68% for single months. One yearly correction cannot repair errors that differ by month. Since 2024, with the corrected projection, the fixed formula misses by 5.8% against 9.5%. That is a real gain, but at 22 of 34 it still wins too few months.
 
-- It prints Czech output and the company's projection **for the quarter**, not by month.
-- Monthly Czech output appears only as a bar chart. The numbers in Quartr's text are rounded guesses read off the bars, so they cannot be used as reported figures.
-- Quarters instead of months would give 11 countable periods. Twelve are needed. The first two months of each quarter are also already in print by then.
+## The simpler form
 
-**Poland's official notice service** (espiebi.pap.pl) answered our robots request with a bot-check page. We stopped after that one request.
+**Usual output for the calendar month (average of all earlier years) x (1 + slope x (sunshine / normal - 1)),** with the slope learned from earlier months, separately for summer and winter.
 
-## Something the plan got wrong
+Reasons to take it seriously, although it was picked afterwards:
+- It was one of ten shorter forms written down before scoring. The next best, last year's month x the change in sunshine with a textbook slope and nothing learned, missed by 5.7% and won 59 of 82.
+- Choosing with 2016 to 2019 only also picks it. On 2024 onward, unseen by that choice, it missed by 3.0% against 9.4% for the hardest rival there, and won 26 of 34.
+- In 2020 to 2023, which do not count, it missed by 3.9% against 12.2%.
 
-The plan took the Czech plants as constant at about 10 MW. The report for early 2024 lists 11 Czech plants with **15.0 MW**; the checker's note gives 10 MW for autumn 2026, with only 0.35 MW sold in Czechia in 2026. So about 4.6 MW left the list in between, and we have not found out when or why. Any test must scale to the plants owned each month. The report's table by plant would allow that, if the monthly reports have one too.
+Its worst misses were in 2016 and 2017, up to 21%.
 
 ## What it would be worth
 
-Limited. Czechia was about 21% of group revenue in July to September 2026 (checker's note: 5.9 GWh at 692 euros, out of 19.1 million euros). Czech plants mostly earn fixed support prices, so output turns almost directly into revenue. But being right about a 10% swing in Czech output in a summer quarter is worth about 0.4 million euros, or 2% of group revenue. The rest of the company moves for other reasons: plants bought and sold, Romanian licences, Hungarian prices and its bond talks.
+**Little for the shares.** Czech plants were about 21% of group revenue in July to September 2026 (checker's note), mostly at fixed support prices, so output turns almost directly into revenue. Cutting the miss from about 9.5% to 3% is worth roughly 1.4% of group revenue. The first two months of each quarter are also in print before the quarterly results. Plant sales, Romanian licences, Hungarian prices and the bond talks matter more.
 
-## How to reopen it
+This is not bookkeeping: sunshine is measured by the weather office, not by the company.
 
-1. **A ruling.** The owner decides that the wording above does not bar private reading by a slow script. This is the quickest way.
-2. **Permission.** Ask Photon Energy's investor relations. Draft: "May a slow script (one file every 10 seconds) download your monthly reports from January 2016 to today, and each new one, for private, non-commercial research? The files would stay on my computer. I would publish only my own accuracy scores and credit you."
+## Timing
 
-Up to 83 months outside 2020 to 2023 would then be countable, if every report can be opened and has a Czech subtotal. That is unverified. The next live forecast would be **December 2026**: sunshine is out in early January, the report is due in mid-January.
+- Reports came 4 to 14 days after the 5th of the month, usually 7; in the last 12 counted months, 7 to 12.
+- The weather office's file for November 2026 is dated 2 December; the report came on 15 December.
+- Older sunshine files were rewritten one to two months later after checks. We used those checked values, so past scores may flatter the method slightly.
 
-## Figures seen, for a later test
+## Data
 
-- Czech output, projection and year-on-year change for January to March 2024, in total and by plant.
-- The chart's rounded readings of Czech output for January, February and March of 2015 to 2024. Mark these 30 months as partly seen, and score with and without them.
+- **Output:** the row "Total Czech PP" in 161 monthly reports, May 2013 to November 2026, from [ir.photonenergy.com](https://ir.photonenergy.com/reports). **Permission reported by the owner, 26 December 2026;** we have not seen it. Reports and tables stay on this computer. Every row agrees with its own printed percentage and with the year-to-date columns.
+- **Two months worked out** from the year-to-date columns: February 2015 (the file is cut off) and September 2022 (not listed). Neither is counted.
+- **Sunshine:** Source: CHMI, the Czech weather office, [monthly files](https://opendata.chmi.cz/meteorology/climate/), changed by us into an index (`signal.csv`). Its [licence page](https://www.chmi.cz/vylou%C4%8Den%C3%AD-odpov%C4%9Bdnosti) gives Creative Commons CC-BY 4.0 for products on its web pages. The data server itself carries no licence note.
+- **Stations:** the nearest numbered station to each plant with an unbroken record since 2003, weighted by plant size. The places of Svatoslav, Slavkov and Radvanice are our best reading of names that exist more than once: unverified.
+- **Plant size:** 15.0 MW throughout, and 14.6 MW from September 2026, when two small plants were sold. **The 10 MW in the plan was wrong, and so was our earlier remark that 4.6 MW had left.** September 2026 is left out because the size moved.
 
-## Slips
+## Next step
 
-- The home page, site maps and a list of article titles on the company's sites were read before its terms, which sit under "Privacy Policy".
-- The request for the reports page was queued in the same command as the terms, so it went out before the terms were read. It gave a list of files; none was opened.
+A new test with the simpler form fixed in advance:
+1. **New months.** The next is December 2026: sunshine is out in the first days of January and the report is due in mid-January. Twelve months are needed.
+2. **Or the Slovak plants,** whose subtotal sits in the same reports and which this test did not touch. That gives an answer sooner, but needs a permitted source of Slovak sunshine, not yet looked for.
 
-Every request is in `requests_log.csv`; the times of the Quartr calls are approximate. No rules file or scorer was written, because the test never started.
+## Order of work (UTC, 26 December 2026)
+
+| Step | Time | Commit |
+|---|---|---|
+| Rules and scorer | 15:28 | 4f4408d |
+| Inputs (sunshine index, fingerprint of the local table) | 15:34 | e021a3f |
+| First score, unchanged (`out_first.txt`) | 15:35 | a25c767 |
+
+Forms scored: the fixed one, 2 side versions (11.6% and 11.7%), 10 shorter ones and 32 without sunshine. `later_checks.py` was written after the score.
+
+**Seen before the rules:** exact Czech output for January to March 2024; rounded chart readings for January to March of 2015 to 2024; the rounded total for July to September 2026; that November 2026 fell for lack of sun; and, in a masked layout check, whether output was above or below projection from April 2025 to November 2026. The last two rows of the table leave these months out: first the 18 counted ones with figures seen, then also every month where a sign was visible.
+
+**Slips:** before permission came, the home page, site maps and list of reports were read before the site's terms. The first score followed the inputs by under a minute.
 
 Forecasts of a reported figure, not investment advice.
