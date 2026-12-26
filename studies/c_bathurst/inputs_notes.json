@@ -1,0 +1,8 @@
+{
+ "written": "before the first score",
+ "sales.csv": "quarter and year-to-date columns agree for every fiscal year (FY26 by 1 kt of rounding). Reports of January 2023 to July 2025 have no text layer: read with our own OCR. Scrambled ones were read by eye from page pictures.",
+ "guide.csv": "sales row of the guidance table in the quarterly reports; the presentations on file agree. For FY19 (Mar and Jun 2019) only a yearly production forecast was in print, no sales forecast, so the target rivals fall back to averages there.",
+ "shift.csv": "sizes from the reports, except: Mar 2019 cargo slipped, no size and no ship count, so the December 2018 average cargo (53) is used; Dec 2023 'deferral of shipments', no size, average cargo of that quarter (59). Dec 2024 'behind the forecast', no size and no cargo named: 0.",
+ "qguide.csv": "empty: no outlook for a single quarter found in the reports, the presentations read, or two webcasts searched by keyword (November 2025, February 2026). The other webcasts were not read: unverified.",
+ "2026Q3 report day": "Bathurst's list says 6 November 2026, Quartr shows a filing of 29 October 2026. The earlier day is used."
+}
