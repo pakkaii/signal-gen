@@ -109,7 +109,7 @@ if __name__ == "__main__":
         print("  one win flipped:", grade(len(ok), sum(w2), avg(a), avg(b), sum(w2[-8:])))
     show("last 8, own hardest", ok[-8:]); show("last 8, same rival", ok[-8:], riv=h)
     for t, ks in (("2015-2019", [q for q in ok if q // 4 < 2020]), ("2024-2026", [q for q in ok if q // 4 > 2023]),
-                  ("page known to exist (2018Q4 on)", [q for q in ok if q >= 2018 * 4 + 3]), ("without quarters seen", [q for q in ok if q not in seen])):
+                  ("monthly publication announced (2016Q3 on)", [q for q in ok if q >= 2016 * 4 + 2]), ("page known to exist (2018Q4 on)", [q for q in ok if q >= 2018 * 4 + 3]), ("without quarters seen", [q for q in ok if q not in seen])):
         show(t + ", own hardest", ks); show(t + ", same rival", ks, riv=h)
     show("TIMING CHECK, two months only", ok, key="T"); show("  the same, 2015-2019", [q for q in ok if q // 4 < 2020], key="T")
     print("\nSide versions and shorter forms against the hardest rival")
