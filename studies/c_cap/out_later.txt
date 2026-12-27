@@ -1,0 +1,16 @@
+Signed miss of the main formula (+ = forecast too high): 2015Q1 -14% 2015Q2 +23% 2015Q3 +1% 2015Q4 -39% 2016Q1 +3% 2016Q2 +1% 2016Q3 -7% 2016Q4 +25% 2017Q1 -10% 2017Q2 -10% 2017Q3 +1% 2017Q4 -11% 2018Q1 +1% 2018Q2 +9% 2018Q3 -7% 2018Q4 +22% 2019Q1 -9% 2019Q2 +3% 2019Q3 -18% 2019Q4 -5% 2024Q1 +34% 2024Q2 -10% 2024Q3 +21% 2024Q4 -1% 2025Q1 -9% 2025Q2 +22% 2025Q3 -39% 2025Q4 -7% 2026Q1 +18% 2026Q2 +14% 2026Q3 +17%
+2015-2019: average signed miss -2.1%; too high in 10 of 20; revenue / customs: middle 1.17, spread (standard deviation / mean) 13%
+2024-2026: average signed miss +5.4%; too high in 6 of 11; revenue / customs: middle 1.00, spread (standard deviation / mean) 24%
+Yearly revenue / customs: 0.87 to 1.22 over 12 years
+Correlation of quarter-on-quarter change, revenue with customs: 0.55
+  customs months shifted by -1: correlation 0.13 on 31
+  customs months shifted by +0: correlation 0.55 on 31
+  customs months shifted by +1: correlation 0.64 on 31
+  2022: merged file of 31 March 2026 against the yearly file used: +2.84%
+  2023: merged file of 31 March 2026 against the yearly file used: +4.06%
+  2024: merged file of 31 March 2026 against the yearly file used: -1.67%
+  2025: merged file of 31 March 2026 against the yearly file used: -0.00%
+Segment revenue / mining product sales, 2024 on: 1.01 to 1.15, above 1.02 in ['2026Q2', '2026Q3']
+Product sales 2024-2026, not counted: won 2 of 11, miss 19.9% against 14.9% [plan or notice (last year's split, revenue per tonne of last 4) + price]
+Without the ship loader quarters 2018Q4-2019Q4:
+  main: 26 quarters, won 10 (38%), miss 13.6% against 12.5% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 2 -> skip
