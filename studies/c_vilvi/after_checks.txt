@@ -1,0 +1,51 @@
+
+#### VLP 56 counted quarters
+largest difference between the two workings, in points: 0.0
+average margin 10.6%, median 10.5%, lowest -5.1%, highest 23.7%
+bias (forecast less real) 0.11 points; forecast error median size 2.23
+rivals thought of AFTER the score:
+  miss 4.56, ours 3.14 (31% smaller), ours won 33/56, last 8 6 -> build with caution | no price: average of last 4 + usual season
+  miss 3.77, ours 3.14 (17% smaller), ours won 27/56, last 8 6 -> skip | no price: half (last + season), half average of last 4 + season
+  miss 3.87, ours 3.14 (19% smaller), ours won 31/56, last 8 5 -> build with caution | no price: last quarter + half the usual season
+  miss 3.71, ours 3.14 (16% smaller), ours won 31/56, last 8 5 -> build with caution | no price: half (last + season), half (year ago)
+  miss 3.52, ours 3.14 (11% smaller), ours won 24/56, last 8 5 -> skip | no price: half (last + season), half average of last 4
+  miss 3.28, ours 3.14 (4% smaller), ours won 33/56, last 8 5 -> skip | price: half the plain cheese-to-milk change, milk a month late
+  miss 5.37, ours 3.14 (42% smaller), ours won 37/56, last 8 6 -> build with caution | price: whole plain change, milk a month late
+  miss 3.79, ours 3.14 (17% smaller), ours won 35/56, last 8 6 -> build with caution | price: half the milk move, milk a month late
+mean gain over the hardest rival 0.77 points, standard error 0.43
+  without 2008-2009: hardest 'last quarter + usual season', won 29/48, last 8 7, ours 2.88, its 3.32 -> build with caution
+  without 2024-2025: hardest 'last quarter + usual season', won 28/48, last 8 6, ours 3.26, its 3.96 -> build with caution
+  2010 to 2019 only: hardest 'last quarter + usual season', won 22/40, last 8 6, ours 2.97, its 3.26 -> skip
+  without our three best quarters ['2008Q1', '2009Q3', '2009Q2']: hardest 'last quarter + usual season', won 32/53, last 8 7, ours 3.25, its 3.58 -> skip
+quarters whose margin moved 4 points or more: 30 | direction right 27
+  of these, season known for 26 | season's call right 24 | ours right 25
+quarters where we called a move of 3 points or more: 27 | direction right 21
+direction right, the usual season's own call: 41 of 51 | ours on the same 42
+days from cut-off to the file date: median 30.0 range 24 88 | known for 54 of 56 | after quarter end add 30 or 31
+
+#### PZV 55 counted quarters
+largest difference between the two workings, in points: 0.0
+average margin 18.8%, median 19.0%, lowest 11.8%, highest 25.6%
+bias (forecast less real) -0.13 points; forecast error median size 1.72
+rivals thought of AFTER the score:
+  miss 2.72, ours 2.19 (20% smaller), ours won 31/55, last 8 5 -> build with caution | no price: average of last 4 + usual season
+  miss 2.31, ours 2.19 (5% smaller), ours won 27/55, last 8 6 -> skip | no price: half (last + season), half average of last 4 + season
+  miss 2.34, ours 2.19 (6% smaller), ours won 30/55, last 8 5 -> skip | no price: last quarter + half the usual season
+  miss 2.42, ours 2.19 (10% smaller), ours won 28/55, last 8 5 -> skip | no price: half (last + season), half (year ago)
+  miss 2.16, ours 2.19 (-2% smaller), ours won 25/55, last 8 4 -> skip | no price: half (last + season), half average of last 4
+  miss 2.68, ours 2.19 (18% smaller), ours won 37/55, last 8 6 -> build with caution | price: half the plain cheese-to-milk change, milk a month late
+  miss 5.89, ours 2.19 (63% smaller), ours won 48/55, last 8 8 -> worth building | price: whole plain change, milk a month late
+  miss 2.35, ours 2.19 (7% smaller), ours won 34/55, last 8 5 -> skip | price: half the milk move, milk a month late
+mean gain over the hardest rival -0.03 points, standard error 0.28
+  without 2008-2009: hardest 'last quarter + fitted cheese-to-milk change', won 26/48, last 8 5, ours 1.93, its 2.00 -> skip
+  without 2024-2025: hardest 'last quarter + fitted cheese-to-milk change', won 24/47, last 8 4, ours 2.27, its 2.28 -> skip
+  2010 to 2019 only: hardest 'last quarter + season + fitted change', won 21/40, last 8 3, ours 1.96, its 2.09 -> skip
+  without our three best quarters ['2012Q3', '2013Q4', '2014Q3']: hardest 'last quarter + fitted milk change', won 23/52, last 8 3, ours 2.28, its 1.99 -> skip
+quarters whose margin moved 4 points or more: 12 | direction right 12
+  of these, season known for 11 | season's call right 9 | ours right 11
+quarters where we called a move of 3 points or more: 20 | direction right 18
+direction right, the usual season's own call: 29 of 51 | ours on the same 36
+days from cut-off to the file date: median 31 range 23 77 | known for 55 of 55 | after quarter end add 30 or 31
+91 quarters 2004Q1 2026Q3
+
+Oct-Dec 2026, weeks so far 12 {'cheese': '+4.2%', 'butter': '-1.1%', 'whey': '+10.5%', 'milk': '+17.2%'} last margin 17.9, forecast 14.0, whole move 10.1
