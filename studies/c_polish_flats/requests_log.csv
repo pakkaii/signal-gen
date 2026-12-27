@@ -479,3 +479,9 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T04:48:32+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/ATAL,Q,0",200,472646,,data/fin_br/raporty-finansowe-rachunek-zyskow-i-strat_atal_q_0.html
 2026-12-27T04:48:45+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/DVL,Q,0",200,755158,,data/fin_br/raporty-finansowe-rachunek-zyskow-i-strat_dvl_q_0.html
 2026-12-27T04:48:57+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/LKD,Q,0",200,464390,,data/fin_br/raporty-finansowe-rachunek-zyskow-i-strat_lkd_q_0.html
+2026-12-27T04:55:00+00:00 (by hand; time approximate),quartr connector,TOOL,search_documents 19728 revenue breakdown,ok,,,
+2026-12-27T04:55:00+00:00 (by hand; time approximate),quartr connector,TOOL,search_documents 19728 second query,ok,,,
+2026-12-27T04:55:00+00:00 (by hand; time approximate),quartr connector,TOOL,read_document 3947045 page 18,ok,,,
+2026-12-27T04:55:00+00:00 (by hand; time approximate),quartr connector,TOOL,read_document 3170187 page 74,ok,,,
+2026-12-27T04:55:00+00:00 (by hand; time approximate),quartr connector,TOOL,search_documents 20740 joint ventures,ok,,,
+2026-12-27T04:55:00+00:00 (by hand; time approximate),quartr connector,TOOL,search_documents 20740 too many words,"refused: query too long, not repeated",,,
