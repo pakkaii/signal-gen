@@ -104,7 +104,7 @@ That is still caution, because 5 of the last 8 are needed. Must-run pay decides 
 
 ## Method and order
 
-Rules, all 501 rivals and the scorer were committed at 04:34 UTC (8553406), printed company figures at 04:36 (d8b265d), completed meter tables at 05:17 (858e22c), and the first score at 05:18 (2784623, `out_first.txt`). The gaps are short; only the commits prove the order. Three side versions were named beforehand: adding last quarter's gap (6.6%, 8 wins), adding last quarter's must-run pay (9.0%, 9 wins) and scaling by last quarter's ratio (5.7%, 10 wins).
+Rules, all 501 rivals and the scorer were committed at 04:34 UTC (8553406), printed company figures at 04:36 (d8b265d), completed meter tables at 05:17 (907f9a4), and the first score at 05:18 (2df4a0a, `out_first.txt`). The gaps are short; only the commits prove the order. Three side versions were named beforehand: adding last quarter's gap (6.6%, 8 wins), adding last quarter's must-run pay (9.0%, 9 wins) and scaling by last quarter's ratio (5.7%, 10 wins).
 
 - **Price rule.** New plant: 300 MW, last printed gas use x Alberta's gas reference price, plus last printed carbon cost. Old plant: its size as printed at the time (150, 70, 80, then 90 MW) and its last printed fuel cost, because no gas use was printed.
 - **The autumn 2025 stop** had no printed length, so stops of 2, 4 and 6 weeks were all rivals.
@@ -135,3 +135,7 @@ Rules, all 501 rivals and the scorer were committed at 04:34 UTC (8553406), prin
 - **Show both forms side by side.** The loss step can only be proved on new quarters. Must-run pay would come on top.
 
 Forecasts of a reported figure, not investment advice.
+
+## Note on the history
+
+Commits made after 12:38 (UTC+8) on 27 December 2026 got new names before publishing, because another study's files in the same unpublished history were cleaned. Nothing in this study's files changed. The names above are the new ones. `frozen_amendment.json` keeps the old name 2784623 for the first score, which is now 2df4a0a.

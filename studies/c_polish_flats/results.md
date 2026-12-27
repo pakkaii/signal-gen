@@ -95,9 +95,9 @@ No schedule was set up.
 
 | Step | Commit | Time |
 |---|---|---|
-| Rules and scorer | bbe8271 | 04:38 |
-| Inputs (fingerprints) | 018afc2 | 04:51:04 |
-| First score, unchanged since | 527d447 | 04:51:33 |
+| Rules and scorer | 72f95ba | 04:38 |
+| Inputs (fingerprints) | 3f537ec | 04:51:04 |
+| First score, unchanged since | 2cc7435 | 04:51:33 |
 
 The scorer was not changed after the freeze. All 104 forecasts were worked out again with separate code; none differed (`checks.txt`).
 
@@ -111,3 +111,7 @@ The scorer was not changed after the freeze. All 104 forecasts were worked out a
 6. One search on Quartr was rejected for being too long. It was not repeated.
 
 Forecasts of a reported figure, not investment advice.
+
+## Note on the history
+
+Before anything was published on 27 December 2026, article titles, a typed table of press totals and a few flat counts taken from press copies were removed from this study's unpublished commits. The rules, the scorer, the scores and all commit times are unchanged. Only the commit names changed, and the names above are the new ones.

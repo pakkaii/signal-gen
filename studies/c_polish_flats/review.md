@@ -46,7 +46,7 @@ Also: since 2024, the only years with a company target, Develia won 7 of 11 (64%
 
 ## Slips: could a choice have been made after seeing figures?
 
-- **The scorer and the rules did not change** after commit bbe8271.
+- **The scorer and the rules did not change** after commit 72f95ba.
 - **The 29 seconds prove nothing either way.** The scorer was public to the tester for 13 minutes while the inputs were being made, so a trial run cannot be ruled out. What protects the result is that I found the dates and counts in the saved pages again.
 - **Some inputs were chosen after revenue pages were open:** the wording of targets, Atal's 2016 split, joint ventures and land. Leaving out the two targets worded "as good as last year" changes no grade. Develia's targets since 2024 are plain printed ranges, so there was nothing to choose.
 - 80 pages of results were downloaded before the freeze. The study says they were not opened. That cannot be checked.
@@ -81,3 +81,7 @@ I was not allowed to edit these files. The old versions are also in four local c
 - I made two Quartr calls in one message, once. Both were answered. Five calls in all, no web fetches.
 - I ran the study's `score.py` once to compare its output. It rewrote `data/forecasts.csv` with the same scorer and inputs; its printout matched `out_first.txt`.
 - The nineteen extra rivals were chosen after the scores were known. They can only lower a verdict.
+
+## Added after the review, 27 December 2026
+
+The three points under "Privacy" were dealt with before anything was published, in the files and in the unpublished commits: article titles left the request log, the press totals moved to the local `data/` folder, and the counts were put into words. Commit names above are the new ones; times and scores did not change.
