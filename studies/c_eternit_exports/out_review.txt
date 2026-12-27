@@ -1,0 +1,210 @@
+## 1. Export revenue read again
+  2015 to 2018: 16 figures; not found as text in their own release: none
+  April 2021 to September 2026: 22 figures; lines holding the figure in its own release, and which earlier quarters stand beside it:
+    2021Q2 76.780 1 []
+    2021Q3 57.656 2 ['2021Q2']
+    2021Q4 71.316 2 ['2021Q3']
+    2022Q1 66.973 2 ['2021Q4']
+    2022Q2 102.574 2 ['2021Q2', '2022Q1']
+    2022Q3 104.882 1 ['2021Q3', '2022Q2']
+    2022Q4 98.731 1 ['2021Q4', '2022Q3']
+    2023Q1 91.153 0 []
+    2023Q2 82.253 1 ['2022Q2', '2023Q1']
+    2023Q3 96.985 1 ['2022Q3', '2023Q2']
+    2023Q4 93.855 1 ['2022Q4', '2023Q3']
+    2024Q1 78.025 2 ['2023Q1', '2023Q4']
+    2024Q2 90.370 1 ['2023Q2', '2024Q1']
+    2024Q3 119.458 1 ['2023Q3', '2024Q2']
+    2024Q4 96.907 2 ['2023Q4', '2024Q3']
+    2025Q1 69.774 2 ['2024Q1', '2024Q4']
+    2025Q2 108.968 2 ['2024Q2', '2025Q1']
+    2025Q3 111.276 1 ['2024Q3', '2025Q2']
+    2025Q4 82.954 1 ['2024Q4']
+    2026Q1 49.416 1 ['2025Q1']
+    2026Q2 76.036 1 ['2025Q2']
+    2026Q3 95.548 2 ['2025Q3']
+  revenue.csv: rows 53 | different from mine: []
+  Audited accounts, segment note: exports of the group and of the chrysotile segment are the same line in every year read.
+    2014: accounts 174.750, four quarters 174.800, gap +0.050
+    2015: accounts 195.079, four quarters 195.100, gap +0.021
+    2017: accounts 139.431, four quarters 139.400, gap -0.031
+    2018: accounts 145.600, four quarters 145.600, gap +0.000
+    2020: accounts 133.698, four quarters 133.700, gap +0.002
+    2024: accounts 384.760, four quarters 384.760, gap +0.000
+    2025: accounts 372.971, four quarters 372.972, gap +0.001
+  nine months of 2026: accounts 220.999, three quarters 221.0
+
+## 2. Customs dollars by month from the raw answers, and the rate
+  months in the raw file: 149 | customs_reais.csv different in dollars or kilos: none | rate different: none | other towns: [('2014-12', 'São Bernardo do Campo - SP', '1', '817')]
+  months without a row: ['2019-04', '2019-05', '2019-06', '2019-08', '2019-09', '2020-03']
+  dollars per tonne, lowest and highest month: (341, '2020-06') (715, '2015-06')
+
+## 3. The main score, rebuilt
+  hardest frozen forecast without the customs file: R04 year ago x growth
+  ours against it                                20 of 27 | last 8: 5 |  9.43% against 17.91% | worth building
+  R04 year ago x growth                          20 of 27 | last 8: 5 |  9.43% against 17.91% | worth building
+  R04 year ago x growth $                        18 of 27 | last 8: 5 |  9.43% against 18.04% | caution
+  R03 half and half                              19 of 27 | last 8: 5 |  9.43% against 18.17% | worth building
+  R10 mean of R01 and R04 $                      19 of 27 | last 8: 6 |  9.43% against 18.23% | worth building
+  R10 mean of R01 and R04                        20 of 27 | last 8: 5 |  9.43% against 18.32% | worth building
+  R13 tonnes half and half x last price $        16 of 27 | last 8: 4 |  9.43% against 18.68% | caution
+  R09 last x season of 2 years                   19 of 26 | last 8: 5 |  9.54% against 16.99% | worth building
+  quarter: reported, ours, miss, hardest, its miss, won
+   2015Q1    50.6    53.9   +6.5%    58.4  +15.4% won
+   2015Q2    52.2    53.5   +2.6%    46.2  -11.4% won
+   2015Q3    48.7    44.5   -8.5%    57.0  +17.0% won
+   2015Q4    43.6    44.0   +0.8%    62.0  +42.2% won
+   2016Q1    39.6    38.2   -3.6%    41.5   +4.9% won
+   2016Q2    35.2    38.0   +7.8%    40.9  +16.1% won
+   2016Q3    31.4    31.1   -0.9%    32.8   +4.6% won
+   2016Q4    28.0    32.4  +15.6%    28.1   +0.4% lost
+   2017Q1    27.8    26.4   -5.2%    25.4   -8.5% won
+   2017Q2    39.6    41.8   +5.5%    24.7  -37.6% won
+   2017Q3    33.3    30.4   -8.8%    35.3   +6.1% lost
+   2017Q4    38.7    40.6   +4.9%    29.7  -23.3% won
+   2018Q1    36.4    36.0   -1.2%    38.4   +5.6% won
+   2018Q2    30.1    30.5   +1.4%    51.9  +72.3% won
+   2018Q3    35.4    23.9  -32.4%    25.3  -28.5% lost
+   2018Q4    43.7    42.9   -1.8%    41.1   -5.9% won
+   2024Q1    78.0    58.6  -24.9%    86.7  +11.1% lost
+   2024Q2    90.4    98.5   +9.0%    70.4  -22.1% won
+   2024Q3   119.5   113.5   -5.0%   106.6  -10.8% won
+   2024Q4    96.9    96.0   -0.9%   115.6  +19.3% won
+   2025Q1    69.8    78.3  +12.2%    80.6  +15.5% won
+   2025Q2   109.0   102.1   -6.3%    80.8  -25.8% won
+   2025Q3   111.3    95.1  -14.6%   144.0  +29.4% won
+   2025Q4    83.0   103.7  +25.0%    90.3   +8.8% lost
+   2026Q1    49.4    60.4  +22.3%    59.7  +20.9% lost
+   2026Q2    76.0    62.7  -17.5%    77.2   +1.5% lost
+   2026Q3    95.5    86.7   -9.3%    77.6  -18.7% won
+  narrowest wins (points): [(1.3, '2016Q1'), (3.3, '2025Q1'), (3.4, '2017Q1'), (3.7, '2016Q3'), (4.0, '2018Q4')]
+  one win flipped inside the last eight: caution | one flipped before them: worth building
+
+## 4. Forecasts added by the review (listed in review_candidates.md first)
+  N1 year ago x growth of last 2                 20 of 27 | last 8: 5 |  9.43% against 19.58% | worth building
+  N2 year ago x growth of last 4                 18 of 27 | last 8: 5 |  9.43% against 22.66% | caution
+  N3 average of last 2                           18 of 27 | last 8: 7 |  9.43% against 20.04% | caution
+  N4 halfway year ago and R04                    20 of 27 | last 8: 6 |  9.43% against 18.03% | worth building
+  N5 middle of three                             17 of 27 | last 8: 5 |  9.43% against 15.36% | caution
+  N6 average of three                            18 of 27 | last 8: 4 |  9.43% against 17.25% | caution
+  N7 average 4 x share of quarter                15 of 23 | last 8: 4 | 10.27% against 17.17% | caution
+  N8 year ago x half growth                      20 of 27 | last 8: 6 |  9.43% against 17.68% | worth building
+  N9 weights 4 3 2 1                             18 of 27 | last 8: 5 |  9.43% against 18.68% | caution
+  N1 year ago x growth of last 2 $               17 of 27 | last 8: 4 |  9.43% against 19.77% | caution
+  N2 year ago x growth of last 4 $               21 of 27 | last 8: 4 |  9.43% against 22.78% | caution
+  N3 average of last 2 $                         19 of 27 | last 8: 8 |  9.43% against 21.88% | worth building
+  N4 halfway year ago and R04 $                  16 of 27 | last 8: 4 |  9.43% against 17.65% | caution
+  N5 middle of three $                           18 of 27 | last 8: 5 |  9.43% against 15.94% | caution
+  N6 average of three $                          16 of 27 | last 8: 4 |  9.43% against 17.46% | caution
+  N7 average 4 x share of quarter $              14 of 23 | last 8: 3 | 10.27% against 19.21% | caution
+  N8 year ago x half growth $                    17 of 27 | last 8: 4 |  9.43% against 17.06% | caution
+  N9 weights 4 3 2 1 $                           20 of 27 | last 8: 6 |  9.43% against 20.79% | worth building
+  N11 tonnes year ago x growth x last price $    18 of 27 | last 8: 5 |  9.43% against 17.40% | caution
+  N12 tonnes year ago x 4q price $               20 of 27 | last 8: 6 |  9.43% against 23.37% | worth building
+  N12 tonnes average 4 x 4q price $              20 of 27 | last 8: 6 |  9.43% against 21.45% | worth building
+  N12 tonnes half and half x 4q price $          17 of 27 | last 8: 4 |  9.43% against 18.82% | caution
+  N12 tonnes year ago x growth x 4q price $      19 of 27 | last 8: 5 |  9.43% against 16.91% | worth building
+  N10 half rate, R01 last quarter                20 of 27 | last 8: 7 |  9.43% against 19.42% | worth building
+  N10 half rate, R02 year ago                    21 of 27 | last 8: 6 |  9.43% against 22.72% | worth building
+  N10 half rate, R03 half and half               18 of 27 | last 8: 4 |  9.43% against 18.02% | caution
+  N10 half rate, R04 year ago x growth           19 of 27 | last 8: 5 |  9.43% against 17.47% | worth building
+  N10 half rate, R05 average 3                   19 of 27 | last 8: 6 |  9.43% against 19.71% | worth building
+  N10 half rate, R06 average 4                   18 of 27 | last 8: 5 |  9.43% against 19.71% | caution
+  N10 half rate, R07 average 6                   21 of 27 | last 8: 6 |  9.43% against 22.12% | worth building
+  N10 half rate, R08 same quarter, 2 years       21 of 27 | last 8: 6 |  9.43% against 23.57% | worth building
+  N10 half rate, R09 last x season of 2 years    17 of 26 | last 8: 5 |  9.54% against 17.31% | caution
+  N10 half rate, R10 mean of R01 and R04         20 of 27 | last 8: 6 |  9.43% against 17.92% | worth building
+  N16 average of ten plain                       18 of 27 | last 8: 4 |  9.43% against 17.21% | caution
+  N16 average of ten $                           20 of 27 | last 8: 5 |  9.43% against 18.50% | worth building
+  N16 average of all 23                          17 of 27 | last 8: 4 |  9.43% against 17.27% | caution
+  N13 year ago +7.9% x price $                    2 of  4 | last 8: 2 | 14.51% against 18.48% | too few
+  N14 180 less done like 2024 x price $           2 of  4 | last 8: 2 | 14.51% against 24.70% | too few
+  N15 45 a quarter x 4q price $                   3 of  7 | last 8: 3 | 15.30% against 28.66% | too few
+  hardest added one: N5 middle of three
+  ours against it                                17 of 27 | last 8: 5 |  9.43% against 15.36% | caution
+  words over all 54 forecasts that have every quarter: {'worth building': 34, 'caution': 20} | fewest wins: (16, 'N4 halfway year ago and R04 $')
+  those harder than the frozen hardest:
+  N5 middle of three                             17 of 27 | last 8: 5 |  9.43% against 15.36% | caution
+  N5 middle of three $                           18 of 27 | last 8: 5 |  9.43% against 15.94% | caution
+  N12 tonnes year ago x growth x 4q price $      19 of 27 | last 8: 5 |  9.43% against 16.91% | worth building
+  N8 year ago x half growth $                    17 of 27 | last 8: 4 |  9.43% against 17.06% | caution
+  N16 average of ten plain                       18 of 27 | last 8: 4 |  9.43% against 17.21% | caution
+  N6 average of three                            18 of 27 | last 8: 4 |  9.43% against 17.25% | caution
+  N16 average of all 23                          17 of 27 | last 8: 4 |  9.43% against 17.27% | caution
+  N11 tonnes year ago x growth x last price $    18 of 27 | last 8: 5 |  9.43% against 17.40% | caution
+  N6 average of three $                          16 of 27 | last 8: 4 |  9.43% against 17.46% | caution
+  N10 half rate, R04 year ago x growth           19 of 27 | last 8: 5 |  9.43% against 17.47% | worth building
+  N4 halfway year ago and R04 $                  16 of 27 | last 8: 4 |  9.43% against 17.65% | caution
+  N8 year ago x half growth                      20 of 27 | last 8: 6 |  9.43% against 17.68% | worth building
+  company plan, short: [('R14 180 less done, even x price $', (4, 1, 1, 14.5, 24.1)), ('R14 45 a quarter x price $', (7, 4, 4, 15.3, 31.5))]
+
+## 5. Grade B: ours against forms that use the customs file
+  S1 year ago x customs reais                    11 of 27 | last 8: 3 |  9.43% against 10.02% | skip
+  S2 last quarter x customs reais                21 of 27 | last 8: 4 |  9.43% against 15.06% | caution
+  B1 customs reais alone                         23 of 27 | last 8: 6 |  9.43% against 23.01% | worth building
+  B2 without the rate                            19 of 27 | last 8: 4 |  9.43% against 14.63% | caution
+  B4 kilos with the rate                         15 of 27 | last 8: 3 |  9.43% against 12.02% | caution
+  B5 old rule: last quarter x kilos              20 of 27 | last 8: 4 |  9.43% against 15.90% | caution
+  B6 old rule: year ago x kilos                  21 of 27 | last 8: 6 |  9.43% against 22.42% | worth building
+  B8 year ago x kilos x rate                     15 of 27 | last 8: 4 |  9.43% against 14.02% | caution
+  the kilos forms against the hardest forecast without customs, and ours beside them
+  B4 kilos with the rate                         17 of 27 | last 8: 5 | 12.02% against 17.91% | caution
+  B5 old rule: last quarter x kilos              15 of 27 | last 8: 6 | 15.90% against 17.91% | caution
+  B6 old rule: year ago x kilos                  11 of 27 | last 8: 3 | 22.42% against 17.91% | skip
+  B8 year ago x kilos x rate                     17 of 27 | last 8: 5 | 14.02% against 17.91% | caution
+  S1 year ago x customs reais                    19 of 27 | last 8: 5 | 10.02% against 17.91% | worth building
+  2015 to 2018: ours 6.7 | dollars alone by the old rules 12.8 7.0 | kilos 14.8 25.6 10.9
+  since 2024: ours 13.4 | dollars alone by the old rules 18.3 14.5 | kilos 17.5 17.8 13.7
+
+## 6. Cutting the record
+  2015 to 2018 [R01 last quarter]                11 of 16 | last 8: 6 |  6.73% against 12.40% | caution
+  2015 to 2018 [R04 year ago x growth]           13 of 16 | last 8: 6 |  6.73% against 18.73% | worth building
+  since 2024 [R04 year ago x growth $]            6 of 11 | last 8: 5 | 13.35% against 13.89% | too few
+  since 2024 [R04 year ago x growth]              7 of 11 | last 8: 5 | 13.35% against 16.72% | too few
+  last eight [R04 year ago x growth $]            5 of  8 | last 8: 5 | 13.50% against 15.34% | too few
+  last eight [R04 year ago x growth]              5 of  8 | last 8: 5 | 13.50% against 17.49% | too few
+  without the two seen quarters [R04 year ago x growth] 18 of 25 | last 8: 5 |  9.23% against 17.42% | worth building
+  without those and all that use them [R05 average 3] 17 of 22 | last 8: 5 |  7.55% against 15.83% | worth building
+  without those and all that use them [R04 year ago x growth] 18 of 22 | last 8: 6 |  7.55% against 18.37% | worth building
+  without the two biggest gains ['2018Q2', '2015Q4'] [R04 year ago x growth $] 16 of 25 | last 8: 5 | 10.09% against 14.48% | caution
+  without the two biggest gains ['2018Q2', '2015Q4'] [R04 year ago x growth] 18 of 25 | last 8: 5 | 10.09% against 14.76% | worth building
+  without our two smallest misses ['2015Q4', '2016Q3'] [R04 year ago x growth $] 16 of 25 | last 8: 5 | 10.12% against 17.32% | caution
+  without our two smallest misses ['2015Q4', '2016Q3'] [R04 year ago x growth] 18 of 25 | last 8: 5 | 10.12% against 17.47% | worth building
+  without the worst quarter 2018Q3 [R04 year ago x growth] 20 of 26 | last 8: 5 |  8.54% against 17.50% | worth building
+  one quarter left out: {'worth building': 11, 'caution': 16} | always against the same rival: {'worth building': 27} | the hardest is then: {'R09 last x season of 2 years': 1, 'R04 year ago x growth': 8, 'R04 year ago x growth $': 7, 'R13 tonnes half and half x last price $': 2, 'R03 half and half': 7, 'R05 average 3': 1, 'R10 mean of R01 and R04 $': 1}
+  mean gain 8.5 points, standard error 3.5; since 2024 3.4, standard error 4.1
+
+## 7. Timing
+  release date not found in the text of the release: none
+  file out on the 8th or so: shortest gap to the results 28 days (2015Q3), usual 34, under 5 days: 0
+  file out on the 15th or so: shortest gap to the results 21 days (2015Q3), usual 27, under 5 days: 0
+  file out on the 22th or so: shortest gap to the results 14 days (2015Q3), usual 20, under 5 days: 0
+  last quarter's revenue not yet out on the 8th: [('2018Q1', '2018-04-27', '2018-05-25')]
+  last month not out: first two months x 1.5     19 of 27 | last 8: 6 | 12.20% against 17.91% | worth building
+
+## 8. Revised customs figures: what if first prints were different?
+  last month 5% too low                          20 of 27 | last 8: 6 |  9.53% against 17.91% | worth building
+  last month 10% too low                         19 of 27 | last 8: 6 |  9.87% against 17.91% | worth building
+  last month 20% too low                         15 of 27 | last 8: 6 | 11.16% against 17.91% | caution
+  all three 5% too low                           16 of 27 | last 8: 6 | 10.31% against 17.91% | caution
+  all three 10% too low                          14 of 27 | last 8: 6 | 12.95% against 17.91% | caution
+  all three 5% too high                          20 of 27 | last 8: 4 | 10.54% against 17.91% | caution
+  random error of 2% in each month of the new quarter, 1,000 tries: {'worth building': 995, 'caution': 5}
+  random error of 5% in each month of the new quarter, 1,000 tries: {'worth building': 827, 'caution': 173}
+  random error of 10% in each month of the new quarter, 1,000 tries: {'caution': 594, 'worth building': 406}
+
+## 9. The live forecast
+  ratio of the last four quarters 0.7724 | last quarters' own ratios {'2025Q4': 0.658, '2026Q1': 0.643, '2026Q2': 0.938, '2026Q3': 0.873} | customs dollars October, November: 10413027 7541124
+  signed miss since 2024: average -0.9 | largest (25.0, '2025Q4')
+
+## 10. Added after the first run of sections 1 to 9 (for information; no verdict rests on it)
+  R09 lacks one quarter; the frozen rules also apply the bar against it on its 26. One flipped win there: 18 of 26 caution
+  old study's tonnes (customs kilos) x last quarter's dollar price x rate 19 of 27 | last 8: 5 | 10.86% against 17.91% | worth building
+    ours closer than that: 16 of 27; since 2024 it misses by 12.3 and ours by 13.4
+  random error of 2% in the new quarter, bar against both R04 and R09: {'caution': 552, 'worth building': 448}
+  random error of 5% in the new quarter, bar against both R04 and R09: {'caution': 749, 'worth building': 251}
+  random error of 10% in the new quarter, bar against both R04 and R09: {'worth building': 120, 'caution': 880}
+  direction against last quarter right in 23 of 27
+  middle of three, by part: 2015 to 2018 (16, 10, 5, 6.7, 13.7) | since 2024 (11, 7, 5, 13.4, 17.8)
+  middle of three with one of our wins more: caution | two more: worth building
+  With January to March 2019, when the mine was stopped (left out beforehand):   28 quarters                                    21 of 28 | last 8: 5 | 11.01% against 20.50% | worth building
