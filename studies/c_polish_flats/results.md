@@ -1,10 +1,10 @@
 # Three Polish flat builders: Lokum Deweloper, Atal, Develia
 
-**Draft, not yet independently reviewed.** Tested 27 December 2026.
+Tested and independently reviewed on 27 December 2026. **After the review: Lokum and Atal worth building, Develia caution.**
 
 ## Verdict
 
-**Worth building for all three, and for the three together. Develia only just.**
+*The tester's first verdict, before the review:* worth building for all three, and for the three together. Develia only just.
 
 **Correction, 27 December 2026 (independent review): Develia is "build with caution", not "worth building".** Two reasons, each enough alone. The written rules hold a pass at caution when one more lost quarter would undo it, and here it would. The rules also asked for the average of the last three quarters as a stand-in where a company gives no target. It was left out. With it the simple forecast is harder (24.4% average miss instead of 25.2%), and Develia wins 13 of 19, which is 68%. Lokum, Atal and the three together stay "worth building". See `review.md`.
 
@@ -14,7 +14,7 @@
 |---|---|---|---|---|---|---|---|
 | Lokum | 24 | company's yearly target, or the average of the last 4 quarters where there is none | 8.1% (15.4%) | 72.4% (155.3%) | 22 of 24 | 8 | worth building |
 | Atal | 19 | average of the last 3 quarters | 7.6% (7.6%) | 33.6% (40.9%) | 16 of 19 | 6 | worth building |
-| Develia | 19 | company's yearly target spread evenly, or the average of the last 4 | 11.4% (12.6%) | 25.2% (29.6%) | 14 of 19 | 5 | worth building, fragile |
+| Develia | 19 | company's yearly target spread evenly, or the average of the last 4 | 11.4% (12.6%) | 25.2% (29.6%) | 14 of 19 | 5 | caution after review (first: worth building) |
 | All three | 62, in 24 calendar quarters | company's target, or the average of the last 4 | 9.0% (12.1%) | 47.9% (95.4%) | 55 of 62 (57) | 17 of 21 (19) | worth building |
 
 First figure: miss as a share of the company's average quarter. In brackets: as a share of the quarter itself. The second is harsh on Lokum, which has had quarters with 6 to 18 flats. Both ways give the same verdict. Counted by calendar quarter, the three together won 22 of 24, or all 24 on the bracketed measure.

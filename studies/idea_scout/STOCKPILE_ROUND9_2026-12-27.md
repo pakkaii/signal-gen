@@ -14,7 +14,9 @@ Four agents invented 108 rough ideas in one night, worked out 34, and spent the 
 | 4 | Automotive Stampings and Assemblies (India, pressed car parts) | Quarterly revenue | Tata Motors' monthly vehicle sales | 14 to 36 | 20 to 31 quarters | 5 | Tata can grow in models it does not supply. Its share of sales rose from under 60% to over 80% (the later figure is from search results). Tool sales come in lumps, and two plants opened around 2024. |
 | 5 | Denison Mines (Canada, uranium) | Quarterly toll milling revenue | Output of the Cigar Lake mine, printed by Cameco | 5 or more in the quarters counted | 13 to 18 quarters | 4 | Only about C$1 million a quarter. Accounting corrections can swamp it, and Cameco's yearly plan nearly fixes the last quarter. |
 
-**Where to start:** Maxim Power, then the Polish flat builders. Maxim has the closest link of the night: its accounts say it is paid the hourly market price for what it generates, and both the hours and the prices are public. A near-perfect score would mostly show that the sums add up, so the simple forecast to beat (run whenever the price covers the fuel) must be fixed first. Lokum, Atal and Develia announce flats handed over, the same event on which they book revenue.
+**Tried the same day (added 27 December 2026):** Lokum and Atal are worth building, Develia is caution ([results](../c_polish_flats/results.md)). Maxim Power is a narrow skip ([results](../c_maxim_power/results.md)). Banco BBVA Argentina needs its parent's permission ([results](../c_bbva_argentina/results.md)).
+
+**Where to start (written before those tests):** Maxim Power, then the Polish flat builders. Maxim has the closest link of the night: its accounts say it is paid the hourly market price for what it generates, and both the hours and the prices are public. A near-perfect score would mostly show that the sums add up, so the simple forecast to beat (run whenever the price covers the fuel) must be fixed first. Lokum, Atal and Develia announce flats handed over, the same event on which they book revenue.
 
 ## One check away
 

@@ -1,10 +1,10 @@
 # Maxim Power: quarterly revenue from the public meter of its one power plant (27 December 2026)
 
-**Draft, not yet independently reviewed.**
+**Final verdict after an independent review, 27 December 2026: skip, narrowly.**
 
 *Review, 27 December 2026: the reviewer disagrees, narrowly, and says **skip**. The simple forecasts had not been given the published loss charge. With it, the hardest one misses by 9.3% and the frozen formula wins 8 of 17, where 9 are needed. See `review.md`. The text below is the tester's, with dated corrections.*
 
-**Verdict: build with caution, by a single win.** The frozen formula missed by 7.7% on average, the hardest simple forecast by 10.6%. But it won only 9 of 17 quarters and 3 of the last 8. With one win fewer it would be a skip.
+**First verdict, before the review: build with caution, by a single win.** The frozen formula missed by 7.7% on average, the hardest simple forecast by 10.6%. But it won only 9 of 17 quarters and 3 of the last 8. With one win fewer it would be a skip.
 
 **How much is arithmetic? Nearly all of it.** Maxim sells everything its plant makes at the hourly market price, so output times price is how its revenue is worked out. After the score I found the missing step, a published fee or credit for power lost on the wires. With it, the sum lands within 1.2% of revenue in 13 of 17 quarters, often to the nearest C$10,000. The other four miss by 4% to 14%. In three of them the gap matches an extra payment the public files do not show ("must-run pay", below).
 
