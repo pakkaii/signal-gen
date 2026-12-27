@@ -1,0 +1,28 @@
+{
+ "frozen": "27 December 2026, before any revenue was lined up with a count",
+ "question": "Lokum Deweloper, Atal and Develia print how many flats they handed over weeks before their results. Does that count, times the company's own recent revenue per flat, give quarterly revenue better than simple forecasts?",
+ "gate": "gate.txt: quarters outside 2020 to 2023 with a notice at least 5 days before results: Lokum 27, Atal 19, Develia 21 (some early ones will fall out because the four quarters before them cannot be filled)",
+ "target": "Group revenue of the quarter as first reported (consolidated), in millions of zloty, for all three. Develia too: its flats-only revenue is not in the sources for every quarter of 2016 to 2019. A quarter not printed on its own is the running total less the earlier quarters as first printed.",
+ "main_formula": "flats handed over in the quarter x (revenue of the last four reported quarters / flats handed over in those four quarters). Same for all three companies. No flat-price step. Only figures in print on the day of the notice.",
+ "forecast_day": "the day the count used was printed",
+ "corrections": "The newest count in print at least 5 days before the results is used. Side view: the first count printed.",
+ "running_totals": "Quarter = running total less the earlier quarters of the year as printed by that day.",
+ "rounded_counts": "Atal's 'about 500' (April 2017) and 'about 1,080, preliminary' (July 2017) are taken as printed.",
+ "past_flats": "Flats of past quarters: newest figure printed by the forecast day, including those printed with results. Figures found only in a later document count from that later document's day.",
+ "land_sales": "No rule in the main formula. Side view: land prices printed in the company's own announcements of a signed final sale are taken out of past revenue and added to ours and to every rival. No quarter is ever removed after its miss is seen.",
+ "joint_ventures": "No rule in the main formula. Side view: flats the notice itself counts as joint venture are taken off (Develia prints this from 2025 only).",
+ "simple_forecasts": ["last quarter", "year ago", "year ago x latest growth", "average of last 3", "average of last 4", "average of last 6", "half last, half year ago", "same quarter, last 2 years", "year ago x yearly growth", "half year ago, half last 4", "year ago x flat prices (Eurostat new-flat index, 5 to 7 quarters late)", "last 4 x flat prices", "company's yearly target less what is already reported, split evenly over what is left of the year or as last year; with year ago, average of last 4 or same quarter last 2 years where there is no target. A target in flats is turned into zloty with revenue per flat of the last four quarters"],
+ "target_note": "The target rival uses reported quarters only (flats of the quarter being forecast are not used).",
+ "hardest": "The simple forecast with the smallest average miss over the counted quarters, chosen after scoring, among those that exist in at least 90% of them. The same is done for the pool.",
+ "measures": "Two: miss as % of the quarter itself, and miss as % of the company's average counted quarter (Lokum has quarters of 6 to 18 flats, where the first measure explodes). The lower of the two grades stands.",
+ "counted": "Quarters outside 2020 to 2023. The years 2020 to 2023 are shown in a side view.",
+ "bar": "Worth building: at least 70% of quarters won against the hardest simple forecast over 12 or more quarters, at least 5 of the last 8, and a smaller average miss. Caution: miss at least 10% smaller and at least half won. Otherwise skip. Under 12 quarters: no verdict.",
+ "pool": "All three together. The pool must pass counted by company-quarter and by calendar quarter (sum of the misses in that quarter); 12 or more calendar quarters are needed. A company with under 12 quarters appears only here.",
+ "grade_b": "Shorter forms of our own formula (flats x last quarter's revenue per flat; year ago x growth in flats; eight-quarter revenue per flat) are shown and do not change the verdict.",
+ "side_views": ["without quarters seen beforehand", "before 2020", "2024 on", "flat prices added", "first count", "joint ventures", "land", "with 2020 to 2023", "only quarters with a target", "leave one quarter out"],
+ "seen_before_freeze": {
+  "lokum": "2019Q1, 2024Q1, 2025Q1 to Q3, 2026Q1 to Q3 (scouts' notes); revenue target for 2016",
+  "atal": "2024Q1 to Q4, 2025Q1 and Q2, 2026Q1 and Q2 (scouts' notes); growth rates of first quarter 2021 and nine months 2021 and 2022 in lead lines",
+  "develia": "headline only: revenue of nine months 2026 'almost doubles'"},
+ "downloaded_not_opened": "Lokum's report pages and press articles on results were saved before the freeze by an unattended job and not opened."
+}

@@ -1,0 +1,392 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-27T04:08:41+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,1",200,62403,,data/lists/LKD_1.html
+2026-12-27T04:08:41+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/page/2/,200,91111,,data/lists/lokum_page_2.html
+2026-12-27T04:08:53+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,2",200,69711,,data/lists/LKD_2.html
+2026-12-27T04:09:04+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,3",200,69816,,data/lists/LKD_3.html
+2026-12-27T04:09:04+00:00,lokum-deweloper.pl,GET,https://lokum-deweloper.pl/app/themes/main/dist/js/block-reports-filters.3e50e13f48f02757db3f.js,200,104781,"Wed, 23 Dec 2026 10:51:54 GMT",data/lokum_filters.js
+2026-12-27T04:09:16+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,4",200,62805,,data/lists/LKD_4.html
+2026-12-27T04:09:27+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,5",200,60056,,data/lists/LKD_5.html
+2026-12-27T04:09:39+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,6",200,60274,,data/lists/LKD_6.html
+2026-12-27T04:09:43+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=1&post_type=report&search=sprzeda%C5%BCowe,200,67128,,data/lists/lk_sprz_1.json
+2026-12-27T04:09:50+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,7",200,60478,,data/lists/LKD_7.html
+2026-12-27T04:09:54+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=2&post_type=report&search=sprzeda%C5%BCowe,200,99987,,data/lists/lk_sprz_2.json
+2026-12-27T04:10:02+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,8",200,60772,,data/lists/LKD_8.html
+2026-12-27T04:10:06+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=3&post_type=report&search=sprzeda%C5%BCowe,200,133208,,data/lists/lk_sprz_3.json
+2026-12-27T04:10:14+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,9",200,60260,,data/lists/LKD_9.html
+2026-12-27T04:10:25+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,10",200,60402,,data/lists/LKD_10.html
+2026-12-27T04:10:30+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=4&post_type=report&search=sprzeda%C5%BCowe,200,166530,,data/lists/lk_sprz_4.json
+2026-12-27T04:10:37+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,11",200,60255,,data/lists/LKD_11.html
+2026-12-27T04:10:41+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=5&post_type=report&search=sprzeda%C5%BCowe,200,179157,,data/lists/lk_sprz_5.json
+2026-12-27T04:10:48+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,12",200,60530,,data/lists/LKD_12.html
+2026-12-27T04:10:53+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=1&post_type=period-report,200,57230,,data/lists/lk_per_1.json
+2026-12-27T04:11:00+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/LKD,13",200,45189,,data/lists/LKD_13.html
+2026-12-27T04:11:04+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=2&post_type=period-report,200,97018,,data/lists/lk_per_2.json
+2026-12-27T04:11:11+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ATAL,1",200,61777,,data/lists/ATAL_1.html
+2026-12-27T04:11:16+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=3&post_type=period-report,200,131178,,data/lists/lk_per_3.json
+2026-12-27T04:11:23+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ATAL,2",200,65394,,data/lists/ATAL_2.html
+2026-12-27T04:11:28+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=4&post_type=period-report,200,162026,,data/lists/lk_per_4.json
+2026-12-27T04:11:34+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ATAL,3",200,70473,,data/lists/ATAL_3.html
+2026-12-27T04:11:40+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=5&post_type=period-report,200,193101,,data/lists/lk_per_5.json
+2026-12-27T04:11:46+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ATAL,4",200,69215,,data/lists/ATAL_4.html
+2026-12-27T04:11:52+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=6&post_type=period-report,200,224376,,data/lists/lk_per_6.json
+2026-12-27T04:11:57+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ATAL,5",200,66772,,data/lists/ATAL_5.html
+2026-12-27T04:12:03+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=7&post_type=period-report,200,255151,,data/lists/lk_per_7.json
+2026-12-27T04:12:09+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ATAL,7",200,60124,,data/lists/ATAL_7.html
+2026-12-27T04:12:15+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=8&post_type=period-report,200,285863,,data/lists/lk_per_8.json
+2026-12-27T04:12:20+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ATAL,8",200,59809,,data/lists/ATAL_8.html
+2026-12-27T04:12:27+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=9&post_type=period-report,200,316792,,data/lists/lk_per_9.json
+2026-12-27T04:12:32+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ATAL,9",200,60038,,data/lists/ATAL_9.html
+2026-12-27T04:12:39+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=10&post_type=period-report,200,348684,,data/lists/lk_per_10.json
+2026-12-27T04:12:43+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ATAL,10",200,59810,,data/lists/ATAL_10.html
+2026-12-27T04:12:51+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=11&post_type=period-report,200,367803,,data/lists/lk_per_11.json
+2026-12-27T04:12:55+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ATAL,11",200,59954,,data/lists/ATAL_11.html
+2026-12-27T04:13:03+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=12&post_type=period-report,200,374740,,data/lists/lk_per_12.json
+2026-12-27T04:13:06+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ATAL,16",200,59996,,data/lists/ATAL_16.html
+2026-12-27T04:13:18+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ATAL,19",200,50094,,data/lists/ATAL_19.html
+2026-12-27T04:13:29+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,1",200,62251,,data/lists/DVL_1.html
+2026-12-27T04:13:41+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,2",200,61704,,data/lists/DVL_2.html
+2026-12-27T04:13:53+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,3",200,58470,,data/lists/DVL_3.html
+2026-12-27T04:13:56+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-spolek-z-grupy-lokum-deweloper-s-a-za-i-kwartal-2016-r/,200,69797,,data/notices_lk/2016-04-06_dane-sprzedazowe-spolek-z-grupy-lokum-deweloper-s-a-za-i-kwartal-2016-r.html
+2026-12-27T04:14:04+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,4",200,64881,,data/lists/DVL_4.html
+2026-12-27T04:14:08+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-spolek-z-grupy-lokum-deweloper-s-a-za-ii-kwartal-2016-r/,200,69646,,data/notices_lk/2016-07-04_dane-sprzedazowe-spolek-z-grupy-lokum-deweloper-s-a-za-ii-kwartal-2016-r.html
+2026-12-27T04:14:16+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,5",200,70454,,data/lists/DVL_5.html
+2026-12-27T04:14:19+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-spolek-z-grupy-lokum-deweloper-s-a-za-iii-kwartal-2016-r/,200,69669,,data/notices_lk/2016-10-03_dane-sprzedazowe-spolek-z-grupy-lokum-deweloper-s-a-za-iii-kwartal-2016-r.html
+2026-12-27T04:14:20+00:00,atal.pl,GET,https://atal.pl/sitemap_index.xml,200,2190,,data/atal_sitemap.xml
+2026-12-27T04:14:27+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,6",200,67861,,data/lists/DVL_6.html
+2026-12-27T04:14:31+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-2016-rok-2/,200,69730,,data/notices_lk/2017-01-03_dane-sprzedazowe-grupy-lokum-deweloper-za-2016-rok-2.html
+2026-12-27T04:14:31+00:00,atal.pl,GET,https://atal.pl/page-sitemap.xml,200,8874,,data/atal_pages.xml
+2026-12-27T04:14:39+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,7",200,70075,,data/lists/DVL_7.html
+2026-12-27T04:14:42+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,120359,"Sat, 26 Dec 2026 21:03:06 GMT",data/atal_terms.html
+2026-12-27T04:14:42+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-2016-rok/,200,69696,,data/notices_lk/2017-01-03_dane-sprzedazowe-grupy-lokum-deweloper-za-2016-rok.html
+2026-12-27T04:14:50+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,8",200,68824,,data/lists/DVL_8.html
+2026-12-27T04:14:53+00:00,atal.pl,GET,https://atal.pl/polityka-prywatnosci/,200,136069,"Sat, 26 Dec 2026 18:10:32 GMT",data/atal_privacy.html
+2026-12-27T04:14:54+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2017-r/,200,69663,,data/notices_lk/2017-04-03_dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2017-r.html
+2026-12-27T04:15:02+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,9",200,60538,,data/lists/DVL_9.html
+2026-12-27T04:15:05+00:00,atal.pl,GET,https://atal.pl/relacje-inwestorskie/,200,125525,"Sun, 27 Dec 2026 04:15:05 GMT",data/atal_ir.html
+2026-12-27T04:15:06+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2017-r/,200,69562,,data/notices_lk/2017-07-03_dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2017-r.html
+2026-12-27T04:15:14+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,10",200,60504,,data/lists/DVL_10.html
+2026-12-27T04:15:16+00:00,atal.pl,GET,https://atal.pl/post-sitemap.xml,200,253611,,data/atal_posts_1.xml
+2026-12-27T04:15:17+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2017-r/,200,69590,,data/notices_lk/2017-10-02_dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2017-r.html
+2026-12-27T04:15:25+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,11",200,59944,,data/lists/DVL_11.html
+2026-12-27T04:15:28+00:00,atal.pl,GET,https://atal.pl/post-sitemap2.xml,200,252691,,data/atal_posts_2.xml
+2026-12-27T04:15:29+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-2017-rok/,200,69553,,data/notices_lk/2018-01-02_dane-sprzedazowe-grupy-lokum-deweloper-za-2017-rok.html
+2026-12-27T04:15:37+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,12",200,59833,,data/lists/DVL_12.html
+2026-12-27T04:15:40+00:00,atal.pl,GET,https://atal.pl/post-sitemap3.xml,200,200461,,data/atal_posts_3.xml
+2026-12-27T04:15:40+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2018-r/,200,69526,,data/notices_lk/2018-04-03_dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2018-r.html
+2026-12-27T04:15:49+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,13",200,60190,,data/lists/DVL_13.html
+2026-12-27T04:15:51+00:00,atal.pl,GET,https://atal.pl/post-sitemap4.xml,200,76012,,data/atal_posts_4.xml
+2026-12-27T04:15:52+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2018-r/,200,69588,,data/notices_lk/2018-07-02_dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2018-r.html
+2026-12-27T04:16:00+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,14",200,60320,,data/lists/DVL_14.html
+2026-12-27T04:16:03+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2018-r/,200,69617,,data/notices_lk/2018-10-01_dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2018-r.html
+2026-12-27T04:16:12+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,15",200,60020,,data/lists/DVL_15.html
+2026-12-27T04:16:15+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-2018-rok/,200,69913,,data/notices_lk/2019-01-02_dane-sprzedazowe-grupy-lokum-deweloper-za-2018-rok.html
+2026-12-27T04:16:23+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,136016,"Sat, 26 Dec 2026 19:08:53 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:16:24+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/DVL,16",200,59995,,data/lists/DVL_16.html
+2026-12-27T04:16:26+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2019-r/,200,69545,,data/notices_lk/2019-04-01_dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2019-r.html
+2026-12-27T04:16:34+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,136215,"Sat, 26 Dec 2026 20:04:09 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:16:38+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2019-r/,200,69803,,data/notices_lk/2019-07-01_dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2019-r.html
+2026-12-27T04:16:46+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,135562,"Sun, 27 Dec 2026 04:16:46 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:16:50+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2019-r/,200,69606,,data/notices_lk/2019-10-02_dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2019-r.html
+2026-12-27T04:16:50+00:00,develia.pl,GET,https://develia.pl/sitemap_index.xml,200,1825,,data/develia_sitemap.xml
+2026-12-27T04:16:55+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/6403,(title removed)",200,88760,,data/notices_br/a_6403.html
+2026-12-27T04:16:56+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,138421,"Sat, 26 Dec 2026 20:30:58 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:17:01+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-2019-rok/,200,69608,,data/notices_lk/2020-01-02_dane-sprzedazowe-grupy-lokum-deweloper-za-2019-rok.html
+2026-12-27T04:17:01+00:00,develia.pl,GET,https://develia.pl/page-sitemap.xml,200,32137,,data/develia_pages.xml
+2026-12-27T04:17:07+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/13927,(title removed)",200,88697,,data/notices_br/a_13927.html
+2026-12-27T04:17:07+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,137042,"Sat, 26 Dec 2026 21:30:32 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:17:13+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2020-r/,200,69561,,data/notices_lk/2020-04-02_dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2020-r.html
+2026-12-27T04:17:13+00:00,develia.pl,GET,https://develia.pl/pl/ochronadanych/,200,174401,,data/develia_terms.html
+2026-12-27T04:17:18+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/18004,(title removed)",200,88861,,data/notices_br/a_18004.html
+2026-12-27T04:17:19+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,136945,"Sun, 27 Dec 2026 04:17:19 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:17:24+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2020-r/,200,69589,,data/notices_lk/2020-07-03_dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2020-r.html
+2026-12-27T04:17:25+00:00,develia.pl,GET,https://develia.pl/pl/warunki-prawne/,200,179516,,data/develia_legal.html
+2026-12-27T04:17:30+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,137053,"Sat, 26 Dec 2026 20:18:45 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:17:30+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/22024,(title removed)",200,88883,,data/notices_br/a_22024.html
+2026-12-27T04:17:36+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2020-r/,200,69619,,data/notices_lk/2020-10-01_dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2020-r.html
+2026-12-27T04:17:36+00:00,develia.pl,GET,https://develia.pl/pl/regulamin/,200,191705,,data/develia_regulamin.html
+2026-12-27T04:17:41+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,138797,"Sat, 26 Dec 2026 16:18:17 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:17:42+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/25643,(title removed)",200,88714,,data/notices_br/a_25643.html
+2026-12-27T04:17:47+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-2020-rok/,200,69610,,data/notices_lk/2021-01-04_dane-sprzedazowe-grupy-lokum-deweloper-za-2020-rok.html
+2026-12-27T04:17:52+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,140550,"Sat, 26 Dec 2026 18:20:37 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:17:53+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/30206,(title removed)",200,88502,,data/notices_br/a_30206.html
+2026-12-27T04:17:59+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2021-r/,200,69665,,data/notices_lk/2021-04-02_dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2021-r.html
+2026-12-27T04:18:03+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,138210,"Sat, 26 Dec 2026 19:29:49 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:18:05+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/41395,(title removed)",200,88781,,data/notices_br/a_41395.html
+2026-12-27T04:18:11+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2021-r/,200,69590,,data/notices_lk/2021-07-02_dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2021-r.html
+2026-12-27T04:18:13+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,138917,"Sat, 26 Dec 2026 18:22:58 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:18:16+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/54318,(title removed)",200,88909,,data/notices_br/a_54318.html
+2026-12-27T04:18:22+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2021-r/,200,69618,,data/notices_lk/2021-10-04_dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2021-r.html
+2026-12-27T04:18:24+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,138331,"Sat, 26 Dec 2026 21:33:17 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:18:28+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/65073,(title removed)",200,89035,,data/notices_br/a_65073.html
+2026-12-27T04:18:34+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-2021-rok/,200,69613,,data/notices_lk/2022-01-05_dane-sprzedazowe-grupy-lokum-deweloper-za-2021-rok.html
+2026-12-27T04:18:35+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,138405,"Sat, 26 Dec 2026 18:24:10 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:18:40+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/78981,(title removed)",200,88256,,data/notices_br/a_78981.html
+2026-12-27T04:18:45+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2022-r/,200,69643,,data/notices_lk/2022-04-05_dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2022-r.html
+2026-12-27T04:18:47+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,137743,"Sun, 27 Dec 2026 04:18:47 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:18:51+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/78915,(title removed)",200,89284,,data/notices_br/a_78915.html
+2026-12-27T04:18:57+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2022-r/,200,69567,,data/notices_lk/2022-07-06_dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2022-r.html
+2026-12-27T04:18:58+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134188,"Sun, 27 Dec 2026 03:07:54 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:19:03+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/86528,(title removed)",200,90599,,data/notices_br/a_86528.html
+2026-12-27T04:19:08+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2022-r/,200,69600,,data/notices_lk/2022-10-05_dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2022-r.html
+2026-12-27T04:19:08+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134750,"Sat, 26 Dec 2026 20:04:00 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:19:15+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/86645,(title removed)",200,89399,,data/notices_br/a_86645.html
+2026-12-27T04:19:20+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-2022-rok/,200,69612,,data/notices_lk/2023-01-05_dane-sprzedazowe-grupy-lokum-deweloper-za-2022-rok.html
+2026-12-27T04:19:20+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134563,"Sun, 27 Dec 2026 04:19:20 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:19:26+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/91737,(title removed)",200,89695,,data/notices_br/a_91737.html
+2026-12-27T04:19:31+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,135449,"Sat, 26 Dec 2026 20:44:13 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:19:31+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2023-r/,200,69637,,data/notices_lk/2023-04-05_dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2023-r.html
+2026-12-27T04:19:38+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/94128,(title removed)",200,88980,,data/notices_br/a_94128.html
+2026-12-27T04:19:43+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134538,"Sun, 27 Dec 2026 04:19:43 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:19:43+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2023-r/,200,69572,,data/notices_lk/2023-07-04_dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2023-r.html
+2026-12-27T04:19:49+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/96321,(title removed)",200,89587,,data/notices_br/a_96321.html
+2026-12-27T04:19:53+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134217,"Sat, 26 Dec 2026 16:18:41 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:19:54+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2023-r/,200,69597,,data/notices_lk/2023-10-05_dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2023-r.html
+2026-12-27T04:20:01+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/98824,(title removed)",200,89030,,data/notices_br/a_98824.html
+2026-12-27T04:20:04+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134674,"Sat, 26 Dec 2026 22:26:30 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:20:06+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-2023-rok/,200,69550,,data/notices_lk/2024-01-04_dane-sprzedazowe-grupy-lokum-deweloper-za-2023-rok.html
+2026-12-27T04:20:12+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/101578,(title removed)",200,89421,,data/notices_br/a_101578.html
+2026-12-27T04:20:15+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134316,"Sat, 26 Dec 2026 20:23:08 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:20:18+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2024-r/,200,69643,,data/notices_lk/2024-04-04_dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2024-r.html
+2026-12-27T04:20:24+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/103927,(title removed)",200,89488,,data/notices_br/a_103927.html
+2026-12-27T04:20:26+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,135470,"Sat, 26 Dec 2026 18:29:37 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:20:29+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2024-r/,200,69571,,data/notices_lk/2024-07-03_dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2024-r.html
+2026-12-27T04:20:36+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/106438,(title removed)",200,89860,,data/notices_br/a_106438.html
+2026-12-27T04:20:37+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134999,"Sat, 26 Dec 2026 20:54:24 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:20:41+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2024-r/,200,69802,,data/notices_lk/2024-10-01_dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2024-r.html
+2026-12-27T04:20:47+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/108718,(title removed)",200,88863,,data/notices_br/a_108718.html
+2026-12-27T04:20:48+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134309,"Sat, 26 Dec 2026 20:22:31 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:20:52+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-2024-rok/,200,69719,,data/notices_lk/2025-01-03_dane-sprzedazowe-grupy-lokum-deweloper-za-2024-rok.html
+2026-12-27T04:20:58+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134222,"Sat, 26 Dec 2026 19:27:08 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:20:59+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/111004,(title removed)",200,89798,,data/notices_br/a_111004.html
+2026-12-27T04:21:04+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2025-r/,200,69820,,data/notices_lk/2025-04-02_dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2025-r.html
+2026-12-27T04:21:09+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134213,"Sat, 26 Dec 2026 20:02:13 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:21:10+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/112840,(title removed)",200,89753,,data/notices_br/a_112840.html
+2026-12-27T04:21:15+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2025-r/,200,69466,,data/notices_lk/2025-07-03_dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2025-r.html
+2026-12-27T04:21:20+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134230,"Sat, 26 Dec 2026 20:00:38 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:21:22+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/114790,(title removed)",200,89380,,data/notices_br/a_114790.html
+2026-12-27T04:21:27+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2025-r/,200,69373,,data/notices_lk/2025-10-07_dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2025-r.html
+2026-12-27T04:21:31+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134301,"Sat, 26 Dec 2026 18:30:53 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:21:34+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/115551,(title removed)",200,91019,,data/notices_br/a_115551.html
+2026-12-27T04:21:38+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-2025-rok/,200,69430,,data/notices_lk/2026-01-08_dane-sprzedazowe-grupy-lokum-deweloper-za-2025-rok.html
+2026-12-27T04:21:42+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134662,"Sat, 26 Dec 2026 21:56:55 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:21:45+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/116733,(title removed)",200,89426,,data/notices_br/a_116733.html
+2026-12-27T04:21:50+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2026-r/,200,69285,,data/notices_lk/2026-04-03_dane-sprzedazowe-grupy-lokum-deweloper-za-i-kwartal-2026-r.html
+2026-12-27T04:21:52+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134670,"Sat, 26 Dec 2026 19:28:59 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:21:57+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/118726,(title removed)",200,89614,,data/notices_br/a_118726.html
+2026-12-27T04:22:01+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2026-r/,200,69373,,data/notices_lk/2026-07-03_dane-sprzedazowe-grupy-lokum-deweloper-za-ii-kwartal-2026-r.html
+2026-12-27T04:22:04+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134072,"Sun, 27 Dec 2026 04:22:04 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:22:08+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/120892,(title removed)",200,90952,,data/notices_br/a_120892.html
+2026-12-27T04:22:13+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2026-r/,200,69296,,data/notices_lk/2026-10-06_dane-sprzedazowe-grupy-lokum-deweloper-za-iii-kwartal-2026-r.html
+2026-12-27T04:22:15+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134178,"Sat, 26 Dec 2026 21:30:23 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:22:20+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/122946,(title removed)",200,89406,,data/notices_br/a_122946.html
+2026-12-27T04:22:25+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=1&post_type=report,200,55109,,data/lists/lk_allrep_1.json
+2026-12-27T04:22:26+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134333,"Sat, 26 Dec 2026 16:16:31 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:22:31+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/123318,(title removed)",200,90956,,data/notices_br/a_123318.html
+2026-12-27T04:22:36+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=2&post_type=report,200,84662,,data/lists/lk_allrep_2.json
+2026-12-27T04:22:37+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,128047,"Sat, 26 Dec 2026 20:02:16 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:22:43+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/124917,(title removed)",200,89506,,data/notices_br/a_124917.html
+2026-12-27T04:22:47+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134320,"Sat, 26 Dec 2026 18:27:58 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:22:48+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=3&post_type=report,200,111853,,data/lists/lk_allrep_3.json
+2026-12-27T04:22:55+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/127785,(title removed)",200,89721,,data/notices_br/a_127785.html
+2026-12-27T04:22:59+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134272,"Sun, 27 Dec 2026 04:22:59 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:22:59+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=4&post_type=report,200,135529,,data/lists/lk_allrep_4.json
+2026-12-27T04:23:06+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/130260,(title removed)",200,90314,,data/notices_br/a_130260.html
+2026-12-27T04:23:10+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,128120,"Sat, 26 Dec 2026 18:26:03 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:23:11+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=5&post_type=report,200,157659,,data/lists/lk_allrep_5.json
+2026-12-27T04:23:18+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/132339,(title removed)",200,89734,,data/notices_br/a_132339.html
+2026-12-27T04:23:21+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,135077,"Sat, 26 Dec 2026 20:06:05 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:23:23+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=6&post_type=report,200,184831,,data/lists/lk_allrep_6.json
+2026-12-27T04:23:29+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/132927,(title removed)",200,91178,,data/notices_br/a_132927.html
+2026-12-27T04:23:32+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134508,"Sat, 26 Dec 2026 20:05:03 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:23:35+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=7&post_type=report,200,213733,,data/lists/lk_allrep_7.json
+2026-12-27T04:23:41+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/134799,(title removed)",200,89646,,data/notices_br/a_134799.html
+2026-12-27T04:23:43+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,135080,"Sun, 27 Dec 2026 04:23:43 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:23:47+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=8&post_type=report,200,252432,,data/lists/lk_allrep_8.json
+2026-12-27T04:23:53+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/138153,(title removed)",200,90284,,data/notices_br/a_138153.html
+2026-12-27T04:23:54+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134615,"Sat, 26 Dec 2026 20:05:00 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:23:59+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=9&post_type=report,200,283671,,data/lists/lk_allrep_9.json
+2026-12-27T04:24:04+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/140277,(title removed)",200,89902,,data/notices_br/a_140277.html
+2026-12-27T04:24:05+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134728,"Sat, 26 Dec 2026 18:27:37 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:24:11+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=10&post_type=report,200,321350,,data/lists/lk_allrep_10.json
+2026-12-27T04:24:16+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/142707,(title removed)",200,90690,,data/notices_br/a_142707.html
+2026-12-27T04:24:17+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,131381,"Sun, 27 Dec 2026 04:24:17 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:24:22+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=11&post_type=report,200,361132,,data/lists/lk_allrep_11.json
+2026-12-27T04:24:27+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/143232,(title removed)",200,90073,,data/notices_br/a_143232.html
+2026-12-27T04:24:28+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,135898,"Sat, 26 Dec 2026 16:22:46 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:24:34+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=12&post_type=report,200,396309,,data/lists/lk_allrep_12.json
+2026-12-27T04:24:38+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,128017,"Sat, 26 Dec 2026 20:08:38 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:24:39+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/145567,(title removed)",200,89781,,data/notices_br/a_145567.html
+2026-12-27T04:24:46+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=13&post_type=report,200,430214,,data/lists/lk_allrep_13.json
+2026-12-27T04:24:49+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,136248,"Sat, 26 Dec 2026 16:13:45 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:24:50+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/149185,(title removed)",200,89704,,data/notices_br/a_149185.html
+2026-12-27T04:24:58+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=14&post_type=report,200,465778,,data/lists/lk_allrep_14.json
+2026-12-27T04:25:00+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,136921,"Sat, 26 Dec 2026 16:10:46 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:25:02+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/160288,(title removed)",200,87821,,data/notices_br/a_160288.html
+2026-12-27T04:25:10+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,136864,"Sat, 26 Dec 2026 19:20:37 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:25:11+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=15&post_type=report,200,497336,,data/lists/lk_allrep_15.json
+2026-12-27T04:25:14+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/160333,(title removed)",200,91333,,data/notices_br/a_160333.html
+2026-12-27T04:25:22+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,135628,"Sat, 26 Dec 2026 20:38:46 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:25:23+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=16&post_type=report,200,530669,,data/lists/lk_allrep_16.json
+2026-12-27T04:25:25+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/135807,(title removed)",200,90522,,data/notices_br/a_135807.html
+2026-12-27T04:25:34+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134764,"Sun, 27 Dec 2026 04:25:34 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:25:35+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=17&post_type=report,200,565559,,data/lists/lk_allrep_17.json
+2026-12-27T04:25:37+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/1771,(title removed)",200,92077,,data/notices_br/a_1771.html
+2026-12-27T04:25:45+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134257,"Sun, 27 Dec 2026 03:40:55 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:25:47+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=18&post_type=report,200,597196,,data/lists/lk_allrep_18.json
+2026-12-27T04:25:48+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/11823,(title removed)",200,93298,,data/notices_br/a_11823.html
+2026-12-27T04:25:56+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134257,"Sat, 26 Dec 2026 16:28:32 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:25:59+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=19&post_type=report,200,630313,,data/lists/lk_allrep_19.json
+2026-12-27T04:26:00+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/17184,(title removed)",200,90250,,data/notices_br/a_17184.html
+2026-12-27T04:26:06+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134050,"Sat, 26 Dec 2026 19:01:21 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:26:11+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=20&post_type=report,200,666005,,data/lists/lk_allrep_20.json
+2026-12-27T04:26:12+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/18018,(title removed)",200,91522,,data/notices_br/a_18018.html
+2026-12-27T04:26:19+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134526,"Sun, 27 Dec 2026 04:26:19 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:26:23+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/24257,(title removed)",200,90456,,data/notices_br/a_24257.html
+2026-12-27T04:26:23+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=21&post_type=report,200,699665,,data/lists/lk_allrep_21.json
+2026-12-27T04:26:29+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,131146,"Sat, 26 Dec 2026 23:40:56 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:26:35+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/26263,(title removed)",200,88845,,data/notices_br/a_26263.html
+2026-12-27T04:26:35+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=22&post_type=report,200,732548,,data/lists/lk_allrep_22.json
+2026-12-27T04:26:41+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134019,"Sun, 27 Dec 2026 04:26:41 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:26:46+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/35062,(title removed)",200,88573,,data/notices_br/a_35062.html
+2026-12-27T04:26:48+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=23&post_type=report,200,770153,,data/lists/lk_allrep_23.json
+2026-12-27T04:26:53+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,128570,"Sun, 27 Dec 2026 04:26:53 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:26:58+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/46525,(title removed)",200,89197,,data/notices_br/a_46525.html
+2026-12-27T04:27:00+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=24&post_type=report,200,808444,,data/lists/lk_allrep_24.json
+2026-12-27T04:27:05+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,128337,"Sun, 27 Dec 2026 04:27:05 GMT",data/notices_atal/(title removed).html
+2026-12-27T04:27:09+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/54525,(title removed)",200,89192,,data/notices_br/a_54525.html
+2026-12-27T04:27:12+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=25&post_type=report,200,847026,,data/lists/lk_allrep_25.json
+2026-12-27T04:27:16+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,135182,"Sat, 26 Dec 2026 19:59:49 GMT",data/results_atal/atal-s-a-wyniki-q3-2016-niemal-trzykrotny-wzrost-zysku-netto-rdr.html
+2026-12-27T04:27:21+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/65448,(title removed)",200,88660,,data/notices_br/a_65448.html
+2026-12-27T04:27:24+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=26&post_type=report,200,886092,,data/lists/lk_allrep_26.json
+2026-12-27T04:27:27+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,135240,"Sat, 26 Dec 2026 20:51:50 GMT",data/results_atal/atal-wyniki-finansowe-za-2016-niemal-dwukrotny-wzrost-zysku-netto-rdr.html
+2026-12-27T04:27:33+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/66723,(title removed)",200,88956,,data/notices_br/a_66723.html
+2026-12-27T04:27:37+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=27&post_type=report,200,917203,,data/lists/lk_allrep_27.json
+2026-12-27T04:27:37+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,128735,"Sat, 26 Dec 2026 20:16:39 GMT",data/results_atal/atal-w-q1-17-zysk-netto-wyzszy-o-76-rdr.html
+2026-12-27T04:27:44+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/71487,(title removed)",200,90357,,data/notices_br/a_71487.html
+2026-12-27T04:27:48+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,126029,"Sat, 26 Dec 2026 18:22:55 GMT",data/results_atal/atal-w-h1-2017-zysk-netto-dwukrotnie-wyzszy-niz-przed-rokiem.html
+2026-12-27T04:27:49+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=28&post_type=report,200,949850,,data/lists/lk_allrep_28.json
+2026-12-27T04:27:56+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/76068,(title removed)",200,90559,,data/notices_br/a_76068.html
+2026-12-27T04:27:59+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134760,"Sat, 26 Dec 2026 17:23:45 GMT",data/results_atal/atal-w-i-iii-kw-2017-1327-mln-zl-zysku-netto.html
+2026-12-27T04:28:01+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=29&post_type=report,200,988026,,data/lists/lk_allrep_29.json
+2026-12-27T04:28:07+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/83914,(title removed)",200,90249,,data/notices_br/a_83914.html
+2026-12-27T04:28:10+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134726,"Sat, 26 Dec 2026 20:50:32 GMT",data/results_atal/atal-wzrost-zysku-netto-o-93-rdr-w-2017-roku.html
+2026-12-27T04:28:14+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=30&post_type=report,200,1016973,,data/lists/lk_allrep_30.json
+2026-12-27T04:28:19+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/86305,(title removed)",200,91611,,data/notices_br/a_86305.html
+2026-12-27T04:28:22+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134512,"Sun, 27 Dec 2026 04:28:22 GMT",data/results_atal/atal-w-i-kw-2018-zysk-netto-wyzszy-o-43-rdr.html
+2026-12-27T04:28:26+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=31&post_type=report,200,1060069,,data/lists/lk_allrep_31.json
+2026-12-27T04:28:31+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/89452,(title removed)",200,90898,,data/notices_br/a_89452.html
+2026-12-27T04:28:32+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134475,"Sat, 26 Dec 2026 20:15:52 GMT",data/results_atal/atal-1259-mln-zl-zysku-netto-w-h1-2018.html
+2026-12-27T04:28:38+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=32&post_type=report,200,1099123,,data/lists/lk_allrep_32.json
+2026-12-27T04:28:42+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/91881,(title removed)",200,89963,,data/notices_br/a_91881.html
+2026-12-27T04:28:43+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134795,"Sat, 26 Dec 2026 21:32:09 GMT",data/results_atal/atal-1726-mln-zl-zysku-netto-w-i-iii-kw-2018.html
+2026-12-27T04:28:51+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=33&post_type=report,200,1147427,,data/lists/lk_allrep_33.json
+2026-12-27T04:28:54+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/94341,(title removed)",200,90271,,data/notices_br/a_94341.html
+2026-12-27T04:28:54+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,137545,"Sat, 26 Dec 2026 20:01:48 GMT",data/results_atal/atal-mial-20071-mln-zl-zysku-netto-2596-mln-zl-zysku-ebit-w-2018-r.html
+2026-12-27T04:29:03+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=34&post_type=report,200,1180657,,data/lists/lk_allrep_34.json
+2026-12-27T04:29:05+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134641,"Sat, 26 Dec 2026 20:16:07 GMT",data/results_atal/atal-w-i-kw-2019-zwieksza-rentownosc-2.html
+2026-12-27T04:29:05+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/98983,(title removed)",200,89732,,data/notices_br/a_98983.html
+2026-12-27T04:29:15+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=35&post_type=report,200,1226708,,data/lists/lk_allrep_35.json
+2026-12-27T04:29:16+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,133934,"Sat, 26 Dec 2026 18:35:58 GMT",data/results_atal/atal-wyniki-h1-2019.html
+2026-12-27T04:29:17+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/101407,(title removed)",200,91769,,data/notices_br/a_101407.html
+2026-12-27T04:29:26+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134341,"Sat, 26 Dec 2026 20:00:47 GMT",data/results_atal/atal-wyniki-finansowe-za-2019-rok.html
+2026-12-27T04:29:28+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=36&post_type=report,200,1262747,,data/lists/lk_allrep_36.json
+2026-12-27T04:29:29+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/104140,(title removed)",200,91111,,data/notices_br/a_104140.html
+2026-12-27T04:29:37+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134725,"Sat, 26 Dec 2026 18:51:17 GMT",data/results_atal/atal-wyniki-finansowe-za-i-iii-kw-2020.html
+2026-12-27T04:29:40+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=37&post_type=report,200,1301530,,data/lists/lk_allrep_37.json
+2026-12-27T04:29:40+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/106495,(title removed)",200,90845,,data/notices_br/a_106495.html
+2026-12-27T04:29:48+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,134663,"Sat, 26 Dec 2026 20:24:03 GMT",data/results_atal/atal-z-167-mln-zl-zysku-netto-w-2020-roku.html
+2026-12-27T04:29:52+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/108928,(title removed)",200,90274,,data/notices_br/a_108928.html
+2026-12-27T04:29:52+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=38&post_type=report,200,1339326,,data/lists/lk_allrep_38.json
+2026-12-27T04:29:59+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,135327,"Sat, 26 Dec 2026 18:17:36 GMT",data/results_atal/atal-w-h1-2021-zwieksza-zysk-netto-o-127-rdr.html
+2026-12-27T04:30:03+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/123039,(title removed)",200,90771,,data/notices_br/a_123039.html
+2026-12-27T04:30:05+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=39&post_type=report,200,1377862,,data/lists/lk_allrep_39.json
+2026-12-27T04:30:10+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,135431,"Sat, 26 Dec 2026 16:22:57 GMT",data/results_atal/atal-rekordowe-przychody-i-zysk-netto-w-2021-roku.html
+2026-12-27T04:30:15+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/130434,(title removed)",200,89450,,data/notices_br/a_130434.html
+2026-12-27T04:30:17+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=40&post_type=report,200,1419320,,data/lists/lk_allrep_40.json
+2026-12-27T04:30:21+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,130772,"Sat, 26 Dec 2026 19:13:11 GMT",data/results_atal/grupa-atal-wyniki-po-q3-2026.html
+2026-12-27T04:30:27+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/142788,(title removed)",200,89614,,data/notices_br/a_142788.html
+2026-12-27T04:30:29+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=41&post_type=report,200,1461448,,data/lists/lk_allrep_41.json
+2026-12-27T04:30:32+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,133724,"Sat, 26 Dec 2026 19:55:21 GMT",data/results_atal/grupa-atal-wyniki-h1-2026.html
+2026-12-27T04:30:39+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/160867,(title removed)",200,86917,,data/notices_br/a_160867.html
+2026-12-27T04:30:42+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=42&post_type=report,200,1505178,,data/lists/lk_allrep_42.json
+2026-12-27T04:30:43+00:00,atal.pl,GET,https://atal.pl/(title removed)/,200,136007,"Sat, 26 Dec 2026 20:22:15 GMT",data/results_atal/grupa-atal-wyniki-q1-2025.html
+2026-12-27T04:30:50+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/161095,(title removed)",200,90675,,data/notices_br/a_161095.html
+2026-12-27T04:30:54+00:00,inwestor.lokum-deweloper.pl,POST,https://inwestor.lokum-deweloper.pl/wp-json/mda-rest-api-frontend/reports/get paged=43&post_type=report,200,1539141,,data/lists/lk_allrep_43.json
+2026-12-27T04:31:02+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/132240,(title removed)",200,90983,,data/notices_br/a_132240.html
+2026-12-27T04:31:06+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-polroczny-za-okres-od-1-stycznia-do-30-czerwca-2015-roku/,200,70326,,data/periodic_lk/2015-09-01_skonsolidowany-raport-polroczny-za-okres-od-1-stycznia-do-30-czerwca-2015-roku.html
+2026-12-27T04:31:13+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/127713,(title removed)",200,90348,,data/notices_br/a_127713.html
+2026-12-27T04:31:18+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/lokum-deweloper-s-a-raport-okresowy-roczny-za-2015-r/,200,69688,,data/periodic_lk/2016-03-16_lokum-deweloper-s-a-raport-okresowy-roczny-za-2015-r.html
+2026-12-27T04:31:25+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/124836,(title removed)",200,90190,,data/notices_br/a_124836.html
+2026-12-27T04:31:29+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/lokum-deweloper-s-a-raport-okresowy-roczny-skonsolidowany-za-2015-r/,200,70496,,data/periodic_lk/2016-03-16_lokum-deweloper-s-a-raport-okresowy-roczny-skonsolidowany-za-2015-r.html
+2026-12-27T04:31:36+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/142653,(title removed)",200,89471,,data/notices_br/a_142653.html
+2026-12-27T04:31:41+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-polroczny-za-2016-psr/,200,73959,,data/periodic_lk/2016-08-11_raport-okresowy-polroczny-za-2016-psr.html
+2026-12-27T04:31:48+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/149179,(title removed)",200,90793,,data/notices_br/a_149179.html
+2026-12-27T04:31:52+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/lokum-deweloper-sa-raport-okresowy-kwartalny-skonsolidowany-3-2016-qsr/,200,72624,,data/periodic_lk/2016-11-09_lokum-deweloper-sa-raport-okresowy-kwartalny-skonsolidowany-3-2016-qsr.html
+2026-12-27T04:32:00+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/159319,(title removed)",200,91082,,data/notices_br/a_159319.html
+2026-12-27T04:32:04+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/lokum-deweloper-s-a-raport-okresowy-roczny-skonsolidowany-za-2016-r/,200,74702,,data/periodic_lk/2017-03-22_lokum-deweloper-s-a-raport-okresowy-roczny-skonsolidowany-za-2016-r.html
+2026-12-27T04:32:11+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/13817,(title removed)",200,89440,,data/notices_br/a_13817.html
+2026-12-27T04:32:15+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/lokum-deweloper-s-a-raport-okresowy-roczny-za-2016-r/,200,72091,,data/periodic_lk/2017-03-22_lokum-deweloper-s-a-raport-okresowy-roczny-za-2016-r.html
+2026-12-27T04:32:23+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/17213,(title removed)",200,89364,,data/notices_br/a_17213.html
+2026-12-27T04:32:27+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-1-2017-qsr/,200,72478,,data/periodic_lk/2017-05-17_raport-okresowy-kwartalny-skonsolidowany-1-2017-qsr.html
+2026-12-27T04:32:34+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/29924,(title removed)",200,91026,,data/notices_br/a_29924.html
+2026-12-27T04:32:39+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-polroczny-za-2017-psr/,200,75170,,data/periodic_lk/2017-08-09_raport-okresowy-polroczny-za-2017-psr.html
+2026-12-27T04:32:46+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/40576,(title removed)",200,89687,,data/notices_br/a_40576.html
+2026-12-27T04:32:50+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-3-2017-qsr/,200,72459,,data/periodic_lk/2017-11-08_raport-okresowy-kwartalny-skonsolidowany-3-2017-qsr.html
+2026-12-27T04:32:58+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/75480,(title removed)",200,91488,,data/notices_br/a_75480.html
+2026-12-27T04:33:02+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/lokum-deweloper-s-a-raport-okresowy-roczny-skonsolidowany-za-2017-r/,200,72668,,data/periodic_lk/2018-03-28_lokum-deweloper-s-a-raport-okresowy-roczny-skonsolidowany-za-2017-r.html
+2026-12-27T04:33:10+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/178326,(title removed)",200,88043,,data/notices_br/a_178326.html
+2026-12-27T04:33:13+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/lokum-deweloper-s-a-raport-okresowy-roczny-za-2017-r/,200,72006,,data/periodic_lk/2018-03-28_lokum-deweloper-s-a-raport-okresowy-roczny-za-2017-r.html
+2026-12-27T04:33:21+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/167190,(title removed)",200,88557,,data/notices_br/a_167190.html
+2026-12-27T04:33:25+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-1-2018-qsr/,200,73117,,data/periodic_lk/2018-05-16_raport-okresowy-kwartalny-skonsolidowany-1-2018-qsr.html
+2026-12-27T04:33:33+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/159721,(title removed)",200,89729,,data/notices_br/a_159721.html
+2026-12-27T04:33:36+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-polroczny-za-2018-psr/,200,74824,,data/periodic_lk/2018-08-08_raport-okresowy-polroczny-za-2018-psr.html
+2026-12-27T04:33:44+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/1241,(title removed)",200,89034,,data/results_br/a_1241.html
+2026-12-27T04:33:48+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-3-2018-qsr/,200,73227,,data/periodic_lk/2018-11-14_raport-okresowy-kwartalny-skonsolidowany-3-2018-qsr.html
+2026-12-27T04:33:56+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/4053,(title removed)",200,88630,,data/results_br/a_4053.html
+2026-12-27T04:34:00+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-roczny-skonsolidowany-za-2018-rs/,200,72550,,data/periodic_lk/2019-03-27_raport-okresowy-roczny-skonsolidowany-za-2018-rs.html
+2026-12-27T04:34:08+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/8320,(title removed)",200,88622,,data/results_br/a_8320.html
+2026-12-27T04:34:11+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-roczny-za-2018-r/,200,71991,,data/periodic_lk/2019-03-27_raport-okresowy-roczny-za-2018-r.html
+2026-12-27T04:34:19+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/11835,(title removed)",200,89802,,data/results_br/a_11835.html
+2026-12-27T04:34:23+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-1-2019-qsr/,200,73234,,data/periodic_lk/2019-05-15_raport-okresowy-kwartalny-skonsolidowany-1-2019-qsr.html
+2026-12-27T04:34:31+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/17177,(title removed)",200,88960,,data/results_br/a_17177.html
+2026-12-27T04:34:34+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-polroczny-za-2019-psr/,200,74223,,data/periodic_lk/2019-08-28_raport-okresowy-polroczny-za-2019-psr.html
+2026-12-27T04:34:42+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/19641,(title removed)",200,89917,,data/results_br/a_19641.html
+2026-12-27T04:34:46+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-3-2019-qsr/,200,73231,,data/periodic_lk/2019-11-20_raport-okresowy-kwartalny-skonsolidowany-3-2019-qsr.html
+2026-12-27T04:34:54+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/24258,(title removed)",200,89128,,data/results_br/a_24258.html
+2026-12-27T04:34:57+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-roczny-skonsolidowany-za-2019-rs/,200,72589,,data/periodic_lk/2020-03-25_raport-okresowy-roczny-skonsolidowany-za-2019-rs.html
+2026-12-27T04:35:06+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/27815,(title removed)",200,90779,,data/results_br/a_27815.html
+2026-12-27T04:35:09+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-roczny-za-2019-r/,200,72013,,data/periodic_lk/2020-03-25_raport-okresowy-roczny-za-2019-r.html
+2026-12-27T04:35:17+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/39241,(title removed)",200,89132,,data/results_br/a_39241.html
+2026-12-27T04:35:20+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-1-2020-qsr/,200,73226,,data/periodic_lk/2020-05-13_raport-okresowy-kwartalny-skonsolidowany-1-2020-qsr.html
+2026-12-27T04:35:29+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/48244,(title removed)",200,89686,,data/results_br/a_48244.html
+2026-12-27T04:35:32+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-polroczny-za-2020-psr/,200,74270,,data/periodic_lk/2020-09-02_raport-okresowy-polroczny-za-2020-psr.html
+2026-12-27T04:35:40+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/60588,(title removed)",200,90745,,data/results_br/a_60588.html
+2026-12-27T04:35:44+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-kwartalny-qsr/,200,72958,,data/periodic_lk/2020-11-30_skonsolidowany-raport-kwartalny-qsr.html
+2026-12-27T04:35:52+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/70548,(title removed)",200,91739,,data/results_br/a_70548.html
+2026-12-27T04:35:55+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-roczny-srr/,200,74376,,data/periodic_lk/2021-03-12_skonsolidowany-raport-roczny-srr.html
+2026-12-27T04:36:04+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/82834,(title removed)",200,91249,,data/results_br/a_82834.html
+2026-12-27T04:36:07+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-roczny-rr/,200,73608,,data/periodic_lk/2021-03-12_raport-okresowy-roczny-rr.html
+2026-12-27T04:36:15+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/88285,(title removed)",200,92310,,data/results_br/a_88285.html
+2026-12-27T04:36:18+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-1-2021-qsr/,200,73200,,data/periodic_lk/2021-05-12_raport-okresowy-kwartalny-skonsolidowany-1-2021-qsr.html
+2026-12-27T04:36:27+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/90621,(title removed)",200,90812,,data/results_br/a_90621.html
+2026-12-27T04:36:30+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/lokum-deweloper-sa-raport-okresowy-polroczny-za-2021-psr/,200,74733,,data/periodic_lk/2021-09-08_lokum-deweloper-sa-raport-okresowy-polroczny-za-2021-psr.html
+2026-12-27T04:36:38+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/93321,(title removed)",200,91752,,data/results_br/a_93321.html
+2026-12-27T04:36:41+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-3-2021-qsr/,200,73280,,data/periodic_lk/2021-11-03_raport-okresowy-kwartalny-skonsolidowany-3-2021-qsr.html
+2026-12-27T04:36:50+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/95343,(title removed)",200,91050,,data/results_br/a_95343.html
+2026-12-27T04:36:53+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-roczny-srr-2/,200,74368,,data/periodic_lk/2022-03-23_skonsolidowany-raport-roczny-srr-2.html
+2026-12-27T04:37:01+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/98281,(title removed)",200,91914,,data/results_br/a_98281.html
+2026-12-27T04:37:05+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-roczny-rr-2/,200,73684,,data/periodic_lk/2022-03-23_raport-okresowy-roczny-rr-2.html
+2026-12-27T04:37:13+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/100318,(title removed)",200,90965,,data/results_br/a_100318.html
+2026-12-27T04:37:16+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-1-2022-qsr/,200,73025,,data/periodic_lk/2022-05-11_raport-okresowy-kwartalny-skonsolidowany-1-2022-qsr.html
+2026-12-27T04:37:25+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/105205,(title removed)",200,93481,,data/results_br/a_105205.html
+2026-12-27T04:37:28+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/lokum-deweloper-sa-raport-okresowy-polroczny-za-2022-psr/,200,74811,,data/periodic_lk/2022-09-07_lokum-deweloper-sa-raport-okresowy-polroczny-za-2022-psr.html
+2026-12-27T04:37:36+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/108199,(title removed)",200,92394,,data/results_br/a_108199.html
+2026-12-27T04:37:39+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-3-2022-qsr/,200,73285,,data/periodic_lk/2022-11-09_raport-okresowy-kwartalny-skonsolidowany-3-2022-qsr.html
+2026-12-27T04:37:48+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/109975,(title removed)",200,91664,,data/results_br/a_109975.html
+2026-12-27T04:37:51+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-roczny-srr-3/,200,74819,,data/periodic_lk/2023-03-29_skonsolidowany-raport-roczny-srr-3.html
+2026-12-27T04:37:59+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/112279,(title removed)",200,91374,,data/results_br/a_112279.html
+2026-12-27T04:38:03+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-roczny-rr-3/,200,73958,,data/periodic_lk/2023-03-29_raport-okresowy-roczny-rr-3.html
+"2026-12-27T03:30:00+00:00 (by hand, time approximate)",quartr connector,TOOL,search_companies Atal,ok,,,
+"2026-12-27T03:30:00+00:00 (by hand, time approximate)",quartr connector,TOOL,list_events 19728 Atal,ok,,,
+"2026-12-27T03:30:00+00:00 (by hand, time approximate)",quartr connector,TOOL,search_companies Develia,ok,,,
+"2026-12-27T03:30:00+00:00 (by hand, time approximate)",quartr connector,TOOL,list_events 20740 Develia,ok,,,
