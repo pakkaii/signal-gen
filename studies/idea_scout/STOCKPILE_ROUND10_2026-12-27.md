@@ -1,6 +1,6 @@
 # Idea stockpile, tenth round: early counts, supervisors' tables and exchanges (27 December 2026)
 
-Twelve agents wrote 346 rough ideas between noon and three o'clock, and two more checked the strongest. **16 are left. Six can be tested now, and only the first three are worth starting with.** Nothing here has been scored yet. The [spreadsheet version](stockpile_round10_2026-12-27.csv) also says how each idea works.
+Thirteen agents wrote 370 rough ideas between noon and three o'clock, and two more checked the strongest. **17 are left. Six can be tested now, and only the first three are worth starting with.** Nothing here has been scored yet. The [spreadsheet version](stockpile_round10_2026-12-27.csv) also says how each idea works.
 
 "Days known before" means days between the last piece of the signal and the company's results. The score out of 10 is our own judgement of how much a test is worth.
 
@@ -23,26 +23,27 @@ Automotive Stampings, listed as ready in the ninth round, was looked at again an
 
 | # | Company | Forecast | Public signals | Days known before | Past periods | Score | Main risk |
 |---|---|---|---|---|---|---|---|
-| 7 | Fiem Industries (India, motorcycle lamps) | Quarterly revenue | Monthly motorcycle sales of TVS and of Honda's Indian unit | 42 and 43 in the two quarters checked | 26 clean quarters | 4 | TVS alone moves a forecast by little. Honda's counts for 2015 to 2019 were not found. Its site shows no terms, so nothing more is taken from it. |
-| 8 | PGG Wrightson (New Zealand) | Half-year livestock commissions | Value of meat exports, from Stats NZ | 22 and 26 in the two periods checked | 14 half-years possible, six proven | 2.5 | The line is only 12% of revenue, under our limit of 15%. |
+| 7 | Quercus (Poland, fund manager) | Quarterly fixed management fee | Its own notice of client assets at each month's end | 15 to 17 | 11 quarters confirmed since 2024; more if the fixed fee for 2016 to 2019 can be found | 5 | The fixed fee before 2024 was not found, and not every monthly notice was seen. Group revenue is a poor target because of uneven success fees. |
+| 8 | Fiem Industries (India, motorcycle lamps) | Quarterly revenue | Monthly motorcycle sales of TVS and of Honda's Indian unit | 42 and 43 in the two quarters checked | 26 clean quarters | 4 | TVS alone moves a forecast by little. Honda's counts for 2015 to 2019 were not found. Its site shows no terms, so nothing more is taken from it. |
+| 9 | PGG Wrightson (New Zealand) | Half-year livestock commissions | Value of meat exports, from Stats NZ | 22 and 26 in the two periods checked | 14 half-years possible, six proven | 2.5 | The line is only 12% of revenue, under our limit of 15%. |
 
 ## Too few periods for now
 
 | # | Company | Forecast | Public signals | Days known before | Past periods | Score | Main risk |
 |---|---|---|---|---|---|---|---|
-| 9 | Murapol (Poland, flat builder) | Quarterly revenue | Its own early notice of flats handed over | 37 in the one quarter checked | 11 quarters since 2024; the twelfth comes in spring 2027 | 6 | The notice itself was not opened. Counts and revenue were seen side by side for 2022 to 2026, so another agent must set the rules. |
-| 10 | AutoWallis (Hungary, car dealer) | Quarterly revenue | Its own quarterly count of vehicles sold | Not settled | 11 quarters; the twelfth is due in mid-January 2027 | 4 | The exchange's terms could not be read by our script. |
+| 10 | Murapol (Poland, flat builder) | Quarterly revenue | Its own early notice of flats handed over | 37 in the one quarter checked | 11 quarters since 2024; the twelfth comes in spring 2027 | 6 | The notice itself was not opened. Counts and revenue were seen side by side for 2022 to 2026, so another agent must set the rules. |
+| 11 | AutoWallis (Hungary, car dealer) | Quarterly revenue | Its own quarterly count of vehicles sold | Not settled | 11 quarters; the twelfth is due in mid-January 2027 | 4 | The exchange's terms could not be read by our script. |
 
 ## Needs permission
 
 | # | Company | Forecast | Public signals | Days known before | Past periods | Score | Main risk |
 |---|---|---|---|---|---|---|---|
-| 11 | Selvaag Bolig (Norway, homes) | Quarterly revenue | Its own notice of homes delivered, one or two working days after the quarter | 35 to 44 | 20 quarters (2015 to 2019); 11 more with permission | 5 | Its earlier report shows homes expected to be finished, which is nearly a forecast. Homes built with partners were 36% of the count in 2024 and 21% in 2025. |
-| 12 | Luka Kotor (Montenegro, cruise port) | Quarterly revenue | The port's list of ship calls with date, tonnage and berth; Its published price list | Not known: no filing dates seen | Not confirmed; the port's quarterly reports are not in hand | 5 | Only the 2026 ship list is in hand. About 13% of planned calls were cancelled in 2019, and the pilotage licence is disputed. |
-| 13 | Genians (South Korea, computer security) | Quarterly revenue | The state's delivery orders by supplier, one day later | About 41 | 11 quarters; the twelfth is due on 23 February 2027 | 3 | About 53% of 2024 sales were to the state (search result). It is not known whether software orders are listed or how far back the orders go. |
-| 14 | BUMA Internasional, formerly Delta Dunia (Indonesia) | Quarterly revenue | Its own monthly count of earth moved and coal dug | About 7 and 28 in two periods (press dates) | Not confirmed | 3 | Nobody has seen whether the monthly reports already hold money figures. |
-| 15 | Marcopolo (Brazil, bus bodies) | Quarterly revenue in Brazil | Brazil's monthly vehicle stock by make and model | 41 in one quarter; about 11 in another, estimated | 11 quarters; the twelfth is due on 23 February 2027 | 3 | It is not known whether recent files still name the body maker, and November's file was not out by 27 December. |
-| 16 | CIMB Niaga (Indonesia) | Quarterly profit | Its bank-only accounts for the first two months of the quarter | About 30 | Up to 23 quarters, not all seen | 2.5 | The surprises are in the third month, and nothing public shows it in time. Most of it is plain arithmetic. |
+| 12 | Selvaag Bolig (Norway, homes) | Quarterly revenue | Its own notice of homes delivered, one or two working days after the quarter | 35 to 44 | 20 quarters (2015 to 2019); 11 more with permission | 5 | Its earlier report shows homes expected to be finished, which is nearly a forecast. Homes built with partners were 36% of the count in 2024 and 21% in 2025. |
+| 13 | Luka Kotor (Montenegro, cruise port) | Quarterly revenue | The port's list of ship calls with date, tonnage and berth; Its published price list | Not known: no filing dates seen | Not confirmed; the port's quarterly reports are not in hand | 5 | Only the 2026 ship list is in hand. About 13% of planned calls were cancelled in 2019, and the pilotage licence is disputed. |
+| 14 | Genians (South Korea, computer security) | Quarterly revenue | The state's delivery orders by supplier, one day later | About 41 | 11 quarters; the twelfth is due on 23 February 2027 | 3 | About 53% of 2024 sales were to the state (search result). It is not known whether software orders are listed or how far back the orders go. |
+| 15 | BUMA Internasional, formerly Delta Dunia (Indonesia) | Quarterly revenue | Its own monthly count of earth moved and coal dug | About 7 and 28 in two periods (press dates) | Not confirmed | 3 | Nobody has seen whether the monthly reports already hold money figures. |
+| 16 | Marcopolo (Brazil, bus bodies) | Quarterly revenue in Brazil | Brazil's monthly vehicle stock by make and model | 41 in one quarter; about 11 in another, estimated | 11 quarters; the twelfth is due on 23 February 2027 | 3 | It is not known whether recent files still name the body maker, and November's file was not out by 27 December. |
+| 17 | CIMB Niaga (Indonesia) | Quarterly profit | Its bank-only accounts for the first two months of the quarter | About 30 | Up to 23 quarters, not all seen | 2.5 | The surprises are in the third month, and nothing public shows it in time. Most of it is plain arithmetic. |
 
 **What to ask, and whom:**
 
@@ -76,6 +77,7 @@ Automotive Stampings, listed as ready in the ninth round, was looked at again an
 - **Marygold Companies (US, oil funds):** its funds' monthly statements nearly add up to its revenue, but the fund site bars scripts, and a search result says the company is being bought.
 - **Canadian Tire's card write-offs:** too few past quarters, and the figure was not found.
 - **Homebuilders outside Poland:** in most countries, mostly after a single search each, we found no early count of homes handed over that leaves out the money. British and Irish builders print prices or revenue with the count. Ronson (Poland) fits, but its shares are no longer listed.
+- **Other Warsaw companies with early notices:** PKP Cargo prints tonnes, not money. Bogdanka's early notice also gave profit estimates. Debt collectors' cash collected is not their revenue. Many others were judged from memory.
 - **Karex (Malaysia), Benefit Systems and Kredyt Inkaso (Poland), Takihyo and Japan Exchange (Japan).**
 
 ## What we learned

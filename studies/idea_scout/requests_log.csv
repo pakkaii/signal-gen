@@ -5885,7 +5885,7 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T17:18:04+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/robots.txt,200,153,"Sat, 24 Oct 2026 18:21:59 GMT",
 2026-12-26T17:18:17+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/information/terms,200,68231,,
 2026-12-26T17:18:19+00:00,lokum-deweloper.pl,GET,https://lokum-deweloper.pl/polityka-prywatnosci/,200,126097,,
-2026-12-26T17:18:37+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/9823,lokum-deweloper-sprzedal-113-lokali-w-iii-kwartale-podtrzymuje-cele-finansowe-na-2016r",200,90780,,
+2026-12-26T17:18:37+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/9823",200,90780,,
 2026-12-26T17:18:48+00:00,www.gpw.pl,GET,https://www.gpw.pl/terms-of-use,200,10887,,notes/round9/files/T_work/gpw_terms.html
 2026-12-26T17:18:54+00:00,lokum-deweloper.pl,GET,https://lokum-deweloper.pl/regulamin-swiadczenia-uslug-droga-elektroniczna-lokum-deweloper-sa-z-siedziba-we-wroclawiu/,200,94181,,
 2026-12-26T17:18:55+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/robots.txt,200,3433,"Wed, 27 Aug 2025 10:56:59 GMT",
@@ -5899,10 +5899,10 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T17:19:54+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/financials/,200,48069,,
 2026-12-26T17:20:02+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/financials/disclaimer/,200,36199,,
 2026-12-26T17:20:11+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q2_2025_FinancialStatements.pdf,200,734029,"Thu, 07 Aug 2025 21:53:56 GMT",
-2026-12-26T17:20:19+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/78429,lokum-deweloper-prezentuje-dane-sprzedazowe-za-i-kw-2019-r",200,90292,,
+2026-12-26T17:20:19+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/78429",200,90292,,
 2026-12-26T17:20:20+00:00,filings.xbrl.org,GET,https://filings.xbrl.org/robots.txt,200,215,"Sun, 06 Dec 2026 21:21:30 GMT",notes/round9/files/T_work/xbrl_robots.txt
 2026-12-26T17:20:20+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q1_2025_FinancialStatements.pdf,200,729374,"Thu, 08 May 2025 22:30:06 GMT",
-2026-12-26T17:20:28+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/41734,ronson-sprzedal-189-lokali-i-przekazal-301-w-i-kw-2018-r",200,89760,,
+2026-12-26T17:20:28+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/41734",200,89760,,
 2026-12-26T17:20:29+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q3_2025_FinancialStatements.pdf,200,1408868,"Thu, 06 Nov 2025 22:54:38 GMT",
 2026-12-26T17:20:45+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q4_2025_FinancialStatements.pdf,200,2151297,"Fri, 20 Mar 2026 00:12:43 GMT",
 2026-12-26T17:20:50+00:00,filings.xbrl.org,GET,https://filings.xbrl.org/5493006R4KC2OI5D3470/2024-12-31/ESEF/DK/0/HLUNDBECK-2024-12-31-en/reports/HLUNDBECK-2024-12-31-en.xhtml,"ERR URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)'))",0,,
@@ -6337,3 +6337,26 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T06:17:56+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/89080,200,93500,,notes/round10/files/D_work/br_89080.html
 2026-12-27T06:18:10+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/120616,200,93516,,notes/round10/files/D_work/br_120616.html
 2026-12-27T06:18:39+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/177222,200,89876,,notes/round10/files/D_work/br_177222.html
+2026-12-27T06:23:44+00:00,www.skarbiecholding.pl,GET,https://www.skarbiecholding.pl/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-27T06:23:47+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/QRS,1",200,63962,,lists/QRS_1.html
+2026-12-27T06:24:00+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/SKH,1",200,70712,,lists/SKH_1.html
+2026-12-27T06:24:12+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/PKP,1",200,67890,,lists/PKP_1.html
+2026-12-27T06:24:36+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/SKH,17",200,70712,,lists/SKH_17.html
+2026-12-27T06:24:48+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/SKH,12",200,70712,,lists/SKH_12.html
+2026-12-27T06:25:01+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/SKH,8",200,70712,,lists/SKH_8.html
+2026-12-27T06:25:13+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/QRS,23",200,63755,,lists/QRS_23.html
+2026-12-27T06:25:30+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/SKARBIEC-HOLDING,17",200,60803,,lists/SKARBIEC-HOLDING_17.html
+2026-12-27T06:25:42+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/SKARBIEC-HOLDING,9",200,62005,,lists/SKARBIEC-HOLDING_9.html
+2026-12-27T06:25:54+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/QUERCUS,23",200,58253,,lists/QUERCUS_23.html
+2026-12-27T06:26:05+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/QUERCUS,14",200,60972,,lists/QUERCUS_14.html
+2026-12-27T06:26:29+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/175761",200,86960,,a_175761.html
+2026-12-27T06:26:40+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/10073",200,90335,,a_10073.html
+2026-12-27T06:26:52+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/174798",200,88279,,a_174798.html
+2026-12-27T06:27:04+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/8666",200,89576,,a_8666.html
+2026-12-27T06:27:20+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/SKH,Q,0",200,162936,,fin_SKH.html
+2026-12-27T06:27:33+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/QRS,Q,0",200,199349,,fin_QRS.html
+2026-12-27T06:27:46+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MCR,1",200,64568,,lists/MCR_1.html
+2026-12-27T06:28:05+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/SKARBIEC-HOLDING,Q,0",200,434036,,finq_SKARBIEC-HOLDING.html
+2026-12-27T06:28:18+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/QUERCUS,Q,0",200,614786,,finq_QUERCUS.html
+2026-12-27T06:28:41+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/7545",200,89724,,a_7545.html
+2026-12-27T06:28:52+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/3672",200,89256,,a_3672.html
