@@ -1,0 +1,66 @@
+{
+ "what": "Reported figures stay on this computer (Nasdaq Baltic: personal, non-commercial copies). This is the fingerprint and the outcome of the checks, before the first score.",
+ "sha256_margins.csv": "94f0a97eedaef95d5d881a46db1a865c87335e0eb9db664b51f2409107e8d0ec",
+ "sha256_prices_q.csv": "f3397a45412670447ee446f126d80b36294b7b7bbbb701fcc74cbea5470b0d88",
+ "vlp": {
+  "quarters": 79,
+  "sales_less_cost_equals_gross": 79,
+  "quarter_printed": 67,
+  "by_subtraction": 12,
+  "printed_equals_subtraction": 66,
+  "printed_differs": [
+   "2016Q4 DIFF [0, -3, 3]"
+  ],
+  "same_in_next_years_report": 54,
+  "changed_in_next_years_report": [
+   "2008Q4",
+   "2009Q4",
+   "2010Q4",
+   "2011Q2",
+   "2011Q3",
+   "2011Q4",
+   "2017Q4",
+   "2018Q4",
+   "2020Q1",
+   "2020Q2",
+   "2020Q3",
+   "2020Q4",
+   "2021Q4",
+   "2023Q4",
+   "2024Q4"
+  ],
+  "read_by_hand": [
+   "2009Q1: report prints gross profit 4,201, which does not add up; sales less cost is 4,304, and that fits its operating profit and the next report",
+   "2010Q2: table out of line in the file",
+   "2011Q3: script missed one column",
+   "2011Q4: script missed one column",
+   "2012Q4: script missed one column",
+   "2016Q3: report prints 4,744 for the quarter; sales less cost and the half-year both give 4,774",
+   "2017Q2: first file is a picture; read from the second file of that quarter",
+   "2020Q4: year-ago column has a misprint",
+   "2022Q2: script could not open the file",
+   "2023Q2: script could not open the file"
+  ]
+ },
+ "pzv": {
+  "quarters": 69,
+  "sales_less_cost_equals_gross": 69,
+  "quarter_printed": 19,
+  "by_subtraction": 50,
+  "printed_equals_subtraction": 18,
+  "printed_differs": [],
+  "same_in_next_years_report": 56,
+  "changed_in_next_years_report": [
+   "2016Q4"
+  ],
+  "read_by_hand": [
+   "2018Q4: file is in Lithuanian",
+   "2022Q3: quarter printed lower on the page; half-year report not fetched"
+  ]
+ },
+ "notes": [
+  "First-printed figures used throughout. Changes in the next year's report are restatements; they are not used.",
+  "A misprint in the first quarter 2009 report was corrected by its own arithmetic.",
+  "The report for October to December 2008 was changed heavily by the audit; the first print is used."
+ ]
+}
