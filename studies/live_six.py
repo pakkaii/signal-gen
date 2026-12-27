@@ -1,4 +1,4 @@
-"""Shared by the live forecasts of Enanta, Bermaz Auto, Contact Energy, Western Energy, Tegma and CJ CGV (set up 27 December 2026).
+"""Shared by the live forecasts of Enanta, Bermaz Auto, Contact Energy, Western Energy, Tegma, CJ CGV and three Polish flat builders (set up 27 December 2026).
 Each forecast_live.py works out the frozen form from new data; --check first rebuilds the scored test."""
 import csv, datetime as dt, pathlib, sys
 

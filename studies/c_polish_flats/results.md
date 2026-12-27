@@ -72,7 +72,7 @@ Notice dates are last year's. Results dates for Atal and Develia are from Quartr
 
 **Lokum's land sale of 15 December 2026** (Robotnicza Street, Wrocław): 92.25 million zloty with tax, 75.0 million without if tax is 23%. That is more than a usual quarter's revenue. Going by the two earlier sales it should show in profit, not in revenue, so **add nothing**. If Lokum did book it as revenue, our forecast would be about 75 million too low. That is the main risk this time.
 
-No schedule was set up.
+**Set up on 27 December 2026, at the owner's request.** `forecast_live.py` looks for each notice every evening from 5 to 25 January 2027 and saves the forecast once, with the tested formula. The [scoreboard](../scoreboard/SCOREBOARD.md) will show it against the results. Atal's forecast is compared with half its target and half its four-quarter average (546.9), the harder rival the reviewer found, not the 505.0 above. Develia's version without joint-venture flats is saved beside the tested one; the two differ only if the January notice names such flats.
 
 ## Not verified
 
