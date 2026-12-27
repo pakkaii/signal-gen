@@ -113,7 +113,7 @@ Rules, all 501 rivals and the scorer were committed at 04:34 UTC (8553406), prin
 ## Sources
 
 - **[AESO](https://www.aeso.ca/legal/),** hourly metered volumes, pool price and loss factors. Terms, read again today: material "may be used and copied for non-commercial, personal or educational purposes". The owner ruled this is private use. Its tables stay on our computer; only my own totals and scores are shown. This is not an official version of AESO's data. The report site (ets.aeso.ca) refused a secure connection, so plain http was used; the match with printed output is the check that nothing was altered.
-- **[Maxim Power](https://maximpowercorp.com/financials/),** 38 news releases and 18 reports. Robots file bars only /wp-admin/. The disclaimer page has no ban.
+- **[Maxim Power](https://maximpowercorp.com/financials/),** 39 news releases and 18 reports. Robots file bars only /wp-admin/. The disclaimer page has no ban.
 - **[Alberta gas reference price](https://www.alberta.ca/alberta-natural-gas-reference-price),** from a page saved on 25 December. Private use.
 - Quartr was not used.
 
@@ -122,7 +122,7 @@ Rules, all 501 rivals and the scorer were committed at 04:34 UTC (8553406), prin
 - **The 2019 loss factors come from a list posted in 2020,** and those for early 2024 from one posted on 17 May 2024. The lists first in print may differ a little.
 - **Fuel and output for June 2018** were read from the year-ago column of the 2019 report.
 - **Five old report names were guessed** from the pattern of a known one; all five existed.
-- **Twelve price files were downloaded twice,** because AESO's price report leaves out its end date.
+- **Thirteen price files had to be downloaded again,** because AESO's price report leaves out its end date.
 - **Seven revenue figures were seen before the freeze,** in notes and a headline.
 - **Small company, 17 quarters, and Alberta plans to change its power market.**
 
