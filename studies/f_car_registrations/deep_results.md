@@ -188,3 +188,11 @@ The three companies whose own history a script could not read were read from the
 ## Independent review, 22 November 2026: Volkswagen
 
 Three reviewers checked the Volkswagen result. Two kept it at worth building; one put it at caution. Recorded as **promising but too few quarters to trust**: the rule needs 12 quarters outside 2020 to 2023 and there are 11, all from 2024 on, and 8 of them are the last eight, which were scored once on 14 quarters and again after 12 quarters were added. No use of future data was found. One more quarter (Q4 2026, due January 2027) would settle it. See `studies/REVIEW_OF_PASSES.md`.
+
+## Live forecast for October to December 2026 (set up 27 December 2026)
+
+`forecast_live.py` uses the plain form named in the test: cars registered in October and November, scaled to a quarter, times last quarter's ratio of deliveries to registrations. Its check gives the published scores (19 of 25; 9 of 11 outside 2020 to 2023; 7 of the last 8). The one to beat is a year ago, 879,800 vehicles. It must be saved by 8 January 2027: Volkswagen has reported 9 to 20 days after a quarter ends.
+
+**The owner has to supply the two monthly numbers.** On 27 December 2026 the robots file of ACEA, the carmakers' association that publishes the registrations, let ordinary scripts in but named Claude among the robots it keeps out. Only that file was opened. Under this project's rules nothing more is fetched there without a ruling, so the script makes no web request. `get_data.py acea` should not be run again for the same reason.
+
+**What the twelfth quarter decides.** With it there are 12 quarters outside 2020 to 2023, and the idea gets its first verdict by the usual bar.
