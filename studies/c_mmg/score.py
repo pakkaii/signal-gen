@@ -11,6 +11,7 @@ num = lambda x: float(str(x).replace(",", "")) if str(x).strip() not in ("", "-"
 HALVES = ["2010FY"] + [f"{y}H{h}" for y in range(2011, 2027) for h in (1, 2)][:-1]
 IX = {h: i for i, h in enumerate(HALVES)}
 OUT = {"2016H1", "2016H2", "2018H1"}                       # left out (2010H2 has no base and is not in the list)
+LATE_BASE = {"2011H1"}                                     # amendment 1: base tonnes printed after the forecast date
 CRISIS = {f"{y}H{h}" for y in range(2020, 2024) for h in (1, 2)}
 METALS = ["copper", "zinc", "lead", "gold", "silver", "molybdenum", "cobalt"]
 PRICED = ["copper", "zinc", "lead", "gold", "silver"]
@@ -251,7 +252,7 @@ if __name__ == "__main__":
     R = {t: rivals(t) for t in T}
     names = list(R[T[0]])
     ms = lambda f, t: abs(f / REV[t] - 1) * 100
-    cnt = [t for t in T if t not in OUT and t not in CRISIS]
+    cnt = [t for t in T if t not in OUT and t not in CRISIS and t not in LATE_BASE]
     allp = [t for t in T if t not in OUT]
     def table(per, title):
         M = [ms(main[t], t) for t in per]; l8 = list(range(len(per)))[-8:]
