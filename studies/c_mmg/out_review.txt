@@ -1,0 +1,155 @@
+1. REVENUE READ AGAIN
+   r_2010FY total study 1919.9 my reader 3582.1
+   r_2012H1 total study 1218.7 my reader 377.0
+   r_2013FY metal:gold study 122.0 my reader None
+  185 totals and metals compared, 3 not the same or not found by my reader
+
+2. MAIN SCORE
+  last half                                  miss  14.08 (middle  9.09) | ours 3.03, won 18/19, last 8 8 | worth building
+  year ago                                   miss  18.34 (middle  9.61) | ours 3.03, won 14/19, last 8 7 | caution (70% reached, lost if one win flips: frozen rule holds it at caution)
+  last half and year ago                     miss  15.65 (middle 12.64) | ours 3.03, won 19/19, last 8 8 | worth building
+  same half, two years                       miss  20.64 (middle 15.83) | ours 3.03, won 16/19, last 8 8 | worth building
+  average of 3                               miss  17.81 (middle 12.89) | ours 3.03, won 18/19, last 8 8 | worth building
+  average of 4                               miss  18.33 (middle 11.10) | ours 3.03, won 17/19, last 8 7 | worth building
+  average of 6                               miss  19.23 (middle 11.86) | ours 3.03, won 17/19, last 8 7 | worth building
+  last half, new prices                      miss  11.13 (middle  7.64) | ours 3.03, won 16/19, last 8 7 | worth building
+  year ago, new prices                       miss  13.66 (middle  8.98) | ours 3.03, won 16/19, last 8 8 | worth building
+  last half and year ago, new prices         miss  10.78 (middle 10.04) | ours 3.03, won 12/19, last 8 6 | caution
+  same half, two years, new prices           miss  16.40 (middle 13.03) | ours 3.03, won 18/19, last 8 8 | worth building
+  average of 3, new prices                   miss  13.05 (middle 11.04) | ours 3.03, won 16/19, last 8 7 | worth building
+  average of 4, new prices                   miss  13.52 (middle 12.27) | ours 3.03, won 15/19, last 8 6 | worth building
+  average of 6, new prices                   miss  16.31 (middle 13.63) | ours 3.03, won 18/19, last 8 8 | worth building
+  guidance, even                             miss   9.07 (middle  7.51) | ours 3.03, won 15/19, last 8 7 | worth building
+  guidance, last year's split                miss   9.23 (middle  7.51) | ours 3.03, won 13/19, last 8 7 | caution
+  guidance even + last half                  miss   8.67 (middle  4.72) | ours 3.03, won 13/19, last 8 7 | caution
+  guidance even + year ago                   miss  10.12 (middle  8.68) | ours 3.03, won 14/19, last 8 7 | caution (70% reached, lost if one win flips: frozen rule holds it at caution)
+  hardest: guidance even + last half
+  second grade: one ratio for all metals     miss   2.44 (middle  1.83) | ours 3.03, won 9/19, last 8 3 | skip
+  half-years that differ from out_first.txt (study, mine; rival study, mine): none of 28
+
+3. RIVALS ADDED IN REVIEW (list committed first)
+  1 guidance (split) + last half             miss   8.67 (middle  5.02) | ours 3.03, won 13/19, last 8 7 | caution
+  2 guidance (split) + year ago              miss  10.40 (middle  8.68) | ours 3.03, won 14/19, last 8 7 | caution (70% reached, lost if one win flips: frozen rule holds it at caution)
+  3 mean of guidance, last half, year ago    miss   9.31 (middle  8.10) | ours 3.03, won 15/19, last 8 7 | worth building
+  4 middle of the same three                 miss   8.91 (middle  6.93) | ours 3.03, won 13/19, last 8 7 | caution
+  5 year ago x guided growth                 miss  14.61 (middle 11.43) | ours 3.03, won 15/19, last 8 8 | worth building
+  6 mean of 5 and last half                  miss  10.24 (middle  7.23) | ours 3.03, won 14/19, last 8 7 | caution (70% reached, lost if one win flips: frozen rule holds it at caution)
+  7 guidance, by-products moved too          miss   9.80 (middle  9.51) | ours 3.03, won 14/19, last 8 7 | caution (70% reached, lost if one win flips: frozen rule holds it at caution)
+  8 mean of 7 and last half                  miss   8.53 (middle  5.12) | ours 3.03, won 13/19, last 8 7 | caution
+  9 last half x one price index              miss  11.76 (middle  6.92) | ours 3.03, won 17/19, last 8 7 | worth building
+  10a last half, no hedge step               miss  11.48 (middle  6.93) | ours 3.03, won 16/19, last 8 7 | worth building
+  10b guidance, no hedge step                miss   9.13 (middle  7.51) | ours 3.03, won 15/19, last 8 7 | worth building
+  10c mean of 10a and 10b                    miss   9.03 (middle  4.72) | ours 3.03, won 13/19, last 8 7 | caution
+  11 guided output x market price            miss   7.98 (middle  6.22) | ours 3.03, won 16/19, last 8 7 | worth building
+  mixtures, not counted
+  mix 2:1 guidance and last half             miss   8.30 (middle  5.21) | ours 3.03, won 12/19, last 8 7 | caution
+  mix both guidance forms, last half         miss   8.31 (middle  6.14) | ours 3.03, won 12/19, last 8 7 | caution
+  hardest of all natural ones: 11 guided output x market price
+  signal, information only: first quarter doubled, from 2012
+  first quarter's tonnes x 2                 miss  11.36 (middle  8.81) | ours 3.14, won 14/18, last 8 6 | worth building
+  the same with last half                    miss   8.46 (middle  8.33) | ours 3.14, won 14/18, last 8 5 | caution (70% reached, lost if one win flips: frozen rule holds it at caution)
+
+4. LEFT-OUT HALF-YEARS (ours, frozen hardest; per cent)
+  2011H1: ours -0.2, rival +3.9, last half as it was -10.3, won True
+  2016H1: ours +27.8, rival +33.3, last half as it was +42.8, won True
+  2016H2: ours -9.7, rival -30.4, last half as it was -69.2, won True
+  2018H1: ours +5.9, rival +6.3, last half as it was +15.9, won True
+
+5. ROBUSTNESS: against the frozen hardest, then against the hardest of all natural ones chosen again for that set
+  counted                                    miss   8.67 (middle  4.72) | ours 3.03, won 13/19, last 8 7 | caution
+     -> 11 guided output x market price      miss   7.98 (middle  6.22) | ours 3.03, won 16/19, last 8 7 | worth building
+  with the first half of 2011                miss   8.43 (middle  4.53) | ours 2.89, won 14/20, last 8 7 | caution (70% reached, lost if one win flips: frozen rule holds it at caution)
+     -> 11 guided output x market price      miss   8.28 (middle  6.52) | ours 2.89, won 17/20, last 8 7 | worth building
+  with all four left out                     miss  10.37 (middle  6.31) | ours 4.40, won 17/23, last 8 7 | caution (70% reached, lost if one win flips: frozen rule holds it at caution)
+     -> 11 guided output x market price      miss   8.03 (middle  6.22) | ours 4.40, won 17/23, last 8 7 | caution (70% reached, lost if one win flips: frozen rule holds it at caution)
+  with 2011H1 and 2018H1                     miss   8.33 (middle  4.72) | ours 3.03, won 15/21, last 8 7 | caution (70% reached, lost if one win flips: frozen rule holds it at caution)
+     -> 11 guided output x market price      miss   8.00 (middle  6.22) | ours 3.03, won 17/21, last 8 7 | worth building
+  with 2020 to 2023                          miss  12.61 (middle  7.80) | ours 3.99, won 20/27, last 8 6 | worth building
+     -> 8 mean of 7 and last half            miss  12.41 (middle  6.48) | ours 3.99, won 20/27, last 8 6 | worth building
+  before 2020                                miss   7.31 (middle  3.92) | ours 2.89, won 9/14, last 8 4 | caution
+     -> 1 guidance (split) + last half       miss   7.09 (middle  4.50) | ours 2.89, won 9/14, last 8 4 | caution
+  since 2024                                 miss  12.48 (middle  7.85) | ours 3.42, won 4/5, last 8 4 | too few
+     -> 6 mean of 5 and last half            miss   9.87 (middle  9.53) | ours 3.42, won 4/5, last 8 4 | too few
+  without 2015H2, 2017H1                     miss   9.40 (middle  6.65) | ours 2.83, won 13/17, last 8 7 | worth building
+     -> 11 guided output x market price      miss   7.82 (middle  5.74) | ours 2.83, won 14/17, last 8 7 | worth building
+  without the two best (2024H1, 2019H1)      miss   5.71 (middle  4.33) | ours 3.05, won 11/17, last 8 5 | caution
+     -> 8 mean of 7 and last half            miss   5.56 (middle  4.72) | ours 3.05, won 11/17, last 8 5 | caution
+  one half-year left out at a time: {'worth b': [], 'caution': ['2011H2', '2012H1', '2012H2', '2013H1', '2013H2', '2014H1', '2014H2', '2015H1', '2015H2', '2017H1', '2017H2', '2018H2', '2019H1', '2019H2', '2024H1', '2024H2', '2025H1', '2025H2', '2026H1'], 'skip': []}
+  mean gain 5.64 points, standard error 2.39
+  wins 13; one more 14/19 = 74%, one fewer 12/19
+
+6. SECOND HALF OF 2018, base tonnes put right
+  first score -3.4%, repaired +1.8%, one ratio +1.9%
+  all 19 with the repair                     miss   8.67 (middle  4.72) | ours 2.94, won 13/19, last 8 7 | caution
+  one ratio, with the repair                 miss   2.32 (middle  1.83) | ours 2.94, won 9/19, last 8 3 | skip
+
+7. HEDGES
+  ours without hedges v 10c                  miss   9.03 (middle  4.72) | ours 2.63, won 14/19, last 8 8 | caution (70% reached, lost if one win flips: frozen rule holds it at caution)
+  ours without hedges v frozen hardest       miss   8.67 (middle  4.72) | ours 2.63, won 13/19, last 8 7 | caution
+  2024 to 2026, with and without: [('2024H1', -3.6, -2.8), ('2024H2', 1.9, -0.4), ('2025H1', -4.1, -2.9), ('2025H2', -1.1, -1.7), ('2026H1', 6.3, 1.8)]
+
+8. OTHER GRADES
+  one ratio itself v frozen hardest          miss   8.67 (middle  4.72) | ours 2.44, won 13/19, last 8 6 | caution
+
+9. DATES
+  2011H2: report 2012-02-08 (39 days after the half; web address 2012-0208), results 2012-03-28, lead 49; other notices from the half's end to the results: []
+  2012H1: report 2012-07-25 (25 days after the half; web address 2012-0725), results 2012-08-29, lead 35; other notices from the half's end to the results: []
+  2012H2: report 2013-01-31 (31 days after the half; web address 2013-0131), results 2013-03-27, lead 55; other notices from the half's end to the results: []
+  2013H1: report 2013-07-22 (22 days after the half; web address 2013-0722), results 2013-08-28, lead 37; other notices from the half's end to the results: [('2013-08-15', 'after')]
+  2013H2: report 2014-01-23 (23 days after the half; web address 2014-0123), results 2014-03-11, lead 47; other notices from the half's end to the results: []
+  2014H1: report 2014-07-17 (17 days after the half; web address 2014-0717), results 2014-08-20, lead 34; other notices from the half's end to the results: []
+  2014H2: report 2015-01-15 (15 days after the half; web address 2015-0115), results 2015-03-10, lead 54; other notices from the half's end to the results: []
+  2015H1: report 2015-07-16 (16 days after the half; web address 2015-0716), results 2015-08-18, lead 33; other notices from the half's end to the results: []
+  2015H2: report 2016-01-28 (28 days after the half; web address 2016-0128), results 2016-03-09, lead 41; other notices from the half's end to the results: []
+  2017H1: report 2017-07-27 (27 days after the half; web address 2017-0727), results 2017-08-22, lead 26; other notices from the half's end to the results: [('2017-08-14', 'after')]
+  2017H2: report 2018-01-24 (24 days after the half; web address 2018-0124), results 2018-03-07, lead 42; other notices from the half's end to the results: []
+  2018H2: report 2019-01-24 (24 days after the half; web address 2019-0124), results 2019-03-06, lead 41; other notices from the half's end to the results: [('2019-01-18', 'before')]
+  2019H1: report 2019-07-18 (18 days after the half; web address 2019-0718), results 2019-08-21, lead 34; other notices from the half's end to the results: []
+  2019H2: report 2020-01-22 (22 days after the half; web address 2020-0122), results 2020-03-04, lead 42; other notices from the half's end to the results: [('2020-02-20', 'after')]
+  2024H1: report 2024-07-24 (24 days after the half; web address 2024-0724), results 2024-08-13, lead 20; other notices from the half's end to the results: []
+  2024H2: report 2025-01-23 (23 days after the half; web address 2025-0123), results 2025-03-04, lead 40; other notices from the half's end to the results: []
+  2025H1: report 2025-07-22 (22 days after the half; web address 2025-0722), results 2025-08-12, lead 21; other notices from the half's end to the results: [('2025-07-15', 'before')]
+  2025H2: report 2026-01-22 (22 days after the half; web address 2026-0122), results 2026-03-03, lead 40; other notices from the half's end to the results: [('2026-01-27', 'after')]
+  2026H1: report 2026-07-21 (21 days after the half; web address 2026-0721), results 2026-08-11, lead 21; other notices from the half's end to the results: []
+
+10. CHECKS ADDED AFTER THE FIRST RUN (information only)
+  last month's price not out yet (month before used) miss   8.78 (middle  5.28) | ours 3.23, won 12/19, last 8 7 | caution
+  mean of 11 and last half                   miss   8.40 (middle  6.93) | ours 3.03, won 15/19, last 8 7 | worth building
+  direction right, of 19: ours 18 frozen hardest 15 one ratio 18
+  price file: Updated on December 02, 2026 | older copy: Updated on November 03, 2026 | prices since 2010 compared 1010 changed by more than 0.1%: []
+
+11. TONNES READ AGAIN (review_read.py)
+p_2012Q2 same: 34 same sum, metals mixed by my reader: 0 not matched: []
+p_2012Q4 same: 34 same sum, metals mixed by my reader: 0 not matched: []
+p_2013Q2 same: 34 same sum, metals mixed by my reader: 0 not matched: []
+p_2013Q4 same: 34 same sum, metals mixed by my reader: 0 not matched: []
+p_2014Q2 same: 34 same sum, metals mixed by my reader: 0 not matched: []
+p_2014Q4 same: 34 same sum, metals mixed by my reader: 0 not matched: []
+p_2015Q2 same: 34 same sum, metals mixed by my reader: 0 not matched: []
+p_2015Q4 same: 34 same sum, metals mixed by my reader: 0 not matched: []
+p_2016Q2 same: 24 same sum, metals mixed by my reader: 0 not matched: []
+p_2016Q4 same: 26 same sum, metals mixed by my reader: 0 not matched: []
+p_2017Q2 same: 18 same sum, metals mixed by my reader: 0 not matched: [(('2016H2', 'Golden Grove', 'copper'), 0, 5933.0), (('2016H2', 'Golden Grove', 'gold'), 0, 23926.0), (('2016H2', 'Golden Grove', 'lead'), 0, 2246.0), (('2016H2', 'Golden Grove', 'silver'), 0, 803689.0), (('2016H2', 'Golden Grove', 'zinc'), 0, 16152.0)]
+p_2017Q4 same: 18 same sum, metals mixed by my reader: 0 not matched: []
+  short row p_2018Q2 Dugald River zinc Payable metal in product sold tonnes 26,285 28,737 55,022
+  short row p_2018Q2 Dugald River lead Payable metal in product sold tonnes 4,533 4,533
+p_2018Q2 same: 20 same sum, metals mixed by my reader: 0 not matched: [(('2018H1', 'Dugald River', 'lead'), 0, 4533.0), (('2018H1', 'Dugald River', 'zinc'), 0, 55022.0)]
+  short row p_2018Q4 Dugald River zinc Payable metal in product sold tonnes 26,285 28,737 33,705 32,821 121,548
+  short row p_2018Q4 Dugald River lead Payable metal in product sold tonnes 4,533 2,782 7,037 14,353
+p_2018Q4 same: 20 same sum, metals mixed by my reader: 0 not matched: [(('2018H1', 'Dugald River', 'lead'), 0, 4533.0), (('2018H1', 'Dugald River', 'zinc'), 0, 55022.0), (('2018H2', 'Dugald River', 'lead'), 0, 9819.0), (('2018H2', 'Dugald River', 'zinc'), 0, 66526.0)]
+p_2019Q2 same: 18 same sum, metals mixed by my reader: 8 not matched: []
+p_2019Q4 same: 14 same sum, metals mixed by my reader: 4 not matched: [(('2019H1', 'Kinsevere', 'copper'), 0, 27439.0), (('2019H1', 'Rosebery', 'copper'), 0, 717.0), (('2019H1', 'Rosebery', 'gold'), 1171164, 14272.0), (('2019H1', 'Rosebery', 'silver'), 0, 1156892.0), (('2019H2', 'Kinsevere', 'copper'), 0, 37887.0), (('2019H2', 'Rosebery', 'copper'), 0, 698.0), (('2019H2', 'Rosebery', 'gold'), 1144062, 14349.0), (('2019H2', 'Rosebery', 'silver'), 0, 1129713.0)]
+p_2020Q2 same: 16 same sum, metals mixed by my reader: 8 not matched: [(('2019H2', 'Kinsevere', 'copper'), 0, 37887.0), (('2020H1', 'Kinsevere', 'copper'), 0, 35910.0)]
+p_2020Q4 same: 16 same sum, metals mixed by my reader: 8 not matched: [(('2020H1', 'Kinsevere', 'copper'), 0, 35910.0), (('2020H2', 'Kinsevere', 'copper'), 0, 34878.0)]
+p_2021Q2 same: 12 same sum, metals mixed by my reader: 0 not matched: [(('2020H2', 'Las Bambas', 'gold'), 2249629, 33263.0), (('2020H2', 'Las Bambas', 'molybdenum'), 0, 2264.0), (('2020H2', 'Las Bambas', 'silver'), 0, 2216366.0), (('2020H2', 'Rosebery', 'copper'), 0, 707.0), (('2020H2', 'Rosebery', 'gold'), 1410353, 18892.0), (('2020H2', 'Rosebery', 'silver'), 0, 1391461.0), (('2021H1', 'Las Bambas', 'gold'), 2224166, 34807.0), (('2021H1', 'Las Bambas', 'molybdenum'), 0, 2652.0), (('2021H1', 'Las Bambas', 'silver'), 0, 2189359.0), (('2021H1', 'Rosebery', 'copper'), 0, 988.0), (('2021H1', 'Rosebery', 'gold'), 1499177, 19920.0), (('2021H1', 'Rosebery', 'silver'), 0, 1479257.0)]
+p_2021Q4 same: 10 same sum, metals mixed by my reader: 6 not matched: [(('2021H1', 'Kinsevere', 'copper'), 0, 24667.0), (('2021H1', 'Las Bambas', 'copper'), 0, 165481.0), (('2021H1', 'Las Bambas', 'gold'), 0, 34807.0), (('2021H1', 'Las Bambas', 'molybdenum'), 0, 2652.0), (('2021H1', 'Las Bambas', 'silver'), 0, 2189359.0), (('2021H2', 'Kinsevere', 'copper'), 0, 22659.0), (('2021H2', 'Las Bambas', 'copper'), 0, 106818.0), (('2021H2', 'Las Bambas', 'gold'), 0, 24865.0), (('2021H2', 'Las Bambas', 'molybdenum'), 0, 2283.0), (('2021H2', 'Las Bambas', 'silver'), 0, 1391827.0)]
+p_2022Q2 same: 22 same sum, metals mixed by my reader: 4 not matched: []
+p_2022Q4 same: 25 same sum, metals mixed by my reader: 0 not matched: [(('2022H1', 'Rosebery', 'copper'), 5122945, 515.0)]
+p_2023Q2 same: 26 same sum, metals mixed by my reader: 0 not matched: []
+p_2023Q4 same: 24 same sum, metals mixed by my reader: 0 not matched: [(('2023H1', 'Rosebery', 'lead'), 0, 6236.0), (('2023H1', 'Rosebery', 'zinc'), 0, 17580.0), (('2023H2', 'Rosebery', 'lead'), 0, 10619.0), (('2023H2', 'Rosebery', 'zinc'), 0, 29209.0)]
+p_2024Q2 same: 28 same sum, metals mixed by my reader: 0 not matched: []
+p_2024Q4 same: 30 same sum, metals mixed by my reader: 0 not matched: []
+p_2025Q2 same: 30 same sum, metals mixed by my reader: 0 not matched: []
+p_2025Q4 same: 32 same sum, metals mixed by my reader: 0 not matched: []
+p_2026Q2 same: 32 same sum, metals mixed by my reader: 0 not matched: []
+same 733 | same sum per mine 38 | not matched 50

@@ -1,8 +1,10 @@
 # MMG: half-year revenue from its own reports of metal sold (27 December 2026)
 
-**Draft, not yet independently reviewed.**
+**Independently reviewed on 27 December 2026** (`review.md`). The first score and the verdict stand. Four statements were corrected; they are listed at the end.
 
-**Short answer: build with caution.** This is mostly bookkeeping. MMG, a copper and zinc miner listed in Hong Kong (code 1208), prints the tonnes it sold some weeks before its revenue. Metal prices are public. Tonnes times price nearly gives the revenue, and anyone who reads the same report can do the sum. A good score here says the report settles most of the revenue number early. It does not say the market is unaware of it.
+**Verdict: build with caution.** The tonnes MMG reports cut the average miss from about 8.7% to 3.0%, so the report really does tell you the revenue early. But the best simple forecast without those tonnes was still closer in 6 of 19 half-years, so our formula won 68%, not the 70% a pass needs.
+
+This is almost all bookkeeping. MMG, a copper and zinc miner listed in Hong Kong (code 1208), prints the tonnes it sold some weeks before its revenue. Metal prices are public. Tonnes times price nearly gives the revenue, and anyone who reads the same report can do the sum. A good score here says the report settles most of the revenue number early. It does not say the market is unaware of it.
 
 | 19 half-years outside 2020 to 2023 | Average miss | Our formula won |
 |---|---|---|
@@ -11,8 +13,9 @@
 | Last half's revenue moved to new prices | 11.1% | 16 of 19 |
 | Same as last half | 14.1% | 18 of 19 |
 
-- **Why not a pass?** A pass needs 70% of half-years won. 13 of 19 is 68%, one win short. Our miss is about a third of the rival's, which earns "caution".
-- **A shorter sum does as well.** Last half's revenue x growth in (all tonnes x prices) misses by 2.4%. Our metal-by-metal formula wins only 9 of 19 against it, so its extra detail is not worth keeping.
+- **Why not a pass?** A pass needs 70% of half-years won. 13 of 19 is 68%, one win short. Our miss is about a third of the rival's, which earns "caution". One more win would not have been enough either: our fixed rules hold a pass at caution if it is lost when a single win flips.
+- **A rival found in review reads differently.** The mines' yearly output guidance times the market price misses by 8.0%, a little less than the 8.7% above. Our formula beats it in 16 of 19, which alone would read as a pass. We do not use it to raise the verdict: a pass has to beat every sensible simple forecast, and the one above still wins too often. That rule was committed before the new rivals were scored.
+- **A simpler sum did better (second grade: skip).** Last half's revenue x growth in (all tonnes x prices) misses by 2.4%, less than our 3.0%. Our metal-by-metal formula wins only 9 of 19 against it. The extra detail did not help; use the simple sum.
 - **Lead:** 20 to 55 days before the results, usually 40.
 - **Direction:** right about up or down in 18 of 19. The hardest rival got 15.
 
@@ -59,13 +62,18 @@ Revenue in US$ million. H1 is January to June, H2 July to December.
 | H2 2025 | 2026-01-22 | 2026-03-03 | 40 | 3,363 | 3,401 | -1.1% | -8.3% | yes |
 | H1 2026 | 2026-07-21 | 2026-08-11 | 21 | 4,828 | 4,540 | +6.3% | -0.1% | no |
 
-**Left out, decided beforehand:** 2020 to 2023 (project rule); H2 2010 (a different company); H1 and H2 2016 (the big Las Bambas mine entered the figures); H1 2018 (the Sepon mine left them). **H1 2011** was dropped after the reports were read but before any revenue was opened: the tonnes it needs from 2010 were not fully in print in time. Our formula would have won it (0.2% against 3.9%).
+**Left out, decided before any revenue was scored:** 2020 to 2023 (project rule); H2 2010 (a different company); H1 and H2 2016 (the big Las Bambas mine entered the figures); H1 2018 (the Sepon mine left them). **H1 2011** was dropped after the reports were read but before any revenue was opened: the tonnes it needs from 2010 were not fully in print in time. Our formula would have won it (0.2% against 3.9%). The review checked the 2010 and 2011 reports and agrees: sales for July to September 2010 were not in print by the forecast date.
+
+**The exclusions do not decide the verdict.** Our formula would have won all four of those left-out half-years that can be scored (H1 2011, both halves of 2016, H1 2018). With H1 2011 it is 14 of 20, with all four 17 of 23. Both reach 70%, both lose it if one win flips, so both stay at caution.
 
 ## How fragile is it?
 
 | Test | Won | Our miss / rival's | Verdict |
 |---|---|---|---|
 | Counted | 13 of 19 | 3.0% / 8.7% | caution |
+| With H1 2011 | 14 of 20 | 2.9% / 8.4% | caution (one flipped win loses 70%) |
+| Before 2020 | 9 of 14 | 2.9% / 7.3% | caution |
+| Without our two best (H1 2019, H1 2024) | 11 of 17 | 3.1% / 5.7% | caution |
 | One win flipped | 12 of 19 | | caution |
 | Last 8 | 7 of 8 | 2.9% / 13.6% | |
 | Without two half-years where a rival's size of miss had been seen (H2 2015, H1 2017) | 13 of 17 | | worth building |
@@ -74,11 +82,11 @@ Revenue in US$ million. H1 is January to June, H2 July to December.
 | 2017 to 2019 | 3 of 5 | 2.5% / 9.8% | |
 | 2024 to 2026 | 4 of 5 | 3.4% / 12.5% | |
 
-- **One half-year removed at a time:** taking out any of the 13 wins leaves "caution". Taking out any of the 6 losses gives "worth building". So it sits right on the line, and we do not round it up.
+- **One half-year removed at a time:** taking out any of the 13 wins leaves "caution". Taking out any of the 6 losses gives 13 of 18, or 72%, but that is lost again if one win flips, so the fixed rule still says "caution".
 - **Two half-years do much of the work.** The rival missed H1 2019 by 28% (a road blockade at Las Bambas) and H1 2024 by 40%. Without H1 2024 its average is 7.0%.
 - **Chance:** a coin toss would win 13 or more of 19 about 8% of the time.
 
-**Stronger rivals found afterwards.** We tried eight more mixes after the score. The hardest, two parts guidance to one part last half, misses by 8.3% and our formula wins 12 of 19. The verdict stays at caution.
+**Stronger rivals found afterwards.** We tried eight more mixes after the score. The hardest, two parts guidance to one part last half, misses by 8.3% and our formula wins 12 of 19. The review scored 13 more simple forecasts (two of them the tester had tried). Two came out a little harder than the 8.7% above: guided output x market price (8.0%, we win 16 of 19) and guidance with by-products moved too, averaged with last half (8.5%, we win 13 of 19). The verdict stays at caution.
 
 ## Other forms that use the tonnes
 
@@ -100,9 +108,9 @@ All three side versions did a little better than the main formula. They do not c
 
 - **Hedges are no longer published in the production reports.** We found no hedge table after December 2024. Hedge losses inside revenue were US$154 million in H2 2025 and US$127 million in H1 2026. The formula could not see them. They explain nearly half of the H1 2026 miss (US$288 million, or 6.3%).
 - **Adding the hedges that were published did not help.** Leaving them out scores slightly better.
-- **One frozen rule rested on a wrong belief.** For H2 2018 we took the base tonnes from the accounts, thinking they left out Dugald River's zinc from before its official start on 1 May 2018. They do not. The first score keeps the rule. Repaired (May and June taken as two thirds of the quarter), that half misses by 1.4% instead of 3.4%, and the average becomes 2.9%. The wins do not change.
+- **One frozen rule rested on a wrong belief.** For H2 2018 we took the base tonnes from the accounts, thinking they left out Dugald River's zinc from before its official start on 1 May 2018. They do not. The first score keeps the rule. Repaired (May and June taken as two thirds of the quarter), that half misses by 1.4% instead of 3.4% (1.8% when lead is repaired too, as in the review), and the average becomes 2.9%. The wins do not change, and the first score is the one that counts.
 - **Gaps in the reports:** Las Bambas gold and silver sales were not printed before the December 2018 report, and silver sold at the Khoemacau mine not before the December 2025 one.
-- **World Bank prices** are today's file, not the file as it stood on each date. These averages are rarely changed, but we did not check.
+- **World Bank prices** are today's file, not the file as it stood on each date. The review compared the files of 3 November and 2 December 2026: no price since 2010 had changed. The December file held November's prices two days after the month ended, and the shortest gap in our test is 15 days. We could not confirm the same speed for older years. If the last month were missing, the score would be 12 of 19, still caution.
 
 ## Checks
 
@@ -123,11 +131,18 @@ All three side versions did a little better than the main formula. They do not c
 
 | Step | Commit | Time |
 |---|---|---|
-| Rules and scorer, no revenue opened | de3d6cc | 15:02 |
-| Tonnes, guidance, hedges, amendment, no revenue opened | 2a8b4dc | 15:09 |
+| Rules and scorer | de3d6cc | 15:02 |
+| Tonnes, guidance, hedges, amendment | 2a8b4dc | 15:09 |
 | Revenue and checks | 0a897a7 | 15:12 |
 | First score, unchanged (`out_first.txt`) | 13eec57 | 15:13 |
 
-Only about a minute passed between the revenue commit and the score. Later checks are in `checks.py` and `out_checks.txt`.
+The tester says no revenue figure was opened before the 15:09 commit. The results documents were already on disk or being downloaded by then, so this rests on their word. Only about a minute passed between the revenue commit and the score. Later checks are in `checks.py` and `out_checks.txt`, the review in `review.py` and `out_review.txt`.
+
+## Corrected in review, 27 December 2026
+
+1. Taking out one lost half-year does not give "worth building": the fixed one-flip rule keeps it at caution.
+2. A slightly harder rival exists (8.0% instead of 8.7%). It does not change the verdict.
+3. The simpler sum did better than our formula, not just "as well".
+4. "No revenue opened" is the tester's statement, not something the files prove.
 
 Forecasts of a reported figure, not investment advice.
