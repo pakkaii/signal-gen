@@ -386,7 +386,96 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T04:37:51+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-roczny-srr-3/,200,74819,,data/periodic_lk/2023-03-29_skonsolidowany-raport-roczny-srr-3.html
 2026-12-27T04:37:59+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/112279,(title removed)",200,91374,,data/results_br/a_112279.html
 2026-12-27T04:38:03+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-roczny-rr-3/,200,73958,,data/periodic_lk/2023-03-29_raport-okresowy-roczny-rr-3.html
-"2026-12-27T03:30:00+00:00 (by hand, time approximate)",quartr connector,TOOL,search_companies Atal,ok,,,
-"2026-12-27T03:30:00+00:00 (by hand, time approximate)",quartr connector,TOOL,list_events 19728 Atal,ok,,,
-"2026-12-27T03:30:00+00:00 (by hand, time approximate)",quartr connector,TOOL,search_companies Develia,ok,,,
-"2026-12-27T03:30:00+00:00 (by hand, time approximate)",quartr connector,TOOL,list_events 20740 Develia,ok,,,
+"2026-12-27T04:20:00+00:00 (by hand; time approximate)",quartr connector,TOOL,search_companies Atal,ok,,,
+"2026-12-27T04:20:00+00:00 (by hand; time approximate)",quartr connector,TOOL,list_events 19728 Atal,ok,,,
+"2026-12-27T04:20:00+00:00 (by hand; time approximate)",quartr connector,TOOL,search_companies Develia,ok,,,
+"2026-12-27T04:20:00+00:00 (by hand; time approximate)",quartr connector,TOOL,list_events 20740 Develia,ok,,,
+2026-12-27T04:38:11+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/113725,(title removed)",200,91533,,data/results_br/a_113725.html
+2026-12-27T04:38:14+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-1-2023-qsr/,200,73173,,data/periodic_lk/2023-05-17_raport-okresowy-kwartalny-skonsolidowany-1-2023-qsr.html
+2026-12-27T04:38:22+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/116370,(title removed)",200,94452,,data/results_br/a_116370.html
+2026-12-27T04:38:26+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-polroczny-za-2023-psr/,200,74428,,data/periodic_lk/2023-09-13_raport-okresowy-polroczny-za-2023-psr.html
+2026-12-27T04:38:34+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/117631,(title removed)",200,90995,,data/results_br/a_117631.html
+2026-12-27T04:38:37+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-3-2023-qsr/,200,73319,,data/periodic_lk/2023-11-14_raport-okresowy-kwartalny-skonsolidowany-3-2023-qsr.html
+2026-12-27T04:38:46+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/120091,(title removed)",200,93405,,data/results_br/a_120091.html
+2026-12-27T04:38:49+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-roczny-srr-4/,200,74707,,data/periodic_lk/2024-03-27_skonsolidowany-raport-roczny-srr-4.html
+2026-12-27T04:38:57+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/121881,(title removed)",200,91641,,data/results_br/a_121881.html
+2026-12-27T04:39:00+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-roczny-rr-4/,200,73952,,data/periodic_lk/2024-03-27_raport-okresowy-roczny-rr-4.html
+2026-12-27T04:39:09+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/124472,(title removed)",200,93457,,data/results_br/a_124472.html
+2026-12-27T04:39:12+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-1-2024-qsr/,200,76359,,data/periodic_lk/2024-05-09_raport-okresowy-kwartalny-skonsolidowany-1-2024-qsr.html
+2026-12-27T04:39:20+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/126444,(title removed)",200,90821,,data/results_br/a_126444.html
+2026-12-27T04:39:23+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/lokum-deweloper-s-a-raport-okresowy-polroczny-za-2024-psr/,200,74813,,data/periodic_lk/2024-09-18_lokum-deweloper-s-a-raport-okresowy-polroczny-za-2024-psr.html
+2026-12-27T04:39:32+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/129417,(title removed)",200,90937,,data/results_br/a_129417.html
+2026-12-27T04:39:35+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-kwartalny-skonsolidowany-3-2024-qsr/,200,73240,,data/periodic_lk/2024-11-13_raport-okresowy-kwartalny-skonsolidowany-3-2024-qsr.html
+2026-12-27T04:39:44+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/131223,(title removed)",200,90186,,data/results_br/a_131223.html
+2026-12-27T04:39:47+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-roczny-skonsolidowany-srr/,200,74779,,data/periodic_lk/2025-03-21_raport-okresowy-roczny-skonsolidowany-srr.html
+2026-12-27T04:39:55+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/133947,(title removed)",200,93452,,data/results_br/a_133947.html
+2026-12-27T04:39:58+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-okresowy-roczny-rr-5/,200,73813,,data/periodic_lk/2025-03-21_raport-okresowy-roczny-rr-5.html
+2026-12-27T04:40:07+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/139398,(title removed)",200,90018,,data/results_br/a_139398.html
+2026-12-27T04:40:10+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-kwartalny-qsr-2/,200,77997,,data/periodic_lk/2025-05-21_skonsolidowany-raport-kwartalny-qsr-2.html
+2026-12-27T04:40:18+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/141150,(title removed)",200,89755,,data/results_br/a_141150.html
+2026-12-27T04:40:21+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/lokum-deweloper-s-a-raport-okresowy-polroczny-za-2025-psr/,200,78304,,data/periodic_lk/2025-09-17_lokum-deweloper-s-a-raport-okresowy-polroczny-za-2025-psr.html
+2026-12-27T04:40:30+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/145114,(title removed)",200,92146,,data/results_br/a_145114.html
+2026-12-27T04:40:33+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-kwartalny-qsr-3/,200,72915,,data/periodic_lk/2025-11-13_skonsolidowany-raport-kwartalny-qsr-3.html
+2026-12-27T04:40:42+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/147346,(title removed)",200,91092,,data/results_br/a_147346.html
+2026-12-27T04:40:44+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-roczny-srr-5/,200,76202,,data/periodic_lk/2026-03-25_skonsolidowany-raport-roczny-srr-5.html
+2026-12-27T04:40:53+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/152881,(title removed)",200,92292,,data/results_br/a_152881.html
+2026-12-27T04:40:56+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/raport-roczny-rr/,200,75039,,data/periodic_lk/2026-03-25_raport-roczny-rr.html
+2026-12-27T04:41:05+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/457,(title removed)",200,87912,,data/results_br/a_457.html
+2026-12-27T04:41:07+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-kwartalny-qsr-4/,200,73002,,data/periodic_lk/2026-05-20_skonsolidowany-raport-kwartalny-qsr-4.html
+2026-12-27T04:41:17+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/3965,(title removed)",200,88660,,data/results_br/a_3965.html
+2026-12-27T04:41:19+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-polroczny-psr/,200,82857,,data/periodic_lk/2026-09-23_skonsolidowany-raport-polroczny-psr.html
+2026-12-27T04:41:28+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/8383,(title removed)",200,88707,,data/results_br/a_8383.html
+2026-12-27T04:41:31+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/skonsolidowany-raport-kwartalny-qsr-5/,200,73526,,data/periodic_lk/2026-11-16_skonsolidowany-raport-kwartalny-qsr-5.html
+2026-12-27T04:41:40+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/11796,(title removed)",200,89176,,data/results_br/a_11796.html
+2026-12-27T04:41:42+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/prawo-uzytkowania-wieczystego-gruntu-przy-ul-bagrowej-w-krakowie-brak-mozliwosci-zawarcia-umowy-sprzedazy/,200,70359,,data/land_lk/2018-05-17_prawo-uzytkowania-wieczystego-gruntu-przy-ul-bagrowej-w-krakowie-brak-mozliwosci.html
+2026-12-27T04:45:00+00:00 (by hand; time approximate),quartr connector,TOOL,get_financials 19728 Atal revenue,ok,,,
+2026-12-27T04:45:00+00:00 (by hand; time approximate),quartr connector,TOOL,get_financials 20740 Develia revenue,ok,,,
+2026-12-27T04:41:52+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/19616,(title removed)",200,90061,,data/results_br/a_19616.html
+2026-12-27T04:41:54+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/zawarcie-aneksu-do-przedwstepnej-umowy-sprzedazy-prawa-uzytkowania-wieczystego-nieruchomosci-gruntowej-przy-al-poprzecznej-we-wroclawiu/,200,71095,,data/land_lk/2022-11-21_zawarcie-aneksu-do-przedwstepnej-umowy-sprzedazy-prawa-uzytkowania-wieczystego-n.html
+2026-12-27T04:42:03+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/24518,(title removed)",200,90293,,data/results_br/a_24518.html
+2026-12-27T04:42:05+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/zawarcie-warunkowej-umowy-sprzedazy-oraz-cesji-praw-i-obowiazkow-do-prawa-uzytkowania-wieczystego-czesci-nieruchomosci-gruntowej-przy-al-poprzecznej-we-wroclawiu/,200,71626,,data/land_lk/2022-12-20_zawarcie-warunkowej-umowy-sprzedazy-oraz-cesji-praw-i-obowiazkow-do-prawa-uzytko.html
+2026-12-27T04:42:15+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/27249,(title removed)",200,88821,,data/results_br/a_27249.html
+2026-12-27T04:42:17+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/zawarcie-przedwstepnej-umowy-sprzedazy-prawa-wlasnosci-nieruchomosci-gruntowej-przy-ul-walerego-slawka-w-krakowie/,200,70873,,data/land_lk/2023-07-28_zawarcie-przedwstepnej-umowy-sprzedazy-prawa-wlasnosci-nieruchomosci-gruntowej-p.html
+2026-12-27T04:42:26+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/39460,(title removed)",200,89038,,data/results_br/a_39460.html
+2026-12-27T04:42:28+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/zawarcie-przyrzeczonej-umowy-sprzedazy-prawa-wlasnosci-nieruchomosci-gruntowej-przy-ul-walerego-slawka-w-krakowie/,200,70620,,data/land_lk/2023-12-21_zawarcie-przyrzeczonej-umowy-sprzedazy-prawa-wlasnosci-nieruchomosci-gruntowej-p.html
+2026-12-27T04:42:38+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/60990,(title removed)",200,89467,,data/results_br/a_60990.html
+2026-12-27T04:42:40+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/zawarcie-aneksow-do-przedwstepnych-umow-sprzedazy-prawa-uzytkowania-wieczystego-nieruchomosci-gruntowych-przy-al-poprzecznej-oraz-al-kanonierskiej-we-wroclawiu/,200,72695,,data/land_lk/2024-01-11_zawarcie-aneksow-do-przedwstepnych-umow-sprzedazy-prawa-uzytkowania-wieczystego-.html
+2026-12-27T04:42:50+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/69909,(title removed)",200,89490,,data/results_br/a_69909.html
+2026-12-27T04:42:51+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/zawarcie-przyrzeczonej-umowy-sprzedazy-prawa-uzytkowania-wieczystego-gruntow-przy-al-kanonierskiej-we-wroclawiu-oraz-umowy-o-przejeciu-praw-i-obowiazkow-z-przedwstepnej-umowy-sprzedazy-prawa-uzytkowa/,200,72944,,data/land_lk/2024-02-27_zawarcie-przyrzeczonej-umowy-sprzedazy-prawa-uzytkowania-wieczystego-gruntow-prz.html
+2026-12-27T04:43:01+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/80033,(title removed)",200,89396,,data/results_br/a_80033.html
+2026-12-27T04:43:03+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/zawarcie-przyrzeczonej-umowy-sprzedazy-prawa-uzytkowania-wieczystego-czesci-nieruchomosci-gruntowych-przy-al-kanonierskiej-we-wroclawiu/,200,70782,,data/land_lk/2024-04-09_zawarcie-przyrzeczonej-umowy-sprzedazy-prawa-uzytkowania-wieczystego-czesci-nier.html
+2026-12-27T04:43:13+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/87931,(title removed)",200,100690,,data/results_br/a_87931.html
+2026-12-27T04:43:15+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/zawarcie-warunkowej-umowy-sprzedazy-prawa-wlasnosci-nieruchomosci-gruntowej-przy-ul-kobierzynskiej-w-krakowie/,200,70732,,data/land_lk/2025-02-05_zawarcie-warunkowej-umowy-sprzedazy-prawa-wlasnosci-nieruchomosci-gruntowej-przy.html
+2026-12-27T04:43:25+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/90237,(title removed)",200,94903,,data/results_br/a_90237.html
+2026-12-27T04:43:26+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/zawarcie-umowy-sprzedazy-prawa-wlasnosci-nieruchomosci-gruntowej-przy-ul-kobierzynskiej-w-krakowie/,200,70233,,data/land_lk/2025-03-12_zawarcie-umowy-sprzedazy-prawa-wlasnosci-nieruchomosci-gruntowej-przy-ul-kobierz.html
+2026-12-27T04:43:37+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/93414,(title removed)",200,102696,,data/results_br/a_93414.html
+2026-12-27T04:43:38+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/zawarcie-warunkowej-umowy-sprzedazy-prawa-uzytkowania-wieczystego-nieruchomosci-gruntowej-przy-ul-robotniczej-we-wroclawiu/,200,71408,,data/land_lk/2026-11-06_zawarcie-warunkowej-umowy-sprzedazy-prawa-uzytkowania-wieczystego-nieruchomosci-.html
+2026-12-27T04:43:48+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/95181,(title removed)",200,95731,,data/results_br/a_95181.html
+2026-12-27T04:43:49+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty/zawarcie-umowy-sprzedazy-prawa-uzytkowania-wieczystego-nieruchomosci-gruntowej-przy-ul-robotniczej-we-wroclawiu/,200,70763,,data/land_lk/2026-12-15_zawarcie-umowy-sprzedazy-prawa-uzytkowania-wieczystego-nieruchomosci-gruntowej-p.html
+2026-12-27T04:44:00+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/98908,(title removed)",200,96523,,data/results_br/a_98908.html
+2026-12-27T04:44:01+00:00,inwestor.lokum-deweloper.pl,GET,https://inwestor.lokum-deweloper.pl/pl/raporty-okresowe/lokum-deweloper-s-a-raport-okresowy-skonsolidowany-za-i-kw-2016-r/,200,68586,,data/periodic_lk/2016-05-11_raport-okresowy-kwartalny-skonsolidowany-1-2016.html
+2026-12-27T04:44:12+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/103225,(title removed)",200,99085,,data/results_br/a_103225.html
+2026-12-27T04:44:23+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/105115,(title removed)",200,93664,,data/results_br/a_105115.html
+2026-12-27T04:44:35+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/108556,(title removed)",200,96277,,data/results_br/a_108556.html
+2026-12-27T04:44:47+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/109870,(title removed)",200,95005,,data/results_br/a_109870.html
+2026-12-27T04:44:59+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/112360,(title removed)",200,94668,,data/results_br/a_112360.html
+2026-12-27T04:45:10+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/113662,(title removed)",200,95013,,data/results_br/a_113662.html
+2026-12-27T04:45:22+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/116568,(title removed)",200,100311,,data/results_br/a_116568.html
+2026-12-27T04:45:35+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/117598,(title removed)",200,98920,,data/results_br/a_117598.html
+2026-12-27T04:45:47+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/120709,(title removed)",200,99318,,data/results_br/a_120709.html
+2026-12-27T04:45:58+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/121869,(title removed)",200,97910,,data/results_br/a_121869.html
+2026-12-27T04:46:10+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/124797,(title removed)",200,101131,,data/results_br/a_124797.html
+2026-12-27T04:46:22+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/126666,(title removed)",200,98656,,data/results_br/a_126666.html
+2026-12-27T04:46:34+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/129600,(title removed)",200,97898,,data/results_br/a_129600.html
+2026-12-27T04:46:46+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/131457,(title removed)",200,97357,,data/results_br/a_131457.html
+2026-12-27T04:46:58+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/134727,(title removed)",200,101464,,data/results_br/a_134727.html
+2026-12-27T04:47:10+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/136695,(title removed)",200,97184,,data/results_br/a_136695.html
+2026-12-27T04:47:21+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/139584,(title removed)",200,98667,,data/results_br/a_139584.html
+2026-12-27T04:47:33+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/141459,(title removed)",200,98708,,data/results_br/a_141459.html
+2026-12-27T04:47:45+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/145474,(title removed)",200,99874,,data/results_br/a_145474.html
+2026-12-27T04:47:57+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/147607,(title removed)",200,98012,,data/results_br/a_147607.html
+2026-12-27T04:48:08+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/153046,(title removed)",200,96537,,data/results_br/a_153046.html
+2026-12-27T04:48:20+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/171168,(title removed)",200,97151,,data/results_br/a_171168.html
+2026-12-27T04:48:32+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/ATAL,Q,0",200,472646,,data/fin_br/raporty-finansowe-rachunek-zyskow-i-strat_atal_q_0.html
+2026-12-27T04:48:45+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/DVL,Q,0",200,755158,,data/fin_br/raporty-finansowe-rachunek-zyskow-i-strat_dvl_q_0.html
+2026-12-27T04:48:57+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/LKD,Q,0",200,464390,,data/fin_br/raporty-finansowe-rachunek-zyskow-i-strat_lkd_q_0.html
