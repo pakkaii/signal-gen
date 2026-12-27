@@ -1,0 +1,142 @@
+rivals without a number in some counted half (cannot be the hardest): []
+average miss, % of revenue, 19 counted halves, rivals: {'peer': 6.81, 'mix': 15.21, 'mix_halfgold': 16.19, 'avg2y_halfgold': 16.67, 'avg4': 16.69, 'avg2y': 16.86, 'avg3': 16.95, 'avg4_halfgold': 17.22, 'avg6': 17.5, 'yearago_halfgold': 17.53, 'season2': 17.81, 'avg3_halfgold': 18.18, 'yearago': 18.41, 'avg6_halfgold': 18.5, 'mix_gold': 18.78, 'last': 19.67, 'season2_halfgold': 20.56, 'last_halfgold': 21.14, 'growth': 21.25, 'yearago_gold': 21.67, 'avg3_gold': 21.69, 'last_gold': 22.65, 'avg4_gold': 23.0, 'season2_gold': 23.39, 'growth_halfgold': 23.7, 'avg2y_gold': 23.88, 'avg6_gold': 25.9, 'growth_gold': 27.74}
+hardest: peer 
+our forms: {'main': 5.47, 'F_two': 6.08, 'F_plain': 7.5, 'F_drift': 5.92, 'B_noshops': 7.15, 'B_sss': 7.36, 'B_ownlic': 5.37, 'B_q1': 11.58, 'B_q2': 6.25, 'x_fx': 5.49} 
+
+== against hard/company
+                                                       main                  F_two                F_plain                F_drift
+counted, 19 halves                      9/19   5.47 v  6.51    8/19   6.08 v  6.51    7/18   7.50 v  6.44    9/18   5.92 v  6.44
+last 8 counted                          3/8    6.39 v  9.16    4/8    6.62 v  9.16    5/8    5.67 v  9.16    5/8    5.58 v  9.16
+last 8 of the calendar                  1/8    9.64 v  5.82    2/8    9.28 v  5.82    3/8   10.05 v  5.82    3/8    7.42 v  5.82
+all 27                                 13/27   6.31 v  7.21   11/27   7.29 v  7.21    8/26  10.64 v  7.18   13/26   6.19 v  7.18
+halves in 2020 to 2023                  4/8    8.29 v  8.86    3/8   10.16 v  8.86    1/8   17.71 v  8.86    4/8    6.81 v  8.86
+Sep 2013 to Sep 2019 (old wording)      8/13   4.51 v  6.57    6/13   5.38 v  6.57    4/12   8.24 v  6.46    6/12   5.64 v  6.46
+Mar 2024 on (fuller wording)            1/6    7.56 v  6.39    2/6    7.59 v  6.39    3/6    6.02 v  6.39    3/6    6.46 v  6.39
+without Mar and Sep 2024                9/17   4.93 v  6.54    8/17   5.71 v  6.54    6/16   7.40 v  6.46    8/16   5.96 v  6.46
+without Sep 2025                        9/18   5.31 v  6.85    8/18   5.85 v  6.85    7/17   7.47 v  6.79    9/17   6.13 v  6.79
+September halves only                   3/10   6.39 v  5.27    3/10   6.32 v  5.27    2/9    7.64 v  4.98    4/9    4.54 v  4.98
+Mar and Sep 2026 only                   0/2    5.35 v  3.65    1/2    2.96 v  3.65    1/2    3.45 v  3.65    1/2    7.25 v  3.65
+no company number                       8/17   5.33 v  5.80    7/17   5.95 v  5.80    6/16   7.65 v  5.67    8/16   6.24 v  5.67
+
+== against peer
+                                                       main                  F_two                F_plain                F_drift
+counted, 19 halves                     10/19   5.47 v  6.81    9/19   6.08 v  6.81    8/18   7.50 v  6.75   10/18   5.92 v  6.75
+last 8 counted                          4/8    6.39 v  9.87    5/8    6.62 v  9.87    6/8    5.67 v  9.87    6/8    5.58 v  9.87
+last 8 of the calendar                  2/8    9.64 v  7.53    3/8    9.28 v  7.53    4/8   10.05 v  7.53    4/8    7.42 v  7.53
+all 27                                 14/27   6.31 v  8.35   13/27   7.29 v  8.35   10/26  10.64 v  8.37   15/26   6.19 v  8.37
+halves in 2020 to 2023                  4/8    8.29 v 12.01    4/8   10.16 v 12.01    2/8   17.71 v 12.01    5/8    6.81 v 12.01
+Sep 2013 to Sep 2019 (old wording)      8/13   4.51 v  5.85    6/13   5.38 v  5.85    4/12   8.24 v  5.68    6/12   5.64 v  5.68
+Mar 2024 on (fuller wording)            2/6    7.56 v  8.90    3/6    7.59 v  8.90    4/6    6.02 v  8.90    4/6    6.46 v  8.90
+without Mar and Sep 2024               10/17   4.93 v  6.88    9/17   5.71 v  6.88    7/16   7.40 v  6.82    9/16   5.96 v  6.82
+without Sep 2025                        9/18   5.31 v  6.33    8/18   5.85 v  6.33    7/17   7.47 v  6.23    9/17   6.13 v  6.23
+September halves only                   4/10   6.39 v  5.84    4/10   6.32 v  5.84    3/9    7.64 v  5.61    5/9    4.54 v  5.61
+Mar and Sep 2026 only                   0/2    5.35 v  3.65    1/2    2.96 v  3.65    1/2    3.45 v  3.65    1/2    7.25 v  3.65
+no company number                       8/17   5.33 v  5.80    7/17   5.95 v  5.80    6/16   7.65 v  5.67    8/16   6.24 v  5.67
+
+== against yearago
+                                                       main                  F_two                F_plain                F_drift
+counted, 19 halves                     18/19   5.47 v 18.41   18/19   6.08 v 18.41   14/18   7.50 v 17.15   15/18   5.92 v 17.15
+last 8 counted                          7/8    6.39 v 18.18    7/8    6.62 v 18.18    6/8    5.67 v 18.18    7/8    5.58 v 18.18
+last 8 of the calendar                  6/8    9.64 v 18.33    6/8    9.28 v 18.33    6/8   10.05 v 18.33    6/8    7.42 v 18.33
+all 27                                 24/27   6.31 v 21.92   23/27   7.29 v 21.92   20/26  10.64 v 21.18   20/26   6.19 v 21.18
+halves in 2020 to 2023                  6/8    8.29 v 30.24    5/8   10.16 v 30.24    6/8   17.71 v 30.24    5/8    6.81 v 30.24
+Sep 2013 to Sep 2019 (old wording)     13/13   4.51 v 17.90   13/13   5.38 v 17.90    9/12   8.24 v 15.96   10/12   5.64 v 15.96
+Mar 2024 on (fuller wording)            5/6    7.56 v 19.51    5/6    7.59 v 19.51    5/6    6.02 v 19.51    5/6    6.46 v 19.51
+without Mar and Sep 2024               16/17   4.93 v 17.30   16/17   5.71 v 17.30   12/16   7.40 v 15.81   13/16   5.96 v 15.81
+without Sep 2025                       17/18   5.31 v 18.30   17/18   5.85 v 18.30   13/17   7.47 v 16.96   14/17   6.13 v 16.96
+September halves only                  10/10   6.39 v 24.22   10/10   6.32 v 24.22    9/9    7.64 v 22.34    9/9    4.54 v 22.34
+Mar and Sep 2026 only                   2/2    5.35 v 20.16    2/2    2.96 v 20.16    2/2    3.45 v 20.16    2/2    7.25 v 20.16
+no company number                      16/17   5.33 v 17.93   16/17   5.95 v 17.93   12/16   7.65 v 16.48   13/16   6.24 v 16.48
+
+== against mix
+                                                       main                  F_two                F_plain                F_drift
+counted, 19 halves                     15/19   5.47 v 15.21   13/19   6.08 v 15.21   12/18   7.50 v 14.20   13/18   5.92 v 14.20
+last 8 counted                          5/8    6.39 v 16.37    5/8    6.62 v 16.37    6/8    5.67 v 16.37    6/8    5.58 v 16.37
+last 8 of the calendar                  4/8    9.64 v 16.59    5/8    9.28 v 16.59    6/8   10.05 v 16.59    6/8    7.42 v 16.59
+all 27                                 21/27   6.31 v 18.20   19/27   7.29 v 18.20   17/26  10.64 v 17.61   20/26   6.19 v 17.61
+halves in 2020 to 2023                  6/8    8.29 v 25.29    6/8   10.16 v 25.29    5/8   17.71 v 25.29    7/8    6.81 v 25.29
+Sep 2013 to Sep 2019 (old wording)     12/13   4.51 v 14.21    9/13   5.38 v 14.21    7/12   8.24 v 12.61    8/12   5.64 v 12.61
+Mar 2024 on (fuller wording)            3/6    7.56 v 17.38    4/6    7.59 v 17.38    5/6    6.02 v 17.38    5/6    6.46 v 17.38
+without Mar and Sep 2024               14/17   4.93 v 13.94   12/17   5.71 v 13.94   10/16   7.40 v 12.72   11/16   5.96 v 12.72
+without Sep 2025                       15/18   5.31 v 15.92   13/18   5.85 v 15.92   12/17   7.47 v 14.89   12/17   6.13 v 14.89
+September halves only                   8/10   6.39 v 18.64    8/10   6.32 v 18.64    7/9    7.64 v 17.00    8/9    4.54 v 17.00
+Mar and Sep 2026 only                   1/2    5.35 v 16.93    2/2    2.96 v 16.93    2/2    3.45 v 16.93    1/2    7.25 v 16.93
+no company number                      14/17   5.33 v 15.34   12/17   5.95 v 15.34   11/16   7.65 v 14.21   11/16   6.24 v 14.21
+
+== against mix_gold
+                                                       main                  F_two                F_plain                F_drift
+counted, 19 halves                     16/19   5.47 v 18.78   15/19   6.08 v 18.78   14/18   7.50 v 17.33   14/18   5.92 v 17.33
+last 8 counted                          6/8    6.39 v 21.23    5/8    6.62 v 21.23    6/8    5.67 v 21.23    6/8    5.58 v 21.23
+last 8 of the calendar                  6/8    9.64 v 19.20    5/8    9.28 v 19.20    6/8   10.05 v 19.20    6/8    7.42 v 19.20
+all 27                                 22/27   6.31 v 22.45   20/27   7.29 v 22.45   19/26  10.64 v 21.59   21/26   6.19 v 21.59
+halves in 2020 to 2023                  6/8    8.29 v 31.16    5/8   10.16 v 31.16    5/8   17.71 v 31.16    7/8    6.81 v 31.16
+Sep 2013 to Sep 2019 (old wording)     11/13   4.51 v 17.35   11/13   5.38 v 17.35    9/12   8.24 v 15.06    9/12   5.64 v 15.06
+Mar 2024 on (fuller wording)            5/6    7.56 v 21.87    4/6    7.59 v 21.87    5/6    6.02 v 21.87    5/6    6.46 v 21.87
+without Mar and Sep 2024               15/17   4.93 v 16.58   14/17   5.71 v 16.58   12/16   7.40 v 14.81   12/16   5.96 v 14.81
+without Sep 2025                       15/18   5.31 v 18.34   14/18   5.85 v 18.34   13/17   7.47 v 16.78   13/17   6.13 v 16.78
+September halves only                  10/10   6.39 v 28.29   10/10   6.32 v 28.29    9/9    7.64 v 26.45    9/9    4.54 v 26.45
+Mar and Sep 2026 only                   2/2    5.35 v 11.36    2/2    2.96 v 11.36    1/2    3.45 v 11.36    2/2    7.25 v 11.36
+no company number                      14/17   5.33 v 17.15   13/17   5.95 v 17.15   12/16   7.65 v 15.43   12/16   6.24 v 15.43
+
+== against company
+                                                       main                  F_two                F_plain                F_drift
+counted, 19 halves                      1/2    6.70 v 12.56    1/2    7.15 v 12.56    1/2    6.34 v 12.56    1/2    3.29 v 12.56
+last 8 counted                          1/2    6.70 v 12.56    1/2    7.15 v 12.56    1/2    6.34 v 12.56    1/2    3.29 v 12.56
+last 8 of the calendar                  0/2   10.02 v  1.85    0/2    9.60 v  1.85    0/2   10.65 v  1.85    0/2    4.62 v  1.85
+all 27                                  2/4    6.94 v  8.51    1/4    8.18 v  8.51    1/4   14.05 v  8.51    1/4    5.33 v  8.51
+halves in 2020 to 2023                  1/2    7.17 v  4.47    0/2    9.22 v  4.47    0/2   21.75 v  4.47    0/2    7.36 v  4.47
+Sep 2013 to Sep 2019 (old wording)      1/1    5.04 v 24.65    1/1    4.15 v 24.65    1/1    4.64 v 24.65    1/1    4.29 v 24.65
+Mar 2024 on (fuller wording)            0/1    8.37 v  0.48    0/1   10.15 v  0.48    0/1    8.04 v  0.48    0/1    2.28 v  0.48
+without Mar and Sep 2024                1/2    6.70 v 12.56    1/2    7.15 v 12.56    1/2    6.34 v 12.56    1/2    3.29 v 12.56
+without Sep 2025                        1/1    5.04 v 24.65    1/1    4.15 v 24.65    1/1    4.64 v 24.65    1/1    4.29 v 24.65
+September halves only                   1/2    6.70 v 12.56    1/2    7.15 v 12.56    1/2    6.34 v 12.56    1/2    3.29 v 12.56
+Mar and Sep 2026 only                   0/0     nan v   nan    0/0     nan v   nan    0/0     nan v   nan    0/0     nan v   nan
+no company number                       0/0     nan v   nan    0/0     nan v   nan    0/0     nan v   nan    0/0     nan v   nan
+
+GRADE A, tally 1: main v peer: 10/19 = 53%, last 8 4, miss 5.47 v 6.81 -> build with caution
+GRADE A, tally 2: main v hard/company: 9/19 = 47%, last 8 3, miss 5.47 v 6.51 -> skip
+the worse of the two is the verdict
+GRADE B, our steps: main v B_ownlic: 10/19 = 53%, last 8 4, miss 5.47 v 5.37 -> skip
+shorter forms: {'B_ownlic': 5.37, 'F_two': 6.08, 'B_q2': 6.25, 'B_noshops': 7.15, 'B_sss': 7.36, 'F_plain': 7.5, 'B_q1': 11.58}
+  for information: F_two v hard/company: 8/19 = 42%, last 8 4, miss 6.08 v 6.51 -> skip
+  for information: F_plain v hard/company: 7/18 = 39%, last 8 5, miss 7.50 v 6.44 -> skip
+  for information: B_noshops v hard/company: 6/19 = 32%, last 8 3, miss 7.15 v 6.51 -> skip
+  for information: B_sss v hard/company: 8/19 = 42%, last 8 5, miss 7.36 v 6.51 -> skip
+  for information: B_ownlic v hard/company: 9/19 = 47%, last 8 3, miss 5.37 v 6.51 -> skip
+  for information: B_q1 v hard/company: 8/19 = 42%, last 8 3, miss 11.58 v 6.51 -> skip
+  for information: B_q2 v hard/company: 9/19 = 47%, last 8 4, miss 6.25 v 6.51 -> skip
+  for information: x_fx v hard/company: 9/19 = 47%, last 8 4, miss 5.49 v 6.51 -> skip
+
+lead in days from update to results, counted: {'03': {'min': 65, 'median': 71.0, 'max': 71}, '09': {'min': 35, 'median': 40.5, 'max': 43}}
+signed error, main: counted -0.05%, to Sep 2019 -0.48%, Mar 2024 on +0.88%
+up or down on a year ago called right: 18/19
+dropping one half, our miss / rival miss: from (np.float64(0.7601680839701823), '2013-09', 9) to (np.float64(0.9985542179442992), '2019-09', 8)
+
+   half     update    results  lead    actual  main miss %  F_drift miss %  peer miss %  company miss % counted won
+2013-09 2013-10-16 2013-11-27    42 10066.153         15.9             NaN         -7.9             NaN     yes    
+2014-03 2014-04-15 2014-06-25    71  9148.777         -1.3           -14.8         -6.6             NaN     yes yes
+2014-09 2014-10-15 2014-11-26    42  7542.358        -10.2            -9.0         -3.4             NaN     yes    
+2015-03 2015-04-15 2015-06-25    71  8380.350          0.6            12.0         -7.5             NaN     yes yes
+2015-09 2015-10-14 2015-11-26    43  6964.909          3.9             3.3          1.0             NaN     yes    
+2016-03 2016-04-13 2016-06-23    71  7066.393         -7.7           -11.1         -6.4             NaN     yes    
+2016-09 2016-10-19 2016-11-24    36  5469.124         -8.0            -0.4         -3.6             NaN     yes    
+2017-03 2017-04-19 2017-06-29    71  7338.153         -0.8             7.8         -2.0             NaN     yes yes
+2017-09 2017-10-23 2017-11-29    37  6283.454         -1.1            -0.3         -2.9             NaN     yes yes
+2018-03 2018-04-18 2018-06-27    70  8294.955         -2.5            -1.4         -4.6             NaN     yes yes
+2018-09 2018-10-18 2018-11-28    41  7859.454         -0.9             1.7         -4.4             NaN     yes yes
+2019-03 2019-04-17 2019-06-27    71  8000.536          0.7             1.6         10.3             NaN     yes yes
+2019-09 2019-10-17 2019-11-28    42  6305.284          5.0             4.3         15.3            24.6     yes yes
+2020-03 2020-04-16 2020-06-26    71  4928.487          5.5             0.5          3.6             NaN            
+2020-09 2020-10-16 2020-11-26    41  3343.776         -2.7            -7.8         32.2            -5.7         yes
+2021-03 2021-04-15 2021-06-24    70  5517.559         10.1            13.1         39.6             NaN         yes
+2021-09 2021-10-15 2021-11-29    45  5591.239          9.5            -0.5         -3.5             NaN            
+2022-03 2022-04-13 2022-06-28    76  6146.564          1.2            -7.6         -3.0             NaN         yes
+2022-09 2022-10-18 2022-11-28    41  5573.184          5.6             4.4          7.4             NaN         yes
+2023-03 2023-04-13 2023-06-27    75  6404.660         20.0            13.6          5.0             NaN            
+2023-09 2023-10-17 2023-11-29    43  7486.031         11.7            -7.0          1.9            -3.2            
+2024-03 2024-04-18 2024-06-28    71  7839.931         14.8             2.8         10.8             NaN     yes    
+2024-09 2024-10-17 2024-11-26    40  5448.634          5.3            -8.3          1.7             NaN     yes    
+2025-03 2025-04-17 2025-06-27    71  7892.661         -6.2           -10.9        -18.1             NaN     yes yes
+2025-09 2025-10-21 2025-11-27    37  6843.384         -8.4            -2.3        -15.5            -0.5     yes    
+2026-03 2026-04-21 2026-06-25    65 10361.858         -5.5             3.2         -4.6             NaN     yes    
+2026-09 2026-10-22 2026-11-26    35  8195.353          5.2            11.3          2.7             NaN     yes    
