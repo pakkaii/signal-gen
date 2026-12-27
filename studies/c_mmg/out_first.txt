@@ -1,0 +1,136 @@
+
+== COUNTED (outside 2020 to 2023): 19 half-years; main formula misses by 3.03% on average (middle 3.24%)
+ GRADE A, without this half's tonnes
+   last half                                      miss  14.08  middle   9.09 | main wins 18/19, last 8 8 | worth building
+   year ago                                       miss  18.34  middle   9.61 | main wins 14/19, last 8 7 | worth building
+   mean of last half and year ago                 miss  15.65  middle  12.64 | main wins 19/19, last 8 8 | worth building
+   mean of same half, last two years              miss  20.64  middle  15.83 | main wins 16/19, last 8 8 | worth building
+   average of last 3                              miss  17.81  middle  12.89 | main wins 18/19, last 8 8 | worth building
+   average of last 4                              miss  18.33  middle  11.10 | main wins 17/19, last 8 7 | worth building
+   average of last 6                              miss  19.23  middle  11.86 | main wins 17/19, last 8 7 | worth building
+   year ago x latest growth                       miss  23.62  middle  10.58 | main wins 16/19, last 8 8 | worth building
+   last half x usual season                       miss  13.99  middle  11.47 | main wins 16/19, last 8 7 | worth building
+   last half + price                              miss  11.13  middle   7.64 | main wins 16/19, last 8 7 | worth building
+   year ago + price                               miss  13.66  middle   8.98 | main wins 16/19, last 8 8 | worth building
+   mean of last half and year ago + price         miss  10.78  middle  10.04 | main wins 12/19, last 8 6 | build with caution
+   mean of same half, last two years + price      miss  16.40  middle  13.03 | main wins 18/19, last 8 8 | worth building
+   average of last 3 + price                      miss  13.05  middle  11.04 | main wins 16/19, last 8 7 | worth building
+   average of last 4 + price                      miss  13.52  middle  12.27 | main wins 15/19, last 8 6 | worth building
+   average of last 6 + price                      miss  16.31  middle  13.63 | main wins 18/19, last 8 8 | worth building
+   year ago x latest growth + price               miss  24.93  middle  11.49 | main wins 18/19, last 8 7 | worth building
+   last half x usual season + price               miss  13.71  middle  11.07 | main wins 18/19, last 8 8 | worth building
+   guidance (even halves) + price                 miss   9.07  middle   7.51 | main wins 15/19, last 8 7 | worth building
+   guidance (last year's split) + price           miss   9.23  middle   7.51 | main wins 13/19, last 8 7 | build with caution
+   mean of guidance and last half + price         miss   8.67  middle   4.72 | main wins 13/19, last 8 7 | build with caution
+   mean of guidance and year ago + price          miss  10.12  middle   8.68 | main wins 14/19, last 8 7 | worth building
+ GRADE B, shorter forms with the tonnes
+   no price step (last price x new tonnes)        miss   8.27  middle   7.12 | main wins 14/19, last 8 7 | worth building
+   tonnes x market price, no accounts             miss   7.87  middle   6.67 | main wins 15/19, last 8 4 | build with caution
+   no hedge step                                  miss   2.63  middle   2.79 | main wins 1/19, last 8 1 | skip
+   one ratio for the whole basket                 miss   2.44  middle   1.83 | main wins 9/19, last 8 3 | skip
+ SIDE VERSIONS
+   open tonnes at the closing price               miss   2.52  middle   1.73 | main wins 6/19, last 8 2 | skip
+   mine by mine all through                       miss   2.30  middle   1.85 | main wins 3/19, last 8 2 | skip
+   ratio of the last two halves                   miss   2.81  middle   3.19 | main wins 6/19, last 8 2 | skip
+ hardest A: mean of guidance and last half + price (8.67); hardest B: one ratio for the whole basket (2.44)
+
+VERDICT (grade A): build with caution
+Second grade (B):  skip
+
+half     counted   ours%   rivalA%  rivalB%  open%   won
+2011H1  no        -0.2      3.9     -1.3    -0.2   W
+2011H2  yes        1.0    -13.0      1.0     0.4   W
+2012H1  yes       -3.9     -2.3     -5.7    -3.4   L
+2012H2  yes        0.6     -4.7      0.1     1.7   W
+2013H1  yes        4.3      7.8      4.6     1.7   W
+2013H2  yes       -4.7    -12.9     -5.0    -2.6   W
+2014H1  yes        2.9      4.3      3.9     3.0   W
+2014H2  yes        3.2     -2.9      3.5     1.7   L
+2015H1  yes        1.8     -2.8      2.3    -0.4   W
+2015H2  yes        5.3      2.5      3.5     3.6   L
+2017H1  yes       -4.0      2.4     -0.7    -7.8   L
+2017H2  yes       -2.5     -0.2     -1.2    -2.6   L
+2018H2  yes       -3.4      3.5     -4.1    -6.3   W
+2019H1  yes       -2.1     28.1     -1.8    -0.3   W
+2019H2  yes       -0.7    -14.9     -1.0     0.4   W
+2020H1  no         7.8     28.2      8.4     3.9   W
+2020H2  no        -5.9    -11.6     -7.4     2.1   W
+2021H1  no        -4.4     -5.4     -9.5    -8.9   W
+2021H2  no         2.1     42.5      2.7     2.1   W
+2022H1  no        11.5     36.5     12.5    11.5   W
+2022H2  no       -10.0    -27.5     -9.9   -10.0   W
+2023H1  no         5.2     -3.4      7.8     5.2   L
+2023H2  no        -3.3    -20.8     -3.7    -3.7   W
+2024H1  yes       -3.6     39.6     -2.7    -0.8   W
+2024H2  yes        1.9     -7.8      0.9    -1.3   W
+2025H1  yes       -4.1     -6.7     -1.6    -2.5   W
+2025H2  yes       -1.1     -8.3     -1.5     1.5   W
+2026H1  yes        6.3     -0.1      1.2     5.6   L
+
+One half-year taken out at a time (verdict against the same rival):
+  without 2011H2 build with caution 3.14 v 8.43
+  without 2012H1 worth building 2.98 v 9.02
+  without 2012H2 build with caution 3.16 v 8.89
+  without 2013H1 build with caution 2.96 v 8.71
+  without 2013H2 build with caution 2.94 v 8.43
+  without 2014H1 build with caution 3.03 v 8.91
+  without 2014H2 worth building 3.02 v 8.99
+  without 2015H1 build with caution 3.10 v 8.99
+  without 2015H2 worth building 2.90 v 9.01
+  without 2017H1 worth building 2.97 v 9.01
+  without 2017H2 worth building 3.06 v 9.14
+  without 2018H2 build with caution 3.00 v 8.95
+  without 2019H1 build with caution 3.08 v 7.59
+  without 2019H2 build with caution 3.16 v 8.32
+  without 2024H1 build with caution 2.99 v 6.95
+  without 2024H2 build with caution 3.09 v 8.71
+  without 2025H1 build with caution 2.97 v 8.78
+  without 2025H2 build with caution 3.13 v 8.69
+  without 2026H1 worth building 2.84 v 9.14
+One win flipped: 12/19, last 8 6: no longer passes the top bar
+By age: 2011 to 2015: 6/9, 3.1 v 5.9; 2017 to 2019: 3/5, 2.5 v 9.8; 2024 to 2026: 4/5, 3.4 v 12.5
+Partly seen (rival's size of miss read in the check note) 2015H2, 2017H1, left out: worth building, 13/17
+
+== ALL, with 2020 to 2023: 28 half-years; main formula misses by 3.85% on average (middle 3.54%)
+ GRADE A, without this half's tonnes
+   last half                                      miss  17.41  middle  15.56 | main wins 26/28, last 8 7 | worth building
+   year ago                                       miss  20.10  middle  11.43 | main wins 21/28, last 8 6 | worth building
+   mean of last half and year ago                 miss  18.37  middle  14.45 | main wins 28/28, last 8 8 | worth building
+   mean of same half, last two years              miss  19.82  middle  14.85 | main wins 23/28, last 8 6 | worth building
+   average of last 3                              miss  18.93  middle  13.29 | main wins 25/28, last 8 7 | worth building
+   average of last 4                              miss  18.53  middle  11.61 | main wins 24/28, last 8 5 | worth building
+   average of last 6                              miss  19.11  middle  11.66 | main wins 25/28, last 8 6 | worth building
+   year ago x latest growth                       miss  27.94  middle  16.05 | main wins 24/28, last 8 7 | worth building
+   last half x usual season                       miss  17.28  middle  11.50 | main wins 25/28, last 8 8 | worth building
+   last half + price                              miss  14.49  middle   8.73 | main wins 23/28, last 8 6 | worth building
+   year ago + price                               miss  17.80  middle  12.47 | main wins 23/28, last 8 8 | worth building
+   mean of last half and year ago + price         miss  14.85  middle  11.27 | main wins 21/28, last 8 7 | worth building
+   mean of same half, last two years + price      miss  18.04  middle  14.06 | main wins 26/28, last 8 7 | worth building
+   average of last 3 + price                      miss  16.24  middle  11.95 | main wins 25/28, last 8 8 | worth building
+   average of last 4 + price                      miss  15.79  middle  11.40 | main wins 22/28, last 8 6 | worth building
+   average of last 6 + price                      miss  17.03  middle  13.43 | main wins 24/28, last 8 6 | worth building
+   year ago x latest growth + price               miss  25.49  middle  14.32 | main wins 25/28, last 8 7 | worth building
+   last half x usual season + price               miss  15.98  middle  11.36 | main wins 26/28, last 8 8 | worth building
+   guidance (even halves) + price                 miss  12.15  middle   9.69 | main wins 23/28, last 8 7 | worth building
+   guidance (last year's split) + price           miss  12.98  middle  10.34 | main wins 21/28, last 8 7 | worth building
+   mean of guidance and last half + price         miss  12.30  middle   7.23 | main wins 21/28, last 8 6 | worth building
+   mean of guidance and year ago + price          miss  14.00  middle  10.10 | main wins 22/28, last 8 7 | worth building
+ GRADE B, shorter forms with the tonnes
+   no price step (last price x new tonnes)        miss   9.14  middle   8.03 | main wins 19/28, last 8 4 | build with caution
+   tonnes x market price, no accounts             miss   7.50  middle   6.18 | main wins 20/28, last 8 2 | build with caution
+   no hedge step                                  miss   3.93  middle   3.09 | main wins 5/28, last 8 3 | skip
+   one ratio for the whole basket                 miss   3.91  middle   3.11 | main wins 17/28, last 8 3 | skip
+ SIDE VERSIONS
+   open tonnes at the closing price               miss   3.41  middle   2.58 | main wins 8/28, last 8 2 | skip
+   mine by mine all through                       miss   3.57  middle   2.61 | main wins 9/28, last 8 3 | skip
+   ratio of the last two halves                   miss   3.29  middle   2.87 | main wins 8/28, last 8 2 | skip
+ hardest A: guidance (even halves) + price (12.15); hardest B: one ratio for the whole basket (3.91)
+
+== METAL BY METAL (counted half-years that have revenue by metal before and after)
+   copper   n=13  ours   2.4  last half + price  13.1  wins 9   with open tonnes   1.9
+   zinc     n=13  ours   9.1  last half + price  15.0  wins 9   with open tonnes   8.8
+   lead     n=13  ours   6.8  last half + price  14.2  wins 9   with open tonnes   6.7
+   gold     n=13  ours   9.4  last half + price  15.7  wins 8   with open tonnes   8.7
+   silver   n=13  ours  10.8  last half + price  14.3  wins 9   with open tonnes  11.2
+
+Days from the production report to the results: [49, 35, 55, 37, 47, 34, 54, 33, 41, 26, 42, 41, 34, 42, 20, 40, 21, 40, 21] least 20 middle 40
