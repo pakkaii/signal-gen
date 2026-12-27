@@ -52,7 +52,7 @@ These count toward the joint test and, over time, toward each verdict.
 | Lokum Deweloper | group revenue, PLN m | 2026Q4 |  |  (average of the last four quarters) |  |  |  | not saved yet | about 2027-03-25 |
 | Atal | group revenue, PLN m | 2026Q4 |  |  (half the company's yearly target, half the average of the last four quarters) |  |  |  | not saved yet | about 2027-03-26 |
 | Develia | group revenue, PLN m | 2026Q4 |  |  (what is left of the company's target of 3,750 to 3,950 flats) |  |  |  | not saved yet | about 2027-04-02 |
-| Volkswagen | deliveries in Western Europe, vehicles | 2026Q4 |  |  (same quarter a year ago) |  |  |  | not saved yet | about 2027-01-09 |
+| Volkswagen | deliveries in Western Europe, vehicles | 2026Q4 | 823,281 | 879,800 (same quarter a year ago) |  |  |  | awaiting results | about 2027-01-09 |
 
 ## Other forecasts
 
@@ -101,7 +101,7 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | CJ CGV | cinema revenue in Korea (simplest version), hundred million won | 2026Q4 |  |  (mix of a year ago, last quarter and latest growth) |  |  |  | not saved yet | about 2027-02-05 |
 | Atal | group revenue (against the company's target alone), PLN m | 2026Q4 |  |  (what is left of the company's target of 3,000 flats) |  |  |  | not saved yet | about 2027-03-26 |
 | Develia | group revenue (our forecast without joint-venture flats), PLN m | 2026Q4 |  |  (what is left of the company's target of 3,750 to 3,950 flats) |  |  |  | not saved yet | about 2027-04-02 |
-| Volkswagen | deliveries in Western Europe (against last quarter's growth), vehicles | 2026Q4 |  |  (a year ago x last quarter's growth) |  |  |  | not saved yet | about 2027-01-09 |
+| Volkswagen | deliveries in Western Europe (against last quarter's growth), vehicles | 2026Q4 | 823,281 | 854,813 (a year ago x last quarter's growth) |  |  |  | awaiting results | about 2027-01-09 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 

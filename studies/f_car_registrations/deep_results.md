@@ -196,3 +196,5 @@ Three reviewers checked the Volkswagen result. Two kept it at worth building; on
 **The owner has to supply the two monthly numbers.** On 27 December 2026 the robots file of ACEA, the carmakers' association that publishes the registrations, let ordinary scripts in but named Claude among the robots it keeps out. Only that file was opened. Under this project's rules nothing more is fetched there without a ruling, so the script makes no web request. `get_data.py acea` should not be run again for the same reason.
 
 **What the twelfth quarter decides.** With it there are 12 quarters outside 2020 to 2023, and the idea gets its first verdict by the usual bar.
+
+**Saved on 27 December 2026.** The owner downloaded ACEA's releases of 24 November and 22 December 2026 and handed them over. Volkswagen Group, EU + EFTA + UK: 286,055 cars in October and 287,793 in November (source: ACEA). Our forecast is 823,281 vehicles, 6.4% below a year ago. A year ago (the one to beat) is 879,800; last quarter's growth carried on gives 854,813. If Volkswagen reports fewer than about 851,540 vehicles, ours is the closer one.
