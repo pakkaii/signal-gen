@@ -113,3 +113,5 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T04:33:29+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalTMRPriceReportServlet?beginDate=01012025&endDate=01312025&contentType=csv,200,62,,data/aeso/look_HistoricalTMRPriceReportServlet.csv
 2026-12-27T04:33:39+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/UnitCommitmentReportServlet?beginDate=01012025&endDate=01312025&contentType=csv,200,218,,data/aeso/look_UnitCommitmentReportServlet.csv
 2026-12-27T04:34:10+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/UCSettlementSummaryReportServlet?beginDate=01012025&endDate=01312025&contentType=csv,200,25971,,data/aeso/look_UCSettlementSummaryReportServlet.csv
+2026-12-27T04:35:01+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/PublicSummaryAllReportServlet?beginDate=02012019&endDate=02282019&contentType=csv,200,9588202,,
+2026-12-27T04:35:51+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/PublicSummaryAllReportServlet?beginDate=03012019&endDate=03312019&contentType=csv,200,10757046,,
