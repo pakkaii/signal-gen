@@ -6,6 +6,10 @@
 
 **Worth building for all three, and for the three together. Develia only just.**
 
+**Correction, 27 December 2026 (independent review): Develia is "build with caution", not "worth building".** Two reasons, each enough alone. The written rules hold a pass at caution when one more lost quarter would undo it, and here it would. The rules also asked for the average of the last three quarters as a stand-in where a company gives no target. It was left out. With it the simple forecast is harder (24.4% average miss instead of 25.2%), and Develia wins 13 of 19, which is 68%. Lokum, Atal and the three together stay "worth building". See `review.md`.
+
+**Correction, 27 December 2026 (independent review):** Develia raised its 2023 target to 2,500 to 2,600 flats on 2 October 2023. The test missed it. With it, the count including 2020 to 2023 is 90 of 104, not 89. No verdict changes.
+
 | Company | Quarters counted | Hardest simple forecast | Our average miss | Its average miss | Quarters won | Last 8 | Verdict |
 |---|---|---|---|---|---|---|---|
 | Lokum | 24 | company's yearly target, or the average of the last 4 quarters where there is none | 8.1% (15.4%) | 72.4% (155.3%) | 22 of 24 | 8 | worth building |
