@@ -21,13 +21,14 @@ for r in openpyxl.load_workbook(H.parent / "c_mmg/data/CMO-Historical-Data-Month
         WTI.setdefault(f"{r[0][:4]}Q{(int(r[0][5:]) + 2) // 3}", []).append(r[col])
 WTI = {q: sum(v) / 3 for q, v in WTI.items() if len(v) == 3}
 
-R, U, P, REL = {}, {}, {}, dict(W.REL["Western"])
+R, U, P, PY, REL = {}, {}, {}, {}, dict(W.REL["Western"])      # PY: price per day a year ago as printed in the same report (amendment)
 if FAKE:
     random.seed(1)
     for y in range(2015, 2027):
         for k in range(1, 5):
             q = f"{y}Q{k}"
             R[q], U[q], P[q] = random.uniform(20, 60), random.uniform(3, 9), random.uniform(20, 30)
+            PY[q] = random.uniform(20, 30)
     REL.update({q: W.bounds(q)[1] + 28 * DAY for q in INFO})
 else:
     for r in csv.DictReader(open(H / "revenue.csv", encoding="utf-8")):
@@ -37,6 +38,8 @@ else:
             U[q] = float(r["us_days"]) * float(r["us_revenue_per_day_usd"]) * float(r["cad_per_usd"]) / 1e6
         if r["canada_revenue_per_day"]:
             P[q] = float(r["canada_revenue_per_day"])
+        if r["canada_revenue_per_day_year_ago_same_report"]:
+            PY[q] = float(r["canada_revenue_per_day_year_ago_same_report"])
         if q in INFO:
             REL[q] = dt.date.fromisoformat(r["report_date"])
 RUN = {q: v[0] for q, v in W.RUN["Western"].items() if v[0]}
@@ -56,7 +59,7 @@ def forecast(q, before=5, drop=0, only_main=False):
     C = lambda k: R[k] - U[k]
     A = lambda k: full.days(k, None)
     S = lambda k: full.days(k, OWN)
-    gA, price = ya.days(q, None) / ya.days(y, None), P[l] / P[l5] if l5 in P else None
+    gA, price = ya.days(q, None) / ya.days(y, None), P[l] / PY[l] if l in PY else None
     past = [qn(q, -k) for k in range(1, 7)]
     f["S1"] = R[y] * gS
     f["S2"] = C(y) * gS * price + U[l] if price else None

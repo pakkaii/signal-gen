@@ -1,0 +1,9 @@
+{
+ "written": "28 December 2026, after the revenue table was typed and before anything was scored",
+ "changes": [
+  {"what": "Yearly change in price per day (used by S2, N12 and I1p only) is now taken from the two figures printed side by side in the same report, instead of from two reports.",
+   "why": "From the report on 2019Q3 the company's price per day includes third-party charges, so two reports no longer compare. The frozen words are 'the latest printed yearly change'; the scorer had joined two reports. It changes one counted forecast, 2019Q4. The main formula is not touched."},
+  {"what": "2015Q4 added to the table (year-ago column of the 2016 report).", "why": "The usual-season rival N4 asks for the step of the last two years; 2018Q1 needs it."}
+ ],
+ "known_not_changed": "The US part before 2019Q3 leaves out third-party charges and from then on includes them. The Canadian part is simply the rest. 2017Q1 revenue holds an unusual sum of take-or-pay money, which lifts the year-ago base of 2018Q1 for our formula and for every rival that uses a year ago."
+}
