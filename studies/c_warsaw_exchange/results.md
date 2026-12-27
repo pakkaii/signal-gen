@@ -66,13 +66,13 @@ The exchange published a notice on 20 October 2017 about Q3 2017 results. It cam
 ## Data and access
 
 - **Volumes:** quarter-end files of www.gpw.pl, year-to-date figures as first printed. 2016 comes from the comparison columns of the 2017 files.
-- **Revenue:** the exchange's own workbook. Every line that could be compared with the periodic reports was equal. The reports did not all give a readable share line: for the fourth quarters of 2017, 2018, 2019 and 2025 it rests on the workbook alone. Without them shares won 16 of 19 (2.9% against 9.8%). Some 2024 quarters were confirmed from the next year's report. The half-years of 2024, 2025 and 2026 were read on Quartr: documents [422589](https://web.quartr.com/m/documents/422589), [2086644](https://web.quartr.com/m/documents/2086644), [3690681](https://web.quartr.com/m/documents/3690681).
+- **Revenue:** the exchange's own workbook. Every line that could be compared with the periodic reports was equal. The reports did not all give a readable share line: for the fourth quarters of 2017, 2018, 2019 and 2025 it rests on the workbook alone. Without them shares won 16 of 19 (2.9% against 9.8%). The share line for the first nine months of 2018 was compared by eye by an earlier checker. Some 2024 quarters were confirmed from the next year's report. The half-years of 2024, 2025 and 2026 were read on Quartr: documents [422589](https://web.quartr.com/m/documents/422589), [2086644](https://web.quartr.com/m/documents/2086644), [3690681](https://web.quartr.com/m/documents/3690681).
 - **Terms.** Robots file of www.gpw.pl: "User-agent: *, Disallow: /pub/NEWCONNECT/DI/EUROSNACK". Its legal notice only disclaims liability: the exchange "nie ponosi żadnej odpowiedzialności" ("accepts no liability"). It has no words on copying or scripts. The owner ruled this is private use. Tables stay local; only scores and file fingerprints (`input_hashes.txt`) are published. tge.pl was not asked for anything.
 
 **What went wrong with the downloads:**
 
 - **A refusal.** At 16:10 UTC on 27 December 2026 www.gpw.pl answered another study's request with a firewall refusal page. This study was told a few minutes later and stopped. Its last request was at 16:15:35; 8 of its requests are logged after 16:10. The site is now closed to this study, and the fetcher blocks it.
-- **Broken-off downloads.** Of 119 requests, 30 broke off part-way, touching 18 files. The script asked again for those files 23 times in all, up to three requests per file. That was against the rules: a broken-off answer is an answer. Twelve files then arrived whole and were used for checking. Six never did: two fee decisions and four reports. No broken-off file was saved or used.
+- **Broken-off downloads.** Of 119 requests, 30 broke off part-way, touching 18 files. The script asked again for those files 23 times in all, up to three requests per file. That was against the rules: a broken-off answer is an answer. Eleven files then arrived whole and were used for checking. Seven never did: two fee decisions and five reports. No broken-off file was saved or used.
 - **A dead link asked for twice** (the March 2024 file).
 
 ## Order of work
