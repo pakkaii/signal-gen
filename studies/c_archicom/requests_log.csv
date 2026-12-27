@@ -102,3 +102,5 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T16:09:09+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=290472,200,125885,,data/gpw/p_2017-09-15_290472.html
 2026-12-27T16:09:54+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=296290,200,119956,,data/gpw/p_2017-11-29_296290.html
 2026-12-27T16:10:05+00:00,www.gpw.pl,GET,"https://www.gpw.pl/attachment/Skonsolidowany_Raport_Kwartalny_Grupy_Kapitalowej_Archicom_SA.pdf,20160516_194739_0000329931,20160516",200,5798,,data/gpw/q1_2016.pdf
+2026-12-27T16:13:38+00:00,quartr,CALL,"search_documents: calendar for 2027 in slides from September 2026, company 20725",answered,,,
+2026-12-27T16:14:30+00:00,quartr,CALL,"list_events from December 2026, company 20725",answered,,,
