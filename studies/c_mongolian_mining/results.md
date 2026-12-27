@@ -32,7 +32,7 @@ A live forecast is cheap and would be useful as an experiment, not as proof. The
 
 Coal revenue of the last half-year x growth in tonnes sold x growth in the official coking coal price, plus gold sold x gold price since the gold mine opened in September 2025.
 
-The price has Chinese value added tax taken out (17%, 16%, then 13%) and is turned into US dollars. Forecasts are dated the day after the second quarter's notice, 28 to 65 days before results (middle: 40). All five profit alerts in the counted halves came later.
+The price has Chinese value added tax taken out (17%, 16%, then 13%) and is turned into US dollars. Forecasts are dated the day after the second quarter's notice, 28 to 65 days before results (middle: 40). All four profit alerts in the counted half-years came later (dates in `checks.txt`).
 
 ## Half by half (Mongolian Mining, million US dollars)
 
