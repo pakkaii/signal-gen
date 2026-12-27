@@ -52,7 +52,7 @@ I committed my list and the way of judging (`review_candidates.md`, e2f25ff) bef
 ## Echo's flats
 
 - **The split is printed in the same notice** in all 11 counted quarters since 2024, and in both notices of late 2023. The 2017 to 2019 notices have no such flats.
-- **It was fixed first:** commit 3c48fa1, already on the public repository 20 minutes before the inputs were committed. The tester had read a checker's note with own and total counts, so it was not blind. The reason is sound: those flats never enter Archicom's revenue.
+- **It was fixed first:** commit 3c48fa1, pushed at 23:51:14, 20 minutes before the inputs were committed. The tester had read a checker's note with own and total counts, so it was not blind. The reason is sound: those flats never enter Archicom's revenue.
 - **With all flats left in: caution** (12 of 21, 24.3%, last eight 4). The choice makes the pass.
 
 ## Quarters nobody had seen
