@@ -126,3 +126,293 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T14:32:06+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/index_66.html,200,68858,,data/lists/cn_66.html
 2026-12-27T14:32:15+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201804/16/422968/article.html,200,11446,"Mon, 16 Apr 2018 01:46:55 GMT",data/prices/app_20180416_422968.html
 2026-12-27T14:32:27+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201803/26/421947/article.html,200,11819,"Tue, 27 Mar 2018 01:52:17 GMT",data/prices/app_20180326_421947.html
+2026-12-27T14:34:13+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0718/ltn20170718215.pdf,200,127261,"Tue, 18 Jul 2017 08:34:15 GMT",data/docs/MMC_n_2017Q2.pdf
+2026-12-27T14:34:13+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201603/24/375519/picture_190905@2x.jpg,200,127983,"Thu, 24 Mar 2016 03:03:27 GMT",data/prices/p_201603_2.jpg
+2026-12-27T14:34:23+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/1018/ltn20171018253.pdf,200,127289,"Wed, 18 Oct 2017 08:53:15 GMT",data/docs/MMC_n_2017Q3.pdf
+2026-12-27T14:34:23+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201604/14/378278/picture_192445@2x.jpg,200,156167,"Thu, 14 Apr 2016 07:12:03 GMT",data/prices/p_201604_1.jpg
+2026-12-27T14:34:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0115/ltn20180115057.pdf,200,127511,"Mon, 15 Jan 2018 00:07:15 GMT",data/docs/MMC_n_2017Q4.pdf
+2026-12-27T14:34:33+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201605/16/380636/picture_195336@2x.jpg,200,148662,"Mon, 16 May 2016 02:08:42 GMT",data/prices/p_201605_1.jpg
+2026-12-27T14:34:43+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0427/ltn20180427628.pdf,200,127097,"Fri, 27 Apr 2018 08:36:16 GMT",data/docs/MMC_n_2018Q1.pdf
+2026-12-27T14:34:44+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201606/14/382584/picture_197415@2x.jpg,200,206892,"Tue, 14 Jun 2016 03:00:39 GMT",data/prices/p_201606_1.jpg
+2026-12-27T14:34:54+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/1009/ltn20181009019.pdf,200,132563,"Mon, 08 Oct 2018 22:54:15 GMT",data/docs/MMC_n_2018Q3.pdf
+2026-12-27T14:34:54+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201607/04/384323/picture_198876@2x.jpg,200,116623,"Mon, 04 Jul 2016 01:47:47 GMT",data/prices/p_201606_3.jpg
+2026-12-27T14:35:04+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0116/ltn20190116529.pdf,200,132916,"Wed, 16 Jan 2019 10:38:15 GMT",data/docs/MMC_n_2018Q4.pdf
+2026-12-27T14:35:05+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201607/25/385906/picture_200992@2x.jpg,200,106418,"Mon, 25 Jul 2016 01:52:16 GMT",data/prices/p_201607_2.jpg
+2026-12-27T14:35:14+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0423/ltn20190423059.pdf,200,132720,"Mon, 22 Apr 2019 23:13:15 GMT",data/docs/MMC_n_2019Q1.pdf
+2026-12-27T14:35:15+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201608/15/387188/picture_202217@2x.jpg,200,115899,"Mon, 15 Aug 2016 02:02:18 GMT",data/prices/p_201608_1.jpg
+2026-12-27T14:35:19+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201609/t20160905_1396798.html,200,299511,,data/prices/p_201608_3.html
+2026-12-27T14:35:24+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0722/ltn20190722417.pdf,200,120164,"Mon, 22 Jul 2019 10:14:44 GMT",data/docs/MMC_n_2019Q2.pdf
+2026-12-27T14:35:25+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201609/26/390103/picture_205995@2x.jpg,200,51615,"Mon, 26 Sep 2016 01:43:28 GMT",data/prices/p_201609_2.jpg
+2026-12-27T14:35:33+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201610/t20161014_1409561.html,200,297433,,data/prices/p_201610_1.html
+2026-12-27T14:35:34+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1025/2019102500011.pdf,200,129966,"Thu, 24 Oct 2019 22:09:38 GMT",data/docs/MMC_n_2019Q3.pdf
+2026-12-27T14:35:36+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201611/04/392493/picture_208695@2x.jpg,200,71169,"Fri, 04 Nov 2016 01:51:09 GMT",data/prices/p_201610_3.jpg
+2026-12-27T14:35:45+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0123/2020012300031.pdf,200,124964,"Wed, 22 Jan 2020 22:26:15 GMT",data/docs/MMC_n_2019Q4.pdf
+2026-12-27T14:35:54+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201611/t20161125_1433856.html,200,300741,,data/prices/p_201611_2.html
+2026-12-27T14:35:55+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0411/2023041101431.pdf,200,126701,"Tue, 11 Apr 2023 11:09:47 GMT",data/docs/MMC_n_2023Q1.pdf
+2026-12-27T14:36:05+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0720/2023072000214.pdf,200,126488,"Thu, 20 Jul 2023 08:30:43 GMT",data/docs/MMC_n_2023Q2.pdf
+2026-12-27T14:36:12+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease//201612/t20161226_1445804.html,200,300758,,data/prices/p_201612_2.html
+2026-12-27T14:36:12+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201701/24/397914/picture_214858@2x.jpg,200,209984,"Tue, 24 Jan 2017 05:28:36 GMT",data/prices/p_201701_2.jpg
+2026-12-27T14:36:15+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1016/2023101600379.pdf,200,126955,"Mon, 16 Oct 2023 08:45:00 GMT",data/docs/MMC_n_2023Q3.pdf
+2026-12-27T14:36:22+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201702/24/399611/picture_216556@2x.jpg,200,109727,"Fri, 24 Feb 2017 01:46:22 GMT",data/prices/p_201702_2.jpg
+2026-12-27T14:36:25+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0122/2024012200309.pdf,200,128295,"Mon, 22 Jan 2024 08:30:41 GMT",data/docs/MMC_n_2023Q4.pdf
+2026-12-27T14:36:26+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201703/t20170306_1469893.html,200,299302,,data/prices/p_201702_3.html
+2026-12-27T14:36:33+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201703/14/400731/picture_218017@2x.jpg,200,194931,"Tue, 14 Mar 2017 01:51:30 GMT",data/prices/p_201703_1.jpg
+2026-12-27T14:36:36+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0422/2024042200315.pdf,200,130523,"Mon, 22 Apr 2024 08:32:34 GMT",data/docs/MMC_n_2024Q1.pdf
+2026-12-27T14:36:43+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201704/05/402364/picture_219924@2x.jpg,200,71401,"Wed, 05 Apr 2017 01:39:20 GMT",data/prices/p_201703_3.jpg
+2026-12-27T14:36:46+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0722/2024072200375.pdf,200,131604,"Mon, 22 Jul 2024 08:32:13 GMT",data/docs/MMC_n_2024Q2.pdf
+2026-12-27T14:36:53+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201705/15/404663/picture_222332@2x.jpg,200,104813,"Mon, 15 May 2017 01:50:02 GMT",data/prices/p_201705_1.jpg
+2026-12-27T14:36:56+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1014/2024101400480.pdf,200,132409,"Mon, 14 Oct 2024 08:31:49 GMT",data/docs/MMC_n_2024Q3.pdf
+2026-12-27T14:37:04+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201705/24/405226/picture_222895@2x.jpg,200,101603,"Wed, 24 May 2017 03:16:48 GMT",data/prices/p_201705_2.jpg
+2026-12-27T14:37:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0117/2025011700604.pdf,200,135221,"Fri, 17 Jan 2025 09:48:10 GMT",data/docs/MMC_n_2024Q4.pdf
+2026-12-27T14:37:14+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201707/04/407564/picture_225381@2x.jpg,200,161468,"Tue, 04 Jul 2017 02:37:40 GMT",data/prices/p_201706_3.jpg
+2026-12-27T14:37:16+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0416/2025041600062.pdf,200,130857,"Tue, 15 Apr 2025 23:33:12 GMT",data/docs/MMC_n_2025Q1.pdf
+2026-12-27T14:37:24+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201708/04/409379/picture_226870@2x.jpg,200,124624,"Fri, 04 Aug 2017 02:07:26 GMT",data/prices/p_201707_3.jpg
+2026-12-27T14:37:27+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0725/2025072500033.pdf,200,467267,"Thu, 24 Jul 2025 22:21:36 GMT",data/docs/MMC_n_2025Q2.pdf
+2026-12-27T14:37:34+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201708/24/410454/picture_227899@2x.jpg,200,207600,"Thu, 24 Aug 2017 01:54:21 GMT",data/prices/p_201708_2.jpg
+2026-12-27T14:37:37+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1015/2025101500378.pdf,200,804208,"Wed, 15 Oct 2025 08:44:21 GMT",data/docs/MMC_n_2025Q3.pdf
+2026-12-27T14:37:45+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201709/25/412315/picture_229420@2x.jpg,200,136740,"Mon, 25 Sep 2017 02:33:15 GMT",data/prices/p_201709_2.jpg
+2026-12-27T14:37:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0120/2026012000360.pdf,200,130596,"Tue, 20 Jan 2026 08:30:15 GMT",data/docs/MMC_n_2025Q4.pdf
+2026-12-27T14:37:58+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0417/2026041700025.pdf,200,128279,"Thu, 16 Apr 2026 22:39:38 GMT",data/docs/MMC_n_2026Q1.pdf
+2026-12-27T14:37:58+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201710/t20171010_1540847.html,200,304788,,data/prices/p_201709_3.html
+2026-12-27T14:37:59+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201710/16/413505/picture_230315@2x.jpg,200,234253,"Mon, 16 Oct 2017 02:13:47 GMT",data/prices/p_201710_1.jpg
+2026-12-27T14:38:08+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1016/2026101600007.pdf,200,142474,"Thu, 15 Oct 2026 22:08:54 GMT",data/docs/MMC_n_2026Q3.pdf
+2026-12-27T14:38:09+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201711/06/414532/picture_231195@2x.jpg,200,248529,"Mon, 06 Nov 2017 01:49:29 GMT",data/prices/p_201710_3.jpg
+2026-12-27T14:38:18+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0818/ltn20140818970.pdf,200,1447688,"Mon, 18 Aug 2014 14:54:15 GMT",data/docs/MMC_r_2014H1.pdf
+2026-12-27T14:38:19+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201711/14/415001/picture_231547@2x.jpg,200,277363,"Tue, 14 Nov 2017 02:02:53 GMT",data/prices/p_201711_1.jpg
+2026-12-27T14:38:28+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0324/ltn20150324011.pdf,200,1134125,"Mon, 23 Mar 2015 22:08:15 GMT",data/docs/MMC_r_2014H2.pdf
+2026-12-27T14:38:29+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201712/04/416076/picture_232738@2x.jpg,200,129275,"Mon, 04 Dec 2017 02:14:21 GMT",data/prices/p_201711_3.jpg
+2026-12-27T14:38:39+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0828/ltn201508281669.pdf,200,454103,"Fri, 28 Aug 2015 14:20:15 GMT",data/docs/MMC_r_2015H1.pdf
+2026-12-27T14:38:46+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201712/t20171214_1562768.html,200,312553,,data/prices/p_201712_1.html
+2026-12-27T14:38:46+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201712/25/417140/picture_233745@2x.jpg,200,238279,"Mon, 25 Dec 2017 01:53:01 GMT",data/prices/p_201712_2.jpg
+2026-12-27T14:38:49+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0328/ltn20160328021.pdf,200,1073870,"Mon, 28 Mar 2016 10:06:15 GMT",data/docs/MMC_r_2015H2.pdf
+2026-12-27T14:38:59+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0826/ltn201608261181.pdf,200,292042,"Fri, 26 Aug 2016 14:32:15 GMT",data/docs/MMC_r_2016H1.pdf
+2026-12-27T14:39:00+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201801/t20180115_1573524.html,200,312527,,data/prices/p_201801_1.html
+2026-12-27T14:39:00+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201802/05/420257/picture_235500@2x.jpg,200,170399,"Mon, 05 Feb 2018 01:47:52 GMT",data/prices/p_201801_3.jpg
+2026-12-27T14:39:09+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0322/ltn20170322924.pdf,200,370536,"Wed, 22 Mar 2017 14:02:15 GMT",data/docs/MMC_r_2016H2.pdf
+2026-12-27T14:39:11+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201803/05/421123/picture_236958@2x.jpg,200,100976,"Mon, 05 Mar 2018 01:48:04 GMT",data/prices/p_201802_3.jpg
+2026-12-27T14:39:20+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0828/ltn201708281266.pdf,200,331135,"Mon, 28 Aug 2017 14:52:15 GMT",data/docs/MMC_r_2017H1.pdf
+2026-12-27T14:39:21+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201803/26/421947/picture_238309@2x.jpg,200,90867,"Mon, 26 Mar 2018 02:04:14 GMT",data/prices/p_201803_2.jpg
+2026-12-27T14:39:25+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201804/t20180404_1592079.html,200,311425,,data/prices/p_201803_3.html
+2026-12-27T14:39:30+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0322/ltn201803221092.pdf,200,363384,"Thu, 22 Mar 2018 12:53:15 GMT",data/docs/MMC_r_2017H2.pdf
+2026-12-27T14:39:31+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201804/16/422968/picture_239817@2x.jpg,200,130464,"Mon, 16 Apr 2018 01:45:26 GMT",data/prices/p_201804_1.jpg
+2026-12-27T14:39:40+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0814/ltn20180814381.pdf,200,311747,"Tue, 14 Aug 2018 08:30:16 GMT",data/docs/MMC_r_2018H1.pdf
+2026-12-27T14:39:41+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201805/05/423600/picture_240784@2x.jpg,200,98719,"Sat, 05 May 2018 00:49:42 GMT",data/prices/p_201804_3.jpg
+2026-12-27T14:39:50+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0317/ltn20190317047.pdf,200,411886,"Sun, 17 Mar 2019 10:31:15 GMT",data/docs/MMC_r_2018H2.pdf
+2026-12-27T14:39:52+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201805/24/424854/picture_242486@2x.jpg,200,233448,"Thu, 24 May 2018 02:59:12 GMT",data/prices/p_201805_2.jpg
+2026-12-27T14:40:00+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0822/ltn20190822529.pdf,200,443014,"Thu, 22 Aug 2019 12:24:46 GMT",data/docs/MMC_r_2019H1.pdf
+2026-12-27T14:40:02+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201806/14/425691/picture_243662@2x.jpg,200,180945,"Thu, 14 Jun 2018 02:49:19 GMT",data/prices/p_201806_1.jpg
+2026-12-27T14:40:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0323/2020032300499.pdf,200,398527,"Mon, 23 Mar 2020 09:04:33 GMT",data/docs/MMC_r_2019H2.pdf
+2026-12-27T14:40:12+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201807/04/426375/picture_244616@2x.jpg,200,106532,"Wed, 04 Jul 2018 02:15:32 GMT",data/prices/p_201806_3.jpg
+2026-12-27T14:40:21+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0815/2023081500624.pdf,200,286527,"Tue, 15 Aug 2023 08:48:58 GMT",data/docs/MMC_r_2023H1.pdf
+2026-12-27T14:40:22+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201807/24/427240/picture_245995@2x.jpg,200,80919,"Tue, 24 Jul 2018 03:44:20 GMT",data/prices/p_201807_2.jpg
+2026-12-27T14:40:31+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0325/2024032500480.pdf,200,429646,"Mon, 25 Mar 2024 09:26:11 GMT",data/docs/MMC_r_2023H2.pdf
+2026-12-27T14:40:41+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0827/2024082700293.pdf,200,1385245,"Tue, 27 Aug 2024 08:30:08 GMT",data/docs/MMC_r_2024H1.pdf
+2026-12-27T14:40:52+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0828/2025082800834.pdf,200,1442690,"Thu, 28 Aug 2025 08:57:58 GMT",data/docs/MMC_r_2025H1.pdf
+2026-12-27T14:40:56+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900017.html,200,654781,,data/prices/p_201807_3.html
+2026-12-27T14:40:56+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201808/14/427996/picture_246983@2x.jpg,200,132630,"Tue, 14 Aug 2018 02:15:56 GMT",data/prices/p_201808_1.jpg
+2026-12-27T14:41:02+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0317/2026031700348.pdf,200,314124,"Tue, 17 Mar 2026 08:30:49 GMT",data/docs/MMC_r_2025H2.pdf
+2026-12-27T14:41:12+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201808/t20180824_1618815.html,200,311785,,data/prices/p_201808_2.html
+2026-12-27T14:41:12+00:00,app.www.gov.cn,GET,https://app.www.gov.cn/govdata/gov/201809/04/428815/picture_248135@2x.jpg,200,119998,"Tue, 04 Sep 2018 01:57:04 GMT",data/prices/p_201808_3.jpg
+2026-12-27T14:41:12+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0820/2026082000345.pdf,200,232024,"Thu, 20 Aug 2026 08:30:09 GMT",data/docs/MMC_r_2026H1.pdf
+2026-12-27T14:41:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0103/2020010301717.pdf,200,64728,"Fri, 03 Jan 2020 10:01:56 GMT",data/docs/HID_n_2019H2.pdf
+2026-12-27T14:41:27+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201809/t20180925_1624571.html,200,325426,,data/prices/p_201809_2.html
+2026-12-27T14:41:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0707/2023070700644.pdf,200,64870,"Fri, 07 Jul 2023 09:27:08 GMT",data/docs/HID_n_2023H1.pdf
+2026-12-27T14:41:43+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0109/2024010900682.pdf,200,64885,"Tue, 09 Jan 2024 11:41:32 GMT",data/docs/HID_n_2023H2.pdf
+2026-12-27T14:41:51+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900099.html,200,654903,,data/prices/p_201810_1.html
+2026-12-27T14:41:53+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0705/2024070500817.pdf,200,64849,"Fri, 05 Jul 2024 08:46:49 GMT",data/docs/HID_n_2024H1.pdf
+2026-12-27T14:41:59+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201604/14/378278/picture_192444@2x.jpg,200,147516,"Thu, 14 Apr 2016 07:11:55 GMT",data/prices/x_201604_1b.jpg
+2026-12-27T14:42:03+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0714/2025071401066.pdf,200,84689,"Mon, 14 Jul 2025 12:55:00 GMT",data/docs/HID_n_2025H1.pdf
+2026-12-27T14:42:10+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201611/04/392493/picture_208696@2x.jpg,200,39713,"Fri, 04 Nov 2016 01:51:09 GMT",data/prices/x_201610_3b.jpg
+2026-12-27T14:42:14+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0109/2026010900617.pdf,200,84676,"Fri, 09 Jan 2026 09:23:48 GMT",data/docs/HID_n_2025H2.pdf
+2026-12-27T14:42:20+00:00,app.www.gov.cn,GET,http://app.www.gov.cn/govdata/gov/201704/05/402364/picture_219925@2x.jpg,200,61836,"Wed, 05 Apr 2017 01:39:21 GMT",data/prices/x_201703_3b.jpg
+2026-12-27T14:42:24+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0901/ltn20150901025.pdf,200,285219,"Mon, 31 Aug 2015 22:20:15 GMT",data/docs/HID_r_2015H1.pdf
+2026-12-27T14:42:34+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0301/ltn20170301025.pdf,200,104761,"Tue, 28 Feb 2017 23:10:15 GMT",data/docs/HID_r_2015H2.pdf
+2026-12-27T14:42:44+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0301/ltn20170301027.pdf,200,97302,"Tue, 28 Feb 2017 23:18:15 GMT",data/docs/HID_r_2016H1.pdf
+2026-12-27T14:42:48+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900140.html,200,652561,,data/prices/p_201811_1.html
+2026-12-27T14:42:55+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0402/ltn20170402057.pdf,200,102734,"Sun, 02 Apr 2017 10:23:15 GMT",data/docs/HID_r_2016H2.pdf
+2026-12-27T14:43:05+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0831/ltn201708311231.pdf,200,102534,"Thu, 31 Aug 2017 14:07:15 GMT",data/docs/HID_r_2017H1.pdf
+2026-12-27T14:43:15+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0329/ltn201803291887.pdf,200,104521,"Thu, 29 Mar 2018 13:19:15 GMT",data/docs/HID_r_2017H2.pdf
+2026-12-27T14:43:19+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900161.html,200,654292,,data/prices/p_201811_3.html
+2026-12-27T14:43:25+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0831/ltn201808311052.pdf,200,97405,"Fri, 31 Aug 2018 10:49:15 GMT",data/docs/HID_r_2018H1.pdf
+2026-12-27T14:43:35+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0329/ltn201903291546.pdf,200,101739,"Fri, 29 Mar 2019 12:36:15 GMT",data/docs/HID_r_2018H2.pdf
+2026-12-27T14:43:38+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900166.html,200,655153,,data/prices/p_201812_1.html
+2026-12-27T14:43:45+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0823/ltn20190823189.pdf,200,98578,"Fri, 23 Aug 2019 08:42:44 GMT",data/docs/HID_r_2019H1.pdf
+2026-12-27T14:43:56+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0331/2020033102871.pdf,200,102380,"Tue, 31 Mar 2020 14:31:50 GMT",data/docs/HID_r_2019H2.pdf
+2026-12-27T14:44:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0831/2023083100781.pdf,200,154972,"Thu, 31 Aug 2023 09:07:48 GMT",data/docs/HID_r_2023H1.pdf
+2026-12-27T14:44:16+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0328/2024032802448.pdf,200,159604,"Thu, 28 Mar 2024 11:45:31 GMT",data/docs/HID_r_2023H2.pdf
+2026-12-27T14:44:24+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900192.html,200,654816,,data/prices/p_201812_3.html
+2026-12-27T14:44:26+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0830/2024083001482.pdf,200,157853,"Fri, 30 Aug 2024 09:49:23 GMT",data/docs/HID_r_2024H1.pdf
+2026-12-27T14:44:36+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0826/2025082600959.pdf,200,160961,"Tue, 26 Aug 2025 10:00:44 GMT",data/docs/HID_r_2025H1.pdf
+2026-12-27T14:44:39+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900233.html,200,654745,,data/prices/p_201901_3.html
+2026-12-27T14:44:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033103039.pdf,200,162309,"Tue, 31 Mar 2026 13:13:12 GMT",data/docs/HID_r_2025H2.pdf
+2026-12-27T14:44:57+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101921.pdf,200,158895,"Mon, 31 Aug 2026 12:02:39 GMT",data/docs/HID_r_2026H1.pdf
+2026-12-27T14:45:02+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201902/t20190226_1650744.html,200,305363,,data/prices/p_201902_2.html
+2026-12-27T14:45:07+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0415/2020041500425.pdf,200,126141,"Wed, 15 Apr 2020 08:30:18 GMT",data/docs/MMC_n_2020Q1.pdf
+2026-12-27T14:45:17+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0721/2020072100639.pdf,200,126113,"Tue, 21 Jul 2020 09:00:24 GMT",data/docs/MMC_n_2020Q2.pdf
+2026-12-27T14:45:27+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1019/2020101900390.pdf,200,126087,"Mon, 19 Oct 2020 08:36:17 GMT",data/docs/MMC_n_2020Q3.pdf
+2026-12-27T14:45:38+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0127/2021012700523.pdf,200,126509,"Wed, 27 Jan 2021 09:01:01 GMT",data/docs/MMC_n_2020Q4.pdf
+2026-12-27T14:45:48+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0412/2021041200687.pdf,200,126554,"Mon, 12 Apr 2021 09:25:50 GMT",data/docs/MMC_n_2021Q1.pdf
+2026-12-27T14:45:55+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900249.html,200,654372,,data/prices/p_201903_1.html
+2026-12-27T14:45:58+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0719/2021071900872.pdf,200,128039,"Mon, 19 Jul 2021 11:16:12 GMT",data/docs/MMC_n_2021Q2.pdf
+2026-12-27T14:46:08+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1022/2021102200293.pdf,200,128092,"Fri, 22 Oct 2021 08:36:38 GMT",data/docs/MMC_n_2021Q3.pdf
+2026-12-27T14:46:19+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0121/2022012100354.pdf,200,128360,"Fri, 21 Jan 2022 08:32:14 GMT",data/docs/MMC_n_2021Q4.pdf
+2026-12-27T14:46:29+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0422/2022042201736.pdf,200,127806,"Fri, 22 Apr 2022 11:18:08 GMT",data/docs/MMC_n_2022Q1.pdf
+2026-12-27T14:46:39+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0725/2022072500363.pdf,200,127274,"Mon, 25 Jul 2022 08:42:10 GMT",data/docs/MMC_n_2022Q2.pdf
+2026-12-27T14:46:49+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/1021/2022102100249.pdf,200,127654,"Fri, 21 Oct 2022 08:30:46 GMT",data/docs/MMC_n_2022Q3.pdf
+2026-12-27T14:46:59+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0118/2023011800803.pdf,200,127035,"Wed, 18 Jan 2023 12:01:43 GMT",data/docs/MMC_n_2022Q4.pdf
+2026-12-27T14:47:03+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900269.html,200,1187163,,data/prices/p_201903_3.html
+2026-12-27T14:47:10+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0805/2020080500973.pdf,200,251416,"Wed, 05 Aug 2020 09:00:11 GMT",data/docs/MMC_r_2020H1.pdf
+2026-12-27T14:47:20+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0316/2021031601184.pdf,200,1120809,"Tue, 16 Mar 2021 10:52:56 GMT",data/docs/MMC_r_2020H2.pdf
+2026-12-27T14:47:30+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0816/2021081600905.pdf,200,288902,"Mon, 16 Aug 2021 09:49:20 GMT",data/docs/MMC_r_2021H1.pdf
+2026-12-27T14:47:41+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0321/2022032100996.pdf,200,446562,"Mon, 21 Mar 2022 11:03:38 GMT",data/docs/MMC_r_2021H2.pdf
+2026-12-27T14:47:51+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0825/2022082500218.pdf,200,283145,"Thu, 25 Aug 2022 08:30:27 GMT",data/docs/MMC_r_2022H1.pdf
+2026-12-27T14:47:55+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900273.html,200,654456,,data/prices/p_201904_1.html
+2026-12-27T14:48:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0321/2023032100718.pdf,200,433244,"Tue, 21 Mar 2023 09:41:50 GMT",data/docs/MMC_r_2022H2.pdf
+2026-12-27T14:48:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0707/2020070700934.pdf,200,64700,"Tue, 07 Jul 2020 09:01:44 GMT",data/docs/HID_n_2020H1.pdf
+2026-12-27T14:48:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0111/2021011100575.pdf,200,64770,"Mon, 11 Jan 2021 09:50:39 GMT",data/docs/HID_n_2020H2.pdf
+2026-12-27T14:48:32+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0709/2021070901278.pdf,200,64644,"Fri, 09 Jul 2021 13:46:50 GMT",data/docs/HID_n_2021H1.pdf
+2026-12-27T14:48:42+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0110/2022011000810.pdf,200,64772,"Mon, 10 Jan 2022 10:36:03 GMT",data/docs/HID_n_2021H2.pdf
+2026-12-27T14:48:52+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900328.html,200,654747,,data/prices/p_201905_2.html
+2026-12-27T14:48:52+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0707/2022070701139.pdf,200,64679,"Thu, 07 Jul 2022 10:08:50 GMT",data/docs/HID_n_2022H1.pdf
+2026-12-27T14:49:02+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0109/2023010900575.pdf,200,68873,"Mon, 09 Jan 2023 10:36:55 GMT",data/docs/HID_n_2022H2.pdf
+2026-12-27T14:49:13+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0831/2020083101763.pdf,200,99216,"Mon, 31 Aug 2020 12:20:26 GMT",data/docs/HID_r_2020H1.pdf
+2026-12-27T14:49:23+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0917/2021091701490.pdf,200,117853,"Fri, 17 Sep 2021 14:27:18 GMT",data/docs/HID_r_2020H2.pdf
+2026-12-27T14:49:31+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900406.html,200,525954,,data/prices/p_201907_3.html
+2026-12-27T14:49:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0917/2021091701492.pdf,200,161577,"Fri, 17 Sep 2021 14:30:02 GMT",data/docs/HID_r_2021H1.pdf
+2026-12-27T14:49:43+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0331/2022033101973.pdf,200,116259,"Thu, 31 Mar 2022 10:28:19 GMT",data/docs/HID_r_2021H2.pdf
+2026-12-27T14:49:50+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900442.html,200,526338,,data/prices/p_201908_3.html
+2026-12-27T14:49:54+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0831/2022083100909.pdf,200,165338,"Wed, 31 Aug 2022 09:29:55 GMT",data/docs/HID_r_2022H1.pdf
+2026-12-27T14:50:04+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0331/2023033103281.pdf,200,162357,"Fri, 31 Mar 2023 13:23:57 GMT",data/docs/HID_r_2022H2.pdf
+2026-12-27T14:50:12+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201910/t20191010_1701563.html,200,293956,,data/prices/p_201909_3.html
+2026-12-27T14:50:28+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/201910/t20191014_1768118.html,200,299610,,data/prices/p_201910_1.html
+2026-12-27T14:50:44+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900494.html,200,524589,,data/prices/p_201910_2.html
+2026-12-27T14:51:02+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201911/t20191115_1709624.html,200,293894,,data/prices/p_201911_1.html
+2026-12-27T14:51:29+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900583.html,200,522213,,data/prices/p_201912_3.html
+2026-12-27T14:51:55+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901706.html,200,664957,,data/prices/p_202301_1.html
+2026-12-27T14:52:19+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901732.html,200,633057,,data/prices/p_202301_2.html
+2026-12-27T14:53:19+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230220_1913663.html,200,628505,,data/prices/p_202302_1.html
+2026-12-27T14:53:57+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202303/t20230304_1927533.html,200,627737,,data/prices/p_202302_3.html
+2026-12-27T14:54:18+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202303/t20230314_1937136.html,200,627809,,data/prices/p_202303_1.html
+2026-12-27T14:54:38+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202304/t20230404_1938344.html,200,685431,,data/prices/p_202303_3.html
+2026-12-27T14:55:02+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202304/t20230413_1938602.html,200,683093,,data/prices/p_202304_1.html
+2026-12-27T14:55:32+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202305/t20230505_1939193.html,200,682083,,data/prices/p_202304_3.html
+2026-12-27T14:55:55+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202305/t20230514_1939402.html,200,650173,,data/prices/p_202305_1.html
+2026-12-27T14:56:48+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202306/t20230602_1940326.html,200,684781,,data/prices/p_202305_3.html
+2026-12-27T14:57:07+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202306/t20230614_1940552.html,200,686415,,data/prices/p_202306_1.html
+2026-12-27T14:57:56+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202307/t20230704_1941001.html,200,670433,,data/prices/p_202306_3.html
+2026-12-27T14:58:17+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202307/t20230713_1941213.html,200,681873,,data/prices/p_202307_1.html
+2026-12-27T14:58:36+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202308/t20230803_1941770.html,200,650693,,data/prices/p_202307_3.html
+2026-12-27T14:58:52+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202308/t20230814_1941939.html,200,649467,,data/prices/p_202308_1.html
+2026-12-27T14:59:38+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202309/t20230904_1942521.html,200,628345,,data/prices/p_202308_3.html
+2026-12-27T15:00:29+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202309/t20230914_1942800.html,200,650747,,data/prices/p_202309_1.html
+2026-12-27T15:00:45+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202310/t20231008_1943363.html,200,650003,,data/prices/p_202309_3.html
+2026-12-27T15:01:26+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202310/t20231013_1943576.html,200,650448,,data/prices/p_202310_1.html
+2026-12-27T15:01:42+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202311/t20231103_1944116.html,200,647772,,data/prices/p_202310_3.html
+2026-12-27T15:02:01+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202311/t20231113_1944471.html,200,650662,,data/prices/p_202311_1.html
+2026-12-27T15:02:42+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202312/t20231204_1945127.html,200,650606,,data/prices/p_202311_3.html
+2026-12-27T15:03:01+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202312/t20231213_1945508.html,200,650490,,data/prices/p_202312_1.html
+2026-12-27T15:03:17+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202401/t20240104_1946219.html,200,651344,,data/prices/p_202312_3.html
+2026-12-27T15:03:33+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202401/t20240113_1946522.html,200,695139,,data/prices/p_202401_1.html
+2026-12-27T15:04:14+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202402/t20240202_1947216.html,200,649611,,data/prices/p_202401_3.html
+2026-12-27T15:05:23+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202402/t20240207_1947532.html,200,652869,,data/prices/p_202402_1.html
+2026-12-27T15:05:37+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202403/t20240321_1948076.html,200,402273,,data/prices/p_202402_3.html
+2026-12-27T15:06:11+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202403/t20240321_1948097.html,200,402227,,data/prices/p_202403_1.html
+2026-12-27T15:06:26+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202404/t20240403_1948249.html,200,402019,,data/prices/p_202403_3.html
+2026-12-27T15:06:41+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202404/t20240412_1948512.html,200,424737,,data/prices/p_202404_1.html
+2026-12-27T15:07:00+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202405/t20240506_1948962.html,200,424777,,data/prices/p_202404_3.html
+2026-12-27T15:07:15+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202405/t20240514_1950313.html,200,424773,,data/prices/p_202405_1.html
+2026-12-27T15:07:29+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202406/t20240603_1954218.html,200,425702,,data/prices/p_202405_3.html
+2026-12-27T15:07:44+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202406/t20240613_1954619.html,200,428740,,data/prices/p_202406_1.html
+2026-12-27T15:07:59+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202407/t20240712_1955583.html,200,426599,,data/prices/p_202407_1.html
+2026-12-27T15:08:45+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202408/t20240802_1955927.html,200,433729,,data/prices/p_202407_3.html
+2026-12-27T15:09:22+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202408/t20240813_1955970.html,200,510391,,data/prices/p_202408_1.html
+2026-12-27T15:09:39+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202409/t20240903_1956185.html,200,532711,,data/prices/p_202408_3.html
+2026-12-27T15:10:19+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202409/t20240913_1956443.html,200,533079,,data/prices/p_202409_1.html
+2026-12-27T15:10:37+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202410/t20241008_1956826.html,200,533065,,data/prices/p_202409_3.html
+2026-12-27T15:10:57+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202410/t20241013_1956900.html,200,533065,,data/prices/p_202410_1.html
+2026-12-27T15:11:12+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202411/t20241101_1957234.html,200,533380,,data/prices/p_202410_3.html
+2026-12-27T15:11:29+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202411/t20241112_1957382.html,200,533074,,data/prices/p_202411_1.html
+2026-12-27T15:11:50+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202412/t20241203_1957630.html,200,509666,,data/prices/p_202411_3.html
+2026-12-27T15:12:05+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202412/t20241213_1957747.html,200,509886,,data/prices/p_202412_1.html
+2026-12-27T15:12:27+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202501/t20250103_1958140.html,200,509896,,data/prices/p_202412_3.html
+2026-12-27T15:13:00+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202501/t20250114_1958197.html,200,510296,,data/prices/p_202501_1.html
+2026-12-27T15:13:17+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202501/t20250123_1958423.html,200,510290,,data/prices/p_202501_2.html
+2026-12-27T15:13:34+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202502/t20250214_1958707.html,200,510260,,data/prices/p_202502_1.html
+2026-12-27T15:13:51+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202503/t20250304_1958845.html,200,405558,,data/prices/p_202502_3.html
+2026-12-27T15:14:05+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202503/t20250313_1958957.html,200,405612,,data/prices/p_202503_1.html
+2026-12-27T15:14:21+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202504/t20250402_1959191.html,200,409172,,data/prices/p_202503_3.html
+2026-12-27T15:14:36+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202504/t20250414_1959288.html,200,405226,,data/prices/p_202504_1.html
+2026-12-27T15:15:14+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202505/t20250506_1959568.html,200,509888,,data/prices/p_202504_3.html
+2026-12-27T15:15:29+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202505/t20250514_1959792.html,200,510078,,data/prices/p_202505_1.html
+2026-12-27T15:16:02+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202506/t20250603_1959991.html,200,510216,,data/prices/p_202505_3.html
+2026-12-27T15:16:17+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202506/t20250613_1960154.html,200,523426,,data/prices/p_202506_1.html
+2026-12-27T15:16:33+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202507/t20250714_1960397.html,200,405106,,data/prices/p_202507_1.html
+2026-12-27T15:16:53+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202508/t20250801_1960583.html,200,409186,,data/prices/p_202507_3.html
+2026-12-27T15:17:30+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202508/t20250813_1960659.html,200,408968,,data/prices/p_202508_1.html
+2026-12-27T15:17:51+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202509/t20250903_1961000.html,200,405902,,data/prices/p_202508_3.html
+2026-12-27T15:18:05+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202509/t20250912_1961169.html,200,409036,,data/prices/p_202509_1.html
+2026-12-27T15:18:27+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202510/t20251009_1961456.html,200,408968,,data/prices/p_202509_3.html
+2026-12-27T15:18:47+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202510/t20251023_1961676.html,200,406272,,data/prices/p_202510_2.html
+2026-12-27T15:19:16+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202511/t20251103_1961784.html,200,406778,,data/prices/p_202510_3.html
+2026-12-27T15:19:45+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202511/t20251113_1961845.html,200,406538,,data/prices/p_202511_1.html
+2026-12-27T15:19:59+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202512/t20251203_1961979.html,200,406548,,data/prices/p_202511_3.html
+2026-12-27T15:20:14+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202512/t20251212_1962058.html,200,406524,,data/prices/p_202512_1.html
+2026-12-27T15:20:41+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202601/t20260104_1962240.html,200,420048,,data/prices/p_202512_3.html
+2026-12-27T15:20:57+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202602/t20260204_1962539.html,200,435231,,data/prices/p_202601_3.html
+2026-12-27T15:21:13+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202602/t20260213_1962621.html,200,422695,,data/prices/p_202602_1.html
+2026-12-27T15:21:38+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202603/t20260303_1962691.html,200,423749,,data/prices/p_202602_3.html
+2026-12-27T15:21:53+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202603/t20260312_1962756.html,200,435479,,data/prices/p_202603_1.html
+2026-12-27T15:22:08+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202604/t20260403_1962983.html,200,435529,,data/prices/p_202603_3.html
+2026-12-27T15:22:28+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202604/t20260413_1963295.html,200,435729,,data/prices/p_202604_1.html
+2026-12-27T15:22:42+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202605/t20260506_1963594.html,200,435333,,data/prices/p_202604_3.html
+2026-12-27T15:22:59+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202605/t20260514_1963691.html,200,422855,,data/prices/p_202605_1.html
+2026-12-27T15:23:16+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202606/t20260603_1963874.html,200,422825,,data/prices/p_202605_3.html
+2026-12-27T15:23:32+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202606/t20260612_1963938.html,200,422985,,data/prices/p_202606_1.html
+2026-12-27T15:24:04+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202607/t20260703_1964057.html,200,422939,,data/prices/p_202606_3.html
+2026-12-27T15:24:32+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202607/t20260713_1964100.html,200,422943,,data/prices/p_202607_1.html
+2026-12-27T15:24:48+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202608/t20260803_1964273.html,200,423251,,data/prices/p_202607_3.html
+2026-12-27T15:25:02+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202608/t20260813_1965025.html,200,423229,,data/prices/p_202608_1.html
+2026-12-27T15:25:24+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202609/t20260903_1965182.html,200,435479,,data/prices/p_202608_3.html
+2026-12-27T15:26:03+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202609/t20260914_1965293.html,200,435489,,data/prices/p_202609_1.html
+2026-12-27T15:26:36+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202610/t20261008_1965465.html,200,436127,,data/prices/p_202609_3.html
+2026-12-27T15:26:56+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202610/t20261023_1965679.html,200,437294,,data/prices/p_202610_2.html
+2026-12-27T15:27:16+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202611/t20261103_1965738.html,200,435852,,data/prices/p_202610_3.html
+2026-12-27T15:27:38+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202611/t20261113_1965820.html,200,435868,,data/prices/p_202611_1.html
+2026-12-27T15:28:06+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html,200,436186,,data/prices/p_202611_3.html
+2026-12-27T15:28:21+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202612/t20261214_1966062.html,200,436128,,data/prices/p_202612_1.html
+2026-12-27T15:28:38+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html,200,436132,,data/prices/p_202612_2.html
+2026-12-27T15:29:27+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900591.html,200,655685,,data/prices/p_202001_1.html
+2026-12-27T15:29:46+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/202006/t20200605_1754411.html,200,298594,,data/prices/p_202005_3.html
+2026-12-27T15:30:13+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900840.html,200,629963,,data/prices/p_202008_3.html
+2026-12-27T15:30:26+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/202009/t20200925_1791487.html,200,300888,,data/prices/p_202009_2.html
+2026-12-27T15:30:42+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/202012/t20201214_1809078.html,200,300885,,data/prices/p_202012_1.html
+2026-12-27T15:30:56+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/202012/t20201225_1811758.html,200,299320,,data/prices/p_202012_2.html
+2026-12-27T15:31:24+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900956.html,200,630328,,data/prices/p_202012_3.html
+2026-12-27T15:31:50+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/202107/t20210706_1818971.html,200,413989,,data/prices/p_202106_3.html
+2026-12-27T15:32:12+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/202107/t20210715_1819426.html,200,414046,,data/prices/p_202107_1.html
+2026-12-27T15:32:50+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/202111/t20211125_1824809.html,200,434793,,data/prices/p_202111_2.html
+2026-12-27T15:33:18+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901327.html,200,629810,,data/prices/p_202112_3.html
+2026-12-27T15:33:37+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901332.html,200,559665,,data/prices/p_202201_1.html
+2026-12-27T15:33:53+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901366.html,200,551145,,data/prices/p_202201_3.html
+2026-12-27T15:34:10+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901392.html,200,628639,,data/prices/p_202202_2.html
+2026-12-27T15:34:25+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901397.html,200,630947,,data/prices/p_202202_3.html
+2026-12-27T15:34:42+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901401.html,200,630707,,data/prices/p_202203_1.html
+2026-12-27T15:35:04+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901420.html,200,895071,,data/prices/p_202203_3.html
+2026-12-27T15:35:21+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901424.html,200,600301,,data/prices/p_202204_1.html
+2026-12-27T15:35:38+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901455.html,200,756979,,data/prices/p_202204_3.html
+2026-12-27T15:35:55+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901459.html,200,632647,,data/prices/p_202205_1.html
+2026-12-27T15:36:24+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901481.html,200,627687,,data/prices/p_202205_3.html
+2026-12-27T15:36:41+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901485.html,200,627603,,data/prices/p_202206_1.html
+2026-12-27T15:37:17+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901503.html,200,595485,,data/prices/p_202206_3.html
+2026-12-27T15:37:41+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901507.html,200,630865,,data/prices/p_202207_1.html
+2026-12-27T15:37:59+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901541.html,200,630923,,data/prices/p_202207_3.html
+2026-12-27T15:38:26+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901545.html,200,626027,,data/prices/p_202208_1.html
+2026-12-27T15:38:59+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901569.html,200,625855,,data/prices/p_202208_3.html
+2026-12-27T15:39:15+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901574.html,200,625353,,data/prices/p_202209_1.html
+2026-12-27T15:39:30+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901606.html,200,624153,,data/prices/p_202209_3.html
+2026-12-27T15:39:48+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901612.html,200,624528,,data/prices/p_202210_1.html
+2026-12-27T15:40:20+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901646.html,200,629878,,data/prices/p_202210_3.html
+2026-12-27T15:40:59+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901650.html,200,625404,,data/prices/p_202211_1.html
+2026-12-27T15:41:28+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901669.html,200,632856,,data/prices/p_202211_3.html
+2026-12-27T15:41:45+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901675.html,200,632502,,data/prices/p_202212_1.html
+2026-12-27T15:42:03+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901702.html,200,661398,,data/prices/p_202212_3.html
