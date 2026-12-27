@@ -1,0 +1,72 @@
+1. Raw lists read again: 2838 run dates, 41482 different notices, 2 lines not readable
+   contractor names on the lists that hold 'Horizon' or 'Western Energy': ['Horizon Drilling Inc.']
+2. Reports: 37 quarters x 6 values read by my own reader; different from the tester's table: 0 []
+   segment revenue printed differently a year later: never
+   days from the date on the report to the results date used: [0, 1]
+3. Frozen rule and 34 rivals rebuilt. Biggest difference from the tester, any quarter: main 0.002%; largest others [('I6', '5.09%'), ('S1', '0.00%'), ('N9', '0.00%'), ('N4', '0.00%')]
+   frozen rivals 34; hardest K3; hardest without any list figure N9
+   GRADE A against K3                                              6.12% /  9.20%  won 13 of 19, last 8: 6  build with caution; one win flipped: build with caution
+   grade B against S3                                              6.12% /  9.05%  won 11 of 19, last 8: 5  build with caution
+   grade B against S1                                              6.12% / 10.78%  won 13 of 19, last 8: 5  build with caution
+   without any list figure, N9                                     6.12% / 14.09%  won 16 of 19, last 8: 6  worth building; one win flipped: worth building
+4. Reviewer's rivals (list committed first, 618d797). Ours / theirs
+   T1  [filled in: 2026Q2]                                         6.12% /  7.35%  won 11 of 19, last 8: 6  build with caution
+   V16                                                             6.12% /  8.97%  won 11 of 19, last 8: 5  build with caution
+   V8                                                              6.12% /  9.14%  won 16 of 19, last 8: 7  worth building
+   V14                                                             6.12% /  9.28%  won 12 of 19, last 8: 5  build with caution
+   V10                                                             6.12% /  9.44%  won 13 of 19, last 8: 6  build with caution
+   V15  [filled in: 2026Q2]                                        6.12% /  9.86%  won 14 of 19, last 8: 7  caution (70% won, but not with one win flipped)
+   V11                                                             6.12% /  9.86%  won 13 of 19, last 8: 6  build with caution
+   V6                                                              6.12% / 10.37%  won 12 of 19, last 8: 4  build with caution
+   V5                                                              6.12% / 10.47%  won 15 of 19, last 8: 7  worth building
+   V7                                                              6.12% / 10.60%  won 13 of 19, last 8: 5  build with caution
+   V17                                                             6.12% / 11.26%  won 14 of 19, last 8: 6  caution (70% won, but not with one win flipped)
+   V12                                                             6.12% / 11.77%  won 15 of 19, last 8: 6  worth building
+   V13                                                             6.12% / 12.27%  won 15 of 19, last 8: 6  worth building
+   V9  [filled in: 2018Q1]                                         6.12% / 13.41%  won 15 of 19, last 8: 6  worth building
+   V19                                                             6.12% / 13.70%  won 14 of 19, last 8: 6  caution (70% won, but not with one win flipped)
+   V21                                                             6.12% / 18.40%  won 14 of 19, last 8: 6  caution (70% won, but not with one win flipped)
+   V18                                                             6.12% / 18.65%  won 15 of 19, last 8: 6  worth building
+   V2  [filled in: 2026Q2,2026Q3]                                  6.12% / 21.16%  won 16 of 19, last 8: 6  worth building
+   V4                                                              6.12% / 21.87%  won 15 of 19, last 8: 6  worth building
+   V1  [filled in: 2026Q2]                                         6.12% / 21.99%  won 15 of 19, last 8: 6  worth building
+   V20                                                             6.12% / 26.23%  won 16 of 19, last 8: 6  worth building
+   V3                                                              6.12% / 31.37%  won 17 of 19, last 8: 7  worth building
+   rivals that would make it 'skip': none | rivals that hold it at caution: 26 of 56
+5. How firm (against K3)
+   1 more won: 14 of 19: build with caution
+   2 more won: 15 of 19: worth building
+   wins fewer: {1: 'build with caution', 2: 'build with caution', 3: 'build with caution', 4: 'skip'}
+   before 2020                                                     6.73% / 11.01%  won  5 of 8, last 8: 5  too few to judge
+   since 2024                                                      5.68% /  7.88%  won  8 of 11, last 8: 6  too few to judge
+   2025 and 2026                                                   6.54% /  7.26%  won  5 of 7, last 8: 5  too few to judge
+   second quarters                                                10.80% / 11.07%  won  2 of 5, last 8: 2  too few to judge
+   all but second quarters                                         4.45% /  8.53%  won 11 of 14, last 8: 7  worth building
+   without our two best (2018Q2, 2019Q4)                           6.12% /  7.34%  won 11 of 17, last 8: 6  build with caution
+   without our worst (2025Q2)                                      4.91% /  9.28%  won 13 of 18, last 8: 7  caution (70% won, but not with one win flipped)
+   without three quarters whose days were known                    5.21% /  9.41%  won 11 of 16, last 8: 6  build with caution
+   without 2019Q4 (no January 2020 lists)                          5.88% /  8.41%  won 12 of 18, last 8: 6  build with caution
+   with 2023                                                       6.64% / 10.23%  won 17 of 23, last 8: 6  caution (70% won, but not with one win flipped)
+   any one quarter removed: {'build with caution': 19} | at least 70% won but not with one flipped: 6
+   mean gain 3.1 points, standard error 2.4
+   take-or-pay money of early 2017 out of our base                 6.01% /  9.20%  won 13 of 19, last 8: 6  build with caution
+   limit of 15 days instead of 30                                  7.81% /  9.20%  won 11 of 19, last 8: 5  build with caution
+   limit of 20 days instead of 30                                  6.80% /  9.20%  won 12 of 19, last 8: 6  build with caution
+   limit of 25 days instead of 30                                  6.25% /  9.20%  won 12 of 19, last 8: 6  build with caution
+   limit of 35 days instead of 30                                  6.27% /  9.20%  won 13 of 19, last 8: 6  build with caution
+   limit of 40 days instead of 30                                  6.43% /  9.20%  won 14 of 19, last 8: 6  caution (70% won, but not with one win flipped)
+   limit of 45 days instead of 30                                  6.54% /  9.20%  won 14 of 19, last 8: 6  caution (70% won, but not with one win flipped)
+   last 3 days of the quarter missing                              6.14% /  9.20%  won 12 of 19, last 8: 6  build with caution
+   last 10 days of the quarter missing                             6.04% /  9.20%  won 12 of 19, last 8: 5  build with caution
+   last 30 days of the quarter missing                             7.39% /  9.20%  won 12 of 19, last 8: 5  build with caution
+6. Timing, cut-off five days before results
+   daily lists: days from run date to the date the file was saved: {'same day or next': 2709, 'others': 129}
+      2017-19: 1089 of 1089 saved on the run date or the day after
+      2022-26: 1620 of 1749 saved on the run date or the day after
+   save date of the quarter's last monthly bundle: {'in hand': ['2018Q3', '2018Q4', '2019Q1', '2019Q4', '2024Q1', '2024Q3', '2024Q4', '2025Q1', '2025Q3', '2025Q4', '2026Q1', '2026Q2', '2026Q3'], 'saved after results': ['2018Q1', '2018Q2', '2019Q2', '2019Q3', '2024Q2', '2025Q2']}
+   the same dates, in days before (+) or after (-) results: {'2018Q1': -9, '2018Q2': -19, '2018Q3': 12, '2018Q4': 36, '2019Q1': 20, '2019Q2': -41, '2019Q3': -12, '2019Q4': 56, '2024Q1': 14, '2024Q2': -3, '2024Q3': 27, '2024Q4': 40, '2025Q1': 7, '2025Q2': -19, '2025Q3': 20, '2025Q4': 50, '2026Q1': 28, '2026Q2': 28, '2026Q3': 15}
+   run dates on disk reach past the quarter's end and to the cut-off: ['2019Q4'] <- quarters with a gap before the cut-off
+   days that bundles alone would leave out: {'2018Q1': 31, '2018Q2': 30, '2019Q2': 30, '2019Q3': 30, '2024Q2': 30, '2025Q2': 61}
+   our forecast from bundles saved by the cut-off only             6.50% /  9.20%  won 13 of 19, last 8: 6  build with caution
+7. Direction against a year ago right in 17 of 19
+   sister test: signed misses of days and of revenue, correlation 0.76; same sign in 9 of 19

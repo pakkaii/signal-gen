@@ -1,13 +1,18 @@
 # Western Energy Services: drilling revenue from Alberta's daily list of rigs
 
-**Draft, not yet independently reviewed.** Tested 28 December 2026 (Manila time).
+**Independently reviewed, 28 December 2026** ([review](review.md)): verdict agreed, some wording corrected. Tested the same day (Manila time).
 
 ## Verdict
 
-**Build with caution.** The forecast was closer than the hardest simple forecast in 13 of 19 quarters (68%; the bar is 70%). Its average miss was 6.1% against 9.2%, a third smaller. In the last 8 quarters it won 6.
+**Build with caution.** The forecast was closer than the hardest simple forecast in 13 of 19 quarters (68%; the bar is 70%). Its average miss was 6.1% against 9.2%, a third smaller. In the last 8 quarters it won 6. This is the first score; the review rebuilt it with separate code and got the same.
 
-- **One win short, like the sister test.** The same count was tested on drilling *days* on 26 December and also won 13 of 19. This is the same signal, the same company and the same quarters, so it is **not a second proof**. It shows that the count carries through to dollars.
-- **It is a steady caution.** It stays caution with one or two wins flipped, and with any one quarter removed it is caution (13 times) or a pass (6 times).
+**Why, in two sentences.** Alberta names the rigs at work every day, so you can count Western's busy rigs weeks before it reports, and that count missed by less on average than any simple rule we tried. But the best simple rule was still closer in 6 of 19 quarters, too many for a pass.
+
+**Second grade, beside the verdict: build with caution** (against shorter forms of our own formula, 11 of 19 won, 6.1% against 9.0%).
+
+- **Two wins short.** The fixed bar asks for 70% *and* that it still holds with one win taken away. That takes 15 of 19. *(Corrected in review; the draft said one win short.)*
+- **Not a second proof.** The same count was tested on drilling *days* on 26 December and also won 13 of 19. This is the same list, the same company and the same quarters, so count the two as one result. New is only that the count carries through to dollars.
+- **It is a steady caution.** It stays caution with one more win, with up to three fewer, and with any one quarter removed. *(Corrected in review: the draft counted 6 of those 19 cases as a pass, but they fail when one win is taken away.)*
 - **Mostly bookkeeping.** Since mid-2019 the segment's revenue is exactly days drilled x price per day. The list gives the days early. The price is not forecast; we use last year's.
 
 ## The words
@@ -33,6 +38,7 @@ The list cannot see US rigs, so growth on the list is applied only to the Canadi
 | Without three quarters whose *days* I knew beforehand | 5.2% | 9.4% | 11 of 16 |
 | Without 2024 (its year-ago base is 2023) | 6.6% | 9.3% | 10 of 15 |
 | Without Q2 2026 (five daily lists missing) | 6.1% | 8.9% | 12 of 18 |
+| Without our two best quarters *(review)* | 6.1% | 7.3% | 11 of 17 |
 | With 2023 added (information) | 6.6% | 10.2% | 17 of 23 |
 
 **The hardest rival** (of 34 named beforehand): Western's Canadian revenue per rig-day of *all* contractors on the list over the last three quarters x this quarter's rig-days of all contractors, plus the last US part. It uses the free industry total but not Western's own line.
@@ -47,7 +53,9 @@ The list cannot see US rigs, so growth on the list is applied only to the Canadi
 | Best use of the oil price (half all rig-days, half oil) | 14.4% | 13 |
 | Last quarter | 34.0% | 15 |
 
-If someone holds that the industry total from the same list is part of our signal, the rival is 14.1% and the result would be "worth building". The frozen file ruled the other way, so the verdict is caution.
+**Harder rivals found later.** The reviewer listed 21 more simple forecasts before scoring them. One was slightly harder: the middle one of five simple forecasts (9.0%, we won 11 of 19). A mixture found after the first score is harder still: half the hardest rival, half "average of four quarters x rigs running" (7.4% to 7.5%, 11 of 19). Both leave the verdict at caution; none makes it a skip.
+
+If someone holds that the industry total from the same list is part of our signal, the rival is 14.1% and the result would be "worth building". The project's rules do not settle this. The frozen file ruled the other way beforehand, as the study on days did, so the verdict is caution.
 
 **Second grade, against our own shorter forms:** last quarter as the base misses by 9.0% (we win 11); no US split misses by 10.8% (we win 13). Grade: caution. The US step earns its place. Adding the latest change in day price made it worse (7.1%).
 
@@ -55,7 +63,7 @@ If someone holds that the industry total from the same list is part of our signa
 
 - **It sees Western leave the market.** It called the right direction against a year ago in 17 of 19 quarters. In the six quarters with the biggest change it missed by 4.2% against 8.9%, and won 5.
 - **Spring is weak, again.** Thaw stops most drilling from April to June. In second quarters it missed by 10.8% and won 2 of 5. In the others it missed by 4.5% and won 11 of 14. The earlier test showed the same, so I knew this pattern beforehand, but I froze no rule for it.
-- **One bad quarter:** Q2 2025, 28% too high. Many short notices came from the same rigs. Without it the miss is 4.9% against 9.3%, 13 of 18 won, which would pass. That is hindsight.
+- **One bad quarter:** Q2 2025, 28% too high. Many short notices came from the same rigs. Without it the miss is 4.9% against 9.3%, 13 of 18 won. That is still caution, because it fails with one win taken away. *(Corrected in review.)*
 - **What is left to gain:** with the true Canadian days the miss would be 4.8%; with the true US part 5.2%. *(Checks after the score.)*
 - **Fragile win count:** 5% of random error in the count keeps caution in 92% of trial runs but reaches 14 wins in only 5%.
 
@@ -63,7 +71,8 @@ If someone holds that the industry total from the same list is part of our signa
 
 - Results come 21 to 29 days after the quarter for the first three quarters, 44 to 58 days for the fourth.
 - The forecast is as good with the last 3 or 10 days of the quarter missing (6.1%, 6.0%; 12 of 19 won). With the last 30 days missing it is 7.4%.
-- This needs the **daily** lists, which stay online for about a week. The earlier review found that in 6 of 19 quarters the last monthly bundle was saved after results.
+- This needs the **daily** lists, which stay online for about a week, so someone must save them every few days. The save dates of the files make daily access likely, not proven.
+- The **monthly** bundles are not enough. In 6 of 19 quarters (Q1 and Q2 2018, Q2 and Q3 2019, Q2 2024, Q2 2025) the last one was saved 3 to 41 days after results. With only the bundles in hand on the day, the miss is 6.5% and we win 13 of 19 *(review)*.
 
 ## Next live forecast: October to December 2026
 
@@ -89,7 +98,7 @@ If someone holds that the industry total from the same list is part of our signa
 | Inputs (fingerprints, dates) | 940b53f | 16:17:02 |
 | First score, unchanged | 220d604 | 16:19:26 |
 
-All 23 forecasts were worked out again with separate code; none differs by more than 0.002%.
+All 23 forecasts were worked out again with separate code, by me and by the reviewer; none differs by more than 0.002%. The revenue table was saved 44 seconds after the rules were committed. Git shows the order; that I read no revenue before the rules rests on my word.
 
 ## Slips and limits
 
@@ -100,6 +109,7 @@ All 23 forecasts were worked out again with separate code; none differs by more 
 5. Q1 2017 held unusual take-or-pay money, which lifts the base for Q1 2018 (we were 6% too high).
 6. The list covers Alberta only; Western also drills elsewhere in western Canada.
 7. One line of the first output (US share by quarter) is kept off the published copy. Checks (`checks.py`) came after the score.
-8. Versions: one main formula, three side versions, 34 rivals.
+8. Versions: one main formula, three side versions, 34 rivals. The review added 21 rivals, which could only lower the verdict.
+9. The gain is 3.1 points on average with a standard error of 2.4, so luck cannot be ruled out *(review)*.
 
 Forecasts of a reported figure, not investment advice.
