@@ -1,0 +1,6 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-27T14:44:55+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001318605.json,200,162192,,data/sec/submissions.json
+2026-12-27T15:10:00+00:00,quartr,CALL,search_companies TSLA,ok,,,
+2026-12-27T15:10:30+00:00,quartr,CALL,list_documents 2014 to 2020 (titles only),ok,,,
+2026-12-27T15:11:00+00:00,quartr,CALL,search 'resale value guarantee' Q3 2016,ok,,,
+2026-12-27T15:11:30+00:00,quartr,CALL,document 426006 pages 10-12 (accounting notes),ok,,,

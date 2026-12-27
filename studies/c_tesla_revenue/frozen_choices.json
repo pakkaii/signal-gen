@@ -1,0 +1,80 @@
+{
+ "study": "Tesla, quarterly automotive revenue, from its own delivery notice",
+ "written": "2026-12-27, before any revenue figure was opened in this study",
+ "figure": {
+  "main": "Total automotive revenue as first printed in the quarter's results letter or deck: car sales, car leasing and regulatory credits together. Up to Q2 2016 the printed line was called simply 'Automotive' and already held all three; from Q3 2016 it is the printed 'Total automotive revenues'.",
+  "why": "The narrower line (car sales without leasing and credits) follows the count better in principle, but it was not printed in the same way through 2015 to 2019: leasing was split off only in Q3 2016, and regulatory credits sat inside car sales until about 2020. Total automotive is the one line printed throughout, so no hand subtraction is needed. The price: credits and lease income do not follow the count and count against us.",
+  "side_figure": "total company revenue, first printed",
+  "side_figure_forecast": "main automotive forecast + (last quarter's total revenue - last quarter's automotive revenue)"
+ },
+ "main_formula": "last quarter's automotive revenue x (cars delivered this quarter / cars delivered last quarter)",
+ "main_formula_why": "The plainest form, the one written by the idea finder before this test, and the one the project's rules prefer (last period's ratio) because revenue per car has no known season. All cars counted alike. Leased cars stay in the count on both sides: their share is printed only since October 2019.",
+ "counts": "The count in the notice, for the quarter forecast and for the quarter before. Quarters before 2015 had no notice: the count in the results letter. Small later corrections are ignored. '3 July 2017' and its update of 7 July give the same count.",
+ "side_versions": {
+  "S1_models_2_to_1": "same, but cars counted as 2 x (Model S, X and 'other models') + 1 x (Model 3 and Y). The 2 to 1 is Tesla's own announced starting prices when Model 3 was shown (35,000 dollars against about 70,000 for the cheapest Model S). The Model S price is from memory and must be confirmed in a dated Tesla document or marked unverified. Fixed for all quarters, not refitted.",
+  "S2_revenue_per_car_4_quarters": "cars delivered x (automotive revenue of the last four quarters / cars delivered in them)",
+  "S3_without_leased_cars": "main formula on cars NOT subject to lease accounting, in quarters where both notices print the share (rounded percent); elsewhere equal to the main formula"
+ },
+ "rivals_grade_A": {
+  "note": "none uses this quarter's notice",
+  "A01_last_quarter": "R1",
+  "A02_year_ago": "R4",
+  "A03_mean_last_and_year_ago": "(R1+R4)/2",
+  "A04_year_ago_x_latest_growth": "R4 x R1/R5 (the same thing as last quarter x last year's step between the two quarters)",
+  "A05_average_3": "", "A06_average_4": "", "A07_average_6": "",
+  "A08_last_plus_season_in_dollars": "R1 + (R4 - R5)",
+  "A09_trend": "R1 + (R1 - R5)/4",
+  "A10_mean_of_last_and_A04": "",
+  "A11_last_x_days": "R1 x days in this quarter / days in last quarter",
+  "A12_last_production": "R1 x cars produced last quarter / cars delivered last quarter (last notice)",
+  "A13_outlook_even_else_last": "company's delivery outlook x last quarter's revenue per car; a half-year or yearly number less what is done, spread evenly; where no number, R1",
+  "A14_outlook_even_else_mean": "same, where no number (R1+R4)/2",
+  "A15_outlook_even_else_avg4": "same, where no number the average of four",
+  "A16_outlook_season_else_last": "as A13 but the remainder spread as in the same quarters a year earlier",
+  "A17_outlook_season_else_mean": "", "A18_outlook_season_else_avg4": "",
+  "A19_outlook_even_2_to_1_else_last": "as A13 with the two model groups weighted 2 to 1 where the outlook gives them apart",
+  "A20_outlook_season_2_to_1_else_last": "as A16, weighted",
+  "A21_mean_of_A13_and_last": "",
+  "A22_mean_of_A16_and_last": ""
+ },
+ "outlook_rules": [
+  "Newest statement by the company in print before the day of the notice: last results letter or deck, or the previous delivery notice. A quarter number beats a half-year number, which beats a yearly one. An older statement about the same period stays valid until a newer document changes or withdraws it.",
+  "Range: the middle. 'About', 'at or slightly above', 'more than', 'at least' X: X.",
+  "Yearly growth as a percentage: last year's deliveries x (1+g). 'Growth' or 'slight growth' without a number: last year's total (0% growth).  'Notably lower growth' or a many-year average rate: no number.",
+  "Number for one model group only: the other group is taken at last quarter's PRODUCTION of that group. A production number for a group is used where no delivery number is given. A weekly rate to be reached at a future date is not a number for the quarter.",
+  "If the remainder would be zero or negative: no number.",
+  "Spoken remarks on calls are not collected; said openly as a gap."
+ ],
+ "rivals_not_scored": {
+  "analyst_consensus": "not free data here. Analysts do this same multiplication on the morning of the notice, so a win here is not a win against the market.",
+  "consensus_of_deliveries_compiled_by_tesla": "Tesla has posted analysts' average delivery estimates on its own site in recent quarters (from memory). www.tesla.com refused our script, so not scored.",
+  "list_prices": "no dated free source of Tesla list prices for all quarters is at hand and allowed. The 2,000 dollar US cut of 2 January 2019 is in a notice but is one event. So the free price step is missing for rivals and for us alike."
+ },
+ "rivals_grade_B": {
+  "B1_year_ago_x_growth_in_count": "R4 x cars / cars a year ago",
+  "B2_revenue_per_car_4_quarters": "the same as S2",
+  "B3_production_instead": "R1 x cars produced this quarter / cars produced last quarter",
+  "B4_half_the_change": "R1 x (1 + half the growth in the count)",
+  "B5_mean_of_main_and_B1": ""
+ },
+ "hardest": "smallest average miss among all named rivals of the grade on the counted quarters. Miss = |forecast - first print| / first print.",
+ "values_used_as_past": "R1 to R6 = the newest value in print by the cut-off (restated values from their print date on). Target = first print.",
+ "counted": {
+  "candidates": "Q1 2015 to Q4 2019 and Q1 2024 to Q3 2026 = 31 quarters",
+  "out": {
+   "2016Q3": "Sales with a buy-back promise were booked over years. Tesla ended that promise for US buyers on 30 June 2016 (10-Q for Q3 2016, note on resale value guarantees), so the basis changes between last quarter and this one.",
+   "2018Q1": "New US revenue rule (ASC 606) from 1 January 2018, taken on without restating 2017: last quarter and this one are on different bases."
+  },
+  "not_out": "Quarters before Q3 2016 are kept: both sides of the sum are on the same old basis. 2016Q4 to 2017Q4 kept likewise.",
+  "also_shown": ["all 31", "only from 2018Q2 on", "only from 2016Q4 on", "2015-2019 and 2024 on apart", "with 2020 to 2023 is NOT scored (inputs not collected)"],
+  "missing_data": "a quarter without a first print or a count is left out and listed; never filled in"
+ },
+ "cut_off": "5 days before the first results release. For Q4 2018 the first release is the profit note of 18 January 2019. The notice must be filed on or before that day (acceptance date in the SEC filing list).",
+ "verdict": "Grade A on the main formula: at least 12 counted, at least 70% won, at least 5 of the last 8, smaller average miss = worth building, held at 'build with caution' if one flipped win breaks it. Average miss at least 10% smaller and at least half won = build with caution. Else skip. Grade B printed beside it and does not change the verdict. Ties are losses.",
+ "seen_or_known_before": {
+  "from_memory": "Tesla is famous. I remember roughly the total revenue, and so automotive revenue within some percent, of EVERY quarter from 2015 to about the end of 2025; for example automotive about 1.0 billion dollars in Q1 2016, 2.1 in Q3 2016, 6.1 in Q3 2018, 3.7 (total 4.5) in Q1 2019, 17.4 in Q1 2024, 14.0 in Q1 2025, 21.2 in Q3 2025. I have no clear memory of Q1 to Q3 2026. So no quarter up to the end of 2025 is clean, and this test cannot show a score 'without quarters seen'. The guard is that the main formula is the finder's plain one and has nothing fitted. Q1 to Q3 2026 is shown apart.",
+  "what_memory_may_have_shaped": "I also remember that revenue jumped in Q3 2016 for accounting reasons. That exclusion rests on the filing's note, and the score with it is shown.",
+  "opened_in_this_study": "pages 10 to 12 of the 10-Q for Q3 2016 (accounting notes; they quote amortised lease income of that quarter, no revenue line); all delivery notices on disk."
+ },
+ "versions_tried": "1 main, 3 side versions, 22 grade A rivals, 5 grade B rivals"
+}
