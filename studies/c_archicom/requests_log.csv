@@ -1,0 +1,21 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-27T15:24:39+00:00,quartr,CALL,search_companies Archicom (company 20725),answered,,,
+2026-12-27T15:25:09+00:00,quartr,CALL,"list_documents company 20725 (42 documents, 2022 to 2026)",answered,,,
+2026-12-27T15:25:25+00:00,www.gpw.pl,GET,https://www.gpw.pl/robots.txt,200,53,"Fri, 12 Apr 2024 08:37:25 GMT",
+2026-12-27T15:25:41+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikaty,200,110758,,data/gpw/komunikaty.html
+2026-12-27T15:26:29+00:00,www.gpw.pl,GET,https://www.gpw.pl/ajaxindex.php?action=GPWEspiReportUnion&start=ajaxSearch&page=komunikaty&format=html&lang=PL&letter=&offset=0&limit=100&categoryRaports%5B%5D=ESPI&typeRaports%5B%5D=RB&searchText=ARCHICOM&date=,200,87478,,data/gpw/list_0.html
+2026-12-27T15:26:45+00:00,www.gpw.pl,GET,https://www.gpw.pl/ajaxindex.php?action=GPWEspiReportUnion&start=ajaxSearch&page=komunikaty&format=html&lang=PL&letter=&offset=100&limit=100&categoryRaports%5B%5D=ESPI&typeRaports%5B%5D=RB&searchText=ARCHICOM&date=,200,88213,,data/gpw/list_100.html
+2026-12-27T15:27:02+00:00,www.gpw.pl,GET,https://www.gpw.pl/ajaxindex.php?action=GPWEspiReportUnion&start=ajaxSearch&page=komunikaty&format=html&lang=PL&letter=&offset=200&limit=100&categoryRaports%5B%5D=ESPI&typeRaports%5B%5D=RB&searchText=ARCHICOM&date=,200,91026,,data/gpw/list_200.html
+2026-12-27T15:27:18+00:00,www.gpw.pl,GET,https://www.gpw.pl/ajaxindex.php?action=GPWEspiReportUnion&start=ajaxSearch&page=komunikaty&format=html&lang=PL&letter=&offset=300&limit=100&categoryRaports%5B%5D=ESPI&typeRaports%5B%5D=RB&searchText=ARCHICOM&date=,200,87844,,data/gpw/list_300.html
+2026-12-27T15:27:36+00:00,www.gpw.pl,GET,https://www.gpw.pl/ajaxindex.php?action=GPWEspiReportUnion&start=ajaxSearch&page=komunikaty&format=html&lang=PL&letter=&offset=400&limit=100&categoryRaports%5B%5D=ESPI&typeRaports%5B%5D=RB&searchText=ARCHICOM&date=,200,86824,,data/gpw/list_400.html
+2026-12-27T15:27:52+00:00,www.gpw.pl,GET,https://www.gpw.pl/ajaxindex.php?action=GPWEspiReportUnion&start=ajaxSearch&page=komunikaty&format=html&lang=PL&letter=&offset=500&limit=100&categoryRaports%5B%5D=ESPI&typeRaports%5B%5D=RB&searchText=ARCHICOM&date=,200,86082,,data/gpw/list_500.html
+2026-12-27T15:28:07+00:00,www.gpw.pl,GET,https://www.gpw.pl/ajaxindex.php?action=GPWEspiReportUnion&start=ajaxSearch&page=komunikaty&format=html&lang=PL&letter=&offset=600&limit=100&categoryRaports%5B%5D=ESPI&typeRaports%5B%5D=RB&searchText=ARCHICOM&date=,200,11,,data/gpw/list_600.html
+2026-12-27T15:31:53+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=253163,200,114833,,data/gpw/n_2016-04-04_253163.html
+2026-12-27T15:32:08+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=261270,200,114661,,data/gpw/n_2016-07-04_261270.html
+2026-12-27T15:32:22+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=261420,200,102782,,data/gpw/n_2016-07-05_261420.html
+2026-12-27T15:32:35+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=266178,200,102722,,data/gpw/n_2016-10-04_266178.html
+2026-12-27T15:32:49+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=271906,200,115283,,data/gpw/n_2017-01-02_271906.html
+2026-12-27T15:33:03+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=277917,200,114591,,data/gpw/n_2017-04-03_277917.html
+2026-12-27T15:33:16+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=286140,200,104807,,data/gpw/n_2017-07-03_286140.html
+2026-12-27T15:35:21+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=291879,200,101838,,data/gpw/n_2017-10-03_291879.html
+2026-12-27T15:35:48+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=298460,200,102421,,data/gpw/n_2018-01-02_298460.html
