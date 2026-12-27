@@ -1,0 +1,39 @@
+{
+ "written": "27 December 2026, before any results document of either company was opened with its digits showing",
+ "figure": "Group revenue of the half-year, as first printed (US dollars for Mongolian Mining, yuan for Hidili). Second half = year as first printed less first half as first printed.",
+ "expected_verdict": "Mongolian Mining has 11 countable half-years outside 2020 to 2023. The bar asks for 12. So the verdict for it can only be 'too few quarters to judge'. Hidili has 9 and adds no new half-year. The count is not to be stretched.",
+ "main_formula": "Coal revenue of the last half-year x (tonnes this half / tonnes last half) x (official coking coal price this half / last half), plus gold ounces x gold price where the company's notices print them.",
+ "why_this_form": "The company's own last average price already holds its grade, the place of delivery and the tax. Tonnes are known, so season is known. The official price then carries the change in the market. One to one is the plain choice; nothing is fitted.",
+ "tonnes": {
+  "Mongolian Mining": "'HCC product sold' or 'washed coking coal sold' in the two quarterly notices of the half. For the half before, the newest print on the forecast date in the same definition; first half 2017 needs the second half of 2016, which no notice prints in time, so year less half-year from the accounts (hard plus semi-soft coal if the 2017 notices turn out to count both, else hard coal alone).",
+  "Hidili": "Clean coal MADE, all provinces, in the six-month and twelve-month notices (cumulative; second half = year less half). Raw coal is not added, because it is washed into clean coal. No price printed by Hidili is used. Second half 2017 = notice for 2017 less the first-half 2017 comparison printed in the notice for the first half of 2018."
+ },
+ "official_price": {
+  "series": "Coking coal in the statistics bureau's ten-day notice 'market prices of important means of production in circulation', yuan a tonne, national average",
+  "half_year_value": "Mean of six monthly means. A monthly mean uses every ten-day price on hand for that month: the price printed on a page, and the price ten days before, worked out from the change printed on the same page. If a period has a page of its own, that page's price is used.",
+  "pages": "price_pages.csv, listed before the freeze: 83 of the 84 months from 2016 to 2019 and July 2023 to June 2026 have at least one price; 64 have all three. From January 2022 on: the page for the last ten days and the first ten days of each month where listed (gives all three), else any page.",
+  "missing": "A missing month is filled in a straight line between its neighbours if the gap is at most two months. If a whole half-year has no price, any growth in price from it is taken as 1 (this touches only simple forecasts that look back before 2016 or into 2020 and 2021).",
+  "tax": "Taken out: 17% to April 2018, 16% from May 2018, 13% from April 2019 (the company's revenue excludes value added tax)",
+  "currency": "Mongolian Mining only: monthly mean of the European Central Bank's daily euro rates, dollars per yuan. Hidili reports in yuan.",
+  "grade_change": "The bureau quoted 'one-third coking coal' in 2019 and 'main coking coal' in 2024. The two are joined at the first page with the new grade: old prices are multiplied by (new-grade price ten days before, worked out from the printed change) / (old-grade price printed for those same ten days). If that cannot be done, no price growth is taken across the change. No counted half may compare the two grades unjoined."
+ },
+ "gold": "Mongolian Mining's part-owned gold mine is a separate segment and is counted in full in revenue. From the first notice that prints gold ounces and price, their product is added, and the gold revenue printed in the accounts of earlier halves is taken off the base. It is a plain sum the company prints itself, so all simple forecasts get it too; they are also scored without it, and the harder of the two counts.",
+ "middlings_and_thermal": "Not in the notices. Left inside the base, so assumed to move with washed coal.",
+ "forecast_date": "The day after the second notice of the half (Mongolian Mining) or after the six- or twelve-month notice (Hidili), or the day after the bureau's page for the last ten days of the half if that is later. Every profit alert must come after it; the inputs table shows both dates. Nothing in print later is used.",
+ "profit_alerts": "All come after the notices; the five opened by earlier agents give a range for profit and the direction of revenue, no revenue number. Not used.",
+ "company_outlook": "No revenue guidance seen. If the accounts are found to give a number for revenue, it becomes a rival.",
+ "counted": {
+  "Mongolian Mining": "first half 2017 to second half 2019, first half 2024 to first half 2026 (11)",
+  "Hidili": "first half 2018 to second half 2019, first half 2024 to first half 2026 (9). First half 2017 is out: no notices. Second half 2017 is out: the notice printed tonnes and price.",
+  "left_out": "2020 to 2023 (closed borders); shown separately where inputs exist"
+ },
+ "rivals_grade_A_no_tonnes": "Each plain and with the official price: last half; year ago; mean of both; year ago x latest growth (the same number as last half x usual season); averages of the last three, four and six. Each with the gold sum and without splitting out gold. 28 in all.",
+ "rivals_grade_B_with_tonnes": ["last half's average price x new tonnes", "main with tax left in", "main without the currency step", "main without splitting out gold", "year-ago average price x new tonnes", "the same x price growth", "mean of the last two average prices x new tonnes"],
+ "side_versions": ["half of the price move (square root)", "official price one month earlier (contract delay)"],
+ "hardest": "Smallest average miss on the counted half-years, among forecasts that exist for all of them.",
+ "miss": "Size of (forecast / reported - 1). Average over half-years. A win is a smaller miss.",
+ "bar": "Project bar: at least 12 periods; 70% won, 5 of the last 8 and smaller miss = worth building; miss at least 10% smaller and at least half won = caution; else skip; under 12 = too few quarters to judge.",
+ "live_forecast_question": "The use of this test. Fixed now: the idea deserves a frozen live forecast for the second half of 2026 if, on Mongolian Mining's 11 half-years, the main formula's average miss is at least 10% smaller than the hardest forecast without tonnes and it wins at least 6 of 11. The formula to run is the main one if its miss is no larger than that of 'last half's average price x new tonnes'; otherwise that shorter one, if it passes the same test itself.",
+ "seen_before": "No revenue of either company was seen in this work. Tonnes growth was read in the scouts' notes (April to June 2018 and 2026, Hidili's halves). A few official prices were read while listing pages. The tester is a language model and may hold rough memories of the company's yearly revenue; no use was made of them.",
+ "extra_source": "Months whose bureau page could not be found are read from the State Council's app pages (app.www.gov.cn), which reprint the same notice with the table as a picture."
+}
