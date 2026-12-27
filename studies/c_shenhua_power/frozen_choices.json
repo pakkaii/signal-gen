@@ -1,0 +1,41 @@
+{
+ "written": "28 December 2026 (local time), before any power segment revenue was read. The papers were opened only with every digit masked, to learn where the figure stands.",
+ "access": "Everything was already on disk in studies/c_china_coal, taken from hkexnews.hk under a permission the owner reported on 21 December 2026 (not seen by us). No web request in this study.",
+ "seen_before": {
+  "power segment revenue": "none, for any quarter",
+  "other": "the monthly electricity volumes and their notice dates; group revenue by quarter (it is typed in the older study's script); the yearly power target for 2019; a rough general memory of the segment's yearly size",
+  "scout": "a scout read the power revenue on 27 December 2026. I did not read the scout's figures or how forecasts missed."
+ },
+ "figure": "China Shenhua, revenue of the power segment before eliminations between segments, by quarter, RMB million, as first printed. First quarter from the April paper; the others by subtracting running totals (half-year less first quarter, nine months less half-year, full year less nine months).",
+ "restated_columns": "The year-ago column printed a year later (often restated) is never the figure to forecast. It is used only (a) as an input where no first-printed running total exists, once it is in print, and (b) for the printed year-to-date growth, which is a rival. When a subtraction can use two first-printed totals it does; else two year-ago columns; else one of each.",
+ "april_2025_paper": "Its text did not parse for the older reader. It is read here from the page itself (table 'Operating results (before elimination on consolidation)', line Revenue). If the line cannot be read with certainty, the first quarter of 2025 is taken from the April 2026 paper's year-ago column and flagged, and the score is shown without 2025Q1 and 2025Q2.",
+ "full_year_2025": "Must be read from the March 2026 paper where it prints the segment's revenue (three tables do). If it cannot be read there, 2025Q4 and every forecast that needs it are left out. Never worked back from a printed percentage.",
+ "main_formula": "Last quarter's power revenue x (electricity sold this quarter / electricity sold last quarter). Electricity = 'total power output dispatch', running total at quarter end less the running total before, from the company's monthly notices. Nothing is fitted. Chosen on logic: revenue is electricity times price, and the newest price per kWh is last quarter's.",
+ "base": "Last quarter if it can be worked out alone from papers in print; if not, the average quarter of the shortest printed span that holds it, with the electricity of the same span. This happens for 2016Q3 (the April 2016 paper prints no power revenue, so only the half-year is known) and 2026Q3 (the half-year is the first total on the new plants). The rivals get the same base.",
+ "forecast_date": "The day of the notice that gives the running total at quarter end. It must be at least 5 days before the paper that first prints the segment's revenue. A preliminary announcement with group revenue only is not that paper (so 2016Q2 is dated 26 August 2016).",
+ "side_versions": [
+  "year-ago revenue x yearly growth in electricity",
+  "average of the main formula and that",
+  "half-years: last half x growth in electricity, from 2010"
+ ],
+ "grade_B": "The formula has one step, so taking it out gives 'last quarter', a grade A rival. Other uses of the same electricity shown as grade B: side versions 1 and 2, and electricity x revenue per kWh of the last four quarters.",
+ "rivals_grade_A": "Listed in score.py ('simple'): last quarter; the same x number of days; year ago; year ago x latest growth, x printed year-to-date growth, x four-quarter growth; averages of the last 3, 4 and 6; last quarter x usual season over up to three years; average of 4 x usual season; same quarter of the last two years; halves of last quarter with year ago, with year ago x growth and with the average of 4; half year ago with half year ago x growth; year ago x the tariff change printed in the newest paper; three readings of the company's yearly power target (growth on last year's output; the rest of the target spread evenly; the rest split as last year), each x revenue per kWh where needed. A rival that cannot be worked out on a day falls back to last quarter; the number of fall-backs is printed.",
+ "guidance": "The March paper gives a yearly target for power output or dispatch. It gives none for the segment's revenue. The target table's own last-year number is the comparison.",
+ "tariffs": "Free step: the newest paper's average tariff against its year-ago tariff. National tariff decisions (January 2016, July 2017, October 2021) are not sized in any paper on disk, and I will not type a size from memory, so there is no rival for them. This can only matter for 2017Q3 among counted quarters.",
+ "national_thermal_output": "China's official monthly thermal power output is not on disk and would need a new download, so it is missing from the rivals.",
+ "plant_changes": {
+  "rule": "A quarter is a break if a company notice, out by the forecast date, says plants joined or left the count in a deal, and the change is more than 10% of its electricity. For everybody: the break quarter is left out, and so is each later quarter until a quarter or half-year printed wholly on the new plants can serve as base. Rivals never average across a break and never use a year-ago level from before it; growth and season ratios are used only when both quarters are on the same side.",
+  "2019": "Notices of 12 April 2019 and later: plants given to the venture with GD Power left on 31 January 2019. 2019Q1 mixes both; 2019Q2 has only that mixed base. Both left out. First base: 2019Q2. First forecast: 2019Q3.",
+  "2026": "Notice of 19 May 2026: the assets bought from the parent are in from April, with January to March restated (running total up by about a quarter). The April 2026 paper is on the old plants, so 2026Q1 stays. 2026Q2 (half-year on new plants less first quarter on old) is no clean quarter: left out. First base: the half-year 2026. First forecast: 2026Q3.",
+  "small_changes": "Smaller purchases (for example early 2025) are below 10% and not adjusted.",
+  "shown": "The score with the three quarters put back and no plant rule for anybody."
+ },
+ "june_2018": "No notice for June 2018 exists. The July notice of 17 August 2018 gives the running total to July and July alone; the difference is the total to June, 7 days before the results of 24 August. So 2018Q2 counts, dated 17 August. Shown without it, and without it and 2018Q3.",
+ "counted": "Quarters 2016Q2 to 2026Q3 outside 2020 to 2023 that pass the rules above, by the quarter reported. The brief expected 25 with June 2018 left out. By my count: 26 with 2018Q2, less 2016Q2 (its first quarter was first printed in April 2017, so the quarter did not stand alone on results day), 2019Q1, 2019Q2 and 2026Q2 = 22. 2016Q1 fails (4 days, and not printed).",
+ "base_inside_pandemic": "2024Q1 has its base in 2023Q4, and all of 2024 has its year-ago quarters in 2023. They count, as those figures were in print; the score is also shown without 2024Q1 and without 2024.",
+ "miss": "Absolute difference as a share of the reported figure.",
+ "hardest": "The grade A rival with the smallest average miss on the counted quarters.",
+ "bar": "Main formula against the hardest grade A rival on counted quarters: at least 12, 70% won, 5 of the last 8 counted, smaller miss = worth building; miss at least 10% smaller and half won = build with caution; else skip. A 'worth building' that fails when one win is flipped is held at caution.",
+ "arithmetic": "The electricity is the company's own count and revenue is that count times a price, so much of any result is plain arithmetic.",
+ "publication": "Tables of revenue, tariffs, targets and volumes stay in data/ (HKEX terms). Scores and percentages are published, and fingerprints of the tables."
+}
