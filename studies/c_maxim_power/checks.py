@@ -12,8 +12,8 @@ def early(q, n):
     e = end(q); cut = e - dt.timedelta(n); k = [(d, p, m or 0) for d, p, m in H[q] if d <= cut]
     last = [m for d, _, m in k if d > cut - dt.timedelta(14)]; g = sum(last) / len(last)
     return (sum(p * m for _, p, m in k) + sum(p * g for d, p, _ in H[q] if d > cut)) / 1000
-hard = min(rivals(Q[0]), key=lambda k: sum(abs(miss(rivals(q)[k], q)) for q in Q)) if "fast" not in sys.argv else "out"
-R = {q: rivals(q)[hard] for q in Q}
+RR = {q: rivals(q) for q in Q}
+hard = min(RR[Q[0]], key=lambda k: sum(abs(miss(RR[q][k], q)) for q in Q)); R = {q: RR[q][hard] for q in Q}
 print(f"\n2. Forecast on day 5 after the quarter ends, last days without a meter row filled in (rival: {hard})")
 for n in (0, 7, 14, 31):
     f = {q: early(q, n) if n else main(q) for q in Q}; print(f"  {n:2d} days missing: miss {sum(abs(miss(f[q], q)) for q in Q) / len(Q):5.2f}%, wins {sum(abs(miss(f[q], q)) < abs(miss(R[q], q)) for q in Q)} of {len(Q)}")

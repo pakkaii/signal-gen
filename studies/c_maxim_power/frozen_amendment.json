@@ -1,0 +1,9 @@
+{
+ "written": "27 December 2026, after the first score (commit 2784623), before any loss factor of the plant was read",
+ "why": "The first score shows a steady gap: revenue about 11% above meter x price in every 2018 and 2019 quarter, 6% to 9% below it in early 2024. The reports say revenue includes 'the impact of line loss credits'. The grid operator lists each plant's loss factor for the year, and a quarterly correction to all of them (Rider E), on its loss factors pages. Both should be a share of meter x price.",
+ "A1": "sum over hours of output x price x (1 - loss factor - Rider E), a positive factor being a charge and a negative one a credit, with the loss factor and Rider E in force on that day",
+ "A2": "the same without Rider E",
+ "A3": "A1 + must-run pay printed for last quarter (as in S2)",
+ "versions": "The loss factor list that was in print 20 days after the quarter ended, judged by the date in its file name. Where only a later list can be opened, that is used and said so.",
+ "status": "Found after the score. The verdict stays with the frozen main formula. A1 is shown beside it, against the same rivals, and against every price rule given the same loss step. It can only be proved on new quarters."
+}

@@ -1,0 +1,65 @@
+1. The gap: reported less meter x price, thousand dollars, and per MWh
+  2018Q3      828    6.07 a MWh   10.5%   must-run printed: -   metered/printed output 1.00000
+  2018Q4     1069    7.29 a MWh   11.0%   must-run printed: -   metered/printed output 1.00000
+  2019Q1      896    7.36 a MWh   10.9%   must-run printed: -   metered/printed output 1.00000
+  2019Q2      732    7.58 a MWh   11.0%   must-run printed: -   metered/printed output 1.00000
+  2019Q3      922    6.13 a MWh   10.9%   must-run printed: -   metered/printed output 1.00001
+  2019Q4      483    6.54 a MWh    9.7%   must-run printed: -   metered/printed output 0.99532
+  2024Q1    -2673   -5.61 a MWh   -7.7%   must-run printed: -   metered/printed output 1.00000
+  2024Q2    -1488   -4.07 a MWh   -8.8%   must-run printed: -   metered/printed output 1.00000
+  2024Q3    -1501   -3.22 a MWh   -5.9%   must-run printed: -   metered/printed output 1.00000
+  2024Q4     -253   -0.60 a MWh   -1.1%   must-run printed: -   metered/printed output 1.00000
+  2025Q1     3214    7.78 a MWh   15.9%   must-run printed: 2475   metered/printed output 1.00000
+  2025Q2      678    1.63 a MWh    3.2%   must-run printed: -   metered/printed output 1.00000
+  2025Q3      884    1.95 a MWh    3.2%   must-run printed: -   metered/printed output 1.00000
+  2025Q4     2765    8.84 a MWh   15.4%   must-run printed: 2400   metered/printed output 1.00000
+  2026Q1      174    0.57 a MWh    1.1%   must-run printed: 700   metered/printed output 1.00000
+  2026Q2     -305   -0.85 a MWh   -2.0%   must-run printed: -   metered/printed output 1.00000
+  2026Q3      523    1.11 a MWh    2.6%   must-run printed: -   metered/printed output 1.00000
+
+2. Forecast on day 5 after the quarter ends, last days without a meter row filled in (rival: avg4_p+R3_L28tg_last)
+   0 days missing: miss  7.68%, wins 9 of 17
+   7 days missing: miss  7.90%, wins 9 of 17
+  14 days missing: miss  8.56%, wins 9 of 17
+  31 days missing: miss 10.85%, wins 7 of 17
+
+3. Stops of 3 days or more seen in the meter (daily output under 5 MW on average)
+  2018Q3 days off: 11 | 13 Jul to 17 Jul, 18 Aug to 21 Aug
+  2018Q4 days off: 12 | 25 Oct to 02 Nov
+  2019Q1 days off: 13 | 30 Jan to 05 Feb, 29 Mar to 31 Mar
+  2019Q2 days off: 13 | 09 May to 12 May, 04 Jun to 09 Jun
+  2019Q3 days off: 1 | none that long
+  2019Q4 days off: 26 | 06 Oct to 08 Oct, 15 Nov to 17 Nov, 22 Nov to 24 Nov, 30 Nov to 03 Dec, 20 Dec to 24 Dec
+  2024Q1 days off: 6 | 10 Mar to 13 Mar
+  2024Q2 days off: 16 | 24 May to 08 Jun
+  2024Q3 days off: 3 | none that long
+  2024Q4 days off: 12 | 08 Oct to 14 Oct, 06 Dec to 08 Dec
+  2025Q1 days off: 5 | none that long
+  2025Q2 days off: 9 | 07 Apr to 11 Apr
+  2025Q3 days off: 12 | 20 Sep to 30 Sep
+  2025Q4 days off: 25 | 01 Oct to 05 Oct, 23 Oct to 05 Nov, 08 Dec to 11 Dec
+  2026Q1 days off: 20 | 10 Jan to 12 Jan, 06 Mar to 08 Mar, 17 Mar to 20 Mar
+  2026Q2 days off: 15 | 10 May to 16 May
+  2026Q3 days off: 4 | 28 Sep to 30 Sep
+
+4. Leave one quarter out: wins of 16, our miss, rival's miss
+  without 2018Q3: 9  7.51  11.17
+  without 2018Q4: 8  7.48  10.15
+  without 2019Q1: 9  7.48  11.24
+  without 2019Q2: 8  7.48  10.57
+  without 2019Q3: 8  7.48  9.80
+  without 2019Q4: 8  7.56  9.65
+  without 2024Q1: 8  7.68  9.03
+  without 2024Q2: 9  7.62  10.99
+  without 2024Q3: 8  7.80  10.75
+  without 2024Q4: 8  8.10  10.45
+  without 2025Q1: 9  7.17  10.77
+  without 2025Q2: 8  7.96  10.69
+  without 2025Q3: 9  7.96  11.30
+  without 2025Q4: 9  7.20  10.93
+  without 2026Q1: 9  8.09  11.30
+  without 2026Q2: 9  8.04  11.27
+  without 2026Q3: 8  8.00  10.77
+
+5. The hardest rival with the must-run pay printed for the same quarter added (not in print on the forecast day; shows what must-run pay does to both sides)
+  our miss with it: 6.31%
