@@ -59,7 +59,7 @@ Our formula beat the second row in only 17 of 38 quarters and 3 of the last 8. T
 
 - **March 2024 to February 2025: our formula was 7% to 11% too low, and lost 3 of 4 quarters.** At the end of February 2024 Toho bought Tokyo Rakutenchi, a cinema and property company. Its cinemas were already in the notices, but their revenue was not yet in Toho's accounts. We flagged this before scoring and did not correct for it. Without those four quarters the score is 32 of 34, 1.5% against 11.9%. Whether the purchase explains the whole gap was not checked.
 - **It still leans low.** Seven of the last eight forecasts were below the reported figure, by up to 8%. Revenue per yen of takings has kept rising, by about 4% to 5% on the year in the last three quarters. The version that starts from last quarter corrects itself: its last ten misses go both ways and none is above 6%.
-- **2020 to 2023** is not counted. There our formula missed by as much as 9%, partly because a new accounting rule began in March 2022.
+- **2020 to 2023** is not counted. There our formula missed by as much as 9%, in the spring of 2022, just after a new accounting rule began.
 
 ## How solid it is
 
