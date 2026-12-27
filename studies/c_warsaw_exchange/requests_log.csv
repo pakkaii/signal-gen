@@ -7,3 +7,123 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T15:18:02+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/DOC/oplaty_gieldowe/473_2026_26.03.2026.docx,200,410095,"Fri, 27 Mar 2026 13:59:33 GMT",data/u473.docx
 2026-12-27T15:18:28+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/DOC/oplaty_gieldowe/Uchwala_1617_2025.docx,"ERR IncompleteRead(329047 bytes read, 80606 more expected)",0,"Mon, 29 Dec 2025 16:21:46 GMT",
 2026-12-27T15:18:39+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/uchwaly/2026/1777_2026.pdf,"ERR IncompleteRead(114688 bytes read, 37408 more expected)",0,"Thu, 17 Dec 2026 17:10:03 GMT",
+2026-12-27T15:20:25+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_03_2017.xlsx,200,19327,"Wed, 13 Dec 2017 15:38:43 GMT",data/files/2017Q1.xlsx
+2026-12-27T15:20:35+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_06_2017.xlsx,200,23879,"Wed, 13 Dec 2017 15:38:43 GMT",data/files/2017Q2.xlsx
+2026-12-27T15:20:46+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_09_2017.xlsx,200,20448,"Wed, 13 Dec 2017 15:38:43 GMT",data/files/2017Q3.xlsx
+2026-12-27T15:20:57+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_03_2018.xlsx,200,24992,"Mon, 09 Apr 2018 16:20:46 GMT",data/files/2018Q1.xlsx
+2026-12-27T15:21:07+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_06_2018.xlsx,200,20977,"Tue, 03 Jul 2018 13:02:02 GMT",data/files/2018Q2.xlsx
+2026-12-27T15:21:18+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_09_2018.xlsx,200,21117,"Mon, 08 Oct 2018 12:09:11 GMT",data/files/2018Q3.xlsx
+2026-12-27T15:21:28+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_12_2018.xlsx,200,21144,"Thu, 03 Jan 2019 09:47:03 GMT",data/files/2018Q4.xlsx
+2026-12-27T15:21:39+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_03_2019.xlsx,200,21028,"Tue, 02 Apr 2019 15:32:24 GMT",data/files/2019Q1.xlsx
+2026-12-27T15:21:49+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_06_2019.xlsx,200,21048,"Thu, 04 Jul 2019 08:42:29 GMT",data/files/2019Q2.xlsx
+2026-12-27T15:22:00+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_09_2019.xlsx,200,22368,"Thu, 03 Oct 2019 11:07:23 GMT",data/files/2019Q3.xlsx
+2026-12-27T15:22:11+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_12_2019.xlsx,200,22409,"Fri, 03 Jan 2020 14:09:30 GMT",data/files/2019Q4.xlsx
+2026-12-27T15:22:21+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_03_2020.xlsx,200,22215,"Thu, 02 Apr 2020 11:18:55 GMT",data/files/2020Q1.xlsx
+2026-12-27T15:22:32+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_06_2020.xlsx,200,22296,"Wed, 01 Jul 2020 17:11:37 GMT",data/files/2020Q2.xlsx
+2026-12-27T15:22:42+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_09_2020.xlsx,200,22374,"Fri, 02 Oct 2020 12:19:49 GMT",data/files/2020Q3.xlsx
+2026-12-27T15:22:53+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_12_2020.xlsx,200,22193,"Mon, 04 Jan 2021 15:37:15 GMT",data/files/2020Q4.xlsx
+2026-12-27T15:23:04+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_03_2021.xlsx,200,22255,"Thu, 01 Apr 2021 15:06:41 GMT",data/files/2021Q1.xlsx
+2026-12-27T15:23:14+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_06_2021.xlsx,200,22487,"Fri, 02 Jul 2021 11:31:09 GMT",data/files/2021Q2.xlsx
+2026-12-27T15:23:25+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_09_2021.xlsx,200,23502,"Fri, 01 Oct 2021 17:44:02 GMT",data/files/2021Q3.xlsx
+2026-12-27T15:23:35+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_12_2021.xlsx,200,28103,"Tue, 04 Jan 2022 11:44:44 GMT",data/files/2021Q4.xlsx
+2026-12-27T15:23:46+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_03_2022.xlsx,200,23536,"Mon, 02 May 2022 14:57:17 GMT",data/files/2022Q1.xlsx
+2026-12-27T15:23:57+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_06_2022.xlsx,200,23567,"Fri, 01 Jul 2022 16:43:03 GMT",data/files/2022Q2.xlsx
+2026-12-27T15:24:07+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_09_2022.xlsx,200,23540,"Mon, 03 Oct 2022 16:27:14 GMT",data/files/2022Q3.xlsx
+2026-12-27T15:24:18+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_12_2022.xlsx,200,25384,"Mon, 02 Jan 2023 17:59:10 GMT",data/files/2022Q4.xlsx
+2026-12-27T15:24:28+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_03_2023.xlsx,200,23897,"Mon, 03 Apr 2023 16:12:12 GMT",data/files/2023Q1.xlsx
+2026-12-27T15:24:39+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_06_2023.xlsx,200,23874,"Mon, 03 Jul 2023 14:30:53 GMT",data/files/2023Q2.xlsx
+2026-12-27T15:24:50+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_09_2023.xlsx,200,23835,"Mon, 02 Oct 2023 14:27:54 GMT",data/files/2023Q3.xlsx
+2026-12-27T15:25:00+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_12_2023.xlsx,200,23893,"Tue, 02 Jan 2024 16:56:32 GMT",data/files/2023Q4.xlsx
+2026-12-27T15:25:14+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_03_2024.xlsx,200,10887,,data/files/2024Q1.xlsx
+2026-12-27T15:28:21+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_03_2024.xlsx,200,10887,,data/files/2024Q1.xlsx
+2026-12-27T15:28:32+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_06_2024.xlsx,200,23707,"Mon, 01 Jul 2024 18:22:01 GMT",data/files/2024Q2.xlsx
+2026-12-27T15:28:43+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_09_2024.xlsx,200,23941,"Tue, 01 Oct 2024 14:32:17 GMT",data/files/2024Q3.xlsx
+2026-12-27T15:28:54+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_12_2024.xlsx,200,23965,"Thu, 02 Jan 2025 17:11:27 GMT",data/files/2024Q4.xlsx
+2026-12-27T15:29:04+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_03_2025.xlsx,200,23997,"Tue, 01 Apr 2025 16:00:53 GMT",data/files/2025Q1.xlsx
+2026-12-27T15:29:15+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_06_2025.xlsx,200,23906,"Tue, 01 Jul 2025 16:11:21 GMT",data/files/2025Q2.xlsx
+2026-12-27T15:29:26+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_12_2025.xlsx,200,23735,"Fri, 02 Jan 2026 16:45:59 GMT",data/files/2025Q4.xlsx
+2026-12-27T15:29:37+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_03_2026.xlsx,200,23472,"Wed, 01 Apr 2026 16:58:05 GMT",data/files/2026Q1.xlsx
+2026-12-27T15:29:48+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_06_2026.xlsx,200,24023,"Thu, 02 Jul 2026 10:39:49 GMT",data/files/2026Q2.xlsx
+2026-12-27T15:29:58+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_09_2026.xlsx,200,24156,"Thu, 01 Oct 2026 15:01:20 GMT",data/files/2026Q3.xlsx
+2026-12-27T15:30:09+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/XLS/RI/dane/Grupa_GPW_obroty_04_2024.xlsx,200,23824,"Thu, 02 May 2024 11:05:29 GMT",data/extra/2024-04.xlsx
+2026-12-27T15:30:22+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=501&ph_main_01_start=show,200,59448,,data/pages/2016Q3.html
+2026-12-27T15:30:35+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=559&ph_main_01_start=show,200,60480,,data/pages/2016Q4.html
+2026-12-27T15:30:47+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=577&ph_main_01_start=show,200,59366,,data/pages/2017Q1.html
+2026-12-27T15:31:00+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=606&ph_main_01_start=show,200,59373,,data/pages/2017Q2.html
+2026-12-27T15:31:13+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=622&ph_main_01_start=show,200,59388,,data/pages/2017Q3.html
+2026-12-27T15:31:26+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=637&ph_main_01_start=show,200,60540,,data/pages/2017Q4.html
+2026-12-27T15:31:40+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=666&ph_main_01_start=show,200,59385,,data/pages/2018Q1.html
+2026-12-27T15:34:55+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=704&ph_main_01_start=show,200,59404,,data/pages/2018Q2.html
+2026-12-27T15:35:07+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=708&ph_main_01_start=show,200,59387,,data/pages/2018Q3.html
+2026-12-27T15:35:34+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=715&ph_main_01_start=show,200,60352,,data/pages/2018Q4.html
+2026-12-27T15:36:00+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=758&ph_main_01_start=show,200,59404,,data/pages/2019Q2.html
+2026-12-27T15:36:27+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=778&ph_main_01_start=show,200,59398,,data/pages/2019Q3.html
+2026-12-27T15:37:09+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=800&ph_main_01_start=show,200,61536,,data/pages/2019Q4.html
+2026-12-27T15:37:35+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=1040&ph_main_01_start=show,200,59772,,data/pages/2023Q3.html
+2026-12-27T15:38:01+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=1067&ph_main_01_start=show,200,65504,,data/pages/2023Q4.html
+2026-12-27T15:38:27+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=1072&ph_main_01_start=show,200,59768,,data/pages/2024Q1.html
+2026-12-27T15:38:53+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=1108&ph_main_01_start=show,200,61594,,data/pages/2024Q2.html
+2026-12-27T15:39:20+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=1114&ph_main_01_start=show,200,59755,,data/pages/2024Q3.html
+2026-12-27T15:44:53+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=1129&ph_main_01_start=show,200,66257,,data/pages/2024Q4.html
+2026-12-27T15:45:19+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=1154&ph_main_01_start=show,200,61594,,data/pages/2025Q2.html
+2026-12-27T15:45:45+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=1158&ph_main_01_start=show,200,59755,,data/pages/2025Q3.html
+2026-12-27T15:46:12+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=1165&ph_main_01_start=show,200,66257,,data/pages/2025Q4.html
+2026-12-27T15:46:38+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=1174&ph_main_01_start=show,200,59759,,data/pages/2026Q1.html
+2026-12-27T15:47:04+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=1192&ph_main_01_start=show,200,61594,,data/pages/2026Q2.html
+2026-12-27T15:47:31+00:00,www.gpw.pl,GET,https://www.gpw.pl/pl-ri-raporty-okresowe?geri_id=1202&ph_main_01_start=show,200,59444,,data/pages/2026Q3.html
+2026-12-27T15:48:13+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/files/PDF/raporty/okresowe/Raport_kwartalny_GK_GPW_III_kw_2016.pdf,"ERR IncompleteRead(1242949 bytes read, 191544 more expected)",0,"Thu, 27 Oct 2016 23:31:48 GMT",
+2026-12-27T15:49:07+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/files/PDF/raporty/okresowe/Raport_kwartalny_GK_GPW_III_kw_2016.pdf,200,1434493,"Thu, 27 Oct 2016 23:31:48 GMT",data/reports/2016Q3.pdf
+2026-12-27T15:49:23+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/files/PDF/RI/R2016/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_2016.pdf,"ERR IncompleteRead(1804533 bytes read, 170578 more expected)",0,"Mon, 27 Feb 2017 20:56:31 GMT",
+2026-12-27T15:50:18+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/files/PDF/RI/R2016/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_2016.pdf,200,1975111,"Mon, 27 Feb 2017 20:56:31 GMT",data/reports/2016Q4.pdf
+2026-12-27T15:50:33+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/okresowe/Raport_GK_GPW_I_kw_2017.pdf,"ERR IncompleteRead(1222357 bytes read, 192595 more expected)",0,"Fri, 21 Jul 2017 14:14:10 GMT",
+2026-12-27T15:51:27+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/okresowe/Raport_GK_GPW_I_kw_2017.pdf,200,1414952,"Fri, 21 Jul 2017 14:14:10 GMT",data/reports/2017Q1.pdf
+2026-12-27T15:51:42+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/okresowe/Raport_GK_GPW_1H_2017.pdf,200,1912894,"Fri, 28 Jul 2017 08:28:07 GMT",data/reports/2017Q2.pdf
+2026-12-27T15:51:56+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/okresowe/Raport_GK_GPW_III_kw_2017.pdf,"ERR IncompleteRead(1269549 bytes read, 182547 more expected)",0,"Mon, 30 Oct 2017 18:37:07 GMT",
+2026-12-27T15:52:52+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/okresowe/Raport_GK_GPW_III_kw_2017.pdf,200,1452096,"Mon, 30 Oct 2017 18:37:07 GMT",data/reports/2017Q3.pdf
+2026-12-27T15:53:07+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2017/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_2017.pdf,"ERR IncompleteRead(1757821 bytes read, 189012 more expected)",0,"Wed, 28 Feb 2018 21:09:56 GMT",
+2026-12-27T15:54:03+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2017/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_2017.pdf,"ERR IncompleteRead(1797588 bytes read, 149245 more expected)",0,"Wed, 28 Feb 2018 21:09:56 GMT",
+2026-12-27T15:54:59+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2017/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_2017.pdf,200,1946833,"Wed, 28 Feb 2018 21:09:56 GMT",data/reports/2017Q4.pdf
+2026-12-27T15:55:14+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/okresowe/Raport_GK_GPW_I_kw_2018.pdf,200,1974349,"Mon, 14 May 2018 12:18:25 GMT",data/reports/2018Q1.pdf
+2026-12-27T15:55:28+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/okresowe/Raport_GK_GPW_1H_2018.pdf,200,2329011,"Tue, 31 Jul 2018 18:47:51 GMT",data/reports/2018Q2.pdf
+2026-12-27T15:55:41+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2018/skonspl/Skonsolidowane_sprawozdanie_fina.pdf,200,1106540,"Thu, 28 Feb 2019 19:14:40 GMT",data/reports/2018Q4.pdf
+2026-12-27T15:55:59+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/okresowe/Raport_GK_GPW_1H_2019.pdf,"ERR IncompleteRead(3904885 bytes read, 181806 more expected)",0,"Wed, 31 Jul 2019 20:22:38 GMT",
+2026-12-27T15:56:56+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/okresowe/Raport_GK_GPW_1H_2019.pdf,200,4086691,"Wed, 31 Jul 2019 20:22:38 GMT",data/reports/2019Q2.pdf
+2026-12-27T15:57:13+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/okresowe/Raport_GK_GPW_III_kw_2019.pdf,"ERR IncompleteRead(1738005 bytes read, 230710 more expected)",0,"Wed, 30 Oct 2019 20:53:47 GMT",
+2026-12-27T15:58:09+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/okresowe/Raport_GK_GPW_III_kw_2019.pdf,200,1968715,"Wed, 30 Oct 2019 20:53:47 GMT",data/reports/2019Q3.pdf
+2026-12-27T15:58:22+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2019/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_2019.pdf,200,1382604,"Tue, 07 Apr 2020 21:27:14 GMT",data/reports/2019Q4.pdf
+2026-12-27T15:58:37+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2023/Q3/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_3Q2023.pdf,"ERR IncompleteRead(1728880 bytes read, 148521 more expected)",0,"Thu, 09 Nov 2023 16:21:31 GMT",
+2026-12-27T15:59:32+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2023/Q3/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_3Q2023.pdf,200,1877401,"Thu, 09 Nov 2023 16:21:31 GMT",data/reports/2023Q3.pdf
+2026-12-27T16:00:09+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2023/Q4/PL/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_2023.pdf,"ERR IncompleteRead(6238605 bytes read, 147179 more expected)",0,"Wed, 10 Apr 2024 19:51:35 GMT",
+2026-12-27T16:01:10+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2023/Q4/PL/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_2023.pdf,200,6385784,"Wed, 10 Apr 2024 19:51:35 GMT",data/reports/2023Q4.pdf
+2026-12-27T16:01:25+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2024/Q1/Sprawozdanie_finansowe_GK_GPW_I_kw_2024.pdf,200,3248621,"Thu, 16 May 2024 16:52:51 GMT",data/reports/2024Q1.pdf
+2026-12-27T16:01:42+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2024/Q2/Skrocone_sprawozdanie_finansowe_GK_GPW_1H2024.pdf,"ERR IncompleteRead(3137229 bytes read, 126615 more expected)",0,"Thu, 22 Aug 2024 16:43:58 GMT",
+2026-12-27T16:02:39+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2024/Q2/Skrocone_sprawozdanie_finansowe_GK_GPW_1H2024.pdf,200,3263844,"Thu, 22 Aug 2024 16:43:58 GMT",data/reports/2024Q2.pdf
+2026-12-27T16:02:56+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2024/Q3/Sprawozdanie_finansowe_GK_GPW_Q3_2024.pdf,"ERR IncompleteRead(3464236 bytes read, 131157 more expected)",0,"Thu, 07 Nov 2024 17:12:47 GMT",
+2026-12-27T16:03:38+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2024/Q3/Sprawozdanie_finansowe_GK_GPW_Q3_2024.pdf,200,3595393,"Thu, 07 Nov 2024 17:12:47 GMT",data/reports/2024Q3.pdf
+2026-12-27T16:03:54+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2024/Q4/PL/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_2024.pdf,200,4185728,"Tue, 25 Mar 2025 19:05:49 GMT",data/reports/2024Q4.pdf
+2026-12-27T16:04:14+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2025/Q2/Skrocone_sprawozdanie_finansowe_GK_GPW_1H2025.pdf,"ERR IncompleteRead(2849692 bytes read, 157928 more expected)",0,"Wed, 20 Aug 2025 16:04:00 GMT",
+2026-12-27T16:04:51+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2025/Q2/Skrocone_sprawozdanie_finansowe_GK_GPW_1H2025.pdf,"ERR IncompleteRead(2848005 bytes read, 159615 more expected)",0,"Wed, 20 Aug 2025 16:04:00 GMT",
+2026-12-27T16:05:29+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2025/Q2/Skrocone_sprawozdanie_finansowe_GK_GPW_1H2025.pdf,"ERR IncompleteRead(2853360 bytes read, 154260 more expected)",0,"Wed, 20 Aug 2025 16:04:00 GMT",
+2026-12-27T16:06:16+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2025/Q3/Sprawozdanie_finansowe_GK_GPW_Q3_2025.pdf,200,4109220,"Mon, 17 Nov 2025 16:44:39 GMT",data/reports/2025Q3.pdf
+2026-12-27T16:06:37+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2025/Q4/PL/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_2025.pdf,"ERR IncompleteRead(3973101 bytes read, 184547 more expected)",0,"Mon, 23 Mar 2026 18:50:55 GMT",
+2026-12-27T16:07:26+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2025/Q4/PL/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_2025.pdf,"ERR IncompleteRead(4011446 bytes read, 146202 more expected)",0,"Mon, 23 Mar 2026 18:50:55 GMT",
+2026-12-27T16:08:28+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2025/Q4/PL/Skonsolidowane_sprawozdanie_finansowe_GK_GPW_2025.pdf,"ERR IncompleteRead(3959157 bytes read, 198491 more expected)",0,"Mon, 23 Mar 2026 18:50:55 GMT",
+2026-12-27T16:09:23+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2026/Q1/Sprawozdanie_finansowe_GK_GPW_I_kw_2026.pdf,200,1950743,"Mon, 25 May 2026 16:36:26 GMT",data/reports/2026Q1.pdf
+2026-12-27T16:09:40+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2026/Q2/Skrocone_sprawozdanie_finansowe_GK_GPW_1H2026.pdf,"ERR IncompleteRead(2015232 bytes read, 214150 more expected)",0,"Thu, 03 Sep 2026 17:00:46 GMT",
+2026-12-27T16:10:59+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2026/Q2/Skrocone_sprawozdanie_finansowe_GK_GPW_1H2026.pdf,"ERR IncompleteRead(2048000 bytes read, 181382 more expected)",0,"Thu, 03 Sep 2026 17:00:46 GMT",
+2026-12-27T16:11:35+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2026/Q2/Skrocone_sprawozdanie_finansowe_GK_GPW_1H2026.pdf,"ERR IncompleteRead(2064384 bytes read, 164998 more expected)",0,"Thu, 03 Sep 2026 17:00:46 GMT",
+2026-12-27T16:12:09+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2026/Q3/Skonsolidowane_sprawozdanie_finansowe_Grupy_Kapitalowej_GPW_za_III_kw._2026_r.pdf,200,2861089,"Mon, 16 Nov 2026 06:15:43 GMT",data/reports/2026Q3.pdf
+2026-12-27T16:12:58+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2024/Q1/Raport_GK_GPW_I_kw_2024.pdf,"ERR IncompleteRead(3521404 bytes read, 214146 more expected)",0,"Thu, 16 May 2024 16:52:51 GMT",
+2026-12-27T16:13:38+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2024/Q1/Raport_GK_GPW_I_kw_2024.pdf,"ERR IncompleteRead(3553475 bytes read, 182075 more expected)",0,"Thu, 16 May 2024 16:52:51 GMT",
+2026-12-27T16:14:18+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2024/Q1/Raport_GK_GPW_I_kw_2024.pdf,"ERR IncompleteRead(3568275 bytes read, 167275 more expected)",0,"Thu, 16 May 2024 16:52:51 GMT",
+2026-12-27T16:14:57+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2024/Q2/Raport_GK_GPW_1H2024.pdf,"ERR IncompleteRead(2931853 bytes read, 220450 more expected)",0,"Thu, 22 Aug 2024 16:43:58 GMT",
+2026-12-27T16:15:35+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/PDF/raporty/R2024/Q2/Raport_GK_GPW_1H2024.pdf,"ERR IncompleteRead(3001116 bytes read, 151187 more expected)",0,"Thu, 22 Aug 2024 16:43:58 GMT",
+not recorded (between 2026-12-27T16:15:48 and 16:17:15),Quartr,CALL,search_companies,ok,,,read only: the exchange's own half-year revenue tables
+not recorded (between 2026-12-27T16:15:48 and 16:17:15),Quartr,CALL,list_documents company 3917 from 2024-05-01,ok,,,read only: the exchange's own half-year revenue tables
+not recorded (between 2026-12-27T16:15:48 and 16:17:15),Quartr,CALL,read_document 3690681 pages 14-17,ok,,,read only: the exchange's own half-year revenue tables
+not recorded (between 2026-12-27T16:15:48 and 16:17:15),Quartr,CALL,read_document 3690681 page 18,ok,,,read only: the exchange's own half-year revenue tables
+not recorded (between 2026-12-27T16:15:48 and 16:17:15),Quartr,CALL,read_document 2086644 pages 12-16,ok,,,read only: the exchange's own half-year revenue tables
+not recorded (between 2026-12-27T16:15:48 and 16:17:15),Quartr,CALL,read_document 2086644 page 18,ok,,,read only: the exchange's own half-year revenue tables
+not recorded (between 2026-12-27T16:15:48 and 16:17:15),Quartr,CALL,read_document 422589 page 14,ok,,,read only: the exchange's own half-year revenue tables
+not recorded (between 2026-12-27T16:15:48 and 16:17:15),Quartr,CALL,read_document 422589 pages 16-20,ok,,,read only: the exchange's own half-year revenue tables
+not recorded (between 2026-12-27T16:15:48 and 16:17:15),Quartr,CALL,read_document 422589 page 21,ok,,,read only: the exchange's own half-year revenue tables

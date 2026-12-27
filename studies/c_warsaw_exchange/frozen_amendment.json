@@ -1,0 +1,9 @@
+{
+ "written": "before any forecast was worked out; the rules and score.py are unchanged",
+ "data_1": "The exchange's own list links to a March 2024 file that no longer exists (404). January to March 2024 is taken as January to April less April from the April 2024 file (server date 2 May 2024). The volumes are the same count, but the March file's own date cannot be shown, so 2024Q1 joins 2017Q1 to Q3 as a quarter whose timing is assumed.",
+ "data_2": "The 'certificates, forward' row is left out of the files from 2018 to early 2020, when nothing traded forward; it is read as zero.",
+ "data_3": "The 2016Q1 average of the WIG index uses the end value alone, because the end of 2015 is not in the files. Only one rival for 2017Q1 uses it.",
+ "data_4": "At 16:10 UTC on 27 December 2026 www.gpw.pl answered another study's request with a firewall refusal page. This study was told at about 16:15 UTC and stopped; its last request is logged at 16:15:35. Nothing more is asked of that host. The volume files and the workbook had all arrived whole before that. Broken-off report downloads were never saved and none is used for a figure.",
+ "data_5": "Revenue is taken from the exchange's workbook, as the frozen file allows, and compared with the periodic reports. Three half-year reports were read on Quartr (2024, 2025, 2026). Every line that could be compared was equal. The share line of the fourth quarters could not be read in the annual reports of 2016 to 2019, and the 2025 annual report never arrived; those rest on the workbook.",
+ "seen_after_the_freeze_before_the_score": "The Quartr half-year reports print share revenue growth beside trading value growth, and commodity lines beside volumes (first halves of 2024, 2025 and 2026 against a year before). Seen after the rules and scorer were committed; nothing was changed because of it."
+}

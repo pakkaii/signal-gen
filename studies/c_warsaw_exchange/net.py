@@ -18,6 +18,7 @@ LOCKDIR = pathlib.Path(os.environ.get("TEMP", str(DATA))) / "signal_generator_lo
 UA = "research-script/1.0"
 GAP = {}
 DEFAULT_GAP = 10
+CLOSED = {"www.gpw.pl": "it refused another study's request with a firewall page at 16:10 UTC on 27 December 2026"}
 
 
 def fetch(url, dest=None, head=False, refresh=False):
@@ -28,6 +29,8 @@ def fetch(url, dest=None, head=False, refresh=False):
         if dest.exists() and dest.stat().st_size > 0 and not refresh:
             return 200, {}, dest.read_bytes()
     host = urllib.parse.urlsplit(url).netloc.lower()
+    if host in CLOSED:
+        raise SystemExit(f"STOP: {host} is closed to this study: {CLOSED[host]}")
     LOCKDIR.mkdir(parents=True, exist_ok=True)
     lock = LOCKDIR / (host.replace(":", "_") + ".lock")
     state = LOCKDIR / (host.replace(":", "_") + ".last")
