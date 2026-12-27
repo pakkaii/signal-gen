@@ -18,7 +18,7 @@ Eternit's mine at Minaçu digs chrysotile (white asbestos) and now sells all of 
 
 **Formula:** customs dollars of each month x that month's average dollar rate, added up for the quarter, x (revenue of the last four quarters / customs reais of the same four).
 
-**Figure:** 2015 to 2018, the group's export revenue ("Mercado Externo"), because the mine then also sold at home. Since 2020, the revenue of the chrysotile segment. The two are the same thing since home sales ended in early 2019; the 2024 and 2025 releases print the same number under both names.
+**Figure:** 2015 to 2018, the group's export revenue ("Mercado Externo"), because the mine then also sold at home. Since 2020, the revenue of the chrysotile segment. The two are the same thing since home sales ended in early 2019; the 2024 and 2025 releases print the same number under both names, but for rounding.
 
 ## Scores
 
@@ -50,7 +50,7 @@ A win means a smaller percentage miss.
 - 2015 to 2018: 13 of 16, 6.7% against 18.7%. From 2020 to 2023 and January to March 2019 (not counted): 10.6% over 14 quarters.
 - Direction against last quarter: right in 23 of 27.
 - Company plan (45,000 tonnes a quarter, or 180,000 for 2025, x last quarter's price): missed by 31.5% over seven quarters and 24.1% over four. Ours: 15.3% and 14.5%.
-- All 24 rivals, four versions and ten shorter forms are in `out_first.txt` and `out_fixed.txt`.
+- All 25 rivals, four versions and ten shorter forms are in `out_first.txt` and `out_fixed.txt`.
 
 ## Why it works, and why not better
 
