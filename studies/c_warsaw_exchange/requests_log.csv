@@ -1,0 +1,9 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-27T15:15:54+00:00,www.gpw.pl,GET,https://www.gpw.pl/robots.txt,200,53,"Fri, 12 Apr 2024 08:37:25 GMT",
+2026-12-27T15:17:14+00:00,www.gpw.pl,GET,https://www.gpw.pl/zastrzezenia-prawne,200,65329,,data/legal.html
+2026-12-27T15:17:27+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/DOC/oplaty_gieldowe/Uchwala_1616_2025.docx,200,409678,"Mon, 29 Dec 2025 16:12:41 GMT",data/u1616.docx
+2026-12-27T15:17:39+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/DOC/oplaty_gieldowe/Uchwala_1617_2025.docx,"ERR IncompleteRead(346879 bytes read, 62774 more expected)",0,"Mon, 29 Dec 2025 16:21:46 GMT",
+2026-12-27T15:17:50+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/uchwaly/2026/1777_2026.pdf,"ERR IncompleteRead(114688 bytes read, 37408 more expected)",0,"Thu, 17 Dec 2026 17:10:03 GMT",
+2026-12-27T15:18:02+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/DOC/oplaty_gieldowe/473_2026_26.03.2026.docx,200,410095,"Fri, 27 Mar 2026 13:59:33 GMT",data/u473.docx
+2026-12-27T15:18:28+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/files/DOC/oplaty_gieldowe/Uchwala_1617_2025.docx,"ERR IncompleteRead(329047 bytes read, 80606 more expected)",0,"Mon, 29 Dec 2025 16:21:46 GMT",
+2026-12-27T15:18:39+00:00,www.gpw.pl,GET,https://www.gpw.pl/pub/GPW/uchwaly/2026/1777_2026.pdf,"ERR IncompleteRead(114688 bytes read, 37408 more expected)",0,"Thu, 17 Dec 2026 17:10:03 GMT",

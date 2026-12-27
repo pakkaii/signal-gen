@@ -1,0 +1,59 @@
+{
+ "study": "Warsaw Stock Exchange (GPW): two revenue lines from its own monthly trading files",
+ "written_before": "any reported revenue value was listed, any monthly volume was read, and any forecast was worked out",
+ "figures": {
+  "A_shares": "Quarterly revenue from share trading. Printed line: 'Akcje i inne instrumenty o charakterze udzialowym' inside 'Obsluga obrotu' of 'Rynek finansowy', thousand PLN, consolidated.",
+  "B_commodities": "Quarterly revenue from commodity trading plus settlement: 'Rynek towarowy / Obsluga obrotu' plus 'Rozliczenia transakcji' (the clearing house IRGiT), thousand PLN, consolidated. The certificate register, information sales and commodity 'other' are NOT in it."
+ },
+ "definition_over_time": "Both lines are in the exchange's own workbook for every quarter from Q1 2010. Workbook notes: 2020 and Q1 2021 restated (note 5.10 of the H1 2021 report), 2020 Q1-Q2 some international income of the power exchange moved to 'other', regulator's fee spread (a cost only, no effect here). No note touches these lines in the counted quarters.",
+ "first_print": "Counted value = the first print in the periodic report. Q1 from the Q1 report; Q2 = half year less Q1; Q3 = printed three months, or nine months less half year; Q4 = year less nine months. The workbook value is used only where a report cannot be read, and the results say for how many quarters.",
+ "counted": "Quarters ending outside 2020 to 2023: 2017Q1 to 2019Q4 and 2024Q1 to 2026Q3, 23 in all. Nothing is left out. 2020 to 2023 is scored and shown but not counted. 2016Q2 to Q4 is not counted (its volumes are only known from comparison columns printed a year later).",
+ "cut_off": "The 15th of the month after the quarter ends. Results came on the 27th of that month at the earliest, so the shortest lead is 12 days. On that date the previous quarter's report must be out (latest case: 10 April 2024). The exchange's notice of 20 October 2017 about Q3 2017 is after the cut-off, so it is no rival; it is opened later and reported.",
+ "in_print": "The quarter-end monthly file must carry a server date on or before the cut-off. The files for January to September 2017 were uploaded again on 13 December 2017; for them the date is only an assumption unless a dated press notice is found. The base volumes for 2016Q4 come from the comparison columns of the 2017 files. Scores are also shown without 2017Q1 to Q3.",
+ "volumes": "Quarter = year-to-date column of the quarter-end file less year-to-date column of the previous quarter-end file, both as first printed. 2016 from the comparison columns of the 2017 files.",
+ "A_main": {
+  "formula": "last quarter's share revenue x (1 + 0.75 x growth), growth = order-book value this quarter / last quarter - 1, order book of the Main Market plus NewConnect",
+  "why_last_quarter": "The fee per zloty depends on the current fee table, programmes and member mix, so the latest quarter is the best guide; season sits in the traded value itself.",
+  "why_a_fraction": "The fee table read before the freeze is degressive: a fixed 0.15 PLN, then 0.029% to 100,000 PLN, 0.024% to 2 million, 0.010% above, and a cap of 880 PLN an order. High-volume programmes since January 2018 charge 0.0115% or less, and market makers' rebates grow with their trading. So extra trading pays less than average trading. Added zlotys pay between about 0.4 (programme rate / standard rate) and 1.0 (more of the same small orders) of the average fee. The middle, about 0.7, and the 0.65 seen in the project's separate Hong Kong study point the same way. 0.75 is fixed here as a round number leaning to the standard table; no Warsaw data was used.",
+  "why_no_blocks": "Block trades pay the same scale with the 880 PLN cap, so a block of 10 million PLN pays under a hundredth of a percent. Their value is left out of growth.",
+  "fee_change_quarters": ["2018Q1 (programmes from 3 January 2018)", "2026Q1 (standard band lowered for 2026, seen only in a search summary; the file broke off twice)", "2026Q2 (further reductions, search summary only)"],
+  "fee_change_treatment": "Not adjusted: the effect cannot be worked out without the spread of order sizes."
+ },
+ "A_side_versions": {
+  "A1": "fraction 1.0 (one for one)",
+  "A2": "year-ago base: share revenue a year ago x (1 + 0.75 x growth of order-book value on a year ago)",
+  "A3": "fraction fitted on all earlier quarters from 2016Q2 (slope through zero of revenue change on value change in logs; 0.75 until 8 quarters exist)"
+ },
+ "B_main": {
+  "formula": "Line by line: power spot, power forward (with futures), gas spot, gas forward (with futures) and certificates each = last quarter's line x growth of its own volume. Farm goods and 'other fees from participants' = last quarter. Settlement = last quarter's settlement x (sum of the five forecast lines / sum of the same five last quarter).",
+  "why": "Fees are per MWh, so no fraction. Fixed member fees are spread evenly over the year (2018 report), so 'other' stays. Settlement fees are explained by traded volumes in the reports; no report says trade date or delivery date, so trade date is an ASSUMPTION.",
+  "fee_split": "The fee table before 2024 was not found. This form does not need it: it uses each product's own last revenue line.",
+  "certificates": "Volume in MWh (spot plus forward). Efficiency certificates (in tonnes of oil equivalent) are left out because their weight against MWh is not known before 2024.",
+  "zero_rule": "If a line or its last-quarter volume is zero or missing, the line is held at last quarter."
+ },
+ "B_side_versions": {
+  "B1": "settlement held at last quarter",
+  "B2": "year-ago base: every line a year ago x volume growth on a year ago; other and farm goods as a year ago; settlement in the same way",
+  "B3": "fraction 0.75 on every growth"
+ },
+ "rivals_without_the_signal_grade_A": {
+  "both_lines": ["last quarter", "year ago", "half last quarter and half year ago", "year ago x latest growth (last quarter / its year-ago quarter)", "average of last 3", "average of last 4", "average of last 6", "last quarter x usual season (mean of the same quarter-on-quarter change in the previous 3 years)", "half of (last quarter x season) and half of (year ago x latest growth)", "year ago x average growth of the last 4 quarters"],
+  "shares_only_free_steps": ["last quarter x change in number of trading sessions", "last quarter x change in average level of the WIG share index", "last quarter x sessions x WIG", "the same three with the 0.75 fraction", "half and half of (last quarter x sessions x WIG) and (year ago x sessions x WIG)"],
+  "published_fee_change": "At the average deal (well under 100,000 PLN) the standard table did not change, so this rival equals last quarter. For commodities no earlier table was found.",
+  "company_money_notices": "No monthly or quarterly revenue notice before the cut-off is known from the 366 titles; none is a rival."
+ },
+ "wig_level": "mean of the index at the start and the end of the quarter, from the same files; it is a published price, so it goes to the rivals",
+ "hardest": "The rival with the smallest average miss on the counted quarters. Miss = |forecast / reported - 1|. A quarter is won when our miss is smaller.",
+ "grade_B_shorter_forms": {
+  "A": ["fraction dropped (A1)", "NewConnect dropped", "block trades included (total value, 0.75)", "block trades included, one for one"],
+  "B": ["total x growth of all MWh of power and gas", "total x growth of all MWh with certificates", "other fees grown as well", "certificates held at last quarter", "settlement held (B1)", "spot held at last quarter"]
+ },
+ "verdict_bar": "Main formula against the hardest rival without the signal, on counted quarters. Worth building: at least 70% won, at least 5 of the last 8 won and a smaller average miss. Build with caution: average miss at least 10% smaller and at least half won. Otherwise skip. Under 12 counted quarters: too few. A 'worth building' that fails with one win turned into a loss is held at caution.",
+ "two_verdicts": "Shares and commodities each get their own. Neither can lift the other. Quarters of the two lines are the same periods and are never added together.",
+ "seen_before_the_freeze": [
+  "Checker's figures on rivals only, no volume used: for shares last quarter was the best simple forecast, average miss 10.1% on 23 quarters; for trading plus settlement half last quarter and half year ago, 8.3% on 27 quarters.",
+  "Share trading was about 41% of group revenue in Q3 2026; commodity trading plus settlement about 26% since 2024.",
+  "Q3 2018 report with digits masked: share revenue and turnover were lower in the first nine months of 2018 than a year before, power trading and certificates higher. 2018Q1 to Q3 are 'partly seen' and the score is given without them."
+ ],
+ "also_shown": ["last 8 counted quarters", "2017-2019 and 2024-2026 apart", "2020-2023", "all", "without partly seen", "without 2017Q1-Q3", "without the fee-change quarters", "each counted quarter removed in turn", "one win flipped"]
+}
