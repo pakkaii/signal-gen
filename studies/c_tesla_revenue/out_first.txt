@@ -1,0 +1,202 @@
+
+######## automotive | left out for missing data: []
+
+== automotive | COUNTED | MAIN | n=29 | our miss 6.64%, middle 4.66%
+ grade A: hardest A18_outlook_season_else_avg4 miss 8.88% | won 18/29 | last 8 8 (miss 4.09% v 9.92%) | build with caution
+    A18_outlook_season_else_avg4                   8.88%  we win 18
+    A17_outlook_season_else_mean                   8.92%  we win 16
+    A15_outlook_even_else_avg4                     9.41%  we win 17
+    A14_outlook_even_else_mean                     9.45%  we win 15
+    A20_outlook_season_2_to_1_else_last           10.46%  we win 16
+    A16_outlook_season_else_last                  10.52%  we win 17
+    A19_outlook_even_2_to_1_else_last             10.85%  we win 16
+    A13_outlook_even_else_last                    11.05%  we win 16
+    A22_mean_of_A16_and_last                      11.79%  we win 16
+    A21_mean_of_A13_and_last                      12.00%  we win 16
+    A12_last_production                           13.04%  we win 21
+    A11_last_x_days                               14.91%  we win 18
+    A01_last_quarter                              15.37%  we win 18
+    A05_average_3                                 15.41%  we win 21
+    A06_average_4                                 15.77%  we win 23
+    A03_mean_last_and_year_ago                    15.87%  we win 21
+    A09_trend                                     18.53%  we win 23
+    A10_mean_of_last_and_A04                      18.89%  we win 24
+    A08_last_plus_season_in_dollars               19.19%  we win 24
+    A07_average_6                                 20.11%  we win 25
+    A02_year_ago                                  22.22%  we win 24
+    A04_year_ago_x_latest_growth                  23.51%  we win 25
+ grade B: hardest B4_half_the_change miss 8.25% | won 14/29 | last 8 5 (miss 4.09% v 7.89%) | skip
+    B4_half_the_change                             8.25%  we win 14
+    B2_revenue_per_car_4_quarters                 10.88%  we win 22
+    B5_mean_of_main_and_B1                        11.70%  we win 21
+    B3_production_instead                         12.12%  we win 18
+    B1_year_ago_x_growth_in_count                 18.27%  we win 22
+
+== automotive | counted | S1 | n=29 | our miss 5.51%, middle 3.65%
+ grade A: hardest A18_outlook_season_else_avg4 miss 8.88% | won 20/29 | last 8 8 (miss 3.77% v 9.92%) | build with caution
+ grade B: hardest B4_half_the_change miss 8.25% | won 16/29 | last 8 6 (miss 3.77% v 7.89%) | build with caution
+
+== automotive | counted | S2 | n=29 | our miss 10.88%, middle 8.63%
+ grade A: hardest A18_outlook_season_else_avg4 miss 8.88% | won 14/29 | last 8 8 (miss 3.72% v 9.92%) | skip
+ grade B: hardest B4_half_the_change miss 8.25% | won 11/29 | last 8 5 (miss 3.72% v 7.89%) | skip
+
+== automotive | counted | S3 | n=29 | our miss 6.28%, middle 4.66%
+ grade A: hardest A18_outlook_season_else_avg4 miss 8.88% | won 18/29 | last 8 8 (miss 3.11% v 9.92%) | build with caution
+ grade B: hardest B4_half_the_change miss 8.25% | won 14/29 | last 8 5 (miss 3.11% v 7.89%) | skip
+
+== automotive | all candidates | MAIN | n=31 | our miss 6.44%, middle 4.66%
+ grade A: hardest A15_outlook_even_else_avg4 miss 9.24% | won 18/31 | last 8 8 (miss 4.09% v 12.09%) | build with caution
+ grade B: hardest B4_half_the_change miss 8.58% | won 16/31 | last 8 5 (miss 4.09% v 7.89%) | build with caution
+
+== automotive | from 2016Q4 | MAIN | n=23 | our miss 5.44%, middle 3.70%
+ grade A: hardest A18_outlook_season_else_avg4 miss 9.80% | won 17/23 | last 8 8 (miss 4.09% v 9.92%) | build with caution (one flipped win breaks it)
+ grade B: hardest B4_half_the_change miss 8.64% | won 14/23 | last 8 5 (miss 4.09% v 7.89%) | build with caution
+
+== automotive | from 2018Q2 | MAIN | n=18 | our miss 5.21%, middle 4.03%
+ grade A: hardest A18_outlook_season_else_avg4 miss 10.13% | won 13/18 | last 8 8 (miss 4.09% v 9.92%) | build with caution (one flipped win breaks it)
+ grade B: hardest B2_revenue_per_car_4_quarters miss 8.91% | won 14/18 | last 8 4 (miss 4.09% v 3.72%) | build with caution
+
+== automotive | 2015-2019 | MAIN | n=18 | our miss 8.60%, middle 8.25%
+ grade A: hardest A19_outlook_even_2_to_1_else_last miss 8.30% | won 7/18 | last 8 4 (miss 7.04% v 11.23%) | skip
+ grade B: hardest B4_half_the_change miss 8.72% | won 7/18 | last 8 5 (miss 7.04% v 11.83%) | skip
+
+== automotive | 2024 on | MAIN | n=11 | our miss 3.42%, middle 3.55%
+ grade A: hardest A18_outlook_season_else_avg4 miss 9.13% | won 10/11 | last 8 8 (miss 4.09% v 9.92%) | too few quarters to judge
+ grade B: hardest B2_revenue_per_car_4_quarters miss 3.22% | won 7/11 | last 8 4 (miss 4.09% v 3.72%) | too few quarters to judge
+
+== automotive | 2026 only (not remembered) | MAIN | n=3 | our miss 4.64%, middle 6.12%
+ grade A: hardest A03_mean_last_and_year_ago miss 7.93% | won 2/3 | last 8 2 (miss 4.64% v 7.93%) | too few quarters to judge
+ grade B: hardest B4_half_the_change miss 2.99% | won 1/3 | last 8 1 (miss 4.64% v 2.99%) | too few quarters to judge
+
+quarter lead actual main S1 hardestA(A18_outlook_season_else_avg4) | misses signed main, S1, hardest
+2015Q1 33 893 976 976 924 | +9.2% +9.2% +3.5% 
+2015Q2 34 878 1025 1025 935 | +16.7% +16.7% +6.5% 
+2015Q3 32 853 884 884 878 | +3.6% +3.6% +3.0% 
+2015Q4 37 1117 1281 1281 1325 | +14.7% +14.7% +18.6% 
+2016Q1 30 1026 951 951 1027 | -7.3% -7.3% +0.1% 
+2016Q2 29 1182 995 995 1177 | -15.8% -15.8% -0.4% 
+2016Q3 23 2149 2015 2015 1643 | -6.2% -6.2% -23.5% OUT
+2016Q4 50 1994 1947 1947 2193 | -2.4% -2.4% +10.0% 
+2017Q1 30 2290 2246 2246 2212 | -1.9% -1.9% -3.4% 
+2017Q2 30 2287 2015 2015 2152 | -11.9% -11.9% -5.9% 
+2017Q3 30 2363 2718 2707 2723 | +15.0% +14.5% +15.2% 
+2017Q4 35 2702 2699 2640 2470 | -0.1% -2.3% -8.6% 
+2018Q1 29 2735 2712 2405 2453 | -0.8% -12.1% -10.3% OUT
+2018Q2 30 3358 3717 3330 2880 | +10.7% -0.8% -14.2% 
+2018Q3 22 6099 6882 5921 6529 | +12.8% -2.9% +7.1% 
+2018Q4 16 6323 6625 6488 6141 | +4.8% +2.6% -2.9% 
+2019Q1 20 3724 4392 4016 5103 | +17.9% +7.8% +37.0% 
+2019Q2 22 5376 5627 5596 5615 | +4.7% +4.1% +4.4% 
+2019Q3 21 5353 5478 5450 5376 | +2.3% +1.8% +0.4% 
+2019Q4 26 6368 6181 6151 5353 | -2.9% -3.4% -15.9% 
+2024Q1 21 17378 17215 17159 20605 | -0.9% -1.3% +18.6% 
+2024Q2 21 19878 19945 20032 19958 | +0.3% +0.8% +0.4% 
+2024Q3 21 20016 20726 20745 19611 | +3.5% +3.6% -2.0% 
+2024Q4 27 19798 21429 21392 22266 | +8.2% +8.1% +12.5% 
+2025Q1 20 13967 13450 13329 15453 | -3.7% -4.6% +10.6% 
+2025Q2 21 16661 15935 15763 18415 | -4.4% -5.4% +10.5% 
+2025Q3 20 21205 21561 21666 17610 | +1.7% +2.2% -17.0% 
+2025Q4 26 17693 17841 17768 17908 | +0.8% +0.4% +1.2% 
+2026Q1 20 16234 15146 15400 17382 | -6.7% -5.1% +7.1% 
+2026Q2 20 20516 21771 21368 17948 | +6.1% +4.2% -12.5% 
+2026Q3 19 20560 20790 20613 18912 | +1.1% +0.3% -8.0% 
+
+leave one quarter out:
+  without 2015Q1: 18/28 last8 8 6.54% v 9.08% A18_outlook_season_else_avg4 build with caution
+  without 2015Q2: 18/28 last8 8 6.28% v 8.97% A18_outlook_season_else_avg4 build with caution
+  without 2015Q3: 18/28 last8 8 6.74% v 9.09% A18_outlook_season_else_avg4 build with caution
+  without 2015Q4: 17/28 last8 8 6.35% v 8.53% A18_outlook_season_else_avg4 build with caution
+  without 2016Q1: 18/28 last8 8 6.61% v 9.20% A18_outlook_season_else_avg4 build with caution
+  without 2016Q2: 18/28 last8 8 6.31% v 9.18% A18_outlook_season_else_avg4 build with caution
+  without 2016Q4: 17/28 last8 8 6.79% v 8.84% A18_outlook_season_else_avg4 build with caution
+  without 2017Q1: 17/28 last8 8 6.80% v 9.08% A18_outlook_season_else_avg4 build with caution
+  without 2017Q2: 18/28 last8 8 6.45% v 8.99% A18_outlook_season_else_avg4 build with caution
+  without 2017Q3: 17/28 last8 8 6.34% v 8.66% A18_outlook_season_else_avg4 build with caution
+  without 2017Q4: 17/28 last8 8 6.87% v 8.89% A18_outlook_season_else_avg4 build with caution
+  without 2018Q2: 17/28 last8 8 6.49% v 8.69% A18_outlook_season_else_avg4 build with caution
+  without 2018Q3: 18/28 last8 8 6.41% v 8.95% A18_outlook_season_else_avg4 build with caution
+  without 2018Q4: 18/28 last8 8 6.70% v 9.10% A18_outlook_season_else_avg4 build with caution
+  without 2019Q1: 17/28 last8 8 6.23% v 7.88% A18_outlook_season_else_avg4 build with caution
+  without 2019Q2: 18/28 last8 8 6.71% v 9.04% A18_outlook_season_else_avg4 build with caution
+  without 2019Q3: 18/28 last8 8 6.79% v 9.18% A18_outlook_season_else_avg4 build with caution
+  without 2019Q4: 17/28 last8 8 6.77% v 8.63% A18_outlook_season_else_avg4 build with caution
+  without 2024Q1: 17/28 last8 8 6.84% v 8.54% A18_outlook_season_else_avg4 build with caution
+  without 2024Q2: 15/28 last8 6 6.86% v 9.14% A17_outlook_season_else_mean build with caution
+  without 2024Q3: 18/28 last8 8 6.75% v 9.13% A18_outlook_season_else_avg4 build with caution
+  without 2024Q4: 17/28 last8 7 6.58% v 8.75% A18_outlook_season_else_avg4 build with caution
+  without 2025Q1: 16/28 last8 7 6.74% v 8.75% A15_outlook_even_else_avg4 build with caution
+  without 2025Q2: 17/28 last8 7 6.72% v 8.82% A18_outlook_season_else_avg4 build with caution
+  without 2025Q3: 17/28 last8 7 6.81% v 8.59% A18_outlook_season_else_avg4 build with caution
+  without 2025Q4: 15/28 last8 5 6.84% v 8.67% A17_outlook_season_else_mean build with caution
+  without 2026Q1: 17/28 last8 7 6.63% v 8.95% A18_outlook_season_else_avg4 build with caution
+  without 2026Q2: 15/28 last8 5 6.65% v 8.53% A17_outlook_season_else_mean build with caution
+  without 2026Q3: 17/28 last8 7 6.83% v 8.91% A18_outlook_season_else_avg4 build with caution
+
+######## total | left out for missing data: []
+
+== total | COUNTED | MAIN | n=29 | our miss 5.58%, middle 3.81%
+ grade A: hardest A17_outlook_season_else_mean miss 8.02% | won 18/29 | last 8 6 (miss 1.87% v 7.30%) | build with caution
+    A17_outlook_season_else_mean                   8.02%  we win 18
+    A18_outlook_season_else_avg4                   8.33%  we win 21
+    A14_outlook_even_else_mean                     8.52%  we win 17
+    A15_outlook_even_else_avg4                     8.83%  we win 20
+    A20_outlook_season_2_to_1_else_last            9.01%  we win 18
+    A19_outlook_even_2_to_1_else_last              9.43%  we win 17
+    A22_mean_of_A16_and_last                       9.48%  we win 17
+    A16_outlook_season_else_last                   9.52%  we win 19
+    A21_mean_of_A13_and_last                       9.68%  we win 17
+    A13_outlook_even_else_last                    10.02%  we win 18
+    A12_last_production                           10.63%  we win 19
+    A11_last_x_days                               13.07%  we win 19
+    A01_last_quarter                              13.58%  we win 17
+    A10_mean_of_last_and_A04                      15.16%  we win 21
+    A08_last_plus_season_in_dollars               15.38%  we win 23
+    A05_average_3                                 15.60%  we win 25
+    A09_trend                                     15.61%  we win 22
+    A03_mean_last_and_year_ago                    15.80%  we win 23
+    A06_average_4                                 16.31%  we win 26
+    A04_year_ago_x_latest_growth                  19.01%  we win 24
+    A07_average_6                                 20.49%  we win 28
+    A02_year_ago                                  22.23%  we win 25
+ grade B: hardest B4_half_the_change miss 6.47% | won 14/29 | last 8 6 (miss 1.87% v 5.61%) | skip
+    B4_half_the_change                             6.47%  we win 14
+    B3_production_instead                         10.79%  we win 24
+    B2_revenue_per_car_4_quarters                 11.43%  we win 24
+    B5_mean_of_main_and_B1                        11.90%  we win 19
+    B1_year_ago_x_growth_in_count                 18.69%  we win 22
+
+== total | counted | S1 | n=29 | our miss 4.73%, middle 3.80%
+ grade A: hardest A17_outlook_season_else_mean miss 8.02% | won 18/29 | last 8 6 (miss 2.19% v 7.30%) | build with caution
+ grade B: hardest B4_half_the_change miss 6.47% | won 17/29 | last 8 7 (miss 2.19% v 5.61%) | build with caution
+
+== total | counted | S2 | n=29 | our miss 9.72%, middle 6.20%
+ grade A: hardest A17_outlook_season_else_mean miss 8.02% | won 11/29 | last 8 5 (miss 3.64% v 7.30%) | skip
+ grade B: hardest B4_half_the_change miss 6.47% | won 11/29 | last 8 6 (miss 3.64% v 5.61%) | skip
+
+== total | counted | S3 | n=29 | our miss 5.54%, middle 3.79%
+ grade A: hardest A17_outlook_season_else_mean miss 8.02% | won 17/29 | last 8 5 (miss 1.98% v 7.30%) | build with caution
+ grade B: hardest B4_half_the_change miss 6.47% | won 14/29 | last 8 6 (miss 1.98% v 5.61%) | skip
+
+== total | all candidates | MAIN | n=31 | our miss 5.60%, middle 3.81%
+ grade A: hardest A14_outlook_even_else_mean miss 8.46% | won 18/31 | last 8 6 (miss 1.87% v 9.33%) | build with caution
+ grade B: hardest B4_half_the_change miss 6.97% | won 16/31 | last 8 6 (miss 1.87% v 5.61%) | build with caution
+
+== total | from 2016Q4 | MAIN | n=23 | our miss 4.79%, middle 3.43%
+ grade A: hardest A17_outlook_season_else_mean miss 8.69% | won 17/23 | last 8 6 (miss 1.87% v 7.30%) | build with caution (one flipped win breaks it)
+ grade B: hardest B4_half_the_change miss 6.97% | won 14/23 | last 8 6 (miss 1.87% v 5.61%) | build with caution
+
+== total | from 2018Q2 | MAIN | n=18 | our miss 4.10%, middle 2.42%
+ grade A: hardest A17_outlook_season_else_mean miss 9.20% | won 14/18 | last 8 6 (miss 1.87% v 7.30%) | worth building
+ grade B: hardest B4_half_the_change miss 7.34% | won 12/18 | last 8 6 (miss 1.87% v 5.61%) | build with caution
+
+== total | 2015-2019 | MAIN | n=18 | our miss 7.42%, middle 8.07%
+ grade A: hardest A19_outlook_even_2_to_1_else_last miss 7.17% | won 8/18 | last 8 6 (miss 5.82% v 9.23%) | skip
+ grade B: hardest B4_half_the_change miss 6.82% | won 6/18 | last 8 5 (miss 5.82% v 8.75%) | skip
+
+== total | 2024 on | MAIN | n=11 | our miss 2.57%, middle 2.26%
+ grade A: hardest A17_outlook_season_else_mean miss 7.69% | won 8/11 | last 8 6 (miss 1.87% v 7.30%) | too few quarters to judge
+ grade B: hardest B5_mean_of_main_and_B1 miss 3.65% | won 5/11 | last 8 4 (miss 1.87% v 3.73%) | too few quarters to judge
+
+== total | 2026 only (not remembered) | MAIN | n=3 | our miss 0.97%, middle 1.11%
+ grade A: hardest A03_mean_last_and_year_ago miss 7.38% | won 2/3 | last 8 2 (miss 0.97% v 7.38%) | too few quarters to judge
+ grade B: hardest B5_mean_of_main_and_B1 miss 3.15% | won 2/3 | last 8 2 (miss 0.97% v 3.15%) | too few quarters to judge
