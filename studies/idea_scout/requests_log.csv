@@ -6360,3 +6360,593 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T06:28:18+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/QUERCUS,Q,0",200,614786,,finq_QUERCUS.html
 2026-12-27T06:28:41+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/7545",200,89724,,a_7545.html
 2026-12-27T06:28:52+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/3672",200,89256,,a_3672.html
+2026-12-27T08:43:18+00:00,www.energidataservice.dk,GET,https://www.energidataservice.dk/robots.txt,404,0,,
+2026-12-27T08:43:19+00:00,www.bluenord.com,GET,https://www.bluenord.com/robots.txt,200,248,"Sun, 27 Dec 2026 08:08:56 GMT",
+2026-12-27T08:43:32+00:00,www.bluenord.com,GET,https://www.bluenord.com/,200,149981,"Sun, 27 Dec 2026 08:34:05 GMT",
+2026-12-27T08:43:40+00:00,www.bluenord.com,GET,https://www.bluenord.com/legal-disclaimer/,200,112828,"Sun, 27 Dec 2026 08:43:41 GMT",
+2026-12-27T08:43:41+00:00,www.energidataservice.dk,GET,https://www.energidataservice.dk/support-service,200,38258,,
+2026-12-27T08:43:48+00:00,api.energidataservice.dk,GET,https://api.energidataservice.dk/robots.txt,404,54,,
+2026-12-27T08:43:48+00:00,www.bluenord.com,GET,https://www.bluenord.com/legal-disclaimer/,200,112828,"Sun, 27 Dec 2026 08:43:41 GMT",
+2026-12-27T08:43:49+00:00,www.energidataservice.dk,GET,https://www.energidataservice.dk/support-service,200,38258,,
+2026-12-27T08:43:57+00:00,www.energidataservice.dk,GET,https://www.energidataservice.dk/Conditions_for_use_of_Danish_public_sector_data-License_for_use_of_data_in_ED.pdf,404,0,,
+2026-12-27T08:44:14+00:00,www.energidataservice.dk,GET,https://www.energidataservice.dk/news?page=3,200,21761,,
+2026-12-27T08:44:16+00:00,api.energidataservice.dk,GET,https://api.energidataservice.dk/dataset/Gasflow?offset=0&limit=5000&sort=GasDay%20asc,200,1105398,"Sun, 27 Dec 2026 08:44:16 GMT",
+2026-12-27T08:44:25+00:00,www.bluenord.com,GET,https://www.bluenord.com/stock-exchange-news/,200,125304,"Sun, 27 Dec 2026 08:44:26 GMT",
+2026-12-27T08:44:32+00:00,www.bluenord.com,GET,https://www.bluenord.com/post-sitemap.xml,200,60386,,
+2026-12-27T08:45:54+00:00,www.cih-index.com,GET,https://www.cih-index.com/robots.txt,200,103,"Wed, 23 Dec 2026 08:41:06 GMT",
+2026-12-27T08:45:57+00:00,www.cricchina.com,GET,https://www.cricchina.com/robots.txt,"ERR URLError(SSLCertVerificationError(1, ""[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www",0,,
+2026-12-27T08:45:58+00:00,www.bjnews.com.cn,GET,https://www.bjnews.com.cn/robots.txt,200,28,"Wed, 17 Sep 2025 07:17:58 GMT",
+2026-12-27T08:46:29+00:00,www.cih-index.com,GET,https://www.cih-index.com/,200,689938,,
+2026-12-27T08:46:52+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?&callback=callback&lang=EN&type=A&name=00688&market=SEHK,200,588,,
+2026-12-27T08:47:03+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=1599&documentType=-1&fromDate=20100101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,917684,,
+2026-12-27T08:47:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?&callback=callback&lang=EN&type=A&name=01109&market=SEHK,200,95,,
+2026-12-27T08:47:19+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=2499&documentType=-1&fromDate=20100101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,635327,,
+2026-12-27T08:47:48+00:00,www.bjnews.com.cn,GET,https://www.bjnews.com.cn/site/protocolservice,200,20167,,
+2026-12-27T08:47:51+00:00,www.jiemian.com,GET,https://www.jiemian.com/robots.txt,200,52,"Fri, 13 Mar 2026 07:34:12 GMT",
+2026-12-27T08:48:02+00:00,www.bjnews.com.cn,GET,https://www.bjnews.com.cn/detail/1796129261168884.html,200,39888,,
+2026-12-27T08:48:10+00:00,www.bjnews.com.cn,GET,https://www.bjnews.com.cn/detail/156197790714228.html,200,42794,,
+2026-12-27T08:48:27+00:00,www.jiemian.com,GET,https://www.jiemian.com/about/copyright.html,200,90787,,
+2026-12-27T08:48:28+00:00,m.winshang.com,GET,https://m.winshang.com/robots.txt,200,102,"Fri, 05 Feb 2021 02:17:15 GMT",
+2026-12-27T08:49:37+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0616/ltn20160616287.pdf,200,224633,"Thu, 16 Jun 2016 08:45:15 GMT",
+2026-12-27T08:49:44+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0613/ltn20160613504.pdf,200,90088,"Mon, 13 Jun 2016 09:36:15 GMT",
+2026-12-27T08:56:49+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001174922.json,200,3840564,,
+2026-12-27T08:56:51+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?&callback=callback&lang=EN&type=A&name=01128&market=SEHK,200,659,,
+2026-12-27T08:57:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=38864&documentType=-1&fromDate=20100101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,475267,,
+2026-12-27T08:58:12+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0807/2024080700045.pdf,200,543065,"Wed, 07 Aug 2024 00:04:12 GMT",notes/round11/files/2_work/wml_2408.pdf
+2026-12-27T08:58:19+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0131/ltn20190131023.pdf,200,534801,"Wed, 30 Jan 2019 23:21:15 GMT",notes/round11/files/2_work/wml_1901.pdf
+2026-12-27T08:58:40+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0807/2024080700055.pdf,200,609131,"Wed, 07 Aug 2024 00:09:11 GMT",notes/round11/files/2_work/wml_10q_2408.pdf
+2026-12-27T08:58:57+00:00,www.keisei.co.jp,GET,https://www.keisei.co.jp/robots.txt,404,236,,
+2026-12-27T09:00:58+00:00,www.olc.co.jp,GET,https://www.olc.co.jp/robots.txt,ERR TimeoutError('The read operation timed out'),0,,
+2026-12-27T09:04:57+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/IncomeLossFromEquityMethodInvestments/USD/CY2024Q3.json,200,116376,,notes/round11/files/2_work/fr_IncomeLossFromEquityMethodInvestments_CY2024Q3.json
+2026-12-27T09:05:05+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromRelatedParties/USD/CY2024Q3.json,404,358,,
+2026-12-27T09:05:12+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2024Q3.json,200,307116,,notes/round11/files/2_work/fr_Revenues_CY2024Q3.json
+2026-12-27T09:05:19+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2024Q3.json,200,396639,,notes/round11/files/2_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2024Q3.json
+2026-12-27T09:05:27+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2024Q3.json,200,829942,,notes/round11/files/2_work/fr_NetIncomeLoss_CY2024Q3.json
+2026-12-27T09:05:51+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromRelatedParties/USD/CY2024Q3.json,404,338,,
+2026-12-27T09:05:59+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromRelatedParties/USD/CY2022Q3.json,200,25618,,notes/round11/files/2_work/fr_RevenueFromRelatedParties_CY2022Q3.json
+2026-12-27T09:06:06+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/NetIncomeLoss/USD/CY2026Q2.json,200,769377,,notes/round11/files/2_work/fr_NetIncomeLoss_CY2026Q2.json
+2026-12-27T09:06:14+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2022Q3.json,200,334293,,notes/round11/files/2_work/fr_Revenues_CY2022Q3.json
+2026-12-27T09:06:21+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2022Q3.json,200,420149,,notes/round11/files/2_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2022Q3.json
+2026-12-27T09:06:28+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/IncomeLossFromEquityMethodInvestments/USD/CY2026Q2.json,200,103229,,notes/round11/files/2_work/fr_IncomeLossFromEquityMethodInvestments_CY2026Q2.json
+2026-12-27T09:08:02+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000947484.json,200,5136712,,notes/round11/files/2_work/facts_947484.json
+2026-12-27T09:08:03+00:00,www.hvpe.com,GET,https://www.hvpe.com/robots.txt,200,66,"Sun, 27 Dec 2026 09:08:05 GMT",
+2026-12-27T09:08:47+00:00,www.blackstone.com,GET,https://www.blackstone.com/robots.txt,200,1100,"Sun, 27 Dec 2026 09:08:48 GMT",
+2026-12-27T09:08:54+00:00,www.blackstone.com,GET,https://www.blackstone.com/legal/,200,302349,"Sun, 27 Dec 2026 09:08:55 GMT",notes/round11/files/2_work/bx_legal.html
+2026-12-27T09:09:11+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001393818.json,200,3558654,,notes/round11/files/2_work/facts_1393818.json
+2026-12-27T09:15:53+00:00,www.wilmar-international.com,GET,https://www.wilmar-international.com/robots.txt,200,177,"Thu, 10 Oct 2019 04:06:39 GMT",notes/round11/files/9_work/wil_robots.txt
+2026-12-27T09:16:08+00:00,www.wilmar-international.com,GET,https://www.wilmar-international.com/sitemap.xml,200,40343,,notes/round11/files/9_work/wil_sitemap.xml
+2026-12-27T09:16:16+00:00,www.wilmar-international.com,GET,https://www.wilmar-international.com/disclaimer,200,1039943,,notes/round11/files/9_work/wil_disc.html
+2026-12-27T09:16:33+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000007084.json,200,4696002,,notes/round11/files/9_work/facts_adm.json
+2026-12-27T09:16:41+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001433642.json,200,1599529,,notes/round11/files/9_work/facts_hlne.json
+2026-12-27T09:16:50+00:00,www.sgx.com,GET,https://www.sgx.com/robots.txt,200,63,"Sat, 05 Dec 2026 03:51:34 GMT",notes/round11/files/9_work/sgx_robots.txt
+2026-12-27T09:17:05+00:00,www.sgx.com,GET,https://www.sgx.com/terms-use,200,15722,,notes/round11/files/9_work/sgx_terms.html
+2026-12-27T09:17:24+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/robots.txt,200,120,,notes/round11/files/9_work/ppb_robots.txt
+2026-12-27T09:17:41+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/sitemap_index.xml,200,1439,,notes/round11/files/9_work/ppb_sm.xml
+2026-12-27T09:17:42+00:00,www.taiheiyo-cement.co.jp,GET,https://www.taiheiyo-cement.co.jp/robots.txt,200,85,"Thu, 24 Sep 2026 04:11:10 GMT",notes/round11/files/9_work/thc_robots.txt
+2026-12-27T09:17:42+00:00,www.shinetsu.co.jp,GET,https://www.shinetsu.co.jp/robots.txt,200,176,,notes/round11/files/9_work/she_robots.txt
+2026-12-27T09:17:54+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/page-sitemap.xml,200,21766,,notes/round11/files/9_work/ppb_pages.xml
+2026-12-27T09:17:55+00:00,www.taiheiyo-cement.co.jp,GET,https://www.taiheiyo-cement.co.jp/sitemap.xml,200,377,"Thu, 24 Sep 2026 04:11:10 GMT",notes/round11/files/9_work/thc_sm.xml
+2026-12-27T09:18:03+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/disclaimer/,200,838206,,notes/round11/files/9_work/ppb_disc.html
+2026-12-27T09:18:03+00:00,www.taiheiyo-cement.co.jp,GET,https://www.taiheiyo-cement.co.jp/sitemap-static.xml,200,24919,"Thu, 29 Oct 2026 08:26:06 GMT",notes/round11/files/9_work/thc_st.xml
+2026-12-27T09:18:11+00:00,www.taiheiyo-cement.co.jp,GET,https://www.taiheiyo-cement.co.jp/english/privacy/,200,27901,"Wed, 30 Sep 2026 05:17:11 GMT",notes/round11/files/9_work/thc_priv.html
+2026-12-27T09:18:18+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/investor-relations/financial-performance/quarterly-reports/,200,960805,,notes/round11/files/9_work/ppb_q.html
+2026-12-27T09:18:32+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/quarterly-report-sitemap.xml,200,1579,,notes/round11/files/9_work/ppb_qsm.xml
+2026-12-27T09:18:39+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/wp-content/uploads/2025/11/PPB-Quarterly-Report-1Q24.pdf,200,340917,"Tue, 18 Nov 2025 09:16:53 GMT",notes/round11/files/9_work/ppb_1q24.pdf
+2026-12-27T09:19:28+00:00,www.shinetsu.co.jp,GET,https://www.shinetsu.co.jp/sitemap_index.xml,200,2682,,notes/round11/files/9_work/she_sm.xml
+2026-12-27T09:19:38+00:00,www.shinetsu.co.jp,GET,https://www.shinetsu.co.jp/page-sitemap.xml,200,85141,,notes/round11/files/9_work/she_pages.xml
+2026-12-27T09:19:46+00:00,www.shinetsu.co.jp,GET,https://www.shinetsu.co.jp/en/policy/,200,50421,"Wed, 29 May 2024 04:40:16 GMT",notes/round11/files/9_work/she_pol.html
+2026-12-27T09:19:59+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001262823.json,200,3561813,,notes/round11/files/9_work/facts_wlk.json
+2026-12-27T09:25:49+00:00,data.gov.sg,GET,https://data.gov.sg/robots.txt,200,22,"Wed, 23 Dec 2026 05:09:04 GMT",notes/round11/files/5_work/dgs_robots.txt
+2026-12-27T09:26:00+00:00,data.gov.sg,GET,https://data.gov.sg/privacy-and-terms,200,123198,,notes/round11/files/5_work/dgs_terms.html
+2026-12-27T09:26:09+00:00,data.gov.sg,GET,https://data.gov.sg/open-data-licence,200,100413,,notes/round11/files/5_work/dgs_licence.html
+2026-12-27T09:26:10+00:00,investorrelations.sgx.com,GET,https://investorrelations.sgx.com/robots.txt,403,391,,
+2026-12-27T09:26:28+00:00,data.gov.sg,GET,https://data.gov.sg/datasets/d_6dd4e62cb6a4c648bb2f72f8d6672552/view,200,366902,,notes/round11/files/5_work/dgs_main_annual.html
+2026-12-27T09:31:19+00:00,www.nse.co.ke,GET,https://www.nse.co.ke/robots.txt,200,737,,notes/round11/files/5_work/nse_robots.txt
+2026-12-27T09:31:22+00:00,www.cma.or.ke,GET,https://www.cma.or.ke/robots.txt,200,78,"Tue, 25 Aug 2026 16:46:52 GMT",notes/round11/files/5_work/cma_robots.txt
+2026-12-27T09:31:39+00:00,www.nse.co.ke,GET,https://www.nse.co.ke/terms-and-conditions/,200,156331,"Sun, 27 Dec 2026 09:31:40 GMT",notes/round11/files/5_work/nse_terms.html
+2026-12-27T09:31:54+00:00,www.bnm.gov.my,GET,https://www.bnm.gov.my/robots.txt,200,67,"Sun, 27 Dec 2026 09:30:10 GMT",notes/round11/files/5_work/bnm_robots.txt
+2026-12-27T09:31:55+00:00,bursa.listedcompany.com,GET,https://bursa.listedcompany.com/robots.txt,200,970,"Fri, 25 Dec 2026 19:10:38 GMT",notes/round11/files/5_work/bursalc_robots.txt
+2026-12-27T09:32:15+00:00,www.bnm.gov.my,GET,https://www.bnm.gov.my/terms-of-use,403,3000,,
+2026-12-27T09:32:22+00:00,www.bnm.gov.my,GET,https://www.bnm.gov.my/terms-of-use-bnm-datasets,403,3000,,
+2026-12-27T09:32:57+00:00,www.nse.co.ke,GET,https://www.nse.co.ke/financial-results/,200,167732,"Sun, 27 Dec 2026 09:32:58 GMT",notes/round11/files/5_work/nse_fin.html
+2026-12-27T09:34:42+00:00,data.gov.sg,GET,https://data.gov.sg/datasets/d_c29c62927fd4b00134b6febcf16a5f2c/view,200,1766534,,notes/round11/files/5_work/dgs_cat_monthly.html
+2026-12-27T09:34:51+00:00,tablebuilder.singstat.gov.sg,GET,https://tablebuilder.singstat.gov.sg/robots.txt,403,3000,,
+2026-12-27T09:35:45+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Statistics/Hong-Kong-and-Mainland-Market-Highlights?sc_lang=en,200,249246,,notes/round11/files/5_work/hk_mainland.html
+2026-12-27T09:35:48+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?&callback=callback&lang=EN&type=A&name=06881&market=SEHK,200,211,,
+2026-12-27T09:35:59+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=87849&documentType=-1&fromDate=20100101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,1358607,,
+2026-12-27T09:36:10+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/Scripts/HKEX/HKEX%20Market/csmMarketStatistics.js?v=1,200,18347,"Fri, 26 Jun 2026 09:45:36 GMT",notes/round11/files/5_work/csm.js
+2026-12-27T09:36:20+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=31&TMM=3&TYYYY=2017,200,1866,,notes/round11/files/5_work/hl_20170331.json
+2026-12-27T09:36:29+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1030/2023103001204.pdf,200,131769,"Mon, 30 Oct 2023 10:59:44 GMT",notes/round11/files/5_work/cgs_2023q3.pdf
+2026-12-27T09:36:39+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?&callback=callback&lang=EN&type=A&name=06099&market=SEHK,200,465,,
+2026-12-27T09:36:49+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=146468&documentType=-1&fromDate=20100101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,1326422,,
+2026-12-27T09:38:17+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0428/ltn201704281048.pdf,200,130251,"Fri, 28 Apr 2017 09:17:15 GMT",notes/round11/files/5_work/cgs_2017q1.pdf
+2026-12-27T09:44:18+00:00,www.cndc.bo,GET,https://www.cndc.bo/robots.txt,200,112,,notes/round11/files/6_work/cndc_robots.txt
+2026-12-27T09:44:34+00:00,unmig.mase.gov.it,GET,https://unmig.mase.gov.it/robots.txt,200,93,,notes/round11/files/6_work/unmig_robots.txt
+2026-12-27T09:44:48+00:00,unmig.mase.gov.it,GET,https://unmig.mase.gov.it/note-legali/,404,3000,,
+2026-12-27T09:45:16+00:00,www.mase.gov.it,GET,https://www.mase.gov.it/robots.txt,403,387,,
+2026-12-27T09:45:49+00:00,unmig.mase.gov.it,GET,https://unmig.mase.gov.it/wp-content/uploads/2019/01/ra2019.pdf,200,2056105,"Mon, 07 Dec 2026 12:27:32 GMT",notes/round11/files/6_work/ra2019.pdf
+2026-12-27T09:46:00+00:00,www.gasplus.it,GET,https://www.gasplus.it/robots.txt,404,808,"Mon, 15 Jun 2026 12:51:13 GMT",
+2026-12-27T09:49:01+00:00,opendata-nstauthority.hub.arcgis.com,GET,https://opendata-nstauthority.hub.arcgis.com/robots.txt,200,147,,notes/round11/files/6_work/nsta_robots.txt
+2026-12-27T09:49:02+00:00,www.europaoil.com,GET,https://www.europaoil.com/robots.txt,200,121,"Sun, 27 Dec 2026 09:49:04 GMT",notes/round11/files/6_work/europa_robots.txt
+2026-12-27T09:49:33+00:00,www.nstauthority.co.uk,GET,https://www.nstauthority.co.uk/robots.txt,200,211,"Wed, 16 Dec 2026 13:03:10 GMT",notes/round11/files/6_work/nsta_www_robots.txt
+2026-12-27T09:49:45+00:00,www.nstauthority.co.uk,GET,https://www.nstauthority.co.uk/footer/terms-and-conditions/,200,72751,,notes/round11/files/6_work/nsta_terms.html
+2026-12-27T09:49:53+00:00,www.nstauthority.co.uk,GET,https://www.nstauthority.co.uk/media/u51lhvio/nsta-user-agreeement-june-2023.pdf,200,122115,"Thu, 04 Apr 2024 11:14:48 GMT",notes/round11/files/6_work/nsta_licence.pdf
+2026-12-27T09:50:06+00:00,www.nstauthority.co.uk,GET,https://www.nstauthority.co.uk/data-and-insights/data/themes/production,200,84268,,notes/round11/files/6_work/nsta_prod.html
+2026-12-27T09:50:36+00:00,opendata-nstauthority.hub.arcgis.com,GET,https://opendata-nstauthority.hub.arcgis.com/api/search/v1/collections/dataset/items?q=PPRS&limit=10,401,142,,
+2026-12-27T09:51:44+00:00,www.crownpointenergy.com,GET,https://www.crownpointenergy.com/robots.txt,404,196,,
+2026-12-27T09:51:58+00:00,datos.gob.ar,GET,https://datos.gob.ar/robots.txt,502,16,,
+2026-12-27T09:52:14+00:00,apis.datos.gob.ar,GET,https://apis.datos.gob.ar/robots.txt,404,58,,
+2026-12-27T09:52:16+00:00,www.argentina.gob.ar,GET,https://www.argentina.gob.ar/robots.txt,200,3420,"Fri, 18 Dec 2026 15:14:40 GMT",notes/round11/files/6_work/argob_robots.txt
+2026-12-27T09:52:49+00:00,www.argentina.gob.ar,GET,https://www.argentina.gob.ar/terminos-y-condiciones,200,60994,"Sun, 27 Dec 2026 09:52:50 GMT",notes/round11/files/6_work/argob_terms.html
+2026-12-27T10:00:21+00:00,www.amuse.co.jp,GET,https://www.amuse.co.jp/robots.txt,404,3000,,
+2026-12-27T10:00:36+00:00,ja.wikipedia.org,GET,https://ja.wikipedia.org/robots.txt,200,23696,"Tue, 22 Dec 2026 14:49:52 GMT",notes/round11/files/7_work/jawiki_robots.txt
+2026-12-27T10:01:10+00:00,www.amuse.co.jp,GET,https://www.amuse.co.jp/sitepolicy/,200,63279,"Sun, 27 Dec 2026 10:01:11 GMT",notes/round11/files/7_work/amuse_policy.html
+2026-12-27T10:01:17+00:00,www.amuse.co.jp,GET,https://www.amuse.co.jp/ir/library/,200,60293,"Sun, 27 Dec 2026 10:01:19 GMT",notes/round11/files/7_work/amuse_lib.html
+2026-12-27T10:01:25+00:00,www.amuse.co.jp,GET,https://www.amuse.co.jp/ir/library/result/,200,56932,"Sun, 27 Dec 2026 10:01:26 GMT",notes/round11/files/7_work/amuse_result.html
+2026-12-27T10:02:05+00:00,foundation.wikimedia.org,GET,https://foundation.wikimedia.org/robots.txt,200,15073,"Tue, 22 Dec 2026 14:49:52 GMT",notes/round11/files/7_work/wmf_robots.txt
+2026-12-27T10:02:16+00:00,foundation.wikimedia.org,GET,https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use,200,152840,"Sun, 27 Dec 2026 09:02:17 GMT",notes/round11/files/7_work/wmf_terms.html
+2026-12-27T10:02:29+00:00,ja.wikipedia.org,GET,https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%B6%E3%83%B3%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA,200,1762513,"Sun, 27 Dec 2026 07:14:46 GMT",notes/round11/files/7_work/sas.html
+2026-12-27T10:02:47+00:00,ja.wikipedia.org,GET,https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E9%9B%85%E6%B2%BB,200,1414928,"Sat, 26 Dec 2026 11:36:42 GMT",notes/round11/files/7_work/fuku.html
+2026-12-27T10:02:55+00:00,ja.wikipedia.org,GET,https://ja.wikipedia.org/wiki/%E6%98%9F%E9%87%8E%E6%BA%90,200,1549131,"Sun, 27 Dec 2026 07:14:16 GMT",notes/round11/files/7_work/hoshino.html
+2026-12-27T10:04:16+00:00,www.nesco.in,GET,https://www.nesco.in/robots.txt,404,13,,
+2026-12-27T10:05:24+00:00,www.bin-live.com,GET,https://www.bin-live.com/robots.txt,404,1111,,
+2026-12-27T10:05:37+00:00,zh.wikipedia.org,GET,https://zh.wikipedia.org/robots.txt,200,18088,"Tue, 22 Dec 2026 14:49:52 GMT",notes/round11/files/7_work/zhwiki_robots.txt
+2026-12-27T10:05:44+00:00,zh.wikipedia.org,GET,https://zh.wikipedia.org/wiki/%E4%BA%94%E6%9C%88%E5%A4%A9%E6%BC%94%E5%94%B1%E6%9C%83%E5%88%97%E8%A1%A8,200,206187,"Wed, 23 Dec 2026 12:05:33 GMT",notes/round11/files/7_work/mayday.html
+2026-12-27T10:05:59+00:00,zh.wikipedia.org,GET,https://zh.wikipedia.org/wiki/%E5%9B%9E%E5%88%B0%E9%82%A3%E4%B8%80%E5%A4%A9%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%83,200,278719,"Wed, 23 Dec 2026 12:05:33 GMT",notes/round11/files/7_work/mayday2.html
+2026-12-27T10:07:22+00:00,www.doco.com,GET,https://www.doco.com/robots.txt,200,293,"Thu, 12 Sep 2024 12:55:49 GMT",notes/round11/files/7_work/doco_robots.txt
+2026-12-27T10:07:34+00:00,www.doco.com,GET,https://www.doco.com/imprint/,200,112041,"Thu, 17 Dec 2026 12:55:07 GMT",notes/round11/files/7_work/doco_imprint.html
+2026-12-27T10:07:55+00:00,www.doco.com,GET,https://www.doco.com/investor-relations/?lang=en,200,115421,"Thu, 17 Dec 2026 13:00:12 GMT",notes/round11/files/7_work/doco_ir.html
+2026-12-27T10:08:04+00:00,www.doco.com,GET,https://www.doco.com/financial-reports/?lang=en,200,136203,"Thu, 17 Dec 2026 12:54:15 GMT",notes/round11/files/7_work/doco_fr.html
+2026-12-27T10:08:29+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q1_2014.pdf,200,737013,"Mon, 15 Jun 2020 13:35:45 GMT",notes/round11/files/7_work/doco_q1_2014.pdf
+2026-12-27T10:08:32+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/robots.txt,200,28297,"Tue, 22 Dec 2026 14:49:52 GMT",notes/round11/files/7_work/enwiki_robots.txt
+2026-12-27T10:08:43+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/wiki/2018_Formula_One_World_Championship,200,1105466,"Sat, 26 Dec 2026 16:13:45 GMT",notes/round11/files/7_work/f1_2018.html
+2026-12-27T10:08:50+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship,200,1594359,"Sat, 26 Dec 2026 16:13:50 GMT",notes/round11/files/7_work/f1_2026.html
+2026-12-27T10:08:58+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/wiki/2018%E2%80%9319_FC_Bayern_Munich_season,200,947784,"Sat, 26 Dec 2026 02:49:51 GMT",notes/round11/files/7_work/bay1819.html
+2026-12-27T10:12:26+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/instrument/LT0000127508/reports,200,140087,,notes/round11/files/3_work/vlp_reports.html
+2026-12-27T10:12:41+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2026_q3_en_con.pdf,200,7450720,"Mon, 30 Nov 2026 11:14:43 GMT",notes/round11/files/3_work/vlp_2026q3.pdf
+2026-12-27T10:12:49+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/instrument/LT0000127508/news,200,33329,,notes/round11/files/3_work/vlp_news.html
+2026-12-27T10:13:01+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/instrument/LT0000127508/calendar,200,53947,,notes/round11/files/3_work/vlp_cal.html
+2026-12-27T10:13:14+00:00,agriculture.ec.europa.eu,GET,https://agriculture.ec.europa.eu/robots.txt,200,1647,,notes/round11/files/3_work/agri_robots.txt
+2026-12-27T10:13:31+00:00,api.news.eu.nasdaq.com,GET,https://api.news.eu.nasdaq.com/robots.txt,404,0,,
+2026-12-27T10:13:31+00:00,commission.europa.eu,GET,https://commission.europa.eu/robots.txt,200,1643,,notes/round11/files/3_work/comm_robots.txt
+2026-12-27T10:13:39+00:00,commission.europa.eu,GET,https://commission.europa.eu/legal-notice_en,200,154912,,notes/round11/files/3_work/comm_legal.html
+2026-12-27T10:13:51+00:00,agriculture.ec.europa.eu,GET,https://agriculture.ec.europa.eu/data-and-analysis/markets/overviews/market-observatories/milk_en,200,118967,,notes/round11/files/3_work/mmo.html
+2026-12-27T10:13:59+00:00,agriculture.ec.europa.eu,GET,https://agriculture.ec.europa.eu/document/download/62d01488-33a0-4601-a841-ca48fa11d999_en?filename=eu-milk-historical-price-series_en.xlsx,200,575235,,notes/round11/files/3_work/mmo.xlsx
+2026-12-27T10:14:46+00:00,vilvi.eu,GET,https://vilvi.eu/robots.txt,200,118,"Sat, 07 May 2022 15:54:32 GMT",notes/round11/files/3_work/vilvi_robots.txt
+2026-12-27T10:14:48+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2017_q3_en_eur_00.pdf,200,2811153,"Thu, 30 Nov 2017 14:09:40 GMT",notes/round11/files/3_work/vlp_2017q3.pdf
+2026-12-27T10:15:10+00:00,www.hkexnews.hk,GET,https://www.hkexnews.hk/listedco/listconews/sehk/2026/0417/2026041700840.pdf,200,25091994,"Fri, 17 Apr 2026 09:26:15 GMT",notes/round11/files/3_work/hn_q1.pdf
+2026-12-27T10:15:12+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042804049.pdf,200,241202,"Tue, 28 Apr 2026 13:08:14 GMT",notes/round11/files/3_work/hn_q1r.pdf
+2026-12-27T10:16:55+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0415/2024041501087.pdf,200,97796,"Mon, 15 Apr 2024 10:58:05 GMT",notes/round11/files/3_work/hn_24q1.pdf
+2026-12-27T10:17:18+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/robots.txt,404,153,,
+2026-12-27T10:17:28+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/wzgl/202302/t20230217_1912857.html,200,127670,,notes/round11/files/3_work/nbs_terms.html
+2026-12-27T10:17:48+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202601/t20260113_1962302.html,200,438297,,notes/round11/files/3_work/nbs_2026.html
+2026-12-27T10:18:02+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/instrument/LT0000100372/reports,200,109352,,notes/round11/files/3_work/rsu_reports.html
+2026-12-27T10:28:07+00:00,www.loads-group.pk,GET,https://www.loads-group.pk/robots.txt,200,321,,
+2026-12-27T10:29:13+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001861974.json,200,588115,,data/../notes/round11/files/8_work/ecarx_facts.json
+2026-12-27T10:38:02+00:00,www.nlog.nl,GET,https://www.nlog.nl/en/disclaimer,200,40973,"Tue, 22 Dec 2026 12:29:00 GMT",notes/round11/files/4_work/nlog_terms.html
+2026-12-27T10:38:14+00:00,www.uktradeinfo.com,GET,https://www.uktradeinfo.com/api-documentation,200,97524,,notes/round11/files/4_work/uk_api.html
+2026-12-27T10:38:34+00:00,api.uktradeinfo.com,GET,https://api.uktradeinfo.com/OTS?$filter=CountryId%20eq%20728%20and%20FlowTypeId%20eq%204%20and%20CommodityId%20ge%2069110000%20and%20CommodityId%20le%2069129999,200,536703,,notes/round11/files/4_work/ots_kr.json
+2026-12-27T10:39:13+00:00,api.uktradeinfo.com,GET,"https://api.uktradeinfo.com/Trader?$filter=contains(CompanyName,%27PORTMEIRION%27)&$expand=Exports($select=CommodityId,MonthId)",500,56,,
+2026-12-27T10:39:34+00:00,www.portmeiriongroup.com,GET,https://www.portmeiriongroup.com/robots.txt,200,532,"Wed, 02 Dec 2026 16:56:44 GMT",notes/round11/files/4_work/pmp_robots.txt
+2026-12-27T10:39:35+00:00,www.nlog.nl,GET,https://www.nlog.nl/en/data-overview/production-injection-data/,200,43003,"Fri, 18 Dec 2026 08:53:00 GMT",notes/round11/files/4_work/nlog_prod.html
+2026-12-27T10:39:53+00:00,www.portmeiriongroup.com,GET,https://www.portmeiriongroup.com/website-terms-and-conditions,200,54858,,notes/round11/files/4_work/pmp_terms.html
+2026-12-27T10:39:54+00:00,www.parkmeadgroup.com,GET,https://www.parkmeadgroup.com/robots.txt,200,90,"Thu, 19 Jun 2025 09:37:48 GMT",notes/round11/files/4_work/pmg_robots.txt
+2026-12-27T10:40:04+00:00,www.parkmeadgroup.com,GET,https://www.parkmeadgroup.com/parkmead_disclaimer/,200,20720,,notes/round11/files/4_work/pmg_terms.html
+2026-12-27T10:40:18+00:00,data.fca.org.uk,GET,https://data.fca.org.uk/robots.txt,200,2676,,notes/round11/files/4_work/fca_robots.txt
+2026-12-27T10:40:24+00:00,www.parkmeadgroup.com,GET,https://www.parkmeadgroup.com/investor_relations/financial_reports/,200,26598,,notes/round11/files/4_work/pmg_rep.html
+2026-12-27T10:40:56+00:00,www.parkmeadgroup.com,GET,https://www.parkmeadgroup.com/uploaded/financial/Interim_Results_for_the_six-month_period_ended_31_December_2025.pdf,200,324999,"Fri, 27 Mar 2026 09:25:15 GMT",notes/round11/files/4_work/pmg_h1_2025.pdf
+2026-12-27T10:41:44+00:00,www.parkmeadgroup.com,GET,https://www.parkmeadgroup.com/news/latest_news/interim_results_for_the_sixmonth_period_ended_31_december_2018/,200,29557,,notes/round11/files/4_work/pmg_h1_2018.html
+2026-12-27T10:41:57+00:00,www.nlog.nl,GET,https://www.nlog.nl/datacenter/prodfigures/fields?lang=en,200,6721,"Fri, 18 Dec 2026 11:40:33 GMT",notes/round11/files/4_work/nlog_fields.html
+2026-12-27T10:42:12+00:00,www.nlog.nl,GET,https://www.nlog.nl/robots.txt,200,318,"Sun, 27 Dec 2026 10:42:13 GMT",notes/round11/files/4_work/nlog_robots.txt
+2026-12-27T10:42:21+00:00,www.nlog.nl,GET,https://www.nlog.nl/datacenter/main-PNDBWG2K.js,200,1256063,"Fri, 18 Dec 2026 11:40:33 GMT",notes/round11/files/4_work/nlog_main.js
+2026-12-27T10:42:29+00:00,www.parkmeadgroup.com,GET,https://www.parkmeadgroup.com/js/siteScripts.js,200,9430,"Thu, 19 Jun 2025 09:40:12 GMT",notes/round11/files/4_work/pmg_js.js
+2026-12-27T10:42:42+00:00,www.parkmeadgroup.com,GET,https://www.parkmeadgroup.com/includes/load_reports.cfm?currentYear=2017,200,11462,,notes/round11/files/4_work/pmg_2017.html
+2026-12-27T10:43:24+00:00,www.uktradeinfo.com,GET,https://www.uktradeinfo.com/terms-and-conditions/,200,69288,,notes/round11/files/4_work/uk_terms.html
+2026-12-27T10:43:48+00:00,www.parkmeadgroup.com,GET,https://www.parkmeadgroup.com/uploaded/Parkmead-Annual-Report-2017.pdf,200,3715180,"Thu, 19 Jun 2025 09:41:43 GMT",notes/round11/files/4_work/pmg_ar2017.pdf
+2026-12-27T10:43:49+00:00,data.linz.govt.nz,GET,https://data.linz.govt.nz/robots.txt,200,1261,,notes/round11/files/4_work/linz_robots.txt
+2026-12-27T10:45:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082802436.pdf,200,268326,"Fri, 28 Aug 2026 12:21:24 GMT",notes/round11/files/4_work/gn_h1_2026.pdf
+2026-12-27T10:50:58+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000730263.json,200,162310,,notes/round11/files/10_work/sub_730263.json
+2026-12-27T10:51:05+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000763744.json,200,166605,,notes/round11/files/10_work/sub_763744.json
+2026-12-27T10:51:12+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000107687.json,200,160652,,notes/round11/files/10_work/sub_107687.json
+2026-12-27T10:51:19+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000076605.json,200,165163,,notes/round11/files/10_work/sub_76605.json
+2026-12-27T10:51:26+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001026655.json,200,165803,,notes/round11/files/10_work/sub_1026655.json
+2026-12-27T10:51:34+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000933034.json,200,165675,,notes/round11/files/10_work/sub_933034.json
+2026-12-27T10:51:49+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000730263.json,200,3533237,,notes/round11/files/10_work/facts_730263.json
+2026-12-27T10:51:56+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000763744.json,200,2945270,,notes/round11/files/10_work/facts_763744.json
+2026-12-27T10:52:04+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001026655.json,200,3067367,,notes/round11/files/10_work/facts_1026655.json
+2026-12-27T10:52:11+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000933034.json,200,2884391,,notes/round11/files/10_work/facts_933034.json
+2026-12-27T10:52:18+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000107687.json,200,3440950,,notes/round11/files/10_work/facts_107687.json
+2026-12-27T10:53:09+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000914156.json,200,2988012,,notes/round11/files/10_work/facts_914156.json
+2026-12-27T10:53:16+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001290900.json,200,3484664,,notes/round11/files/10_work/facts_1290900.json
+2026-12-27T10:53:24+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001409171.json,200,3157514,,notes/round11/files/10_work/facts_1409171.json
+2026-12-27T10:53:31+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001580905.json,200,3336189,,notes/round11/files/10_work/facts_1580905.json
+2026-12-27T10:54:18+00:00,investors.lci1.com,GET,https://investors.lci1.com/robots.txt,200,261,,
+2026-12-27T10:54:19+00:00,www.rvia.org,GET,https://www.rvia.org/robots.txt,200,2262,"Mon, 21 Dec 2026 17:07:50 GMT",
+2026-12-27T10:54:46+00:00,www.rvia.org,GET,https://www.rvia.org/privacy-policy,200,59466,"Thu, 24 Dec 2026 12:06:19 GMT",notes/round11/files/10_work/rvia_privacy.html
+2026-12-27T10:54:47+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000075362.json,200,141207,,notes/round11/files/10_work/sub_75362.json
+2026-12-27T10:54:55+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001567094.json,200,116917,,notes/round11/files/10_work/sub_1567094.json
+2026-12-27T10:55:59+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001409171.json,200,116052,,notes/round11/files/10_work/sub_1409171.json
+2026-12-27T10:56:06+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000076605.json,200,2983279,,notes/round11/files/10_work/facts_76605.json
+2026-12-27T10:59:13+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2010_q3_en_ltl_con_ias.pdf,200,1413909,"Tue, 30 Nov 2010 07:51:46 GMT",notes/round11/files/check_work/vlp_2010_q3_en_ltl_con_ias.pdf
+2026-12-27T10:59:47+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2012_q2_en_ltl_con_00.pdf,200,2853873,"Mon, 03 Sep 2012 13:34:43 GMT",notes/round11/files/check_work/vlp_2012_q2_en_ltl_con_00.pdf
+2026-12-27T10:59:55+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2014_q3_en_ltl_con_ias.pdf,200,1103760,"Fri, 28 Nov 2014 12:47:06 GMT",notes/round11/files/check_work/vlp_2014_q3_en_ltl_con_ias.pdf
+2026-12-27T11:00:04+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2015_q1_en_eur_con_ias.pdf,200,1558222,"Sat, 30 May 2015 19:12:00 GMT",notes/round11/files/check_work/vlp_2015_q1_en_eur_con_ias.pdf
+2026-12-27T11:00:18+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2016_q1_en_eur_00.pdf,200,2418442,"Wed, 31 Aug 2016 06:40:28 GMT",notes/round11/files/check_work/vlp_2016_q1_en_eur_00.pdf
+2026-12-27T11:00:32+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2018_q3_en_eur_con_ias.pdf,200,3012648,"Fri, 30 Nov 2018 14:38:46 GMT",notes/round11/files/check_work/vlp_2018_q3_en_eur_con_ias.pdf
+2026-12-27T11:00:41+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2019_q2_en_eur_00.pdf,200,1940892,"Fri, 30 Aug 2019 13:40:53 GMT",notes/round11/files/check_work/vlp_2019_q2_en_eur_00.pdf
+2026-12-27T11:00:49+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2024_q1_en_eur_00.pdf,200,835187,"Thu, 20 Jun 2024 06:14:35 GMT",notes/round11/files/check_work/vlp_2024_q1_en_eur_00.pdf
+2026-12-27T11:01:08+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2025_q3_en.pdf,200,4380386,"Fri, 28 Nov 2025 12:44:27 GMT",notes/round11/files/check_work/vlp_2025_q3_en.pdf
+2026-12-27T11:01:23+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2026_q1_en_con.pdf,200,2939239,"Mon, 01 Jun 2026 08:39:10 GMT",notes/round11/files/check_work/vlp_2026_q1_en_con.pdf
+2026-12-27T11:02:31+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/investor-relations/financial-performance/annual-reports/,200,2332822,,notes/round11/files/check_work/ppb_ar.html
+2026-12-27T11:02:43+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/wp-content/uploads/2025/11/ppb-annual-report-2018.pdf,200,5355391,"Fri, 07 Nov 2025 07:04:35 GMT",notes/round11/files/check_work/ppb_ar2018.pdf
+2026-12-27T11:02:51+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/investor-relations/news-room/press-analyst-briefings/,200,935517,,notes/round11/files/check_work/ppb_pa.html
+2026-12-27T11:03:09+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/investor-relations/corporate-news/investor-updates/,200,992667,,notes/round11/files/check_work/ppb_iu.html
+2026-12-27T11:03:18+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/quarterly-report/2021-quarterly-report/,200,960805,,notes/round11/files/check_work/ppb_2021.html
+2026-12-27T11:03:48+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/wp-content/uploads/PPB-Quarterly-Report-3Q26.pdf,200,413752,"Mon, 30 Nov 2026 02:37:25 GMT",notes/round11/files/check_work/ppb_3q26.pdf
+2026-12-27T11:03:55+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/wp-content/uploads/2025/11/PPB-Quarterly-Report-3Q25.pdf,200,450398,"Thu, 27 Nov 2025 10:10:39 GMT",notes/round11/files/check_work/ppb_3q25.pdf
+2026-12-27T11:04:02+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/wp-content/uploads/2025/11/PPB-Quarterly-Report-1Q22.pdf,200,167432,"Wed, 19 Nov 2025 06:19:08 GMT",notes/round11/files/check_work/ppb_1q22.pdf
+2026-12-27T11:04:40+00:00,nasdaqbaltic.com,HEAD,https://nasdaqbaltic.com/market/upload/reports/vlp/2011_q4_en_ltl_con_ias.pdf,200,0,"Wed, 29 Feb 2012 09:28:32 GMT",
+2026-12-27T11:04:47+00:00,nasdaqbaltic.com,HEAD,https://nasdaqbaltic.com/market/upload/reports/vlp/2016_q2_en_eur_00.pdf,200,0,"Wed, 31 Aug 2016 06:40:30 GMT",
+2026-12-27T11:04:55+00:00,nasdaqbaltic.com,HEAD,https://nasdaqbaltic.com/market/upload/reports/vlp/2016_q4_en_eur_00.pdf,200,0,"Tue, 28 Feb 2017 14:41:58 GMT",
+2026-12-27T11:05:02+00:00,nasdaqbaltic.com,HEAD,https://nasdaqbaltic.com/market/upload/reports/vlp/2013_q1_en_ltl_con_00.pdf,200,0,"Fri, 31 May 2013 13:47:58 GMT",
+2026-12-27T11:05:49+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/wp-content/uploads/PPB-Quarterly-Report-4Q25.pdf,200,349353,"Mon, 02 Mar 2026 08:45:27 GMT",notes/round11/files/check_work/ppb_4q25.pdf
+2026-12-27T11:05:52+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2008_q2_en_ltl_con_ias.pdf,200,565639,"Mon, 22 Sep 2008 10:52:36 GMT",notes/round11/files/check_work/vlp_2008_q2_en_ltl_con_ias.pdf
+2026-12-27T11:06:08+00:00,www.ppbgroup.com,GET,https://www.ppbgroup.com/wp-content/uploads/PPB-Quarterly-Report-1Q26.pdf,200,433951,"Tue, 09 Jun 2026 02:06:19 GMT",notes/round11/files/check_work/ppb_1q26.pdf
+2026-12-27T11:06:12+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/vlp/2024_q4_en_eur_00.pdf,200,1210063,"Fri, 28 Feb 2025 08:08:46 GMT",notes/round11/files/check_work/vlp_2024_q4_en_eur_00.pdf
+2026-12-27T11:09:05+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/shares,200,208260,,notes/round11/files/11_work/shares.html
+2026-12-27T11:09:19+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/instrument/LT0000102030/reports,200,127568,,notes/round11/files/11_work/grg_rep.html
+2026-12-27T11:09:32+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/instrument/LT0000123010/reports,200,126009,,notes/round11/files/11_work/knr_rep.html
+2026-12-27T11:09:45+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/instrument/EE3100092503/reports,200,139331,,notes/round11/files/11_work/skn_rep.html
+2026-12-27T11:09:58+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/instrument/EE3100101031/reports,200,105965,,notes/round11/files/11_work/prf_rep.html
+2026-12-27T11:10:26+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/skn/2019_q3_en_eur_con_00.pdf,200,2718832,"Sun, 01 Dec 2019 10:05:44 GMT",notes/round11/files/11_work/skn_2019_q3_en_eur_con_00.pdf
+2026-12-27T11:10:39+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2019_q3_en_eur_con_ias.pdf,200,3999716,"Tue, 14 Jan 2020 06:29:02 GMT",notes/round11/files/11_work/grg_2019_q3_en_eur_con_ias.pdf
+2026-12-27T11:10:53+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/knr/2019_q3_en_eur_con_ias.pdf,200,1549927,"Thu, 31 Oct 2019 12:16:16 GMT",notes/round11/files/11_work/knr_2019_q3_en_eur_con_ias.pdf
+2026-12-27T11:12:07+00:00,www.kaunoenergija.lt,GET,https://www.kaunoenergija.lt/robots.txt,522,16,,
+2026-12-27T11:12:08+00:00,www.ast.lv,GET,https://www.ast.lv/robots.txt,403,3000,,
+2026-12-27T11:12:12+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2026_q3_en_eur_con.pdf,200,1228957,"Wed, 25 Nov 2026 12:51:39 GMT",notes/round11/files/11_work/grg_2026_q3.pdf
+2026-12-27T11:12:25+00:00,nasdaqbaltic.com,HEAD,https://nasdaqbaltic.com/market/upload/reports/grg/2018_q3_en_eur_con_ias.pdf,200,0,"Fri, 15 Feb 2019 09:23:20 GMT",
+2026-12-27T11:12:37+00:00,nasdaqbaltic.com,HEAD,https://nasdaqbaltic.com/market/upload/reports/grg/2012_q2_en_ltl_con_ias.pdf,200,0,"Thu, 30 Aug 2012 08:17:03 GMT",
+2026-12-27T11:13:01+00:00,www.vert.lt,GET,https://www.vert.lt/robots.txt,404,1616,,
+2026-12-27T11:13:12+00:00,www-genesis.destatis.de,GET,https://www-genesis.destatis.de/robots.txt,200,172,"Thu, 17 Dec 2026 10:29:43 GMT",notes/round11/files/11_work/gen_robots.txt
+2026-12-27T11:13:13+00:00,www.destatis.de,GET,https://www.destatis.de/robots.txt,200,375,,notes/round11/files/11_work/des_robots.txt
+2026-12-27T11:13:45+00:00,www.destatis.de,GET,https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html,200,75395,"Sun, 27 Dec 2026 11:13:46 GMT",notes/round11/files/11_work/des_copy.html
+2026-12-27T11:14:17+00:00,www.destatis.de,GET,https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Grosshandelspreisindex/Publikationen/Downloads-Grosshandelspreise/grosshandelsverkaufspreise-altpapier-pdf-5612802.html,200,79368,"Sun, 27 Dec 2026 11:14:18 GMT",notes/round11/files/11_work/des_altp.html
+2026-12-27T11:14:49+00:00,www.destatis.de,GET,https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Grosshandelspreisindex/Publikationen/Downloads-Grosshandelspreise/grosshandelsverkaufspreise-altpapier-pdf-5612802.pdf?__blob=publicationFile&v=75,200,673670,"Mon, 16 Jan 2023 09:19:00 GMT",notes/round11/files/11_work/altpapier.pdf
+2026-12-27T11:14:51+00:00,www.statistischebibliothek.de,GET,https://www.statistischebibliothek.de/robots.txt,403,239,,
+2026-12-27T11:15:22+00:00,www.destatis.de,GET,https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Erzeugerpreisindex-gewerbliche-Produkte/_inhalt.html,200,137156,,notes/round11/files/11_work/des_ppi.html
+2026-12-27T11:15:55+00:00,www.destatis.de,GET,https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Erzeugerpreisindex-gewerbliche-Produkte/Publikationen/Downloads-Erzeugerpreise/statistischer-bericht-erzeugerpreise-2170200261115.xlsx?__blob=publicationFile&v=4,200,14483677,"Fri, 18 Dec 2026 07:00:03 GMT",notes/round11/files/11_work/ppi_2026_11.xlsx
+2026-12-27T11:16:07+00:00,www.papierindustrie.de,GET,https://www.papierindustrie.de/robots.txt,200,85,,notes/round11/files/11_work/pi_robots.txt
+2026-12-27T11:16:39+00:00,www.destatis.de,GET,https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Grosshandelspreisindex/_inhalt.html,200,118844,"Sun, 27 Dec 2026 11:16:39 GMT",notes/round11/files/11_work/des_whs.html
+2026-12-27T11:17:10+00:00,www.destatis.de,GET,https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Grosshandelspreisindex/Publikationen/Downloads-Grosshandelspreise/statistischer-bericht-grosshandelsverkaufspreise-2170600261115.xlsx?__blob=publicationFile&v=6,200,153486,"Wed, 23 Dec 2026 08:15:38 GMT",notes/round11/files/11_work/whs_2026_11.xlsx
+2026-12-27T11:17:15+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2011_q2_en_ltl_con_ias.pdf,200,951500,"Wed, 31 Aug 2011 07:10:45 GMT",notes/round11/files/11_work/grg_2011_q2.pdf
+2026-12-27T11:17:28+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2016_q1_en_eur_con_ias.pdf,200,1278979,"Mon, 09 May 2016 08:14:43 GMT",notes/round11/files/11_work/grg_2016_q1.pdf
+2026-12-27T11:17:48+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/instrument/LT0000111676/reports,200,129019,,notes/round11/files/11_work/pzv_rep.html
+2026-12-27T11:18:14+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/pzv/2018_q3_en_eur_solo_ias.pdf,200,1075820,"Tue, 27 Nov 2018 15:02:06 GMT",notes/round11/files/11_work/pzv_2018_q3.pdf
+2026-12-27T11:18:28+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/pzv/2025_q3_en_eur.pdf,200,431396,"Sun, 30 Nov 2025 17:35:38 GMT",notes/round11/files/11_work/pzv_2025_q3.pdf
+2026-12-27T11:21:55+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=en,200,12475,,notes/round11/files/12_work/search_page.html
+2026-12-27T11:22:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/ncms/js/titlesearch.js,200,49034,"Mon, 29 May 2023 08:57:44 GMT",notes/round11/files/12_work/titlesearch.js
+2026-12-27T11:22:18+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/ncms/eds/titlesearch/config.js,200,3681,"Sat, 21 Oct 2023 02:36:57 GMT",notes/round11/files/12_work/config.js
+2026-12-27T11:22:32+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/ncms/script/eds/tiertwo_e.json,200,31568,"Sun, 27 Dec 2026 11:19:27 GMT",notes/round11/files/12_work/tiertwo.json
+2026-12-27T11:22:44+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=-1&documentType=-1&fromDate=20180101&toDate=20181231&title=&searchType=1&t1code=10000&t2Gcode=9&t2code=19800&rowRange=6000&lang=E,200,398554,,notes/round11/files/12_work/cat_19800_20180101_.json
+2026-12-27T11:23:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=-1&documentType=-1&fromDate=20251228&toDate=20261227&title=&searchType=1&t1code=10000&t2Gcode=9&t2code=19800&rowRange=6000&lang=E,200,365782,,notes/round11/files/12_work/cat_19800_20251228_.json
+2026-12-27T11:23:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=-1&documentType=-1&fromDate=20180101&toDate=20181231&title=&searchType=1&t1code=10000&t2Gcode=9&t2code=19760&rowRange=6000&lang=E,200,1064102,,notes/round11/files/12_work/cat_19760_20180101_.json
+2026-12-27T11:23:36+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=-1&documentType=-1&fromDate=20180101&toDate=20181231&title=&searchType=1&t1code=10000&t2Gcode=9&t2code=19820&rowRange=6000&lang=E,200,587241,,notes/round11/files/12_work/cat_19820_20180101_.json
+2026-12-27T11:23:51+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=-1&documentType=-1&fromDate=20180101&toDate=20181231&title=&searchType=1&t1code=10000&t2Gcode=9&t2code=19860&rowRange=6000&lang=E,200,592433,,notes/round11/files/12_work/cat_19860_20180101_.json
+2026-12-27T11:24:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=-1&documentType=-1&fromDate=20180101&toDate=20181231&title=&searchType=1&t1code=10000&t2Gcode=9&t2code=19790&rowRange=6000&lang=E,200,1371139,,notes/round11/files/12_work/cat_19790_20180101_.json
+2026-12-27T11:24:38+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=-1&documentType=-1&fromDate=20180101&toDate=20181231&title=&searchType=1&t1code=10000&t2Gcode=9&t2code=19750&rowRange=6000&lang=E,200,2899551,,notes/round11/files/12_work/cat_19750_20180101_.json
+2026-12-27T11:24:52+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=-1&documentType=-1&fromDate=20251228&toDate=20261227&title=&searchType=1&t1code=10000&t2Gcode=9&t2code=19760&rowRange=6000&lang=E,200,2428660,,notes/round11/files/12_work/cat_19760_20251228_.json
+2026-12-27T11:25:20+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=17838&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,430264,,notes/round11/files/12_work/list_hidili.json
+2026-12-27T11:25:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=55987&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,374101,,notes/round11/files/12_work/list_daming.json
+2026-12-27T11:25:48+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=6665&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,577401,,notes/round11/files/12_work/list_jinchuan.json
+2026-12-27T11:26:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=21322&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,658805,,notes/round11/files/12_work/list_solargiga.json
+2026-12-27T11:26:18+00:00,,GET,C:/Program Files/Git/listedco/listconews/sehk/2026/0709/2026070900823.pdf,ERR URLError('unknown url type: c'),0,,
+2026-12-27T11:26:28+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0709/2026070900823.pdf,200,84651,"Thu, 09 Jul 2026 09:57:59 GMT",notes/round11/files/12_work/hid_26q2.pdf
+2026-12-27T11:26:39+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0717/ltn20120717112.pdf,200,416989,"Tue, 17 Jul 2012 04:23:54 GMT",notes/round11/files/12_work/hid_12q2.pdf
+2026-12-27T11:26:50+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0709/ltn20190709269.pdf,200,64546,"Tue, 09 Jul 2019 04:03:43 GMT",notes/round11/files/12_work/hid_19h1.pdf
+2026-12-27T11:27:19+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0722/ltn20150722090.pdf,200,79129,"Wed, 22 Jul 2015 04:30:17 GMT",notes/round11/files/12_work/hid_15q2.pdf
+2026-12-27T11:27:32+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=53070&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,447642,,notes/round11/files/12_work/list_mmc.json
+2026-12-27T11:27:45+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=12284&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,444166,,notes/round11/files/12_work/list_naga.json
+2026-12-27T11:27:56+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0722/2026072200328.pdf,200,129744,"Wed, 22 Jul 2026 08:30:36 GMT",notes/round11/files/12_work/mmc_26q2.pdf
+2026-12-27T11:28:07+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0716/ltn20180716269.pdf,200,127486,"Mon, 16 Jul 2018 08:31:15 GMT",notes/round11/files/12_work/mmc_18q2.pdf
+2026-12-27T11:29:19+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=1595&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,1063812,,notes/round11/files/12_work/list_beh.json
+2026-12-27T11:29:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=519&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,637871,,notes/round11/files/12_work/list_kongsun.json
+2026-12-27T11:29:44+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0724/2026072401142.pdf,200,523401,"Fri, 24 Jul 2026 10:27:26 GMT",notes/round11/files/12_work/bei_26q2.pdf
+2026-12-27T11:29:55+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0707/ltn20150707538.pdf,200,61320,"Tue, 07 Jul 2015 08:20:15 GMT",notes/round11/files/12_work/bei_15q2.pdf
+2026-12-27T11:30:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0327/2025032702769.pdf,200,186842,"Thu, 27 Mar 2025 14:34:45 GMT",notes/round11/files/12_work/bei_fy24.pdf
+2026-12-27T11:30:18+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0331/2025033101943.pdf,200,161126,"Mon, 31 Mar 2025 12:48:56 GMT",notes/round11/files/12_work/hid_fy24.pdf
+2026-12-27T11:30:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0324/2025032400682.pdf,200,457387,"Mon, 24 Mar 2025 10:30:06 GMT",notes/round11/files/12_work/mmc_fy24.pdf
+2026-12-27T11:30:43+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900131.html,200,654940,,notes/round11/files/12_work/nbs_201810.html
+2026-12-27T11:30:48+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=68&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,470741,,notes/round11/files/12_work/list_hks.json
+2026-12-27T11:31:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0710/ltn20180710556.pdf,200,66972,"Tue, 10 Jul 2018 10:12:15 GMT",notes/round11/files/12_work/hid_18h1.pdf
+2026-12-27T11:31:17+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0830/ltn201908301464.pdf,200,400808,"Fri, 30 Aug 2019 14:33:44 GMT",notes/round11/files/12_work/bei_h119.pdf
+2026-12-27T11:34:19+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2017Q1.json,200,507341,,notes/round11/files/13_work/fr_Revenues_CY2017Q1.json
+2026-12-27T11:34:29+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2017Q1.json,200,169908,,notes/round11/files/13_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2017Q1.json
+2026-12-27T11:34:39+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2017Q3.json,200,535880,,notes/round11/files/13_work/fr_Revenues_CY2017Q3.json
+2026-12-27T11:34:50+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2017Q3.json,200,257694,,notes/round11/files/13_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2017Q3.json
+2026-12-27T11:35:00+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2018Q1.json,200,525952,,notes/round11/files/13_work/fr_Revenues_CY2018Q1.json
+2026-12-27T11:35:11+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2018Q1.json,200,351804,,notes/round11/files/13_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2018Q1.json
+2026-12-27T11:35:21+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2018Q3.json,200,472258,,notes/round11/files/13_work/fr_Revenues_CY2018Q3.json
+2026-12-27T11:35:31+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2018Q3.json,200,373059,,notes/round11/files/13_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2018Q3.json
+2026-12-27T11:35:42+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2019Q1.json,200,414895,,notes/round11/files/13_work/fr_Revenues_CY2019Q1.json
+2026-12-27T11:35:52+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2019Q1.json,200,392138,,notes/round11/files/13_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2019Q1.json
+2026-12-27T11:36:02+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2019Q3.json,200,386515,,notes/round11/files/13_work/fr_Revenues_CY2019Q3.json
+2026-12-27T11:36:13+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2019Q3.json,200,392500,,notes/round11/files/13_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2019Q3.json
+2026-12-27T11:36:23+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2024Q1.json,200,319823,,notes/round11/files/13_work/fr_Revenues_CY2024Q1.json
+2026-12-27T11:36:34+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2024Q1.json,200,404827,,notes/round11/files/13_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2024Q1.json
+2026-12-27T11:36:44+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2025Q1.json,200,296235,,notes/round11/files/13_work/fr_Revenues_CY2025Q1.json
+2026-12-27T11:36:55+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2025Q1.json,200,388737,,notes/round11/files/13_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2025Q1.json
+2026-12-27T11:37:05+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2025Q3.json,200,297048,,notes/round11/files/13_work/fr_Revenues_CY2025Q3.json
+2026-12-27T11:37:15+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2025Q3.json,200,390837,,notes/round11/files/13_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2025Q3.json
+2026-12-27T11:37:26+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2026Q1.json,200,261476,,notes/round11/files/13_work/fr_Revenues_CY2026Q1.json
+2026-12-27T11:37:36+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2026Q1.json,200,353400,,notes/round11/files/13_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2026Q1.json
+2026-12-27T11:37:46+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2026Q3.json,200,247923,,notes/round11/files/13_work/fr_Revenues_CY2026Q3.json
+2026-12-27T11:37:57+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax/USD/CY2026Q3.json,200,351460,,notes/round11/files/13_work/fr_RevenueFromContractWithCustomerExcludingAssessedTax_CY2026Q3.json
+2026-12-27T11:38:07+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/GrossProfit/USD/CY2017Q3.json,200,382015,,notes/round11/files/13_work/fr_GrossProfit_CY2017Q3.json
+2026-12-27T11:38:18+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/GrossProfit/USD/CY2018Q3.json,200,367624,,notes/round11/files/13_work/fr_GrossProfit_CY2018Q3.json
+2026-12-27T11:38:28+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/GrossProfit/USD/CY2019Q3.json,200,354803,,notes/round11/files/13_work/fr_GrossProfit_CY2019Q3.json
+2026-12-27T11:38:38+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/GrossProfit/USD/CY2024Q3.json,200,320036,,notes/round11/files/13_work/fr_GrossProfit_CY2024Q3.json
+2026-12-27T11:38:49+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/GrossProfit/USD/CY2025Q3.json,200,305361,,notes/round11/files/13_work/fr_GrossProfit_CY2025Q3.json
+2026-12-27T11:38:59+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/us-gaap/GrossProfit/USD/CY2026Q3.json,200,269775,,notes/round11/files/13_work/fr_GrossProfit_CY2026Q3.json
+2026-12-27T11:40:36+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/site-policies/railroad-commission-of-texas-site-policies,200,46005,,notes/round11/files/13_work/rrc_terms.html
+2026-12-27T11:40:53+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/,200,44483,,notes/round11/files/13_work/rrc_index.html
+2026-12-27T11:41:04+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/refineries-statements-2026/,200,47244,,notes/round11/files/13_work/rrc_2026.html
+2026-12-27T11:41:15+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/refineries-statements-2016/refinery-statements-08-2016/,200,49740,,notes/round11/files/13_work/rrc_201608.html
+2026-12-27T11:41:26+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/refineries-statements-2026/refinery-statements-10-2026/,200,50348,,notes/round11/files/13_work/rrc_202610.html
+2026-12-27T11:41:38+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/refineries-statements-2026/refinery-statements-9-2026/,200,47982,,notes/round11/files/13_work/rrc_202609.html
+2026-12-27T11:41:50+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/portalvhdskzlfb8q9lqr9/35828/2016-august_01-0763.pdf,200,301978,"Wed, 08 Jul 2026 06:42:49 GMT",notes/round11/files/13_work/nixon_201608.pdf
+2026-12-27T11:42:02+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/lwylknri/2024-nov-01-0763.pdf,200,445625,"Tue, 02 Jun 2026 17:37:07 GMT",notes/round11/files/13_work/nixon_202411.pdf
+2026-12-27T11:42:15+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/3lla2ls4/2026-september-01-0763.pdf,200,469893,"Thu, 19 Nov 2026 10:07:16 GMT",notes/round11/files/13_work/nixon_202609.pdf
+2026-12-27T11:42:27+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/0dqf3olj/2026-october-06-0111.pdf,200,458090,"Wed, 18 Nov 2026 22:48:01 GMT",notes/round11/files/13_work/delek_202610.pdf
+2026-12-27T11:43:30+00:00,dwee.nebraska.gov,GET,https://dwee.nebraska.gov/robots.txt,200,2141,"Mon, 30 Nov 2026 00:48:25 GMT",notes/round11/files/13_work/dwee_robots.txt
+2026-12-27T11:43:36+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000744187.json,200,162014,,notes/round11/files/13_work/sub_744187.json
+2026-12-27T11:43:46+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000793306.json,200,133002,,notes/round11/files/13_work/sub_793306.json
+2026-12-27T11:43:57+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001309402.json,200,165488,,notes/round11/files/13_work/sub_1309402.json
+2026-12-27T11:44:19+00:00,www.card.iastate.edu,GET,https://www.card.iastate.edu/robots.txt,200,2191,,notes/round11/files/13_work/card_robots.txt
+2026-12-27T11:44:40+00:00,esmis.nal.usda.gov,GET,https://esmis.nal.usda.gov/publication/oil-crops-outlook,403,3000,,
+2026-12-27T11:44:52+00:00,esmis.nal.usda.gov,GET,https://esmis.nal.usda.gov/concern/publications/z890rt26b,403,3000,,
+2026-12-27T11:45:26+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000744187.json,200,2920482,,notes/round11/files/13_work/facts_744187.json
+2026-12-27T11:45:37+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000793306.json,200,2671177,,notes/round11/files/13_work/facts_793306.json
+2026-12-27T11:46:13+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/35zg5g3g/2026-september-06-0111.pdf,200,549838,"Thu, 15 Oct 2026 23:00:07 GMT",notes/round11/files/13_work/tyler_202609.pdf
+2026-12-27T11:48:52+00:00,www-genesis.destatis.de,GET,https://www-genesis.destatis.de/datenbank/online/,200,2506,"Mon, 10 Aug 2026 06:58:40 GMT",notes/round11/files/check2_work/genesis_home.html
+2026-12-27T11:49:19+00:00,www.destatis.de,GET,https://www.destatis.de/DE/Service/Impressum/copyright-genesis-online.html,200,73995,"Sun, 27 Dec 2026 11:48:50 GMT",notes/round11/files/check2_work/gen_terms.html
+2026-12-27T11:49:51+00:00,www.destatis.de,GET,https://www.destatis.de/DE/Service/OpenData/genesis-api-webservice-oberflaeche.html,200,74172,"Sun, 27 Dec 2026 11:49:52 GMT",notes/round11/files/check2_work/gen_api.html
+2026-12-27T11:50:10+00:00,genesis.destatis.de,GET,https://genesis.destatis.de/robots.txt,200,172,"Thu, 17 Dec 2026 10:29:43 GMT",notes/round11/files/check2_work/gen2_robots.txt
+2026-12-27T11:50:33+00:00,genesis.destatis.de,GET,https://genesis.destatis.de/datenbank/online/docs/GENESIS-Webservices_Einfuehrung.pdf,200,602643,"Mon, 10 Aug 2026 06:58:38 GMT",notes/round11/files/check2_work/gen_api.pdf
+2026-12-27T11:50:36+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2011_q1_en_ltl_con_ias.pdf,200,923534,"Mon, 02 May 2011 13:57:32 GMT",notes/round11/files/check2_work/grg_2011_q1_en_ltl_con_ias.pdf
+2026-12-27T11:50:51+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2013_q1_en_ltl_con_ias.pdf,200,898937,"Fri, 31 May 2013 10:41:06 GMT",notes/round11/files/check2_work/grg_2013_q1_en_ltl_con_ias.pdf
+2026-12-27T11:51:05+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2013_q2_en_ltl_con_ias.pdf,200,721530,"Tue, 03 Sep 2013 10:36:46 GMT",notes/round11/files/check2_work/grg_2013_q2_en_ltl_con_ias.pdf
+2026-12-27T11:51:22+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2013_q3_en_ltl_con_ias.pdf,200,1365911,"Fri, 29 Nov 2013 07:12:26 GMT",notes/round11/files/check2_work/grg_2013_q3_en_ltl_con_ias.pdf
+2026-12-27T11:51:36+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2016_q2_en_eur_con_ias.pdf,200,1527237,"Fri, 05 Aug 2016 10:45:44 GMT",notes/round11/files/check2_work/grg_2016_q2_en_eur_con_ias.pdf
+2026-12-27T11:51:52+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2016_q3_en_eur_con_ias.pdf,200,1550993,"Fri, 04 Nov 2016 12:27:49 GMT",notes/round11/files/check2_work/grg_2016_q3_en_eur_con_ias.pdf
+2026-12-27T11:52:10+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2019_q1_en_eur_con_ias.pdf,200,1772748,"Fri, 07 Jun 2019 07:57:47 GMT",notes/round11/files/check2_work/grg_2019_q1_en_eur_con_ias.pdf
+2026-12-27T11:52:23+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2019_q2_en_eur_con_ias.pdf,200,1856207,"Thu, 29 Aug 2019 06:28:33 GMT",notes/round11/files/check2_work/grg_2019_q2_en_eur_con_ias.pdf
+2026-12-27T11:52:37+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2025_q1_en_eur_con_ias.pdf,200,819643,"Mon, 26 May 2025 06:05:18 GMT",notes/round11/files/check2_work/grg_2025_q1_en_eur_con_ias.pdf
+2026-12-27T11:52:52+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2025_q2_en_con.pdf,200,869179,"Fri, 22 Aug 2025 06:38:39 GMT",notes/round11/files/check2_work/grg_2025_q2_en_con.pdf
+2026-12-27T11:59:12+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899804.html,200,654453,,notes/round11/files/check2_work/nbs_2017dec.html
+2026-12-27T11:59:30+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900337.html,200,653844,,notes/round11/files/check2_work/nbs_2019jun.html
+2026-12-27T11:59:59+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202407/t20240703_1955359.html,200,533091,,notes/round11/files/check2_work/nbs_2024jun.html
+2026-12-27T12:00:19+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/202507/t20250703_1960315.html,200,408924,,notes/round11/files/check2_work/nbs_2025jun.html
+2026-12-27T12:00:35+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201602/t20160204_1315730.html,200,286989,,notes/round11/files/check2_work/nbse_2016jan.html
+2026-12-27T12:00:52+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201705/t20170505_1491338.html,200,300852,,notes/round11/files/check2_work/nbse_2017apr.html
+2026-12-27T12:01:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0427/ltn20170427011.pdf,200,126955,"Wed, 26 Apr 2017 22:10:15 GMT",notes/round11/files/check2_work/mmc_17q1.pdf
+2026-12-27T12:01:37+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0810/ltn201708101093.pdf,200,126537,"Thu, 10 Aug 2017 13:27:15 GMT",notes/round11/files/check2_work/mmc_alert1708.pdf
+2026-12-27T12:01:49+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0307/2024030700284.pdf,200,123630,"Thu, 07 Mar 2024 08:34:34 GMT",notes/round11/files/check2_work/mmc_alert2403.pdf
+2026-12-27T12:02:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0807/2025080700909.pdf,200,125588,"Thu, 07 Aug 2025 10:45:11 GMT",notes/round11/files/check2_work/mmc_alert2508.pdf
+2026-12-27T12:02:14+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0207/ltn201802071021.pdf,200,64849,"Wed, 07 Feb 2018 11:25:15 GMT",notes/round11/files/check2_work/hid_fy17op.pdf
+2026-12-27T12:02:26+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0822/ltn20190822529.pdf,200,443014,"Thu, 22 Aug 2019 12:24:46 GMT",notes/round11/files/check2_work/mmc_h119.pdf
+2026-12-27T12:02:49+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0107/ltn20190107255.pdf,200,64804,"Mon, 07 Jan 2019 04:01:15 GMT",notes/round11/files/check2_work/hid_fy18op.pdf
+2026-12-27T12:03:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0110/2025011000504.pdf,200,84626,"Fri, 10 Jan 2025 08:51:53 GMT",notes/round11/files/check2_work/hid_fy24op.pdf
+2026-12-27T12:03:13+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0216/2026021600057.pdf,200,125345,"Mon, 16 Feb 2026 00:08:52 GMT",notes/round11/files/check2_work/mmc_alert2602.pdf
+2026-12-27T12:03:17+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2018_q4_en_eur_con_ias.pdf,200,1517478,"Fri, 15 Feb 2019 09:23:21 GMT",notes/round11/files/check2_work/grg_2018_q4_en_eur_con_ias.pdf
+2026-12-27T12:03:32+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/grg/2012_q2_en_ltl_con_ias.pdf,200,1013587,"Thu, 30 Aug 2012 08:17:03 GMT",notes/round11/files/check2_work/grg_2012_q2_en_ltl_con_ias.pdf
+2026-12-27T12:07:29+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/ncms/script/eds/activestock_sehk_e.json,200,1003823,"Thu, 24 Dec 2026 16:26:36 GMT",notes/round11/files/14_work/active.json
+2026-12-27T12:07:41+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=146950&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,276286,,notes/round11/files/14_work/list_cofco.json
+2026-12-27T12:07:54+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=8048&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,690779,,notes/round11/files/14_work/list_cpi.json
+2026-12-27T12:08:10+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=6732&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,651484,,notes/round11/files/14_work/list_crp.json
+2026-12-27T12:08:25+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=2616&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,1766363,,notes/round11/files/14_work/list_yan.json
+2026-12-27T12:08:40+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=12047&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,588199,,notes/round11/files/14_work/list_blue.json
+2026-12-27T12:08:51+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0719/ltn20180719593.pdf,200,163970,"Thu, 19 Jul 2018 09:54:15 GMT",notes/round11/files/14_work/cpi_18h1.pdf
+2026-12-27T12:09:07+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0724/2026072401067.pdf,200,334510,"Fri, 24 Jul 2026 10:10:41 GMT",notes/round11/files/14_work/cpi_26h1.pdf
+2026-12-27T12:09:19+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/1022/ltn20181022393.pdf,200,54668,"Mon, 22 Oct 2018 08:31:15 GMT",notes/round11/files/14_work/yan_18q3.pdf
+2026-12-27T12:09:35+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/1026/ltn20181026341.pdf,200,643256,"Fri, 26 Oct 2018 08:37:15 GMT",notes/round11/files/14_work/yan_18q3r.pdf
+2026-12-27T12:09:48+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/1019/ltn20151019254.pdf,200,66608,"Mon, 19 Oct 2015 09:13:15 GMT",notes/round11/files/14_work/yan_15q3.pdf
+2026-12-27T12:09:59+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102000627.pdf,200,173370,"Tue, 20 Oct 2026 09:19:20 GMT",notes/round11/files/14_work/yan_26q3.pdf
+2026-12-27T12:10:10+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/1019/ltn20181019425.pdf,200,136893,"Fri, 19 Oct 2018 08:38:15 GMT",notes/round11/files/14_work/yal_18q3.pdf
+2026-12-27T12:10:30+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=618&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,1153984,,notes/round11/files/14_work/list_spc.json
+2026-12-27T12:10:41+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0719/ltn20180719673.pdf,200,246263,"Thu, 19 Jul 2018 10:21:15 GMT",notes/round11/files/14_work/spc_18h1.pdf
+2026-12-27T12:10:53+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001006.pdf,200,788608,"Fri, 30 Oct 2026 09:09:28 GMT",notes/round11/files/14_work/yan_26q3r.pdf
+2026-12-27T12:11:04+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0428/ltn201604281300.pdf,200,510386,"Thu, 28 Apr 2016 09:46:15 GMT",notes/round11/files/14_work/yan_16q1r.pdf
+2026-12-27T12:11:29+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0823/ltn20180823893.pdf,200,688023,"Thu, 23 Aug 2018 12:43:15 GMT",notes/round11/files/14_work/cpi_18h1r.pdf
+2026-12-27T12:11:40+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0820/2026082001625.pdf,200,212035,"Thu, 20 Aug 2026 14:24:22 GMT",notes/round11/files/14_work/cpi_26h1r.pdf
+2026-12-27T12:12:07+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1020/2025102001350.pdf,200,184211,"Mon, 20 Oct 2025 11:57:48 GMT",notes/round11/files/14_work/yal_25q3.pdf
+2026-12-27T12:12:18+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1020/2026102000639.pdf,200,158367,"Tue, 20 Oct 2026 09:23:03 GMT",notes/round11/files/14_work/yan_alert26.pdf
+2026-12-27T12:12:37+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/,200,73159,,notes/round11/files/14_work/nbs_list.html
+2026-12-27T12:12:52+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/sj/zxfb/index_66.html,200,68858,,notes/round11/files/14_work/nbs_list_66.html
+2026-12-27T12:13:05+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/,200,11988,,notes/round11/files/14_work/nbse_list.html
+2026-12-27T12:13:24+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1018/ltn20191018173.pdf,200,59286,"Fri, 18 Oct 2019 09:09:44 GMT",notes/round11/files/14_work/yan_19q3.pdf
+2026-12-27T12:13:35+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0710/ltn20140710479.pdf,200,118864,"Thu, 10 Jul 2014 10:07:15 GMT",notes/round11/files/14_work/cpi_14h1.pdf
+2026-12-27T12:17:38+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001163609.json,200,2006030,,notes/round11/files/15_work/facts_1163609.json
+2026-12-27T12:18:46+00:00,api.bls.gov,GET,https://api.bls.gov/publicAPI/v1/timeseries/data/WPU06140341?startyear=2010&endyear=2019,200,3891,,notes/round11/files/15_work/bls_eth_1019.json
+2026-12-27T12:19:23+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001371451.json,200,1906107,,notes/round11/files/15_work/facts_0001371451.json
+2026-12-27T12:19:30+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001352081.json,200,1631712,,notes/round11/files/15_work/facts_0001352081.json
+2026-12-27T12:19:38+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001181749.json,200,1294186,,notes/round11/files/15_work/facts_0001181749.json
+2026-12-27T12:19:46+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001350420.json,200,1361828,,notes/round11/files/15_work/facts_0001350420.json
+2026-12-27T12:19:53+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001366744.json,200,1188359,,notes/round11/files/15_work/facts_0001366744.json
+2026-12-27T12:20:01+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001206942.json,200,1373807,,notes/round11/files/15_work/facts_0001206942.json
+2026-12-27T12:20:31+00:00,api.bls.gov,GET,https://api.bls.gov/publicAPI/v1/timeseries/data/WPU029201121,200,3855,,notes/round11/files/15_work/bls_WPU029201121.json
+2026-12-27T12:20:42+00:00,api.bls.gov,GET,https://api.bls.gov/publicAPI/v1/timeseries/data/WPU064101311,200,3892,,notes/round11/files/15_work/bls_WPU064101311.json
+2026-12-27T12:20:52+00:00,api.bls.gov,GET,https://api.bls.gov/publicAPI/v1/timeseries/data/WPU01830131,200,3891,,notes/round11/files/15_work/bls_WPU01830131.json
+2026-12-27T12:21:02+00:00,api.bls.gov,GET,https://api.bls.gov/publicAPI/v1/timeseries/data/PCU3251933251932,200,3859,,notes/round11/files/15_work/bls_PCU3251933251932.json
+2026-12-27T12:22:01+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/about/copyright.htm,200,38246,,notes/round11/files/15_work/boj_terms.html
+2026-12-27T12:22:01+00:00,www.dol.gov,GET,https://www.dol.gov/robots.txt,403,379,,
+2026-12-27T12:22:02+00:00,www.kyoeisteel.co.jp,GET,https://www.kyoeisteel.co.jp/robots.txt,200,65,"Fri, 25 Dec 2026 06:59:02 GMT",notes/round11/files/15_work/kyoei_robots.txt
+2026-12-27T12:22:13+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/en/statistics/pi/cgpi_release/index.htm,200,51027,,notes/round11/files/15_work/boj_cgpi.html
+2026-12-27T12:22:32+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/index.htm,200,54444,,notes/round11/files/15_work/boj_cgpi2020.html
+2026-12-27T12:22:34+00:00,www.tokyotekko.co.jp,GET,https://www.tokyotekko.co.jp/robots.txt,200,65,"Fri, 25 Dec 2026 08:31:01 GMT",notes/round11/files/15_work/ttk_robots.txt
+2026-12-27T12:22:52+00:00,www.tokyotekko.co.jp,GET,https://www.tokyotekko.co.jp/ja/ir/disclaimer.html,200,15756,"Fri, 25 Dec 2026 08:59:11 GMT",notes/round11/files/15_work/ttk_terms.html
+2026-12-27T12:23:01+00:00,api.bls.gov,GET,https://api.bls.gov/publicAPI/v1/timeseries/data/WPU01220205,200,3891,,notes/round11/files/15_work/bls_corn.json
+2026-12-27T12:23:20+00:00,www.boj.or.jp,GET,https://www.boj.or.jp/statistics/outline/exp/pi/cgpi_2020/excgpi20n.xlsx,200,147237,"Mon, 28 Nov 2022 13:14:39 GMT",notes/round11/files/15_work/boj_link.xlsx
+2026-12-27T12:23:38+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1024/2025102401400.pdf,200,157391,"Fri, 24 Oct 2025 13:28:31 GMT",notes/round11/files/15_work/xlx_25q3.pdf
+2026-12-27T12:23:57+00:00,www.sdsbp.com,GET,https://www.sdsbp.com/robots.txt,200,42,"Thu, 27 Feb 2025 01:26:50 GMT",notes/round11/files/15_work/sdsbp_robots.txt
+2026-12-27T12:28:17+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1028/2019102800905.pdf,200,208523,"Mon, 28 Oct 2019 13:13:52 GMT",notes/round11/files/check3_work/cgs_19q3.pdf
+2026-12-27T12:28:27+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1030/2025103000987.pdf,200,188702,"Thu, 30 Oct 2025 09:36:12 GMT",notes/round11/files/check3_work/cgs_25q3.pdf
+2026-12-27T12:28:37+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0409/2025040900316.pdf,200,74846,"Wed, 09 Apr 2025 08:30:32 GMT",notes/round11/files/check3_work/cgs_alert25.pdf
+2026-12-27T12:28:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0122/2020012200466.pdf,200,80722,"Wed, 22 Jan 2020 08:45:20 GMT",notes/round11/files/check3_work/cgs_prelim19.pdf
+2026-12-27T12:29:10+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=17&TMM=5&TYYYY=2016,200,1864,,notes/round11/files/check3_work/hl_20160517.json
+2026-12-27T12:29:21+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=14&TMM=8&TYYYY=2018,200,1863,,notes/round11/files/check3_work/hl_20180814.json
+2026-12-27T12:29:32+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=18&TMM=3&TYYYY=2019,200,1866,,notes/round11/files/check3_work/hl_20190318.json
+2026-12-27T12:29:44+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=9&TMM=10&TYYYY=2024,200,1889,,notes/round11/files/check3_work/hl_20241009.json
+2026-12-27T12:29:45+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0827/ltn20190827725.pdf,200,1316857,"Tue, 27 Aug 2019 14:24:44 GMT",notes/round11/files/check3_work/cgs_19h1.pdf
+2026-12-27T12:29:55+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0328/ltn20190328167.pdf,200,2256783,"Wed, 27 Mar 2019 22:59:15 GMT",notes/round11/files/check3_work/cgs_18fy.pdf
+2026-12-27T12:30:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0828/2025082800900.pdf,200,1737428,"Thu, 28 Aug 2025 09:06:21 GMT",notes/round11/files/check3_work/cgs_25h1.pdf
+2026-12-27T12:30:16+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0328/2025032802458.pdf,200,2011719,"Fri, 28 Mar 2025 12:34:25 GMT",notes/round11/files/check3_work/cgs_24fy.pdf
+2026-12-27T12:30:57+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0426/ltn201804262293.pdf,200,127157,"Thu, 26 Apr 2018 11:34:15 GMT",notes/round11/files/check3_work/cgs_18q1.pdf
+2026-12-27T12:31:07+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/1030/ltn20181030911.pdf,200,140311,"Tue, 30 Oct 2018 11:10:15 GMT",notes/round11/files/check3_work/cgs_18q3.pdf
+2026-12-27T12:31:17+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0424/ltn201904241271.pdf,200,122677,"Wed, 24 Apr 2019 11:17:15 GMT",notes/round11/files/check3_work/cgs_19q1.pdf
+2026-12-27T12:31:28+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0429/2024042901206.pdf,200,130599,"Mon, 29 Apr 2024 08:43:28 GMT",notes/round11/files/check3_work/cgs_24q1.pdf
+2026-12-27T12:31:38+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042901972.pdf,200,186293,"Wed, 29 Apr 2026 09:17:39 GMT",notes/round11/files/check3_work/cgs_26q1.pdf
+2026-12-27T12:31:49+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102901008.pdf,200,184075,"Thu, 29 Oct 2026 10:15:15 GMT",notes/round11/files/check3_work/cgs_26q3.pdf
+2026-12-27T12:32:02+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=-1&documentType=-1&fromDate=20251015&toDate=20251031&title=QUARTERLY%20REPORT&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=1000&lang=E,200,96959,,notes/round11/files/check3_work/q3_2025_all.json
+2026-12-27T12:32:35+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=-1&documentType=-1&fromDate=20251015&toDate=20251031&title=THIRD%20QUARTER&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=1000&lang=E,200,182998,,notes/round11/files/check3_work/tq_2025.json
+2026-12-27T12:32:37+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/Market-Data/Statistics/Consolidated-Reports/HKEX-Monthly-Market-Highlights?sc_lang=en,200,412113,,notes/round11/files/check3_work/mmh.html
+2026-12-27T12:32:56+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=1000&stockId=-1&fromDate=20181015&toDate=20181031&title=THIRD%20QUARTER&lang=E,200,101601,,notes/round11/files/check3_work/tq_2018.json
+2026-12-27T12:33:09+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=1000&stockId=-1&fromDate=20261015&toDate=20261031&title=THIRD%20QUARTER&lang=E,200,209417,,notes/round11/files/check3_work/tq_2026.json
+2026-12-27T12:33:53+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=500&stockId=87849&fromDate=20190327&toDate=20190829&title=&lang=ZH,200,38472,,notes/round11/files/check3_work/zh_2019.json
+2026-12-27T12:34:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=500&stockId=87849&fromDate=20250828&toDate=20250829&title=&lang=ZH,200,6062,,notes/round11/files/check3_work/zh_2025.json
+2026-12-27T12:34:16+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0708/ltn20190708349_c.pdf,200,102790,"Mon, 08 Jul 2019 08:49:43 GMT",notes/round11/files/check3_work/cgs_m1906.pdf
+2026-12-27T12:34:27+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0828/2025082801215_c.pdf,200,9185043,"Thu, 28 Aug 2025 09:48:51 GMT",notes/round11/files/check3_work/cgs_25h1_A.pdf
+2026-12-27T12:34:38+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0708/ltn20190708348.pdf,200,77184,"Mon, 08 Jul 2019 08:49:43 GMT",notes/round11/files/check3_work/cgs_m1906e.pdf
+2026-12-27T12:41:51+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/refineries-statements-2019/,200,47828,,notes/round11/files/16_work/y2019.html
+2026-12-27T12:42:02+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/refineries-statements-2025/,200,46962,,notes/round11/files/16_work/y2025.html
+2026-12-27T12:42:20+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/refineries-statements-2019/refinery-statements-06-2019/,200,49396,,notes/round11/files/16_work/m201906.html
+2026-12-27T12:42:31+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/refineries-statements-2019/refinery-statements-09-2019/,200,49886,,notes/round11/files/16_work/m201909.html
+2026-12-27T12:42:42+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/refineries-statements-2025/refinery-statements-3-2025/,200,48431,,notes/round11/files/16_work/m202503.html
+2026-12-27T12:42:54+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/refineries-statements-2025/refinery-statements-9-2025/,200,50514,,notes/round11/files/16_work/m202509.html
+2026-12-27T12:43:06+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/portalvhdskzlfb8q9lqr9/53653/2019-june-08-2869.pdf,200,296812,"Wed, 08 Jul 2026 06:44:21 GMT",notes/round11/files/16_work/2019-june-08-2869.pdf
+2026-12-27T12:43:18+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/portalvhdskzlfb8q9lqr9/53654/2019-june-06-0111.pdf,200,347251,"Wed, 08 Jul 2026 06:44:21 GMT",notes/round11/files/16_work/2019-june-06-0111.pdf
+2026-12-27T12:43:31+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/portalvhdskzlfb8q9lqr9/54986/2019-september-06-0111.pdf,200,349075,"Wed, 08 Jul 2026 06:44:15 GMT",notes/round11/files/16_work/2019-september-06-0111.pdf
+2026-12-27T12:43:43+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/portalvhdskzlfb8q9lqr9/54989/2019-september-08-2869.pdf,200,311834,"Wed, 08 Jul 2026 06:44:32 GMT",notes/round11/files/16_work/2019-september-08-2869.pdf
+2026-12-27T12:43:55+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/nydhvoxx/2025-march-06-0111.pdf,200,540081,"Tue, 02 Jun 2026 17:36:58 GMT",notes/round11/files/16_work/2025-march-06-0111.pdf
+2026-12-27T12:44:07+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/pwdfo2f1/2025-march-08-2869.pdf,200,1066359,"Tue, 02 Jun 2026 17:37:02 GMT",notes/round11/files/16_work/2025-march-08-2869.pdf
+2026-12-27T12:44:20+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/apthjyin/2025-september-06-0111.pdf,200,554672,"Tue, 02 Jun 2026 17:35:30 GMT",notes/round11/files/16_work/2025-september-06-0111.pdf
+2026-12-27T12:44:32+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/rcbbclrp/2025-september-08-2869.pdf,200,1059094,"Tue, 02 Jun 2026 17:37:09 GMT",notes/round11/files/16_work/2025-september-08-2869.pdf
+2026-12-27T12:45:07+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/refineries-statements-2024/,200,46972,,notes/round11/files/16_work/y2024.html
+2026-12-27T12:45:08+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001694426.json,200,170699,,notes/round11/files/16_work/sub_1694426.json
+2026-12-27T12:45:18+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000720858.json,200,121066,,notes/round11/files/16_work/sub_720858.json
+2026-12-27T12:45:29+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000094344.json,200,168993,,notes/round11/files/16_work/sub_94344.json
+2026-12-27T12:45:40+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001472787.json,200,160084,,notes/round11/files/16_work/sub_1472787.json
+2026-12-27T12:46:04+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/refinery-statements/refineries-statements-2024/refinery-statements-6-2024/,200,48342,,notes/round11/files/16_work/m202406.html
+2026-12-27T12:46:05+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000720858.json,200,3846726,,notes/round11/files/16_work/facts_itic.json
+2026-12-27T12:46:26+00:00,www.rrc.texas.gov,GET,https://www.rrc.texas.gov/media/1vthf535/2024-june_06-0111.pdf,200,513558,"Tue, 02 Jun 2026 17:35:20 GMT",notes/round11/files/16_work/2024-june-06-0111.pdf
+2026-12-27T12:46:28+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000094344.json,200,3466981,,notes/round11/files/16_work/facts_94344.json
+2026-12-27T12:46:38+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001472787.json,200,4788788,,notes/round11/files/16_work/facts_1472787.json
+2026-12-27T12:46:56+00:00,www.wake.gov,GET,https://www.wake.gov/robots.txt,200,2977,"Wed, 23 Dec 2026 18:59:42 GMT",notes/round11/files/16_work/wake_robots.txt
+2026-12-27T12:47:02+00:00,www.iofina.com,GET,https://www.iofina.com/robots.txt,200,0,,
+2026-12-27T12:48:23+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001331875.json,200,159755,,notes/round11/files/16_work/sub_1331875.json
+2026-12-27T12:48:34+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001331875.json,200,4911510,,notes/round11/files/16_work/facts_1331875.json
+2026-12-27T12:55:55+00:00,www.epo.org,GET,https://www.epo.org/robots.txt,200,2417,"Fri, 18 Dec 2026 18:33:54 GMT",
+2026-12-27T12:56:30+00:00,www.epo.org,GET,https://www.epo.org/en/terms-of-use,200,632357,"Sat, 26 Dec 2026 19:04:03 GMT",notes/round11/files/17_work/epo_terms.html
+2026-12-27T12:57:12+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=1679&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,468521,,notes/round11/files/17_work/list_singamas.json
+2026-12-27T12:57:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=157213&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,168031,,notes/round11/files/17_work/list_ref.json
+2026-12-27T12:57:30+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=73097&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,259279,,notes/round11/files/17_work/list_wsky.json
+2026-12-27T12:57:46+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500510.pdf,200,553730,"Tue, 25 Aug 2026 08:48:10 GMT",notes/round11/files/17_work/sg_26h1.pdf
+2026-12-27T12:57:54+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0821/ltn20180821201.pdf,200,168875,"Tue, 21 Aug 2018 04:17:15 GMT",notes/round11/files/17_work/sg_18h1.pdf
+2026-12-27T12:58:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0826/ltn20160826141.pdf,200,121670,"Fri, 26 Aug 2016 04:03:15 GMT",notes/round11/files/17_work/sg_16h1.pdf
+2026-12-27T12:58:28+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=81691&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,1510291,,notes/round11/files/17_work/list_cimc.json
+2026-12-27T12:58:54+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102901054.pdf,200,136702,"Thu, 29 Oct 2026 10:23:04 GMT",notes/round11/files/17_work/cimc_26q3.pdf
+2026-12-27T12:59:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/1027/ltn20161027801.pdf,200,177736,"Thu, 27 Oct 2016 12:57:15 GMT",notes/round11/files/17_work/cimc_16q3.pdf
+2026-12-27T12:59:12+00:00,data.stats.gov.cn,GET,https://data.stats.gov.cn/robots.txt,404,146,,
+2026-12-27T12:59:41+00:00,data.stats.gov.cn,GET,https://data.stats.gov.cn/,200,3198,"Fri, 30 Oct 2026 06:56:28 GMT",notes/round11/files/17_work/nbsdata_home.html
+2026-12-27T12:59:55+00:00,db.nomics.world,GET,https://db.nomics.world/robots.txt,200,967,"Tue, 01 Dec 2026 20:17:03 GMT",
+2026-12-27T13:00:05+00:00,api.db.nomics.world,GET,https://api.db.nomics.world/robots.txt,200,26,,
+2026-12-27T13:00:27+00:00,data.stats.gov.cn,GET,https://data.stats.gov.cn/common/config_project.js,404,161,,
+2026-12-27T13:00:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042802451.pdf,200,155371,"Mon, 28 Apr 2025 09:49:06 GMT",notes/round11/files/17_work/cimc_25q1.pdf
+2026-12-27T13:00:56+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1030/2025103001208.pdf,200,531631,"Thu, 30 Oct 2025 09:57:49 GMT",notes/round11/files/17_work/cimc_25q3.pdf
+2026-12-27T13:01:05+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0429/ltn201904292665.pdf,200,155515,"Mon, 29 Apr 2019 11:49:15 GMT",notes/round11/files/17_work/cimc_19q1.pdf
+2026-12-27T13:01:15+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1028/2019102800893.pdf,200,194854,"Mon, 28 Oct 2019 13:04:29 GMT",notes/round11/files/17_work/cimc_19q3.pdf
+2026-12-27T13:01:39+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0827/ltn20190827545.pdf,200,333374,"Tue, 27 Aug 2019 12:46:44 GMT",notes/round11/files/17_work/cimc_19h1.pdf
+2026-12-27T13:01:51+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0326/2020032601625.pdf,200,436166,"Thu, 26 Mar 2020 13:27:05 GMT",notes/round11/files/17_work/cimc_19fy.pdf
+2026-12-27T13:02:04+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0827/2025082701813.pdf,200,293907,"Wed, 27 Aug 2025 13:17:13 GMT",notes/round11/files/17_work/cimc_25h1.pdf
+2026-12-27T13:02:15+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032601844.pdf,200,329583,"Thu, 26 Mar 2026 12:47:27 GMT",notes/round11/files/17_work/cimc_25fy.pdf
+2026-12-27T13:02:27+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042803349.pdf,200,150567,"Tue, 28 Apr 2026 11:26:17 GMT",notes/round11/files/17_work/cimc_26q1.pdf
+2026-12-27T13:02:36+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082802798.pdf,200,262727,"Fri, 28 Aug 2026 12:54:50 GMT",notes/round11/files/17_work/cimc_26h1.pdf
+2026-12-27T13:03:13+00:00,data.stats.gov.cn,GET,https://data.stats.gov.cn/english/easyquery.htm?cn=A01,403,291,,
+2026-12-27T13:03:48+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0303/2020030301877.pdf,200,631731,"Tue, 03 Mar 2020 12:31:28 GMT",notes/round11/files/17_work/ref_19fy.pdf
+2026-12-27T13:03:57+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0305/2026030502118.pdf,200,1093751,"Thu, 05 Mar 2026 14:37:39 GMT",notes/round11/files/17_work/ref_25fy.pdf
+2026-12-27T13:04:05+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0823/ltn20190823441.pdf,200,269919,"Fri, 23 Aug 2019 10:42:43 GMT",notes/round11/files/17_work/ref_19h1.pdf
+2026-12-27T13:08:15+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0427/ltn201804271298.pdf,200,996388,"Fri, 27 Apr 2018 09:16:15 GMT",notes/round11/files/check4_work/yan_18q1r.pdf
+2026-12-27T13:08:26+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0824/ltn20180824841.pdf,200,691717,"Fri, 24 Aug 2018 11:26:15 GMT",notes/round11/files/check4_work/yan_18h1r.pdf
+2026-12-27T13:08:37+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0329/ltn201903292388.pdf,200,1818549,"Fri, 29 Mar 2019 14:50:16 GMT",notes/round11/files/check4_work/yan_18fyr.pdf
+2026-12-27T13:08:49+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042802229.pdf,200,478171,"Tue, 28 Apr 2026 09:45:56 GMT",notes/round11/files/check4_work/yan_26q1r.pdf
+2026-12-27T13:09:00+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082802096.pdf,200,625887,"Fri, 28 Aug 2026 11:48:23 GMT",notes/round11/files/check4_work/yan_26h1r.pdf
+2026-12-27T13:09:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032701452.pdf,200,1948880,"Fri, 27 Mar 2026 10:03:48 GMT",notes/round11/files/check4_work/yan_25fyr.pdf
+2026-12-27T13:09:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0826/ltn201608261161.pdf,200,630553,"Fri, 26 Aug 2016 14:24:15 GMT",notes/round11/files/check4_work/yan_16h1r.pdf
+2026-12-27T13:09:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/1028/ltn20161028883.pdf,200,638885,"Fri, 28 Oct 2016 11:11:15 GMT",notes/round11/files/check4_work/yan_16q3r.pdf
+2026-12-27T13:09:45+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0402/ltn20170402009.pdf,200,1385972,"Sun, 02 Apr 2017 10:04:15 GMT",notes/round11/files/check4_work/yan_16fyr.pdf
+2026-12-27T13:12:08+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q3_2016.pdf,404,3000,,
+2026-12-27T13:12:28+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q3_2017.pdf,200,592977,"Mon, 15 Jun 2020 13:35:44 GMT",notes/round11/files/check4_work/doco_q3_2017.pdf
+2026-12-27T13:12:42+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q2_2017.pdf,200,370405,"Mon, 15 Jun 2020 13:35:42 GMT",notes/round11/files/check4_work/doco_q2_2017.pdf
+2026-12-27T13:12:55+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q4_2017.pdf,200,1635327,"Mon, 15 Jun 2020 13:35:40 GMT",notes/round11/files/check4_work/doco_q4_2017.pdf
+2026-12-27T13:13:09+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q2_2018.pdf,200,795630,"Mon, 15 Jun 2020 13:35:41 GMT",notes/round11/files/check4_work/doco_q2_2018.pdf
+2026-12-27T13:13:23+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q3_2018.pdf,200,385324,"Mon, 15 Jun 2020 13:35:46 GMT",notes/round11/files/check4_work/doco_q3_2018.pdf
+2026-12-27T13:13:36+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q4_2018.pdf,200,1858662,"Mon, 15 Jun 2020 13:35:39 GMT",notes/round11/files/check4_work/doco_q4_2018.pdf
+2026-12-27T13:13:50+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q4_2425.pdf,200,1826798,"Thu, 12 Jun 2025 05:54:42 GMT",notes/round11/files/check4_work/doco_q4_2425.pdf
+2026-12-27T13:14:19+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q2_2526.pdf,200,11098926,"Wed, 12 Nov 2025 06:53:29 GMT",notes/round11/files/check4_work/doco_q2_2526.pdf
+2026-12-27T13:14:39+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q3_2526.pdf,200,10514795,"Thu, 12 Feb 2026 06:53:47 GMT",notes/round11/files/check4_work/doco_q3_2526.pdf
+2026-12-27T13:14:57+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q4_2526.pdf,200,14820631,"Thu, 11 Jun 2026 05:53:24 GMT",notes/round11/files/check4_work/doco_q4_2526.pdf
+2026-12-27T13:15:11+00:00,www.doco.com,GET,https://www.doco.com/Portals/8/berichte/jahres-und-quartalsberichte/en/q2_2627.pdf,200,972433,"Thu, 12 Nov 2026 06:51:01 GMT",notes/round11/files/check4_work/doco_q2_2627.pdf
+2026-12-27T13:18:18+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/wiki/2014_Formula_One_World_Championship,200,1199350,"Sun, 27 Dec 2026 13:05:58 GMT",notes/round11/files/check4_work/f1_2014.html
+2026-12-27T13:18:30+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/wiki/2015_Formula_One_World_Championship,200,1156102,"Sat, 26 Dec 2026 10:57:16 GMT",notes/round11/files/check4_work/f1_2015.html
+2026-12-27T13:18:44+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/wiki/2016_Formula_One_World_Championship,200,1280883,"Sun, 27 Dec 2026 13:05:58 GMT",notes/round11/files/check4_work/f1_2016.html
+2026-12-27T13:18:56+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/wiki/2017_Formula_One_World_Championship,200,1028215,"Sat, 26 Dec 2026 16:13:44 GMT",notes/round11/files/check4_work/f1_2017.html
+2026-12-27T13:19:10+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/wiki/2019_Formula_One_World_Championship,200,1018155,"Sun, 27 Dec 2026 13:05:58 GMT",notes/round11/files/check4_work/f1_2019.html
+2026-12-27T13:19:23+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/wiki/2024_Formula_One_World_Championship,200,1796280,"Sun, 27 Dec 2026 13:05:58 GMT",notes/round11/files/check4_work/f1_2024.html
+2026-12-27T13:19:36+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/wiki/2025_Formula_One_World_Championship,200,1598980,"Sun, 27 Dec 2026 13:05:58 GMT",notes/round11/files/check4_work/f1_2025.html
+2026-12-27T13:26:25+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/ncms/script/eds/activestock_sehk_e.json,200,1003823,"Thu, 24 Dec 2026 16:26:36 GMT",notes/round11/files/18_work/active.json
+2026-12-27T13:26:52+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=67019&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,1531289,,notes/round11/files/18_work/l_citics.json
+2026-12-27T13:27:05+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=15&TMM=9&TYYYY=2011,200,1850,,notes/round11/files/18_work/hl_20110915.json
+2026-12-27T13:27:09+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=51339&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,788832,,notes/round11/files/18_work/l_bright.json
+2026-12-27T13:27:24+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=49634&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,599995,,notes/round11/files/18_work/l_gtjai.json
+2026-12-27T13:27:38+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=393&documentType=-1&fromDate=20070101&toDate=20261227&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=6000&lang=E,200,407284,,notes/round11/files/18_work/l_swhy.json
+2026-12-27T13:28:01+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/Market-Data/Statistics/Participant/Stock-Exchange-Participants_-Market-Share-Report?sc_lang=en,200,426274,,notes/round11/files/18_work/epms.html
+2026-12-27T13:28:02+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0805/ltn20140805553.pdf,200,96856,"Tue, 05 Aug 2014 08:33:15 GMT",notes/round11/files/18_work/gt_h114.pdf
+2026-12-27T13:28:13+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0305/ltn20150305739.pdf,200,95519,"Thu, 05 Mar 2015 09:22:15 GMT",notes/round11/files/18_work/gt_fy14.pdf
+2026-12-27T13:28:24+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0819/ltn20160819287.pdf,200,106011,"Fri, 19 Aug 2016 08:53:15 GMT",notes/round11/files/18_work/gt_h116.pdf
+2026-12-27T13:28:36+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0217/ltn20170217169.pdf,200,92215,"Fri, 17 Feb 2017 08:35:15 GMT",notes/round11/files/18_work/gt_fy16.pdf
+2026-12-27T13:28:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0827/2025082700592.pdf,200,295123,"Wed, 27 Aug 2025 08:43:14 GMT",notes/round11/files/18_work/gt_h125.pdf
+2026-12-27T13:28:58+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032500353.pdf,200,300635,"Wed, 25 Mar 2026 08:31:54 GMT",notes/round11/files/18_work/gt_fy25.pdf
+2026-12-27T13:29:09+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0817/2026081700562.pdf,200,304850,"Mon, 17 Aug 2026 08:38:52 GMT",notes/round11/files/18_work/gt_h126.pdf
+2026-12-27T13:29:21+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0822/ltn20140822721.pdf,200,221727,"Fri, 22 Aug 2014 11:41:15 GMT",notes/round11/files/18_work/sw_h114.pdf
+2026-12-27T13:29:32+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0306/ltn20150306791.pdf,200,238039,"Fri, 06 Mar 2015 14:39:15 GMT",notes/round11/files/18_work/sw_fy14.pdf
+2026-12-27T13:29:43+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0812/ltn201608121174.pdf,200,162600,"Fri, 12 Aug 2016 14:38:15 GMT",notes/round11/files/18_work/sw_h116.pdf
+2026-12-27T13:29:54+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0310/ltn201703101019.pdf,200,151042,"Fri, 10 Mar 2017 14:11:15 GMT",notes/round11/files/18_work/sw_fy16.pdf
+2026-12-27T13:30:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0822/2025082201017.pdf,200,180133,"Fri, 22 Aug 2025 10:04:16 GMT",notes/round11/files/18_work/sw_h125.pdf
+2026-12-27T13:30:17+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032603156.pdf,200,168663,"Thu, 26 Mar 2026 14:48:52 GMT",notes/round11/files/18_work/sw_fy25.pdf
+2026-12-27T13:30:28+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082501753.pdf,200,187478,"Tue, 25 Aug 2026 12:53:48 GMT",notes/round11/files/18_work/sw_h126.pdf
+2026-12-27T13:30:39+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0427/ltn201204271401.pdf,200,86435,"Fri, 27 Apr 2012 13:22:01 GMT",notes/round11/files/18_work/ci_12q1.pdf
+2026-12-27T13:30:51+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0429/ltn201904292928.pdf,200,633808,"Mon, 29 Apr 2019 12:34:15 GMT",notes/round11/files/18_work/ci_19q1.pdf
+2026-12-27T13:31:02+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042402406.pdf,200,183643,"Fri, 24 Apr 2026 10:36:31 GMT",notes/round11/files/18_work/ci_26q1.pdf
+2026-12-27T13:31:14+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1126/2025112600843.pdf,200,348683,"Wed, 26 Nov 2025 10:00:51 GMT",notes/round11/files/18_work/br_h125.pdf
+2026-12-27T13:35:12+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2012/1030/ltn20121030541.pdf,200,158657,"Tue, 30 Oct 2012 11:27:35 GMT",notes/round11/files/check5_work/ci_12q3.pdf
+2026-12-27T13:35:24+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/1029/ltn20151029290.pdf,200,147935,"Thu, 29 Oct 2015 08:51:15 GMT",notes/round11/files/check5_work/ci_15q3.pdf
+2026-12-27T13:35:36+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/1030/ltn20181030916.pdf,200,701974,"Tue, 30 Oct 2018 11:12:15 GMT",notes/round11/files/check5_work/ci_18q3.pdf
+2026-12-27T13:35:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1029/2024102900771.pdf,200,661386,"Tue, 29 Oct 2024 10:28:32 GMT",notes/round11/files/check5_work/ci_24q3.pdf
+2026-12-27T13:35:58+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040901367.pdf,200,82987,"Thu, 09 Apr 2026 09:32:44 GMT",notes/round11/files/check5_work/ci_prelim26q1.pdf
+2026-12-27T13:37:02+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202109/t20210915_1822091.html,200,417862,,notes/round11/files/check5_work/nbs_202108.html
+2026-12-27T13:37:30+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0427/ltn201804271931.pdf,200,191103,"Fri, 27 Apr 2018 10:17:15 GMT",notes/round11/files/check5_work/ci_18q1.pdf
+2026-12-27T13:37:42+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/1029/ltn20131029566.pdf,200,176635,"Tue, 29 Oct 2013 11:02:15 GMT",notes/round11/files/check5_work/cimc_13q3.pdf
+2026-12-27T13:37:53+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0427/ltn201704272261.pdf,200,173168,"Thu, 27 Apr 2017 11:15:20 GMT",notes/round11/files/check5_work/cimc_17q1.pdf
+2026-12-27T13:37:57+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202603/t20260316_1962782.html,200,117385,,notes/round11/files/check5_work/nbs_202602.html
+2026-12-27T13:38:32+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/english/PressRelease/201610/t20161020_1411993.html,200,222601,,notes/round11/files/check5_work/nbse_201609.html
+2026-12-27T13:38:51+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=4&TMM=9&TYYYY=2012,200,1846,,notes/round11/files/check5_work/hl_2012.json
+2026-12-27T13:39:04+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=15&TMM=5&TYYYY=2013,200,1851,,notes/round11/files/check5_work/hl_2013.json
+2026-12-27T13:39:16+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=19&TMM=11&TYYYY=2014,200,1860,,notes/round11/files/check5_work/hl_2014.json
+2026-12-27T13:39:30+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=8&TMM=7&TYYYY=2015,200,1868,,notes/round11/files/check5_work/hl_2015.json
+2026-12-27T13:39:47+00:00,www.stats.gov.cn,GET,https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202603/P020260316327802714785.xlsx,200,12632,"Mon, 16 Mar 2026 02:00:00 GMT",notes/round11/files/check5_work/nbs_202602.xlsx
+2026-12-27T13:39:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0708/ltn20190708497.pdf,200,92705,"Mon, 08 Jul 2019 09:41:44 GMT",notes/round11/files/check5_work/ci_m1906.pdf
+2026-12-27T13:39:59+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0429/2025042901822.pdf,200,626116,"Tue, 29 Apr 2025 09:03:18 GMT",notes/round11/files/check5_work/ci_25q1.pdf
+2026-12-27T13:40:10+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1030/2019103001032.pdf,200,695957,"Wed, 30 Oct 2019 11:28:26 GMT",notes/round11/files/check5_work/ci_19q3.pdf
+2026-12-27T13:40:29+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200382.pdf,200,3686927,"Wed, 22 Apr 2026 08:30:19 GMT",notes/round11/files/check5_work/ci_25fy.pdf
+2026-12-27T13:41:31+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/1027/ltn20141027506.pdf,200,180749,"Mon, 27 Oct 2014 10:44:15 GMT",notes/round11/files/check5_work/cimc_14q3.pdf
+2026-12-27T13:41:46+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=900&stockId=67019&title=&lang=ZH&fromDate=20120301&toDate=20120901,200,34585,,notes/round11/files/check5_work/zh12.json
+2026-12-27T13:42:00+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=900&stockId=67019&title=&lang=ZH&fromDate=20240301&toDate=20240901,200,47603,,notes/round11/files/check5_work/zh24.json
