@@ -1,0 +1,57 @@
+{
+ "study": "Vilvi Group (AB Vilkyskiu pienine) quarterly gross margin from EU dairy and Lithuanian/Latvian milk prices; Pieno zvaigzdes beside it",
+ "fixed": "27 December 2026, before any reported margin was listed, downloaded for this test, or put beside a price",
+ "two_scores": {
+  "why": "The project's rule (recheck_passes/RULES.md, last point) says a published price is a free step that the simple forecasts get too. This idea has no early input except published prices.",
+  "1_verdict_score": "Main formula against the hardest of ALL simple forecasts, including the obvious uses of the same prices. The verdict words follow this score only.",
+  "2_side_score": "Main formula against the hardest simple forecast that uses no price. Printed beside it. It answers: are the prices any use at all for this margin? It never changes the verdict."
+ },
+ "figure": "Gross profit divided by sales for the single quarter, whole group (consolidated) for Vilvi, first-printed figures. The single quarter is taken as printed; where only the year to date is printed, year to date less the previous year to date as first printed. Miss is measured in percentage points of sales, because the margin can be close to zero.",
+ "main_formula": {
+  "words": "Last quarter's margin plus HALF of the computed move. Computed move: carry last quarter's cost per euro of sales forward. 70% of cost moves with the milk price, 30% stays. Selling prices move with 50% cheese, 25% butter, 5% whey powder, and 20% fresh and other goods held at last quarter's price.",
+  "algebra": "c = 1 - margin. c_full(t) = c(t-1) x [0.30 + 0.70 x K(t)/K(t-1)] / [0.50 C(t)/C(t-1) + 0.25 B(t)/B(t-1) + 0.05 W(t)/W(t-1) + 0.20]. Forecast margin = 1 - [c_full(t) + c(t-1)]/2.",
+  "K": "80% Lithuanian + 20% Latvian farm milk price, EUR per 100 kg, mean of the three months ENDING ONE MONTH BEFORE the quarter ends",
+  "C_B_W": "mean of Edam and Gouda; butter; whey powder: EU average weekly prices, mean of the weeks in the quarter itself"
+ },
+ "why_these_choices": {
+  "start_from_last_quarter": "House rule: when two forms are equally sensible, follow the most recent level. The seasonal part comes in through the milk price.",
+  "sales_weights": "Rounded mean of three printed sales splits: first half 2008 (cheese 66%, butter and cream 16%, whey 5%, rest 12%), nine months 2017/2018 (42, 36, 5, 17), 2024 (39, 16, 12, 33). Mean 49, 23, 7, 21; fixed at 50, 25, 5, 20. One set for all years. This uses later knowledge of the sales mix, not of margins.",
+  "milk_share_70pct": "Vilvi printed 87.5 thousand tonnes of milk bought in the first quarter of 2024; at the published Lithuanian price that is about two thirds of that quarter's sales, and about 70% of cost if a usual margin is about 9% (check note).",
+  "one_month_delay": "Goods in stock were about 38 days of cost of sales in September 2026 (idea file). Cost of sales therefore holds milk bought about a month earlier; selling prices are booked when goods are sold, so they are not delayed.",
+  "milk_per_kilo_of_cheese": "10 kg of milk a kilo of cheese. It is only needed in the rival that uses the plain gap; the main formula works on relative changes, so yields cancel out.",
+  "half": "The whole move, worked out from prices alone, averages 6 to 7 points of sales a quarter. The check note says the margin itself typically moves about 4.6 points in a whole YEAR. So the published prices cannot reach the company in full (contracts, its own milk price, its own cheeses). Half is the choice when the share is unknown. Decided before seeing margins; the whole move is a side version."
+ },
+ "side_versions": [
+  "start from the average of the last 4 quarters instead of last quarter (same half move)",
+  "the whole move",
+  "share of the move learned from earlier quarters (at least 8, straight line through zero)"
+ ],
+ "rivals_without_prices": [
+  "last quarter",
+  "year ago",
+  "mean of both",
+  "last quarter + usual season (mean of the same step in up to five earlier years, at least two)",
+  "year ago + latest yearly change",
+  "average of last 3, 4 and 6",
+  "half last quarter and half average of last 4"
+ ],
+ "rivals_with_prices": "The 17 in score.py under 'price': the plain change in the cheese-to-milk ratio on last quarter, year ago, both, and the average of four, whole and half; the change in the 10-kilo gap; milk price alone, whole, half and a month late; cheese alone; five fitted ones (slope learned only from earlier quarters, at least 8), one with the season.",
+ "company_guidance": "No gross margin guidance found by the earlier agents. Yearly profit forecasts existed in a few years, but for profit before tax or EBITDA of a year, which does not pin the gross margin of a quarter. Not a rival.",
+ "grade_B": "Our formula with one step taken out: whole move; milk not delayed; fresh goods not held flat; cheese only; all cost is milk; Lithuanian milk only; product prices left out; milk left out. All of these use prices too. Printed beside the verdict; does not change it (owner's ruling).",
+ "how_the_hardest_is_chosen": "Smallest average miss over the counted quarters, separately for score 1, score 2 and grade B.",
+ "words_for_the_verdict": "Counted quarters at least 12. Won at least 70%, at least 5 of the last 8, smaller average miss = worth building (held at caution if one flipped win undoes it). Average miss at least 10% smaller and at least half won = build with caution. Otherwise skip. Ties count as lost.",
+ "counted_quarters": "Vilvi 2008 Q1 to 2019 Q4 and 2024 Q1 to 2025 Q4: 56 at most. 2020 to 2023 left out by the project's rule. 2026 shown apart: figures seen by earlier agents, and the group changed (canned-milk maker added in January 2026, new Latvian plant). 2007 has no year before it.",
+ "cut_off": "Last day of the month after the quarter ends (30 April, 31 July, 31 October, 31 January). By then all weekly product prices of the quarter are out (about a week after), and all three milk months (about 3 to 4 weeks after). The main formula itself needs only the first two milk months of the quarter, so it is ready about a week after the quarter ends. A quarter is dropped if its report came out on or before the cut-off, or if the report of the quarter before is known to have come out after it.",
+ "which_price_version": "The Commission's file of 23 December 2026. EU product averages from 2016 on were worked out again without the United Kingdom after February 2020, and milk prices may have been revised. Old files are not at hand, so 2008 to 2019 is NOT proven to use the numbers in print then. To limit it: only changes between neighbouring quarters are used, and Cheddar, mostly a British cheese, is not used. 2016 to 2019 is scored apart. 2024 and 2025 are not touched by the British break.",
+ "release_dates": "Date the exchange's server gives for the file if it lies 20 to 120 days after the quarter ends; otherwise a signing date in the report if the script finds one; otherwise unknown.",
+ "missing_data": "Never estimated. A quarter whose sales, cost and gross profit do not add up is read by hand from the report and marked. A quarter without all forecasts is dropped and listed.",
+ "second_company": "Pieno zvaigzdes, same rule and same numbers, only its own sales weights: cheese 15%, skimmed milk powder 5%, fresh and other 80% (printed splits: nine months 2018 67+7, 4, 22; 2025 76+11, 2, 11). Own words, shown beside, never pooled. Reports for 2020 to mid 2022 are not fetched, so its scores with 2020 to 2023 are incomplete. Same quarters and same milk price as Vilvi: not fresh evidence.",
+ "seen_before_the_freeze": [
+  "Vilvi first quarter 2024: sales 56.2 million euros and EBITDA 6.4 million, 2.3 times the year before (read while looking for the sales split): scored with and without it",
+  "Vilvi sales by product: first half 2008, nine months 2017 and 2018, 2024 (sales, not margins)",
+  "The check note's summary: a typical margin of about 9%, and a median yearly change of about 4.6 points",
+  "Income statement layouts, digits masked",
+  "No gross profit or margin of any quarter"
+ ],
+ "earlier_agents": "Two earlier agents saw 2026 and some 2025 figures; I did not read those parts."
+}
