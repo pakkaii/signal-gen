@@ -1,0 +1,40 @@
+{
+ "written": "27 December 2026, before the reported figures were tabled and before any meter sum was worked out",
+ "figure": "Maxim Power Corp (TSX: MXG): total quarterly revenue from continuing operations as first printed, thousand Canadian dollars. Nothing is taken out (must-run pay and line loss credits stay in and count as our miss).",
+ "counted_quarters": "2018Q3 to 2019Q4 (6, old plant) and 2024Q1 to 2026Q3 (11, new plant): 17. 2018Q2 is left out (the plant restarted on 13 June 2018). None fall in 2020 to 2023.",
+ "forecast_day": "20 days after the quarter ends. Results came 36 to 80 days after the quarter ends. Rivals may use only what was printed by that day.",
+ "main_formula": "sum over all hours of the quarter of HRM metered output (MWh) x hourly pool price (C$/MWh). Nothing fitted.",
+ "side_versions": {
+  "S1_gap": "main + last quarter's (revenue - main); zero where last quarter's meter was not collected (2018Q3, 2024Q1)",
+  "S2_mustrun": "main + must-run pay printed for last quarter (zero if none printed)",
+  "S3_ratio": "main x last quarter's (revenue / main); one where not collected"
+ },
+ "grade_B_shorter_forms": ["metered output x average pool price", "metered output x last printed realised price", "metered output x last printed realised price x change in average pool price", "last quarter's revenue x change in metered output x change in average pool price"],
+ "rivals_grade_A_none_uses_the_meter": {
+  "plain": ["last", "ya (year ago)", "half (last, ya)", "ya_growth (year ago x latest growth)", "avg3", "avg4", "avg6"],
+  "with_price": ["last_p, ya_p, avg3_p, avg4_p, avg6_p, half_p: the same x change in the average pool price", "out: last quarter's printed output per hour x hours x average pool price x last printed ratio of realised to market price", "out_ya: the same from the year-ago quarter"],
+  "price_rule": "R3: the plant runs at full size in every hour when the pool price is above its running cost. New plant: 300 MW; cost = last printed gas use per MWh x Alberta gas reference price of the month + last printed carbon cost per MWh. Old plant: no gas use is printed, so cost = last printed fuel cost per MWh, held flat (R3) or moved with the gas price (R3g).",
+  "price_rule_variants": "availability 100%, 90%, or last printed (90% where none is printed); autumn 2025 stop of 14, 28 or 42 days; gas price of the last month as in print (middle month carried on) or the true one; scaled by revenue / R3 of last quarter, of the year-ago quarter, or of the average of the last 3, 4 or 6",
+  "joined": "half and half of every pair among last_p, avg4_p, out, half_p and each price rule form"
+ },
+ "size_in_print_on_forecast_day": {"2018Q2": 150, "2018Q3": 150, "2018Q4": 150, "2019Q1": 70, "2019Q2": 70, "2019Q3": 80, "2019Q4": 90, "2023Q4 on": 300},
+ "size_sources": "Reports of 8 Nov 2018 (150 MW on coal and gas), 18 Mar 2019 (substantially all coal used; gas alone up to 70 MW), releases of 7 Aug 2019 (gas alone 70 to 80 MW) and 7 Nov 2019 (90 MW)",
+ "outages_known_by_forecast_day": {
+  "2024Q2": "25 May to 10 June 2024 (release of 5 June 2024: offline since late May, back within the first half of June)",
+  "2024Q4": "1 to 14 October 2024 (release of 7 November 2024: planned stop in early October; no length given, 14 days assumed)",
+  "2025Q4": "from 1 October 2025 (report of May 2025: planned stop in the fall; no length given, so 14, 28 and 42 days are all rivals)"
+ },
+ "year_ago_not_usable": "2018Q3, 2018Q4, 2019Q1, 2019Q2, 2024Q1, 2024Q2, 2024Q3: the plant was shut, part-running or burnt out a year before. There the rival falls back to the same rule from last quarter.",
+ "partial_2018Q2": "Used only as an earlier quarter: revenue raised by 91/18 days; its average price and price rule cover 13 to 30 June 2018.",
+ "averages": "over the quarters of the same plant so far (from 2018Q2, from 2023Q4), up to the number named",
+ "hardest": "the grade A rival with the smallest average miss on the counted quarters, picked with hindsight in the rival's favour",
+ "miss": "absolute difference / reported revenue. A win is a strictly smaller miss.",
+ "bar": "worth building: at least 70% won, at least 5 of the last 8, smaller average miss. Caution: average miss at least 10% smaller and at least half won. Otherwise skip. Fewer than 12 quarters: too few. A pass that one flipped win would undo is held at caution.",
+ "missing_hours": "hours without a meter row count as zero output and are listed",
+ "seen_before": {
+  "lined_up_with_the_meter": ["2025Q3 (27.228m)", "2026Q3 (20.355m)"],
+  "figure_only": ["2024Q1 (about 35m, from a release title)", "2025Q1 (20.253m, of which must-run 2.475m)", "2025Q4 (17.966m)", "2026Q1 (15.618m, also shown as 21.9m by a data service)", "2026Q2 (about 15.3m)"],
+  "other": "printed output as a share of size for 13 quarters, in the checker's note; must-run pay about 2.4m in 2025Q4 and 0.7m in 2026Q1; 2023 revenue about 41m"
+ },
+ "scores_shown": ["all 17", "last 8", "without the two lined up", "without every quarter whose figure was seen", "old plant", "new plant"]
+}

@@ -1,0 +1,115 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-27T04:19:25+00:00,www.aeso.ca,GET,https://www.aeso.ca/robots.txt,404,3000,,
+2026-12-27T04:19:37+00:00,www.aeso.ca,GET,https://www.aeso.ca/legal/,200,70348,,data/terms/aeso_legal.html
+2026-12-27T04:19:39+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/robots.txt,200,119,,
+2026-12-27T04:19:50+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/financials/,200,48069,,data/site/financials.html
+2026-12-27T04:20:07+00:00,ets.aeso.ca,GET,https://ets.aeso.ca/robots.txt,"ERR URLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1000)'))",0,,
+2026-12-27T04:20:18+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/robots.txt,404,431,,
+2026-12-27T04:20:19+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/news-releases/,200,45976,,data/site/news.html
+2026-12-27T04:20:35+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012017&endDate=12312017&contentType=csv,200,181454,,
+2026-12-27T04:20:46+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012017&endDate=09302017&contentType=csv,200,89995,,
+2026-12-27T04:20:50+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/news-releases/page/2/,200,47216,,data/site/news_02.html
+2026-12-27T04:20:58+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=10012017&endDate=12312017&contentType=csv,200,90549,,
+2026-12-27T04:21:01+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/news-releases/page/3/,200,46529,,data/site/news_03.html
+2026-12-27T04:21:09+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012018&endDate=06302018&contentType=csv,200,178859,,
+2026-12-27T04:21:12+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/news-releases/page/4/,200,46622,,data/site/news_04.html
+2026-12-27T04:21:22+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012018&endDate=09302018&contentType=csv,200,90225,,
+2026-12-27T04:21:23+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/news-releases/page/5/,200,47529,,data/site/news_05.html
+2026-12-27T04:21:33+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=10012018&endDate=12312018&contentType=csv,200,90994,,
+2026-12-27T04:21:35+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/news-releases/page/6/,200,46644,,data/site/news_06.html
+2026-12-27T04:21:45+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012019&endDate=06302019&contentType=csv,200,179102,,
+2026-12-27T04:21:46+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/news-releases/page/7/,200,47252,,data/site/news_07.html
+2026-12-27T04:21:57+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012019&endDate=09302019&contentType=csv,200,90044,,
+2026-12-27T04:21:57+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/news-releases/page/8/,200,46612,,data/site/news_08.html
+2026-12-27T04:22:08+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=10012019&endDate=12312019&contentType=csv,200,90739,,
+2026-12-27T04:22:08+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/news-releases/page/9/,200,46027,,data/site/news_09.html
+2026-12-27T04:22:19+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/news-releases/page/10/,200,47252,,data/site/news_10.html
+2026-12-27T04:22:19+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012020&endDate=06302020&contentType=csv,200,180374,,
+2026-12-27T04:22:30+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/news-releases/page/11/,200,46510,,data/site/news_11.html
+2026-12-27T04:22:31+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012020&endDate=09302020&contentType=csv,200,89739,,
+2026-12-27T04:22:41+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/news-releases/page/12/,200,44429,,data/site/news_12.html
+2026-12-27T04:22:42+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=10012020&endDate=12312020&contentType=csv,200,90795,,
+2026-12-27T04:22:54+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012021&endDate=06302021&contentType=csv,200,180954,,
+2026-12-27T04:23:06+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012017&endDate=01012018&contentType=csv,200,182458,,
+2026-12-27T04:23:18+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012018&endDate=07012018&contentType=csv,200,179843,,
+2026-12-27T04:23:29+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012018&endDate=01012019&contentType=csv,200,183135,,
+2026-12-27T04:23:33+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2018_May7.pdf,200,41785,"Mon, 07 May 2018 22:43:28 GMT",data/pdf/NewsRelease_2018_May7.pdf
+2026-12-27T04:23:35+00:00,www.aeso.ca,GET,https://www.aeso.ca/market/market-participation/ancillary-services/transmission-must-run-service/,200,76002,,data/site/aeso_tmr.html
+2026-12-27T04:23:42+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012019&endDate=07012019&contentType=csv,200,180086,,
+2026-12-27T04:23:44+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2018_May8_update.pdf,200,150079,"Tue, 08 May 2018 22:17:01 GMT",data/pdf/NewsRelease_2018_May8_update.pdf
+2026-12-27T04:23:53+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012019&endDate=01012020&contentType=csv,200,182694,,
+2026-12-27T04:23:55+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2018_Aug9.pdf,200,49390,"Thu, 09 Aug 2018 22:12:42 GMT",data/pdf/NewsRelease_2018_Aug9.pdf
+2026-12-27T04:24:05+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012020&endDate=07012020&contentType=csv,200,181358,,
+2026-12-27T04:24:06+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2018_Sep5.pdf,200,32222,"Wed, 05 Sep 2018 17:30:12 GMT",data/pdf/NewsRelease_2018_Sep5.pdf
+2026-12-27T04:24:17+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012020&endDate=01012021&contentType=csv,200,182447,,
+2026-12-27T04:24:17+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2018_Nov8.pdf,200,48769,"Thu, 08 Nov 2018 22:58:39 GMT",data/pdf/NewsRelease_2018_Nov8.pdf
+2026-12-27T04:24:28+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2019_Mar18.pdf,200,55132,"Mon, 18 Mar 2019 23:55:56 GMT",data/pdf/NewsRelease_2019_Mar18.pdf
+2026-12-27T04:24:29+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012021&endDate=07012021&contentType=csv,200,181992,,
+2026-12-27T04:24:40+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2019_May9.pdf,200,55490,"Thu, 09 May 2019 23:02:59 GMT",data/pdf/NewsRelease_2019_May9.pdf
+2026-12-27T04:24:41+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012021&endDate=01012022&contentType=csv,200,185758,,
+2026-12-27T04:24:51+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2019_Aug7.pdf,200,59000,"Thu, 08 Aug 2019 00:01:16 GMT",data/pdf/NewsRelease_2019_Aug7.pdf
+2026-12-27T04:24:53+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012022&endDate=07012022&contentType=csv,200,183995,,
+2026-12-27T04:25:02+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2019_Aug27.pdf,200,40170,"Tue, 27 Aug 2019 23:22:41 GMT",data/pdf/NewsRelease_2019_Aug27.pdf
+2026-12-27T04:25:05+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012022&endDate=01012023&contentType=csv,200,189549,,
+2026-12-27T04:25:13+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2019_Sep25.pdf,200,29122,"Wed, 25 Sep 2019 23:34:57 GMT",data/pdf/NewsRelease_2019_Sep25.pdf
+2026-12-27T04:25:16+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012023&endDate=07012023&contentType=csv,200,185288,,
+2026-12-27T04:25:24+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2019_Nov7.pdf,200,434533,"Thu, 07 Nov 2019 23:07:53 GMT",data/pdf/NewsRelease_2019_Nov7.pdf
+2026-12-27T04:25:28+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012023&endDate=01012024&contentType=csv,200,187128,,
+2026-12-27T04:25:36+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2020_Mar19.pdf,200,432665,"Thu, 19 Mar 2020 21:54:24 GMT",data/pdf/NewsRelease_2020_Mar19.pdf
+2026-12-27T04:25:40+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012024&endDate=07012024&contentType=csv,200,182420,,
+2026-12-27T04:25:48+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2022_Nov8.pdf,200,434685,"Tue, 08 Nov 2022 23:21:19 GMT",data/pdf/NewsRelease_2022_Nov8.pdf
+2026-12-27T04:25:51+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012024&endDate=01012025&contentType=csv,200,183363,,
+2026-12-27T04:25:59+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2022_Dec13.pdf,200,107564,"Wed, 14 Dec 2022 02:25:22 GMT",data/pdf/NewsRelease_2022_Dec13.pdf
+2026-12-27T04:26:03+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012025&endDate=07012025&contentType=csv,200,180068,,
+2026-12-27T04:26:10+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2023_Mar16.pdf,200,156819,"Thu, 16 Mar 2023 23:49:52 GMT",data/pdf/NewsRelease_2023_Mar16.pdf
+2026-12-27T04:26:15+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012025&endDate=01012026&contentType=csv,200,183473,,
+2026-12-27T04:26:22+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2023_May9.pdf,200,453860,"Tue, 09 May 2023 22:59:22 GMT",data/pdf/NewsRelease_2023_May9.pdf
+2026-12-27T04:26:27+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=01012026&endDate=07012026&contentType=csv,200,180325,,
+2026-12-27T04:26:33+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2023_Jul27.pdf,200,102617,"Fri, 28 Jul 2023 02:07:25 GMT",data/pdf/NewsRelease_2023_Jul27.pdf
+2026-12-27T04:26:38+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet?beginDate=07012026&endDate=12272026&contentType=csv,200,178952,,
+2026-12-27T04:26:45+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2023_Aug10.pdf,200,451515,"Thu, 10 Aug 2023 21:41:22 GMT",data/pdf/NewsRelease_2023_Aug10.pdf
+2026-12-27T04:26:57+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2023_Oct24.pdf,200,101135,"Tue, 24 Oct 2023 22:22:48 GMT",data/pdf/NewsRelease_2023_Oct24.pdf
+2026-12-27T04:27:08+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2023_Nov6.pdf,200,156712,"Mon, 06 Nov 2023 23:05:57 GMT",data/pdf/NewsRelease_2023_Nov6.pdf
+2026-12-27T04:27:19+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2024_Mar14.pdf,200,35634,"Thu, 14 Mar 2024 23:57:20 GMT",data/pdf/NewsRelease_2024_Mar14.pdf
+2026-12-27T04:27:28+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/PublicSummaryAllReportServlet?beginDate=07012018&endDate=07312018&contentType=csv,200,10927880,,
+2026-12-27T04:27:30+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2024_May7.pdf,200,148612,"Tue, 07 May 2024 22:29:48 GMT",data/pdf/NewsRelease_2024_May7.pdf
+2026-12-27T04:27:41+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2024_June5.pdf,200,119398,"Wed, 05 Jun 2024 22:56:47 GMT",data/pdf/NewsRelease_2024_June5.pdf
+2026-12-27T04:27:53+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2024_August6.pdf,200,150999,"Tue, 06 Aug 2024 22:13:18 GMT",data/pdf/NewsRelease_2024_August6.pdf
+2026-12-27T04:28:04+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2024_October17.pdf,200,99047,"Fri, 18 Oct 2024 01:27:15 GMT",data/pdf/NewsRelease_2024_October17.pdf
+2026-12-27T04:28:16+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2024_November7.pdf,200,158597,"Fri, 08 Nov 2024 16:28:44 GMT",data/pdf/NewsRelease_2024_November7.pdf
+2026-12-27T04:28:22+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/PublicSummaryAllReportServlet?beginDate=08012018&endDate=08312018&contentType=csv,200,10956830,,
+2026-12-27T04:28:27+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2025_March21.pdf,200,157002,"Fri, 21 Mar 2025 22:11:35 GMT",data/pdf/NewsRelease_2025_March21.pdf
+2026-12-27T04:28:38+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2025_May8.pdf,200,150276,"Thu, 08 May 2025 22:30:06 GMT",data/pdf/NewsRelease_2025_May8.pdf
+2026-12-27T04:28:50+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2025_June3.pdf,200,104075,"Wed, 04 Jun 2025 00:34:08 GMT",data/pdf/NewsRelease_2025_June3.pdf
+2026-12-27T04:29:01+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2025_August7.pdf,200,149865,"Thu, 07 Aug 2025 21:53:56 GMT",data/pdf/NewsRelease_2025_August7.pdf
+2026-12-27T04:29:12+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2025_November6.pdf,200,150011,"Thu, 06 Nov 2025 22:54:38 GMT",data/pdf/NewsRelease_2025_November6.pdf
+2026-12-27T04:29:13+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/PublicSummaryAllReportServlet?beginDate=09012018&endDate=09302018&contentType=csv,200,10637803,,
+2026-12-27T04:29:24+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2026_February9.pdf,200,103109,"Mon, 09 Feb 2026 12:09:27 GMT",data/pdf/NewsRelease_2026_February9.pdf
+2026-12-27T04:29:36+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2026_March19.pdf,200,174291,"Fri, 20 Mar 2026 00:12:42 GMT",data/pdf/NewsRelease_2026_March19.pdf
+2026-12-27T04:29:47+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2026_May7.pdf,200,531852,"Thu, 07 May 2026 22:48:52 GMT",data/pdf/NewsRelease_2026_May7.pdf
+2026-12-27T04:29:59+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2026_Jun2.pdf,200,100824,"Tue, 02 Jun 2026 22:52:15 GMT",data/pdf/NewsRelease_2026_Jun2.pdf
+2026-12-27T04:30:07+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/PublicSummaryAllReportServlet?beginDate=10012018&endDate=10312018&contentType=csv,200,10637074,,
+2026-12-27T04:30:10+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2026_Aug6.pdf,200,152148,"Thu, 06 Aug 2026 22:15:57 GMT",data/pdf/NewsRelease_2026_Aug6.pdf
+2026-12-27T04:30:17+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/docroot/Market/Reports/HistoricalReportsStart.html,200,466,"Mon, 13 Sep 2021 02:33:32 GMT",data/site/ets_reports.html
+2026-12-27T04:30:21+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2026_Nov5.pdf,200,152170,"Thu, 05 Nov 2026 22:42:37 GMT",data/pdf/NewsRelease_2026_Nov5.pdf
+2026-12-27T04:30:33+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2026_Dec17.pdf,200,99459,"Thu, 17 Dec 2026 23:45:31 GMT",data/pdf/NewsRelease_2026_Dec17.pdf
+2026-12-27T04:30:44+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/NewsRelease_2018_Mar15.pdf,200,52535,"Fri, 16 Mar 2018 00:05:58 GMT",data/pdf/NewsRelease_2018_Mar15.pdf
+2026-12-27T04:30:56+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q4_2023_FinancialStatements.pdf,200,1634192,"Thu, 14 Mar 2024 23:57:20 GMT",data/pdf/Q4_2023_FinancialStatements.pdf
+2026-12-27T04:31:05+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/PublicSummaryAllReportServlet?beginDate=11012018&endDate=11302018&contentType=csv,200,10195979,,
+2026-12-27T04:31:08+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q1_2024_FinancialStatements.pdf,200,1185537,"Tue, 07 May 2024 22:29:48 GMT",data/pdf/Q1_2024_FinancialStatements.pdf
+2026-12-27T04:31:16+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/IPHistoricalReportsServlet,200,17822,,data/site/ets_menu.html
+2026-12-27T04:31:20+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q2_2024_FinancialStatements.pdf,200,787129,"Tue, 06 Aug 2024 22:13:18 GMT",data/pdf/Q2_2024_FinancialStatements.pdf
+2026-12-27T04:31:32+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q3_2024_FinancialStatements.pdf,200,1405890,"Fri, 08 Nov 2024 02:10:09 GMT",data/pdf/Q3_2024_FinancialStatements.pdf
+2026-12-27T04:31:44+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q4_2024_FinancialStatements.pdf,200,1802282,"Fri, 21 Mar 2025 22:11:35 GMT",data/pdf/Q4_2024_FinancialStatements.pdf
+2026-12-27T04:31:56+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q3_2026_FinancialStatements.pdf,200,1492398,"Thu, 05 Nov 2026 22:42:36 GMT",data/pdf/Q3_2026_FinancialStatements.pdf
+2026-12-27T04:32:08+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q3_2019_FinancialStatements.pdf,200,1027596,"Thu, 07 Nov 2019 23:08:05 GMT",data/pdf/Q3_2019_FinancialStatements.pdf
+2026-12-27T04:32:15+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/PublicSummaryAllReportServlet?beginDate=12012018&endDate=12312018&contentType=csv,200,10562100,,
+2026-12-27T04:32:20+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q2_2019_FinancialStatements.pdf,200,1012668,"Thu, 08 Aug 2019 00:01:15 GMT",data/pdf/Q2_2019_FinancialStatements.pdf
+2026-12-27T04:32:32+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q1_2019_FinancialStatements.pdf,200,185627,"Thu, 09 May 2019 23:02:58 GMT",data/pdf/Q1_2019_FinancialStatements.pdf
+2026-12-27T04:32:44+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q4_2018_FinancialStatements.pdf,200,445883,"Mon, 18 Mar 2019 23:55:54 GMT",data/pdf/Q4_2018_FinancialStatements.pdf
+2026-12-27T04:32:55+00:00,maximpowercorp.com,GET,https://maximpowercorp.com/wp-content/uploads/Q3_2018_FinancialStatements.pdf,200,212775,"Thu, 08 Nov 2018 22:58:40 GMT",data/pdf/Q3_2018_FinancialStatements.pdf
+2026-12-27T04:33:08+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/PublicSummaryAllReportServlet?beginDate=01012019&endDate=01312019&contentType=csv,200,10575811,,
+2026-12-27T04:33:19+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/DDSMarketReportServlet?beginDate=01012025&endDate=01312025&contentType=csv,200,284,,data/aeso/look_DDSMarketReportServlet.csv
+2026-12-27T04:33:29+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalTMRPriceReportServlet?beginDate=01012025&endDate=01312025&contentType=csv,200,62,,data/aeso/look_HistoricalTMRPriceReportServlet.csv
+2026-12-27T04:33:39+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/UnitCommitmentReportServlet?beginDate=01012025&endDate=01312025&contentType=csv,200,218,,data/aeso/look_UnitCommitmentReportServlet.csv
+2026-12-27T04:34:10+00:00,ets.aeso.ca,GET,http://ets.aeso.ca/ets_web/ip/Market/Reports/UCSettlementSummaryReportServlet?beginDate=01012025&endDate=01312025&contentType=csv,200,25971,,data/aeso/look_UCSettlementSummaryReportServlet.csv
