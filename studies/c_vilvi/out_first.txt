@@ -1,0 +1,150 @@
+
+######## VLP: 75 quarters with a figure, 75 with every forecast; dropped: []
+reported on or before the cut-off (dropped): []
+quarter before not reported by the cut-off (dropped): [] | release date unknown: 3
+(1) VERDICT SCORE, rivals with prices: n=56 hardest='last quarter + usual season' won 35 (62%), last 8: 7, our miss 3.14 pts, its miss 3.91 pts -> build with caution
+(2) SIDE SCORE, rivals without prices: n=56 hardest='last quarter + usual season' won 35 (62%), last 8: 7, our miss 3.14 pts, its miss 3.91 pts -> build with caution
+GRADE B, our formula with one step out: n=56 hardest='fresh goods not held flat' won 28 (50%), last 8: 2, our miss 3.14 pts, its miss 3.17 pts -> skip
+
+average miss in points of sales, counted quarters | won by main | last 8 of counted | direction right
+    3.14  main won  0/56  0/8  dir 45  l8miss  2.43  main
+    4.46  main won 37/56  4/8  dir  0  l8miss  3.61  last quarter
+    5.50  main won 35/56  6/8  dir 44  l8miss  6.25  year ago
+    4.09  main won 30/56  7/8  dir 44  l8miss  4.42  half last quarter, half year ago
+    3.91  main won 35/56  7/8  dir 41  l8miss  3.59  last quarter + usual season
+    5.13  main won 32/56  5/8  dir 38  l8miss  3.82  year ago + latest yearly change
+    4.66  main won 33/56  6/8  dir 30  l8miss  4.62  average of last 3
+    4.52  main won 33/56  5/8  dir 39  l8miss  4.63  average of last 4
+    4.79  main won 38/56  8/8  dir 35  l8miss  5.45  average of last 6
+    4.19  main won 32/56  6/8  dir 39  l8miss  3.88  half last quarter, half average of last 4
+    6.12  main won 41/56  7/8  dir 42  l8miss  6.44  last quarter x plain cheese-to-milk change
+    4.37  main won 42/56  8/8  dir 42  l8miss  4.74  last quarter x half the plain change
+    5.88  main won 42/56  7/8  dir 42  l8miss  6.96  last quarter + change in the 10-kilo gap
+    6.67  main won 44/56  7/8  dir 38  l8miss  7.02  last quarter, milk price alone
+    4.73  main won 36/56  6/8  dir 38  l8miss  5.03  last quarter, half the milk move
+    5.29  main won 40/56  7/8  dir 43  l8miss  5.26  last quarter, milk price alone, a month late
+    6.23  main won 41/56  5/8  dir 24  l8miss  4.16  last quarter, cheese price alone
+    7.94  main won 44/56  7/8  dir 37  l8miss 11.38  year ago x plain cheese-to-milk change
+    5.45  main won 39/56  5/8  dir 40  l8miss  6.57  average of the two plain ones
+    5.70  main won 42/56  6/8  dir 45  l8miss  7.01  average of last 4 x plain change
+    4.23  main won 35/56  6/8  dir 44  l8miss  5.43  average of last 4 x half the plain change
+    3.99  main won 35/56  5/8  dir 39  l8miss  3.98  last quarter + fitted cheese-to-milk change
+    4.50  main won 38/56  8/8  dir 43  l8miss  4.46  last quarter + season + fitted change
+    4.13  main won 32/56  4/8  dir 35  l8miss  3.79  last quarter + fitted milk change
+    5.77  main won 38/56  7/8  dir 40  l8miss  6.45  year ago + fitted cheese-to-milk change
+    4.18  main won 33/56  6/8  dir 40  l8miss  4.74  average of the two fitted ones
+    4.42  main won 34/56  6/8  dir 42  l8miss  4.92  average of last 4 + fitted change
+    4.11  main won 33/56  5/8  dir 45  l8miss  3.16  the whole move, not half
+    3.73  main won 33/56  6/8  dir 43  l8miss  3.79  milk not a month late
+    3.17  main won 28/56  2/8  dir 44  l8miss  2.11  fresh goods not held flat
+    3.40  main won 34/56  5/8  dir 44  l8miss  2.78  cheese only, no butter or powder
+    3.26  main won 29/56  5/8  dir 46  l8miss  2.77  all cost is milk
+    3.19  main won 29/56  5/8  dir 46  l8miss  2.67  Lithuanian milk only
+    3.79  main won 35/56  6/8  dir 43  l8miss  3.81  product prices left out
+    4.68  main won 37/56  4/8  dir 28  l8miss  2.97  milk price left out
+    3.23  main won 25/56  5/8  dir 46  l8miss  3.01  side 1: average of last 4 as the start
+    4.11  main won 33/56  5/8  dir 45  l8miss  3.16  side 2: the whole move
+    3.23  main won 26/56  4/8  dir 42  l8miss  2.41  side 3: share of the move learned
+
+all quarters incl. 2020-23 and 2026    vs hardest with prices : 45/75, ours 3.07, its 3.72
+all quarters incl. 2020-23 and 2026    vs hardest without     : 45/75, ours 3.07, its 3.72
+incl. 2020-23, no 2026                 vs hardest with prices : 43/72, ours 3.04, its 3.65
+incl. 2020-23, no 2026                 vs hardest without     : 43/72, ours 3.04, its 3.65
+2008-2009                              vs hardest with prices : 6/8, ours 4.71, its 7.47
+2008-2009                              vs hardest without     : 6/8, ours 4.71, its 7.47
+2010-2015                              vs hardest with prices : 12/24, ours 2.67, its 2.56
+2010-2015                              vs hardest without     : 12/24, ours 2.67, its 2.56
+2016-2019                              vs hardest with prices : 10/16, ours 3.41, its 4.31
+2016-2019                              vs hardest without     : 10/16, ours 3.41, its 4.31
+2024-2025                              vs hardest with prices : 7/8, ours 2.43, its 3.59
+2024-2025                              vs hardest without     : 7/8, ours 2.43, its 3.59
+without 2008-2009                      vs hardest with prices : 29/48, ours 2.88, its 3.32
+without 2008-2009                      vs hardest without     : 29/48, ours 2.88, its 3.32
+without quarters seen                  vs hardest with prices : 34/55, ours 3.18, its 3.96
+without quarters seen                  vs hardest without     : 34/55, ours 3.18, its 3.96
+last 8                                 vs hardest with prices : 7/8, ours 2.43, its 3.59
+last 8                                 vs hardest without     : 7/8, ours 2.43, its 3.59
+2026, seen                             vs hardest with prices : 2/3, ours 3.79, its 5.19
+2026, seen                             vs hardest without     : 2/3, ours 3.79, its 5.19
+
+leave one quarter out, verdict changes:
+  with prices build with caution | changes: []
+  without build with caution | changes: []
+
+predicted move against real move from last quarter: correlation 0.67; mean size of move predicted 3.16, real 4.46 pts
+biggest misses: [('2008Q2', 13.6), ('2008Q4', -12.4), ('2017Q4', 9.4), ('2016Q4', -7.0), ('2018Q2', 6.6), ('2010Q2', -6.5)]
+
+######## PZV: 65 quarters with a figure, 59 with every forecast; dropped: ['2022Q3', '2022Q4', '2023Q1', '2023Q2', '2023Q3', '2023Q4']
+reported on or before the cut-off (dropped): ['2009Q1']
+quarter before not reported by the cut-off (dropped): [] | release date unknown: 0
+(1) VERDICT SCORE, rivals with prices: n=55 hardest='last quarter + fitted cheese-to-milk change' won 29 (53%), last 8: 5, our miss 2.19 pts, its miss 2.17 pts -> skip
+(2) SIDE SCORE, rivals without prices: n=55 hardest='half last quarter, half average of last 4' won 25 (45%), last 8: 3, our miss 2.19 pts, its miss 2.22 pts -> skip
+GRADE B, our formula with one step out: n=55 hardest='cheese only, no butter or powder' won 27 (49%), last 8: 3, our miss 2.19 pts, its miss 2.21 pts -> skip
+
+average miss in points of sales, counted quarters | won by main | last 8 of counted | direction right
+    2.19  main won  0/55  0/8  dir 39  l8miss  1.74  main
+    2.47  main won 29/55  2/8  dir  0  l8miss  1.72  last quarter
+    3.36  main won 31/55  6/8  dir 40  l8miss  2.84  year ago
+    2.42  main won 28/55  4/8  dir 40  l8miss  1.81  half last quarter, half year ago
+    2.43  main won 27/55  4/8  dir 29  l8miss  2.67  last quarter + usual season
+    2.97  main won 33/55  6/8  dir 29  l8miss  3.11  year ago + latest yearly change
+    2.64  main won 30/55  5/8  dir 34  l8miss  1.89  average of last 3
+    2.59  main won 30/55  3/8  dir 36  l8miss  1.76  average of last 4
+    2.74  main won 27/55  2/8  dir 41  l8miss  2.32  average of last 6
+    2.22  main won 25/55  3/8  dir 36  l8miss  1.65  half last quarter, half average of last 4
+    4.63  main won 37/55  5/8  dir 37  l8miss  3.97  last quarter x plain cheese-to-milk change
+    2.54  main won 29/55  4/8  dir 37  l8miss  2.01  last quarter x half the plain change
+    4.89  main won 37/55  6/8  dir 37  l8miss  5.11  last quarter + change in the 10-kilo gap
+    4.50  main won 37/55  5/8  dir 37  l8miss  3.61  last quarter, milk price alone
+    2.65  main won 32/55  5/8  dir 37  l8miss  1.90  last quarter, half the milk move
+    4.65  main won 43/55  6/8  dir 40  l8miss  3.90  last quarter, milk price alone, a month late
+    5.13  main won 41/55  5/8  dir 18  l8miss  3.73  last quarter, cheese price alone
+    5.77  main won 43/55  7/8  dir 33  l8miss  5.90  year ago x plain cheese-to-milk change
+    4.35  main won 39/55  7/8  dir 34  l8miss  4.16  average of the two plain ones
+    4.85  main won 41/55  7/8  dir 36  l8miss  3.86  average of last 4 x plain change
+    2.66  main won 34/55  2/8  dir 35  l8miss  1.56  average of last 4 x half the plain change
+    2.17  main won 29/55  5/8  dir 34  l8miss  1.49  last quarter + fitted cheese-to-milk change
+    2.36  main won 28/55  3/8  dir 32  l8miss  2.42  last quarter + season + fitted change
+    2.17  main won 26/55  3/8  dir 36  l8miss  1.38  last quarter + fitted milk change
+    3.09  main won 28/55  4/8  dir 40  l8miss  1.86  year ago + fitted cheese-to-milk change
+    2.30  main won 28/55  2/8  dir 38  l8miss  1.62  average of the two fitted ones
+    2.27  main won 26/55  2/8  dir 37  l8miss  1.27  average of last 4 + fitted change
+    4.24  main won 43/55  7/8  dir 39  l8miss  3.80  the whole move, not half
+    2.39  main won 31/55  4/8  dir 41  l8miss  1.67  milk not a month late
+    2.23  main won 28/55  4/8  dir 37  l8miss  2.12  fresh goods not held flat
+    2.21  main won 27/55  3/8  dir 39  l8miss  1.71  cheese only, no butter or powder
+    3.04  main won 41/55  6/8  dir 39  l8miss  2.59  all cost is milk
+    2.28  main won 29/55  6/8  dir 39  l8miss  1.94  Lithuanian milk only
+    2.35  main won 34/55  5/8  dir 40  l8miss  1.75  product prices left out
+    2.60  main won 30/55  3/8  dir 22  l8miss  1.89  milk price left out
+    2.46  main won 29/55  3/8  dir 35  l8miss  1.49  side 1: average of last 4 as the start
+    4.24  main won 43/55  7/8  dir 39  l8miss  3.80  side 2: the whole move
+    2.01  main won 25/55  2/8  dir 36  l8miss  1.30  side 3: share of the move learned
+
+all quarters incl. 2020-23 and 2026    vs hardest with prices : 31/58, ours 2.12, its 2.16
+all quarters incl. 2020-23 and 2026    vs hardest without     : 28/58, ours 2.12, its 2.31
+incl. 2020-23, no 2026                 vs hardest with prices : 29/55, ours 2.19, its 2.17
+incl. 2020-23, no 2026                 vs hardest without     : 25/55, ours 2.19, its 2.22
+2008-2009                              vs hardest with prices : 3/7, ours 4.00, its 3.28
+2008-2009                              vs hardest without     : 3/7, ours 4.00, its 2.74
+2010-2015                              vs hardest with prices : 12/24, ours 2.02, its 2.16
+2010-2015                              vs hardest without     : 12/24, ours 2.02, its 2.23
+2016-2019                              vs hardest with prices : 9/16, ours 1.87, its 2.04
+2016-2019                              vs hardest without     : 7/16, ours 1.87, its 2.25
+2024-2025                              vs hardest with prices : 5/8, ours 1.74, its 1.49
+2024-2025                              vs hardest without     : 3/8, ours 1.74, its 1.65
+without 2008-2009                      vs hardest with prices : 26/48, ours 1.93, its 2.00
+without 2008-2009                      vs hardest without     : 22/48, ours 1.93, its 2.14
+without quarters seen                  vs hardest with prices : 29/55, ours 2.19, its 2.17
+without quarters seen                  vs hardest without     : 25/55, ours 2.19, its 2.22
+last 8                                 vs hardest with prices : 5/8, ours 1.74, its 1.49
+last 8                                 vs hardest without     : 3/8, ours 1.74, its 1.65
+2026, seen                             vs hardest with prices : 2/3, ours 0.72, its 2.00
+2026, seen                             vs hardest without     : 3/3, ours 0.72, its 4.09
+
+leave one quarter out, verdict changes:
+  with prices skip | changes: []
+  without skip | changes: []
+
+predicted move against real move from last quarter: correlation 0.66; mean size of move predicted 2.78, real 2.47 pts
+biggest misses: [('2008Q2', 6.8), ('2012Q2', 5.9), ('2009Q4', -5.8), ('2008Q1', 5.5), ('2024Q1', -5.4), ('2009Q2', 5.0)]
