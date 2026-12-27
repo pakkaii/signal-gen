@@ -1,0 +1,165 @@
+====================================================================================================
+LINE A: revenue from share trading
+quarters scored 39, counted 23: 2017Q1 to 2026Q3
+
+Rivals without the signal, average miss on counted quarters, and quarters MAIN wins
+  last quarter x sessions x WIG, 0.75          8.9%   MAIN wins 19 of 23
+  half and half, each x sessions x WIG         9.1%   MAIN wins 20 of 23
+  last quarter x WIG, 0.75                     9.2%   MAIN wins 20 of 23
+  last quarter x sessions x WIG                9.3%   MAIN wins 19 of 23
+  last quarter x sessions, 0.75                9.5%   MAIN wins 20 of 23
+  last quarter x WIG                           9.5%   MAIN wins 21 of 23
+  last quarter x sessions                      9.7%   MAIN wins 20 of 23
+  last quarter                                10.1%   MAIN wins 22 of 23
+  average of last 3                           10.6%   MAIN wins 22 of 23
+  half and half                               11.2%   MAIN wins 18 of 23
+  last quarter x season                       11.3%   MAIN wins 19 of 23
+  average of last 4                           11.6%   MAIN wins 19 of 23
+  half season, half growth                    11.8%   MAIN wins 21 of 23
+  year ago x latest growth                    12.6%   MAIN wins 17 of 23
+  average of last 6                           13.7%   MAIN wins 21 of 23
+  year ago x average growth of 4              15.2%   MAIN wins 18 of 23
+  year ago                                    17.2%   MAIN wins 20 of 23
+
+Hardest: last quarter x sessions x WIG, 0.75
+VERDICT (main formula, no-signal rivals): worth building
+  counted                           won 19 of 23   ours   2.8%   hardest   8.9%
+  last 8                            won  8 of  8   ours   2.8%   hardest  13.0%
+  2017 to 2019                      won  8 of 12   ours   3.0%   hardest   6.5%
+  2024 on                           won 11 of 11   ours   2.5%   hardest  11.5%
+  2020 to 2023 (not counted)        won 14 of 16   ours   5.1%   hardest  19.3%
+  all                               won 33 of 39   ours   3.7%   hardest  13.2%
+  counted, not partly seen          won 17 of 20   ours   2.8%   hardest   9.8%
+  counted, not 2017Q1-Q3            won 16 of 20   ours   2.6%   hardest   8.2%
+  counted, no fee-change quarters   won 16 of 20   ours   2.6%   hardest   8.3%
+  verdict with one quarter removed: {'worth building': 23}
+
+Grade B and side versions, counted quarters
+  MAIN                                         2.8%  (23)  against hardest: won 19, worth building
+  A1 one for one                               2.3%  (23)  against hardest: won 18, worth building | MAIN beats it in 8
+  A2 year-ago base                             4.0%  (23)  against hardest: won 16, build with caution | MAIN beats it in 15
+  A3 fitted fraction                           2.1%  (23)  against hardest: won 18, worth building | MAIN beats it in 7
+  short: without NewConnect                    2.8%  (23)  against hardest: won 19, worth building | MAIN beats it in 11
+  short: blocks included                       4.0%  (23)  against hardest: won 17, worth building on the bar, fails with one win flipped: build with caution | MAIN beats it in 12
+  short: blocks included, one for one          4.3%  (23)  against hardest: won 16, build with caution | MAIN beats it in 15
+
+Quarter by quarter: signed miss of MAIN, miss of the hardest rival, won
+  2017Q1    -2.1%    6.1%  won
+  2017Q2    -1.8%   10.0%  won
+  2017Q3    +6.6%   24.5%  won
+  2017Q4    -4.2%   11.0%  won
+  2018Q1    +2.9%    5.4%  won
+  2018Q2    +0.3%    2.2%  won
+  2018Q3    +4.7%    0.3%  lost
+  2018Q4    -0.9%    1.8%  won
+  2019Q1    -3.7%    2.8%  lost
+  2019Q2    +7.0%   13.1%  won
+  2019Q3    -0.8%    0.7%  lost
+  2019Q4    +1.1%    0.1%  lost
+  2020Q1*  -18.0%   40.6%  won
+  2020Q2*   +1.5%   17.6%  won
+  2020Q3*   +1.0%   20.2%  won
+  2020Q4*   -4.1%   32.8%  won
+  2021Q1*   +3.3%   19.2%  won
+  2021Q2*  +10.6%   37.4%  won
+  2021Q3*   +4.2%   38.6%  won
+  2021Q4*   -3.7%   27.0%  won
+  2022Q1*   -0.8%   13.5%  won
+  2022Q2*  +12.2%   34.5%  won
+  2022Q3*   +1.9%    2.3%  won
+  2022Q4*   -2.9%    2.6%  lost
+  2023Q1*   +0.4%    1.0%  won
+  2023Q2*   +2.0%    9.5%  won
+  2023Q3*   -8.1%    4.1%  lost
+  2023Q4*   +6.3%    8.6%  won
+  2024Q1    -1.7%    4.4%  won
+  2024Q2    +0.8%    1.8%  won
+  2024Q3    +2.1%   16.3%  won
+  2024Q4    -1.2%   11.9%  won
+  2025Q1    -4.0%   18.5%  won
+  2025Q2    -2.8%    6.7%  won
+  2025Q3    +3.2%   25.4%  won
+  2025Q4    -1.4%    2.0%  won
+  2026Q1    -4.7%   21.1%  won
+  2026Q2    +4.0%   12.3%  won
+  2026Q3    -1.3%    6.5%  won
+====================================================================================================
+LINE B: revenue from commodity trading and settlement
+quarters scored 39, counted 23: 2017Q1 to 2026Q3
+
+Rivals without the signal, average miss on counted quarters, and quarters MAIN wins
+  average of last 4                            7.9%   MAIN wins 11 of 23
+  average of last 3                            8.0%   MAIN wins 10 of 23
+  average of last 6                            8.4%   MAIN wins 12 of 23
+  half and half                                8.6%   MAIN wins 11 of 23
+  last quarter                                 9.8%   MAIN wins 14 of 23
+  year ago                                    10.4%   MAIN wins 13 of 23
+  year ago x latest growth                    11.2%   MAIN wins 12 of 23
+  half season, half growth                    11.4%   MAIN wins 13 of 23
+  last quarter x season                       12.5%   MAIN wins 14 of 23
+  year ago x average growth of 4              12.5%   MAIN wins 14 of 23
+
+Hardest: average of last 4
+VERDICT (main formula, no-signal rivals): skip
+  counted                           won 11 of 23   ours  10.6%   hardest   7.9%
+  last 8                            won  7 of  8   ours   4.3%   hardest   9.8%
+  2017 to 2019                      won  3 of 12   ours  16.3%   hardest   7.8%
+  2024 on                           won  8 of 11   ours   4.3%   hardest   8.0%
+  2020 to 2023 (not counted)        won 10 of 16   ours   5.6%   hardest   8.8%
+  all                               won 21 of 39   ours   8.5%   hardest   8.3%
+  counted, not partly seen          won 11 of 20   ours   9.0%   hardest   8.2%
+  counted, not 2017Q1-Q3            won 10 of 20   ours  10.2%   hardest   8.3%
+  counted, no fee-change quarters   won  9 of 20   ours  11.0%   hardest   7.5%
+  verdict with one quarter removed: {'skip': 23}
+
+Grade B and side versions, counted quarters
+  MAIN                                        10.6%  (23)  against hardest: won 11, skip
+  B1 settlement held                           8.1%  (23)  against hardest: won 10, skip | MAIN beats it in 9
+  B2 year-ago base                             7.0%  (23)  against hardest: won 14, build with caution | MAIN beats it in 12
+  B3 fraction 0.75                             8.8%  (23)  against hardest: won 11, skip | MAIN beats it in 9
+  short: total x MWh power and gas            13.5%  (23)  against hardest: won 9, skip | MAIN beats it in 13
+  short: total x MWh with certificates         9.9%  (23)  against hardest: won 11, skip | MAIN beats it in 11
+  short: other fees grown as well             11.4%  (23)  against hardest: won 10, skip | MAIN beats it in 16
+  short: certificates held                     7.2%  (23)  against hardest: won 12, skip | MAIN beats it in 11
+  short: spot held                            11.9%  (23)  against hardest: won 11, skip | MAIN beats it in 17
+
+Quarter by quarter: signed miss of MAIN, miss of the hardest rival, won
+  2017Q1   +31.2%    3.5%  lost
+  2017Q2    +0.5%    9.1%  won
+  2017Q3    -7.8%    2.9%  lost
+  2017Q4   -17.1%   17.2%  won
+  2018Q1   +12.1%    4.2%  lost
+  2018Q2   +35.4%    5.4%  lost
+  2018Q3   -14.9%    6.7%  lost
+  2018Q4   -13.5%    9.1%  lost
+  2019Q1    +8.8%   16.2%  won
+  2019Q2   +20.6%   10.9%  lost
+  2019Q3   -30.6%    6.5%  lost
+  2019Q4    +3.2%    1.4%  lost
+  2020Q1*   -1.9%    5.1%  won
+  2020Q2*   +8.8%    3.1%  lost
+  2020Q3*   +1.0%   20.4%  won
+  2020Q4*   -8.5%    3.5%  lost
+  2021Q1*   -2.2%    3.2%  won
+  2021Q2*   +5.5%    0.2%  lost
+  2021Q3*   -3.2%    5.2%  won
+  2021Q4*   -6.4%   10.7%  won
+  2022Q1*   -2.5%    6.7%  won
+  2022Q2*   +7.2%    1.0%  lost
+  2022Q3*   -5.2%   29.2%  won
+  2022Q4*   -7.7%    6.4%  lost
+  2023Q1*  -12.8%   18.0%  won
+  2023Q2*   +4.5%   11.1%  won
+  2023Q3*   -5.8%    2.3%  lost
+  2023Q4*   -6.3%   14.9%  won
+  2024Q1    -3.2%    0.8%  lost
+  2024Q2    +8.5%    3.2%  lost
+  2024Q3    -1.1%    5.9%  won
+  2024Q4    -7.4%    2.2%  lost
+  2025Q1    -3.4%   11.8%  won
+  2025Q2    +4.5%   14.5%  won
+  2025Q3    -0.8%    1.1%  won
+  2025Q4    -5.6%    7.9%  won
+  2026Q1    -5.9%   16.5%  won
+  2026Q2    +4.7%   10.9%  won
+  2026Q3    +2.1%   13.4%  won
