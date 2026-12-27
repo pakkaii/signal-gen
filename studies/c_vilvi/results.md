@@ -1,17 +1,20 @@
 # Vilvi Group: gross margin from cheese, butter and milk prices
 
-Draft, not yet independently reviewed. Tested 27 December 2026.
+Tested and independently reviewed on 27 December 2026 ([review](review.md)).
 
 ## Verdict
 
-**Build with caution** by the rules fixed beforehand. **I would treat it as skip until it is reviewed,** because two sensible rivals that I forgot to name each bring it down to skip.
+**Skip.** Public cheese, butter and milk prices do say something about Vilvi's margin, but our recipe is hardly better than a very simple rule anyone could use with the same prices: take last quarter's margin and add half the change in cheese price against milk price, with milk a month late. Our average miss is only 4% smaller than that rule's, and the project asks for at least 10%.
 
 | Vilvi, 56 quarters (2008 to 2019, 2024 to 2025) | Hardest simple forecast | Our average miss | Its average miss | Won | Last 8 | Result |
 |---|---|---|---|---|---|---|
-| **1. Verdict score:** rivals may use the prices too | last quarter's margin + the usual season | 3.14 points | 3.91 points | 35 (62%) | 7 | **build with caution** |
-| **2. Side score:** rivals without any price | the same one | 3.14 | 3.91 | 35 (62%) | 7 | build with caution |
-| *Named only after the score, with prices:* half the plain cheese-to-milk change, milk a month late | | 3.14 | 3.28 | 33 (59%) | 5 | skip |
-| *Named only after the score, no price:* half "last quarter + season", half average of last 4 | | 3.14 | 3.52 | 24 (43%) | 5 | skip |
+| **1. Final verdict:** rivals may use the prices too | half the cheese-to-milk change, milk a month late | 3.14 points | 3.28 points | 33 (59%) | 5 | **skip** |
+| **2. Side score:** rivals without any price | half "last quarter + season", half year ago | 3.14 | 3.71 | 31 (55%) | 5 | build with caution, thin |
+| *First score, kept as it was:* only the rivals named beforehand (the same with and without prices) | last quarter's margin + the usual season | 3.14 | 3.91 | 35 (62%) | 7 | build with caution |
+
+**Why the verdict changed.** The simple rule in line 1 was missing from the list fixed beforehand. The tester found it after the first score. The reviewer judged it a natural rival: it only joins two steps that were already in the list. By the project's rules it then counts.
+
+**The other late rival** (half "last quarter + season", half average of the last four: 3.52, we won 24) is a mixture put together afterwards, and is not used. But a tidier version, with the season in both halves, is natural (3.77, we won 27 of 56). Alone it would turn the side score into a skip too. That is why line 2 is called thin.
 
 A point is one percentage point of sales. The average margin was 10.6%, so a miss of 3 points is still large: about 2 million euros on a quarter's sales of 72 million.
 
@@ -19,15 +22,15 @@ A point is one percentage point of sales. The average margin was 10.6%, so a mis
 
 ## What the two scores mean for you
 
-- **Score 1** asks: is our recipe better than what anyone could do with the same free prices? By the rules fixed beforehand, yes, by a fifth. But once the simple cheese-to-milk rule is also given the one-month delay, almost nothing is left (3.14 against 3.28). So **the recipe is no secret edge.** The useful part is one idea: milk reaches Vilvi's costs about a month late.
-- **Score 2** asks: do the prices help at all? Yes, somewhat. If you want an early view of Vilvi's margin, looking at prices beats looking only at past margins by 11% to 20% in average miss. But the best mix of past margins was closer in 32 of 56 quarters. Prices help mainly by avoiding the big misses.
+- **Score 1** asks: is our recipe better than what anyone could do with the same free prices? Barely (3.14 against 3.28). **The recipe is no edge.** The useful part is one idea: milk reaches Vilvi's costs about a month late.
+- **Score 2** asks: do the prices help at all? Probably somewhat: the average miss is 16% smaller than the best forecast from past margins alone. But that rests on a few large misses avoided, and it disappears if only 2010 to 2019 is counted (3% smaller).
 - **Direction:** when the margin moved 4 points or more (30 quarters), we had the direction right 27 times. Most of that is season: on the 26 where the season was known, it alone was right 24 times, and we were right 25 times.
 
 ## The words
 
 - **Gross margin:** what is left of each euro of sales after the cost of making the goods.
 - **Usual season:** the average step from the same quarter to the next in up to five earlier years.
-- **Hardest simple forecast:** the best of 26 easy guesses named beforehand, 9 without prices and 17 with.
+- **Hardest simple forecast:** the easy guess with the smallest average miss. 26 were named beforehand (9 without prices, 17 with). The review added 17 natural ones, listed before it scored them; the tester had already scored six of those.
 
 ## The formula
 
@@ -40,6 +43,10 @@ Start from last quarter's margin and add half of a computed move:
 How many kilos of milk go into a kilo of cheese cancels out here. Ten kilos is used in one rival.
 
 ## How solid it is
+
+**In the review, with the hardest rival chosen again each time:** the verdict stays skip whichever single quarter is left out, without our two best quarters, for 2010 to 2019 alone (16 of 40 won, 2.97 against 2.85), and with one win more or less. For 2024 to 2025 alone we won 6 of 8, too few to judge. Our gain over the simple rule is 0.14 points with a standard error of 0.17: no clear difference from luck.
+
+**The points below are from the first draft and compare with "last quarter + the usual season" only:**
 
 - **By period (ours against the season rival):** 2008 to 2009: 6 of 8 won. 2010 to 2015: 12 of 24, and **our miss was larger** (2.67 against 2.56). 2016 to 2019: 10 of 16. 2024 to 2025: 7 of 8.
 - **2010 to 2019 alone would be skip** (22 of 40, 9% smaller miss). Without 2008 and 2009: 29 of 48, still caution.
@@ -54,18 +61,18 @@ How many kilos of milk go into a kilo of cheese cancels out here. Ten kilos is u
 
 ## Lead
 
-The cut-off is one month after the quarter ends. Reports came a median 30 days later (24 to 88, by file date, known for 54 of 56). The formula needs only the first two months' milk price and the quarter's weekly prices, so it should be ready about a week after the quarter ends, some 50 days ahead. That rests on today's timetable. I could not prove when each old price came out.
+The cut-off is one month after the quarter ends. Reports came a median 30 days later by file date. Three of those dates belong to later uploads or may do so (first quarter of 2008, first of 2016, last of 2019), so the longest gaps are not real. No report with a believable date came less than 57 days after the quarter. The formula needs only the first two months' milk price and the quarter's weekly prices, so it should be ready about a week after the quarter ends, some 50 days ahead. The file of 23 December 2026 held weekly prices to 20 December and milk to November. That rests on today's timetable. I could not prove when each old price came out.
 
 ## Not verified
 
-- **Prices as first printed.** The file is of 23 December 2026. EU averages from 2016 on were worked out again without the UK, and milk prices may have been revised. The quarters of 2024 and 2025, free of the UK change, went well, but there are only eight.
+- **Prices as first printed.** The file is of 23 December 2026. EU averages from 2016 on were worked out again without the UK, and milk prices may have been revised. Leaving out the quarter where old and new averages meet, or all of 2016 to 2019, does not change the verdict. Nor do random changes of 1% in every price, in 494 of 500 tries.
 - **First release dates.** The exchange shows file dates; some files were put up again later.
 - The sales weights use mixes printed in 2008, 2018 and 2024, so early years use later knowledge of the mix, not of margins.
 - The one-month delay rests on stock days of September 2026, not of each year.
 
-## Next live forecast: October to December 2026
+## A first look at October to December 2026, not a forecast to act on
 
-Results are due around the end of February 2027. The last price weeks come in early January. With prices to 20 December the formula points to a margin of **about 14%, down from 17.9%**: farm milk rose 17% with the delay, cheese 4%. This is a first look, not a saved forecast, and the group has changed since the test years.
+Results are due around the end of February 2027. The last price weeks come in early January. With prices to 20 December the formula points to a margin of **about 14%, down from 17.9%**: farm milk rose 17% with the delay, cheese 4%. It is not saved as a live forecast, because the verdict is skip, and the group has changed since the test years.
 
 ## Data and terms
 
@@ -81,12 +88,13 @@ Results are due around the end of February 2027. The last price weeks come in ea
 | Rules, rivals and scorer | 575f563 | 14:08 |
 | Inputs, checked | 45362e2 | 14:34 |
 | First score, unchanged since | f747989 | 14:36 |
+| Reviewer's list of rivals, before scoring them | f587c3d | 14:38 |
 
 The main formula was worked out again with separate code; no difference (`after_checks.txt`).
 
 ## Slips
 
-1. Two rivals that join steps I had named separately were left out of the fixed list. They are in the table above.
+1. Two rivals that join steps I had named separately were left out of the fixed list. One of them decides the final verdict.
 2. While looking for the sales split I read Vilvi's sales and operating profit before depreciation for the first quarter of 2024.
 3. One quarter of Pieno zvaigzdes (January to March 2009) was dropped by the rule because its report came before the cut-off. Its reports for 2020 to mid 2022 were not fetched.
 

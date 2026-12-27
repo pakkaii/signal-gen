@@ -1,0 +1,93 @@
+1. quarters rebuilt by year-to-date differences: 79 | differing from the study (margin points): [('2009Q2', 0.002), ('2016Q4', -0.011)]
+2. prices: largest relative difference from prices_q.csv: 2.1e-06
+
+3. our miss 3.14 points over 56 counted quarters
+  frozen, no prices
+     4.46  won 37/56  last 8 4  build with caution   last quarter
+     5.50  won 35/56  last 8 6  build with caution   year ago
+     4.09  won 30/56  last 8 7  build with caution   half last quarter, half year ago
+     3.91  won 35/56  last 8 7  build with caution   last quarter + season
+     5.13  won 32/56  last 8 5  build with caution   year ago + latest yearly change
+     4.66  won 33/56  last 8 6  build with caution   average of 3
+     4.52  won 33/56  last 8 5  build with caution   average of 4
+     4.79  won 38/56  last 8 8  build with caution   average of 6
+     4.19  won 32/56  last 8 6  build with caution   half last quarter, half average of 4
+  frozen, prices (the nine nearest of 17)
+     4.37  won 42/56  last 8 8  worth building       last, half plain change
+     6.12  won 41/56  last 8 7  worth building       last, whole plain change
+     5.88  won 42/56  last 8 7  worth building       last + 10-kilo gap
+     6.67  won 44/56  last 8 7  worth building       last, milk alone
+     4.23  won 35/56  last 8 6  build with caution   average of 4, half plain change
+     3.99  won 35/56  last 8 5  build with caution   last + learned plain change
+     4.50  won 38/56  last 8 8  build with caution   last + season + learned plain change
+     4.13  won 32/56  last 8 4  build with caution   last + learned milk change
+     4.73  won 36/56  last 8 6  build with caution   last, half milk move
+  REVIEWER'S natural ones, no prices
+     4.44  won 32/56  last 8 6  build with caution   1 average of 3 + season
+     4.56  won 33/56  last 8 6  build with caution   2 average of 4 + season
+     4.69  won 34/56  last 8 5  build with caution   3 average of 6 + season
+     4.92  won 33/56  last 8 7  build with caution   4 same quarter, last two years
+     4.54  won 32/56  last 8 6  build with caution   5 same quarter, up to five years
+     3.77  won 27/56  last 8 6  skip                 6 half last + season, half average of 4 + season
+     4.25  won 35/56  last 8 7  build with caution   7 last + season from one year on
+     3.71  won 31/56  last 8 5  build with caution   8 half last + season, half year ago
+  REVIEWER'S natural ones, prices
+     3.28  won 33/56  last 8 5  skip                 9 last, half plain change, milk late
+     5.37  won 37/56  last 8 6  build with caution   10 last, whole plain change, milk late
+     3.79  won 35/56  last 8 6  build with caution   11 last, half milk move, late
+     3.39  won 31/56  last 8 6  skip                 12 last + learned plain change, milk late
+     4.67  won 38/56  last 8 6  build with caution   13 the same + season
+     3.72  won 33/56  last 8 5  build with caution   14 last + learned milk change, late
+     3.48  won 26/56  last 8 6  skip                 15 average of 4, half plain change, milk late
+     5.06  won 35/56  last 8 7  build with caution   16 year ago, half plain change, milk late
+     3.52  won 32/56  last 8 6  build with caution   17 average of 9 and 16
+  mixtures, not used
+     3.52  won 24/56  last 8 5  skip                 18 half last + season, half average of 4
+     3.87  won 31/56  last 8 5  build with caution   19 last + half season
+
+4. verdicts
+   frozen rivals only                             hardest: last quarter + season                           won 35/56, last 8 7, 3.14 v 3.91 (20% smaller) -> build with caution
+   SCORE 1, prices allowed                        hardest: 9 last, half plain change, milk late            won 33/56, last 8 5, 3.14 v 3.28 (4% smaller) -> skip
+   SCORE 2, no prices                             hardest: 8 half last + season, half year ago             won 31/56, last 8 5, 3.14 v 3.71 (16% smaller) -> build with caution
+
+5. robustness (hardest rival chosen again on each set)
+   score 1: 2008 to 2009                          hardest: 9 last, half plain change, milk late            won  6/8, last 8 6, 4.71 v 4.84 (3% smaller) -> too few quarters to judge
+   score 1: 2010 to 2019                          hardest: 15 average of 4, half plain change, milk late   won 16/40, last 8 4, 2.97 v 2.85 (-4% smaller) -> skip
+   score 1: 2010 to 2025                          hardest: 9 last, half plain change, milk late            won 27/48, last 8 5, 2.88 v 3.02 (5% smaller) -> skip
+   score 1: 2024 to 2025                          hardest: 12 last + learned plain change, milk late       won  6/8, last 8 6, 2.43 v 2.88 (16% smaller) -> too few quarters to judge
+   score 1: without best two 2016Q4, 2019Q3       hardest: 9 last, half plain change, milk late            won 31/54, last 8 5, 3.10 v 3.14 (1% smaller) -> skip
+   score 1: without 2016Q1 (join of old and new average) hardest: 9 last, half plain change, milk late            won 33/55, last 8 5, 3.17 v 3.32 (4% smaller) -> skip
+   score 1: without 2016 to 2019                  hardest: 9 last, half plain change, milk late            won 23/40, last 8 5, 3.03 v 3.05 (1% smaller) -> skip
+   score 1: without 2016Q2, 2019Q4 (dates)        hardest: 9 last, half plain change, milk late            won 32/54, last 8 5, 3.20 v 3.35 (5% smaller) -> skip
+   score 1: one win lost -> skip; one win gained -> skip
+   score 1: any one quarter left out -> {'skip': 56}
+   score 1: mean gain 0.14 points, standard error 0.17
+   score 2: 2008 to 2009                          hardest: last quarter                                    won  5/8, last 8 5, 4.71 v 6.07 (22% smaller) -> too few quarters to judge
+   score 2: 2010 to 2019                          hardest: 8 half last + season, half year ago             won 22/40, last 8 5, 2.97 v 3.04 (3% smaller) -> skip
+   score 2: 2010 to 2025                          hardest: 8 half last + season, half year ago             won 27/48, last 8 5, 2.88 v 3.27 (12% smaller) -> build with caution
+   score 2: 2024 to 2025                          hardest: last quarter + season                           won  7/8, last 8 7, 2.43 v 3.59 (32% smaller) -> too few quarters to judge
+   score 2: without best two 2009Q2, 2025Q4       hardest: 8 half last + season, half year ago             won 29/54, last 8 5, 3.21 v 3.35 (4% smaller) -> skip
+   score 2: without 2016Q1 (join of old and new average) hardest: 8 half last + season, half year ago             won 30/55, last 8 5, 3.17 v 3.75 (16% smaller) -> build with caution
+   score 2: without 2016 to 2019                  hardest: 8 half last + season, half year ago             won 19/40, last 8 5, 3.03 v 3.39 (11% smaller) -> skip
+   score 2: without 2016Q2, 2019Q4 (dates)        hardest: 8 half last + season, half year ago             won 29/54, last 8 5, 3.20 v 3.72 (14% smaller) -> build with caution
+   score 2: one win lost -> build with caution; one win gained -> build with caution
+   score 2: any one quarter left out -> {'build with caution': 55, 'skip': ['2009Q2']}
+   score 2: mean gain 0.58 points, standard error 0.52
+   first score: 2008 to 2009                      hardest: last + learned plain change                     won  5/8, last 8 5, 4.71 v 5.32 (12% smaller) -> too few quarters to judge
+   first score: 2010 to 2019                      hardest: last quarter + season                           won 22/40, last 8 6, 2.97 v 3.26 (9% smaller) -> skip
+   first score: 2010 to 2025                      hardest: last quarter + season                           won 29/48, last 8 7, 2.88 v 3.31 (13% smaller) -> build with caution
+   first score: 2024 to 2025                      hardest: last quarter + season                           won  7/8, last 8 7, 2.43 v 3.59 (32% smaller) -> too few quarters to judge
+   first score: without best two 2008Q1, 2009Q3   hardest: last quarter + season                           won 33/54, last 8 7, 3.19 v 3.66 (13% smaller) -> build with caution
+   first score: without 2016Q1 (join of old and new average) hardest: last quarter + season                           won 35/55, last 8 7, 3.17 v 3.97 (20% smaller) -> build with caution
+   first score: without 2016 to 2019              hardest: last quarter + season                           won 25/40, last 8 7, 3.03 v 3.75 (19% smaller) -> build with caution
+   first score: without 2016Q2, 2019Q4 (dates)    hardest: last quarter + season                           won 34/54, last 8 7, 3.20 v 3.98 (20% smaller) -> build with caution
+   first score: one win lost -> build with caution; one win gained -> build with caution
+   first score: any one quarter left out -> {'build with caution': 56}
+   first score: mean gain 0.77 points, standard error 0.43
+
+6. what if prices in print then differed from today's file? 500 random tries, each price of each quarter moved
+   1% noise: our miss 3.17; {'first score': {'build with caution': 500}, 'score 1': {'build with caution': 6, 'skip': 494}, 'score 2': {'build with caution': 427, 'skip': 73}} (score 1 here: rival 9)
+   2% noise: our miss 3.26; {'first score': {'build with caution': 456, 'skip': 44}, 'score 1': {'build with caution': 187, 'build with caution (one win from failing)': 7, 'skip': 300, 'worth building': 6}, 'score 2': {'build with caution': 280, 'skip': 220}} (score 1 here: rival 9)
+   3% noise: our miss 3.40; {'first score': {'build with caution': 327, 'skip': 173}, 'score 1': {'build with caution': 379, 'build with caution (one win from failing)': 14, 'skip': 81, 'worth building': 26}, 'score 2': {'build with caution': 155, 'skip': 345}} (score 1 here: rival 9)
+
+7. how fast prices appear: the spreadsheet of 23 December 2026 holds milk to 2026m11 and weekly prices to 2026-12-20
