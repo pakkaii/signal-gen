@@ -6999,3 +6999,143 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T14:07:09+00:00,www.bjnews.com.cn,GET,https://www.bjnews.com.cn/detail/1741012624168223.html,200,40132,,notes/round11/files/check6_work/bj_1741012624168223.html
 2026-12-27T14:07:23+00:00,www.bjnews.com.cn,GET,https://www.bjnews.com.cn/detail/1791550602169433.html,200,39548,,notes/round11/files/check6_work/bj_1791550602169433.html
 2026-12-27T14:09:20+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1103/2026110300395.pdf,200,48989,"Tue, 03 Nov 2026 04:28:38 GMT",notes/round11/files/check6_work/nickel.pdf
+2026-12-27T14:31:20+00:00,ir.niu.com,GET,https://ir.niu.com/robots.txt,403,376,,
+2026-12-27T14:31:42+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001744781.json,200,27100,,notes/round11/files/20_work/niu_sub.json
+2026-12-27T14:34:12+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001874178.json,200,88209,,notes/round11/files/20_work/rivn_sub.json
+2026-12-27T14:34:23+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001811210.json,200,93937,,notes/round11/files/20_work/lcid_sub.json
+2026-12-27T14:34:52+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001874178.json,200,1043661,,notes/round11/files/20_work/rivn_facts.json
+2026-12-27T14:35:03+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001811210.json,200,1595685,,notes/round11/files/20_work/lcid_facts.json
+2026-12-27T14:35:20+00:00,stories.rivian.com,GET,https://stories.rivian.com/robots.txt,404,3000,,
+2026-12-27T14:35:21+00:00,ir.lucidmotors.com,GET,https://ir.lucidmotors.com/robots.txt,403,386,,
+2026-12-27T14:35:31+00:00,rivian.com,GET,https://rivian.com/robots.txt,200,375,"Fri, 04 Dec 2026 02:08:08 GMT",notes/round11/files/20_work/rivian_com_robots.txt
+2026-12-27T14:35:43+00:00,rivian.com,GET,https://rivian.com/legal/terms,200,373015,,notes/round11/files/20_work/rivian_terms.html
+2026-12-27T14:36:19+00:00,ir.tesla.com,GET,https://ir.tesla.com/robots.txt,200,2129,"Fri, 18 Dec 2026 14:21:53 GMT",notes/round11/files/20_work/tsla_robots.txt
+2026-12-27T14:36:20+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001318605.json,200,162192,,notes/round11/files/20_work/tsla_sub.json
+2026-12-27T14:36:31+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json,200,3700279,,notes/round11/files/20_work/tsla_facts.json
+2026-12-27T14:36:43+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001318605-submissions-001.json,200,126389,,notes/round11/files/20_work/tsla_sub1.json
+2026-12-27T14:36:58+00:00,www.tesla.com,GET,https://www.tesla.com/robots.txt,403,381,,
+2026-12-27T14:37:22+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001580670.json,200,117773,,notes/round11/files/20_work/lgih_sub.json
+2026-12-27T14:37:33+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001580670.json,200,2211617,,notes/round11/files/20_work/lgih_facts.json
+2026-12-27T14:46:47+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/disclosure/results/,200,773517,,notes/round11/files/21_work/toho_results.html
+2026-12-27T14:47:12+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/901c395c5306ca0ff8169726784e993bf60d79c8c9a9cd65e5cbb528c24a39b4.pdf,200,322228,"Wed, 26 Aug 2026 01:35:49 GMT",notes/round11/files/21_work/t_2017Q1.pdf
+2026-12-27T14:47:36+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/8666e0e4e393edaddfe93f0d4caeb837b41a4d1cb79be9a1fe236e22ac21efbd.pdf,200,369962,"Wed, 26 Aug 2026 01:35:00 GMT",notes/round11/files/21_work/t_2017Q2.pdf
+2026-12-27T14:47:46+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/c8cfba0dd74956b844d0cdd6339026a8489a531f2ab79d47aaf314a9f78cff40.pdf,200,329543,"Wed, 26 Aug 2026 01:34:20 GMT",notes/round11/files/21_work/t_2017Q3.pdf
+2026-12-27T14:47:57+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/f100141ddbd6c3b76c87d96d30e03d1c41f2354f39375747020db9aea9ee800b.pdf,200,1162100,"Wed, 26 Aug 2026 01:33:42 GMT",notes/round11/files/21_work/t_2017Q4.pdf
+2026-12-27T14:48:08+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/8aa13b572b1542a8630fdaab002a025feb1bb944931589b0a42c849f553136fb.pdf,200,308317,"Wed, 26 Aug 2026 01:26:16 GMT",notes/round11/files/21_work/t_2019Q1.pdf
+2026-12-27T14:48:19+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/0060de85614f9114a2cacc84be0e94e27deacc14037c58471cea711c419a16b8.pdf,200,342051,"Wed, 26 Aug 2026 01:25:43 GMT",notes/round11/files/21_work/t_2019Q2.pdf
+2026-12-27T14:48:29+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/528a781af9a63869ea74afb79fad414659183bd08ae03469a6fe02af3e666d15.pdf,200,317634,"Wed, 26 Aug 2026 01:25:14 GMT",notes/round11/files/21_work/t_2019Q3.pdf
+2026-12-27T14:48:40+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/0d459c2c20ec7cb2f605cee3005ca40bf300d1ce814636c48ea031b8f5fa2b18.pdf,200,442346,"Wed, 26 Aug 2026 01:23:39 GMT",notes/round11/files/21_work/t_2019Q4.pdf
+2026-12-27T14:48:51+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/a76694f0964a2b39354e10b78722023ef1badb2be452073f86e9b71c76f56a00.pdf,200,685498,"Wed, 22 Jul 2026 07:40:54 GMT",notes/round11/files/21_work/t_2026Q1.pdf
+2026-12-27T14:49:01+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/236d92c940abd5a30fc9cc29cb01c7d9c02b6a7d2c9179ad831a23b6a06ccbec.pdf,200,662041,"Wed, 22 Jul 2026 07:40:46 GMT",notes/round11/files/21_work/t_2026Q2.pdf
+2026-12-27T14:49:12+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/39655ff4ab0dbb47989289d4125f19e778770ce4b328bfd637d45ebb1b5b08e8.pdf,200,638933,"Wed, 22 Jul 2026 07:40:46 GMT",notes/round11/files/21_work/t_2026Q3.pdf
+2026-12-27T14:55:27+00:00,www.matsuya.com,GET,https://www.matsuya.com/robots.txt,200,163,,
+2026-12-27T14:55:28+00:00,komehyohds.com,GET,https://komehyohds.com/robots.txt,200,121,,
+2026-12-27T14:55:51+00:00,www.matsuya.com,GET,https://www.matsuya.com/corp/ir/,200,36107,,data/../notes/round11/files/22_work/matsuya_ir.html
+2026-12-27T14:55:57+00:00,komehyohds.com,GET,https://komehyohds.com/ir/library/monthly_report.html,200,104850,,data/../notes/round11/files/22_work/komehyo_monthly.html
+2026-12-27T14:56:06+00:00,www.matsuya.com,GET,https://www.matsuya.com/terms/,200,55981,"Fri, 25 Dec 2026 03:51:49 GMT",data/../notes/round11/files/22_work/matsuya_terms.html
+2026-12-27T14:56:06+00:00,komehyohds.com,GET,https://komehyohds.com/ir/disclaimer/index.html,200,8306,,data/../notes/round11/files/22_work/komehyo_terms.html
+2026-12-27T14:56:19+00:00,komehyohds.com,GET,https://komehyohds.com/ir/library/tansin.html,200,79764,,data/../notes/round11/files/22_work/komehyo_tansin.html
+2026-12-27T14:56:33+00:00,komehyohds.com,GET,https://komehyohds.com/ir/upload_file/m005-m005_08/J_2026Nov_BFgetsuji.pdf,200,240319,"Mon, 21 Dec 2026 05:14:30 GMT",data/../notes/round11/files/22_work/k_2026Nov.pdf
+2026-12-27T14:56:42+00:00,komehyohds.com,GET,https://komehyohds.com/ir/upload_file/m005-m005_08/JSFO.pdf,200,108810,"Thu, 18 Aug 2022 08:21:51 GMT",data/../notes/round11/files/22_work/k_2018Dec.pdf
+2026-12-27T14:57:56+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/robots.txt,404,2814,"Thu, 08 Dec 2022 09:41:23 GMT",
+2026-12-27T14:58:10+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/ir/exemption.php,200,8633,,data/../notes/round11/files/22_work/p_terms.html
+2026-12-27T14:58:24+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/ir/monthly_report/library.php,200,10759,,data/../notes/round11/files/22_work/p_monthly.html
+2026-12-27T14:58:32+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/ir/earnings_report/library.php,200,28179,,data/../notes/round11/files/22_work/p_tanshin.html
+2026-12-27T14:58:52+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/_img/ir/monthly_report/2026/PFS20261214.pdf,200,158079,"Mon, 14 Dec 2026 04:28:00 GMT",data/../notes/round11/files/22_work/p_2026Nov.pdf
+2026-12-27T14:58:59+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/ir/monthly_report/library2017.php,200,10896,,data/../notes/round11/files/22_work/p_m2017.html
+2026-12-27T14:59:27+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/_img/ir/earnings_report/2026/PFS20261113.pdf,200,250703,"Fri, 13 Nov 2026 07:40:00 GMT",data/../notes/round11/files/22_work/r_2026Q3.pdf
+2026-12-27T14:59:35+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/_img/ir/earnings_report/2026/PFS20260814.pdf,200,304511,"Fri, 14 Aug 2026 07:20:00 GMT",data/../notes/round11/files/22_work/r_2026Q2.pdf
+2026-12-27T14:59:42+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/_img/ir/earnings_report/2026/PFS20260515.pdf,200,246478,"Fri, 15 May 2026 08:09:00 GMT",data/../notes/round11/files/22_work/r_2026Q1.pdf
+2026-12-27T14:59:50+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/_img/ir/earnings_report/2026/PFS20260213.pdf,200,325342,"Fri, 13 Feb 2026 08:07:00 GMT",data/../notes/round11/files/22_work/r_2025Q4.pdf
+2026-12-27T15:00:56+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/_img/ir/lib/2019/PFS20190214A.pdf,200,525067,"Thu, 18 Jul 2019 05:18:15 GMT",data/../notes/round11/files/22_work/r_2018Q4.pdf
+2026-12-27T15:01:03+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/_img/ir/lib/2018/PFS20181109.pdf,200,439385,"Thu, 18 Jul 2019 05:18:15 GMT",data/../notes/round11/files/22_work/r_2018Q3.pdf
+2026-12-27T15:01:11+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/_img/ir/lib/2018/PFS20180730C.pdf,200,409184,"Thu, 18 Jul 2019 05:18:15 GMT",data/../notes/round11/files/22_work/r_2018Q2.pdf
+2026-12-27T15:01:19+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/_img/ir/lib/2018/PFS20180427B.pdf,200,405333,"Thu, 18 Jul 2019 05:18:14 GMT",data/../notes/round11/files/22_work/r_2018Q1.pdf
+2026-12-27T15:01:26+00:00,www.pepper-fs.co.jp,GET,https://www.pepper-fs.co.jp/_img/news/pdf/2017/PFS20170714.pdf,200,208220,"Thu, 18 Jul 2019 05:18:36 GMT",data/../notes/round11/files/22_work/p_2017Jun.pdf
+2026-12-27T15:01:54+00:00,www.angelone.in,GET,https://www.angelone.in/robots.txt,200,5481,"Sun, 27 Dec 2026 14:51:17 GMT",
+2026-12-27T15:09:26+00:00,www.drb-hicom.com,GET,https://www.drb-hicom.com/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-27T15:09:47+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/en/imp-notice.htm,200,53933,,notes/round11/files/23_work/lr_notice.html
+2026-12-27T15:09:59+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/en/monthly/past.htm,200,101952,,notes/round11/files/23_work/lr_past.html
+2026-12-27T15:10:10+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/en/monthly/agreement.htm,200,52548,,notes/round11/files/23_work/lr_agree.html
+2026-12-27T15:10:23+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/en/monthly/stat12hyr.htm,200,50248,,notes/round11/files/23_work/lr_12h.html
+2026-12-27T15:10:35+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/en/monthly/stat26hyr.htm,200,50311,,notes/round11/files/23_work/lr_26h.html
+2026-12-27T15:10:50+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/js/load-stat-yr-hyr-table.js,200,91482,"Thu, 06 Jul 2023 02:27:20 GMT",notes/round11/files/23_work/hyr.js
+2026-12-27T15:11:02+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/js/load-agt-consid.js,200,76199,"Tue, 03 Feb 2026 06:00:08 GMT",notes/round11/files/23_work/agt.js
+2026-12-27T15:11:13+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/js/custom/config.js,200,2139,"Mon, 10 Aug 2026 08:55:08 GMT",notes/round11/files/23_work/config.js
+2026-12-27T15:11:24+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/json/monthly_stat_yr/stat12hyr/t1.json,200,11753,"Tue, 02 Mar 2021 05:26:28 GMT",notes/round11/files/23_work/j12.json
+2026-12-27T15:11:36+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/json/monthly_stat_yr/stat26hyr/t1.json,200,12293,"Mon, 06 Jul 2026 06:00:04 GMT",notes/round11/files/23_work/j26.json
+2026-12-27T15:11:47+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/json/monthly_stat_yr/stat05hyr/t1.json,200,11758,"Tue, 02 Mar 2021 05:26:27 GMT",notes/round11/files/23_work/j05.json
+2026-12-27T15:12:09+00:00,www.hli.com.my,GET,https://www.hli.com.my/robots.txt,200,67,"Thu, 03 Dec 2026 10:10:02 GMT",notes/round11/files/23_work/hli_robots.txt
+2026-12-27T15:12:35+00:00,www.hli.com.my,GET,https://www.hli.com.my/investor-relations/current/quarterly-results,404,3000,"Thu, 03 Dec 2026 10:10:03 GMT",
+2026-12-27T15:12:47+00:00,www.hli.com.my,GET,https://www.hli.com.my/sitemap.xml,200,1999,"Thu, 03 Dec 2026 10:10:02 GMT",notes/round11/files/23_work/hli_sitemap.xml
+2026-12-27T15:12:58+00:00,www.hli.com.my,GET,https://www.hli.com.my/,200,439092,"Thu, 03 Dec 2026 10:10:03 GMT",notes/round11/files/23_work/hli_home.html
+2026-12-27T15:13:02+00:00,gbizapps.s3.ap-southeast-1.amazonaws.com,GET,https://gbizapps.s3.ap-southeast-1.amazonaws.com/robots.txt,403,263,,
+2026-12-27T15:13:50+00:00,www.midland.com.hk,GET,https://www.midland.com.hk/robots.txt,200,201,"Tue, 22 Dec 2026 07:36:23 GMT",notes/round11/files/23_work/mid_robots.txt
+2026-12-27T15:14:38+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/json/monthly_stat_yr/stat18yr/t1.json,200,11387,"Tue, 02 Mar 2021 05:26:28 GMT",notes/round11/files/23_work/j18y.json
+2026-12-27T15:21:57+00:00,www.shinwa-wise.com,GET,https://www.shinwa-wise.com/robots.txt,404,236,,
+2026-12-27T15:21:58+00:00,www.shinwa-auction.com,GET,https://www.shinwa-auction.com/robots.txt,200,180,,
+2026-12-27T15:22:18+00:00,www.shinwa-auction.com,GET,https://www.shinwa-auction.com/,200,62804,,notes/round11/files/24_work/sa_home.html
+2026-12-27T15:22:31+00:00,www.shinwa-auction.com,GET,https://www.shinwa-auction.com/about-this-site/,200,56714,,notes/round11/files/24_work/sa_terms.html
+2026-12-27T15:22:44+00:00,www.shinwa-auction.com,GET,https://www.shinwa-auction.com/course/result2/,200,88944,,notes/round11/files/24_work/sa_result.html
+2026-12-27T15:22:45+00:00,www.shinwa-wise.com,GET,https://www.shinwa-wise.com/,200,88755,"Tue, 22 Dec 2026 08:42:59 GMT",notes/round11/files/24_work/sw_home.html
+2026-12-27T15:22:58+00:00,www.shinwa-wise.com,GET,https://www.shinwa-wise.com/ir/disclaimer,200,44827,"Wed, 16 Dec 2026 07:36:58 GMT",notes/round11/files/24_work/sw_disc.html
+2026-12-27T15:23:11+00:00,www.shinwa-wise.com,GET,https://www.shinwa-wise.com/ir/library,200,299249,"Tue, 22 Dec 2026 08:45:50 GMT",notes/round11/files/24_work/sw_lib.html
+2026-12-27T15:23:32+00:00,www.shinwa-wise.com,GET,https://www.shinwa-wise.com/news/settlement-summary-report/1380/,200,50266,"Wed, 16 Dec 2026 07:37:08 GMT",notes/round11/files/24_work/sw_2017q2.bin
+2026-12-27T15:23:40+00:00,www.shinwa-auction.com,GET,https://www.shinwa-auction.com/news,200,54220,,notes/round11/files/24_work/sa_news.html
+2026-12-27T15:23:51+00:00,www.shinwa-wise.com,GET,https://www.shinwa-wise.com/wp-content/uploads/2026/10/news20261015_01.pdf,200,253089,"Thu, 15 Oct 2026 07:36:03 GMT",notes/round11/files/24_work/sw_2027q1.pdf
+2026-12-27T15:24:05+00:00,www.shinwa-wise.com,GET,https://www.shinwa-wise.com/wp-content/uploads/2020/10/20170112_3.pdf,200,531140,"Fri, 27 Oct 2023 03:06:10 GMT",notes/round11/files/24_work/sw_2017q2.pdf
+2026-12-27T15:24:33+00:00,www.shinwa-art.com,GET,https://www.shinwa-art.com/robots.txt,200,62804,,
+2026-12-27T15:24:35+00:00,www.shinwa-wise.com,GET,https://www.shinwa-wise.com/wp-content/uploads/2026/07/news20260715_04.pdf,200,340556,"Wed, 15 Jul 2026 06:38:07 GMT",notes/round11/files/24_work/sw_news20260715_04.pdf
+2026-12-27T15:24:48+00:00,www.shinwa-wise.com,GET,https://www.shinwa-wise.com/wp-content/uploads/2026/04/news20260413_02.pdf,200,299911,"Mon, 13 Apr 2026 06:43:04 GMT",notes/round11/files/24_work/sw_news20260413_02.pdf
+2026-12-27T15:25:01+00:00,www.shinwa-wise.com,GET,https://www.shinwa-wise.com/wp-content/uploads/2026/01/news20260113_01.pdf,200,273730,"Tue, 13 Jan 2026 08:46:34 GMT",notes/round11/files/24_work/sw_news20260113_01.pdf
+2026-12-27T15:25:14+00:00,www.shinwa-wise.com,GET,https://www.shinwa-wise.com/wp-content/uploads/2025/10/news20251010.pdf,200,301626,"Tue, 14 Oct 2025 01:05:24 GMT",notes/round11/files/24_work/sw_news20251010.pdf
+2026-12-27T15:26:13+00:00,www.shinwa-auction.com,GET,https://www.shinwa-auction.com/wp-content/uploads/2026/11/20261121m_s.pdf,200,645868,"Sat, 21 Nov 2026 11:33:44 GMT",notes/round11/files/24_work/sa_20261121.pdf
+2026-12-27T15:26:23+00:00,www.advancecreate.co.jp,GET,https://www.advancecreate.co.jp/robots.txt,404,3000,,
+2026-12-27T15:26:40+00:00,www.advancecreate.co.jp,GET,https://www.advancecreate.co.jp/sitemap,200,22253,,notes/round11/files/24_work/ac_map.html
+2026-12-27T15:26:52+00:00,www.advancecreate.co.jp,GET,https://www.advancecreate.co.jp/usage.html,200,33511,,notes/round11/files/24_work/ac_terms.html
+2026-12-27T15:27:04+00:00,www.advancecreate.co.jp,GET,https://www.advancecreate.co.jp/ir/topics/monthly_report/,200,22932,,notes/round11/files/24_work/ac_monthly.html
+2026-12-27T15:27:17+00:00,www.advancecreate.co.jp,GET,https://www.advancecreate.co.jp/topics/monthly_report/,200,7066,,notes/round11/files/24_work/ac_monthly2.html
+2026-12-27T15:27:37+00:00,www.advancecreate.co.jp,GET,https://www.advancecreate.co.jp/pdf/2026/20261224pressrelease_getsuji.pdf,200,387304,"Thu, 24 Dec 2026 08:17:48 GMT",notes/round11/files/24_work/ac_202611.pdf
+2026-12-27T15:28:18+00:00,www.advancecreate.co.jp,GET,https://www.advancecreate.co.jp/rss/rss.xml,200,58808,"Fri, 25 Dec 2026 15:00:07 GMT",notes/round11/files/24_work/ac_rss.xml
+2026-12-27T15:31:54+00:00,wwwapps.tc.gc.ca,GET,https://wwwapps.tc.gc.ca/robots.txt,200,28,"Thu, 16 Nov 2017 16:19:50 GMT",notes/round11/files/25_work/tc_robots.txt
+2026-12-27T15:34:00+00:00,www.wadakohsan.co.jp,GET,https://www.wadakohsan.co.jp/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-27T15:34:01+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/robots.txt,200,285,"Wed, 02 Sep 2026 03:08:08 GMT",notes/round11/files/25_work/meiwa_robots.txt
+2026-12-27T15:34:31+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/,200,45775,,notes/round11/files/25_work/meiwa_home.html
+2026-12-27T15:34:43+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/corp/sitepolicy/,200,18654,,notes/round11/files/25_work/meiwa_policy.html
+2026-12-27T15:35:01+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/library/,200,173848,,notes/round11/files/25_work/meiwa_library.html
+2026-12-27T15:35:14+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/corp/index.html,200,25275,,notes/round11/files/25_work/meiwa_corp.html
+2026-12-27T15:35:27+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/library/search/?mname=%E3%82%AF%E3%83%AA%E3%82%AA,200,308300,,notes/round11/files/25_work/meiwa_clio.html
+2026-12-27T15:35:40+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/corp/ir/index.html,200,17464,,notes/round11/files/25_work/meiwa_ir.html
+2026-12-27T15:35:54+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/library/mansion/1641984.html,200,193766,,notes/round11/files/25_work/meiwa_detail.html
+2026-12-27T15:36:06+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/corp/ir/news/index.html,200,8852,,notes/round11/files/25_work/meiwa_news.html
+2026-12-27T15:36:19+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/corp/ir/presentations/index.html,200,26103,,notes/round11/files/25_work/meiwa_pres.html
+2026-12-27T15:36:32+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/library/search/?page=2&mname=%E3%82%AF%E3%83%AA%E3%82%AA,200,301390,,notes/round11/files/25_work/meiwa_clio2.html
+2026-12-27T15:36:46+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/library/search/?page=3&mname=%E3%82%AF%E3%83%AA%E3%82%AA,200,304384,,notes/round11/files/25_work/meiwa_clio3.html
+2026-12-27T15:36:59+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/library/search/?page=4&mname=%E3%82%AF%E3%83%AA%E3%82%AA,200,303686,,notes/round11/files/25_work/meiwa_clio4.html
+2026-12-27T15:37:12+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/library/search/?page=5&mname=%E3%82%AF%E3%83%AA%E3%82%AA,200,298848,,notes/round11/files/25_work/meiwa_clio5.html
+2026-12-27T15:37:25+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/library/search/?page=6&mname=%E3%82%AF%E3%83%AA%E3%82%AA,200,89178,,notes/round11/files/25_work/meiwa_clio6.html
+2026-12-27T15:38:26+00:00,californiahvip.org,GET,https://californiahvip.org/robots.txt,200,68,"Thu, 15 May 2025 00:08:11 GMT",notes/round11/files/25_work/hvip_robots.txt
+2026-12-27T15:38:44+00:00,californiahvip.org,GET,https://californiahvip.org/impact,404,3000,,
+2026-12-27T15:38:56+00:00,californiahvip.org,GET,https://californiahvip.org/,200,165364,"Sun, 27 Dec 2026 14:58:43 GMT",notes/round11/files/25_work/hvip_home.html
+2026-12-27T15:39:09+00:00,californiahvip.org,GET,https://californiahvip.org/privacy-policy,200,140683,"Sun, 27 Dec 2026 15:39:10 GMT",notes/round11/files/25_work/hvip_priv.html
+2026-12-27T15:39:32+00:00,www.meiwajisyo.co.jp,GET,https://www.meiwajisyo.co.jp/corp/ir/presentations/imgs/20261112_2Q.pdf,200,5515323,"Fri, 04 Dec 2026 02:30:34 GMT",notes/round11/files/25_work/meiwa_2q.pdf
+2026-12-27T15:45:30+00:00,www.monexgroup.jp,GET,https://www.monexgroup.jp/robots.txt,403,385,,
+2026-12-27T15:45:37+00:00,www.tradestation.com,GET,https://www.tradestation.com/robots.txt,403,919,,
+2026-12-27T15:45:49+00:00,www.jungfrau.ch,GET,https://www.jungfrau.ch/robots.txt,200,485,"Sun, 27 Dec 2026 10:24:54 GMT",
+2026-12-27T15:46:17+00:00,www.jungfrau.ch,GET,https://www.jungfrau.ch/sitemap_index.xml,200,368,"Sun, 27 Dec 2026 10:24:54 GMT",notes/round11/files/26_work/sm.xml
+2026-12-27T15:46:30+00:00,www.jungfrau.ch,GET,https://www.jungfrau.ch/de-ch/anb,200,350595,"Sun, 27 Dec 2026 15:46:30 GMT",notes/round11/files/26_work/anb.html
+2026-12-27T15:46:42+00:00,www.jungfrau.ch,GET,https://www.jungfrau.ch/de-ch/sitemap.xml,200,210,"Sun, 27 Dec 2026 10:24:54 GMT",notes/round11/files/26_work/smde.xml
+2026-12-27T15:46:54+00:00,www.jungfrau.ch,GET,https://www.jungfrau.ch/de-ch/sitemap-pages.xml,200,66559,"Sat, 26 Dec 2026 22:21:41 GMT",notes/round11/files/26_work/smp.xml
+2026-12-27T15:47:07+00:00,www.jungfrau.ch,GET,https://www.jungfrau.ch/de-ch/unternehmen/medienmitteilungen/,200,252554,"Sat, 26 Dec 2026 13:54:09 GMT",notes/round11/files/26_work/mm.html
+2026-12-27T15:48:35+00:00,www.ichigo-hotel.co.jp,GET,https://www.ichigo-hotel.co.jp/robots.txt,404,3000,,
+2026-12-27T15:48:52+00:00,www.ichigo-hotel.co.jp,GET,https://www.ichigo-hotel.co.jp/,200,25801,,notes/round11/files/26_work/ih_home.htm
+2026-12-27T15:49:04+00:00,www.ichigo-hotel.co.jp,GET,https://www.ichigo-hotel.co.jp/terms.html,200,15527,,notes/round11/files/26_work/ih_terms.htm
+2026-12-27T15:49:17+00:00,www.ichigo-hotel.co.jp,GET,https://www.ichigo-hotel.co.jp/ir/news/,200,24932,,notes/round11/files/26_work/ih_news.htm
+2026-12-27T15:49:29+00:00,www.ichigo-hotel.co.jp,GET,https://www.ichigo-hotel.co.jp/pdf/ir/library/2026/IchigoHotel_20260917_Earnings_JPN.pdf,200,801298,"Thu, 17 Sep 2026 06:33:00 GMT",notes/round11/files/26_work/er2607.pdf
+2026-12-27T15:49:42+00:00,www.ichigo-hotel.co.jp,GET,https://www.ichigo-hotel.co.jp/ir/news/2018_jul/,200,28967,,notes/round11/files/26_work/ih_2018jul.htm
+2026-12-27T15:49:54+00:00,www.ichigo-hotel.co.jp,GET,https://www.ichigo-hotel.co.jp/ir/news/news_file/file/IchigoHotel_20260917_Earnings_Results_Versus_Forecast_JPN.pdf,200,160580,"Thu, 17 Sep 2026 06:33:00 GMT",notes/round11/files/26_work/diff2607.pdf
+2026-12-27T15:50:11+00:00,www.ichigo-hotel.co.jp,GET,https://www.ichigo-hotel.co.jp/ir/news/2026_jul/,200,29284,,notes/round11/files/26_work/ih_2026_jul.htm
+2026-12-27T15:50:23+00:00,www.ichigo-hotel.co.jp,GET,https://www.ichigo-hotel.co.jp/ir/news/2026_jan/,200,28510,,notes/round11/files/26_work/ih_2026_jan.htm
+2026-12-27T15:50:35+00:00,www.ichigo-hotel.co.jp,GET,https://www.ichigo-hotel.co.jp/ir/news/2019_jan/,200,31933,,notes/round11/files/26_work/ih_2019_jan.htm
+2026-12-27T15:50:50+00:00,www.ichigo-hotel.co.jp,GET,https://www.ichigo-hotel.co.jp/ir/news/news_file/file/IchigoHotel_20260316_Earnings_Results_Versus_Forecast_JPN.pdf,200,164793,"Mon, 16 Mar 2026 06:38:00 GMT",notes/round11/files/26_work/d2601.pdf
+2026-12-27T15:51:03+00:00,www.ichigo-hotel.co.jp,GET,https://www.ichigo-hotel.co.jp/ir/news/news_file/file/IchigoHotel_20180913_Earnings_JPN.pdf,200,535141,"Sun, 04 Oct 2020 01:49:00 GMT",notes/round11/files/26_work/er1807.pdf
