@@ -43,3 +43,12 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T16:27:37+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/15bc9b87-57c1-49d4-b287-d36496b8665f/3c6d7aa7-f2fb-4fd4-a222-703b592d6569?origin=2,200,288933,,data/pdf/2021Q2.pdf
 2026-12-27T16:27:51+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/15bc9b87-57c1-49d4-b287-d36496b8665f/f1ad916d-1e42-4cb9-a1c1-1d60ae9c8793?origin=2,200,264559,,data/pdf/2021Q3.pdf
 2026-12-27T16:28:05+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/15bc9b87-57c1-49d4-b287-d36496b8665f/9c1c9b49-1a0b-4bcf-870a-bf9868ce398e?origin=2,200,243163,,data/pdf/2021Q4.pdf
+2026-12-27T16:30:25+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expomensamto2014.xlsx,200,582877,"Tue, 16 Apr 2019 14:40:14 GMT",data/customs/2014.xlsx
+2026-12-27T16:30:39+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expomensamto2016.xlsx,200,570706,"Tue, 16 Apr 2019 14:42:41 GMT",data/customs/2016.xlsx
+2026-12-27T16:30:53+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expomensamto2017.xlsx,200,600118,"Tue, 16 Apr 2019 16:52:43 GMT",data/customs/2017.xlsx
+2026-12-27T16:31:07+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_monto_0112_2018_v2.xlsx,200,599737,"Fri, 06 Oct 2023 11:28:46 GMT",data/customs/2018.xlsx
+2026-12-27T16:31:21+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_monto_0112_2019_v2.xlsx,200,602824,"Fri, 06 Oct 2023 11:28:56 GMT",data/customs/2019.xlsx
+2026-12-27T16:31:35+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_monto_0112_2023_v2.xlsx,200,583134,"Wed, 27 Mar 2024 18:03:29 GMT",data/customs/2023.xlsx
+2026-12-27T16:31:49+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_monto_0112_2020_v2.xlsx,200,574974,"Fri, 06 Oct 2023 11:29:06 GMT",data/customs/2020.xlsx
+2026-12-27T16:32:03+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_monto_0112_2021_v2.xlsx,200,575335,"Fri, 06 Oct 2023 11:29:18 GMT",data/customs/2021.xlsx
+2026-12-27T16:32:16+00:00,www.aduana.cl,GET,https://www.aduana.cl/aduana/site/docs/20181214/20181214095532/expo_sa_monto_0112_2022.xlsx,200,575334,"Tue, 10 Jan 2023 14:01:02 GMT",data/customs/2022.xlsx
