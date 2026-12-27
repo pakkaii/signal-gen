@@ -1,0 +1,6 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-27T14:06:07+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=3000&stockId=87849&fromDate=20170101&toDate=20200430&title=&lang=ZH,200,318308,,data/zh_20170101.json
+2026-12-27T14:06:19+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&documentType=-1&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=3000&stockId=87849&fromDate=20220801&toDate=20261227&title=&lang=ZH,200,413255,,data/zh_20220801.json
+2026-12-27T14:06:42+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=2&TMM=10&TYYYY=2018,200,1861,,data/trial_2018102.json
+2026-12-27T14:06:54+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=26&TMM=12&TYYYY=2024,200,1877,,data/trial_20241226.json
+2026-12-27T14:07:06+00:00,www.hkex.com.hk,GET,https://www.hkex.com.hk/eng/csm/ws/Highlightsearch.asmx/GetData?LangCode=en&TDD=30&TMM=9&TYYYY=2026,200,1877,,data/trial_2026930.json

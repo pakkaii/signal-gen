@@ -1,0 +1,56 @@
+{
+ "written": "27 December 2026, before any reported figure of the 22 quarters was put in a table and before any turnover page of the run was fetched (three trial pages were, to learn the layout)",
+ "figure": "China Galaxy Securities (6881 Hong Kong): net fee income from brokerage business (from 2023: net handling fee income), group accounts, Chinese accounting rules, single quarter, million yuan",
+ "counted": "2017Q2 to 2019Q4 and 2024Q1 to 2026Q3: 22 quarters, by the quarter the figure reports. All end outside 2020 to 2023. 2017Q1 is not counted: the quarter before it lies outside the turnover table",
+ "why_it_should_work": "Commission is a rate on the value of shares traded. A broker with a steady share of trading and a steady rate earns in proportion to national turnover",
+ "signal": {
+  "source": "Hong Kong exchange, Hong Kong and Mainland Market Highlights, one page per day",
+  "rows": "Total turnover (million yuan), A Share column of Shanghai plus A Share column of Shenzhen. B shares left out. The row 'Total market turnover' is NOT used in the main formula: by 2024 it seems to hold funds or bonds. Known weakness: the Shanghai A Share column seems to leave out the STAR board, opened 22 July 2019",
+  "a_day_counts": "only if that exchange's own date at the top of the page equals the day asked for. On a closed day the page repeats the last open day with its old date, so closed days prove themselves (seen on 2 October 2018)",
+  "holidays": "trading_days.py lists the mainland holidays; their count fits the known number of open days per year. Listed holidays of 2017 to 2025 are not fetched. In 2026 every weekday is fetched",
+  "missing_day": "an open day without its own figure gets the mean of the nearest open day before and after. More than 5 such days in a quarter: that quarter's field is left empty and forecasts that need it are not made",
+  "in_print": "The page offers a day within two days (on 27 December 2026 the newest was 25 December). No print stamp per day exists, so this is assumed; the record with the last 3, 5 and 10 trading days left out is printed too"
+ },
+ "main_formula": "last quarter's fee income as in print on the cut-off day x (A-share turnover of this quarter / A-share turnover of last quarter). Turnover is the sum over all days",
+ "why_this_form": "The plainest use of the signal. Last quarter's ratio, not last year's, because commission rates fall all the time and the figure has no fixed season",
+ "side_versions": {
+  "S1": "turnover x the average rate of the up to four last quarters held (sum of fees / sum of turnover)",
+  "S2": "half main, half last quarter (part of the line, seat rental and fund sales, does not follow turnover)",
+  "S3": "main formula with the row 'Total market turnover' of both exchanges"
+ },
+ "cut_off": "five calendar days before the day Galaxy's results came out (results_dates in score.py). Only figures printed on or before it are used, by us and by the rivals, always in their newest print on that day",
+ "rivals_grade_A": {
+  "bases": "last quarter; same quarter a year ago; mean of both; last quarter x last year's step from that quarter to this one (the same thing as year ago x latest growth); averages of the last three, four and six quarters in print",
+  "free_steps": "each base plain; per trading day; x average A-share market value of the quarter (a published price, from the same pages); both. Where market value or a needed past quarter is not held, that step is left out",
+  "company_notices": "China Galaxy printed its parent company's revenue and net profit every month until July 2020. N1 last quarter x quarterly revenue change; N2 year ago x revenue change on the year; N3 mean of the two; N4 mean of N1 and last quarter; N5 last quarter x net profit change; NP year ago x profit growth from the company's early profit notices (first half of 2018, year 2019, year 2024, first quarter and first half of 2025; middle of a range)",
+  "citic": "CITIC Securities' brokerage line where printed at least five days before Galaxy's results: 2017Q2, 2017Q4, 2018Q2, 2018Q4, 2019Q2, 2019Q4, 2025Q3, 2026Q1, 2026Q2. C1 Galaxy a year ago x CITIC's growth on the year (half-years and years: on the running total, less what Galaxy already printed); C2 Galaxy's last quarter x CITIC's change on the quarter; C3 mean of both. CITIC's half-year and yearly reports in English print the fee before costs, so they are turned into a net figure with the newest net/gross ratio of a first half in print",
+  "together": "CN mean of C2 and N1 where both exist, else the one that does; CX C2, else N1, else NP; CY C1, else N2, else NP",
+  "fallback": "where a notice rule has nothing to go on: last quarter, mean of last quarter and year ago, last quarter with season, or average of the last four; plain or with both free steps",
+  "cannot_be_worked_out": "a base that lacks a past quarter in print falls back to last quarter",
+  "hardest": "the one named rival (one rule for all quarters) with the smallest average miss on the counted quarters. The same is shown for each block and for the last eight"
+ },
+ "grade_B_shorter_forms": {
+  "B1": "daily average turnover instead of the sum", "B2": "Shanghai A shares only", "B3": "Shenzhen A shares only",
+  "B4": "number of shares traded instead of their value", "B5": "first month only, daily average", "B6": "first two months only, daily average",
+  "B7": "year-ago fee income x turnover on the year (only quarters whose year-ago turnover is held)",
+  "note": "second grade, printed beside the verdict; does not change it. Each is compared on the quarters it can forecast"
+ },
+ "miss": "absolute difference as a share of the reported figure. A win needs a strictly smaller miss",
+ "verdict": "grade A on the 22 quarters. Worth building: at least 70% won, at least 5 of the last 8, smaller average miss. Caution: average miss at least 10% smaller and at least half won. Otherwise skip. If one flipped win undoes 'worth building', it is held at caution",
+ "reported_figure_rules": {
+  "first_quarter": "as first printed", 
+  "third_quarter": "as first printed on its own where the report does so, else nine months less first half",
+  "second_and_fourth": "running total less the running total before, both as first printed",
+  "moved_definitions": "if the earlier total was later reprinted with a change of more than 1% and the longer total was reprinted with a change of 1% or less, the longer one already had the new definition, and the reprinted earlier total is taken off. This is meant for January to March 2018. If the longer total was never reprinted, first prints are used and the case is listed",
+  "half_year_and_year": "from the mainland reports in the exchange's Chinese section, because the English ones print the fee before costs",
+  "forecast_input": "what was in print on the cut-off day, even if it was restated later. For 2018Q3 the score is also shown with the restated second quarter as input"
+ },
+ "seen_before_the_freeze": {
+  "numbers": {"2018Q1": "1,188 first print and 1,074 restated", "2023 nine months": "4,203 (not a counted quarter)"},
+  "size_of_change_on_the_year_without_sign": ["2018Q1", "2019Q1", "2024Q1", "2025Q1", "2026Q1", "nine months of 2024, 2025 and 2026"],
+  "citic": "January to March 2018, nine months of 2018 and January to March 2025",
+  "words": "the third-quarter report of 2025 names brokerage as one reason for higher profit",
+  "scored_without": "first without 2018Q1; then without all quarters partly seen: 2018Q1, 2019Q1, 2024Q1, 2025Q1, 2026Q1, 2024Q3, 2025Q3, 2026Q3"
+ },
+ "permission": "hkexnews.hk and hkex.com.hk: permission reported by the owner on 21 December 2026; the written permission was not seen by us"
+}
