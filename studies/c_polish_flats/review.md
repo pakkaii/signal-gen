@@ -28,7 +28,7 @@ Also: since 2024, the only years with a company target, Develia won 7 of 11 (64%
 
 - **Dates:** for all 62 counted quarters, the saved page carries the date used, and the count (or the running total it comes from) stands on that page. None comes from a results page. Leads are right, including Atal's 11 days.
 - **Leakage:** none. In all 62, the four quarters behind the revenue per flat had been reported before the notice day. For Develia's first quarter of 2019 the newest results were one quarter older, and the formula respected that.
-- **Revenue:** 44 sums in saved press articles, 32 of Lokum's own group report pages and 8 group totals from Atal's and Develia's reports on Quartr. None differs. The two 2024 comparison figures I could check in Develia's 2025 report were not restated.
+- **Revenue:** 44 sums in saved press articles, 32 of Lokum's own group report pages and 8 group totals for Atal and Develia on Quartr. None differs. Two of the 8 I read in Develia's own report for the third quarter of 2025; the other six come from Quartr's table of reported figures. The 2024 comparison figure in that report was not restated.
 - **Fourth quarters** are the full year less nine months. Both are in print on results day, so that is fair.
 
 ## The rivals
