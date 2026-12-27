@@ -1,0 +1,10 @@
+{
+ "written": "28 December 2026, after the revenue table was typed and checked, before any customs value was opened. No rule of the formula, the rivals or the verdict is changed.",
+ "points": [
+  "Company plans: the plan is mostly given for yearly production, sometimes for shipments. Both are used as the yearly tonnes; the newest in print on the forecast day wins. Found for 2015, 2016, 2017, 2024, 2025 and 2026; the figures by year are kept in data/ because the company's papers are private copies (taken out of this public file on 28 December 2026, nothing else changed). None found for 2018 and 2019, where the named fallback applies.",
+  "The rival 'last quarter x usual season' is the same arithmetic as 'year ago x latest growth'; both names are kept.",
+  "Every year-ago amount in the company's papers equals the first print a year earlier (27 of 27), so no restated bases exist.",
+  "Seen while looking for plans in the company's slides (after the freeze, before customs): the company prints the size of its price revaluation in 2023 to 2026. It confirms that this item can be large. The 0.5 in the price step stays."
+ ],
+ "fingerprints": {"revenue.csv": "2bb71b87c53b454c", "tonnes.csv": "a7d00a461c7017d0", "plan.csv": "834dfe52cc67d02a"}
+}
