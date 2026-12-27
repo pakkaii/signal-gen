@@ -1,0 +1,338 @@
+## Grade A: the fixed formula against the hardest forecast without the customs file
+  Hardest with every quarter: R04_year_ago_x_growth: ('worth building', 20, 27, 5, 8, 9.429880760807178, 17.91102210690162)
+  Also harder on its own 26 quarters: R09_last_x_season_2_years: ('worth building', 19, 26, 5, 8, 9.543932042115053, 16.988584514800706)
+VERDICT BY THE BAR: worth building
+## Grade B: against the hardest shorter form or side version
+  S1_year_ago_x_customs_reais ('skip', 11, 27, 3, 8, 9.429880760807178, 10.023097699100717)
+
+## Counted: 27 quarters
+  OURS                                       n 27 miss    9.43% | ours there   9.43%, ours closer  0 | beats R04_year_ago_x_growth: 20
+  S1_year_ago_x_customs_reais                n 27 miss   10.02% | ours there   9.43%, ours closer 11 | beats R04_year_ago_x_growth: 19
+  S2_last_quarter_x_customs_reais            n 27 miss   15.06% | ours there   9.43%, ours closer 21 | beats R04_year_ago_x_growth: 15
+  S3_customs_half_month_earlier              n 26 miss    8.40% | ours there   9.54%, ours closer  9 | beats R04_year_ago_x_growth: 20
+  R01_last_quarter                           n 27 miss   19.05% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth: 12
+  R02_year_ago                               n 27 miss   23.28% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth: 12
+  R03_half_half                              n 27 miss   18.17% | ours there   9.43%, ours closer 19 | beats R04_year_ago_x_growth: 11
+  R04_year_ago_x_growth                      n 27 miss   17.91% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth:  0
+  R05_average_3                              n 27 miss   19.29% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth: 14
+  R06_average_4                              n 27 miss   19.46% | ours there   9.43%, ours closer 19 | beats R04_year_ago_x_growth: 14
+  R07_average_6                              n 27 miss   21.19% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth: 12
+  R08_same_quarter_2_years                   n 27 miss   21.58% | ours there   9.43%, ours closer 21 | beats R04_year_ago_x_growth: 11
+  R09_last_x_season_2_years                  n 26 miss   16.99% | ours there   9.54%, ours closer 19 | beats R04_year_ago_x_growth: 14
+  R10_mean_last_and_growth                   n 27 miss   18.32% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth: 12
+  R01_last_quarter_fx                        n 27 miss   20.07% | ours there   9.43%, ours closer 21 | beats R04_year_ago_x_growth: 11
+  R02_year_ago_fx                            n 27 miss   24.26% | ours there   9.43%, ours closer 19 | beats R04_year_ago_x_growth: 13
+  R03_half_half_fx                           n 27 miss   19.51% | ours there   9.43%, ours closer 18 | beats R04_year_ago_x_growth: 12
+  R04_year_ago_x_growth_fx                   n 27 miss   18.04% | ours there   9.43%, ours closer 18 | beats R04_year_ago_x_growth: 13
+  R05_average_3_fx                           n 27 miss   21.33% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth: 14
+  R06_average_4_fx                           n 27 miss   21.45% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth: 12
+  R07_average_6_fx                           n 27 miss   24.59% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth: 12
+  R08_same_quarter_2_years_fx                n 27 miss   28.32% | ours there   9.43%, ours closer 22 | beats R04_year_ago_x_growth: 13
+  R09_last_x_season_2_years_fx               n 26 miss   18.02% | ours there   9.54%, ours closer 19 | beats R04_year_ago_x_growth: 11
+  R10_mean_last_and_growth_fx                n 27 miss   18.23% | ours there   9.43%, ours closer 19 | beats R04_year_ago_x_growth: 11
+  R11_year_ago_tonnes_x_last_price_fx        n 27 miss   23.94% | ours there   9.43%, ours closer 19 | beats R04_year_ago_x_growth: 14
+  R12_average_4_tonnes_x_last_price_fx       n 27 miss   21.79% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth: 14
+  R13_half_half_tonnes_x_last_price_fx       n 27 miss   18.68% | ours there   9.43%, ours closer 16 | beats R04_year_ago_x_growth: 10
+  B1_customs_reais_alone                     n 27 miss   23.01% | ours there   9.43%, ours closer 23 | beats R04_year_ago_x_growth:  9
+  B2_no_exchange_rate_step                   n 27 miss   14.63% | ours there   9.43%, ours closer 19 | beats R04_year_ago_x_growth: 14
+  B3_kilos_x_4q_ratio                        n 27 miss   16.71% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth: 12
+  B4_kilos_x_4q_ratio_fx                     n 27 miss   12.02% | ours there   9.43%, ours closer 15 | beats R04_year_ago_x_growth: 17
+  B5_old_rule_last_quarter_x_kilos           n 27 miss   15.90% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth: 15
+  B6_old_rule_year_ago_x_kilos               n 27 miss   22.42% | ours there   9.43%, ours closer 21 | beats R04_year_ago_x_growth: 11
+  B7_last_quarter_x_kilos_fx                 n 27 miss   16.22% | ours there   9.43%, ours closer 24 | beats R04_year_ago_x_growth: 15
+  B8_year_ago_x_kilos_fx                     n 27 miss   14.02% | ours there   9.43%, ours closer 15 | beats R04_year_ago_x_growth: 17
+  B9_last_quarter_x_dollars                  n 27 miss   14.99% | ours there   9.43%, ours closer 20 | beats R04_year_ago_x_growth: 14
+  B10_year_ago_x_dollars                     n 27 miss   18.73% | ours there   9.43%, ours closer 21 | beats R04_year_ago_x_growth: 12
+  R14_plan_budget_45_a_quarter_x_last_price_fx n  7 miss   31.50% | ours there  15.30%, ours closer  4 | beats R04_year_ago_x_growth:  3
+  R14_plan_year_180_less_done_x_last_price_fx n  4 miss   24.07% | ours there  14.51%, ours closer  1 | beats R04_year_ago_x_growth:  2
+
+## Last eight counted: 8 quarters
+  OURS                                       n  8 miss   13.50% | ours there  13.50%, ours closer  0 | beats R04_year_ago_x_growth:  5
+  S1_year_ago_x_customs_reais                n  8 miss   16.24% | ours there  13.50%, ours closer  3 | beats R04_year_ago_x_growth:  5
+  S2_last_quarter_x_customs_reais            n  8 miss   14.63% | ours there  13.50%, ours closer  4 | beats R04_year_ago_x_growth:  6
+  S3_customs_half_month_earlier              n  8 miss   15.87% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  5
+  R01_last_quarter                           n  8 miss   32.21% | ours there  13.50%, ours closer  7 | beats R04_year_ago_x_growth:  1
+  R02_year_ago                               n  8 miss   19.65% | ours there  13.50%, ours closer  5 | beats R04_year_ago_x_growth:  5
+  R03_half_half                              n  8 miss   18.84% | ours there  13.50%, ours closer  5 | beats R04_year_ago_x_growth:  3
+  R04_year_ago_x_growth                      n  8 miss   17.49% | ours there  13.50%, ours closer  5 | beats R04_year_ago_x_growth:  0
+  R05_average_3                              n  8 miss   29.07% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  3
+  R06_average_4                              n  8 miss   25.23% | ours there  13.50%, ours closer  5 | beats R04_year_ago_x_growth:  4
+  R07_average_6                              n  8 miss   27.29% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  4
+  R08_same_quarter_2_years                   n  8 miss   20.22% | ours there  13.50%, ours closer  5 | beats R04_year_ago_x_growth:  3
+  R09_last_x_season_2_years                  n  8 miss   20.70% | ours there  13.50%, ours closer  5 | beats R04_year_ago_x_growth:  3
+  R10_mean_last_and_growth                   n  8 miss   24.40% | ours there  13.50%, ours closer  5 | beats R04_year_ago_x_growth:  1
+  R01_last_quarter_fx                        n  8 miss   33.20% | ours there  13.50%, ours closer  7 | beats R04_year_ago_x_growth:  1
+  R02_year_ago_fx                            n  8 miss   16.74% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  5
+  R03_half_half_fx                           n  8 miss   19.60% | ours there  13.50%, ours closer  4 | beats R04_year_ago_x_growth:  3
+  R04_year_ago_x_growth_fx                   n  8 miss   15.34% | ours there  13.50%, ours closer  5 | beats R04_year_ago_x_growth:  5
+  R05_average_3_fx                           n  8 miss   29.44% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  4
+  R06_average_4_fx                           n  8 miss   25.31% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  3
+  R07_average_6_fx                           n  8 miss   26.93% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  4
+  R08_same_quarter_2_years_fx                n  8 miss   20.42% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  4
+  R09_last_x_season_2_years_fx               n  8 miss   20.42% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  2
+  R10_mean_last_and_growth_fx                n  8 miss   23.47% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  2
+  R11_year_ago_tonnes_x_last_price_fx        n  8 miss   20.58% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  5
+  R12_average_4_tonnes_x_last_price_fx       n  8 miss   27.85% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  5
+  R13_half_half_tonnes_x_last_price_fx       n  8 miss   19.84% | ours there  13.50%, ours closer  4 | beats R04_year_ago_x_growth:  2
+  B1_customs_reais_alone                     n  8 miss   27.71% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  3
+  B2_no_exchange_rate_step                   n  8 miss   13.94% | ours there  13.50%, ours closer  4 | beats R04_year_ago_x_growth:  5
+  B3_kilos_x_4q_ratio                        n  8 miss   14.15% | ours there  13.50%, ours closer  3 | beats R04_year_ago_x_growth:  5
+  B4_kilos_x_4q_ratio_fx                     n  8 miss   13.80% | ours there  13.50%, ours closer  3 | beats R04_year_ago_x_growth:  5
+  B5_old_rule_last_quarter_x_kilos           n  8 miss   14.07% | ours there  13.50%, ours closer  4 | beats R04_year_ago_x_growth:  6
+  B6_old_rule_year_ago_x_kilos               n  8 miss   18.27% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  3
+  B7_last_quarter_x_kilos_fx                 n  8 miss   16.26% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  6
+  B8_year_ago_x_kilos_fx                     n  8 miss   16.28% | ours there  13.50%, ours closer  4 | beats R04_year_ago_x_growth:  5
+  B9_last_quarter_x_dollars                  n  8 miss   13.56% | ours there  13.50%, ours closer  4 | beats R04_year_ago_x_growth:  6
+  B10_year_ago_x_dollars                     n  8 miss   18.18% | ours there  13.50%, ours closer  6 | beats R04_year_ago_x_growth:  3
+  R14_plan_budget_45_a_quarter_x_last_price_fx n  7 miss   31.50% | ours there  15.30%, ours closer  4 | beats R04_year_ago_x_growth:  3
+  R14_plan_year_180_less_done_x_last_price_fx n  4 miss   24.07% | ours there  14.51%, ours closer  1 | beats R04_year_ago_x_growth:  2
+
+## 2015 to 2018: 16 quarters
+  OURS                                       n 16 miss    6.73% | ours there   6.73%, ours closer  0 | beats R04_year_ago_x_growth: 13
+  S1_year_ago_x_customs_reais                n 16 miss    6.96% | ours there   6.73%, ours closer  7 | beats R04_year_ago_x_growth: 12
+  S2_last_quarter_x_customs_reais            n 16 miss   12.85% | ours there   6.73%, ours closer 14 | beats R04_year_ago_x_growth:  9
+  S3_customs_half_month_earlier              n 15 miss    4.80% | ours there   6.75%, ours closer  2 | beats R04_year_ago_x_growth: 13
+  R01_last_quarter                           n 16 miss   12.40% | ours there   6.73%, ours closer 11 | beats R04_year_ago_x_growth: 10
+  R02_year_ago                               n 16 miss   26.67% | ours there   6.73%, ours closer 14 | beats R04_year_ago_x_growth:  6
+  R03_half_half                              n 16 miss   18.02% | ours there   6.73%, ours closer 12 | beats R04_year_ago_x_growth:  7
+  R04_year_ago_x_growth                      n 16 miss   18.73% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth:  0
+  R05_average_3                              n 16 miss   15.25% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth: 10
+  R06_average_4                              n 16 miss   17.45% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth:  9
+  R07_average_6                              n 16 miss   19.17% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth:  7
+  R08_same_quarter_2_years                   n 16 miss   25.11% | ours there   6.73%, ours closer 15 | beats R04_year_ago_x_growth:  6
+  R09_last_x_season_2_years                  n 15 miss   16.40% | ours there   6.75%, ours closer 13 | beats R04_year_ago_x_growth: 10
+  R10_mean_last_and_growth                   n 16 miss   15.52% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth: 10
+  R01_last_quarter_fx                        n 16 miss   14.21% | ours there   6.73%, ours closer 12 | beats R04_year_ago_x_growth:  9
+  R02_year_ago_fx                            n 16 miss   31.12% | ours there   6.73%, ours closer 12 | beats R04_year_ago_x_growth:  6
+  R03_half_half_fx                           n 16 miss   20.87% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth:  8
+  R04_year_ago_x_growth_fx                   n 16 miss   20.89% | ours there   6.73%, ours closer 12 | beats R04_year_ago_x_growth:  6
+  R05_average_3_fx                           n 16 miss   18.66% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth:  9
+  R06_average_4_fx                           n 16 miss   21.34% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth:  8
+  R07_average_6_fx                           n 16 miss   25.56% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth:  7
+  R08_same_quarter_2_years_fx                n 16 miss   36.37% | ours there   6.73%, ours closer 15 | beats R04_year_ago_x_growth:  6
+  R09_last_x_season_2_years_fx               n 15 miss   17.53% | ours there   6.75%, ours closer 11 | beats R04_year_ago_x_growth:  8
+  R10_mean_last_and_growth_fx                n 16 miss   16.57% | ours there   6.73%, ours closer 11 | beats R04_year_ago_x_growth:  8
+  R11_year_ago_tonnes_x_last_price_fx        n 16 miss   27.79% | ours there   6.73%, ours closer 12 | beats R04_year_ago_x_growth:  7
+  R12_average_4_tonnes_x_last_price_fx       n 16 miss   20.05% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth:  8
+  R13_half_half_tonnes_x_last_price_fx       n 16 miss   19.47% | ours there   6.73%, ours closer 11 | beats R04_year_ago_x_growth:  7
+  B1_customs_reais_alone                     n 16 miss   21.03% | ours there   6.73%, ours closer 15 | beats R04_year_ago_x_growth:  5
+  B2_no_exchange_rate_step                   n 16 miss   15.11% | ours there   6.73%, ours closer 14 | beats R04_year_ago_x_growth:  8
+  B3_kilos_x_4q_ratio                        n 16 miss   18.38% | ours there   6.73%, ours closer 15 | beats R04_year_ago_x_growth:  6
+  B4_kilos_x_4q_ratio_fx                     n 16 miss   10.85% | ours there   6.73%, ours closer 10 | beats R04_year_ago_x_growth: 10
+  B5_old_rule_last_quarter_x_kilos           n 16 miss   14.77% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth:  9
+  B6_old_rule_year_ago_x_kilos               n 16 miss   25.59% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth:  7
+  B7_last_quarter_x_kilos_fx                 n 16 miss   14.09% | ours there   6.73%, ours closer 15 | beats R04_year_ago_x_growth:  9
+  B8_year_ago_x_kilos_fx                     n 16 miss   13.15% | ours there   6.73%, ours closer 10 | beats R04_year_ago_x_growth: 10
+  B9_last_quarter_x_dollars                  n 16 miss   13.39% | ours there   6.73%, ours closer 13 | beats R04_year_ago_x_growth:  8
+  B10_year_ago_x_dollars                     n 16 miss   20.56% | ours there   6.73%, ours closer 14 | beats R04_year_ago_x_growth:  8
+
+## 2024 on: 11 quarters
+  OURS                                       n 11 miss   13.35% | ours there  13.35%, ours closer  0 | beats R04_year_ago_x_growth:  7
+  S1_year_ago_x_customs_reais                n 11 miss   14.47% | ours there  13.35%, ours closer  4 | beats R04_year_ago_x_growth:  7
+  S2_last_quarter_x_customs_reais            n 11 miss   18.27% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  6
+  S3_customs_half_month_earlier              n 11 miss   13.31% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  7
+  R01_last_quarter                           n 11 miss   28.72% | ours there  13.35%, ours closer  9 | beats R04_year_ago_x_growth:  2
+  R02_year_ago                               n 11 miss   18.35% | ours there  13.35%, ours closer  6 | beats R04_year_ago_x_growth:  6
+  R03_half_half                              n 11 miss   18.38% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  4
+  R04_year_ago_x_growth                      n 11 miss   16.72% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  0
+  R05_average_3                              n 11 miss   25.17% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  4
+  R06_average_4                              n 11 miss   22.38% | ours there  13.35%, ours closer  6 | beats R04_year_ago_x_growth:  5
+  R07_average_6                              n 11 miss   24.14% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  5
+  R08_same_quarter_2_years                   n 11 miss   16.44% | ours there  13.35%, ours closer  6 | beats R04_year_ago_x_growth:  5
+  R09_last_x_season_2_years                  n 11 miss   17.79% | ours there  13.35%, ours closer  6 | beats R04_year_ago_x_growth:  4
+  R10_mean_last_and_growth                   n 11 miss   22.40% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  2
+  R01_last_quarter_fx                        n 11 miss   28.59% | ours there  13.35%, ours closer  9 | beats R04_year_ago_x_growth:  2
+  R02_year_ago_fx                            n 11 miss   14.29% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  7
+  R03_half_half_fx                           n 11 miss   17.53% | ours there  13.35%, ours closer  5 | beats R04_year_ago_x_growth:  4
+  R04_year_ago_x_growth_fx                   n 11 miss   13.89% | ours there  13.35%, ours closer  6 | beats R04_year_ago_x_growth:  7
+  R05_average_3_fx                           n 11 miss   25.21% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  5
+  R06_average_4_fx                           n 11 miss   21.60% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  4
+  R07_average_6_fx                           n 11 miss   23.19% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  5
+  R08_same_quarter_2_years_fx                n 11 miss   16.60% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  7
+  R09_last_x_season_2_years_fx               n 11 miss   18.70% | ours there  13.35%, ours closer  8 | beats R04_year_ago_x_growth:  3
+  R10_mean_last_and_growth_fx                n 11 miss   20.66% | ours there  13.35%, ours closer  8 | beats R04_year_ago_x_growth:  3
+  R11_year_ago_tonnes_x_last_price_fx        n 11 miss   18.35% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  7
+  R12_average_4_tonnes_x_last_price_fx       n 11 miss   24.34% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  6
+  R13_half_half_tonnes_x_last_price_fx       n 11 miss   17.53% | ours there  13.35%, ours closer  5 | beats R04_year_ago_x_growth:  3
+  B1_customs_reais_alone                     n 11 miss   25.88% | ours there  13.35%, ours closer  8 | beats R04_year_ago_x_growth:  4
+  B2_no_exchange_rate_step                   n 11 miss   13.93% | ours there  13.35%, ours closer  5 | beats R04_year_ago_x_growth:  6
+  B3_kilos_x_4q_ratio                        n 11 miss   14.27% | ours there  13.35%, ours closer  5 | beats R04_year_ago_x_growth:  6
+  B4_kilos_x_4q_ratio_fx                     n 11 miss   13.71% | ours there  13.35%, ours closer  5 | beats R04_year_ago_x_growth:  7
+  B5_old_rule_last_quarter_x_kilos           n 11 miss   17.55% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  6
+  B6_old_rule_year_ago_x_kilos               n 11 miss   17.81% | ours there  13.35%, ours closer  8 | beats R04_year_ago_x_growth:  4
+  B7_last_quarter_x_kilos_fx                 n 11 miss   19.32% | ours there  13.35%, ours closer  9 | beats R04_year_ago_x_growth:  6
+  B8_year_ago_x_kilos_fx                     n 11 miss   15.27% | ours there  13.35%, ours closer  5 | beats R04_year_ago_x_growth:  7
+  B9_last_quarter_x_dollars                  n 11 miss   17.30% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  6
+  B10_year_ago_x_dollars                     n 11 miss   16.08% | ours there  13.35%, ours closer  7 | beats R04_year_ago_x_growth:  4
+  R14_plan_budget_45_a_quarter_x_last_price_fx n  7 miss   31.50% | ours there  15.30%, ours closer  4 | beats R04_year_ago_x_growth:  3
+  R14_plan_year_180_less_done_x_last_price_fx n  4 miss   24.07% | ours there  14.51%, ours closer  1 | beats R04_year_ago_x_growth:  2
+
+## Counted, without quarters seen before: 25 quarters
+  OURS                                       n 25 miss    9.23% | ours there   9.23%, ours closer  0 | beats R04_year_ago_x_growth: 18
+  S1_year_ago_x_customs_reais                n 25 miss   10.07% | ours there   9.23%, ours closer 11 | beats R04_year_ago_x_growth: 17
+  S2_last_quarter_x_customs_reais            n 25 miss   15.49% | ours there   9.23%, ours closer 21 | beats R04_year_ago_x_growth: 13
+  S3_customs_half_month_earlier              n 24 miss    7.98% | ours there   9.35%, ours closer  7 | beats R04_year_ago_x_growth: 18
+  R01_last_quarter                           n 25 miss   19.67% | ours there   9.23%, ours closer 19 | beats R04_year_ago_x_growth: 11
+  R02_year_ago                               n 25 miss   24.19% | ours there   9.23%, ours closer 19 | beats R04_year_ago_x_growth: 10
+  R03_half_half                              n 25 miss   19.44% | ours there   9.23%, ours closer 19 | beats R04_year_ago_x_growth:  9
+  R04_year_ago_x_growth                      n 25 miss   17.42% | ours there   9.23%, ours closer 18 | beats R04_year_ago_x_growth:  0
+  R05_average_3                              n 25 miss   19.05% | ours there   9.23%, ours closer 18 | beats R04_year_ago_x_growth: 13
+  R06_average_4                              n 25 miss   19.91% | ours there   9.23%, ours closer 18 | beats R04_year_ago_x_growth: 12
+  R07_average_6                              n 25 miss   21.74% | ours there   9.23%, ours closer 18 | beats R04_year_ago_x_growth: 10
+  R08_same_quarter_2_years                   n 25 miss   22.37% | ours there   9.23%, ours closer 20 | beats R04_year_ago_x_growth: 10
+  R09_last_x_season_2_years                  n 24 miss   17.13% | ours there   9.35%, ours closer 18 | beats R04_year_ago_x_growth: 12
+  R10_mean_last_and_growth                   n 25 miss   18.46% | ours there   9.23%, ours closer 19 | beats R04_year_ago_x_growth: 11
+  R01_last_quarter_fx                        n 25 miss   20.68% | ours there   9.23%, ours closer 20 | beats R04_year_ago_x_growth: 10
+  R02_year_ago_fx                            n 25 miss   25.59% | ours there   9.23%, ours closer 18 | beats R04_year_ago_x_growth: 11
+  R03_half_half_fx                           n 25 miss   20.88% | ours there   9.23%, ours closer 18 | beats R04_year_ago_x_growth: 10
+  R04_year_ago_x_growth_fx                   n 25 miss   18.24% | ours there   9.23%, ours closer 16 | beats R04_year_ago_x_growth: 11
+  R05_average_3_fx                           n 25 miss   21.01% | ours there   9.23%, ours closer 18 | beats R04_year_ago_x_growth: 13
+  R06_average_4_fx                           n 25 miss   21.80% | ours there   9.23%, ours closer 18 | beats R04_year_ago_x_growth: 11
+  R07_average_6_fx                           n 25 miss   25.18% | ours there   9.23%, ours closer 18 | beats R04_year_ago_x_growth: 10
+  R08_same_quarter_2_years_fx                n 25 miss   30.02% | ours there   9.23%, ours closer 21 | beats R04_year_ago_x_growth: 11
+  R09_last_x_season_2_years_fx               n 24 miss   18.61% | ours there   9.35%, ours closer 18 | beats R04_year_ago_x_growth:  9
+  R10_mean_last_and_growth_fx                n 25 miss   18.81% | ours there   9.23%, ours closer 18 | beats R04_year_ago_x_growth:  9
+  R11_year_ago_tonnes_x_last_price_fx        n 25 miss   25.23% | ours there   9.23%, ours closer 18 | beats R04_year_ago_x_growth: 12
+  R12_average_4_tonnes_x_last_price_fx       n 25 miss   22.10% | ours there   9.23%, ours closer 18 | beats R04_year_ago_x_growth: 12
+  R13_half_half_tonnes_x_last_price_fx       n 25 miss   19.99% | ours there   9.23%, ours closer 16 | beats R04_year_ago_x_growth:  8
+  B1_customs_reais_alone                     n 25 miss   23.96% | ours there   9.23%, ours closer 22 | beats R04_year_ago_x_growth:  7
+  B2_no_exchange_rate_step                   n 25 miss   15.15% | ours there   9.23%, ours closer 19 | beats R04_year_ago_x_growth: 12
+  B3_kilos_x_4q_ratio                        n 25 miss   17.48% | ours there   9.23%, ours closer 20 | beats R04_year_ago_x_growth: 10
+  B4_kilos_x_4q_ratio_fx                     n 25 miss   12.13% | ours there   9.23%, ours closer 15 | beats R04_year_ago_x_growth: 15
+  B5_old_rule_last_quarter_x_kilos           n 25 miss   16.57% | ours there   9.23%, ours closer 20 | beats R04_year_ago_x_growth: 13
+  B6_old_rule_year_ago_x_kilos               n 25 miss   23.39% | ours there   9.23%, ours closer 20 | beats R04_year_ago_x_growth:  9
+  B7_last_quarter_x_kilos_fx                 n 25 miss   16.69% | ours there   9.23%, ours closer 23 | beats R04_year_ago_x_growth: 13
+  B8_year_ago_x_kilos_fx                     n 25 miss   14.51% | ours there   9.23%, ours closer 15 | beats R04_year_ago_x_growth: 15
+  B9_last_quarter_x_dollars                  n 25 miss   15.63% | ours there   9.23%, ours closer 20 | beats R04_year_ago_x_growth: 12
+  B10_year_ago_x_dollars                     n 25 miss   19.30% | ours there   9.23%, ours closer 20 | beats R04_year_ago_x_growth: 10
+  R14_plan_budget_45_a_quarter_x_last_price_fx n  5 miss   41.56% | ours there  16.65%, ours closer  4 | beats R04_year_ago_x_growth:  1
+  R14_plan_year_180_less_done_x_last_price_fx n  3 miss   31.30% | ours there  14.50%, ours closer  1 | beats R04_year_ago_x_growth:  1
+
+## Not counted (2019 to 2023): 14 quarters
+  OURS                                       n 14 miss   10.61% | ours there  10.61%, ours closer  0 | beats R04_year_ago_x_growth: 11
+  S1_year_ago_x_customs_reais                n 14 miss   14.47% | ours there  10.61%, ours closer  8 | beats R04_year_ago_x_growth: 10
+  S2_last_quarter_x_customs_reais            n 14 miss   13.05% | ours there  10.61%, ours closer  7 | beats R04_year_ago_x_growth: 10
+  S3_customs_half_month_earlier              n 14 miss   13.42% | ours there  10.61%, ours closer  9 | beats R04_year_ago_x_growth: 10
+  R01_last_quarter                           n 14 miss   21.42% | ours there  10.61%, ours closer 11 | beats R04_year_ago_x_growth:  7
+  R02_year_ago                               n 14 miss   37.73% | ours there  10.61%, ours closer 12 | beats R04_year_ago_x_growth:  8
+  R03_half_half                              n 14 miss   25.37% | ours there  10.61%, ours closer 10 | beats R04_year_ago_x_growth:  9
+  R04_year_ago_x_growth                      n 13 miss   45.18% | ours there  11.37%, ours closer 11 | beats R04_year_ago_x_growth:  0
+  R05_average_3                              n 14 miss   22.52% | ours there  10.61%, ours closer 11 | beats R04_year_ago_x_growth:  9
+  R06_average_4                              n 14 miss   23.60% | ours there  10.61%, ours closer 10 | beats R04_year_ago_x_growth:  9
+  R07_average_6                              n 14 miss   29.08% | ours there  10.61%, ours closer 12 | beats R04_year_ago_x_growth:  9
+  R08_same_quarter_2_years                   n 12 miss   40.27% | ours there   9.42%, ours closer 10 | beats R04_year_ago_x_growth:  3
+  R09_last_x_season_2_years                  n 10 miss   32.38% | ours there  10.86%, ours closer  8 | beats R04_year_ago_x_growth:  4
+  R10_mean_last_and_growth                   n 13 miss   29.90% | ours there  11.37%, ours closer 11 | beats R04_year_ago_x_growth:  8
+  R01_last_quarter_fx                        n 14 miss   20.58% | ours there  10.61%, ours closer 11 | beats R04_year_ago_x_growth:  7
+  R02_year_ago_fx                            n 14 miss   39.40% | ours there  10.61%, ours closer 12 | beats R04_year_ago_x_growth:  7
+  R03_half_half_fx                           n 14 miss   26.37% | ours there  10.61%, ours closer 10 | beats R04_year_ago_x_growth:  9
+  R04_year_ago_x_growth_fx                   n 13 miss   40.42% | ours there  11.37%, ours closer 11 | beats R04_year_ago_x_growth:  8
+  R05_average_3_fx                           n 14 miss   21.84% | ours there  10.61%, ours closer 10 | beats R04_year_ago_x_growth: 10
+  R06_average_4_fx                           n 14 miss   24.36% | ours there  10.61%, ours closer 10 | beats R04_year_ago_x_growth:  8
+  R07_average_6_fx                           n 14 miss   30.02% | ours there  10.61%, ours closer 12 | beats R04_year_ago_x_growth:  9
+  R08_same_quarter_2_years_fx                n 12 miss   41.60% | ours there   9.42%, ours closer 12 | beats R04_year_ago_x_growth:  3
+  R09_last_x_season_2_years_fx               n 10 miss   31.70% | ours there  10.86%, ours closer  8 | beats R04_year_ago_x_growth:  5
+  R10_mean_last_and_growth_fx                n 13 miss   26.19% | ours there  11.37%, ours closer 10 | beats R04_year_ago_x_growth:  9
+  R11_year_ago_tonnes_x_last_price_fx        n 12 miss   29.54% | ours there  11.66%, ours closer 10 | beats R04_year_ago_x_growth:  7
+  R12_average_4_tonnes_x_last_price_fx       n 12 miss   19.95% | ours there  11.66%, ours closer  9 | beats R04_year_ago_x_growth:  8
+  R13_half_half_tonnes_x_last_price_fx       n 12 miss   21.06% | ours there  11.66%, ours closer  8 | beats R04_year_ago_x_growth:  6
+  B1_customs_reais_alone                     n 14 miss   30.47% | ours there  10.61%, ours closer 13 | beats R04_year_ago_x_growth:  5
+  B2_no_exchange_rate_step                   n 14 miss   11.87% | ours there  10.61%, ours closer  9 | beats R04_year_ago_x_growth: 10
+  B3_kilos_x_4q_ratio                        n 14 miss   11.89% | ours there  10.61%, ours closer  7 | beats R04_year_ago_x_growth: 10
+  B4_kilos_x_4q_ratio_fx                     n 14 miss   11.38% | ours there  10.61%, ours closer  8 | beats R04_year_ago_x_growth: 11
+  B5_old_rule_last_quarter_x_kilos           n 14 miss   13.32% | ours there  10.61%, ours closer  9 | beats R04_year_ago_x_growth: 11
+  B6_old_rule_year_ago_x_kilos               n 14 miss   11.72% | ours there  10.61%, ours closer  8 | beats R04_year_ago_x_growth: 11
+  B7_last_quarter_x_kilos_fx                 n 14 miss   13.01% | ours there  10.61%, ours closer  9 | beats R04_year_ago_x_growth: 10
+  B8_year_ago_x_kilos_fx                     n 14 miss   15.19% | ours there  10.61%, ours closer  8 | beats R04_year_ago_x_growth: 11
+  B9_last_quarter_x_dollars                  n 14 miss   14.40% | ours there  10.61%, ours closer  9 | beats R04_year_ago_x_growth: 10
+  B10_year_ago_x_dollars                     n 14 miss   13.38% | ours there  10.61%, ours closer 10 | beats R04_year_ago_x_growth: 10
+
+## All: 41 quarters
+  OURS                                       n 41 miss    9.83% | ours there   9.83%, ours closer  0 | beats R04_year_ago_x_growth: 31
+  S1_year_ago_x_customs_reais                n 41 miss   11.54% | ours there   9.83%, ours closer 19 | beats R04_year_ago_x_growth: 29
+  S2_last_quarter_x_customs_reais            n 41 miss   14.37% | ours there   9.83%, ours closer 28 | beats R04_year_ago_x_growth: 25
+  S3_customs_half_month_earlier              n 40 miss   10.16% | ours there   9.92%, ours closer 18 | beats R04_year_ago_x_growth: 30
+  R01_last_quarter                           n 41 miss   19.86% | ours there   9.83%, ours closer 31 | beats R04_year_ago_x_growth: 19
+  R02_year_ago                               n 41 miss   28.21% | ours there   9.83%, ours closer 32 | beats R04_year_ago_x_growth: 20
+  R03_half_half                              n 41 miss   20.63% | ours there   9.83%, ours closer 29 | beats R04_year_ago_x_growth: 20
+  R04_year_ago_x_growth                      n 40 miss   26.77% | ours there  10.06%, ours closer 31 | beats R04_year_ago_x_growth:  0
+  R05_average_3                              n 41 miss   20.39% | ours there   9.83%, ours closer 31 | beats R04_year_ago_x_growth: 23
+  R06_average_4                              n 41 miss   20.87% | ours there   9.83%, ours closer 29 | beats R04_year_ago_x_growth: 23
+  R07_average_6                              n 41 miss   23.89% | ours there   9.83%, ours closer 32 | beats R04_year_ago_x_growth: 21
+  R08_same_quarter_2_years                   n 39 miss   27.33% | ours there   9.43%, ours closer 31 | beats R04_year_ago_x_growth: 14
+  R09_last_x_season_2_years                  n 36 miss   21.26% | ours there   9.91%, ours closer 27 | beats R04_year_ago_x_growth: 18
+  R10_mean_last_and_growth                   n 40 miss   22.08% | ours there  10.06%, ours closer 31 | beats R04_year_ago_x_growth: 20
+  R01_last_quarter_fx                        n 41 miss   20.25% | ours there   9.83%, ours closer 32 | beats R04_year_ago_x_growth: 18
+  R02_year_ago_fx                            n 41 miss   29.43% | ours there   9.83%, ours closer 31 | beats R04_year_ago_x_growth: 20
+  R03_half_half_fx                           n 41 miss   21.85% | ours there   9.83%, ours closer 28 | beats R04_year_ago_x_growth: 21
+  R04_year_ago_x_growth_fx                   n 40 miss   25.31% | ours there  10.06%, ours closer 29 | beats R04_year_ago_x_growth: 21
+  R05_average_3_fx                           n 41 miss   21.50% | ours there   9.83%, ours closer 30 | beats R04_year_ago_x_growth: 24
+  R06_average_4_fx                           n 41 miss   22.44% | ours there   9.83%, ours closer 30 | beats R04_year_ago_x_growth: 20
+  R07_average_6_fx                           n 41 miss   26.45% | ours there   9.83%, ours closer 32 | beats R04_year_ago_x_growth: 21
+  R08_same_quarter_2_years_fx                n 39 miss   32.41% | ours there   9.43%, ours closer 34 | beats R04_year_ago_x_growth: 16
+  R09_last_x_season_2_years_fx               n 36 miss   21.82% | ours there   9.91%, ours closer 27 | beats R04_year_ago_x_growth: 16
+  R10_mean_last_and_growth_fx                n 40 miss   20.82% | ours there  10.06%, ours closer 29 | beats R04_year_ago_x_growth: 20
+  R11_year_ago_tonnes_x_last_price_fx        n 39 miss   25.67% | ours there  10.12%, ours closer 29 | beats R04_year_ago_x_growth: 21
+  R12_average_4_tonnes_x_last_price_fx       n 39 miss   21.23% | ours there  10.12%, ours closer 29 | beats R04_year_ago_x_growth: 22
+  R13_half_half_tonnes_x_last_price_fx       n 39 miss   19.41% | ours there  10.12%, ours closer 24 | beats R04_year_ago_x_growth: 16
+  B1_customs_reais_alone                     n 41 miss   25.56% | ours there   9.83%, ours closer 36 | beats R04_year_ago_x_growth: 14
+  B2_no_exchange_rate_step                   n 41 miss   13.69% | ours there   9.83%, ours closer 28 | beats R04_year_ago_x_growth: 24
+  B3_kilos_x_4q_ratio                        n 41 miss   15.06% | ours there   9.83%, ours closer 27 | beats R04_year_ago_x_growth: 22
+  B4_kilos_x_4q_ratio_fx                     n 41 miss   11.80% | ours there   9.83%, ours closer 23 | beats R04_year_ago_x_growth: 28
+  B5_old_rule_last_quarter_x_kilos           n 41 miss   15.02% | ours there   9.83%, ours closer 29 | beats R04_year_ago_x_growth: 26
+  B6_old_rule_year_ago_x_kilos               n 41 miss   18.77% | ours there   9.83%, ours closer 29 | beats R04_year_ago_x_growth: 22
+  B7_last_quarter_x_kilos_fx                 n 41 miss   15.12% | ours there   9.83%, ours closer 33 | beats R04_year_ago_x_growth: 25
+  B8_year_ago_x_kilos_fx                     n 41 miss   14.42% | ours there   9.83%, ours closer 23 | beats R04_year_ago_x_growth: 28
+  B9_last_quarter_x_dollars                  n 41 miss   14.79% | ours there   9.83%, ours closer 29 | beats R04_year_ago_x_growth: 24
+  B10_year_ago_x_dollars                     n 41 miss   16.91% | ours there   9.83%, ours closer 31 | beats R04_year_ago_x_growth: 22
+  R14_plan_budget_45_a_quarter_x_last_price_fx n  7 miss   31.50% | ours there  15.30%, ours closer  4 | beats R04_year_ago_x_growth:  3
+  R14_plan_year_180_less_done_x_last_price_fx n  4 miss   24.07% | ours there  14.51%, ours closer  1 | beats R04_year_ago_x_growth:  2
+
+Leaving out one quarter: {'worth building': 11, 'build with caution': 16}
+One win flipped to a loss: 19 of 27 (70% needs 19), last eight 4
+Direction against last quarter: 23 of 27
+Right side of R04_year_ago_x_growth: 23 of 27
+Biggest third of moves: ours 11.64%, hardest 16.16%, won 6 of 9
+
+quarter reported ours gap% hardest-gap% revenue/customs-reais
+2015Q1    50.6    53.9     6.5    15.4  0.800 
+2015Q2    52.2    53.5     2.6   -11.4  0.819 
+2015Q3    48.7    44.5    -8.5    17.0  0.912 
+2015Q4    43.6    44.0     0.8    42.2  0.845 
+2016Q1    39.6    38.2    -3.6     4.9  0.873 
+2016Q2    35.2    38.0     7.8    16.1  0.797 
+2016Q3    31.4    31.1    -0.9     4.6  0.867 
+2016Q4    28.0    32.4    15.6     0.4  0.730 
+2017Q1    27.8    26.4    -5.2    -8.5  0.862 
+2017Q2    39.6    41.8     5.5   -37.6  0.769 
+2017Q3    33.3    30.4    -8.8     6.1  0.878 
+2017Q4    38.7    40.6     4.9   -23.3  0.767 
+2018Q1    36.4    36.0    -1.2     5.6  0.820 
+2018Q2    30.1    30.5     1.4    72.3  0.791 
+2018Q3    35.4    23.9   -32.4   -28.5  1.200 
+2018Q4    43.7    42.9    -1.8    -5.9  0.882 
+2019Q1    21.6    33.2    53.7    90.3  0.587 (not counted)
+2020Q4    52.8    53.3     0.9     nan  0.900 (not counted)
+2021Q1    63.0    68.0     7.9    96.1  0.836 (not counted)
+2021Q2    76.8    92.2    20.1   121.5  0.721 (not counted)
+2021Q3    57.7    48.8   -15.4    80.2  0.961 (not counted)
+2021Q4    71.3    73.9     3.7     6.2  0.803 (not counted)
+2022Q1    67.0    71.1     6.1    27.1  0.766 (not counted)
+2022Q2   102.6   115.3    12.5   -20.4  0.707 (not counted)
+2022Q3   104.9   104.0    -0.9   -26.6  0.790 (not counted)
+2022Q4    98.7   101.0     2.3    31.4  0.744 (not counted)
+2023Q1    91.2    81.5   -10.6     1.7  0.838 (not counted)
+2023Q2    82.3    82.2    -0.1    69.7  0.766 (not counted)
+2023Q3    97.0    99.0     2.1   -13.3  0.767 (not counted)
+2023Q4    93.9   105.6    12.5    -2.7  0.690 (not counted)
+2024Q1    78.0    58.6   -24.9    11.1  1.014 
+2024Q2    90.4    98.5     9.0   -22.1  0.721 
+2024Q3   119.5   113.5    -5.0   -10.8  0.813 
+2024Q4    96.9    96.0    -0.9    19.3  0.794 
+2025Q1    69.8    78.3    12.2    15.5  0.728 
+2025Q2   109.0   102.1    -6.3   -25.8  0.820 
+2025Q3   111.3    95.1   -14.6    29.4  0.929 
+2025Q4    83.0   103.7    25.0     8.8  0.658 
+2026Q1    49.4    60.4    22.3    20.9  0.643 
+2026Q2    76.0    62.7   -17.5     1.5  0.938 
+2026Q3    95.5    86.7    -9.3   -18.7  0.873 
