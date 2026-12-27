@@ -1,0 +1,109 @@
+1. COUNTS, read again from the notices
+  36 notices agree, 0 do not
+
+2. REVENUE, read by the reviewer in Quartr (million dollars)
+  checked 18 | different: []
+  total revenue against data.sec.gov: 39 quarters, differing by more than 0.6 million: [] | not there one by one: ['2022Q4', '2023Q4', '2024Q4', '2025Q4']
+
+3. DATES
+  another results filing between notice and release: 2017Q2 [('2017-07-07', '2017-07-07', '2.02,7.01,9.01', '0001564590-17-013276')]
+  notice filed before the release in every quarter: True; days: fewest 16, middle 26, most 50
+
+4. MAIN SCORE, rebuilt (the tester's 22 opponents, reading T)
+  29 counted                                      18 of 29, last 8: 8, 6.64% v 8.88% (A18), +25%: caution
+  all 31                                          18 of 31, last 8: 8, 6.44% v 9.24% (A15), +30%: caution
+  S1                                              20 of 29, last 8: 8, 5.51% v 8.88% (A18), +38%: caution
+  S2                                              14 of 29, last 8: 8, 10.88% v 8.88% (A18), -23%: skip
+  grade B, hardest shorter form                   14 of 29, last 8: 5, 6.64% v 8.25% (B4), +20%: skip
+
+5. MISSING RIVALS
+  reading T, 22 + natural, hardest                17 of 29, last 8: 8, 6.64% v 8.81% (W3), +25%: caution
+  reading T, tester's 22 only                     18 of 29, last 8: 8, 6.64% v 8.88% (A18), +25%: caution
+  reading G, 22 + natural, hardest                17 of 29, last 8: 8, 6.64% v 8.58% (W3), +23%: caution
+  reading G, tester's 22 only                     18 of 29, last 8: 8, 6.64% v 8.65% (A18), +23%: caution
+  reading G+S, 22 + natural, hardest              15 of 29, last 8: 6, 6.64% v 8.87% (W4), +25%: caution
+  reading G+S, tester's 22 only                   16 of 29, last 8: 6, 6.64% v 8.94% (A17), +26%: caution
+  reading G, every opponent under 10%, and all of the reviewer's:
+    W3 8.58%, we win 17, last 8 8, alone: caution
+    W4 8.62%, we win 15, last 8 6, alone: caution
+    D2 8.64%, we win 18, last 8 8, alone: caution
+    A18 8.65%, we win 18, last 8 8, alone: caution
+    A17 8.69%, we win 16, last 8 6, alone: caution
+    W1 8.98%, we win 17, last 8 8, alone: caution
+    W2 9.01%, we win 15, last 8 6, alone: caution
+    D1 9.09%, we win 19, last 8 8, alone: caution
+    F4 9.11%, we win 18, last 8 8, alone: caution
+    A15 9.18%, we win 17, last 8 8, alone: caution
+    F5 9.18%, we win 18, last 8 8, alone: caution
+    A14 9.21%, we win 15, last 8 6, alone: caution
+    F1 9.31%, we win 18, last 8 8, alone: caution
+    F6 9.42%, we win 19, last 8 8, alone: caution
+    H1 10.03%, we win 17, last 8 7, alone: caution
+    H2 10.07%, we win 15, last 8 5, alone: caution
+    F9 10.07%, we win 19, last 8 8, alone: caution
+    F7 10.08%, we win 16, last 8 6, alone: caution
+    F3 10.41%, we win 18, last 8 7, alone: caution
+    F2 10.49%, we win 17, last 8 6, alone: caution
+    F8 10.78%, we win 17, last 8 7, alone: caution
+    P1 12.33%, we win 22, last 8 8, alone: worth building
+    P2 12.37%, we win 20, last 8 6, alone: caution
+    D3 14.13%, we win 21, last 8 8, alone: caution (one flipped win breaks the pass)
+  mixture M1                                      17 of 29, last 8: 7, 6.64% v 8.52% (M1), +22%: caution
+  mixture M2                                      16 of 29, last 8: 6, 6.64% v 10.23% (M2), +35%: caution
+  2015 by dollar outlook, miss: {'2015Q1': {'MAIN': '9.2%', 'A18': '3.5%', 'D1': '7.2%', 'D2': '7.2%', 'D3': '34.3%'}, '2015Q2': {'MAIN': '16.7%', 'A18': '6.5%', 'D1': '0.8%', 'D2': '2.4%', 'D3': '39.3%'}, '2015Q3': {'MAIN': '3.6%', 'A18': '3.0%', 'D1': '8.3%', 'D2': '3.0%', 'D3': '56.7%'}, '2015Q4': {'MAIN': '14.7%', 'A18': '18.6%', 'D1': '28.0%', 'D2': '18.6%', 'D3': '60.4%'}}
+  word against each opponent alone, reading G: {'caution': 30, 'worth building': 8, 'caution (one flipped win breaks the pass)': 4}
+
+6. ROBUSTNESS (reading G, 22 + natural, hardest picked again)
+  counted                                         17 of 29, last 8: 8, 6.64% v 8.58% (W3), +23%: caution
+  one win flipped                                 16 of 29, last 8: 8, 6.64% v 8.58% (W3), +23%: caution
+  2015 to 2019                                     7 of 18, last 8: 4, 8.60% v 7.93% (A19), -9%: skip
+  2015 to 2017                                     3 of 11, last 8: 3, 8.97% v 5.53% (A21), -62%: too few
+  2018 to 2019 and 2024 on                        13 of 18, last 8: 8, 5.21% v 9.76% (A18), +47%: caution (one flipped win breaks the pass)
+  2024 on                                         10 of 11, last 8: 8, 3.42% v 9.13% (A18), +63%: too few
+  all 31                                          18 of 31, last 8: 8, 6.44% v 8.89% (W1), +28%: caution
+  with Q3 2016 only                               17 of 30, last 8: 8, 6.62% v 8.82% (W1), +25%: caution
+  with Q1 2018 only                               19 of 30, last 8: 8, 6.44% v 8.69% (D2), +26%: caution
+  without Q1 2019 (one-off cut)                   16 of 28, last 8: 8, 6.23% v 7.59% (W3), +18%: caution
+  without Q1 2015                                 18 of 28, last 8: 8, 6.54% v 8.69% (D2), +25%: caution
+  without the two best 2024Q1 2019Q1              15 of 27, last 8: 8, 6.43% v 7.18% (W3), +10%: caution
+    the same against the same opponent            15 of 27, last 8: 8, 6.43% v 7.18% (W3), +10%: caution
+  one quarter left out: {'caution': 29} wins 14 to 18
+  quarters with a company number                   9 of 20, last 8: 4, 8.34% v 8.58% (A20), +3%: skip
+  quarters without                                 8 of 9, last 8: 7, 2.85% v 8.59% (A06), +67%: too few
+  mean gain 1.95% points, standard error 1.45%
+  grade B                                         14 of 29, last 8: 5, 6.64% v 8.25% (B4), +20%: skip
+  grade B, 2018 to 2019 and 2024 on               14 of 18, last 8: 4, 5.21% v 8.91% (B2), +42%: caution
+  bookkeeping: the change in the count explains 90% of the change in car revenue; direction right 23 of 29
+  thin spots: hardest and the next ones, with one win flipped: {'W3': 'caution 16/29', 'W4': 'skip 14/29', 'D2': 'caution 17/29', 'A18': 'caution 17/29', 'A17': 'caution 15/29'} | reading G+S: skip
+  corrected counts as the base: our miss moves by at most 0.41% points; wins changed: []
+  2015 with revenue put off by buy-back promises added back (information only), our miss: {'2015Q1': '-0.7%', '2015Q2': '+8.2%', '2015Q3': '-2.8%', '2015Q4': '+5.6%'}
+  miss by quarter: ours, A18, hardest
+    2015Q1   9.2%   3.5%   3.5%
+    2015Q2  16.7%   6.5%   6.5%
+    2015Q3   3.6%   3.0%   3.0%
+    2015Q4  14.7%  18.6%  18.6%
+    2016Q1   7.3%   0.1%   0.1%
+    2016Q2  15.8%   0.4%   0.4%
+    2016Q4   2.4%  10.0%  10.0%
+    2017Q1   1.9%   3.4%   3.4%
+    2017Q2  11.9%   5.9%   5.9%
+    2017Q3  15.0%  15.2%  11.9%
+    2017Q4   0.1%   8.6%   8.7%
+    2018Q2  10.7%  14.2%  16.0%
+    2018Q3  12.8%   7.1%   7.5%
+    2018Q4   4.8%   2.9%   2.5%
+    2019Q1  17.9%  37.0%  36.4%
+    2019Q2   4.7%   4.4%   4.4%
+    2019Q3   2.3%   0.4%   0.4%
+    2019Q4   2.9%   9.2%   9.2%
+    2024Q1   0.9%  18.6%  18.6%
+    2024Q2   0.3%   0.4%   0.4%
+    2024Q3   3.5%   2.0%   2.0%
+    2024Q4   8.2%  12.5%  12.5%
+    2025Q1   3.7%  10.6%  10.6%
+    2025Q2   4.4%  10.5%  10.5%
+    2025Q3   1.7%  17.0%  17.0%
+    2025Q4   0.8%   1.2%   1.2%
+    2026Q1   6.7%   7.1%   7.1%
+    2026Q2   6.1%  12.5%  12.5%
+    2026Q3   1.1%   8.0%   8.0%
