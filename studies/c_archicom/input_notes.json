@@ -1,0 +1,13 @@
+{
+ "written": "27 December 2026, after the freeze and before the first score",
+ "counts": "Every count of a quarter comes from the company's own notice on www.gpw.pl and was found again in the saved page by a script. Own flats printed later with the results come from the company's slides on Quartr and from saved press copies of its results releases.",
+ "revenue": "Quarterly table of biznesradar.pl. Running totals were looked up in the company's own first prints (key-figure tables on the exchange's site up to 2017, press copies of results releases, slides on Quartr): see check_revenue.py. The table holds first prints: a later restatement of the end of 2022 is not in it. Not checked this way: 2020 and 2021 (side view only). The second and third quarters of 2018 and the first three of 2019 were checked only against rounded totals and growth rates in article titles and lead lines.",
+ "dates": "Results days are the table's; where the exchange's own time stamp is a day or more earlier (year 2016, first quarter 2018), the exchange's is used. Annual reports since 2022 are not in the exchange's list, so for them the table stands alone.",
+ "second_quarter_2017": "Falls out, as the frozen rule says: the flats of the first quarter of 2016 alone are not in print in anything found.",
+ "third_quarter_2017": "The four quarters before it are needed only as a sum, and that sum follows from the notices of January and July 2017. The split between the third and fourth quarters of 2016 follows from a growth rate rounded to a whole per cent that was printed one day after the notice. The main formula does not use the split for that forecast; one shorter form of it does.",
+ "fourth_quarter_2017": "Uses the fourth quarter of 2016 from that same rounded rate: open by about one flat in a base of several hundred.",
+ "older_counts_for_2020_and_2021": "In 2021 and 2022 the company printed new, lower counts for past quarters, without the part it sold in April 2021 and by keys instead of deeds. The rule takes the newest count in print, so forecasts for 2021 and 2022 mix two bases. Side view only.",
+ "targets": "2017 and 2018: no target for flats handed over found, only for flats sold. 2019: lowered on 26 November 2019. 2022 to 2024: none found. 2025: first together with Echo's flats, from 16 September for own flats too. 2026: only together with Echo's.",
+ "quarter_plans": "Printed for the third and fourth quarter of 2025 and the second to fourth of 2026, always together with Echo's flats.",
+ "land": "The price in the notices of 7 February and 10 April 2025 is without tax."
+}

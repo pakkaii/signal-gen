@@ -19,3 +19,86 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T15:33:16+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=286140,200,104807,,data/gpw/n_2017-07-03_286140.html
 2026-12-27T15:35:21+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=291879,200,101838,,data/gpw/n_2017-10-03_291879.html
 2026-12-27T15:35:48+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=298460,200,102421,,data/gpw/n_2018-01-02_298460.html
+2026-12-27T15:36:14+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=304076,200,101720,,data/gpw/n_2018-04-06_304076.html
+2026-12-27T15:36:43+00:00,www.gpw.pl,GET,https://www.gpw.pl/ajaxindex.php?action=GPWEspiReportUnion&start=ajaxSearch&page=komunikaty&format=html&lang=PL&letter=&offset=0&limit=100&categoryRaports%5B%5D=ESPI&typeRaports%5B%5D=P&typeRaports%5B%5D=Q&typeRaports%5B%5D=O&typeRaports%5B%5D=R&searchText=ARCHICOM&date=,200,28708,,data/gpw/plist_0.html
+2026-12-27T15:36:56+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=311618,200,104057,,data/gpw/n_2018-07-03_311618.html
+2026-12-27T15:37:03+00:00,quartr,CALL,"search_documents: handover target 2024, slides, company 20725",answered,,,
+2026-12-27T15:37:11+00:00,quartr,CALL,"search_documents: handover potential, slides and reports, company 20725",answered,,,
+2026-12-27T15:37:16+00:00,quartr,CALL,read_document 2235398 (Q4 2023 slides) pages 11-22,answered,,,
+2026-12-27T15:37:21+00:00,quartr,CALL,read_document 2235398 (Q4 2023 slides) pages 26-38,answered,,,
+2026-12-27T15:37:22+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=313686,200,102014,,data/gpw/n_2018-08-16_313686.html
+2026-12-27T15:37:27+00:00,quartr,CALL,read_document 2235391 (Q3 2024 slides) pages 14-25,answered,,,
+2026-12-27T15:37:32+00:00,quartr,CALL,read_document 2235396 (Q1 2024 slides) pages 14-25,answered,,,
+2026-12-27T15:37:37+00:00,quartr,CALL,read_document 2235394 (Q2 2024 slides) pages 17-26,answered,,,
+2026-12-27T15:37:41+00:00,quartr,CALL,read_document 2235388 (Q4 2024 slides) pages 21-28,answered,,,
+2026-12-27T15:37:49+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=316676,200,104576,,data/gpw/n_2018-10-04_316676.html
+2026-12-27T15:37:56+00:00,quartr,CALL,"search_documents: handovers in slides, July 2025 to November 2026, company 20725",answered,,,
+2026-12-27T15:38:00+00:00,quartr,CALL,read_document 4181564 (Q1 2026 slides) page 23,answered,,,
+2026-12-27T15:38:07+00:00,quartr,CALL,read_document 3232104 (Q4 2025 slides) pages 15-20,answered,,,
+2026-12-27T15:38:15+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=317429,200,103186,,data/gpw/n_2018-10-19_317429.html
+2026-12-27T15:38:17+00:00,quartr,CALL,read_document 2235401 (Q3 2023 slides) pages 28-34,answered,,,
+2026-12-27T15:38:41+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=321794,200,103969,,data/gpw/n_2019-01-07_321794.html
+2026-12-27T15:39:07+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=322741,200,103045,,data/gpw/n_2019-01-28_322741.html
+2026-12-27T15:39:33+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=325307,200,104035,,data/gpw/n_2019-03-19_325307.html
+2026-12-27T15:41:54+00:00,quartr,CALL,"search_documents: brokers' average forecast in slides, company 20725",answered,,,
+2026-12-27T15:42:44+00:00,quartr,CALL,read_document 2235385 (Q2 2025 slides) page 19,answered,,,
+2026-12-27T15:42:45+00:00,quartr,CALL,"search_documents: planned handovers in slides from October 2025, company 20725",answered,,,
+2026-12-27T15:43:28+00:00,quartr,CALL,"list_documents up to June 2023, company 20725",answered,,,
+2026-12-27T15:43:29+00:00,quartr,CALL,"search_documents: income statement in slides, May 2022 to December 2023, company 20725",answered,,,
+2026-12-27T15:44:40+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=326384,200,103995,,data/gpw/n_2019-04-03_326384.html
+2026-12-27T15:45:07+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=334358,200,106175,,data/gpw/n_2019-07-04_334358.html
+2026-12-27T15:45:33+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=334359,200,111867,,data/gpw/n_2019-07-04_334359.html
+2026-12-27T15:45:59+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=334373,200,106176,,data/gpw/n_2019-07-04_334373.html
+2026-12-27T15:46:25+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=337172,200,108988,,data/gpw/n_2019-08-27_337172.html
+2026-12-27T15:46:52+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=339396,200,104109,,data/gpw/n_2019-10-04_339396.html
+2026-12-27T15:47:18+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=339532,200,116501,,data/gpw/n_2019-10-07_339532.html
+2026-12-27T15:47:44+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=342038,200,102203,,data/gpw/n_2019-11-26_342038.html
+2026-12-27T15:47:58+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=344250,200,104036,,data/gpw/n_2020-01-08_344250.html
+2026-12-27T15:48:27+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=346222,200,103481,,data/gpw/n_2020-02-12_346222.html
+2026-12-27T15:48:40+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=349313,200,103916,,data/gpw/n_2020-04-03_349313.html
+2026-12-27T15:48:54+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=352728,200,105612,,data/gpw/n_2020-05-27_352728.html
+2026-12-27T15:49:36+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=355668,200,102513,,data/gpw/n_2020-07-03_355668.html
+2026-12-27T15:49:50+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=356493,200,104107,,data/gpw/n_2020-07-20_356493.html
+2026-12-27T15:50:04+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=361390,200,103893,,data/gpw/n_2020-10-06_361390.html
+2026-12-27T15:50:47+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=361413,200,103686,,data/gpw/n_2020-10-06_361413.html
+2026-12-27T15:51:00+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=366688,200,102539,,data/gpw/n_2021-01-11_366688.html
+2026-12-27T15:51:14+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=367009,200,104025,,data/gpw/n_2021-01-15_367009.html
+2026-12-27T15:52:10+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=369172,200,103282,,data/gpw/n_2021-02-18_369172.html
+2026-12-27T15:52:24+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=371782,200,105377,,data/gpw/n_2021-04-08_371782.html
+2026-12-27T15:52:37+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=378599,200,104904,,data/gpw/n_2021-07-07_378599.html
+2026-12-27T15:53:21+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=383399,200,103460,,data/gpw/n_2021-10-08_383399.html
+2026-12-27T15:53:34+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=388841,200,103318,,data/gpw/n_2022-01-05_388841.html
+2026-12-27T15:53:48+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=393895,200,102520,,data/gpw/n_2022-04-07_393895.html
+2026-12-27T15:54:17+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=400558,200,102772,,data/gpw/n_2022-07-04_400558.html
+2026-12-27T15:54:31+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=405470,200,102790,,data/gpw/n_2022-10-06_405470.html
+2026-12-27T15:54:44+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=409952,200,102645,,data/gpw/n_2023-01-05_409952.html
+2026-12-27T15:56:13+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=417196,200,102262,,data/gpw/n_2023-04-05_417196.html
+2026-12-27T15:56:27+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=423935,200,102589,,data/gpw/n_2023-07-05_423935.html
+2026-12-27T15:56:40+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=428377,200,104025,,data/gpw/n_2023-10-10_428377.html
+2026-12-27T15:57:27+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=433586,200,103088,,data/gpw/n_2024-01-08_433586.html
+2026-12-27T15:57:40+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=438111,200,102741,,data/gpw/n_2024-04-05_438111.html
+2026-12-27T15:57:54+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=445190,200,103067,,data/gpw/n_2024-07-08_445190.html
+2026-12-27T15:58:50+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=453665,200,103326,,data/gpw/n_2024-10-07_453665.html
+2026-12-27T15:59:04+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=459258,200,103325,,data/gpw/n_2025-01-08_459258.html
+2026-12-27T15:59:18+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=460823,200,104406,,data/gpw/n_2025-02-07_460823.html
+2026-12-27T15:59:46+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=463590,200,102999,,data/gpw/n_2025-04-04_463590.html
+2026-12-27T16:00:23+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=463875,ERR IncompleteRead(68983 bytes read),0,,
+2026-12-27T16:00:37+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=469049,200,107657,,data/gpw/n_2025-06-23_469049.html
+2026-12-27T16:00:51+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=470463,200,103659,,data/gpw/n_2025-07-07_470463.html
+2026-12-27T16:01:56+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=474949,200,103818,,data/gpw/n_2025-10-06_474949.html
+2026-12-27T16:02:10+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=479866,200,103379,,data/gpw/n_2026-01-09_479866.html
+2026-12-27T16:02:24+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=485455,200,103201,,data/gpw/n_2026-04-10_485455.html
+2026-12-27T16:03:10+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=493585,200,103486,,data/gpw/n_2026-07-09_493585.html
+2026-12-27T16:03:24+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=498652,200,111164,,data/gpw/n_2026-10-09_498652.html
+2026-12-27T16:05:45+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=463875,200,103278,,data/gpw/n_2025-04-10_463875.html
+2026-12-27T16:06:01+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=254240,200,123936,,data/gpw/p_2016-04-20_254240.html
+2026-12-27T16:06:51+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=254253,200,135386,,data/gpw/p_2016-04-20_254253.html
+2026-12-27T16:07:06+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=256649,200,141691,,data/gpw/p_2016-05-16_256649.html
+2026-12-27T16:07:39+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=264097,200,150000,,data/gpw/p_2016-08-30_264097.html
+2026-12-27T16:07:53+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=268903,200,150006,,data/gpw/p_2016-11-17_268903.html
+2026-12-27T16:08:07+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=278488,200,149995,,data/gpw/p_2017-04-11_278488.html
+2026-12-27T16:08:41+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=278527,200,136392,,data/gpw/p_2017-04-11_278527.html
+2026-12-27T16:08:55+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=282718,200,130535,,data/gpw/p_2017-05-30_282718.html
+2026-12-27T16:09:09+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=290472,200,125885,,data/gpw/p_2017-09-15_290472.html
+2026-12-27T16:09:54+00:00,www.gpw.pl,GET,https://www.gpw.pl/komunikat?geru_id=296290,200,119956,,data/gpw/p_2017-11-29_296290.html
+2026-12-27T16:10:05+00:00,www.gpw.pl,GET,"https://www.gpw.pl/attachment/Skonsolidowany_Raport_Kwartalny_Grupy_Kapitalowej_Archicom_SA.pdf,20160516_194739_0000329931,20160516",200,5798,,data/gpw/q1_2016.pdf

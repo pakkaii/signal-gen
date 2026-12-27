@@ -1,0 +1,8 @@
+{
+ "written": "27 December 2026, after the rules (commit 3c48fa1) and before the inputs were committed or anything was scored",
+ "what": "One kind of simple forecast is added: the company's own plan for the quarter itself, in flats handed over, printed with the results of an earlier quarter.",
+ "why": "While reading the company's slides for its yearly targets I found that since September 2025 some of them also plan flats by quarter. R6 point 2 asks that company guidance is a rival wherever it pins the figure. The frozen list had only the yearly target.",
+ "how": "Plan x own share of flats in the last four reported quarters (the plan counts Echo's flats too) x revenue per flat of the last four reported quarters. Where there is no plan: the yearly target spread evenly, or one of the frozen averages, each as its own rival. Also half plan or target and half average of the last four.",
+ "effect": "It can only make the hardest simple forecast harder. The main formula, the counted quarters and the bar are unchanged.",
+ "known_when_written": "By now I had seen the revenue table, the company's slides with own flats per quarter and two slides comparing the second and third quarters of 2026 with brokers' average forecast. No forecast had been worked out and no revenue per flat."
+}

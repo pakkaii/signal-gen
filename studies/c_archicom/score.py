@@ -12,12 +12,14 @@ rows = lambda f: list(csv.DictReader(open(H / "data" / f, encoding="utf8")))
 SEEN = {qi(x) for x in "2018Q4 2019Q1 2020Q1 2024Q1 2024Q2 2024Q3 2024Q4 2025Q1 2025Q2 2025Q3 2025Q4 2026Q1 2026Q2 2026Q3".split()}
 TAKEOVER = {qi(x) for x in "2024Q1 2024Q2 2024Q3".split()}
 
-counts, rev, targ, lands, price = {}, {}, {}, [], {}
+counts, rev, targ, lands, price, plan = {}, {}, {}, [], {}, {}
 for r in rows("counts.csv"):                              # quarter,total,echo,printed,kind(notice|results|later),source
     counts.setdefault(qi(r["quarter"]), []).append((D(r["printed"]), float(r["total"]) - float(r["echo"]), r["kind"], float(r["total"])))
 for r in rows("revenue.csv"): rev[qi(r["quarter"])] = (float(r["revenue"]), D(r["results_date"]))
 for r in rows("targets.csv"):                             # year,scope(own|all),low,high,printed,source  (flats)
     targ.setdefault(int(r["year"]), []).append((D(r["printed"]), r["scope"], (float(r["low"]) + float(r["high"])) / 2))
+for r in rows("quarter_plans.csv"):                      # quarter,low,high,printed,source: flats with Echo's (added by frozen_amendment.json)
+    plan.setdefault(qi(r["quarter"]), []).append((D(r["printed"]), (float(r["low"]) + float(r["high"])) / 2))
 for r in rows("land.csv"): lands.append((qi(r["quarter"]), float(r["value"]), D(r["printed"])))     # quarter,value,printed,source
 for r in csv.DictReader(open(HPI, encoding="utf8")):
     if r["OBS_VALUE"]: price[qi(r["TIME_PERIOD"].replace("-", ""))] = float(r["OBS_VALUE"])
@@ -98,6 +100,16 @@ def forecasts(q, on, n, tot, strip=False):
     u["last year's revenue less what is done, split evenly"] = max(sum(v) - sum(d), 0) / (4 - k) if None not in v + d else a[4]
     w6 = [R(L - i) for i in range(6)]
     u["weighted average, half as much weight each quarter back"] = sum(x * .5 ** (i + 1) for i, x in enumerate(w6)) / (1 - .5 ** 6) if None not in w6 else a[4]
+    # ---- added by frozen_amendment.json: the company's own plan for this very quarter, printed with earlier results
+    P, pl = None, sorted(x for x in plan.get(q, []) if x[0] <= on)
+    if pl and p4:
+        f4, a4 = [F(L - i) for i in range(4)], [A(L - i) for i in range(4)]
+        P = pl[-1][1] * sum(f4) / sum(a4) * p4 if None not in f4 + a4 else None
+    for f, v in (("last quarter", R(L)), ("average of last 3", a[3]), ("average of last 4", a[4]), ("average of last 5", a[5]), ("average of last 6", a[6]), ("year ago", ya), ("last 4 x flat prices", s["last 4 x flat prices"]), ("half year ago, half last 4", s["half year ago, half last 4"])):
+        u[f"plan for the quarter, else target (even split), else {f}"] = P or E or v
+        u[f"plan for the quarter, else {f}"] = P or v
+    b = P or E
+    u["half plan or target, half average of last 4"] = half(b, a[4]) if b else a[4]
     nn = [x for x in s.values() if x is not None]
     if nn: u["average of the first 18"], u["middle one of the first 18"] = st.mean(nn), st.median(nn)
     out["simple"], out["target"] = {**s, **u}, G

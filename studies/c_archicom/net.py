@@ -72,7 +72,7 @@ def fetch(url, dest=None, head=False, refresh=False):
             lm = next((v for k, v in hdr.items() if k.lower() == "last-modified"), "")
             ok = status == 200 and dest is not None and body
             w.writerow([dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), host,
-                        "HEAD" if head else "GET", url, status, len(body), lm,
+                        "HEAD" if head else "GET", url.split(",")[0] if "/a/" in url else url, status, len(body), lm,
                         dest.relative_to(HERE).as_posix() if ok else ""])
         if status == 200 and dest is not None and body:
             dest.parent.mkdir(parents=True, exist_ok=True)
