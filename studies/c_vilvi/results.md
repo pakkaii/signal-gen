@@ -70,8 +70,8 @@ Results are due around the end of February 2027. The last price weeks come in ea
 ## Data and terms
 
 - **Prices:** European Commission, Milk Market Observatory, licence CC BY 4.0. Quarterly averages are in `prices_q.csv` (our own calculation).
-- **Reports:** 79 of Vilvi and 69 of Pieno zvaigzdes from [Nasdaq Baltic](https://www.nasdaqbaltic.com/), 130 of them downloaded for this test, 10 seconds apart, no refusals. Its terms allow a copy "for personal and non-commercial use only"; the owner ruled this is private use. Reports and the table of figures stay on this computer; `inputs_check.json` holds the fingerprint.
-- **Checks:** sales less cost equals gross profit in all 148 quarters. In all 67 Vilvi quarters printed on their own, the figure equals the difference between the year-to-date figures (once 3 thousand euros apart). Two misprints in reports (first quarter 2009, third quarter 2016) were corrected from the report's own numbers. First-printed figures are used. 12 quarters were read by hand.
+- **Reports:** 79 of Vilvi and 69 of Pieno zvaigzdes from [Nasdaq Baltic](https://www.nasdaqbaltic.com/). 133 files were downloaded for this test, 10 seconds apart, with no refusals; the rest were copies from earlier today. Its terms allow a copy "for personal and non-commercial use only"; the owner ruled this is private use. Reports and the table of figures stay on this computer; `inputs_check.json` holds the fingerprint.
+- **Checks:** sales less cost equals gross profit in all 148 quarters. In the 47 second-to-fourth quarters that Vilvi printed on their own, the figure equals the difference between the year-to-date figures (once 3 thousand euros apart). Two misprints in reports (first quarter 2009, third quarter 2016) were corrected from the report's own numbers. First-printed figures are used. 12 quarters were read by hand.
 - **Guidance:** the earlier agents found none for gross margin. I did not search again.
 
 ## When things were fixed (UTC, 27 December 2026)
