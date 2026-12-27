@@ -1,0 +1,51 @@
+{
+ "study": "CAP (Santiago): quarterly mining revenue in US dollars from the dollar value of Chile's iron ore exports in the customs service's monthly file",
+ "written": "28 December 2026, before any revenue figure was listed and before any customs value was opened. Layouts were read with every digit masked (masked.py). The commit time is the proof of order.",
+ "figure": {
+  "line": "Revenue of the mining arm CMP (mining segment), in thousand or million US dollars, as printed in the company's quarterly management analysis (Analisis Razonado): text line 'ingresos de nuestra filial CMP' / 'ventas de CAP Mineria' in 2014 to 2019, segment table row 'Ingresos de Explotacion', column 'Mineria', from 2023 (or 2021) on. The papers print the year to date.",
+  "why_not_mining_product_sales": "The line 'Ventas productos mineros' exists only in the operating spreadsheet, which starts with 2020 and may be restated. It has no first print for 2014 to 2019. The two lines are not the same (segment revenue also holds freight and services), so they are never mixed. The spreadsheet is used only for shipped tonnes (guidance rival) and for a side score on 2024 to 2026 that cannot change the verdict.",
+  "quarters": "First quarter as printed; later quarters = this year-to-date print less the previous year-to-date print, each from its own first paper.",
+  "bases": "Past quarters used as bases are first prints. Quarters of 2013, 2020 and 2022 come from the year-ago column of the 2014, 2021 and 2023 papers. A year-ago figure reprinted more than 2% away from its first print is listed and scored with and without."
+ },
+ "signal": "Customs service of Chile, exports by code and month, FOB dollars, all codes that begin with 2601 (iron ores and concentrates, agglomerated or not, and roasted pyrites 26012000), summed for the three months of the quarter. 2014 to 2023: the file of each year as it is on the site today; 2024 and 2025: files stamped 7 January 2025 and 14 January 2026; 2026: file stamped 4 December 2026.",
+ "main_formula": {
+  "text": "revenue(t) = customs(t) x step(t) x [revenue of the last four quarters / sum over the same four quarters of customs x step]",
+  "step": "step(q) = 1 + 0.5 x (price of the last month of q - price of the last month of q-1) / average price of q; price = World Bank Pink Sheet, iron ore, cfr spot, monthly",
+  "why_customs_level": "CMP is nearly the only iron ore exporter of Chile, so customs dollars are close to its own sales. A four-quarter ratio lets cargoes that customs and company book in different quarters cancel out, carries the steady gap (sales to the group's own steel works, other exporters, freight included in the selling price) and follows slow changes in it. A year-ago base would carry one quarter's cut-off error in full.",
+  "why_step": "The company says its revenue holds the revaluation of cargoes whose price is not final. A customs declaration made at shipment cannot hold that. Half a quarter's tonnes are taken as open at any quarter end (prices settle one to three months after shipment), so the open stock moves revenue by half of the price change from quarter end to quarter end. 0.5 is fixed on that reasoning and will not be fitted."
+ },
+ "side_versions": {
+  "A": "year-ago revenue x customs(t) / customs(t-4)",
+  "B": "last quarter's revenue x customs(t) / customs(t-1)",
+  "C": "main formula without the price step"
+ },
+ "timing_check": "T: main formula with customs(t) replaced by 1.5 x the first two months of the quarter. It needs nothing newer than a file about 30 days older, so it stands even if the third month had been published up to 30 days later than assumed.",
+ "grade_A_rivals_no_customs": {
+  "bases": ["last quarter", "year ago", "half last quarter, half year ago", "year ago x latest growth", "average of last 3", "average of last 4", "average of last 6", "last quarter x usual season (year ago / the quarter before it)", "half year ago, half average of last 4"],
+  "price_forms": ["none", "average price of the quarter against the average price of the base quarters", "the same with the settlement step: average price x step"],
+  "growth_rule_with_price": "year ago x latest growth in revenue per price point x price growth from a year ago",
+  "company_plan": "Newest yearly plan of shipped tonnes in print (middle of a range) less tonnes already reported this year, split evenly over the quarters left, or by last year's split; x last quarter's revenue per tonne, or that of the last four quarters; in the three price forms. Where no plan is in print: average of last 4 in the same price form.",
+  "early_notice": "If the company prints the quarter's shipped tonnes before the results: those tonnes x last quarter's and x the last four quarters' revenue per tonne, in the three price forms, otherwise the plan rival. If it prints the money itself early, the quarter is not counted (no lead)."
+ },
+ "hardest": "the named rival with the smallest average miss on the counted quarters; the choice is made with hindsight on purpose",
+ "grade_B_shorter_forms": ["customs(t) alone, taken as the revenue", "A", "B", "C", "half A, half B"],
+ "miss": "absolute (forecast / first-printed revenue - 1). A win is a strictly smaller miss.",
+ "in_print": {
+  "results_day": "The day the management analysis file was made (its PDF creation stamp) is used as the earliest day the results can have been out. The real publication is the same day or later. Cross-checked against the company's list (2023 on) and Quartr's calendar (2023 on).",
+  "customs_day": "Assumed 14 days after the quarter ends: the latest of four genuine stamps (4 Dec 2026, 14 Jan 2026, 7 Jan 2025, 10 Jan 2023). Release days before 2023 are NOT proven: today's files of 2014 to 2021 carry later stamps and the page that lists them has an address of December 2018. This is the main limit.",
+  "price_day": "Pink Sheet, first days of the month after the quarter",
+  "counted_if": "results day is at least 5 days after the assumed customs day (19 days after the quarter's end)"
+ },
+ "counted": "Quarters 2015Q1 to 2019Q4 and 2024Q1 to 2026Q3 that meet the date rule: at most 31. 2020 to 2023 are scored for information only and never counted.",
+ "missing": "A quarter without a readable first print, a customs file, or a base figure is left out and named. Nothing is estimated.",
+ "verdict": "Grade A: main formula against the hardest rival. Worth building: at least 12 counted, at least 70% won, at least 5 of the last 8, smaller average miss. Caution: average miss at least 10% smaller and at least half won. Else skip. A 'worth building' that fails with one win flipped is held at caution. A pass that rests on quarters whose release day is not proven is said to do so in the verdict line.",
+ "also_printed": ["last 8", "2015-2019 and 2024-2026 apart", "only quarters since the listing page is known to exist (2018Q4 on)", "timing check T", "without quarters seen before", "each quarter removed", "one win flipped", "big moves", "grade B", "2020-2023 for information"],
+ "revision_check_after_score": "The merged file 2022-2025 (stamped 31 March 2026) against the yearly files stamped each January shows how much customs values are changed later.",
+ "seen_before_freeze": {
+  "partly": ["2026Q1", "2026Q2", "2026Q3"],
+  "what": "The scout's note gives two nine-month sums for 2026 (951m segment, 880m product sales) and annual shares of group revenue. No single quarter's figure and no customs value was seen."
+ },
+ "known_oddities_kept_in": "Ship loader accident at Guacolda II (November 2018 to 2019); closure of the group's steel works, a home customer, in 2024; new treatment of freight in the printed average price from 2025.",
+ "versions": "1 main, 3 sides, 1 timing check, 2 further shorter forms",
+ "publication": "Customs rights reserved, company copies for private use only: tables stay in data/ (not in git); only fingerprints, scores and dates are published."
+}
