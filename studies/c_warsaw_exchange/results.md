@@ -99,8 +99,8 @@ The exchange published a notice on 20 October 2017 about Q3 2017 results. It cam
 | Step | Commit | UTC |
 |---|---|---|
 | Rules and scorer | 9bb3414 | 15:20 |
-| Inputs, amendment | 4778a22 | 16:17 |
-| First score | ae07696 | 16:18 |
+| Inputs, amendment | 2026a19 | 16:17 |
+| First score | ddbb21c | 16:18 |
 
 The scorer was not changed. The input and score commits are only about a minute and a half apart, closer than the rules like. The Quartr reports, read after the freeze and before the score, print revenue growth beside volume growth for three half-years. Without those six quarters shares won 16 of 17 on the first list, and 11 of 17 against the hardest forecast after review. Earlier checkers' simple-forecast misses were also known before the freeze (`frozen_choices.json`).
 

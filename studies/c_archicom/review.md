@@ -24,7 +24,7 @@
 
 ## How thin is it?
 
-I committed my list and the way of judging (`review_candidates.md`, e2f25ff) before scoring. By then I had read the draft, and the tester had already scored six of my forms, so the choice was not blind.
+I committed my list and the way of judging (`review_candidates.md`, 3067138) before scoring. By then I had read the draft, and the tester had already scored six of my forms, so the choice was not blind.
 
 - **The average of the last six quarters was on the frozen list.** Alone it would give caution (44.2%, 14 of 21). The rule takes the smallest miss, so it does not decide. In the first score it was half a point away.
 - **On the first list three others stood within a point of the hardest:** half target with the last four (18 of 21), the average of the last eight (17) and the average of the last six (14). Only the last gives caution.
@@ -80,7 +80,7 @@ The tester's count of 8 holds: their listing script hides the 2019 half-year and
 ## Before anything is pushed
 
 - **`out_first.txt` gave away recent revenue by quarter.** Its last line lists averages of the last 2, 3, 4, 5, 6 and 8 quarters, from which at least six quarters can be worked back. I moved it to `data/` and committed `out_first_public.txt`, the same without that line. Two brokers' averages typed in `checks.py` moved to `data/` too; its output is unchanged.
-- **The old versions are still in two local commits,** c11f803 and 1cafeea, not yet on the remote. Removing the files does not remove them from history. The main session must rewrite those commits before a push.
+- **The old versions were in two local commits,** 83431f3 and 2fa4b88, never on the remote. On 28 December 2026 the main session rewrote them before the push, so the figures are in no published version. Commit ids in this folder are the new ones.
 - No other committed file holds a table of flats or revenue. `results.md` states a few single counts.
 
 ## Could not be confirmed

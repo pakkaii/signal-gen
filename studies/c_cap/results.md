@@ -72,7 +72,7 @@ All 43 typed revenue figures were found again by script in their own paper, and 
 
 ## Order of work (UTC, 27 December 2026)
 
-Rules and scorer 60ca0f2 (16:21); revenue table 3a74471 (16:30); customs inputs 6bcdf8a (16:32); one more date cut e827df4 and first score c5149b4 (both 16:36). The rules were fixed before any revenue figure was listed. The gaps are short.
+Rules and scorer 99b7469 (16:21); revenue table ef0c04d (16:30); customs inputs 1241cac (16:32); one more date cut 1b52ccd and first score def6fdd (both 16:36). The rules were fixed before any revenue figure was listed. The gaps are short.
 
 ## Slips
 
@@ -80,7 +80,7 @@ Rules and scorer 60ca0f2 (16:21); revenue table 3a74471 (16:30); customs inputs 
 - Versions tried: 1 main, 3 sides, 1 timing check, 2 shorter forms.
 - Pages of the company's slides between those read may hold plan changes that were missed (second quarter of 2025, first quarter of 2026: unverified).
 
-- Pointed out in review: the company's plans were listed by year in a script that is in git. They now sit in the private folder; earlier versions stay in the history (from 3a74471 on), and the frozen note also names them.
+- Pointed out in review: the company's plans were listed by year in a script that is in git. They now sit in the private folder. Before the push on 28 December 2026 they were also taken out of the earlier commits and out of the frozen note (its other words are unchanged; the original is kept in `data/`).
 
 ## Corrected in review (28 December 2026)
 

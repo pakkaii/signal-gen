@@ -37,7 +37,7 @@ The frozen file says so, and so did the frozen file and the review of the days s
 
 ## Rivals that were missing
 
-I committed a list of 21 before scoring them (`review_rivals.md`, 618d797), with the rule that they can lower the verdict but not raise it. The tester's own hindsight mixture was added.
+I committed a list of 21 before scoring them (`review_rivals.md`, a955a11), with the rule that they can lower the verdict but not raise it. The tester's own hindsight mixture was added.
 
 | Forecast | Miss | We won |
 |---|---|---|

@@ -20,7 +20,7 @@
 The frozen list lacked one step: **how busy the last month before the quarter was.** If December was livelier than October to December on average, January to March starts from a higher level. The file with December in it is out before the forecast is made.
 
 - The rival: last quarter's revenue, moved by three quarters of the change in three things: that last-month pace, the number of trading days, and the share index. It misses by 7.91%, less than any forecast in the frozen list.
-- I put it on my list, and wrote that a lower word would stand, before scoring anything (`review_candidates.md`, commit 978488b).
+- I put it on my list, and wrote that a lower word would stand, before scoring anything (`review_candidates.md`, commit a96f9fc).
 - **It does not stand alone.** The average of the last two quarters, each moved by days and index at three quarters, uses no trading figure of any kind. It misses by 8.73%, also less than the draft's hardest, and our rule beats it in 15 of 23: caution again.
 - **One win more would not be enough.** With 17 wins the frozen one-flip rule still says caution. A pass needs 18.
 

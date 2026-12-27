@@ -109,8 +109,8 @@ The press agency PAP collects brokers' forecasts shortly before the results. I f
 |---|---|---|
 | Rules and scorer | 3c48fa1 | 15:36:11 |
 | Inputs (fingerprints) and one added kind of rival | 7ca4d91 | 16:11:40 |
-| First score, unchanged since | c11f803 | 16:13:07 (run at 16:12:59) |
-| Reviewer's list of further guesses | e2f25ff | 16:17:48 |
+| First score, unchanged since | 83431f3 | 16:13:07 (run at 16:12:59) |
+| Reviewer's list of further guesses | 3067138 | 16:17:48 |
 
 One main formula was tried. All 37 forecasts were worked out again with separate code; none differed (`checks.txt`). The reviewer's own code gives the same 37 forecasts and the same 54 simple ones (`out_review.txt`).
 

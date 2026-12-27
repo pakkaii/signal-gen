@@ -36,7 +36,7 @@
 
 ## 4. Missing rivals
 
-The list (`review_candidates.md`, 30dc7e2) was committed before I scored it. I had already seen the tester's output.
+The list (`review_candidates.md`, 3572acd) was committed before I scored it. I had already seen the tester's output.
 
 - Four of the ten miss by less than the frozen hardest. The closest is half the frozen rival and half last quarter moved by the price: 16.5%. Ours beats it in 17 of 31.
 - Read mechanically that would turn skip into caution. **I do not take it:** an added rival may lower a verdict, never raise it.
@@ -84,9 +84,9 @@ Since 2024 I set ours against 31 simple forecasts. It misses by less than 20 of 
 
 No revenue, tonnes or customs series is in git. Three things were by period:
 
-- the yearly tonnage plans, typed in `make_revenue.py`: moved to `data/typed/plan.py`; still in 3a74471 and every later commit before this one;
-- revenue over customs by year, and revenue over product sales by quarter, in `out_later.txt`: now only ranges; the full lines are in aab03a0. They are ratios, not the tables;
-- the plans are also written out in `frozen_amendment.json` (from 3a74471). I left it, because frozen files are not altered. **The owner may want to decide on this one.**
+- the yearly tonnage plans, typed in `make_revenue.py`: moved to `data/typed/plan.py`; still in ef0c04d and every later commit before this one;
+- revenue over customs by year, and revenue over product sales by quarter, in `out_later.txt`: now only ranges; the full lines are in 4677731. They are ratios, not the tables;
+- the plans are also written out in `frozen_amendment.json` (from ef0c04d). I left it, because frozen files are not altered. **The owner may want to decide on this one.**
 
 ## Corrected in results.md
 

@@ -44,7 +44,7 @@ My own code gives the same score: 20 of 27, 9.43% against 17.91%, 5 of the last 
 
 ## 4. Missing rivals
 
-The list (`review_candidates.md`, 1bcfa6d) was committed before I scored it. I had seen the tester's eight later mixes, not the one that decides.
+The list (`review_candidates.md`, 69d8ee3) was committed before I scored it. I had seen the tester's eight later mixes, not the one that decides.
 
 - **Middle of three:** 15.4%, 17 of 27. With one win more it would still be caution.
 - **Exchange rate:** the ten frozen forecasts from past revenue had it. Half of the rate changes no word for the hardest one (17.5%, 19 of 27).

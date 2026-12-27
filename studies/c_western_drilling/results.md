@@ -93,10 +93,10 @@ If someone holds that the industry total from the same list is part of our signa
 
 | Step | Commit | Time |
 |---|---|---|
-| Rules and scorer | d172d73 | 16:14:16 |
-| Revenue table (fingerprint), one amendment | 0a751f1 | 16:15:47 |
-| Inputs (fingerprints, dates) | 940b53f | 16:17:02 |
-| First score, unchanged | 220d604 | 16:19:26 |
+| Rules and scorer | 412c14a | 16:14:16 |
+| Revenue table (fingerprint), one amendment | c0d8a44 | 16:15:47 |
+| Inputs (fingerprints, dates) | 87b00e7 | 16:17:02 |
+| First score, unchanged | 21a4db9 | 16:19:26 |
 
 All 23 forecasts were worked out again with separate code, by me and by the reviewer; none differs by more than 0.002%. The revenue table was saved 44 seconds after the rules were committed. Git shows the order; that I read no revenue before the rules rests on my word.
 
