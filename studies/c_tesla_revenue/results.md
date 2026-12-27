@@ -124,6 +124,8 @@ All stay at caution. **Correction, 27 December 2026 (review):** the draft called
 
 ## The next live forecast: October to December 2026
 
+*Set up on 28 December 2026: `forecast_live.py` turns the copied numbers into a saved forecast, and the line is on the [scoreboard](../scoreboard/SCOREBOARD.md). The number to beat is 18,751 million dollars, the average of the last four quarters. Our formula gives that same number at about 443,700 deliveries, so near that count a win or a loss would be mostly luck.*
+
 - **Notice:** expected about 2 January 2027 (it came on 2 January in 2025 and in 2026). Not confirmed; 2 January 2027 is a Saturday, so it may come a day or more later.
 - **Results:** Quartr's calendar says 27 January 2027. Not confirmed by a Tesla document. The notice normally prints the date.
 - **Copy by hand, needed:** one number, **total deliveries**.
