@@ -1,0 +1,76 @@
+== 0. Fingerprints
+{'growth.csv': True, 'ctf_growth.csv': True, 'gold.csv': True, 'eurofxref-hist.zip': True} | Chow Tai Fook table same as in its own study: True
+
+== 1a. Revenue read again from the results papers
+totals: 33 of 33 half-years agree (October to March = year less first half); not agreeing or not read: []
+retail Hong Kong, retail Mainland, wholesale Mainland: 25 half-years agree; not read by my reader: ['2012-09', '2013-03', '2013-09', '2014-03']
+halves whose five parts do not add up: []
+
+== 1b. Updates read again (own reader)
+agree: {'shops_ml': 35, 'shops_hk': 23, 'shops_lic': 35, 'sss_all': 35, 'sss_hk': 35, 'sss_ml': 35, 'rev_all': 13, 'rev_hk': 13, 'rev_ml': 13, 'rsv_all': 13, 'rsv_ml': 13} = 263
+differ or not read: [('2013Q1', 'shops own', 'not read'), ('2013Q1', 'shops_lic', 'not read'), ('2013Q2', 'shops own', 'not read'), ('2013Q2', 'shops_lic', 'not read'), ('2014Q1', 'shops own', 'not read'), ('2015Q4', 'shops_lic', 'not read'), ('2019Q3', 'shops 2019-22', 'not read')]
+printed but blank in the table: {}
+dates: every notice date is in the address of its paper: True
+
+== 2. Score rebuilt
+Chow Tai Fook in print 5 days before results in all 27 halves; closest: 30 days to spare
+counted halves where it came after our forecast day, in days: {'2013-09': 1, '2024-09': 5, '2025-03': 7, '2026-03': 1}
+rivals by average miss: [('peer', 6.81), ('mix', 15.21), ('mix_halfgold', 16.19), ('avg2y_halfgold', 16.67), ('avg4', 16.69), ('avg2y', 16.86)] ... of 28
+tally 1: main v hardest frozen rival (Chow Tai Fook)                       10/19 last 8 4   5.47 v  6.81 (+20%)  build with caution
+TALLY 2, THE VERDICT: the same, company number where printed                9/19 last 8 3   5.47 v  6.51 (+16%)  skip
+shorter forms: [('ownlic', 5.37), ('two', 6.08), ('q2', 6.25), ('noshops', 7.15), ('sss', 7.36), ('q1', 11.58)]
+grade B: main v ownlic                                                     10/19 last 8 4   5.47 v  5.37 (-2%)  skip
+largest difference from the tester, HK$ m: main 0.03 | all frozen rivals 0.05
+
+== 3. Rivals from review_candidates.md (company number put in, as in tally 2)
+1 yuan growth in HK$ (alone 6.58, 9 won)                                    8/19 last 8 3   5.47 v  6.43 (+15%)  skip
+2 with currency and VAT (alone 6.66, 9 won)                                 8/19 last 8 3   5.47 v  6.43 (+15%)  skip
+3 latest quarter only (alone 7.91, 13 won)                                 13/19 last 8 3   5.47 v  8.47 (+35%)  build with caution
+4 x last error (alone 6.38, 9 won)                                         10/19 last 8 6   5.47 v  7.29 (+25%)  build with caution
+5 x root of last error (alone 5.60, 9 won)                                  9/19 last 8 3   5.47 v  6.06 (+10%)  skip
+6 its real revenue growth where out (alone 5.86, 9 won)                     8/19 last 8 4   5.47 v  5.56 (+2%)  skip
+7 half it, half "mix" (alone 9.63, 15 won)                                 14/19 last 8 5   5.47 v  9.40 (+42%)  build with caution (a pass that one flipped win ends)
+8 year ago x half of latest growth (alone 17.25, 16 won)                   15/19 last 8 5   5.47 v 16.33 (+66%)  build with caution (a pass that one flipped win ends)
+10 mixture of 1 and 4 (alone 5.56, 10 won)                                 10/19 last 8 4   5.47 v  6.11 (+10%)  build with caution
+9 frozen rival, company number only where it is for the half itself         9/19 last 8 3   5.47 v  6.02 (+9%)  skip
+its results were out by the cut-off in 10 of 19 counted halves
+-- other readings, information only, cannot raise the verdict
+A. no Chow Tai Fook: v half last half, half a year ago                     15/19 last 8 5   5.47 v 15.21 (+64%)  build with caution (a pass that one flipped win ends)
+A. the same with company numbers                                           15/19 last 8 5   5.47 v 15.04 (+64%)  build with caution (a pass that one flipped win ends)
+B. Chow Tai Fook as in print on our day (else its first quarter alone)     11/19 last 8 5   5.47 v  6.87 (+20%)  build with caution
+B. the same with company numbers                                           10/19 last 8 4   5.47 v  6.57 (+17%)  build with caution
+B. as the tester had it (else half last, half a year ago), company numbers 12/19 last 8 5   5.47 v 11.06 (+51%)  build with caution
+B. and company numbers only if in print on our day                         11/19 last 8 5   5.47 v  7.36 (+26%)  build with caution
+-- C. mirror test: Chow Tai Fook revenue from Luk Fook growth, its 16 counted halves
+columns: form
+its own form misses by 1.46, Luk Fook's growth by 9.16; its own form nearer in 16 of 16
+
+== 4. Robustness, tally 2
+without September 2019                                                      8/18 last 8 3   5.50 v  5.50 (+0%)  skip
+   the same, tally 1                                                        9/18 last 8 4   5.50 v  6.34 (+13%)  build with caution
+without September 2025                                                      9/18 last 8 4   5.31 v  6.85 (+22%)  build with caution
+   the same, tally 1                                                        9/18 last 8 4   5.31 v  6.33 (+16%)  build with caution
+before 2020 alone                                                           8/13 last 8 6   4.51 v  6.57 (+31%)  build with caution
+   the same, tally 1                                                        8/13 last 8 6   4.51 v  5.85 (+23%)  build with caution
+since 2024 alone                                                            1/6  last 8 1   7.56 v  6.39 (-18%)  too few to judge
+   the same, tally 1                                                        2/6  last 8 2   7.56 v  8.90 (+15%)  too few to judge
+without Sept 2018 and Sept 2026 (direction in the idea note)                8/17 last 8 4   5.75 v  6.86 (+16%)  skip
+   the same, tally 1                                                        9/17 last 8 5   5.75 v  7.19 (+20%)  build with caution
+without Sept 2025 and March 2014 to 2025 (memory)                           3/10 last 8 3   6.10 v  5.68 (-7%)  too few to judge
+   the same, tally 1                                                        3/10 last 8 3   6.10 v  4.75 (-29%)  too few to judge
+all 27                                                                     13/27 last 8 1   6.31 v  7.21 (+12%)  skip
+   the same, tally 1                                                       14/27 last 8 2   6.31 v  8.35 (+24%)  build with caution
+wins: ['2014-03', '2015-03', '2017-03', '2017-09', '2018-03', '2018-09', '2019-03', '2019-09', '2025-03']
+our miss less the rival's, points: {'2019-09': -19.6, '2025-03': -11.9, '2019-03': -9.6, '2015-03': -6.9, '2014-03': -5.4, '2018-09': -3.5, '2018-03': -2.1, '2017-09': -1.8, '2017-03': -1.2, '2026-03': 0.9, '2016-03': 1.2, '2026-09': 2.5, '2015-09': 2.9, '2024-09': 3.6, '2024-03': 4.0, '2016-09': 4.4, '2014-09': 6.8, '2025-09': 7.9, '2013-09': 8.0}
+one win more, misses unchanged: 10/19 -> build with caution
+one win fewer, misses unchanged: 8/19 -> skip
+leaving out one half: {'skip': ['2014-03', '2015-03', '2017-03', '2017-09', '2018-03', '2018-09', '2019-03', '2019-09', '2025-03'], 'build with caution': ['2013-09', '2014-09', '2015-09', '2016-03', '2016-09', '2024-03', '2024-09', '2025-09', '2026-03', '2026-09']}
+the least we could miss by in March 2016 and win: the gap is 1.24 points; March 2026: 0.87
+mean gain, points: 1.04 standard error 1.65
+
+== 5. Added after the first run of this file, information only
+Chow Tai Fook as in print on our day, yuan turned into HK$                 10/19 last 8 5   5.47 v  6.61 (+17%)  build with caution
+   the same with company numbers                                            9/19 last 8 4   5.47 v  6.46 (+15%)  skip
+1 yuan growth in HK$, company number only where for the half itself         8/19 last 8 3   5.47 v  5.79 (+6%)  skip
+1 yuan growth in HK$, without September 2019                                7/18 last 8 3   5.50 v  5.42 (-1%)  skip
+September 2019 with Luk Fook-brand shops only, like the year before (the table counts all brands): miss 4.6 instead of 5.0
