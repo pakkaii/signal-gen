@@ -1,0 +1,142 @@
+Counted: 31 2015Q1 2015Q2 2015Q3 2015Q4 2016Q1 2016Q2 2016Q3 2016Q4 2017Q1 2017Q2 2017Q3 2017Q4 2018Q1 2018Q2 2018Q3 2018Q4 2019Q1 2019Q2 2019Q3 2019Q4 2024Q1 2024Q2 2024Q3 2024Q4 2025Q1 2025Q2 2025Q3 2025Q4 2026Q1 2026Q2 2026Q3
+Left out: []
+Lead in days (results file made, less assumed customs day): {'2015Q1': 21, '2015Q2': 24, '2015Q3': 23, '2015Q4': 50, '2016Q1': 29, '2016Q2': 34, '2016Q3': 21, '2016Q4': 16, '2017Q1': 28, '2017Q2': 26, '2017Q3': 20, '2017Q4': 18, '2018Q1': 20, '2018Q2': 20, '2018Q3': 26, '2018Q4': 67, '2019Q1': 19, '2019Q2': 18, '2019Q3': 25, '2019Q4': 48, '2024Q1': 26, '2024Q2': 31, '2024Q3': 25, '2024Q4': 52, '2025Q1': 25, '2025Q2': 25, '2025Q3': 22, '2025Q4': 51, '2026Q1': 24, '2026Q2': 24, '2026Q3': 23}
+
+GRADE A, main formula against the hardest rival without customs data
+ALL COUNTED: 31 quarters, won 14 (45%), miss 13.2% against 17.8% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 2 -> skip
+last 8, own hardest: 8 quarters, won 2 (25%), miss 16.0% against 13.2% [plan or notice (last year's split, revenue per tonne of last 4) + price], last 8 won 2 -> too few
+last 8, same rival: 8 quarters, won 2 (25%), miss 16.0% against 14.6% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 2 -> too few
+2015-2019, own hardest: 20 quarters, won 13 (65%), miss 10.9% against 19.4% [average of last 3 + price], last 8 won 4 -> build with caution
+2015-2019, same rival: 20 quarters, won 12 (60%), miss 10.9% against 20.5% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 5 -> build with caution
+2024-2026, own hardest: 11 quarters, won 2 (18%), miss 17.5% against 12.7% [plan or notice (last year's split, revenue per tonne of last 4) + price], last 8 won 2 -> too few
+2024-2026, same rival: 11 quarters, won 2 (18%), miss 17.5% against 12.9% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 2 -> too few
+monthly publication announced (2016Q3 on), own hardest: 25 quarters, won 11 (44%), miss 13.2% against 20.1% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 2 -> skip
+monthly publication announced (2016Q3 on), same rival: 25 quarters, won 11 (44%), miss 13.2% against 20.1% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 2 -> skip
+page known to exist (2018Q4 on), own hardest: 16 quarters, won 7 (44%), miss 15.6% against 18.4% [plan or notice (last year's split, revenue per tonne of last 4)], last 8 won 4 -> skip
+page known to exist (2018Q4 on), same rival: 16 quarters, won 6 (38%), miss 15.6% against 23.0% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 2 -> skip
+without quarters seen, own hardest: 28 quarters, won 14 (50%), miss 12.9% against 18.5% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 2 -> build with caution
+without quarters seen, same rival: 28 quarters, won 14 (50%), miss 12.9% against 18.5% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 2 -> build with caution
+TIMING CHECK, two months only: 31 quarters, won 11 (35%), miss 20.4% against 17.8% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 2 -> skip
+  the same, 2015-2019: 20 quarters, won 9 (45%), miss 19.8% against 19.4% [average of last 3 + price], last 8 won 5 -> skip
+
+Side versions and shorter forms against the hardest rival
+A: 31 quarters, won 10 (32%), miss 19.7% against 17.8% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 1 -> skip
+B: 31 quarters, won 11 (35%), miss 21.5% against 17.8% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 4 -> skip
+C: 31 quarters, won 14 (45%), miss 14.8% against 17.8% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 2 -> skip
+customs alone: 31 quarters, won 16 (52%), miss 14.5% against 17.8% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 6 -> build with caution
+half A, half B: 31 quarters, won 13 (42%), miss 17.0% against 17.8% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 2 -> skip
+
+GRADE B, main formula against its own shorter forms
+all counted: 31 quarters, won 16 (52%), miss 13.2% against 14.5% [customs alone], last 8 won 3 -> skip
+last 8: 8 quarters, won 3 (38%), miss 16.0% against 12.8% [customs alone], last 8 won 3 -> too few
+
+Each quarter removed (hardest chosen again)
+  without 2015Q1 14 0.1323 0.1836 skip
+  without 2015Q2 14 0.1293 0.1814 skip
+  without 2015Q3 13 0.1366 0.1821 skip
+  without 2015Q4 14 0.1238 0.1785 skip
+  without 2016Q1 13 0.1357 0.181 skip
+  without 2016Q2 13 0.1365 0.1791 skip
+  without 2016Q3 15 0.1345 0.1788 build with caution
+  without 2016Q4 14 0.1285 0.1791 skip
+  without 2017Q1 13 0.1335 0.179 skip
+  without 2017Q2 15 0.1334 0.1711 build with caution
+  without 2017Q3 13 0.1366 0.1708 skip
+  without 2017Q4 13 0.1332 0.1751 skip
+  without 2018Q1 13 0.1367 0.1785 skip
+  without 2018Q2 14 0.1338 0.1815 skip
+  without 2018Q3 14 0.1346 0.1837 skip
+  without 2018Q4 13 0.1295 0.1739 skip
+  without 2019Q1 13 0.1339 0.1484 skip
+  without 2019Q2 13 0.1359 0.1631 skip
+  without 2019Q3 15 0.1308 0.1706 build with caution
+  without 2019Q4 14 0.1351 0.1825 skip
+  without 2024Q1 16 0.1256 0.1788 build with caution
+  without 2024Q2 14 0.1335 0.1811 skip
+  without 2024Q3 14 0.1298 0.1799 skip
+  without 2024Q4 13 0.1366 0.1787 skip
+  without 2025Q1 14 0.1338 0.1808 skip
+  without 2025Q2 13 0.1294 0.1731 skip
+  without 2025Q3 14 0.1239 0.1758 skip
+  without 2025Q4 14 0.1344 0.1825 skip
+  without 2026Q1 14 0.1308 0.179 skip
+  without 2026Q2 14 0.1322 0.1811 skip
+  without 2026Q3 14 0.1311 0.1797 skip
+
+Biggest third of moves from the last quarter: 10 quarters, won 3 (30%), miss 15.7% against 17.5% [plan or notice (last year's split, revenue per tonne of last 4) + price and settlement], last 8 won 3 -> too few
+2020-2023, information only: 16 quarters, won 12 (75%), miss 13.0% against 20.2% [half year ago, half last 4 + price and settlement], last 8 won 5 -> worth building
+
+All rivals, average miss on the counted quarters
+   17.8%  plan or notice (last year's split, revenue per tonne of last 4) + price and settlement
+   18.0%  plan or notice (last year's split, revenue per tonne of last 4) + price
+   18.7%  plan or notice (last year's split, revenue per tonne of last quarter) + price
+   19.5%  plan or notice (last year's split, revenue per tonne of last quarter)
+   20.0%  average of last 4 + price and settlement
+   20.5%  average of last 3 + price and settlement
+   21.0%  average of last 3 + price
+   21.3%  plan or notice (even, revenue per tonne of last 4) + price
+   21.3%  average of last 4 + price
+   21.3%  plan or notice (last year's split, revenue per tonne of last quarter) + price and settlement
+   22.1%  plan or notice (last year's split, revenue per tonne of last 4)
+   22.1%  plan or notice (even, revenue per tonne of last 4) + price and settlement
+   23.0%  average of last 3
+   23.2%  average of last 6 + price and settlement
+   23.3%  half year ago, half last 4 + price and settlement
+   23.5%  last quarter + price
+   23.6%  plan or notice (even, revenue per tonne of last quarter) + price
+   23.7%  half last, half year ago + price
+   23.8%  plan or notice (even, revenue per tonne of last quarter)
+   23.9%  average of last 4
+   24.1%  half last, half year ago + price and settlement
+   24.7%  half year ago, half last 4 + price
+   24.8%  last quarter + price and settlement
+   24.9%  average of last 6 + price
+   25.0%  last quarter
+   25.4%  half last, half year ago
+   25.7%  plan or notice (even, revenue per tonne of last quarter) + price and settlement
+   25.9%  year ago x latest growth + price
+   25.9%  last quarter x season + price
+   26.4%  half year ago, half last 4
+   27.6%  plan or notice (even, revenue per tonne of last 4)
+   28.1%  year ago + price and settlement
+   28.3%  year ago x latest growth + price and settlement
+   28.3%  last quarter x season + price and settlement
+   28.5%  average of last 6
+   29.2%  year ago + price
+   30.8%  year ago
+   32.6%  year ago x latest growth
+   32.6%  last quarter x season
+  not available for every counted quarter: []
+
+Per quarter (miss of ours, miss of the hardest, won)
+  2015Q1   13.7%   0.3%  lost
+  2015Q2   22.7%   6.8%  lost
+  2015Q3    0.8%   5.0%  won
+  2015Q4   39.0%  15.7%  lost
+  2016Q1    3.4%   8.0%  won
+  2016Q2    1.0%  13.7%  won
+  2016Q3    7.0%  14.0%  won
+  2016Q4   25.1%  13.7%  lost
+  2017Q1   10.1%  14.3%  won
+  2017Q2   10.2%   4.0%  lost
+  2017Q3    0.7%  38.8%  won
+  2017Q4   11.0%  25.9%  won
+  2018Q1    0.5%  15.6%  won
+  2018Q2    9.2%   6.7%  lost
+  2018Q3    6.8%   0.2%  lost
+  2018Q4   22.2%  29.3%  won
+  2019Q1    8.7% 106.0%  won
+  2019Q2    2.9%  61.9%  won
+  2019Q3   18.2%  26.1%  won
+  2019Q4    5.2%   3.5%  lost
+  2024Q1   33.8%   5.0%  lost
+  2024Q2    9.9%   8.0%  lost
+  2024Q3   21.0%  11.5%  lost
+  2024Q4    0.8%  15.1%  won
+  2025Q1    9.2%   8.8%  lost
+  2025Q2   22.3%  31.8%  won
+  2025Q3   38.9%  23.7%  lost
+  2025Q4    7.4%   3.6%  lost
+  2026Q1   18.0%  14.2%  lost
+  2026Q2   14.0%   7.8%  lost
+  2026Q3   17.1%  12.0%  lost
