@@ -1,0 +1,117 @@
+1. REVENUE, read again from the papers by my own reader
+  first prints in the tester's table: 43 | my reader agrees on 43 | file dates agree 43
+  differences: []
+  year-ago column of 2021 to 2026 papers agrees with the table: 19 of 19
+
+2. CUSTOMS, added up again from the raw files, every code that begins with 2601
+  months: 155 | equal to the tester's: 155 | codes met: ['26011110', '26011120', '26011190', '26011210', '26011290', '26012000']
+  tonnes shipped, year to date, found in the paper of the time for all but: ['2021Q1', '2021Q2', '2021Q3', '2021Q4', '2023Q1', '2023Q2', '2023Q3', '2023Q4']
+  tonnes of 2023, which the papers of 2023 give only rounded, against the year-ago column of the papers of 2024: [True, True, True, True]
+
+3. MAIN SCORE, rebuilt
+  main formula against the frozen hardest rival: won 14 of 31 (45%), miss 13.24% against 17.78%, last 8 won 2 -> skip
+  quarters that agree with out_first.txt (both misses to 0.1 point, and won or lost): 31 of 31
+  with one win more: skip | two more: 16 of 31, share 52%, would read caution | one fewer: skip
+
+4. DATES of the hardest rival
+  days from quarter end to results file: 30 to 81 | lead over an assumed customs day of 14 days after the quarter: 16 to 67
+  quarters with a plan in print: 23 | youngest plan, days before the quarter's results: 57 | quarters where asking on the customs day would give another plan: []
+  previous quarter's results in print on the customs day: 31 of 31 (the others: bases from a year-ago column)
+  2026 plan ranges, printed again in the paper of 2026Q3: True
+  plan of 2015 to 2017, printed in the paper of 2014Q4: True
+  If the plan were not allowed or its dates were wrong:
+  no plan at all, average of last 4 + price and settlement: won 17 of 31 (55%), miss 13.24% against 20.04%, last 8 won 4 -> build with caution
+  no plan, average of last 3 + price and settlement: won 17 of 31 (55%), miss 13.24% against 20.52%, last 8 won 4 -> build with caution
+  no plan, average of last 3 + price: won 18 of 31 (58%), miss 13.24% against 21.00%, last 8 won 4 -> build with caution
+  the plans read from slides (2024 to 2026) taken out: won 17 of 31 (55%), miss 13.24% against 20.02%, last 8 won 4 -> build with caution
+  If the plans of 2024 to 2026 had been typed wrong by a fixed amount (thousand tonnes):
+  -1000: won 17 of 31 (55%), miss 13.24% against 17.41%, last 8 won 3 -> build with caution
+  -500: won 15 of 31 (48%), miss 13.24% against 17.00%, last 8 won 2 -> skip
+  +500: won 16 of 31 (52%), miss 13.24% against 18.91%, last 8 won 4 -> build with caution
+  +1000: won 18 of 31 (58%), miss 13.24% against 20.27%, last 8 won 6 -> build with caution
+  Our wins against the frozen rivals one at a time (21 of the 39 lines rebuilt), nearest first:
+    17.8% plan (last year's split, last 4), price and settlement: won 14 -> skip
+    18.0% plan (last year's split, last 4), price: won 16 -> build with caution
+    18.7% plan (last year's split, last quarter), price: won 17 -> build with caution
+    19.5% plan (last year's split, last quarter), no price step: won 16 -> build with caution
+    20.0% average of last 4, price and settlement: won 17 -> build with caution
+    20.5% average of last 3, price and settlement: won 17 -> build with caution
+    21.0% average of last 3, price: won 18 -> build with caution
+    21.3% average of last 4, price: won 18 -> build with caution
+    words over all 21: {'worth building': 3, 'build with caution': 17, 'skip': 1}
+
+5. MISSING RIVALS (list committed before this was run)
+  1 quarter of the plan: won 21 of 31 (68%), miss 13.24% against 20.55%, last 8 won 5 -> build with caution
+  2 plan, three-year pattern: won 19 of 31 (61%), miss 13.24% against 16.83%, last 8 won 5 -> build with caution
+  3 year-ago tonnes: won 20 of 31 (65%), miss 13.24% against 26.92%, last 8 won 4 -> build with caution
+  4 last four x season: won 21 of 31 (68%), miss 13.24% against 25.20%, last 8 won 5 -> build with caution
+  5 mean of hardest and last four: won 16 of 31 (52%), miss 13.24% against 16.63%, last 8 won 5 -> build with caution
+  6 mean of hardest and last quarter: won 17 of 31 (55%), miss 13.24% against 16.51%, last 8 won 3 -> build with caution
+  7 middle of hardest, last quarter, year ago: won 18 of 31 (58%), miss 13.24% against 17.21%, last 8 won 3 -> build with caution
+  8 plan, else last year's total: won 16 of 31 (52%), miss 13.24% against 33.20%, last 8 won 2 -> build with caution
+  9 plan, price one month earlier: won 15 of 31 (48%), miss 13.24% against 19.78%, last 8 won 2 -> skip
+  10 last four, price one month earlier: won 19 of 31 (61%), miss 13.24% against 23.95%, last 8 won 4 -> build with caution
+  shown, not counted:
+  hardest, but last quarter + price in the accident quarters: won 14 of 31 (45%), miss 13.24% against 14.49%, last 8 won 2 -> skip
+  hardest of the added ones: 6 mean of hardest and last quarter 16.51%
+
+   Second grade, forms that use customs
+  main against the plain customs sum: won 16 of 31 (52%), miss 13.24% against 14.55%, last 8 won 3 -> skip
+  main against mean of plain sum and main: won 16 of 31 (52%), miss 13.24% against 12.98%, last 8 won 3 -> skip
+  main against half customs forecast, half plan forecast: won 12 of 31 (39%), miss 13.24% against 11.85%, last 8 won 2 -> skip
+  plain customs sum against the hardest rival (cannot change the verdict): won 16 of 31 (52%), miss 14.55% against 17.78%, last 8 won 6 -> build with caution
+  plain customs sum against the hardest of all, added ones included: won 16 of 31 (52%), miss 14.55% against 16.51%, last 8 won 4 -> build with caution
+
+6. ROBUSTNESS, frozen hardest rival / hardest added rival
+  2015 to 2019: won 12 of 20 (60%), miss 10.91% against 20.48%, last 8 won 5 -> build with caution
+      same, added rival: won 12 of 20 (60%), miss 10.91% against 17.15%, last 8 won 6 -> build with caution
+  2024 to 2026: won 2 of 11 (18%), miss 17.48% against 12.87%, last 8 won 2 -> too few
+      same, added rival: won 5 of 11 (45%), miss 17.48% against 15.35%, last 8 won 3 -> too few
+  without the accident quarters 2018Q4 to 2019Q4: won 10 of 26 (38%), miss 13.59% against 12.48%, last 8 won 2 -> skip
+      same, added rival: won 13 of 26 (50%), miss 13.59% against 13.41%, last 8 won 3 -> skip
+  2015Q1 to 2018Q3: won 8 of 15 (53%), miss 10.74% against 12.19%, last 8 won 4 -> build with caution
+      same, added rival: won 8 of 15 (53%), miss 10.74% against 11.99%, last 8 won 3 -> build with caution
+  without the three partly seen quarters: won 14 of 28 (50%), miss 12.91% against 18.47%, last 8 won 2 -> build with caution
+      same, added rival: won 16 of 28 (57%), miss 12.91% against 16.83%, last 8 won 4 -> build with caution
+  without the big revaluation quarter 2024Q1: won 14 of 30 (47%), miss 12.56% against 18.21%, last 8 won 2 -> skip
+      same, added rival: won 16 of 30 (53%), miss 12.56% against 15.18%, last 8 won 3 -> build with caution
+  one quarter left out: {'skip': 31}
+  the same against the hardest added rival: {'skip': 1, 'build with caution': 30}
+  2024 to 2026 against all 31 simple forecasts rebuilt here: ours wins at least half (6 of 11) against 11, has the smaller average miss against 20; those that miss by less than ours: ["plan (last year's split, last 4), no price step", "plan (last year's split, last 4), price", "plan (last year's split, last quarter), price", "plan (last year's split, last 4), price and settlement", "plan (last year's split, last quarter), price and settlement", '2 plan, three-year pattern', '5 mean of hardest and last four', '6 mean of hardest and last quarter', '7 middle of hardest, last quarter, year ago', "8 plan, else last year's total", '9 plan, price one month earlier']
+  mean gain 4.5% with a standard error of 4.3%; without the accident quarters -1.1%
+
+7. WHY IT FAILS SINCE 2024 (all of this after the score; no line changes the verdict)
+  check, since the last quarter of 2023: revenue less revaluation less freight = realised price x tonnes, ratio 0.87 to 1.03 over 12 quarters; outside 0.97 to 1.03 in ['2023Q4']
+  'mining product sales' 2026Q1 / (realised price x tonnes) = 1.20
+  'mining product sales' 2026Q2 / (realised price x tonnes) = 1.00
+  'mining product sales' 2026Q3 / (realised price x tonnes) = 1.00
+  freight earned as a share of revenue: 2024 0%, 2025 9%, first nine months of 2026 18%
+  2024 to 2026 (11 quarters), ratio of the last four quarters, taking out one cause after another:
+    as frozen: miss 17.5%, average sign +5.4%
+    without our price step: miss 22.3%, average sign +7.4%
+    revaluation known, taken out: miss 10.6%, average sign +1.5%
+    revaluation and freight known, taken out: miss 12.0%, average sign +5.8%
+    the same, and customs months read one month later: miss 4.6%, average sign +2.2%
+    only customs one month later, nothing taken out: miss 11.7%, average sign +2.3%
+  Customs month against the company's own shipments by month (chart in its papers, January 2025 to September 2026):
+    customs -1 month: correlation of tonnes with customs dollars / price 0.04 on 21 months
+    customs +0 month: correlation of tonnes with customs dollars / price 0.13 on 21 months
+    customs +1 month: correlation of tonnes with customs dollars / price 0.96 on 21 months
+    customs +2 month: correlation of tonnes with customs dollars / price 0.18 on 21 months
+    customs WEIGHT -1 month: correlation 0.08, average gap 37% on 21 months
+    customs WEIGHT +0 month: correlation 0.15, average gap 40% on 21 months
+    customs WEIGHT +1 month: correlation 0.99, average gap 3% on 21 months
+    customs WEIGHT +2 month: correlation 0.20, average gap 38% on 21 months
+    customs weight, one month later, over company tonnes, all months together: 1.01
+    customs weight over company tonnes, year 2024: 1.02
+  Quarter tonnes against customs dollars / price, by years:
+    2015 to 2019: same months 0.85, one month later 0.84
+    2020 to 2023: same months 0.75, one month later 0.69
+    2024 to 2026: same months 0.69, one month later 0.96
+  The frozen formula with customs one month later. Found after the score, so it is not a result:
+  all 31: won 18 of 31 (58%), miss 13.10% against 17.78%, last 8 won 7 -> build with caution
+  2015 to 2019: won 10 of 20 (50%), miss 15.64% against 20.48%, last 8 won 5 -> build with caution
+  2024 to 2026: won 8 of 11 (73%), miss 8.47% against 12.87%, last 8 won 7 -> too few
+  that file would be out in time (45 days after the quarter, 5 days before results) in 5 of 31 quarters: 2015Q4 2018Q4 2019Q4 2024Q4 2025Q4
+  two months only (second and third customs month x 1.5), in time everywhere, also after the score: won 13 of 31 (42%), miss 15.58% against 17.78%, last 8 won 5 -> skip
+  Sales at home (own steel mill and others), share of tonnes in 2014 to 2019: 6% to 8%

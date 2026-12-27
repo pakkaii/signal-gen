@@ -1,16 +1,23 @@
 # CAP (Santiago): mining revenue from Chile's customs file
 
-**Draft, not yet independently reviewed.**
+**Independently reviewed on 28 December 2026** (review.md). The verdict did not change. Corrections are listed at the end.
 
 ## Verdict
 
-**skip.** In 31 counted quarters the forecast built on customs dollars beat the hardest simple forecast 14 times (45%). Its average miss was smaller, 13.2% against 17.8%, but all of that gain comes from the port accident of 2018 and 2019. In 2024 to 2026 it won only 2 of 11 and missed by more (17.5% against 12.9%). The last eight: 2 won.
+**skip.** In 31 counted quarters the forecast built on customs dollars beat the hardest simple forecast 14 times (45%; the bar asks for half even for "build with caution").
+
+**Why, in two sentences:** Customs dollars show what left the ports, but CAP's revenue also moves with later price corrections and freight, and since at least 2025 the customs file has shown each month's shipments one month late. So since 2024 a plain forecast from the company's yearly tonnage plan and the iron ore price has been closer in 9 of 11 quarters.
+
+- Our average miss was smaller, 13.2% against 17.8%, but all of that gain comes from the port accident of 2018 and 2019. Without those five quarters ours is worse (13.6% against 12.5%).
+- The last eight: 2 won.
+- **How firm:** the word depends on one rival, and two more wins would have made it "build with caution". Against most other simple forecasts it would read "caution". Since 2024 our forecast is behind nearly every simple forecast that uses the company's plan, and ahead of those built on past revenue alone.
+- **Second grade (do our extra steps help?): skip.** 16 of 31 won against the plain customs sum.
 
 ## What was tested
 
 CAP owns CMP, which digs about 98% of Chile's iron ore (company slides). The customs service publishes the dollar value of exports by product and month. The question: does the iron ore line, added up for three months, tell CMP's quarterly revenue before CAP reports it?
 
-- **Figure:** revenue of the mining arm CMP, in US dollars, as first printed in CAP's quarterly management analysis. Later quarters are the year to date less the previous year to date. "Mining product sales" is another line: it exists only in a spreadsheet that starts in 2020. The two ran within 2% of each other in 2024 and 2025 but were 13% and 15% apart in the second and third quarter of 2026 (the reason was not looked into).
+- **Figure:** revenue of the mining arm CMP, in US dollars, as first printed in CAP's quarterly management analysis. Later quarters are the year to date less the previous year to date. "Mining product sales" is another line: it exists only in a spreadsheet that starts in 2020. The two ran within 2% of each other until early 2026 but were 13% and 15% apart in the second and third quarter of 2026: from then on the spreadsheet line leaves out freight and price corrections.
 - **Main formula, fixed first:** customs dollars of the quarter x the usual gap between revenue and customs over the last four quarters x a price step. The price step is there because CMP revalues cargoes whose price is not final: half of the change in the iron ore price from quarter end to quarter end.
 - **Rivals:** 9 plain rules and 4 readings of the company's yearly tonnage plan, each alone, with the iron ore price, and with the price and the same revaluation step (39 lines).
 - **Hardest rival:** tonnes still to come in the company's yearly plan, split like last year, x revenue per tonne of the last four quarters, moved by the price. Where no plan was in print (2018, 2019), the average of the last four quarters moved by the price.
@@ -35,14 +42,18 @@ All rows but the last use the rival that was hardest over all 31 quarters. With 
 
 **Side versions:** year ago x customs growth 10 of 31, miss 19.7%; last quarter x customs change 11 of 31, 21.5%; main formula without the price step 14 of 31, 14.8%.
 
-**One odd quarter:** taking out any single quarter leaves "skip" 27 times and "caution" 4 times, never better. The cut without the partly seen quarters also reads "caution", at exactly half won. "Skip" stands: the fixed count is all 31.
+**One odd quarter:** taking out any single quarter leaves "skip" 27 times and "caution" 4 times, never better (hardest rival chosen again each time; with the same rival it is "skip" 31 times). The cut without the partly seen quarters also reads "caution", at exactly half won. "Skip" stands: the fixed count is all 31.
 
 ## Why it fails (looked at after the score)
 
-- **The gap between customs and revenue is not steady.** Revenue was 0.95 to 1.22 times customs dollars by year between 2015 and 2025, and swings more by quarter (spread 13% in 2015 to 2019, 24% in 2024 to 2026).
-- **Cargoes fall in different quarters.** Quarterly changes in revenue match customs changes only loosely (correlation 0.55; 1 would be perfect). They fit a little better with customs months one month later (0.64), as if customs records a cargo after the company books it. That was found after the score and is not a tested rule.
-- **Revaluation is large and jumpy.** The company put it at minus 154 million dollars in the first quarter of 2024, when our forecast was 34% too high. Our price step catches only part of it.
+- **Customs months run one month late.** The company prints its shipments by month from January 2025 on. The customs file shows almost the same tonnes, but one month later (correlation 0.99, average gap 3%; for the same month 0.15 and 40%). So the customs quarter holds the wrong three months. In 2015 to 2019 this delay does not show; when it began is not known.
+- **Price corrections are large and jumpy.** Cargoes are sold at a provisional price and settled later. The company put the correction at minus 154 million dollars in the first quarter of 2024, when our forecast was 34% too high. Our price step catches only part of it.
+- **Freight.** Until 2024 nearly all ore was sold without freight. In the first nine months of 2026, 65% of sales included it, and freight was 18% of revenue. Customs values leave freight out.
+- **Together these explain nearly all of it.** With corrections and freight taken out and customs read one month later, the miss for 2024 to 2026 falls from 17.5% to 4.6%.
+- **Not the reason:** other exporters (customs tonnes are 1% to 2% above the company's own) or the group's steel mill (sales at home were 6% to 8% of tonnes in 2014 to 2019).
 - **The win was one accident.** When the ship loader at Guacolda II failed (November 2018), simple rules missed by up to 106%. Without 2018Q4 to 2019Q4, ours wins 10 of 26 and misses by more (13.6% against 12.5%).
+
+**Can the delay be repaired?** Not in time. Reading customs one month later needs a file that comes about 45 days after the quarter. That is before the results only for the last quarter of a year (5 of the 31). This was found after the score and is not a result.
 
 ## Dates and lead
 
@@ -68,6 +79,16 @@ Rules and scorer 60ca0f2 (16:21); revenue table 3a74471 (16:30); customs inputs 
 - While checking the layout of the customs files, after the revenue table was committed and before the inputs were, the January values of the iron ore lines showed on screen. No rule was changed after that except one extra date cut in the print-out.
 - Versions tried: 1 main, 3 sides, 1 timing check, 2 shorter forms.
 - Pages of the company's slides between those read may hold plan changes that were missed (second quarter of 2025, first quarter of 2026: unverified).
+
+- Pointed out in review: the company's plans were listed by year in a script that is in git. They now sit in the private folder; earlier versions stay in the history (from 3a74471 on), and the frozen note also names them.
+
+## Corrected in review (28 December 2026)
+
+- "Why it fails" rewritten: the one-month delay, freight and price corrections are now measured. The draft only guessed at the delay, and had the gap between customs and revenue as a cause in itself.
+- The reason for the 13% and 15% gap in 2026 added.
+- How firm the word is, and the second grade, added to the verdict.
+- Ten more simple forecasts were tried. The closest, half the hardest rival and half last quarter moved by the price, misses by 16.5%. Ours beats it in 17 of 31, which would read "caution". A rival added in review may lower a verdict but not raise it, so "skip" stands.
+- **Still unproven:** old customs release days, and the plans for 2024 and 2025, which were read from slides and not checked again.
 
 ## Next dates
 
