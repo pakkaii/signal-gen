@@ -88,7 +88,7 @@ The four-quarter version beats ours in 17 of 22, so our formula is not the best 
 ## Checks
 
 - The April 2025 paper could be read after all; I checked its page by eye. Full-year 2025 is printed in the March 2026 paper and was read there, not worked back.
-- 55 of 56 revenue figures were matched by script with their year-ago column in the paper. The other is one number in a sentence, read by eye.
+- 54 of 56 revenue figures were matched by script with their year-ago column in the paper. The other two (the first halves of 2009 and 2010, used only for half-years) are numbers in sentences, read by eye.
 - All 43 running totals of electricity since late 2015 agree with the results papers.
 - A second, separate calculation gives the same 22 forecasts.
 
