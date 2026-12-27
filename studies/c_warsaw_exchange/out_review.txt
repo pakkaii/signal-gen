@@ -1,0 +1,183 @@
+INDEPENDENT REVIEW OF THE WARSAW EXCHANGE TEST. Rebuilt with own code.
+
+1. VOLUMES
+  files read: 38 quarter-end files and April 2024; quarters built: 43
+  my reader against the tester's table: 473 entries equal, 0 different (quarters: True)
+  largest gap between total and book + blocks: 0.0000%
+  2024Q1 built from the April 2024 file against the comparison column printed a year later, largest gap: 0.000% | days equal: True
+  same number printed a year later: 337 pairs, 4 moved by more than 0.5%: [('2017Q4', 'cfwd', '100.0%'), ('2017Q3', 'cfwd', '100.0%'), ('2017Q2', 'cfwd', '100.0%'), ('2017Q1', 'cfwd', '100.0%')]
+   volume in the periodic report differs from the file: 2016Q2 main_total_bn by +0.1% (2017Q2 report p23)
+   volume in the periodic report differs from the file: 2016Q3 main_total_bn by +0.1% (2017Q3 report p22)
+   volume in the periodic report differs from the file: 2017Q2 book_yoy_pct by -0.4% (2017Q2 report p23)
+   volume in the periodic report differs from the file: 2017Q3 book_yoy_pct by -0.4% (2017Q3 report p22)
+   volume in the periodic report differs from the file: 2017Q2 cert by -0.5% (2017Q2 report p29)
+   volume in the periodic report differs from the file: 2017Q3 cert by -0.6% (2017Q3 report p28)
+   volume in the periodic report differs from the file: 2018Q1 cert by -0.8% (2018Q1 report p28)
+   volume in the periodic report differs from the file: 2018Q2 cert by -0.6% (2018Q2 report p29)
+  trading printed in the periodic reports, typed by the reviewer from the pages: 39 agree to the last printed digit, 8 do not
+
+2. REVENUE
+  my reading of the workbook against the tester's table, 2016Q1 to 2026Q3, shares, trading and settlement: all equal
+  shares: typed from papers on disk for 22 of 23 counted quarters, equal to the workbook in 22, different [], not on any paper ['2025Q4']
+  commodity trading: typed from papers on disk for 22 of 23 counted quarters, equal to the workbook in 22, different [], not on any paper ['2025Q4']
+  settlement: typed from papers on disk for 22 of 23 counted quarters, equal to the workbook in 22, different [], not on any paper ['2025Q4']
+  fourth quarters by subtraction, shares: {'2017Q4': 'equal', '2018Q4': 'equal', '2019Q4': 'equal', '2024Q4': 'equal', '2025Q4': 'workbook only'}
+
+==========================================================================================
+3. SHARES
+  rebuilt quarters equal to out_first.txt (our signed miss and the rival's): 39 of 39
+  hardest frozen rival: last quarter x days x index, 0.75
+  counted                                                   won 19 of 23   2.75% against  8.91%  last 8: 8  worth building
+  --- rivals added in review (list 1). They can lower the verdict, never raise it
+    7 pace of the month before x days x index, 0.75         won 16 of 23   2.75% against  7.91%  last 8: 7  build with caution
+    7 pace of the month before the quarter x days, 0.75     won 18 of 23   2.75% against  8.11%  last 8: 8  worth building
+    7 half the pace step x days                             won 19 of 23   2.75% against  8.21%  last 8: 8  worth building
+    1 last quarter x days x index at quarter's end, 0.75    won 18 of 23   2.75% against  8.40%  last 8: 7  worth building
+    3 half and half, each x days x index, 0.75              won 19 of 23   2.75% against  8.51%  last 8: 7  worth building
+    7 pace of the month before the quarter x days           won 17 of 23   2.75% against  8.60%  last 8: 7  build with caution (one flip loses the pass)
+    1 last quarter x days x index at quarter's end          won 18 of 23   2.75% against  8.65%  last 8: 8  worth building
+    4 average of last 4, each x days x index, 0.75          won 19 of 23   2.75% against  8.66%  last 8: 6  worth building
+    1 last quarter x index at quarter's end, 0.75           won 20 of 23   2.75% against  8.69%  last 8: 8  worth building
+    4 average of last 2, each x days x index, 0.75          won 15 of 23   2.75% against  8.73%  last 8: 7  build with caution
+    1 last quarter x index at quarter's end                 won 19 of 23   2.75% against  8.76%  last 8: 8  worth building
+    6 last quarter x (days x index) at a learned power      won 21 of 23   2.75% against  8.95%  last 8: 8  worth building
+    4 average of last 3, each x days x index, 0.75          won 20 of 23   2.75% against  9.11%  last 8: 8  worth building
+    7 pace of the month before x days x index               won 22 of 23   2.75% against  9.53%  last 8: 8  worth building
+    4 average of last 4, each x days x index                won 19 of 23   2.75% against  9.62%  last 8: 7  worth building
+    4 average of last 2, each x days x index                won 18 of 23   2.75% against  9.78%  last 8: 7  worth building
+    8 middle of three                                       won 19 of 23   2.75% against  9.81%  last 8: 7  worth building
+    4 average of last 3, each x days x index                won 20 of 23   2.75% against  9.94%  last 8: 7  worth building
+    5 last quarter x season x index                         won 22 of 23   2.75% against 10.73%  last 8: 8  worth building
+    5 last quarter x season x index, 0.75                   won 22 of 23   2.75% against 10.77%  last 8: 8  worth building
+    2 year ago x days x index, 0.75                         won 21 of 23   2.75% against 12.50%  last 8: 8  worth building
+    2 year ago x days x index                               won 19 of 23   2.75% against 12.97%  last 8: 5  build with caution (one flip loses the pass)
+  all 39 no-signal rivals, fewest wins of ours against any: (15, '4 average of last 2, each x days x index, 0.75')
+  words against each of them: {'worth building': 34, 'build with caution (one flip loses the pass)': 3, 'build with caution': 2}
+  won against the closest of ALL of them at once: 2 of 23
+  --- parts of the record, each against the rival that is hardest in that part
+  2016 to 2019 (all counted quarters are 2017 to 2019)      won  8 of 12   3.01% against  6.34%  last 8: 4  build with caution
+                                                            last quarter x days x index
+  since 2024 alone                                          won 10 of 11   2.47% against  9.53%  last 8: 7  too few
+                                                            half and half, each x days x index
+  2020 to 2023, not counted                                 won 15 of 16   5.06% against 17.09%  last 8: 7  worth building
+                                                            half and half
+  all 39                                                    won 34 of 39   3.70% against 13.04%  last 8: 7  worth building
+                                                            last quarter x index, 0.75
+  without the three whose file date is unproven             won 16 of 20   2.64% against  8.21%  last 8: 8  worth building
+                                                            last quarter x days x index, 0.75
+  the same, and without 2024Q1 (shown 14 days early only)   won 16 of 19   2.69% against  8.04%  last 8: 7  worth building
+                                                            half and half, each x days x index
+  without 2025Q4 (workbook only) and 2026Q1 (built on it)   won 17 of 21   2.72% against  8.65%  last 8: 8  worth building
+                                                            last quarter x days x index, 0.75
+  without the six half-year quarters seen before the score  won 16 of 17   2.66% against  7.64%  last 8: 8  worth building
+                                                            average of last 3
+  without those and 2018Q1 to Q3 (partly seen)              won 13 of 14   2.67% against  7.66%  last 8: 8  worth building
+                                                            average of last 3
+  each counted quarter left out in turn: {'worth building': 23}
+  the 1 closest win turned into a loss: won 18, worth building
+  the 2 closest wins turned into losses: won 17, worth building
+  the 3 closest wins turned into losses: won 16, build with caution
+  the 4 closest wins turned into losses: won 15, build with caution
+  the 5 closest wins turned into losses: won 14, build with caution
+  without our 3 best quarters                               won 16 of 20   2.44% against  6.69%  last 8: 8  worth building
+  without our 5 best quarters                               won 14 of 18   2.37% against  5.50%  last 8: 7  worth building
+  mean gain 6.2 points, standard error 1.4
+
+==========================================================================================
+3. COMMODITIES
+  rebuilt quarters equal to out_first.txt (our signed miss and the rival's): 39 of 39
+  hardest frozen rival: average of last 4
+  counted                                                   won 11 of 23  10.56% against  7.87%  last 8: 7  skip
+  --- rivals added in review (list 1). They can lower the verdict, never raise it
+    8 middle of three                                       won 11 of 23  10.56% against  7.53%  last 8: 7  skip
+    average of last 2                                       won 11 of 23  10.56% against  8.16%  last 8: 6  skip
+    7 pace of the month before the quarter, line by line    won 13 of 23  10.56% against 14.43%  last 8: 4  build with caution
+  all 13 no-signal rivals, fewest wins of ours against any: (10, 'average of last 3')
+  words against each of them: {'skip': 10, 'build with caution': 3}
+  won against the closest of ALL of them at once: 3 of 23
+  --- parts of the record, each against the rival that is hardest in that part
+  2016 to 2019 (all counted quarters are 2017 to 2019)      won  3 of 12  16.31% against  7.72%  last 8: 1  skip
+                                                            average of last 3
+  since 2024 alone                                          won  7 of 11   4.28% against  7.71%  last 8: 6  too few
+                                                            half and half
+  2020 to 2023, not counted                                 won  9 of 16   5.58% against  7.96%  last 8: 5  build with caution
+                                                            average of last 6
+  all 39                                                    won 21 of 39   8.52% against  8.20%  last 8: 7  skip
+                                                            average of last 6
+  without the three whose file date is unproven             won 10 of 20  10.17% against  8.27%  last 8: 7  skip
+                                                            average of last 4
+  the same, and without 2024Q1 (shown 14 days early only)   won 10 of 19  10.54% against  8.67%  last 8: 7  skip
+                                                            average of last 4
+  without 2025Q4 (workbook only) and 2026Q1 (built on it)   won  9 of 21  11.02% against  7.46%  last 8: 6  skip
+                                                            average of last 4
+  without the six half-year quarters seen before the score  won  7 of 17  12.51% against  7.26%  last 8: 4  skip
+                                                            average of last 4
+  without those and 2018Q1 to Q3 (partly seen)              won  7 of 14  10.73% against  7.65%  last 8: 4  skip
+                                                            average of last 4
+  each counted quarter left out in turn: {'skip': 23}
+  the 1 closest win turned into a loss: won 10, skip
+  the 2 closest wins turned into losses: won 9, skip
+  the 3 closest wins turned into losses: won 8, skip
+  the 4 closest wins turned into losses: won 7, skip
+  the 5 closest wins turned into losses: won 6, skip
+  without our 3 best quarters                               won  8 of 20  11.52% against  6.83%  last 8: 5  skip
+  without our 5 best quarters                               won  6 of 18  12.59% against  6.43%  last 8: 4  skip
+  mean gain -2.7 points, standard error 2.4
+
+==========================================================================================
+4. SECOND GRADE, SHARES: forms that use this quarter's trading (they do not touch the verdict)
+  one for one (last quarter x growth in trading)     its miss  2.33% | ours beats it in  8 of 23 (last 8: 1): skip | itself against the hardest rival: 18, worth building
+  blocks included, 0.75                              its miss  3.97% | ours beats it in 12 of 23 (last 8: 5): build with caution | itself against the hardest rival: 17, build with caution (one flip loses the pass)
+  main market 'total' row, one for one               its miss  4.31% | ours beats it in 15 of 23 (last 8: 6): build with caution | itself against the hardest rival: 16, build with caution
+  first two months only                              its miss  3.17% | ours beats it in 11 of 23 (last 8: 4): skip | itself against the hardest rival: 16, build with caution
+  first two months only, 0.75                        its miss  3.82% | ours beats it in 16 of 23 (last 8: 7): build with caution | itself against the hardest rival: 16, build with caution
+  last month only                                    its miss  9.71% | ours beats it in 19 of 23 (last 8: 6): worth building | itself against the hardest rival: 10, skip
+  last month only, 0.75                              its miss  7.46% | ours beats it in 18 of 23 (last 8: 4): build with caution | itself against the hardest rival: 14, build with caution
+  fraction 0.5   miss 4.89%  won 16  build with caution
+  fraction 0.65  miss 3.48%  won 19  worth building
+  fraction 0.75  miss 2.75%  won 19  worth building
+  fraction 0.9   miss 1.91%  won 19  worth building
+  fraction 1     miss 2.33%  won 18  worth building
+  fraction 1.1   miss 2.94%  won 17  build with caution (one flip loses the pass)
+  one for one, by part: 2017 to 2019 3.05%, since 2024 1.56%
+
+  COMMODITIES, second grade
+  certificates held at last quarter                  its miss  7.19% | ours beats it in 11 of 23: skip | itself against the hardest rival: 12, skip
+
+==========================================================================================
+4b. SHARES AGAINST THE HARDEST FORECAST OF BOTH LISTS (smallest average miss, no trading of this quarter used)
+  counted: THE VERDICT                              won 16 of 23   2.75% against  7.91%  build with caution
+  2017 to 2019                                      won  7 of 12   3.01% against  6.75%  build with caution
+  since 2024                                        won  9 of 11   2.47% against  9.18%  too few
+  last 8                                            won  7 of  8   2.81% against 10.56%  too few
+  2020 to 2023, not counted                         won 14 of 16   5.06% against 20.78%  worth building
+  without 2017Q1 to Q3 (file dates unproven)        won 14 of 20   2.64% against  8.07%  build with caution (one flip loses the pass)
+  without 2025Q4 and 2026Q1                         won 14 of 21   2.72% against  7.55%  build with caution
+  without the six quarters seen before the score    won 11 of 17   2.66% against  6.92%  build with caution
+  quarters we lose: ['2017Q1', '2018Q1', '2018Q3', '2019Q1', '2019Q2', '2024Q3', '2025Q2'] | our lead or gap there in points: ['1.1', '2.5', '1.7', '1.0', '0.2', '1.4', '2.3']
+  each counted quarter left out in turn: {'build with caution (one flip loses the pass)': 7, 'build with caution': 16}
+  with one loss turned into a win: 17 build with caution (one flip loses the pass)
+  wins that could turn into losses before it falls to skip: 5
+  mean gain 5.2 points, standard error 1.4
+  our formula with fraction 0.65         won 16 of 23, 3.48%  build with caution   (information only)
+  our formula with fraction 0.75         won 16 of 23, 2.75%  build with caution   (information only)
+  our formula with fraction 0.9          won 20 of 23, 1.91%  worth building   (information only)
+  our formula with fraction one for one  won 17 of 23, 2.33%  build with caution (one flip loses the pass)   (information only)
+  the same rival with other fractions (information only): {0.5: '19 wins, 7.6%', 0.6: '18 wins, 7.6%', 0.65: '17 wins, 7.6%', 0.7: '17 wins, 7.7%', 0.75: '16 wins, 7.9%', 0.8: '16 wins, 8.2%', 0.85: '19 wins, 8.6%', 0.9: '20 wins, 8.9%', 1: '22 wins, 9.5%'}
+
+5. BOOKKEEPING AND FEES
+  revenue per zloty of order-book trading, change on the quarter before: average size 2.3%, largest -7.0% (2018Q3)
+  size of the change in trading itself on the quarter before: average 11.5%
+  fee per zloty in 2026: largest change in one quarter -2.7% | change over the four quarters to 2026Q3 against the four before: -2.9%
+  share of the move in trading that reaches revenue (fitted on all counted quarters, hindsight): 0.91
+
+6. DOWNLOADS AND DATES
+  requests to www.gpw.pl 119, broken off 30, touching 18 files; 11 arrived whole later, 7 never
+  size of each file that arrived later equals the full size announced when it broke off: True
+  a broken-off answer has a saved file name in the log: False
+  requests logged after 16:10:00 UTC: 8 | last: 16:15:35
+  files on disk with the committed fingerprint: 66 of 66
+  all spreadsheets open and pass the archive test: True | all PDFs carry their end mark: True
+  days from the file's server date to the results: {'2017Q1': -230, '2017Q2': -139, '2017Q3': -44, '2017Q4': 55, '2018Q1': 18, '2018Q2': 28, '2018Q3': 22, '2018Q4': 56, '2019Q1': 27, '2019Q2': 27, '2019Q3': 27, '2019Q4': 95, '2024Q1': 14, '2024Q2': 52, '2024Q3': 37, '2024Q4': 82, '2025Q1': 43, '2025Q2': 50, '2025Q3': 47, '2025Q4': 80, '2026Q1': 54, '2026Q2': 63, '2026Q3': 46}
+  at least 5 days: 20 of 23; shortest among them 14 | not provable: ['2017Q1', '2017Q2', '2017Q3']
+  results date equal to the report file's server date: 14 of 17 | others: {'2017Q1': '2017-07-21', '2017Q2': '2017-07-28', '2018Q1': '2018-05-14'}
