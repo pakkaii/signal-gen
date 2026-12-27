@@ -1,0 +1,64 @@
+{
+ "written": "27 December 2026, before any revenue, growth rate or outlook figure of Toho was read. Papers were opened only with every digit masked (masked.py).",
+ "figure": {
+  "what": "Operating revenue of the cinema business (映画興行事業の営業収入) of Toho, 9602 Tokyo, million yen, for each fiscal quarter: March-May, June-August, September-November, December-February.",
+  "definition": "One of the lines inside the film segment. The results paper prints it in the text, with growth on the year. It is always a running total from 1 March, so quarters 2, 3 and 4 are this paper's total less the last paper's total of the same year, both as first printed. It covers consolidated cinema companies (TOHO Cinemas and others): tickets, food and drink, advertising and other cinema income, without consumption tax.",
+  "changes_over_time": [
+   "March 2022: new revenue standard; some programme and goods sales are booked net, and loyalty points are deferred. The change lies inside the years not counted, and every counted quarter from March 2024 has a base after the change.",
+   "End of February 2024: Tokyo Rakutenchi became a subsidiary (tender offer closed January 2024). Its cinemas were already in the takings notices from June 2015, so revenue per yen of takings may step up from March 2024 to February 2025. Not corrected; these four quarters are flagged and the score is shown without them.",
+   "March 2025: the film segment lost its anime and rights business to a new segment. The papers print a regrouped year-ago figure for film distribution and for studio work but not for cinemas, so the cinema line is taken as unchanged. Checked by the printed growth rate."
+  ],
+  "sales_between_segments": "The text figure is taken as printed. Whether it includes sales to other parts of the group is checked afterwards against the segment table; it does not change the formula."
+ },
+ "signal": "Toho's own monthly notice of the box office takings of the group's cinemas (興行収入, admission money including consumption tax, no shop sales), with the printed growth on the year. The printed growth compares like with like: in June 2015 two associated companies' cinemas joined the notice, and the growth rates from then on use a base about 8% larger than the old notices' totals (checked on the notices alone).",
+ "main_formula": {
+  "name": "M",
+  "text": "Same quarter's revenue a year ago x takings of the three months without consumption tax / the same months' takings a year before without tax, where each month's base is takings / printed growth.",
+  "why": "Food, advertising and goods follow visitors with a season (holiday family films in summer and spring), so last year's same quarter is the natural base, and the notice prints exactly that growth like for like. Revenue is booked without consumption tax (accounting note of the February 2014 paper), the notices include it, so tax is taken out: 5% to March 2014, 8% to September 2019, 10% since.",
+  "parameters_fitted": 0
+ },
+ "side_versions": {
+  "S1": "Last quarter's revenue x takings this quarter / takings last quarter, both without tax. In June-August 2015, when the notice's group of cinemas widened, S1 is set equal to M.",
+  "S2": "Average of M and S1.",
+  "S3": "M x (last quarter's revenue / what M's formula gives for last quarter): last year's base with the latest drift in revenue per yen of takings."
+ },
+ "grade_A_rivals_no_cinema_takings": {
+  "L": "last quarter", "Y": "same quarter a year ago", "LY": "average of L and Y",
+  "YG": "year ago x latest growth (last quarter / its year ago). The same as last quarter x last year's seasonal step.",
+  "YGh": "year ago x half the latest growth",
+  "YT": "year ago x growth of the last four quarters on the four before",
+  "A3": "average of the last three quarters", "A4": "last four", "A6": "last six",
+  "Y2": "average of this quarter in the last two years", "Y3": "last three years",
+  "LS2": "last quarter x average seasonal step of the last two years", "LS3": "last three years",
+  "A4S": "average of the last four x average share of this quarter over the mean of its year, last two years",
+  "YA4": "average of Y and A4", "Y2A4": "average of Y2 and A4", "Y2LS2": "average of Y2 and LS2",
+  "O1": "newest printed yearly outlook for the cinema line less what is done, split over the quarters left as last year",
+  "O2": "the same, split evenly", "O3": "the same, split by the average of the last two years",
+  "O4": "year ago x (newest yearly outlook / last full year)",
+  "O5": "first outlook of the year (April) less what is done, split as last year",
+  "O6": "O1 with the outlook scaled by any later change of the company's total revenue outlook",
+  "O1Y": "average of O1 and Y", "O1LS2": "average of O1 and LS2", "O1A4": "average of O1 and A4", "O4LY": "average of O4 and LY",
+  "price_step": "Y, LY, Y2, LS2, A4, A6, A4S, O1 each x (ordinary ticket price without tax now / in the base quarters), named with +p. Price: 1,800 yen to May 2019, 1,900 from June 2019, 2,000 from June 2023, 2,100 (middle of 2,000 to 2,200) from July 2026.",
+  "SC": "year ago x number of screens in the newest results paper / number a year earlier",
+  "D1": "year ago x growth of the takings of films Toho distributes (its other monthly notice), without tax", "D2": "the same with half that growth",
+  "missing": "If a rival cannot be computed for a quarter (history too short, no line outlook), it takes the value of Y for that quarter. The number of such quarters is printed."
+ },
+ "grade_B_shorter_forms": {
+  "B1": "M without the tax step", "B2": "S1 without the tax step",
+  "B3": "M using the old notices' totals as base, ignoring the wider group of cinemas in 2015-16",
+  "B4": "year ago x plain average of the three printed growth rates",
+  "B5": "M from the first two months only (also the forecast a month earlier)"
+ },
+ "hardest": "The grade A rival with the smallest average absolute miss (percent of the reported figure) on the counted quarters. All rivals are scored on the same quarters.",
+ "counted": "Quarters with all three months outside January 2020 to December 2023, all three notices in print by the cut-off: December 2012-February 2013 to September-November 2019 (28) and March-May 2024 to June-August 2026 (10), 38 in all.",
+ "straddling_quarters": "December 2019-February 2020 and December 2023-February 2024 hold months from both sides. They are left out, and the score with them (40) is shown.",
+ "base_quarters": "Closures fell in 2020 and 2021. No counted quarter uses them: from March 2024 the year-ago base is 2023, the two-year base 2022 and later. Three-year averages (Y3, LS3) reach into 2021 and are marked; they stay in the list. Quarters 2020 to 2023 themselves are scored only in the line 'all'.",
+ "cut_off": "Five days before the results date. An input counts only if its notice or paper is dated on or before the cut-off in Toho's own news list. A corrected notice replaces the first one from its own date.",
+ "missing_data": "A month whose notice cannot be read is taken from the next notice's table if that was in print by the cut-off; otherwise the quarter is left out.",
+ "corrections": "First-printed results are the target. A correction paper that touches the cinema line is noted.",
+ "side_score": "Film distribution line (映画営業事業) plus cinema line together: M plus (distribution line a year ago x growth of distribution takings without tax), against L, Y, LY, YG, YT, A3, A4, A6, Y2 and O1 of the sum. March 2025-February 2026 left out, because the distribution line was regrouped and the regrouped year-ago figure is printed only on the results day. Information only, not part of the verdict.",
+ "verdict_rule": "Grade A: at least 12 counted; 70% won, 5 of the last 8 and smaller average miss = worth building; average miss at least 10% smaller and at least half won = build with caution; otherwise skip. If 'worth building' fails when one win is flipped, it is held at caution. Grade B is printed beside it.",
+ "also_shown": ["last 8", "2013-19 and 2024-26", "without March 2024-February 2025 (Rakutenchi)", "without each quarter in turn", "biggest third of moves on the year", "one win flipped"],
+ "seen_before_the_freeze": "No revenue, growth or outlook figure. The older study's tables of takings were known. Prices of tickets and seats per cinema were seen in the October 2026 slides.",
+ "bookkeeping": "Most of cinema revenue is the ticket money that the notices add up, so a good score is mostly arithmetic from the company's own numbers. What is tested is how steady the rest (food, advertising, joint cinemas, associates) is."
+}
