@@ -1,17 +1,18 @@
 # Mongolian Mining (975 Hong Kong) and Hidili Industry (1393): half-year revenue
 
-Draft, not yet independently reviewed. Tested 27 December 2026.
+Tested and independently reviewed on 27 December 2026 (see `review.md`). The first score is unchanged.
 
 ## Verdict
 
 **Too few quarters to judge.** Mongolian Mining has 11 countable half-years outside 2020 to 2023, and the project asks for 12. This was known before the test and no score could change it. Hidili has 9 and adds no new half-year. The twelfth comes with the results of about March 2027.
 
-**Does the rule deserve a frozen live forecast? By the test fixed beforehand yes, but at its lowest edge, and I would not rely on it.** The fixed test asked for a miss at least 10% smaller than the best forecast without tonnes, and at least 6 wins of 11. It got 30% smaller and exactly 6. Two facts found after the score weaken that:
+**Does the rule deserve a live forecast for the second half of 2026? Only as an experiment.** It should not be relied on. The test fixed beforehand asked for a miss at least 10% smaller than the best forecast without tonnes, and at least 6 wins of 11. It got 30% smaller and exactly 6. Three facts found after the score weaken that:
 
 - **One half-year carries it.** In the first half of 2017 the tonnes doubled and only our rule saw it. Without that half the rule loses: 8.7% average miss against 7.3%, with 5 wins of 10.
 - **It has done worse since 2024.** Over the last five half-years it missed by 13.8% on average, the simple forecast by 6.3%.
+- **It could be chance.** The gain is 3.8 points a half-year, give or take 6.1.
 
-A live forecast is cheap and would be useful as an experiment, not as proof. The official price is up about 45% this half-year, so the versions with and without the price step will be far apart.
+The twelfth half-year cannot lift this to "worth building": 7 wins of 12 is 58%, and that takes 70%. The official price is up about 45% this half-year, so the versions with and without the price step will be far apart.
 
 | | Counted | Our average miss | Best forecast without tonnes | Its miss | Won | Last 8 |
 |---|---|---|---|---|---|---|
@@ -58,7 +59,15 @@ The price has Chinese value added tax taken out (17%, 16%, then 13%) and is turn
 
 ## Why it slipped
 
-In the second half of 2025 tonnes rose 46% and the official price 18%. But the company's coal revenue per tonne fell 12%. Two things in its accounts point to the reason: it now sells much more cheaper "mid-ash" coal, and 38% of first-half 2026 sales went through online auctions in Mongolia. The notice shows one total tonnage, so nobody can see the change of mix before the results. Many tonnes can mean cheap tonnes.
+In the second half of 2025 tonnes rose 46% and the official price 18%. But the company's coal revenue per tonne fell 12%. The accounts show why:
+
+- **Its own prices did not follow the official one.** They fell by 4% for hard coking coal and 6% for the cheaper "mid-ash" coal. This is the main reason.
+- **It sold more cheap coal.** Mid-ash coal went from 30% to 38% of the tonnes.
+- **It earned less from thermal and other coal,** which the notices leave out.
+
+*Corrected on 27 December 2026, on review.* The draft said nobody could see the change of mix before the results. That was wrong: the notices of 2025 and January 2026 print the grades. Using them would have cut the miss only from 32% to 28%. The two half-year notices of 2026 do not print them.
+
+**A price closer to the company's own** exists: its coal is auctioned on the Mongolian Stock Exchange, with public prices. It was not tested, and the exchange's terms have not been checked.
 
 ## How solid it is
 
@@ -66,7 +75,8 @@ In the second half of 2025 tonnes rose 46% and the official price 18%. But the c
 - **One flipped win** and the fixed test for a live forecast is failed (5 of 11).
 - **Leaving out any one half-year:** ours stays ahead every time except without the first half of 2017.
 - **Seen before the rules were fixed:** no revenue figure. Tonnes growth from the scouts' notes, and some official prices. As a language model I may hold rough memories of yearly revenue; none was used.
-- 120 forecasts were worked out again with separate code; none differed (`checks.txt`).
+- 120 forecasts were worked out again with separate code; none differed (`checks.txt`). The reviewer rebuilt the main score from the saved pages with new code and got the same 11 forecasts.
+- **Eight more simple forecasts** were added on review. None is clearly harder than the one in the table (best: 12.4%), but two of them hold our rule to 5 wins of 11.
 - **No revenue guidance** turned up in a word search of the saved results announcements.
 
 ## The price pages
@@ -85,13 +95,13 @@ The bureau changed the grade it quotes on 1 January 2020 (from "one-third" to "m
 | Yuan rate | to 23 December | European Central Bank file to 31 December | early January 2027 |
 | Base | first half 2026: coal 492.0 million dollars, 5,246.5 thousand tonnes | nothing | |
 
-Save it the day after the notice, before any profit alert (last year: 16 February). Results came on 17 March this year. As prices stand, each version gives, per tonne sold: our rule 136 dollars; half the price move 113; no price step 94. Add gold to each. If it is set up, freeze all three beside the two simple forecasts "last half x price" and "mean of last half and year ago x price". Nothing has been set up.
+Save it the day after the notice, before any profit alert (last year: 16 February). Results came on 17 March this year. As prices stand, each version gives, per tonne sold: our rule 136 dollars; half the price move 113; no price step 94. Add gold to each. If it is saved as an experiment, freeze all three beside the two simple forecasts "last half x price" and "mean of last half and year ago x price". Nothing has been set up.
 
 ## Sources and terms
 
 - **Hong Kong exchange news site** (57 notices, 48 results announcements): permission reported by the owner on 21 December 2026; not seen by me.
 - **China's statistics bureau**, www.stats.gov.cn, ordinary pages only: users may download and use its statistics; the source must be named. Source: National Bureau of Statistics of China. Its database was not touched.
-- **China's State Council app pages**, app.www.gov.cn: reprints of the same bureau notice for months whose bureau page could not be found, mostly as pictures that I read by eye. The site's statement bars commercial word-for-word reprinting; its robots address holds no rules. The price table stays on this computer; only fingerprints and scores are published.
+- **China's State Council app pages**, app.www.gov.cn: reprints of the same bureau notice for months whose bureau page could not be found, all but one as pictures that I read by eye. The site's statement bars commercial word-for-word reprinting; its robots address holds no rules. The price table stays on this computer; only fingerprints, half-year averages (`checks.txt`) and scores are published.
 - **European Central Bank** daily rates, already on disk.
 
 ## When things were fixed (UTC, 27 December 2026)
@@ -106,7 +116,7 @@ Save it the day after the notice, before any profit alert (last year: 16 Februar
 
 1. Only a minute lies between the inputs and the first score.
 2. I opened one page of Guizhou province's energy bureau before looking for its terms, then found none. I stopped there and used nothing from it.
-3. Tonnes for the second half of 2016 are not in any notice in time. I worked them out from the accounts as revenue divided by the printed average price (950 thousand). Decided after the rules, before the score. The company's rounded tonnes (1.5 less 0.6 million) would give a miss of about 4.5% instead of 9.6% for that half.
+3. Tonnes for the second half of 2016 are not in any notice in time. I worked them out from the accounts as revenue divided by the printed average price (950 thousand). Decided after the rules, before the score. The company's rounded tonnes (1.5 less 0.6 million) would give a miss of about 4.6% instead of 9.6% for that half. It is a win either way, and the notices printed later say 955 thousand.
 4. The price reader was changed once, before the inputs were committed, to accept a footnote mark on the page for early January 2020.
 5. The full allowance of 25 web searches was used.
 6. The split by years, the price per tonne and the live figures were worked out after the score (`out_after.txt`).

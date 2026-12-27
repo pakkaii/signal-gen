@@ -1,0 +1,138 @@
+1. PRICE PAGES, read row by row from the page tables
+   bureau pages read by my reader: 166; not read: []
+   ten-day prices: mine 316 tester 316 | different: []
+   join of the two grades at 1 January 2020: 1.2516
+   pages naming their own ten days in Chinese: 143 of 166 (the rest are mostly English pages)
+
+2. TONNES, read from the notices (thousand), and revenue from the results
+   half-year tonnes rebuilt from 39 notices; different from tonnes.csv: []
+   revenue rebuilt for 25 halves; different from revenue.csv: []
+
+3. SCORE
+
+   Counted half-years; T = the tester's rivals, R = mine (11 half-years)
+       6.6%  main wins  4, last 8: 3  with tonnes: half the price move
+       8.4%  main wins  6, last 8: 5  with tonnes: price one month earlier
+       8.7%  main wins  0, last 8: 0  main
+      10.2%  main wins  7, last 8: 5  with tonnes: no price step
+      12.4%  main wins  7, last 8: 4  R6a last half x price in yuan
+      12.4%  main wins  6, last 8: 3  R3 last half x price one month earlier
+      12.5%  main wins  6, last 8: 4  T mean(last half, year ago) x price
+      12.6%  main wins  6, last 8: 3  T last half x price
+      13.1%  main wins  5, last 8: 2  R7 middle of three
+      13.4%  main wins  5, last 8: 2  R4 mean(last half, year ago) x price one month earlier
+      13.5%  main wins  6, last 8: 3  R6b mean(last half, year ago) x price in yuan
+      14.0%  main wins  6, last 8: 3  R1 last half x half the price move
+      16.2%  main wins  8, last 8: 5  R2 mean(last half, year ago), half the price move
+      17.8%  main wins  7, last 8: 4  T last half
+      19.2%  main wins  8, last 8: 5  T year ago x price
+      21.3%  main wins  8, last 8: 5  T mean(last half, year ago)
+      30.4%  main wins  7, last 8: 5  R5 last half x price x usual season
+
+   half     reported   main   miss   mean x price  | against out_first.txt
+   2017H1     245.9   222.3  -9.6%     86.0 -65.0% | tester 222.3, same
+   2017H2     230.4   241.3  +4.7%    194.5 -15.6% | tester 241.3, same
+   2018H1     272.2   279.4  +2.6%    266.5  -2.1% | tester 279.4, same
+   2018H2     318.5   335.4  +5.3%    254.5 -20.1% | tester 335.4, same
+   2019H1     325.6   340.2  +4.5%    326.8  +0.4% | tester 340.2, same
+   2019H2     301.0   300.0  -0.3%    310.7  +3.2% | tester 300.0, same
+   2024H1     541.1   576.2  +6.5%    501.4  -7.3% | tester 576.2, same
+   2024H2     498.7   432.2 -13.3%    423.8 -15.0% | tester 432.2, same
+   2025H1     346.6   311.6 -10.1%    343.0  -1.0% | tester 311.6, same
+   2025H2     476.8   630.1 +32.2%    452.0  -5.2% | tester 630.1, same
+   2026H1     586.2   627.2  +7.0%    570.3  -2.7% | tester 627.2, same
+
+   2017 to 2019 (6 half-years)
+       3.5%  main wins  3, last 8: 3  with tonnes: price one month earlier
+       4.5%  main wins  0, last 8: 0  main
+       5.4%  main wins  3, last 8: 3  with tonnes: half the price move
+       9.8%  main wins  5, last 8: 5  with tonnes: no price step
+      15.9%  main wins  6, last 8: 6  R3 last half x price one month earlier
+      16.4%  main wins  6, last 8: 6  R6a last half x price in yuan
+      17.5%  main wins  5, last 8: 5  R1 last half x half the price move
+      17.7%  main wins  5, last 8: 5  R7 middle of three
+      17.7%  main wins  4, last 8: 4  T mean(last half, year ago) x price
+      17.8%  main wins  6, last 8: 6  T last half x price
+      18.5%  main wins  5, last 8: 5  T last half
+      19.1%  main wins  5, last 8: 5  R6b mean(last half, year ago) x price in yuan
+      19.2%  main wins  5, last 8: 5  R4 mean(last half, year ago) x price one month earlier
+      21.7%  main wins  6, last 8: 6  R2 mean(last half, year ago), half the price move
+      25.5%  main wins  6, last 8: 6  T mean(last half, year ago)
+      28.0%  main wins  6, last 8: 6  T year ago x price
+      30.9%  main wins  4, last 8: 4  R5 last half x price x usual season
+
+   Since 2024 (5 half-years)
+       6.3%  main wins  2, last 8: 2  T mean(last half, year ago) x price
+       6.4%  main wins  0, last 8: 0  T last half x price
+       6.4%  main wins  0, last 8: 0  R4 mean(last half, year ago) x price one month earlier
+       6.8%  main wins  1, last 8: 1  R6b mean(last half, year ago) x price in yuan
+       7.5%  main wins  1, last 8: 1  R6a last half x price in yuan
+       7.5%  main wins  0, last 8: 0  R7 middle of three
+       8.1%  main wins  1, last 8: 1  with tonnes: half the price move
+       8.3%  main wins  0, last 8: 0  R3 last half x price one month earlier
+       8.5%  main wins  2, last 8: 2  T year ago x price
+       9.6%  main wins  2, last 8: 2  R2 mean(last half, year ago), half the price move
+       9.8%  main wins  1, last 8: 1  R1 last half x half the price move
+      10.7%  main wins  2, last 8: 2  with tonnes: no price step
+      13.8%  main wins  0, last 8: 0  main
+      14.2%  main wins  3, last 8: 3  with tonnes: price one month earlier
+      16.4%  main wins  2, last 8: 2  T mean(last half, year ago)
+      17.1%  main wins  2, last 8: 2  T last half
+      29.8%  main wins  3, last 8: 3  R5 last half x price x usual season
+
+   Without the first half of 2017 (10 half-years)
+       5.4%  main wins  3, last 8: 3  with tonnes: half the price move
+       7.3%  main wins  5, last 8: 4  T mean(last half, year ago) x price
+       8.0%  main wins  4, last 8: 2  R4 mean(last half, year ago) x price one month earlier
+       8.0%  main wins  4, last 8: 2  R7 middle of three
+       8.2%  main wins  6, last 8: 4  R6a last half x price in yuan
+       8.4%  main wins  5, last 8: 3  T last half x price
+       8.4%  main wins  6, last 8: 5  with tonnes: no price step
+       8.4%  main wins  5, last 8: 3  R6b mean(last half, year ago) x price in yuan
+       8.7%  main wins  0, last 8: 0  main
+       8.9%  main wins  5, last 8: 3  R3 last half x price one month earlier
+       9.0%  main wins  6, last 8: 5  with tonnes: price one month earlier
+       9.5%  main wins  5, last 8: 3  R1 last half x half the price move
+      10.7%  main wins  7, last 8: 5  R2 mean(last half, year ago), half the price move
+      13.2%  main wins  6, last 8: 4  T last half
+      13.5%  main wins  7, last 8: 5  T year ago x price
+      15.9%  main wins  7, last 8: 5  T mean(last half, year ago)
+      26.9%  main wins  6, last 8: 5  R5 last half x price x usual season
+
+4. SECOND HALF OF 2016 AND FEBRUARY 2016
+   tester: year and half from revenue / printed average price: 950 thousand, forecast 222.3, miss -9.6%; win against each rival without tonnes: True
+   second half alone: 88.247 / 92.8: 951 thousand, forecast 222.1, miss -9.7%; win against each rival without tonnes: True
+   printed later in the 2017 notices: 955 thousand, forecast 221.2, miss -10.0%; win against each rival without tonnes: True
+   rounded tonnes, 1.5 less 0.6 million: 900 thousand, forecast 234.7, miss -4.6%; win against each rival without tonnes: True
+   rounding low, 1.45 less 0.65: 800 thousand, forecast 264.0, miss +7.4%; win against each rival without tonnes: True
+   rounding high, 1.55 less 0.55: 1000 thousand, forecast 211.2, miss -14.1%; win against each rival without tonnes: True
+   February 2016 set to 450 yuan: main 8.74%, hardest 12.50%, wins 6
+   February 2016 set to 510 yuan: main 8.74%, hardest 12.52%, wins 6
+   February 2016 set to 600 yuan: main 8.74%, hardest 12.55%, wins 6
+
+5. LIVE QUESTION: wins and misses with one half-year left out, best forecast without tonnes chosen anew each time (T and R)
+   without 2017H1: main 8.7%, half the price move 5.4%, best without tonnes 7.3% (T mean(last half, year ago) x price)
+   without 2017H2: main 9.1%, half the price move 7.3%, best without tonnes 12.2% (T mean(last half, year ago) x price)
+   without 2018H1: main 9.4%, half the price move 7.2%, best without tonnes 12.3% (R6a last half x price in yuan)
+   without 2018H2: main 9.1%, half the price move 6.7%, best without tonnes 11.8% (T mean(last half, year ago) x price)
+   without 2019H1: main 9.2%, half the price move 7.2%, best without tonnes 12.7% (R3 last half x price one month earlier)
+   without 2019H2: main 9.6%, half the price move 6.9%, best without tonnes 13.4% (R6a last half x price in yuan)
+   without 2024H1: main 9.0%, half the price move 6.5%, best without tonnes 13.0% (R6a last half x price in yuan)
+   without 2024H2: main 8.3%, half the price move 6.9%, best without tonnes 12.3% (T mean(last half, year ago) x price)
+   without 2025H1: main 8.6%, half the price move 6.8%, best without tonnes 12.9% (R6a last half x price in yuan)
+   without 2025H2: main 6.4%, half the price move 5.1%, best without tonnes 12.1% (R3 last half x price one month earlier)
+   without 2026H1: main 8.9%, half the price move 7.1%, best without tonnes 13.4% (R6a last half x price in yuan)
+   gain a half-year in points: mean 3.8, standard error 6.1, middle 0.9
+
+6. GRADES OF COAL IN THE NOTICES (thousand tonnes: hard, semi-soft, mid-ash)
+   2024H1: tonnes [2513, 223, 1228], share mid-ash 31%, USD per tonne [174.2, 134.9, 56.6], thermal and other coal 3.7 million; sum of grades 3964.6 against 3964.6
+   2024H2: tonnes [2215, 226, 1477], share mid-ash 38%, USD per tonne [161.9, 123.0, 60.4], thermal and other coal 23.2 million; sum of grades 3917.5 against 3917.5
+   2025H1: tonnes [2038, 296, 1006], share mid-ash 30%, USD per tonne [116.0, 90.2, 50.1], thermal and other coal 33.1 million; sum of grades 3340.0 against 3340.1
+   2025H2: tonnes [2882, 157, 1842], share mid-ash 38%, USD per tonne [111.6, 101.4, 47.2], thermal and other coal 21.1 million; sum of grades 4881.4 against 4881.3
+   2024H2, by grade (line 9): 407.1, miss -18.4%; main -13.3%; by grade without price step +1.0%
+   2025H1, by grade (line 9): 327.5, miss -5.5%; main -10.1%; by grade without price step +28.9%
+   2025H2, by grade (line 9): 609.4, miss +27.8%; main +32.2%; by grade without price step +9.1%
+   second half 2025, coal revenue per tonne 103.8 to 91.3 (-12.0%): mix of washed grades -3.4%, prices within grades -3.2%, thermal and other coal -5.4%; official price +18%
+   second half 2024, last half x the company's own auction price (1277 to 1119 yuan, currency left out): 474.4, miss -4.9% (line 8); same x tonnes: -6.0%; main -13.3%
+
+7. LIVE, second half of 2026 so far: official price in dollars +44.8%
