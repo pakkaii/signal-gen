@@ -12,7 +12,8 @@ rows = lambda f: list(csv.DictReader(open(H / "data" / f, encoding="utf8")))
 
 REV = {}                                    # (year-to-date quarter, kind) -> (print date, value); kind first | comp (year-ago column a year later)
 for r in rows("revenue.csv"): REV[(qi(r["ytd"]), r["kind"])] = (D(r["printed"]), float(r["value"]))
-TGT = {int(r["year"]): (D(r["printed"]), float(r["target"]), float(r["last_actual"])) for r in rows("targets.csv")}
+TGT = {}                                    # year -> every printed version of the target; the newest in print is used (amendment 1)
+for r in rows("targets.csv"): TGT.setdefault(int(r["year"]), []).append((D(r["printed"]), float(r["target"]), float(r["last_actual"])))
 TAR = {qi(r["ytd"]): (D(r["printed"]), float(r["tariff"]), float(r["tariff_prior"])) for r in rows("tariffs.csv")}
 VOL = {}
 for r in csv.DictReader(open(H.parent / "c_china_coal" / "volumes.csv", encoding="utf8")):
@@ -86,8 +87,8 @@ def forecasts(q, on, strict=True):
     s["average of last 4 x usual season"] = None
     p4 = [val(q - 4 - i) for i in range(1, 5)]
     if ya and None not in p4 and len({fl(q - 4 - i) for i in range(0, 5)}) == 1: s["average of last 4 x usual season"] = z("average of last 4") * ya / (sum(p4) / 4)
-    y, k = q // 4, q % 4; t = TGT.get(y); rate = B / vb
-    if t and t[0] <= on:
+    y, k = q // 4, q % 4; t = max((x for x in TGT.get(y, []) if x[0] <= on), default=None); rate = B / vb
+    if t:
         s["guidance: year ago x target / last year's output"] = ya * t[1] / t[2] if ya else None
         rem = t[1] - (yvol(q - 1)[0] if k else 0)
         if rem > 0:
