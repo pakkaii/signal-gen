@@ -1,0 +1,107 @@
+1. READ AGAIN
+monthly notices since 2014: 88 read, 1 without a power line or not readable; tester's months 88, of which different or missing: none; not readable: ['20140121_ltn20140121167.pdf']
+data/review_typed.json sha256 ae9b4acf31d630bd
+power revenue since late 2015: 41 papers give the same pair (year to date, year ago) under the power heading; read by eye: ['2017Q1', '2025Q4']
+
+2. MAIN SCORE, REBUILT
+counted quarters 22; lead days 7 to 73, middle 11.0
+  half year ago, half year ago x latest growth                       won 14/22 last8 4   4.21% v  6.26%  caution
+  last quarter x usual season                                        won 13/22 last8 3   4.21% v  6.59%  caution
+  half last, half year ago x latest growth                           won 16/22 last8 5   4.21% v  6.64%  caution (one flip loses the pass)
+  half last, half year ago                                           won 14/22 last8 5   4.21% v  7.12%  caution
+  year ago x latest growth                                           won 16/22 last8 5   4.21% v  7.40%  caution (one flip loses the pass)
+  year ago x output target growth                                    won 17/22 last8 5   4.21% v  8.22%  caution (one flip loses the pass)
+  average of last 4                                                  won 17/22 last8 5   4.21% v  8.38%  caution (one flip loses the pass)
+  year ago                                                           won 17/22 last8 4   4.21% v  8.47%  caution
+  year ago x printed tariff change                                   won 17/22 last8 5   4.21% v  8.71%  caution (one flip loses the pass)
+  last quarter                                                       won 17/22 last8 7   4.21% v  9.51%  worth building
+  quarter by quarter against out_first.txt: 38 quarters rebuilt, 38 printed, different: none
+  grade B
+  year ago x yearly growth in electricity                            won 12/22 last8 3   4.21% v  4.87%  caution
+  half ours, half that                                               won 11/22 last8 3   4.21% v  4.09%  skip
+  electricity x revenue per kWh of last four quarters                won  5/22 last8 3   4.21% v  3.51%  skip
+  those against the frozen hardest
+  year ago x yearly growth in electricity                            won 14/22 last8 5   4.87% v  6.26%  caution
+  half ours, half that                                               won 15/22 last8 5   4.09% v  6.26%  caution
+  electricity x revenue per kWh of last four quarters                won 17/22 last8 6   3.51% v  6.26%  worth building
+
+3. LEFT-OUT QUARTERS PUT BACK
+  25 quarters, plant rule kept for the rest, frozen hardest          won 17/25 last8 4   3.98% v  9.96%  caution
+  25 quarters, rival told about the plants by the yearly target      won 17/25 last8 4   3.98% v  7.35%  caution
+  25 quarters, own hardest: 06 half year ago x output target, half l won 16/25 last8 4   3.98% v  7.15%  caution
+  25 quarters, no plant rule for anybody (the draft's line)          won 18/25 last8 5   3.92% v 13.23%  caution (one flip loses the pass)
+    2019Q1: ours -0.0%, told rival -25.8%
+    2019Q2: ours -3.1%, told rival -4.8%
+    2026Q2: ours +3.8%, told rival -15.4%
+    2016Q2 (its first quarter printed a year later, half-years as base): ours +10.0%, frozen hardest +8.9%
+    all 26: 17 of 26, 4.21% v 7.41%, last 8 4: caution
+    raised targets (amendment): effect on the guidance rival among the ten
+  rival with the raised target (as scored)                           won 17/22 last8 5   4.21% v  8.22%  caution (one flip loses the pass)
+  rival with the first target only (before the amendment)            won 17/22 last8 5   4.21% v  9.12%  caution (one flip loses the pass)
+
+4. RIVALS THE LIST LACKED (review_candidates.md, committed before this)
+  08 half frozen hardest, half last x season                         won 13/22 last8 4   4.21% v  5.68%  caution
+  06 half year ago x output target, half last x season               won 13/22 last8 3   4.21% v  5.88%  caution
+  10 last x usual season over two years                              won 13/22 last8 3   4.21% v  5.90%  caution
+  11 last four quarters x usual share [3 fell back]                  won 12/22 last8 3   4.21% v  6.35%  caution
+  07 half year ago x growth, half last x season                      won 15/22 last8 5   4.21% v  6.59%  caution
+  13 year ago x average growth of last two quarters [2 fell back]    won 12/22 last8 5   4.21% v  6.72%  caution
+  09 middle of growth, season, year ago                              won 15/22 last8 4   4.21% v  6.84%  caution
+  17 half frozen hardest, half year ago x output target              won 13/22 last8 2   4.21% v  6.88%  caution
+  03 output target x usual share x newest revenue per kWh            won 12/22 last8 4   4.21% v  7.53%  caution
+  16 year ago x capacity change x tariff change [3 fell back]        won 15/22 last8 5   4.21% v  7.81%  caution
+  05 year ago x output target growth x tariff change                 won 15/22 last8 4   4.21% v  7.88%  caution
+  12 year ago x root of latest growth                                won 14/22 last8 5   4.21% v  8.51%  caution
+  15 year ago x tariff change of last quarter alone [3 fell back]    won 16/22 last8 5   4.21% v  8.58%  caution (one flip loses the pass)
+  02 the same x output target growth [3 fell back]                   won 19/22 last8 6   4.21% v  8.91%  worth building
+  01 year-ago electricity x newest revenue per kWh [3 fell back]     won 18/22 last8 6   4.21% v  9.18%  worth building
+  14 year ago x growth in group revenue target                       won 15/22 last8 4   4.21% v 10.95%  caution
+  04 rest of output target, usual shares, x newest revenue per kWh   won 17/22 last8 5   4.21% v 12.68%  caution (one flip loses the pass)
+
+5. OCTOBER TO DECEMBER
+  2016: revenue per kWh against July to September  +6.3%, of it printed tariff  +4.9 (rounding up to 1.1), everything else  +1.5; miss  -6.0%; the quarter as printed a year later +0.0%
+  2017: revenue per kWh against July to September  +6.0%, of it printed tariff  +2.7 (rounding up to 1.1), everything else  +3.3; miss  -5.7%; the quarter as printed a year later +0.0%
+  2018: revenue per kWh against July to September  +5.7%, of it printed tariff  +2.1 (rounding up to 1.1), everything else  +3.6; miss  -5.4%; the quarter as printed a year later +0.0%
+  2019: revenue per kWh against July to September +17.5%, of it printed tariff  -0.7 (rounding up to 1.1), everything else +18.1; miss -14.9%; the quarter as printed a year later +0.0%
+  2020: revenue per kWh against July to September +18.2%, of it printed tariff  +1.4 (rounding up to 1.0), everything else +16.9; miss -15.4%; the quarter as printed a year later +0.0%
+  2021: revenue per kWh against July to September  +9.8%, of it printed tariff  +9.7 (rounding up to 0.9), everything else  +0.0; miss  -8.9%; the quarter as printed a year later +1.7%
+  2022: revenue per kWh against July to September  +3.6%, of it printed tariff  -0.7 (rounding up to 0.8), everything else  +4.4; miss  -3.5%; the quarter as printed a year later +0.0%
+  2023: revenue per kWh against July to September  +1.4%, of it printed tariff  -0.9 (rounding up to 0.8), everything else  +2.3; miss  -1.4%; the quarter as printed a year later +0.0%
+  2024: revenue per kWh against July to September  +6.4%, of it printed tariff  +3.0 (rounding up to 0.9), everything else  +3.4; miss  -6.1%; the quarter as printed a year later +1.9%
+  2025: revenue per kWh against July to September  +8.5%, of it printed tariff  +5.3 (rounding up to 0.8), everything else  +3.3; miss  -7.9%
+  six counted, average: all +8.4, tariff +2.9, everything else +5.5; too low in 10 of 10 years
+  middle miss of the ten years -6.0%
+  capacity payments 2024, if paid evenly over the year: raise revenue per kWh against July to September by 0.7 points
+  capacity payments 2025, if paid evenly over the year: raise revenue per kWh against July to September by 0.5 points
+  'everything else' as a share of revenue, by quarter (years with clean plants):
+    quarter 1: 2017 4.5, 2018 5.2, 2020 7.8, 2021 12.4, 2022 11.6, 2023 10.5, 2024 11.4, 2025 12.1, 2026 11.0
+      average before 2020 4.8%, since 2024 11.5%
+    quarter 2: 2017 2.6, 2018 2.9, 2020 15.8, 2021 11.1, 2022 12.0, 2023 11.2, 2024 10.2, 2025 10.9
+      average before 2020 2.8%, since 2024 10.5%
+    quarter 3: 2017 1.7, 2018 2.0, 2019 3.4, 2020 8.4, 2021 18.7, 2022 8.7, 2023 9.1, 2024 8.1, 2025 8.2
+      average before 2020 2.4%, since 2024 8.1%
+    quarter 4: 2017 4.8, 2018 5.3, 2019 18.3, 2020 21.4, 2021 17.1, 2022 12.6, 2023 11.3, 2024 10.8, 2025 10.6
+      average before 2020 9.4%, since 2024 10.7%
+  revenue of the segment that is not sale of power or heat, share of the half: 2017 1.1% then 1.4%; 2018 1.3% then 1.7%; 2019 1.8% then 2.1%; 2020 8.4% then 11.7%; 2023 7.5% then 7.2%; 2024 7.0% then 6.2%; 2025 7.5% then 6.6%
+  counted quarters by season:
+    quarter 1: 5, ours +2.6% (from -0.3 to +6.1), rival 7.3%, won 4
+    quarter 2: 4, ours +3.3% (from +1.4 to +5.7), rival 5.2%, won 3
+    quarter 3: 7, ours +1.8% (from -3.2 to +5.8), rival 6.4%, won 5
+    quarter 4: 6, ours -7.6% (from -14.9 to -5.4), rival 6.0%, won 2
+  INFORMATION ONLY, thought of after the scores: October to December raised by the usual step of up to three earlier years: 16 of 22, 3.14% v 6.26%; those six: -6.0 +0.3 +0.5 -9.7 -1.4 -4.3
+
+6. HALF-YEARS: HOW MUCH IS THE SAME EVIDENCE (no new rival scored)
+  half-years outside 2020 to 2023: 22; ending before the first counted quarter: 13; made of quarters already counted: 9
+  our quarterly misses inside one half cancel: 2016 July to September +2.5, October to December -6.0; 2017 July to September -0.8, October to December -5.7; 2018 July to September -3.2, October to December -5.4; 2019 July to September +1.4, October to December -14.9; 2024 July to September +2.9, October to December -6.1; 2025 July to September +5.8, October to December -7.9
+
+7. ROBUSTNESS, frozen hardest
+  before 2020                                                        won  8/12 last8 5   4.18% v  6.58%  caution
+  since 2024                                                         won  6/10 last8 4   4.25% v  5.88%  too few
+  one win more: 15 of 22: caution (last 8 then 4 or 5: caution); one win fewer: 13 of 22: caution; two more: caution (one flip loses the pass)
+  without our two best (2017Q3, 2025Q1)                              won 12/20 last8 4   4.37% v  5.59%  caution
+  without our two worst (2025Q4, 2018Q2)                             won 14/20 last8 5   3.95% v  6.71%  caution (one flip loses the pass)
+  each quarter left out in turn: {'caution'}
+  without October to December (chosen after the score)               won 12/16 last8 5   2.93% v  6.36%  caution (one flip loses the pass)
+  all, 2020 to 2023 included                                         won 26/38 last8 4   4.81% v 10.40%  caution
+  mean gain 2.05 points, standard error 1.01; chance of 14 or more of 22 by coin toss 14%
+  assuming no change at all misses by 9.5%, ours by 4.2%: electricity explains the rest; what stays is revenue per kWh
