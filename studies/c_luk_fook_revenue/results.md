@@ -13,7 +13,7 @@ The updates themselves are good. Our average miss is 5.5% of revenue, where "hal
 Luk Fook sells gold and jewellery in Hong Kong, Macau and mainland China. It runs some shops itself. Many more in the mainland are **licensed**: another owner runs the shop, buys goods from Luk Fook (wholesale) and pays it fees.
 
 - **Figure:** group revenue for April to September, and for October to March (full year less first half), as first printed.
-- **Early data:** the company's update two to four weeks after each quarter. To 2022 it gave mainly growth at shops open in both years ("same-shop growth") and the number of shops. Since then it gives growth of all its shop and online sales.
+- **Early data:** the company's update, one to three weeks after each quarter. To 2022 it gave mainly growth at shops open in both years ("same-shop growth") and the number of shops. Since then it gives growth of all its shop and online sales.
 - **Formula, fixed first:** last year's revenue in three parts, each times the average growth of the two quarters: Hong Kong and Macau; its own mainland shops; licensed mainland shops. It is Chow Tai Fook's rule (`../c_chow_tai_fook/`) with the mainland cut in two.
 - **Counted:** 19 different half-years ending outside 2020 to 2023: September 2013 to September 2019, and March 2024 to September 2026.
 
