@@ -1,0 +1,158 @@
+1. REBUILT
+   quarters: mine 37, tester's 37, the same: True; counted 21; our formula differs in 0
+   the tester's rivals: 37 frozen + 17 on plans; differences in 0 of 1998 forecasts []
+
+2. THE VERDICT, both measures, lower grade stands
+   a. the 37 frozen forecasts, plans left out: WORTH BUILDING
+      share of the average quarter: hardest = half target, half average of last 4; ours 12.9% against 43.9%; won 18 of 21, last 8 7 -> worth building; lost ['2019Q3', '2024Q1', '2026Q1']
+      share of the quarter itself: hardest = same quarter, last 2 years; ours 17.2% against 84.7%; won 19 of 21, last 8 7 -> worth building; lost ['2017Q3', '2025Q3']
+   b. with the 17 on plans, as in the draft: WORTH BUILDING
+      share of the average quarter: hardest = half plan or target, half average of last 4; ours 12.9% against 43.7%; won 17 of 21, last 8 6 -> worth building; lost ['2019Q3', '2024Q1', '2025Q4', '2026Q1']
+      share of the quarter itself: hardest = same quarter, last 2 years; ours 17.2% against 84.7%; won 19 of 21, last 8 7 -> worth building; lost ['2017Q3', '2025Q3']
+   c. b with the 2025 target put right: WORTH BUILDING
+      share of the average quarter: hardest = half plan or target, half average of last 4; ours 12.9% against 43.5%; won 17 of 21, last 8 6 -> worth building; lost ['2019Q3', '2024Q1', '2025Q4', '2026Q1']
+      share of the quarter itself: hardest = same quarter, last 2 years; ours 17.2% against 84.7%; won 19 of 21, last 8 7 -> worth building; lost ['2017Q3', '2025Q3']
+   d. c with the reviewer's list: WORTH BUILDING
+      share of the average quarter: hardest = 1. half target, half average of last 8; ours 12.9% against 38.1%; won 16 of 21, last 8 7 -> worth building; lost ['2017Q3', '2018Q2', '2019Q3', '2019Q4', '2025Q4']
+      share of the quarter itself: hardest = 7. middle value of last 8; ours 17.2% against 68.0%; won 18 of 21, last 8 7 -> worth building; lost ['2017Q3', '2018Q3', '2025Q3']
+   quarters changed by the correction: ['2025Q2']
+
+3. NEAR TIES: every forecast within 1.5 points of the hardest, share of the average quarter (d)
+      mine   1. half target, half average of last 8                          38.1% won 16 of 21 last8 7 -> worth building with the one-flip rule: worth building
+      mine   6. flats sold 4 to 11 quarters before                           39.2% won 19 of 21 last8 7 -> worth building with the one-flip rule: worth building
+      mine   1. half target, half average of last 6                          39.4% won 15 of 21 last8 7 -> worth building with the one-flip rule: caution
+      mine   6. flats sold 4 to 7 quarters before                            39.8% won 18 of 21 last8 7 -> worth building with the one-flip rule: worth building
+      mine   1. half plan or target, half average of last 6                  40.1% won 14 of 21 last8 6 -> caution        with the one-flip rule: caution
+      mine   1. half plan or target, half average of last 8                  40.2% won 16 of 21 last8 7 -> worth building with the one-flip rule: worth building
+      mine   1. half target, half average of last 5                          40.4% won 16 of 21 last8 7 -> worth building with the one-flip rule: worth building
+      mine   1. half plan or target, half average of last 5                  40.8% won 15 of 21 last8 6 -> worth building with the one-flip rule: caution
+      mine   3. average of last 8 x flat prices                              41.6% won 16 of 21 last8 7 -> worth building with the one-flip rule: worth building
+      mine   3. average of last 6 x flat prices                              43.1% won 15 of 21 last8 7 -> worth building with the one-flip rule: caution
+      plan   half plan or target, half average of last 4                     43.5% won 17 of 21 last8 6 -> worth building with the one-flip rule: worth building
+      frozen half target, half average of last 4                             43.7% won 18 of 21 last8 7 -> worth building with the one-flip rule: worth building
+      mine   6. half flats sold 4 to 7 before, half average of last 4        43.8% won 17 of 21 last8 6 -> worth building with the one-flip rule: worth building
+      frozen average of last 8                                               43.9% won 17 of 21 last8 7 -> worth building with the one-flip rule: worth building
+      mine   1. half plan or target, half average of last 3                  44.0% won 19 of 21 last8 6 -> worth building with the one-flip rule: worth building
+      mine   1. half target, half average of last 3                          44.1% won 20 of 21 last8 7 -> worth building with the one-flip rule: worth building
+      frozen average of last 6                                               44.2% won 14 of 21 last8 6 -> caution        with the one-flip rule: caution
+      mine   7. middle value of last 6                                       44.9% won 16 of 21 last8 6 -> worth building with the one-flip rule: worth building
+   of all 91 forecasts taken one by one, 7 would not give 'worth building' under the one-flip rule:
+       frozen | average of last 6 44.2%, won 14, last8 6
+       frozen | target (even split), else average of last 6 48.5%, won 15, last8 7
+       plan | plan for the quarter, else target (even split), else average of last 6 51.5%, won 15, last8 7
+       mine | 1. half plan or target, half average of last 5 40.8%, won 15, last8 6
+       mine | 1. half target, half average of last 6 39.4%, won 15, last8 7
+       mine | 1. half plan or target, half average of last 6 40.1%, won 14, last8 6
+       mine | 3. average of last 6 x flat prices 43.1%, won 15, last8 7
+
+   the reviewer's list, sorted
+      1. half target, half average of last 8                                       106.3%  38.1% won 16 of 21 last8 7
+      6. flats sold 4 to 11 quarters before                                         84.1%  39.2% won 19 of 21 last8 7
+      1. half target, half average of last 6                                       113.3%  39.4% won 15 of 21 last8 7
+      6. flats sold 4 to 7 quarters before                                          99.6%  39.8% won 18 of 21 last8 7
+      1. half plan or target, half average of last 6                               114.0%  40.1% won 14 of 21 last8 6
+      1. half plan or target, half average of last 8                               107.8%  40.2% won 16 of 21 last8 7
+      1. half target, half average of last 5                                       121.0%  40.4% won 16 of 21 last8 7
+      1. half plan or target, half average of last 5                               121.4%  40.8% won 15 of 21 last8 6
+      3. average of last 8 x flat prices                                            98.9%  41.6% won 16 of 21 last8 7
+      3. average of last 6 x flat prices                                           108.7%  43.1% won 15 of 21 last8 7
+      6. half flats sold 4 to 7 before, half average of last 4                      98.2%  43.8% won 17 of 21 last8 6
+      1. half plan or target, half average of last 3                               119.3%  44.0% won 19 of 21 last8 6
+      1. half target, half average of last 3                                       119.2%  44.1% won 20 of 21 last8 7
+      7. middle value of last 6                                                     77.3%  44.9% won 16 of 21 last8 6
+      3. half target, half (last 4 x flat prices)                                  122.4%  45.6% won 17 of 21 last8 6
+      7. middle value of last 8                                                     68.0%  46.4% won 18 of 21 last8 7
+      6. flats sold in the last 4 quarters                                         131.1%  47.6% won 18 of 21 last8 7
+      5. a quarter of the target, else average of last 4                           142.9%  47.9% won 17 of 21 last8 6
+      2. target, else average of last 8                                            132.8%  48.2% won 17 of 21 last8 7
+      3. average of last 5 x flat prices                                           123.7%  48.6% won 17 of 21 last8 7
+      4. whole target x usual share of the quarter by revenue, else average of last 8  133.3%  48.9% won 18 of 21 last8 7
+      1. half target, half average of last 2                                       136.5%  49.4% won 17 of 21 last8 6
+      1. half plan or target, half average of last 2                               136.8%  49.9% won 17 of 21 last8 6
+      9. average of all 54                                                         121.9%  50.4% won 16 of 21 last8 7
+      3. average of last 3 x flat prices                                           101.3%  50.4% won 19 of 21 last8 6
+      9. middle one of all 54                                                      117.5%  50.5% won 17 of 21 last8 8
+      2. plan, else average of last 8                                               97.7%  50.7% won 18 of 21 last8 8
+      2. plan, else target, else average of last 8                                 134.7%  51.2% won 17 of 21 last8 7
+      4. whole target x usual share of the quarter by flats, else average of last 8  138.1%  51.3% won 18 of 21 last8 7
+      7. middle value of last 4                                                     92.3%  51.4% won 18 of 21 last8 7
+      8. half last quarter, half average of last 8                                  94.2%  52.8% won 18 of 21 last8 7
+      4. whole target x usual share of the quarter by revenue, else average of last 4  147.3%  53.5% won 19 of 21 last8 7
+      3. same quarter, last 2 years x flat prices                                   93.6%  55.6% won 18 of 21 last8 7
+      4. whole target x usual share of the quarter by flats, else average of last 4  152.1%  56.0% won 19 of 21 last8 7
+      8. half year ago, half average of last 8                                     106.1%  59.1% won 17 of 21 last8 6
+      8. half year ago, half average of last 6                                     111.0%  59.3% won 17 of 21 last8 7
+      4. same quarter, last 3 years                                                 91.0%  61.9% won 18 of 19 last8 7
+
+4. FRAGILITY
+   b, one quarter left out: ['without 2025Q4: caution (hardest average of last 6, 13 of 20, last8 5)']
+   c, one quarter left out: ['without 2025Q4: caution (hardest average of last 6, 13 of 20, last8 5)']
+   d, one quarter left out: no change
+   closest wins against the hardest of d, points of the average quarter: ['2018Q1 2.0%', '2026Q1 3.1%', '2024Q3 3.5%', '2025Q2 3.7%'] ; closest losses: ['2019Q4 -0.2%', '2018Q2 -0.5%', '2017Q3 -2.6%', '2019Q3 -9.1%']
+   without the 2025 land sale quarter and the four with it in the base: WORTH BUILDING
+      share of the average quarter: hardest = 6. flats sold 4 to 11 quarters before; ours 12.8% against 48.6%; won 15 of 16, last 8 7 -> worth building; lost ['2019Q3']
+      share of the quarter itself: hardest = 7. middle value of last 8; ours 18.1% against 79.4%; won 14 of 16, last 8 8 -> worth building; lost ['2017Q3', '2018Q3']
+   without 2024Q1 to Q3: WORTH BUILDING
+      share of the average quarter: hardest = 1. half plan or target, half average of last 3; ours 11.8% against 35.9%; won 16 of 18, last 8 6 -> worth building; lost ['2025Q4', '2026Q1']
+      share of the quarter itself: hardest = 7. middle value of last 8; ours 15.6% against 65.8%; won 15 of 18, last 8 7 -> worth building; lost ['2017Q3', '2018Q3', '2025Q3']
+   with 2020 to 2023: WORTH BUILDING
+      share of the average quarter: hardest = 1. half target, half average of last 8; ours 14.1% against 42.6%; won 28 of 37, last 8 7 -> worth building; lost ['2017Q3', '2018Q2', '2019Q3', '2019Q4', '2022Q1', '2022Q3', '2022Q4', '2023Q2', '2025Q4']
+      share of the quarter itself: hardest = 7. middle value of last 8; ours 18.3% against 55.5%; won 31 of 37, last 8 7 -> worth building; lost ['2017Q3', '2018Q3', '2021Q3', '2022Q3', '2022Q4', '2025Q3']
+   first count printed: CAUTION
+      share of the average quarter: hardest = 1. half target, half average of last 8; ours 13.3% against 38.1%; won 15 of 21, last 8 7 -> caution; lost ['2017Q3', '2018Q2', '2018Q3', '2019Q3', '2019Q4', '2025Q4']
+      share of the quarter itself: hardest = 7. middle value of last 8; ours 18.4% against 68.0%; won 18 of 21, last 8 7 -> worth building; lost ['2017Q3', '2018Q3', '2025Q3']
+   count at least 10 days before results: WORTH BUILDING
+      share of the average quarter: hardest = 1. half target, half average of last 8; ours 12.9% against 38.1%; won 16 of 21, last 8 7 -> worth building; lost ['2017Q3', '2018Q2', '2019Q3', '2019Q4', '2025Q4']
+      share of the quarter itself: hardest = 7. middle value of last 8; ours 17.2% against 68.0%; won 18 of 21, last 8 7 -> worth building; lost ['2017Q3', '2018Q3', '2025Q3']
+   unseen quarters: TOO FEW
+      share of the average quarter: hardest = plan for the quarter, else target (even split), else year ago; ours 12.8% against 18.4%; won 5 of 8, last 8 5 -> too few; lost ['2017Q3', '2017Q4', '2019Q3']
+      share of the quarter itself: hardest = plan for the quarter, else target (even split), else half year ago, half last 4; ours 12.4% against 18.3%; won 6 of 8, last 8 6 -> too few; lost ['2018Q2', '2019Q3']
+   2017 to 2019: TOO FEW
+      share of the average quarter: hardest = plan for the quarter, else target (even split), else year ago; ours 12.5% against 28.9%; won 7 of 10, last 8 7 -> too few; lost ['2017Q3', '2017Q4', '2019Q3']
+      share of the quarter itself: hardest = middle one of the first 18; ours 11.9% against 31.6%; won 6 of 10, last 8 5 -> too few; lost ['2017Q3', '2018Q2', '2018Q3', '2019Q3']
+   since 2024: TOO FEW
+      share of the average quarter: hardest = 1. half target, half average of last 8; ours 13.1% against 37.4%; won 10 of 11, last 8 7 -> too few; lost ['2025Q4']
+      share of the quarter itself: hardest = 7. middle value of last 8; ours 22.0% against 100.0%; won 10 of 11, last 8 7 -> too few; lost ['2025Q3']
+
+5. ECHO'S FLATS
+   all flats, Echo's left in, everywhere (own code, same rivals but at revenue per all flats): CAUTION
+      share of the average quarter: hardest = 1. half plan or target, half average of last 6; ours 24.3% against 39.3%; won 12 of 21, last 8 4 -> caution; lost ['2017Q3', '2018Q1', '2019Q3', '2024Q1', '2024Q3', '2025Q2', '2025Q3', '2025Q4', '2026Q2']
+      share of the quarter itself: hardest = 7. middle value of last 8; ours 22.6% against 68.0%; won 17 of 21, last 8 6 -> worth building; lost ['2017Q3', '2018Q3', '2025Q3', '2026Q2']
+   grade B, against shorter forms of our own formula:
+   all 21: SKIP
+      share of the average quarter: hardest = Echo's flats left in; ours 12.9% against 24.3%; won 7 of 21, last 8 6 -> skip; lost ['2017Q3', '2017Q4', '2018Q1', '2018Q2', '2018Q3', '2018Q4', '2019Q1', '2019Q2', '2019Q3', '2019Q4', '2024Q1', '2024Q2', '2025Q1', '2026Q1']
+      share of the quarter itself: hardest = Echo's flats left in; ours 17.2% against 22.6%; won 7 of 21, last 8 6 -> skip; lost ['2017Q3', '2017Q4', '2018Q1', '2018Q2', '2018Q3', '2018Q4', '2019Q1', '2019Q2', '2019Q3', '2019Q4', '2024Q1', '2024Q2', '2025Q1', '2026Q1']
+   since 2024 (few): TOO FEW
+      share of the average quarter: hardest = flats x 8-quarter revenue per flat; ours 13.1% against 14.5%; won 7 of 11, last 8 4 -> too few; lost ['2025Q3', '2025Q4', '2026Q2', '2026Q3']
+      share of the quarter itself: hardest = flats x 8-quarter revenue per flat; ours 22.0% against 23.8%; won 7 of 11, last 8 4 -> too few; lost ['2025Q3', '2025Q4', '2026Q2', '2026Q3']
+   shorter form in our place: flats x last quarter's revenue per flat: SKIP
+      share of the average quarter: hardest = 1. half target, half average of last 8; ours 46.7% against 38.1%; won 16 of 21, last 8 5 -> skip; lost ['2019Q3', '2024Q3', '2025Q2', '2025Q4', '2026Q2']
+      share of the quarter itself: hardest = 7. middle value of last 8; ours 38.4% against 68.0%; won 16 of 21, last 8 6 -> worth building; lost ['2017Q3', '2018Q3', '2024Q3', '2025Q2', '2025Q3']
+   shorter form in our place: year ago x growth in flats: SKIP
+      share of the average quarter: hardest = 1. half target, half average of last 8; ours 73.5% against 38.1%; won 14 of 21, last 8 4 -> skip; lost ['2017Q3', '2018Q2', '2019Q3', '2025Q2', '2025Q4', '2026Q1', '2026Q2']
+      share of the quarter itself: hardest = 7. middle value of last 8; ours 49.6% against 68.0%; won 15 of 21, last 8 4 -> caution; lost ['2017Q3', '2018Q2', '2025Q2', '2025Q3', '2026Q1', '2026Q2']
+   shorter form in our place: Echo's flats left in: CAUTION
+      share of the average quarter: hardest = 1. half target, half average of last 8; ours 24.3% against 38.1%; won 12 of 21, last 8 4 -> caution; lost ['2017Q3', '2018Q2', '2019Q3', '2019Q4', '2024Q3', '2025Q2', '2025Q3', '2025Q4', '2026Q2']
+      share of the quarter itself: hardest = 7. middle value of last 8; ours 22.6% against 68.0%; won 17 of 21, last 8 6 -> worth building; lost ['2017Q3', '2018Q3', '2025Q3', '2026Q2']
+
+6. PAPERS AND DATES
+   counted notices: count (or the running total) stands in 21 of 21 []; exchange's own time stamp gives the day used in 21; Echo's part printed in the same notice in 11 of 11 since 2024
+   notice to results: 41 to 94 days, middle 57; base quarters not in print on the day: none
+   revenue: 24 running totals read by eye in papers on disk; differ: none; growth rates in lead lines that do not fit: none
+   earlier sales figures found in the saved notices: 37 of 44 (the rest are totals less Echo's part)
+
+7. WHICH WAY IT MISSES
+   average -8.5%; largest [('2025Q1', '-82%'), ('2024Q2', '-48%'), ('2025Q3', '+37%'), ('2024Q1', '-23%')]; without the largest: 14.0% average miss as a share of the quarter
+
+8. HOW THIN, AND HOW MUCH IS BOOKKEEPING (hardest of d fixed unless said)
+   two more lost quarters: caution
+   any two quarters left out, hardest chosen again: not 'worth building' in 24 of 210 pairs (draft's list), 108 of 210 (d)
+   the two we missed by about half or more, 2024Q2 and 2025Q1, left out: CAUTION
+      share of the average quarter: hardest = 1. half target, half average of last 5; ours 12.1% against 27.1%; won 14 of 19, last 8 7 -> caution; lost ['2018Q1', '2018Q2', '2019Q3', '2024Q1', '2026Q1']
+      share of the quarter itself: hardest = 1. half target, half average of last 6; ours 12.2% against 28.7%; won 13 of 19, last 8 6 -> caution; lost ['2017Q3', '2018Q1', '2019Q3', '2024Q1', '2024Q3', '2026Q1']
+   unseen: won 4 of 8 against the hardest of all 21
+   2017 to 2019: won 6 of 10 against the hardest of all 21
+   since 2024: won 10 of 11 against the hardest of all 21
+   share of the ups and downs of revenue explained: own flats alone 69%, our forecast 95%, hardest simple forecast 38%
+   within 10%: 9 of 21, within 20%: 16
+   next, 2026Q4: 0.667 million zloty per own flat; half target, half average of last 8: 413 million
