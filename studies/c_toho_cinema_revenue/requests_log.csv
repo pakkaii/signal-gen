@@ -231,3 +231,6 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T15:38:40+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/calendar/,200,78855,,data/calendar.html
 2026-12-27T15:39:05+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/ee74d6b779817faba26bdb72acf2c01996ec4c5f90ae250d94841465a1ca16b6.pdf,200,76549,"Thu, 25 Jun 2026 02:18:20 GMT",data/revisions/2014-10-07.pdf
 2026-12-27T15:39:16+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/files/2ab24fc0c8c4281d4669e5d501ca61feaa1147d0c05cfaaf88350d6d2cfc5b29.pdf,200,17806,"Thu, 25 Jun 2026 02:19:12 GMT",data/revisions/2016-09-27.pdf
+2026-12-27T17:24:13+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/disclosure/events/,200,91206,,data/events.html
+2026-12-27T17:24:24+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/2026/1015-pr-1.pdf,200,117623,"Thu, 15 Oct 2026 02:05:38 GMT",data/revisions/2026-10-15.pdf
+2026-12-27T17:24:35+00:00,www.toho.co.jp,GET,https://www.toho.co.jp/ir/disclosure/events/20261218-ir-1.pdf,200,7416725,"Fri, 18 Dec 2026 09:08:27 GMT",data/slides/film_briefing_2026-12-18.pdf

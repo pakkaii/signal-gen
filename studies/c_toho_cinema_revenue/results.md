@@ -94,12 +94,21 @@ The third notice came out 30 to 40 days before the results, usually 36. Every da
 
 **Side score, for information:** film distribution plus cinemas together. We missed by 6.9% against 11.8%, and won 23 of 33. The year to February 2026 is left out because Toho regrouped its distribution line.
 
-## Next live forecast
+## Live forecast, saved 28 December 2026
 
-**September to November 2026.** Toho's own calendar gives the results date as **14 January 2027**. All three notices are out: 9 October, 12 November (corrected on 17 November) and 9 December. The base quarters are on file too. No forecast has been saved. It should be made with the last-quarter form, with our fixed formula shown beside it. Two warnings:
+**September to November 2026, results on 14 January 2027** (Toho's own calendar). All three notices were out: 9 October, 12 November (corrected on 17 November) and 9 December. The numbers are in `live_forecasts.csv`, made by `forecast_live.py`.
 
-- **Use the corrected October figure,** not the one in the local table.
-- **Toho bought OS Cine Brothers in October 2026.** It brings two Kobe cinemas with 18 screens, and a joint cinema becomes wholly Toho's. October's notice already counts them; the growth it prints compares with last year without them. We do not know from which date their revenue is booked. If that is later than October, both forms will be too high. The results paper for this quarter should not be treated as a clean test.
+| Forecast | Cinema revenue, million yen |
+|---|---|
+| **Our fixed formula (main line)** | **23,263** |
+| Starting from last quarter (did better in the test) | 23,886 |
+| Forecast to beat: yearly outlook x usual share | 18,278 |
+| Hardest forecast of the first score | 23,708 |
+
+- **Beating the main benchmark proves little this time.** Toho kept its cautious outlook for the year, so the benchmark sits far too low. The harder question is whether our formula beats the last row, only 2% away. Both are on the [scoreboard](../scoreboard/SCOREBOARD.md).
+- **An earlier version of this page said to use the last-quarter form.** The scoreboard's rule is that the main line is the exact formula tested, because the verdict belongs to it. So both are saved, and the last-quarter form is a second line. Judging by the test, it is the likelier of the two to be close.
+- **October's correction is included.** The script reads it from the correction notice and checks it against the running total in November's notice.
+- **OS Cine Brothers, bought in October 2026:** we still do not know from which date its revenue is booked. If only from December, both our forecasts are too high, by about 2% (our estimate: its 18 screens are 2.4% of the group's, for two of three months). Toho's papers of 15 October and its film briefing of 18 December say only that it joined the group in October.
 
 ## Sources and terms
 
