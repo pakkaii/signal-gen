@@ -2,11 +2,13 @@
 
 **Draft, not yet independently reviewed.**
 
+*Review, 27 December 2026: the reviewer disagrees, narrowly, and says **skip**. The simple forecasts had not been given the published loss charge. With it, the hardest one misses by 9.3% and the frozen formula wins 8 of 17, where 9 are needed. See `review.md`. The text below is the tester's, with dated corrections.*
+
 **Verdict: build with caution, by a single win.** The frozen formula missed by 7.7% on average, the hardest simple forecast by 10.6%. But it won only 9 of 17 quarters and 3 of the last 8. With one win fewer it would be a skip.
 
 **How much is arithmetic? Nearly all of it.** Maxim sells everything its plant makes at the hourly market price, so output times price is how its revenue is worked out. After the score I found the missing step, a published fee or credit for power lost on the wires. With it, the sum lands within 1.2% of revenue in 13 of 17 quarters, often to the nearest C$10,000. The other four miss by 4% to 14%. In three of them the gap matches an extra payment the public files do not show ("must-run pay", below).
 
-**What could an investor still learn?** Mainly stops of the plant, weeks before the report. The meter shows the plant off from 20 September to 5 October 2025 and again from 23 October to 5 November. The company had only said "a planned stop in the fall".
+**What could an investor still learn?** Mainly stops of the plant, weeks before the report. The meter shows the plant off from 20 September to 5 October 2025 and again from 23 October to 5 November. The company had only said "a planned stop in the fall". *Correction (review, 27 December 2026):* the score does not show this pays. The frozen formula lost both quarters to a simple forecast that does not use the meter.
 
 ## Words used
 
@@ -33,7 +35,7 @@ Forecast = output in each hour x pool price in that hour, added up over the quar
 
 - On the last 8 quarters alone, another rule of this kind missed by only 3.1%, less than our 5.5%.
 - On the old plant alone, the best rule missed by 11.5% and beat us in 4 of 6.
-- Leaving out any one quarter keeps "caution".
+- Leaving out any one quarter keeps "caution". *Correction (review, 27 December 2026):* only if the rival is not chosen again. With the rival chosen again, leaving out October to December 2019 gives a skip.
 
 | Other simple forecasts | Miss | We won, of 17 |
 |---|---|---|
@@ -72,11 +74,11 @@ Forecast = output in each hour x pool price in that hour, added up over the quar
 
 ## Why it misses (all found after the score)
 
-1. **The loss factor.** It was a credit of about 12% in 2018 and 2019, a charge in early 2024, a credit in 2025 and a small charge in 2026. AESO posts it for the year ahead, and the correction just before each quarter. The company's note "including the impact of line loss credits" was the hint. I should have looked it up before the freeze.
+1. **The loss factor.** It was a credit of about 12% in 2018 and 2019, a charge in early 2024, a credit in 2025 and a small charge in 2026. AESO posts it for the year ahead, and the correction just before each quarter. The company's note "including the impact of line loss credits" was the hint. I should have looked it up before the freeze. *Correction (review, 27 December 2026):* not always for the year ahead. The 2018 factors were posted in March and April 2018, and the 2019 factors on 27 June 2019, corrected on 16 July. For January to March 2019 only the 2018 list was in print on the forecast day; using it changes that miss from +0.1% to -0.2%.
 2. **Must-run pay.** With the loss step added, the gaps are C$2,475,000, C$2,467,000 and C$700,000 in January to March 2025, October to December 2025 and January to March 2026. The printed must-run pay is 2,475,000, about 2,400,000 (my subtraction) and about 700,000.
 3. **July to September 2026 is unexplained.** Revenue was C$1.13m above the sum. The report does not mention must-run pay. It may be that, unprinted, or a loss factor I did not find.
 
-**Would the loss step change the verdict? No.** I wrote it down before reading its numbers, but after the score, so it cannot count.
+**Would the loss step change the verdict? No.** I wrote it down before reading its numbers, but after the score, so it cannot count. *Correction (review, 27 December 2026):* this left out one comparison that `out_check_loss.txt` prints. If the simple forecasts get the loss step and the frozen formula does not, as the project's rules ask, the hardest one misses by 9.3% and ours wins 8 of 17: a skip.
 
 | With the loss step | Our miss | Rival's miss | Won |
 |---|---|---|---|
@@ -92,7 +94,7 @@ That is still caution, because 5 of the last 8 are needed. Must-run pay decides 
 - **Revisions.** Meter rows can change for up to four months. For old quarters I have the final rows, not those first posted. How much they moved is not known, so old quarters may look slightly too good.
 - **What is in revenue.** 2018 and 2019: sales at the hourly price including line loss credits. 2024: nothing else named. 2025 and early 2026: must-run pay too. Price hedges and insurance money sit outside revenue. Nothing was taken out of the target.
 - **Must-run orders are not public by plant,** as far as I found. Four AESO reports for January 2025 show no plant and no amount. Only that one month was looked at.
-- **Every revenue figure is the first print,** read in the release or report of the day.
+- **Every revenue figure is the first print,** read in the release or report of the day. *Correction (review, 27 December 2026):* for April to June 2025 the release's table prints 21,416 and the report of the same day 21,426. The year's total proves the second, which is used here.
 - **No sign of early figures** from the company in its list of news releases. Only headlines were checked for this.
 
 ## Timing
@@ -104,7 +106,7 @@ That is still caution, because 5 of the last 8 are needed. Must-run pay decides 
 
 ## Method and order
 
-Rules, all 501 rivals and the scorer were committed at 04:34 UTC (8553406), printed company figures at 04:36 (d8b265d), completed meter tables at 05:17 (907f9a4), and the first score at 05:18 (2df4a0a, `out_first.txt`). The gaps are short; only the commits prove the order. Three side versions were named beforehand: adding last quarter's gap (6.6%, 8 wins), adding last quarter's must-run pay (9.0%, 9 wins) and scaling by last quarter's ratio (5.7%, 10 wins).
+Rules, all 501 rivals and the scorer were committed at 04:34 UTC (8553406), printed company figures at 04:36 (d8b265d), completed meter tables at 05:17 (907f9a4), and the first score at 05:18 (2df4a0a, `out_first.txt`). The gaps are short; only the commits prove the order. *Correction (review, 27 December 2026):* 88 seconds from rules to company figures, and 62 seconds from inputs to score. Three side versions were named beforehand: adding last quarter's gap (6.6%, 8 wins), adding last quarter's must-run pay (9.0%, 9 wins) and scaling by last quarter's ratio (5.7%, 10 wins).
 
 - **Price rule.** New plant: 300 MW, last printed gas use x Alberta's gas reference price, plus last printed carbon cost. Old plant: its size as printed at the time (150, 70, 80, then 90 MW) and its last printed fuel cost, because no gas use was printed.
 - **The autumn 2025 stop** had no printed length, so stops of 2, 4 and 6 weeks were all rivals.
@@ -119,7 +121,7 @@ Rules, all 501 rivals and the scorer were committed at 04:34 UTC (8553406), prin
 
 ## Slips and doubts
 
-- **The 2019 loss factors come from a list posted in 2020,** and those for early 2024 from one posted on 17 May 2024. The lists first in print may differ a little.
+- **The 2019 loss factors come from a list posted in 2020,** and those for early 2024 from one posted on 17 May 2024. The lists first in print may differ a little. *Correction (review, 27 December 2026):* AESO's page says the 2024 factors were first posted on 2 October 2023 and the 2019 ones on 27 June 2019 (corrected 16 July), and that later updates concerned other places.
 - **Fuel and output for June 2018** were read from the year-ago column of the 2019 report.
 - **Five old report names were guessed** from the pattern of a known one; all five existed.
 - **Thirteen price files had to be downloaded again,** because AESO's price report leaves out its end date.

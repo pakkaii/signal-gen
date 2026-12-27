@@ -1,0 +1,124 @@
+1. RAW FILES. quarter, hours expected, priced, metered; meter / printed output - 1; day-saving days
+  2018Q3 2208 2208 2208  -0.000%  
+  2018Q4 2209 2209 2209  -0.000%  ['04 Nov: 25']
+  2019Q1 2159 2159 2159  +0.000%  ['10 Mar: 23']
+  2019Q2 2184 2184 2184  +0.000%  
+  2019Q3 2208 2208 2208  +0.001%  
+  2019Q4 2209 2209 2209  -0.468%  ['03 Nov: 25']
+  2024Q1 2183 2183 2183  -0.000%  ['10 Mar: 23']
+  2024Q2 2184 2184 2184  +0.000%  
+  2024Q3 2208 2208 2208  -0.000%  
+  2024Q4 2209 2209 2209  -0.000%  ['03 Nov: 25']
+  2025Q1 2159 2159 2159  -0.000%  ['09 Mar: 23']
+  2025Q2 2184 2184 2184  +0.000%  
+  2025Q3 2208 2208 2208  +0.000%  
+  2025Q4 2209 2209 2209  -0.000%  ['02 Nov: 25']
+  2026Q1 2159 2159 2159  +0.000%  ['08 Mar: 23']
+  2026Q2 2184 2184 2184  +0.000%  
+  2026Q3 2208 2208 2208  -0.000%  
+  price in the two reports compared in 39096 hours, different in 0; negative output hours: 0
+
+2. THE SCORE REBUILT. 501 rivals, 111 of them single; hardest avg4_p+rule28tg_last, hardest single rule14tg_last
+  quarter ours, miss, rival miss, won
+  2018Q3    7052  -10.50   -2.0 no
+  2018Q4    8686  -10.96  -18.4 yes
+  2019Q1    7303  -10.93   -1.1 no
+  2019Q2    5944  -10.96  +11.8 yes
+  2019Q3    7566  -10.86  -24.0 yes
+  2019Q4    4489   -9.71  +26.4 yes
+  2024Q1   37441   +7.69  +36.3 yes
+  2024Q2   18495   +8.75   -5.0 no
+  2024Q3   27160   +5.85   -8.8 yes
+  2024Q4   24301   +1.05  -13.7 yes
+  2025Q1   17039  -15.87   -8.5 no
+  2025Q2   20748   -3.17   -9.7 yes
+  2025Q3   26344   -3.25   +0.0 no
+  2025Q4   15201  -15.39   +6.0 no
+  2026Q1   15444   -1.11   +0.1 no
+  2026Q2   15651   +1.98   -0.5 no
+  2026Q3   19832   -2.57   -8.5 yes
+  all                      ours  7.68 rival 10.64 won 9 of 17
+  last 8                   ours  5.55 rival  5.87 won 3 of 8
+  without the 2 lined up   ours  8.32 rival 11.48 won 8 of 15
+  without all 7 seen       ours  8.27 rival 12.09 won 7 of 10
+  old                      ours 10.65 rival 13.95 won 4 of 6
+  new                      ours  6.06 rival  8.83 won 5 of 11
+
+3. WHICH RIVALS? (frozen rivals, no loss step)
+  hardest single (rule14tg_last)                                 rival 11.78%  ours  7.68%  won 11 of 17, last 8: 5  -> caution; one win flipped: caution
+  small set a person would name (rule28g_last)                   rival 12.16%  ours  7.68%  won 12 of 17, last 8: 6  -> worth building; one win flipped: caution
+  small set plus two plain halves (avg4_p+rule28g_last)          rival 11.07%  ours  7.68%  won 10 of 17, last 8: 4  -> caution; one win flipped: caution
+  all 501 (avg4_p+rule28tg_last)                                 rival 10.64%  ours  7.68%  won  9 of 17, last 8: 3  -> caution; one win flipped: skip
+  words over all 501 rivals one by one: caution 241, skip 1, worth building 259; wins from 8 to 17; the 30 rivals that miss by under 12%: skip against 0
+  rival chosen before each quarter by past record only (13 quarters): rival 16.51%, ours 6.71%, won 8 of 13
+
+4. THE LOSS STEP (published yearly factor and quarterly correction). quarter: miss with lists in print on the forecast day; with final lists; gap in thousand dollars
+  2018Q3   -0.07   -0.07       5   must-run printed -
+  2018Q4   +0.08   +0.08      -8   must-run printed -
+  2019Q1   -0.19   +0.05      -4   must-run printed -
+  2019Q2   -0.05   -0.05       4   must-run printed -
+  2019Q3   -0.25   -0.25      21   must-run printed -
+  2019Q4   -1.10   -1.10      55   must-run printed -
+  2024Q1   -0.00   -0.00       0   must-run printed -
+  2024Q2   +0.46   +0.46     -79   must-run printed -
+  2024Q3   -0.31   -0.31      79   must-run printed -
+  2024Q4   +0.00   +0.00      -1   must-run printed -
+  2025Q1  -12.22  -12.22    2475   must-run printed 2475
+  2025Q2   +0.82   +0.82    -176   must-run printed -
+  2025Q3   +0.29   +0.29     -78   must-run printed -
+  2025Q4  -13.73  -13.73    2467   must-run printed 2400
+  2026Q1   -4.48   -4.48     700   must-run printed 700
+  2026Q2   -0.00   -0.00       1   must-run printed -
+  2026Q3   -5.57   -5.57    1134   must-run printed -
+  within 1.2%: 13 of 17 (in print: 13); within C$10,000: 7
+
+5. THE FROZEN FORMULA AGAINST RIVALS THAT GET THE LOSS STEP AS A FREE STEP (a published rate; no meter needed)
+  [factor and correction, also in the run rule, in print]
+  all: avg4_p+rule42tg_avg3                                      rival  9.32%  ours  7.68%  won  8 of 17, last 8: 3  -> skip; one win flipped: skip
+  hardest single: rule14tg_last                                  rival 12.98%  ours  7.68%  won 12 of 17, last 8: 6  -> worth building; one win flipped: caution
+  the frozen hardest rival, now with the step                    rival 10.35%  ours  7.68%  won 10 of 17, last 8: 4  -> caution; one win flipped: caution
+  small set: rule28g_last                                        rival 13.39%  ours  7.68%  won 12 of 17, last 8: 6  -> worth building; one win flipped: caution
+  small set plus two halves: avg4_p+rule28g_last                 rival 10.76%  ours  7.68%  won 10 of 17, last 8: 4  -> caution; one win flipped: caution
+  [factor and correction, also in the run rule, final lists]
+  all: avg4_p+rule42tg_avg3                                      rival  9.30%  ours  7.68%  won  8 of 17, last 8: 3  -> skip; one win flipped: skip
+  hardest single: rule14tg_last                                  rival 12.97%  ours  7.68%  won 12 of 17, last 8: 6  -> worth building; one win flipped: caution
+  the frozen hardest rival, now with the step                    rival 10.34%  ours  7.68%  won 10 of 17, last 8: 4  -> caution; one win flipped: caution
+  small set: rule28g_last                                        rival 13.38%  ours  7.68%  won 12 of 17, last 8: 6  -> worth building; one win flipped: caution
+  small set plus two halves: avg4_p+rule28g_last                 rival 10.74%  ours  7.68%  won 10 of 17, last 8: 4  -> caution; one win flipped: caution
+  [factor and correction, not in the run rule, in print]
+  all: avg4_p+rule42tg_avg3                                      rival  8.96%  ours  7.68%  won  8 of 17, last 8: 3  -> skip; one win flipped: skip
+  hardest single: rule14tg_last                                  rival 11.93%  ours  7.68%  won 12 of 17, last 8: 6  -> worth building; one win flipped: caution
+  the frozen hardest rival, now with the step                    rival  9.93%  ours  7.68%  won 10 of 17, last 8: 4  -> caution; one win flipped: caution
+  small set: rule28g_last                                        rival 12.31%  ours  7.68%  won 12 of 17, last 8: 6  -> worth building; one win flipped: caution
+  small set plus two halves: avg4_p+rule28g_last                 rival 10.28%  ours  7.68%  won 10 of 17, last 8: 4  -> caution; one win flipped: caution
+  [factor only, also in the run rule, in print]
+  all: avg4_p+rule42tg_avg3                                      rival  9.65%  ours  7.68%  won  9 of 17, last 8: 4  -> caution; one win flipped: skip
+  hardest single: rule28tg_last                                  rival 13.12%  ours  7.68%  won 11 of 17, last 8: 5  -> caution; one win flipped: caution
+  the frozen hardest rival, now with the step                    rival 11.00%  ours  7.68%  won 11 of 17, last 8: 5  -> caution; one win flipped: caution
+  small set: rule28g_last                                        rival 13.52%  ours  7.68%  won 12 of 17, last 8: 6  -> worth building; one win flipped: caution
+  small set plus two halves: avg4_p+rule28g_last                 rival 11.43%  ours  7.68%  won 11 of 17, last 8: 5  -> caution; one win flipped: caution
+  [factor only, not in the run rule, in print]
+  all: avg4_p+rule42tg_avg3                                      rival  9.15%  ours  7.68%  won  9 of 17, last 8: 4  -> caution; one win flipped: skip
+  hardest single: rule14tg_last                                  rival 11.84%  ours  7.68%  won 11 of 17, last 8: 5  -> caution; one win flipped: caution
+  the frozen hardest rival, now with the step                    rival 10.40%  ours  7.68%  won 11 of 17, last 8: 5  -> caution; one win flipped: caution
+  small set: rule28g_last                                        rival 12.23%  ours  7.68%  won 12 of 17, last 8: 6  -> worth building; one win flipped: caution
+  small set plus two halves: avg4_p+rule28g_last                 rival 10.75%  ours  7.68%  won 11 of 17, last 8: 5  -> caution; one win flipped: caution
+  the 25 hardest with the step: {'worth building': 1, 'caution': 22, 'skip': 2} wins [8, 8, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 12]
+  the deciding rival quarter by quarter (its miss, ours): 2018Q3 -1.9/-10.5, 2018Q4 -18.2/-11.0, 2019Q1 -5.1/-10.9, 2019Q2 -0.9/-11.0, 2019Q3 -28.0/-10.9, 2019Q4 +21.2/-9.7, 2024Q1 +33.0/+7.7, 2024Q2 +0.2/+8.8, 2024Q3 -10.0/+5.9, 2024Q4 -12.6/+1.1, 2025Q1 -6.0/-15.9, 2025Q2 -6.5/-3.2, 2025Q3 +0.4/-3.2, 2025Q4 -8.5/-15.4, 2026Q1 -2.5/-1.1, 2026Q2 +1.6/+2.0, 2026Q3 -2.2/-2.6
+  leave one quarter out (rival chosen again): 2018Q3 caution 8; 2018Q4 skip 7; 2019Q1 caution 8; 2019Q2 caution 8; 2019Q3 skip 7; 2019Q4 skip 7; 2024Q1 skip 7; 2024Q2 caution 8; 2024Q3 skip 7; 2024Q4 skip 7; 2025Q1 caution 8; 2025Q2 skip 7; 2025Q3 caution 8; 2025Q4 caution 8; 2026Q1 caution 8; 2026Q2 caution 8; 2026Q3 caution 8; 
+  the same on the frozen rivals, chosen again:      2018Q3 caution 9; 2018Q4 caution 8; 2019Q1 caution 10; 2019Q2 caution 8; 2019Q3 caution 8; 2019Q4 skip 7; 2024Q1 caution 8; 2024Q2 caution 9; 2024Q3 caution 8; 2024Q4 caution 8; 2025Q1 caution 9; 2025Q2 caution 8; 2025Q3 caution 9; 2025Q4 caution 9; 2026Q1 caution 8; 2026Q2 caution 8; 2026Q3 caution 8; 
+
+6. THE SECOND FORMULA (cannot count) against rivals with the same step
+  with the loss step, all: avg4_p+rule42tg_avg3                  rival  9.32%  ours  2.33%  won 12 of 17, last 8: 4  -> caution; one win flipped: caution
+  with the loss step, hardest single: rule14tg_last              rival 12.98%  ours  2.33%  won 14 of 17, last 8: 5  -> worth building; one win flipped: caution
+  last 8, hardest there out+rule42_last: 3.61%, ours 4.64%, won 5
+  quarters where the gap is over C$500,000: ['2025Q1', '2025Q4', '2026Q1', '2026Q3'] all with revenue above the sum; gaps under -C$500,000: []
+
+7. REVISIONS AND NOISE
+  meter files saved on 22 December (an earlier scout) against 27 December: month, lines for all plants, lines that differ: [('2026-07', 63534, 0), ('2026-08', 63881, 0), ('2026-09', 61923, 0), ('2025-07', 60783, 0), ('2025-08', 60757, 0), ('2025-09', 58880, 0)]
+  meter now against output printed 36 to 80 days after the quarter: largest gap 0.47% (2019Q4); MWh apart elsewhere at most 1.1
+  wins if every meter sum were off by the same %, frozen hardest: {-2: 9, -1: 8, -0.5: 9, 0.5: 9, 1: 9, 2: 9}
+    closest quarters, points between the two misses (+ is a win): 2019Q2 +0.82, 2026Q1 -1.05, 2026Q2 -1.50, 2024Q3 +2.98
+  wins if every meter sum were off by the same %, hardest with the loss step: {-2: 8, -1: 9, -0.5: 9, 0.5: 9, 1: 9, 2: 9}
+    closest quarters, points between the two misses (+ is a win): 2026Q3 -0.34, 2026Q2 -0.37, 2026Q1 +1.35, 2025Q3 -2.89
+  April to June 2025: the release's table prints 21,416, the report 21,426 (the half-year total proves the second); our miss 3.12% instead of 3.17%
