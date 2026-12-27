@@ -7221,3 +7221,10 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T16:47:31+00:00,marvipol.pl,GET,https://marvipol.pl/,200,404521,"Sun, 27 Dec 2026 16:20:57 GMT",notes/round11/files/31_work/marvipol_home.html
 2026-12-27T16:47:50+00:00,marvipol.pl,GET,https://marvipol.pl/wp-content/uploads/POLITYKA-PRYWATNOSCI-MARVIPOL-DEVELOPMENT.pdf,200,221012,"Sat, 10 Jan 2026 09:44:08 GMT",notes/round11/files/31_work/marvipol_privacy.pdf
 2026-12-27T16:48:13+00:00,www.inpro.com.pl,GET,https://www.inpro.com.pl/robots.txt,200,155,"Wed, 17 Jun 2020 11:47:52 GMT",notes/round11/files/31_work/inpro_robots.txt
+2026-12-27T16:50:34+00:00,www.inpro.com.pl,GET,https://www.inpro.com.pl/,ERR TimeoutError('The read operation timed out'),0,,
+2026-12-27T16:51:51+00:00,dekpol.pl,GET,https://dekpol.pl/robots.txt,200,67,"Mon, 27 Sep 2021 13:28:47 GMT",notes/round11/files/31_work/dekpol_robots.txt
+2026-12-27T16:52:09+00:00,dekpol.pl,GET,https://dekpol.pl/,200,73216,"Thu, 22 Oct 2026 11:05:19 GMT",notes/round11/files/31_work/dekpol_home.html
+2026-12-27T16:52:30+00:00,dekpol.pl,GET,https://dekpol.pl/polityka-prywatnosci/,200,60752,"Fri, 15 May 2026 18:21:36 GMT",notes/round11/files/31_work/dekpol_privacy.html
+2026-12-27T16:53:09+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/robots.txt,200,2027,"Sun, 04 Jan 2026 16:12:09 GMT",notes/round11/files/31_work/si_robots.txt
+2026-12-27T16:53:29+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/regulamin-strefainwestorowpl,200,104950,,notes/round11/files/31_work/si_terms.html
+2026-12-27T16:53:59+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLINPRO00015/wyniki-finansowe,200,128403,"Sun, 27 Dec 2026 16:53:59 GMT",notes/round11/files/31_work/si_inpro.html

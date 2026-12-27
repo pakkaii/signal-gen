@@ -1,6 +1,6 @@
 # Idea stockpile, eleventh round: known sales and unknown margin, single fee lines, tonnes before money (27 December 2026)
 
-Nineteen searches in one evening wrote 614 rough ideas. Six more agents then tried to knock down the strongest. **31 are left. Seven could be tested now, and only the first four are worth it.** Nothing here has been scored yet. The [spreadsheet version](stockpile_round11_2026-12-27.csv) also says how each idea works.
+Nineteen searches in one evening wrote 614 rough ideas. Six more agents then tried to knock down the strongest. **31 are left. Seven could be tested now, and only the first four are worth it.** The scores below were given before any test. The [spreadsheet version](stockpile_round11_2026-12-27.csv) also says how each idea works.
 
 "Days known before" means days between the last piece of the signal and the company's results. The score out of 10 is our own judgement of how much a test is worth. "Double-checked" means a second agent went through the sources. Most scores fell when that happened, so read an unchecked score as too high.
 
@@ -16,10 +16,7 @@ Nineteen searches in one evening wrote 614 rough ideas. Six more agents then tri
 | 6 | Shenwan Hongyuan (Hong Kong) | Half-year commission on Hong Kong shares | Daily value of shares traded in Hong Kong | 36 to 85 | At least 18 half-years | 4.5 | no | It keeps losing market share, and the line is only 16% to 18% of revenue. |
 | 7 | MBM Resources (Malaysia) | Quarterly share of profit from associates, mostly Perodua | Perodua cars registered each day, from Malaysia's open data | About 44 to 48 | 35 or more quarters | 4 | yes | Since 2024 the same quarter a year ago already misses by only about 5%. The line is about 12% of revenue. |
 
-**Where things stand:** the owner asked for China Galaxy, Vilvi and Mongolian Mining to be tested, and those tests began on the night of 27 December 2026. MMG is next in line. The checkers guess the chance of a pass at about 50% for China Galaxy and for MMG. Two limits came to light while the tests were being set up:
-
-- **Vilvi:** its only early signal is public prices, which our rules also give to the simple forecasts. The checker's 35% to 40% is therefore probably too high.
-- **Mongolian Mining:** it has 11 half-years that count, one short of the 12 we need, so it cannot get a full pass before March 2027.
+**Where things stand (28 December 2026):** three of these four are tested and reviewed. [Vilvi](../c_vilvi/results.md): skip. [Mongolian Mining](../c_mongolian_mining/results.md): too few quarters to judge, 11 half-years where 12 are needed. [MMG](../c_mmg/results.md): build with caution. China Galaxy's test is under way.
 
 ## Check first
 
