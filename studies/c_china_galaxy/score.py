@@ -181,7 +181,7 @@ class Model:
         C, y, n = self.C, q[:4], q[5]
         g = lambda p, k="net": C.asof(y + p, cut, k)
         r = None
-        for yy in range(int(y), 2015, -1):                       # newest first half with both a net and a gross figure
+        for yy in range(int(y), int(y) - 3, -1):                       # newest first half with both a net and a gross figure
             m9, q3, h = C.asof(f"{yy}M9", cut), C.asof(f"{yy}Q3", cut), C.asof(f"{yy}H1", cut, "gross")
             if None not in (m9, q3, h):
                 r = (m9 - q3) / h
@@ -212,6 +212,10 @@ class Model:
             a, b = C.asof(y + "Q" + n, cut), C.asof(y1 + "Q" + n, cut)
             if a and b and Y:
                 e["C1"] = Y * a / b
+            elif n == "3":                                       # amendment 1: only nine months printed
+                v = (C.asof(y + "M9", cut), C.asof(y1 + "M9", cut), G.asof(y1 + "M9", cut), G.asof(y + "H1", cut))
+                if None not in v:
+                    e["C1"] = v[2] * v[0] / v[1] - v[3]
         else:
             tot, done = ("H1", "Q1") if n == "2" else ("FY", "M9")
             v = (C.asof(y + tot, cut, "gross"), C.asof(y1 + tot, cut, "gross"), G.asof(y1 + tot, cut), G.asof(y + done, cut))
@@ -220,6 +224,11 @@ class Model:
         a, b = self.citic_quarter(q, cut), self.citic_quarter(back(q, 1), cut)
         if a and b:
             e["C2"] = L * a / b
+        elif n == "2":                                           # amendment 2: no recent net/gross ratio, so half on half
+            h, f1, h1 = (C.asof(z, cut, "gross") for z in (y + "H1", y1 + "FY", y1 + "H1"))
+            g = [G.asof(z, cut) for z in (y1 + "FY", y1 + "H1", y + "Q1")]
+            if None not in (h, f1, h1, *g):
+                e["C2"] = (g[0] - g[1]) * h / (f1 - h1) - g[2]
         if e["C1"] and e["C2"]:
             e["C3"] = (e["C1"] + e["C2"]) / 2
         both = [x for x in (e["C2"], e["N1"]) if x]
