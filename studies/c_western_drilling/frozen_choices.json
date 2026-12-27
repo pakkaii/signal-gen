@@ -1,0 +1,56 @@
+{
+ "written": "28 December 2026, before any segment revenue was read. Git shows the time.",
+ "question": "Does the number of Western's rigs on Alberta's daily drilling list (ST49) forecast the revenue of its contract drilling segment before it is reported?",
+ "figure": "Contract drilling segment, revenue, three months, Canada and United States together, thousand Canadian dollars, as printed in the management report. 2016 to 2018 reports print 'Operating Revenue', 'Third party charges' and 'Total revenue': the total is used. Later reports print one line, 'Revenue'. First prints; the three-month column of the yearly report gives the fourth quarter. 2016Q1-Q3 and 2022Q1-Q3 are the year-ago columns of the 2017 and 2023 reports; 2016Q4 and 2022Q4 are first prints; 2021Q4 is the year-ago column of the 2022 report.",
+ "main_formula": "F(q) = [R(q-4) - U(q-4)] x S(q)/S(q-4) + U(q-1)",
+ "letters": {
+  "R": "segment revenue as first printed",
+  "U": "US part = Operating Days in the US x (Operating) Revenue per Operating Day in the US, in US dollars x the average exchange rate printed in the same report. 'Billable' lines are not used",
+  "C": "R - U, the Canadian part",
+  "S": "rig-days of Horizon Drilling (Western) on Alberta's list, counted by the frozen rule of studies/c_western_energy (score.py, class Lists, 30-day cap), unchanged",
+  "A": "rig-days of all contractors on the same list, same rule",
+  "P": "(Operating) Revenue per Operating Day in Canada as printed"
+ },
+ "why_this_form": "Revenue is billed per day drilled, and Canadian drilling is strongly seasonal, so the year-ago quarter is the anchor. The list sees rigs in Alberta and none in the United States, so growth on the list is applied only to the Canadian part. US rigs do not follow Canada's spring thaw, so the US part is held at its latest printed level. Nothing is fitted. Price per day is taken as a year ago: a known weakness, tried in S2.",
+ "united_states": "The US part comes only from reports in print before the forecast date (year-ago and last quarter). It is never updated with anything about the quarter being forecast.",
+ "side_versions": {
+  "S1": "no split: R(q-4) x S(q)/S(q-4). Plainest use of the count",
+  "S2": "main with the Canadian part also x P(q-1)/P(q-5), the latest printed yearly change in price per day",
+  "S3": "last quarter as base: C(q-1) x S(q)/S(q-1) + U(q-1)"
+ },
+ "grade_B": "Main against the harder of S1 (split taken out) and S3 (other base). S2 is longer, not shorter; shown only.",
+ "rivals_grade_A": {
+  "N1": "last quarter", "N2": "year ago", "N3": "year ago x latest yearly growth", "N4": "last quarter x usual season (average step of the last two years)",
+  "N5": "half N1, half N2", "N6": "average of the same quarter in the last two years", "N7": "half N2, half N3",
+  "M3": "average of the last three quarters", "M4": "of the last four", "M6": "of the last six",
+  "N8": "year ago x rigs running as the company last said / the same line a year earlier", "N9": "average of the last four quarters x rigs running / average of the four earlier such lines", "N10": "half N3, half N8",
+  "N11": "C(q-4) + U(q-1): the main formula without the list", "N12": "C(q-4) x P(q-1)/P(q-5) + U(q-1)",
+  "O1": "year ago x yearly change in the oil price (WTI, average of the quarter)", "O2": "year ago x half that change", "O3": "last quarter x change in the oil price since last quarter", "O4": "year ago x half the yearly change of the oil price one quarter earlier",
+  "I1": "year ago x growth in all Alberta rig-days", "I1s": "C(q-4) x that growth + U(q-1)", "I1p": "I1s with the Canadian part also x P(q-1)/P(q-5)",
+  "I2": "last quarter x change in all Alberta rig-days since then", "I2s": "C(q-1) x that change + U(q-1)",
+  "I3": "half I1s, half N3", "I4": "half I1s, half I2s", "I5": "half I1s, half N8", "I6": "I1 x the company's latest growth relative to Alberta's", "I7": "half I1, half I6",
+  "K2": "Canadian revenue per Alberta rig-day over the last two quarters x A(q) + U(q-1)", "K3": "the same over three", "K4": "the same over four",
+  "J1": "average of I1s, I2s and K4", "J2": "half I1s, half O2"
+ },
+ "guidance": "None. A masked search of the reports found no revenue, day-rate or activity outlook with a number, only 'currently, N rigs are operating' (N8, N9) and planned capital spending. If a number that pins the figure turns up later, it is added in an amendment as a rival.",
+ "all_alberta_is_free": "All rig-days on the list are a free market figure and belong to the rivals (as in the earlier study and the task). For information the hardest rival without any list figure is printed too.",
+ "hardest": "Smallest average miss among all grade A rivals on the counted quarters. A rival that lacks an input in a quarter takes I1's forecast there, and the scorer prints where.",
+ "oil": "World Bank Pink Sheet, monthly WTI, copy already on disk in studies/c_mmg/data. Published in the first days of the next month, so in print before every forecast date.",
+ "rigs_running": "studies/c_western_energy/rigs_running.csv, typed there from the report before. No line for 2026Q2.",
+ "forecast_date": "Five days before results. Only lists with a run date on or before that day count, for all quarters used. (The earlier study used one day before; that cut-off is printed as information.) Results dates are those of the earlier study, from the company's own news list.",
+ "file_edge": "The lists start 1 January 2017 and again 1 January 2022, so spells begun in the December before are missing. For 2018Q1 (and 2023Q1) both quarters of the year-ago comparison are counted from notices of 1 January or later of their own year, as in the earlier study. Comparisons with the last quarters use the full lists.",
+ "counted": "2018Q1 to 2019Q4 and 2024Q1 to 2026Q3 = 19 quarters, all with lists reaching past the end of the quarter five days before results.",
+ "not_counted": "2017 and 2022: no list a year earlier. 2020 and 2021: lists not on disk. 2023: inside the excluded years; scored as information with the date printed on the report as the results date.",
+ "year_ago_inside_pandemic_years": "Only 2024's four quarters rest on a year-ago quarter inside 2020 to 2023 (2023, well after the shutdowns). Counted; score without them printed.",
+ "days_missing": "Days without a list, by run date, in the counted quarters and their bases: none to five a quarter (2026Q2 five; 2017Q2, 2024Q4 four; 2023Q4 three). Under 6% of any quarter; a notice normally opens a spell of many days, so nothing is corrected. Score without 2026Q2 printed.",
+ "partial": "Information: main formula with the last 3, 10 and 30 days of both quarters left out.",
+ "miss": "absolute (forecast - reported) / reported",
+ "bar": "Outside 2020 to 2023 by the quarter reported; at least 12 quarters. Worth building: 70% won, 5 of the last 8, smaller average miss, and still so with one win flipped (else caution). Caution: average miss at least 10% smaller and at least half won. Otherwise skip. The verdict is grade A on the main formula.",
+ "already_seen": {
+  "numbers": "No segment revenue. From the earlier study's write-up: reported Canadian DAYS fell 26% in 2024Q1, rose 16% in 2025Q2 and 19% in 2025Q4; and that the days forecast missed by 6.2% on average (13 of 19 won). The signal was therefore chosen knowing that it tracks days.",
+  "directions_only": "Masked text still showed the direction, without size, of segment or group revenue for 2018Q1, 2018Q4, 2019Q3, 2019Q4, 2022Q4, 2023Q1, 2023Q3, 2023Q4, 2024Q1, 2024Q2, 2024Q3, 2024Q4, 2025Q1, 2025Q2, 2025Q3, 2025Q4, 2026Q1, 2026Q3. Known directions could not have set the formula, but they were seen.",
+  "score_without": ["2024Q1", "2025Q2", "2025Q4"]
+ },
+ "terms": "Alberta Energy Regulator: personal and public non-commercial use, with the regulator named. The owner ruled this is private use. Contractor tables and the company's figures stay on this computer; only scores and our own totals are published.",
+ "versions": "one main formula, three side versions, 34 rivals"
+}
