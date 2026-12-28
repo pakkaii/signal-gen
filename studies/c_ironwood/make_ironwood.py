@@ -20,7 +20,7 @@ def release(q):
     sal = vals(T, r"LINZESS U\.S\. net sales( as reported by AbbVie)?", 10000); cost = vals(T, r"[Cc]ommercial costs(,| and) expenses( and other discounts)?", 10000); pro = vals(T, r"(Commercial|Net) profit on sales of LINZESS", 10000)
     reim = vals(T, r"(Ironwood.s selling, general and administrative expenses|Reimbursement for Ironwood.s (commercial|selling, general and administrative) expenses)", 10); inc = vals(T, r"Ironwood.s (U\.S\. )?collaborative arrangements? revenue", 5000)
     j = next(k for k, l in enumerate(L) if k > 100 and len(l) < 120 and re.search(r"Statements? of (Operations|Income)", l)); R = " / ".join(x.strip("| ") for x in L[j:j + 260] if x.strip("| ")).replace("|", " / ")
-    lab = r"Total revenues?" if re.search("Total revenue", R) else r"Collaborative arrangements revenue"; tot = next(v for m in re.finditer(lab, R) for v in [vals(R[m.start():], lab, 10000)] if v)
+    lab = r"Total [Rr]evenues?" if re.search("Total [Rr]evenue", R) else r"Collaborative arrangements revenue"; tot = next(v for m in re.finditer(lab, R) for v in [vals(R[m.start():], lab, 10000)] if v)
     return date, sal, cost, pro, reim, inc, tot
 Q = [f"{y}Q{k}" for y in range(2015, 2027) for k in (1, 2, 3, 4) if "2015Q4" <= f"{y}Q{k}" <= "2026Q3"]; OUT = {}
 for q in Q:
