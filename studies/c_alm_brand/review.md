@@ -17,7 +17,7 @@ Slopes use only earlier quarters. Every dated claims figure was printed 13 to 56
 - *2018:* no quarterly report of 2018 is on Quartr. But a deck of 9 January 2019 prints 1.4% for nine months of 2018 and 1.6% for 2017; the file gives the same.
 - *Restated:* January to March 2024 was 4.2 first, 4.7 from 1 May 2025. With restated figures as the past from July 2025: 12 of 19, last 8: 4, still caution.
 
-**3. Harder simple forecasts.** The list was committed first (7a2c1c1); 36 were scored, 30 of them new.
+**3. Harder simple forecasts.** The list was committed first (17d0dcb); 36 were scored, 30 of them new.
 
 - Points: same quarter of all years without the dearest quarter ever, 0.80. Ours won 12 of 19, last 8: 4, miss 23% smaller. Caution.
 - Own figure: half same quarter of all years, half last 4, 34%. Ours won 11 of 16, last 8: 5, 24% smaller. Caution.

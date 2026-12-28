@@ -138,7 +138,7 @@ October to December 2026: about 26 March 2027, going by the last two years. Not 
 - **www.hkex.com.hk** (daily trading pages) and **hkexnews.hk** (reports and notices): permission reported by the owner on 21 December 2026; not seen by us. This study asked for 1,339 day pages, one at a time. None was refused.
 - 1,457 further day pages were read from the sister study's folder.
 - **Quartr:** CITIC's Chinese half-year and yearly reports, for its own past figures only.
-- Daily values stay on this computer. Correction, 28 December 2026: except for the 14 days read by eye, whose values are typed in `check_inputs.py`. Quarterly totals, scores and fingerprints (`inputs_sha256.csv`) are published.
+- Daily values stay on this computer. (Correction, 28 December 2026: the 14 days read by eye had been typed into `check_inputs.py`; they were moved to a local file before anything was published, which gave these commits new ids.) Quarterly totals, scores and fingerprints (`inputs_sha256.csv`) are published.
 
 ## When things were fixed (UTC, 28 December 2026)
 
@@ -147,9 +147,9 @@ October to December 2026: about 26 March 2027, going by the last two years. Not 
 | Rules and scorer | 5873321 | 04:00:18 |
 | Inputs 1: reported figures, early notices | 4782059 | 04:25:31 |
 | Inputs 2: 100 monthly notices | 67e8618 | 04:43:27 |
-| Inputs 3: turnover, fingerprints | 27f3bb1 | 07:52:02 |
-| Later checks written | d5872c7 | 07:52:45 |
-| First score, unchanged since | 2a13faa | 08:02:22 |
+| Inputs 3: turnover, fingerprints | 7433abb | 07:52:02 |
+| Later checks written | d5b8057 | 07:52:45 |
+| First score, unchanged since | 5c8f13d | 08:02:22 |
 
 `score.py` and `frozen_choices.json` have not changed since the first commit. The main session later rewrote unpushed history, which gave the inputs 1 and 2 commits new ids. I compared both with the old ones: the files in this folder are the same.
 

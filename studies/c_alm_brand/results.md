@@ -83,7 +83,7 @@ I had read the scouts' notes. They give ranges (0.5% to 4.0% in 2016 to 2019, 0.
 
 ## Times (computer's clock, 28 December 2026)
 
-Rules and scorer 15:37 (24afadc), inputs 15:49 (ce7f527), first score 16:00 (b8022d1), checks 16:00. The weather download ran from 15:38 to 15:47; no index value was looked at before the score.
+Rules and scorer 15:37 (24afadc), inputs 15:49 (ce7f527), first score 16:00 (86a310e), checks 16:00. The weather download ran from 15:38 to 15:47; no index value was looked at before the score.
 
 ## Next forecast
 

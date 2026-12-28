@@ -19,7 +19,7 @@ Seventeen searches, run one after another through the afternoon, looked at 523 r
 | [Largo](../c_largo/results.md) | Vanadium sales | Skip |
 | [Romgaz](../c_romgaz/results.md) | Revenue | Skip |
 
-A test of Kambi (betting margin from football results) was still running when this list was written. Two finished tests, VST Tillers (India, tractors) and Inpro (Poland, flats), wait for the owner's ruling on their sources.
+**Added in the evening:** [Kambi](../c_kambi/results.md) (betting margin from football results) is a skip, so bet-at-home below looks weaker too. [Alm. Brand](../c_alm_brand/results.md), number 1 below, has now been tested: build with caution. Two finished tests, VST Tillers (India, tractors) and Inpro (Poland, flats), wait for the owner's ruling on their sources.
 
 ## Ready to test
 

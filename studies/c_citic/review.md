@@ -27,7 +27,7 @@
 - **Fair test:** CITIC's results from the last quarter of 2026 on, rule fixed first. Untested brokers answer sooner but share the same booms.
 
 ## Slips
-1. **Before any push:** `check_inputs.py` holds typed daily turnover for 14 days, although results.md said daily values stay local. Commit 27f3bb1, not pushed at the time of this review.
+1. **Before any push:** `check_inputs.py` holds typed daily turnover for 14 days, although results.md said daily values stay local. Commit 7433abb, not pushed at the time of this review. (Done afterwards: the 14 values were moved to a local file and taken out of that commit before anything was published.)
 2. `net.py` after the freeze only looks for its turn more often. Shortest gap between requests, both studies together: 8 seconds on hkex.com.hk, 10 on hkexnews.hk.
 3. Profit for the first half of 2024 is missing in `prints.csv`. No effect.
 4. Reader faults were fixed before the score. Commits are in the right order; rules and scorer unchanged.
