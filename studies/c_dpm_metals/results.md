@@ -124,3 +124,15 @@ One main formula was tried and never changed. A second calculation with separate
 - **Quartr:** two calls, for the date of the next results.
 
 Forecasts of a reported figure, not investment advice.
+
+## Live forecast: October to December 2026
+
+*Set up on 28 December 2026. Nothing is saved yet: the notice and December's prices are not out.*
+
+- **Forecast:** revenue of the mines in million US dollars, by the exact formula that was tested. `forecast_live.py` rebuilds the test first (`--check`: 14 values, 0 differ).
+- **To beat:** half the yearly plan and half the average metal of the last six quarters, plus metal made but not sold last quarter. This had the smallest miss in the review (10.4%). It uses the same prices as we do.
+- **Also saved:** our formula with last quarter's share only, the reviewer's other hard forecast, the hardest of the first score, last quarter and a year ago.
+- **Notice:** expected 8 to 13 January 2027, not announced. **Prices:** World Bank, usually in the first days of January. **Results:** 12 February 2027 by Quartr's calendar; the notice should confirm the day.
+- **If the prices are late:** the notice is kept and the prices are tried again each evening. From 25 January the average market prices printed in the notice itself may be used. For July to September 2026 they were within 0.4% of the World Bank's. The last day to save is 5 February.
+- **Corrected for this:** the misread silver made by Vares in July to September 2026. Only the benchmark uses it.
+- **Doubts:** the notice may again leave out metal sold by Vares, as it did a year ago; then there is no forecast. Vares is still growing, and a court ruling of 30 September 2026 in Bosnia hangs over it. The averages of past quarters still hold Ada Tepe, which closed in July.

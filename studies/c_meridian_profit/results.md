@@ -104,7 +104,7 @@ The forecast is dated the day after the date printed on the report. **Middle lea
 
 ## Next: July to December 2026
 
-Results are expected on 24 February 2027 ([Quartr's calendar](https://web.quartr.com/m/events/738787)); the December report is due about 20 January. Nothing is set up.
+Results are expected on 24 February 2027 ([Quartr's calendar](https://web.quartr.com/m/events/738787)); the December report is due about 20 January. Set up on 28 December 2026: see "Live forecast" below.
 
 - **Main line: the tested main rule, exactly.** Energy margin forecast − NZ$202m − the rise in operating costs printed in the December report.
 - **Beside it, not counted:** the simplest form, plain monthly sum for the six months − NZ$202m.
@@ -121,3 +121,14 @@ Results are expected on 24 February 2027 ([Quartr's calendar](https://web.quartr
 - **Corrected in review, 28 December 2026:** the live plan had made the plain sum the line that counts, and did not name the two hardest simple forecasts. No score changed.
 
 Forecasts of a reported figure, not investment advice.
+
+## Live forecast (set up 28 December 2026)
+
+- **What:** group operating profit (EBITDAF), July to December 2026, with `forecast_live.py`. Nothing is saved yet.
+- **Formula that counts:** the tested rule: energy margin forecast, less NZ$202m, less the rise in operating costs in the December report.
+- **To beat:** NZ$492m, the hardest simple forecast of the test. Shown beside it: NZ$532m (last half mixed with guidance), NZ$520m (guidance alone, our reading of a yearly range), last half, a year ago, and the plain monthly sum less last year's gap.
+- **When:** after the margin forecast in `c_meridian` is saved, from about 19 January 2027, 17 February at the latest. It uses the report that script downloads and asks Meridian's site for nothing. Results are expected on 24 February 2027 (Quartr's calendar).
+- **Not a second proof.** It shares the table, the formula and the half-years with the margin line.
+- **Doubts:** the gap between margin and profit was NZ$15m and NZ$34m wider than a year before in the last two halves; NZ$10m and NZ$15m of that was not printed early. A new grid charge or business shows only on results day.
+- **Sealed until the results:** the saved row stays on this computer and only its fingerprint is published, because with the margin forecast public it would give away a cost figure from a private-use report. It is opened with `--publish` after the results.
+- **Outside the joint test** of the scoreboard, because it is the margin forecast turned into profit.

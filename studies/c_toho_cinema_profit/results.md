@@ -113,3 +113,14 @@ September to November 2026, results about 14 January 2027. All three notices are
 - **Versions using the notices:** 11, all fixed beforehand. `extra.py` came after the score and changes nothing in the verdict.
 
 Forecasts of a reported figure, not investment advice.
+
+## Live forecast (September to November 2026, results on 14 January 2027)
+
+- **What is forecast:** operating profit of the cinema business for the quarter, as first printed (nine months less the half-year).
+- **Formula:** the tested one, unchanged, fed with the same revenue forecast that is saved in `../c_toho_cinema_revenue`. October's takings are the corrected ones.
+- **Forecast to beat:** the hardest one of the review (half the average of three years, half a step on Toho's film distribution notice). Beside it stand the hardest one of the first score, the learnt share and last year's profit. The yearly outlook used is the newest in print (15 October 2026).
+- **The numbers** are in `live_forecasts.csv`, made by `forecast_live.py`, which refuses to save after 9 January 2027.
+- **A win will prove little.** Both simple forecasts lie far below ours, and ours is only 1% from last year's profit.
+- **Doubts:** the share of extra takings that reaches profit is not steady; an error of 10% to 20% of an average quarter is normal. OS Cine Brothers joined in October 2026 and we do not know from when it is booked. Ticket prices rose on 1 July 2026.
+- **Not separate evidence:** the three Toho lines share the same takings.
+- **Saved on 28 December 2026.** Shown on the scoreboard, but outside its joint test, because it is the cinema revenue forecast turned into profit.

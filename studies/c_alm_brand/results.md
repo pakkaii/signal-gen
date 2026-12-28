@@ -90,3 +90,15 @@ Rules and scorer 15:37 (24afadc), inputs 15:49 (ce7f527), first score 16:00 (86a
 October to December 2026: weather complete about 1 January 2027, forecast dated 3 January, **results on 28 January 2027** (25 days later). Tryg is expected on 22 January (search, unverified). From 2027 the first-quarter report comes on 15 April, which cuts the lead to 12 days. A live forecast should use the same formula, or the plain fitted line, which is simpler.
 
 *Forecasts of a reported figure, not investment advice.*
+
+## Live forecast: October to December 2026
+
+*Set up on 28 December 2026. Nothing is saved yet.*
+
+- **Forecast:** weather claims as a percentage of premiums, by the exact formula that was tested. `forecast_live.py` rebuilds the test first (`--check`: 16 values, 0 differ).
+- **To beat:** 1.46%, the average of October to December in all earlier years without the dearest quarter ever. If the company prints the cost itself before we save, that number takes its place.
+- **Also saved:** the plain fitted line, and the hardest forecast of the first score (2.09%).
+- **Saving day:** 3 January 2027. **Results:** 28 January 2027 (found by a web search, unverified).
+- **The last rain day needs care.** The rain label is one day early, so "31 December" is the rain of 1 January. The weather office's file also shows the running day, with only the hours so far. The script therefore counts a day only if it was worked out after the day had ended.
+- **If a day is missing:** nothing is saved and it is tried again each evening until 8 January. Tryg, the larger insurer, is expected on 22 January (unverified); by our notes its earliest report comes about nine days after a quarter's end. On the 8th the rule of the test applies: missing days count for nothing if at least 90% of the days are there, and the saved row names them.
+- **Doubts:** the last week or so will not yet have passed the weather office's own check. The gain in the test was small in 2024 and 2025. Whether the report of 28 October 2026 says anything about the cost of the October storm was not looked up.

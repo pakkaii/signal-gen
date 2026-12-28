@@ -131,3 +131,14 @@ No forecast is saved or shown here. The formula needs only what is on disk, all 
 - **Versions using the notices:** 10, all fixed beforehand. `extra.py` was written before the score, `extra2.py` after it.
 
 Forecasts of a reported figure, not investment advice.
+
+## Live forecast (September to November 2026, results on 14 January 2027)
+
+- **What is forecast:** revenue of the whole film distribution line for the quarter, as first printed (nine months less the half-year).
+- **Formula:** the tested one in two parts, unchanged. The plainer form with one share for the whole line is saved beside it.
+- **Forecast to beat:** the hardest one of the review (half of what is left of the yearly outlook, half a year ago x growth of takings at Toho's cinemas, October as corrected). Beside it stand the hardest one of the first score and last year's figure. The outlook is the newest in print (15 October 2026).
+- **The numbers** are in `live_forecasts.csv`, made by `forecast_live.py`, which refuses to save after 9 January 2027.
+- **A real test:** our forecast lies far below every simple one shown, because Toho's films took much less than a year ago.
+- **Doubts:** the rest of the line jumps for reasons the notices do not show. June to August held income from a joint project with Netflix, which lifts our average of the rest. A Godzilla film opened in this quarter and also ran abroad; when its foreign income is booked is unverified, and it could lift the result.
+- **Not separate evidence:** the three Toho lines share the same company and hit films.
+- **Saved on 28 December 2026.**

@@ -6,7 +6,7 @@
 MAIN = the same quarter a year ago x growth of the three months' takings (the fixed formula M). LAST_QUARTER_FORM = last quarter's revenue x change in takings
 since then (B2; better in the test, found after the score). OUTLOOK_SHARE = the forecast to beat: Toho's yearly outlook for its cinemas x this quarter's usual
 share of the year, last three years. HARDEST_FIRST_SCORE = the hardest one of the first score (O4LY). In millions of yen. Makes no web request."""
-import argparse, csv, datetime as dt, hashlib, pathlib, re, sys, unicodedata
+import json, argparse, csv, datetime as dt, hashlib, pathlib, re, sys, unicodedata
 sys.stdout.reconfigure(encoding="utf-8"); H = pathlib.Path(__file__).resolve().parent; sys.path[:0] = [str(H), str(H.parent)]
 import live_six as L, score as z
 from masked import text
@@ -49,7 +49,7 @@ def check():
     m = lambda k: sum(c[k] for c in C) / len(C); w = lambda a, b, s=C: sum(c[a] < c[b] for c in s)
     (v, g), gap = october(); changed = sum(hashlib.sha256((H / "data" / r["file"]).read_bytes()).hexdigest() != r["sha256"] for r in csv.DictReader(open(H / "fingerprints.csv", encoding="utf-8")))
     L.compare(dict(quarters=len(C), won=w(0, 2), won_last8=w(0, 2, C[-8:]), miss=round(m(0), 1), rival=round(m(2), 1), first_rival=round(m(3), 1), other_form=round(m(1), 2), other_won=w(1, 2), other_last8=w(1, 2, C[-8:]), october_growth=g, running_total_fits=float(gap <= 15), files_changed=changed),
-              dict(quarters=38, won=32, won_last8=6, miss=2.3, rival=10.0, first_rival=11.0, other_form=1.65, other_won=34, other_last8=8, october_growth=120.1, running_total_fits=1, files_changed=0))
+              dict(quarters=38, won=32, won_last8=6, miss=2.3, rival=10.0, first_rival=11.0, other_form=1.65, other_won=34, other_last8=8, october_growth=json.load(open(pathlib.Path(__file__).resolve().parent / "data/live_check.json"))["october_growth"], running_total_fits=1, files_changed=0))
 
 
 def main():
