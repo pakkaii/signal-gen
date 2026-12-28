@@ -139,7 +139,7 @@ No forecast is given. Quartr lists the results for 24 February 2027. Needed:
 
 ## Order and sources
 
-- **Order (UTC, 28 December):** rules and scorer 13:58 (f0cd687); inputs 14:12 (f9d03ad); first score, unchanged, 14:22 (f173633). Waits of 14 and 10 minutes.
+- **Order (UTC, 28 December):** rules and scorer 13:58 (136abdb); inputs 14:12 (8e1491e); first score, unchanged, 14:22 (78e5c1b). Waits of 14 and 10 minutes.
 - **Versions tried:** 1 main, 3 side, 6 shorter forms, 194 rivals; after the score 2 hindsight forms and 4 rivals (one of the four, "total less last year's other hydro", is the hardest named rival in other words).
 - **[AESO](https://www.aeso.ca/legal/),** hourly metered volumes. Terms, saved on 27 December: "non-commercial, personal or educational purposes". The owner ruled this is private use. The tables stay on our computer, and only totals of our own scores are shown. 54 monthly files came from the Maxim Power study and 18 were downloaded, 10 seconds or more apart, over plain http, because the site refuses a secure connection.
 - **TransAlta's reports** through Quartr, for example [July to September 2026](https://web.quartr.com/m/documents/3934902), [the year 2025](https://web.quartr.com/m/documents/3238083) and [July to September 2019](https://web.quartr.com/m/documents/4057691). Printed figures were checked against other places in the reports: 25 of 27 agree. The other two concern 2022, which only rivals use, and differ by 3 GWh.

@@ -111,7 +111,7 @@ No forecast is given here. Results: 18 February 2027 (Quartr's calendar).
 
 ## Order, sources, slips
 
-- **Order (UTC, 28 December):** rules and scorer 14:01 (5a193ef); inputs 14:14 (02ff272); first score, unchanged, 14:24 (4450b03); checks afterwards.
+- **Order (UTC, 28 December):** rules and scorer 14:01 (1d94647); inputs 14:14 (f633d7b); first score, unchanged, 14:24 (6ac32bc); checks afterwards.
 - **River flow:** Columbia River DART, Columbia Basin Research, University of Washington (www.cbr.washington.edu), from US Geological Survey gauges. Permission reported by the owner, 28 December 2026; not seen by us. Tables stay local.
 - **Official forecasts:** Northwest River Forecast Center, US weather service (www.nwrfc.noaa.gov), 40 issues. Its robots address answered "not found", so nothing is barred there; we opened no separate terms page.
 - **[Quartr](https://web.quartr.com/m/companies/11772):** IDACORP's quarterly and yearly reports. Figures stay local; fingerprints in `inputs_sha256.txt`.

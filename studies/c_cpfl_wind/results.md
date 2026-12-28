@@ -133,10 +133,10 @@ Quartr lists the results call for **18 March 2027**. The release can come a day 
 | Time | Step | Commit |
 |---|---|---|
 | 14:10 | Start | |
-| 14:16 | Rules, farm list, rivals and scorer | 1e1e397 |
-| 14:27 | Inputs, fingerprints, script of later checks | ba0fdc5 |
-| 14:37 | First score, unchanged (`out_first.txt`) | e624cc1 |
-| 14:37 | Later checks (`checks.txt`) | e1130dc |
+| 14:16 | Rules, farm list, rivals and scorer | a81ab4e |
+| 14:27 | Inputs, fingerprints, script of later checks | bcac6a6 |
+| 14:37 | First score, unchanged (`out_first.txt`) | 81c87e8 |
+| 14:37 | Later checks (`checks.txt`) | fae804f |
 
 The inputs were worked out at 14:18 and left unread until the score.
 

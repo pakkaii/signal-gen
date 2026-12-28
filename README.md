@@ -2,7 +2,7 @@
 
 Can free, public data forecast a listed company's reported results before the company reports them?
 
-This repository holds 501 forecasting ideas built from a list of 3,222 sources (2,521 of data and 701 tools; nearly all free, and the 35 paid ones are listed for reference only), and the results of testing 319 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 150 companies and families. Every result first recorded as a pass was then reviewed independently, and 11 of 36 now stand. A [source check on 25 December](studies/SOURCE_CHECK_2026-12-25.md) confirmed seven older ones and lowered four others that had too few quarters. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
+This repository holds 504 forecasting ideas built from a list of 3,223 sources (2,522 of data and 701 tools; nearly all free, and the 35 paid ones are listed for reference only), and the results of testing 322 of them on real data. The tests were six market studies, a store-count test on 58 chains, company-by-company tests of ten of the highest-ranked ideas, a series of one-at-a-time tests, and deep tests of 153 companies and families. Every result first recorded as a pass was then reviewed independently, and 11 of 36 now stand. A [source check on 25 December](studies/SOURCE_CHECK_2026-12-25.md) confirmed seven older ones and lowered four others that had too few quarters. Signals that measured the company's own activity directly, such as its deliveries, its exports or its stores, worked far better than signals measuring a whole market. Where a signal failed, the cause was usually one of seven patterns, set out under [Why ideas failed](#why-ideas-failed).
 
 Findings as of 27 December 2026. Nothing here is investment advice.
 
@@ -33,7 +33,7 @@ The rest of this page gives the reviewed verdicts. Where a table shows a result 
 - **Four good records are one or two quarters short.** Airbus's deliveries (9 of 11) and scraped store counts for Outback (10 of 11), B&M (8 of 10) and Fastned (8 of 11) win often, but 12 quarters outside 2020 to 2023 are needed. Airbus also needs permission for its files.
 - **Store counts look promising for 3 of 58 chains, not 11.** The first test compared only with "same openings as last quarter" and dropped quarters where the scraped count disagreed with the reported one, which is hindsight. Seven of the ten reviewed passes were downgraded. The other 48 chains were tested the same way and not reviewed; their verdicts can only be weaker than recorded.
 - **Four other first passes were downgraded.** Volkswagen has 11 quarters outside 2020 to 2023 where the rule needs 12. Sands China and Okuma lost their win rate against "same as last quarter". CEZ's own power plants post nuclear output every working day, so that signal has no lead.
-- **Many tested ideas cut the average miss without winning reliably.** 148 of the 319 tested are recorded as "caution": typically the signal is closer on average but beats the simple forecast in fewer than 70% of quarters, or only in the 2020 to 2023 swings.
+- **Many tested ideas cut the average miss without winning reliably.** 150 of the 322 tested are recorded as "caution": typically the signal is closer on average but beats the simple forecast in fewer than 70% of quarters, or only in the 2020 to 2023 swings.
 - **Market-wide signals were mostly weak.** Five of the six market studies found little or no link, and the sixth explained the price level but not its timing. In four, most of the link came from the 2020 to 2023 crisis years or from one disaster year.
 - **A signal that only confirms what a company already announced is worth nothing.** Neste's refinery shutdowns showed clearly in port traffic, but every one had been announced months earlier.
 - **Failed ideas are demoted.** A failed test subtracts 4 points from an idea's score and a "caution" result subtracts 1, so the ranking in `ideas.csv` reflects the evidence.
@@ -48,7 +48,7 @@ Fourteen lists hold 931 ideas, nearly all mixing several signals, and about 98 o
 
 ## What we did
 
-1. **Gathered ideas.** We started from a list of free data sources, now 3,222 entries in 27 categories (`open-signal-sources.csv`), of which 701 are tools for finding and handling data. Paid entries are never used as a signal. Each idea pairs one or more sources with one listed company and one figure that company reports.
+1. **Gathered ideas.** We started from a list of free data sources, now 3,223 entries in 27 categories (`open-signal-sources.csv`), of which 701 are tools for finding and handling data. Paid entries are never used as a signal. Each idea pairs one or more sources with one listed company and one figure that company reports.
    - Only sources whose cost is Free, Free account or Freemium were used.
    - Each idea was checked against the source's own "Watch out for" and "Terms" notes.
    - Tickers, reporting dates and company events were checked by web search, and anything not confirmed is marked "unverified".
@@ -232,6 +232,7 @@ Each idea is now being taken through a fixed five-stage protocol ([studies/DEEP_
 | 83 | 28 December, night: China Gas (half-year profit) | Skip | The quarterly accounts of its mainland arm were closer than the hardest simple forecast in only 5 of 15 half-years outside 2020 to 2023 (28.2% against 19.1%). About half of the group's profit lies outside the arm, and one-off items move it. See [China Gas](studies/c_china_gas/results.md). |
 | 84 | 28 December, night: China Taiping, China Re and ZhongAn (half-year and full-year profit) | Too few periods to judge; a clear loss so far | The insurance arms' quarterly notices come out four to five months before the groups' results, but were closer than the hardest simple forecast in only 13 of 30 results (53.1% against 40.7%). Only 11 different periods count, and a twelfth cannot rescue it. See [the insurers](studies/c_hk_insurers/results.md). |
 | 85 | 28 December, night: Voltalia (electricity made in Brazil) | Build with caution | Adding up its named farms in the grid operator's file missed by 2.3% against 7.7% for the hardest simple forecast, and was closer in 12 of 15 quarters outside 2020 to 2023. All of the last 8 quarters had been seen beforehand. For five of the 15 nothing proves that the file was public in time, and 10 alone would be too few. See [Voltalia](studies/c_voltalia/results.md). |
+| 86 | 28 December, night: IDACORP (hydropower), TransAlta (Alberta river dams), CPFL (wind farms) | Two with caution, one skip | River flow gave IDACORP's hydropower output with a miss of 7.4% against 11.1%, closer in 13 of 19 quarters, narrowly caution. CPFL's named wind farms gave its output with 1.7% against 4.5%, closer in 8 of 13, with the same doubt about old file dates as Voltalia. TransAlta was a narrow skip (7 of 15), because the rule counted 13 dams and the printed line holds 17; the corrected count misses by 0.35% but was found after the score. See [IDACORP](studies/c_idacorp_hydro/results.md), [TransAlta](studies/c_transalta_hydro/results.md), [CPFL](studies/c_cpfl_wind/results.md). |
 | Audit | Checkpoint audit of the tests of 17 and 18 December by six independent auditors | Orsted and TUI changed to not testable; Antofagasta to failed; Suburban numbers corrected | No use of future data and no misread company figure that changed a result. Four habits were written into the protocol as rules (caution versus skip; newest published figure as a simple forecast; not testable when the fixed signal cannot be built; calendar cut for 2020 to 2023). See [studies/CHECKPOINT_2026-12-18.md](studies/CHECKPOINT_2026-12-18.md). |
 
 **Rule change, 21 November 2026.** A signal no longer has to beat the company's own guidance to count. Companies miss their guidance, and the gap between results and guidance is what moves the share price. Cameco and Robert Half, first recorded as "no lead" because the company's guidance forecast better, are now "caution". "No lead" is kept for companies that publish the actual figure first. Version 2 of the deep-test protocol also requires alternative data (satellite, ship and flight tracking, web and app data, store scrapers) in every test, and pools similar companies so the models have enough data.
@@ -303,10 +304,10 @@ The failures fell into seven patterns. Each shows something to check before trus
 | Test verdict | Penalty | Ideas |
 |---|---|---|
 | Passed | 0 | 11 |
-| Caution | -1 | 148 |
+| Caution | -1 | 150 |
 | Too few quarters to judge | 0 | 27 |
 | Not testable | 0 | 15 |
-| Failed | -4 | 115 |
+| Failed | -4 | 116 |
 | Failed: no lead | -4 | 3 |
 | Not tested | 0 | 182 |
 
@@ -368,4 +369,4 @@ Each market study has its own `get_data.py` and `analyse.py`. Downloaded data is
 - **Only the passes were reviewed.** The independent review covered the 17 results recorded as passes. Results recorded as caution or failed were not reviewed at that time; the tests of 26 December were, whatever their result.
 - **Company figures for some tests came through a paid document service.** Volkswagen, Mowi, Rémy Cointreau, Samyang, BMW, Renault and APR had their own past reported figures read that way. Every signal is free.
 - **Openings are not revenue.** A good openings forecast matters most for chains whose growth comes mainly from new stores.
-- **Most ideas are untested.** 182 of the 501 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.
+- **Most ideas are untested.** 182 of the 504 ideas have not been tested. Several of the top-ranked untested ideas (Duolingo, Paradox Interactive, 11 bit studios, AMC) depend on Google Trends, Steam player counts or box-office sites, which a script cannot read freely without breaking their terms.

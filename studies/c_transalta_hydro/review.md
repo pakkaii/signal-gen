@@ -13,8 +13,8 @@
 6. **Order and dates.** Right order; frozen files, first output and fingerprints unchanged. Lead 11 to 44 days, middle 17. Not checked: whether the 2023 total was first printed as used.
 7. **For new quarters, freeze:** the plain sum of BIG, BRA, BOW1, TAY1, BLYR, STMY and WTRN, no ratio, against "Merchant production (GWh)". Save by 20 January 2027, with every December hour. Check the plant list first.
 8. **Before publishing.** No personal details or headlines.
-   - `frozen_choices.json` line 14, since f0cd687: the size of the gap in two named quarters must go.
-   - In f1c0e02 only, cleaned in the newest version: `results.md` line 99; `out_checks2.txt` lines 4 and 7 (2019 averages); `out_small_dams.txt` line 1.
+   - `frozen_choices.json` line 14, since 136abdb: the size of the gap in two named quarters must go.
+   - In 79cdfc1 only, cleaned in the newest version: `results.md` line 99; `out_checks2.txt` lines 4 and 7 (2019 averages); `out_small_dams.txt` line 1.
 
 **Fixed in `results.md`:** the word, 17-dam timing, dam names, a rival counted twice.
 

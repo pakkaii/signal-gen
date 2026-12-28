@@ -15,8 +15,8 @@
 **Mistakes, noted in results.md:** the official forecast for July to September covers August and September only; early 2017 figures come from later reports.
 
 **Before publishing,** remove lines that give the archive's flow change by quarter:
-- `out_first.txt` lines 43 to 79, from commit 4450b03 on (first output, not touched);
-- `results.md` lines 56 to 64 in commit 4b231f0 (newest version cleaned).
+- `out_first.txt` lines 43 to 79, from commit 6ac32bc on (first output, not touched);
+- `results.md` lines 56 to 64 in commit 6e3660e (newest version cleaned).
 
 Nothing else found.
 
