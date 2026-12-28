@@ -1,0 +1,21 @@
+grade,measure,view,n,wins,last8,miss,hardest,rival_miss,verdict
+A,1,counted,16,12,5,2.49,nat_last,7.17,worth building
+A,1,quarters only,11,8,5,2.87,nat_last,8.06,too few
+A,1,half-years only,5,2,2,1.66,nat_ya,4.74,too few
+A,1,last 8,8,5,5,3.83,nat_avg4,4.74,too few
+A,1,all scored,28,24,5,1.65,nat_last,8.21,worth building
+A,2,counted,16,12,5,2.45,nat_last,6.47,worth building
+A,2,quarters only,11,8,5,2.8,nat_last,7.06,too few
+A,2,half-years only,5,2,2,1.67,nat_ya,4.59,too few
+A,2,last 8,8,5,5,3.59,nat_avg4,4.34,too few
+A,2,all scored,28,24,5,1.36,nat_last,7.96,worth building
+B,1,counted,16,6,5,2.49,r_avg8,2.41,skip
+B,1,quarters only,11,6,5,2.87,r_avg8,2.99,too few
+B,1,half-years only,5,0,0,1.66,raw,1.02,too few
+B,1,last 8,8,5,5,3.83,r_avg8,4.0,too few
+B,1,all scored,28,8,4,1.65,raw,1.5,skip
+B,2,counted,16,6,5,2.45,r_avg8,2.36,skip
+B,2,quarters only,11,6,5,2.8,r_avg8,2.91,too few
+B,2,half-years only,5,0,0,1.67,raw,1.04,too few
+B,2,last 8,8,5,5,3.59,r_avg8,3.75,too few
+B,2,all scored,28,8,4,1.36,raw,1.17,skip
