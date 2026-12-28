@@ -27,7 +27,7 @@ My own code, starting from the raw customs file and exchange rates, gives the sa
 
 The average was unprinted in 15 of 19 quarters, not only in 2018 and 2019 as results.md said.
 
-No trade press series was saved, so I used the dated prices in Largo's earlier papers and notices:
+No trade press series was saved, so I used the dated prices in Largo's earlier papers and notices (ways chosen after the score):
 
 | Rival's price | Its miss | Ours wins | Verdict |
 |---|---|---|---|
@@ -36,7 +36,7 @@ No trade press series was saved, so I used the dated prices in Largo's earlier p
 | Last printed quarterly average | 25.0% (23.0%) | 10 of 19 | skip |
 | No price at all | 29.5% (28.4%) | 11 of 19 | caution |
 
-"Caution" needs a rival that ignores prices printed in Largo's own papers. That breaks our rule, so the word stays **skip**. Leaving out any one quarter changes nothing. I chose these ways after seeing the score.
+"Caution" needs a rival that ignores prices printed in Largo's own papers. That breaks our rule, so the word stays **skip**. Leaving out any one quarter changes nothing.
 
 A second late input: the revenue guide of 17 July 2018 was used for a forecast dated 10 July. Without it the rival misses by 12.1% instead of 11.7%.
 
@@ -52,6 +52,6 @@ Largo's notices also counted tonnes that were never booked as sales, in three qu
 - Four of Largo's notices were saved minutes before the rules were committed. The rules file does not list them as opened.
 - No table and no personal detail stands in the files or in any commit. `check.py` holds a few single figures.
 - The request log has no headlines, in any version.
-- vanadiumprice.com offers long European price charts. The rules say no free series was found. Whether the charts are free was not checked.
+- vanadiumprice.com offers long European price charts. Whether they are free was not checked.
 
 results.md is corrected on each of these points, with dates. One request was used, to Quartr.
