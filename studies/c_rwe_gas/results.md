@@ -1,6 +1,6 @@
 # RWE: does the meter of its British gas plants forecast its printed output? (28 December 2026)
 
-**Draft, not yet independently reviewed.**
+**Tested and independently reviewed on 28 December 2026.** Final word: build with caution. The review (`review.md`) rebuilt every number and corrected four points, marked below.
 
 **Verdict: build with caution.** Counting the half-hourly output of RWE's British gas plants came closer than the hardest simple forecast in 12 of 16 periods. Its average miss was 2.5%, against 7.2%. By the numbers that is just "worth building". But one win fewer would make it 11 of 16, or 69%, under the 70% bar, and our rules hold such a result at caution. There is a second reason for care. From October 2025 the count and RWE's printed figure drifted apart, and we do not know why.
 
@@ -37,13 +37,14 @@ Metered data start on 1 February 2019. For earlier half-years we used the output
 | 16 counted, miss as share of the average period | 12 of 16 | 2.5% | 6.5% | the same |
 | Last 8 quarters (same rival) | 5 of 8 | 3.8% | 7.4% | the same |
 | Last 8 quarters (rival hardest there) | 5 of 8 | 3.8% | 4.7% | British gas output x share of last 4 quarters |
+| 16 counted, with 11 rivals added by the review | 12 of 16 | 2.5% | 6.9% (6.2% as share of the average period) | British gas output x last share x its usual seasonal step |
 | 11 quarters alone (metered only) | 8 of 11 | 2.9% | 8.1% | too few alone |
 | 5 half-years alone | 2 of 5 | 1.7% | 4.7% | national output x share a year ago |
 | 2020 to 2023, not counted | 12 of 12 | 0.5% | 9.6% | |
 
 25 rivals were named before the score. The hardest takes the output of all British gas plants together, also free from Elexon, times RWE's share last period. "Same as a year ago" missed by 27%.
 
-**Grade B (shorter forms of our own method): not earned.** The bare count, with no correction, missed by 2.4%, and a correction over eight quarters by 2.4%, against our 2.5%. A live forecast should use the bare count or show both.
+**Grade B (shorter forms of our own method): not earned.** The bare count, with no correction, missed by 2.4%, and a correction over eight quarters by 2.4%, against our 2.5%. *Corrected 28 December 2026 (review): this said a live forecast should use the bare count or show both. The bare count's figure flatters it, because before 2019 it uses a factor known only in mid-2019. On the 11 quarters it missed by 3.1%, the formula by 2.9%, and it lost all four quarters since October 2025. The formula stays the live line, with the bare count beside it.*
 
 ## The break since October 2025
 
@@ -63,11 +64,13 @@ We lost three of these four.
 - RWE's reports for January to March and January to September 2026, opened after the score, give no reason.
 - RWE's yearly British carbon emissions rose from 6.8 to 7.5 million tonnes in 2025, about 10%. The count rose 11%, the printed output 7%. That leans towards the count, but the tonnes are rounded and cover all British plants.
 
+*Added 28 December 2026 (review):* the cause is probably on the printed side. RWE prints the same British gas capacity, 6,969 MW, at the end of 2024 and of 2025. The 2026 half-year report repeats the old figure for the first half of 2025, so a new definition is unlikely. Over all of October and December 2025 the meter was close to or above the plants' plans (1,998 against 1,858 GWh, and 1,776 against 1,764). Carbon per printed GWh rose 1.3% to 4.2% in 2025; per counted GWh it was flat.
+
 The cause is **unverified**. Until it is found, the recent error to expect is 4% to 11%, not 0.5%.
 
 ## Lead
 
-RWE puts out a data sheet with this row before the report. Days from our forecast date to the first print:
+RWE puts out a data sheet before the report. *Corrected 28 December 2026 (review): this said "with this row". No sheet was opened, so that it prints British gas output is unverified. On the eight periods with a known sheet date alone the formula won 6 of 8, which is too few to judge.* Days from our forecast date to the first print:
 
 | Period | Sheet | Lead | Lead to report |
 |---|---|---|---|
@@ -109,7 +112,7 @@ For January to March 2024, April to September 2026 and all half-years we found n
 
 ## A live forecast for October to December 2026
 
-It would need: metered output to 31 December (complete about 11 January 2027), the four last printed quarters, and forecasts from the bare count and the corrected count side by side, saved by 12 January. RWE's sheet came on 13 February 2025 and 5 February 2026; the report is due 4 March 2027 (Quartr's calendar). First try to find the cause of the break. No forecast is printed here.
+It would need: metered output to 31 December (complete about 11 January 2027), the four last printed quarters, and forecasts from the formula and the bare count side by side, saved on 12 January. *Corrected 28 December 2026 (review): the last sensible day is 22 January, as the fastest known sheet came 23 days after the period's end. The rival to beat is British gas output x RWE's July to September share x the mean past step in share from that quarter to the next.* RWE's sheet came on 13 February 2025 and 5 February 2026; the report is due 4 March 2027 (Quartr's calendar). First try to find the cause of the break. No forecast is printed here.
 
 **Permission that would help:** RWE's leave to read its early data sheets by script. They would give exact first-print dates and probably quarterly figures for 2018 and 2019 (a sheet dated 25 October 2018 exists).
 
@@ -119,6 +122,6 @@ Rules and scorer 18:13; printed figures 18:26; output added up 19:05; first scor
 
 **Sources.** Contains BMRS data © Elexon Limited copyright and database right (use allowed by the owner). RWE's reports read through the owner's Quartr connection; document numbers and links in `reported_cum.csv`.
 
-**Files.** `frozen_choices.json`, `frozen_amendment.json`, `score.py`, `out_first.txt`, `checks.py`, `out_checks.txt`, `check_plan_recent.py`, `periods.csv`, `scores.csv`, `leads.csv`, `fingerprints.csv`.
+**Files.** `frozen_choices.json`, `frozen_amendment.json`, `score.py`, `out_first.txt`, `checks.py`, `out_checks.txt`, `check_plan_recent.py`, `periods.csv`, `scores.csv`, `leads.csv`, `fingerprints.csv`, `review.md`, `review.py`, `out_review.txt`.
 
 Forecasts of a reported figure, not investment advice.

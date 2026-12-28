@@ -163,3 +163,24 @@ if __name__ == '__main__':
     print('Settlement runs since September 2025:', {m: r for m, r in runs.items() if m >= '2025-09'})
     print('\n7. Pembroke half-hours above 480 MW (a unit makes about 450):', len(spikes)); s = pd.DataFrame(spikes, columns=['date', 'period', 'unit', 'MW', 'run'])
     print(s.groupby([s.date.str[:7], 'run']).agg(n=('MW', 'size'), highest=('MW', 'max'), excess_GWh=('MW', lambda v: ((v - 450) / 2000).sum())).round(2).to_string())
+    # added after the run above: whole months of planned against metered output in the first odd quarter (two requests to Elexon, saved in data/review_pn)
+    if 'plan' in sys.argv:
+        sys.path.insert(0, H); import net, pathlib
+        for a, b in (('2025-10-01', '2025-11-01'), ('2025-12-01', '2026-01-01')):
+            s, _, _ = net.fetch('https://data.elexon.co.uk/bmrs/api/v1/datasets/PN/stream?from=%sT00:00Z&to=%sT00:00Z&%s' % (a, b, '&'.join('bmUnit=' + u for u in OLD13 + [KL])), pathlib.Path(D) / 'review_pn' / (a[:7] + '.json'))
+            if s != 200: sys.exit(f'stopped at {s}')
+    print('\n8. Planned against metered output, whole months (GWh)')
+    for p in sorted(glob.glob(D + '/review_pn/*.json')):
+        k = os.path.basename(p)[:7]; q = pd.DataFrame(load(p)).drop_duplicates(['bmUnit', 'timeFrom', 'timeTo']); a, b = pd.to_datetime(q.timeFrom, utc=True), pd.to_datetime(q.timeTo, utc=True)
+        q['e'] = (q.levelFrom.clip(lower=0) + q.levelTo.clip(lower=0)) / 2 * (b - a).dt.total_seconds() / 3.6e6; q['h'] = (b - a).dt.total_seconds() / 3600
+        ok = a.dt.strftime('%Y-%m') == k; g = q[ok].groupby('bmUnit')[['e', 'h']].sum(); x = pd.Series({u: met[k, u] for u in g.index})
+        print(' ', k, 'planned', round(g.e.sum(), 1), 'metered', round(x.sum(), 1), 'ratio', round(x.sum() / g.e.sum(), 3), 'fewest hours of plan', round(g.h.min()), {u: (round(g.e[u]), round(x[u])) for u in g.index})
+    print('\n9. Tonnes of carbon per printed and per counted GWh (annual report 2025, page 43: 6.8 and 7.5 million tonnes, all British plants)')
+    cy = {y: sum(M[mon(y, i)] for i in range(1, 13)) for y in (2024, 2025)}; pr = {2024: 18662, 2025: 20034}
+    for n, v in (('printed', pr), ('counted', cy)):
+        print(' ', n, {y: round(v[y]) for y in v}, 'tonnes per GWh', {y: round(t * 1e6 / v[y], 1) for y, t in ((2024, 6.8), (2025, 7.5))}, 'change %', [round((t2 / v[2025]) / (t1 / v[2024]) * 100 - 100, 1) for t1, t2 in ((6.85, 7.45), (6.8, 7.5), (6.75, 7.55))], '(lowest, middle, highest with rounding)')
+    print('\n10. Formula against bare count, only periods whose count is all metered (before 2019 the bare count needs a factor known only in mid-2019)')
+    for t, x in (('11 quarters', c[c.per == 4]), ('11 quarters + 2019H2', c[(c.per == 4) | (c.period == '2019H2')])):
+        for m in (1, 2):
+            print(f'  {t:22} measure {m} formula', score(x, A + W, m), '| bare count', score(x, A + W, m, 'raw')['miss'], score(x, A + W, m, 'raw')['won'])
+    days = sorted({r['settlementDate'] for r in load(sorted(glob.glob(D + '/b1610/*.json'))[-1])}); print('Newest metered day in the file fetched on 28 December 2026:', days[-1])

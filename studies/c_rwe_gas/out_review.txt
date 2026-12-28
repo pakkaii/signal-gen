@@ -1,0 +1,128 @@
+factor metered/planned 0.9818 | planned months under 90% complete ['2019-01']
+periods 16 rivals 25 + 11 | largest difference to periods.csv, GWh: 0.055
+period  actual   count    main     raw  nat_last  nat_ya  nat_avg4                                                               standins
+2017H1   17300 17091.0 17045.0 17091.0   17165.0 17516.0   17332.0 nat_avg8 nat_ya2 nat_line s_last_step s_avg4_step s_avg6 s_line8 s_log
+2017H2   15100 15111.0 15178.0 15111.0   16573.0 16444.0   16506.0                    nat_avg8 nat_ya2 nat_line s_avg4_step s_line8 s_log
+2018H1   17200 17427.0 17534.0 17427.0   15685.0 17215.0   16466.0                                                                       
+2018H2   16000 15733.0 15618.0 15733.0   15505.0 14139.0   14835.0                                                                       
+2019H2   15500 15374.0 15809.0 15374.0   16064.0 15787.0   15932.0                                                                       
+2024Q1    6355  6349.0  6325.0  6349.0    6314.0  6724.0    6987.0                                                                       
+2024Q2    3064  3062.0  3050.0  3062.0    3897.0  5031.0    4230.0                                                                       
+2024Q3    3220  3218.0  3220.0  3218.0    3170.0  4227.0    3927.0                                                                       
+2024Q4    6023  6032.0  6037.0  6032.0    5534.0  6884.0    6355.0                                                                       
+2025Q1    7127  7166.0  7166.0  7166.0    6795.0  7817.0    6877.0                                                                       
+2025Q2    3412  3385.0  3377.0  3385.0    3727.0  3214.0    3504.0                                                                       
+2025Q3    4194  4201.0  4197.0  4201.0    3744.0  3583.0    3882.0                                                                       
+2025Q4    5301  5885.0  5877.0  5885.0    5752.0  5349.0    5477.0                                                                       
+2026Q1    5845  6248.0  6065.0  6248.0    5646.0  5976.0    5824.0                                                                       
+2026Q2    3847  3681.0  3500.0  3681.0    3813.0  3568.0    3767.0                                                                       
+2026Q3    3334  3657.0  3506.0  3657.0    3792.0  3939.0    3766.0                                                                       
+
+1. DRAFT RIVALS
+  all 16                     measure 1 {'won': '12 of 16', 'last8': 5, 'miss': 2.49, 'rival': 'nat_last', 'rival_miss': 7.17, 'word': 'caution (numbers pass, one flipped win fails)'}
+  all 16                     measure 2 {'won': '12 of 16', 'last8': 5, 'miss': 2.45, 'rival': 'nat_last', 'rival_miss': 6.47, 'word': 'caution (numbers pass, one flipped win fails)'}
+  11 quarters                measure 1 {'won': '8 of 11', 'last8': 5, 'miss': 2.87, 'rival': 'nat_last', 'rival_miss': 8.06, 'word': 'too few'}
+  11 quarters                measure 2 {'won': '8 of 11', 'last8': 5, 'miss': 2.8, 'rival': 'nat_last', 'rival_miss': 7.06, 'word': 'too few'}
+  5 half-years               measure 1 {'won': '2 of 5', 'last8': 2, 'miss': 1.66, 'rival': 'nat_ya', 'rival_miss': 4.74, 'word': 'too few'}
+  5 half-years               measure 2 {'won': '2 of 5', 'last8': 2, 'miss': 1.67, 'rival': 'nat_ya', 'rival_miss': 4.59, 'word': 'too few'}
+  last 8                     measure 1 {'won': '5 of 8', 'last8': 5, 'miss': 3.83, 'rival': 'nat_avg4', 'rival_miss': 4.74, 'word': 'too few'}
+  last 8                     measure 2 {'won': '5 of 8', 'last8': 5, 'miss': 3.59, 'rival': 'nat_avg4', 'rival_miss': 4.34, 'word': 'too few'}
+  sheet date confirmed (8)   measure 1 {'won': '6 of 8', 'last8': 6, 'miss': 2.12, 'rival': 'nat_last', 'rival_miss': 9.18, 'word': 'too few'}
+  sheet date confirmed (8)   measure 2 {'won': '6 of 8', 'last8': 6, 'miss': 2.36, 'rival': 'nat_avg4', 'rival_miss': 8.0, 'word': 'too few'}
+  before October 2025        measure 1 {'won': '11 of 12', 'last8': 8, 'miss': 0.92, 'rival': 'nat_last', 'rival_miss': 7.35, 'word': 'worth building'}
+  before October 2025        measure 2 {'won': '11 of 12', 'last8': 8, 'miss': 0.93, 'rival': 'nat_last', 'rival_miss': 6.53, 'word': 'worth building'}
+  since October 2025         measure 1 {'won': '1 of 4', 'last8': 1, 'miss': 7.2, 'rival': 'nat_avg4', 'rival_miss': 4.68, 'word': 'too few'}
+  since October 2025         measure 2 {'won': '1 of 4', 'last8': 1, 'miss': 7.17, 'rival': 'nat_avg4', 'rival_miss': 3.87, 'word': 'too few'}
+  2020-23, not counted       measure 1 {'won': '12 of 12', 'last8': 8, 'miss': 0.52, 'rival': 'nat_last', 'rival_miss': 9.6, 'word': 'worth building'}
+  2020-23, not counted       measure 2 {'won': '12 of 12', 'last8': 8, 'miss': 0.52, 'rival': 'nat_last', 'rival_miss': 9.33, 'word': 'worth building'}
+
+2. DRAFT AND ADDED RIVALS
+  all 16                     measure 1 {'won': '12 of 16', 'last8': 6, 'miss': 2.49, 'rival': 's_last_step', 'rival_miss': 6.94, 'word': 'caution (numbers pass, one flipped win fails)'}
+  all 16                     measure 2 {'won': '12 of 16', 'last8': 5, 'miss': 2.45, 'rival': 's_last_avg4', 'rival_miss': 6.18, 'word': 'caution (numbers pass, one flipped win fails)'}
+  11 quarters                measure 1 {'won': '9 of 11', 'last8': 6, 'miss': 2.87, 'rival': 's_last_step', 'rival_miss': 7.75, 'word': 'too few'}
+  11 quarters                measure 2 {'won': '9 of 11', 'last8': 6, 'miss': 2.8, 'rival': 's_last_step', 'rival_miss': 6.66, 'word': 'too few'}
+  5 half-years               measure 1 {'won': '3 of 5', 'last8': 3, 'miss': 1.66, 'rival': 's_avg6', 'rival_miss': 4.17, 'word': 'too few'}
+  5 half-years               measure 2 {'won': '3 of 5', 'last8': 3, 'miss': 1.67, 'rival': 's_avg6', 'rival_miss': 4.06, 'word': 'too few'}
+  last 8                     measure 1 {'won': '6 of 8', 'last8': 6, 'miss': 3.83, 'rival': 's_avg4_step', 'rival_miss': 4.59, 'word': 'too few'}
+  last 8                     measure 2 {'won': '6 of 8', 'last8': 6, 'miss': 3.59, 'rival': 's_avg4_step', 'rival_miss': 4.1, 'word': 'too few'}
+  sheet date confirmed (8)   measure 1 {'won': '7 of 8', 'last8': 7, 'miss': 2.12, 'rival': 's_last_step', 'rival_miss': 7.31, 'word': 'too few'}
+  sheet date confirmed (8)   measure 2 {'won': '7 of 8', 'last8': 7, 'miss': 2.36, 'rival': 's_last_step', 'rival_miss': 6.4, 'word': 'too few'}
+  before October 2025        measure 1 {'won': '10 of 12', 'last8': 7, 'miss': 0.92, 'rival': 's_last_step', 'rival_miss': 5.83, 'word': 'worth building'}
+  before October 2025        measure 2 {'won': '10 of 12', 'last8': 7, 'miss': 0.93, 'rival': 's_last_step', 'rival_miss': 5.13, 'word': 'worth building'}
+  since October 2025         measure 1 {'won': '2 of 4', 'last8': 2, 'miss': 7.2, 'rival': 's_avg4_step', 'rival_miss': 2.73, 'word': 'too few'}
+  since October 2025         measure 2 {'won': '2 of 4', 'last8': 2, 'miss': 7.17, 'rival': 's_avg4_step', 'rival_miss': 2.6, 'word': 'too few'}
+  2020-23, not counted       measure 1 {'won': '12 of 12', 'last8': 8, 'miss': 0.52, 'rival': 'nat_last', 'rival_miss': 9.6, 'word': 'worth building'}
+  2020-23, not counted       measure 2 {'won': '12 of 12', 'last8': 8, 'miss': 0.52, 'rival': 'nat_last', 'rival_miss': 9.33, 'word': 'worth building'}
+
+misses, measure 1, best 12: {'raw': 2.43, 'main': 2.49, 's_last_step': 6.94, 'nat_last': 7.17, 's_last_avg4': 7.21, 's_avg2': 7.32, 's_avg3': 7.66, 's_three': 8.12, 'nat_avg4': 8.23, 'nat_mix': 8.28, 's_log': 8.37, 's_avg6': 9.33} | added: {'s_same': 15.3, 's_last_step': 6.94, 's_avg4_step': 9.93, 's_avg2': 7.32, 's_avg3': 7.66, 's_avg6': 9.33, 's_ya_avg4': 9.88, 's_last_avg4': 7.21, 's_three': 8.12, 's_line8': 9.7, 's_log': 8.37}
+
+misses, measure 2, best 12: {'raw': 2.41, 'main': 2.45, 's_last_step': 6.18, 's_last_avg4': 6.18, 'nat_last': 6.47, 's_avg2': 6.47, 's_three': 6.62, 'nat_mix': 6.74, 's_avg3': 6.93, 'nat_avg4': 7.04, 's_avg6': 8.01, 's_ya_avg4': 8.24} | added: {'s_same': 14.58, 's_last_step': 6.18, 's_avg4_step': 8.7, 's_avg2': 6.47, 's_avg3': 6.93, 's_avg6': 8.01, 's_ya_avg4': 8.24, 's_last_avg4': 6.18, 's_three': 6.62, 's_line8': 10.04, 's_log': 9.08}
+
+3. BARE COUNT in place of the formula
+  all 16               measure 1 {'won': '14 of 16', 'last8': 7, 'miss': 2.43, 'rival': 's_last_step', 'rival_miss': 6.94, 'word': 'worth building'}
+  last 8               measure 1 {'won': '4 of 8', 'last8': 4, 'miss': 4.19, 'rival': 's_avg4_step', 'rival_miss': 4.59, 'word': 'too few'}
+  since October 2025   measure 1 {'won': '0 of 4', 'last8': 0, 'miss': 7.98, 'rival': 's_avg4_step', 'rival_miss': 2.73, 'word': 'too few'}
+  all 16               measure 2 {'won': '12 of 16', 'last8': 5, 'miss': 2.41, 'rival': 's_last_avg4', 'rival_miss': 6.18, 'word': 'caution (numbers pass, one flipped win fails)'}
+  last 8               measure 2 {'won': '4 of 8', 'last8': 4, 'miss': 3.98, 'rival': 's_avg4_step', 'rival_miss': 4.1, 'word': 'too few'}
+  since October 2025   measure 2 {'won': '0 of 4', 'last8': 0, 'miss': 8.05, 'rival': 's_avg4_step', 'rival_miss': 2.6, 'word': 'too few'}
+
+4. EACH PERIOD LEFT OUT (all rivals), words other than the full set:
+  measure 1 without 2017H1 {'won': '12 of 15', 'last8': 6, 'miss': 2.56, 'rival': 's_last_step', 'rival_miss': 7.35, 'word': 'worth building'}
+  measure 1 without 2019H2 {'won': '12 of 15', 'last8': 6, 'miss': 2.53, 'rival': 's_last_step', 'rival_miss': 7.34, 'word': 'worth building'}
+  measure 1 without 2026Q1 {'won': '12 of 15', 'last8': 7, 'miss': 2.41, 'rival': 's_last_step', 'rival_miss': 7.36, 'word': 'worth building'}
+  measure 1 without 2026Q2 {'won': '12 of 15', 'last8': 7, 'miss': 2.06, 'rival': 's_last_step', 'rival_miss': 6.93, 'word': 'worth building'}
+  measure 2 without 2017H1 {'won': '12 of 15', 'last8': 6, 'miss': 2.51, 'rival': 's_last_step', 'rival_miss': 6.57, 'word': 'worth building'}
+  measure 2 without 2026Q1 {'won': '12 of 15', 'last8': 6, 'miss': 2.34, 'rival': 's_last_avg4', 'rival_miss': 6.55, 'word': 'worth building'}
+  measure 2 without 2026Q2 {'won': '12 of 15', 'last8': 7, 'miss': 2.09, 'rival': 's_last_step', 'rival_miss': 6.13, 'word': 'worth building'}
+
+5. MISSING PLANNED DAYS FILLED (after the score, cannot raise the word)
+  measure 1 {'won': '15 of 17', 'last8': 6, 'miss': 2.11, 'rival': 's_last_step', 'rival_miss': 6.73, 'word': 'worth building'}
+  measure 2 {'won': '14 of 17', 'last8': 5, 'miss': 2.06, 'rival': 's_last_avg4', 'rival_miss': 5.95, 'word': 'caution (numbers pass, one flipped win fails)'}
+
+6. DRIFT: printed less counted, GWh, and GWh by plant
+     q  printed   counted      gap  ratio  national  share_printed  share_counted  Pembroke  Staythorpe   Didcot  Barford  Yarmouth    Lynn
+2021Q1     9324  9341.627  -17.627  0.998 28296.510          0.330          0.330  3612.595    2243.933 1754.948  748.200   547.003 434.948
+2021Q2     8738  8751.639  -13.639  0.998 27045.860          0.323          0.324  3365.700    2008.835 1880.322  503.057   434.096 559.628
+2021Q3     7843  7881.781  -38.781  0.995 25280.084          0.310          0.312  3727.640    2033.842 1026.968  149.707   400.907 542.718
+2021Q4     9358  9378.137  -20.137  0.998 26416.798          0.354          0.355  3655.001    2061.406 2027.462  590.628   565.122 478.517
+2022Q1     9345  9370.711  -25.711  0.997 24506.080          0.381          0.382  3717.453    2434.844 1771.754  601.536   557.174 287.950
+2022Q2    10860 10865.671   -5.671  0.999 28662.884          0.379          0.379  4026.584    2623.898 2340.829  924.856   472.269 477.235
+2022Q3     9327  9331.323   -4.323  1.000 30488.695          0.306          0.306  4090.802    2520.207 1680.209  200.579   259.744 579.782
+2022Q4     8932  8946.022  -14.022  0.998 27337.455          0.327          0.327  3446.232    2333.011 1701.702  729.608   359.953 375.518
+2023Q1     7238  7235.064    2.936  1.000 23418.018          0.309          0.309  3099.440    1732.072 1254.008  563.657   303.841 282.045
+2023Q2     8302  8419.000 -117.000  0.986 22016.294          0.377          0.382  3504.448    1946.704 1473.158 1005.108   331.886 157.696
+2023Q3     6282  6281.057    0.943  1.000 20512.054          0.306          0.306  2515.066    1705.747  749.029  481.735   413.716 415.765
+2023Q4     6007  6001.450    5.550  1.001 20697.546          0.290          0.290  2310.321    1511.940 1157.375  550.325   254.952 216.537
+2024Q1     6355  6349.412    5.588  1.001 21754.856          0.292          0.292  2640.418    1507.713 1298.599  474.708   231.101 196.873
+2024Q2     3064  3062.205    1.795  1.001 13340.774          0.230          0.230  1840.013     686.804  362.941    9.792    37.649 125.007
+2024Q3     3220  3218.201    1.799  1.001 13802.304          0.233          0.233  2116.294     786.286  271.815    0.093    35.833   7.879
+2024Q4     6023  6032.106   -9.106  0.998 23719.360          0.254          0.254  3053.757    1532.136  879.931    0.155   270.030 296.097
+2025Q1     7127  7165.539  -38.539  0.995 26760.408          0.266          0.268  3280.980    2093.364  837.806   50.985   513.744 388.660
+2025Q2     3412  3385.139   26.861  1.008 13995.843          0.244          0.242  2021.467     884.328  266.140  132.216    75.413   5.574
+2025Q3     4194  4201.005   -7.005  0.998 15359.693          0.273          0.274  1850.862    1414.248  607.959  152.800   165.955   9.181
+2025Q4     5301  5884.848 -583.848  0.901 21066.520          0.252          0.279  2193.733    1680.485 1155.553  330.852   298.784 225.440
+2026Q1     5845  6247.648 -402.648  0.936 22437.314          0.261          0.278  2441.849    1808.656 1068.743  361.699   286.528 280.173
+2026Q2     3847  3680.691  166.309  1.045 14636.276          0.263          0.251  2227.381    1088.274  118.079  235.206     0.000  11.751
+2026Q3     3334  3656.867 -322.867  0.912 14427.554          0.231          0.253  2130.754    1094.440  312.906  118.768     0.000   0.000
+Settlement runs since September 2025: {'2025-09': {'RF': 20160}, '2025-10': {'RF': 20860}, '2025-11': {'RF': 3360, 'R3': 16800}, '2025-12': {'R3': 20832}, '2026-01': {'R3': 20832}, '2026-02': {'R3': 18816}, '2026-03': {'R3': 20804}, '2026-04': {'R3': 20160}, '2026-05': {'R3': 18144, 'R2': 2688}, '2026-06': {'R2': 20160}, '2026-07': {'R2': 20832}, '2026-08': {'R2': 20832}, '2026-09': {'R2': 2016, 'R1': 18144}, '2026-10': {'R1': 20860}, '2026-11': {'R1': 3360, 'SF': 16800}, '2026-12': {'SF': 1344, 'II': 9408}}
+
+7. Pembroke half-hours above 480 MW (a unit makes about 450): 5
+             n  highest  excess_GWh
+date    run                        
+2025-11 R3   1    507.6        0.03
+2026-10 R1   4    804.6        0.39
+
+8. Planned against metered output, whole months (GWh)
+  2025-10 planned 1858.3 metered 1997.9 ratio 1.075 fewest hours of plan 744 {'E_GYAR-1': (92, 90), 'E_KLYN-A-1': (100, 95), 'T_DIDCB5': (235, 260), 'T_DIDCB6': (125, 176), 'T_LBAR-1': (144, 151), 'T_PEMB-11': (0, 0), 'T_PEMB-21': (124, 131), 'T_PEMB-31': (173, 189), 'T_PEMB-41': (164, 187), 'T_PEMB-51': (169, 177), 'T_STAY-1': (127, 129), 'T_STAY-2': (123, 127), 'T_STAY-3': (137, 134), 'T_STAY-4': (146, 152)}
+  2025-12 planned 1763.7 metered 1775.5 ratio 1.007 fewest hours of plan 744 {'E_GYAR-1': (100, 98), 'E_KLYN-A-1': (32, 31), 'T_DIDCB5': (280, 278), 'T_DIDCB6': (3, 1), 'T_LBAR-1': (57, 58), 'T_PEMB-11': (0, 0), 'T_PEMB-21': (229, 234), 'T_PEMB-31': (183, 184), 'T_PEMB-41': (181, 177), 'T_PEMB-51': (177, 178), 'T_STAY-1': (112, 108), 'T_STAY-2': (162, 171), 'T_STAY-3': (95, 95), 'T_STAY-4': (152, 164)}
+
+9. Tonnes of carbon per printed and per counted GWh (annual report 2025, page 43: 6.8 and 7.5 million tonnes, all British plants)
+  printed {2024: 18662, 2025: 20034} tonnes per GWh {2024: 364.4, 2025: 374.4} change % [1.3, 2.7, 4.2] (lowest, middle, highest with rounding)
+  counted {2024: 18662, 2025: 20637} tonnes per GWh {2024: 364.4, 2025: 363.4} change % [-1.6, -0.3, 1.1] (lowest, middle, highest with rounding)
+
+10. Formula against bare count, only periods whose count is all metered (before 2019 the bare count needs a factor known only in mid-2019)
+  11 quarters            measure 1 formula {'won': '9 of 11', 'last8': 6, 'miss': 2.87, 'rival': 's_last_step', 'rival_miss': 7.75, 'word': 'too few'} | bare count 3.07 10 of 11
+  11 quarters            measure 2 formula {'won': '9 of 11', 'last8': 6, 'miss': 2.8, 'rival': 's_last_step', 'rival_miss': 6.66, 'word': 'too few'} | bare count 3.03 10 of 11
+  11 quarters + 2019H2   measure 1 formula {'won': '9 of 12', 'last8': 6, 'miss': 2.8, 'rival': 's_last_step', 'rival_miss': 7.19, 'word': 'caution (numbers pass, one flipped win fails)'} | bare count 2.88 11 of 12
+  11 quarters + 2019H2   measure 2 formula {'won': '9 of 12', 'last8': 6, 'miss': 2.73, 'rival': 's_last_step', 'rival_miss': 6.19, 'word': 'caution (numbers pass, one flipped win fails)'} | bare count 2.84 11 of 12
+Newest metered day in the file fetched on 28 December 2026: 2026-12-17
