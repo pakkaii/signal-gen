@@ -1,0 +1,16 @@
+as first scored                            a) won 12, last 8: 7, 0.87% against 10.28% -> worth building; one flipped: worth building (L line on coal and gas)
+as first scored                            b) won 10, last 8: 5, 2.07% against 10.75% -> worth building; one flipped: build with caution (N thermal without cogeneration x four-quarter share)
+September 2020 repaired                    a) won 10, last 8: 5, 0.87% against 10.72% -> worth building; one flipped: build with caution (N thermal without cogeneration x four-quarter share)
+September 2020 repaired                    b) won 10, last 8: 5, 2.07% against 10.75% -> worth building; one flipped: build with caution (N thermal without cogeneration x four-quarter share)
+repaired, short lines added                a) won 12, last 8: 7, 0.87% against 6.28% -> worth building; one flipped: worth building (L short 16, coal and gas without cogeneration)
+repaired, short lines added                b) won 12, last 8: 7, 2.07% against 10.24% -> worth building; one flipped: worth building (L short 12, coal and gas without cogeneration)
+a L short 16, coal and gas without cogeneration 6.28% (won 12), L short 16, coal and gas 6.83% (won 11), L short 12, coal and gas without cogeneration 8.35% (won 12), L short 12, coal and gas 8.64% (won 12), L short 16, all thermal 8.85% (won 13), L short 16, thermal without cogeneration 9.06% (won 13)
+b L short 12, coal and gas without cogeneration 10.24% (won 12), N thermal without cogeneration x four-quarter share 10.75% (won 10), L short 8, coal and gas without cogeneration 10.77% (won 11), L short 12, coal and gas 11.07% (won 12), L short 8, coal and gas 11.39% (won 12), L short 16, coal and gas without cogeneration 11.66% (won 12)
+
+the shorter form 'count + last quarter's difference' against the hardest rivals of the first score (12 quarters):
+  a) won 12 of 12, last 8: 8, 0.21% against 11.53%
+  b) won 10 of 12, last 8: 6, 0.53% against 10.20%
+counted less reported, GWh, counted quarters: 6.4 to 10.9, average 8.4
+our miss in GWh: 2019Q3 -1.5, 2019Q4 +1.1, 2024Q1 -1.4, 2024Q2 -8.5, 2024Q3 +1.0, 2024Q4 +7.4, 2025Q1 -20.4, 2025Q2 -4.2, 2025Q3 +3.3, 2025Q4 +9.4, 2026Q1 +5.6, 2026Q2 -9.6, 2026Q3 +8.0
+quarters lost to N thermal without cogeneration x four-quarter share: ['2025Q1', '2025Q4', '2026Q1']
+quarters lost to L line on coal and gas: ['2025Q1']

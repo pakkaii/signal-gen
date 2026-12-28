@@ -1,0 +1,47 @@
+all counted                                    n 13 | a) won 12, last 8: 7, 0.87% against 10.28% -> worth building | b) won 10, 2.07% against 10.75% -> worth building
+without the smallest quarter                   n 12 | a) won 11, last 8: 7, 0.78% against 8.29% -> worth building | b) won 10, 1.32% against 11.43% -> worth building
+without the largest quarter                    n 12 | a) won  9, last 8: 5, 1.00% against 10.73% -> worth building | b) won  9, 2.24% against 10.75% -> worth building
+without both                                   n 11 | a) won 10, last 8: 7, 0.89% against 9.57% -> too few | b) won  9, 1.43% against 11.27% -> too few
+without the three smallest                     n 10 | a) won  9, last 8: 7, 0.66% against 5.72% -> too few | b) won  9, 0.86% against 8.22% -> too few
+2024 on alone                                  n 11 | a) won  8, last 8: 5, 1.07% against 9.59% -> too few | b) won  8, 2.42% against 10.03% -> too few
+2019 alone                                     n  2 | a) won  2, last 8: 2, 0.13% against 1.21% -> too few | b) won  2, 0.13% against 1.28% -> too few
+last 8 alone                                   n  8 | a) won  5, last 8: 5, 1.64% against 6.91% -> too few | b) won  5, 3.21% against 8.68% -> too few
+without quarters seen                          n 11 | a) won  8, last 8: 5, 1.04% against 9.21% -> too few | b) won  8, 2.41% against 9.58% -> too few
+quarters read from a year-ago column           n  5 | a) won  4, last 8: 4, 0.70% against 2.66% -> too few | b) won  4, 1.01% against 6.09% -> too few
+own report at hand                             n  8 | a) won  6, last 8: 6, 1.03% against 10.36% -> too few | b) won  6, 2.73% against 9.89% -> too few
+
+each quarter left out:
+  without 2019Q3                               n 12 | a) won  9, last 8: 5, 0.97% against 9.86% -> worth building | b) won  9, 2.23% against 10.20% -> worth building
+  without 2019Q4                               n 12 | a) won  9, last 8: 5, 0.95% against 10.58% -> worth building | b) won  9, 2.23% against 10.64% -> worth building
+  without 2024Q1                               n 12 | a) won 11, last 8: 7, 0.92% against 9.34% -> worth building | b) won  9, 2.22% against 10.23% -> worth building
+  without 2024Q2                               n 12 | a) won  9, last 8: 5, 0.90% against 10.34% -> worth building | b) won  9, 2.19% against 10.55% -> worth building
+  without 2024Q3                               n 12 | a) won  9, last 8: 5, 1.00% against 10.73% -> worth building | b) won  9, 2.24% against 10.75% -> worth building
+  without 2024Q4                               n 12 | a) won 11, last 8: 7, 0.82% against 9.79% -> worth building | b) won  9, 2.03% against 10.03% -> worth building
+  without 2025Q1                               n 12 | a) won 12, last 8: 8, 0.73% against 11.26% -> worth building | b) won 10, 2.06% against 11.54% -> worth building
+  without 2025Q2                               n 12 | a) won 11, last 8: 7, 0.94% against 10.55% -> worth building | b) won  9, 2.21% against 11.19% -> worth building
+  without 2025Q3                               n 12 | a) won 11, last 8: 7, 0.91% against 10.27% -> worth building | b) won  9, 2.21% against 10.92% -> worth building
+  without 2025Q4                               n 12 | a) won 11, last 8: 7, 0.78% against 8.29% -> worth building | b) won 10, 1.32% against 11.43% -> worth building
+  without 2026Q1                               n 12 | a) won 11, last 8: 7, 0.83% against 9.07% -> worth building | b) won 10, 2.04% against 11.59% -> worth building
+  without 2026Q2                               n 12 | a) won 11, last 8: 7, 0.81% against 10.27% -> worth building | b) won  9, 2.09% against 10.89% -> worth building
+  without 2026Q3                               n 12 | a) won 11, last 8: 7, 0.80% against 9.08% -> worth building | b) won  9, 1.83% against 9.61% -> worth building
+
+half-years (both quarters added):
+  2019Q3+2019Q4: ours -0.0%, hardest rival -0.6%
+  2024Q1+2024Q2: ours -0.5%, hardest rival +7.3%
+  2024Q3+2024Q4: ours +0.5%, hardest rival +5.0%
+  2025Q1+2025Q2: ours -1.2%, hardest rival -3.6%
+  2025Q3+2025Q4: ours +1.5%, hardest rival +12.8%
+  2026Q1+2026Q2: ours -0.5%, hardest rival +10.5%
+
+random error in every Huntly count, 2000 draws (verdict by measure a, share of draws):
+  1%: average wins 10.3, {'worth building': 0.79, 'build with caution': 0.21}
+  2%: average wins 9.4, {'worth building': 0.45, 'build with caution': 0.55}
+  5%: average wins 8.1, {'build with caution': 0.84, 'skip': 0.07, 'worth building': 0.09}
+
+what the named units add, by the class of the rival (measure a):
+  memory only              best 40.00%, we won 13 of 13 (same quarter, three years); its grade alone: worth building
+  price                    best 24.80%, we won 13 of 13 (P year ago x half price change); its grade alone: worth building
+  lakes and weather        best 49.02%, we won 13 of 13 (L line on hydro output); its grade alone: worth building
+  national output by fuel  best 10.28%, we won 12 of 13 (L line on coal and gas); its grade alone: worth building
+
+direction against last quarter: 12 of 12
