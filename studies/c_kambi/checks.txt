@@ -1,0 +1,52 @@
+main: n 23, ours 7.8% / 7.4%, hardest average of last 4 7.8% / 7.3%, won 14 / 14, last 8 5 -> skip / skip
+without quarters Kambi called unusual, exceptional or record (2017Q1, 2017Q4, 2024Q3, 2026Q2): n 19, ours 5.3% / 5.3%, hardest average of last 4 5.2% / 5.1%, won 11 / 11, last 8 5 -> skip / skip
+without 2017Q1 (told on 5 April): n 22, ours 7.8% / 7.4%, hardest average of last 4 7.8% / 7.4%, won 13 / 13, last 8 5 -> skip / skip
+without quarters named in the scouts' notes (2017Q4, 2019Q4): n 21, ours 6.7% / 6.3%, hardest average of last 4 6.4% / 6.0%, won 12 / 12, last 8 5 -> skip / skip
+2017 to 2019: n 12, ours 8.0% / 7.5%, hardest average of last 4 7.5% / 7.1%, won 7 / 7, last 8 4 -> skip / skip
+2024 on: n 11, ours 7.5% / 7.2%, hardest average of 4 + drift 6.4% / 6.2%, won 4 / 4, last 8 3 -> too few quarters / too few quarters
+all scored, with 2020 to 2023: n 39, ours 7.6% / 7.3%, hardest average of last 4 7.8% / 7.5%, won 21 / 21, last 8 5 -> skip / skip
+each quarter left out once: {'skip': 23}
+without league en: n 23, ours 7.9% / 7.4%, hardest average of last 4 7.8% / 7.3%, won 12 / 12, last 8 5 -> skip / skip
+without league es: n 23, ours 7.8% / 7.4%, hardest average of last 4 7.8% / 7.3%, won 12 / 12, last 8 4 -> skip / skip
+without league de: n 23, ours 7.8% / 7.4%, hardest average of last 4 7.8% / 7.3%, won 14 / 14, last 8 5 -> skip / skip
+without league it: n 23, ours 7.7% / 7.2%, hardest average of last 4 7.8% / 7.3%, won 12 / 12, last 8 6 -> skip / skip
+without league fr: n 23, ours 7.9% / 7.6%, hardest average of last 4 7.8% / 7.3%, won 13 / 13, last 8 5 -> skip / skip
+K = 10: n 23, ours 7.5% / 7.1%, hardest average of last 4 7.8% / 7.3%, won 14 / 14, last 8 5 -> skip / skip
+K = 30: n 23, ours 7.6% / 7.2%, hardest average of last 4 7.8% / 7.3%, won 11 / 11, last 8 5 -> skip / skip
+K = 40: n 23, ours 7.5% / 7.1%, hardest average of last 4 7.8% / 7.3%, won 12 / 12, last 8 5 -> skip / skip
+home bonus 45: n 23, ours 7.7% / 7.3%, hardest average of last 4 7.8% / 7.3%, won 9 / 9, last 8 3 -> skip / skip
+home bonus 85: n 23, ours 7.3% / 6.8%, hardest average of last 4 7.8% / 7.3%, won 14 / 14, last 8 5 -> skip / skip
+last 1 days of each quarter left out: n 23, ours 7.7% / 7.3%, hardest average of last 4 7.8% / 7.3%, won 13 / 13, last 8 5 -> skip / skip
+last 3 days of each quarter left out: n 23, ours 7.7% / 7.3%, hardest average of last 4 7.8% / 7.3%, won 13 / 13, last 8 5 -> skip / skip
+last 5 days of each quarter left out: n 23, ours 7.7% / 7.3%, hardest average of last 4 7.8% / 7.3%, won 12 / 12, last 8 5 -> skip / skip
+last 10 days of each quarter left out: n 23, ours 7.6% / 7.2%, hardest average of last 4 7.8% / 7.3%, won 13 / 13, last 8 5 -> skip / skip
+2016 on the new definition (6.9, 6.6, 6.7 as printed later; third quarter unchanged):
+  main: n 23, ours 7.8% / 7.5%, hardest average of last 4 7.9% / 7.5%, won 14 / 14, last 8 5 -> skip / skip
+link 2015 to 2019, F: n 20, correlation +0.44, slope +0.10, usual size of the surprise change 3.7 points
+link 2015 to 2019, V1: n 20, correlation +0.45, slope +0.14, usual size of the surprise change 2.8 points
+link 2015 to 2019, V2: n 20, correlation +0.41, slope +0.04, usual size of the surprise change 8.5 points
+link 2015 to 2019, V3: n 20, correlation +0.07, slope +0.01, usual size of the surprise change 6.9 points
+link 2015 to 2019, B4: n 20, correlation +0.47, slope +0.11, usual size of the surprise change 3.6 points
+link 2015 to 2019, B5: n 20, correlation +0.38, slope +0.11, usual size of the surprise change 3.0 points
+link 2020 to 2023, F: n 16, correlation +0.30, slope +0.10, usual size of the surprise change 2.4 points
+link 2020 to 2023, V1: n 16, correlation +0.04, slope +0.02, usual size of the surprise change 2.4 points
+link 2020 to 2023, V2: n 16, correlation +0.21, slope +0.03, usual size of the surprise change 5.1 points
+link 2020 to 2023, V3: n 16, correlation +0.35, slope +0.07, usual size of the surprise change 4.1 points
+link 2020 to 2023, B4: n 16, correlation +0.33, slope +0.11, usual size of the surprise change 2.4 points
+link 2020 to 2023, B5: n 16, correlation +0.23, slope +0.05, usual size of the surprise change 3.7 points
+link 2024 on, F: n 11, correlation +0.53, slope +0.17, usual size of the surprise change 2.5 points
+link 2024 on, V1: n 11, correlation +0.13, slope +0.05, usual size of the surprise change 2.1 points
+link 2024 on, V2: n 11, correlation +0.44, slope +0.07, usual size of the surprise change 5.2 points
+link 2024 on, V3: n 11, correlation +0.76, slope +0.12, usual size of the surprise change 5.0 points
+link 2024 on, B4: n 11, correlation +0.56, slope +0.19, usual size of the surprise change 2.3 points
+link 2024 on, B5: n 11, correlation +0.28, slope +0.07, usual size of the surprise change 3.1 points
+link all, F: n 47, correlation +0.40, slope +0.12, usual size of the surprise change 3.0 points
+link all, V1: n 47, correlation +0.23, slope +0.08, usual size of the surprise change 2.5 points
+link all, V2: n 47, correlation +0.35, slope +0.05, usual size of the surprise change 6.8 points
+link all, V3: n 47, correlation +0.19, slope +0.03, usual size of the surprise change 5.9 points
+link all, B4: n 47, correlation +0.45, slope +0.13, usual size of the surprise change 3.0 points
+link all, B5: n 47, correlation +0.31, slope +0.09, usual size of the surprise change 3.3 points
+right side of the four-quarter average: 15 of 23
+bias of the main formula (forecast less printed), share of margin: -4.2 %
+quarters 48 48 largest difference of F 4.999201003896836e-05
+largest difference of the forecast 6.694240733295942e-06
