@@ -60,3 +60,33 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T12:56:03+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2025_11.parquet,200,15624939,"Wed, 23 Dec 2026 14:58:08 GMT",data/raw/wind_2025_11.parquet
 2026-12-28T12:56:16+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2025_12.parquet,200,14919002,"Wed, 23 Dec 2026 15:07:35 GMT",data/raw/wind_2025_12.parquet
 2026-12-28T12:56:29+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_01.parquet,200,14092065,"Wed, 23 Dec 2026 13:32:52 GMT",data/raw/wind_2026_01.parquet
+2026-12-28T12:56:42+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_02.parquet,200,13717094,"Wed, 23 Dec 2026 13:42:29 GMT",data/raw/wind_2026_02.parquet
+2026-12-28T12:56:55+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_03.parquet,200,16194450,"Wed, 23 Dec 2026 13:51:19 GMT",data/raw/wind_2026_03.parquet
+2026-12-28T12:57:08+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_04.parquet,200,16255685,"Wed, 23 Dec 2026 14:01:00 GMT",data/raw/wind_2026_04.parquet
+2026-12-28T12:57:21+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_05.parquet,200,16783923,"Wed, 23 Dec 2026 14:10:30 GMT",data/raw/wind_2026_05.parquet
+2026-12-28T12:57:34+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_06.parquet,200,16175261,"Wed, 23 Dec 2026 14:20:14 GMT",data/raw/wind_2026_06.parquet
+2026-12-28T12:57:47+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_07.parquet,200,16483863,"Wed, 23 Dec 2026 14:29:43 GMT",data/raw/wind_2026_07.parquet
+2026-12-28T12:58:00+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_08.parquet,200,15620664,"Wed, 23 Dec 2026 14:39:30 GMT",data/raw/wind_2026_08.parquet
+2026-12-28T12:58:12+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_fotovoltaica_detail_tm/RESTRICAO_COFF_FOTOVOLTAICA_DETAIL_2025_03.parquet,200,5123716,"Wed, 23 Dec 2026 12:55:16 GMT",data/raw/solar_2025_03.parquet
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 4169671/4169673/3409695,,,,"plant tables, read before the rules"
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 2169382,,,,"Q4 2023, before the rules"
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 399888,,,,Q1 2024
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 470688,,,,half-year 2024
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 1828856,,,,Q4 2024
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 1912179,,,,Q1 2025
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 2029043,,,,Q2 2025
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 2196184,,,,Q3 2025
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 2685842,,,,Q4 2025
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 3255504,,,,Q1 2026
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 3677630,,,,Q2 2026
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 3677634,,,,Q3 2026
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 399936,,,,Q1 2023
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 399933,,,,Q2 2023
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 1824798,,,,"Q3 2023, twice"
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 399964,,,,Q1 2022
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 399951,,,,Q2 2022
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 399945,,,,Q3 2022
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 399942,,,,Q4 2022
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 4169634,,,,"yearly report 2018, pages 24 to 31"
+2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document search,,,,one search for the 2018 and 2019 output tables
+2026-12-28T13:03:00+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_12.parquet,200,12839514,"Sun, 27 Dec 2026 22:08:10 GMT",data/raw/wind_2026_12.parquet
