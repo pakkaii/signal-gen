@@ -7488,3 +7488,50 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T07:02:18+00:00,www.campine.com,GET,https://www.campine.com/page-sitemap.xml,200,19007,,notes/round13/files/46_work/campine_pages.xml
 2026-12-28T07:02:30+00:00,www.campine.com,GET,https://www.campine.com/privacyverklaring-eu/,200,67902,,notes/round13/files/46_work/campine_privacy.html
 2026-12-28T07:02:41+00:00,www.campine.com,GET,https://www.campine.com/disclaimer/,200,77029,,notes/round13/files/46_work/campine_disclaimer.html
+2026-12-28T07:02:53+00:00,www.campine.com,GET,https://www.campine.com/algemene-voorwaarden/,200,97068,,notes/round13/files/46_work/campine_av.html
+2026-12-28T07:03:05+00:00,www.campine.com,GET,https://www.campine.com/en/campine-shareholder-info/,200,100467,,notes/round13/files/46_work/campine_share.html
+2026-12-28T07:03:17+00:00,www.campine.com,GET,https://www.campine.com/en/archive/financial-reports-archive/,200,64469,,notes/round13/files/46_work/campine_arch.html
+2026-12-28T07:03:38+00:00,www.campine.com,GET,https://www.campine.com/wp-content/uploads/2019/01/2017-09-29_half_year.pdf,200,302100,"Thu, 03 Jan 2019 10:17:51 GMT",notes/round13/files/46_work/c_h117.pdf
+2026-12-28T07:03:49+00:00,www.campine.com,GET,https://www.campine.com/wp-content/uploads/2019/09/190927half-year-results.pdf,200,146887,"Fri, 27 Sep 2019 14:08:39 GMT",notes/round13/files/46_work/c_h119.pdf
+2026-12-28T07:04:07+00:00,www.campine.com,GET,https://www.campine.com/wp-content/uploads/2019/01/2018-03-16_year.pdf,200,163997,"Thu, 03 Jan 2019 10:16:51 GMT",notes/round13/files/46_work/c_y17.pdf
+2026-12-28T07:04:19+00:00,www.campine.com,GET,https://www.campine.com/wp-content/uploads/2020/03/2020-03-20-year.pdf,200,93084,"Fri, 20 Mar 2020 14:52:51 GMT",notes/round13/files/46_work/c_y19.pdf
+2026-12-28T07:04:30+00:00,www.campine.com,GET,https://www.campine.com/wp-content/uploads/2025/03/24-jaar-eng.pdf,200,121377,"Tue, 11 Mar 2025 16:49:09 GMT",notes/round13/files/46_work/c_y24.pdf
+2026-12-28T07:04:42+00:00,www.campine.com,GET,https://www.campine.com/wp-content/uploads/2025/08/25-pers-half-gb.pdf,200,170242,"Sun, 31 Aug 2025 07:06:06 GMT",notes/round13/files/46_work/c_h125.pdf
+2026-12-28T07:04:53+00:00,www.campine.com,GET,https://www.campine.com/wp-content/uploads/2026/03/25-jaar-eng.pdf,200,170271,"Thu, 26 Mar 2026 16:10:57 GMT",notes/round13/files/46_work/c_y25.pdf
+2026-12-28T07:05:05+00:00,www.campine.com,GET,https://www.campine.com/wp-content/uploads/2026/09/26-pers-half-gb.pdf,200,175395,"Tue, 01 Sep 2026 15:59:54 GMT",notes/round13/files/46_work/c_h126.pdf
+2026-12-28T07:07:13+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000946394.json,200,969057,,notes/round13/files/46_work/ello.json
+2026-12-28T07:07:44+00:00,ec.europa.eu,GET,https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.BE.WORLD.844630.2.QUANTITY_IN_100KG+VALUE_IN_EUROS/?format=SDMX-CSV&startPeriod=2008-01,200,19722,,notes/round13/files/46_work/be_loom.csv
+2026-12-28T07:11:41+00:00,ec.europa.eu,GET,https://ec.europa.eu/robots.txt,200,10827,"Mon, 19 Oct 2026 06:46:23 GMT",notes/round13/files/47_work/ec_robots.txt
+2026-12-28T07:11:59+00:00,ec.europa.eu,GET,https://ec.europa.eu/eurostat/documents/6842948/10520689/Release+Calendar,200,118057,"Wed, 16 Dec 2026 10:15:47 GMT",notes/round13/files/47_work/ec_relcal.pdf
+2026-12-28T07:13:17+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League,200,929749,"Mon, 28 Dec 2026 06:54:52 GMT",notes/round13/files/47_work/wp_epl2627.html
+2026-12-28T07:13:42+00:00,www.lotto.de,GET,https://www.lotto.de/robots.txt,200,66,,notes/round13/files/47_work/lotto_robots.txt
+2026-12-28T07:14:00+00:00,www.lotto.de,GET,https://www.lotto.de/impressum,200,32593,,notes/round13/files/47_work/lotto_impressum.html
+2026-12-28T07:14:04+00:00,www.eurojackpot.de,GET,https://www.eurojackpot.de/datenschutz/,200,721754,,notes/round13/files/47_work/ej_datenschutz.html
+2026-12-28T07:14:17+00:00,www.eurojackpot.de,GET,https://www.eurojackpot.de/impressum/,200,641889,,notes/round13/files/47_work/ej_impressum.html
+2026-12-28T07:14:35+00:00,ec.europa.eu,GET,https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.BE..28258000.2.QUANTITY_IN_100KG?format=SDMX-CSV&startPeriod=2026-08,200,7469,,notes/round13/files/47_work/be_partners.csv
+2026-12-28T07:14:48+00:00,ec.europa.eu,GET,https://ec.europa.eu/eurostat/web/international-trade-in-goods/information-data,200,206757,,notes/round13/files/47_work/ec_info.html
+2026-12-28T07:15:02+00:00,ec.europa.eu,GET,https://ec.europa.eu/eurostat/documents/6842948/10520689/dates-latest-data-uploads.xlsx/253f6547-7701-4fc7-4299-b676aacb7767?t=1718355877574,200,275225,"Wed, 16 Dec 2026 10:10:25 GMT",notes/round13/files/47_work/ec_uploads.xlsx
+2026-12-28T07:15:14+00:00,ec.europa.eu,GET,https://ec.europa.eu/eurostat/documents/6842948/10520689/subsequent-revisions-monitoring.pdf/3d654611-83d5-045d-6099-a3d2080eb767?t=1716277698866,200,109666,"Wed, 16 Dec 2026 10:11:00 GMT",notes/round13/files/47_work/ec_revmon.pdf
+2026-12-28T07:15:37+00:00,ec.europa.eu,GET,https://ec.europa.eu/eurostat/cache/metadata/en/ext_go_detail_sims.htm,200,326496,"Tue, 15 Dec 2026 06:45:15 GMT",notes/round13/files/47_work/ec_sims.html
+2026-12-28T07:16:42+00:00,en.wikipedia.org,GET,https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga,200,677011,"Mon, 28 Dec 2026 06:54:52 GMT",notes/round13/files/47_work/wp_liga2627.html
+2026-12-28T07:16:42+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/es.1.json,200,50771,,notes/round13/files/47_work/of_2627_es.json
+2026-12-28T07:20:46+00:00,www.dmi.dk,GET,https://www.dmi.dk/robots.txt,200,54,"Mon, 10 Nov 2025 13:21:03 GMT",notes/round13/files/48_work/dmi_robots.txt
+2026-12-28T07:21:06+00:00,www.dmi.dk,GET,https://www.dmi.dk/om-hjemmesiden,200,54146,,notes/round13/files/48_work/dmi_om.html
+2026-12-28T07:21:25+00:00,www.dmi.dk,GET,https://www.dmi.dk/friedata/guides-til-frie-data/vilkar-for-brug-af-data/,200,65769,,notes/round13/files/48_work/dmi_vilkar.html
+2026-12-28T07:21:44+00:00,www.dmi.dk,GET,https://www.dmi.dk/fileadmin/user_upload/Bruger_upload/Stormlisten/STORMS_IN_DENMARK_SINCE_1891.pdf,200,820543,"Tue, 27 Oct 2026 11:47:12 GMT",notes/round13/files/48_work/dmi_storms.pdf
+2026-12-28T07:22:20+00:00,investorrelations.almbrand.dk,GET,https://investorrelations.almbrand.dk/robots.txt,200,272,,notes/round13/files/48_work/ab_robots.txt
+2026-12-28T07:23:16+00:00,investors.donegalgroup.com,GET,https://investors.donegalgroup.com/robots.txt,403,394,,
+2026-12-28T07:23:17+00:00,www.weather.gov,GET,https://www.weather.gov/robots.txt,404,3000,,
+2026-12-28T07:23:33+00:00,www.weather.gov,GET,https://www.weather.gov/disclaimer,200,41679,,notes/round13/files/48_work/nws_terms.html
+2026-12-28T07:23:34+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000800457.json,200,160498,,notes/round13/files/48_work/dg_sub.json
+2026-12-28T07:23:41+00:00,www.spc.noaa.gov,GET,https://www.spc.noaa.gov/robots.txt,200,439,"Fri, 02 May 2025 11:34:48 GMT",notes/round13/files/48_work/spc_robots.txt
+2026-12-28T07:24:23+00:00,www.dmi.dk,GET,https://www.dmi.dk/vejrarkiv/manedens-sasonens-og-arets-vejr/tekst-kort-og-nogletal-maned,200,74896,,notes/round13/files/48_work/dmi_maned.html
+2026-12-28T07:24:35+00:00,www.dmi.dk,GET,https://www.dmi.dk/fileadmin/user_upload/Afrapportering/Maanedssammendrag/Sammendrag_2026_november.pdf,200,362637,"Wed, 02 Dec 2026 07:11:15 GMT",notes/round13/files/48_work/nov26.pdf
+2026-12-28T07:24:46+00:00,www.dmi.dk,GET,https://www.dmi.dk/fileadmin/user_upload/Afrapportering/Maanedssammendrag/Vejret_i_Danmark_-_august_2017.pdf,200,299500,"Thu, 23 Aug 2018 09:50:19 GMT",notes/round13/files/48_work/aug17.pdf
+2026-12-28T07:30:51+00:00,www.dmi.dk,GET,https://www.dmi.dk/friedata/dokumentation/terms-of-use,200,62628,,notes/round13/files/49_work/dmi_terms_en.html
+2026-12-28T07:30:55+00:00,opendataapi.dmi.dk,GET,https://opendataapi.dmi.dk/robots.txt,404,146,,
+2026-12-28T07:31:06+00:00,www.dmi.dk,GET,https://www.dmi.dk/friedata/dokumentation/basics,200,51376,,notes/round13/files/49_work/dmi_basics.html
+2026-12-28T07:31:19+00:00,www.dmi.dk,GET,https://www.dmi.dk/friedata/dokumentation/climate-data,200,126831,,notes/round13/files/49_work/dmi_climate.html
+2026-12-28T07:31:31+00:00,www.dmi.dk,GET,https://www.dmi.dk/friedata/dokumentation/apis/climate-data-api-1,200,94131,,notes/round13/files/49_work/dmi_climate_api.html
+2026-12-28T07:31:38+00:00,opendataapi.dmi.dk,GET,https://opendataapi.dmi.dk/v2/climateData/collections/municipalityValue/items?parameterId=max_wind_speed_3sec&timeResolution=day&datetime=2016-12-25T00:00:00Z/2016-12-28T00:00:00Z&limit=1000,200,132560,,notes/round13/files/49_work/gust_2016.json
+2026-12-28T07:31:51+00:00,opendataapi.dmi.dk,GET,https://opendataapi.dmi.dk/v2/climateData/collections/municipalityValue/items?parameterId=max_wind_speed_3sec&timeResolution=day&datetime=2026-12-24T00:00:00Z/..&limit=1000,200,175697,,notes/round13/files/49_work/gust_2026.json

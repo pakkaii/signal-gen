@@ -16,7 +16,7 @@ Nineteen searches in one evening wrote 614 rough ideas. Six more agents then tri
 | 6 | Shenwan Hongyuan (Hong Kong) | Half-year commission on Hong Kong shares | Daily value of shares traded in Hong Kong | 36 to 85 | At least 18 half-years | 4.5 | no | It keeps losing market share, and the line is only 16% to 18% of revenue. |
 | 7 | MBM Resources (Malaysia) | Quarterly share of profit from associates, mostly Perodua | Perodua cars registered each day, from Malaysia's open data | About 44 to 48 | 35 or more quarters | 4 | yes | Since 2024 the same quarter a year ago already misses by only about 5%. The line is about 12% of revenue. |
 
-**Where things stand (28 December 2026):** three of these four are tested and reviewed. [Vilvi](../c_vilvi/results.md): skip. [Mongolian Mining](../c_mongolian_mining/results.md): too few quarters to judge, 11 half-years where 12 are needed. [MMG](../c_mmg/results.md): build with caution. China Galaxy's test is under way.
+**Where things stand (28 December 2026):** all four are tested and reviewed. [Vilvi](../c_vilvi/results.md): skip. [Mongolian Mining](../c_mongolian_mining/results.md): too few quarters to judge, 11 half-years where 12 are needed. [MMG](../c_mmg/results.md): build with caution. [China Galaxy](../c_china_galaxy/results.md): skip. From the list below, [Beijing Energy International](../c_beijing_energy/results.md) is a skip too, and CITIC Securities is being tested.
 
 ## Check first
 
