@@ -20,7 +20,12 @@ GAP = {}
 DEFAULT_GAP = 10
 
 
-def fetch(url, dest=None, head=False, refresh=False):
+CID = "cecb3d3e-6bd6-4edd-b9b3-3cacde780cac"             # PRIO's number at its file service, printed in its own pages
+FILES = ("api.mziq.com", "apicatalog.mziq.com", "filemanager-cdn.mziq.com")
+STOPPED = DATA / "refused_hosts.txt"                      # a host that refuses once is never asked again
+
+
+def fetch(url, dest=None, head=False, refresh=False, post=None):
     """GET (or HEAD) one URL. Returns (status, headers, body). Saves body to dest when status is 200.
     A file already at dest is kept (no request) unless refresh."""
     if dest is not None:
@@ -28,9 +33,14 @@ def fetch(url, dest=None, head=False, refresh=False):
         if dest.exists() and dest.stat().st_size > 0 and not refresh:
             return 200, {}, dest.read_bytes()
     host = urllib.parse.urlsplit(url).netloc.lower()
+    if host.endswith("mziq.com") and (host not in FILES or not (CID in url or url.endswith("/robots.txt"))):
+        raise RuntimeError("not allowed: PRIO's documents on the three file hosts only")
+    if STOPPED.exists() and host in STOPPED.read_text().split():
+        raise RuntimeError("host refused us before: " + host)
+    who = "mziq_all" if host in FILES else host            # the three file hosts share one queue
     LOCKDIR.mkdir(parents=True, exist_ok=True)
-    lock = LOCKDIR / (host.replace(":", "_") + ".lock")
-    state = LOCKDIR / (host.replace(":", "_") + ".last")
+    lock = LOCKDIR / (who.replace(":", "_") + ".lock")
+    state = LOCKDIR / (who.replace(":", "_") + ".last")
     for _ in range(60000):
         try:
             fd = os.open(str(lock), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
@@ -48,7 +58,8 @@ def fetch(url, dest=None, head=False, refresh=False):
         wait = gap - (time.time() - last)
         if wait > 0:
             time.sleep(wait)
-        req = urllib.request.Request(url, headers={"User-Agent": UA}, method="HEAD" if head else "GET")
+        req = urllib.request.Request(url, headers={"User-Agent": UA, **({"Content-Type": "application/json"} if post is not None else {})},
+                                     data=post, method="HEAD" if head else ("POST" if post is not None else "GET"))
         status, hdr, body = None, {}, b""
         try:
             r = urllib.request.urlopen(req, timeout=120)
@@ -64,6 +75,8 @@ def fetch(url, dest=None, head=False, refresh=False):
         except Exception as e:  # noqa: BLE001
             status = "ERR " + repr(e)[:150]
         state.write_text(str(time.time()))
+        if status in (401, 403, 418, 429) or (isinstance(status, str)):
+            DATA.mkdir(exist_ok=True); open(STOPPED, "a").write(host + "\n")
         new = not LOG.exists()
         with open(LOG, "a", newline="", encoding="utf-8") as f:
             w = csv.writer(f)
@@ -72,7 +85,7 @@ def fetch(url, dest=None, head=False, refresh=False):
             lm = next((v for k, v in hdr.items() if k.lower() == "last-modified"), "")
             ok = status == 200 and dest is not None and body
             w.writerow([dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), host,
-                        "HEAD" if head else "GET", url, status, len(body), lm,
+                        "HEAD" if head else ("POST" if post is not None else "GET"), url, status, len(body), lm,
                         dest.relative_to(HERE).as_posix() if ok else ""])
         if status == 200 and dest is not None and body:
             dest.parent.mkdir(parents=True, exist_ok=True)
