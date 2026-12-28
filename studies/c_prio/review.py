@@ -11,6 +11,11 @@ P = production of the quarter, U = what last quarter produced and did not sell, 
  5. ratio of as many past quarters as there are, up to eight: P + 0, half, all U.
  6. average of the two plainest: half [P x Brent x r4], half [P + all U, x Brent x r4], and the same with no ratio.
  7. equal mix of the three rivals that were hardest somewhere in the draft: P + half U, P + all U, average sales of four + all U, all x r4.
+SECOND LIST, also committed before scoring, after I saw in the releases that PRIO prints its own closing stock of oil in barrels (nobody had named it; layout seen, only a few stock figures).
+ S = stock at the end of last quarter, from the newest release in print on the forecast day; usual = average of the closing stocks of the last four quarters in print (at least two).
+ 8. P + (S - usual), P + half of that; x Brent x r4, and with no ratio.
+ 9. the same with usual stock moved with production: P + S - P x average of (closing stock / production) of the last four; whole and half; x r4, and with no ratio.
+    Where no stock is in print the form falls back on P + half U. If more than two quarters need that, the form is shown for 2024 on only and does not judge.
 Rule: a rival counts if it exists in every counted quarter; the hardest of these and the named ones judges; it may only lower the word.
 """
 import csv, datetime as dt, itertools, pathlib, statistics as st, sys
