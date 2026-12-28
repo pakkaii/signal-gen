@@ -1,6 +1,8 @@
 # Beijing Energy International: half-year revenue, from the electricity it reports generating
 
-**Draft, not yet independently reviewed.** Tested on 28 December 2026.
+Tested and independently reviewed on 28 December 2026: the review agrees with skip (`review.md`).
+
+**Corrections, 28 December 2026, after review:** the papers do print the electricity of the owned plants for 2014 and 2015 (see "Not checked"); Kong Sun could have 11 counted half-years, not 10; and the skip rests on capacity, now said below. No score or verdict changed.
 
 ## Verdict: skip
 
@@ -52,9 +54,11 @@ The notice came 29 to 84 days before the results, 58.5 in the middle. In five co
 
 One point in the idea's favour: the hardest simple forecasts take the newest capacity from the same notice as the electricity. Against guesses that use only the capacity known at the opening quarter, the result is still skip on both measures (10 of 16 won, a pass needs 12).
 
+**The skip rests on capacity (added after review).** Against guesses that ignore plant size altogether, the electricity would have passed (13 of 16; 12.5% against 14.7%). But plant size is also printed in the ordinary results papers, months earlier, and guesses that use only that still give skip.
+
 ## Kong Sun, the second company: too few
 
-Kong Sun (0295) gives no revenue by province, so the formula is total electricity × the newest average price. It has 10 counted half-years, and 12 is the minimum.
+Kong Sun (0295) gives no revenue by province, so the formula is total electricity × the newest average price. It has 10 counted half-years, and 12 is the minimum. (Corrected after review: January to June 2017 could be added, which makes 11. Our forecast for it would have been 17% too low.)
 
 | Kong Sun, miss as a share of | Won | Our average miss | Hardest simple forecast's miss |
 |---|---|---|---|
@@ -87,7 +91,7 @@ One main version and three side versions were fixed beforehand. The scorer was r
 
 ## Not checked
 
-- The electricity before mid-2016, where the split between owned and part-owned plants is our own estimate, was not rebuilt separately. For 2016 it can be compared with the electricity printed in the papers, and the total is within 1%. For 2014 and 2015 the papers print no split.
+- The electricity before mid-2016, where the split between owned and part-owned plants is our own estimate, was not rebuilt separately. For 2016 it can be compared with the electricity printed in the papers, and the total is within 1%. Corrected after review: for 2014 and 2015 the papers do print it, and our estimate was 25% too low for the first half of 2014. With the printed figures our miss is 8.6% instead of 12.5%, still skip.
 - The company's "business update" of 17 November 2024 was searched for revenue words only, not read in full. Kong Sun's 23 alerts were listed, not opened.
 - Whether analysts' forecasts would be harder to beat, and any link with share prices.
 
