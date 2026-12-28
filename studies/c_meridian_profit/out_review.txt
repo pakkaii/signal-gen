@@ -1,0 +1,48 @@
+1. REBUILD FROM THE MONTH COLUMNS OF THE SAVED REPORTS (another part of the table than the tester's)
+   2019H2  reported 449  mine  423.2 (-5.7%)  tester  423.4 (-5.7%)  gap -0.2
+   2020H1  reported 465  mine  476.4 (+2.5%)  tester  476.8 (+2.5%)  gap -0.4
+   2024H2  reported 462  mine  460.0 (-0.4%)  tester  458.9 (-0.7%)  gap +1.2
+   2025H1  reported 257  mine  252.7 (-1.7%)  tester  252.6 (-1.7%)  gap +0.2
+   2025H2  reported 354  mine  348.6 (-1.5%)  tester  348.1 (-1.7%)  gap +0.5
+   2026H1  reported 506  mine  517.3 (+2.2%)  tester  518.1 (+2.4%)  gap -0.7
+   2026H2  reported 545  mine  550.9 (+1.1%)  tester  552.5 (+1.4%)  gap -1.6
+   the 6 counted ones: mine 2.25% / 2.22% by the two measures, tester 2.39% / 2.37%; last half 14.25%
+
+2. ALL 14 AGAIN, OWN ARITHMETIC
+   12 rebuilt, largest gap to the tester NZ$ 0.0000m; 2 taken over (first table lacks lines)
+   miss 2.60% and 2.53%
+
+3. HOW MUCH THE COMPANY HAS ALREADY PRINTED (halves with the cost line, reported figures)
+   unprinted rest = margin - costs - EBITDAF, as a share of EBITDAF: 2024H1 10%  2024H2 10%  2025H1 15%  2025H2 12%  2026H1 10%  2026H2 11%
+   change of that rest on the year before, NZ$m: 2024H1 -5  2024H2 -5  2025H1 -7  2025H2 -1  2026H1 +10  2026H2 +15
+   plain sum less printed costs, nothing else taken off: average distance from EBITDAF +13.7%, always above
+   yearly cost line of the June report found again as the reported cost in the results paper: {24: True, 25: True, 26: True} | year to June 2019: results paper 2 NZ$m above the June report
+
+4. RIVALS NOBODY NAMED
+   last half x generation growth (volume from the report)                                         9.82%  10.02%  won 12, last 8 7  worth building / worth building
+   last half x generation growth (volume from the report), 2013 forecast mixed in                 9.85%  10.04%  won 12, last 8 7  worth building / worth building
+   last half x generation growth (volume from the report), 2013 forecast raised by the beat of 2014   9.90%  10.08%  won 12, last 8 7  worth building / worth building
+   half that, half last half, 2013 forecast mixed in                                             10.18%  10.46%  won 12, last 8 7  worth building / worth building
+   half that, half last half, 2013 forecast raised by the beat of 2014                           10.36%  10.60%  won 12, last 8 7  worth building / worth building
+   half that, half last half                                                                     10.55%  10.74%  won 13, last 8 7  worth building / worth building
+   half last half, half average of 2, 2013 forecast mixed in                                     10.72%  11.71%  won 13, last 8 8  worth building / worth building
+   half last half, half average of 3, 2013 forecast mixed in                                     10.87%  11.95%  won 13, last 8 8  worth building / worth building
+    57 rivals, words over both measures: {'worth building': 114}
+   guided cost rise on its own changes the rival by at most NZ$m 19.5
+   to beat for July to December 2026, NZ$m: the two hardest rivals of the first score 492 and 532; last half 545; guidance 520
+
+5. AN UNFAIR RIVAL: straight-line fits chosen with hindsight on the same 14 halves (nobody could have had them)
+   best with 1 inputs: 9.16% 8.99%  main rule won 12, last 8 7  worth building  (average of 4)
+   best with 2 inputs: 6.31% 6.21%  main rule won 11, last 8 7  worth building  (generation volume, average of 4)
+   best with 3 inputs: 5.77% 5.53%  main rule won 11, last 8 8  worth building  (last half, generation volume, average of 4)
+   best with 4 inputs: 5.62% 5.30%  main rule won 11, last 8 7  worth building  (last half, year ago, generation volume, average of 4)
+
+6. HOW SURE WITH 14
+   12 of 14 won: true share of wins at least 61% (one-sided 95%, if halves were independent)
+   same winner against last half in margin and in profit: 12 of 14
+   yearly change in margin and in profit move together: correlation 0.995
+   if the margin had been known exactly, the step to profit alone would miss by 2.05%
+
+7. PLAIN SUM less last year's gap (the shorter live form) and MAIN, per measure:
+   main   14: 2.60% 2.53%   the six with the cost line: 2.39%
+   plain  14: 3.55% 3.63%   the six with the cost line: 4.04%
