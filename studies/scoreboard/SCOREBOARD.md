@@ -4,7 +4,7 @@ Built 2026-12-28 by `scoreboard.py`; do not edit by hand. How a win is counted: 
 
 No main forecast has been scored yet.
 
-## Main forecasts (48)
+## Main forecasts (50)
 
 These count toward the joint test and, over time, toward each verdict.
 
@@ -58,6 +58,8 @@ These count toward the joint test and, over time, toward each verdict.
 | Alm. Brand | weather claims, % of premiums | 2026Q4 |  |  (average of October to December in all earlier years without the dearest quarter ever, or the company's own notice of the cost if one is out) |  |  |  | not saved yet | about 2027-01-28 |
 | DPM Metals | mine revenue, US$ m | 2026Q4 |  |  (half the yearly plan, half the average metal of the last 6 quarters plus metal made but not sold last quarter) |  |  |  | not saved yet | about 2027-02-12 |
 | Toho | revenue from film distribution, yen m | 2026-09 to 11 | 11,729 | 16,837 (half of what is left of Toho's yearly outlook, split evenly, half a year ago x growth of takings at its cinemas) |  |  |  | awaiting results | about 2027-01-14 |
+| RWE | electricity from its British gas plants, GWh | 2026Q4 |  |  (output of all British gas plants x RWE's July to September share x the usual step in that share to the next quarter) |  |  |  | not saved yet | about 2027-03-04 |
+| Genesis Energy | output of its Huntly power station, GWh | 2026Q4 |  |  (line fitted on national coal and gas output over the last 20 quarters) |  |  |  | not saved yet | about 2027-01-21 |
 
 ## Other forecasts
 
@@ -123,6 +125,10 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | Meridian Energy | operating profit (July to December), NZ$ m | 2026H2 |  |  (last half and the usual half mixed, then half and half with the company's guidance) |  |  |  | not saved yet | about 2027-02-24 |
 | Meridian Energy | operating profit (against last half mixed with guidance), NZ$ m | 2026H2 |  |  (half last half, half the company's guidance) |  |  |  | not saved yet | about 2027-02-24 |
 | Meridian Energy | operating profit (against the company's own guidance), NZ$ m | 2026H2 |  |  (middle of the full-year profit guidance, split as last year) |  |  |  | not saved yet | about 2027-02-24 |
+| RWE | electricity from its British gas plants (metered output as it is), GWh | 2026Q4 |  |  (output of all British gas plants x RWE's July to September share x the usual step in that share to the next quarter) |  |  |  | not saved yet | about 2027-03-04 |
+| RWE | electricity from its British gas plants (against the forecast that did best since October 2025), GWh | 2026Q4 |  |  (output of all British gas plants x RWE's share over the last four quarters x its usual seasonal step) |  |  |  | not saved yet | about 2027-03-04 |
+| Genesis Energy | output of its Huntly power station (count plus last quarter's difference), GWh | 2026Q4 |  |  (line fitted on national coal and gas output over the last 20 quarters) |  |  |  | not saved yet | about 2027-01-21 |
+| Genesis Energy | output of its Huntly power station (against its usual share), GWh | 2026Q4 |  |  (national gas and coal output without factories' own plants x Genesis's share of the last four quarters) |  |  |  | not saved yet | about 2027-01-21 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 

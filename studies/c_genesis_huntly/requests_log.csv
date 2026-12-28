@@ -208,3 +208,10 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 "2026-12-28 about 11:44 UTC, review",quartr (connector),call,"document 3682816, page 9",200,,,
 "2026-12-28 about 11:44 UTC, review",quartr (connector),call,"document 3252812, page 9",200,,,
 "2026-12-28 about 11:44 UTC, review",quartr (connector),call,"document 3682810, page 9",200,,,
+2026-12-28T13:24:19+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/202612_Generation_MD.csv,404,1850,,
+2026-12-28T13:24:43+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_import,200,193102,,data/live_dec28/grid_import.html
+2026-12-28T13:24:58+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_import/202611_Grid_import.csv,200,2193406,"Wed, 09 Dec 2026 19:18:34 GMT",data/live_dec28/202611_Grid_import.csv
+2026-12-28T13:25:27+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_import/202609_Grid_import.csv,200,2159290,"Fri, 09 Oct 2026 19:16:41 GMT",data/live_dec28/202609_Grid_import.csv
+2026-12-28T13:25:40+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Metered_data/Grid_import/202610_Grid_import.csv,200,2241569,"Tue, 10 Nov 2026 19:12:27 GMT",data/live_dec28/202610_Grid_import.csv
+"2026-12-28 about 13:25 UTC, live forecast",quartr (connector),call,"calendar of events, company 17947",200,,,
+"2026-12-28 about 13:25 UTC, live forecast",quartr (connector),call,"document search: Huntly unit outages",200,,,

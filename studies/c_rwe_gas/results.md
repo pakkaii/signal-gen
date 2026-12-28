@@ -125,3 +125,18 @@ Rules and scorer 18:13; printed figures 18:26; output added up 19:05; first scor
 **Files.** `frozen_choices.json`, `frozen_amendment.json`, `score.py`, `out_first.txt`, `checks.py`, `out_checks.txt`, `check_plan_recent.py`, `periods.csv`, `scores.csv`, `leads.csv`, `fingerprints.csv`, `review.md`, `review.py`, `out_review.txt`.
 
 Forecasts of a reported figure, not investment advice.
+
+## Live forecast: October to December 2026
+
+*Set up on 28 December 2026. Nothing is saved yet: the quarter is not over.*
+
+- **Forecast:** electricity from RWE's British gas plants in GWh, by the exact formula that was tested. `forecast_live.py` rebuilds the test first (`--check`: 17 values, 0 differ).
+- **To beat:** output of all British gas plants x RWE's July to September share x the usual step in that share to the next quarter (missed by 6.9% in the test, ours by 2.5%).
+- **Also saved:** the metered output as it is, three other simple forecasts, last quarter and a year ago.
+- **When:** 12 January 2027, as in the test, 22 January at the latest. Elexon's first count of 31 December should be out on 8 January (five working days later, as in December).
+- **Days missing:** wait until they are there. From 20 January the rule of the test applies: at least 90% of the half-hours of every unit and month, nothing filled in. One missing day makes the forecast about 1% too low. On 28 December, 8 December was missing.
+- **The figure:** RWE prints totals since January. The quarter is the year as first printed, less 13,026 GWh. If RWE restates the nine months without saying so, the whole change lands in this quarter: 100 GWh is about 2% of it. From 2021 to 2025 it repeated every nine-month figure unchanged a year later.
+- **Results:** yearly report on 4 March 2027 (Quartr's calendar). A data sheet may come first; the last two came on 13 and 5 February. That it prints this row is unverified.
+- **Doubts:** the drift since October 2025 has no known cause. The correction in the formula holds exactly those four quarters (0.94), so if the drift has ended, the forecast is about 6% too low. The metered output beside it shows that case.
+
+Contains BMRS data © Elexon Limited copyright and database right 2026.
