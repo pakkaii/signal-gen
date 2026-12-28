@@ -4,7 +4,7 @@ import html, re, sys, net, pathlib, urllib.parse
 IDX = pathlib.Path(__file__).resolve().parent / "data"
 def links():
     out = {}
-    for f in ("rg_interim.html", "rg_annual.html"):
+    for f in ("rg_interim.html", "rg_annual.html", "gmsl.html"):
         for m in re.finditer(r'(?s)<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', (IDX / f).read_text(encoding="utf8")):
             out[urllib.parse.unquote(html.unescape(m.group(1))).split("/")[-1]] = "https://www.romgaz.ro" + html.unescape(m.group(1))
     return out

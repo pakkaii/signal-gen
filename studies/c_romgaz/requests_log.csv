@@ -4,3 +4,10 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T06:04:05+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/sites/default/files/2021-05/Quarterly%20Report%20%28Q3-2018%29%20and%20Financial%20Statements%20prepared%20in%20accordance%20with%20IFRS%20at%20September%2030%2C%202018.pdf,200,25362460,"Fri, 28 May 2021 11:21:20 GMT",data/rep_2018Q3.pdf
 2026-12-28T06:04:17+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/sites/default/files/2020-02/2018%20Preliminary%20Report_1.pdf,200,4594706,"Sat, 22 Feb 2020 11:30:57 GMT",data/prelim_2018.pdf
 2026-12-28T06:05:50+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/sites/default/files/2020-02/2018%20Annual%20Report_1.pdf,200,9448451,"Sat, 22 Feb 2020 11:30:12 GMT",data/ann_2018.pdf
+2026-12-28T06:07:30+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/en/general-meeting-shareholders,200,44213,"Thu, 24 Dec 2026 18:20:52 GMT",data/gms.html
+2026-12-28T06:07:41+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/en/legislation,200,44733,"Thu, 24 Dec 2026 18:26:58 GMT",data/leg.html
+2026-12-28T06:07:53+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/en/shareholder-meetings,200,1554282,"Thu, 24 Dec 2026 17:41:24 GMT",data/gmsl.html
+2026-12-28T06:08:09+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/sites/default/files/2024-02/2023%20Preliminary%20financial%20results.pdf,200,687966,"Wed, 28 Feb 2024 06:30:45 GMT",data/prelim_2023.pdf
+2026-12-28T06:08:23+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/sites/default/files/2023-11/Q3%202023%20Report.pdf,200,3376463,"Wed, 15 Nov 2023 06:31:24 GMT",data/rep_2023Q3.pdf
+2026-12-28T06:08:34+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/sites/default/files/2023-01/Information%20Note%20on%20the%202023%20Consolidated%20Income%20and%20Expenditure%20Budget%20of%20Romgaz%20Group.pdf,200,404079,"Wed, 18 Jan 2023 11:03:01 GMT",data/bcons_2023.pdf
+2026-12-28T06:08:47+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/sites/default/files/2024-05/Note%20on%20the%202018%20Consolidated%20Income%20and%20Expenditure%20Budget%20of%20Romgaz%20Group.pdf,200,7246958,"Wed, 22 May 2024 05:46:59 GMT",data/bcons_2018.pdf

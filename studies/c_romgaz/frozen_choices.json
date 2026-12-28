@@ -1,0 +1,37 @@
+{
+ "frozen": "28 December 2026, before any report or notice of a counted quarter was opened by me; reports of 2023 were looked at with every digit masked (masked.py), only fixed prices in lei per MWh were left readable",
+ "question": "Romgaz prints how much gas it sold and how much power it made 16 to 31 days before its results, without money. Do those counts give quarterly revenue better than forecasts that do not use them?",
+ "figure": "Group revenue of the quarter as first reported (consolidated, thousand lei).",
+ "why_this_figure": "It is on the first page of every results document, also of the preliminary yearly report in February. The outside revenue of the gas segment is not in that February report for every year, so its fourth quarters may only come with the yearly report in April. It also uses two of the three counts, gas and power.",
+ "second_line": "Revenue of the gas production segment from outside customers ('upstream, third party revenue'). Formula: last quarter's value x gas sold now / gas sold last quarter x fixed-price step. Same rivals without the budget. It never changes the verdict.",
+ "main_formula": {
+  "words": "Gas: last quarter's gas revenue x gas sold now / gas sold last quarter (both read from the same notice) x (1 + s x (P_now - P_last) / A_last). Power: power made now x newest printed power revenue per GWh. Everything else (storage, services, goods): unchanged from the newest printed quarter. Sum of the three.",
+  "s": "Share of gas sold at the price fixed by the government, the newest share printed by Romgaz by the day of the notice. If none has been printed by that day while a fixed price is in force: one half.",
+  "P": "Average fixed price over the three months of the quarter, lei per MWh, from orders that Romgaz's own documents had printed by the day of the notice. In months without a fixed price: that quarter's own average price A.",
+  "A": "Gas revenue / gas sold of the quarter, in lei per MWh. Notices in cubic metres are turned into MWh with 10.45 kWh per cubic metre (Romgaz's own two price columns for 2018: 783.42 lei per 1000 m3 and 74.94 lei per MWh).",
+  "split_missing": "If the split of last quarter's revenue is not in print on the day of the notice: power = newest printed power revenue per GWh x power made that quarter; other = newest printed other revenue; gas = revenue less these two.",
+  "why": "Chosen on logic. Three lines of business move for different reasons, so each count gets its own line. Last quarter's price and not last year's, because in the cheap check on 2018 last year's seasonal move made things worse. The fixed-price step is in, because in 2023 most gas was sold at the fixed price (text of the reports) and changes are ordered months ahead. The public market price is left out: only one of three delays helped in 2018, on four moves.",
+  "not_used": "Gas put into and taken out of storage: storage income is mostly rent for space (2018 note), not for the gas moved. This drops one of the three counts of the idea."
+ },
+ "forecast_day": "The day printed on the notice ('Report date'). Only documents printed on or before that day are used; the results of the quarter before count from the day they were published.",
+ "counted": "Quarters outside 2020 to 2023: 2019 (4), 2024 (4), 2025 (4), 2026 (3) = 15. A quarter falls out only if its notice or its results cannot be read.",
+ "rivals_grade_A": {
+  "bases": ["last quarter", "year ago", "half last quarter, half year ago", "averages of the last 2, 3, 4, 5, 6 and 8", "year ago x last growth", "year ago x half the last growth", "year ago x growth of the last four quarters", "same quarter, mean of the last 2 years", "last quarter x last year's move of the season", "half year ago, half average of the last 3, 4, 6 and 8", "average of the last 4 x usual season (mean of up to 3 years)", "average of all the above, middle one of all the above"],
+  "price_versions_of_each": ["as it is", "past quarters restated to today's fixed price with the same share s as ours", "the same with s = 1", "s as ours and the rest moved with the World Bank price of natural gas in Europe in lei, one quarter late"],
+  "restating": "revenue of quarter k x (1 + w x (s x (P_now - P_k) / A_k)), w = gas share of revenue in k or the newest printed one",
+  "budget": "Group budget (operating income) for the year, newest in print; less what has been reported this year, split over the quarters left (a) evenly, (b) as last year, (c) as the mean of up to 3 years; also the whole budget x usual share; also with the budget cut by last year's reported revenue / last year's budget; also half budget and half of: average of the last 3, 4, 6, 8, last quarter, year ago, and the same restated to today's fixed price (last quarter, year ago, average of the last 4). Where no budget for the year is in print: the average of the last 4, or year ago, whichever the name says.",
+  "hardest": "smallest average miss over the counted quarters, chosen after scoring among those available in at least 90% of them"
+ },
+ "grade_B": ["last quarter's revenue x gas now / gas last quarter", "year ago x gas now / gas a year ago", "ours without the fixed-price step", "ours without the power line (power unchanged)", "ours with everything but power moving with gas", "ours built on the year-ago quarter", "half ours, half ours built on the year-ago quarter", "ours with the average gas price of the last four quarters", "ours with s = 1", "ours with s = one half", "ours plus the World Bank step on the rest"],
+ "measures": "Two: miss as % of the quarter itself, and as % of the average counted quarter. The lower of the two grades stands.",
+ "bar": "Worth building: at least 70% won over 12 or more quarters, at least 5 of the last 8, smaller average miss. Caution: miss at least 10% smaller and at least half won. Otherwise skip. Held at caution: a pass that one more lost quarter would undo; a pass whose last 8 were all seen beforehand; a pass where ours does not have the smaller miss on the blind quarters alone.",
+ "seen_beforehand": {
+  "by_the_scout": "Revenue and counts, directly or by subtraction, for Jan-Jun 2024, Jan-Sep 2025 and Jan-Sep 2026 (8 quarters). Blind: the four of 2019, Jul-Sep 2024, Oct-Dec 2024, Oct-Dec 2025 (7).",
+  "by_me": "The scout's note: size of usual moves, misses of three simple forecasts, the parent company's gas income for 2025 and its budget for 2026. Three notices (first quarters of 2019, half-year 2025, third quarter 2026) with counts only. No revenue of a counted quarter. Fixed prices 150, 120 and 110 lei per MWh were in the scout's note.",
+  "cheap_check": "All of 2017 and 2018."
+ },
+ "side_views": ["blind quarters", "seen quarters", "2019", "2024 on", "without each quarter in turn", "without the quarter in which the fixed price changed (second quarters of 2019, 2024, 2026)"],
+ "restated": "First printed figures. A restated past quarter is used only from the day it was printed, and only if the change is noted in inputs_notes.json.",
+ "2020_to_2023": "Not collected as test quarters; 2022 and 2023 are collected as past quarters only.",
+ "live": "October to December 2026, notice expected early February 2027."
+}
