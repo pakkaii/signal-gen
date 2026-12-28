@@ -152,3 +152,19 @@ The count, the forecasts and the hardest rival were rebuilt with separate code (
 - The scout counted 25 farms. One, called Areia Branca, is not Voltalia's and was left out before the rules.
 
 Forecasts of a reported figure, not investment advice.
+
+## Live forecast: October to December 2026
+
+*Set up on 28 December 2026. Nothing is saved yet: the quarter is not over.*
+
+- **Forecast:** electricity made in Brazil in GWh, by the exact formula that was tested. `forecast_live.py` rebuilds the test first (`--check`: 24 values, 0 differ) and runs the seven quarters since 2025 from the raw files.
+- **Beside it:** the plain count, which the review prefers.
+- **To beat:** the review's hardest simple forecast: three quarters the state's wind output x the mean of three past shares, one quarter the output a year ago (missed by 7.7%).
+- **Files checked today:** October and November are whole for all 24 wind farms and six solar farms. No missing half-hour, no farm at zero for even half a day, no farm that changed its group. The wind file and the hourly file agree to 0.02%. December is whole to the 26th.
+- **What that check cannot see:** both files come from ONS. A farm lost from both would show only as missing rows or zeros.
+- **Newest days are not final.** On 18 December ONS's hourly file showed one group of farms 68% too high on two days, and the sun 4% to 7% too low on four. By 28 December this was corrected. So nothing is saved before 7 January 2027. Last day: 14 January.
+- **Results:** 4 March 2027. **Correction:** a release in late January is less likely than written above. In October 2025 Voltalia named its January date (28 January 2026); in October 2026 it named only 4 March.
+- **The figure:** the row Brazil without Helexia Brazil. If only the year is printed, the quarter is the year less 2,446 GWh.
+- **Farm sales:** Voltalia plans to sell assets for 300 to 350 million euros between 2026 and 2028. ONS's table of plants does not show a sale: Vila Acre, sold in 2023, still stands there under Voltalia as operator. So someone has to search before saving. New farms are unlikely: in October Voltalia listed nothing of its own under construction in Brazil, only 37 MW of Helexia's.
+
+Source: Operador Nacional do Sistema Elétrico (ONS), dados.ons.org.br, CC BY; added up by us.
