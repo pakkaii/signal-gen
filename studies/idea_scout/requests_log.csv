@@ -7699,3 +7699,43 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T11:55:48+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2019/10/FCEQS000833_20191022.pdf,200,208053,"Tue, 22 Oct 2019 22:00:01 GMT",notes/round14/files/61_work/eqs_833_20191022.pdf
 2026-12-28T11:56:01+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2019/10/FCEQS000854_20191025.pdf,200,274857,"Fri, 25 Oct 2019 16:00:02 GMT",notes/round14/files/61_work/eqs_854_20191025.pdf
 2026-12-28T11:57:58+00:00,ri.cpfl.com.br,GET,https://ri.cpfl.com.br/robots.txt,404,103,,
+2026-12-28T12:06:56+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2018/02/FCECO045951_20180216.pdf,200,239301,"Fri, 16 Feb 2018 18:00:11 GMT",notes/round14/files/62_work/FCECO045951_20180216.pdf
+2026-12-28T12:07:45+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/143/2019/07/FC143294355_20190731.pdf,200,5550049,"Wed, 07 Aug 2019 00:01:43 GMT",notes/round14/files/62_work/FC143294355_20190731.pdf
+2026-12-28T12:07:58+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/CNS/2016/02/FCCNS142035_20160215.pdf,200,307627,"Tue, 16 Feb 2016 00:00:10 GMT",notes/round14/files/62_work/FCCNS142035_20160215.pdf
+2026-12-28T12:08:12+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/CNS/2016/10/FCCNS149175_20161028.pdf,200,397664,"Fri, 28 Oct 2016 13:00:11 GMT",notes/round14/files/62_work/FCCNS149175_20161028.pdf
+2026-12-28T12:08:49+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/CNS/2017/04/FCCNS154097_20170428.pdf,200,3687217,"Fri, 28 Apr 2017 20:00:12 GMT",notes/round14/files/62_work/FCCNS154097_20170428.pdf
+2026-12-28T12:09:02+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2018/04/FCECO046760_20180426.pdf,200,206092,"Thu, 26 Apr 2018 20:00:12 GMT",notes/round14/files/62_work/FCECO046760_20180426.pdf
+2026-12-28T12:10:29+00:00,www.qtechsmartvision.com,GET,https://www.qtechsmartvision.com/robots.txt,404,2201,,
+2026-12-28T12:10:43+00:00,www.qtechsmartvision.com,GET,http://www.qtechsmartvision.com/article255/detail1247.htm,200,29198,,notes/round14/files/62_work/qt_terms.html
+2026-12-28T12:16:31+00:00,www.enelamericas.com,GET,https://www.enelamericas.com/robots.txt,200,76,"Thu, 21 Sep 2023 07:54:47 GMT",notes/round14/files/63_work/ea_robots.txt
+2026-12-28T12:17:02+00:00,www.enelamericas.com,GET,https://www.enelamericas.com/en/footer/a201611-legal-notice.html,200,56485,"Wed, 23 Dec 2026 03:36:45 GMT",notes/round14/files/63_work/ea_legal.html
+2026-12-28T12:17:32+00:00,www.edpr-investors.com,GET,https://www.edpr-investors.com/robots.txt,200,2314,"Thu, 17 Dec 2026 18:28:49 GMT",notes/round14/files/63_work/edpr_robots.txt
+2026-12-28T12:17:53+00:00,edpr-investors.com,GET,https://edpr-investors.com/robots.txt,200,2314,"Thu, 17 Dec 2026 18:28:49 GMT",notes/round14/files/63_work/edpr_robots_bare.txt
+2026-12-28T12:18:06+00:00,edpr-investors.com,GET,https://edpr-investors.com/en/terms-and-conditions-use,200,65366,,notes/round14/files/63_work/edpr_terms.html
+2026-12-28T12:24:55+00:00,www.inac.uy,GET,https://www.inac.uy/robots.txt,404,697,,
+2026-12-28T12:26:18+00:00,www.senacsa.gov.py,GET,https://www.senacsa.gov.py/robots.txt,200,125,,notes/round14/files/64_work/senacsa_robots.txt
+2026-12-28T12:29:06+00:00,api-comexstat.mdic.gov.br,POST,https://api-comexstat.mdic.gov.br/cities,200,438291,,notes/round14/files/64_work/beef_2018.json
+2026-12-28T12:29:20+00:00,api-comexstat.mdic.gov.br,POST,https://api-comexstat.mdic.gov.br/cities,200,512087,,notes/round14/files/64_work/beef_2019.json
+2026-12-28T12:29:35+00:00,api-comexstat.mdic.gov.br,POST,https://api-comexstat.mdic.gov.br/cities,200,593291,,notes/round14/files/64_work/beef_2025.json
+2026-12-28T12:29:50+00:00,api-comexstat.mdic.gov.br,POST,https://api-comexstat.mdic.gov.br/cities,200,528721,,notes/round14/files/64_work/beef_2026.json
+2026-12-28T12:31:44+00:00,catalogodatos.gub.uy,GET,https://catalogodatos.gub.uy/robots.txt,200,630,"Fri, 18 Dec 2026 15:49:18 GMT",notes/round14/files/64_work/uy_robots.txt
+2026-12-28T12:32:20+00:00,catalogodatos.gub.uy,GET,https://catalogodatos.gub.uy/terminos-catalogodatos.pdf,200,31150,"Tue, 10 Nov 2026 18:35:47 GMT",notes/round14/files/64_work/uy_terms.pdf
+2026-12-28T12:32:58+00:00,catalogodatos.gub.uy,GET,https://catalogodatos.gub.uy/organization,200,33943,,notes/round14/files/64_work/uy_orgs.html
+2026-12-28T12:33:13+00:00,catalogodatos.gub.uy,GET,https://catalogodatos.gub.uy/dataset/?q=faena,200,32969,,notes/round14/files/64_work/uy_faena.html
+2026-12-28T12:33:27+00:00,catalogodatos.gub.uy,GET,https://catalogodatos.gub.uy/dataset/?q=exportaciones,200,56004,,notes/round14/files/64_work/uy_expo.html
+2026-12-28T12:38:38+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/MURAPOL,Q,0",200,152081,,notes/round14/files/65_work/mur_q.html
+2026-12-28T12:38:55+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/MUR,Q",200,213165,,notes/round14/files/65_work/mur_q2.html
+2026-12-28T12:39:08+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/162541,200,87732,,notes/round14/files/65_work/mur_a162541.html
+2026-12-28T12:39:31+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,6",200,60308,,notes/round14/files/65_work/mur_6.html
+2026-12-28T12:51:10+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000845819.json,200,1873767,,notes/round14/files/66_work/ktel_facts.json
+2026-12-28T12:51:24+00:00,opendata.usac.org,GET,https://opendata.usac.org/robots.txt,200,1748,,notes/round14/files/66_work/usac_robots.txt
+2026-12-28T12:51:42+00:00,www.usac.org,GET,https://www.usac.org/robots.txt,200,170,,notes/round14/files/66_work/www_usac_robots.txt
+2026-12-28T12:51:55+00:00,www.usac.org,GET,https://www.usac.org/about/website-privacy-policies/,200,211517,,notes/round14/files/66_work/usac_policy.html
+2026-12-28T12:52:08+00:00,www.usac.org,GET,https://www.usac.org/about/privacy-policies/,200,247430,,notes/round14/files/66_work/usac_privacy.html
+2026-12-28T12:52:22+00:00,www.usac.org,GET,https://www.usac.org/lifeline/learn/program-data/,200,229396,,notes/round14/files/66_work/usac_ll.html
+2026-12-28T12:52:33+00:00,opendata.usac.org,GET,https://opendata.usac.org/Lifeline/Lifeline-Disbursements-Tool/rink-mije,200,539957,,notes/round14/files/66_work/usac_ds.html
+2026-12-28T12:52:45+00:00,opendata.usac.org,GET,"https://opendata.usac.org/resource/rink-mije.json?$select=sac_name,state,min(disbursement_month_date_format)%20as%20a,max(disbursement_month_date_format)%20as%20b,count(*)%20as%20n&$group=sac_name,state&$limit=50000",400,692,,
+2026-12-28T12:53:01+00:00,opendata.usac.org,GET,"https://opendata.usac.org/resource/rink-mije.json?$select=sac_name,state,disbursement_year,count(*)%20as%20rows_held&$group=sac_name,state,disbursement_year&$limit=50000",400,608,,
+2026-12-28T12:53:15+00:00,opendata.usac.org,GET,"https://opendata.usac.org/resource/tfxa-gt3x.json?$select=sac_name,state,disbursement_year,count(*)%20as%20rows_held&$group=sac_name,state,disbursement_year&$limit=50000",200,1916322,"Tue, 15 Dec 2026 12:25:49 GMT",notes/round14/files/66_work/names.json
+2026-12-28T12:55:31+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/ffd/TtlOfferingAmt/USD/CY2025Q4I.json,200,1946,,notes/round14/files/66_work/ffd_2025Q4.json
+2026-12-28T12:55:42+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/ffd/TtlOfferingAmt/USD/CY2024Q4I.json,404,324,,

@@ -2765,6 +2765,21 @@ NEW_ROWS += [
       "Hong Kong exchange, under a permission reported by the owner.",
       (2, 4, 2, 4, 3),
       "https://www1.hkexnews.hk/ ; see studies/c_china_gas/results.md"),
+    R("Insurance", "China Taiping, China Re, ZhongAn", "0966, 1508 and 6060, Hong Kong (HKEX)",
+      "Half-year and full-year net profit",
+      "The same period a year ago, plus the change in the net profit that their insurance arms print in quarterly solvency notices.",
+      "Chinese insurers: quarterly solvency notices of insurance arms (HKEXnews)",
+      "Insurance arms must report every quarter; the groups report twice a year.",
+      "Results of the arms by quarter; the average of past halves.",
+      "112 to 151",
+      "Whole-company profit",
+      "2017 on",
+      "11 different periods outside 2020 to 2023 (30 across the three companies)",
+      "Quarterly",
+      "The notices follow different accounting rules, and investment gains swing the profit.",
+      "Hong Kong exchange, under a permission reported by the owner.",
+      (2, 4, 2, 3, 3),
+      "https://www1.hkexnews.hk/ ; see studies/c_hk_insurers/results.md"),
 ]
 TEST_RESULT.update({
     "Evergreen Marine": _ct("c_evergreen_marine") + "skip (one independent reviewer). Known revenue over last quarter's costs, moved by oil and the dollar, beat 'costs move partly with revenue' in 17 of 33 quarters outside 2020 to 2023 and missed by more (3.85 against 3.26 points of margin). Yang Ming and Wan Hai, tested beside it, had too few quarters to judge.",
@@ -2916,4 +2931,9 @@ TEST_RESULT.update({
 # 28 December 2026: night, China Gas (one independent reviewer)
 TEST_RESULT.update({
     "China Gas Holdings": _ct("c_china_gas") + "skip (one independent reviewer). The accounts of its mainland arm missed the group's half-year profit by 28.2% of an average half against 19.1% for the hardest simple forecast, its own volume target or the average of the last four halves, and were closer in 5 of 15 half-years outside 2020 to 2023 and 3 of the last 8. The arm's yearly change followed the group's only weakly.",
+})
+
+# 28 December 2026: night, three Hong Kong-listed insurers (one independent reviewer)
+TEST_RESULT.update({
+    "China Taiping, China Re, ZhongAn": _ct("c_hk_insurers") + "too few quarters to judge (one independent reviewer), and a clear loss so far: do not build. There are 11 different half-years and years outside 2020 to 2023 where 12 are needed. Over 30 results of the three companies, the solvency notices of their insurance arms missed by 53.1% of an average period's profit against 40.7% for the average of the last six halves, and were closer in 13. A twelfth period cannot rescue it.",
 })
