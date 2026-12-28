@@ -1,0 +1,18 @@
+{
+ "written": "28 December 2026, after the figures were typed in and before any score was run",
+ "verdict_stays_on": "the frozen formula in frozen_choices.json, whatever the views below show",
+ "1_idle_power_plant": {
+  "problem": "The plant made 0.8 GWh from April to June 2019 and still had power revenue of 3751 thousand lei (resale and balancing). That is about 4700 thousand lei per GWh, some twenty times the usual. The frozen formula multiplies this by 120.4 GWh in the next quarter, which adds more than half a quarter's revenue.",
+  "change": "Power revenue per GWh comes from the newest quarter in print in which at least 50 GWh was made.",
+  "reported_as": "side view 'amended'"
+ },
+ "2_price_known_from_the_day_of_the_order": {
+  "problem": "120 lei and 110 lei were public law before the notices of July 2024 and July 2026, but no source open to this study printed them by then.",
+  "change": "All fixed prices count from the first month they apply, for ours and for the rivals.",
+  "reported_as": "side view 'price known at once'"
+ },
+ "3_other_reading_of_2026": {
+  "change": "April 2026 on: no price in print until 14 August 2026, so own average price for those months.",
+  "reported_as": "side view 'other reading'"
+ }
+}
