@@ -1,0 +1,46 @@
+1. THE ARM'S FIGURES READ AGAIN FROM THE NOTICES
+  figures 52; notices without a table ['20140616_1938977.pdf']; same as the study's profit and revenue: 52 of 52; same date 52
+  in every table equity = assets less liabilities, whole yuan, 'Renminbi' over the column
+  label 'attributable to owners of the Company': [(2018, 12), (2019, 3), (2019, 12), (2020, 3), (2020, 12), (2021, 3)]
+
+2. REBUILT: average miss as a share of the average half, and of the half itself
+  halves 15; results came 27 to 60 days after the forecast day
+  ours                                                      28.2%  29.4%
+  volume target, else average of last 4                     19.1%  20.4%   we win 5 of 15, last 8: 3
+  year ago                                                  25.6%  25.9%   we win 5 of 15, last 8: 2
+  last half                                                 23.0%  23.1%   we win 7 of 15, last 8: 4
+  average of last 2                                         21.3%  20.8%   we win 4 of 15, last 8: 2
+  average of last 4                                         28.8%  27.4%   we win 7 of 15, last 8: 4
+  half year ago x latest growth, half average of last 4     20.2%  22.3%   we win 5 of 15, last 8: 2
+  B: change of the year-to-date figure as printed           24.4%  26.8%   we win 6 of 15, last 8: 4
+  B: last half + arm's change since last half               25.8%  26.8%   we win 7 of 15, last 8: 4
+  ARM: year ago x growth of the arm's revenue               21.9%  26.5%   we win 6 of 15, last 8: 3
+  halves with a volume target in print: ['2018-09', '2019-03', '2019-09', '2024-03', '2024-09', '2025-03', '2025-09', '2026-03', '2026-09']
+  without March 2016 (rounded, so that this one half cannot be worked back): ours 26% / 25%, rival 18% / 18%, won 5 of 14
+
+3. IS THE CHANGED LABEL REAL?
+  rise of the arm's whole equity in January to March / printed profit: years with the label [2019, 2020, 2021]: middle 1.22, lowest 1.18; other ten years: middle 0.99, highest 1.34
+  audited year below the unaudited nine months: [2019, 2020, 2022] (label years 2018, 2019, 2020)
+  halves whose own six months mix the two labels: ['2019-03', '2019-09', '2020-03', '2020-09', '2021-03', '2021-09']
+  what if the label means the owners' part, and the whole is that divided by (1 - s):
+    s 0%: ours 28% / 29%, rival 19% / 20%, won 5 of 15, link -0.07
+    s 10%: ours 27% / 29%, rival 19% / 20%, won 5 of 15, link +0.04
+    s 20%: ours 26% / 28%, rival 19% / 20%, won 5 of 15, link +0.25
+  best case, both touched halves hit exactly: ours 20% / 25%, rival 19% / 20%, won 7 of 15, last 8 5
+
+4. DOES THE ARM MOVE WITH THE GROUP? correlation of the two changes against a year ago, 15 halves
+  with owners' profit -0.07 (n=15) | with profit including outside owners -0.10 (n=15) | the same without printed one-offs +0.26 (n=15)
+  without the two halves the label touches: owners' profit +0.36 (n=13) | without one-offs +0.63 (n=13)
+  April to September (no audited figure inside) +0.67 (n=8) | October to March -0.46 (n=7)
+  leaving out one half at a time: -0.32 to +0.37
+  shifted by one half (the arm's earlier half beside the group's change): -0.04
+  size: middle change of the arm is 42% of the middle change of the group (nearest 1%)
+  sums over whole years to March, group then arm, are not printed; group rose while the arm fell or the reverse: [2016, 2017, 2019, 2025, 2026] of [2016, 2017, 2018, 2019, 2025, 2026]
+  from the group's own notes (read through Quartr, HK$ million, before tax):
+    year to March 2016: owners' profit -1,098; printed one-off lines -1,009, joint ventures -260, associates -124, finance costs -204; segment profit +374 (Zhongyu Gas is in both the last and the associates)
+    April to September 2017: owners' profit +1,703; connections +1,113, joint ventures +367, one-off lines +283, bottled gas and services +236, piped gas +227
+
+5. WORD: {'volume target, else average of last 4': ('skip', 'skip'), 'B: change of the year-to-date figure as printed': ('skip', 'skip'), "B: last half + arm's change since last half": ('skip', 'skip')}
+  leaving out any one half: still skip unless listed above
+
+6. FROM out_first.txt AND PUBLIC NUMBERS the arm's yearly change can be worked back for 15 counted halves to within HK$11 million at worst; the 8 other halves in the same way

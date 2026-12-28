@@ -62,3 +62,7 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T11:40:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0827/ltn20140827937.pdf,200,90671,"Wed, 27 Aug 2014 14:07:15 GMT",data/arm/20140827_1993902.pdf
 2026-12-28T11:40:12+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0617/ltn20140617384.pdf,200,90665,"Tue, 17 Jun 2014 10:03:15 GMT",data/arm/20140617_1939402.pdf
 2026-12-28T11:40:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0616/ltn20140616765.pdf,200,88720,"Mon, 16 Jun 2014 14:53:15 GMT",data/arm/20140616_1938977.pdf
+"2026-12-28 19:58 to 20:01 local (review, noted afterwards)",quartr,CALL,"search_documents 18991 segment profit, 2016 to 2019",answered,,,
+"2026-12-28 19:58 to 20:01 local (review, noted afterwards)",quartr,CALL,read_document 3961749 p1-13,answered,,,
+"2026-12-28 19:58 to 20:01 local (review, noted afterwards)",quartr,CALL,read_document 3960400 p1-14,answered,,,
+"2026-12-28 19:58 to 20:01 local (review, noted afterwards)",quartr,CALL,"search_documents 18991 segment, June 2019",answered,,,
