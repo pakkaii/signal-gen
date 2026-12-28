@@ -1,0 +1,32 @@
+1. Where the miss comes from (share of the average quarter):
+   all      cinema part 1.9, the rest 12.3, together 12.6 | signed: cinema part -0.2, rest -0.5
+   2013-19  cinema part 0.8, the rest 12.3, together 12.3 | signed: cinema part -0.1, rest -0.6
+   2024-26  cinema part 4.9, the rest 12.3, together 13.4 | signed: cinema part -0.5, rest -0.1
+   five largest misses: [('2015-06..2015-08', 'cinema part -1, rest -44'), ('2017-03..2017-05', 'cinema part +0, rest -36'), ('2017-06..2017-08', 'cinema part +0, rest -31'), ('2024-06..2024-08', 'cinema part +1, rest -32'), ('2016-03..2016-05', 'cinema part -0, rest +26')]
+   share of the rest in W, average quarter: 2013-19 14%, 2024-26 27%
+2. Word against every named rival:
+   own {'build with caution': 42, 'worth building': 61}
+   avg {'build with caution': 42, 'worth building': 61}
+3. Best half-and-half of ANY two rivals, picked with hindsight:
+   own O2 & C1 -> build with caution, won 23, last 8 5, ours 12.4, theirs 17.0
+   avg O2 & C1 -> build with caution, won 23, last 8 5, ours 12.6, theirs 19.0
+4. Same comparison without some quarters (hardest chosen again):
+   without the first four (base from the three-year table) own  n 34  worth building, won 24, last 8 6, ours 12.4, O3&Y3 20.4
+   without the first four (base from the three-year table) avg  n 34  build with caution, won 23, last 8 6, ours 13.0, O3&LY 23.2
+   without Jun-Nov 2025 (biggest film)                     own  n 36  build with caution, won 24, last 8 6, ours 12.9, O3&Y3 17.8
+   without Jun-Nov 2025 (biggest film)                     avg  n 36  build with caution, won 22, last 8 4, ours 12.9, Y3 17.7
+   without Sep 2016-Feb 2017 (biggest film of 2016)        own  n 36  build with caution, won 24, last 8 6, ours 12.7, O3&Y3 19.0
+   without Sep 2016-Feb 2017 (biggest film of 2016)        avg  n 36  build with caution, won 24, last 8 6, ours 12.8, O3&Y3 21.5
+   without all four                                        own  n 34  build with caution, won 22, last 8 6, ours 13.2, O3&Y3 17.1
+   without all four                                        avg  n 34  build with caution, won 20, last 8 4, ours 13.1, Y3 17.0
+   without the regrouped year                              own  n 34  build with caution, won 23, last 8 7, ours 12.8, O3&Y3 17.8
+   without the regrouped year                              avg  n 34  build with caution, won 22, last 8 5, ours 12.8, Y3+p 17.7
+   without Mar 2024-Feb 2026                               own  n 30  build with caution, won 20, last 8 6, ours 12.2, O3&Y3 16.2
+   without Mar 2024-Feb 2026                               avg  n 30  build with caution, won 20, last 8 6, ours 12.1, O3&Y3 15.5
+   2013-19 only                                            own  n 28  build with caution, won 18, last 8 4, ours 12.6, O3&Y2 15.7
+   2013-19 only                                            avg  n 28  build with caution, won 18, last 8 4, ours 12.3, O3&Y2 14.6
+   2024-26 only                                            own  n 10  too few, won 6, last 8 5, ours 12.2, L&Y3 25.6
+   2024-26 only                                            avg  n 10  too few, won 6, last 8 5, ours 13.4, L&Y3 31.0
+5. The scouts' one-rate form B1 as main (for information):
+   own worth building, won 27, last 8 7, ours 13.5, theirs 19.6
+   avg worth building, won 27, last 8 7, ours 14.4, theirs 21.8
