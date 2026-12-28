@@ -1,0 +1,146 @@
+{
+ "study": "China Taiping (0966), China Reinsurance (1508), ZhongAn Online (6060): half-year and full-year net profit from the profit of their insurance arms printed in the solvency notices",
+ "written_before": "any arm's profit was seen by me or put beside a group's profit. Until then the notices were opened only with every digit hidden.",
+ "figure": "Profit attributable to the owners of the company, as first printed: January to June (interim results) and the whole year (annual results). China Taiping in Hong Kong dollars (or the currency it reports in), the other two in yuan. Read from the results announcements on the Hong Kong exchange's site.",
+ "signal": "Net profit of each insurance arm in the notice of late April (January to March) and late October. China Taiping: life, general, pension, reinsurance (China). China Re: China Re P&C, China Re Life, China Continent; its parent company's own column is NOT an arm, because it holds dividends from the arms. ZhongAn: the insurance company itself, the only column.",
+ "owners_share": {
+  "tai": {
+   "life": [
+    [
+     2000,
+     0.751
+    ]
+   ],
+   "general": [
+    [
+     2000,
+     1.0
+    ]
+   ],
+   "pension": [
+    [
+     2000,
+     1.0
+    ]
+   ],
+   "reinsurance": [
+    [
+     2000,
+     1.0
+    ],
+    [
+     2021,
+     0.75
+    ]
+   ]
+  },
+  "re": {
+   "p&c": [
+    [
+     2000,
+     1.0
+    ]
+   ],
+   "life": [
+    [
+     2000,
+     1.0
+    ]
+   ],
+   "continent": [
+    [
+     2000,
+     0.9318
+    ],
+    [
+     2018.5,
+     0.643
+    ]
+   ]
+  },
+  "za": {
+   "company": [
+    [
+     2000,
+     1.0
+    ]
+   ]
+  }
+ },
+ "main_formula": {
+  "in words": "What was already printed for the group, plus the open rest as it was a year ago, plus the change of the arms against the same months a year ago, each arm at the owners' share. Factor 1, nothing fitted.",
+  "half, on 30 April": "last year's January to June + (arms, January to March this year - arms, January to March last year)",
+  "year, on 31 October": "printed January to June + last year's July to December + (arms, July to September this year - the same last year)",
+  "China Re, year": "its October notice prints nine months, not the third quarter. The arms' third-quarter change is then the change of the nine months less the change of the group's printed half, which makes the formula: last year's profit + change of the arms' nine months",
+  "currency": "China Taiping's arms are turned from yuan into Hong Kong dollars at the average ECB cross rate of their own months",
+  "why this form": "The arms are parts of the group, so a change in money is carried over in money. Ratios break down with losses (ZhongAn) and would let the arms stand for the parts outside them. Written down before by the scout; I see no reason to change it."
+ },
+ "forecast_date": "End of 30 April and of 31 October. All notices and the reports of the five large insurers are out by then; no results of the three companies fall between the notice and that day. Newest printed version of anything by that day. The group's year-ago half and year are taken as first printed in their own report.",
+ "counted": "Periods that end outside 2020 to 2023 and for which the notice of the same months a year earlier exists. Expected: China Taiping and China Re: halves 2017, 2018, 2019, 2024, 2025, 2026, years 2017, 2018, 2019, 2024, 2025 (11 each); ZhongAn: halves 2019, 2024, 2025, 2026, years 2018, 2019, 2024, 2025 (8). 30 company-periods. The scout's 36 forgot that a notice a year earlier is needed.",
+ "how_evidence_is_counted": "A half and the year that holds it do not overlap in what is unknown: on 31 October the half is printed, so the year's miss is the miss of July to December. But three Chinese insurers in one half-year share one stock market. The project's rule 6 of round 11 counts DIFFERENT periods: there are only 11 (6 halves and 5 years). 12 are needed. So the formal verdict will be 'too few'; the grade of the 30 company-periods is worked out and shown as information, with the usual bar, and wins by different periods beside it.",
+ "miss": [
+  "share of the company's average half (for halves) or average year (for years): average of the size without sign over its counted periods, so that three companies and two lengths can be averaged",
+  "share of the period itself"
+ ],
+ "losses_and_small_profits": "In the first measure every period stays, a loss counts by its size. Periods with a loss or with a profit below 20% of the company's average half or year are left out of the second measure only, and named. A growth factor is not applied to a loss (the base stays as it is) and is held between one third and three.",
+ "bar": "At least 12; 70% won, 5 of the last 8 (by day of results), smaller average miss = worth building; miss at least 10% smaller and at least half won = caution; else skip. Lower of the two measures. A pass that one more lost period undoes is held at caution.",
+ "hardest": "Smallest average miss over the pool among the named rivals that exist for at least 90% of the periods, for each measure. The same rule is used for all three companies. Rules for the open half are used for halves directly and for years as printed half + rule. Rules for the whole year are paired with five rules for halves (a year ago, last half, a year ago x latest growth, average of last 4 halves, a year ago x growth of the middle of the five). As a harsher side view the best rule for halves and the best for years are picked apart.",
+ "grade_A_rivals": {
+  "own past": [
+   "a year ago",
+   "last half",
+   "average of last 2, 3, 4, 6, 8 halves",
+   "same half, last 2 and 3 years",
+   "a year ago x latest growth, x half of it, + latest change",
+   "average of last 4 x usual season",
+   "half a year ago and half average of last 3, 4, 6, 8",
+   "half last half and half average of last 4",
+   "half a year ago x latest growth and half average of last 4"
+  ],
+  "whole year": [
+   "last year",
+   "last year x its growth",
+   "last year x growth of the printed half, x half of it",
+   "average of last 2, 3, 4 years",
+   "twice the printed half",
+   "printed half / last year's share, / usual share of 3 years",
+   "printed half + last second half x growth of the printed half",
+   "mixes of these with last year",
+   "last year x share index",
+   "last year x nine months' growth of the five"
+  ],
+  "five large insurers": "China Life, China Pacific, New China Life, Ping An, PICC Group: growth of owners' profit January to March and January to September as printed in their quarterly reports of the same weeks (and July to September where printed): each alone, the middle one, all five added up; whole, half, and mixed with the average of the last 4 halves or last half",
+  "share index": "Mainland China share index, monthly, US dollars, World Bank Global Economic Monitor (series DSTKMKTXD): against a year ago, half of that change, the quarter's move, the quarter's move against that of a year ago, and a mix",
+  "mixes": [
+   "mean and middle of all simple forecasts"
+  ]
+ },
+ "own_profit_alerts": "Every alert of the three companies since 2015 came between 19 January and 4 March or between 6 July and 15 August, after our forecast date and before the results. No rival may use them on the forecast date. The race against them is a later one and is not scored.",
+ "grade_B_shorter_forms": [
+  "arms simply added, without the owners' share",
+  "largest arm only (Taiping Life, China Re P&C)",
+  "half the change",
+  "change at one exchange rate",
+  "a year ago x growth of the arms",
+  "the arms' quarter doubled",
+  "the arms' quarter + the rest as a year ago outside the arms' quarter",
+  "whole period a year ago x growth of the arms' printed months",
+  "last half + the arms' change",
+  "half ours and half average of last 4 halves",
+  "without the printed half",
+  "with China Re's parent company as an arm",
+  "China Re: the group's own net profit of the same months, which its notices print since about 2019, in place of the arms"
+ ],
+ "second_reading": "The owner has not ruled whether a company's own part-period notice is our signal. Reading 1: grade A. Reading 2: rivals may also use the notices in all the simple forms of grade B. Both are reported.",
+ "first_check": "See share_note.md: the arms are well above 40% of the group in all three, so none is left out.",
+ "known_breaks": "China Taiping's arms: the notice of April 2023 is under the old standards, that of October 2023 under the new ones (the notices say so). So China Taiping's January to March 2024 is put against a figure under old rules. The half 2024 stays counted and is not repaired.",
+ "seen_before": [
+  "China Taiping: profit including outside owners for every half and year 2014 to June 2026 (scout's file, read before this was written), owners' profit 2017, 2018, 2023, 2024 and segments (share check)",
+  "China Re: profit and owners' profit 2018, 2017, 2024, 2023, segments and full-year profits of the four companies 2018 (share check)",
+  "ZhongAn: 2018, 2017, 2024, 2023 with segments (share check); that July to September 2017 was a loss; rough memory of other years",
+  "Notices: no figure by me. The scout saw figures of China Taiping's arms for the third quarter and nine months of 2025, one of the third quarter 2024, and January to March 2026. Shown apart without these three periods."
+ ],
+ "cap": "The last 8 are not all seen on both sides. On the group's side most yearly figures were seen. No cap follows, but it is said in the results.",
+ "print_rule": "No figure of an arm, no forecast, no signed miss per period is printed or committed. Only averages, wins and the periods lost.",
+ "versions_tried": 1
+}

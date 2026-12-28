@@ -1,0 +1,80 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-28T11:58:46+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/robots.txt,404,2057,"Sat, 15 Jul 2023 18:06:22 GMT",
+2026-12-28T11:59:05+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0428/ltn201604281406.pdf,200,69503,"Thu, 28 Apr 2016 09:58:15 GMT",data/notices/re_20160428_2499181.pdf
+2026-12-28T11:59:17+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0429/ltn20160429599.pdf,200,96269,"Fri, 29 Apr 2016 08:21:15 GMT",data/notices/tai_20160429_2500870.pdf
+2026-12-28T11:59:28+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/1028/ltn20161028348.pdf,200,69882,"Fri, 28 Oct 2016 08:38:15 GMT",data/notices/re_20161028_2648099.pdf
+2026-12-28T11:59:38+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/1030/ltn20161030103.pdf,200,183046,"Sun, 30 Oct 2016 11:49:15 GMT",data/notices/tai_20161030_2649207.pdf
+2026-12-28T11:59:41+00:00,quartr,CALL,"search_companies China Life Insurance (peer id, for a rival)",answered,,,
+2026-12-28T11:59:41+00:00,quartr,CALL,"get_financials 18681 quarterly netIncome since 2015 (China Life, rival; gaps 2021 to 2024, so not used)",answered,,,
+2026-12-28T11:59:49+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0428/ltn20170428546.pdf,200,471403,"Fri, 28 Apr 2017 08:31:15 GMT",data/notices/re_20170428_2796324.pdf
+2026-12-28T12:00:02+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0428/ltn20170428726.pdf,200,450021,"Fri, 28 Apr 2017 08:40:15 GMT",data/notices/tai_20170428_2796516.pdf
+2026-12-28T12:00:10+00:00,sdmx.oecd.org,GET,https://sdmx.oecd.org/robots.txt,404,1245,,
+2026-12-28T12:00:13+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/1027/ltn20171027251.pdf,200,43229,"Fri, 27 Oct 2017 08:32:15 GMT",data/notices/re_20171027_2954564.pdf
+2026-12-28T12:00:20+00:00,www.oecd.org,GET,https://www.oecd.org/robots.txt,200,237,,
+2026-12-28T12:00:24+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/1027/ltn20171027343.pdf,200,68273,"Fri, 27 Oct 2017 08:48:15 GMT",data/notices/za_20171027_2954680.pdf
+2026-12-28T12:00:34+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/1030/ltn20171030291.pdf,200,181898,"Mon, 30 Oct 2017 08:50:15 GMT",data/notices/tai_20171030_2956043.pdf
+2026-12-28T12:00:45+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0427/ltn20180427568.pdf,200,470874,"Fri, 27 Apr 2018 08:32:15 GMT",data/notices/re_20180427_3126558.pdf
+2026-12-28T12:00:46+00:00,www.oecd.org,GET,https://www.oecd.org/en/about/terms-conditions.html,403,3000,,
+2026-12-28T12:00:55+00:00,api.worldbank.org,GET,https://api.worldbank.org/robots.txt,404,54,,
+2026-12-28T12:00:56+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0427/ltn20180427928.pdf,200,477163,"Fri, 27 Apr 2018 08:53:15 GMT",data/notices/tai_20180427_3126940.pdf
+2026-12-28T12:01:06+00:00,api.worldbank.org,GET,https://api.worldbank.org/v2/country/CHN/indicator/DSTKMKTXD?source=15&date=2015M01:2026M12&format=json&per_page=400,200,28582,"Mon, 28 Dec 2026 12:01:07 GMT",data/web/wb_china_shares.json
+2026-12-28T12:01:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0427/ltn201804272592.pdf,200,95500,"Fri, 27 Apr 2018 12:31:15 GMT",data/notices/za_20180427_3128720.pdf
+2026-12-28T12:01:18+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/1030/ltn20181030863.pdf,200,51344,"Tue, 30 Oct 2018 11:02:15 GMT",data/notices/re_20181030_3306602.pdf
+2026-12-28T12:01:28+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/1030/ltn20181030321.pdf,200,200890,"Tue, 30 Oct 2018 08:33:15 GMT",data/notices/tai_20181030_3305956.pdf
+2026-12-28T12:01:39+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/1030/ltn20181030899.pdf,200,95614,"Tue, 30 Oct 2018 11:06:15 GMT",data/notices/za_20181030_3306640.pdf
+2026-12-28T12:01:50+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0428/ltn20190428139.pdf,200,61693,"Sun, 28 Apr 2019 11:09:15 GMT",data/notices/re_20190428_3478603.pdf
+2026-12-28T12:02:00+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0429/ltn201904292509.pdf,200,93425,"Mon, 29 Apr 2019 11:20:15 GMT",data/notices/za_20190429_3481263.pdf
+2026-12-28T12:02:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0430/ltn20190430677.pdf,200,483905,"Tue, 30 Apr 2019 08:34:15 GMT",data/notices/tai_20190430_3483146.pdf
+2026-12-28T12:02:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1030/2019103000536.pdf,200,479544,"Wed, 30 Oct 2019 08:42:15 GMT",data/notices/re_20191030_9049842.pdf
+2026-12-28T12:02:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1030/2019103000996.pdf,200,481990,"Wed, 30 Oct 2019 11:17:46 GMT",data/notices/tai_20191030_9050302.pdf
+2026-12-28T12:02:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1030/ltn20191030197.pdf,200,89344,"Wed, 30 Oct 2019 11:04:42 GMT",data/notices/za_20191030_3621122.pdf
+2026-12-28T12:02:58+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0428/2020042802719.pdf,200,88934,"Tue, 28 Apr 2020 11:08:25 GMT",data/notices/za_20200428_9257073.pdf
+2026-12-28T12:03:08+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0429/2020042902296.pdf,200,48648,"Wed, 29 Apr 2020 11:13:55 GMT",data/notices/re_20200429_9260403.pdf
+2026-12-28T12:03:19+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0429/2020042900832.pdf,200,200877,"Wed, 29 Apr 2020 08:31:47 GMT",data/notices/tai_20200429_9258919.pdf
+2026-12-28T12:03:30+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1029/2020102900342.pdf,200,48214,"Thu, 29 Oct 2020 08:31:15 GMT",data/notices/re_20201029_9487819.pdf
+2026-12-28T12:03:41+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1029/2020102901110.pdf,200,89254,"Thu, 29 Oct 2020 11:03:39 GMT",data/notices/za_20201029_9488669.pdf
+2026-12-28T12:03:52+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1030/2020103000511.pdf,200,200847,"Fri, 30 Oct 2020 08:35:26 GMT",data/notices/tai_20201030_9490046.pdf
+2026-12-28T12:04:02+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0427/2021042700453.pdf,200,48647,"Tue, 27 Apr 2021 08:30:44 GMT",data/notices/re_20210427_9736521.pdf
+2026-12-28T12:04:13+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0429/2021042900819.pdf,200,857032,"Thu, 29 Apr 2021 08:41:46 GMT",data/notices/tai_20210429_9742457.pdf
+2026-12-28T12:04:24+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0430/2021043001908.pdf,200,89482,"Fri, 30 Apr 2021 11:43:33 GMT",data/notices/za_20210430_9747135.pdf
+2026-12-28T12:04:35+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1028/2021102800774.pdf,200,80736,"Thu, 28 Oct 2021 09:19:56 GMT",data/notices/re_20211028_9988762.pdf
+2026-12-28T12:04:46+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1029/2021102900717.pdf,200,858005,"Fri, 29 Oct 2021 08:33:47 GMT",data/notices/tai_20211029_9990278.pdf
+2026-12-28T12:04:56+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1029/2021102901568.pdf,200,89257,"Fri, 29 Oct 2021 11:04:43 GMT",data/notices/za_20211029_9991175.pdf
+2026-12-28T12:05:07+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0428/2022042803763.pdf,200,266440,"Thu, 28 Apr 2022 13:06:29 GMT",data/notices/tai_20220428_10237181.pdf
+2026-12-28T12:05:18+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0429/2022042900460.pdf,200,56074,"Fri, 29 Apr 2022 00:27:39 GMT",data/notices/re_20220429_10238247.pdf
+2026-12-28T12:05:28+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0323/ltn20170323223.pdf,200,1297991,"Thu, 23 Mar 2017 04:02:15 GMT",data/results/tai_20170323_2754668.pdf
+2026-12-28T12:05:39+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0330/ltn201703301013.pdf,200,245443,"Thu, 30 Mar 2017 12:33:15 GMT",data/results/re_20170330_2763490.pdf
+2026-12-28T12:05:50+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0325/ltn20190325469.pdf,200,2937784,"Mon, 25 Mar 2019 08:36:15 GMT",data/results/za_20190325_3435471.pdf
+2026-12-28T12:06:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0328/ltn201903281305.pdf,200,790065,"Thu, 28 Mar 2019 12:21:15 GMT",data/results/re_20190328_3441988.pdf
+2026-12-28T12:06:12+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0329/ltn20190329523.pdf,200,1241428,"Fri, 29 Mar 2019 04:02:15 GMT",data/results/tai_20190329_3443708.pdf
+2026-12-28T12:06:23+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0319/2025031900450.pdf,200,3917686,"Wed, 19 Mar 2025 08:40:57 GMT",data/results/za_20250319_11576496.pdf
+2026-12-28T12:06:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0324/2025032400657.pdf,200,2001315,"Mon, 24 Mar 2025 10:21:05 GMT",data/results/tai_20250324_11582122.pdf
+2026-12-28T12:06:44+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0328/2025032802350.pdf,200,332347,"Fri, 28 Mar 2025 12:22:43 GMT",data/results/re_20250328_11593420.pdf
+2026-12-28T12:06:58+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=02628&market=SEHK,200,217,,data/lists/p02628.txt
+2026-12-28T12:07:14+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=6882&documentType=-1&fromDate=20160101&toDate=20261228&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=3000&lang=E,200,968075,,data/lists/l02628.json
+2026-12-28T12:07:27+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=02601&market=SEHK,200,86,,data/lists/p02601.txt
+2026-12-28T12:07:41+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=41955&documentType=-1&fromDate=20160101&toDate=20261228&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=3000&lang=E,200,986851,,data/lists/l02601.json
+2026-12-28T12:07:53+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=01336&market=SEHK,200,400,,data/lists/p01336.txt
+2026-12-28T12:08:07+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=69598&documentType=-1&fromDate=20160101&toDate=20261228&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=3000&lang=E,200,877138,,data/lists/l01336.json
+2026-12-28T12:08:20+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=02318&market=SEHK,200,88,,data/lists/p02318.txt
+2026-12-28T12:08:34+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=7641&documentType=-1&fromDate=20160101&toDate=20261228&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=3000&lang=E,200,973941,,data/lists/l02318.json
+2026-12-28T12:08:45+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0429/2022042902762.pdf,200,89119,"Fri, 29 Apr 2022 11:01:46 GMT",data/notices/za_20220429_10240753.pdf
+2026-12-28T12:08:56+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/1027/2022102701218.pdf,200,82877,"Thu, 27 Oct 2022 11:47:40 GMT",data/notices/re_20221027_10481797.pdf
+2026-12-28T12:09:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/1028/2022102800382.pdf,200,422430,"Fri, 28 Oct 2022 08:32:02 GMT",data/notices/tai_20221028_10482597.pdf
+2026-12-28T12:09:17+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/1028/2022102801223.pdf,200,89179,"Fri, 28 Oct 2022 11:02:14 GMT",data/notices/za_20221028_10483446.pdf
+2026-12-28T12:09:28+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0426/2023042602115.pdf,200,84992,"Wed, 26 Apr 2023 09:54:52 GMT",data/notices/re_20230426_10707199.pdf
+2026-12-28T12:09:38+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0428/2023042800969.pdf,200,266749,"Fri, 28 Apr 2023 08:31:41 GMT",data/notices/tai_20230428_10715296.pdf
+2026-12-28T12:09:49+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0428/2023042803393.pdf,200,89281,"Fri, 28 Apr 2023 11:01:52 GMT",data/notices/za_20230428_10717772.pdf
+2026-12-28T12:10:00+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1030/2023103001124.pdf,200,84794,"Mon, 30 Oct 2023 10:36:00 GMT",data/notices/re_20231030_10947166.pdf
+2026-12-28T12:10:10+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1030/2023103001422.pdf,200,283071,"Mon, 30 Oct 2023 12:09:53 GMT",data/notices/tai_20231030_10947454.pdf
+2026-12-28T12:10:21+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1030/2023103001210.pdf,200,89217,"Mon, 30 Oct 2023 11:00:39 GMT",data/notices/za_20231030_10947252.pdf
+2026-12-28T12:10:32+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0428/2024042800019.pdf,200,119480,"Sun, 28 Apr 2024 10:06:06 GMT",data/notices/re_20240428_11184793.pdf
+2026-12-28T12:10:42+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0429/2024042902731.pdf,200,282961,"Mon, 29 Apr 2024 09:33:23 GMT",data/notices/tai_20240429_11187715.pdf
+2026-12-28T12:10:53+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0430/2024043002552.pdf,200,89165,"Tue, 30 Apr 2024 11:01:13 GMT",data/notices/za_20240430_11193691.pdf
+2026-12-28T12:11:04+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1029/2024102900319.pdf,200,283691,"Tue, 29 Oct 2024 08:35:23 GMT",data/notices/tai_20241029_11417548.pdf
+2026-12-28T12:11:15+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1030/2024103001277.pdf,200,120193,"Wed, 30 Oct 2024 11:11:51 GMT",data/notices/re_20241030_11420020.pdf
+2026-12-28T12:11:25+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1030/2024103001222.pdf,200,89251,"Wed, 30 Oct 2024 11:02:35 GMT",data/notices/za_20241030_11419964.pdf
+2026-12-28T12:11:36+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0429/2025042901147.pdf,200,119267,"Tue, 29 Apr 2025 08:44:42 GMT",data/notices/re_20250429_11650251.pdf
+2026-12-28T12:11:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0429/2025042901011.pdf,200,320127,"Tue, 29 Apr 2025 08:41:25 GMT",data/notices/tai_20250429_11650115.pdf
+2026-12-28T12:11:57+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0430/2025043003051.pdf,200,89223,"Wed, 30 Apr 2025 11:00:44 GMT",data/notices/za_20250430_11657474.pdf
+2026-12-28T12:12:08+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102801888.pdf,200,721898,"Tue, 28 Oct 2025 12:31:28 GMT",data/notices/tai_20251028_11892977.pdf
