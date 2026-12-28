@@ -122,10 +122,10 @@ The company's last release names only its yearly results, on **4 March 2027**. I
 | Time | Step | Commit |
 |---|---|---|
 | 12:43 | Start | |
-| 12:56 | Rules, farm list, rivals and scorer | 5b3898e |
-| 13:07 | Inputs and fingerprints | 4095193 |
-| 13:17 | First score, unchanged (`out_first.txt`) | b7fe77e |
-| 13:19 | Later checks (`checks.txt`), script written before the score | 8cd575a |
+| 12:56 | Rules, farm list, rivals and scorer | 7fa858f |
+| 13:07 | Inputs and fingerprints | 8eecaf5 |
+| 13:17 | First score, unchanged (`out_first.txt`) | 582f60d |
+| 13:19 | Later checks (`checks.txt`), script written before the score | 9f2e5ff |
 
 Fifteen of 16 second readings of the printed figures agreed. The one that did not is the nine months of 2025 described above.
 

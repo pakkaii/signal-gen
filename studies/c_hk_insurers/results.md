@@ -113,7 +113,7 @@ None was made and none was printed. The three October notices are out (29 and 30
 |---|---|---|
 | Rules, scorer, share check | 30a697b | 12:12:11 |
 | Inputs, fingerprints, amendment | 7bb4085 | 12:44:55 |
-| First score, unchanged since | ab8b7ba | 12:55:31 (run at 12:55:30) |
+| First score, unchanged since | 0f91741 | 12:55:31 (run at 12:55:30) |
 
 `score.py` has not changed since the first commit. This file and `out_checks.txt` came in the commit after these. The review shortened `out_checks.txt`.
 
