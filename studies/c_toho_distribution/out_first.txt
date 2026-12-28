@@ -1,0 +1,661 @@
+=================== MAIN LINE: whole film distribution (W)
+scored 55 | counted 38 | left out for want of an input: [] | one-rate fallback: ['2022-09..2022-11', '2022-12..2023-02', '2023-03..2023-05', '2023-06..2023-08', '2023-09..2023-11', '2023-12..2024-02']
+rivals that fell back to year ago, counted quarters: {} | rivals: 103
+lead in days: min 28 middle 34.0 max 37
+usual change of the figure: on the year 19.2%, on the quarter before (basis as seen) - see L below
+
+--- measure: miss as a share of the quarter itself --- hardest grade A rival: O3&Y3
+  COUNTED                                              n  38  wins  26 ( 68%)  M  12.45  O3&Y3  19.58
+  last 8                                               n   8  wins   6 ( 75%)  M  11.33  O3&Y3  27.40
+  2013-19                                              n  28  wins  18 ( 64%)  M  12.55  O3&Y3  15.84
+  2024-26                                              n  10  wins   8 ( 80%)  M  12.15  O3&Y3  30.04
+  without March 2025-February 2026 (regrouped)         n  34  wins  23 ( 68%)  M  12.81  O3&Y3  17.75
+  base quarters outside 2020-23 only                   n  34  wins  23 ( 68%)  M  11.91  O3&Y3  18.44
+  without March 2024-February 2025 (seen before)       n  34  wins  23 ( 68%)  M  11.91  O3&Y3  18.44
+  without the largest takings, 2025-06..2025-08        n  37  wins  25 ( 68%)  M  12.68  O3&Y3  18.51
+  without the three largest takings                    n  35  wins  23 ( 66%)  M  13.06  O3&Y3  17.28
+  largest third of moves on the year                   n  12  wins  12 (100%)  M   9.63  O3&Y3  32.22
+  the other two thirds                                 n  26  wins  14 ( 54%)  M  13.75  O3&Y3  13.75
+  counted + straddling                                 n  40  wins  27 ( 68%)  M  12.74  O3&Y3  19.31
+  all                                                  n  55  wins  40 ( 73%)  M  13.37  O3&Y3  27.27
+  last 8 against their own hardest                     n   8  wins   4 ( 50%)  M  11.33  Y3  23.48
+  GRADE A: build with caution | one win flipped: build with caution
+  one quarter left out, rival chosen again: {'worth building': 11, 'build with caution': 27} | other word when leaving out: ['2012-12..2013-02', '2013-09..2013-11', '2014-06..2014-08', '2015-12..2016-02', '2016-03..2016-05', '2017-03..2017-05', '2017-06..2017-08', '2018-03..2018-05', '2018-12..2019-02', '2019-03..2019-05', '2024-09..2024-11']
+  GRADE B: hardest shorter form B4 12.48; M wins 10, last 8 1: skip
+  version  counted  last8  2013-19 2024-26  wins against the hardest, all / last 8, own grade
+  M          12.45  11.33    12.55   12.15    26 / 6  build with caution
+  S1         15.25  12.26    16.61   11.45    18 / 6  skip
+  S2         12.23   9.79    12.89   10.36    27 / 7  worth building
+  S3         13.35   8.78    14.25   10.81    26 / 7  build with caution
+  B1         13.48  12.86    13.56   13.26    27 / 7  worth building
+  B2         16.16  14.74    16.59   14.93    22 / 7  build with caution
+  B3         15.22  10.86    15.91   13.28    23 / 7  build with caution
+  B4         12.48  11.33    12.60   12.15    26 / 6  build with caution
+  B5         22.27  19.14    23.30   19.39    15 / 5  skip
+  B6         13.13  11.04    13.43   12.28    25 / 7  build with caution
+  rival    counted  last8  2013-19 2024-26  M's wins against it, all / last 8, word against it
+  O3&Y3      19.58  27.40    15.84   30.04    26 / 6  build with caution
+  O1&Y2      19.81  28.77    15.83   30.97    24 / 5  build with caution
+  O1&Y3      19.83  27.82    16.14   30.15    23 / 6  build with caution
+  O3&Y2      19.86  29.05    15.73   31.41    26 / 6  build with caution
+  Y3         20.49  23.48    18.37   26.42    24 / 4  build with caution
+  Y3+p       20.59  24.73    18.35   26.88    25 / 4  build with caution
+  O3&LY      20.66  26.84    18.15   27.68    26 / 6  build with caution
+  O3&A8      20.75  24.52    18.34   27.49    26 / 5  build with caution
+  O1&A8      20.82  24.93    18.39   27.61    27 / 5  worth building
+  O3b        20.84  32.02    16.20   33.83    27 / 7  worth building
+  O1&LY      20.88  28.99    17.91   29.18    25 / 6  build with caution
+  C2&Y3      20.93  27.03    17.96   29.24    25 / 5  build with caution
+  O3&Y       20.98  30.87    16.96   32.23    22 / 5  build with caution
+  O3         21.34  32.92    16.49   34.94    27 / 7  worth building
+  O7&Y3      21.37  29.44    17.99   30.84    26 / 6  build with caution
+  O1&Y       21.66  32.63    17.46   33.42    22 / 6  build with caution
+  O4&Y3      21.71  29.70    18.39   31.03    26 / 6  build with caution
+  O3&A6      21.77  24.79    19.80   27.30    27 / 5  worth building
+  O1&A4      21.89  27.47    19.31   29.10    26 / 4  build with caution
+  O1&A6      21.95  25.63    19.87   27.76    27 / 5  worth building
+  O6         22.01  34.14    17.20   35.48    25 / 7  build with caution
+  O7&Y2      22.15  32.67    18.11   33.48    28 / 6  worth building
+  O2         22.19  25.38    19.61   29.44    27 / 6  worth building
+  Y2+p       22.29  30.48    18.94   31.64    27 / 6  worth building
+  O3&A4      22.34  28.86    19.45   30.43    25 / 5  build with caution
+  C1         22.41  26.18    19.81   29.69    25 / 5  build with caution
+  Y2         22.48  28.86    19.50   30.83    27 / 6  worth building
+  C2&Y2      22.70  29.05    19.76   30.92    27 / 5  worth building
+  O4&Y2      22.87  32.24    19.22   33.11    26 / 5  build with caution
+  O1         22.88  34.14    18.38   35.48    25 / 7  build with caution
+  O7&Y       22.89  35.02    18.67   34.72    27 / 7  worth building
+  Y3&A8      23.00  24.72    21.51   27.17    26 / 4  build with caution
+  O7         23.05  36.89    18.26   36.45    27 / 6  worth building
+  O7g        23.05  36.89    18.27   36.45    27 / 6  worth building
+  C2&LY      23.11  30.92    20.49   30.45    26 / 7  build with caution
+  O1&A3      23.37  27.72    21.28   29.24    26 / 5  build with caution
+  O7b        23.47  38.58    18.19   38.27    24 / 6  build with caution
+  C2&A8      23.50  28.95    20.98   30.54    29 / 6  worth building
+  OC&Y3      23.57  37.50    18.85   36.76    26 / 6  build with caution
+  O7&LY      23.68  30.85    21.40   30.05    25 / 5  build with caution
+  Y2&A8      23.71  27.89    21.55   29.76    27 / 5  worth building
+  Y&Y2       23.80  31.48    20.76   32.29    25 / 5  build with caution
+  Y3&A6      23.93  25.44    22.72   27.34    26 / 4  build with caution
+  C2         24.05  30.96    21.07   32.37    27 / 6  worth building
+  O3&A3      24.10  29.84    21.58   31.15    27 / 6  worth building
+  A8S2       24.10  37.30    19.46   37.08    30 / 8  worth building
+  O4&LY      24.11  34.37    20.99   32.86    24 / 6  build with caution
+  OC&Y2      24.12  40.74    18.66   39.40    27 / 7  worth building
+  O3&L       24.29  30.00    22.65   28.89    28 / 7  worth building
+  O1&L       24.33  31.40    22.38   29.78    26 / 7  build with caution
+  O4         24.46  37.38    20.05   36.82    23 / 6  build with caution
+  Y&A8       24.63  31.65    21.95   32.13    30 / 8  worth building
+  C2&A6      24.65  29.68    22.48   30.72    31 / 7  worth building
+  O4&A8      24.67  32.40    21.71   32.95    28 / 7  worth building
+  O4&Y       24.82  36.63    20.82   35.99    25 / 7  build with caution
+  O7&A8      24.83  32.08    22.02   32.71    28 / 6  worth building
+  C2&Y       24.94  33.35    21.81   33.72    26 / 7  build with caution
+  C2&L       25.00  29.67    23.88   28.12    25 / 5  build with caution
+  L&Y3       25.23  26.47    25.11   25.57    28 / 5  worth building
+  Y3&A4      25.25  30.82    23.01   31.51    29 / 7  worth building
+  OC&Y       25.55  43.09    20.15   40.65    27 / 7  worth building
+  O4&A6      25.62  33.13    22.94   33.13    28 / 7  worth building
+  Y+p        25.74  36.63    22.29   35.40    24 / 7  build with caution
+  O7&A6      25.74  32.20    23.36   32.40    30 / 7  worth building
+  L&Y2       25.78  28.36    25.29   27.14    30 / 6  worth building
+  Y&A6       25.78  32.37    23.45   32.30    32 / 8  worth building
+  Y          25.93  35.88    22.63   35.17    24 / 7  build with caution
+  OC&LY      25.94  38.68    22.42   35.80    28 / 7  worth building
+  LY         26.00  31.89    24.81   29.33    28 / 6  worth building
+  C2&A4      26.08  34.24    23.16   34.24    31 / 8  worth building
+  Y2&A4      26.21  34.05    23.38   34.15    29 / 7  worth building
+  O4&L       26.56  32.97    25.19   30.42    29 / 5  worth building
+  O4&A4      26.73  36.76    23.45   35.90    29 / 6  worth building
+  O7&L       26.81  32.70    25.60   30.21    28 / 6  worth building
+  Y&A4       26.93  36.40    23.91   35.40    30 / 7  worth building
+  Y3&A3      27.00  31.76    25.14   32.20    28 / 6  worth building
+  O7&A4      27.06  37.86    23.59   36.80    30 / 7  worth building
+  OC&A8      27.06  39.77    23.04   38.33    31 / 7  worth building
+  A8+p       27.12  29.05    26.08   30.04    26 / 4  build with caution
+  A8         27.25  29.02    26.14   30.37    26 / 4  build with caution
+  C2&A3      27.54  35.19    24.89   34.93    31 / 8  worth building
+  OC         27.67  52.61    20.41   47.98    27 / 7  worth building
+  A4S3       27.81  48.53    21.84   44.51    29 / 8  worth building
+  OC&A6      28.01  40.07    24.38   38.17    30 / 7  worth building
+  Y&A3       28.31  37.35    25.53   36.09    30 / 8  worth building
+  YGh        28.33  48.37    22.98   43.33    25 / 8  build with caution
+  O4&A3      28.42  37.46    25.57   36.40    30 / 6  worth building
+  OC&L       28.52  37.90    26.62   33.84    28 / 6  worth building
+  A6         28.91  28.87    28.73   29.44    29 / 5  worth building
+  O7&A3      29.04  39.89    25.71   38.36    27 / 6  worth building
+  OC&A4      29.37  45.93    24.60   42.73    31 / 7  worth building
+  A4S2       29.83  50.97    23.70   46.99    30 / 8  worth building
+  OD         29.94  50.73    23.65   47.53    26 / 5  build with caution
+  OC&A3      31.12  46.87    26.73   43.42    31 / 7  worth building
+  A4+p       31.45  39.72    29.19   37.76    31 / 7  worth building
+  A4         31.46  39.24    29.31   37.47    29 / 7  worth building
+  LS3        33.71  49.71    30.41   42.93    30 / 6  worth building
+  LS2        33.89  52.81    29.67   45.73    24 / 5  build with caution
+  YG         35.99  60.87    30.46   51.48    28 / 8  worth building
+  A3         36.45  44.67    34.58   41.69    31 / 6  worth building
+  L          36.82  47.71    34.43   43.52    28 / 6  worth building
+  O5         37.22  85.28    23.23   76.39    25 / 7  build with caution
+  YT         40.94  65.63    35.35   56.60    32 / 8  worth building
+  signed miss of M: average +1.1 | within 5%: 13, within 10%: 18, worst 29.7
+  direction on the year right: 26 of 38 | right side of O3&Y3 : 31
+  quarter            kind      third notice results     lead  miss M  B1     O3&Y3
+  2012-12..2013-02  counted   2013-03-13  2013-04-15   33   -27.6   -31.6   -10.3  -
+  2013-03..2013-05  counted   2013-06-11  2013-07-10   29   +13.3   +10.1   +31.0  W
+  2013-06..2013-08  counted   2013-09-11  2013-10-11   30    +3.7    +7.8    -7.7  W
+  2013-09..2013-11  counted   2013-12-12  2014-01-10   29    +5.2    +6.0    -0.1  -
+  2013-12..2014-02  counted   2014-03-12  2014-04-14   33   +12.7   +18.0   -27.7  W
+  2014-03..2014-05  counted   2014-06-10  2014-07-11   31    +3.6    +3.8   -20.2  W
+  2014-06..2014-08  counted   2014-09-09  2014-10-14   35    +7.7    +7.4    +3.8  -
+  2014-09..2014-11  counted   2014-12-11  2015-01-13   33   -21.1   -21.4   +23.0  W
+  2014-12..2015-02  counted   2015-03-10  2015-04-14   35    -4.9    -4.9   -14.5  W
+  2015-03..2015-05  counted   2015-06-09  2015-07-14   35    -1.5    -0.2   -19.7  W
+  2015-06..2015-08  counted   2015-09-09  2015-10-13   34   -29.7   -28.7   -36.3  W
+  2015-09..2015-11  counted   2015-12-10  2016-01-12   33    +0.3    -7.2   -18.6  W
+  2015-12..2016-02  counted   2016-03-10  2016-04-14   35   +23.1   +18.0    -7.2  -
+  2016-03..2016-05  counted   2016-06-08  2016-07-15   37   +26.1   +31.8    -6.8  -
+  2016-06..2016-08  counted   2016-09-13  2016-10-17   34    +3.1    +2.2   +20.1  W
+  2016-09..2016-11  counted   2016-12-15  2017-01-16   32   +12.7   +16.2   -26.6  W
+  2016-12..2017-02  counted   2017-03-09  2017-04-14   36    -2.8    -3.0   +31.7  W
+  2017-03..2017-05  counted   2017-06-13  2017-07-18   35   -28.7   -28.7   -21.5  -
+  2017-06..2017-08  counted   2017-09-12  2017-10-16   34   -25.4   -26.4   -15.0  -
+  2017-09..2017-11  counted   2017-12-13  2018-01-15   33    -2.1   -15.0   +16.8  W
+  2017-12..2018-02  counted   2018-03-13  2018-04-13   31   +16.9    -0.8   +25.3  W
+  2018-03..2018-05  counted   2018-06-12  2018-07-13   31   +14.8   +27.4    +0.7  -
+  2018-06..2018-08  counted   2018-09-11  2018-10-12   31   -15.6    -9.5   -17.1  W
+  2018-09..2018-11  counted   2018-12-13  2019-01-15   33    +3.2    -8.2   +15.7  W
+  2018-12..2019-02  counted   2019-03-12  2019-04-12   31   +18.3    +3.9    +5.7  -
+  2019-03..2019-05  counted   2019-06-11  2019-07-12   31   +20.9   +35.5    -3.6  -
+  2019-06..2019-08  counted   2019-09-13  2019-10-11   28    -5.7    +0.2    -7.3  W
+  2019-09..2019-11  counted   2019-12-10  2020-01-14   35    -0.7    -5.7    +9.5  W
+  2019-12..2020-02  straddle  2020-03-10  2020-04-14   35   -25.9   -33.9    -8.4  -
+  2020-03..2020-05  2020-23   2020-06-09  2020-07-14   35   -24.8   -74.9  +307.3  W
+  2020-06..2020-08  2020-23   2020-09-09  2020-10-13   34   +29.0   +36.4   +91.7  W
+  2020-09..2020-11  2020-23   2020-12-09  2021-01-12   34   +27.9   +65.0   -50.2  W
+  2020-12..2021-02  2020-23   2021-03-09  2021-04-13   35   +17.8   +22.9   -71.3  W
+  2021-03..2021-05  2020-23   2021-06-09  2021-07-13   34    -6.0    -6.0   -23.8  W
+  2021-06..2021-08  2020-23   2021-09-09  2021-10-12   33   -16.2   -14.5   +14.3  -
+  2021-09..2021-11  2020-23   2021-12-09  2022-01-12   34   -36.6   -31.9   +39.4  W
+  2021-12..2022-02  2020-23   2022-03-09  2022-04-12   34    -6.8    -6.9   -21.4  W
+  2022-03..2022-05  2020-23   2022-06-09  2022-07-12   33    +3.5    +5.7   -25.7  W
+  2022-06..2022-08  2020-23   2022-09-09  2022-10-12   33   -11.6   -19.0   +15.0  W
+  2022-09..2022-11  2020-23   2022-12-09  2023-01-12   34    -7.5    -7.5   +17.4  W
+  2022-12..2023-02  2020-23   2023-03-09  2023-04-13   35    +0.5    +0.5    -5.8  W
+  2023-03..2023-05  2020-23   2023-06-09  2023-07-13   34   +25.0   +25.0   -22.1  -
+  2023-06..2023-08  2020-23   2023-09-11  2023-10-11   30   +12.4   +12.4   -14.8  W
+  2023-09..2023-11  2020-23   2023-12-11  2024-01-15   35    +0.3    +0.3    +7.2  W
+  2023-12..2024-02  straddle  2024-03-11  2024-04-15   35   -10.6   -10.6   -20.0  W
+  2024-03..2024-05  counted   2024-06-11  2024-07-16   35    -7.7    +5.0   -34.6  W
+  2024-06..2024-08  counted   2024-09-10  2024-10-15   35   -23.2   -24.7   -46.6  W
+  2024-09..2024-11  counted   2024-12-10  2025-01-14   35   +20.9    -6.2   -16.5  -
+  2024-12..2025-02  counted   2025-03-11  2025-04-14   34   +16.2    +7.9   -19.3  W
+  2025-03..2025-05  counted   2025-06-10  2025-07-15   35   +20.7   +29.0    +9.7  -
+  2025-06..2025-08  counted   2025-09-09  2025-10-15   36    -3.8   +18.4   -59.2  W
+  2025-09..2025-11  counted   2025-12-09  2026-01-14   36    +4.4    +9.8   -45.5  W
+  2025-12..2026-02  counted   2026-03-10  2026-04-14   35    +8.6    -8.5   +25.9  W
+  2026-03..2026-05  counted   2026-06-09  2026-07-15   36    -3.7    -6.4    +8.7  W
+  2026-06..2026-08  counted   2026-09-09  2026-10-15   36   -12.3   -16.7   +34.3  W
+
+--- measure: miss as a share of the average counted quarter --- hardest grade A rival: O3&Y3
+  COUNTED                                              n  38  wins  26 ( 68%)  M  12.56  O3&Y3  21.81
+  last 8                                               n   8  wins   6 ( 75%)  M  11.29  O3&Y3  37.13
+  2013-19                                              n  28  wins  18 ( 64%)  M  12.26  O3&Y3  14.78
+  2024-26                                              n  10  wins   8 ( 80%)  M  13.37  O3&Y3  41.49
+  without March 2025-February 2026 (regrouped)         n  34  wins  23 ( 68%)  M  12.80  O3&Y3  17.98
+  base quarters outside 2020-23 only                   n  34  wins  23 ( 68%)  M  11.88  O3&Y3  20.04
+  without March 2024-February 2025 (seen before)       n  34  wins  23 ( 68%)  M  11.88  O3&Y3  20.04
+  without the largest takings, 2025-06..2025-08        n  37  wins  25 ( 68%)  M  12.68  O3&Y3  19.03
+  without the three largest takings                    n  35  wins  23 ( 66%)  M  12.87  O3&Y3  16.66
+  largest third of moves on the year                   n  12  wins  12 (100%)  M  12.64  O3&Y3  43.61
+  the other two thirds                                 n  26  wins  14 ( 54%)  M  12.52  O3&Y3  11.75
+  counted + straddling                                 n  40  wins  27 ( 68%)  M  12.68  O3&Y3  21.41
+  all                                                  n  55  wins  40 ( 73%)  M  12.57  O3&Y3  23.94
+  last 8 against their own hardest                     n   8  wins   5 ( 62%)  M  11.29  L&Y3  30.21
+  GRADE A: build with caution | one win flipped: build with caution
+  one quarter left out, rival chosen again: {'worth building': 9, 'build with caution': 29} | other word when leaving out: ['2012-12..2013-02', '2015-12..2016-02', '2016-03..2016-05', '2017-03..2017-05', '2017-12..2018-02', '2018-12..2019-02', '2019-03..2019-05', '2019-06..2019-08', '2024-09..2024-11']
+  GRADE B: hardest shorter form B4 12.60; M wins 10, last 8 1: skip
+  version  counted  last8  2013-19 2024-26  wins against the hardest, all / last 8, own grade
+  M          12.56  11.29    12.26   13.37    26 / 6  build with caution
+  S1         14.03  11.68    14.90   11.59    18 / 6  skip
+  S2         12.70  11.39    12.76   12.52    27 / 7  worth building
+  S3         13.72   9.42    14.04   12.83    26 / 7  build with caution
+  B1         14.37  15.97    13.47   16.88    27 / 7  worth building
+  B2         17.87  21.44    16.59   21.44    22 / 7  build with caution
+  B3         15.35  11.08    15.31   15.46    23 / 7  build with caution
+  B4         12.60  11.29    12.32   13.37    26 / 6  build with caution
+  B5         23.11  23.09    22.78   24.04    15 / 5  skip
+  B6         14.13  14.88    13.22   16.69    25 / 7  build with caution
+  rival    counted  last8  2013-19 2024-26  M's wins against it, all / last 8, word against it
+  O3&Y3      21.81  37.13    14.78   41.49    26 / 6  build with caution
+  O1&Y2      21.85  38.05    14.66   41.98    24 / 5  build with caution
+  O1&Y3      21.86  37.10    14.97   41.16    23 / 6  build with caution
+  O3&LY      21.91  34.04    16.73   36.40    26 / 6  build with caution
+  O1&A8      22.03  32.16    16.67   37.01    27 / 5  worth building
+  O1&LY      22.03  36.23    16.39   37.85    25 / 6  build with caution
+  O3&Y2      22.09  38.90    14.63   42.96    26 / 6  build with caution
+  O3&A8      22.16  32.00    16.80   37.18    26 / 5  build with caution
+  C2&Y3      22.27  36.07    15.93   40.01    25 / 5  build with caution
+  Y3         22.27  33.86    16.56   38.27    24 / 4  build with caution
+  Y3+p       22.32  35.13    16.55   38.47    25 / 4  build with caution
+  C1         22.68  30.70    17.44   37.37    25 / 5  build with caution
+  O7&Y3      22.72  37.77    16.23   40.88    26 / 6  build with caution
+  O1&A4      22.80  34.00    17.48   37.72    26 / 4  build with caution
+  O1&A6      22.84  32.41    17.91   36.64    27 / 5  worth building
+  O3&A6      22.85  31.74    18.01   36.41    27 / 5  worth building
+  O3b        23.05  41.15    15.29   44.77    27 / 7  worth building
+  O3&Y       23.07  40.83    15.75   43.59    22 / 5  build with caution
+  C2&LY      23.30  36.90    18.03   38.07    26 / 7  build with caution
+  O7&Y2      23.37  40.79    16.23   43.36    28 / 6  worth building
+  O3         23.37  41.86    15.34   45.88    27 / 7  worth building
+  O4&Y3      23.38  39.21    16.72   42.01    26 / 6  build with caution
+  O3&A4      23.50  35.94    17.75   39.57    25 / 5  build with caution
+  C2&A8      23.57  34.76    18.15   38.76    29 / 6  worth building
+  O7&LY      23.57  35.34    19.02   36.33    25 / 5  build with caution
+  Y3&A8      23.59  31.89    18.99   36.49    26 / 4  build with caution
+  O1&Y       23.60  42.37    16.13   44.52    22 / 6  build with caution
+  O6         23.68  42.25    15.86   45.57    25 / 7  build with caution
+  O7g        23.72  42.87    16.32   44.45    27 / 6  worth building
+  O1&A3      23.72  32.91    19.05   36.81    26 / 5  build with caution
+  Y2+p       23.75  40.75    16.82   43.16    27 / 6  worth building
+  C2&L       23.78  32.13    20.66   32.50    25 / 5  build with caution
+  O7         23.83  42.87    16.46   44.45    27 / 6  worth building
+  C2&Y2      23.83  38.04    17.47   41.64    27 / 5  worth building
+  OC&Y3      23.89  45.08    16.01   45.95    26 / 6  build with caution
+  Y2         23.94  39.15    17.28   42.61    27 / 6  worth building
+  O7&Y       24.11  43.28    16.86   44.43    27 / 7  worth building
+  O1&L       24.14  35.77    20.00   35.74    26 / 7  build with caution
+  Y2&A8      24.18  34.85    18.92   38.91    27 / 5  worth building
+  O3&L       24.18  34.29    20.37   34.86    28 / 7  worth building
+  O4&Y2      24.25  41.43    17.25   43.84    26 / 5  build with caution
+  Y3&A6      24.26  32.16    20.02   36.14    26 / 4  build with caution
+  O1         24.30  42.25    16.70   45.57    25 / 7  build with caution
+  OC&Y2      24.37  48.11    15.78   48.43    27 / 7  worth building
+  O7b        24.41  45.05    16.40   46.84    24 / 6  build with caution
+  C2&A6      24.42  35.03    19.42   38.41    31 / 7  worth building
+  L&Y3       24.42  30.21    22.07   30.99    28 / 5  worth building
+  O4&LY      24.45  40.60    18.71   40.51    24 / 6  build with caution
+  O3&A3      24.67  35.65    19.45   39.30    27 / 6  worth building
+  OC&LY      24.73  42.39    18.85   41.19    28 / 7  worth building
+  A8S2       24.76  44.52    17.08   46.25    30 / 8  worth building
+  O7&A8      24.80  36.90    19.38   39.98    28 / 6  worth building
+  L&Y2       24.83  31.84    22.14   32.34    30 / 6  worth building
+  C2         24.90  38.72    18.75   42.10    27 / 6  worth building
+  O4&A8      24.97  38.46    19.17   41.21    28 / 7  worth building
+  O2         25.12  33.89    19.63   40.49    27 / 6  worth building
+  Y&A8       25.15  38.98    19.39   41.30    30 / 8  worth building
+  LY         25.19  35.92    21.79   34.69    28 / 6  worth building
+  Y&Y2       25.24  41.95    18.56   43.93    25 / 5  build with caution
+  O7&A6      25.39  36.47    20.51   39.08    30 / 7  worth building
+  Y3&A4      25.49  37.43    20.24   40.16    29 / 7  worth building
+  O7&L       25.52  34.83    22.44   34.17    28 / 6  worth building
+  O4&L       25.54  36.03    22.13   35.10    29 / 5  worth building
+  O4&A6      25.64  38.73    20.20   40.85    28 / 7  worth building
+  C2&A4      25.71  39.35    20.01   41.67    31 / 8  worth building
+  OC&Y       25.74  50.60    17.26   49.51    27 / 7  worth building
+  O4         25.75  45.78    18.26   46.73    23 / 6  build with caution
+  OC&A8      25.93  43.81    19.21   44.73    31 / 7  worth building
+  Y&A6       25.99  39.25    20.65   40.95    32 / 8  worth building
+  C2&Y       26.07  42.73    19.50   44.47    26 / 7  build with caution
+  OC&L       26.15  39.36    22.27   37.02    28 / 6  worth building
+  O4&Y       26.18  46.31    18.81   46.82    25 / 7  build with caution
+  A8+p       26.22  32.81    22.55   36.50    26 / 4  build with caution
+  Y2&A4      26.28  40.46    20.44   42.64    29 / 7  worth building
+  OC         26.30  57.07    16.32   54.25    27 / 7  worth building
+  A8         26.43  32.96    22.60   37.14    26 / 4  build with caution
+  O4&A4      26.55  41.96    20.59   43.25    29 / 6  worth building
+  OC&A6      26.56  43.58    20.34   43.98    30 / 7  worth building
+  C2&A3      26.60  38.96    21.35   41.32    31 / 8  worth building
+  Y3&A3      26.64  37.04    21.93   39.81    28 / 6  worth building
+  O7&A4      26.65  42.10    20.67   43.39    30 / 7  worth building
+  Y&A4       27.02  42.95    21.06   43.71    30 / 7  worth building
+  Y+p        27.26  47.71    20.20   47.03    24 / 7  build with caution
+  Y          27.34  46.83    20.35   46.92    24 / 7  build with caution
+  A6         27.46  31.67    24.77   34.98    29 / 5  worth building
+  O4&A3      27.64  41.28    22.28   42.66    30 / 6  worth building
+  A4S3       27.77  54.67    19.07   52.15    29 / 8  worth building
+  OD         27.77  54.91    18.43   53.93    26 / 5  build with caution
+  Y&A3       27.83  42.56    22.28   43.37    30 / 8  worth building
+  OC&A4      27.86  49.42    20.50   48.46    31 / 7  worth building
+  O7&A3      28.05  42.86    22.36   43.96    27 / 6  worth building
+  YGh        28.67  55.02    20.73   50.89    25 / 8  build with caution
+  OC&A3      29.02  49.03    22.19   48.11    31 / 7  worth building
+  A4+p       29.79  42.33    25.08   42.97    31 / 7  worth building
+  A4S2       29.79  57.53    20.73   55.17    30 / 8  worth building
+  A4         29.82  41.77    25.23   42.67    29 / 7  worth building
+  LS3        31.15  49.75    26.31   44.71    30 / 6  worth building
+  LS2        31.17  51.05    25.82   46.14    24 / 5  build with caution
+  A3         33.63  44.93    29.53   45.13    31 / 6  worth building
+  YG         34.17  63.22    26.78   54.85    28 / 8  worth building
+  L          34.54  49.73    29.79   47.82    28 / 6  worth building
+  O5         36.02  83.80    20.74   78.82    25 / 7  build with caution
+  YT         40.36  76.28    30.83   67.05    32 / 8  worth building
+
+LOWER OF THE TWO: build with caution
+
+
+=================== SECOND LINE: distribution to cinemas in Japan (D), information only
+scored 48 | counted 38 | left out for want of an input: [] | one-rate fallback: []
+rivals that fell back to year ago, counted quarters: {'YG': 1, 'YGh': 1, 'YT': 4, 'LS2': 5, 'LS3': 9, 'A4S2': 4, 'A4S3': 8, 'A8S2': 4, 'A8+p': 4, 'O3': 4, 'O3b': 8, 'O7': 8, 'O7b': 4, 'O7g': 8, 'OC': 8, 'OD': 8, 'Y2+p': 3, 'Y3+p': 6} | rivals: 103
+lead in days: min 28 middle 34.0 max 37
+usual change of the figure: on the year 22.4%, on the quarter before (basis as seen) - see L below
+
+--- measure: miss as a share of the quarter itself --- hardest grade A rival: Y3+p
+  COUNTED                                              n  38  wins  35 ( 92%)  M   2.14  Y3+p  24.91
+  last 8                                               n   8  wins   7 ( 88%)  M   5.12  Y3+p  28.43
+  2013-19                                              n  28  wins  26 ( 93%)  M   1.12  Y3+p  24.76
+  2024-26                                              n  10  wins   9 ( 90%)  M   5.01  Y3+p  25.31
+  without March 2025-February 2026 (regrouped)         n  34  wins  31 ( 91%)  M   1.84  Y3+p  23.20
+  base quarters outside 2020-23 only                   n  34  wins  31 ( 91%)  M   1.80  Y3+p  25.77
+  without March 2024-February 2025 (seen before)       n  34  wins  31 ( 91%)  M   1.80  Y3+p  25.77
+  without the largest takings, 2025-06..2025-08        n  37  wins  34 ( 92%)  M   2.01  Y3+p  23.85
+  without the three largest takings                    n  35  wins  32 ( 91%)  M   1.78  Y3+p  22.69
+  largest third of moves on the year                   n  12  wins  12 (100%)  M   2.46  Y3+p  44.19
+  the other two thirds                                 n  26  wins  23 ( 88%)  M   1.99  Y3+p  16.01
+  counted + straddling                                 n  39  wins  36 ( 92%)  M   2.17  Y3+p  25.15
+  all                                                  n  48  wins  44 ( 92%)  M   2.87  Y3+p  65.24
+  last 8 against their own hardest                     n   8  wins   7 ( 88%)  M   5.12  O3&L  27.18
+  GRADE A: worth building | one win flipped: worth building
+  one quarter left out, rival chosen again: {'worth building': 38} | other word when leaving out: []
+  GRADE B: hardest shorter form B6 2.07; M wins 18, last 8 3: skip
+  version  counted  last8  2013-19 2024-26  wins against the hardest, all / last 8, own grade
+  M           2.14   5.12     1.12    5.01    35 / 7  worth building
+  S1          2.22   4.64     1.59    3.97    35 / 7  worth building
+  S2          2.14   5.12     1.12    5.01    35 / 7  worth building
+  S3          2.30   5.20     1.03    5.87    34 / 7  worth building
+  B1          2.14   5.12     1.12    5.01    35 / 7  worth building
+  B2          2.30   5.20     1.03    5.87    34 / 7  worth building
+  B3          2.22   4.64     1.59    3.97    35 / 7  worth building
+  B4          2.35   5.12     1.41    5.01    35 / 7  worth building
+  B5         18.73  15.54    19.24   17.28    22 / 6  build with caution
+  B6          2.07   4.60     1.19    4.51    35 / 7  worth building
+  rival    counted  last8  2013-19 2024-26  M's wins against it, all / last 8, word against it
+  Y3+p       24.91  28.43    24.76   25.31    35 / 7  worth building
+  Y3         24.96  27.89    24.92   25.06    35 / 7  worth building
+  C2&Y3      26.00  33.42    24.68   29.72    35 / 7  worth building
+  O7&Y3      26.35  32.66    25.64   28.36    37 / 8  worth building
+  O4&Y3      26.48  36.88    24.50   32.03    36 / 7  worth building
+  O7&LY      27.71  32.68    26.95   29.83    36 / 6  worth building
+  C2&LY      27.74  37.20    25.72   33.37    37 / 7  worth building
+  O7&Y       27.77  39.16    25.64   33.72    36 / 8  worth building
+  O7&Y2      28.37  35.30    27.37   31.15    37 / 8  worth building
+  C1         28.38  34.23    26.82   32.75    36 / 7  worth building
+  O7         28.59  37.67    27.19   32.53    38 / 8  worth building
+  O7g        28.70  37.67    27.33   32.53    38 / 8  worth building
+  A8S2       28.73  37.13    27.53   32.10    38 / 8  worth building
+  O4&LY      28.93  41.33    26.14   36.74    37 / 7  worth building
+  C2&L       29.06  35.65    27.11   34.54    35 / 6  worth building
+  C2&Y2      29.10  35.75    27.98   32.26    37 / 7  worth building
+  OC&Y3      29.24  38.02    28.02   32.65    36 / 8  worth building
+  Y2+p       29.26  33.89    28.93   30.17    35 / 7  worth building
+  Y3&A8      29.34  33.74    28.73   31.04    37 / 7  worth building
+  Y2         29.48  32.93    29.37   29.78    36 / 7  worth building
+  O4&Y2      29.50  39.21    27.69   34.56    38 / 8  worth building
+  O1&Y3      29.68  38.13    28.27   33.65    37 / 7  worth building
+  C2         29.70  38.96    27.79   35.04    38 / 8  worth building
+  C2&A8      29.71  37.47    28.46   33.22    37 / 8  worth building
+  O3&Y3      29.72  36.15    29.20   31.16    35 / 7  worth building
+  Y3&A6      29.93  33.97    29.46   31.23    37 / 7  worth building
+  Y&Y2       29.99  38.11    28.77   33.40    37 / 7  worth building
+  O7&L       30.03  30.53    29.86   30.51    37 / 7  worth building
+  L&Y3       30.19  31.65    29.49   32.13    36 / 6  worth building
+  LY         30.24  37.82    28.06   36.35    37 / 7  worth building
+  O1&LY      30.25  35.40    29.86   31.36    37 / 7  worth building
+  C2&A6      30.30  37.25    29.32   33.05    36 / 8  worth building
+  A4S3       30.36  40.27    28.85   34.61    38 / 8  worth building
+  OC&Y       30.38  44.51    27.66   38.00    36 / 8  worth building
+  O3&LY      30.41  31.50    30.96   28.89    37 / 7  worth building
+  O7&A8      30.44  35.84    29.88   32.00    38 / 8  worth building
+  Y2&A8      30.50  34.42    30.19   31.38    36 / 6  worth building
+  Y&A8       30.55  39.83    28.89   35.19    37 / 8  worth building
+  O1&L       30.57  29.01    31.26   28.66    36 / 7  worth building
+  C2&Y       30.60  41.32    28.60   36.19    37 / 8  worth building
+  OC&LY      30.63  38.04    29.39   34.12    37 / 7  worth building
+  O7b        30.82  42.11    28.94   36.08    38 / 8  worth building
+  OC&Y2      30.82  40.66    29.17   35.44    37 / 8  worth building
+  O7&A6      30.88  35.62    30.55   31.83    37 / 7  worth building
+  O3&L       31.04  27.18    32.19   27.83    37 / 7  worth building
+  L&Y2       31.15  33.77    30.27   33.62    37 / 7  worth building
+  O4&Y       31.28  44.77    28.70   38.50    37 / 8  worth building
+  Y&A6       31.28  39.61    29.94   35.02    37 / 7  worth building
+  Y3&A4      31.34  38.07    30.31   34.23    38 / 8  worth building
+  Y+p        31.35  44.57    29.12   37.62    37 / 8  worth building
+  O4&A8      31.40  43.98    28.87   38.49    38 / 8  worth building
+  O4&L       31.42  41.97    28.49   39.64    34 / 6  worth building
+  O4         31.66  46.90    28.50   40.49    37 / 8  worth building
+  O1&A4      31.70  34.74    31.78   31.47    35 / 6  worth building
+  Y          31.74  43.68    29.75   37.34    37 / 8  worth building
+  O1&A8      31.86  37.35    31.35   33.27    37 / 8  worth building
+  A8+p       31.90  32.40    33.18   28.31    37 / 7  worth building
+  C2&A4      31.97  41.00    30.42   36.31    37 / 7  worth building
+  O4&A6      32.10  44.22    29.75   38.68    37 / 8  worth building
+  O3&A8      32.15  34.73    32.52   31.11    36 / 7  worth building
+  O1&A6      32.29  37.33    31.94   33.25    37 / 8  worth building
+  O3&A4      32.51  34.82    33.09   30.91    34 / 7  worth building
+  O3&A6      32.53  34.71    33.04   31.10    36 / 7  worth building
+  Y&A4       32.53  42.85    30.82   37.33    36 / 7  worth building
+  OC&L       32.54  33.94    32.28   33.24    37 / 7  worth building
+  O7&A4      32.57  41.36    31.30   36.14    37 / 8  worth building
+  O1&Y2      32.62  40.45    31.34   36.18    36 / 8  worth building
+  Y2&A4      32.68  39.07    31.91   34.83    36 / 7  worth building
+  OC&A8      32.84  41.20    31.61   36.28    37 / 8  worth building
+  O4&A4      33.13  46.73    30.52   40.43    36 / 7  worth building
+  O3&Y2      33.16  38.00    33.10   33.31    37 / 7  worth building
+  O1&A3      33.33  36.90    33.34   33.31    37 / 7  worth building
+  OC&A6      33.34  40.98    32.35   36.11    36 / 7  worth building
+  C2&A3      33.53  42.16    32.17   37.36    36 / 7  worth building
+  A4S2       33.54  49.92    30.40   42.33    37 / 8  worth building
+  LS3        33.67  33.11    35.37   28.88    37 / 8  worth building
+  Y3&A3      33.67  40.92    32.45   37.10    38 / 8  worth building
+  Y&A3       34.27  44.27    32.56   39.05    36 / 6  worth building
+  OC         34.31  48.39    31.88   41.10    38 / 8  worth building
+  A8         34.42  41.06    33.07   38.21    37 / 7  worth building
+  O3&A3      34.51  37.41    34.84   33.57    38 / 8  worth building
+  O7&A3      34.60  42.78    33.43   37.86    37 / 7  worth building
+  O3&Y       34.67  42.95    33.93   36.75    36 / 7  worth building
+  OC&A4      34.98  46.72    33.03   40.43    36 / 8  worth building
+  O4&A3      35.10  49.15    32.30   42.93    37 / 7  worth building
+  YGh        35.11  56.48    30.67   47.55    37 / 7  worth building
+  O1&Y       35.51  47.12    33.55   40.99    38 / 8  worth building
+  A6         36.13  41.53    35.26   38.59    38 / 8  worth building
+  OC&A3      36.99  48.14    35.15   42.15    36 / 7  worth building
+  A4+p       38.29  50.51    35.85   45.11    37 / 8  worth building
+  A4         38.35  49.97    36.04   44.79    38 / 8  worth building
+  O3b        39.60  39.43    41.62   33.94    37 / 8  worth building
+  LS2        41.09  58.61    38.16   49.28    37 / 8  worth building
+  O3         42.59  52.38    41.97   44.29    38 / 8  worth building
+  O1         43.08  55.64    41.06   48.72    38 / 8  worth building
+  A3         43.13  55.68    40.49   50.52    37 / 7  worth building
+  O6         43.57  55.64    41.73   48.72    38 / 8  worth building
+  YG         44.50  72.05    38.58   61.06    36 / 8  worth building
+  L          44.62  57.06    40.36   56.54    38 / 8  worth building
+  O2         46.78  52.56    46.06   48.79    38 / 8  worth building
+  OD         47.34  52.65    48.36   44.51    37 / 8  worth building
+  YT         47.39  78.03    41.17   64.82    38 / 8  worth building
+  O5         52.57  94.04    42.97   79.44    38 / 8  worth building
+  signed miss of M: average +0.4 | within 5%: 33, within 10%: 38, worst 7.4
+  direction on the year right: 38 of 38 | right side of Y3+p : 37
+  quarter            kind      third notice results     lead  miss M  B1     Y3+p
+  2012-12..2013-02  counted   2013-03-13  2013-04-15   33    +2.9    +2.9   +29.5  W
+  2013-03..2013-05  counted   2013-06-11  2013-07-10   29    +0.3    +0.3   +32.5  W
+  2013-06..2013-08  counted   2013-09-11  2013-10-11   30    -2.6    -2.6    +0.8  -
+  2013-09..2013-11  counted   2013-12-12  2014-01-10   29    +0.9    +0.9    +0.0  -
+  2013-12..2014-02  counted   2014-03-12  2014-04-14   33    +0.5    +0.5   -45.3  W
+  2014-03..2014-05  counted   2014-06-10  2014-07-11   31    +0.6    +0.6   -13.1  W
+  2014-06..2014-08  counted   2014-09-09  2014-10-14   35    +0.2    +0.2    +5.7  W
+  2014-09..2014-11  counted   2014-12-11  2015-01-13   33    +1.8    +1.8   +58.4  W
+  2014-12..2015-02  counted   2015-03-10  2015-04-14   35    +0.4    +0.4   -12.8  W
+  2015-03..2015-05  counted   2015-06-09  2015-07-14   35    -0.1    -0.1   -17.1  W
+  2015-06..2015-08  counted   2015-09-09  2015-10-13   34    -0.6    -0.6    -6.5  W
+  2015-09..2015-11  counted   2015-12-10  2016-01-12   33    +2.0    +2.0    +9.5  W
+  2015-12..2016-02  counted   2016-03-10  2016-04-14   35    -0.6    -0.6   +10.1  W
+  2016-03..2016-05  counted   2016-06-08  2016-07-15   37    -0.4    -0.4   -19.8  W
+  2016-06..2016-08  counted   2016-09-13  2016-10-17   34    +0.7    +0.7   +20.5  W
+  2016-09..2016-11  counted   2016-12-15  2017-01-16   32    +0.3    +0.3   -53.9  W
+  2016-12..2017-02  counted   2017-03-09  2017-04-14   36    -0.3    -0.3   +19.4  W
+  2017-03..2017-05  counted   2017-06-13  2017-07-18   35    +0.1    +0.1   +12.4  W
+  2017-06..2017-08  counted   2017-09-12  2017-10-16   34    +0.0    +0.0    +9.2  W
+  2017-09..2017-11  counted   2017-12-13  2018-01-15   33    +2.2    +2.2   +55.9  W
+  2017-12..2018-02  counted   2018-03-13  2018-04-13   31    +1.5    +1.5   +75.1  W
+  2018-03..2018-05  counted   2018-06-12  2018-07-13   31    -1.8    -1.8    +3.0  W
+  2018-06..2018-08  counted   2018-09-11  2018-10-12   31    -0.5    -0.5    -4.9  W
+  2018-09..2018-11  counted   2018-12-13  2019-01-15   33    +2.0    +2.0   +65.4  W
+  2018-12..2019-02  counted   2019-03-12  2019-04-12   31    +0.3    +0.3   +38.0  W
+  2019-03..2019-05  counted   2019-06-11  2019-07-12   31    -1.2    -1.2   -22.3  W
+  2019-06..2019-08  counted   2019-09-13  2019-10-11   28    -3.8    -3.8   -22.9  W
+  2019-09..2019-11  counted   2019-12-10  2020-01-14   35    +2.8    +2.8   +29.3  W
+  2019-12..2020-02  straddle  2020-03-10  2020-04-14   35    +3.3    +3.3   +34.2  W
+  2020-03..2020-05  2020-23   2020-06-09  2020-07-14   35    +9.0    +9.0 +1789.9  W
+  2020-06..2020-08  2020-23   2020-09-09  2020-10-13   34    +3.5    +3.5   +49.7  W
+  2020-09..2020-11  2020-23   2020-12-09  2021-01-12   34    -1.9    -1.9   -67.7  W
+  2020-12..2021-02  2020-23   2021-03-09  2021-04-13   35    +0.4    +0.4   -56.6  W
+  2021-03..2021-05  2020-23   2021-06-09  2021-07-13   34    -2.6    -2.6   -19.5  W
+  2021-06..2021-08  2020-23   2021-09-09  2021-10-12   33    -1.0    -1.0   +17.1  W
+  2021-09..2021-11  2020-23   2021-12-09  2022-01-12   34    +1.2    +1.2  +116.4  W
+  2021-12..2022-02  2020-23   2022-03-09  2022-04-12   34    -3.4    -3.4   -22.3  W
+  2022-03..2022-05  2020-23   2022-06-09  2022-07-12   33   +29.9   +29.9   +11.8  -
+  2024-03..2024-05  counted   2024-06-11  2024-07-16   35    +7.4    +7.4   -20.2  W
+  2024-06..2024-08  counted   2024-09-10  2024-10-15   35    +1.7    +1.7    -5.5  W
+  2024-09..2024-11  counted   2024-12-10  2025-01-14   35    +6.6    +6.6   +29.4  W
+  2024-12..2025-02  counted   2025-03-11  2025-04-14   34    +4.4    +4.4   +15.1  W
+  2025-03..2025-05  counted   2025-06-10  2025-07-15   35    -3.8    -3.8    +9.2  W
+  2025-06..2025-08  counted   2025-09-09  2025-10-15   36    -6.9    -6.9   -64.1  W
+  2025-09..2025-11  counted   2025-12-09  2026-01-14   36    +4.7    +4.7   -68.0  W
+  2025-12..2026-02  counted   2026-03-10  2026-04-14   35    +3.3    +3.3   +16.2  W
+  2026-03..2026-05  counted   2026-06-09  2026-07-15   36    -5.4    -5.4    +0.7  -
+  2026-06..2026-08  counted   2026-09-09  2026-10-15   36    -5.9    -5.9   +24.8  W
+
+--- measure: miss as a share of the average counted quarter --- hardest grade A rival: Y3+p
+  COUNTED                                              n  38  wins  35 ( 92%)  M   2.31  Y3+p  24.83
+  last 8                                               n   8  wins   7 ( 88%)  M   6.00  Y3+p  40.13
+  2013-19                                              n  28  wins  26 ( 93%)  M   1.00  Y3+p  21.08
+  2024-26                                              n  10  wins   9 ( 90%)  M   5.97  Y3+p  35.34
+  without March 2025-February 2026 (regrouped)         n  34  wins  31 ( 91%)  M   1.72  Y3+p  19.85
+  base quarters outside 2020-23 only                   n  34  wins  31 ( 91%)  M   2.05  Y3+p  26.08
+  without March 2024-February 2025 (seen before)       n  34  wins  31 ( 91%)  M   2.05  Y3+p  26.08
+  without the largest takings, 2025-06..2025-08        n  37  wins  34 ( 92%)  M   1.94  Y3+p  21.51
+  without the three largest takings                    n  35  wins  32 ( 91%)  M   1.55  Y3+p  19.04
+  largest third of moves on the year                   n  12  wins  12 (100%)  M   3.09  Y3+p  47.97
+  the other two thirds                                 n  26  wins  23 ( 88%)  M   1.94  Y3+p  14.15
+  counted + straddling                                 n  39  wins  36 ( 92%)  M   2.29  Y3+p  24.63
+  all                                                  n  48  wins  44 ( 92%)  M   2.70  Y3+p  30.11
+  last 8 against their own hardest                     n   8  wins   7 ( 88%)  M   6.00  O7&L  33.32
+  GRADE A: worth building | one win flipped: worth building
+  one quarter left out, rival chosen again: {'worth building': 38} | other word when leaving out: []
+  GRADE B: hardest shorter form B6 2.10; M wins 18, last 8 3: skip
+  version  counted  last8  2013-19 2024-26  wins against the hardest, all / last 8, own grade
+  M           2.31   6.00     1.00    5.97    35 / 7  worth building
+  S1          2.28   5.70     1.37    4.84    35 / 7  worth building
+  S2          2.31   6.00     1.00    5.97    35 / 7  worth building
+  S3          2.34   5.11     0.98    6.13    34 / 7  worth building
+  B1          2.31   6.00     1.00    5.97    35 / 7  worth building
+  B2          2.34   5.11     0.98    6.13    34 / 7  worth building
+  B3          2.28   5.70     1.37    4.84    35 / 7  worth building
+  B4          2.50   6.00     1.26    5.97    35 / 7  worth building
+  B5         19.32  20.10    18.55   21.48    22 / 6  build with caution
+  B6          2.10   4.92     1.07    4.97    35 / 7  worth building
+  rival    counted  last8  2013-19 2024-26  M's wins against it, all / last 8, word against it
+  Y3+p       24.83  40.13    21.08   35.34    35 / 7  worth building
+  Y3         24.85  39.44    21.17   35.16    35 / 7  worth building
+  C2&Y3      25.88  44.56    21.03   39.48    35 / 7  worth building
+  O4&Y3      26.21  47.42    20.83   41.28    36 / 7  worth building
+  O7&Y3      26.62  44.84    22.24   38.90    37 / 8  worth building
+  C2&L       26.70  38.08    22.92   37.29    35 / 6  worth building
+  C2&LY      26.80  44.72    21.97   40.30    37 / 7  worth building
+  O7&LY      26.94  40.50    23.42   36.80    36 / 6  worth building
+  Y3&A8      27.28  40.16    23.72   37.25    37 / 7  worth building
+  C1         27.40  42.68    22.77   40.34    36 / 7  worth building
+  O4&LY      27.70  48.30    22.20   43.10    37 / 7  worth building
+  Y3&A6      27.72  40.18    24.31   37.27    37 / 7  worth building
+  C2&A8      27.73  43.38    23.64   39.19    37 / 8  worth building
+  O7&L       27.78  33.32    25.78   33.36    37 / 7  worth building
+  L&Y3       27.83  35.23    25.03   35.66    36 / 6  worth building
+  A8S2       27.97  46.08    23.72   39.86    38 / 8  worth building
+  O1&L       28.00  36.83    25.24   35.71    36 / 7  worth building
+  LY         28.11  41.54    23.88   39.94    37 / 7  worth building
+  C2&A6      28.18  42.92    24.38   38.83    36 / 8  worth building
+  O1&LY      28.19  44.82    24.04   39.80    37 / 7  worth building
+  O1&Y3      28.19  48.26    23.09   42.47    37 / 7  worth building
+  O7&Y       28.26  51.79    22.48   44.44    36 / 8  worth building
+  Y2&A8      28.34  40.65    25.03   37.60    36 / 6  worth building
+  C2&Y2      28.43  46.79    23.60   41.95    37 / 7  worth building
+  O7&Y2      28.47  47.44    23.76   41.67    37 / 8  worth building
+  O3&L       28.48  34.51    26.39   34.32    37 / 7  worth building
+  O3&Y3      28.51  46.84    24.22   40.51    35 / 7  worth building
+  O3&LY      28.51  41.06    25.39   37.25    37 / 7  worth building
+  Y2+p       28.64  45.37    24.50   40.22    35 / 7  worth building
+  L&Y2       28.65  36.73    25.73   36.81    37 / 7  worth building
+  A8+p       28.74  38.28    27.00   33.63    37 / 7  worth building
+  OC&Y3      28.75  50.94    23.37   43.78    36 / 8  worth building
+  O4&Y2      28.75  49.65    23.40   43.75    38 / 8  worth building
+  O7&A8      28.76  42.63    25.29   38.46    38 / 8  worth building
+  Y2         28.79  44.35    24.81   39.92    36 / 7  worth building
+  Y&A8       28.85  46.89    24.20   41.87    37 / 8  worth building
+  O4&L       28.94  44.60    24.12   42.44    34 / 6  worth building
+  C2         29.03  49.69    23.55   44.35    38 / 8  worth building
+  OC&LY      29.05  46.60    24.54   41.68    37 / 7  worth building
+  O7&A6      29.06  42.16    25.83   38.10    37 / 7  worth building
+  Y3&A4      29.15  43.69    25.32   39.85    38 / 8  worth building
+  O4&A8      29.27  49.47    24.02   43.99    38 / 8  worth building
+  O7         29.28  50.54    24.22   43.43    38 / 8  worth building
+  O7g        29.34  50.54    24.31   43.43    38 / 8  worth building
+  Y&A6       29.42  46.43    25.10   41.51    37 / 7  worth building
+  OC&L       29.48  37.08    27.02   36.37    37 / 7  worth building
+  O1&A8      29.48  45.57    25.39   40.95    37 / 8  worth building
+  Y&Y2       29.54  50.29    24.40   43.96    37 / 7  worth building
+  O1&A4      29.62  43.98    25.94   39.91    35 / 6  worth building
+  C2&A4      29.77  45.94    25.60   41.45    37 / 7  worth building
+  O1&A6      29.81  45.43    25.87   40.84    37 / 8  worth building
+  O4&A6      29.84  49.48    24.77   44.01    37 / 8  worth building
+  O3&A8      30.02  43.35    26.80   39.04    36 / 7  worth building
+  OC&Y       30.12  57.89    23.27   49.32    36 / 8  worth building
+  C2&Y       30.14  53.19    24.35   46.35    37 / 8  worth building
+  OC&Y2      30.18  53.54    24.33   46.55    37 / 8  worth building
+  O3&A6      30.29  43.21    27.20   38.94    36 / 7  worth building
+  OC&A8      30.31  48.72    25.65   43.34    37 / 8  worth building
+  O7b        30.31  51.83    25.26   44.46    38 / 8  worth building
+  Y2&A4      30.37  44.56    26.75   40.51    36 / 7  worth building
+  O1&Y2      30.44  50.49    25.26   44.94    36 / 8  worth building
+  A8         30.48  42.44    26.87   40.58    37 / 7  worth building
+  O4&Y       30.56  56.05    24.27   48.15    37 / 8  worth building
+  C2&A3      30.57  44.98    26.85   40.98    36 / 7  worth building
+  Y&A4       30.62  48.83    26.12   43.20    36 / 7  worth building
+  O1&A3      30.65  44.12    27.19   40.33    37 / 7  worth building
+  OC&A6      30.66  48.26    26.25   42.98    36 / 7  worth building
+  O4         30.66  56.50    24.18   48.82    37 / 8  worth building
+  Y3&A3      30.70  44.51    26.95   41.19    38 / 8  worth building
+  O4&A4      30.77  51.10    25.66   45.09    36 / 7  worth building
+  O7&A4      30.78  47.57    26.71   42.20    37 / 8  worth building
+  O3&A4      30.80  44.99    27.47   40.13    34 / 7  worth building
+  A4S3       31.00  53.47    25.73   45.78    38 / 8  worth building
+  Y+p        31.03  57.66    24.77   48.53    37 / 8  worth building
+  O3&Y2      31.28  48.61    27.23   42.61    37 / 7  worth building
+  Y          31.38  56.70    25.32   48.36    37 / 8  worth building
+  Y&A3       31.57  48.15    27.37   43.34    36 / 6  worth building
+  A6         31.90  42.47    28.79   40.62    38 / 8  worth building
+  O4&A3      31.95  51.40    26.93   45.99    37 / 7  worth building
+  O7&A3      32.02  46.89    28.34   42.33    37 / 7  worth building
+  O3&A3      32.18  45.66    28.90   41.35    38 / 8  worth building
+  O3&Y       32.33  53.62    27.48   45.90    36 / 7  worth building
+  OC&A4      32.36  53.67    27.11   47.07    36 / 8  worth building
+  A4S2       32.71  58.14    26.71   49.52    37 / 8  worth building
+  O1&Y       32.75  57.55    26.64   49.87    38 / 8  worth building
+  OC         33.53  62.73    26.51   53.19    38 / 8  worth building
+  OC&A3      33.59  52.99    28.72   47.21    36 / 7  worth building
+  YGh        34.04  62.75    27.20   53.18    37 / 7  worth building
+  A4+p       34.05  50.38    29.66   46.34    37 / 8  worth building
+  A4         34.11  49.79    29.86   46.02    38 / 8  worth building
+  LS3        34.23  45.28    32.45   39.23    37 / 8  worth building
+  O3b        36.42  52.31    33.41   44.85    37 / 8  worth building
+  A3         37.36  51.44    33.31   48.70    37 / 7  worth building
+  O1         37.52  61.94    31.56   54.20    38 / 8  worth building
+  O6         37.85  61.94    32.01   54.20    38 / 8  worth building
+  O3         37.87  59.86    33.22   50.89    38 / 8  worth building
+  LS2        38.87  57.04    35.38   48.63    37 / 8  worth building
+  L          40.95  57.47    35.11   57.30    38 / 8  worth building
+  OD         41.32  67.16    35.81   56.73    37 / 8  worth building
+  YG         41.80  70.74    35.13   60.45    36 / 8  worth building
+  O2         42.22  57.39    38.08   53.81    38 / 8  worth building
+  O5         45.58  90.63    34.30   77.16    38 / 8  worth building
+  YT         45.65  90.53    35.02   75.43    38 / 8  worth building
+
+LOWER OF THE TWO: worth building
