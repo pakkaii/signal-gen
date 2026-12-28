@@ -1,0 +1,7 @@
+{
+ "written": "28 December 2026, 18:46 local time, AFTER the first score (01a1bf8) and because of what it showed: a forecast more than three times the revenue for July-September 2026",
+ "found": "The calendar taken as that of 17 July 2026 is the one of 22 October 2026. In the company's data file of 23 October 2026 the numbers had been renewed but the row names and the date in the sheet had not. Every number equals, one row further down, the separate October file. So the bar used for July-September 2026 was really the one for October-December 2026",
+ "my_miss": "Before the freeze I compared the two files row name by row name, saw 'different' and took that as proof of two dates. I should have compared the numbers one row apart",
+ "correction": "The false calendar is taken out. There is then no calendar of the quarter before for July-September 2026, so it joins the four quarters that cannot be counted: 20 quarters remain (14 of 2016 to 2019, 6 since 2024). In the side view of all 25 it gets the calendar of 4 February 2026. Nothing else changes: rules, rivals and scorer are the same",
+ "both_scores": "out_first.txt (21 quarters, with the false calendar) and out_second.txt (20 quarters) both stay. Taking a quarter out after its miss was seen is against the rules in general; it is done here only because the input was wrong, and it helps our formula"
+}

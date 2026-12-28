@@ -98,7 +98,7 @@ P22 = json.load(open(H / "data" / "bar_2022Q4.json"))          # ends of the dra
 a, sa = bar22(*P22["cons"]); b, sb = bar22(*P22["inv"])
 share = sa / sum(a.values()); a.pop("Norway")
 cal["2023Q1"] = {"cons": a, "inv": b, "sold_cons": share * sum(a.values()), "sold_inv": sb}
-# Excel calendars of 4 February 2026 and 17 July 2026
+# Excel calendar of 4 February 2026
 def xl(f, skip=0):
     ws = WB[f]["Estimated_completions-Q"]; rows = {}; kind = ""
     for r in range(8, ws.max_row + 1):
@@ -117,13 +117,14 @@ def xl(f, skip=0):
         assert abs(sum(v[:4]) - v[4]) <= 25, (t, "total")
         rate = r[4] / 100 if r[4] > 1.5 else r[4]; o["sold_" + kd] = rate * sum(v[:4])
     return o
-for f, want in (("finstat_hist", "2026Q1"), ("finstat", "2026Q3")):
+for f, want in (("finstat_hist", "2026Q1"),):          # amendment 2: the sheet in finstat is October's calendar under July's row names
     x = xl(f); assert x.pop("label") == want; cal[want] = x
 old = {}
 for i, q in ((1, "2025Q2"), (2, "2025Q3"), (3, "2025Q4")):
     b1, b2 = CH["2024Q4"]["chart1"]["bars"][i], CH["2024Q4"]["chart2"]["bars"][i]
     old[q] = {"cons": {k: v for k, v in b1["homes"].items() if v >= 2}, "inv": {k: v for k, v in b2["homes"].items() if v >= 2}, "sold_cons": b1["sold"], "sold_inv": max(b2["sold"] or 0, 0)}
-x = xl("finstat_hist", 1); assert x.pop("label") == "2026Q2"; old["2026Q2"] = x
+for i, q in ((1, "2026Q2"), (2, "2026Q3")):
+    x = xl("finstat_hist", i); assert x.pop("label") == q; old[q] = x
 J["calendar"], J["older_calendar"] = dict(sorted(cal.items())), old
 J["scheme"] = {q: "A" if q <= "2019Q1" else "B" if q < "2020" else "C" for q in list(cal) + list(old)}
 J["outlook"] = json.load(open(H / "data" / "outlook.json"))
