@@ -1,0 +1,45 @@
+0. fingerprints
+   48 files, 0 differ
+1. rebuilt: (our miss, hardest rival, won, won of last 8, word, rival), share of average quarter then of own quarter
+   19 quarters, days held at least 72 ; 52 rivals rebuilt of 64
+   [(7.4, 11.1, 13, 6, 'caution', "official over last year's forecast ^0.5"), (6.6, 10.9, 13, 6, 'caution', "official over last year's forecast ^0.5")]
+   first output, quarter by quarter: 35 compared, largest difference 0.05 points (rounding: 0.05)
+2. other turbine limits (hindsight; they never raise the word)
+   15000: (10.4, 11.1, 10, 4, 'skip') (10.4, 10.9, 10, 4, 'skip')
+   17500: (7.9, 11.1, 11, 4, 'caution') (7.7, 10.9, 11, 4, 'caution')
+   20000: (5.8, 11.1, 12, 5, 'caution') (5.6, 10.9, 12, 5, 'caution')
+   22500: (4.6, 11.1, 14, 7, 'worth building') (4.3, 10.9, 14, 7, 'worth building')
+   25000: (4.8, 11.1, 14, 7, 'worth building') (4.5, 10.9, 14, 7, 'worth building')
+   27500: (6.1, 11.1, 13, 6, 'caution') (5.6, 10.9, 13, 6, 'caution')
+   30000: (7.4, 11.1, 13, 6, 'caution') (6.6, 10.9, 13, 6, 'caution')
+   32500: (8.5, 11.1, 13, 6, 'caution') (7.5, 10.9, 13, 6, 'caution')
+   35000: (9.2, 11.1, 13, 6, 'caution') (8.0, 10.9, 13, 6, 'caution')
+   37500: (9.8, 11.1, 13, 6, 'caution') (8.4, 10.9, 13, 6, 'caution')
+   40000: (10.3, 11.1, 12, 6, 'skip') (8.7, 10.9, 12, 6, 'caution')
+   21600: (4.9, 11.1, 14, 7, 'worth building') (4.6, 10.9, 14, 7, 'worth building')
+   34500: (9.1, 11.1, 13, 6, 'caution') (7.9, 10.9, 13, 6, 'caution')
+   chance of 13 or more of 19 by coin toss: 8%
+   wins turned round, same misses: average {1: 'worth building', -1: 'caution', -2: 'caution', -3: 'caution', -4: 'skip'}
+   wins turned round, same misses: own {1: 'worth building', -1: 'caution', -2: 'caution', -3: 'caution', -4: 'skip'}
+   one quarter left out, words on the two measures: {'caution / worth building': 1, 'caution / caution': 14, 'worth building / worth building': 4}
+3. rivals added by the review
+   added: 30 ; hardest of old and new: [(7.4, 10.3, 10, 6, 'caution', 'mean of official half, company middle, growth'), (6.6, 10.0, 10, 6, 'caution', 'mean of official half, company middle, growth')]
+   average 10.3% won 10 mean of official half, company middle, growth; 10.6% won 14 company middle, split by the official volumes; 11.0% won 13 fourth quarter: company middle less nine months, else official half; 11.1% won 13 official half + company middle, mean split; 11.1% won 13 official over last year's forecast ^0.5; 11.1% won 9 official ^0.3 x growth ^0.3
+   own 10.0% won 10 mean of official half, company middle, growth; 10.7% won 9 official ^0.3 x growth ^0.3; 10.7% won 13 fourth quarter: company middle less nine months, else official half; 10.9% won 13 official over last year's forecast ^0.5; 10.9% won 13 official half + company middle, mean split; 11.1% won 13 summer by April to September: over forecast ^0.5
+   fewest wins against any single rival (9, 'official ^0.3 x growth ^0.3')
+   issue dates of the official tables used: [(1, '02'), (4, '02'), (7, '02'), (10, '02')]
+   official table issued 2 days AFTER the quarter (it then holds this quarter's river), January to June quarters only, 10 :
+      average 18.0% ; our rule 9.3%, won 6
+      own 15.9% ; our rule 9.0%, won 6
+4. dates
+   leads from the 2nd of the next month: {1: (28, 31), 2: (28, 31), 3: (27, 30), 4: (48, 50)} ; same-year-ago and last quarter in print by then: True
+   all current flows wrong by one share, year-ago flows right:
+     -10% [(10.7, 11.1, 8, 3, 'skip'), (10.4, 10.9, 8, 3, 'skip')]
+     -5% [(8.0, 11.1, 13, 6, 'caution'), (7.3, 10.9, 13, 6, 'caution')]
+     -3% [(7.6, 11.1, 12, 6, 'caution'), (6.8, 10.9, 12, 6, 'caution')]
+     +3% [(7.8, 11.1, 11, 5, 'caution'), (7.2, 10.9, 11, 5, 'caution')]
+     +5% [(8.2, 11.1, 9, 4, 'skip'), (7.8, 10.9, 9, 4, 'skip')]
+5. years printed less nine months
+   fourth quarters that match reported.csv: 9 of 9
+6. mean capped flow of five quarters by a plain second reading of the raw files (values not shown)
+   quarters that differ: 0 of 5
