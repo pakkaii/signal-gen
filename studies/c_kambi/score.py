@@ -42,6 +42,9 @@ def rivals(M, R, t):
     cut = qend(t) + dt.timedelta(5)
     r = [m for d, m in R if d <= cut]
     f["rng"] = r[-1] if r else f["a4"]
+    for p in csv.DictReader(open(D / "pre.csv", encoding="utf-8")):      # margin told early by Kambi for this very quarter
+        if idx(p["quarter"]) == t and dt.date.fromisoformat(p["printed"]) <= cut:
+            f["rng"] = float(p["value"])
     done = [M[i] for i in range(t - t % 4, t)]
     f["rest"] = (4 * f["rng"] - sum(done)) / (4 - len(done))
     f["ls"] = f["last"] + avg([M[i] - M[i - 1] for i in same if i - 1 in M])
