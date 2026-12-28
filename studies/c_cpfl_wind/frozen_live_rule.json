@@ -1,0 +1,26 @@
+{
+ "written": "28 December 2026, before any forecast for October to December 2026 was worked out and before the quarter was over. It adds to frozen_choices.json, which stays unchanged.",
+ "figure": "CPFL Energia (Brazil): row Wind of the table 'Generated Energy' in the earnings release for October to December 2026, GWh, column for the quarter, first printed figure. All output of its wind farms, after cuts ordered by the grid operator.",
+ "if_only_the_year_is_printed": "Year 2026 less 1,947 GWh, the nine months as first printed on 16 November 2026 (release for July to September 2026, page 27, https://web.quartr.com/m/documents/4020521, read again on 28 December 2026). The three printed quarters (585, 579, 783) add up to the same 1,947. A later change of the nine months does not alter this number. If quarter and year stand side by side, the printed quarter counts.",
+ "main": "Column MAIN: counted output of the 44 farms x (printed / counted, summed over October 2025 to September 2026). The exact formula that was tested, from score.py. Missed by 1.7% in the test.",
+ "second_lines": {
+  "YEAR_AGO_RATIO": "counted output x the ratio of October to December 2025. Missed by 1.0% in the test and beat the main formula in 11 of 13 quarters. It was named before the score but not as the main formula, so it stays a second line and never moves the verdict. The review likes it best.",
+  "PLAIN_COUNT": "counted output as it is, no ratio (3.0%)"
+ },
+ "benchmark": {
+  "column": "BENCHMARK",
+  "formula": "Wind output per installed megawatt in Rio Grande do Norte, Ceara and Rio Grande do Sul x CPFL's megawatts in each (842, 429, 120), added up, x a past share. Share = half the average share of the last two quarters of the same half-year (for this quarter: October to December 2025 and July to September 2026), half the share a year ago x its change over the last four printed quarters.",
+  "why": "RULES.md: the benchmark is the hardest simple forecast, and the test calls the smallest average miss the hardest. Of all forecasts without farm names in test and review this one has the smallest miss: 3.71% by the first measure (review.md, point 3: 3.7% to 4.0%). We won 9 of 13 against it, 5 of the last 8: caution, the same verdict as in the test.",
+  "not_taken": "By the second measure a mix of three such forecasts was as hard (3.83% against 3.87% for ours); won 9 of 13 too. The benchmark's first half alone missed by more (3.98%), but we won only 7 of 13 against it."
+ },
+ "beside_it": "Column FIRST_RIVAL, saved but without a line of its own: the hardest forecast of the first score, same totals x the average of last quarter's and last year's share (4.46%, won 8 of 13). In this quarter it equals the benchmark's first half, since both use the same two quarters.",
+ "simple_columns": ["LAST_QUARTER", "YEAR_AGO"],
+ "forecast_window": "7 to 14 January 2027. Not before 7 January, because ONS corrects its newest days (seen in December 2026, study c_voltalia). 14 January is the test's own forecast date, 14 days after the quarter.",
+ "missing_data": "Every half-hour of all 44 farms and of Aventura I (taken out) must be there. From 12 January a gap of up to 5% of a month at the worst place is accepted; missing hours count as nothing. The test allowed 25% of a quarter: this is stricter.",
+ "farm_list": "Fixed: farms.csv. If a farm leaves or joins one of the groups, nothing is saved and the owner decides. A whole site sold in the quarter counts to the day before the sale (same rule as Voltalia; the test had no such case).",
+ "megawatts_for_the_benchmark": "ONS's table of plants as it stands on the saving day, for this quarter only; earlier quarters keep the test's values.",
+ "stop_points": "Count or state totals on hours known since 28 December changed by over 3%; count under half or over 1.7 times last year's figure; main formula outside 0.9 to 1.15 times the plain count.",
+ "seen_when_written": "For October, November and 1 to 27 December 2026: how complete the files are, whether the two files agree, and days at zero. No output, sum or forecast.",
+ "not_independent": "Same method, same source and partly the same weather as the Voltalia line of the same day. The two are not two independent proofs.",
+ "source": "Operador Nacional do Sistema Eletrico (ONS), dados.ons.org.br, licence CC BY; added up by us"
+}

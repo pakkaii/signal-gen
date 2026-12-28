@@ -4,7 +4,7 @@ Built 2026-12-28 by `scoreboard.py`; do not edit by hand. How a win is counted: 
 
 No main forecast has been scored yet.
 
-## Main forecasts (51)
+## Main forecasts (52)
 
 These count toward the joint test and, over time, toward each verdict.
 
@@ -61,6 +61,7 @@ These count toward the joint test and, over time, toward each verdict.
 | RWE | electricity from its British gas plants, GWh | 2026Q4 |  |  (output of all British gas plants x RWE's July to September share x the usual step in that share to the next quarter) |  |  |  | not saved yet | about 2027-03-04 |
 | Genesis Energy | output of its Huntly power station, GWh | 2026Q4 |  |  (line fitted on national coal and gas output over the last 20 quarters) |  |  |  | not saved yet | about 2027-01-21 |
 | Voltalia | electricity made in Brazil, GWh | 2026Q4 |  |  (Rio Grande do Norte's wind output x the mean of three past shares (three quarters), output a year ago (one quarter)) |  |  |  | not saved yet | about 2027-03-04 |
+| CPFL Energia | electricity made by its wind farms, GWh | 2026Q4 |  |  (wind output per megawatt in three states x CPFL's megawatts there x a past share (half the average of the last two quarters of the same half-year, half the share a year ago x its change over four quarters)) |  |  |  | not saved yet | about 2027-03-18 |
 
 ## Other forecasts
 
@@ -134,6 +135,8 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | Voltalia | electricity made in Brazil (against the hardest simple forecast of the last 8 quarters), GWh | 2026Q4 |  |  (Rio Grande do Norte's wind and the north-east's solar output x Voltalia's shares of the last four quarters) |  |  |  | not saved yet | about 2027-03-04 |
 | TransAlta | output of its Alberta river dams (17 dams, rule found after the test), GWh | 2026Q4 |  |  (half: output a year ago + change in all of Alberta's hydropower; half: all of Alberta's hydropower x the share a year ago) |  |  |  | not saved yet | about 2027-02-24 |
 | TransAlta | output of its Alberta river dams (tested formula, 13 dams), GWh | 2026Q4 |  |  (half: output a year ago + change in all of Alberta's hydropower; half: all of Alberta's hydropower x the share a year ago) |  |  |  | not saved yet | about 2027-02-24 |
+| CPFL Energia | electricity made by its wind farms (ratio of the same quarter a year ago), GWh | 2026Q4 |  |  (wind output per megawatt in three states x CPFL's megawatts there x a past share (half the average of the last two quarters of the same half-year, half the share a year ago x its change over four quarters)) |  |  |  | not saved yet | about 2027-03-18 |
+| CPFL Energia | electricity made by its wind farms (output as counted), GWh | 2026Q4 |  |  (wind output per megawatt in three states x CPFL's megawatts there x a past share (half the average of the last two quarters of the same half-year, half the share a year ago x its change over four quarters)) |  |  |  | not saved yet | about 2027-03-18 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 

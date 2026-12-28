@@ -147,3 +147,20 @@ The inputs were worked out at 14:18 and left unread until the score.
 - The scorer was tried once on random numbers before the rules were committed, only to see that it runs. No result was printed.
 
 Forecasts of a reported figure, not investment advice.
+
+## Live forecast: October to December 2026
+
+*Set up on 28 December 2026. Nothing is saved yet: the quarter is not over.*
+
+- **Forecast:** wind output in GWh, by the exact formula that was tested. `forecast_live.py` rebuilds the test first (`--check`: 24 values, 0 differ) and runs the seven quarters since 2025 from the raw files. The choices are in `frozen_live_rule.json`.
+- **Beside it:** the count with the ratio of the same quarter a year ago, which the review likes best (1.0% in the test), and the plain count.
+- **To beat:** the hardest forecast without farm names. It missed by 3.7% and lost 9 of 13 to our formula. The hardest of the first score (4.5%) is saved beside it.
+- **Not new proof:** this repeats the Voltalia forecast. Same method, same source, same quarter, partly the same weather. A win in both is not two independent wins.
+- **Files checked today:** October and November are whole for all 44 farms and for Aventura I, which is taken out. No missing half-hour and no farm at zero for a whole day. The two ONS files agree to 0.02% for every group. December is whole to the 27th.
+- **What that check cannot see:** both files come from ONS. The five small farms are in neither file; the ratio carries them.
+- **Last year's quarter was not normal.** The four Gameleira farms (82 megawatts) stood still from 2 to 22 October 2025; ONS shows them as not available. Our count has the same gap, so our ratio is hardly touched. The benchmark does not know it, so its share from a year ago is probably a little low.
+- **When:** saved between 7 and 14 January 2027, because ONS corrects its newest days. **Results:** 18 March 2027, a date Quartr marks as estimated.
+- **The figure:** the row Wind of the table 'Generated Energy'. If only the year is printed, the quarter is the year less 1,947 GWh.
+- **Farms bought or sold:** none found in CPFL's release and accounts of 16 November 2026. Nobody has searched for later news yet; that is done before saving.
+
+Source: Operador Nacional do Sistema Elétrico (ONS), dados.ons.org.br, CC BY; added up by us.

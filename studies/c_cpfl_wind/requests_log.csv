@@ -10,3 +10,12 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28 between 14:16 and 14:18 (by hand),quartr,MCP,"documents 3690404, 3332487, 3001659, 2274160, 2083137, 1948835, 1854692, 1776957, 415785, 3343215",,,,"the page with the wind table of each release, one call each"
 2026-12-28 between 14:16 and 14:18 (by hand),quartr,MCP,two full-text searches in slides,,,,"wind output 2021 to 2023 and shares lost to grid cuts 2023 to 2026"
 2026-12-28 between 14:18 and 14:26 (by hand),quartr,MCP,document 3001659,,,,"release October to December 2025, pages 4 to 7: group and generation revenue"
+2026-12-28 about 15:01 (by hand),ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_10.parquet,,,,"answered, but not kept: a wrong path in my helper stopped it before saving; asked once more"
+2026-12-28T15:02:12+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_10.parquet,200,18126905,"Wed, 23 Dec 2026 14:58:51 GMT",data/live/raw/wind_2026_10.parquet
+2026-12-28T15:02:25+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_11.parquet,200,14509146,"Mon, 28 Dec 2026 13:50:49 GMT",data/live/raw/wind_2026_11.parquet
+2026-12-28T15:02:38+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_12.parquet,200,13289358,"Mon, 28 Dec 2026 13:41:47 GMT",data/live/raw/wind_2026_12.parquet
+2026-12-28 between 14:59 and 15:01 (by hand),quartr,MCP,event list 16466 from 2026-11-01,,,,"next results 18 March 2027, marked estimated; nothing else since 16 November (live set-up)"
+2026-12-28 between 14:59 and 15:01 (by hand),quartr,MCP,document 4020521,,,,"release July to September 2026, pages 26 to 28: nine months 1,947 GWh"
+2026-12-28 between 14:59 and 15:01 (by hand),quartr,MCP,"full-text search, documents since November 2026",,,,"wind farms bought, sold or opened: none found"
+2026-12-28 between 14:59 and 15:01 (by hand),quartr,MCP,"full-text search, documents of 16 November 2026",,,,"events after the quarter, installed megawatts"
+2026-12-28 between 14:59 and 15:01 (by hand),quartr,MCP,document 4020522,,,,"accounts July to September 2026, pages 58 and 59: events after the quarter, no farm deal"
