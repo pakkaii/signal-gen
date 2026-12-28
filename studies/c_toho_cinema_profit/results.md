@@ -1,6 +1,15 @@
 # Toho: do its monthly box office notices forecast the profit of its cinemas?
 
-*Draft, not yet independently reviewed. Tested 28 December 2026.*
+*Tested 28 December 2026. Independently reviewed the same day (`review.md`): build with caution stands.*
+
+**Corrections by the reviewer, 28 December 2026:**
+
+1. **"No cinema profit figure seen" cannot be proven.** An idea scout of this project had read every cinema profit into a private file 11 minutes before the rules were committed. The scout's card also gave the shape of the formula: last year's profit plus a fixed share of the extra revenue. The page did not say so. The word does not depend on it: any share from 0.20 to 0.48 gives at least "build with caution".
+2. **Harder simple forecasts exist.** The hardest found in review misses by 25.6% on the main measure (won 25 of 38 and 5 of the last 8) and 26.4% on the second (24 of 36). The word is the same on both.
+3. **"No version passes both" depends on how it is counted.** If the simple forecast uses the same share as ours, a share of 0.25 or 0.30 passes both measures. This was seen after the score, so it cannot raise the verdict.
+4. **Two forecasts from Toho's other notice (the films it distributes) were left out without a word.** Mixed with older quarters, one of them is the hardest on the main measure.
+
+The first score below is unchanged.
 
 ## Verdict
 
