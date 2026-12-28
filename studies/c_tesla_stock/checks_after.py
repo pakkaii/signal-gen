@@ -39,3 +39,12 @@ for how in "PL":
     top = sorted(gain, key=gain.get)[-2:]; z = [q for q in qs if q not in top]; h2 = min(names, key=lambda k: m({q: X[q][1][k] for q in qs}, how, z)); w = [abs(M[q] - act[q]) < abs(X[q][1][h2] - act[q]) for q in z]
     print(f"6. {how}: without our two best quarters {top}: {sum(w)}/{len(z)}, last 8 {sum(w[-8:])}, {m(M, how, z):.2%} v {m({q: X[q][1][h2] for q in qs}, how, z):.2%} {h2} -> {s.verdict(len(z), sum(w), sum(w[-8:]), m(M, how, z), m({q: X[q][1][h2] for q in qs}, how, z))}")
     print(f"7. {how}: mean gain on {h}: {st.mean(gain.values()):.2%}, standard error {st.stdev(gain.values()) / math.sqrt(len(qs)):.2%}")
+# 8. company number for the gap joined with every other rival as the fallback, and with halves of two; not named before the score
+for how in "PL":
+    r = []
+    for a in names:
+        f = {q: X[q][1]["A38 guided gap, else last"] if q in s.ggap else X[q][1][a] for q in qs}; r.append((m(f, how), sum(abs(M[q] - act[q]) < abs(f[q] - act[q]) for q in qs), sum(abs(M[q] - act[q]) < abs(f[q] - act[q]) for q in qs[-8:]), "guided gap, else " + a))
+    for a, b in itertools.combinations(names, 2):
+        f = {q: X[q][1]["A38 guided gap, else last"] if q in s.ggap else (X[q][1][a] + X[q][1][b]) / 2 for q in qs}; r.append((m(f, how), sum(abs(M[q] - act[q]) < abs(f[q] - act[q]) for q in qs), sum(abs(M[q] - act[q]) < abs(f[q] - act[q]) for q in qs[-8:]), f"guided gap, else half {a} + half {b}"))
+    r.sort(); print(f"8. {how}: best of {len(r)}:"); [print(f"   {x[0]:.2%} we win {x[1]}, last 8 {x[2]}: {x[3]} -> {s.verdict(26, x[1], x[2], m(M, how), x[0])}") for x in r[:4]]
+    one = [x for x in r if "half A" not in x[3]][:3]; print("   single fallbacks only:"); [print(f"   {x[0]:.2%} we win {x[1]}, last 8 {x[2]}: {x[3]} -> {s.verdict(26, x[1], x[2], m(M, how), x[0])}") for x in one]

@@ -1,0 +1,70 @@
+1. rebuilt by hand, largest difference from the scorer: 0.000 million
+2. leftover (printed less MAIN), million and as cars at last quarter's cost; change printed; change by MAIN
+   2016Q2     +73    +1388 cars      +282    +209
+   2016Q3      -7     -104 cars       +37     +43
+   2016Q4     +59     +954 cars      +225    +166
+   2017Q1     +96    +1376 cars      +125     +29
+   2017Q2     +82    +1236 cars      +329    +247
+   2017Q3      +9     +120 cars       -52     -61
+   2017Q4     -13     -173 cars      -404    -392
+   2018Q1    -219    -2991 cars      +112    +331
+   2018Q2    -327    -4459 cars      +596    +923
+   2018Q3    +155    +2372 cars       -65    -220
+   2018Q4    +149    +2750 cars       -76    -225
+   2019Q1    -175    -3313 cars      +569    +744
+   2019Q2    -166    -3520 cars      -551    -385
+   2019Q3     +21     +469 cars       -17     -39
+   2019Q4     +76    +1779 cars      -227    -303
+   2024Q1     +16     +455 cars     +1698   +1682
+   2024Q2    -280    -7642 cars     -1493   -1213
+   2024Q3    +444   +12159 cars      +696    +252
+   2024Q4    -762   -22062 cars     -2010   -1248
+   2025Q1    +443   +13297 cars     +1307    +864
+   2025Q2    +233    +6712 cars     +1141    +908
+   2025Q3    -189    -5261 cars     -1972   -1783
+   2025Q4    -138    -3894 cars      +433    +571
+   2026Q1    +297    +8836 cars     +1993   +1696
+   2026Q2    +102    +2855 cars      -913   -1015
+   2026Q3    +100    +2827 cars      -686    -786
+   2016-2019: mean leftover -12, middle size 82, mean size of printed change 244
+   2024 on: mean leftover +24, middle size 233, mean size of printed change 1304
+   correlation of printed change with MAIN's change: 0.97
+3. stock as share of the quarter's revenue: mean 31%, lowest 15%, highest 59%; last 8 mean 22%; under 15%: []
+   printed change as share of revenue: mean size 6.5%; change from quarter to quarter as share of the stock: mean size 20.9%
+4. up or down called right: 26 of 26; last 8: 8; always calling the way of a year ago: 14
+5. P: MAIN 6.71%; best of 1035 half-and-half mixes of two rivals:
+   16.60% we win 19, last 8 7: A12 last x season, 2 years + A40 guided gap, else average 4  -> build with caution (one flipped win breaks it)
+   16.67% we win 22, last 8 8: A38 guided gap, else last + A40 guided gap, else average 4  -> worth building
+   16.89% we win 19, last 8 7: A12 last x season, 2 years + A45 half guided gap, half average 6  -> build with caution (one flipped win breaks it)
+   16.98% we win 21, last 8 7: A12 last x season, 2 years + A46 half guided gap, half average 8  -> worth building
+   17.04% we win 20, last 8 7: A12 last x season, 2 years + A44 half guided gap, half average 4  -> worth building
+   fewest wins against any mix within 10% of the best: 18
+5. L: MAIN 5.71%; best of 1035 half-and-half mixes of two rivals:
+   16.18% we win 21, last 8 5: A40 guided gap, else average 4 + A44 half guided gap, half average 4  -> build with caution (one flipped win breaks it)
+   16.48% we win 21, last 8 5: A40 guided gap, else average 4 + A45 half guided gap, half average 6  -> build with caution (one flipped win breaks it)
+   16.48% we win 20, last 8 5: A40 guided gap, else average 4 + A46 half guided gap, half average 8  -> build with caution (one flipped win breaks it)
+   16.49% we win 20, last 8 5: A40 guided gap, else average 4 + A43 half guided gap, half average 3  -> build with caution (one flipped win breaks it)
+   16.50% we win 21, last 8 5: A20 half last, half average 4 + A40 guided gap, else average 4  -> build with caution (one flipped win breaks it)
+   fewest wins against any mix within 10% of the best: 18
+6. P: without our two best quarters ['2025Q3', '2024Q4']: 15/24, last 8 7, 6.28% v 14.85% A12 last x season, 2 years -> build with caution
+7. P: mean gain on A43 half guided gap, half average 3: 10.92%, standard error 2.24%
+6. L: without our two best quarters ['2026Q1', '2024Q1']: 20/24, last 8 7, 5.76% v 12.82% A40 guided gap, else average 4 -> worth building
+7. L: mean gain on A40 guided gap, else average 4: 10.46%, standard error 3.13%
+8. P: best of 1081:
+   15.21% we win 18, last 8 5: guided gap, else half A11 last + season, 2 years + half A42 half A41, half average 4 -> build with caution
+   15.54% we win 18, last 8 6: guided gap, else half A12 last x season, 2 years + half A42 half A41, half average 4 -> build with caution
+   15.68% we win 18, last 8 7: guided gap, else half A07 average 6 + half A12 last x season, 2 years -> build with caution
+   15.70% we win 20, last 8 6: guided gap, else half A05 average 3 + half A11 last + season, 2 years -> worth building
+   single fallbacks only:
+   16.32% we win 16, last 8 6: guided gap, else A11 last + season, 2 years -> build with caution
+   16.52% we win 21, last 8 7: guided gap, else A19 half last, half average 3 -> worth building
+   16.52% we win 21, last 8 7: guided gap, else A43 half guided gap, half average 3 -> worth building
+8. L: best of 1081:
+   15.87% we win 18, last 8 5: guided gap, else half A11 last + season, 2 years + half A42 half A41, half average 4 -> build with caution
+   15.93% we win 20, last 8 5: guided gap, else half A06 average 4 + half A20 half last, half average 4 -> build with caution (one flipped win breaks it)
+   15.93% we win 20, last 8 5: guided gap, else half A06 average 4 + half A44 half guided gap, half average 4 -> build with caution (one flipped win breaks it)
+   15.93% we win 20, last 8 5: guided gap, else half A20 half last, half average 4 + half A40 guided gap, else average 4 -> build with caution (one flipped win breaks it)
+   single fallbacks only:
+   16.17% we win 22, last 8 7: guided gap, else A06 average 4 -> worth building
+   16.17% we win 22, last 8 7: guided gap, else A40 guided gap, else average 4 -> worth building
+   16.68% we win 20, last 8 6: guided gap, else A15 half year ago, half average 3 -> worth building
