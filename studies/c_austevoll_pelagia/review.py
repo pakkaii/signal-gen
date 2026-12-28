@@ -106,3 +106,45 @@ if __name__ == "__main__":
     for i, t in ((0, "rivals already there"), (1, "ADDED rivals")):
         print("\n" + t + ": share of average quarter | of the quarter itself")
         for k in R[QS[0]][i]: print(f"  {k:45s}", line(duel(O, {q: R[q][i][k] for q in QS})))
+    # ---- written after the list above was committed; information only, none can raise the word
+    allr = {k: {q: {**R[q][0], **R[q][1]}[k] for q in QS} for i in (0, 1) for k in R[QS[0]][i]}
+    H0 = allr["fitted weights"]
+    def hard(o, qs=QS, pool=allr):
+        r = {k: duel(o, x, qs) for k, x in pool.items()}; a = min(r, key=lambda k: r[k][0][3]); b = min(r, key=lambda k: r[k][1][3]); return a, r[a][0], b, r[b][1]
+    def show(t, o, qs=QS, pool=allr):
+        a, x, b, y = hard(o, qs, pool); f = lambda z: f"won {z[0]}/{len(qs)} last8 {z[1]} {z[2]:.1%} v {z[3]:.1%} {z[4]}"; print(f"  {t:52s} {f(x)} [{a}] | {f(y)} [{b}]")
+    oldp = {k: allr[k] for k in R[QS[0]][0]}
+    print("\n2. HARDEST, old rivals then all (no quota figures from ICES in any of them)"); show("old", O, pool=oldp); show("old and added", O)
+    print("   forecast by forecast, which quarters lost to the fitted weights:", [nm_(q) for q in QS if abs(O[q] - rep[q]) >= abs(H0[q] - rep[q])])
+    for t, qs in (("2015 to 2019", [q for q in QS if q < 8080]), ("2024 on", [q for q in QS if q >= 8096]), ("last 8", QS[-8:]), ("fourth quarters", [q for q in QS if q % 4 == 3])): show(t, O, qs)
+    words = {}
+    for z in QS:
+        a, x, b, y = hard(O, [q for q in QS if q != z]); w = f"{x[4]} / {y[4]}"; words[w] = words.get(w, 0) + 1
+    print("   each quarter left out in turn:", words)
+    for few in (6, 10, 12):
+        FEW = few; show(f"fitted weights from {few} quarters on", O, pool={"fitted": {q: fit(q, [mac, rest])[q] for q in QS}})
+    FEW = 8
+    print("\n3. PLANTS: ours with another list, against the hardest of all rivals")
+    V = {"F633 out in 2018 (other buyer's number)": plants(f633=(2014, 2015)), "R131 only from 2018, F633 never": plants(f633=(1, 1), r131=(2018, 2026)), "today's register for every year (later knowledge)": (d.plant.isin(CORE + ["F633", "R131", "R79"])) & nor,
+         "Floro never taken out (a sale missed)": plants(floro=(2014, 2026)), "Floro out from the start": plants(floro=(1, 1)), "H50 out from the start": plants(h50=(1, 1))}
+    for p in CORE: V[f"{p} left out"] = plants(extra_out=(p,))
+    for t, m in V.items():
+        L_ = add(m); show(t, {q: ours(q, L_) for q in QS})
+    base = {q: ours(q) for q in QS}; L_ = add(V["F633 out in 2018 (other buyer's number)"]); print("   2018Q1 miss as fixed and with F633 out:", f"{base[8072] / rep[8072] - 1:+.1%} {ours(8072, L_) / rep[8072] - 1:+.1%}; F633 is {1 - L_[8072] / own[8072]:.1%} of the landed weight then")
+    big = [(own[q] and (d[plants() & (d.q == q)].groupby("plant").w.sum().max() / own[q])) for q in QS[-8:]]; print("   largest single plant, share of ours, last 8:", f"{min(big):.0%} to {max(big):.0%}")
+    print("   buyer's number on the slips at our plants, share of weight by quarter 2021Q3-2022Q3:", {nm_(q): f"{d[plants() & (d.q == q) & d.buyer.notna()].w.sum() / own[q]:.0%}" for q in range(8086, 8091)})
+    print("\n4. LATE SLIPS: only slips whose LAST change was by day s after the quarter's end count in the forecast quarter (the least a file saved then can have held); the ratio uses whole quarters")
+    for s in (0, 3, 5, 10, 20, 35):
+        Z = add(plants() & (d.after <= s)); m = [1 - Z[q] / own[q] for q in QS]; show(f"day {s}: missing, middle {st.median(m):.1%}, most {max(m):.1%}", {q: ours(q, Lq=Z) for q in QS})
+    Z = add(plants() & (d.after <= 10)); m = {nm_(q): f"{1 - Z[q] / own[q]:.0%}" for q in QS if 1 - Z[q] / own[q] > .05}; print("   quarters over 5% late on day 10:", m, "| last 8:", [f"{1 - Z[q] / own[q]:.1%}" for q in QS[-8:]])
+    for s in (3, 10): Z = add(plants() & (d["left"] >= s)); show(f"tester's check, last {s} days gone in count and ratio", {q: ours(q, Z) for q in QS})
+    print("   share of our weight landed in the last 10 days of the quarter:", f"middle {st.median(1 - Z[q] / own[q] for q in QS):.0%}, most {max(1 - Z[q] / own[q] for q in QS):.0%}")
+    print("\n5. SMALL CLAIMS OF THE DRAFT")
+    r_ = {q: rep[q] / own[q] - 1 for q in QS}; far = [q for q in QS if q >= 8072]
+    print("   ours too high in springs since 2018:", sum(O[q] > rep[q] for q in far if q % 4 == 1), "of", sum(q % 4 == 1 for q in far), "| too low in summers:", sum(O[q] < rep[q] for q in far if q % 4 == 2), "of", sum(q % 4 == 2 for q in far))
+    late = [r_[q] for q in QS if q >= 8068 and q % 4 != 1]; print("   reported above landed outside spring since 2017:", f"{min(late):.0%} to {max(late):.0%};", sum(.055 <= x <= .255 for x in late), "of", len(late), "between 6% and 25%")
+    print("   worst in % of the quarter itself:", [f"{nm_(q)} {O[q] / rep[q] - 1:+.0%}" for q in sorted(QS, key=lambda q: -abs(O[q] / rep[q] - 1))[:8]])
+    av = st.mean(rep[q] for q in QS); print("   last 8, miss in % of the average of all 31 and of the quarter:", *(f"{t} {st.mean(abs(x[q] - rep[q]) for q in QS[-8:]) / av:.1%} {st.mean(abs(x[q] - rep[q]) / rep[q] for q in QS[-8:]):.1%};" for t, x in (("ours", O), ("fitted weights", H0), ("rival 16", allr["16 half 1, half 12"]), ("rival 15", allr["15 half 1, half fitted"]))))
+    e4 = [q for q in QS if q % 4 == 3]; print("   fourth quarters, leftover of the estimate alone: miss", f"{st.mean(abs(estimate(q)[0] - rep[q]) for q in e4) / st.mean(rep[q] for q in e4):.1%} {st.mean(abs(estimate(q)[0] / rep[q] - 1) for q in e4):.1%}; ours nearer in", sum(abs(O[q] - rep[q]) < abs(estimate(q)[0] - rep[q]) for q in e4), "of", len(e4), "| since 2024:", sum(abs(O[q] - rep[q]) < abs(estimate(q)[0] - rep[q]) for q in e4 if q > 8095), "of 2")
+    b = lambda p, y: set(d[(d.plant == p) & (Y == y) & d.buyer.notna()].buyer)
+    print("   2014: does the plant share a buyer's number with one of the eight?", {p: bool(b(p, 2014) & set().union(*(b(c, 2014) for c in CORE))) for p in ("SF225", "T274", "H50", "F633", "R131")}, "| F633: same buyer in 2015 and 2018:", b("F633", 2015) == b("F633", 2018), "| Floro: same buyer in 2016 and 2018:", bool(b("SF225", 2016) & b("SF225", 2018)))

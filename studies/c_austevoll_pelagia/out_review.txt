@@ -1,0 +1,88 @@
+1. REBUILD: 31 quarters; own landings against data/landings.csv, largest gap in 1,000 t: 0.0
+lead days 28 35 49
+
+rivals already there: share of average quarter | of the quarter itself
+  fitted weights                                won 22 last8 4 5.26% v 9.86% caution | won 22 last8 4 7.49% v 11.37% caution
+  national x share a year ago                   won 26 last8 6 5.26% v 9.89% worth building | won 26 last8 6 7.49% v 11.86% worth building
+  national x share of last four                 won 20 last8 5 5.26% v 9.92% caution | won 20 last8 5 7.49% v 11.42% caution
+  main kinds x share of last four               won 22 last8 6 5.26% v 10.53% caution (held) | won 22 last8 6 7.49% v 11.91% caution (held)
+  main kinds x share a year ago                 won 21 last8 4 5.26% v 9.96% caution | won 21 last8 4 7.49% v 11.44% caution
+  with landings abroad x share of last four     won 23 last8 4 5.26% v 11.01% caution | won 23 last8 4 7.49% v 12.45% caution
+  year ago                                      won 28 last8 8 5.26% v 25.04% worth building | won 28 last8 8 7.49% v 31.21% worth building
+  year ago + share x change                     won 26 last8 6 5.26% v 9.98% worth building | won 26 last8 6 7.49% v 12.98% worth building
+  estimate, seasons of 2 years                  won 24 last8 4 5.26% v 14.47% caution | won 24 last8 4 7.49% v 23.10% caution
+  half fitted, half estimate (1 year)           won 23 last8 6 5.26% v 10.09% worth building | won 23 last8 6 7.49% v 14.88% worth building
+
+ADDED rivals: share of average quarter | of the quarter itself
+  1 species x season                            won 25 last8 6 5.26% v 9.64% worth building | won 25 last8 6 7.49% v 11.71% worth building
+  2 species, season counted more                won 20 last8 4 5.26% v 9.84% caution | won 20 last8 4 7.49% v 11.55% caution
+  3 three groups                                won 22 last8 4 5.26% v 10.89% caution | won 22 last8 4 7.49% v 12.29% caution
+  4 species, fitted on shares                   won 21 last8 4 5.26% v 12.05% caution | won 21 last8 4 7.49% v 12.95% caution
+  5 species, last 8                             won 23 last8 5 5.26% v 10.09% caution (held) | won 23 last8 5 7.49% v 11.63% caution (held)
+  6 species, last 12                            won 24 last8 5 5.26% v 10.14% caution (held) | won 24 last8 5 7.49% v 11.82% caution (held)
+  7 national x season share, 2 years            won 22 last8 4 5.26% v 9.25% caution | won 22 last8 4 7.49% v 10.86% caution
+  8 national x season share, 3 years            won 20 last8 4 5.26% v 9.18% caution | won 20 last8 4 7.49% v 11.14% caution
+  9 national x share of last eight              won 21 last8 4 5.26% v 10.38% caution | won 21 last8 4 7.49% v 11.78% caution
+  10 district                                   won 23 last8 5 5.26% v 9.88% caution (held) | won 23 last8 5 7.49% v 11.51% caution (held)
+  11 district x season                          won 25 last8 5 5.26% v 9.74% caution (held) | won 25 last8 5 7.49% v 11.72% caution (held)
+  12 estimate updated                           won 21 last8 3 5.26% v 11.35% caution | won 21 last8 3 7.49% v 13.82% caution
+  13 estimate updated, growth                   won 23 last8 3 5.26% v 14.09% caution | won 23 last8 3 7.49% v 17.55% caution
+  14 estimate in Q4, fitted else                won 20 last8 2 5.26% v 8.66% caution | won 20 last8 2 7.49% v 10.33% caution
+  15 half 1, half fitted                        won 20 last8 5 5.26% v 8.58% caution | won 20 last8 5 7.49% v 9.90% caution
+  16 half 1, half 12                            won 18 last8 4 5.26% v 8.14% caution | won 18 last8 4 7.49% v 10.20% caution
+  17 half fitted, half 12                       won 19 last8 5 5.26% v 8.63% caution | won 19 last8 5 7.49% v 11.17% caution
+  18 half 1, half share a year ago              won 25 last8 6 5.26% v 9.76% worth building | won 25 last8 6 7.49% v 11.78% worth building
+  19 half fitted, half estimate (2 years)       won 22 last8 7 5.26% v 8.48% caution (held) | won 22 last8 7 7.49% v 13.09% caution (held)
+  20 half fitted, half main kinds a year ago    won 20 last8 4 5.26% v 8.82% caution | won 20 last8 4 7.49% v 9.95% caution
+
+2. HARDEST, old rivals then all (no quota figures from ICES in any of them)
+  old                                                  won 22/31 last8 4 5.3% v 9.9% caution [fitted weights] | won 22/31 last8 4 7.5% v 11.4% caution [fitted weights]
+  old and added                                        won 18/31 last8 4 5.3% v 8.1% caution [16 half 1, half 12] | won 20/31 last8 5 7.5% v 9.9% caution [15 half 1, half fitted]
+   forecast by forecast, which quarters lost to the fitted weights: ['2017Q4', '2018Q1', '2019Q2', '2024Q2', '2024Q3', '2025Q1', '2026Q1', '2026Q2', '2026Q3']
+  2015 to 2019                                         won 12/20 last8 3 5.3% v 8.1% caution [19 half fitted, half estimate (2 years)] | won 14/20 last8 4 7.1% v 11.5% caution [15 half 1, half fitted]
+  2024 on                                              won 3/11 last8 2 5.2% v 4.0% skip [14 estimate in Q4, fitted else] | won 3/11 last8 2 8.1% v 5.2% skip [14 estimate in Q4, fitted else]
+  last 8                                               won 2/8 last8 2 5.5% v 4.7% skip [14 estimate in Q4, fitted else] | won 2/8 last8 2 8.4% v 6.2% skip [14 estimate in Q4, fitted else]
+  fourth quarters                                      won 4/7 last8 4 3.4% v 3.4% skip [half fitted, half estimate (1 year)] | won 4/7 last8 4 2.9% v 3.9% caution [half fitted, half estimate (1 year)]
+   each quarter left out in turn: {'caution / caution': 31}
+  fitted weights from 6 quarters on                    won 22/31 last8 4 5.3% v 9.8% caution [fitted] | won 22/31 last8 4 7.5% v 11.2% caution [fitted]
+  fitted weights from 10 quarters on                   won 21/31 last8 4 5.3% v 9.7% caution [fitted] | won 21/31 last8 4 7.5% v 11.4% caution [fitted]
+  fitted weights from 12 quarters on                   won 21/31 last8 4 5.3% v 9.6% caution [fitted] | won 21/31 last8 4 7.5% v 11.3% caution [fitted]
+
+3. PLANTS: ours with another list, against the hardest of all rivals
+  F633 out in 2018 (other buyer's number)              won 19/31 last8 4 5.1% v 8.1% caution [16 half 1, half 12] | won 20/31 last8 5 7.4% v 9.9% caution [15 half 1, half fitted]
+  R131 only from 2018, F633 never                      won 18/31 last8 4 5.8% v 8.1% caution [16 half 1, half 12] | won 19/31 last8 5 8.1% v 9.9% caution [15 half 1, half fitted]
+  today's register for every year (later knowledge)    won 19/31 last8 4 6.6% v 8.1% caution [16 half 1, half 12] | won 19/31 last8 5 8.7% v 9.9% caution [15 half 1, half fitted]
+  Floro never taken out (a sale missed)                won 17/31 last8 3 5.8% v 8.1% caution [16 half 1, half 12] | won 17/31 last8 3 8.5% v 9.9% caution [15 half 1, half fitted]
+  Floro out from the start                             won 18/31 last8 4 6.2% v 8.1% caution [16 half 1, half 12] | won 19/31 last8 5 8.6% v 9.9% caution [15 half 1, half fitted]
+  H50 out from the start                               won 20/31 last8 4 6.0% v 8.1% caution [16 half 1, half 12] | won 18/31 last8 5 8.2% v 9.9% caution [15 half 1, half fitted]
+  R150 left out                                        won 13/31 last8 3 12.6% v 8.1% skip [16 half 1, half 12] | won 14/31 last8 3 14.4% v 9.9% skip [15 half 1, half fitted]
+  SF104 left out                                       won 13/31 last8 4 7.8% v 8.1% skip [16 half 1, half 12] | won 15/31 last8 4 10.5% v 9.9% skip [15 half 1, half fitted]
+  SF189 left out                                       won 19/31 last8 3 6.5% v 8.1% caution [16 half 1, half 12] | won 19/31 last8 5 7.4% v 9.9% caution [15 half 1, half fitted]
+  SF72 left out                                        won 13/31 last8 3 8.5% v 8.1% skip [16 half 1, half 12] | won 14/31 last8 3 12.2% v 9.9% skip [15 half 1, half fitted]
+  N1036 left out                                       won 12/31 last8 1 8.0% v 8.1% skip [16 half 1, half 12] | won 15/31 last8 2 10.2% v 9.9% skip [15 half 1, half fitted]
+  N830 left out                                        won 15/31 last8 3 6.7% v 8.1% skip [16 half 1, half 12] | won 16/31 last8 2 9.5% v 9.9% skip [15 half 1, half fitted]
+  M314 left out                                        won 12/31 last8 2 7.1% v 8.1% skip [16 half 1, half 12] | won 17/31 last8 3 10.7% v 9.9% skip [15 half 1, half fitted]
+  T212 left out                                        won 16/31 last8 4 6.5% v 8.1% caution [16 half 1, half 12] | won 13/31 last8 1 9.6% v 9.9% skip [15 half 1, half fitted]
+   2018Q1 miss as fixed and with F633 out: +15.4% +5.6%; F633 is 8.4% of the landed weight then
+   largest single plant, share of ours, last 8: 18% to 45%
+   buyer's number on the slips at our plants, share of weight by quarter 2021Q3-2022Q3: {'2021Q3': '100%', '2021Q4': '100%', '2022Q1': '79%', '2022Q2': '0%', '2022Q3': '0%'}
+
+4. LATE SLIPS: only slips whose LAST change was by day s after the quarter's end count in the forecast quarter (the least a file saved then can have held); the ratio uses whole quarters
+  day 0: missing, middle 7.7%, most 29.3%              won 15/31 last8 4 9.6% v 8.1% skip [16 half 1, half 12] | won 16/31 last8 6 11.3% v 9.9% skip [15 half 1, half fitted]
+  day 3: missing, middle 3.7%, most 20.3%              won 17/31 last8 3 7.9% v 8.1% skip [16 half 1, half 12] | won 19/31 last8 5 9.2% v 9.9% skip [15 half 1, half fitted]
+  day 5: missing, middle 3.1%, most 20.3%              won 17/31 last8 3 7.4% v 8.1% skip [16 half 1, half 12] | won 19/31 last8 5 8.5% v 9.9% caution [15 half 1, half fitted]
+  day 10: missing, middle 3.1%, most 20.3%             won 17/31 last8 3 7.1% v 8.1% caution [16 half 1, half 12] | won 20/31 last8 5 8.1% v 9.9% caution [15 half 1, half fitted]
+  day 20: missing, middle 2.6%, most 19.1%             won 17/31 last8 3 7.0% v 8.1% caution [16 half 1, half 12] | won 20/31 last8 5 7.9% v 9.9% caution [15 half 1, half fitted]
+  day 35: missing, middle 2.1%, most 19.1%             won 18/31 last8 3 5.8% v 8.1% caution [16 half 1, half 12] | won 21/31 last8 5 7.4% v 9.9% caution [15 half 1, half fitted]
+   quarters over 5% late on day 10: {'2017Q3': '6%', '2017Q4': '8%', '2018Q1': '20%', '2018Q2': '10%', '2018Q4': '18%', '2025Q1': '6%', '2025Q2': '13%', '2025Q3': '7%', '2026Q1': '6%'} | last 8: ['0.9%', '5.7%', '12.7%', '6.9%', '4.2%', '5.6%', '0.5%', '0.6%']
+  tester's check, last 3 days gone in count and ratio  won 18/31 last8 4 6.9% v 8.1% caution [16 half 1, half 12] | won 22/31 last8 5 8.9% v 9.9% caution (held) [15 half 1, half fitted]
+  tester's check, last 10 days gone in count and ratio won 11/31 last8 5 13.6% v 8.1% skip [16 half 1, half 12] | won 11/31 last8 4 15.9% v 9.9% skip [15 half 1, half fitted]
+   share of our weight landed in the last 10 days of the quarter: middle 7%, most 50%
+
+5. SMALL CLAIMS OF THE DRAFT
+   ours too high in springs since 2018: 5 of 5 | too low in summers: 5 of 5
+   reported above landed outside spring since 2017: -6% to 47%; 11 of 17 between 6% and 25%
+   worst in % of the quarter itself: ['2019Q2 +34%', '2018Q3 -29%', '2026Q2 +20%', '2019Q3 -19%', '2018Q1 +15%', '2024Q2 +15%', '2025Q2 +14%', '2026Q3 -13%']
+   last 8, miss in % of the average of all 31 and of the quarter: ours 4.6% 8.4%; fitted weights 5.8% 7.7%; rival 16 4.3% 7.2%; rival 15 5.5% 8.1%;
+   fourth quarters, leftover of the estimate alone: miss 5.1% 4.7%; ours nearer in 4 of 7 | since 2024: 0 of 2
+   2014: does the plant share a buyer's number with one of the eight? {'SF225': True, 'T274': True, 'H50': True, 'F633': False, 'R131': True} | F633: same buyer in 2015 and 2018: True | Floro: same buyer in 2016 and 2018: False

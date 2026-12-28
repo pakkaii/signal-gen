@@ -1,22 +1,33 @@
 # Austevoll Seafood (Norway): tonnes of fish received by its half-owned firm Pelagia, from landing slips
 
-Draft, not yet independently reviewed. Tested on 28 December 2026.
+Tested and independently reviewed on 28 December 2026. Final word: **build with caution** (review: `review.md`). The review found harder guesses than the draft had; the word stayed.
 
 ## Verdict
 
-**Build with caution.** Norway publishes every landing of fish with the number of the plant that received it. Added up over Pelagia's plants, and raised by the usual gap, this gave the quarterly tonnes with an average miss of 5.3%. The best guess without plant names missed by 9.9%.
+**Build with caution.** Norway publishes every landing of fish with the number of the plant that received it. Added up over Pelagia's plants, and raised by the usual gap, this gave the quarterly tonnes with an average miss of 5.3%. The best guess without plant names, named before the test, missed by 9.9%. A harder one found by the review missed by 8.1%.
 
 **This is not Austevoll's revenue.** It is the tonnage of a joint venture. Austevoll owns half of Pelagia and books it as one line. The number is printed in every quarterly report. This test says nothing about profit or share prices.
 
 | 31 quarters, 2015 to 2019 and 2024 to September 2026 | Share of the average quarter | Share of the quarter itself |
 |---|---|---|
 | Our average miss | 5.3% | 7.5% |
-| Hardest simple forecast | 9.9% | 11.4% |
+| Hardest simple forecast named beforehand | 9.9% | 11.4% |
 | Quarters won | 22 of 31 (71%) | 22 of 31 (71%) |
-| Last 8 (5 needed) | **4** | **4** |
+| Last 8 (5 needed for a full pass) | **4** | **4** |
+| Hardest one added by the review | 8.1% | 9.9% |
+| Quarters won | 18 of 31 (58%) | 20 of 31 (65%) |
+| Last 8 | 4 | 5 |
 | Grade | caution | caution |
 
 The hardest simple forecast on both measures: **all Norwegian landings of such fish, mackerel and the rest weighted by how Pelagia's tonnes followed them before.** It uses the same public file, but no plant names.
+
+**Corrections of 28 December 2026, after the review**
+
+- **Harder guesses exist.** Weights per kind of fish corrected by the same season a year ago, mixed half and half with Austevoll's estimate spread by the national catch, missed by 8.1% of the average quarter. The same mixed with the plain weights missed by 9.9% of the quarter itself. The list was written before scoring.
+- **Since 2024 the plants lose clearly.** The estimate's leftover in fourth quarters and the fitted weights in the others missed by 4.0% against our 5.2%. We won 3 of 11. Eleven quarters are too few for a verdict.
+- **Honningsvåg, January to March 2018:** its slips carried another company's number, not Pelagia's. It was 8% of the weight counted. Without it that quarter's miss falls from 15% to 6%. The word stays the same.
+- **"Without the last 10 days: skip" is not a picture of a live forecast.** It throws away fish already landed. See "Late slips".
+- **Worst quarter in per cent:** April to June 2019, 34% too high. The draft's list went by tonnes and left it out.
 
 **Two warnings**
 
@@ -43,7 +54,7 @@ Yes.
 - **2015 to early 2022:** the slips carry the buyer's company number. At eight plants it was Pelagia's on 99 to 100% of the weight every year (`plant_owners.txt`).
 - **Since then** the number is blank, but the plant's own number is still there. The same eight plants stand in Pelagia's name in today's public register.
 - **2014:** slips carry the firms that were merged into Pelagia that January. I used the 2015 list.
-- **Changes:** Florø left after 2016 (another buyer from 2018). Austevoll had no landings after 2020, Karmøy none after 2017, one Tromsø plant none after 2015. Sirevåg and Honningsvåg are counted throughout, because the slides of 2015 and 2016 say the figure includes them.
+- **Changes:** Florø left after 2016 (another buyer from 2018). Austevoll had no landings after 2020, Karmøy none after 2017, one Tromsø plant none after 2015. Sirevåg and Honningsvåg are counted throughout, because the slides of 2015 and 2016 say the figure includes them. Honningsvåg's slips of 2018 still carried another company's number; it stands in Pelagia's name in today's register.
 - **Left out:** transfers by boat, about 1% of the national weight, because the buyer cannot be told after 2021.
 
 **Did the printed figure change?** The row runs on without a break except in 2017. April to June 2017 was first printed as 47 thousand tonnes and a year later as 59. In May 2017 Austevoll wrote that Pelagia had raised its share of the Shetland plant from 50% to 75%. That fits, but the slides do not say it is the reason: unverified.
@@ -90,9 +101,13 @@ Our four-quarter ratio was not the best choice. The same season's ratio does bet
 
 Old files are today's versions, not those of the day. In the file of 28 December 2026, 96% of the weight landed in January to September had its slip changed for the last time within ten days of landing, and nothing stood on both kinds of slip. In the counted quarters 3% of our weight (at most 20%) was on slips last changed after the forecast day. Most such changes should be corrections, but that is unverified.
 
+**Review:** the worst case is that every slip changed after the forecast day was missing altogether on that day. Then the miss is 7.1% and 8.1%, against 8.1% and 9.9% for the hardest guesses, which kept all their fish. That is still caution, but only just on the first measure (12% smaller; 10% is needed). In the last 8 quarters 0.5% to 13% of our weight was on such slips.
+
 ## Next live forecast: October to December 2026
 
 - **Report:** 19 February 2027, by Quartr's calendar.
+- **Save day:** 10 January 2027, the tested day. Not earlier; no later than 18 February, the day before the report.
+- **Judge (hardest guess):** half (fitted weights × last year's correction for the season) and half the estimate's leftover. Beside it the leftover alone, which was nearer than ours in both fourth quarters since 2024.
 - **Needed:** the files for catch years 2025 and 2026 as they stand on 10 January 2027; the ten plants above; a look at the register for changes of owner; a check for fish on two slips; tonnes landed from October 2025 to September 2026 for the ratio (the four reported figures are in print).
 - **Set beside it:** the same season's ratio, the national total and Austevoll's estimate, which leaves about 101 thousand tonnes. Fourth quarters are where that estimate is strongest, so this is a poor quarter to show off.
 - No forecast was made here.
