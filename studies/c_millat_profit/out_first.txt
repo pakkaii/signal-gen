@@ -1,0 +1,142 @@
+63 quarters with every forecast, 47 counted, 2011Q1 to 2026Q3; lead 3 to 59 days, middle 11
+145 rivals; last 8: 2024Q4 to 2026Q3
+
+=== main measure: average miss as a share of the average counted quarter's gross profit
+GRADE A: worth building   hardest rival A_half_last_yearago|open
+  counted                                    36 of 47  miss  14.6% v  28.3%
+  last 8                                      6 of  8  miss  22.4% v  27.2%
+  before the last 8                          30 of 39  miss   9.8% v  29.0%
+  all, 2020-2023 too                         47 of 63  miss  16.2% v  28.2%
+  without partly seen                        33 of 42  miss   9.6% v  29.2%
+  without those and masked headlines         25 of 30  miss  10.0% v  33.4%
+  2010 to 2016 (day of count assumed)        19 of 24  miss  11.8% v  37.2%
+  2017 to 2019                                9 of 12  miss   7.2% v  22.9%
+  2024 on                                     8 of 11  miss  19.3% v  26.2%
+  calendar quarter 1                          9 of 12  miss  14.6% v  26.5%
+  calendar quarter 2                          6 of 12  miss  14.2% v  13.8%
+  calendar quarter 3                         11 of 12  miss  10.1% v  43.0%
+  calendar quarter 4                         10 of 11  miss  18.3% v  36.6%
+GRADE B: skip   hardest own form B_sales_margin
+  counted                                    20 of 47  miss  14.6% v  13.1%
+  B_last against hardest rival               34 of 47  miss  15.5% v  28.3%
+  B_yearago against hardest rival            36 of 47  miss  19.0% v  28.3%
+  B_sales_margin against hardest rival       36 of 47  miss  13.1% v  28.3%
+  B_yearago_margin against hardest rival     35 of 47  miss  18.9% v  28.3%
+ten hardest rivals: name, their miss, our wins, last 8, grade if it were the judge
+  A_half_last_yearago|open                  28.3%  36/47  6/8  worth building
+  A_halfsales_x_margin4|open                29.5%  36/47  6/8  worth building
+  A_half_last_yearago|all                   29.5%  36/47  6/8  worth building
+  A_half_last_yearago                       29.8%  36/47  6/8  worth building
+  A_half_last_yearago|price                 30.0%  36/47  6/8  worth building
+  A_halfsales_x_margin4|all                 30.3%  36/47  6/8  worth building
+  A_half_last_yearago|tax                   30.5%  37/47  6/8  worth building
+  A_half_yearago_avg3|open                  31.0%  37/47  6/8  worth building
+  A_halfsales_x_margin4                     31.1%  36/47  6/8  worth building
+  A_half_avg4_avg2y|open                    31.2%  43/47  7/8  worth building
+grade against each rival: {'worth building': 145}
+one quarter left out: {'worth building': (47, '')}
+one win flipped: 35/47 = 74.5%, last 8 5/8
+
+=== second measure: average miss as a share of the quarter's own gross profit
+GRADE A: worth building   hardest rival A_yearagosales_x_lastmargin|all
+  counted                                    37 of 47  miss  11.9% v  39.5%
+  last 8                                      5 of  8  miss  19.5% v  38.4%
+  before the last 8                          32 of 39  miss  10.4% v  39.7%
+  all, 2020-2023 too                         47 of 63  miss  13.4% v  37.5%
+  without partly seen                        35 of 42  miss  10.3% v  41.6%
+  without those and masked headlines         24 of 30  miss  10.6% v  40.3%
+  2010 to 2016 (day of count assumed)        19 of 24  miss  11.4% v  44.2%
+  2017 to 2019                               11 of 12  miss   7.8% v  35.9%
+  2024 on                                     7 of 11  miss  17.5% v  33.2%
+  calendar quarter 1                         10 of 12  miss  11.9% v  39.9%
+  calendar quarter 2                          8 of 12  miss  12.2% v  25.7%
+  calendar quarter 3                         10 of 12  miss   9.7% v  50.6%
+  calendar quarter 4                          9 of 11  miss  14.0% v  41.9%
+GRADE B: skip   hardest own form B_sales_margin
+  counted                                    20 of 47  miss  11.9% v  11.1%
+  B_last against hardest rival               34 of 47  miss  12.5% v  39.5%
+  B_yearago against hardest rival            34 of 47  miss  15.6% v  39.5%
+  B_sales_margin against hardest rival       39 of 47  miss  11.1% v  39.5%
+  B_yearago_margin against hardest rival     33 of 47  miss  16.1% v  39.5%
+ten hardest rivals: name, their miss, our wins, last 8, grade if it were the judge
+  A_yearagosales_x_lastmargin|all           39.5%  37/47  5/8  worth building
+  A_half_yearago_avg4|open                  39.7%  37/47  7/8  worth building
+  A_half_last_yearago|open                  39.7%  36/47  6/8  worth building
+  A_yearagosales_x_margin4|open             39.8%  35/47  5/8  worth building
+  A_halfsales_x_margin4|open                39.9%  36/47  6/8  worth building
+  A_half_yearago_avg3|open                  40.1%  37/47  6/8  worth building
+  A_yearagosales_x_margin4|all              40.1%  34/47  5/8  worth building
+  A_yearagosales_x_lastmargin|open          40.3%  37/47  5/8  worth building
+  A_half_yearago_avg8|open                  40.4%  38/47  6/8  worth building
+  A_half_avg4_avg2y|open                    40.4%  43/47  7/8  worth building
+grade against each rival: {'worth building': 145}
+one quarter left out: {'worth building': (43, ''), 'build with caution': (4, ['2024Q4', '2025Q1', '2025Q2', '2026Q3'])}
+one win flipped: 36/47 = 76.6%, last 8 4/8
+
+VERDICT (lower of the two): worth building
+bias of our forecast, share of average quarter: -6.2 %
+
+quarter lead  our miss %  hardest rival's miss % (of the quarter itself, signed)
+2011Q1    6    -11.9     +8.2  
+2011Q2   28    -18.8    -34.1  
+2011Q3    6     -9.1   +208.3  
+2011Q4   29     -3.8    +14.9  
+2012Q1    7     +2.7    -21.9  
+2012Q2   29    +13.2     -8.4  
+2012Q3    5     -4.0    +62.8  
+2012Q4   12    -13.8    -57.9  
+2013Q1    4    -13.9    +69.1  
+2013Q2   28    -12.1    -22.9  
+2013Q3   11     +4.9   +141.1  
+2013Q4   31    -18.9    -30.0  
+2014Q1    6    +19.0   +163.6  
+2014Q2   54     -8.9     -6.5  
+2014Q3    8     -6.2    -28.2  
+2014Q4   35     -4.9     +5.7  
+2015Q1    3     -4.9    -35.4  
+2015Q2   47     -1.1    -24.6  
+2015Q3    7    +15.8    +94.6  
+2015Q4   24    +17.7    +80.0  
+2016Q1    8    -14.4    -19.0  
+2016Q2   52    -23.1    -14.9  
+2016Q3    7    -15.5     -3.5  
+2016Q4   28    -14.3    -55.3  
+2017Q1    7     -5.9    -43.2  
+2017Q2   55     -6.0    -18.1  
+2017Q3    6     +5.5    -17.7  
+2017Q4   34     -8.3    -21.3  
+2018Q1    7     +9.2     +7.5  
+2018Q2   55    +12.3     +2.3  
+2018Q3    5     +0.2     +2.8  
+2018Q4   26    +28.2    +71.3  
+2019Q1    6     -6.5    -11.3  
+2019Q2   48     +0.4    +27.9  
+2019Q3    5     +7.9   +112.7  
+2019Q4   31     -3.5     -2.2  
+2020Q1    8     -8.6     -7.0  not counted
+2020Q2   59    -24.3    -11.4  not counted
+2020Q3    7    -21.0    -30.5  not counted
+2020Q4   31    -18.9    -37.5  not counted
+2021Q1    8     +1.2    -24.2  not counted
+2021Q2   58     +1.4    -11.2  not counted
+2021Q3    8     -9.3     +4.6  not counted
+2021Q4   34     +8.3    -10.8  not counted
+2022Q1    9    -20.6    -24.4  not counted
+2022Q2   66    -11.6     +1.7  not counted
+2022Q3    7    -21.0    +54.6  not counted
+2022Q4   29    -23.1    +67.7  not counted
+2023Q1    1    -14.4    -30.5  not counted
+2023Q2   68    -51.1    -13.1  not counted
+2023Q3    6    -28.9    -46.6  not counted
+2023Q4   39    -23.2    -49.4  not counted
+2024Q1    6     -7.9    -18.3  
+2024Q2   52     +8.6     +1.1  
+2024Q3    6    -20.7    +83.7  
+2024Q4   31     +5.2    -14.7  
+2025Q1    6    -15.7    +49.9  
+2025Q2   58     -5.7    +33.2  
+2025Q3    8    -21.7    +35.7  
+2025Q4   29    -35.4    -52.1  
+2026Q1    9    -30.6    -14.8  
+2026Q2   59    +36.7     +2.3  
+2026Q3    3     +4.5    +12.4  
