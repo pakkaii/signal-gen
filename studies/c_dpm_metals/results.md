@@ -1,10 +1,12 @@
 # DPM Metals (Toronto): quarterly mine revenue from its own early count of metal sold
 
-**Draft, not yet independently reviewed.** Tested on 28 December 2026. DPM Metals was called Dundee Precious Metals until 2025.
+**Final verdict after independent review (28 December 2026): build with caution.** Harder forecasts that anyone could make without the notice, found after the score, all give "caution" when they are the hardest: we win 13 to 17 of 22 against them, and our miss is still about half of theirs. The rule as first frozen, before the change for Vares, also gives "caution". Details: `review.md`. The text below is the tester's, with corrections marked.
+
+Tested on 28 December 2026. DPM Metals was called Dundee Precious Metals until 2025.
 
 ## Verdict
 
-**Worth building by the first score, but only just. I expect a review to lower it to "caution".** About 8 to 13 days after a quarter ends, DPM prints how much gold and copper it sold. The revenue follows two to five weeks later. Metal sold, times public metal prices, times the usual share of that value the mines get to keep, missed revenue by 5.7% on average. The hardest simple forecast that does not use the notice missed by 12.9%.
+**Worth building by the first score, but only just. I expect a review to lower it to "caution".** About 7 to 13 days after a quarter ends (corrected on review, 28 December 2026; it said 8), DPM prints how much gold and copper it sold. The revenue follows two to five weeks later. Metal sold, times public metal prices, times the usual share of that value the mines get to keep, missed revenue by 5.7% on average. The hardest simple forecast that does not use the notice missed by 12.9%.
 
 **Most of this is bookkeeping.** Metal sold times price is most of the sum the accountants do themselves. We only wait for the company to print the first half of it. Any analyst can do the same on the same day. The test says nothing about share prices.
 
@@ -45,7 +47,7 @@ The size of the gain is clear. The number of wins is not.
 
 Metal sold × average market price of the quarter, added up over mines and metals, × (mines' revenue of the last four reported quarters ÷ the same value for those quarters). Only what was in print on the day of the notice is used.
 
-- **The figure** is the revenue of the company's own mines, as first printed. Since 2024 that is all of group revenue. In 2017 to 2019 it was 57% to 63%, the rest being a smelter in Namibia and a small software firm.
+- **The figure** is the revenue of the company's own mines, as first printed. Since 2024 that is all of group revenue. In 2017 to 2019 it was 57% to 63% by year (single quarters range wider; added on review, 28 December 2026), the rest being a smelter in Namibia and a small software firm.
 - **Prices** are World Bank monthly averages.
 - **Late price settlements, hedges and smelter charges** come in only through the usual share.
 
@@ -103,7 +105,7 @@ One main formula was tried and never changed. A second calculation with separate
 
 1. **Changed after the freeze, before any forecast** (`frozen_amendment.json`): I had wrongly supposed that the notice for the fourth quarter of 2025 prints metal sold by Vares. That quarter is now treated like the one before. From 2026, past quarters include Vares for us and for all rivals.
 2. Also changed then: a plan printed on the notice day itself counts as known. This can only help the rivals.
-3. The first change was made after reading the notices, and the second while the first reports were being read. So I had seen some figures, but no forecast.
+3. The first change was made after reading the notices, and the second while the first reports were being read. So I had seen some figures, but no forecast. **Added on review, 28 December 2026:** without these changes the frozen rule gives "caution" (14 of 22, last 8: 4, miss 7.3% against 11.0% of the average quarter).
 4. The request log in the first commit held release titles inside links. They were cut to numbers in the second commit; the older version is still in the git history.
 5. The two calls to Quartr were logged a minute or two late.
 
