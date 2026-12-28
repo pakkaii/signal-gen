@@ -2780,6 +2780,21 @@ NEW_ROWS += [
       "Hong Kong exchange, under a permission reported by the owner.",
       (2, 4, 2, 3, 3),
       "https://www1.hkexnews.hk/ ; see studies/c_hk_insurers/results.md"),
+    R("Electric utilities", "Voltalia", "VLTSA, Paris",
+      "Electricity made by its Brazilian wind and solar farms, by quarter",
+      "Output of its named wind and solar farms in the grid operator's file, times the ratio of printed to counted output over the last four quarters.",
+      "ONS hourly generation by plant (Brazil)",
+      "The printed figure is close to the sum of the same farms' meters.",
+      "None found in GWh for a single quarter.",
+      "8 to 15",
+      "A printed operating figure (Brazil makes about 60% of its electricity)",
+      "2019 on",
+      "15 quarters scored outside 2020 to 2023",
+      "Hourly",
+      "The files may not have been public in time for five of the 15 quarters; the lead is short and farms are bought and sold.",
+      "Free, with credit (CC BY).",
+      (5, 2, 5, 5, 4),
+      "https://dados.ons.org.br/dataset/geracao-usina-2 ; see studies/c_voltalia/results.md"),
 ]
 TEST_RESULT.update({
     "Evergreen Marine": _ct("c_evergreen_marine") + "skip (one independent reviewer). Known revenue over last quarter's costs, moved by oil and the dollar, beat 'costs move partly with revenue' in 17 of 33 quarters outside 2020 to 2023 and missed by more (3.85 against 3.26 points of margin). Yang Ming and Wan Hai, tested beside it, had too few quarters to judge.",
@@ -2936,4 +2951,9 @@ TEST_RESULT.update({
 # 28 December 2026: night, three Hong Kong-listed insurers (one independent reviewer)
 TEST_RESULT.update({
     "China Taiping, China Re, ZhongAn": _ct("c_hk_insurers") + "too few quarters to judge (one independent reviewer), and a clear loss so far: do not build. There are 11 different half-years and years outside 2020 to 2023 where 12 are needed. Over 30 results of the three companies, the solvency notices of their insurance arms missed by 53.1% of an average period's profit against 40.7% for the average of the last six halves, and were closer in 13. A twelfth period cannot rescue it.",
+})
+
+# 28 December 2026: night, Voltalia (one independent reviewer)
+TEST_RESULT.update({
+    "Voltalia": _ct("c_voltalia") + "build with caution (one independent reviewer). Output of its named farms in the grid operator's file missed the printed figure by 2.3% against 7.7% for the hardest simple forecast without farm names, and was closer in 12 of 15 quarters outside 2020 to 2023 and 6 of the last 8 (11 of 15 against the first hardest one, 8.8%). Capped at caution because the last 8 quarters had been seen beforehand. Nothing proves that the files were public in time for five of the 15 quarters; without them only 10 are left, which would be too few.",
 })
