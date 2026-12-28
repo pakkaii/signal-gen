@@ -1,0 +1,12 @@
+{
+ "when": "28 December 2026, about 17:46 local time, after reading the documents, before any forecast was computed",
+ "rules_changed": "none; score.py is unchanged since commit 44572d0",
+ "facts_corrected": [
+  "The releases are in reais until the end of 2021, not 2019, and in dollars from January to March 2022. No counted quarter has a past quarter in the other currency for the last 8 quarters except where the 8-quarter averages reach back; 2024 on uses 2022 and later only.",
+  "The releases of 2017 to 2019 call the same number both 'receita líquida' and 'receita total'. There is no choice between two figures before the fourth quarter of 2022.",
+  "The file for October to December 2025 on Quartr and several of its currencies are wrong, so every revenue is taken from the releases on PRIO's file service. Fourth quarters of 2015, 2016 and 2017 are the year less nine months.",
+  "April to June 2025: a partner sold its own cargo of Albacora Leste; the note leaves it out, and so do we."
+ ],
+ "plan": "The releases with a text layer (2016 to 2022 and 2025 on) were searched for a printed number of barrels for a coming quarter, and the operating pages of the picture-only releases of late 2023 and 2024 were read. Only the one known plan was found (April to June 2019). For January to June 2020 a hedge of a stated number of barrels (figure taken out before publishing, 28 December 2026) covers all of the first and half of the second quarter's cargoes; it does not pin either quarter and is not used. The picture-only releases of 2022 and early 2023 were not searched.",
+ "approximate": "Barrels sold in October to December 2020 are printed in thousands only (side view)."
+}

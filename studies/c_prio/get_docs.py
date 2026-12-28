@@ -11,10 +11,12 @@ for d in M:
     if m: notes.setdefault("%d-%02d" % (int(m[2]) % 100 + 2000, MON[m[1]]), []).append(d["file_url"])
     if d["category_internal_name"] == "central-release-resultados-trimestrais": rel.setdefault(f"{d['file_year']}Q{d['file_quarter']}", []).append(d["file_url"])
 if __name__ == "__main__":
-    want = [("notes", k, u) for k, us in sorted(notes.items()) for u in us if k <= "2020-04" or "2022-01" <= k <= "2026-09"]
-    want += [("releases", k, u) for k, us in sorted(rel.items()) for u in us if "2015Q1" <= k <= "2020Q1" or "2022Q1" <= k]
+    # the note of each quarter's last month lists every month of the year so far; 2020-10 and 2022-04 stand in for missing ones
+    need = lambda k: k <= "2019-12" or (k[-2:] in ("03", "06", "09", "12") and k <= "2026-09") or k in ("2020-10", "2022-04")
+    want = [("notes", k, u) for k, us in sorted(notes.items()) for u in us if need(k)]
+    want += [("releases", k, u) for k, us in sorted(rel.items()) for u in us if "2016Q1" <= k]
     first = [("notes", k) for k in ("2018-12", "2020-01", "2019-05", "2024-03", "2026-09")] + [("releases", k) for k in ("2017Q4", "2019Q3", "2024Q1", "2026Q3", "2023Q4", "2018Q4")]
-    want.sort(key=lambda w: (w[:2] not in first, w[0], w[1]))      # layouts of a few documents first
+    want.sort(key=lambda w: (w[:2] not in first, w[1][:4] in ("2020", "2021"), w[0], w[1]))      # layouts of a few documents first
     print(len(want))
     if "--list" in sys.argv: print([k for _, k, _ in want]); sys.exit()
     seen = {}
