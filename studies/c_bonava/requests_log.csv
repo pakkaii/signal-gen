@@ -1,0 +1,73 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-28T10:04:32+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations?page=1,200,206385,"Sun, 27 Dec 2026 21:43:04 GMT",data/list_1.html
+2026-12-28T10:04:43+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations?page=2,200,206189,"Thu, 17 Dec 2026 08:14:31 GMT",data/list_2.html
+2026-12-28T10:04:54+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations?page=3,200,206247,"Sun, 27 Dec 2026 21:43:04 GMT",data/list_3.html
+2026-12-28T10:05:05+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations?page=5,200,206176,"Sun, 27 Dec 2026 21:43:04 GMT",data/list_5.html
+2026-12-28T10:05:15+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations?page=6,200,206161,"Mon, 28 Dec 2026 09:41:53 GMT",data/list_6.html
+2026-12-28T10:05:26+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations?page=7,200,206219,"Mon, 28 Dec 2026 09:41:54 GMT",data/list_7.html
+2026-12-28T10:05:49+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2016Q1],200,196620,"Fri, 18 Dec 2026 13:08:01 GMT",data/pages/2016Q1.html
+2026-12-28T10:06:00+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/bonava_2016_q1_eng.pdf,200,598743,"Thu, 27 Feb 2025 10:25:10 GMT",data/reports/2016Q1.pdf
+2026-12-28T10:06:11+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2016Q2],200,201121,"Fri, 18 Dec 2026 13:08:01 GMT",data/pages/2016Q2.html
+2026-12-28T10:06:22+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201607198702-1.pdf,200,1204310,"Thu, 27 Feb 2025 10:16:24 GMT",data/reports/2016Q2.pdf
+2026-12-28T10:06:33+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2016Q3],200,202203,"Tue, 22 Dec 2026 13:25:21 GMT",data/pages/2016Q3.html
+2026-12-28T10:06:44+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201611079033-1.pdf,200,2027565,"Thu, 27 Feb 2025 10:16:47 GMT",data/reports/2016Q3.pdf
+2026-12-28T10:06:54+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2016Q4],200,201988,"Tue, 22 Dec 2026 13:25:21 GMT",data/pages/2016Q4.html
+2026-12-28T10:07:05+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201701255104-1.pdf,200,1249455,"Thu, 27 Feb 2025 10:17:01 GMT",data/reports/2016Q4.pdf
+2026-12-28T10:07:16+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2017Q1],200,201118,"Tue, 22 Dec 2026 10:18:05 GMT",data/pages/2017Q1.html
+2026-12-28T10:07:27+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201704264559-1.pdf,200,2734331,"Thu, 27 Feb 2025 10:17:28 GMT",data/reports/2017Q1.pdf
+2026-12-28T10:07:38+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2017Q2],200,202104,"Fri, 18 Dec 2026 13:07:47 GMT",data/pages/2017Q2.html
+2026-12-28T10:07:49+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201707186165-1.pdf,200,571689,"Thu, 27 Feb 2025 10:17:44 GMT",data/reports/2017Q2.pdf
+2026-12-28T10:08:00+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2017Q3],200,201899,"Fri, 18 Dec 2026 22:15:23 GMT",data/pages/2017Q3.html
+2026-12-28T10:08:10+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/Bonava_Q3_2017_eng.pdf,200,3134366,"Thu, 27 Feb 2025 10:17:57 GMT",data/reports/2017Q3.pdf
+2026-12-28T10:08:21+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2017Q4],200,201956,"Mon, 21 Dec 2026 20:55:57 GMT",data/pages/2017Q4.html
+2026-12-28T10:08:31+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201802028411-1.pdf,200,1931071,"Thu, 27 Feb 2025 10:18:18 GMT",data/reports/2017Q4.pdf
+2026-12-28T10:08:42+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2018Q1],200,201133,"Fri, 18 Dec 2026 13:07:47 GMT",data/pages/2018Q1.html
+2026-12-28T10:08:53+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201804259910-1.pdf,200,670901,"Thu, 27 Feb 2025 10:18:33 GMT",data/reports/2018Q1.pdf
+2026-12-28T10:09:03+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2018Q2],200,202220,"Tue, 22 Dec 2026 10:18:05 GMT",data/pages/2018Q2.html
+2026-12-28T10:09:14+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201807172764-1.pdf,200,2183124,"Thu, 27 Feb 2025 10:18:45 GMT",data/reports/2018Q2.pdf
+2026-12-28T10:09:24+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2018Q3],200,202079,"Fri, 18 Dec 2026 02:34:31 GMT",data/pages/2018Q3.html
+2026-12-28T10:09:35+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201810239730-1.pdf,200,2181761,"Thu, 27 Feb 2025 10:18:53 GMT",data/reports/2018Q3.pdf
+2026-12-28T10:09:46+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2018Q4],200,202139,"Thu, 17 Dec 2026 04:34:07 GMT",data/pages/2018Q4.html
+2026-12-28T10:09:58+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201901232433-1.pdf,200,2072607,"Thu, 27 Feb 2025 10:19:10 GMT",data/reports/2018Q4.pdf
+2026-12-28T10:10:10+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2019Q1],200,200433,"Tue, 22 Dec 2026 10:18:05 GMT",data/pages/2019Q1.html
+2026-12-28T10:10:21+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201904244360-1.pdf,200,1828934,"Thu, 27 Feb 2025 10:19:26 GMT",data/reports/2019Q1.pdf
+2026-12-28T10:10:32+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2019Q2],200,200356,"Fri, 18 Dec 2026 13:07:33 GMT",data/pages/2019Q2.html
+2026-12-28T10:10:42+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201907152994-1.pdf,200,886426,"Thu, 27 Feb 2025 10:19:35 GMT",data/reports/2019Q2.pdf
+2026-12-28T10:10:52+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2019Q3],200,202314,"Fri, 18 Dec 2026 13:07:19 GMT",data/pages/2019Q3.html
+2026-12-28T10:11:03+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201910228466-1.pdf,200,1091870,"Thu, 27 Feb 2025 10:19:59 GMT",data/reports/2019Q3.pdf
+2026-12-28T10:11:13+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2019Q4],200,202207,"Tue, 22 Dec 2026 10:18:05 GMT",data/pages/2019Q4.html
+2026-12-28T10:11:24+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202001225589-1.pdf,200,895137,"Thu, 27 Feb 2025 10:20:35 GMT",data/reports/2019Q4.pdf
+2026-12-28T10:11:34+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2022Q3],200,207809,"Thu, 17 Dec 2026 13:05:08 GMT",data/pages/2022Q3.html
+2026-12-28T10:11:47+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202210262792-1.pdf,200,7101838,"Thu, 27 Feb 2025 10:23:38 GMT",data/reports/2022Q3.pdf
+2026-12-28T10:11:57+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2022Q4],200,209972,"Thu, 17 Dec 2026 15:19:07 GMT",data/pages/2022Q4.html
+2026-12-28T10:12:09+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202302015054-1.pdf,200,7130526,"Thu, 27 Feb 2025 10:23:51 GMT",data/reports/2022Q4.pdf
+2026-12-28T10:12:20+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2023Q1],200,204258,"Mon, 21 Dec 2026 13:19:53 GMT",data/pages/2023Q1.html
+2026-12-28T10:12:30+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202304277335-1.pdf,200,1288158,"Thu, 27 Feb 2025 10:24:01 GMT",data/reports/2023Q1.pdf
+2026-12-28T10:12:41+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2023Q2],200,206336,"Fri, 18 Dec 2026 00:23:45 GMT",data/pages/2023Q2.html
+2026-12-28T10:12:52+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202307206099-1.pdf,200,1266234,"Thu, 27 Feb 2025 10:24:08 GMT",data/reports/2023Q2.pdf
+2026-12-28T10:13:03+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2023Q3],200,207520,"Thu, 17 Dec 2026 07:07:41 GMT",data/pages/2023Q3.html
+2026-12-28T10:13:14+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202311155330-1.pdf,200,1336037,"Thu, 27 Feb 2025 10:24:16 GMT",data/reports/2023Q3.pdf
+2026-12-28T10:13:24+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2023Q4],200,209260,"Thu, 17 Dec 2026 09:52:07 GMT",data/pages/2023Q4.html
+2026-12-28T10:13:35+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202401310086-1.pdf,200,1072623,"Thu, 27 Feb 2025 10:24:24 GMT",data/reports/2023Q4.pdf
+2026-12-28T10:13:45+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2024Q1],200,205071,"Mon, 21 Dec 2026 13:19:53 GMT",data/pages/2024Q1.html
+2026-12-28T10:13:56+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202404236217-1.pdf,200,1576255,"Thu, 27 Feb 2025 10:24:36 GMT",data/reports/2024Q1.pdf
+2026-12-28T10:14:07+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2024Q2],200,207078,"Mon, 21 Dec 2026 12:54:21 GMT",data/pages/2024Q2.html
+2026-12-28T10:14:18+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202407197399-1.pdf,200,1724348,"Thu, 27 Feb 2025 10:24:47 GMT",data/reports/2024Q2.pdf
+2026-12-28T10:14:29+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2024Q3],200,207193,"Fri, 18 Dec 2026 00:23:43 GMT",data/pages/2024Q3.html
+2026-12-28T10:14:40+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202410246782-1.pdf,200,2342037,"Thu, 27 Feb 2025 10:24:53 GMT",data/reports/2024Q3.pdf
+2026-12-28T10:14:50+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2024Q4],200,206801,"Fri, 18 Dec 2026 00:23:43 GMT",data/pages/2024Q4.html
+2026-12-28T10:15:01+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202502041368-1.pdf,200,1782840,"Thu, 27 Feb 2025 10:25:05 GMT",data/reports/2024Q4.pdf
+2026-12-28T10:15:11+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2025Q1],200,206089,"Thu, 17 Dec 2026 13:04:38 GMT",data/pages/2025Q1.html
+2026-12-28T10:15:22+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202505099810-1.pdf,200,1448066,"Fri, 09 May 2025 05:30:18 GMT",data/reports/2025Q1.pdf
+2026-12-28T10:15:33+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2025Q2],200,207376,"Mon, 21 Dec 2026 13:19:39 GMT",data/pages/2025Q2.html
+2026-12-28T10:15:45+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202507160574-1.pdf,200,1456667,"Thu, 17 Jul 2025 05:30:20 GMT",data/reports/2025Q2.pdf
+2026-12-28T10:15:55+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2025Q3],200,207444,"Thu, 17 Dec 2026 07:08:22 GMT",data/pages/2025Q3.html
+2026-12-28T10:16:06+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202510238617-1.pdf,200,1389691,"Fri, 24 Oct 2025 05:00:28 GMT",data/reports/2025Q3.pdf
+2026-12-28T10:16:17+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2025Q4],200,205538,"Mon, 28 Dec 2026 06:21:12 GMT",data/pages/2025Q4.html
+2026-12-28T10:16:28+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202602035625-1.pdf,200,1459263,"Fri, 06 Feb 2026 12:52:35 GMT",data/reports/2025Q4.pdf
+2026-12-28T10:16:38+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2026Q1],200,204681,"Thu, 17 Dec 2026 17:54:01 GMT",data/pages/2026Q1.html
+2026-12-28T10:16:49+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202604274826-1.pdf,200,1240823,"Tue, 28 Apr 2026 05:00:33 GMT",data/reports/2026Q1.pdf
+2026-12-28T10:17:00+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2026Q2],200,206234,"Thu, 17 Dec 2026 17:54:01 GMT",data/pages/2026Q2.html
+2026-12-28T10:17:11+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202607169692-1.pdf,200,1528013,"Fri, 17 Jul 2026 05:00:25 GMT",data/reports/2026Q2.pdf
+2026-12-28T10:17:21+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2026Q3],200,211393,"Thu, 17 Dec 2026 16:35:26 GMT",data/pages/2026Q3.html
+2026-12-28T10:17:32+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202610218088-1.pdf,200,1651689,"Thu, 22 Oct 2026 09:03:37 GMT",data/reports/2026Q3.pdf
