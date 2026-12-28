@@ -1,6 +1,8 @@
 # CITIC Securities (China): quarterly brokerage fees from the value of shares traded
 
-Tested on 28 December 2026. **Draft, not yet independently reviewed.**
+**Skip.** Tested and independently reviewed on 28 December 2026 (`review.md`).
+
+Corrections by the reviewer are marked "Correction, 28 December 2026". None changes the verdict.
 
 ## Verdict
 
@@ -97,6 +99,8 @@ The first would have graded "caution". After the score I gave it more rivals, so
 
 This does not rescue the idea. It is the best of four versions, picked after seeing them all. It could be tried as a new rule on brokers not yet looked at, fixed in advance.
 
+Addition by the reviewer, 28 December 2026: other brokers in the same years would share the same booms, so they are only half a new test. The clean test is on results not yet out, from the last quarter of 2026.
+
 ## Other checks
 
 - **Later rivals:** nine more simple guesses, written before the score. One is harder: last quarter × the price change squared, 12.9% (13.2% of the average quarter). We win 25 of 44 against it, still "skip".
@@ -119,11 +123,13 @@ October to December 2026: about 26 March 2027, going by the last two years. Not 
 
 - **First halves of 2012 to 2019** are nine months less the third quarter, both from the October report. I found no August report I was allowed to open. If October restated the first half, I would not see it.
 - **The year 2017** comes from the 2018 report's column for the year before, because Quartr refused the page of the 2017 report.
+  - Correction, 28 December 2026: the reviewer has now read that page (page 117). It says 8,045.229 million yuan; the 2018 report says 8,045.239 million. The tiny difference is CITIC's own and changes no score.
 - **October 2011 report:** its text loses digits when read by a program, so its lines were typed by eye.
 - **Changed line:** fees for nine months of 2013 were later reprinted 1.8% higher while the year stayed the same. By the frozen rule the reprint was used for the last quarter of 2013.
 - **The parent company in the monthly notices:** from September 2015 it includes its Zhejiang broker, as that month's notice says. Guesses built on parent revenue jump there. A guess that adds all the companies avoids this, and was also tried. The brokerage fees we forecast are the group's, so they are not touched.
 - **Shanghai's column** seems to leave out the STAR board, opened in July 2019.
 - **Other brokers** were not used as rivals. Galaxy printed five days earlier in one counted quarter only (first of 2019). Others were not checked.
+  - Correction, 28 December 2026: East Money's reports were out in time for six quarters since 2024. Last quarter's fees times East Money's change in revenue beat our formula in five of them. After the score; it can only lower the grade.
 - **Early profit ranges** and other notices were used as printed. CITIC gives no forecast of this line that I know of.
 - 744 guesses were tried and the best one is the judge. That is strict on purpose.
 
@@ -132,7 +138,7 @@ October to December 2026: about 26 March 2027, going by the last two years. Not 
 - **www.hkex.com.hk** (daily trading pages) and **hkexnews.hk** (reports and notices): permission reported by the owner on 21 December 2026; not seen by us. This study asked for 1,339 day pages, one at a time. None was refused.
 - 1,457 further day pages were read from the sister study's folder.
 - **Quartr:** CITIC's Chinese half-year and yearly reports, for its own past figures only.
-- Daily values stay on this computer. Quarterly totals, scores and fingerprints (`inputs_sha256.csv`) are published.
+- Daily values stay on this computer. Correction, 28 December 2026: except for the 14 days read by eye, whose values are typed in `check_inputs.py`. Quarterly totals, scores and fingerprints (`inputs_sha256.csv`) are published.
 
 ## When things were fixed (UTC, 28 December 2026)
 

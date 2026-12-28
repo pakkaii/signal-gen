@@ -1,0 +1,95 @@
+1. TURNOVER FROM THE SAVED DAY PAGES (own reader)
+days with own date 2796, pages of a closed exchange 28, days lacking a figure ['2026-09-29', '2026-09-30'], same figure on two dates [['2017-02-21', '2014-12-02'], ['2017-12-05', '2019-06-25'], ['2017-12-28', '2016-09-27'], ['2018-05-22', '2016-08-04'], ['2018-05-28', '2018-06-07'], ['2018-07-11', '2013-10-15'], ['2018-09-25', '2013-02-07'], ['2019-03-27', '2024-01-02'], ['2023-11-15', '2016-03-22'], ['2026-08-10', '2015-07-13'], ['2011-07-27', '2011-08-30'], ['2011-10-11', '2014-05-30']]
+quarters 46; not the same quarters as published: []
+largest gap to the published totals: turnover 0.0000000%, market value 0.0002034%, shares 1.4664854%; day counts differ []
+   2011Q4 turnover, million yuan: 7304345 | days 60
+   2015Q2 turnover, million yuan: 97770005 | days 62
+   2019Q1 turnover, million yuan: 34051200 | days 58
+   2024Q4 turnover, million yuan: 103216903 | days 61
+
+2. SCORE REBUILT: 744 named rivals
+   of itself  [last +price] 24 of 44, last 8 4, 12.78% against 13.87% -> skip
+   of average [M4 else avg3 +days+price] 21 of 44, last 8 2, 14.08% against 14.29% -> skip
+   quarters where reported, ours or 'last +price' differ from out_first.txt by more than 0.1: []
+   of itself: hardest five [('last +price', '13.9%'), ('last +days+price', '14.1%'), ('avg3 +price', '15.2%'), ('M4 else avg3 +days+price', '15.8%'), ('M4 else last +days+price', '15.9%')]
+   of average: hardest five [('M4 else avg3 +days+price', '14.3%'), ('last +days+price', '14.3%'), ('X3 else avg3 +days+price', '14.3%'), ('last +price', '14.7%'), ('avg3 +price', '14.7%')]
+
+3. DATES OF INPUTS
+   every forecast day is after the last trading day; fewest days between: 19
+   figures dated earlier than the Hong Kong paper they were read in: {'net': ['2010H1', '2010M9', '2010Q3', '2011H1', '2011Q1', '2012H1', '2013H1', '2014H1', '2015H1', '2016H1', '2017H1', '2018H1', '2019H1', '2022M9', '2022Q1'], 'np': ['2010Q3', '2011H1', '2011Q1', '2012H1', '2013H1', '2014H1', '2015H1', '2016H1', '2017H1', '2018H1', '2019H1', '2022M9', '2022Q1'], 'rev': ['2010Q3', '2011H1', '2011Q1', '2012H1', '2013H1', '2014H1', '2015H1', '2016H1', '2017H1', '2018H1', '2019H1', '2022M9', '2022Q1']}
+   monthly notices whose date is not the date of the paper: []
+   without the third quarters 2012-2019 (their 'last quarter' was read in the October paper):
+   of itself  [last +price] 19 of 36, last 8 4, 12.37% against 13.37% -> skip
+   of average [last +days+price] 21 of 36, last 8 3, 14.38% against 14.11% -> skip
+   first half's profit, October paper less July notice: 2012 -0.01% 2013 -0.06% 2014 -0.01% 2015 -0.01% 2016 -1.45% 2017 -0.01% 2018 -0.37% 2019 -0.01%
+   2013Q4 from first prints (2014.9 instead of 1949.4):
+   of itself  [last +price] 24 of 44, last 8 4, 12.84% against 13.94% -> skip
+   of average [M4 else avg3 +days+price] 21 of 44, last 8 2, 14.14% against 14.35% -> skip
+   profit of the first half of 2024 (10,569.764, report page 107) is missing in prints.csv; with it guess P1 for 2024Q4 exists: 1791, reported 3558
+   of itself  [last +price] 24 of 44, last 8 4, 12.78% against 13.87% -> skip
+   of average [M4 else avg3 +days+price] 21 of 44, last 8 2, 14.08% against 14.29% -> skip
+   year 2017 from its own report, page 117: 8,045.229; fourth quarter 1774.178 instead of 1774.188
+   fee figures found to the last digit in the saved Hong Kong paper they name: 73; not found by program: []
+
+4. HARDER RIVALS, all named after the score
+    2137 mixes: company notice or a plain guess, half and half with each plain guess
+   of itself  last x price change squared                        25 of 44, last 8 3, 12.78% against 12.88% -> skip
+   of itself  half X3 half (last +price), else last +price       24 of 44, last 8 4, 12.78% against 13.04% -> skip
+   of itself  half X3 half (last +days+price), else last +days+price 28 of 44, last 8 4, 12.78% against 13.17% -> skip
+   of itself  half (last +price) half (avg3 +price)              20 of 44, last 8 3, 12.78% against 13.58% -> skip
+   of average half X3 half (avg3 +days+price), else avg3 +days+price 22 of 44, last 8 1, 14.08% against 12.06% -> skip
+   of average half X3 half (last +days+price), else last +days+price 28 of 44, last 8 4, 14.08% against 12.63% -> skip
+   of average half X3 half (avg3 +price), else avg3 +price       23 of 44, last 8 1, 14.08% against 12.75% -> skip
+   of average half X3 half (last +price), else last +price       24 of 44, last 8 4, 14.08% against 12.93% -> skip
+   the brief's own list only: half company notice with half of an average, else that average
+   of itself  [half X3 half (avg3 +days+price), else avg3 +days+price] 22 of 44, last 8 1, 12.78% against 13.67% -> skip
+   of average [half X3 half (avg3 +days+price), else avg3 +days+price] 22 of 44, last 8 1, 14.08% against 12.06% -> skip
+   the sister test's mix: half P2 half (avg3 +price), else avg3 +price
+   of itself  23 of 44, last 8 1, 12.78% against 17.13% -> caution
+   of average 23 of 44, last 8 1, 14.08% against 15.12% -> skip
+   East Money's report in print five days before, quarters: ['2024Q2', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q4']
+   of itself  those quarters alone:  1 of 6, last 8 1, 16.22% against 8.33% -> too few
+   of average those quarters alone:  1 of 6, last 8 1, 22.08% against 11.58% -> too few
+   of itself  East Money, else last +price: 23 of 44, last 8 3, 12.78% against 13.41% -> skip
+   of average East Money, else last +price: 23 of 44, last 8 3, 14.08% against 13.97% -> skip
+   of itself  East Money, else avg3 +price: 22 of 44, last 8 2, 12.78% against 15.27% -> caution
+   of average East Money, else avg3 +price: 22 of 44, last 8 2, 14.08% against 14.68% -> skip
+   of itself  East Money, else mean +days+price: 25 of 44, last 8 2, 12.78% against 19.24% -> caution
+   of average East Money, else mean +days+price: 25 of 44, last 8 2, 14.08% against 17.38% -> caution
+   of itself: mixes harder than every named rival: 8; words of ours against each of them: {'skip': 8, 'caution': 0, 'worth building': 0}
+   of average: mixes harder than every named rival: 46; words of ours against each of them: {'skip': 46, 'caution': 0, 'worth building': 0}
+
+5. HOW FIRM IS 'SKIP'?
+   of itself: rivals to strike out, hardest first, before the word moves: 2 | against avg3 +price
+   of average: rivals to strike out, hardest first, before the word moves: 13 | against X3 else last +days+price
+   no company notice at all:
+   of itself  [last +price] 24 of 44, last 8 4, 12.78% against 13.87% -> skip
+   of average [last +days+price] 25 of 44, last 8 3, 14.08% against 14.32% -> skip
+   no company notice and no price:
+   of itself  [last] 25 of 44, last 8 4, 12.78% against 17.07% -> caution
+   of average [last] 25 of 44, last 8 4, 14.08% against 18.74% -> caution
+   of itself: leaving out one quarter lifts it to caution: ['2014Q3', '2019Q1', '2019Q3', '2024Q4', '2026Q2'] | worth building: []
+   of average: leaving out one quarter lifts it to caution: ['2024Q4'] | worth building: []
+
+6. THE SIDE VERSION: half our formula, half last quarter
+   of itself  [last +price] 30 of 44, last 8 6, 9.11% against 13.87% -> caution
+   of average [M4 else avg3 +days+price] 26 of 44, last 8 5, 9.25% against 14.29% -> caution
+   against every rival above and the mixes:
+   of itself  [last x price change squared] 27 of 44, last 8 5, 9.11% against 12.88% -> caution
+   of average [half X3 half (avg3 +days+price), else avg3 +days+price] 32 of 44, last 8 5, 9.25% against 12.06% -> worth building
+   on East Money's quarters:
+   of itself   5 of 6, last 8 4, 5.67% against 8.33% -> too few
+   of average  5 of 6, last 8 4, 7.90% against 11.58% -> too few
+   by years, against the hardest of each:
+   2011 21
+   of itself  [last x price change squared] 11 of 21, last 8 0, 10.97% against 13.18% -> caution
+   of average [half N1 half (last +days+price), else last +days+price] 11 of 21, last 8 0, 10.28% against 11.07% -> skip
+   2017 12
+   of itself  [half (avg3 +days) half (season +days+price)]  7 of 12, last 8 0, 8.68% against 8.87% -> skip
+   of average [half (avg3 +days) half (season +days+price)]  7 of 12, last 8 0, 6.72% against 6.82% -> skip
+   2024 11
+   of itself  [half X3 half (avg3 +days+price), else avg3 +days+price]  7 of 11, last 8 5, 6.01% against 6.33% -> too few
+   of average [half X3 half (avg3 +days+price), else avg3 +days+price]  7 of 11, last 8 5, 10.03% against 9.94% -> too few
+   other shares of our formula (rest last quarter): 0%: 17.1%/18.7% 25%: 11.9%/12.7% 40%: 9.8%/10.1% 50%: 9.1%/9.2% 60%: 8.7%/8.6% 75%: 9.7%/10.0% 100%: 12.8%/14.1%
+   of itself: leaving out one quarter, against everything: {'caution': 44}
+   of average: leaving out one quarter, against everything: {'caution': 8, 'worth building': 36}
