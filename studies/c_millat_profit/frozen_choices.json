@@ -1,0 +1,44 @@
+{
+ "written": "28 December 2026, before any Millat gross profit was tabled or read by this tester, and before any gross profit was set beside a tractor count. Reports looked at only with digits masked.",
+ "figure": "Millat Tractors' quarterly gross profit (Rs thousand), the company's own (unconsolidated) accounts, as first printed. July-September, October-December and January-March: the three-month column of that quarter's own accounts. April-June: the year in the annual report less the nine months in the March accounts. If a three-month column cannot be read: the cumulative figure less the one before. The year to June 2021 is missing from the company's site: the comparative in the 2022 report is used, only as a past figure for later forecasts. Later restatements (the merger with Millat Equipment) are not used.",
+ "reading_check": "every reading must satisfy sales less cost of sales = gross profit within Rs 5 thousand; a reading that fails is read by eye before the inputs commit",
+ "signal": "Millat's (Massey Ferguson) tractors SOLD per month, printed by Pakistan's car makers' association PAMA; three months of the quarter; file ../c_millat/units_monthly.csv (yearly workbook to June 2026, November 2026 paper after that). First prints are not kept in it.",
+ "main_formula": "tractors sold in the quarter x (gross profit of the last four reported quarters / tractors sold in those same four quarters). Past figures only if authorised before the forecast date.",
+ "why": "Gross profit per tractor swings with price rises coming before or after cost rises, so one quarter alone is noisy; four quarters also cover the farm seasons and dealer stocks. It is the form already fixed for the Polish flat builders and Bolan Castings, not one picked for Millat. Known weak side: in fast inflation an average of the last year lags.",
+ "side_forms_grade_B": {
+  "B_last": "tractors x last quarter's gross profit per tractor",
+  "B_yearago": "gross profit a year ago x change in tractors",
+  "B_sales_margin": "tractors x last quarter's sales per tractor x gross margin of the last four quarters",
+  "B_yearago_margin": "gross profit a year ago + change in tractors x last quarter's sales per tractor x gross margin of the last four quarters"
+ },
+ "rivals_grade_A": "see score.py: every base (last; year ago; year ago x latest growth; last x season; averages of the last 3, 4, 6, 8; averages 3, 4, 6 x season; average of the same quarter in the last two years; year ago x growth of the last four; half last and half year ago; half year ago and half each average; half last and half each average; half average 4 and half two-year average; sales guesses x recent gross margins) alone, and with each free step: open days of Millat's plant, sales tax change, list price change, and all three together. No tractor count in any of them.",
+ "company_notices": "The company prints no number for a coming quarter (its outlook gives a direction only) and no profit warning was found, so there is no guidance rival. The two rules on mixes with guidance therefore do not apply. Its own headline of a record month (January 2025) is the association's count.",
+ "rival_firm": "Al-Ghazi Tractors has a year ending in December and prints its quarters about the same day as Millat (26 April 2018 both; 29 October 2020 three days after) or later (yearly accounts). Only its April-June quarter comes earlier (1 to 25 August against Millat's September), but still after our forecast date in July. So it is never in print on a forecast date and is not a rival. Its count is in the same association paper, but that is a count of tractors, not a free step.",
+ "sales_tax_changes": {
+  "2011Q2": "rise", "2012Q1": "cut", "2013Q1": "rise", "2014Q1": "rise", "2014Q3": "cut", "2016Q3": "cut", "2020Q3": "cut", "2024Q3": "rise", "2024Q4": "rise"
+ },
+ "sales_tax_note": "First full quarter under a new rate. From Millat's reports: 17% from March 2011, a cut early in 2012 (day not printed), 10% from January 2013, 16% from January 2014, 10% from July 2014, 5% from July 2016. From Profit (Pakistan): subsidy July 2020, 14% from 24 October 2024 (10% before; new in the 2024 budget). A change in July 2022 was not found dated and is left out. The rival multiplies its guess in that quarter by the middle ratio (true figure / its own guess) of earlier changes in the same direction; 1 if there is none.",
+ "price_index_steps": {"2013Q1": 1.05, "2023Q4": 1.08},
+ "price_note": "No dated price list history could be opened in a permitted place. These two rises (12 December 2012, 26 August 2023) come from a web search summary only, so they are not evidence; they only help the rivals. Past gross profit before a step is multiplied by it.",
+ "plant_stops": [["2018-12-10", "2019-01-20"], ["2019-12-11", "2020-01-20"], ["2020-03-24", "2020-04-14"], ["2022-03-07", "2022-03-21"], ["2022-08-31", "2022-09-23"], ["2023-01-06", "2023-01-15"], ["2023-12-26", "2023-12-29"], ["2024-08-22", "2024-09-03"]],
+ "plant_stops_note": "from ../c_bolan/frozen_choices.json, plus 26 to 29 December 2023 (Mettis Global headline of 22 December 2023). Only for the rivals.",
+ "count_day": 19,
+ "count_day_why": "The count is taken as in print by the end of the 18th of the month after the quarter; the forecast is dated the 19th. Dated news pages giving the association's figures for a quarter's last month: 9 to 18 of the month in every case opened (list in results.md); the latest was 17 and 18 April 2024. Before April 2017 no page was found, so the day is assumed there.",
+ "result_day": "the day the board authorised the accounts, printed in each report (../c_millat/extraction/reports_A.csv); the result goes to the exchange that day",
+ "least_lead_days": 1,
+ "left_out": "quarters ending in 2020 to 2023; quarters whose result came on or before the 19th; quarters where any forecast lacks its history; nothing else",
+ "measures": {
+  "main": "average miss as a share of the average counted quarter's gross profit",
+  "second": "average miss as a share of the quarter's own gross profit"
+ },
+ "hardest": "for each measure, the grade A rival with the smallest average miss on the counted quarters",
+ "bar": "at least 12 counted quarters. 70% won, 5 of the last 8 and a smaller average miss = worth building; average miss at least 10% smaller and at least half won = build with caution; otherwise skip. The lower verdict of the two measures counts.",
+ "not_independent": "This is not a second independent proof of the count. The same count already forecast Millat's sales (50 of 53) and Bolan Castings' sales; gross profit is part of the same sales. It only shows whether the count is still useful one line further down the accounts.",
+ "seen_before": {
+  "gross_profit": "none as an amount. From the idea note: a middle margin of about 20%, a margin above 30% in early 2026 which then fell back, and the average misses of some simple forecasts (last 37.4%, year ago 39.2%, average of four 33.0%, half last and half year ago 29.9%, last eight 27.8%).",
+  "direction_of_net_profit_from_masked_headlines": ["2017Q2", "2017Q3", "2017Q4", "2018Q1", "2018Q2", "2018Q3", "2018Q4", "2019Q3", "2019Q4", "2020Q1", "2020Q3", "2022Q3", "2023Q2", "2023Q4", "2024Q2", "2025Q1", "2025Q2", "2025Q3", "2025Q4"],
+  "sales": "2024Q3 as an amount (in the older results.md); that the older test's sales forecast won 50 of 53",
+  "partly_seen_quarters": ["2025Q3", "2025Q4", "2026Q1", "2026Q2", "2026Q3"]
+ },
+ "versions": "one main form, four shorter or side forms (the fourth is the year-ago form named in the task)"
+}
