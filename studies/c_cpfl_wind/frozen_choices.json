@@ -1,0 +1,31 @@
+{
+ "written": "28 December 2026, before any counted output (counted.csv, state.csv) was worked out or seen",
+ "figure": "CPFL Energia (Brazil): wind row of the table 'Generated Energy' in its quarterly earnings release, GWh. For 2018 and 2019 the same row stood only in the results slides (first quarter with a wind figure in print: April to June 2019, on 14 August 2019, with the year-ago figure beside it).",
+ "basis": "Output after cuts ordered by the grid operator: the release of 16 November 2026 names such cuts as a reason for the lower row and says they 'impacted generation volume'. All output of the farms, not a share: the releases of 2019 speak of '100% participation' for the renewable arm although CPFL then held 51.56% of it (May 2019), and the wind row did not jump when it bought the rest.",
+ "counted_quarters": "2019Q3, 2019Q4 and 2024Q1 to 2026Q3: 13, all outside 2020 to 2023",
+ "left_out": {
+  "2019Q1 and 2019Q2": "no wind figure in GWh in the documents we can read was in print before their forecast dates (slides and release for January to March 2019 opened: none), so the method has no ratio",
+  "2018": "same reason",
+  "2020 to 2023": "not counted by rule; 2023 serves as memory for the ratio, 2022 and 2023 for the rivals"
+ },
+ "farms": {
+  "list": "farms.csv: 44 farms, 1,306 MW, found by ONS's identifier, which did not change when the names did",
+  "company_count": "45 farms, 1,309 MW (release of May 2019); 49 farms, 1,390.2 MW (accounts for 2023, 22 March 2024); 49 farms, 1,390.3 MW (accounts for 2024 and 2025). So no farm came or went from 2024 to 2026; four farms of the Gameleira complex came in June to September 2021.",
+  "names": "The company's documents we could read do not list the farms by name (only Gameleira's four, Campo dos Ventos and Sao Benedito). The names come from ONS's plant list of 28 December 2026: owner CPFL or a farm company, with CPFL as the operator's agent. 44 found + 5 small farms not in the files = 49; the megawatts left over (84) fit five small farms in Ceara, whose names are from memory and unverified.",
+  "correction_to_the_scouts": "Aventura I (in the cluster Morro dos Ventos) also has CPFL as the operator's agent at ONS, but would make 50 farms, so it is not CPFL's own and is taken out. Clusters Renascenca and Renascenca V are other owners' (agent Elera for the first; the second not CPFL) and are left out. Morro dos Ventos II (Eurus I and III, Morro dos Ventos II) is CPFL's and stays in.",
+  "shared_cluster": "Only Morro dos Ventos. From 2023: farm-by-farm file. In 2018 and 2019, before that file: less 28.2 of 171.8 MW."
+ },
+ "main_formula": "Forecast = counted output of the quarter x (printed / counted, summed over the newest four quarters really in print on the forecast date). For 2019Q3 only two quarters are in print (2018Q2 and 2019Q2), for 2019Q4 four (2018Q2, 2018Q3, 2019Q2, 2019Q3). Chosen on logic: the ratio carries the five small farms and cable losses, and four quarters even out the season.",
+ "side_versions": ["S1 ratio of the same quarter a year ago", "S2 no ratio, the count of Ceara raised to all its megawatts", "S3 without the last 3 days"],
+ "forecast_date": "14 days after the quarter's end. The hourly file is about a day late (Eneva and Voltalia tests). The past is read in today's version of the files: how they stood on the day is not saved anywhere we know. ONS's pages say 'created 27 May 2024', so for 2019Q3, 2019Q4 and 2024Q1 it is not proven that the files were public in time.",
+ "missing_data": "Hours without a value count as nothing. The clusters miss 25 hours in 2018. A quarter with over 25% empty is dropped.",
+ "rivals": "1,609, all in score.py: the company's own past (last, year ago, averages of 2, 3, 4, 6, 8, two and three years' season, growth of the last quarter, half of it, growth of the last four); year ago before grid cuts x the last or usual cut (the company's printed share); halves of these; wind totals without names (Rio Grande do Norte, Ceara, Rio Grande do Sul, sums, north-east, Brazil, output per installed megawatt, weighted by CPFL's megawatts in each state) x six kinds of past share; each mixed half and half and three quarters to one quarter with nine forecasts from the company's own past; three straight lines on the totals.",
+ "help_for_rivals": "The figures for 2018Q1, Q3, Q4 and 2019Q1 are given to the rivals as if in print 60 days after the quarter (the renewable arm was then listed and may have printed them; not verified). First-printed figures are used; the later change of 2022Q3 is not.",
+ "no_early_notice": "Quartr's event list for January 2024 to December 2026 shows only results, general presentations; no production notice and no forecast in GWh was found. The company's own site was not opened (closed to us).",
+ "hardest": "Smallest average miss on the counted quarters, for each measure on its own",
+ "measures": ["a: sum of misses / sum of reported", "b: mean of misses as a share of each quarter"],
+ "bar": "RULES.md: grade A = main formula against the hardest rival without named farms: at least 12 quarters, 70% won, 5 of the last 8, smaller miss = worth building; miss at least 10% smaller and half won = caution; else skip. The lower of the two measures counts. Grade B = the same against the shorter forms and side versions.",
+ "cap": "All 13 printed figures were seen before the rules (12 by the scouts, 2019Q4 by the tester), so a pass is capped at caution.",
+ "seen_before": "Reported: every counted quarter, and 2018Q2 to 2023Q4 (scouts' note L67, slides for October to December 2019 and release for July to September 2026 opened by the tester); the misses of six simple rivals since 2024 (scouts). Signal: names and hours only, no output figure.",
+ "later_checks_named_now": ["windy half (July to December) and calm half apart", "since 2024 alone", "without the quarters before 27 May 2024 (2019Q3, 2019Q4, 2024Q1)", "last 3 and 10 days left out", "random error in the count", "Aventura I left in", "harder rivals if any come to mind, shown as added after the score"]
+}
