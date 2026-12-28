@@ -1,0 +1,37 @@
+quarters added up again from the raw files: 23 | with every hour of all seven codes: 23
+largest difference from counted.csv, GWh: 0.0000 | all hydro: 0.0000
+
+Frozen rule: miss 1.84% / 1.90%
+  frozen, hardest: year ago + change in Alberta's hydropower       2.25% /  2.36%  we won  8 of 15, last 8: 3 | build with caution / build with caution
+  frozen, second: Alberta's hydropower x share a year ago          2.47% /  2.46%  we won  8 of 15, last 8: 3 | build with caution / build with caution
+  frozen, hardest without Alberta's total                         12.76% / 12.72%  we won  9 of 15, last 8: 5 | build with caution / build with caution
+  year ago                                                        16.85% / 17.14%  we won 13 of 15, last 8: 8 | worth building / worth building
+
+Rivals added after the score
+  half of each of the two hardest                                  2.00% /  2.06%  we won  7 of 15, last 8: 2 | skip / skip
+    20% of the first, rest the second                              2.14% /  2.15%  we won  6 of 15, last 8: 2 | skip / skip
+    30% of the first, rest the second                              2.07% /  2.09%  we won  6 of 15, last 8: 2 | skip / skip
+    40% of the first, rest the second                              2.03% /  2.07%  we won  7 of 15, last 8: 2 | skip / skip
+    60% of the first, rest the second                              2.01% /  2.09%  we won  7 of 15, last 8: 2 | skip / skip
+    70% of the first, rest the second                              2.02% /  2.13%  we won  7 of 15, last 8: 2 | skip / skip
+    80% of the first, rest the second                              2.08% /  2.19%  we won  7 of 15, last 8: 2 | skip / skip
+  Alberta's total x half four-quarter share, half year-ago share   2.71% /  3.01%  we won 11 of 15, last 8: 5 | worth building / worth building
+  one quarter four-quarter share, rest year-ago share              2.03% /  2.20%  we won  7 of 15, last 8: 3 | skip / skip
+  Alberta's total less the other dams a year ago (same as hardest)   2.25% /  2.36%  we won  8 of 15, last 8: 3 | build with caution / build with caution
+  leaving out one quarter, against the half-and-half mix: {'skip / skip': 7, 'build with caution / build with caution': 8}
+  since 2024 (11): ours 2.06% / 2.10%, the mix 1.46% / 1.62%, won 3
+  share of Alberta's hydropower: the 13 dams 85%, the 17 dams 88% (average of the 15 quarters)
+
+Plain count of the right dams (13 in 2019, 17 since 2024): found after the score, does not count
+  all 15: 0.35% / 0.39%; since 2024 (11): 0.17% / 0.17%
+  against the hardest frozen rival                                 2.25% /  2.36%  we won 15 of 15, last 8: 8 | worth building / worth building
+  against the half-and-half mix                                    2.00% /  2.06%  we won 14 of 15, last 8: 7 | worth building / worth building
+  since 2024 only, against the mix                                 1.46% /  1.62%  we won 10 of 11, last 8: 7 | too few / too few
+  the four quarters of 2023: 13 dams miss by 3.7% on average, 17 dams by less than 0.5%: True
+  17 dams since 2023, share of quarters within 1%: 15 of 15; 2018 and 2019 with 17: 5.0% off
+
+2018 and 2019: does the gap to the 13 meters sit in the two whole-year figures and not in the six printed quarters? True
+
+figures read again: 18, equal: 18
+lead from day 20: 11 to 44 days, middle 17
+single quarters that follow from the printed group averages: 0

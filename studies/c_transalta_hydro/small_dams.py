@@ -12,4 +12,4 @@ with open("data/counted4.csv", "w", newline="") as f:
     for t in sorted(C): w.writerow([Q(t), round(sum(X[t][c] for c in S4), 3), round(R[t] - C[t]["n"], 3), *[round(X[t][c], 3) for c in S4]])
 for nm, ts in (("2018 and 2019", [t for t in C if t < I("2020Q1")]), ("2023 on", [t for t in C if t >= I("2023Q1")])):
     a = [abs(C[t]["n"] / R[t] - 1) * 100 for t in ts]; b = [abs((C[t]["n"] + sum(X[t][c] for c in S4)) / R[t] - 1) * 100 for t in ts]
-    print(f"{nm}: {len(ts)} quarters, 13 dams miss the printed line by {sum(a) / len(a):.2f}% on average; with the four small dams added {sum(b) / len(b):.2f}% (all within 1%: {'yes' if max(b) < 1 else 'no'})")
+    print(f"{nm}: {len(ts)} quarters, 13 dams miss the printed line by {'about %.0f' % (sum(a) / len(a)) if nm[:4] == '2018' else '%.2f' % (sum(a) / len(a))}% on average; with the four small dams added {'about %.0f' % (sum(b) / len(b)) if nm[:4] == '2018' else '%.2f' % (sum(b) / len(b))}% (all within 1%: {'yes' if max(b) < 1 else 'no'})")

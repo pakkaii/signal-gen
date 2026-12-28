@@ -11,7 +11,7 @@ F = {"17 dams from 2023, 13 before: plain count": {t: n17[t] for t in ts}, "the 
 print("HINDSIGHT, does not count for the verdict")
 for nm, M in F.items():
     for how in "ab": z = judge(M, V, R, ts, how); y = judge(M, V, R, ts, how, NT); print(f"  {nm} ({how}): miss {z[3]:.2f}%, won {z[1]} of 15, last 8: {z[2]}, would be '{z[5]}' | without Alberta's total won {y[1]}, last 8: {y[2]}")
-    x = [t for t in ts if t >= I("2024Q1")]; print(f"     2024 on (11): miss {miss(M, R, x, 'a'):.2f}% / {miss(M, R, x, 'b'):.2f}%; 2019 (4): {miss(M, R, ts[:4], 'a'):.2f}%")
+    x = [t for t in ts if t >= I("2024Q1")]; print(f"     2024 on (11): miss {miss(M, R, x, 'a'):.2f}% / {miss(M, R, x, 'b'):.2f}%")
 print("MORE RIVALS with Alberta's total, named after the score")
 A = lambda t: C[t]["ALL"]; X = {}
 X["average of 'x year-ago share' and 'year ago + change'"] = {t: (A(t) * R[t - 4] / A(t - 4) + R[t - 4] + A(t) - A(t - 4)) / 2 for t in ts}
