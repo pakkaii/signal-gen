@@ -1,0 +1,26 @@
+1. SIGNAL. quarters 48 of 48 | largest difference 0.000050 | match counts equal: True
+   2017Q1 522 -8.329 saved 522 -8.3286
+   2019Q2 396 2.317 saved 396 2.3169
+   2024Q1 519 -0.947 saved 519 -0.9468
+   2026Q2 367 2.623 saved 367 2.623
+   2026Q3 181 -4.062 saved 181 -4.0616
+2. FORECASTS 23 | rivals 44 | slopes 2017Q1:0.00 2017Q2:0.01 2017Q3:0.01 2017Q4:0.00 2018Q1:0.13 2018Q2:0.13 2018Q3:0.11 2018Q4:0.11 2019Q1:0.10 2019Q2:0.11 2019Q3:0.10 2019Q4:0.10 2024Q1:0.10 2024Q2:0.10 2024Q3:0.11 2024Q4:0.10 2025Q1:0.10 2025Q2:0.10 2025Q3:0.10 2025Q4:0.10 2026Q1:0.09 2026Q2:0.10 2026Q3:0.12
+    (7.76, 'avg4', 7.77, 14, 5, 'skip')
+    (7.38, 'avg4', 7.34, 14, 5, 'skip')
+   five hardest: avg4 7.77/7.34; avg3 7.85/7.48; last & avg4 8.00/7.58; avg4 + drift 8.05/7.89; last & avg3 8.21/7.83
+   needed for caution: miss at most 6.99 and 6.6
+   every earlier margin in print at each cut-off: yes (asserted). Days from quarter end to report, counted: [22, 23, 24, 24, 24, 24, 25, 25, 25, 26, 26, 26, 27, 29, 30, 35, 36, 37, 43, 44, 45, 49, 57]
+3. SIGN. fewer favourites winning should lift the margin; surprise change v margin less average, same sign in 15 of 23 | slope learned if the sign is turned round: [0.0] (0 = switched off)
+   forecast unchanged when its own and all later margins are overwritten: yes
+4. ROBUST?
+   strict reading: [(7.8, 'avg4', 7.77, 11, 5, 'skip'), (7.43, 'avg4', 7.34, 11, 5, 'skip')]
+   other settings tried: 324 | words: {'worth': 0, 'caution': 0, 'skip': 325} | smallest miss: K40 home100 draw0.75 warm5 [(7.07, 'avg4', 7.77, 12, 5, 'skip'), (6.68, 'avg4', 7.34, 12, 5, 'skip')]
+   slope picked afterwards, 0 to 1: best 0.13 [(7.15, 'avg4', 7.77, 13, 5, 'skip'), (6.74, 'avg4', 7.34, 13, 5, 'skip')] | any above skip: False
+   leave one out: {('skip', 'skip')} | leave two out, share not skip: 0
+   smallest rival miss without avg4 and its mixes: (7.85, 'avg3')
+5. CLUB NAMES. new clubs per season, most: {'en': 3, 'es': 3, 'de': 3, 'it': 3, 'fr': 3}
+6. DEFINITION. 2016 lifted to the margin before marketing costs (first, second, fourth quarter by 0.2, 0.4, 0.4 as printed later; third by 0 or, as its chart suggests, 0.4)
+   third 0 | last-4 average too low by {'2017Q1': 0.25, '2017Q2': 0.2, '2017Q3': 0.1, '2017Q4': 0.1}
+      [(7.83, 'avg4', 7.89, 14, 5, 'skip'), (7.54, 'avg4', 7.55, 14, 5, 'skip')]
+   third 0.4 | last-4 average too low by {'2017Q1': 0.35, '2017Q2': 0.3, '2017Q3': 0.2, '2017Q4': 0.1}
+      [(7.92, 'avg4', 7.93, 13, 5, 'skip'), (7.66, 'avg4', 7.63, 13, 5, 'skip')]

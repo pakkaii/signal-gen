@@ -1,6 +1,6 @@
 # Kambi (betting systems): quarterly margin from football results
 
-**Draft, not yet independently reviewed.** Tested on 28 December 2026.
+**Skip.** Tested and independently reviewed on 28 December 2026 (`review.md`).
 
 ## Verdict
 
@@ -31,6 +31,7 @@ Average margin of the last four quarters + slope × (this quarter's surprise les
 
 - Leagues: top divisions of England, Spain, Germany, Italy and France, about 180 to 580 usable matches a quarter. Seasons 2014-15 to 2026-27. No cups, no national teams.
 - The slope is learned only from quarters before the one forecast, starting in 2015. It came out between 0.00 and 0.13: 10 points of surprise add about 1 point of margin.
+- **Correction, 28 December 2026 (review):** for the first quarters of 2015, which only feed the slope, the program measured the surprise against fewer than four earlier quarters. This was not said here before. With four full quarters, as the rules can also be read, we win 11 of 23 instead of 14, and our misses are 7.8% and 7.4%, both slightly larger than the rival's. Still skip.
 - No betting odds were used.
 - Cut-off: the fifth day after the quarter ends. Kambi reports 22 to 57 days after the quarter, 26 in the middle.
 
