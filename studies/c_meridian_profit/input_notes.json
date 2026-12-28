@@ -1,0 +1,9 @@
+{
+ "written": "28 December 2026, before the inputs commit; no forecast compared with a reported figure",
+ "corrections_while_checking": ["July to December 2016 (2017H1): 354 was read from a chart of February 2018; the first print of 22 February 2017 says 352, so 352 is used. January to June 2017 is then 653 less 352 = 301"],
+ "second_look": "Each first half and year was checked against a second place: the company's own bridge from the year before, its text, or a table a year later. All agree with the first print except: year to June 2017, restated from 653 to 657 in August 2018 (new rule on customer incentives); year to June 2020 853 for 854; year to June 2021 692 for 729 (Australia taken out). None of these was in print on the forecast date of a counted half whose base it is",
+ "comparatives": "2011H1, 2011H2, 2014H1 and 2014H2 are taken from the next year's papers; used only inside bases and averages",
+ "years as whole numbers": "from the year to June 2015 the company prints whole millions, so a January to June figure can be off by up to 1",
+ "costs": "data/costs.csv, read by script from the monthly reports, one row from the interim statements of February 2019; local only",
+ "guidance_search": "Quartr, three word searches of the company's papers and calls (the widest gave 94 hits, the first 50 were read), and the results papers and monthly reports on disk: no EBITDAF guidance between the 2013 prospectus and August 2026 other than the remark of February 2014 on the year to June 2014 (not scored). On 26 August 2026 the finance chief said 'for the first time' about earnings guidance. Nothing newer than August 2026 found for the year to June 2027. Meridian's own notices on nzx.com were not searched (site barred)"
+}

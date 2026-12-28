@@ -1,3 +1,8 @@
 utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T05:00:49+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/robots.txt,404,1850,,
 2026-12-28T05:01:02+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Download/DataReport/CSV/W_P_C?DateFrom=20130701&DateTo=20140630&RegionType=NZ&TimeScale=MONTH,200,831,,data/price_2013_14.csv
+2026-12-28 between 05:01 and 05:04 UTC (time not noted),quartr (connector),search,company Meridian Energy (17910),200,,,
+2026-12-28 between 05:01 and 05:04 UTC (time not noted),quartr (connector),list,events of company 17910,200,,,
+2026-12-28 between 05:01 and 05:04 UTC (time not noted),quartr (connector),search,company papers: EBITDAF guidance or forecast,200,,,
+2026-12-28 between 05:01 and 05:04 UTC (time not noted),quartr (connector),search,company papers September 2024 to January 2025: first-half earnings,200,,,
+2026-12-28 between 05:01 and 05:04 UTC (time not noted),quartr (connector),search,company papers since September 2026: EBITDAF guidance,200,,,
