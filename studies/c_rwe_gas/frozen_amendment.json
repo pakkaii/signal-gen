@@ -1,0 +1,8 @@
+{
+ "written": "28 December 2026, 19:06, after the output files were added up by month and before anything was put beside a reported figure. score.py is unchanged.",
+ "found": "Planned output lacks whole days at the source: 2 days each in April 2017, June 2017, November 2018 and August 2019, about 1 day in September 2016 and half a day in November 2016 and March 2017, and 5 of 31 days in January 2019. January and February 2016 are empty.",
+ "conflict": "frozen_choices.json words the 90% rule for metered periods; score.py applies it to planned months too. The code, which is stricter, stands: the first half of 2019 (January 2019 is 84% complete) is not scored, so 16 periods count, not 17.",
+ "no_filling": "Missing planned days stay missing in the main score, as frozen ('nothing is estimated'). This makes the counts of the first half of 2017 and of 2019 and the second half of 2016 and 2018 a little too low, and shifts the ratios built on them.",
+ "side_check": "The same score with each planned month scaled up to its full hours is shown beside it and does not decide the verdict.",
+ "planned_output_test": "Passed: weekly correlation 0.986 over 33 weeks; monthly ratios metered/planned 0.954 to 1.010, standard deviation 0.021 (limits 0.95 and 0.03)."
+}
