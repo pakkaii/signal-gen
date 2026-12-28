@@ -1,0 +1,181 @@
+quarter lead  actual    ours   miss   budget   miss  budget in print  (million lei)
+2019Q1   28   1713.1   1632.0   -4.7%  1585.6   -7.4%  True blind
+2019Q2   23   1161.7   1174.6   +1.1%   965.4  -16.9%  True blind
+2019Q3   23    916.1   1428.5  +55.9%   854.4   -6.7%  True blind
+2019Q4   28   1289.6   1291.7   +0.2%  1299.4   +0.8%  True blind
+2024Q1   19   2273.0   2276.7   +0.2%  2453.0   +7.9%  True 
+2024Q2   20   1623.9   1967.2  +21.1%  1723.0   +6.1%  True 
+2024Q3   18   1732.8   1591.7   -8.1%  1866.2   +7.7%  True blind
+2024Q4   25   2299.7   2186.5   -4.9%  2337.0   +1.6%  True blind
+2025Q1   16   2380.4   2383.4   +0.1%  2357.1   -1.0%  True 
+2025Q2   16   1867.7   1978.1   +5.9%  1800.0   -3.6%  True 
+2025Q3   17   1799.5   1811.9   +0.7%  1742.0   -3.2%  True 
+2025Q4   23   1978.0   1987.6   +0.5%  1781.4   -9.9%  True blind
+2026Q1   17   2137.9   1969.4   -7.9%  2386.7  +11.6%  True 
+2026Q2   18   1745.1   1919.6  +10.0%  1813.5   +3.9%  True 
+2026Q3   17   1817.6   1787.4   -1.7%  1836.2   +1.0%  True 
+
+1. FROZEN FORMULA, inputs as the tester had them
+  quarter itself  ours 8.20%, hardest rival 5.97% (budget, usual split); won 8 of 15, last 8: 4; middle miss 4.7% / 6.1% -> skip
+  average quarter ours 6.43%, hardest rival 5.71% (budget, usual split); won 8 of 15, last 8: 4; middle miss 4.6% / 3.8% -> skip
+
+   the plain form (last quarter x gas sold)
+  quarter itself  ours 5.24%, hardest rival 5.97% (budget, usual split); won 8 of 15, last 8: 4; middle miss 3.3% / 6.1% -> caution
+  average quarter ours 4.96%, hardest rival 5.71% (budget, usual split); won 8 of 15, last 8: 4; middle miss 3.6% / 3.8% -> caution
+
+2. July to September 2019: rate used 4689 thousand lei per GWh x 120.4 GWh = 564.5 million lei of power revenue
+
+3. Yearly report 2018 counted from 25 March 2019 (Romgaz's meeting list): Jan-Mar 2019 becomes 1598.9, miss -6.7%
+
+   frozen formula, right date
+  quarter itself  ours 8.33%, hardest rival 5.97% (budget, usual split); won 8 of 15, last 8: 4; middle miss 4.9% / 6.1% -> skip
+  average quarter ours 6.55%, hardest rival 5.71% (budget, usual split); won 8 of 15, last 8: 4; middle miss 6.2% / 3.8% -> skip
+
+4. 2026 budget taken out of Jan-Mar 2026 (file put up about 3 hours after the notice): rival 2006.4, miss -6.1%
+
+   both dates strict
+  quarter itself  ours 8.33%, hardest rival 5.60% (budget, usual split); won 7 of 15, last 8: 3; middle miss 4.9% / 6.1% -> skip
+  average quarter ours 6.55%, hardest rival 5.27% (budget, usual split); won 7 of 15, last 8: 3; middle miss 6.2% / 3.8% -> skip
+
+5. only budgets printed as group budgets (no reworked 2024 and 2026 figures)
+  quarter itself  ours 8.20%, hardest rival 7.65% (last quarter x last year's move | fixed price on all gas); won 10 of 15, last 8: 6; middle miss 4.7% / 7.5% -> skip
+  average quarter ours 6.43%, hardest rival 7.22% (budget, whole year x usual share); won 11 of 15, last 8: 6; middle miss 4.6% / 7.2% -> caution (over the bar for worth building, but one more lost quarter undoes it, so held)
+
+   the same, right date of the 2018 report and no same-day budget
+  quarter itself  ours 8.33%, hardest rival 7.35% (budget, whole year x usual share); won 10 of 15, last 8: 5; middle miss 4.9% / 6.0% -> skip
+  average quarter ours 6.55%, hardest rival 6.78% (budget, whole year x usual share); won 10 of 15, last 8: 5; middle miss 6.2% / 7.2% -> skip
+
+6. NO budget rival at all
+  quarter itself  ours 8.20%, hardest rival 7.65% (last quarter x last year's move | fixed price on all gas); won 10 of 15, last 8: 6; middle miss 4.7% / 7.5% -> skip
+  average quarter ours 6.43%, hardest rival 7.24% (average of last 4 x usual season); won 10 of 15, last 8: 6; middle miss 4.6% / 6.5% -> caution
+
+   no budget rival, right date of the 2018 report
+  quarter itself  ours 8.33%, hardest rival 7.65% (last quarter x last year's move | fixed price on all gas); won 10 of 15, last 8: 6; middle miss 4.9% / 7.5% -> skip
+  average quarter ours 6.55%, hardest rival 7.24% (average of last 4 x usual season); won 10 of 15, last 8: 6; middle miss 6.2% / 6.5% -> skip
+
+7. fixed prices known from the first day, for both sides
+  quarter itself  ours 6.77%, hardest rival 5.97% (budget, usual split); won 9 of 15, last 8: 4; middle miss 2.9% / 6.1% -> skip
+  average quarter ours 5.10%, hardest rival 5.71% (budget, usual split); won 9 of 15, last 8: 4; middle miss 2.7% / 3.8% -> caution
+
+   the same without any budget rival
+  quarter itself  ours 6.77%, hardest rival 7.79% (average of last 4 x usual season | fixed price); won 12 of 15, last 8: 7; middle miss 2.9% / 6.7% -> worth building
+  average quarter ours 5.10%, hardest rival 7.24% (average of last 4 x usual season); won 11 of 15, last 8: 6; middle miss 2.7% / 6.5% -> caution (over the bar for worth building, but one more lost quarter undoes it, so held)
+
+8. idle plant repaired
+  quarter itself  ours 4.74%, hardest rival 5.97% (budget, usual split); won 9 of 15, last 8: 4; middle miss 2.1% / 6.1% -> caution
+  average quarter ours 4.71%, hardest rival 5.71% (budget, usual split); won 9 of 15, last 8: 4; middle miss 1.7% / 3.8% -> caution
+
+   strict budget date too
+  quarter itself  ours 4.74%, hardest rival 5.60% (budget, usual split); won 8 of 15, last 8: 3; middle miss 2.1% / 6.1% -> caution
+  average quarter ours 4.71%, hardest rival 5.27% (budget, usual split); won 8 of 15, last 8: 3; middle miss 1.7% / 3.8% -> caution
+  July to September 2019 with the repair: 897.2, miss -2.1%; seven blind quarters, right date: frozen 11.1%, repaired 3.4%, budget 7.3%
+
+9. idle plant repaired and prices known at once
+  quarter itself  ours 3.18%, hardest rival 5.97% (budget, usual split); won 10 of 15, last 8: 4; middle miss 2.1% / 6.1% -> caution
+  average quarter ours 3.25%, hardest rival 5.71% (budget, usual split); won 10 of 15, last 8: 4; middle miss 1.7% / 3.8% -> caution
+
+   strict budget date too
+  quarter itself  ours 3.18%, hardest rival 5.60% (budget, usual split); won 9 of 15, last 8: 3; middle miss 2.1% / 6.1% -> caution
+  average quarter ours 3.25%, hardest rival 5.27% (budget, usual split); won 9 of 15, last 8: 3; middle miss 1.7% / 3.8% -> caution
+
+10. prices known at once, only budgets printed as group budgets
+  quarter itself  ours 6.77%, hardest rival 7.30% (half budget (usual split), half average of last 4 | fixed price); won 11 of 15, last 8: 5; middle miss 2.9% / 4.9% -> caution (over the bar for worth building, but one more lost quarter undoes it, so held)
+  average quarter ours 5.10%, hardest rival 7.02% (half budget (usual split), half average of last 4 | fixed price); won 11 of 15, last 8: 5; middle miss 2.7% / 4.8% -> caution (over the bar for worth building, but one more lost quarter undoes it, so held)
+
+   idle plant repaired, only budgets printed as group budgets
+  quarter itself  ours 4.74%, hardest rival 7.65% (last quarter x last year's move | fixed price on all gas); won 10 of 15, last 8: 6; middle miss 2.1% / 7.5% -> caution
+  average quarter ours 4.71%, hardest rival 7.22% (budget, whole year x usual share); won 12 of 15, last 8: 6; middle miss 1.7% / 7.2% -> worth building
+
+   both repairs, only budgets printed as group budgets
+  quarter itself  ours 3.18%, hardest rival 7.30% (half budget (usual split), half average of last 4 | fixed price); won 12 of 15, last 8: 5; middle miss 2.1% / 4.9% -> caution (over the bar for worth building, but one more lost quarter undoes it, so held)
+  average quarter ours 3.25%, hardest rival 7.02% (half budget (usual split), half average of last 4 | fixed price); won 12 of 15, last 8: 5; middle miss 1.7% / 4.8% -> caution (over the bar for worth building, but one more lost quarter undoes it, so held)
+
+11. the tester's own scorer, frozen, run in memory with the right date of the 2018 report (World Bank versions included)
+  largest gap between the scorer's forecasts and this rebuild, thousand lei: 0.0 ours; 0.0 budget; 0.0 other simple forecasts
+
+### group revenue: 15 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = budget, usual split, else average of last 4; ours 8.3% / rival 6.0%; won 8 of 15; last 8: won 4, 4.0% / 4.5%; medians 4.9% / 6.1% -> skip; lost ['2019Q3', '2024Q2', '2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won  8 last8 4 rival 6.0% (ours 8.3%)
+      budget, usual split, else average of last 4 | fixed price                n=15 won  8 last8 4 rival 6.0% (ours 8.3%)
+  miss as % of the average quarter: hardest = budget, usual split, else average of last 4; ours 6.6% / rival 5.7%; won 8 of 15; last 8: won 4, 4.4% / 5.0%; medians 6.2% / 3.8% -> skip; lost ['2019Q3', '2024Q2', '2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won  8 last8 4 rival 5.7% (ours 6.6%)
+      budget, usual split, else average of last 4 | fixed price                n=15 won  8 last8 4 rival 5.7% (ours 6.6%)
+  GRADE (lower of the two): skip
+
+### blind quarters: 7 quarters 2019Q1 to 2025Q4
+  miss as % of the quarter itself: hardest = half budget (usual split), half year ago | fixed price; ours 11.1% / rival 7.0%; won 5 of 7; last 8: won 5, 11.1% / 7.0%; medians 4.9% / 6.1% -> too few; lost ['2019Q3', '2024Q3']
+      half budget (usual split), half year ago | fixed price                   n=7 won  5 last8 5 rival 7.0% (ours 11.1%)
+  miss as % of the average quarter: hardest = half budget (usual split), half year ago | fixed price; ours 8.2% / rival 6.7%; won 5 of 7; last 8: won 5, 8.2% / 6.7%; medians 7.1% / 5.0% -> too few; lost ['2019Q3', '2024Q3']
+      half budget (usual split), half year ago | fixed price                   n=7 won  5 last8 5 rival 6.7% (ours 8.2%)
+  GRADE (lower of the two): too few
+
+### second line, gas segment: 14 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = year ago x half the last growth | fixed price; ours 4.6% / rival 9.1%; won 7 of 14; last 8: won 2, 3.9% / 7.5%; medians 3.5% / 6.0% -> caution; lost ['2024Q2', '2024Q3', '2025Q2', '2025Q3', '2026Q1', '2026Q2', '2026Q3']
+      year ago x half the last growth | fixed price                            n=14 won  7 last8 2 rival 9.1% (ours 4.6%)
+      year ago x half the last growth | fixed price on all gas                 n=14 won  9 last8 4 rival 9.3% (ours 4.6%)
+  miss as % of the average quarter: hardest = average of last 4 x usual season; ours 4.7% / rival 9.6%; won 9 of 14; last 8: won 4, 4.2% / 6.4%; medians 3.5% / 6.9% -> caution; lost ['2024Q2', '2024Q3', '2025Q2', '2025Q3', '2026Q2']
+      average of last 4 x usual season                                         n=14 won  9 last8 4 rival 9.6% (ours 4.7%)
+      year ago x half the last growth | fixed price                            n=14 won  7 last8 2 rival 9.9% (ours 4.7%)
+  GRADE (lower of the two): caution
+
+12. frozen formula without one quarter in turn:
+
+  without 2019Q1
+  quarter itself  ours 8.45%, hardest rival 5.86% (budget, usual split); won 7 of 14, last 8: 4; middle miss 3.3% / 5.0% -> skip
+  average quarter ours 6.54%, hardest rival 5.59% (budget, usual split); won 7 of 14, last 8: 4; middle miss 3.9% / 3.8% -> skip
+
+  without 2019Q2
+  quarter itself  ours 8.71%, hardest rival 5.19% (budget, usual split); won 7 of 14, last 8: 4; middle miss 4.8% / 5.0% -> skip
+  average quarter ours 6.67%, hardest rival 5.20% (budget, usual split); won 7 of 14, last 8: 4; middle miss 5.2% / 3.7% -> skip
+
+  without 2019Q3
+  quarter itself  ours 4.79%, hardest rival 5.91% (budget, usual split); won 8 of 14, last 8: 4; middle miss 3.2% / 5.0% -> caution
+  average quarter ours 4.67%, hardest rival 5.67% (budget, usual split); won 8 of 14, last 8: 4; middle miss 3.0% / 4.5% -> caution
+
+  without 2019Q4
+  quarter itself  ours 8.78%, hardest rival 5.28% (budget, whole year x usual share); won 8 of 14, last 8: 5; middle miss 4.8% / 4.7% -> skip
+  average quarter ours 6.75%, hardest rival 5.05% (budget, whole year x usual share); won 8 of 14, last 8: 5; middle miss 5.3% / 4.4% -> skip
+
+  without 2024Q1
+  quarter itself  ours 8.78%, hardest rival 5.83% (budget, usual split); won 7 of 14, last 8: 4; middle miss 4.8% / 5.0% -> skip
+  average quarter ours 7.01%, hardest rival 5.50% (budget, usual split); won 7 of 14, last 8: 4; middle miss 5.5% / 3.9% -> skip
+
+  without 2024Q2
+  quarter itself  ours 7.28%, hardest rival 5.96% (budget, usual split); won 8 of 14, last 8: 4; middle miss 3.2% / 5.3% -> skip
+  average quarter ours 5.48%, hardest rival 5.68% (budget, usual split); won 8 of 14, last 8: 4; middle miss 3.1% / 3.8% -> skip
+
+  without 2024Q3
+  quarter itself  ours 8.21%, hardest rival 5.84% (budget, usual split); won 8 of 14, last 8: 4; middle miss 3.2% / 5.0% -> skip
+  average quarter ours 6.31%, hardest rival 5.57% (budget, usual split); won 8 of 14, last 8: 4; middle miss 3.1% / 3.8% -> skip
+
+  without 2024Q4
+  quarter itself  ours 8.44%, hardest rival 6.28% (budget, usual split); won 8 of 14, last 8: 4; middle miss 3.2% / 6.4% -> skip
+  average quarter ours 6.57%, hardest rival 5.97% (budget, whole year x usual share); won 9 of 14, last 8: 5; middle miss 3.2% / 5.0% -> skip
+
+  without 2025Q1
+  quarter itself  ours 8.78%, hardest rival 6.32% (budget, usual split); won 7 of 14, last 8: 3; middle miss 4.8% / 6.4% -> skip
+  average quarter ours 7.04%, hardest rival 6.17% (budget, usual split); won 7 of 14, last 8: 3; middle miss 5.5% / 4.8% -> skip
+
+  without 2025Q2
+  quarter itself  ours 8.37%, hardest rival 6.13% (budget, usual split); won 8 of 14, last 8: 4; middle miss 3.2% / 6.4% -> skip
+  average quarter ours 6.47%, hardest rival 5.86% (budget, usual split); won 8 of 14, last 8: 4; middle miss 3.1% / 4.7% -> skip
+
+  without 2025Q3
+  quarter itself  ours 8.74%, hardest rival 6.16% (budget, usual split); won 7 of 14, last 8: 3; middle miss 4.8% / 6.4% -> skip
+  average quarter ours 6.84%, hardest rival 5.89% (budget, usual split); won 7 of 14, last 8: 3; middle miss 5.4% / 4.7% -> skip
+
+  without 2025Q4
+  quarter itself  ours 8.76%, hardest rival 5.68% (budget, usual split); won 7 of 14, last 8: 3; middle miss 4.8% / 5.0% -> skip
+  average quarter ours 6.90%, hardest rival 5.37% (budget, usual split); won 7 of 14, last 8: 3; middle miss 5.4% / 3.8% -> skip
+
+  without 2026Q1
+  quarter itself  ours 8.23%, hardest rival 5.56% (budget, usual split); won 7 of 14, last 8: 3; middle miss 3.2% / 5.0% -> skip
+  average quarter ours 6.30%, hardest rival 5.19% (budget, usual split); won 7 of 14, last 8: 3; middle miss 3.2% / 3.9% -> skip
+
+  without 2026Q2
+  quarter itself  ours 8.08%, hardest rival 6.11% (budget, usual split); won 8 of 14, last 8: 4; middle miss 3.2% / 6.4% -> skip
+  average quarter ours 6.18%, hardest rival 5.83% (budget, usual split); won 8 of 14, last 8: 4; middle miss 3.1% / 4.7% -> skip
+
+  without 2026Q3
+  quarter itself  ours 8.67%, hardest rival 6.29% (budget, whole year x usual share); won 8 of 14, last 8: 4; middle miss 4.8% / 4.8% -> skip
+  average quarter ours 6.77%, hardest rival 5.79% (budget, whole year x usual share); won 8 of 14, last 8: 4; middle miss 5.4% / 4.5% -> skip

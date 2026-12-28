@@ -1,6 +1,13 @@
 # Romgaz (Romania, natural gas): quarterly revenue from its own early notice
 
-**Draft, not yet independently reviewed.** Tested on 28 December 2026.
+**Skip.** Tested and independently reviewed on 28 December 2026. The review ([review.md](review.md)) rebuilt all 15 forecasts and agrees with the word.
+
+**Corrections, 28 December 2026 (review).** The tables below show the score as first run.
+
+- **Wrong date for the 2018 yearly report.** Romgaz's own list of shareholder meetings, already saved here, shows it online by 25 March 2019, not 25 April. So the first forecast could use it. January to March 2019 becomes 1,599 (-6.7%) instead of 1,632 (-4.7%). Our average miss becomes 8.3% and 6.6%, not 8.2% and 6.4%. Quarters won stay at 8 of 15.
+- **The second line** (gas revenue only) then has 14 quarters, not 13. Ours missed by 4.6% against 9.1%, won 7 of 14 and 9 of 14, and grades as caution, not skip. It never changes the verdict.
+- **The 2026 budget** went online about three hours after the notice of the same day. The rules count whole days, so it stays in. Taken out, the rival gets harder (5.6%) and we win 7 of 15.
+- **The new gas price of 2024.** A Romgaz paper of 31 May 2024 already named the order that cut it, without the price.
 
 ## Verdict
 
@@ -16,20 +23,20 @@
 | Typical (middle) miss, ours / the budget's | 4.7% / 6.1% | 4.6% / 3.8% |
 | Verdict | skip | skip |
 
-**One quarter decides it.** Without July to September 2019 the verdict would be caution. Even with both flaws below repaired it stays at caution: 10 of 15 won, and only 4 of the last 8. No version reaches "worth building".
+**One quarter decides it.** Without July to September 2019 the verdict would be caution. Even with both flaws below repaired it stays at caution: 10 of 15 won, and only 4 of the last 8. No version in this file reaches "worth building".
 
 **What went wrong:**
 
 - **An idle power plant (our own mistake).** From April to June 2019 the plant made almost no power, but still had some power income. Our formula turned that into a huge price per unit of power, and forecast the next quarter 56% too high. We saw this coming from the figures before scoring, wrote it down, and kept the verdict on the original formula.
 - **A price cut we could not use in time.** The government cut the fixed gas price by 20% in April 2024. The first Romgaz paper we found with the new price came out on 14 August 2024, after the forecast day (25 July). We were 21% too high.
-- **The budget is good.** Most of the gas goes out at a price the government sets a year ahead, so Romgaz can plan its revenue well.
+- **The budget is good.** From 2024 on, most of the gas went out at a price the government sets a year ahead. That probably makes revenue easier to plan (our guess, not tested). The cut budget of May 2024 also already held the lower gas price, which our formula did not know.
 
 ## The words
 
 - **Revenue:** everything the Romgaz group billed in the quarter, as first reported, in Romanian lei.
 - **The notice:** "Preliminary Key Operational Results". It gives gas sold, power made and gas stored. It gives no money.
 - **Fixed price:** the government orders producers to sell part of their gas at a set price: 68 lei per megawatt-hour (a unit of energy) from May 2019, 150 from April 2022, 120 from April 2024, 110 from April 2026.
-- **The budget forecast:** the group's yearly budget, less the quarters already reported, split over the quarters left in the usual pattern. Where no budget was in print yet, the average of the last four quarters.
+- **The budget forecast:** the group's yearly budget, less the quarters already reported, split over the quarters left in the usual pattern. A budget was in print for all 15 quarters. In May 2024 and September 2026 only the parent company's budget was changed, so we moved the group's budget by the same amount.
 - **Blind quarter:** one whose revenue nobody in this project had seen when the rules were fixed.
 
 ## Our formula
@@ -92,7 +99,7 @@ That plain form also beat the budget slightly: 5.2% against 6.0%, 8 of 15 won. I
 
 - These versions were written down before the score, but after the figures had been typed in ([frozen_amendment.json](frozen_amendment.json)).
 - With only the idle-plant repair, leaving out any one of four quarters gives skip again. With both repairs, leaving one out never changes the grade.
-- **Second line, gas revenue only (13 quarters):** ours missed by 4.5%, the hardest rival without the notice by 9.3%. But ours won only 6 of 13 on one measure and 8 of 13 on the other, so it is skip too. The budget is not among these rivals.
+- **Second line, gas revenue only (13 quarters):** ours missed by 4.5%, the hardest rival without the notice by 9.3%. But ours won only 6 of 13 on one measure and 8 of 13 on the other, so it is skip too (corrected at the top: 14 quarters, caution). The budget is not among these rivals.
 
 ## Slips
 
@@ -105,7 +112,7 @@ That plain form also beat the budget slightly: 5.2% against 6.0%, 8 of 15 won. I
 
 - Fifteen quarters is few, and they come from two different price periods.
 - The notices changed. In 2019 they gave Romgaz's own gas in terawatt-hours. Now they give domestic gas including bought gas, in cubic metres.
-- The day the 2018 yearly report came out is unverified. We used 25 April 2019, which kept it out of the first forecast.
+- The day the 2018 yearly report came out was set wrong; see the corrections at the top.
 - Two reports (November 2024 and February 2025) seem to print no share of gas sold at the fixed price, so an older share stayed in use.
 - The fixed price is due to end in March 2027, and gas from the Black Sea field Neptun Deep is planned for 2027 (from outside general knowledge, unverified). Either could break the pattern.
 
