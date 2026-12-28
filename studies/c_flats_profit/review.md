@@ -55,7 +55,7 @@ Close to it on the main measure, not on the second. I added about 100, listed fi
 
 ## 5. First prints
 
-- **Read by eye:** 22 margins of Atal (2017 to 2022) and 11 margins or profits of Archicom in the saved pages. All agree with the table.
+- **Read by eye:** 23 margins of Atal (2017 to 2022) and 12 margins or profits of Archicom (2017 to early 2026) in the saved pages. All agree with the table.
 - **Gap the draft did not state:** none of Atal's is later than the third quarter of 2022. All of Atal's last eight counted quarters, with its worst miss, rest on the table alone. Now under "Not verified".
 - **Lokum before 2022, partly settled:** operating profit on its own report pages as first printed agrees with the table in 42 quarters, all 24 counted ones among them. Only a shift between cost of sales and other costs could still hide.
 
