@@ -30,7 +30,7 @@ def outlook(t):             # group outlook of profit: half year, full year
     if not i: return None, None
     h = y = None
     for l in t[i[0]:i[0] + 1300].splitlines():
-        m = re.search(r"(?:^|\s)(第\s*2\s*四半期.*?|通\s*期|連結累計期間)?\s*(\d{2,3},\d{3})\s+" + PCT + r"\s+(\d{1,2},\d{3})", l)
+        m = re.search(r"(?:^|\s)(第\s*2\s*四半期.*?|通\s*期|連結累計期間)?\s*(\d{2,3},\d{3})\s+(?:(?!\d+,\d{3})" + PCT + r"\s+)?(\d{1,2},\d{3})", l)
         if not m: continue
         if "通" in l[:12]: y = y or num(m[3])
         elif h is None and y is None: h = num(m[3])
