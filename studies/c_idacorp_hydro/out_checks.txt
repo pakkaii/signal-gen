@@ -1,0 +1,45 @@
+1. days above the 30,000 limit in the counted quarters, share of days held
+   all: 172 of 1710 days (10%)
+   April to June: 143 of 452 days (32%)
+   January to March: 29 of 432 days (7%)
+   July to December: 0 of 826 days (0%)
+2. other limits: ours, hardest rival, won, last 8
+   21600 [(4.9, 11.1, 14, 7, 'worth building', "year ago x official forecast over last year's forecast, half"), (4.6, 10.9, 14, 7, 'worth building', "year ago x official forecast over last year's forecast, half")]
+   25000 [(4.8, 11.1, 14, 7, 'worth building', "year ago x official forecast over last year's forecast, half"), (4.5, 10.9, 14, 7, 'worth building', "year ago x official forecast over last year's forecast, half")]
+   28000 [(6.4, 11.1, 13, 6, 'build with caution', "year ago x official forecast over last year's forecast, half"), (5.8, 10.9, 13, 6, 'build with caution', "year ago x official forecast over last year's forecast, half")]
+   32000 [(8.3, 11.1, 13, 6, 'build with caution', "year ago x official forecast over last year's forecast, half"), (7.3, 10.9, 13, 6, 'build with caution', "year ago x official forecast over last year's forecast, half")]
+   34500 [(9.1, 11.1, 13, 6, 'build with caution', "year ago x official forecast over last year's forecast, half"), (7.9, 10.9, 13, 6, 'build with caution', "year ago x official forecast over last year's forecast, half")]
+   None [(13.8, 11.1, 11, 6, 'skip', "year ago x official forecast over last year's forecast, half"), (11.0, 10.9, 11, 6, 'skip', "year ago x official forecast over last year's forecast, half")]
+3. rivals made of any two grade A rivals, half and half (hindsight)
+   pairs 2016
+   [(7.4, 9.3, 12, 5, 'build with caution', "all years x half last anomaly + year ago x official forecast over last year's forecast, full"), (6.6, 9.1, 12, 5, 'build with caution', "all years x half last anomaly + year ago x official forecast over last year's forecast, full")]
+4. side versions and shorter forms against the hardest grade A rival
+   side damped: 0.3 steady + 0.7 by the flow 19 [(6.5, 11.1, 12, 5, 'build with caution', "year ago x official forecast over last year's forecast, half"), (5.9, 10.9, 12, 5, 'build with caution', "year ago x official forecast over last year's forecast, half")]
+   side 0.7 Hells Canyon + 0.3 Weiser gauge 19 [(7.7, 11.1, 13, 6, 'build with caution', "year ago x official forecast over last year's forecast, half"), (6.7, 10.9, 13, 6, 'build with caution', "year ago x official forecast over last year's forecast, half")]
+   shorter Weiser gauge only 19 [(8.7, 11.1, 12, 5, 'build with caution', "year ago x official forecast over last year's forecast, half"), (7.4, 10.9, 12, 5, 'build with caution', "year ago x official forecast over last year's forecast, half")]
+   shorter no turbine limit 19 [(13.8, 11.1, 11, 6, 'skip', "year ago x official forecast over last year's forecast, half"), (11.0, 10.9, 11, 6, 'skip', "year ago x official forecast over last year's forecast, half")]
+   shorter Anatone gauge as it stands, no limit 19 [(13.2, 11.1, 10, 5, 'skip', "year ago x official forecast over last year's forecast, half"), (11.2, 10.9, 10, 5, 'skip', "year ago x official forecast over last year's forecast, half")]
+   shorter Salmon river next door, no limit 19 [(24.8, 11.1, 5, 0, 'skip', "year ago x official forecast over last year's forecast, half"), (25.0, 10.9, 5, 0, 'skip', "year ago x official forecast over last year's forecast, half")]
+   shorter last quarter x flow over last quarter 19 [(12.3, 11.1, 6, 2, 'skip', "year ago x official forecast over last year's forecast, half"), (12.6, 10.9, 6, 2, 'skip', "year ago x official forecast over last year's forecast, half")]
+   shorter output per flow of the last 4 quarters x flow 19 [(8.4, 11.1, 8, 3, 'skip', "year ago x official forecast over last year's forecast, half"), (8.5, 10.9, 8, 3, 'skip', "year ago x official forecast over last year's forecast, half")]
+   shorter first month only 19 [(16.8, 11.1, 8, 3, 'skip', "year ago x official forecast over last year's forecast, half"), (15.7, 10.9, 8, 3, 'skip', "year ago x official forecast over last year's forecast, half")]
+   shorter first two months only 19 [(6.7, 11.1, 12, 5, 'build with caution', "year ago x official forecast over last year's forecast, half"), (6.8, 10.9, 12, 5, 'build with caution', "year ago x official forecast over last year's forecast, half")]
+   shorter last 3 days left out 19 [(7.0, 11.1, 13, 6, 'build with caution', "year ago x official forecast over last year's forecast, half"), (6.3, 10.9, 13, 6, 'build with caution', "year ago x official forecast over last year's forecast, half")]
+   shorter last 10 days left out 19 [(6.4, 11.1, 12, 5, 'build with caution', "year ago x official forecast over last year's forecast, half"), (5.8, 10.9, 12, 5, 'build with caution', "year ago x official forecast over last year's forecast, half")]
+5. main rule corrected by last quarter's own miss, in full and by half (hindsight)
+   1 [(5.8, 11.1, 12, 6, 'build with caution', "year ago x official forecast over last year's forecast, half"), (5.7, 10.9, 12, 6, 'build with caution', "year ago x official forecast over last year's forecast, half")]
+   0.5 [(5.4, 11.1, 14, 7, 'worth building', "year ago x official forecast over last year's forecast, half"), (4.9, 10.9, 14, 7, 'worth building', "year ago x official forecast over last year's forecast, half")]
+6. how strongly output follows the flow: slope of log changes from a year before
+   counted: slope 0.80, correlation through zero 0.90, n 19
+   January to June: slope 0.79, correlation through zero 0.90, n 10
+   July to December: slope 0.85, correlation through zero 0.92, n 9
+   2020 to 2023: slope 0.90, correlation through zero 0.96, n 16
+7. strength of the flow ratio fitted on earlier quarters only (hindsight idea)
+   [(6.9, 11.1, 14, 7, 'worth building', "year ago x official forecast over last year's forecast, half"), (6.0, 10.9, 14, 7, 'worth building', "year ago x official forecast over last year's forecast, half")]
+8. leaving out two quarters at a time: verdicts
+   {'worth building': 64, 'build with caution': 100, 'skip': 7}
+9. release dates and leads (days from two days after quarter end)
+   2018Q1 2018-05-03 31;   2018Q2 2018-08-02 31;   2018Q3 2018-11-01 30;   2018Q4 2019-02-21 50;   2019Q1 2019-05-02 30;   2019Q2 2019-08-01 30;   2019Q3 2019-10-31 29;   2019Q4 2020-02-20 49;   2024Q1 2024-05-02 30;   2024Q2 2024-08-01 30;   2024Q3 2024-10-31 29;   2024Q4 2025-02-20 49;   2025Q1 2025-05-01 29;   2025Q2 2025-07-31 29;   2025Q3 2025-10-30 28;   2025Q4 2026-02-19 48;   2026Q1 2026-04-30 28;   2026Q2 2026-07-30 28;   2026Q3 2026-10-29 27;
+10. gauge at the dam itself (13290450) against the subtraction, days when both exist
+   2024: 220 days, subtraction over gauge +4.4%
+   2025: 26 days, subtraction over gauge +4.7%
