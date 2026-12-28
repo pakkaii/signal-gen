@@ -1,0 +1,64 @@
+1. day of the month on which the count is taken as in print
+  forecast on the 12th: 47 quarters, 36/47 last8 6 14.6% v 28.3% worth building; 37/47 last8 5 11.9% v 39.5% worth building
+  forecast on the 15th: 47 quarters, 36/47 last8 6 14.6% v 28.3% worth building; 37/47 last8 5 11.9% v 39.5% worth building
+  forecast on the 19th: 47 quarters, 36/47 last8 6 14.6% v 28.3% worth building; 37/47 last8 5 11.9% v 39.5% worth building
+  forecast on the 20th: 47 quarters, 36/47 last8 6 14.6% v 28.3% worth building; 37/47 last8 5 11.9% v 39.5% worth building
+  forecast on the 21th: 47 quarters, 36/47 last8 6 14.6% v 28.3% worth building; 37/47 last8 5 11.9% v 39.5% worth building
+  forecast on the 22th: 45 quarters, 34/45 last8 6 15.1% v 28.7% worth building; 35/45 last8 4 12.2% v 39.2% build with caution
+  forecast on the 25th: 33 quarters, 23/33 last8 4 16.7% v 24.9% build with caution; 23/33 last8 4 13.0% v 30.6% build with caution
+2. harder guesses nobody had named: every even mix of two, and of three, of the 29 plain and 29 open-day rivals
+  mixes of 2, main: grades {'worth building': 1559, 'build with caution': 94}
+    28.0% wins 33 last8 5 worth building ('A_last|open', 'A_yearagosales_x_lastmargin|open')
+    28.3% wins 36 last8 6 worth building ('A_last|open', 'A_yearago|open')
+    28.3% wins 36 last8 6 worth building ('A_last|open', 'A_yearagosales_x_margin4|open')
+    28.7% wins 34 last8 5 worth building ('A_yearagosales_x_lastmargin', 'A_last|open')
+  mixes of 2, second: grades {'worth building': 1559, 'build with caution': 94}
+    37.6% wins 34 last8 5 worth building ('A_yearagosales_x_lastmargin|open', 'A_halfsales_x_margin4|open')
+    37.6% wins 34 last8 4 build with caution ('A_half_last_yearago|open', 'A_yearagosales_x_margin4|open')
+    37.8% wins 36 last8 6 worth building ('A_yearagosales_x_margin4|open', 'A_halfsales_x_margin4|open')
+    37.9% wins 38 last8 5 worth building ('A_avg2y|open', 'A_yearagosales_x_growth_x_margin4|open')
+  mixes of 3, main: grades {'worth building': 29857, 'build with caution': 999}
+    27.8% wins 33 last8 3 build with caution ('A_yearago_x_growth', 'A_yearagosales_x_lastmargin|open', 'A_half_yearago_avg8|open')
+    27.8% wins 33 last8 4 build with caution ('A_yearago_x_growth', 'A_yearagosales_x_lastmargin|open', 'A_half_yearago_avg6|open')
+    27.9% wins 32 last8 3 build with caution ('A_yearago_x_growth', 'A_yearagosales_x_lastmargin|open', 'A_half_yearago_avg4|open')
+    27.9% wins 33 last8 3 build with caution ('A_yearago_x_growth', 'A_yearagosales_x_lastmargin', 'A_half_yearago_avg8|open')
+  mixes of 3, second: grades {'worth building': 29857, 'build with caution': 999}
+    36.8% wins 35 last8 4 build with caution ('A_yearagosales_x_lastmargin|open', 'A_yearagosales_x_growth_x_margin4|open', 'A_half_yearago_avg4|open')
+    36.8% wins 35 last8 4 build with caution ('A_yearagosales_x_lastmargin|open', 'A_yearagosales_x_growth_x_margin4|open', 'A_half_yearago_avg6|open')
+    36.9% wins 35 last8 4 build with caution ('A_yearagosales_x_lastmargin|open', 'A_yearagosales_x_growth_x_margin4|open', 'A_half_yearago_avg8|open')
+    36.9% wins 37 last8 5 worth building ('A_half_avg4_avg2y|open', 'A_yearagosales_x_lastmargin|open', 'A_yearagosales_x_growth_x_margin4|open')
+3. leave out two quarters at a time, hardest picked again
+   main {'worth building': 1076, 'build with caution': 5}
+   second {'worth building': 930, 'build with caution': 151}
+4. only quarters with dated news of the count (2017Q1 on)
+   main A_half_last_yearago|open
+  2017 on                                    17 of 23  miss  15.6% v  25.2%
+    worth building
+   second A_half_last_yearago|all
+  2017 on                                    16 of 23  miss  12.5% v  27.0%
+    build with caution
+5. October-December 2024 as half year less first quarter (merger restated)
+  main                                       36 of 47  miss  14.3% v  28.4%
+  last 8                                      6 of  8  miss  21.6% v  27.5%
+    worth building
+  second                                     37 of 47  miss  11.8% v  39.6%
+  last 8                                      5 of  8  miss  18.7% v  39.1%
+    worth building
+6. count with random error of 5% and 10% per month (200 tries): share of tries with each verdict
+   0.05 {'build with caution': 77, 'worth building': 123}
+   0.1 {'build with caution': 107, 'worth building': 93}
+7. how much the pieces move, quarter on quarter, middle move, counted quarters
+   tractors 39%, gross profit 36%, gross profit per tractor 8%, gross margin 2.1 points
+   average of the last three years' margin and spread: [22.7, 20.7, 27.9, 25.5, 28.3, 25.0, 27.2, 35.1, 37.2, 25.3, 27.1]
+8. side form B_sales_margin (tractors x last sales per tractor x four-quarter margin)
+  counted main                               36 of 47  miss  13.1% v  28.3%
+  last 8 main                                 6 of  8  miss  20.9% v  27.2%
+  counted second                             39 of 47  miss  11.1% v  39.5%
+  last 8 second                               6 of  8  miss  19.1% v  38.4%
+9. within 10%: 25 within 20%: 40 of 47
+10. next: October to December 2026, count for October and November only = 4833
+   gross profit per tractor, last four quarters: Rs 1079 thousand; side form Rs 1198 thousand
+   if December is 1500: 6.83 bn, side form 7.59 bn
+   if December is 2500: 7.91 bn, side form 8.78 bn
+   if December is 3500: 8.99 bn, side form 9.98 bn
+   year ago 7.33 bn, last quarter 2.96 bn; December 2025 count 2027
