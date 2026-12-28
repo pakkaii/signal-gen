@@ -1,0 +1,60 @@
+{
+ "written": "28 December 2026, before any of Toho's film takings was put beside a revenue figure. Papers, notices and slides were opened by this tester only with the digits hidden.",
+ "figure": {
+  "main_line": "W: operating revenue of film distribution (映画営業事業の営業収入) of Toho, 9602 Tokyo, million yen, per fiscal quarter (March-May, June-August, September-November, December-February). A running total from 1 March, so quarters 2 to 4 are this paper's total less the last paper's of the same year, first prints.",
+  "why_this_line": "About 18% of group revenue (idea scouts' arithmetic), so it clears the project's 15% bar. It is printed in every paper and is the only one of the two for which Toho prints a yearly outlook, so the simple forecasts are at their strongest.",
+  "second_line": "D: distribution to cinemas in Japan, printed inside the same paragraph. Cleaner, but only about 12% to 15% of group revenue, and its definition changed in 2022 (before: the parent company alone, before internal transfers; after: 'distribution to cinemas'). It is not printed in the papers of August 2022 to February 2023. Scored the same way, shown beside the verdict, never part of it.",
+  "what_else_is_in_W": "Streaming and licences, television, video, exports, co-production money, and the foreign-film distributor Toho-Towa. These do not follow the takings of the same three months."
+ },
+ "signal": "Toho's monthly notice of box office takings of the films its own distribution department released, yen with consumption tax. First number of the notice. From the notice of February 2026 on it says 'Japanese films' only, and foreign films stand on a second page. The first number is used throughout and this step is not corrected. No correction of a distribution notice is in Toho's news list (the correction of 17 November 2026 concerns the cinemas' notice).",
+ "main_formula": {
+  "name": "M",
+  "text": "T x (D of the last four reported quarters / T of the same four quarters) + average of (W - D) over the same four quarters. T = the three months' takings, each month without consumption tax (5% to March 2014, 8% to September 2019, 10% since).",
+  "why": "The distributor's cut is a share of ticket money, so the cinema part follows takings at the latest rate. Rights, streaming, television and foreign films have nothing to do with the month's takings, so they stay at their recent average instead of doubling with a hit. The rest is printed apart, so it can be done without fitting anything.",
+  "parameters_fitted": 0,
+  "fallback": "If D is not printed for one of the four base quarters, the one-rate form B1 is used and the quarter is named. This can only touch quarters that are not counted."
+ },
+ "side_versions": {
+  "S1": "M with the rate and the rest of the last quarter only",
+  "S2": "average of M and B1",
+  "S3": "T x rate of the same quarter a year ago + rest of the same quarter a year ago"
+ },
+ "grade_B_shorter_forms": {
+  "B1": "one rate: T x (W of the last four reported quarters / T of the same quarters), the idea scouts' formula",
+  "B2": "W a year ago x T / T a year ago",
+  "B3": "W last quarter x T / T last quarter",
+  "B4": "M without the tax step",
+  "B5": "M from the first two months only, times 1.5",
+  "B6": "average of B2 and B3"
+ },
+ "regrouped_base": {
+  "what": "In March 2025 film rights and anime work left W for a new segment. Papers of the year to February 2026 print W on the new basis and also last year's running total on the new basis. D was not touched (idea scouts' check).",
+  "rule": "The target is the first print, on the new basis. For the base: where last year's running total on the new basis was printed before the cut-off, it is used. For quarters of that year not yet regrouped, and for earlier years, the rest (W - D) is multiplied by the share of the rest that stayed in the quarters regrouped so far; D is left alone. If D is missing, the same share is taken on W. For March-May 2025 nothing regrouped was in print (the April 2025 paper says the figures were 'being calculated'; the outlook slide shows last year before the change), so the old basis is used as it is. Every forecast, ours and the simple ones, gets the same base."
+ },
+ "grade_A_rivals_no_distribution_takings": {
+  "past": "L last quarter; Y year ago; LY; YG year ago x latest growth; YGh half of it; YT year ago x growth of four quarters; A3 A4 A6 A8 averages; Y2 Y3 same quarter of two, three years; LS2 LS3 last quarter x usual seasonal step; A4S2 A4S3 A8S2 average x season",
+  "price_step": "Y, Y2, Y3, A4, A8 with the change of the ordinary ticket price without tax (+p), prices as in the cinema study (partly from memory, unverified)",
+  "toho_outlook": "Toho's yearly outlook for W, newest in print, also from slides. O1 less what is done, split over what is left as last year; O2 split evenly; O3, O3b split as the average of two, three years; O4 year ago x outlook / last full year; O5 April outlook less what is done; O7, O7b outlook x this quarter's usual share of the year, three and two years; O6, O7g the same as O1, O7 with the outlook moved by any later change of the group's revenue outlook, early notices included; OC outlook corrected for Toho's usual caution (actual / April outlook, last three finished years) x usual share; OD corrected outlook less what is done, split as three years. For D: the outlook times D's share of W in the last full year.",
+  "other_notice": "C1 year ago x growth of takings at Toho's own cinemas (its other monthly notice, all distributors' films), without tax; C2 half of that growth. Counted as grade A because it is not the film notice.",
+  "mixes": "half and half: each of O1 O3 O4 O7 OC C2 with each of L Y LY Y2 Y3 A3 A4 A6 A8; Y with Y2 A3 A4 A6 A8; L with Y2 Y3; Y2 with A4 A8; Y3 with A3 A4 A6 A8",
+  "single_film_notices": "None on disk gives a full-quarter total for Toho's films other than the monthly notice itself, so there is no such rival.",
+  "missing": "Averages use the years that are printed. A rival that still cannot be computed takes the value of Y; the number of such quarters is printed."
+ },
+ "measures": {
+  "own": "average absolute miss as a share of the quarter's own figure",
+  "avg": "average absolute miss as a share of the average counted quarter",
+  "rule": "Both are graded, each with its own hardest rival (smallest average miss on the counted quarters). The lower verdict counts."
+ },
+ "counted": "Quarters with all three months outside January 2020 to December 2023, a results date, and all three notices in print by the cut-off. December 2012-February 2013 to September-November 2019 (28) and March-May 2024 to June-August 2026 (10): 38 expected. Months before January 2013 are needed only for the base of the first year; they come from the three-year table inside the notice of 13 February 2013.",
+ "straddling": "December 2019-February 2020 and December 2023-February 2024 are left out and shown.",
+ "cut_off": "Five days before the results date, by the dates of Toho's own news list. A corrected notice replaces the first from its own date.",
+ "verdict_rule": "Grade A: at least 12 counted; at least 70% won, 5 of the last 8 and a smaller average miss = worth building; average miss at least 10% smaller and at least half won = build with caution; otherwise skip. If 'worth building' fails when one win is flipped, it is held at caution. Grade B is printed beside it.",
+ "also_shown": ["last 8", "2013-19 and 2024-26", "without March 2025-February 2026 (regrouped)", "without quarters whose four base quarters touch 2020-23", "without March 2024-February 2025 (revenue seen before the freeze)", "each quarter left out in turn", "without the quarter with the largest takings, and without the three largest", "largest third of moves"],
+ "seen_before_the_freeze": {
+  "revenue": "W: March-May 2024 on both bases and all four running totals of the year to February 2025 on the new basis (quoted in the idea scouts' note this test was told to read). Rights and streaming income of that year, its lowest and highest running total.",
+  "takings": "none",
+  "scores": "Simple forecasts already measured by the scouts: year ago 27.7% (share of the sum), two-year average 24.7%, three-year average 21.8%, outlook less what is done 21.3%; for D the three-year average 22.3%. A side score of the cinema study: distribution plus cinemas together 6.9% against 11.8%, 23 of 33 won, with a year-ago form of the distribution part (B2 here). So the test is partly seen: we knew that takings help the sum, not by how much for this line.",
+  "effect": "The two-part shape was chosen for the accounting reason given above, knowing no rate, no share and no takings."
+ },
+ "bookkeeping": "Distribution revenue from cinemas is a contract share of the takings Toho itself adds up, so a good score is partly arithmetic. What is tested is how steady the share is, and how much the rest moves."
+}
