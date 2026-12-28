@@ -1,3 +1,8 @@
 utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T04:49:06+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/23141,200,90809,,data/br_23141.html
 2026-12-28T04:49:17+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/898,200,90150,,data/br_898.html
+2026-12-28T04:52:16+00:00,quartr connector,CALL,"company search|Lokum id",200,,,
+2026-12-28T04:52:16+00:00,quartr connector,CALL,"financials 20768|Lokum revenue, cost of sales and gross profit as filed, check of the saved table",200,,,
+2026-12-28T04:52:36+00:00,quartr connector,CALL,"search 20768|Lokum gross profit wording, no hits",200,,,
+2026-12-28T04:52:36+00:00,quartr connector,CALL,"document list 20768|which reports are group and which parent only",200,,,
+2026-12-28T04:52:36+00:00,quartr connector,CALL,"document 2146002 pages 1-6|Lokum half-year 2025: parent-only report, explains one mismatch",200,,,
