@@ -1,0 +1,13 @@
+{
+ "written": "28 December 2026, before any 2018 report was opened",
+ "question": "How much does Romgaz's gas revenue per unit of gas sold move from one quarter to the next?",
+ "measure": "Gas revenue (gas from own production plus bought gas, or the segment's outside revenue if the report does not split it) divided by gas delivered in the same quarter, both as printed in the 2018 reports. Three moves inside 2018, plus the move from the last quarter of 2017 if the reports print it. The average size of the moves decides.",
+ "limit": "8%",
+ "if_above": [
+  "First: does a change in a price fixed by the government (dated, published) explain it?",
+  "Second: does a free public price known by the notice date (World Bank, natural gas Europe, turned into lei with the ECB rate; this quarter or one or two quarters late) bring the average move of what is left to 8% or less?",
+  "Third: does the same season's move of the year before bring it to 8% or less?",
+  "If one does: go on, and give that step to every rival. If none does: stop, results.md, report."
+ ],
+ "figures_used": "2017 and 2018 only. No figure of a counted quarter (2019, 2024 to 2026) is looked at in this step."
+}
