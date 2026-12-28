@@ -1,0 +1,62 @@
+{
+ "written": "28 December 2026, before any EBITDAF or operating-cost figure was collected. Layouts were read only with every digit hidden.",
+ "not_new_evidence": "The forecast rests on the same monthly table, the same formula and the same half-years as the finished energy-margin test (studies/c_meridian). A pass here is a new figure, NOT a second independent proof of the signal.",
+ "figure": "Meridian Energy's group EBITDAF (earnings before interest, tax, depreciation, amortisation and changes in fair value) for a half-year, NZ$ million, as FIRST printed in the results documents of that half. July to December = H1, printed directly. January to June = H2 = the year's EBITDAF less the first half's, each as first printed. Reported figure, never the company's 'like for like' figure.",
+ "names": "2015H1 = July to December 2014; 2015H2 = January to June 2015",
+ "main_formula": "EBITDAF forecast = M - G - C. M = the energy margin forecast of the finished test, main formula, unchanged code (studies/c_meridian/score.py: plain sum of the monthly table + the latest half's gap between reported margin and sum). G = (first-printed New Zealand energy margin - first-printed group EBITDAF) of the same half a year ago. C = change in 'Employee and Operating Costs' between the same half a year ago and this half, both columns as printed in the same monthly operating report; C = 0 where the report on the forecast date does not print that line.",
+ "why_this_form": "Everything between margin and EBITDAF (grid charges, wages, maintenance, metering, less other income, and until January 2022 less the Australian business) is slow-moving and partly seasonal, so last year's same half is the base. The one part that is printed early, the operating costs, sits in the same table from the June 2019 report on, so it is read and not guessed. That actual figure replaces the company's cost guidance: the first cost guidance seen in the masked results papers is of August 2019, by when the table already printed the actual costs. Chosen on logic; no figure compared.",
+ "cost_line": {
+  "H1": "the '6 months to December' columns, this year less last year, of the December report",
+  "H2": "the '12 months to June' columns of the June report, this year less last year, minus the same difference of the 6-month columns of that year's December report. For January to June 2019 the December 2018 report did not print the line: the difference of the first half is taken from the employee and other operating costs, this year and last year, printed in the interim results of February 2019",
+  "applies_to": "2019H2, 2020H1, 2024H2, 2025H1, 2025H2, 2026H1, 2026H2 among the halves outside 2020 to 2023; earlier reports do not print it"
+ },
+ "side_versions_at_most_three": {
+  "S1_plain_gap": "M - G, without the cost line (the scout's rule: last year's gap)",
+  "S2_plain_sum": "plain monthly sum - G - C (nothing carried forward in the margin)",
+  "S3_two_halves_gap": "M - average gap of the last two reported halves"
+ },
+ "side_versions_cannot_change_the_verdict": true,
+ "grade_A_rivals_no_signal": {
+  "last_half": "", "year_ago": "", "avg2": "last two halves", "avg3": "", "avg4": "", "avg6": "", "avg8": "",
+  "season2": "average of the same half one and two years ago",
+  "season3": "average of the same half one, two and three years ago",
+  "ya_growth": "year ago x latest year-on-year growth (the same as last half x last year's season)",
+  "ya_half_growth": "year ago x half of that growth",
+  "season2_growth": "season2 x latest year-on-year growth",
+  "last_season": "last half x average season of the last two years (same half / half before it)",
+  "mixes": "half year ago + half of each of: last half, avg2, avg3, avg4, avg6, avg8; half last half + half of each of: avg3, avg4, avg6, avg8, season2",
+  "price": "year ago x change in the average New Zealand power price (Electricity Authority, monthly average, file already on disk); last half x price change; half of each with the unchanged figure; half year ago with price + half avg4",
+  "harsh_cost": "year ago less the printed cost change C; last half less C. They use one line of the monthly report and are still put here, to be harder on us",
+  "guidance": "any number for EBITDAF printed by the company before the forecast date. A full-year number less the first half already reported for H2; x last year's first-half share for H1. Range: middle. Known to exist: the 2013 share-offer prospectus for the year to June 2015 (rival for 2015H2), and first yearly guidance of August 2026 (live half only). Results papers, notices and Quartr are searched for others in the inputs step. Every rival above is also scored with guidance put in its place where it exists ('+g'), and with half guidance and half the rival ('+hg')"
+ },
+ "grade_B_own_shorter_forms": {
+  "S1, S2, S3": "above", "B_no_cost_plain_sum": "plain sum - G", "B_last_gap": "M - last half's gap", "B_ratio_ya": "M x year-ago EBITDAF / margin", "B_ratio_last": "M x last half's EBITDAF / margin",
+  "B_change_in_sum": "year-ago EBITDAF + change in the plain sum, this half less year ago", "B_margin_alone": "M, no costs taken off"
+ },
+ "hardest_rival": "the grade A rival with the smallest average miss on the counted halves, among those that exist for all of them; picked separately for each measure of miss",
+ "miss_two_ways": "a) |forecast - reported| as a share of the reported figure of that half, averaged; b) average |forecast - reported| as a share of the average reported figure. The lower verdict counts. Wins are the same in both; ties are losses",
+ "forecast_date": "as in the finished test: the day after the date printed on the December or June operating report. Everything used must have been printed before it. Results dates as in studies/c_meridian/margin.csv",
+ "counted": {
+  "main_set": "the 14 halves counted in the finished margin test: 2015H2 to 2020H1 (10) and 2024H2, 2025H2, 2026H1, 2026H2 (4). Taken over unchanged so that no half is chosen here",
+  "left_out": "2025H1 (July to December 2024): four monthly reports carried the regulator's own weekly margin page; and 2020 to 2023",
+  "also_judged": "all 15 (with 2025H1 added); the scout's 14 (2025H1 in, 2015H2 out). If either gives a lower verdict, the lower one is recorded",
+  "years": "by calendar date of the end of the half"
+ },
+ "scope": {
+  "Australia": "the figure is the group's as first printed. Until the sale in January 2022 it holds the Australian business, which sits inside the gap G as a deduction. Every base half used by a counted half has the same scope as its target: 2015 to 2019 with Australia, 2024 on without",
+  "leases (NZ IFRS 16)": "adopted 1 July 2019 without restating. July to December 2019 has lower operating costs than its base; the printed cost change C already holds that step, S1 does not",
+  "metering": "moved out of operating costs in the monthly line in 2020/21; both columns of one report are on one footing",
+  "restated year-ago figures": "first prints are used for all; if a restated year-ago EBITDAF or margin differing by more than 1% was in print by the forecast date for a counted half, it is reported as a check"
+ },
+ "missing_data": "no forecast if a part is missing; nothing filled in",
+ "verdict_bar": "at least 12 counted halves; 70% won, 5 of the last 8 won and smaller average miss = worth building; average miss at least 10% smaller and at least half won = build with caution; else skip. A 'worth building' that fails with one win flipped is held at caution (14 halves: 10 wins needed, so 11 to be safe)",
+ "printed_after_scoring": ["verdict with each half left out, hardest rival picked again", "one flipped win", "without the halves seen beforehand", "last 8", "2015 to 2019 and 2024 on", "2020 to 2023 for information", "1% and 2% random error"],
+ "early_disclosure": "the monthly report prints volumes, prices and from June 2019 operating costs, but in none of the 143 months searched the word EBITDAF or a margin total. What is missing for the exact figure: swap margin and levies, grid charges, metering, hosting, other income. So it is mostly bookkeeping, but not enough to work the figure out exactly",
+ "seen_before_freezing": [
+  "EBITDAF July to December 2025 (506), year to June 2026 (1,051, so January to June 2026 = 545) and guidance for the year to June 2027 (1,040 to 1,120), in the finished study's files",
+  "the scout's note: range of NZ$257m to 545m between 2024 and 2026 (the low one most likely July to December 2024); the gap grew from about NZ$150m to 218m; simple forecasts miss by 15.1% to 22.5%; last year's gap would miss by 2.3% if the margin were known",
+  "all energy margins and the margin test's misses per half",
+  "score without 2026H1, 2026H2 and 2025H1 is shown"
+ ],
+ "versions": "1 main, 3 side versions"
+}
