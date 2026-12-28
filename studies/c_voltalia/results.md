@@ -1,0 +1,140 @@
+# Voltalia: does Brazil's grid data forecast the electricity it makes in Brazil?
+
+*Draft, not yet independently reviewed. Tested on 28 December 2026.*
+
+**Verdict: build with caution.** The numbers meet the full bar ("worth building"), but all of the last 8 quarters had been seen before the rules were fixed, so the verdict is capped at caution. The win count is also exactly at the bar: one more loss would have meant caution anyway.
+
+The method fixed in advance missed Voltalia's printed figure by 2.3% on average. The hardest forecast that does not know which farms are Voltalia's missed by 8.8%. The method won 11 of 15 quarters and 6 of the last 8.
+
+## The question
+
+Voltalia is a French company, listed in Paris, that builds wind and solar farms and sells their electricity. Brazil makes about 60% of its electricity. Each quarter it prints how much its Brazilian farms made, in gigawatt-hours (GWh; one GWh is one million units on a household bill).
+
+Brazil's grid operator, ONS, publishes the output of every large wind and solar farm, half-hour by half-hour, about one day late. Can adding up Voltalia's own farms tell us its figure before the company prints it?
+
+## Words used here
+
+- **Counted output**: the output of Voltalia's 24 wind farms and one group of six solar farms, added up from ONS's files.
+- **Ratio**: printed output divided by counted output. It carries what the count misses: losses in the cables, and small plants that are not in the files.
+- **The method**: counted output of the quarter times the ratio of the last four printed quarters.
+- **Rival**: a simple forecast from other free information. There are 895: the company's own past, its announced megawatts, its yearly plan, and total wind and solar output of the state, the region or Brazil.
+- **Grade A** compares the method with the hardest rival that does not use Voltalia's farms by name. This decides the verdict.
+- **Grade B** compares it with shorter forms that do use the farms by name.
+- **Miss**: how far a forecast was from the printed figure. *Measure a* divides the average miss by the average quarter. *Measure b* averages the miss of each quarter in percent.
+- **Cut-off**: 14 days after the quarter ends. Each forecast uses only company figures already printed by then.
+
+## Scores
+
+Counted quarters: January 2019 to December 2019 and January 2024 to September 2026, 15 in all. The years 2020 to 2023 are not counted, by the project's rule. From March 2020 to September 2021 the farms could not be counted anyway: they shared a line in the file with other owners' farms.
+
+| Quarters | Our miss (a / b) | Hardest rival's miss (a / b) | Won | By the bar |
+|---|---|---|---|---|
+| **All 15** | **2.3% / 2.3%** | **8.8% / 8.7%** | **11 of 15; last 8: 6** | **worth building, capped at caution** |
+| Last 8 | 1.9% / 1.9% | 5.7% / 5.7% | 7 of 8 | too few alone |
+| Since 2024 (11) | 2.5% / 2.6% | 9.1% / 9.0% | 7 of 11 | too few alone |
+| 2019 (4) | 1.4% / 1.4% | 5.3% / 5.6% | 3 of 4 | too few alone |
+| Windy half, July to December (7) | 2.3% / 2.2% | 8.0% / 7.7% | 5 of 7 | too few alone |
+| Calm half, January to June (8) | 2.3% / 2.3% | 5.7% / 6.6% | 6 of 8 / 8 of 8 | too few alone |
+| Without 2024, when farms were new or just sold (11) | 1.6% / 1.6% | 5.9% / 6.0% | 10 of 11 | too few alone |
+| The 2 quarters not seen before | 1.5% / 1.4% | 2.3% / 2.7% | 1 of 2 | too few alone |
+
+In each row the hardest rival is picked again with hindsight, for those quarters only. That makes the small rows harsh on the method.
+
+## Rivals
+
+- **Hardest on all 15 quarters**, on both measures: half the output a year ago, half the state's total wind output times Voltalia's usual share of it. The state is Rio Grande do Norte, where most of the farms stand.
+- **From the company's own past alone**, the best rival missed by about 11% (the average of the same quarter in the two years before).
+- **Extra rivals added after the score** (21): the best missed by 9.8% on measure a and 9.7% on measure b. None was harder than the frozen ones.
+- **Without hindsight**: at each date, take the rival with the best record so far. It missed by about 12%, and the method won 13 of 14.
+- The company's yearly plan in GWh was found for one quarter only (October to December 2025). It was not a hard rival.
+
+## Grade B: the formula itself adds nothing
+
+The plain count, with no ratio at all, missed by 2.2% on both measures. Wind and solar with separate ratios missed by 2.2% and 2.1%. The method's 2.3% is no better, so grade B is "skip". What works is knowing the farms, not the arithmetic. The usual ratio is 0.99.
+
+## How solid is it?
+
+- **Leaving out any one quarter**: still "worth building" on both measures.
+- **One win turned into a loss**: "build with caution".
+- **Random error in the count**: with 2% error per quarter, 90% of 500 trials still met the full bar. With 5%, only 30% did, and 65% gave caution.
+- **Last days missing**: without the last 3 days the miss stays at 2.3% (a) and 2.2% (b); without the last 10 days it is 3.1% and 3.4%.
+- **Direction**: since 2024 the forecast had the right direction against the year before in 11 of 11 quarters.
+- **Two ONS files agree**: farm by farm against the hourly plant file, the typical monthly difference is under 0.02%. The largest is 8%, in May 2023, when two days are missing from the farm file. May 2023 enters only through the ratio.
+- **Worst misses**: April to June 2024 (5.2% too low) and July to September 2024 (6.3% too high). They are neighbours with opposite signs, which would fit output booked in the wrong quarter. That is a guess, not confirmed.
+
+## How early is it?
+
+| Quarter | Forecast date (cut-off) | Company's figure | Lead |
+|---|---|---|---|
+| Most quarters | 14 days after the quarter | 22 to 29 days after | 8 to 15 days |
+| April to June 2019 | 14 July 2019 | 25 September 2019 | 73 days |
+| April to June 2024 | 14 July 2024 | 5 September 2024 | 53 days |
+
+The two long leads are probably not real. The company normally publishes in July too, but those two July releases were not found. The safe reading is 8 to 15 days.
+
+On 28 December the farm file ran to the end of 26 December. A forecast could therefore be made about 2 days after a quarter ends, for a lead of about three weeks. That was seen on one day only.
+
+## Does it matter for the company?
+
+Partly. Electricity sold in Latin America, nearly all of it Brazil, was 27% of turnover in July to September 2026. The output figure is not turnover: prices, the currency and payments for lost output also move it. In April to June 2026 a one-off compensation of 17 million euros was booked. Nothing here was tested against turnover, profit or the share price.
+
+Cuts ordered by the grid operator are the main surprise in the figure. The count sees them, because it measures what was really produced.
+
+## What was seen before the rules
+
+- **Printed figures, by the scout who proposed the idea**: every quarter from January 2024 to September 2026, January to March 2019, nine months of 2019, and the years 2018 and 2019. The tester read these before fixing the rules.
+- **Not seen**: how April to September 2019 splits into two quarters. The method won 1 of those 2.
+- **Counted output**: none was seen before the rules. The scout had noted only how differently the farms moved from the rest of the state.
+
+## Doubts
+
+- **Today's files, not the files of the day.** All past output is read in the version ONS shows now. The hourly files for October and November 2026 had not changed between 18 and 27 December for the plants checked. Changes in earlier years, and in the farm file, are not measured.
+- **The farm list was drawn up with later knowledge.** It comes from yearly reports for 2022, 2023 and 2025. A live forecast must find a sale or a new farm in time.
+- **The figure changed its meaning once.** Until 2023 the row included the rooftop business in Brazil, which was then very small. It was used as printed.
+- **Printed figures do not always add up.** April to June 2025 is printed 4 GWh above the difference of the sums. The nine months of 2025 were later printed 12 GWh below the three quarters. The quarter as first printed was used.
+- **Grid cuts in 2024.** How the year's lost output splits by quarter was fully known only in January 2026 (April to June is worked out from the rest). The rivals were given it a year early, which helps them.
+- **2019 used one yearly figure for 2018**, because no quarterly releases for 2018 were found.
+- The result covers one company, and only 15 quarters.
+
+**Not verified:** whether the July 2019, July 2024 and October 2024 releases printed the same figures; whether part-owned farms are printed whole; whether a January 2027 release will come.
+
+## Next live forecast: October to December 2026
+
+No number is given here. It would need:
+
+1. ONS's farm-by-farm wind files for October, November and December 2026, complete from about 2 January 2027.
+2. ONS's hourly plant files for the same months, for the solar farms.
+3. The printed output of the last four quarters. All four are out.
+4. A fresh check of the farm list. Voltalia plans to sell assets for 300 to 350 million euros, so a Brazilian farm may leave.
+5. A saved, dated forecast by 14 January 2027, with a dated copy of the files.
+
+The company's last release names only its yearly results, on **4 March 2027**. It published October to December output in late January in 2020 and in each year from 2023 to 2026, so late January 2027 is likely but not confirmed.
+
+## Sources and terms
+
+- **Output**: Operador Nacional do Sistema Eletrico (ONS), open data, dados.ons.org.br, licence CC BY. Farm-by-farm wind files for January 2023 to September 2026 (and December 2026, only to see how late it runs), hourly plant files, and the table of plants per group. Added up by farm and quarter, not otherwise changed.
+- **Printed figures, 2022 to 2026 and the year 2018**: Voltalia's releases read through Quartr, under the owner's standing permission. Examples: [July to September 2026](https://web.quartr.com/m/documents/3677634), [October to December 2025](https://web.quartr.com/m/documents/2685842), [October to December 2024](https://web.quartr.com/m/documents/1828856), [year 2018](https://web.quartr.com/m/documents/4169634).
+- **Printed figures, 2019**: the company's notices in the French open archive (echanges.dila.gouv.fr, Licence Ouverte 2.0).
+- The table of printed figures is kept on this computer only. Its fingerprint is in `inputs_sha256.txt`.
+
+## Order of work (UTC, 28 December 2026)
+
+| Time | Step | Commit |
+|---|---|---|
+| 12:43 | Start | |
+| 12:56 | Rules, farm list, rivals and scorer | 5b3898e |
+| 13:07 | Inputs and fingerprints | 4095193 |
+| 13:17 | First score, unchanged (`out_first.txt`) | b7fe77e |
+| 13:19 | Later checks (`checks.txt`), script written before the score | 8cd575a |
+
+Fifteen of 16 second readings of the printed figures agreed. The one that did not is the nine months of 2025 described above.
+
+## Slips
+
+- Quartr was called beside another call three times (twice next to a shell command, once two reads together), against the rule of one call at a time. It never refused.
+- One archive folder that does not exist (July 2018) was asked for. Some notices of other companies were opened there and deleted.
+- Quartr calls were logged by hand afterwards, without exact times.
+- A lock file left by the tester's own stopped download was removed.
+- The scout counted 25 farms. One, called Areia Branca, is not Voltalia's and was left out before the rules.
+
+Forecasts of a reported figure, not investment advice.
