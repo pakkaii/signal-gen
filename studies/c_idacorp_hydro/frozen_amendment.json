@@ -1,0 +1,7 @@
+{
+ "amendment_1": {
+  "when": "28 December 2026, after the rules and before any score, rivals' scores included",
+  "what": "score.py read the official forecast table by column position. From October 2019 the table has more columns (seven chances instead of three), so the wrong columns were read and the program stopped. Columns are now found by their names: 50%Fcst, PrevRO, PeriodAvg, as the frozen text says.",
+  "rule_changed": "none"
+ }
+}

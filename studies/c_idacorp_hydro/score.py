@@ -23,11 +23,13 @@ def official():
     for f in sorted((D / 'nwrfc').glob('csv_*.csv')):
         y, m, d = f.stem[4:].split('-')
         if m not in ('01', '04', '07', '10') or int(d) > 5: continue
-        t = {}
+        t = {}; I = (5, 10, 9)
         for l in f.read_text(encoding='utf-8', errors='replace').splitlines():
+            if l.startswith('ID,Location'):       # amendment 1: columns by name, the table got more columns in later years
+                hd = l.strip().split(','); I = (hd.index('50%Fcst'), hd.index('PrevRO'), hd.index('PeriodAvg'))
             if 'BRNI1,' in l:
                 c = l[l.index('BRNI1,'):].split(',')
-                try: t[c[2]] = (float(c[5]), float(c[10]), float(c[9]))       # middle forecast, same period last year, usual volume
+                try: t[c[2]] = tuple(float(c[i]) for i in I)       # middle forecast, same period last year, usual volume
                 except ValueError: pass
         q = (int(m) - 1) // 3 + 1
         a, b = {1: ('JAN-JUL', 'APR-JUL'), 2: ('APR-JUL', None), 3: ('APR-SEP', 'APR-JUL'), 4: ('OCT-SEP', 'JAN-SEP')}[q]
