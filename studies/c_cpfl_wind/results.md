@@ -1,13 +1,14 @@
 # CPFL Energia: does Brazil's grid data forecast the wind power it makes?
 
-*Draft, not yet independently reviewed. Tested on 28 December 2026.*
+*Tested and independently reviewed on 28 December 2026. Final word: **build with caution** (`review.md`).*
 
 **Verdict: build with caution.** The method missed the printed figure by 1.7% on average. The hardest forecast that does not know which farms are CPFL's missed by 4.5%. The method won 8 of 13 quarters (62%, the full bar is 70%) and 5 of the last 8.
 
-Three things to know first:
+Four things to know first:
 
 - **The cap.** All 13 printed figures had been seen before the rules were fixed. So no result here could have earned more than "caution".
 - **Our formula is not the best use of the count.** A side version, using last year's ratio for the same quarter, missed by only 1.0% and beat the main formula in 11 of 13 quarters. It was named before the score, but it was not the main formula.
+- **It may rest on 10 quarters, not 13.** Nothing shows that the grid data was public in time for July to December 2019 and January to March 2024 (see Doubts). Read strictly, 10 quarters are too few to judge. The word is kept, as in the Voltalia and Eneva tests, with this doubt beside it.
 - **Little money hangs on it.** The whole generation segment brought about 11% of group net revenue in 2025, and wind is only a part of that. The company does not print wind's own revenue in the pages we read.
 
 ## The question
@@ -29,7 +30,7 @@ Brazil's grid operator, ONS, publishes the output of large wind farms hour by ho
 
 ## First check: is it the same thing being measured?
 
-- **Same row, same unit.** The table "Generated Energy" printed wind in GWh in all 11 quarters from January 2024 to September 2026. For 2019 the figure stands only in the results slides. The slides changed to average megawatts in 2025; the report did not.
+- **Same row, same unit.** The table "Generated Energy" printed wind in GWh in all 11 quarters from January 2024 to September 2026. For 2019 the figure stands only in the results slides (the slide for October to December 2019 is labelled "MWh" by mistake; the size shows GWh. *Added by the review.*). The slides changed to average megawatts in 2025; the report did not.
 - **All output, not a share.** The releases of 2019 describe the renewable arm at "100% participation", although CPFL then held 51.56% of it.
 - **After grid cuts.** The release for July to September 2026 says the operator's cuts lowered the generated volume (47.7% of possible output in that quarter).
 - **The farms did not change.** 45 farms with 1,309 megawatts in May 2019; 49 farms with 1,390 megawatts in the accounts for 2023, 2024 and 2025. The four new ones (Gameleira) came in 2021.
@@ -54,6 +55,8 @@ In each row the hardest rival is picked again with hindsight, out of 1,609. In t
 
 ## Rivals
 
+*Correction, 28 December 2026 (review):* harder rivals exist than the draft found. The review made 532 more after the score. The hardest miss by 3.7% to 4.0%, and the method won 7 to 9 of 13 against them. Still "caution", but with no win to spare against some.
+
 - **Hardest, on both measures:** wind output per installed megawatt in Rio Grande do Norte, Ceara and Rio Grande do Sul, times CPFL's megawatts in each state, times the average of its last and year-ago share. Miss: 4.5% (a) and 4.6% (b).
 - **From the company's own past alone:** 9.9% at best. The method won 11 of 13.
 - **Extra rivals added after the score (23):** one was slightly harder, at 4.3%. The method won 10 of 13 against it, last 8: 5. This does not raise the verdict.
@@ -72,12 +75,12 @@ Grade B is **skip**: the main formula loses to a simpler choice of ratio.
 | Plain count, no ratio | 3.0% / 2.9% |
 | Only the farms in Rio Grande do Norte | 11.0% / 11.0% |
 
-**Why the year-ago ratio works better:** the ratio is higher in the windy second half of the year, and has risen since 2024 (July to September 2026: 6.5% above its middle value). One possible reason is that the five small farms are not cut by the operator, so they weigh more when the big ones are. That is a guess, not checked.
+**Why the year-ago ratio works better:** the ratio is higher in the windy second half of the year, and has risen since 2024 (July to September 2026: 6.5% above its middle value). One possible reason is that the five small farms are not cut by the operator, so they weigh more when the big ones are. That is a guess. *Added by the review, 28 December 2026:* raising the Ceara count by the missing megawatts cuts the main formula's miss to 1.1%, which fits the guess but does not prove it.
 
 ## How solid is it?
 
 - **Without any one quarter:** never below "caution".
-- **One win turned into a loss:** still "caution".
+- **One win turned into a loss:** still "caution". Two would make it "skip" (*added by the review*).
 - **Random error in the count:** with 2% error per quarter, 95% of 500 trials keep caution or better. With 5%, about 80% fall to "skip".
 - **Last days missing:** without the last 3 days the miss is 1.9% (a) and 2.1% (b); without the last 10 days 2.2% and 2.4%.
 - **Direction:** since 2024 the forecast had the right direction against the year before in 11 of 11 quarters.
@@ -105,7 +108,7 @@ The forecast date is 14 days after the quarter's end. The company's release came
 
 ## Does it matter for the company?
 
-Not much on its own. In 2025 the generation segment had net revenue of R$ 5.1 billion against R$ 44.4 billion for the group (before removing sales inside the group), and 28% of its operating profit before depreciation (EBITDA). Wind was 26% of the electricity generated. Wind's own revenue: not found. The project's rule asks for a segment of at least 15% of revenue, so **the owner should rule whether a printed output line this small in money counts**. Nothing was tested against revenue, profit or the share price.
+Not much on its own. In 2025 the generation segment had net revenue of R$ 5.1 billion against R$ 44.4 billion for the group (before removing sales inside the group), and 28% of its operating profit before depreciation (EBITDA). Wind was 26% of the electricity generated. Wind's own revenue: not found. The project's rule asks for a segment of at least 15% of revenue, but a printed operating figure counts whatever its share of revenue (*corrected 28 December 2026: the draft still asked the owner to rule on this*). Nothing was tested against revenue, profit or the share price.
 
 ## Next live forecast: October to December 2026
 
@@ -115,7 +118,7 @@ No number is given here. It would need:
 2. ONS's farm-by-farm wind file for the same months, to take out Aventura I.
 3. The last four printed quarters. All are out.
 4. A check of the farm list and of ONS's identifiers.
-5. A saved, dated forecast by 14 January 2027, with a dated copy of the files. Save the method, the year-ago ratio (S1) and the plain count side by side. S1 was best here, but that was seen only after the score.
+5. A saved, dated forecast by 14 January 2027, with a dated copy of the files. Save the method, the year-ago ratio (S1) and the plain count side by side. S1 was best here, but that was seen only after the score. *Review:* put S1 first, as the simplest version that works, with the other two beside it.
 
 Quartr lists the results call for **18 March 2027**. The release can come a day earlier. Last year's came on 5 March.
 

@@ -1,0 +1,89 @@
+1. RAW FILES. counted quarters rebuilt 23 | largest difference from counted.csv, GWh: 0.0005
+   hours missing or empty, by quarter (all clusters): {'2018Q3': 216, '2018Q4': 11}
+   state totals: largest difference from state.csv, GWh: 0.005 | Brazil 0.005
+   Rio Grande do Norte, 33 farms by ANEEL code in the farm file against the clusters: middle ratio 0.9978, range 0.9496 to 1.0131
+
+2. SCORE REBUILT. rivals 1609
+   a 1.68% v 4.46%, 8 of 13, last 8: 5, caution | b 1.74% v 4.61%, 8 of 13, last 8: 5, caution
+   hardest: N OWN3 | last+ya / N OWN3 | last+ya
+   company's own past only: a 1.68% v 9.94%, 11 of 13, last 8: 7, worth building | b 1.74% v 10.04%, 11 of 13, last 8: 7, worth building
+   five hardest a [('N OWN3 | last+ya', 4.46, 8), ('N OWN3 | three', 4.51, 9), ('N OWN2 | four 75/25 ya g4', 4.64, 10), ('N OWN3 | four 75/25 ya g1', 4.64, 11), ('N OWN2 | last+ya', 4.76, 10)]
+   five hardest b [('N OWN3 | last+ya', 4.61, 8), ('N OWN3 | three', 4.76, 9), ('N OWN3 | three 75/25 ya g1', 4.89, 11), ('N OWN2 | three 75/25 ya g4', 4.89, 9), ('N OWN3 | four 75/25 ya g1', 4.9, 11)]
+   plain count: a 2.99% v 4.46%, 8 of 13, last 8: 6, caution | b 2.85% v 4.61%, 8 of 13, last 8: 6, caution
+   year-ago ratio: a 1.02% v 4.46%, 11 of 13, last 8: 7, worth building | b 1.07% v 4.61%, 11 of 13, last 8: 7, worth building
+   method beats the plain count in 8, the year-ago ratio in 2
+   quarter by quarter, method and hardest, %: 2019Q3 -1.7/+2.0, 2019Q4 -0.6/+0.3, 2024Q1 +0.5/+4.4, 2024Q2 +1.1/+0.4, 2024Q3 -1.3/-3.8, 2024Q4 -1.4/+9.8, 2025Q1 +1.7/+5.0, 2025Q2 +1.7/+1.3, 2025Q3 -2.7/-1.6, 2025Q4 -1.7/+7.8, 2026Q1 +0.8/+5.6, 2026Q2 +3.9/-3.0, 2026Q3 -3.6/+14.9
+
+3. RIVALS NOBODY NAMED (made after the score: they can lower, never raise)
+   made: 497
+   a 3.98%  won 7, last 8: 5  caution  OWN3 | last 2 of the same half-year
+   a 4.04%  won 7, last 8: 3  caution  OWN3 | step four, 10% ya g4
+   a 4.07%  won 8, last 8: 5  caution  OWN3 | last 2 of the same half-year, 10% ya g4
+   a 4.12%  won 8, last 8: 3  caution  OWN3 | step four
+   a 4.17%  won 9, last 8: 5  caution  mean of hardest: N OWN3 | last+ya + N OWN3 | three + N OWN3 | three 75/25 ya g1
+   a 4.24%  won 8, last 8: 5  caution  mean of hardest: N OWN3 | three + N OWN3 | three 75/25 ya g1
+   b 3.91%  won 7, last 8: 3  caution  OWN3 | step four, 10% ya g4
+   b 4.00%  won 8, last 8: 3  caution  OWN3 | step four
+   b 4.16%  won 8, last 8: 4  caution  OWN2 | step four, 25% ya g4
+   b 4.27%  won 10, last 8: 5  worth building  OWN3 | step 1
+   b 4.29%  won 9, last 8: 5  caution  mean of hardest: N OWN3 | last+ya + N OWN3 | three + N OWN3 | three 75/25 ya g1
+   b 4.29%  won 7, last 8: 5  caution  OWN3 | last 2 of the same half-year
+   rivals, named or added, that alone would give "skip": 1 [('OWN2 | step 1, 10% ya g4', 5, np.float64(0.3784922757387275))]
+   fewest wins against any of the ten hardest of all: 7
+   without hindsight, best record so far among named and added:
+     a ours 1.68% | 6.72% | won 10 of 12
+     b ours 1.75% | 6.24% | won 10 of 12
+   a plain reader's rivals (miss a, wins of the method): {'ya': (np.float64(14.2), 13), 'ya g1': (np.float64(11.2), 12), 'N RN | ya': (np.float64(14.7), 12), 'N RN+CE+RS | ya': (np.float64(13.0), 13), 'N Brazil | ya': (np.float64(20.0), 13), 'N cf RN | ya': (np.float64(6.4), 11), 'N OWN3 | ya': (np.float64(4.9), 11), 'N OWN3 | four': (np.float64(4.8), 11)}
+
+4. OTHER FARM LISTS
+   without CJU_RNSTC                                              a 1.64% v 4.46%, 8 of 13, last 8: 5, caution | b 1.67% v 4.61%, 8 of 13, last 8: 5, caution
+   without CJU_RNMVD                                              a 1.38% v 4.46%, 10 of 13, last 8: 6, worth building | b 1.36% v 4.61%, 10 of 13, last 8: 6, worth building
+   without CJU_RNMVT                                              a 1.25% v 4.46%, 11 of 13, last 8: 7, worth building | b 1.29% v 4.61%, 11 of 13, last 8: 7, worth building
+   without CJU_RNMAC                                              a 1.40% v 4.46%, 10 of 13, last 8: 7, worth building | b 1.46% v 4.61%, 10 of 13, last 8: 7, worth building
+   without CJU_RNCDV                                              a 1.46% v 4.46%, 10 of 13, last 8: 7, worth building | b 1.50% v 4.61%, 10 of 13, last 8: 7, worth building
+   without CJU_RNBSL                                              a 1.72% v 4.46%, 8 of 13, last 8: 6, caution | b 1.60% v 4.61%, 8 of 13, last 8: 6, caution
+   without CJU_RNGAM                                              a 1.37% v 4.46%, 10 of 13, last 8: 7, worth building | b 1.43% v 4.61%, 10 of 13, last 8: 7, worth building
+   without CJU_CEARD                                              a 4.08% v 4.46%, 8 of 13, last 8: 6, skip | b 3.96% v 4.61%, 8 of 13, last 8: 6, caution
+   without CEUCZ                                                  a 3.14% v 4.46%, 7 of 13, last 8: 5, caution | b 3.23% v 4.61%, 7 of 13, last 8: 5, caution
+   without CEUFM                                                  a 3.25% v 4.46%, 7 of 13, last 8: 5, caution | b 3.32% v 4.61%, 7 of 13, last 8: 5, caution
+   without CJU_CECHE                                              a 2.79% v 4.46%, 7 of 13, last 8: 5, caution | b 2.83% v 4.61%, 7 of 13, last 8: 5, caution
+   without CJU_RSACA                                              a 2.05% v 4.46%, 7 of 13, last 8: 5, caution | b 2.28% v 4.61%, 7 of 13, last 8: 5, caution
+   Aventura I left in                                             a 1.90% v 4.46%, 8 of 13, last 8: 5, caution | b 1.97% v 4.61%, 8 of 13, last 8: 5, caution
+   Aventura I by megawatts in every year                          a 1.77% v 4.46%, 8 of 13, last 8: 5, caution | b 1.84% v 4.61%, 8 of 13, last 8: 5, caution
+   Aventura I at 8% of the cluster in 2018 and 2019               a 1.72% v 4.46%, 8 of 13, last 8: 5, caution | b 1.77% v 4.61%, 8 of 13, last 8: 5, caution
+   Aventura I at 25% of the cluster in 2018 and 2019              a 1.65% v 4.46%, 8 of 13, last 8: 5, caution | b 1.72% v 4.61%, 8 of 13, last 8: 5, caution
+   Aventura I, share of its cluster since 2023: 0.173 to 0.209, by megawatts 0.164
+   Gameleira missed (list of 2019 never renewed)                  a 1.37% v 4.46%, 10 of 13, last 8: 7, worth building | b 1.43% v 4.61%, 10 of 13, last 8: 7, worth building
+   Ceara raised for the five small farms (84 MW)                  a 1.14% v 4.46%, 10 of 13, last 8: 7, worth building | b 1.10% v 4.61%, 10 of 13, last 8: 7, worth building
+   Renascenca clusters since 2023: 18% of the count (farm file; the draft leaves them out)
+
+5. DATES
+   leads: {'2019Q3': 30, '2019Q4': 56, '2024Q1': 26, '2024Q2': 25, '2024Q3': 25, '2024Q4': 43, '2025Q1': 31, '2025Q2': 33, '2025Q3': 30, '2025Q4': 50, '2026Q1': 30, '2026Q2': 31, '2026Q3': 33} | shortest 25
+   printed figures usable 7 days later: a 1.68% v 4.46%, 8 of 13, last 8: 5, caution | b 1.74% v 4.61%, 8 of 13, last 8: 5, caution
+   printed figures usable 14 days later: a 1.68% v 4.46%, 8 of 13, last 8: 5, caution | b 1.74% v 4.61%, 8 of 13, last 8: 5, caution
+   printed figures usable 21 days later: a 1.68% v 4.46%, 8 of 13, last 8: 5, caution | b 1.74% v 4.61%, 8 of 13, last 8: 5, caution
+   forecast made 5 days after the quarter: a 1.68% v 4.46%, 8 of 13, last 8: 5, caution | b 1.74% v 4.61%, 8 of 13, last 8: 5, caution
+   forecast made 21 days after the quarter: a 1.68% v 4.46%, 8 of 13, last 8: 5, caution | b 1.74% v 4.61%, 8 of 13, last 8: 5, caution
+   from 2024Q2 only: a 1.95% v 4.72%, 9 of 10, last 8: 8, too few | b 1.99% v 4.57%, 8 of 10, last 8: 6, too few
+     same, against the hardest rival of all 13: 1.95% v 5.52%, won 6 of 10
+
+6. FRAGILITY
+   ratio over k quarters: {1: 'a 1.99% v 4.46%, 11 of 13, last 8: 7, worth building', 2: 'a 2.38% v 4.46%, 8 of 13, last 8: 5, caution', 3: 'a 2.04% v 4.46%, 8 of 13, last 8: 5, caution', 5: 'a 1.76% v 4.46%, 8 of 13, last 8: 5, caution', 6: 'a 1.91% v 4.46%, 8 of 13, last 8: 5, caution', 8: 'a 1.78% v 4.46%, 9 of 13, last 8: 6, caution'}
+   without one quarter a {'caution': 9, 'worth building': 4}
+   without one quarter b {'caution': 9, 'worth building': 4}
+   margin of each quarter against the hardest, points: {'2025Q3': -1.0, '2026Q2': -1.0, '2024Q2': -0.8, '2025Q2': -0.4, '2019Q4': -0.3, '2019Q3': 0.3, '2024Q3': 2.5, '2025Q1': 3.3, '2024Q1': 3.9, '2026Q1': 4.8, '2025Q4': 6.1, '2024Q4': 8.4, '2026Q3': 11.3}
+   +-0.5 GWh rounding of printed figures and of the closest win: closest win margin 4.3 GWh
+   method          mean signed miss -0.25%, last four [-1.7, 0.8, 3.9, -3.6]
+   plain count     mean signed miss -2.85%, last four [-5.1, -2.9, -0.2, -7.4]
+   year-ago ratio  mean signed miss -0.87%, last four [-1.0, -1.6, 1.1, -1.9]
+
+7. MORE
+   means of the six hardest of all, 35 mixes, a: hardest 3.71%, won 9, last 8: 5; fewest wins against any 7
+   means of the six hardest of all, 35 mixes, b: hardest 3.83%, won 9, last 8: 5; fewest wins against any 7
+   Renascenca ids ['CJU_RNREN', 'CJU_RNREV'] | in the raw files for 2018-19 and since 2023: True
+   both Renascenca clusters added (scouts' first list)            a 3.16% v 4.46%, 7 of 13, last 8: 5, caution | b 3.23% v 4.61%, 7 of 13, last 8: 5, caution
+   the same with Aventura I left in                               a 3.34% v 4.46%, 7 of 13, last 8: 5, caution | b 3.41% v 4.61%, 7 of 13, last 8: 5, caution
+   Voltalia columns ['quarter', 'days', 'wind', 'wind_less3', 'wind_less10', 'wind_two', 'solar', 'solar_less3']
+   change on the year, CPFL count against Voltalia count (wind), 13 quarters: correlation 0.59
+   misses of this method against those of the Voltalia test, 13 quarters: correlation -0.45
+   wins turned into losses that bring the word to skip: 2
