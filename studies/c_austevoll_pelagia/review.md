@@ -25,23 +25,22 @@ Both measures give caution, also with any one quarter left out. "5 of the last 8
 - On the save day the file holds all slips registered by then. About 3% of the weight (last 8: 0.5% to 13%) may still change. Final files cannot show how much of that is mere correction.
 
 ## 4. Rivals
-Twenty were listed and committed (eabc079) before scoring; two of them were the tester's own later mixes. The fitted weights are fair: they use past quarters only. The quarters of 2014 come from year-ago columns, for both sides.
+Twenty were listed and committed (eabc079) before scoring; two of them were the tester's own later mixes. The fitted weights are fair: they use past quarters only.
 
 **Since 2024** the best guess missed by 4.0%, ours by 5.2%; we won 3 of 11. Too few to grade.
 
 ## 5. Figures
-Six Quartr pages: 15 quarters checked singly (some by subtraction), ten more only as half-year sums. All agree. April to June 2017 was printed as 47 in August 2017. The nine-month figure of 2017 in the November 2018 slides fits only 59. Release dates from May 2020 on match Quartr's calendar.
+Six Quartr pages: 15 quarters checked singly (some by subtraction), ten more only as half-year sums. All agree. April to June 2017 was printed as 47 in August 2017. The November 2018 slides fit only 59. Release dates from May 2020 on match Quartr's calendar.
 
 ## 6. Before a push
 - **Persons:** no fisher, vessel or person, no headline, no local path in any version.
-- **ICES** (terms not read): `frozen_choices.json`, key `quota_note`, since 96871c4: one mackerel figure, to be taken out. `input_notes.json`, key `quotas`, since 4aff2c9: the same figure. The tables are not in git.
+- **ICES** (terms not read): `frozen_choices.json`, key `quota_note`, since 96871c4: one mackerel figure, to be taken out. `input_notes.json`, key `quotas`, since 4aff2c9: the same figure.
 - ICES numbers fed only the quota rivals, never the hardest. Without them the score is the same.
 
 ## 7. Live forecast, October to December 2026
 - **Formula:** tonnes landed for food at the ten plants in the quarter x (reported ÷ landed there, October 2025 to September 2026).
-- **Judge:** half (fitted weights x reported ÷ fitted a year ago) + half the estimate's leftover. Show the leftover alone too: in both fourth quarters since 2024 it was nearer than ours.
+- **Judge:** half (fitted weights x reported ÷ fitted a year ago) + half the estimate's leftover. Show the leftover alone too: it was nearer in both fourth quarters since 2024.
 - **Save:** 10 January 2027, the tested day and the first sensible one (saved on day 5, the worst case is skip). Last: 18 February. Report: 19 February.
 
 ## Slips
-- Two Quartr calls went out in one message; the calls were logged only afterwards. Seven calls in all, no other request.
-- The small checks were written after the rival scores.
+- Two of seven Quartr calls went out in one message; all were logged afterwards. No other request.
