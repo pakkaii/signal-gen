@@ -1,0 +1,19 @@
+=== AFTER THE SCORE ===
+main formula worked out again with separate code: forecasts that differ 0 of 44
+a 10% change in turnover went with a 6.4% change in fees; correlation 0.89
+S2, share of itself
+   744 named rivals      won 30 of 44, last 8 6 of 8, miss   9.1% against  13.9% [last +price] -> caution
+   all rivals and mixes  won 27 of 44, last 8 5 of 8, miss   9.1% against  12.9% [new: last x price change squared] -> caution
+     2011 to 2016       won 11 of 21, last 8 0 of 0, miss  11.0% against  13.2% [new: last x price change squared] -> caution
+     2017 to 2019       won  4 of 12, last 8 0 of 0, miss   8.7% against  10.0% [ya_avg3 +days] -> skip
+     2024 to 2026       won  6 of 11, last 8 4 of 8, miss   6.0% against   7.0% [P2 else avg3 +days+price] -> too few
+     quarters not seen  won 18 of 30, last 8 3 of 5, miss   9.5% against  14.9% [new: last x price change squared] -> caution
+   main, all rivals and mixes won 25 of 44, last 8 3 of 8, miss  12.8% against  12.9% [new: last x price change squared] -> skip
+S2, share of average
+   744 named rivals      won 26 of 44, last 8 5 of 8, miss   9.2% against  14.3% [M4 else avg3 +days+price] -> caution
+   all rivals and mixes  won 27 of 44, last 8 5 of 8, miss   9.2% against  13.2% [new: last x price change squared] -> caution
+     2011 to 2016       won 11 of 21, last 8 0 of 0, miss  10.3% against  12.8% [new: last x price change squared] -> caution
+     2017 to 2019       won  4 of 12, last 8 0 of 0, miss   6.7% against   7.4% [ya_avg3 +days] -> skip
+     2024 to 2026       won  6 of 11, last 8 4 of 8, miss  10.0% against  10.5% [R1 else avg3 +days+price] -> too few
+     quarters not seen  won 18 of 30, last 8 3 of 5, miss   8.9% against  13.8% [N4 else avg3 +days+price] -> caution
+   main, all rivals and mixes won 25 of 44, last 8 3 of 8, miss  14.1% against  13.2% [new: last x price change squared] -> skip

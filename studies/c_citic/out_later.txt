@@ -1,0 +1,84 @@
+1. As scored, with the new rivals added
+   share of itself | won 25 of 44, last 8 3 of 8, miss  12.8% against  12.9% [new: last x price change squared] -> skip
+   share of average | won 25 of 44, last 8 3 of 8, miss  14.1% against  13.2% [new: last x price change squared] -> skip
+      new: last x its latest step | won 32 of 44, last 8 5 of 8, miss  12.8% against  31.2% [new: last x its latest step] -> worth building | won 32 of 44, last 8 5 of 8, miss  14.1% against  35.8% [new: last x its latest step] -> worth building
+      new: last x half its latest step | won 32 of 44, last 8 4 of 8, miss  12.8% against  23.2% [new: last x half its latest step] -> caution | won 32 of 44, last 8 4 of 8, miss  14.1% against  26.4% [new: last x half its latest step] -> caution
+      new: middle of the last 4 | won 30 of 44, last 8 6 of 8, miss  12.8% against  22.1% [new: middle of the last 4] -> caution | won 30 of 44, last 8 6 of 8, miss  14.1% against  23.5% [new: middle of the last 4] -> caution
+      new: last x step a year ago, half | won 27 of 44, last 8 5 of 8, miss  12.8% against  21.8% [new: last x step a year ago, half] -> caution | won 27 of 44, last 8 5 of 8, miss  14.1% against  24.8% [new: last x step a year ago, half] -> caution
+      new: last x revenue of all companies, whatever their number | won 24 of 44, last 8 4 of 8, miss  12.8% against  20.5% [new: last x revenue of all companies, whatever their number] -> caution | won 24 of 44, last 8 4 of 8, miss  14.1% against  16.9% [new: last x revenue of all companies, whatever their number] -> caution
+      new: year ago x revenue of all companies, whatever their number | won 28 of 44, last 8 4 of 8, miss  12.8% against  21.5% [new: year ago x revenue of all companies, whatever their number] -> caution | won 28 of 44, last 8 4 of 8, miss  14.1% against  19.0% [new: year ago x revenue of all companies, whatever their number] -> caution
+      new: last x price change squared | won 25 of 44, last 8 3 of 8, miss  12.8% against  12.9% [new: last x price change squared] -> skip | won 25 of 44, last 8 3 of 8, miss  14.1% against  13.2% [new: last x price change squared] -> skip
+      new: last x price change x its latest step | won 31 of 44, last 8 5 of 8, miss  12.8% against  29.6% [new: last x price change x its latest step] -> worth building | won 31 of 44, last 8 5 of 8, miss  14.1% against  32.8% [new: last x price change x its latest step] -> worth building
+      new: last x step of all companies' revenue, half | won 22 of 44, last 8 4 of 8, miss  12.8% against  16.3% [new: last x step of all companies' revenue, half] -> caution | won 22 of 44, last 8 4 of 8, miss  14.1% against  15.5% [new: last x step of all companies' revenue, half] -> skip
+2. Forecast made 3 days after the quarter ends (early notices mostly not in print)
+   share of itself | won 24 of 44, last 8 4 of 8, miss  12.8% against  13.9% [last +price] -> skip
+   share of average | won 25 of 44, last 8 3 of 8, miss  14.1% against  14.3% [last +days+price] -> skip
+2. Forecast made 7 days after the quarter ends (early notices mostly not in print)
+   share of itself | won 24 of 44, last 8 4 of 8, miss  12.8% against  13.9% [last +price] -> skip
+   share of average | won 25 of 44, last 8 3 of 8, miss  14.1% against  14.3% [last +days+price] -> skip
+3. Cut-off one day before the results
+   share of itself | won 24 of 44, last 8 4 of 8, miss  12.8% against  13.9% [last +price] -> skip
+   share of average | won 21 of 44, last 8 2 of 8, miss  14.1% against  14.3% [M4 else avg3 +days+price] -> skip
+4. One year left out at a time
+  without 2011
+   share of itself | won 24 of 43, last 8 3 of 8, miss  12.9% against  13.0% [new: last x price change squared] -> skip
+   share of average | won 23 of 43, last 8 2 of 8, miss  14.4% against  13.1% [X5 else avg3 +days+price] -> skip
+  without 2012
+   share of itself | won 23 of 40, last 8 3 of 8, miss  13.4% against  13.6% [new: last x price change squared] -> skip
+   share of average | won 23 of 40, last 8 3 of 8, miss  15.3% against  14.4% [new: last x price change squared] -> skip
+  without 2013
+   share of itself | won 24 of 40, last 8 3 of 8, miss  12.4% against  12.6% [new: last x price change squared] -> skip
+   share of average | won 24 of 40, last 8 3 of 8, miss  14.5% against  13.6% [new: last x price change squared] -> skip
+  without 2014
+   share of itself | won 23 of 40, last 8 3 of 8, miss  11.9% against  13.1% [new: last x price change squared] -> skip
+   share of average | won 23 of 40, last 8 3 of 8, miss  13.5% against  13.8% [new: last x price change squared] -> skip
+  without 2015
+   share of itself | won 23 of 40, last 8 3 of 8, miss  12.8% against  12.1% [new: last x price change squared] -> skip
+   share of average | won 23 of 40, last 8 3 of 8, miss  12.8% against  11.2% [new: last x price change squared] -> skip
+  without 2016
+   share of itself | won 22 of 40, last 8 3 of 8, miss  13.4% against  12.7% [new: last x price change squared] -> skip
+   share of average | won 20 of 40, last 8 2 of 8, miss  14.8% against  12.4% [R3 else avg3 +days+price] -> skip
+  without 2017
+   share of itself | won 22 of 40, last 8 3 of 8, miss  13.5% against  12.1% [new: last x price change squared] -> skip
+   share of average | won 22 of 40, last 8 3 of 8, miss  15.0% against  13.0% [new: last x price change squared] -> skip
+  without 2018
+   share of itself | won 22 of 40, last 8 3 of 8, miss  13.2% against  13.3% [new: last x price change squared] -> skip
+   share of average | won 22 of 40, last 8 3 of 8, miss  14.8% against  13.9% [new: last x price change squared] -> skip
+  without 2019
+   share of itself | won 23 of 40, last 8 3 of 8, miss  12.1% against  12.9% [new: last x price change squared] -> skip
+   share of average | won 23 of 40, last 8 3 of 8, miss  13.9% against  13.6% [new: last x price change squared] -> skip
+  without 2024
+   share of itself | won 22 of 40, last 8 3 of 7, miss  12.2% against  13.3% [new: last x price change squared] -> skip
+   share of average | won 22 of 40, last 8 3 of 7, miss  13.0% against  13.6% [new: last x price change squared] -> skip
+  without 2025
+   share of itself | won 23 of 40, last 8 1 of 4, miss  12.9% against  12.6% [new: last x price change squared] -> skip
+   share of average | won 23 of 40, last 8 1 of 4, miss  13.6% against  12.1% [new: last x price change squared] -> skip
+  without 2026
+   share of itself | won 24 of 41, last 8 2 of 5, miss  12.9% against  13.2% [new: last x price change squared] -> skip
+   share of average | won 24 of 41, last 8 2 of 5, miss  13.5% against  13.0% [new: last x price change squared] -> skip
+5. By kind of quarter
+  quarter 1
+   share of itself | won  8 of 11, last 8 2 of 2, miss  13.8% against  15.5% [X3 else avg3 +days+price] -> too few
+   share of average | won  7 of 11, last 8 1 of 2, miss  12.5% against  12.1% [X5 else last +days+price] -> too few
+  quarter 2
+   share of itself | won  3 of 11, last 8 1 of 2, miss   9.7% against   7.0% [last +price] -> too few
+   share of average | won  6 of 11, last 8 1 of 2, miss  13.0% against   8.7% [new: last x price change squared] -> too few
+  quarter 3
+   share of itself | won  4 of 11, last 8 0 of 2, miss  14.5% against   8.5% [M4 else avg3 +days+price] -> too few
+   share of average | won  3 of 11, last 8 0 of 2, miss  16.1% against   7.9% [X1h3 else avg3 +days+price] -> too few
+  quarter 4
+   share of itself | won  6 of 11, last 8 1 of 2, miss  13.1% against  13.0% [new: last x price change squared] -> too few
+   share of average | won  6 of 11, last 8 1 of 2, miss  14.7% against  13.5% [new: last x price change squared] -> too few
+6. Without inputs dated to the usual results day
+   share of itself | won 23 of 43, last 8 4 of 8, miss  12.8% against  13.8% [last +price] -> skip
+   share of average | won 25 of 43, last 8 3 of 8, miss  14.1% against  13.1% [X3 else avg3 +days+price] -> skip
+7. Print day of the counted figure in prints.csv, where it is not the results day in score.py:
+8. Size of moves: the figure changed by more than 15% from the quarter before
+  large moves
+   share of itself | won  9 of 20, last 8 2 of 4, miss  17.6% against  14.9% [new: last x price change squared] -> skip
+   share of average | won  9 of 20, last 8 2 of 4, miss  20.6% against  15.7% [new: last x price change squared] -> skip
+  small moves
+   share of itself | won 10 of 24, last 8 1 of 4, miss   8.8% against   6.4% [last] -> skip
+   share of average | won 10 of 24, last 8 1 of 4, miss   8.6% against   5.2% [last] -> skip
+   direction right in 36 of 44
+9. Days between the last trading day of the quarter and the results: [24, 24, 25, 26, 26, 27, 27, 28, 28, 29, 29, 29, 29, 29, 29, 29, 30, 30, 30, 30, 30, 30, 51, 53, 54, 55, 55, 56, 59, 59, 59, 60, 61, 79, 80, 81, 81, 82, 83, 85, 85, 86, 86, 89]
