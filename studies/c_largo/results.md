@@ -1,6 +1,6 @@
 # Largo (Brazil, vanadium): quarterly vanadium sales from tonnes and customs prices
 
-**Draft, not yet independently reviewed.** Tested on 28 December 2026.
+**Tested and independently reviewed on 28 December 2026.** Final word: **skip** ([review](review.md)).
 
 ## Verdict
 
@@ -16,11 +16,13 @@
 
 Leaving out any one quarter does not change this. Neither does any check below. It is not close.
 
+**Corrected on review, 28 December 2026.** The hardest simple forecast had used two things that were not yet in print: the quarter's exact European price in 15 of 19 quarters, and a revenue guide that came a week after the forecast date. With only prices printed by then, the same simple forecast misses by 10.9% (14.1% of the quarter itself), and ours wins 7 of 19. Still skip.
+
 **Three things went wrong:**
 
 - **The tonnes hurt, the price helps.** Moving the average of the last four quarters with the customs price alone misses by 14.0%. Adding tonnes takes that to 25.3%. Tonnes alone, without any price, miss by 41.9%.
 - **Export tonnes jump around quarter ends.** Exports were 46% of the tonnes made in April to June 2018 and 133% in the next quarter. Our forecasts were 47% too low and then 67% too high.
-- **The price is no secret.** The European price does the same work and is quoted in the trade press. Largo prints the quarter's average itself.
+- **The price is no secret.** The European price does the same work and is quoted in the trade press. Largo often quotes it in its papers. (Corrected 28 December 2026: it prints the quarter's own average mostly with the results, not before.)
 
 ## The words
 
@@ -46,11 +48,11 @@ The forecast date is the 10th of the month after the quarter, or the day of the 
 
 - **2018 and 2019:** 1 of 8 won, a miss of 29.6% against 7.3%.
 - **2024 on:** 5 of 11 won, 17.8% against 19.2%. Against the hardest forecast for these quarters alone: 6 of 11, 17.8% against 17.9%. That is a tie.
-- **Was the judge too strong?** For 2018 and 2019 it was given the quarter's exact European average, which Largo printed only with the results. That is generous, though the rules said so beforehand. Without any price, the best simple forecast (last quarter again) misses by 29.5%. We would win 11 of 19: "caution", not a pass. This was looked at after the score.
+- **Was the judge too strong?** No. In 15 of 19 quarters it was given the quarter's exact European average, which Largo printed only with the results. (Corrected 28 December 2026: this said 2018 and 2019 only. It also holds for July to September 2024, January to September 2025 and January to September 2026.) The review put in only prices already printed, and the judge did no worse: 10.9% against our 25.3%. With nothing but the last quoted price it misses by 19.0%, and ours is still a skip. Without any price, the best simple forecast (last quarter again) misses by 29.5%. We would win 11 of 19: "caution", not a pass. This was looked at after the score.
 - **The customs price as a stand-in for the European price** beats those price-free forecasts (14 of 19 won, 14.0% against 29.5%). Against the real judge it is still a skip (11 of 19, 14.0% against 11.7%). This too is a finding after the fact, not a tested rule.
 - **Total revenue as the figure** (23 quarters from 2017): skip, 8 of 23 won.
 - **With 2020 to 2023 added:** skip, 17 of 35 won, 19.4% against 14.8%.
-- **October to December 2024:** the notice counted 1,200 tonnes handed over under a supply agreement that was not booked as sales. We were 60% too high. Without them: 23.6% against 11.5%, 7 of 19, skip.
+- **October to December 2024:** the notice counted 1,200 tonnes handed over under a supply agreement that was not booked as sales. We were 60% too high. Without them: 23.6% against 11.5%, 7 of 19, skip. (Added 28 December 2026: later reports show 780 more such tonnes in October to December 2025 and 120 in January to March 2026. Without all three: 22.3% against 11.7%, 7 of 19, skip.)
 - **Other checks, all skip:** tonnes sold as corrected later; the later value for early 2018; the cut yearly guidance of 2025 (it makes the judge slightly harder, 11.5%); exports in every quarter; ratios over one or two quarters.
 
 ## Against shorter versions of our own formula
@@ -89,6 +91,7 @@ First figure: share of the average quarter. In brackets: share of the quarter it
 - **[6ix.com](https://6ix.com):** Largo's dated early notices. Its robots file invites automated reading and asks to be cited.
 - **Quartr:** company search, calendar and document list, three calls. Not used as a signal.
 - **European Central Bank:** exchange rates.
+- **Opened but not used (added 28 December 2026):** the front pages of vanadiumprice.com, which shows a European price for the day and offers long charts, and investornews.com. Whether the charts are free was not checked.
 
 ## When things were fixed (UTC, 28 December 2026)
 
@@ -103,10 +106,13 @@ One main formula was tried. Separate code gives the same 19 forecasts (`check.py
 ## Slips and things seen beforehand
 
 1. **Every counted quarter had been partly seen.** Before the rules were fixed I read a script of the idea search with typed figures: total revenue for all these quarters and vanadium sales for 2018 and 2019. Tonnes sold for several quarters of 2025 and 2026 were seen in search results. So there is no score on unseen quarters. No ratio or forecast had been worked out.
-2. **The rules' text and the scorer differ in one point.** The text says a past quarter counts at its newest printed value; the scorer uses the first printed one. The check with the later value for early 2018 gives the same verdict.
+2. **The rules' text and the scorer differ in one point.** The text says a past quarter counts at its newest printed value; the scorer uses the first printed one. The check with the later value for early 2018 gives the same verdict. (Added 28 December 2026: that check left one quarter out. The review scored all 19: 24.4% against 12.1%, 6 of 19, skip.)
 3. Five readings of the rules were settled while collecting inputs, before the score (`inputs_note.json`).
 4. The address of 6ix.com's terms page was guessed once. It worked.
 5. The request log first held news addresses with headlines. They were cut before the first commit. The times of the Quartr calls were typed as estimates in that commit and later marked as not exact.
-6. `net.py`, which was given to me, was changed so that it can send a form and leaves headlines out of the log.
+6. The revenue guide of 17 July 2018 was given to the simple forecasts for April to June 2018, whose forecast date is 10 July. Without it the hardest one misses by 12.1% instead of 11.7%. (Found on review, 28 December 2026.)
+7. The rules say that Largo's notices "of 2024 on" print the quarter's average price. Only four do in time: January to March, April to June and October to December 2024, and October to December 2025. (Found on review.)
+8. A few single figures from Largo's papers are typed in `check.py`. No table is. (Found on review.)
+9. `net.py`, which was given to me, was changed so that it can send a form and leaves headlines out of the log.
 
 Forecasts of a reported figure, not investment advice.
