@@ -1,0 +1,63 @@
+
+ALL: 15 quarters
+  a ours 2.30% | hardest 8.76% (N half RN wind x four share, half year ago) | won 11, last 8: 6 | worth building
+  b ours 2.25% | hardest 8.70% (N half RN wind x four share, half year ago) | won 11, last 8: 6 | worth building
+
+windy half, July to December: 7 quarters
+  a ours 2.28% | hardest 7.96% (N half RNBA wind + NE solar, year-ago shares, half average of 8) | won 5, last 8: 5 | too few
+  b ours 2.23% | hardest 7.68% (N half RNBA wind + NE solar, year-ago shares, half average of 8) | won 5, last 8: 5 | too few
+
+calm half, January to June: 8 quarters
+  a ours 2.32% | hardest 5.73% (N half RN wind x year-ago share, half year ago) | won 6, last 8: 6 | too few
+  b ours 2.27% | hardest 6.57% (N RN wind and solar x four share) | won 8, last 8: 8 | too few
+
+without 2024Q1 to 2024Q4 (new and sold farms in the ratio): 11 quarters
+  a ours 1.56% | hardest 5.93% (N RN wind + BR solar, four shares) | won 10, last 8: 7 | too few
+  b ours 1.58% | hardest 5.97% (N RN wind + BR solar, four shares) | won 10, last 8: 7 | too few
+
+since 2024: 11 quarters
+  a ours 2.49% | hardest 9.12% (N half RN wind x four share, half year ago) | won 7, last 8: 6 | too few
+  b ours 2.57% | hardest 9.01% (N half RN wind x four share, half year ago) | won 7, last 8: 6 | too few
+
+since 2025: 7 quarters
+  a ours 1.63% | hardest 5.90% (N RN wind + BR solar, four shares) | won 6, last 8: 6 | too few
+  b ours 1.70% | hardest 5.77% (N RN wind + BR solar, four shares) | won 6, last 8: 6 | too few
+
+RATIO printed / counted, against its middle value, %
+  2019Q1 +0.9, 2019Q2 -1.7, 2019Q3 -2.0, 2019Q4 +0.4, 2023Q1 -1.7, 2023Q2 +3.9, 2023Q3 -2.3, 2023Q4 +2.9, 2024Q1 -1.2, 2024Q2 +6.3, 2024Q3 -4.8, 2024Q4 -2.2, 2025Q1 +0.0, 2025Q2 +0.1, 2025Q3 -1.1, 2025Q4 -2.0, 2026Q1 +1.6, 2026Q2 +3.7, 2026Q3 +2.1
+  middle value 0.993
+  wind alone: middle 0.980; 2023Q1 -2.1, 2023Q2 +2.9, 2023Q3 -3.0, 2023Q4 +1.9, 2024Q1 +0.0, 2024Q2 +4.2, 2024Q3 -6.0, 2024Q4 -2.5, 2025Q1 -0.2, 2025Q2 +0.6, 2025Q3 -0.8, 2025Q4 -1.6, 2026Q1 +0.9, 2026Q2 +1.2, 2026Q3 +1.6
+  solar alone: middle 0.983; 2023Q1 +0.0, 2023Q2 +4.9, 2023Q3 +0.5, 2023Q4 +6.9, 2024Q1 -4.3, 2024Q2 +8.8, 2024Q3 -2.4, 2024Q4 -1.2, 2025Q1 -0.7, 2025Q2 -1.7, 2025Q3 -3.7, 2025Q4 -4.1, 2026Q1 +1.2, 2026Q2 +5.0, 2026Q3 +2.1
+
+RANDOM ERROR in the count of each quarter (500 draws): share of draws that keep each verdict
+  1%: a build with caution 1%, worth building 99% | b build with caution 1%, worth building 99%
+  2%: a build with caution 10%, worth building 90% | b build with caution 10%, worth building 90%
+  3%: a build with caution 25%, worth building 75% | b build with caution 25%, worth building 75%
+  5%: a build with caution 65%, skip 5%, worth building 30% | b build with caution 65%, skip 5%, worth building 30%
+  8%: a build with caution 44%, skip 52%, worth building 4% | b build with caution 47%, skip 49%, worth building 4%
+
+EXTRA forecasts without named farms, added after the rules (21)
+  a 9.79%  won against 12, last 8: 7  E RN total share, 50% last quarter and 50% year ago
+  a 11.28%  won against 14, last 8: 7  E RN total share, 25% last quarter and 75% year ago
+  a 11.40%  won against 14, last 8: 7  E middle of the same three
+  a 11.70%  won against 14, last 8: 8  E RN total share, 75% last quarter and 25% year ago
+  b 9.65%  won against 12, last 8: 7  E RN total share, 50% last quarter and 50% year ago
+  b 10.94%  won against 14, last 8: 7  E RN total share, 25% last quarter and 75% year ago
+  b 10.99%  won against 14, last 8: 8  E RN total share, 75% last quarter and 25% year ago
+  b 11.95%  won against 14, last 8: 7  E middle of the same three
+
+against frozen and extra forecasts together: 15 quarters
+  a ours 2.30% | hardest 8.76% (N half RN wind x four share, half year ago) | won 11, last 8: 6 | worth building
+  b ours 2.25% | hardest 8.70% (N half RN wind x four share, half year ago) | won 11, last 8: 6 | worth building
+
+WITHOUT HINDSIGHT: at each date the rival with the best record so far (from the second counted quarter)
+  a ours 2.32% | such a rival 12.44% | won 13 of 14
+  b ours 2.31% | such a rival 12.08% | won 13 of 14
+
+SIGNED misses, %: mean -0.23
+change on the year since 2024: right direction in 11 of 11; correlation 0.98
+
+FARM FILE against the hourly file, months, difference in %
+  CJU_BACAN: 33 months, middle -0.00, smallest -4.55 (2026_03), largest 1.20 (2026_07)
+  CJU_RNCAD: 21 months, middle -0.01, smallest -4.65 (2023_05), largest 0.01 (2023_04)
+  CJU_RNCNB: 45 months, middle -0.00, smallest -8.06 (2023_05), largest 1.99 (2024_10)
