@@ -69,7 +69,7 @@ An earlier search in this project had already seen the revenue of 8 of the 15 qu
 | Share of the quarter itself | Ours | Budget | Won |
 |---|---|---|---|
 | 7 blind quarters | 10.8% | 7.3% | 4 of 7 |
-| 7 blind quarters, idle-plant flaw repaired | 3.1% | not recalculated | |
+| 7 blind quarters, idle-plant flaw repaired | 3.1% | 7.3% | 5 of 7 |
 | 8 seen quarters | 5.9% | 4.8% | 4 of 8 |
 
 Six of the last 8 had been seen. Against the forecast that was hardest on the blind quarters alone (half budget, half year-ago quarter; 7.0%), ours won 5 of 7, or 6 of 7 with the flaw repaired.
