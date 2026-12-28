@@ -1,0 +1,44 @@
+counted (as scored)                          measure 1 {'n': 16, 'wins': 12, 'last8': 5, 'miss': 2.49, 'hardest': 'nat_last', 'rival_miss': 7.17, 'verdict': 'worth building'}
+counted (as scored)                          measure 2 {'n': 16, 'wins': 12, 'last8': 5, 'miss': 2.45, 'hardest': 'nat_last', 'rival_miss': 6.47, 'verdict': 'worth building'}
+metered alone: quarters                      measure 1 {'n': 11, 'wins': 8, 'last8': 5, 'miss': 2.87, 'hardest': 'nat_last', 'rival_miss': 8.06, 'verdict': 'too few'}
+metered alone: quarters                      measure 2 {'n': 11, 'wins': 8, 'last8': 5, 'miss': 2.8, 'hardest': 'nat_last', 'rival_miss': 7.06, 'verdict': 'too few'}
+metered alone: quarters and 2019H2           measure 1 {'n': 12, 'wins': 9, 'last8': 5, 'miss': 2.8, 'hardest': 'nat_last', 'rival_miss': 7.69, 'verdict': 'worth building'}
+metered alone: quarters and 2019H2           measure 2 {'n': 12, 'wins': 9, 'last8': 5, 'miss': 2.73, 'hardest': 'nat_last', 'rival_miss': 6.78, 'verdict': 'worth building'}
+not seen before                              measure 1 {'n': 5, 'wins': 3, 'last8': 3, 'miss': 5.45, 'hardest': 'nat_avg4', 'rival_miss': 5.33, 'verdict': 'too few'}
+not seen before                              measure 2 {'n': 5, 'wins': 3, 'last8': 3, 'miss': 5.19, 'hardest': 'nat_avg4', 'rival_miss': 4.97, 'verdict': 'too few'}
+seen before                                  measure 1 {'n': 11, 'wins': 9, 'last8': 7, 'miss': 1.15, 'hardest': 'nat_last', 'rival_miss': 7.26, 'verdict': 'too few'}
+seen before                                  measure 2 {'n': 11, 'wins': 9, 'last8': 7, 'miss': 1.23, 'hardest': 'nat_last', 'rival_miss': 6.26, 'verdict': 'too few'}
+quarters 1 and 4                             measure 1 {'n': 5, 'wins': 3, 'last8': 3, 'miss': 3.18, 'hardest': 'nat_mix', 'rival_miss': 2.7, 'verdict': 'too few'}
+quarters 1 and 4                             measure 2 {'n': 5, 'wins': 3, 'last8': 3, 'miss': 2.87, 'hardest': 'nat_mix', 'rival_miss': 2.65, 'verdict': 'too few'}
+quarters 2 and 3                             measure 1 {'n': 6, 'wins': 5, 'last8': 5, 'miss': 2.62, 'hardest': 'nat_line', 'rival_miss': 8.94, 'verdict': 'too few'}
+quarters 2 and 3                             measure 2 {'n': 6, 'wins': 5, 'last8': 5, 'miss': 2.7, 'hardest': 'nat_line', 'rival_miss': 8.97, 'verdict': 'too few'}
+2020 to 2023                                 measure 1 {'n': 12, 'wins': 12, 'last8': 8, 'miss': 0.52, 'hardest': 'nat_last', 'rival_miss': 9.6, 'verdict': 'worth building'}
+2020 to 2023                                 measure 2 {'n': 12, 'wins': 12, 'last8': 8, 'miss': 0.52, 'hardest': 'nat_last', 'rival_miss': 9.33, 'verdict': 'worth building'}
+without Pembroke                             measure 1 {'n': 16, 'wins': 4, 'last8': 1, 'miss': 15.61, 'hardest': 'nat_last', 'rival_miss': 7.17, 'verdict': 'skip'}
+without Pembroke                             measure 2 {'n': 16, 'wins': 4, 'last8': 1, 'miss': 13.94, 'hardest': 'nat_last', 'rival_miss': 6.47, 'verdict': 'skip'}
+without Staythorpe                           measure 1 {'n': 16, 'wins': 9, 'last8': 4, 'miss': 4.29, 'hardest': 'nat_last', 'rival_miss': 7.17, 'verdict': 'build with caution'}
+without Staythorpe                           measure 2 {'n': 16, 'wins': 9, 'last8': 4, 'miss': 4.33, 'hardest': 'nat_last', 'rival_miss': 6.47, 'verdict': 'build with caution'}
+without Didcot B                             measure 1 {'n': 16, 'wins': 11, 'last8': 7, 'miss': 5.17, 'hardest': 'nat_last', 'rival_miss': 7.17, 'verdict': 'build with caution'}
+without Didcot B                             measure 2 {'n': 16, 'wins': 11, 'last8': 7, 'miss': 4.84, 'hardest': 'nat_last', 'rival_miss': 6.47, 'verdict': 'build with caution'}
+without Little Barford                       measure 1 {'n': 16, 'wins': 12, 'last8': 7, 'miss': 4.63, 'hardest': 'nat_last', 'rival_miss': 7.17, 'verdict': 'worth building'}
+without Little Barford                       measure 2 {'n': 16, 'wins': 12, 'last8': 7, 'miss': 4.2, 'hardest': 'nat_last', 'rival_miss': 6.47, 'verdict': 'worth building'}
+without Great Yarmouth                       measure 1 {'n': 16, 'wins': 11, 'last8': 5, 'miss': 3.23, 'hardest': 'nat_last', 'rival_miss': 7.17, 'verdict': 'build with caution'}
+without Great Yarmouth                       measure 2 {'n': 16, 'wins': 11, 'last8': 5, 'miss': 3.17, 'hardest': 'nat_last', 'rival_miss': 6.47, 'verdict': 'build with caution'}
+without King's Lynn                          measure 1 {'n': 16, 'wins': 12, 'last8': 6, 'miss': 3.21, 'hardest': 'nat_last', 'rival_miss': 7.17, 'verdict': 'worth building'}
+without King's Lynn                          measure 2 {'n': 16, 'wins': 12, 'last8': 6, 'miss': 3.01, 'hardest': 'nat_last', 'rival_miss': 6.47, 'verdict': 'worth building'}
+negative half-hours kept                     measure 1 {'n': 16, 'wins': 12, 'last8': 5, 'miss': 2.6, 'hardest': 'nat_last', 'rival_miss': 7.17, 'verdict': 'worth building'}
+negative half-hours kept                     measure 2 {'n': 16, 'wins': 12, 'last8': 5, 'miss': 2.55, 'hardest': 'nat_last', 'rival_miss': 6.47, 'verdict': 'worth building'}
+one win flipped: 11 of 16 needed 12.0
+missing planned days filled up               measure 1 {'n': 17, 'wins': 14, 'last8': 5, 'miss': 2.1, 'hardest': 'nat_last', 'rival_miss': 6.85, 'verdict': 'worth building'}
+missing planned days filled up               measure 2 {'n': 17, 'wins': 14, 'last8': 5, 'miss': 2.06, 'hardest': 'nat_last', 'rival_miss': 6.17, 'verdict': 'worth building'}
+missing planned days filled: half-years      measure 1 {'n': 6, 'wins': 6, 'last8': 6, 'miss': 0.7, 'hardest': 'nat_avg4', 'rival_miss': 4.53, 'verdict': 'too few'}
+missing planned days filled: half-years      measure 2 {'n': 6, 'wins': 6, 'last8': 6, 'miss': 0.69, 'hardest': 'nat_avg4', 'rival_miss': 4.41, 'verdict': 'too few'}
+period  actual     count  ratio      main      ya    nat_ya  nat_avg4
+2016H2   18800 18998.625  0.990       NaN 16900.0 16900.000 16900.000
+2017H1   17300 17501.288  0.988 17318.318 17400.0 17516.181 17331.988
+2017H2   15100 15101.390  1.000 14935.931 18800.0 16444.033 16505.790
+2018H1   17200 17424.046  0.987 17315.728 17300.0 17214.967 16466.149
+2018H2   16000 16017.504  0.999 15906.486 15100.0 14139.020 14835.073
+2019H1   18000 17943.039  1.003 17813.435 17200.0 17142.204 17401.557
+2019H2   15500 15373.952  1.008 15391.814 16000.0 15786.742 15932.355
+fallbacks to the year-ago figure: {'2017H1': 'nat_avg8 nat_ya2 nat_line', '2017H2': 'nat_avg8 nat_ya2 nat_line', '2018H1': '', '2018H2': '', '2019H2': '', '2024Q1': '', '2024Q2': '', '2024Q3': '', '2024Q4': '', '2025Q1': '', '2025Q2': '', '2025Q3': '', '2025Q4': '', '2026Q1': '', '2026Q2': '', '2026Q3': ''}
