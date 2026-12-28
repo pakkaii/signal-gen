@@ -1,13 +1,15 @@
 # Tesla: finished cars left in stock, from its own notice of cars made and delivered
 
-**Draft, not yet independently reviewed.** Tested on 28 December 2026.
+**Verdict: build with caution.** Our average miss is 6.7%, against 16.3% for the hardest forecast made without the notice. But we were the closer one in only 16 of 26 quarters (62%; the bar for "worth building" is 70%), and in 6 of the last 8.
 
-**Verdict: worth building, but not firmly.** Our average miss is 6.7%, against 17.6% for the best simple forecast. We were closer in 22 of 26 quarters (85%) and in 7 of the last 8.
+*Tested and independently reviewed on 28 December 2026 ([review.md](review.md)).*
 
-**Two reasons to hold back:**
+**Corrected on 28 December 2026, after the review.** The first score said "worth building, but not firmly": 22 of 26, against a miss of 17.6%. Two things lower it, and either is enough:
 
-1. **An opponent I had not named beforehand takes it down to "build with caution".** It uses Tesla's own number for the gap between cars made and delivered where one was printed, and otherwise last quarter plus the usual season of two years. It misses by 16.3%. We still miss far less, but win only 16 of 26 (62%; the bar is 70%). The reviewer should decide whether it counts.
-2. **I saw 11 of the 26 figures before the rules were fixed** (all from 2024 on; see "Slips"). The 15 I had not opened give "build with caution" on their own: 10 of 15 won, 3 of their last 8, 7.7% against 13.0%.
+1. **A fair opponent was missing from the list.** It uses Tesla's own number for the gap between cars made and delivered where Tesla had printed one, and otherwise last quarter plus the usual season of two years. Tesla gave the number in its letters of 4 May 2016, 1 November 2017 and 30 January 2019, each about two months before the notice. That is company guidance, open to anyone, so the opponent counts. It was found after the scores.
+2. **The last 8 quarters are not a clean test.** All 11 figures from 2024 on were seen before the rules were fixed (see "Slips"). Our rules cap such a result at caution. On the 15 quarters not seen we do badly on wins: 7 of 15 against the opponent above (7.7% against 11.1%), which alone would read "skip".
+
+**What a reader gains:** little that is new. The sum says about three weeks early whether Tesla's pile of finished cars grew or shrank, and by roughly how many dollars. That helps to foresee a weak or strong quarter for cash. It says nothing direct about sales or profit.
 
 **How much is bookkeeping:** nearly all. Cars made and not delivered are still there at the end of the quarter. The test adds only that the rest (used cars, batteries, cars kept for own use) seldom upsets the sum. This is not a second, separate proof that Tesla's count is useful: it is the same notice as in the [revenue study](../c_tesla_revenue/results.md).
 
@@ -21,12 +23,16 @@ Cost per car is the printed cost of the car business divided by the cars deliver
 
 ## The score
 
+*The table shows the first score, against the 46 opponents named beforehand. The first two rows were added by the review and decide the verdict.*
+
 A miss is measured in two ways, and the lower verdict counts. "Own size" is the miss as a share of the figure itself. "Average size" is the miss as a share of the average figure, so the large recent years weigh more.
 
 | Quarters | Won | Our miss | Best simple forecast | Reading |
 |---|---|---|---|---|
-| **26 counted, own size** | **22** | **6.7%** | **17.6%** | **worth building** |
-| **26 counted, average size** | **22** | **5.7%** | **16.2%** | **worth building** |
+| **26 counted, own size, opponent found late** | **16** | **6.7%** | **16.3%** | **build with caution** |
+| 15 not seen beforehand, own size, the same opponent | 7 | 7.7% | 11.1% | skip |
+| First score: 26 counted, own size | 22 | 6.7% | 17.6% | worth building |
+| First score: 26 counted, average size | 22 | 5.7% | 16.2% | worth building |
 | Last 8, own size | 7 | 5.8% | 19.9% | |
 | One win flipped | 21 of 26 | | | worth building |
 | 2016 to 2019, not seen beforehand (15) | 10 | 7.7% | 13.0% | build with caution |
@@ -69,6 +75,8 @@ Tesla's note, 2016 to 2026: cars on their way to customers, new cars for sale, u
 
 ## Is it worth a forecast?
 
+**Only as a side line (review).** Since 2024 the stock moved by 1.3 billion dollars in an average quarter. Cash from operations was about 4.1 billion a quarter, so the swing is large for cash. Our usual miss was 0.27 billion. But the notice itself already shows whether the pile grew, and few people are likely to watch this line of the report. The sum turns cars into dollars and adds little else.
+
 The stock is large: 31% of a quarter's revenue on average, 22% in the last eight, never below 15%. But it is a balance, not income. What counts is its change, about 6.5% of revenue in an average quarter.
 
 - **Cash:** in Q1 2024 the stock grew by 1.7 billion dollars, money spent and not yet earned back.
@@ -79,12 +87,18 @@ I would use it as a side line of the revenue forecast, not alone.
 
 ## When it is known
 
-- **Notice to first print of the figure:** 20 to 57 days, middle 27.5. The figure is in the quarterly or yearly report.
-- **Notice to the results release:** 16 to 50 days, middle 22. The release prints total stock only, without the split, as seen in the releases opened. Since 2024 the report follows one day later; before, 2 to 16 days later (Q4 2018: 32 days after an early profit note).
+*Corrected by the review, 28 December 2026.* The draft used the filing date, which the regulator stamps a day or a weekend later when a report arrives in the evening. The times below are when the reports really arrived, New York time. Every quarter is listed in `out_review.txt`, part 9.
+
+- **Notice to first print of the figure:** 19 to 57 days, middle 27. Since 2024: 19 to 27 days, middle 21.
+- **Since 2024 the report comes on the same evening as the results,** three to six hours later. The draft said one day later. Before, it came 1 to 16 days later (Q4 2018: 32 days after an early profit note).
+- **Notice to the results release:** 16 to 50 days, middle 22.
+- **What the release itself prints:** total stock, and since late 2018 also the days of supply of new cars. The draft left out the second. Neither gives the figure away exactly: the change in total stock misses by 8.9% over the 26 quarters, days of supply by 12.0% over 15 quarters.
 - **One exception seen:** the release of 1 August 2018 gave the growth of finished cars in words (579 million dollars).
-- **Honest lead: about 20 days today.** From the release on, total stock gives most of it away.
+- **Honest lead: about three weeks.** After the release there is nothing left to gain.
 
 ## Every quarter (million dollars)
+
+*Days to print go by the stamped filing date; the real arrival is up to three days earlier.*
 
 | Quarter | Days to print | Printed | Forecast | Our miss | Opponent |
 |---|---|---|---|---|---|
@@ -115,7 +129,7 @@ I would use it as a side line of the revenue forecast, not alone.
 | 2026Q2 | 21 | 5929 | 5827 | -1.7% | +3.0% |
 | 2026Q3 | 20 | 5243 | 5143 | -1.9% | +12.6% |
 
-The opponent shown is the hardest of the first score by own size (A43 in `frozen_choices.json`).
+The opponent shown is the hardest of the first score by own size (A43 in `frozen_choices.json`). The one found late is in `out_review.txt`, part 6.
 
 ## Weak points
 
@@ -127,12 +141,12 @@ The opponent shown is the hardest of the first score by own size (A43 in `frozen
 
 ## The next live forecast: October to December 2026 (nothing set up)
 
-- **Notice:** about 2 January 2027. **Results:** 27 January by Quartr's calendar; the report with this line probably a day later, as last year. None of these dates is confirmed.
+- **Notice:** about 2 January 2027. **Results:** 27 January by Quartr's calendar; the report with this line probably the same evening, as last year (corrected). None of these dates is confirmed.
 
 > stock, million dollars = 5,243 + (cars made - cars delivered) x 0.034436
 
 - The base is the stock at the end of September 2026. The cost is Q3 2026: 16,754 million dollars over 486,532 cars.
-- **Numbers to beat:** 5,624 (own size) and 5,716 (average size).
+- **Numbers to beat:** 4,455 (last quarter plus the season of two years, the opponent that sets the verdict; Tesla has printed no number for the gap that we found), 5,624 and 5,716 (the hardest of the first score).
 - A usual miss is about 5%; the largest since 2024 was 19%.
 
 ## Sources
@@ -155,7 +169,7 @@ Versions tried: 1 main, 3 side versions, 46 opponents, 9 other forms with the no
 **Slips:**
 
 - **Figures seen too early.** At about 04:58 I searched for the wording of the stock note. The result printed the finished-goods figures of Q4 2022 and of Q4 2023 to Q3 2026. The rule was to work with digits masked. I did no sum with them, and the formula is the one in the task, but the list of opponents was written afterwards.
-- **A wrong line in the frozen file:** it says the report comes 1 to 21 days after the release. It is 1 to 16 days, and 32 for Q4 2018.
+- **A wrong line in the frozen file:** it says the report comes 1 to 21 days after the release. By stamped date it is 1 to 16 days, and 32 for Q4 2018; since 2024 it is really the same evening (corrected by the review).
 - Quartr calls are logged as time ranges, typed by hand.
 
 Forecasts of a reported figure, not investment advice.

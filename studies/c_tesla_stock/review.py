@@ -77,3 +77,22 @@ if __name__ == "__main__":
     y = {q: first[ago(q, 1)] + min(inv[q])[1] - min(inv[ago(q, 1)])[1] for q in C}
     print(f"   last stock plus the change in total stock (printed in the release), 26 quarters: {st.mean(abs(y[q] / first[q] - 1) for q in C):.1%}, ours {st.mean(abs(F[q] / first[q] - 1) for q in C):.1%}, ours closer in {sum(abs(F[q] - first[q]) < abs(y[q] - first[q]) for q in C)}")
     print("8. the live forecast:", round(first[2026, 3]), "+ gap x", round(16754 / 486532, 6))
+    print("9. added after the run above: when the report really arrived (SEC acceptance time, turned into New York time; the 'filed' date is stamped a day or a weekend later when it comes after 17:30)")
+    from zoneinfo import ZoneInfo
+    acc = {}
+    for fn in ("submissions.json", "tsla_sub1.json"):
+        j = json.load(open(T / "data/sec" / fn, encoding="utf-8")); j = j["filings"]["recent"] if "filings" in j else j
+        acc.update(zip(j["accessionNumber"], j["acceptanceDateTime"]))
+    num = {}
+    for tag in ("InventoryFinishedGoods", "InventoryFinishedGoodsNetOfReserves"):
+        for r in facts[tag]["units"]["USD"]: num.setdefault((int(r["end"][:4]), int(r["end"][5:7]) // 3), []).append((r["filed"], r["accn"]))
+    ld = {}
+    for q in C:
+        t = dt.datetime.fromisoformat(acc[min(num[q])[1]].replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York")); ld[q] = (t.date() - notice[q]).days
+        print(f"   {name(q)} report in {t:%Y-%m-%d %H:%M} | {(t.date() - rel[q]).days:2d} days after the release, {ld[q]} after the notice")
+    print("   notice to report, all:", min(ld.values()), st.median(ld.values()), max(ld.values()), "| from 2024:", *(f([ld[q] for q in S]) for f in (min, st.median, max)))
+    ch = {q: first[q] - first[ago(q, 1)] for q in C}; oc = {}
+    for r in facts["NetCashProvidedByUsedInOperatingActivities"]["units"]["USD"]: oc.setdefault((r["start"], r["end"]), r["val"] / 1e6)
+    end = {1: "03-31", 2: "06-30", 3: "09-30", 4: "12-31"}; yt = lambda q: oc[f"{q[0]}-01-01", f"{q[0]}-{end[q[1]]}"]
+    cash = [yt(q) - (yt(ago(q, 1)) if q[1] > 1 else 0) for q in S]
+    print(f"10. since 2024, million dollars a quarter: change in the stock {st.mean(abs(ch[q]) for q in S):.0f}, cash from operations {st.mean(cash):.0f}, our miss {st.mean(abs(F[q] - first[q]) for q in S):.0f}")
