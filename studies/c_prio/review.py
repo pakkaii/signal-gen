@@ -128,6 +128,16 @@ if __name__ == "__main__":
     for t, H in (("A. words", F), ("B. scorer", G)):
         low, out = score(C, H, True, only=[k for k in H[C[0]]["X"] if k.startswith("10 ")], title=t)
         for m in out: print("     ", m[0], "; ".join(f"{k} {st.mean(e):.1%} won {sum(a < b for a, b in zip(m[10], e))}/{sum(a < b for a, b in zip(m[10][-8:], e[-8:]))}" for k, e in sorted(m[9].items(), key=lambda t: st.mean(t[1]))[:4]))
+    print("\n=== Neighbours of the rival that decides (written after it was scored; they do not judge)")
+    def rs(k, own=False): return (float(ST[k]["stock"]) / 1e6 - (float(ST[k]["trading"] or 0) / 1e6 if own and k == "2025Q4" else 0)) if k in ST else rs(back(k)) + made(k) - sold(k)      # own: without the oil held for trading, end of 2025
+    def alt(q, n, own):
+        ks = [back(q, i) for i in range(1, n + 1)]; return (made(q) + rs(ks[0], own) - made(q) * st.mean(rs(k, own) / made(k) for k in ks)) * price(q)
+    for n, own in ((4, False), (4, True), (3, False), (2, False), (1, False)):
+        for q in C: F[q]["X"]["alt"] = alt(q, n, own)
+        low, out = score(C, F, True, only=["alt"], show=False); print(f"  usual share over last {n}{', without trading oil' if own else ''}: {low};", "; ".join(f"{m[0]} {m[2]:.1%} v {m[3]:.1%} won {m[4]}/{m[5]} {m[8]}" for m in out))
+    for q in C: del F[q]["X"]["alt"]
+    chk = [(k, abs(rs(back(k)) + made(k) - sold(k) - rs(k)) / made(k)) for k in ST if k in B and back(k) in B and (back(k) in ST or k == "2018Q3")]
+    print(f"  rolling the stock forward (stock + production - sales) against the stock printed next: middle gap {st.median(g for _, g in chk):.1%} of the quarter's production, largest {max(g for _, g in chk):.1%}; 2017 and 2018: {max(g for k, g in chk if k < '2019'):.1%}")
     print("\n=== 5. How much single quarters decide")
     for t, H in (("A. words", F), ("B. scorer", G)):
         for ex in (False, True):
@@ -138,6 +148,8 @@ if __name__ == "__main__":
     for t, l in (("first Peregrino purchase out", ("2024Q4", "2025Q1")), ("first Peregrino purchase out, only December's quarter", ("2024Q4",)), ("all quarters since the first purchase out", tuple(q for q in C if q >= "2024Q4"))):
         score([q for q in C if q not in l], F, True, title=t + " (words, extra rivals in)")
     score([q for q in C if q > "2024"], F, True, title="2024 on (words, extra rivals in)")
+    NP = ["sales of four + all U x r4", "sales of four + half U x r4", "last production + all U x r4", "last quarter x Brent", "year ago x Brent", "average of four x Brent", "1 last production + all U", "1 sales of four + all U"]
+    score(C, F, True, only=NP, title="without any rival that uses this quarter's production (words)")
     print("\n=== Second list: PRIO's own printed oil stock. Stock in print for", sum(F[q]["stock"] for q in C), "of 17 quarters, so by the rule above it does not judge")
     for q in C: F[q]["N0"], F[q]["X0"] = F[q]["N"], F[q]["X"]; F[q]["X"] = {**F[q]["X"], **F[q]["Y"]}
     for qs, t in (([q for q in C if q > "2024"], "2024 on, stock forms only"), (C, "all 17, stock forms only, P + half U where no stock is printed")):

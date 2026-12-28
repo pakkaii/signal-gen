@@ -20,98 +20,124 @@ B. ratio as score.py works it out: 17 quarters -> caution
 
 === 4. With the extra rivals of the list above
 
-A. words: 17 quarters -> caution
-  itself       ours 6.6% v 8.7% (2 P + half U, last gap); won 12; last 8 won 8, 5.0% v 9.4% -> caution
-  own years    ours 6.7% v 9.0% (4 months x own Brent + half U, no ratio); won 11; last 8 won 6, 5.7% v 8.7% -> caution
-  all dollars  ours 5.0% v 5.8% (5 P + all U, ratio of up to eight); won 10; last 8 won 4, 8.5% v 8.4% -> caution
+A. words: 17 quarters -> skip
+  itself       ours 6.6% v 7.6% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 5.0% v 6.7% -> caution
+  own years    ours 6.7% v 7.1% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 5.7% v 6.2% -> skip
+  all dollars  ours 5.0% v 5.8% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 8.5% v 9.3% -> caution
    ten hardest, itself
+      7.6% won 9 last8 5 -> caution  10 P + stock over usual share, whole, no ratio
+      7.9% won 9 last8 5 -> caution  10 P + stock over usual share, whole, x r4
+      8.6% won 10 last8 4 -> caution  10 P + stock over usual share, half, no ratio
       8.7% won 12 last8 8 -> worth building  2 P + half U, last gap
+      9.0% won 11 last8 6 -> caution  10 P + stock over usual share, half, x r4
       9.5% won 11 last8 6 -> caution  4 months x own Brent + half U, no ratio
+      9.5% won 10 last8 4 -> caution  10 P + stock over usual, whole, no ratio
       9.5% won 9 last8 4 -> caution  7 mix of the three hardest
       9.6% won 11 last8 6 -> caution  1 P + half U
       9.6% won 11 last8 6 -> caution  6 half P, half P + all U, no ratio
-      10.0% won 11 last8 6 -> caution  4 months x own Brent + half U x r4
-      10.1% won 11 last8 6 -> caution  P + half U x r4
-      10.1% won 11 last8 6 -> caution  6 half P, half P + all U, x r4
-      10.3% won 10 last8 6 -> caution  5 P + no U, ratio of up to eight
-      10.3% won 13 last8 7 -> worth building  2 P + half U, gap of four
    ten hardest, own years
+      7.1% won 9 last8 5 -> skip  10 P + stock over usual share, whole, no ratio
+      8.4% won 9 last8 5 -> caution  10 P + stock over usual share, whole, x r4
+      8.4% won 10 last8 4 -> caution  10 P + stock over usual share, half, no ratio
+      8.9% won 10 last8 4 -> caution  10 P + stock over usual, whole, no ratio
+      9.0% won 11 last8 6 -> caution  10 P + stock over usual share, half, x r4
       9.0% won 11 last8 6 -> caution  4 months x own Brent + half U, no ratio
       9.2% won 11 last8 6 -> caution  1 P + half U
       9.2% won 11 last8 6 -> caution  6 half P, half P + all U, no ratio
       9.4% won 12 last8 8 -> worth building  2 P + half U, last gap
-      9.7% won 11 last8 6 -> caution  4 months x own Brent + half U x r4
-      9.8% won 9 last8 4 -> caution  7 mix of the three hardest
-      9.8% won 11 last8 5 -> caution  4 months x own Brent + all U, no ratio
-      9.9% won 11 last8 6 -> caution  P + half U x r4
-      9.9% won 11 last8 6 -> caution  6 half P, half P + all U, x r4
-      9.9% won 11 last8 5 -> caution  5 P + half U, ratio of up to eight
+      9.5% won 11 last8 4 -> caution  10 P + stock over usual, half, no ratio
    ten hardest, all dollars
+      5.8% won 9 last8 5 -> caution  10 P + stock over usual share, whole, no ratio
       5.8% won 10 last8 4 -> caution  5 P + all U, ratio of up to eight
+      5.9% won 9 last8 3 -> caution  10 P + stock over usual, whole, x r4
       5.9% won 11 last8 4 -> caution  4 months x own Brent + all U x r4
       6.1% won 11 last8 4 -> caution  P + all U x r4
+      6.2% won 10 last8 4 -> caution  10 P + stock over usual share, half, no ratio
       6.2% won 11 last8 4 -> caution  2 P + all U, gap of four
+      6.2% won 10 last8 4 -> caution  10 P + stock over usual, whole, no ratio
       6.4% won 11 last8 5 -> caution  5 P + half U, ratio of up to eight
       6.5% won 11 last8 6 -> caution  4 months x own Brent + half U x r4
-      6.7% won 11 last8 6 -> caution  P + half U x r4
-      6.7% won 11 last8 6 -> caution  6 half P, half P + all U, x r4
-      6.8% won 13 last8 7 -> worth building  2 P + half U, gap of four
-      7.1% won 11 last8 5 -> caution  4 months x own Brent + all U, no ratio
-   words over the extra rivals alone: {'itself': {'skip': 0, 'caution': 17, 'worth building': 8}, 'own years': {'skip': 0, 'caution': 17, 'worth building': 8}, 'all dollars': {'skip': 0, 'caution': 17, 'worth building': 8}}
+   words over the extra rivals alone: {'itself': {'skip': 0, 'caution': 25, 'worth building': 8}, 'own years': {'skip': 1, 'caution': 24, 'worth building': 8}, 'all dollars': {'skip': 0, 'caution': 25, 'worth building': 8}}
 
-B. scorer: 17 quarters -> caution
-  itself       ours 6.7% v 8.7% (2 P + half U, last gap); won 12; last 8 won 8, 4.9% v 9.4% -> caution
-  own years    ours 6.7% v 9.0% (4 months x own Brent + half U, no ratio); won 11; last 8 won 6, 5.5% v 8.7% -> caution
-  all dollars  ours 4.9% v 5.8% (5 P + all U, ratio of up to eight); won 10; last 8 won 4, 8.3% v 8.5% -> caution
+B. scorer: 17 quarters -> skip
+  itself       ours 6.7% v 7.6% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 4.9% v 6.7% -> caution
+  own years    ours 6.7% v 7.1% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 5.5% v 6.2% -> skip
+  all dollars  ours 4.9% v 5.8% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 8.3% v 9.3% -> caution
    ten hardest, itself
+      7.6% won 9 last8 5 -> caution  10 P + stock over usual share, whole, no ratio
+      8.0% won 9 last8 5 -> caution  10 P + stock over usual share, whole, x r4
+      8.6% won 10 last8 4 -> caution  10 P + stock over usual share, half, no ratio
       8.7% won 12 last8 8 -> worth building  2 P + half U, last gap
+      8.9% won 11 last8 6 -> caution  10 P + stock over usual share, half, x r4
       9.5% won 11 last8 6 -> caution  4 months x own Brent + half U, no ratio
+      9.5% won 10 last8 4 -> caution  10 P + stock over usual, whole, no ratio
       9.5% won 9 last8 4 -> caution  7 mix of the three hardest
       9.6% won 11 last8 6 -> caution  1 P + half U
       9.6% won 11 last8 6 -> caution  6 half P, half P + all U, no ratio
-      10.0% won 10 last8 6 -> caution  4 months x own Brent + half U x r4
-      10.2% won 11 last8 6 -> caution  P + half U x r4
-      10.2% won 11 last8 6 -> caution  6 half P, half P + all U, x r4
-      10.3% won 13 last8 7 -> worth building  2 P + half U, gap of four
-      10.3% won 10 last8 6 -> caution  5 P + no U, ratio of up to eight
    ten hardest, own years
+      7.1% won 9 last8 5 -> skip  10 P + stock over usual share, whole, no ratio
+      8.4% won 10 last8 4 -> caution  10 P + stock over usual share, half, no ratio
+      8.4% won 9 last8 5 -> caution  10 P + stock over usual share, whole, x r4
+      8.9% won 10 last8 4 -> caution  10 P + stock over usual, whole, no ratio
+      8.9% won 11 last8 6 -> caution  10 P + stock over usual share, half, x r4
       9.0% won 11 last8 6 -> caution  4 months x own Brent + half U, no ratio
       9.2% won 11 last8 6 -> caution  1 P + half U
       9.2% won 11 last8 6 -> caution  6 half P, half P + all U, no ratio
       9.4% won 12 last8 8 -> worth building  2 P + half U, last gap
-      9.8% won 9 last8 4 -> caution  7 mix of the three hardest
-      9.8% won 10 last8 6 -> caution  4 months x own Brent + half U x r4
-      9.8% won 11 last8 5 -> caution  4 months x own Brent + all U, no ratio
-      9.8% won 11 last8 5 -> caution  5 P + half U, ratio of up to eight
-      9.9% won 11 last8 5 -> caution  1 P + all U
-      10.0% won 11 last8 6 -> caution  P + half U x r4
+      9.5% won 11 last8 5 -> caution  10 P + stock over usual, half, no ratio
    ten hardest, all dollars
+      5.8% won 9 last8 5 -> caution  10 P + stock over usual share, whole, no ratio
+      5.8% won 9 last8 3 -> caution  10 P + stock over usual, whole, x r4
       5.8% won 10 last8 4 -> caution  5 P + all U, ratio of up to eight
       6.0% won 11 last8 4 -> caution  4 months x own Brent + all U x r4
+      6.2% won 10 last8 4 -> caution  10 P + stock over usual share, half, no ratio
       6.2% won 11 last8 4 -> caution  P + all U x r4
       6.2% won 11 last8 4 -> caution  2 P + all U, gap of four
+      6.2% won 10 last8 4 -> caution  10 P + stock over usual, whole, no ratio
       6.4% won 11 last8 5 -> caution  5 P + half U, ratio of up to eight
       6.5% won 10 last8 6 -> caution  4 months x own Brent + half U x r4
-      6.7% won 11 last8 6 -> caution  P + half U x r4
-      6.7% won 11 last8 6 -> caution  6 half P, half P + all U, x r4
-      6.8% won 13 last8 7 -> worth building  2 P + half U, gap of four
-      7.1% won 11 last8 5 -> caution  4 months x own Brent + all U, no ratio
-   words over the extra rivals alone: {'itself': {'skip': 0, 'caution': 17, 'worth building': 8}, 'own years': {'skip': 0, 'caution': 17, 'worth building': 8}, 'all dollars': {'skip': 0, 'caution': 17, 'worth building': 8}}
+   words over the extra rivals alone: {'itself': {'skip': 0, 'caution': 25, 'worth building': 8}, 'own years': {'skip': 1, 'caution': 24, 'worth building': 8}, 'all dollars': {'skip': 0, 'caution': 25, 'worth building': 8}}
+
+=== Third list alone (one rule, all 17 quarters)
+
+A. words: 17 quarters -> skip
+  itself       ours 6.6% v 7.6% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 5.0% v 6.7% -> caution
+  own years    ours 6.7% v 7.1% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 5.7% v 6.2% -> skip
+  all dollars  ours 5.0% v 5.8% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 8.5% v 9.3% -> caution
+      itself 10 P + stock over usual share, whole, no ratio 7.6% won 9/5; 10 P + stock over usual share, whole, x r4 7.9% won 9/5; 10 P + stock over usual share, half, no ratio 8.6% won 10/4; 10 P + stock over usual share, half, x r4 9.0% won 11/6
+      own years 10 P + stock over usual share, whole, no ratio 7.1% won 9/5; 10 P + stock over usual share, whole, x r4 8.4% won 9/5; 10 P + stock over usual share, half, no ratio 8.4% won 10/4; 10 P + stock over usual, whole, no ratio 8.9% won 10/4
+      all dollars 10 P + stock over usual share, whole, no ratio 5.8% won 9/5; 10 P + stock over usual, whole, x r4 5.9% won 9/3; 10 P + stock over usual share, half, no ratio 6.2% won 10/4; 10 P + stock over usual, whole, no ratio 6.2% won 10/4
+
+B. scorer: 17 quarters -> skip
+  itself       ours 6.7% v 7.6% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 4.9% v 6.7% -> caution
+  own years    ours 6.7% v 7.1% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 5.5% v 6.2% -> skip
+  all dollars  ours 4.9% v 5.8% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 8.3% v 9.3% -> caution
+      itself 10 P + stock over usual share, whole, no ratio 7.6% won 9/5; 10 P + stock over usual share, whole, x r4 8.0% won 9/5; 10 P + stock over usual share, half, no ratio 8.6% won 10/4; 10 P + stock over usual share, half, x r4 8.9% won 11/6
+      own years 10 P + stock over usual share, whole, no ratio 7.1% won 9/5; 10 P + stock over usual share, half, no ratio 8.4% won 10/4; 10 P + stock over usual share, whole, x r4 8.4% won 9/5; 10 P + stock over usual, whole, no ratio 8.9% won 10/4
+      all dollars 10 P + stock over usual share, whole, no ratio 5.8% won 9/5; 10 P + stock over usual, whole, x r4 5.8% won 9/3; 10 P + stock over usual share, half, no ratio 6.2% won 10/4; 10 P + stock over usual, whole, no ratio 6.2% won 10/4
+
+=== Neighbours of the rival that decides (written after it was scored; they do not judge)
+  usual share over last 4: skip; itself 6.6% v 7.6% won 9/5 caution; own years 6.7% v 7.1% won 9/5 skip; all dollars 5.0% v 5.8% won 9/5 caution
+  usual share over last 4, without trading oil: skip; itself 6.6% v 7.7% won 9/5 caution; own years 6.7% v 7.3% won 9/5 skip; all dollars 5.0% v 6.0% won 9/5 caution
+  usual share over last 3: caution; itself 6.6% v 8.1% won 10/5 caution; own years 6.7% v 8.0% won 10/5 caution; all dollars 5.0% v 6.0% won 10/5 caution
+  usual share over last 2: skip; itself 6.6% v 6.9% won 8/4 skip; own years 6.7% v 6.5% won 8/4 skip; all dollars 5.0% v 5.2% won 8/4 skip
+  usual share over last 1: caution; itself 6.6% v 11.4% won 12/5 caution; own years 6.7% v 11.5% won 12/5 caution; all dollars 5.0% v 8.3% won 12/5 caution
+  rolling the stock forward (stock + production - sales) against the stock printed next: middle gap 2.5% of the quarter's production, largest 8.9%; 2017 and 2018: 0.2%
 
 === 5. How much single quarters decide
   A. words, extra rivals out: base caution; one quarter out changes it: never; two out: 12 of 136 pairs {'skip': 12} ; adjacent pairs: ['2018Q2+2018Q3 skip', '2024Q4+2025Q1 skip', '2025Q1+2025Q2 skip']
-  A. words, extra rivals in: base caution; one quarter out changes it: ['2018Q3 -> skip', '2024Q1 -> skip', '2024Q4 -> skip', '2025Q1 -> skip', '2025Q2 -> skip']; two out: 56 of 136 pairs {'skip': 56} ; adjacent pairs: ['2018Q2+2018Q3 skip', '2024Q1+2024Q2 skip', '2024Q3+2024Q4 skip', '2024Q4+2025Q1 skip', '2025Q1+2025Q2 skip']
+  A. words, extra rivals in: base skip; one quarter out changes it: ['2017Q3 -> caution', '2018Q4 -> caution', '2026Q2 -> caution']; two out: 25 of 136 pairs {'caution': 25} ; adjacent pairs: ['2018Q3+2018Q4 caution', '2026Q1+2026Q2 caution', '2026Q2+2026Q3 caution']
   B. scorer, extra rivals out: base caution; one quarter out changes it: never; two out: 8 of 136 pairs {'skip': 8} ; adjacent pairs: ['2018Q2+2018Q3 skip', '2024Q4+2025Q1 skip', '2025Q1+2025Q2 skip']
-  B. scorer, extra rivals in: base caution; one quarter out changes it: ['2018Q3 -> skip', '2024Q1 -> skip', '2025Q2 -> skip']; two out: 43 of 136 pairs {'skip': 43} ; adjacent pairs: ['2018Q2+2018Q3 skip', '2024Q1+2024Q2 skip', '2024Q4+2025Q1 skip', '2025Q1+2025Q2 skip']
+  B. scorer, extra rivals in: base skip; one quarter out changes it: ['2017Q3 -> caution', '2018Q4 -> caution', '2026Q2 -> caution']; two out: 28 of 136 pairs {'caution': 28} ; adjacent pairs: ['2018Q3+2018Q4 caution', '2026Q1+2026Q2 caution', '2026Q2+2026Q3 caution']
 
 first Peregrino purchase out (words, extra rivals in): 15 quarters -> skip
-  itself       ours 7.0% v 9.0% (2 P + half U, last gap); won 10; last 8 won 6, 4.8% v 7.9% -> caution
-  own years    ours 7.0% v 9.1% (4 months x own Brent + half U, no ratio); won 9; last 8 won 4, 5.2% v 6.8% -> caution
+  itself       ours 7.0% v 8.0% (10 P + stock over usual share, whole, no ratio); won 8; last 8 won 5, 4.8% v 7.4% -> caution
+  own years    ours 7.0% v 7.5% (10 P + stock over usual share, whole, no ratio); won 8; last 8 won 5, 5.2% v 6.2% -> skip
   all dollars  ours 5.2% v 5.2% (4 months x own Brent + all U x r4); won 9; last 8 won 2, 8.3% v 6.5% -> skip
 
 first Peregrino purchase out, only December's quarter (words, extra rivals in): 16 quarters -> skip
-  itself       ours 6.9% v 8.9% (2 P + half U, last gap); won 11; last 8 won 7, 5.2% v 8.8% -> caution
-  own years    ours 6.9% v 9.0% (4 months x own Brent + half U, no ratio); won 10; last 8 won 5, 5.7% v 7.5% -> caution
+  itself       ours 6.9% v 7.7% (10 P + stock over usual share, whole, no ratio); won 8; last 8 won 5, 5.2% v 7.8% -> caution
+  own years    ours 6.9% v 7.2% (10 P + stock over usual share, whole, no ratio); won 8; last 8 won 5, 5.7% v 6.6% -> skip
   all dollars  ours 5.2% v 5.7% (5 P + all U, ratio of up to eight); won 9; last 8 won 3, 8.7% v 7.8% -> skip
 
 all quarters since the first purchase out (words, extra rivals in): 9 quarters -> too few
@@ -120,9 +146,14 @@ all quarters since the first purchase out (words, extra rivals in): 9 quarters -
   all dollars  ours 4.4% v 4.3% (2 P + half U, last gap); won 4; last 8 won 4, 4.7% v 4.8% -> too few
 
 2024 on (words, extra rivals in): 11 quarters -> too few
-  itself       ours 4.6% v 6.2% (4 months x own Brent + all U x r4); won 5; last 8 won 4, 5.0% v 6.7% -> too few
+  itself       ours 4.6% v 6.2% (10 P + stock over usual, whole, x r4); won 5; last 8 won 3, 5.0% v 7.1% -> too few
   own years    ours 4.9% v 5.3% (5 P + all U, ratio of up to eight); won 5; last 8 won 4, 5.7% v 5.7% -> too few
   all dollars  ours 4.9% v 5.3% (5 P + all U, ratio of up to eight); won 5; last 8 won 4, 5.7% v 5.7% -> too few
+
+without any rival that uses this quarter's production (words): 17 quarters -> caution
+  itself       ours 6.6% v 13.4% (sales of four + all U x r4); won 12; last 8 won 6, 5.0% v 17.6% -> caution
+  own years    ours 6.7% v 13.5% (1 last production + all U); won 12; last 8 won 7, 5.7% v 12.7% -> caution
+  all dollars  ours 5.0% v 12.9% (1 last production + all U); won 12; last 8 won 7, 8.5% v 18.9% -> caution
 
 === Second list: PRIO's own printed oil stock. Stock in print for 13 of 17 quarters, so by the rule above it does not judge
 
@@ -143,9 +174,9 @@ all 17, stock forms only, P + half U where no stock is printed: 17 quarters -> s
       all dollars 8 P + stock over usual, whole, x r4 5.8% won 8/3; 9 P + stock over usual share, whole, no ratio 5.9% won 11/5; 9 P + stock over usual share, half, no ratio 6.2% won 11/4; 8 P + stock over usual, whole, no ratio 6.2% won 10/4
 
 if they were allowed to judge with everything else: 17 quarters -> skip
-  itself       ours 6.6% v 8.7% (2 P + half U, last gap); won 12; last 8 won 8, 5.0% v 9.4% -> caution
-  own years    ours 6.7% v 8.1% (9 P + stock over usual share, whole, no ratio); won 11; last 8 won 5, 5.7% v 6.2% -> caution
-  all dollars  ours 5.0% v 5.8% (8 P + stock over usual, whole, x r4); won 8; last 8 won 3, 8.5% v 9.9% -> skip
+  itself       ours 6.6% v 7.6% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 5.0% v 6.7% -> caution
+  own years    ours 6.7% v 7.1% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 5.7% v 6.2% -> skip
+  all dollars  ours 5.0% v 5.8% (10 P + stock over usual share, whole, no ratio); won 9; last 8 won 5, 8.5% v 9.3% -> caution
 
 === Grade B: plain barrels x Brent as the judge, and as our forecast
 
@@ -155,6 +186,6 @@ ours against plain barrels x Brent: 17 quarters -> skip
   all dollars  ours 5.0% v 4.3% (plain); won 8; last 8 won 4, 8.5% v 7.5% -> skip
 
 plain barrels x Brent against the hardest of all rivals: 17 quarters -> caution
-  itself       ours 6.3% v 8.7% (2 P + half U, last gap); won 13; last 8 won 8, 4.7% v 9.4% -> worth building
-  own years    ours 6.1% v 9.0% (4 months x own Brent + half U, no ratio); won 11; last 8 won 7, 5.1% v 8.7% -> caution
-  all dollars  ours 4.3% v 5.8% (5 P + all U, ratio of up to eight); won 12; last 8 won 5, 7.5% v 8.4% -> caution
+  itself       ours 6.3% v 7.6% (10 P + stock over usual share, whole, no ratio); won 10; last 8 won 6, 4.7% v 6.7% -> caution
+  own years    ours 6.1% v 7.1% (10 P + stock over usual share, whole, no ratio); won 10; last 8 won 6, 5.1% v 6.2% -> caution
+  all dollars  ours 4.3% v 5.8% (10 P + stock over usual share, whole, no ratio); won 10; last 8 won 6, 7.5% v 9.3% -> caution

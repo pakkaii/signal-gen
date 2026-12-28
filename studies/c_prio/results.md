@@ -1,10 +1,34 @@
 # PRIO (Brazil, oil): quarterly revenue from its own monthly count of barrels sold
 
-*Draft, not yet independently reviewed. 28 December 2026. PRIO was called PetroRio until 2022.*
+*Tested and independently reviewed on 28 December 2026. PRIO was called PetroRio until 2022.*
 
 ## Verdict
 
-**Build with caution.** The score itself says so, before the cap that applied anyway. Early each month PRIO prints how many barrels of oil it sold. Barrels sold, times the oil price, missed its quarterly revenue by 6.7% on average. The hardest forecast that does not use barrels sold missed by 10.2%. Ours was closer in 11 of 17 quarters (65%), short of the 70% needed for a pass.
+**Skip, narrowly.** The review lowered the word from "build with caution". Barrels sold do help, but a rival that nobody had named comes close enough to fail us.
+
+**That rival** needs no sales count for the quarter: oil produced, plus the oil PRIO had in store at the start, less the store it usually keeps, times Brent. Production stands in the same note, and the stock in the results release before.
+
+| Against the stock rival (ratio as the rules word it) | Share of the quarter itself | Share of the average quarter of its own years | Share of the average quarter, all in dollars |
+|---|---|---|---|
+| Our average miss | 6.6% | 6.7% | 5.0% |
+| Its average miss | 7.6% | 7.1% | 5.8% |
+| Quarters we won | 9 of 17 | 9 of 17 | 9 of 17 |
+| Last 8 | 5 won, 5.0% against 6.7% | 5 won, 5.7% against 6.2% | 5 won, 8.5% against 9.3% |
+| Verdict | caution | **skip** | caution |
+
+"Caution" needs a miss at least 10% smaller. In the middle column ours is only 6% smaller. The lowest verdict counts.
+
+**How firm is it?** Not very.
+
+- The rival was found in the review, after the first score. It was written down before it was scored, but as the third list of extra rivals. Of the 33 extra ones that count, it alone gives "skip".
+- With the usual stock taken over two quarters instead of four the word is also "skip", over three it is "caution".
+- Leave out July to September 2017, October to December 2018 or April to June 2026, and the word is "caution" again.
+
+Details: `review.md`. **Everything below is the test as first written,** against the rivals named beforehand, with corrections marked.
+
+## The verdict before the review
+
+**Build with caution.** The score itself said so, before the cap that applied anyway. Early each month PRIO prints how many barrels of oil it sold. Barrels sold, times the oil price, missed its quarterly revenue by 6.7% on average. The hardest forecast that does not use barrels sold missed by 10.2%. Ours was closer in 11 of 17 quarters (65%), short of the 70% needed for a pass.
 
 **The gain is thin where it matters most.** From 2024 on, against the forecast that is hardest in those years, we miss by 4.5% against 6.4%, but win only 5 of 11.
 
@@ -29,7 +53,7 @@
 - **Production:** oil taken out of the ground. It stands in the same notes, and Brazil's oil regulator prints it too.
 - **Unsold oil:** production less sales in the last quarter. It usually gets sold later.
 - **Brent:** the common world oil price.
-- **Hardest rival:** the best of 85 forecasts written down before the score. None uses barrels sold in the quarter. All may use the new oil price, because it is public.
+- **Hardest rival:** in the tables below, the best of 85 forecasts written down before the score. None uses barrels sold in the quarter. All may use the new oil price, because it is public.
 
 ## The formula
 
@@ -78,23 +102,23 @@ Misses and wins are on the first measure; the verdict is the lowest of the three
 - The production rivals drop out of the row with the part quarters.
 - The "skip" comes from the third measure, where we win only 2 of the last 8 and the misses are 5.0% and 5.4%.
 - Frade was bought in 2019 to 2021 and Albacora Leste in January 2023. Those quarters are outside the count. They matter only as past quarters.
-- Leaving out any single quarter never changes the verdict.
+- Leaving out any single quarter never changes the verdict against the rivals named beforehand. *Correction, 28 December 2026: against the stock rival three single quarters do (see the top).* Two neighbouring quarters are enough even against the named ones: without October 2024 to March 2025, or January to June 2025, or April to September 2018, it is "skip".
 
 ## Harder rivals looked for after the score
 
-- I tried about 1,040 more, mostly other mixes of production, unsold oil and past ratios. The hardest misses by 8.7% (8.7% and 5.9% on the other measures) and gives "caution" as well. None of them gives "skip".
+- I tried about 1,040 more, mostly other mixes of production, unsold oil and past ratios. The hardest misses by 8.7% (8.7% and 5.9% on the other measures) and gives "caution" as well. None of them gives "skip". *Correction, 28 December 2026: none of them used the stock of oil that PRIO prints itself; one that does gives "skip".*
 - With that many tries some will fit by luck.
 - Of the 84 named rivals that exist in every quarter, 78 would give "worth building" as the judge and 6 "caution".
 
 ## Next live forecast: October to December 2026
 
-Nothing is forecast here. It would need:
+*Correction, 28 December 2026: after "skip" no live forecast is due. If one is saved anyway, the exact formula and the rival to beat are in `review.md`.* Nothing is forecast here. It would need:
 
 - **PRIO's note for December,** due about 2 to 6 January 2027. The last three came on 5, 7 and 4 January. Not announced.
 - **Average Brent for December** from the World Bank, due in the first days of January. The forecast day would be 7 January or later.
 - **Already in hand:** revenue and barrels sold of the last four quarters.
 - **To save beside it:** plain barrels × Brent, and as the one to beat production plus half (and all) of last quarter's unsold oil.
-- **Results:** [10 March 2027](https://web.quartr.com/m/events/794682) by Quartr's calendar, to be confirmed.
+- **Results:** [10 March 2027](https://web.quartr.com/m/events/794682) by Quartr's calendar, to be confirmed. *Correction, 28 December 2026: that is the day of the call. The release has come the evening before, so about 9 March.*
 - **Look out for:** new field purchases, a cargo sold by a partner, and oil held back in storage, as in December 2022.
 
 ## When things were fixed (UTC, 28 December 2026)
@@ -118,7 +142,7 @@ One main formula was tried and never changed. A second calculation with separate
 ## Changes and slips
 
 1. **Scorer repaired after the freeze, before its first run on real figures.** Two grade B forms mixed barrels with millions. Barrels are now read in millions. The main formula and all grade A rivals gave the same results on invented numbers before and after.
-2. **Rules and scorer differ slightly.** The rules' text divides four quarters' revenue by their barrels × Brent. The scorer divides each quarter's revenue by its Brent first. I noticed only when the second calculation did not match. The gap is 0.45% at most; with the text's version the wins and the verdict are the same (`checks.txt`, part 9). Parts 9 and 10 of the checks were written after the score.
+2. **Rules and scorer differ slightly.** The rules' text divides four quarters' revenue by their barrels × Brent. The scorer divides each quarter's revenue by its Brent first. I noticed only when the second calculation did not match. The gap is 0.45% at most; with the text's version the wins and the verdict are the same (`checks.txt`, part 9). *Ruling of the review: the text is the frozen formula. It gives 6.6%, 6.7% and 5.0%, against 6.7%, 6.7% and 4.9% in the table.* Parts 9 and 10 of the checks were written after the score.
 3. **Two rounded barrel figures stand in committed files,** against the instruction: a sale agreed in advance for April to June 2019 (`frozen_choices.json`) and the size of a hedge for early 2020 (`frozen_amendment.json`). Neither is a count from a monthly note. They are in the local git history, so this should be settled before anything is published.
 4. **The rules say reais until 2019;** in fact PRIO reported in reais until the end of 2021. This touches side views only.
 5. **More notes were fetched than needed** at first (some mid-quarter months). The list was then cut, and the download restarted twice.
