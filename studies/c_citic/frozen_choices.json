@@ -1,0 +1,68 @@
+{
+ "written": "28 December 2026, before any reported figure was put in a table and before any day page of 2011 to 2016 was fetched by this study. No score or result of the sister study (c_china_galaxy) was read; at this time it had none",
+ "figure": "CITIC Securities (600030 Shanghai, 6030 Hong Kong): net fee income from securities brokerage, group accounts, Chinese accounting rules, single quarter, million yuan",
+ "counted": "2011Q4 to 2019Q4 and 2024Q1 to 2026Q3: 44 quarters, by the quarter the figure reports. All end outside 2020 to 2023",
+ "why_2011_to_2016_is_in_the_main_score": {
+  "money": "the first- and third-quarter reports of 2011 to 2016 are all listed on hkexnews.hk; those opened by an earlier check (2012, 2015) print the line, the third-quarter ones for three and for nine months. The mainland yearly reports of 2007 to 2025 are on Quartr. The mainland half-year report of 2023 (not a counted quarter) was opened today and prints the line in the group income statement",
+  "signal": "earlier checks opened one day page a year for 2011 to 2015: all rows are there",
+  "why": "2017 to 2019 and 2024 on alone are the China Galaxy study's quarters again. The 22 quarters up to 2017Q1 are the only new evidence, and they hold the boom and bust of 2015. Chosen before any figure of these years was tabled",
+  "if_it_cannot_be_read": "a quarter whose figure or whose two turnover sums cannot be built is not counted and is listed. If the archive starts after July 2011, 2011Q4 falls away. If the download is stopped for good by the site, the quarters held by then are scored and the write-up says so"
+ },
+ "why_it_should_work": "Commission is a rate on the value of shares traded. Known weak points: the overseas arm (CLSA, bought 31 July 2013), seat rental, fund sales and futures are inside the line and do not follow mainland share trading one for one; commission rates have fallen for years",
+ "one_piece_of_evidence_with_china_galaxy": "the signal is the same and 22 of the 44 quarters are the same. The two studies together are one piece of evidence, not two",
+ "signal": {
+  "source": "Hong Kong exchange, Hong Kong and Mainland Market Highlights, one page per day, www.hkex.com.hk (permission reported by the owner on 21 December 2026; the written permission was not seen by us)",
+  "rows": "Total turnover (Mil. dollars; the mainland columns are in yuan), A Share column of Shanghai plus A Share column of Shenzhen. B shares left out. Known weakness: the Shanghai A Share column seems to leave out the STAR board, opened 22 July 2019",
+  "a_day_counts": "only if that exchange's own date at the top of the page equals the day asked for",
+  "holidays": "trading_days.py; listed holidays are not fetched. Open days per year are checked against the known numbers",
+  "missing_day": "an open day without its own figure gets the mean of the nearest open day before and after. More than 5 such days in a quarter: that quarter's field is left empty",
+  "in_print": "the page offers a day within two days (seen in December 2026). No print stamp exists, so this is assumed; the record with the last 3, 5 and 10 trading days left out is printed too",
+  "days_2017_on": "read from the sister study's folder, not fetched again"
+ },
+ "main_formula": "last quarter's figure as in print on the cut-off day x (A-share turnover of this quarter / A-share turnover of last quarter). Turnover is the sum over all days",
+ "why_this_form": "the plainest use of the signal, the form written on the idea card, and the same rule as in the China Galaxy study. Last quarter's ratio, not last year's, because commission rates fall and the figure has no fixed season",
+ "side_versions": {
+  "S1": "turnover x the average rate of the up to four last quarters held (sum of fees / sum of turnover)",
+  "S2": "half main, half last quarter (part of the line does not follow turnover)",
+  "S3": "last quarter x (80% change in A-share turnover + 20% change in Hong Kong's total market turnover, in Hong Kong dollars). The 20% is a round guess for the overseas part, fixed now"
+ },
+ "cut_off": "five calendar days before the day CITIC's results came out (RESULTS in score.py, from the title list of hkexnews.hk). Only figures printed on or before it are used, by us and by the rivals, in their newest print on that day",
+ "rivals_grade_A": {
+  "bases": "last quarter; same quarter a year ago; mean of both; last quarter x last year's step from that quarter to this one (the same as year ago x latest growth); averages of the last 3, 4, 6 and 8 quarters in print; half year ago and half each of these averages",
+  "free_steps": "each base plain; per trading day; x average A-share market value of the quarter (a published price, from the same pages); both. Where a needed market value or past quarter is not held, that step is left out",
+  "monthly_notices": "until July 2020 CITIC printed the revenue and profit of its parent company and of its mainland broker daughters every month. For a quarter whose three notices are in print: N1 last quarter x parent revenue change; N2 year ago x parent revenue change on the year; N3 mean of both; N4 half N1, half last quarter; N5 last quarter x parent profit change; N6 parent revenue x brokerage's share of it over the last four quarters. M1, M2, M4 the same as N1, N2, N4 with all companies in the notice added up, when their number did not change",
+  "early_whole_period_notices": "in January and July (and April 2025, April and July 2026) CITIC prints group revenue and profit, or a profit range (its middle is used), for the whole period. Less what was already printed they give the group's quarter: R1, R2, R3, R4, R6 as N1, N2, N3, N4, N6 with group revenue; P1, P2 last quarter and year ago x group profit change",
+  "best_available": "X1 = R1, else N1, else P1; X2 = R2, else N2, else P2; X3 mean of both; X4 half X1, half last quarter; X5 = R6, else N6; X1 and X2 each mixed half and half with the averages of the last 3, 4, 6 and 8",
+  "fallback": "where a notice rule has nothing to go on: each of the twelve bases, plain or with both free steps",
+  "no_figure_for_an_input": "a base that lacks a past quarter in print falls back to last quarter; averages use the quarters there are",
+  "peers": "no other broker is used as a rival. By the dates the China Galaxy study lists, Galaxy printed five days before CITIC in one counted quarter only (2019Q1). Other brokers' dates were not checked: a limit",
+  "guidance": "CITIC gives no forecast of this line that we know of",
+  "hardest": "the one named rival (one rule for all quarters) with the smallest average miss on the counted quarters. The same is shown for each block of years and for the last eight"
+ },
+ "grade_B_shorter_forms": {
+  "B1": "daily average turnover instead of the sum", "B2": "Shanghai A shares only", "B3": "Shenzhen A shares only",
+  "B4": "number of shares traded instead of their value", "B5": "first month only, daily average", "B6": "first two months only, daily average",
+  "B7": "year-ago figure x turnover on the year (only quarters whose year-ago turnover is held)",
+  "note": "second grade, printed beside the verdict; does not change it"
+ },
+ "miss": "scored twice: the difference as a share of the reported figure, and as a share of the average counted quarter. The hardest rival is found for each way on its own. The lower of the two grades is the verdict. A win needs a strictly smaller miss",
+ "verdict": "grade A on all counted quarters. Worth building: at least 70% won, at least 5 of the last 8, smaller average miss. Caution: average miss at least 10% smaller and at least half won. Otherwise skip. If one flipped win undoes 'worth building', it is held at caution",
+ "reported_figure_rules": {
+  "first_quarter": "as first printed",
+  "third_quarter": "as first printed on its own where the report does so, else nine months less first half",
+  "second_and_fourth": "running total less the running total before, both as first printed",
+  "half_years_2012_to_2019": "nine months less third quarter, both from the third-quarter report. The mainland half-year report printed the same total in August, but we found no copy we may open; so the total is dated to the half-year results day. If the third-quarter report had restated the first half, we would not see it",
+  "half_years_2024_on_and_all_years": "from the Chinese half-year and yearly reports on Quartr (owner's standing permission for a company's own past figures), because the English ones print fees before costs",
+  "moved_definitions": "if the earlier total was later reprinted with a change of more than 1% and the longer total was not (1% or less), the reprinted earlier total is taken off. Otherwise first prints are used and the case is listed",
+  "older_inputs": "figures of 2010 to September 2011 and of 2022 and 2023 seen only in a later report's year-ago column are dated to the usual results day of their own period, since the company had printed them then in Shanghai. They are inputs to averages and year-ago rivals only"
+ },
+ "seen_before_the_freeze": {
+  "figures": ["2011Q3 and 2012Q3", "2014Q3 and 2015Q3", "nine months of 2015, and the year and first half of 2015 before costs", "2017Q3 and 2018Q3", "2018Q1 and nine months of 2018", "2019Q3", "nine months of 2023 and 2024", "2025Q1", "first halves of 2022 and 2023 (opened today to learn the layout; not counted quarters)"],
+  "size_of_change_only": ["2012Q1", "2019Q1", "2026Q1", "nine months of 2026"],
+  "general_knowledge": "that trading boomed in the first half of 2015 and from late September 2024 is common knowledge",
+  "scored_without": "first without the 10 quarters seen or half seen (2012Q3, 2014Q3, 2015Q3, 2015Q4, 2017Q3, 2018Q1, 2018Q3, 2019Q3, 2024Q3, 2025Q1), then also without 2012Q1, 2019Q1, 2026Q1, 2026Q3"
+ },
+ "also_shown": "without CLSA's first year (2013Q3 to 2014Q2); without 2015; the 22 quarters shared with the China Galaxy study and the 22 that are not",
+ "permission": "hkexnews.hk and hkex.com.hk: permission reported by the owner on 21 December 2026; the written permission was not seen by us",
+ "tested_on_invented_numbers": "score.py was run on made-up inputs only (data/fake, not published) before this file was committed"
+}
