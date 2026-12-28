@@ -123,12 +123,15 @@ def notices():
         t = t[t.lower().index("table of key") if "table of key" in t.lower() else 0:]
         t = t[:re.search(r"By order", t).start()] if re.search(r"By order", t) else t
         u = 100 if re.search(r"ten thousand|0,000", t) else 1 if re.search(r"million", t, re.I) else None
-        L = re.findall(r"\n([^\n]*?)[ \n](-?[\d,]*\d(?:\.\d+)?) (-?[\d,]*\d(?:\.\d+)?) ([\d,]*\d(?:\.\d+)?)(?=[ \n])", t)
-        L = [(a, *(float(x.replace(",", "")) for x in v)) for a, *v in L if not re.search(r"\d{4}$|As at|June|Listing", a)]
-        par = [x for x in L if re.search("parent", x[0])]
-        if len(par) != 1 or u is None:
+        cell = r"(-?[\d,]*\d|\([\d,]*\d\)|[-\u2013\u2014])"            # a dash alone is nil, brackets are a loss
+        t = t[re.search(r"Net Assets", t).end():]
+        L = [(a, *(0.0 if x in "-\u2013\u2014" else val(x) for x in v))
+             for a, *v in re.findall(r"\n([^\n]*[A-Za-z)\uff09]) " + " ".join([cell] * 3) + r"(?=\s)", t)]
+        head = re.match(r"\s*The Company \(as (?:the )?parent company\)", t)    # the first line is the parent company's own
+        if not head or u is None or not 3 <= len(L) <= 4 or min(x[3] for x in L) <= 0:
             print("CHECK", n, u, L)
             continue
+        par = L[:1]
         rows.append([n[2:], printed(n), round(par[0][1] / u, 3), round(par[0][2] / u, 3), round(sum(x[1] for x in L) / u, 3), len(L), URL[n]])
     return rows
 
