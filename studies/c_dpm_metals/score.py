@@ -10,21 +10,26 @@ LEFT_OUT = {qi("2018Q3")}                                  # metal sold and mine
 SEEN = {qi(x) for x in "2017Q1 2017Q3 2024Q3 2024Q4 2026Q3".split()}
 SCALE = {"gold": 1e-3, "silver": 1e-3, "copper": 1.0, "zinc": 1.0, "lead": 1.0}      # thousand ounces or million pounds x dollars -> million dollars
 
-units, made, notice, rev, rday, price, guide, group = {}, {}, {}, {}, {}, {}, [], {}
+units, made, notice, rev, rday, price, guide = {}, {}, {}, {}, {}, {}, []
 for r in rows("units.csv"):                                # quarter,mine,metal,sold,produced,booked(y|n),printed,kind(notice|report),source
     q, k, v = qi(r["quarter"]), (r["mine"], r["metal"]), float(r["sold"] or 0)
     units.setdefault(q, {}); made.setdefault(q, {})
     units[q].setdefault(k, {})[r["booked"]] = v
     if r["produced"]: made[q][k] = float(r["produced"])
     if r["kind"] == "notice": notice[q] = D(r["printed"])
-for r in rows("revenue.csv"):                              # quarter,mine,revenue (million dollars),notice_counts_it,results_date,source
-    q = qi(r["quarter"]); rday[q] = D(r["results_date"])
-    if r["notice_counts_it"] == "y": rev[q] = rev.get(q, 0) + float(r["revenue"])      # Vares, September 2025: the notice prints no metal sold, so its revenue is not in the figure
-    group[q] = group.get(q, 0) + float(r["revenue"])
+BY, SCOPE = {}, [False]
+VARES_FROM = qi("2026Q1")                                  # first notice that prints metal sold by Vares (frozen_amendment.json)
+for r in rows("revenue.csv"):                              # quarter,mine,revenue (million dollars),results_date,source
+    q = qi(r["quarter"]); rday[q] = D(r["results_date"]); BY.setdefault(q, {})[r["mine"]] = float(r["revenue"])
+def scope(vares):
+    """Past and present quarters cover the mines that the notice of the forecast quarter covers: with Vares from 2026Q1, without it before."""
+    rev.clear(); rev.update({q: sum(v for m, v in d.items() if vares or m != "Vares") for q, d in BY.items()}); SCOPE[0] = vares
 for r in rows("prices.csv"): price[(r["metal"], qi(r["quarter"]))] = float(r["average"])
 for r in rows("guidance.csv"): guide.append((int(r["year"]), D(r["printed"]), r["mine"], r["metal"], float(r["low"]), float(r["high"])))
-booked = lambda q: {k: v.get("y", 0) for k, v in units[q].items()}
-allsold = lambda q: {k: sum(v.values()) for k, v in units[q].items()}
+inn = lambda k: SCOPE[0] or k[0] != "Vares"
+booked = lambda q: {k: v.get("y", 0) for k, v in units[q].items() if inn(k)}
+allsold = lambda q: {k: sum(v.values()) for k, v in units[q].items() if inn(k)}
+madein = lambda q: {k: v for k, v in made.get(q, {}).items() if inn(k)}
 def value(u, q): return sum(v * SCALE[k[1]] * price[(k[1], q)] for k, v in u.items())
 div = lambda a, b: a / b if a is not None and b else None
 half = lambda a, b: (a + b) / 2 if None not in (a, b) else None
@@ -66,7 +71,7 @@ def forecasts(q, on, u):
     y, k = divmod(q, 4)
     G = {}
     new = {}
-    for g in sorted(x for x in guide if x[0] == y and x[1] < on):                        # newest in print before the notice, by mine and metal
+    for g in sorted(x for x in guide if x[0] == y and x[1] <= on):                        # newest in print before the notice, by mine and metal
         new[(g[2], g[3])] = g
     if new and all(ok(y * 4 + i) for i in range(k)):
         mines = {m for m, _ in new}
@@ -98,8 +103,8 @@ def forecasts(q, on, u):
     out["simple"], out["plan"] = s, G
     av_p = lambda x: {me: st.mean(price[(me, L - i)] for i in range(4)) for me in SCALE}[x]
     flat = lambda uu: sum(v * SCALE[a[1]] * av_p(a[1]) for a, v in uu.items())
-    mk = made.get(q) or {}
-    pr = sum(rev[L - i] for i in range(4)) / sum(value(made[L - i], L - i) for i in range(4)) if all(made.get(L - i) for i in range(4)) else None
+    mk = madein(q)
+    pr = sum(rev[L - i] for i in range(4)) / sum(value(madein(L - i), L - i) for i in range(4)) if all(madein(L - i) for i in range(4)) else None
     gold = lambda uu: {a: v for a, v in uu.items() if a[1] == "gold"}
     out["short"] = {"metal sold x prices, nothing else": value(u, q),
                     "metal sold x prices x last quarter's ratio": value(u, q) * r1,
@@ -110,12 +115,13 @@ def forecasts(q, on, u):
                     "metal PRODUCED (same notice) x prices x 4-quarter ratio": value(mk, q) * pr if mk and pr else None}
     return out
 
-def cases():
+def cases(all_mines=False):
     out = []
     for q in sorted(notice):
-        if q not in rev or (rday[q] - notice[q]).days < 5: continue
+        if q not in BY or (rday[q] - notice[q]).days < 5: continue
+        scope(q >= VARES_FROM)
         f = forecasts(q, notice[q], booked(q))
-        if f: out.append(dict(q=q, a=rev[q], on=notice[q], lead=(rday[q] - notice[q]).days, **f))
+        if f: out.append(dict(q=q, a=sum(BY[q].values()) if all_mines else rev[q], on=notice[q], lead=(rday[q] - notice[q]).days, **f))
     return out
 
 out23 = lambda q: not 2020 <= q // 4 <= 2023
@@ -170,9 +176,7 @@ if __name__ == "__main__":
     side(ALL, "all quarters, 2020 to 2023 too")
     side([r for r in ALL if not out23(r["q"])], "2020 to 2023 only")
     side([r for r in C if not (2020 <= (r["q"] - 4) // 4 <= 2023)], "without quarters whose base lies in 2023")
-    keep = dict(rev); rev.clear(); rev.update(group)
-    side([r for r in cases() if out23(r["q"]) and r["q"] not in LEFT_OUT], "revenue of all mines, Vares in September 2025 too")
-    rev.clear(); rev.update(keep)
+    side([r for r in cases(True) if out23(r["q"]) and r["q"] not in LEFT_OUT], "revenue of all mines, Vares of September to December 2025 put back in the figure")
     ch = [f"{qs(r['q'])} -> {g}" for r in C for g in [table([x for x in C if x is not r], "", quiet=True)] if g != V]
     print("\nleaving out one quarter changes the grade:", ch or "never")
     e = sorted(((r["ours"] / r["a"] - 1, qs(r["q"])) for r in C), key=lambda x: -abs(x[0]))

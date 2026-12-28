@@ -1,0 +1,13 @@
+{
+ "when": "28 December 2026. Written after the notices were read. The first two changes were made before any results document was opened with its figures showing; the plan-date change while the first reports were being read; no forecast had been made at any time.",
+ "what_was_found": "frozen_choices.json supposed that the notice for October to December 2025 prints metal sold by Vares. It does not: it says its table is 'excluding Vareš' and prints only what Vares produced. The first notice with metal sold by Vares is that for January to March 2026.",
+ "changes": [
+  "October to December 2025 is treated like July to September 2025: Vares' revenue is not in the figure, by the matching rule. The side view puts both back.",
+  "For quarters from January to March 2026 on, the past quarters used by our formula AND by every rival include Vares from 3 September 2025, with the metal sold printed in the reports of those two quarters. Without this the rivals would be asked to forecast three mines from the past of two.",
+  "Notices of 2026 print whole thousand ounces and whole million pounds; they are used as printed.",
+  "The company's yearly plan counts as known on the day of the notice itself (before: the day before). This matters once: the notice of 10 July 2019 cut the plan. It can only help the rivals.",
+  "2015 and 2016 (used as past quarters only): metal sold and mine revenue as printed in the reports for 2016, all treated as in print on 15 February 2017, the day of the last of them."
+ ],
+ "main_formula": "unchanged",
+ "effect_known": "none; no forecast had been made"
+}
