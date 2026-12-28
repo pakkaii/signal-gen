@@ -1,0 +1,70 @@
+Kambi, operator trading margin. Counted 23 of 39 quarters scored; rivals without match results: 44
+GRADE A, main formula
+  share of the average quarter: ours 7.8%, hardest = average of last 4 7.8%, won 14 of 23, last 8: 5 -> skip
+  share of the quarter itself: ours 7.4%, hardest = average of last 4 7.3%, won 14 of 23, last 8: 5 -> skip
+  won by quarter: 2017Q1+ 2017Q2+ 2017Q3- 2017Q4+ 2018Q1+ 2018Q2- 2018Q3+ 2018Q4- 2019Q1+ 2019Q2- 2019Q3- 2019Q4+ 2024Q1+ 2024Q2+ 2024Q3- 2024Q4- 2025Q1+ 2025Q2+ 2025Q3+ 2025Q4- 2026Q1+ 2026Q2+ 2026Q3-
+  slope k by quarter: 2017Q1:0.00 2017Q2:0.01 2017Q3:0.01 2017Q4:0.00 2018Q1:0.13 2018Q2:0.13 2018Q3:0.11 2018Q4:0.11 2019Q1:0.10 2019Q2:0.11 2019Q3:0.10 2019Q4:0.10 2020Q1:0.10 2020Q2:0.11 2020Q3:0.11 2020Q4:0.11 2021Q1:0.12 2021Q2:0.12 2021Q3:0.12 2021Q4:0.12 2022Q1:0.12 2022Q2:0.12 2022Q3:0.12 2022Q4:0.11 2023Q1:0.11 2023Q2:0.11 2023Q3:0.10 2023Q4:0.10 2024Q1:0.10 2024Q2:0.10 2024Q3:0.11 2024Q4:0.10 2025Q1:0.10 2025Q2:0.10 2025Q3:0.10 2025Q4:0.10 2026Q1:0.09 2026Q2:0.10 2026Q3:0.12
+VERDICT (lower of the two): skip
+GRADE B, against our shorter forms
+  share of the average quarter: ours 7.8%, hardest = B4 no expectation 7.5%, won 12 of 23, last 8: 6 -> skip
+  share of the quarter itself: ours 7.4%, hardest = B4 no expectation 7.1%, won 12 of 23, last 8: 6 -> skip
+Every version against its hardest rival (share of average quarter; information):
+  main: miss 7.8%, won 14 of 23, last 8: 5
+  V1 goals: miss 7.8%, won 11 of 23, last 8: 4
+  V2 fair odds: miss 7.8%, won 12 of 23, last 8: 6
+  V3 strong favourites: miss 7.7%, won 10 of 23, last 8: 5
+  B1 luck in average left: miss 7.9%, won 4 of 23, last 8: 0
+  B2 from last quarter: miss 8.8%, won 8 of 23, last 8: 4
+  B3 slope to 2016 only: miss 7.8%, won 15 of 23, last 8: 5
+  B4 no expectation: miss 7.5%, won 14 of 23, last 8: 5
+  B5 home wins: miss 7.7%, won 15 of 23, last 8: 6
+  B6 slope 0.25 by hand: miss 8.3%, won 12 of 23, last 8: 5
+Rivals, miss as share of average quarter / of quarter itself / we win:
+  7.8 / 7.3 / 14  average of last 4
+  7.8 / 7.5 / 10  average of last 3
+  8.0 / 7.6 / 13  last quarter + average of last 4, half each
+  8.1 / 7.9 / 12  average of 4 + drift
+  8.2 / 7.8 / 12  last quarter + average of last 3, half each
+  8.6 / 8.2 / 13  last quarter + average of last 6, half each
+  8.7 / 8.3 / 12  last quarter + year ago, half each
+  8.7 / 8.2 / 15  last quarter + middle of Kambi's range, half each
+  8.7 / 8.2 / 13  middle of Kambi's range + average of last 3, half each
+  8.9 / 8.5 / 14  last quarter + average of last 8, half each
+  9.0 / 8.8 / 12  average of 4 + season
+  9.0 / 8.6 / 15  year ago + average of last 3, half each
+  9.2 / 8.8 / 11  last quarter
+  9.2 / 8.7 / 14  middle of Kambi's range + average of last 4, half each
+  9.4 / 9.6 / 14  year ago x latest growth
+  9.6 / 9.2 / 16  year ago + average of last 4, half each
+  9.7 / 9.3 / 14  last + usual step
+  9.9 / 9.5 / 15  average of last 6
+  10.2 / 9.6 / 15  middle of Kambi's range + average of last 6, half each
+  10.4 / 9.9 / 14  year ago + average of last 6, half each
+  10.7 / 10.1 / 16  year ago + middle of Kambi's range, half each
+  10.8 / 10.3 / 17  year ago + average of last 8, half each
+  11.1 / 10.6 / 19  middle of Kambi's range + average of last 8, half each
+  11.1 / 10.6 / 16  average of last 8
+  11.5 / 11.2 / 16  middle of Kambi's range
+  11.7 / 11.3 / 16  year ago
+  11.8 / 10.8 / 18  last quarter + same-quarter average, half each
+  11.8 / 10.9 / 19  last quarter + average of all past, half each
+  12.6 / 11.6 / 18  average of all past + average of last 3, half each
+  12.7 / 11.6 / 19  same-quarter average + average of last 3, half each
+  13.1 / 12.0 / 18  average of all past + average of last 4, half each
+  13.2 / 12.1 / 19  same-quarter average + average of last 4, half each
+  14.2 / 13.1 / 18  average of all past + average of last 6, half each
+  14.3 / 13.2 / 20  same-quarter average + average of last 6, half each
+  14.6 / 13.5 / 19  year ago + average of all past, half each
+  14.9 / 13.8 / 20  year ago + same-quarter average, half each
+  15.0 / 13.9 / 19  middle of Kambi's range + average of all past, half each
+  15.0 / 13.9 / 20  average of all past + average of last 8, half each
+  15.2 / 14.0 / 20  middle of Kambi's range + same-quarter average, half each
+  15.2 / 14.1 / 21  same-quarter average + average of last 8, half each
+  18.9 / 17.3 / 19  average of all past
+  19.0 / 18.7 / 19  range less what is done
+  19.1 / 17.4 / 20  same-quarter average + average of all past, half each
+  19.7 / 18.1 / 20  same-quarter average
+  2017 to 2019: against average of last 4: ours 8.0%, theirs 7.5%, won 7 of 12
+  2024 on: against average of last 4: ours 7.5%, theirs 8.0%, won 7 of 11
+  2020 to 2023, not counted: against average of last 4: ours 7.3%, theirs 7.9%, won 7 of 16
+  all: against average of last 4: ours 7.6%, theirs 7.8%, won 21 of 39
