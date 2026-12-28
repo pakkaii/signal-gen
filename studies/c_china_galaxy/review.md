@@ -7,7 +7,7 @@ Own code: `review.py`, output `out_review.txt`. All rivals below were found afte
 ## What I rebuilt
 - **Score:** the same. 13 of 22 won, 4 of the last 8, 8.2% against 12.5%.
 - **Turnover, all 24 quarters, from the 1,471 saved pages:** the same totals. A shares of Shanghai and Shenzhen only. 1,457 trading days have their own date for both exchanges. The 14 closed days repeat an older date and are not counted. No day is counted twice.
-- **Reported figures:** opened nine results reports and all five early profit notices. All figures agree. Release dates were checked against the exchange's own list of notices. The first half of 2018, read by eye from a scan, equals nine months less third quarter in a later report.
+- **Reported figures:** opened nine results reports and all five early profit notices. All figures agree. Release dates of 14 documents match the exchange's own list of notices; the others rest on the date in the link. The first half of 2018, read by eye from a scan, equals nine months less third quarter in a later report.
 - **Order:** rules, inputs, totals and score have separate commits in that order.
 
 ## Why it drops to skip
