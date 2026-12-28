@@ -77,3 +77,22 @@ for n, a in (("2017 and 2018", [x for q, x in rt if q < "2020"]), ("2024 on", [x
 print("gap between the quarter's ratio and that of the four quarters before, middle case", f"{st.median(abs(r['a'] / r['ours'] - 1) for r in C):.1%}")
 print("signed misses:", " ".join(f"{qs(r['q'])} {r['ours'] / r['a'] - 1:+.1%}" for r in C))
 print("lead in days:", " ".join(f"{qs(r['q'])} {r['lead']}" for r in C))
+
+print("\n=== 9. Added after the score: why check 7 differs. The rules' text divides the revenue of four quarters by their barrels x Brent; score.py adds up (revenue / Brent) and divides by the barrels")
+def text_form(r):
+    cur = S.cur[r["q"]]; k, ks = qs(r["q"]), []
+    for _ in range(4): k = prev(k); ks.append(k)
+    return val(qs(r["q"]), cur) * sum(float(R[k]["revenue"]) for k in ks) / sum(val(k, cur) for k in ks)
+R = {r["quarter"]: r for r in csv.DictReader(open("data/revenue.csv"))}
+print("largest gap between the two:", f"{max(abs(text_form(r) / r['ours'] - 1) for r in C):.2%}")
+side(C, "the formula as the text has it", fc=text_form)
+def as_scored(r):                                            # separate code, same order of adding up as score.py
+    cur = S.cur[r["q"]]; k, ks = qs(r["q"]), []
+    for _ in range(4): k = prev(k); ks.append(k)
+    unit = lambda k: val(k, cur) / float(B[k]["sold_final"] or B[k]["sold"]) * 1e6
+    return val(qs(r["q"]), cur) * sum(float(R[k]["revenue"]) / unit(k) for k in ks) / sum(float(B[k]["sold_final"] or B[k]["sold"]) / 1e6 for k in ks)
+print("separate code in score.py's order: forecasts that differ:", sum(abs(as_scored(r) / r["ours"] - 1) > 1e-9 for r in C))
+print("\n=== 10. Added after the score: the named rivals as judge, one after the other (85 fixed beforehand)")
+nm = [k for k in base]
+for me in ("own", "era", "all"):
+    t = [one(k, me) for k in nm]; print(me, {g: sum(x[4].startswith(g) for x in t) for g in ("worth building", "caution", "skip")}, "of", len(nm))
