@@ -1,0 +1,14 @@
+1. printed quarterly margins checked: 20 disagree: []
+2. lost 15 by (points of the average quarter): middle 9, largest 42, within 5 points 6 | won 23 by: middle 22, largest 89
+   gain in average miss 15.8 points; 95% range from redrawing quarters 6.2 to 26.4
+3. main OS3*k&Y {'M': (23, 6, 12.6, 'build with caution'), 'S1': (25, 5, 11.1, 'build with caution'), 'S3': (27, 6, 11.4, 'worth building'), 'B1': (25, 6, 12.6, 'build with caution'), 'B2': (21, 6, 23.8, 'build with caution'), 'k30': (23, 7, 11.1, 'build with caution')}
+3. itself OS3*k&Y2 {'M': (24, 5, 16.7, 'build with caution'), 'S1': (25, 5, 14.7, 'build with caution'), 'S3': (23, 4, 12.9, 'build with caution'), 'B1': (22, 5, 16.5, 'build with caution'), 'B2': (20, 6, 29.3, 'skip'), 'k30': (27, 7, 14.3, 'worth building')}
+4. best pair with hindsight 27.5 ('O3*m', 'OS3&k0') | our wins 21 last 8 6
+5. miss of M 12.6; with the true revenue 9.8; revenue step alone (0.40 x revenue miss) 6.4
+   signed miss from 2012 M -2.7, with the true revenue -1.2
+   signed miss from 2024 M -6.0, with the true revenue +7.3
+   by season, signed miss of M: {'Mar-May': -6.3, 'Jun-Aug': -3.6, 'Sep-Nov': -2.4, 'Dec-Feb': -1.7}
+   largest misses (M, with true revenue, S1, S3): [('2025-06', 44, 36, 40, 37), ('2024-06', -43, -12, -15, -38), ('2013-03', -30, -26, -30, -17), ('2024-12', -29, -10, -15, -23), ('2024-03', -27, 1, -16, -18), ('2017-12', -20, -13, -18, -17)]
+6. usual change on the year: 20% of the average quarter; standard spread of the quarters 60%; middle margin 14%
+   direction on the year right: M 33 | S3 33 | OS3*k&Y 27 of 38 ; last 8: M 6
+   right side of the hardest simple forecast: 28
