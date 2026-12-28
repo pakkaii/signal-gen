@@ -4,7 +4,7 @@
 
 **Corrections, 28 December 2026 (review).** The tables below show the score as first run.
 
-- **Wrong date for the 2018 yearly report.** Romgaz's own list of shareholder meetings, already saved here, shows it online by 25 March 2019, not 25 April. So the first forecast could use it. January to March 2019 becomes 1,599 (-6.7%) instead of 1,632 (-4.7%). Our average miss becomes 8.3% and 6.6%, not 8.2% and 6.4%. Quarters won stay at 8 of 15.
+- **Wrong date for the 2018 yearly report.** Romgaz's own list of shareholder meetings, already saved here, shows it online by 25 March 2019, not 25 April. So the first forecast could use it. January to March 2019 becomes 1,599 (-6.7%) instead of 1,632 (-4.7%). Our average miss becomes 8.3% and 6.6%, not 8.2% and 6.4%. Quarters won stay at 8 of 15. On the 7 blind quarters ours becomes 11.1%, or 3.4% with the idle-plant repair.
 - **The second line** (gas revenue only) then has 14 quarters, not 13. Ours missed by 4.6% against 9.1%, won 7 of 14 and 9 of 14, and grades as caution, not skip. It never changes the verdict.
 - **The 2026 budget** went online about three hours after the notice of the same day. The rules count whole days, so it stays in. Taken out, the rival gets harder (5.6%) and we win 7 of 15.
 - **The new gas price of 2024.** A Romgaz paper of 31 May 2024 already named the order that cut it, without the price.
