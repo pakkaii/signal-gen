@@ -71,3 +71,10 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T10:17:11+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202607169692-1.pdf,200,1528013,"Fri, 17 Jul 2026 05:00:25 GMT",data/reports/2026Q2.pdf
 2026-12-28T10:17:21+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/[report 2026Q3],200,211393,"Thu, 17 Dec 2026 16:35:26 GMT",data/pages/2026Q3.html
 2026-12-28T10:17:32+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202610218088-1.pdf,200,1651689,"Thu, 22 Oct 2026 09:03:37 GMT",data/reports/2026Q3.pdf
+2026-12-28T10:19:54+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/[slides 2025Q1],200,3713907,"Fri, 09 May 2025 08:14:47 GMT",data/slides/2025Q1.pdf
+2026-12-28T10:20:33+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202505099810-2.pdf,200,43460,"Fri, 09 May 2025 05:30:19 GMT",data/slides/2025Q1_second.pdf
+2026-12-28T10:20:46+00:00,quartr,TOOL,company search,200,0,,find the company number
+2026-12-28T10:20:46+00:00,quartr,TOOL,list of documents May 2025 to May 2026,200,0,,look for the missing calendars: none there
+2026-12-28T10:20:48+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/[slides 2025Q2],200,3681069,"Thu, 17 Jul 2025 08:12:56 GMT",data/slides/2025Q2.pdf
+2026-12-28T10:20:59+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/[slides 2025Q3],200,4790755,"Fri, 24 Oct 2025 06:47:52 GMT",data/slides/2025Q3.pdf
+2026-12-28T10:21:10+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/[slides 2026Q1],200,5142763,"Tue, 28 Apr 2026 09:26:52 GMT",data/slides/2026Q1.pdf

@@ -5,7 +5,8 @@ H = pathlib.Path(__file__).resolve().parent
 I = json.load(open(H / "data" / "inputs.json", encoding="utf8"))
 qi = lambda s: int(s[:4]) * 4 + int(s[-1]) - 1
 qs = lambda i: f"{i // 4}Q{i % 4 + 1}"
-COUNT = [qi(x) for x in ("2016Q3", "2016Q4")] + list(range(qi("2017Q1"), qi("2019Q4") + 1)) + list(range(qi("2024Q1"), qi("2026Q3") + 1))
+ALL = list(range(qi("2016Q3"), qi("2019Q4") + 1)) + list(range(qi("2024Q1"), qi("2026Q3") + 1))
+COUNT = [q for q in ALL if qs(q) in I["calendar"]]         # amendment: only quarters whose calendar of the quarter before is at hand
 SEEN = set(range(qi("2019Q1"), qi("2019Q4") + 1)) | set(range(qi("2024Q1"), qi("2025Q1") + 1))
 ACT = {qi(k): float(v) for k, v in I["actual"].items()}
 AVG = (3, 4, 6, 8)
@@ -40,9 +41,9 @@ def group_value(q, m=4):
     ks = [q - i for i in range(1, m + 1)]
     return rat(sum(R[k] for k in ks), sum(N[k] for k in ks)) if all(k in R and k in N for k in ks) else None
 
-def X(q, sold=1, country=1, unsold=0.0):
+def X(q, sold=1, country=1, unsold=0.0, older=False):
     """value of the bar for quarter q. sold=0: all homes due count. country=0: one revenue per home for all"""
-    c = I["calendar"].get(qs(q))
+    c = I["calendar"].get(qs(q)) or (I["older_calendar"].get(qs(q)) if older else None)
     if not c: return None
     tot = 0.0
     alln = sum(c["cons"].values()) + sum(c["inv"].values())
@@ -61,25 +62,30 @@ def X(q, sold=1, country=1, unsold=0.0):
             tot += sh * h * v
     return tot
 
-def k(q, back=(1, 2, 3, 4), **kw):
+def past(q, m=4):
+    """amendment: the last m quarters that have a calendar, at most eight quarters back"""
     R = table("revenue", q)
-    got = [(R[q - i], X(q - i, **kw)) for i in back if q - i in R and X(q - i, **kw)]
+    return [q - i for i in range(1, 9) if q - i in R and qs(q - i) in I["calendar"]][:m]
+def k(q, m=4, **kw):
+    R = table("revenue", q)
+    back = [q - 4] if m == "year" else past(q, m)
+    got = [(R[p], X(p, **kw)) for p in back if p in R and X(p, **kw)]
     if not got: return 1.0
-    miss = len(back) - len(got)
-    m = sum(x for _, x in got) / len(got)
-    return (sum(r for r, _ in got) + miss * m) / (sum(x for _, x in got) + miss * m)
+    miss = (1 if m == "year" else m) - len(got)
+    a = sum(x for _, x in got) / len(got)
+    return (sum(r for r, _ in got) + miss * a) / (sum(x for _, x in got) + miss * a)
 
-def due(q):
-    c = I["calendar"].get(qs(q))
+def due(q, older=False):
+    c = I["calendar"].get(qs(q)) or (I["older_calendar"].get(qs(q)) if older else None)
     return sum(c["cons"].values()) + sum(c["inv"].values()) if c else None
 
-def forecasts(q):
+def forecasts(q, older=False):
     R, N = table("revenue", q), table("homes", q)
     r = lambda i: R.get(q - i)
     av = lambda ks: st.mean([R[q - i] for i in ks]) if all(q - i in R for i in ks) else None
     A = {m: av(range(1, m + 1)) for m in AVG}
     ya, same2, g = r(4), av((4, 8)), rat(r(1), r(5))
-    out = {"ours": X(q) * k(q)}
+    out = {"ours": X(q, older=older) * k(q)}
     s = {"last quarter": r(1), "year ago": ya, "half last, half year ago": mix(r(1), ya), "year ago x latest growth": mul(ya, g),
          "year ago x half latest growth": mul(ya, 1 + (g - 1) / 2) if g else None,
          "year ago x growth of last 4": mul(ya, rat(A[4], av(range(5, 9)))),
@@ -122,7 +128,7 @@ def forecasts(q):
                 est = rem / (4 - q % 4) if nm == "even" else rem * ly[q % 4] / sum(ly[q % 4:])
         for fb, val in (("year ago", ya), ("average of 4", A[4]), ("same quarter, 2 years", same2)):
             s[f"yearly outlook ({nm}), else {fb}"] = est if est is not None else val
-    h, r1, r8 = due(q), rat(r(1), N.get(q - 1)), group_value(q, 8)
+    h, r1, r8 = due(q, older), rat(r(1), N.get(q - 1)), group_value(q, 8)
     c = {"homes due x revenue per home (4)": mul(h, v4), "homes due x revenue per home (8)": mul(h, r8), "homes due x revenue per home (last)": mul(h, r1),
          "homes due x revenue per home (year ago)": mul(h, rat(ya, N.get(q - 4))), "year ago x growth in homes due": mul(ya, rat(h, due(q - 4))),
          "half homes due, half year ago": mix(mul(h, v4), ya)}
@@ -133,17 +139,17 @@ def forecasts(q):
             for sl in (1, 0):
                 if so + co + sl in (0, 3): continue
                 nm = " + ".join(n for n, f in (("sold share", so), ("country", co), ("slippage", sl)) if f)
-                b_["only " + nm] = X(q, sold=so, country=co) * (k(q, sold=so, country=co) if sl else 1)
-    pr = [(R[q - i], due(q - i)) for i in range(1, 5) if q - i in R and due(q - i)]
+                b_["only " + nm] = X(q, sold=so, country=co, older=older) * (k(q, sold=so, country=co) if sl else 1)
+    pr = [(R[p], due(p)) for p in past(q)]
     b_["homes due x last revenues / last homes due"] = h * sum(x for x, _ in pr) / sum(y for _, y in pr) if pr else None
     fb = mix(ya, A[4])
     out["A"], out["C"], out["B"] = ({a: (v if v is not None else fb) for a, v in d.items()} for d in (s, c, b_))
     out["gaps"] = [a for d in (s, c, b_) for a, v in d.items() if v is None]
-    out["side"] = {"slippage from last 2": X(q) * k(q, (1, 2)), "slippage from same quarter a year ago": X(q) * k(q, (4,)),
-                   "unsold homes counted half": X(q, unsold=.5) * k(q, unsold=.5)}
+    out["side"] = {"slippage from last 2": X(q, older=older) * k(q, 2), "slippage from same quarter a year ago": X(q, older=older) * k(q, "year"),
+                   "unsold homes counted half": X(q, unsold=.5, older=older) * k(q, unsold=.5)}
     return out
 
-F = {q: forecasts(q) for q in COUNT}
+F = {q: forecasts(q, older=q not in COUNT) for q in ALL}
 def misses(ks, get, how):
     base = st.mean(ACT[q] for q in ks)
     return [abs(get(F[q]) - ACT[q]) / (base if how == 1 else ACT[q]) * 100 for q in ks]
@@ -189,6 +195,7 @@ if __name__ == "__main__":
     grade("READING 2, STRICT (rivals also get each single step and pair of steps)", COUNT, ["A", "C", "B"], show=0)
     for t, ks in (("2016 to 2019", [q for q in COUNT if q < qi("2020Q1")]), ("2024 on", [q for q in COUNT if q > qi("2020Q1")]), ("without quarters seen before", [q for q in COUNT if q not in SEEN])):
         grade("READING 1, " + t, ks, ["A"], show=0); grade("READING 2, " + t, ks, ["A", "C"], show=0)
+    grade("SIDE VIEW, all 25 with older calendars for four: reading 1", ALL, ["A"], show=0); grade("SIDE VIEW, all 25: reading 2", ALL, ["A", "C"], show=0)
     print("\nSide versions (do not count):")
     for nm in F[COUNT[0]]["side"]:
         print("  ", nm, *(f"{st.mean(misses(COUNT, lambda f: f['side'][nm], h)):.1f}%" for h in (1, 2)))
