@@ -48,6 +48,9 @@ except SystemExit: check('a run that lost its lock stops and leaves the other lo
 # ---- the real sources' own rules
 sources.D = T/'data'; sources.today = lambda: dt.date(2027, 1, 18); page = b'<a href="/sites/files/LNG-Exports-and-Re-Exports-Details.xlsx">'; net.fetch = lambda u, head=False: (200, {'Last-Modified': 'Fri, 15 Jan 2027 10:00:00 GMT'}, b'' if u.endswith('2027') else page)
 check('LNG: empty 2027 page falls back to 2026', [x for x, _ in sources.lng_workbook()] == ['LNG-Exports-and-Re-Exports-Details-xlsx_written20270115'])
+feed = json.dumps([{'FilePath': 'https://s21.q4cdn.com/736796105/files/doc_downloads/key-metrics/weekly/2026/12/CPKC-Weekly-Volumes-2026.xlsx'}]).encode(); lm = ['Mon, 21 Dec 2026 14:31:49 GMT']; net.fetch = lambda u, head=False: (200, {'Last-Modified': lm[0]} if head else {}, b'' if head else feed)
+(T/'data/cpkc_volumes').mkdir(parents=True); (T/'data/cpkc_volumes/weekly_volumes_posted_2026-12-21_2026-12-22.xlsx').write_bytes(b'x'); check('CPKC: a week already saved is not asked again', not list(sources.cpkc_volumes()))
+lm[0] = 'Mon, 28 Dec 2026 14:31:49 GMT'; check('CPKC: a new week at the same address is saved', [x for x, _ in sources.cpkc_volumes()] == ['weekly_volumes_posted_2026-12-28'])
 check('Hong Kong: empty day is refused', sources.hk_check('cargo_departures_2026-12-01', b'[{"date":"2026-12-01","list":[]}]') != '')
 R = H = pathlib.Path(__file__).resolve().parent/'data'
 for k, s in __import__('importlib').reload(sources).SOURCES.items():          # files really saved so far must still pass the checks that apply to them

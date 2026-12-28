@@ -172,7 +172,10 @@ def cpkc_volumes():
     for a in cpkc_items(b):
         u = a.get('FilePath', '')
         if 'Weekly-Volumes' in u and u.startswith('https://s21.q4cdn.com/736796105/'):
-            m = re.search(r'/(\d{4})/(\d{2})/(\d{2})/', u); name = 'weekly_volumes_posted_' + ('-'.join(m.groups()) if m else 'unknown')
+            s, h, _ = net.fetch(u, head=True); lm = next((v for k, v in h.items() if k.lower() == 'last-modified'), '')      # the address can stay the same for a whole month
+            if s != 200 or not lm:
+                raise ValueError(f'weekly volumes file: status {s}, no date given' if s == 200 else f'weekly volumes file: status {s}')
+            name = 'weekly_volumes_posted_' + dt.datetime.strptime(lm, '%a, %d %b %Y %H:%M:%S GMT').strftime('%Y-%m-%d')
             if not saved('cpkc_volumes', name):
                 yield name, u
             return
