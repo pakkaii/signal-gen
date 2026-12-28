@@ -1,0 +1,102 @@
+1. MY OWN READING OF THE SAVED PAPERS
+   running totals equal / differing: whole line (70, []) | cinema part (67, []) | last year regrouped (4, [])
+   results dates differing from Toho's own news list: []
+   line outlooks: 35 mine, 35 theirs, differing: [] | segment outlooks read: 35
+   group outlooks not found in their own paper: 0 of 70
+   notices read by script: 152 | takings differing by more than 1 million yen: [] | not read: ['2018-02', '2020-05', '2021-01', '2021-02', '2021-03', '2021-04', '2021-05', '2021-06', '2021-07', '2021-08', '2021-10', '2021-11', '2022-01', '2022-11', '2024-05']
+   of those not read, value found in a later notice's table: 15 of 15 | missing: []
+   notice dates differing from Toho's news list: ['2012-12'] of 168
+   printed growth against last year's own notice, differing: []
+   2011-2012 months printed in the notice of 13 February 2013: 24 of 24 | each year adds up to a printed total: [True, True]
+
+2. REBUILD: counted quarters 38 | cinema notices printed after a cut-off: [] | all film notices, base papers in print by every cut-off: yes (checked inside)
+   MAIN LINE
+   own: hardest named O3&Y3: won 26 of 38, last 8 6, ours 12.45, theirs 19.58 -> build with caution | last 8 misses 11.33 against 27.40 | ours {'M': 12.45, 'B1': 13.48, 'S1': 15.25, 'S3': 13.35, 'S2': 12.23, 'B4': 12.48, 'B5': 22.27, 'B2': 16.16, 'B3': 15.22, 'B6': 13.13}
+        next hardest: {'O1&Y2': 19.81, 'O1&Y3': 19.83, 'O3&Y2': 19.86, 'Y3': 20.49, 'Y3+p': 20.59, 'O3&LY': 20.66, 'O3&A8': 20.75, 'O1&A8': 20.82}
+   avg: hardest named O3&Y3: won 26 of 38, last 8 6, ours 12.56, theirs 21.81 -> build with caution | last 8 misses 11.29 against 37.13 | ours {'M': 12.56, 'B1': 14.37, 'S1': 14.03, 'S3': 13.72, 'S2': 12.7, 'B4': 12.6, 'B5': 23.11, 'B2': 17.87, 'B3': 15.35, 'B6': 14.13}
+        next hardest: {'O1&Y2': 21.85, 'O1&Y3': 21.86, 'O3&LY': 21.91, 'O1&A8': 22.03, 'O1&LY': 22.03, 'O3&Y2': 22.09, 'O3&A8': 22.16, 'C2&Y3': 22.27}
+   SECOND LINE
+   own: hardest named Y3+p: won 35 of 38, last 8 7, ours 2.14, theirs 24.91 -> worth building | last 8 misses 5.12 against 28.43 | ours {'M': 2.14, 'B1': 2.14, 'B2': 2.3, 'B3': 2.22, 'B6': 2.07}
+        next hardest: {'Y3': 24.96, 'C2&Y3': 26.0, 'O4&Y3': 26.48, 'O7&Y3': 26.69, 'C2&LY': 27.74, 'O7&Y': 27.77, 'O7&LY': 27.81, 'O7&Y2': 28.32}
+   avg: hardest named Y3+p: won 35 of 38, last 8 7, ours 2.31, theirs 24.83 -> worth building | last 8 misses 6.00 against 40.13 | ours {'M': 2.31, 'B1': 2.31, 'B2': 2.34, 'B3': 2.28, 'B6': 2.1}
+        next hardest: {'Y3': 24.85, 'C2&Y3': 25.88, 'O4&Y3': 26.21, 'C2&L': 26.7, 'C2&LY': 26.8, 'O7&Y3': 26.94, 'O3&L': 27.35, 'C1': 27.4}
+   signed misses printed quarter by quarter in out_first.txt: 76 lines, differing from mine: none
+
+3. ADDED SIMPLE FORECASTS (main line; list committed before scoring)
+   took year ago for want of a value: {}
+   own: 269 added; hardest ten:
+      C1&O2           16.98  won 23 of 38, last 8 5, ours 12.45, theirs 16.98 -> build with caution
+      T4              17.57  won 24 of 38, last 8 4, ours 12.45, theirs 17.57 -> build with caution
+      SO3&C1          17.68  won 27 of 38, last 8 6, ours 12.45, theirs 17.68 -> build with caution
+      DO+QA4&C1       18.23  won 26 of 38, last 8 7, ours 12.45, theirs 18.23 -> build with caution
+      YM3&O3          18.29  won 24 of 38, last 8 5, ours 12.45, theirs 18.29 -> build with caution
+      SO3             18.54  won 26 of 38, last 8 6, ours 12.45, theirs 18.54 -> build with caution
+      YA&C1           18.57  won 24 of 38, last 8 6, ours 12.45, theirs 18.57 -> build with caution
+      DCR+QA4&O3      18.60  won 24 of 38, last 8 5, ours 12.45, theirs 18.60 -> build with caution
+      T3              18.62  won 23 of 38, last 8 6, ours 12.45, theirs 18.62 -> build with caution
+      T4&O3           18.63  won 24 of 38, last 8 6, ours 12.45, theirs 18.63 -> build with caution
+      each added one alone: {'SO1': 21.8, 'GO1': 22.5, 'SO2': 19.2, 'GO2': 20.2, 'SO3': 18.5, 'GO3': 19.1, 'SS3': 23.5, 'RW': 20.5, 'RF': 23.2, 'RH': 21.5, 'Y4': 21.7, 'Y5': 21.1, 'YA': 20.6, 'YM3': 19.3, 'YM5': 20.3, 'YX3': 19.8, 'A4SA': 26.7, 'A8SA': 22.5, 'DY3+QA4': 24.9, 'DY3+QY2': 20.1, 'DY3+QY3': 20.5, 'DY2+QA4': 27.9, 'DLY+QA4': 26.3, 'DO+QA4': 20.6, 'DC1+QA4': 25.8, 'DC1+QY3': 22.9, 'C1Q': 27.7, 'DCR+QA4': 25.1, 'T1': 20.2, 'T2': 20.4, 'T3': 18.6, 'T4': 17.6, 'M3': 19.3}
+      words against all 332 : {'build with caution': 267, 'worth building': 65} | fewest wins: (21, 'SO1') | fewest wins in the last 8: (3, 'DY3+QY3&A8')
+      M against the hardest of all, C1&O2: won 23 of 38, last 8 5, ours 12.45, theirs 16.98 -> build with caution
+      B1 against the hardest of all, C1&O2: won 22 of 38, last 8 6, ours 13.48, theirs 16.98 -> build with caution
+      B2 against the hardest of all, C1&O2: won 22 of 38, last 8 7, ours 16.16, theirs 16.98 -> skip
+      B3 against the hardest of all, C1&O2: won 23 of 38, last 8 6, ours 15.22, theirs 16.98 -> build with caution
+   avg: 269 added; hardest ten:
+      C1&O2           19.03  won 23 of 38, last 8 5, ours 12.56, theirs 19.03 -> build with caution
+      SO3&C1          19.41  won 27 of 38, last 8 6, ours 12.56, theirs 19.41 -> build with caution
+      T4              19.65  won 24 of 38, last 8 4, ours 12.56, theirs 19.65 -> build with caution
+      DO+QA4&C1       19.74  won 26 of 38, last 8 7, ours 12.56, theirs 19.74 -> build with caution
+      YA&C1           19.77  won 24 of 38, last 8 6, ours 12.56, theirs 19.77 -> build with caution
+      DCR+QA4&O3      19.90  won 24 of 38, last 8 5, ours 12.56, theirs 19.90 -> build with caution
+      YM5&C1          19.91  won 25 of 38, last 8 6, ours 12.56, theirs 19.91 -> build with caution
+      GO3&C1          20.25  won 27 of 38, last 8 6, ours 12.56, theirs 20.25 -> build with caution
+      T4&C1           20.26  won 24 of 38, last 8 5, ours 12.56, theirs 20.26 -> build with caution
+      A8SA&C1         20.33  won 25 of 38, last 8 5, ours 12.56, theirs 20.33 -> build with caution
+      each added one alone: {'SO1': 24.4, 'GO1': 24.8, 'SO2': 22.1, 'GO2': 22.4, 'SO3': 21.2, 'GO3': 21.2, 'SS3': 24.5, 'RW': 22.7, 'RF': 24.8, 'RH': 23.6, 'Y4': 23.5, 'Y5': 22.8, 'YA': 22.8, 'YM3': 21.2, 'YM5': 22.5, 'YX3': 21.5, 'A4SA': 26.0, 'A8SA': 22.3, 'DY3+QA4': 25.1, 'DY3+QY2': 21.4, 'DY3+QY3': 22.0, 'DY2+QA4': 28.0, 'DLY+QA4': 25.5, 'DO+QA4': 22.4, 'DC1+QA4': 25.5, 'DC1+QY3': 23.9, 'C1Q': 27.7, 'DCR+QA4': 23.8, 'T1': 21.8, 'T2': 21.8, 'T3': 20.4, 'T4': 19.6, 'M3': 20.8}
+      words against all 332 : {'build with caution': 267, 'worth building': 65} | fewest wins: (21, 'SO1') | fewest wins in the last 8: (3, 'DY3+QY3&A8')
+      M against the hardest of all, C1&O2: won 23 of 38, last 8 5, ours 12.56, theirs 19.03 -> build with caution
+      B1 against the hardest of all, C1&O2: won 22 of 38, last 8 6, ours 14.37, theirs 19.03 -> build with caution
+      B2 against the hardest of all, C1&O2: won 22 of 38, last 8 7, ours 17.87, theirs 19.03 -> skip
+      B3 against the hardest of all, C1&O2: won 23 of 38, last 8 6, ours 15.35, theirs 19.03 -> build with caution
+
+4. WITHOUT QUARTERS, hardest of all (named and added) chosen again
+   without March 2024-February 2025 (revenue seen)    own C1&O2: won 20 of 34, last 8 5, ours 11.91, theirs 15.57 -> build with caution | against O3&Y3: won 23 of 34, last 8 7, ours 11.91, theirs 18.44
+   without March 2024-February 2025 (revenue seen)    avg C1&O2: won 20 of 34, last 8 5, ours 12.08, theirs 17.05 -> build with caution | against O3&Y3: won 23 of 34, last 8 7, ours 12.08, theirs 20.39
+   without June-November 2025                         own C1&O2: won 21 of 36, last 8 5, ours 12.91, theirs 16.02 -> build with caution | against O3&Y3: won 24 of 36, last 8 6, ours 12.91, theirs 17.76
+   without June-November 2025                         avg YM3&O3: won 22 of 36, last 8 5, ours 13.43, theirs 17.18 -> build with caution | against O3&Y3: won 24 of 36, last 8 6, ours 13.43, theirs 18.54
+   without the regrouped year                         own C1&O2: won 20 of 34, last 8 5, ours 12.81, theirs 15.78 -> build with caution | against O3&Y3: won 23 of 34, last 8 7, ours 12.81, theirs 17.75
+   without the regrouped year                         avg SO3&C1: won 23 of 34, last 8 6, ours 13.29, theirs 16.88 -> build with caution | against O3&Y3: won 23 of 34, last 8 7, ours 13.29, theirs 18.67
+   2013-19                                            own C1&O2: won 16 of 28, last 8 3, ours 12.55, theirs 13.66 -> skip | against O3&Y3: won 18 of 28, last 8 5, ours 12.55, theirs 15.84
+   2013-19                                            avg C1&O2: won 16 of 28, last 8 3, ours 13.29, theirs 14.21 -> skip | against O3&Y3: won 18 of 28, last 8 5, ours 13.29, theirs 16.02
+   2024-26                                            own YA&Y3: won 6 of 10, last 8 4, ours 12.15, theirs 22.32 -> too few | against O3&Y3: won 8 of 10, last 8 6, ours 12.15, theirs 30.04
+   2024-26                                            avg C2&L: won 6 of 10, last 8 5, ours 10.99, theirs 26.71 -> too few | against O3&Y3: won 8 of 10, last 8 6, ours 10.99, theirs 34.10
+   each quarter left out in turn, own {'build with caution': 38}
+   each quarter left out in turn, avg {'build with caution': 36, 'worth building': 2}
+   neighbours, never the verdict: average of the rest and of the share over n quarters: 2: 15.0  3: 14.4  4: 12.4  6: 12.6  8: 11.1  
+
+5. THE CINEMA PART
+   Toho's share of the net takings (cinema part / takings), highest over lowest: 2013-19 1.064, 2024-26 1.154; spread around its own average 1.4% and 4.9%
+   share of group revenue, years to February: {2013: '19.4', 2014: '21.4', 2015: '17.6', 2016: '17.4', 2017: '19.7', 2018: '13.0', 2019: '13.7', 2020: '15.6', 2021: '20.8', 2022: '15.7', 2024: '11.9', 2025: '10.9', 2026: '15.3'}
+   by counted quarter: middle 16.0%, at least 15% in 22 of 38 and in 2 of the last 8; last four quarters together 12.5%
+   whole line, share of group revenue in the last four quarters: 15.3%
+   within 5%: 33, within 10%: 38, worst 7.4%, signed average +0.4
+   one share fixed on the four quarters to November 2012 and never touched again: average miss 1.2% in 2013-19 (our formula: 1.1%)
+
+6. DO OUR EXTRA STEPS EARN THEIR PLACE? (second grade, does not change the verdict)
+   own {'B4': 'won 12, last 8 3, 12.4 against 12.5: skip', 'B1': 'won 24, last 8 5, 12.4 against 13.5: skip', 'B6': 'won 18, last 8 3, 12.4 against 13.1: skip'}
+   avg {'B4': 'won 12, last 8 3, 12.6 against 12.6: skip', 'B1': 'won 24, last 8 5, 12.6 against 14.4: build with caution', 'B6': 'won 18, last 8 3, 12.6 against 14.1: skip'}
+   in quarters with 10% tax throughout the base, the tested formula and the one without the tax step are equal: True
+
+7. HARDEST OVERALL BY STRETCH (own / average)
+   O3&Y3   2013-19  won 18 of 28 | ours 12.6, theirs 15.8 | ours 12.3, theirs 14.8
+   O3&Y3   2024-26  won 8 of 10 | ours 12.2, theirs 30.0 | ours 13.4, theirs 41.5
+   O3&Y3   last 8   won 6 of 8 | ours 11.3, theirs 27.4 | ours 11.3, theirs 37.1
+   SO3     2013-19  won 18 of 28 | ours 12.6, theirs 15.8 | ours 12.3, theirs 15.1
+   SO3     2024-26  won 8 of 10 | ours 12.2, theirs 26.2 | ours 13.4, theirs 38.3
+   SO3     last 8   won 6 of 8 | ours 11.3, theirs 23.6 | ours 11.3, theirs 34.6
+   SO3&C1  2013-19  won 19 of 28 | ours 12.6, theirs 14.4 | ours 12.3, theirs 13.2
+   SO3&C1  2024-26  won 8 of 10 | ours 12.2, theirs 26.7 | ours 13.4, theirs 36.7
+   SO3&C1  last 8   won 6 of 8 | ours 11.3, theirs 23.4 | ours 11.3, theirs 31.2
+   C1&O2   2013-19  won 16 of 28 | ours 12.6, theirs 13.7 | ours 12.3, theirs 13.1
+   C1&O2   2024-26  won 7 of 10 | ours 12.2, theirs 26.3 | ours 13.4, theirs 35.6
+   C1&O2   last 8   won 5 of 8 | ours 11.3, theirs 21.7 | ours 11.3, theirs 28.1

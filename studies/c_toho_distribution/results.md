@@ -1,6 +1,6 @@
 # Toho: do its monthly film takings forecast the revenue of its film distribution?
 
-*Draft, not yet independently reviewed. Tested 28 December 2026.*
+*Tested and independently reviewed on 28 December 2026. Final word: **build with caution**. The review is in `review.md`.*
 
 ## Verdict
 
@@ -8,16 +8,18 @@
 
 Measured against the size of an average quarter instead, the misses are 12.6% and 21.8%, with the same wins and the same word.
 
+**Correction, 28 December 2026 (review): the lead is smaller than that.** Against a harder simple forecast added in the review, ours missed by 12.5% against 17.0% (12.6% against 19.0% on the other measure), won 23 of 38 and 5 of the last 8. The word stays the same. In 2013 to 2019 alone it would be skip (16 of 28, 12.6% against 13.7%). The harder forecast is half Toho's yearly outlook less what is done, split evenly, and half year ago times the growth in its cinema notice.
+
 **The takings say almost everything about one part of the line and nothing about the other.** The cinema part (Toho's cut of ticket money) is forecast almost exactly. The rest (streaming, television, video, exports, co-production, foreign films) jumps for reasons the notices do not show, and causes nearly all of our miss.
 
-**Second line, for information only: "distribution to cinemas in Japan".** There we missed by 2.1% against 24.9% and won 35 of 38, 7 of the last 8. That alone would be "worth building". It does not change the verdict: we chose the whole line before scoring, because the cinema part is often under the project's bar of 15% of group revenue (11.9%, 10.9% and 15.3% in the years to February 2024, 2025 and 2026).
+**Second line, for information only: "distribution to cinemas in Japan".** There we missed by 2.1% against 24.9% and won 35 of 38, 7 of the last 8. The grading rule alone would call that "worth building", but it is not a pass. *(Correction, 28 December 2026, review: it is mostly Toho's own cut of the same takings. It is also too small at present, 12.5% of group revenue in the last four quarters.)* It does not change the verdict: we chose the whole line before scoring, because the cinema part is often under the project's bar of 15% of group revenue (11.9%, 10.9% and 15.3% in the years to February 2024, 2025 and 2026).
 
 **Much of this is arithmetic.** Toho adds up the ticket sales of its films every month and publishes the total. Its cut is a fairly steady share. The use is that a very jumpy figure is roughly known a month early.
 
 ## What was tested
 
 - **Company:** Toho (9602, Tokyo), Japan's largest film distributor. A distributor rents films to cinemas and keeps a share of the ticket money.
-- **Figure:** revenue of film distribution (映画営業事業), 16% to 22% of group revenue. Papers print running totals from 1 March, so later quarters are one total less the one before.
+- **Figure:** revenue of film distribution (映画営業事業), 16% to 22% of group revenue by year *(added in the review: 15.3% in the last four quarters, just over the bar)*. Papers print running totals from 1 March, so later quarters are one total less the one before.
 - **Signal:** Toho's monthly notice of takings of the films its own department distributes. It prints no revenue.
 - **Formula:** takings of the three months without consumption tax, times the cinema part's share of takings over the last four reported quarters, plus the average of "the rest" over the same four quarters. Nothing is fitted.
 - **Why two parts:** a hit doubles ticket money, but not television or streaming income. Both parts are printed.
@@ -79,7 +81,7 @@ All 103 simple forecasts are in `out_first.txt`. With the one-win rule, 64 of th
 - **Without the quarters whose revenue was seen before:** caution (23 of 34; 11.9% against 18.4%).
 - **2013 to 2019 alone:** caution, but only 18 of 28, 12.6% against 15.7%.
 - **The wins come from the big moves.** In the 12 quarters that changed most on the year we won all 12 (9.6% against 32.2%). In the other 26 we won 14, and the average miss was no better.
-- **Best mix of any two simple forecasts, picked with hindsight:** 17.0%; we won 23 and 5. Caution.
+- **Best mix of any two simple forecasts, picked with hindsight:** 17.0%; we won 23 and 5. Caution. *(The review counts this one as the hardest.)*
 - **Size of misses:** 13 of 38 within 5%, 18 within 10%, worst 29.7%.
 
 ## Main doubts
@@ -94,6 +96,8 @@ The third notice came out 28 to 37 days before the results, usually 34. Dates ar
 
 **Was a distribution notice corrected?** No. The correction of 17 November 2026 concerns only the cinemas' notice. All 1,308 monthly values repeated in later film notices agree with the first prints, including October 2026.
 
+**Added in the review, 28 December 2026:** Toho did correct some results papers (October and November 2013, September 2015, October 2025). Those notices are not on disk. The next year's printed growth fits our totals for the line. The film notice for December 2012 came out on 16 January 2013; our file has 13 February, with no effect.
+
 ## Next quarter: September to November 2026, results 14 January 2027
 
 No forecast is saved or shown here. The formula needs only what is on disk, all in print by the cut-off of 9 January:
@@ -101,7 +105,7 @@ No forecast is saved or shown here. The formula needs only what is on disk, all 
 - **Takings:** the notices for September 2025 to November 2026. The last came out on 9 December 2026.
 - **Revenue:** the whole line and the cinema part for September 2025 to August 2026, from the papers of October 2025 to October 2026.
 - **No regrouping step:** all four base quarters are on the new basis. Tax is 10% throughout.
-- **For the hardest simple forecast:** Toho's yearly outlook for the line, printed in the slides of April, July and October 2026 and not changed.
+- **For the hardest simple forecast** *(corrected in the review, 28 December 2026)*: Toho's yearly outlook for the line, printed in the slides of April, July and October 2026 and not changed, and Toho's cinema takings for September to November 2026, with October as corrected on 17 November 2026. The exact steps are in `review.md`.
 
 **Watch:** the paper of October 2026 says income from a joint project with Netflix helped June to August, so the average of the rest may be too high. A Godzilla film opened in this quarter and also ran abroad; when its foreign income is booked is unverified.
 
