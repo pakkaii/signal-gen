@@ -112,7 +112,7 @@ Results are expected on 24 February 2027 ([Quartr's calendar](https://web.quartr
 
 ## Order, sources, slips
 
-- **Order (UTC, 28 December):** rules and scorer 05:00 (d7fd747); missing 2013/14 power prices added 05:01 (56d2b15), which feed only the price rivals and leave our formula untouched; inputs 05:11 (ad84dd6); list of later checks 05:12 (a5cbb60); first score, unchanged, 05:19 (e89a0b7).
+- **Order (UTC, 28 December):** rules and scorer 05:00 (0de938b); missing 2013/14 power prices added 05:01 (402ec9b), which feed only the price rivals and leave our formula untouched; inputs 05:11 (05c2b3d); list of later checks 05:12 (97dbc0b); first score, unchanged, 05:19 (9d8f09a).
 - **Meridian Energy,** monthly reports and results papers already on disk. Its terms allow copies "for your personal, non-commercial use"; the owner ruled this is private use. The monthly table, cost line included, stays local. Papers and pages are in `ebitdaf.csv`.
 - **Power price:** Electricity Authority Te Mana Hiko, www.emi.ea.govt.nz, CC BY 4.0.
 - **[Quartr](https://web.quartr.com/m/companies/17910):** search for guidance and dates.

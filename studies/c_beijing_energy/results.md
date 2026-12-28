@@ -75,10 +75,10 @@ None, because the verdict is skip. The next notice (July to December 2026) shoul
 
 | Commit | Time (UTC, 28 December 2026) | What |
 |---|---|---|
-| f769a8d | 04:14:22 | Rules and scorer, before any revenue was read |
-| ef52d2e | 04:20:28 | Beijing Energy's inputs, as fingerprints |
-| c4de88b | 04:26:12 | Kong Sun's inputs, as fingerprints |
-| c232ab1 | 04:27:33 | First score, unchanged |
+| 65fd8c3 | 04:14:22 | Rules and scorer, before any revenue was read |
+| bfa5195 | 04:20:28 | Beijing Energy's inputs, as fingerprints |
+| f09a793 | 04:26:12 | Kong Sun's inputs, as fingerprints |
+| 07b84b9 | 04:27:33 | First score, unchanged |
 
 One main version and three side versions were fixed beforehand. The scorer was run once. It was changed once after the rules were fixed and before any score, to add the 2018 alert to the simple forecasts (`frozen_amendment.json`). The change could only make the test harder, and the score is the same without it.
 

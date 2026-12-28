@@ -4,6 +4,8 @@ Tested and independently reviewed on 27 December 2026. **After the review: Lokum
 
 ## Verdict
 
+**Note, 28 December 2026:** two yearly targets of flats for 2026 were missing here as simple forecasts, Lokum's of 25 March 2026 and Atal's of 27 March 2026; both had been in the saved press lists. With them added, Lokum wins 23 of 24 (22 when the miss is measured as a share of the quarter itself) and Atal 16 of 19, and both stay "worth building". Details: `../c_flats_profit/review.md`.
+
 *The tester's first verdict, before the review:* worth building for all three, and for the three together. Develia only just.
 
 **Correction, 27 December 2026 (independent review): Develia is "build with caution", not "worth building".** Two reasons, each enough alone. The written rules hold a pass at caution when one more lost quarter would undo it, and here it would. The rules also asked for the average of the last three quarters as a stand-in where a company gives no target. It was left out. With it the simple forecast is harder (24.4% average miss instead of 25.2%), and Develia wins 13 of 19, which is 68%. Lokum, Atal and the three together stay "worth building". See `review.md`.

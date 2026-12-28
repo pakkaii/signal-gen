@@ -36,7 +36,7 @@ Each "worth building" here falls to caution with one win less, except the second
 
 ## 3. Forecasts nobody had named
 
-I committed the list (cef70ad) before scoring it, but after reading the draft.
+I committed the list (7f61ffd) before scoring it, but after reading the draft.
 
 - **The gap:** past tractor counts are public, so a guess of volume may use them. Last quarter's profit per tractor, or the latest price x recent margin, times 19 guesses of volume. These are the hardest on both measures.
 - Also three-year seasons, middle values, thirds and the averages of 3, 4, 6 and 8. A few beat the tester's hardest on the second measure, none is the hardest of all.
@@ -58,7 +58,7 @@ I committed the list (cef70ad) before scoring it, but after reading the draft.
 
 ## 6. Git
 
-- **Commit e11900e:** `requests_log.csv` lines 4 to 36 hold headlines in the links (31 and 33 also in the last column); `get_extra.py` lines 3 and 4. The same two files sit unchanged in every commit up to the one before 283b2e8, which removed them (its own difference shows them as deleted lines). Not pushed.
+- **Commit 5cf5278:** `requests_log.csv` lines 4 to 36 hold headlines in the links (31 and 33 also in the last column); `get_extra.py` lines 3 and 4. The same two files sit unchanged in every commit up to the one before 885a95d, which removed them (its own difference shows them as deleted lines). Not pushed.
 - No reports, pages, tables or personal details in this folder's commits.
 
 ## Corrected in results.md

@@ -48,7 +48,7 @@ The sister study does not show cinema profit in any script, output or note. Its 
 
 ## Forecasts nobody had named
 
-My list (`review_candidates.md`, ebdccaa) was committed before scoring, but after I had read the results.
+My list (`review_candidates.md`, d0ca7f3) was committed before scoring, but after I had read the results.
 
 - **Best single one:** group outlook corrected for Toho's usual caution x the cinemas' usual share: 26.5, won 26 and 7. Caution.
 - **Half-year outlooks, rest-of-year forms, seasonal averages of 3, 6 and 8:** none among the leaders.

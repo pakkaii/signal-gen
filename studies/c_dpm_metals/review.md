@@ -54,7 +54,7 @@ The shorter form (last quarter's share) also gets "caution" against the hardest 
 ## Private-use material
 
 - No table of metal sold or revenue by quarter is in any committed file.
-- **To clean from history:** only `studies/c_dpm_metals/requests_log.csv` as it stands in commit `08d20c4` (17 links with release titles, lines 34 to 50, in the address and in the saved-file name). Commits after it up to the one before `40fade6` carry the same copy. From `40fade6` on the file is clean.
+- **To clean from history:** only `studies/c_dpm_metals/requests_log.csv` as it stands in commit `7f1962e` (17 links with release titles, lines 34 to 50, in the address and in the saved-file name). Commits after it up to the one before `8ad1000` carry the same copy. From `8ad1000` on the file is clean.
 - **Not yet committed, needs cleaning first:** `studies/idea_scout/requests_log.csv` in the working folder has new lines of 28 December with two DPM release titles in links.
 
 ## Remaining doubts

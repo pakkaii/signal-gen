@@ -160,9 +160,9 @@ The opponent shown is the hardest of the first score by own size (A43 in `frozen
 
 | Step | UTC, 28 December 2026 | Commit |
 |---|---|---|
-| Rules and scorer | 04:59:12 | 4b21306 |
-| Inputs | 05:10:01 | e2ef69b |
-| First score, run once | 05:21:07 | 8b4b545 |
+| Rules and scorer | 04:59:12 | 0b5cf78 |
+| Inputs | 05:10:01 | fc19291 |
+| First score, run once | 05:21:07 | d5c59f9 |
 
 Versions tried: 1 main, 3 side versions, 46 opponents, 9 other forms with the notice. After the score: 2,116 mixes of opponents. The formula was rebuilt from the raw files with separate code; no difference.
 

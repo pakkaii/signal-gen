@@ -123,9 +123,9 @@ So the count does the work, and following the latest price helps. The second row
 
 | Step | UTC, 28 December 2026 | Commit |
 |---|---|---|
-| Rules and scorer | 04:51 | e11900e |
-| Inputs | 04:52 | 87a40dc |
-| First score | 04:53 to 04:54 | b8e4c47 |
+| Rules and scorer | 04:51 | 5cf5278 |
+| Inputs | 04:52 | e54aee4 |
+| First score | 04:53 to 04:54 | c0d1564 |
 
 **The gaps are too short.** They are about a minute each, where the instructions ask for real time between steps. A reminder to leave ten minutes came after the score. The order is right and nothing was changed after the score, but the times alone cannot prove that nobody looked early. The readings were checked before the inputs were committed.
 

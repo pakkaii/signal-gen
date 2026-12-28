@@ -15,7 +15,7 @@
 
 The rival is chosen by its smallest average miss. "Target split as last year, else average of the last three" is the hardest on the second measure with or without the 2026 target. With the target it guessed 2026 worse than the plain average it replaced, so two quarters we had lost became wins: 20 of 24 instead of 18, and 7 of the last 8 instead of 5. The rival's average miss went up, from 145.5% to 150.2%.
 
-- **The rule of this project:** something added to the rivals may lower a word, never raise it. Written out in `review_candidates.md` and committed (3439c23) before I scored anything of my own.
+- **The rule of this project:** something added to the rivals may lower a word, never raise it. Written out in `review_candidates.md` and committed (cee7389) before I scored anything of my own.
 - **In fairness:** the tester added the target before the freeze, in good faith, and said openly what it did. The frozen score is not wrong. But anyone can ignore a target read in a headline, and against that person Lokum does not pass.
 - **It would be thin anyway:** without the second or the third quarter of 2024 Lokum is at caution even with the target.
 - **The pool does not depend on it.** Caution with and without both targets.
@@ -71,8 +71,8 @@ I ran private copies of that study's scorer and of its review with both targets 
 
 ## 7. Private-use figures: clean before any push
 
-- **e24c684, `frozen_choices.json`, line "targets_added":** both firms' 2026 targets as numbers. The file is still in the tree; I may not change frozen files.
-- **11c7b48, `results.md`:** the same targets in three places, and Archicom's margin goal. Taken out of today's version; the old one stays in that commit.
+- **c938f9b, `frozen_choices.json`, line "targets_added":** both firms' 2026 targets as numbers. The file is still in the tree; I may not change frozen files.
+- **0fd5a9f, `results.md`:** the same targets in three places, and Archicom's margin goal. Taken out of today's version; the old one stays in that commit.
 - Nothing else: `requests_log.csv` holds article numbers only; the other files hold scores, dates, fingerprints and our own rates.
 - After the clean-up the commit names in `results.md` and here need changing.
 

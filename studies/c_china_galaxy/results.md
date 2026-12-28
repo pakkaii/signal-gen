@@ -153,8 +153,8 @@ On this grade alone: **skip**. Our formula does not beat its own variants. Three
 |---|---|---|
 | Rules and scorer | 6805a47 | 27 December, 14:10 |
 | Reported figures, notices, CITIC | eaf36c0 | 27 December, 14:28 |
-| Quarterly turnover totals | 2d716b3 | 28 December, 04:23 |
-| First score, unchanged since | 10ff79a | 28 December, 04:29 |
+| Quarterly turnover totals | b568cb1 | 28 December, 04:23 |
+| First score, unchanged since | 16b9618 | 28 December, 04:29 |
 
 - **The download ran in two parts.** It was cut off at 02:59 on 28 December (this computer's clock) when Windows logged off, not by the site, and went on from 11:54 the same day.
 - **One line of the downloader was changed after the freeze** by the main session: a timeout now stops the download for good. Nothing in the frozen rules changed.

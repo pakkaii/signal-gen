@@ -120,9 +120,9 @@ The saved press lists held a flats target of Lokum (25 March 2026) and one of At
 
 | Step | Commit | Time |
 |---|---|---|
-| Rules and scorer | e24c684 | 04:51:20 |
-| Inputs (fingerprints), checked before the commit | 6597fd8 | 04:52:37 |
-| First score, run at 04:53:37, unchanged since | 9fff871 | 04:53:49 |
+| Rules and scorer | c938f9b | 04:51:20 |
+| Inputs (fingerprints), checked before the commit | 8eed38a | 04:52:37 |
+| First score, run at 04:53:37, unchanged since | 9c0d8f8 | 04:53:49 |
 
 One main formula was tried, with three side forms. All 109 forecasts were worked out again with separate code and none differed (`checks.py`; again in `review.py`, with all simple forecasts).
 

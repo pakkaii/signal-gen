@@ -88,9 +88,9 @@ Misses and wins are on the first measure; the verdict is the lower of the two. T
 
 | Step | Commit | Time |
 |---|---|---|
-| Rules and scorer | 08d20c4 | 04:21:59 |
-| Inputs (fingerprints) and changes for Vares | 40fade6 | 04:38:12 |
-| First score, unchanged since | ead465e | 04:39:51 (run at 04:39:21) |
+| Rules and scorer | 7f1962e | 04:21:59 |
+| Inputs (fingerprints) and changes for Vares | 8ad1000 | 04:38:12 |
+| First score, unchanged since | ac1f393 | 04:39:51 (run at 04:39:21) |
 
 One main formula was tried and never changed. A second calculation with separate code gave the same 39 forecasts (`checks.txt`). The day of each notice and each results release is the date printed on the document.
 
