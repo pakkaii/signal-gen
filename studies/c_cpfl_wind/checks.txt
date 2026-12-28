@@ -1,0 +1,61 @@
+
+ALL: 13 quarters
+  a ours 1.68% | hardest 4.46% (N three states by own megawatts, mean of last and year-ago share) | won 8, last 8: 5 | build with caution
+  b ours 1.74% | hardest 4.61% (N three states by own megawatts, mean of last and year-ago share) | won 8, last 8: 5 | build with caution
+
+windy half, July to December: 7 quarters
+  a ours 1.73% | hardest 1.80% (N three quarters north-east, mean of three share, one quarter average of 6) | won 2, last 8: 2 | too few
+  b ours 1.85% | hardest 2.05% (N three quarters north-east, mean of three share, one quarter average of 6) | won 2, last 8: 2 | too few
+
+calm half, January to June: 6 quarters
+  a ours 1.60% | hardest 2.86% (N three quarters RN and CE by own megawatts, mean of last and year-ago share, one quarter year ago x growth of four) | won 2, last 8: 2 | too few
+  b ours 1.62% | hardest 2.93% (N three quarters RN and CE by own megawatts, mean of last and year-ago share, one quarter year ago x growth of four) | won 2, last 8: 2 | too few
+
+since 2024: 11 quarters
+  a ours 1.84% | hardest 5.03% (N three quarters output per megawatt RN, mean of three share, one quarter year ago x growth) | won 10, last 8: 8 | too few
+  b ours 1.85% | hardest 5.18% (N three quarters RN and CE by own megawatts, mean of three share, one quarter year ago x growth of four) | won 7, last 8: 5 | too few
+
+2019: 2 quarters
+  a ours 1.14% | hardest 0.41% (N three states by own megawatts, four share) | won 1, last 8: 1 | too few
+  b ours 1.13% | hardest 0.41% (N three states by own megawatts, four share) | won 1, last 8: 1 | too few
+
+without the quarters before 27 May 2024: 10 quarters
+  a ours 1.95% | hardest 4.72% (N three quarters three states by own megawatts, four share, one quarter year ago x growth) | won 9, last 8: 8 | too few
+  b ours 1.99% | hardest 4.57% (N three quarters three states by own megawatts, mean of three share, one quarter year ago x growth) | won 8, last 8: 6 | too few
+
+since 2025: 7 quarters
+  a ours 2.30% | hardest 4.17% (N three quarters three states by own megawatts, last share, one quarter year ago x growth) | won 4, last 8: 4 | too few
+  b ours 2.29% | hardest 3.94% (N three quarters three states by own megawatts, last share, one quarter year ago x growth) | won 4, last 8: 4 | too few
+
+RATIO printed / counted, against its middle value, %
+  2018Q1 +0.7, 2018Q2 -1.8, 2018Q3 -0.2, 2018Q4 -0.1, 2019Q1 -2.1, 2019Q2 -1.0, 2019Q3 +0.2, 2019Q4 +0.1, 2023Q1 -0.4, 2023Q2 -3.4, 2023Q3 +2.1, 2023Q4 +2.0, 2024Q1 +0.0, 2024Q2 -0.5, 2024Q3 +2.6, 2024Q4 +2.9, 2025Q1 -0.0, 2025Q2 -0.1, 2025Q3 +4.5, 2025Q4 +3.9, 2026Q1 +1.6, 2026Q2 -1.1, 2026Q3 +6.5
+  middle value 1.014; 2018-19 1.012; since 2023 1.030
+
+RANDOM ERROR in the count of each quarter (500 draws): share of draws that keep each verdict
+  1%: a build with caution 83%, worth building 17% | b build with caution 83%, worth building 17%
+  2%: a build with caution 79%, skip 5%, worth building 16% | b build with caution 79%, skip 5%, worth building 16%
+  3%: a build with caution 71%, skip 21%, worth building 8% | b build with caution 73%, skip 20%, worth building 8%
+  5%: a build with caution 17%, skip 82%, worth building 0% | b build with caution 20%, skip 80%, worth building 0%
+  8%: a build with caution 2%, skip 98% | b build with caution 2%, skip 98%, worth building 0%
+
+EXTRA forecasts without named farms, added after the rules (23)
+  a 4.26%  won against 10, last 8: 5  E own-megawatt total x year-ago share x step of the last share
+  a 4.59%  won against 9, last 8: 5  E 90% own-megawatt total, mean of last and year-ago share, rest year ago
+  a 4.70%  won against 9, last 8: 5  E 90% own-megawatt total, mean of three share, rest year ago
+  a 4.98%  won against 10, last 8: 7  E 90% own-megawatt total, four share, rest year ago
+  b 4.27%  won against 10, last 8: 5  E own-megawatt total x year-ago share x step of the last share
+  b 4.74%  won against 9, last 8: 5  E 90% own-megawatt total, mean of last and year-ago share, rest year ago
+  b 5.02%  won against 9, last 8: 5  E 90% own-megawatt total, mean of three share, rest year ago
+  b 5.62%  won against 11, last 8: 7  E own-megawatt total x middle share of eight
+
+against frozen and extra forecasts together: 13 quarters
+  a ours 1.68% | hardest 4.26% (E own-megawatt total x year-ago share x step of the last share) | won 10, last 8: 5 | worth building
+  b ours 1.74% | hardest 4.27% (E own-megawatt total x year-ago share x step of the last share) | won 10, last 8: 5 | worth building
+
+WITHOUT HINDSIGHT: at each date the rival with the best record so far (from the second counted quarter)
+  a ours 1.68% | such a rival 6.33% | won 10 of 12
+  b ours 1.75% | such a rival 5.95% | won 10 of 12
+
+rivals against which the method won fewer than 70% of the quarters: 37 of 1609
+mean signed miss -0.25%
+change on the year since 2024: right direction in 11 of 11; correlation 0.99
