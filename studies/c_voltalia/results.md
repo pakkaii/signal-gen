@@ -1,16 +1,24 @@
 # Voltalia: does Brazil's grid data forecast the electricity it makes in Brazil?
 
-*Draft, not yet independently reviewed. Tested on 28 December 2026.*
+*Tested and independently reviewed on 28 December 2026.*
 
 **Verdict: build with caution.** The numbers meet the full bar ("worth building"), but all of the last 8 quarters had been seen before the rules were fixed, so the verdict is capped at caution. The win count is also exactly at the bar: one more loss would have meant caution anyway.
 
 The method fixed in advance missed Voltalia's printed figure by 2.3% on average. The hardest forecast that does not know which farms are Voltalia's missed by 8.8%. The method won 11 of 15 quarters and 6 of the last 8.
 
+**Main doubt (added by the review, 28 December 2026).** ONS's pages say its files were created on 27 May 2024. That may only be the date the site was moved, but nothing found shows the data was public in time for the four quarters of 2019 or for January to March 2024. Without those five, 10 quarters are left: the method missed by 2.6% and won 7 of 10 against the same rival. Read strictly, that is too few quarters to judge.
+
+**Corrections of 28 December 2026 (review):**
+
+- A harder rival was found afterwards. It misses by 7.7%, and the method wins 12 of 15 (last 8: 6). The verdict does not change.
+- The figure for October to December 2025 came out on 28 January 2026, not 29 January. The lead was 14 days.
+- The farm list needed less later knowledge than the draft said (see Doubts).
+
 ## The question
 
 Voltalia is a French company, listed in Paris, that builds wind and solar farms and sells their electricity. Brazil makes about 60% of its electricity. Each quarter it prints how much its Brazilian farms made, in gigawatt-hours (GWh; one GWh is one million units on a household bill).
 
-Brazil's grid operator, ONS, publishes the output of every large wind and solar farm, half-hour by half-hour, about one day late. Can adding up Voltalia's own farms tell us its figure before the company prints it?
+Brazil's grid operator, ONS, publishes the output of every large wind and solar farm, half-hour by half-hour, about one day late (seen on one day only). Can adding up Voltalia's own farms tell us its figure before the company prints it?
 
 ## Words used here
 
@@ -45,6 +53,7 @@ In each row the hardest rival is picked again with hindsight, for those quarters
 - **Hardest on all 15 quarters**, on both measures: half the output a year ago, half the state's total wind output times Voltalia's usual share of it. The state is Rio Grande do Norte, where most of the farms stand.
 - **From the company's own past alone**, the best rival missed by about 11% (the average of the same quarter in the two years before).
 - **Extra rivals added after the score** (21): the best missed by 9.8% on measure a and 9.7% on measure b. None was harder than the frozen ones.
+- **Correction (review, 28 December 2026):** a harder one exists. It is three quarters the state's wind total times the average of three past shares (four quarters, last quarter, a year ago), and one quarter the output a year ago. It missed by 7.7% on both measures. The method won 12 of 15.
 - **Without hindsight**: at each date, take the rival with the best record so far. It missed by about 12%, and the method won 13 of 14.
 - The company's yearly plan in GWh was found for one quarter only (October to December 2025). It was not a hard rival.
 
@@ -89,14 +98,14 @@ Cuts ordered by the grid operator are the main surprise in the figure. The count
 ## Doubts
 
 - **Today's files, not the files of the day.** All past output is read in the version ONS shows now. The hourly files for October and November 2026 had not changed between 18 and 27 December for the plants checked. Changes in earlier years, and in the farm file, are not measured.
-- **The farm list was drawn up with later knowledge.** It comes from yearly reports for 2022, 2023 and 2025. A live forecast must find a sale or a new farm in time.
+- **The farm list was drawn up with later knowledge.** It comes from yearly reports for 2022, 2023 and 2025. A live forecast must find a sale or a new farm in time. **Correction (review, 28 December 2026):** the yearly reports for 2018 (filed 29 March 2019) and 2023 (filed 12 April 2024) were out before the forecast dates that need them, the second by two days only. Other lists a reader could have made then still give at least "build with caution"; the worst, whole clusters shared with other owners, missed by 3.9% and won 9 of 15.
 - **The figure changed its meaning once.** Until 2023 the row included the rooftop business in Brazil, which was then very small. It was used as printed.
 - **Printed figures do not always add up.** April to June 2025 is printed 4 GWh above the difference of the sums. The nine months of 2025 were later printed 12 GWh below the three quarters. The quarter as first printed was used.
 - **Grid cuts in 2024.** How the year's lost output splits by quarter was fully known only in January 2026 (April to June is worked out from the rest). The rivals were given it a year early, which helps them.
 - **2019 used one yearly figure for 2018**, because no quarterly releases for 2018 were found.
 - The result covers one company, and only 15 quarters.
 
-**Not verified:** whether the July 2019, July 2024 and October 2024 releases printed the same figures; whether part-owned farms are printed whole; whether a January 2027 release will come.
+**Not verified:** whether the July 2019, July 2024 and October 2024 releases printed the same figures; whether part-owned farms are printed whole (the printed megawatts match whole farms, so it seems so); whether a January 2027 release will come.
 
 ## Next live forecast: October to December 2026
 
@@ -107,6 +116,7 @@ No number is given here. It would need:
 3. The printed output of the last four quarters. All four are out.
 4. A fresh check of the farm list. Voltalia plans to sell assets for 300 to 350 million euros, so a Brazilian farm may leave.
 5. A saved, dated forecast by 14 January 2027, with a dated copy of the files.
+6. The plain count as the forecast, with the method beside it: the review found the plain count as good (2.2%) and simpler.
 
 The company's last release names only its yearly results, on **4 March 2027**. It published October to December output in late January in 2020 and in each year from 2023 to 2026, so late January 2027 is likely but not confirmed.
 
@@ -128,6 +138,10 @@ The company's last release names only its yearly results, on **4 March 2027**. I
 | 13:19 | Later checks (`checks.txt`), script written before the score | 9f2e5ff |
 
 Fifteen of 16 second readings of the printed figures agreed. The one that did not is the nine months of 2025 described above.
+
+## Independent review
+
+The count, the forecasts and the hardest rival were rebuilt with separate code (`review.py`, `out_review.txt`) and agreed. Eleven printed figures were read again and agreed. Findings are in `review.md`.
 
 ## Slips
 

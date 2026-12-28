@@ -1,0 +1,90 @@
+  farms found in 2023_01 25 of 27
+  farms found in 2023_02 25 of 27
+  farms found in 2023_03 25 of 27
+  farms found in 2023_04 25 of 27
+  farms found in 2023_05 25 of 27
+  farms found in 2023_06 25 of 27
+  farms found in 2023_07 25 of 27
+  farms found in 2023_08 25 of 27
+  farms found in 2023_09 25 of 27
+  farms found in 2023_10 25 of 27
+  farms found in 2023_11 25 of 27
+1. RAW COUNT against counted.csv and state.csv (largest difference, GWh)
+  own farms, 23 quarters: 0.001
+  Rio Grande do Norte, wind and solar: 0.005
+
+2. FORECASTS AND RIVALS
+  main, against the draft's hardest                    a ours 2.30% | 8.76% (50% RN wind x four share, rest year ago) | 11 of 15, last 8: 6 | worth building
+                                                       b ours 2.25% | 8.70% (50% RN wind x four share, rest year ago) | 11 of 15, last 8: 6 | worth building
+   quarter by quarter, %: 2019Q1 -1.4, 2019Q2 +1.4, 2019Q3 +1.5, 2019Q4 -1.1, 2024Q1 +1.8, 2024Q2 -5.2, 2024Q3 +6.3, 2024Q4 +3.0, 2025Q1 -1.0, 2025Q2 -0.8, 2025Q3 -0.7, 2025Q4 +1.1, 2026Q1 -2.4, 2026Q2 -4.1, 2026Q3 -1.9
+  main, against all 3662 rivals of this script         a ours 2.30% | 7.71% (75% RN wind x mean of three share, rest year ago) | 12 of 15, last 8: 6 | worth building
+                                                       b ours 2.25% | 7.73% (75% RN wind x mean of three share, rest year ago) | 12 of 15, last 8: 6 | worth building
+   ten hardest, a
+     7.71% won against 12, last 8: 6  75% RN wind x mean of three share, rest year ago
+     8.03% won against 13, last 8: 7  50% RN wind x mean of three share, rest year ago
+     8.05% won against 12, last 8: 6  50% RN wind+solar x mean of three share, rest two years
+     8.21% won against 13, last 8: 7  75% RN wind+solar x mean of three share, rest two years
+     8.23% won against 13, last 8: 7  75% RN wind x mean of three share, rest two years
+     8.26% won against 11, last 8: 5  50% RN wind+solar x mean of three share, rest year ago
+     8.29% won against 14, last 8: 7  75% RN wind+solar x mean of three share, rest year ago
+     8.32% won against 12, last 8: 7  50% RN wind + NE solar, four shares, rest two years
+     8.39% won against 11, last 8: 6  third each: RN wind x mean of three share, year ago, two years
+     8.39% won against 14, last 8: 8  third each: RN wind x year-ago share, average of 8, two years
+   ten hardest, b
+     7.73% won against 12, last 8: 6  75% RN wind x mean of three share, rest year ago
+     8.05% won against 12, last 8: 6  50% RN wind + NE solar, last shares, rest two years
+     8.05% won against 12, last 8: 6  50% RN wind+solar x mean of three share, rest two years
+     8.11% won against 13, last 8: 7  50% RN wind x mean of three share, rest year ago
+     8.15% won against 13, last 8: 7  75% RN wind+solar x mean of three share, rest two years
+     8.18% won against 13, last 8: 7  75% RN wind x mean of three share, rest two years
+     8.26% won against 12, last 8: 7  50% RN wind + NE solar, four shares, rest two years
+     8.31% won against 14, last 8: 7  75% RN wind+solar x mean of three share, rest year ago
+     8.37% won against 11, last 8: 5  50% RN wind+solar x mean of three share, rest year ago
+     8.38% won against 12, last 8: 7  50% RN wind + BR solar, four shares, rest two years
+   fewest wins against any rival with a miss under 12%: 9 of 15
+
+3. FARM LISTS A READER COULD HAVE HAD (against all rivals)
+  sale of Vila Acre not noticed before the April 2024 release a ours 2.62% | 7.71% (75% RN wind x mean of three share, rest year ago) | 12 of 15, last 8: 6 | worth building
+                                                       b ours 2.58% | 7.73% (75% RN wind x mean of three share, rest year ago) | 12 of 15, last 8: 6 | worth building
+  sale never noticed                                   a ours 3.02% | 7.71% (75% RN wind x mean of three share, rest year ago) | 11 of 15, last 8: 5 | worth building
+                                                       b ours 2.86% | 7.73% (75% RN wind x mean of three share, rest year ago) | 11 of 15, last 8: 5 | worth building
+  VSM 1 and VSM 3 not matched to farms: left out       a ours 4.84% | 7.71% (75% RN wind x mean of three share, rest year ago) | 12 of 15, last 8: 6 | worth building
+                                                       b ours 4.34% | 7.73% (75% RN wind x mean of three share, rest year ago) | 12 of 15, last 8: 6 | worth building
+  VSM 1 and 3: whole clusters with other owners        a ours 3.86% | 7.71% (75% RN wind x mean of three share, rest year ago) | 9 of 15, last 8: 4 | caution
+                                                       b ours 3.51% | 7.73% (75% RN wind x mean of three share, rest year ago) | 9 of 15, last 8: 4 | caution
+  scout's list, one farm too many                      a ours 2.31% | 7.71% (75% RN wind x mean of three share, rest year ago) | 12 of 15, last 8: 6 | worth building
+                                                       b ours 2.26% | 7.73% (75% RN wind x mean of three share, rest year ago) | 12 of 15, last 8: 6 | worth building
+  Canudos left out                                     a ours 2.49% | 7.71% (75% RN wind x mean of three share, rest year ago) | 11 of 15, last 8: 6 | worth building
+                                                       b ours 2.68% | 7.73% (75% RN wind x mean of three share, rest year ago) | 11 of 15, last 8: 6 | worth building
+  no sun: wind farms only                              a ours 5.95% | 7.71% (75% RN wind x mean of three share, rest year ago) | 8 of 15, last 8: 3 | caution
+                                                       b ours 5.75% | 7.73% (75% RN wind x mean of three share, rest year ago) | 8 of 15, last 8: 3 | caution
+
+4. DATES
+  leads in days: 2019Q1 10, 2019Q2 73, 2019Q3 9, 2019Q4 8, 2024Q1 10, 2024Q2 53, 2024Q3 9, 2024Q4 15, 2025Q1 15, 2025Q2 9, 2025Q3 8, 2025Q4 15, 2026Q1 9, 2026Q2 9, 2026Q3 8
+  2025Q4 is dated 28 January 2026 in the release (table: 29): lead 14; no forecast changes
+  cut-off after 27 May 2024 (stamp of the ONS pages)   a ours 2.55% | 8.00% (third each: RN wind x year-ago share, average of 8, two years) | 9 of 10, last 8: 8 | too few
+                                                       b ours 2.65% | 7.86% (third each: RN wind x year-ago share, average of 8, two years) | 9 of 10, last 8: 8 | too few
+  without 2019                                         a ours 2.49% | 7.53% (third each: RN wind x year-ago share, average of 8, two years) | 10 of 11, last 8: 8 | too few
+                                                       b ours 2.57% | 7.32% (third each: RN wind x year-ago share, average of 8, two years) | 10 of 11, last 8: 8 | too few
+  without 2024Q1                                       a ours 2.33% | 8.22% (75% RN wind x mean of three share, rest year ago) | 12 of 14, last 8: 6 | worth building
+                                                       b ours 2.28% | 8.27% (75% RN wind x mean of three share, rest year ago) | 12 of 14, last 8: 6 | worth building
+  without the two long leads                           a ours 2.13% | 7.76% (75% RN wind x mean of three share, rest year ago) | 10 of 13, last 8: 6 | worth building
+                                                       b ours 2.09% | 7.80% (75% RN wind x mean of three share, rest year ago) | 10 of 13, last 8: 6 | worth building
+
+5. SHORTER FORM
+  plain count                                          a ours 2.25% | 7.71% (75% RN wind x mean of three share, rest year ago) | 11 of 15, last 8: 5 | worth building
+                                                       b ours 2.18% | 7.73% (75% RN wind x mean of three share, rest year ago) | 11 of 15, last 8: 5 | worth building
+  plain count x 0.99 (hindsight, for information)      a ours 2.05% | 7.71% (75% RN wind x mean of three share, rest year ago) | 13 of 15, last 8: 7 | worth building
+                                                       b ours 2.02% | 7.73% (75% RN wind x mean of three share, rest year ago) | 13 of 15, last 8: 7 | worth building
+  main beats plain count in 6 of 15, last 8: 2
+  a: main 2.30%, plain 2.25%; since 2025 main 1.63%, plain 1.58%
+  b: main 2.25%, plain 2.18%; since 2025 main 1.70%, plain 1.59%
+
+6. ONE WIN LESS
+  bar for the full word: 11 of 15; won 11 ; with one less: caution
+  ten quarters after the stamp, draft's hardest rival  a ours 2.55% | 9.81% (draft) | 7 of 10, last 8: 6 | too few
+                                                       b ours 2.65% | 9.83% (draft) | 7 of 10, last 8: 6 | too few
+
+7. CANUDOS IN 2023: missing from the farm file until December 2023; hourly file, GWh by month
+  2023_01 0, 2023_02 0, 2023_03 0, 2023_04 0, 2023_05 0, 2023_06 0, 2023_07 0, 2023_08 0, 2023_09 0, 2023_10 1, 2023_11 13, 2023_12 17, 2024_01 16
+  farm file, December 2023 (the quarter): 22
