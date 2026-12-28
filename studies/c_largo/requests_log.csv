@@ -1,0 +1,48 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-28T05:32:29+00:00,www.largoinc.com,GET,https://www.largoinc.com/robots.txt,200,459,,data/largo/robots.txt
+2026-12-28T05:32:45+00:00,apicatalog.mziq.com,GET,https://apicatalog.mziq.com/robots.txt,404,268,,
+2026-12-28T05:32:56+00:00,apicatalog.mziq.com,POST,https://apicatalog.mziq.com/filemanager/company/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/filter/categories/meta,200,97547,,data/catalogue.json
+2026-12-28T05:33:16+00:00,api.mziq.com,GET,https://api.mziq.com/robots.txt,404,268,,
+2026-12-28T05:33:27+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/d5400cd7-298d-4305-a556-5b5c63670952?origin=2,200,265553,,data/reports/2016Q3-financial.pdf
+2026-12-28T05:33:39+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/e7acd683-7b79-4342-8234-b3985be1b9c1?origin=2,200,179715,,data/reports/2016Q3-press_release.pdf
+2026-12-28T05:33:51+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/f727e1c2-c97c-496c-9813-561ccbf9273a?origin=2,200,504147,,data/reports/2018Q2-mda.pdf
+2026-12-28T05:34:03+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/dca2b17a-d3b7-43c9-8836-25a3675134a1?origin=2,200,451696,,data/reports/2018Q2-financial.pdf
+2026-12-28T05:34:15+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/9ae7395f-f881-4c71-9008-146a34c28e01?origin=2,200,323524,,data/reports/2025Q2-financial.pdf
+2026-12-28T05:34:27+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/6c5fe443-1ce1-4ae2-9be4-5173d616d8e7?origin=2,200,337649,,data/reports/2025Q2-mda.pdf
+2026-12-28T05:35:10+00:00,cdn-sites-assets.mziq.com,GET,https://cdn-sites-assets.mziq.com/robots.txt,403,118,,
+2026-12-28T05:35:36+00:00,www.largoinc.com,GET,https://www.largoinc.com/wp-json/,200,436257,,data/largo/wpjson.json
+2026-12-28T05:35:49+00:00,www.largoinc.com,GET,"https://www.largoinc.com/wp-json/wp/v2/posts?per_page=100&_fields=id,date,link,title",403,239,,
+2026-12-28T05:36:03+00:00,www.b2i.us,GET,https://www.b2i.us/robots.txt,200,24,"Mon, 23 Dec 2019 01:06:40 GMT",
+2026-12-28T05:37:54+00:00,www.juniorminingnetwork.com,GET,https://www.juniorminingnetwork.com/robots.txt,200,2676,,
+2026-12-28T05:38:10+00:00,apicatalog.mziq.com,POST,https://apicatalog.mziq.com/filemanager/company/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/filter/categories/meta,200,7343,,data/catalogue_aif.json
+2026-12-28T05:38:13+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/edfa0ca3-059e-4849-8fbc-d598463a9437?origin=2,200,1101031,,data/reports/2016-aif.pdf
+2026-12-28T05:38:25+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/b2e948d2-b143-4cc3-bb05-7ae4c6aeccc5?origin=2,200,1858543,,data/reports/2017-aif.pdf
+2026-12-28T05:38:38+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/0910ffce-bad5-45a9-9c45-7393e3fbb7f2?origin=2,200,18702901,,data/reports/2018-aif.pdf
+2026-12-28T05:38:50+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/b93b5e49-ca17-467a-9cbb-48d12421be31?origin=2,200,681032,,data/reports/2019-aif.pdf
+2026-12-28T05:39:04+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/92641e36-7207-4ace-a763-c27f2e76deb2?origin=2,200,18222784,,data/reports/2020-aif.pdf
+2026-12-28T05:39:16+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/07b07daa-a448-43d0-bc40-f883986be433?origin=2,200,1061359,,data/reports/2022-aif.pdf
+2026-12-28T05:39:29+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/1465c592-1499-4a10-bc20-842c93d78555?origin=2,200,1032528,,data/reports/2023-aif.pdf
+2026-12-28T05:39:41+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/f2638584-27e3-4ab4-b4e6-05abc14c7a25?origin=2,200,989520,,data/reports/2024-aif.pdf
+2026-12-28T05:39:53+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/f5436f2b-16d4-1efa-00eb-f754cdbe54e4?origin=2,200,1173695,,data/reports/2025-aif.pdf
+2026-12-28T05:40:13+00:00,investornews.com,GET,https://investornews.com/robots.txt,200,190,"Mon, 28 Dec 2026 05:26:09 GMT",
+2026-12-28T05:40:14+00:00,stockhouse.com,GET,https://stockhouse.com/robots.txt,200,496,"Wed, 16 Dec 2026 16:20:44 GMT",
+2026-12-28T05:40:16+00:00,www.vanadiumprice.com,GET,https://www.vanadiumprice.com/robots.txt,200,175,,
+2026-12-28T05:40:16+00:00,6ix.com,GET,https://6ix.com/robots.txt,200,16984,,
+2026-12-28T05:40:27+00:00,6ix.com,GET,https://6ix.com/robots.txt,200,16984,,data/web/6ix_robots.txt
+2026-12-28T05:40:37+00:00,6ix.com,GET,https://6ix.com/,200,75104,,data/web/6ix_home.html
+2026-12-28T05:40:38+00:00,investornews.com,GET,https://investornews.com/,200,271412,"Mon, 28 Dec 2026 05:32:33 GMT",data/web/inv_home.html
+2026-12-28T05:40:40+00:00,vanadiumprice.com,GET,https://vanadiumprice.com/,200,148301,,data/web/vp_home.html
+2026-12-28T05:40:48+00:00,investornews.com,GET,https://investornews.com/disclaimer/,200,167378,"Mon, 28 Dec 2026 05:40:48 GMT",data/web/inv_terms.html
+2026-12-28T05:40:57+00:00,6ix.com,GET,https://6ix.com/terms,200,82318,,data/web/6ix_terms.html
+2026-12-28T05:41:08+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,311640,,data/web/6ix_26Q3.html
+2026-12-28T05:41:18+00:00,6ix.com,GET,https://6ix.com/company/largo-resources-ltd/news,200,88719,,data/web/6ix_list.html
+2026-12-28T05:41:33+00:00,6ix.com,GET,https://6ix.com/company/largo-resources-ltd/news?page=2,200,86799,,data/web/6ix_list2.html
+2026-12-28T05:41:44+00:00,6ix.com,GET,https://6ix.com/company/largo-resources-ltd/news?page=3,200,87471,,data/web/6ix_list3.html
+2026-12-28T05:41:55+00:00,6ix.com,GET,https://6ix.com/company/largo-resources-ltd/news?page=4,200,84538,,data/web/6ix_list4.html
+2026-12-28T05:42:05+00:00,6ix.com,GET,https://6ix.com/company/largo-resources-ltd/news?page=5,200,85372,,data/web/6ix_list5.html
+2026-12-28T05:42:53+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,237169,,data/notices/2018-07-10_0.html
+2026-12-28T05:43:03+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,243169,,data/notices/2018-07-17_0.html
+2026-12-28T05:43:14+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,262577,,data/notices/2024-07-17_0.html
+2026-12-28T05:34:40+00:00,quartr,CALL,search_companies (Largo),200,,,
+2026-12-28T05:35:20+00:00,quartr,CALL,list_events company 11192 (dates of results),200,,,
+2026-12-28T05:36:20+00:00,quartr,CALL,list_documents company 11192 (looking for early notices: none there),200,,,

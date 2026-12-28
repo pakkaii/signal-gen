@@ -1,0 +1,60 @@
+{
+ "study": "Largo (Brazil, vanadium): quarterly vanadium sales",
+ "fixed_before": "any table of reported figures was made and before any forecast or ratio was worked out; see 'seen_before'",
+ "cheap_check": {
+  "reports_opened": ["July to September 2016 (accounts and press release)", "April to June 2018 (accounts)", "April to June 2025 (accounts)"],
+  "result": "'Vanadium sales from contracts with customers', before later price corrections, stands in the revenue note since January to March 2018 (with the year-ago quarter). The 2016 report prints only total revenue, all from one buyer, corrections included. So the figure exists for 2018 to 2026.",
+  "countable": "8 quarters of 2018 and 2019 plus 11 quarters January 2024 to September 2026 = 19 outside 2020 to 2023, if every input is found"
+ },
+ "figure": "Vanadium sales from contracts with customers, before re-measurement of trade receivables, as first printed in the report of that quarter (thousand C$ up to the change of reporting currency, thousand US$ after). October to December = full year less nine months. Copper, gold, ilmenite and iron-ore sales are left out.",
+ "history_rule": "A past quarter used in any forecast is the newest value in print on the forecast date: vanadium sales before corrections where printed (a year-ago column counts), otherwise total revenue as printed (2016 and 2017 quarters until a later report splits them).",
+ "main_formula": {
+  "words": "tonnes x customs dollars per kilo x exchange rate x recent ratio",
+  "tonnes": "Largo's own tonnes of V2O5 equivalent SOLD, if a dated notice at least 5 days before the results states them for the full quarter; otherwise tonnes of heading 2825 exported from the town of Maracas in the quarter",
+  "price": "US$ value / kilos of heading 2825 exported from Maracas in the same quarter (Comex Stat)",
+  "exchange": "average C$ per US$ of the quarter (ECB), only while the figure is in C$",
+  "ratio": "sum of the figure over the last four quarters / sum of (same kind of tonnes x customs price x rate) over them; sold-tonnes version needs sold tonnes for at least 2 of the 4, else export version",
+  "why_this_ratio": "chosen on logic: shipments straddle quarter ends, so one quarter's ratio is noisy; the four-quarter ratio is the project's default when a ratio moves by more than about 5% a quarter, and is the form that was fixed for the flat builders. No ratio had been worked out when this was chosen."
+ },
+ "forecast_date": "date of the notice with tonnes, or the 10th of the month after the quarter (customs file is out about the 6th), whichever is later; the 10th if there is no notice",
+ "counted_quarters": "every quarter from January to March 2018 whose end lies outside 2020 to 2023, up to July to September 2026",
+ "left_out": "none in advance. A quarter is dropped only if the figure or the customs price cannot be found. 2020 to 2023 is shown for information.",
+ "side_versions": {
+  "S1": "the same formula with last quarter's ratio only",
+  "S2": "the same formula with last quarter's customs price once Largo sells for itself (from April 2020), because cargoes take weeks to arrive",
+  "S3": "total revenue as the figure, quarters from January to March 2017 outside 2020 to 2023"
+ },
+ "grade_A_rivals": {
+  "definition": "no customs data and no new tonnes made or sold of the quarter",
+  "bases": ["L1 last quarter", "YA year ago", "M3", "M4", "M6", "M8 averages", "YAG year ago x latest yearly growth", "GD guidance: guided tonnes x figure per tonne of the last four quarters"],
+  "guidance_tonnes": "Largo's own range for the very quarter if printed before the forecast date; otherwise (middle of the yearly range, newest in print, less tonnes done in earlier quarters) / quarters left. Sales range where there is one, else production range with tonnes made. No range: the average of the last 4.",
+  "halves": "every half-and-half of two bases",
+  "price_step": "each past value x (benchmark price of the quarter / benchmark price of the past quarter) to the power 0, 0.5 or 1; with a price step the exchange rate is stepped too",
+  "benchmark": "average V2O5 price in Europe (Metal Bulletin / Fastmarkets) as quoted by Largo for the quarter. No free monthly world price series was found. Largo's notices of 2024 on print the average for the quarter itself; for 2018 and 2019 it stands only in the reports that come with the results. The rival still gets the quarter's exact average in every quarter: this is generous, because trade press quoted it weekly.",
+  "revenue_guide": "all of the above also with Largo's own revenue guide put in for April to June 2018 (17 July 2018) and the update for January to March 2019 (22 April 2019), if they give a number",
+  "hardest": "smallest average miss on the counted quarters, separately for each measure"
+ },
+ "grade_B_shorter_forms": {
+  "definition": "use part of the signal; losing to them does not lower the verdict",
+  "B1": "last quarter's ratio (= S1)",
+  "B2": "tonnes only: same tonnes x figure per tonne of the last four quarters",
+  "B3": "tonnes x benchmark price x ratio (no customs)",
+  "B4": "customs price only: average of the last four quarters x change in customs price",
+  "B5": "customs value only: export dollars x ratio, every quarter",
+  "B6": "tonnes made (early notice) x figure per tonne made, last four",
+  "B7": "tonnes made x customs price x ratio",
+  "B8": "tonnes made x benchmark price x ratio",
+  "B9": "tonnes made (early notice) x last quarter's figure per tonne made",
+  "note": "tonnes made or sold from the early notice are grade B, because a count announced by the company is a signal (round 11 rule 3). So B2, B3, B6, B8 and B9 show what is left for the customs file; this is printed near the top."
+ },
+ "measures": ["miss as a share of the average counted quarter (all in US$ at the quarter's rate)", "miss as a share of the quarter itself"],
+ "bar": "at least 12 quarters; 70% won, 5 of the last 8 and a smaller average miss = worth building; average miss at least 10% smaller and at least half won = build with caution; else skip. The lower verdict of the two measures counts. A pass that fails with one win flipped is held at caution. A tie is not a win.",
+ "also_shown": ["2018 to 2019 against 2024 to 2026", "without April to June 2018 and January to March 2019 (company revenue guide)", "leaving out one quarter", "2020 to 2023"],
+ "one_main_formula": true,
+ "seen_before": {
+  "by_opening_the_scout_file": "calc.py of the idea search holds typed figures from search summaries: total revenue October 2016 to December 2019 and January 2023 to September 2026, and vanadium sales before corrections for all 8 quarters of 2018 and 2019. I read that file. So EVERY counted quarter's figure or a close relative was seen, without the signal beside it.",
+  "in_the_cheap_check": "vanadium sales of April to June 2017, 2018, 2024, 2025 and the half-years; ",
+  "signal_seen": "tonnes sold of January to September 2026 and April to September 2025 (a search summary)",
+  "consequence": "a score on unseen quarters is not possible; no ratio, fit or comparison was made before this file was committed"
+ }
+}
