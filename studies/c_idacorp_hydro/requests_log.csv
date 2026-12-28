@@ -1,0 +1,23 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-28T13:53:54+00:00,www.idahopower.com,GET,https://www.idahopower.com/robots.txt,403,1484,,
+2026-12-28T13:53:56+00:00,www.cbr.washington.edu,GET,https://www.cbr.washington.edu/robots.txt,200,2027,"Thu, 26 Nov 2026 19:38:36 GMT",data/robots_dart.txt
+2026-12-28T13:54:16+00:00,www.rivers.gov,GET,https://www.rivers.gov/robots.txt,403,390,,
+2026-12-28T13:54:18+00:00,www.govinfo.gov,GET,https://www.govinfo.gov/robots.txt,200,5092,"Mon, 21 Dec 2026 17:50:02 GMT",data/robots_govinfo.txt
+2026-12-28T13:54:28+00:00,www.govinfo.gov,GET,https://www.govinfo.gov/content/pkg/FR-2023-04-14/html/2023-07935.htm,200,8566,"Mon, 22 Sep 2025 22:20:07 GMT",data/fr_2023-07935.htm
+2026-12-28T13:54:42+00:00,www.cbr.washington.edu,GET,https://www.cbr.washington.edu/dart/hydro/brownlee,200,54039,"Mon, 28 Dec 2026 10:05:31 GMT",data/dart_brownlee.html
+2026-12-28T13:54:45+00:00,www.oregon.gov,GET,https://www.oregon.gov/robots.txt,200,7226,"Fri, 16 Dec 2022 17:24:20 GMT",data/robots_oregon.txt
+2026-12-28T13:54:55+00:00,www.oregon.gov,GET,https://www.oregon.gov/deq/wq/Documents/HCCFinalEvalReport.pdf,404,3000,"Tue, 24 Nov 2026 19:49:29 GMT",
+2026-12-28T13:55:29+00:00,www.oregon.gov,GET,https://www.oregon.gov/deq/wq/Documents/HCCFinalCertification.pdf,404,3000,"Tue, 24 Nov 2026 19:49:29 GMT",
+2026-12-28T13:55:51+00:00,www2.deq.idaho.gov,GET,https://www2.deq.idaho.gov/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-28T13:56:10+00:00,www.cbr.washington.edu,GET,https://www.cbr.washington.edu/dart/hydro/hellscanyon,200,54040,"Mon, 28 Dec 2026 13:56:10 GMT",data/dart_hellscanyon.html
+2026-12-28T13:56:14+00:00,www.nwrfc.noaa.gov,GET,https://www.nwrfc.noaa.gov/robots.txt,404,196,,
+2026-12-28T13:56:43+00:00,www.nwrfc.noaa.gov,GET,https://www.nwrfc.noaa.gov/presentations/html/wy2019_ws/WS_Briefing_Page_20190404.pdf,200,3409202,"Thu, 04 Apr 2019 18:55:22 GMT",data/nwrfc/20190404.pdf
+2026-12-28T13:57:08+00:00,www.nwrfc.noaa.gov,GET,https://www.nwrfc.noaa.gov/water_supply/ws_report_csv.cgi?Type=ALL&Wyr=2018&WyrDate=2018-04-23,200,78885,,data/nwrfc/csv_2018-04-23.csv
+2026-12-28T13:57:41+00:00,www.nwrfc.noaa.gov,GET,https://www.nwrfc.noaa.gov/water_supply/ws_report_csv.cgi?Type=ALL&Wyr=2018&WyrDate=2018-01-02,200,77818,,data/nwrfc/csv_2018-01-02.csv
+2026-12-28T13:58:03+00:00,www.nwrfc.noaa.gov,GET,https://www.nwrfc.noaa.gov/water_supply/ws_report_csv.cgi?Type=ALL&Wyr=2018&WyrDate=2018-07-02,200,78741,,data/nwrfc/csv_2018-07-02.csv
+2026-12-28T13:58:26+00:00,www.nwrfc.noaa.gov,GET,https://www.nwrfc.noaa.gov/water_supply/ws_report_csv.cgi?Type=ALL&Wyr=2019&WyrDate=2018-10-02,200,77556,,data/nwrfc/csv_2018-10-02.csv
+2026-12-28T13:59:41+00:00,www.nwrfc.noaa.gov,GET,https://www.nwrfc.noaa.gov/water_supply/ws_report_csv.cgi?Type=ALL&Wyr=2017&WyrDate=2017-01-02,200,78820,,data/nwrfc/csv_2017-01-02.csv
+2026-12-28T14:00:03+00:00,www.nwrfc.noaa.gov,GET,https://www.nwrfc.noaa.gov/water_supply/ws_report_csv.cgi?Type=ALL&Wyr=2017&WyrDate=2017-04-02,200,79983,,data/nwrfc/csv_2017-04-02.csv
+2026-12-28T14:00:27+00:00,www.nwrfc.noaa.gov,GET,https://www.nwrfc.noaa.gov/water_supply/ws_report_csv.cgi?Type=ALL&Wyr=2017&WyrDate=2017-07-02,200,80416,,data/nwrfc/csv_2017-07-02.csv
+2026-12-28T14:00:50+00:00,www.nwrfc.noaa.gov,GET,https://www.nwrfc.noaa.gov/water_supply/ws_report_csv.cgi?Type=ALL&Wyr=2018&WyrDate=2017-10-02,200,77815,,data/nwrfc/csv_2017-10-02.csv
+2026-12-28T14:01:14+00:00,www.nwrfc.noaa.gov,GET,https://www.nwrfc.noaa.gov/water_supply/ws_report_csv.cgi?Type=ALL&Wyr=2018&WyrDate=2018-04-02,200,78922,,data/nwrfc/csv_2018-04-02.csv
