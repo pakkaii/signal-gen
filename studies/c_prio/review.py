@@ -16,6 +16,9 @@ SECOND LIST, also committed before scoring, after I saw in the releases that PRI
  8. P + (S - usual), P + half of that; x Brent x r4, and with no ratio.
  9. the same with usual stock moved with production: P + S - P x average of (closing stock / production) of the last four; whole and half; x r4, and with no ratio.
     Where no stock is in print the form falls back on P + half U. If more than two quarters need that, the form is shown for 2024 on only and does not judge.
+THIRD LIST, committed before scoring but after the second list was scored. The second list, with its fall-back, beat us in 9 of 17 quarters ("skip"), but that is two different rivals
+ joined at 2019, and by the rule above it does not judge. The clean way to ask the same question is one rule for all quarters:
+ 10. forms 8 and 9 with one change: where a release prints no stock, the stock is the last printed one plus production less sales since (all in print by then). No fall-back, all 17 quarters. These judge.
 Rule: a rival counts if it exists in every counted quarter; the hardest of these and the named ones judges; it may only lower the word.
 """
 import csv, datetime as dt, itertools, pathlib, statistics as st, sys
@@ -34,6 +37,8 @@ sold = lambda q: (f(B[q]["sold_final"]) or f(B[q]["sold"])) / 1e6
 made = lambda q: f(B[q]["oil_per_day"]) * sum(days(q)[0]) / 1e6
 rev = lambda q: float(R[q]["revenue"])
 MP = T("review_months.csv") if (D / "review_months.csv").exists() else {}          # monthly production read by the reviewer; local only
+
+ST = T("review_stocks.csv") if (D / "review_stocks.csv").exists() else {}             # closing stock as first printed in each release; local only
 
 def when(q): return max(dt.date.fromisoformat(B[q]["printed"]), days(q)[1].replace(day=7))
 C = []
@@ -67,7 +72,21 @@ def fc(q, text=True):
         for w, n in ((0, "no"), (.5, "half"), (1, "all")): X[f"4 months x own Brent + {n} U x r4"] = (e + w * U * p) * r4; X[f"4 months x own Brent + {n} U, no ratio"] = e + w * U * p
     X["6 half P, half P + all U, x r4"] = N["P + half U x r4"]; X["6 half P, half P + all U, no ratio"] = X["1 P + half U"]      # the same sum as P + half U
     X["7 mix of the three hardest"] = (N["P + half U x r4"] + N["P + all U x r4"] + N["sales of four + all U x r4"]) / 3
-    return dict(ours=sold(q) * p * r4, plain=sold(q) * p, N=N, X=X)
+    Y, known = {}, [float(ST[k]["stock"]) / 1e6 for k in past[:4] if k in ST]; S = float(ST[L]["stock"]) / 1e6 if L in ST else None; have = S is not None and len(known) >= 2
+    if have:
+        ex, ex2 = S - st.mean(known), S - P * st.mean(float(ST[k]["stock"]) / 1e6 / made(k) for k in past[:4] if k in ST)
+    for n, e in (("8 P + stock over usual", ex), ("9 P + stock over usual share", ex2)) if have else (("8 P + stock over usual", U / 2), ("9 P + stock over usual share", U / 2)):
+        for w, m in ((1, "whole"), (.5, "half")):
+            z = P + (w * e if have else e)
+            Y[f"{n}, {m}, x r4"] = z * p * r4; Y[f"{n}, {m}, no ratio"] = z * p
+    def stock(k):
+        return float(ST[k]["stock"]) / 1e6 if k in ST else stock(back(k)) + made(k) - sold(k)
+    if ST:
+        l4 = [stock(k) for k in past[:4]]; e1 = l4[0] - st.mean(l4); e2 = l4[0] - P * st.mean(a / made(k) for a, k in zip(l4, past[:4]))
+        for n, e in (("10 P + stock over usual", e1), ("10 P + stock over usual share", e2)):
+            for w, m in ((1, "whole"), (.5, "half")):
+                X[f"{n}, {m}, x r4"] = (P + w * e) * p * r4; X[f"{n}, {m}, no ratio"] = (P + w * e) * p
+    return dict(stock=have, Y=Y, ours=sold(q) * p * r4, plain=sold(q) * p, N=N, X=X)
 
 def grade(w, n, w8, o, r): return "too few" if n < 12 else "worth building" if w / n >= .7 and w8 >= 5 and o < r else "caution" if o <= .9 * r and w / n >= .5 else "skip"
 ORDER = ["too few", "skip", "caution", "worth building"]
@@ -105,6 +124,10 @@ if __name__ == "__main__":
             for k in sorted(E, key=lambda k: st.mean(E[k]))[:10]:
                 w = [a < b for a, b in zip(o, E[k])]; print(f"      {st.mean(E[k]):.1%} won {sum(w)} last8 {sum(w[-8:])} -> {grade(sum(w), 17, sum(w[-8:]), st.mean(o), st.mean(E[k]))}  {k}")
         print("   words over the extra rivals alone:", {m[0]: {g: sum(grade(sum(a < b for a, b in zip(m[10], e)), 17, sum(a < b for a, b in zip(m[10][-8:], e[-8:])), st.mean(m[10]), st.mean(e)) == g for k, e in m[9].items() if k[0].isdigit()) for g in ORDER[1:]} for m in out})
+    print("\n=== Third list alone (one rule, all 17 quarters)")
+    for t, H in (("A. words", F), ("B. scorer", G)):
+        low, out = score(C, H, True, only=[k for k in H[C[0]]["X"] if k.startswith("10 ")], title=t)
+        for m in out: print("     ", m[0], "; ".join(f"{k} {st.mean(e):.1%} won {sum(a < b for a, b in zip(m[10], e))}/{sum(a < b for a, b in zip(m[10][-8:], e[-8:]))}" for k, e in sorted(m[9].items(), key=lambda t: st.mean(t[1]))[:4]))
     print("\n=== 5. How much single quarters decide")
     for t, H in (("A. words", F), ("B. scorer", G)):
         for ex in (False, True):
@@ -115,6 +138,14 @@ if __name__ == "__main__":
     for t, l in (("first Peregrino purchase out", ("2024Q4", "2025Q1")), ("first Peregrino purchase out, only December's quarter", ("2024Q4",)), ("all quarters since the first purchase out", tuple(q for q in C if q >= "2024Q4"))):
         score([q for q in C if q not in l], F, True, title=t + " (words, extra rivals in)")
     score([q for q in C if q > "2024"], F, True, title="2024 on (words, extra rivals in)")
+    print("\n=== Second list: PRIO's own printed oil stock. Stock in print for", sum(F[q]["stock"] for q in C), "of 17 quarters, so by the rule above it does not judge")
+    for q in C: F[q]["N0"], F[q]["X0"] = F[q]["N"], F[q]["X"]; F[q]["X"] = {**F[q]["X"], **F[q]["Y"]}
+    for qs, t in (([q for q in C if q > "2024"], "2024 on, stock forms only"), (C, "all 17, stock forms only, P + half U where no stock is printed")):
+        low, out = score(qs, F, True, only=list(F[C[0]]["Y"]), title=t)
+        for m in out:
+            print("     ", m[0], "; ".join(f"{k} {st.mean(e):.1%} won {sum(a < b for a, b in zip(m[10], e))}/{sum(a < b for a, b in zip(m[10][-8:], e[-8:]))}" for k, e in sorted(m[9].items(), key=lambda t: st.mean(t[1]))[:4]))
+    score(C, F, True, title="if they were allowed to judge with everything else")
+    for q in C: F[q]["X"] = F[q]["X0"]
     print("\n=== Grade B: plain barrels x Brent as the judge, and as our forecast")
     for q in C: F[q]["X"]["plain"] = F[q]["plain"]
     score(C, F, True, only=["plain"], title="ours against plain barrels x Brent")
