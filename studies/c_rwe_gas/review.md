@@ -1,6 +1,6 @@
 # Review: RWE, electricity from its British gas plants (28 December 2026)
 
-**Agreed: build with caution.** Not investment advice. Numbers: `out_review.txt`.
+**Agreed: build with caution.** Not investment advice.
 
 **1. Rebuild.** Own code from the raw Elexon files gives the same 16 forecasts and 25 rivals (within 0.06 GWh).
 
@@ -11,7 +11,7 @@
 
 Both pass the bar and both fail with one win flipped: caution.
 
-**2. Periods.** Half-years and planned output were fixed at 18:13, before the 19:16 score. Allowed, but only they lift the count past 12. The 11 quarters alone won 8, the 5 half-years 2: each too few. The first half of 2019 was dropped as incomplete, yet its short count still sets the next ratio. That hurts the formula.
+**2. Periods.** Half-years and planned output were fixed at 18:13, before the 19:16 score. But only they lift the count past 12. The 11 quarters alone won 8, the 5 half-years 2: each too few. The first half of 2019 was dropped as incomplete, yet its short count still sets the next ratio. That hurts the formula.
 
 **3. Lead.** Eight periods have a sheet date, 11 to 32 days after the forecast. They won 6 of 8, miss 2.1% and 2.4%: too few alone. The frozen rule falls back on the report date (30 to 61 days), so all 16 count. Quartr showed no such sheet. No sheet was opened, so that it prints this row is **unverified**.
 
@@ -22,7 +22,7 @@ Both pass the bar and both fail with one win flipped: caution.
 - Carbon per printed GWh rose 1.3% to 4.2% in 2025; per counted GWh it was flat.
 - I read the 2025 total and the first half of 2026 in the reports: typed correctly.
 
-Since October 2025 the formula won 1 of 4 against the draft's rivals and missed by 7.2%; the best added rival missed by 2.7%. Before that it won 11 of 12.
+Since October 2025 the formula won 1 of 4 against the draft's rivals and missed by 7.2%; the best added rival missed by 2.7%. Before: 11 of 12.
 
 **5. Rivals.** Eleven more were committed before scoring (b582aff): British gas output times some RWE share. The word stays. Outage notices and power and gas prices are not saved, so not scored.
 
@@ -36,4 +36,4 @@ The bare count's 2.4% flatters it: before 2019 it uses a factor known only in mi
 
 **Not checked:** plants left out one by one, the group total, the sheets' web dates, Elexon's first run against today's, other 2024 to 2026 figures.
 
-**Used:** 5 Quartr calls, 2 Elexon requests, none to RWE.
+**Used:** 5 Quartr calls, 2 Elexon requests.
