@@ -8,20 +8,21 @@ qs = lambda i: f"{i // 4}Q{i % 4 + 1}"
 rows = lambda f: list(csv.DictReader(open(H / "data" / f, encoding="utf8")))
 mean = lambda v: sum(v) / len(v)
 num = lambda x: float(x) if x not in ("", None) else None
+MB = lambda x: num(x) / 1e6 if num(x) is not None else None      # barrels -> million barrels, so that barrels x dollars is in millions like revenue
 
 sold, made, months, note, kind, rev, cur, rday, brent, fx, plan = {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}
 for r in rows("barrels.csv"):            # quarter,kind(note|part|report),printed,m1,m2,m3,sold,oil_per_day (barrels; own share),source
     q = qi(r["quarter"]); kind[q] = r["kind"]; note[q] = D(r["printed"])
-    months[q] = [num(r[m]) for m in ("m1", "m2", "m3")]
-    sold[q] = num(r["sold"]) if r["kind"] != "part" else 1.5 * (months[q][0] + months[q][1])
+    months[q] = [MB(r[m]) for m in ("m1", "m2", "m3")]
+    sold[q] = MB(r["sold"]) if r["kind"] != "part" else 1.5 * (months[q][0] + months[q][1])
     d = [calendar.monthrange(q // 4, q % 4 * 3 + m)[1] for m in (1, 2, 3)]
-    if num(r["oil_per_day"]) is not None: made[q] = num(r["oil_per_day"]) * sum(d)
-    if r.get("sold_final"): months[q].append(num(r["sold_final"]))          # what a part quarter's full count turned out to be (past use only)
+    if num(r["oil_per_day"]) is not None: made[q] = MB(r["oil_per_day"]) * sum(d)
+    if r.get("sold_final"): months[q].append(MB(r["sold_final"]))          # what a part quarter's full count turned out to be (past use only)
 for r in rows("revenue.csv"):            # quarter,revenue(millions),currency(BRL|USD),results_date,source
     q = qi(r["quarter"]); rev[q], cur[q], rday[q] = float(r["revenue"]), r["currency"], D(r["results_date"])
 for r in rows("prices.csv"):             # quarter,b1,b2,b3,f1,f2,f3 (Brent dollars; reais per dollar, monthly averages)
     q = qi(r["quarter"]); brent[q] = [num(r[x]) for x in ("b1", "b2", "b3")]; fx[q] = [num(r[x]) for x in ("f1", "f2", "f3")]
-for r in rows("plan.csv"): plan[(qi(r["quarter"]))] = (D(r["printed"]), float(r["barrels"]))       # quarter,printed,barrels,source
+for r in rows("plan.csv"): plan[(qi(r["quarter"]))] = (D(r["printed"]), MB(r["barrels"]))       # quarter,printed,barrels,source
 
 def price(k, c):                         # oil price of quarter k in currency c
     return mean(brent[k]) * (mean(fx[k]) if c == "BRL" else 1)
