@@ -3,7 +3,8 @@ Everything Ironwood printed for a quarter is known at the next quarter's cut-off
 import csv, datetime as dt, pathlib, statistics as st, sys
 sys.stdout.reconfigure(encoding="utf-8")
 H = pathlib.Path(__file__).resolve().parent
-rd = lambda n: list(csv.DictReader(open(H / n, encoding="utf-8")))
+rd = lambda n: list(csv.DictReader(open(H / "data" / n, encoding="utf-8")))     # tables stay local (amendment 1)
+FULL = "--full" in sys.argv
 num = lambda x: float(x) if x not in ("", None) else None
 IW = {r["quarter"]: r for r in rd("ironwood.csv")}; PA = {r["quarter"]: r for r in rd("partner.csv")}
 col = lambda c: {q: num(r[c]) for q, r in IW.items() if num(r[c]) is not None}
@@ -85,8 +86,8 @@ def run(X, title):
     L8 = CNT[-8:]; print(f"counted {len(CNT)}: {' '.join(CNT)}; with short leads {len(SHORT)}; all {len(ALL)}; lead {min(lead[q] for q in CNT)} to {max(lead[q] for q in CNT)}, middle {st.median(lead[q] for q in CNT)}")
     hs = {"own": min(GA, key=lambda n: pct(n, CNT)), "avg": min(GA, key=lambda n: shr(n, CNT))}; h = hs["own"]
     print(f"hardest A by miss as a share of the quarter itself: {hs['own']}; as a share of the average quarter: {hs['avg']}")
-    print("quarter  reported  forecast  miss%   hardest A  miss%   sales  lead")
-    for q in ALL: print(f"{q}{' ' if q in CNT else '*'} {X[q]:8.1f} {F[q]['MAIN']:9.1f} {100*(F[q]['MAIN']/X[q]-1):+7.1f} {F[q][h]:9.1f} {100*(F[q][h]/X[q]-1):+7.1f} {S[q]:8.1f} {lead[q]:4d}")
+    print("quarter  miss% of ours   miss% of the hardest A   lead" if not FULL else "quarter  reported  forecast  miss%   hardest A  miss%   sales  lead")
+    for q in ALL: print(f"{q}{' ' if q in CNT else '*'} {100*(F[q]['MAIN']/X[q]-1):+7.1f} {100*(F[q][h]/X[q]-1):+7.1f} {lead[q]:4d}" if not FULL else f"{q}{' ' if q in CNT else '*'} {X[q]:8.1f} {F[q]['MAIN']:9.1f} {100*(F[q]['MAIN']/X[q]-1):+7.1f} {F[q][h]:9.1f} {100*(F[q][h]/X[q]-1):+7.1f} {S[q]:8.1f} {lead[q]:4d}")
     print("* not counted: 2020 to 2023, or a lead under five days")
     def line(n): print(f"{n:44s} {pct(n, CNT):6.2f} {pct(n, L8):6.2f} {pct(n, ALL):6.2f} | {shr(n, CNT):6.2f} {shr(n, L8):6.2f} | {usd(n, CNT):6.2f} |" + ("" if n == "MAIN" else f" {win('MAIN', n, CNT):2d}/{len(CNT)} {win('MAIN', n, L8)}/8 {win('MAIN', n, ALL)}/{len(ALL)}"))
     print(f"{'forecast':44s} own% cnt / last 8 / all | avg% cnt / last 8 | $m | wins of MAIN counted, last 8, all")
