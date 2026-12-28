@@ -1,0 +1,13 @@
+{
+ "what": "Choices made while collecting the inputs, written down before the score was run. The formula, the rivals and score.py are unchanged since commit cb6f1b6. No ratio or forecast had been worked out when this was written.",
+ "readings_of_the_rules": {
+  "guidance 2025": "On 10 February 2025 Largo printed a sales range for each quarter; on 23 April it cut the yearly range without new quarterly ranges. The rule says 'own range for the very quarter if printed', so the February quarterly ranges are used all year. The other reading (what is left of the cut yearly range) is shown as a check.",
+  "tonnes for October to December 2024": "The notice of 10 February 2025 counts 1,200 tonnes handed over under an inventory supply agreement. The accounts later did not count them as revenue. The rule takes the tonnes as the notice prints them, in the quarter itself and in later ratios. A version without the 1,200 tonnes is a check only.",
+  "later corrected tonnes": "Reports later moved the tonnes sold of January to March 2025 and April to June 2026 (upwards). score.py uses the notice's number in later ratios. The corrected numbers are a check only.",
+  "history": "score.py takes the first printed figure of a past quarter. The rules' text says the newest in print. They differ for January to March 2018 (later half-year and nine-month totals imply a lower number) and for 2017. The code decides; the other reading is a check.",
+  "July to September 2024 and 2025": "no early notice with tonnes sold of the full quarter was found, so the export version is used",
+  "revenue guide": "only one gives a number: 17 July 2018. The update of 22 April 2019 gives only the size of the price corrections."
+ },
+ "benchmark": "quarter averages as Largo prints them; January to March 2016 is worked out from its yearly average and the other three quarters",
+ "checks_done": "quarters add up to the printed full years (total revenue 2016 to 2025; vanadium sales 2019 and 2021 to 2025; tonnes made 2016 to 2025, one tonne of rounding in 2024). Vanadium sales of 2018 as first printed add up to 1.4% more than the full year, because an earlier quarter was changed later."
+}

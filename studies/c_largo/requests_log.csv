@@ -43,6 +43,131 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T05:42:53+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,237169,,data/notices/2018-07-10_0.html
 2026-12-28T05:43:03+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,243169,,data/notices/2018-07-17_0.html
 2026-12-28T05:43:14+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,262577,,data/notices/2024-07-17_0.html
-2026-12-28T05:34:40+00:00,quartr,CALL,search_companies (Largo),200,,,
-2026-12-28T05:35:20+00:00,quartr,CALL,list_events company 11192 (dates of results),200,,,
-2026-12-28T05:36:20+00:00,quartr,CALL,list_documents company 11192 (looking for early notices: none there),200,,,
+2026-12-28 between 05:33 and 05:38 (exact time not kept),quartr,CALL,search_companies (Largo),200,,,
+2026-12-28 between 05:33 and 05:38 (exact time not kept),quartr,CALL,list_events company 11192 (dates of results),200,,,
+2026-12-28 between 05:33 and 05:38 (exact time not kept),quartr,CALL,list_documents company 11192 (looking for early notices: none there),200,,,
+2026-12-28T05:45:04+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,228478,,data/notices/2016-10-03_0.html
+2026-12-28T05:45:06+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/dbe76d0b-bf02-4c6c-bca6-1da7fb1eea9e?origin=2,200,254537,,data/reports/2016Q1-financial.pdf
+2026-12-28T05:45:15+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,225274,,data/notices/2017-01-03_0.html
+2026-12-28T05:45:17+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/4b362275-5679-4f85-ab7f-6ca9b8a46e61?origin=2,200,253789,,data/reports/2016Q2-financial.pdf
+2026-12-28T05:45:25+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,230647,,data/notices/2017-04-13_0.html
+2026-12-28T05:45:29+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/84e65fa6-a4cd-426f-bb4e-8cb0e83915c0?origin=2,200,180651,,data/reports/2016Q4-press_release.pdf
+2026-12-28T05:45:36+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,229353,,data/notices/2017-10-03_0.html
+2026-12-28T05:45:41+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/133fdd14-51aa-4615-8813-b417b67b24ce?origin=2,200,630749,,data/reports/2016Q4-financial.pdf
+2026-12-28T05:45:47+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,231082,,data/notices/2018-01-02_0.html
+2026-12-28T05:45:53+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/3642793c-300a-4323-83a1-2f817daa136f?origin=2,200,309329,,data/reports/2017Q1-financial.pdf
+2026-12-28T05:45:57+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,233297,,data/notices/2018-03-05_0.html
+2026-12-28T05:46:04+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/5d8487b1-26c4-49f6-b750-105a88483e03?origin=2,200,178918,,data/reports/2017Q1-press_release.pdf
+2026-12-28T05:46:08+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,240791,,data/notices/2018-10-03_0.html
+2026-12-28T05:46:16+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/36ca9fc0-4436-4a5b-aab9-3493f5ffa3c1?origin=2,200,444232,,data/reports/2017Q2-financial.pdf
+2026-12-28T05:46:19+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,224759,,data/notices/2018-10-11_0.html
+2026-12-28T05:46:28+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/0ba09f7e-8d32-4110-9c67-862ee7579295?origin=2,200,327280,,data/reports/2017Q2-mda.pdf
+2026-12-28T05:46:29+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,267584,,data/notices/2019-01-09_0.html
+2026-12-28T05:46:40+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,247342,,data/notices/2019-04-11_0.html
+2026-12-28T05:46:40+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/9ad8092c-71e9-4a7c-9178-46a15f5a6f06?origin=2,200,320814,,data/reports/2017Q3-mda.pdf
+2026-12-28T05:46:50+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,237632,,data/notices/2019-04-22_0.html
+2026-12-28T05:46:52+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/37c0ba53-a1f8-4482-ad8d-fe8b98c9a71c?origin=2,200,435993,,data/reports/2017Q3-financial.pdf
+2026-12-28T05:47:01+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,247759,,data/notices/2019-07-10_0.html
+2026-12-28T05:47:04+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/1a3c33e2-6ffa-4b01-802c-8c4afede4826?origin=2,200,599276,,data/reports/2017Q4-financial.pdf
+2026-12-28T05:47:11+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,266840,,data/notices/2019-10-15_0.html
+2026-12-28T05:47:16+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/3282b5c6-fdd5-441d-9291-2d915423f8b4?origin=2,200,354486,,data/reports/2017Q4-mda.pdf
+2026-12-28T05:47:22+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,291480,,data/notices/2020-01-14_0.html
+2026-12-28T05:47:28+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/bd446a7f-de8a-4029-98be-24d30bc05796?origin=2,200,427505,,data/reports/2018Q1-financial.pdf
+2026-12-28T05:47:33+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,267205,,data/notices/2020-04-13_0.html
+2026-12-28T05:47:40+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/29eb9366-1abe-41d2-9989-aadda66e9a9c?origin=2,200,288461,,data/reports/2018Q1-mda.pdf
+2026-12-28T05:47:43+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,261911,,data/notices/2020-07-16_0.html
+2026-12-28T05:47:51+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/8e487e50-912e-47e9-bf8a-36adf75b972e?origin=2,200,338913,,data/reports/2018Q3-financial.pdf
+2026-12-28T05:47:54+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,273171,,data/notices/2020-10-19_0.html
+2026-12-28T05:48:03+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/63040059-79dd-4c52-9bb2-e8c70fc52e85?origin=2,200,388492,,data/reports/2018Q3-mda.pdf
+2026-12-28T05:48:04+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,309048,,data/notices/2021-01-20_0.html
+2026-12-28T05:48:15+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,257118,,data/notices/2021-04-19_0.html
+2026-12-28T05:48:18+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/a929e037-db45-4397-a982-a00839a4e1a1?origin=2,200,3319395,,data/reports/2018Q4-financial.pdf
+2026-12-28T05:48:26+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,263656,,data/notices/2021-07-21_0.html
+2026-12-28T05:48:30+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/e5179088-f792-4a08-ba87-1d6b52c4df06?origin=2,200,182535,,data/reports/2018Q4-mda.pdf
+2026-12-28T05:48:36+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,268123,,data/notices/2021-10-20_0.html
+2026-12-28T05:48:41+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/46531bbe-607a-4781-ab06-95b53d8cd183?origin=2,200,243068,,data/reports/2019Q1-financial.pdf
+2026-12-28T05:48:47+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,286275,,data/notices/2022-01-17_0.html
+2026-12-28T05:48:53+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/20ca590c-c304-4b1b-8ab7-3c9f78ad356a?origin=2,200,168575,,data/reports/2019Q1-mda.pdf
+2026-12-28T05:48:58+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,314942,,data/notices/2023-01-24_0.html
+2026-12-28T05:49:05+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/1b6a2571-9a00-40aa-a6e8-55d44e27e4d7?origin=2,200,258353,,data/reports/2019Q2-financial.pdf
+2026-12-28T05:49:08+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,269922,,data/notices/2023-04-18_0.html
+2026-12-28T05:49:16+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/5512acb3-c1c4-4a38-849c-dfc7324ce145?origin=2,200,211233,,data/reports/2019Q2-mda.pdf
+2026-12-28T05:49:19+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,275119,,data/notices/2023-07-19_0.html
+2026-12-28T05:49:28+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/8b56eae9-451b-4a52-9767-9e8f368b63a4?origin=2,200,262825,,data/reports/2019Q3-financial.pdf
+2026-12-28T05:49:30+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,263148,,data/notices/2023-10-17_0.html
+2026-12-28T05:49:40+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/fca679a0-0630-475c-9497-d8ee6b087491?origin=2,200,214098,,data/reports/2019Q3-mda.pdf
+2026-12-28T05:49:40+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,325257,,data/notices/2024-01-23_0.html
+2026-12-28T05:49:51+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,273427,,data/notices/2024-04-30_0.html
+2026-12-28T05:49:52+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/3589ddaa-9251-4a1b-b78c-bb7850fa85b8?origin=2,200,445749,,data/reports/2019Q4-financial.pdf
+2026-12-28T05:50:01+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,314816,,data/notices/2025-02-10_0.html
+2026-12-28T05:50:04+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/9cb248e4-607e-4296-835a-c21fb83dd8cf?origin=2,200,221533,,data/reports/2019Q4-mda.pdf
+2026-12-28T05:50:13+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,297649,,data/notices/2025-04-23_0.html
+2026-12-28T05:50:15+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/1065b56d-d25c-463d-bf0b-daff275f9617?origin=2,200,224843,,data/reports/2020Q1-financial.pdf
+2026-12-28T05:50:23+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,250211,,data/notices/2025-06-25_0.html
+2026-12-28T05:50:27+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/9ca030e8-cd2b-45a0-9c8f-031866492533?origin=2,200,199704,,data/reports/2020Q1-mda.pdf
+2026-12-28T05:50:34+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,279224,,data/notices/2025-07-15_0.html
+2026-12-28T05:50:39+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/02c08586-09f1-45f9-8b6e-7fc2dd2a52cb?origin=2,200,267884,,data/reports/2020Q2-financial.pdf
+2026-12-28T05:50:44+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,260407,,data/notices/2025-09-29_0.html
+2026-12-28T05:50:50+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/d6bf104a-28ec-4385-8bf2-e394c3939549?origin=2,200,209613,,data/reports/2020Q2-mda.pdf
+2026-12-28T05:50:55+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,302070,,data/notices/2026-02-05_0.html
+2026-12-28T05:51:02+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/37dd5188-faa3-49f8-97af-9fd104a547e8?origin=2,200,279550,,data/reports/2020Q3-financial.pdf
+2026-12-28T05:51:06+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,260061,,data/notices/2026-02-23_0.html
+2026-12-28T05:51:14+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/beaa5700-0278-43f1-8ae0-17f43f65e9f2?origin=2,200,209410,,data/reports/2020Q3-mda.pdf
+2026-12-28T05:51:16+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,290314,,data/notices/2026-04-14_0.html
+2026-12-28T05:51:27+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,269962,,data/notices/2026-07-23_0.html
+2026-12-28T05:51:27+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/b8291a50-84c1-4ff9-ae6b-727bf940de94?origin=2,200,559884,,data/reports/2020Q4-financial.pdf
+2026-12-28T05:51:38+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,258471,,data/notices/2026-09-14_0.html
+2026-12-28T05:51:38+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/115bc239-92dc-4265-9f66-14c4ed1341f1?origin=2,200,214683,,data/reports/2020Q4-mda.pdf
+2026-12-28T05:51:48+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,311640,,data/notices/2026-10-30_0.html
+2026-12-28T05:51:50+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/851d0506-6f82-49e5-a1f1-b32923650ebd?origin=2,200,287258,,data/reports/2021Q1-mda.pdf
+2026-12-28T05:51:58+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,459068,,data/notices/2024-11-12_0.html
+2026-12-28T05:52:02+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/fc7be9fe-92d3-41df-86d4-2c66b97dc950?origin=2,200,243902,,data/reports/2021Q1-financial.pdf
+2026-12-28T05:52:09+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,233097,,data/notices_other/2018-04-16_501.html
+2026-12-28T05:52:14+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/168ccb3d-e400-4fb3-80cc-128180312849?origin=2,200,270809,,data/reports/2021Q2-mda.pdf
+2026-12-28T05:52:21+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,361226,,data/notices_other/2024-05-15_768.html
+2026-12-28T05:52:25+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/583845e1-cd7d-437d-a5fa-275c98624985?origin=2,200,234530,,data/reports/2021Q2-financial.pdf
+2026-12-28T05:52:31+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,219996,,data/notices_other/2024-10-31_550.html
+2026-12-28T05:52:37+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/c12ccddc-78e6-47fd-aef4-4e8acec41afd?origin=2,200,179149,,data/reports/2021Q3-financial.pdf
+2026-12-28T05:52:42+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,239567,,data/notices_other/2025-10-01_269.html
+2026-12-28T05:52:49+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/7ff192b3-63d9-4741-91d2-b6109841729b?origin=2,200,231541,,data/reports/2021Q3-mda.pdf
+2026-12-28T05:52:52+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,295012,,data/notices_other/2025-10-15_294.html
+2026-12-28T05:53:00+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/0026770f-fa47-46a0-b48a-280198845190?origin=2,200,411957,,data/reports/2021Q4-financial.pdf
+2026-12-28T05:53:03+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,245945,,data/notices_other/2025-10-15_272.html
+2026-12-28T05:53:12+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/99b3ddd9-1e08-40db-a3d9-d3614640c621?origin=2,200,302397,,data/reports/2021Q4-mda.pdf
+2026-12-28T05:53:14+00:00,6ix.com,GET,https://6ix.com/news/(headline left out),200,245332,,data/notices_other/2025-10-22_787.html
+2026-12-28T05:53:24+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/434d772b-a8b7-466c-9572-d8a4c658cbec?origin=2,200,255510,,data/reports/2022Q1-mda.pdf
+2026-12-28T05:53:36+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/31a5eba9-8e44-486a-b04f-0108c501088c?origin=2,200,243874,,data/reports/2022Q1-financial.pdf
+2026-12-28T05:53:47+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/eb999a38-21fb-4c4b-9ae0-5f686998a585?origin=2,200,282814,,data/reports/2022Q2-mda.pdf
+2026-12-28T05:53:59+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/8bc5ea9e-c962-4f41-a1c2-8fe77dce87b3?origin=2,200,267524,,data/reports/2022Q2-financial.pdf
+2026-12-28T05:54:11+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/bff67df6-9ca6-4998-a55b-fddd02f240c5?origin=2,200,270416,,data/reports/2022Q3-financial.pdf
+2026-12-28T05:54:23+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/f6d0d816-6569-47b5-b5c4-eee315e4547a?origin=2,200,285173,,data/reports/2022Q3-mda.pdf
+2026-12-28T05:54:35+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/63663b29-7b78-4333-a2e8-f8ffede980f1?origin=2,200,362582,,data/reports/2022Q4-financial.pdf
+2026-12-28T05:54:46+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/5ff6c535-e8fb-4b65-b479-ce8fde02fa55?origin=2,200,295569,,data/reports/2022Q4-mda.pdf
+2026-12-28T05:54:58+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/91805eb1-a1b5-4350-b27b-90e4e5bc4e6d?origin=2,200,258395,,data/reports/2023Q1-mda.pdf
+2026-12-28T05:55:10+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/9ef6a7b4-3beb-4686-a345-991a4955bacc?origin=2,200,229863,,data/reports/2023Q1-financial.pdf
+2026-12-28T05:55:22+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/46b61128-26b2-46bb-84b8-3a760842aafe?origin=2,200,264504,,data/reports/2023Q2-financial.pdf
+2026-12-28T05:55:33+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/27f0b527-0dfe-4c48-9f95-3d93e0473eda?origin=2,200,283359,,data/reports/2023Q2-mda.pdf
+2026-12-28T05:55:45+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/1b777fef-fd2c-453a-a3b9-79979192389c?origin=2,200,273258,,data/reports/2023Q3-financial.pdf
+2026-12-28T05:55:57+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/2697ac85-ec00-4eff-ab0d-2f42a409e46e?origin=2,200,288496,,data/reports/2023Q3-mda.pdf
+2026-12-28T05:56:09+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/f698846c-2ac6-4ed1-8666-24aa0edea416?origin=2,200,355981,,data/reports/2023Q4-financial.pdf
+2026-12-28T05:56:20+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/532f454e-cbaa-48c1-9852-97dc1c757371?origin=2,200,315245,,data/reports/2023Q4-mda.pdf
+2026-12-28T05:56:32+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/b78fdf25-57d7-44ba-9301-ebba450ebac1?origin=2,200,277864,,data/reports/2024Q1-mda.pdf
+2026-12-28T05:56:44+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/c331eb39-cd97-43f7-b76b-85a07253e178?origin=2,200,239658,,data/reports/2024Q1-financial.pdf
+2026-12-28T05:56:56+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/5ae2c528-f1cd-4a14-92ec-f0e4e61898fe?origin=2,200,312627,,data/reports/2024Q2-mda.pdf
+2026-12-28T05:57:07+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/09004b6f-79c2-4270-9b19-23bd40242d67?origin=2,200,283623,,data/reports/2024Q2-financial.pdf
+2026-12-28T05:57:19+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/ecf6a85b-24cf-4641-b493-23826a52feef?origin=2,200,334276,,data/reports/2024Q3-mda.pdf
+2026-12-28T05:57:31+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/8df587f4-1c88-473b-ae59-f3465854dfae?origin=2,200,298095,,data/reports/2024Q3-financial.pdf
+2026-12-28T05:57:43+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/23f481ea-10fb-424b-b880-855acb088ba2?origin=2,200,379681,,data/reports/2024Q4-financial.pdf
+2026-12-28T05:57:55+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/3a4fc092-f1a5-4e7a-bd88-c81e69c6c520?origin=2,200,343436,,data/reports/2024Q4-mda.pdf
+2026-12-28T05:58:06+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/9cd7f8b4-e6dd-4a0a-a759-5ef6890116e5?origin=2,200,268138,,data/reports/2025Q1-financial.pdf
+2026-12-28T05:58:19+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/ac6ba034-a655-4923-90eb-c6f93fe22122?origin=2,200,281138,,data/reports/2025Q1-mda.pdf
+2026-12-28T05:58:30+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/cc6da90b-16a4-469e-bad4-ba5d707a2947?origin=2,200,348170,,data/reports/2025Q3-mda.pdf
+2026-12-28T05:58:42+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/b55f9bdc-84b1-48d7-be85-79496959f90a?origin=2,200,340926,,data/reports/2025Q3-financial.pdf
+2026-12-28T05:58:54+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/82d3d7ec-733f-6a4e-6190-9eaf17720c1d?origin=2,200,434063,,data/reports/2025Q4-financial.pdf
+2026-12-28T05:59:06+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/d69792e6-7347-3eb0-ec16-7028ce5f53a4?origin=2,200,581577,,data/reports/2025Q4-mda.pdf
+2026-12-28T05:59:19+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/d7b6d750-fd55-2d91-19a3-7d8dfe18361d?origin=2,200,1134020,,data/reports/2026Q1-financial.pdf
+2026-12-28T05:59:31+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/de9a9fea-2ecc-0f3f-c170-b593d41bb5f4?origin=2,200,1010776,,data/reports/2026Q1-mda.pdf
+2026-12-28T05:59:43+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/2e3df523-c8f6-e99c-8df9-127f468b0e5b?origin=2,200,351009,,data/reports/2026Q2-mda.pdf
+2026-12-28T05:59:55+00:00,api.mziq.com,GET,https://api.mziq.com/mzfilemanager/v2/d/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/13d4c04f-b3f0-d288-47f3-485e1f0f694b?origin=2,200,354306,,data/reports/2026Q2-financial.pdf
+2026-12-28T05:59:57+00:00,filemanager-cdn.mziq.com,GET,https://filemanager-cdn.mziq.com/published/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/f691bf65-2e14-4448-bd90-ee90939d13d0,200,379378,"Tue, 17 Nov 2026 00:43:30 GMT",data/reports/2026Q3-financial.pdf
+2026-12-28T06:00:08+00:00,filemanager-cdn.mziq.com,GET,https://filemanager-cdn.mziq.com/published/68d5ec6c-bcab-4bff-ab8a-c4629c3c6092/391860f9-7dfa-4cbd-8ea7-c482649b4212,200,346007,"Tue, 17 Nov 2026 00:42:05 GMT",data/reports/2026Q3-mda.pdf
