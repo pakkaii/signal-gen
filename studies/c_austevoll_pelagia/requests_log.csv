@@ -1,0 +1,31 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2026-12-28T10:46:33+00:00,www.fiskeridir.no,GET,https://www.fiskeridir.no/robots.txt,200,135,,data/robots.txt
+2026-12-28T10:46:44+00:00,www.fiskeridir.no,GET,https://www.fiskeridir.no/statistikk-tall-og-analyse/lisens-for-bruk-av-fiskeridirektoratets-data,200,21707,,data/licence.html
+2026-12-28T10:46:58+00:00,register.fiskeridir.no,GET,https://register.fiskeridir.no/uttrekk/fangstdata_2014.csv.zip,200,50054915,"Thu, 12 Dec 2019 12:43:30 GMT",data/raw/fangst_2014.zip
+2026-12-28T10:47:13+00:00,register.fiskeridir.no,GET,https://register.fiskeridir.no/uttrekk/fangstdata_2015.csv.zip,200,46148270,"Thu, 12 Dec 2019 12:49:41 GMT",data/raw/fangst_2015.zip
+2026-12-28T10:47:14+00:00,quartr,CALL,search_companies Austevoll Seafood,answered,,,
+2026-12-28T10:47:27+00:00,register.fiskeridir.no,GET,https://register.fiskeridir.no/uttrekk/fangstdata_2017.csv.zip,200,55006728,"Tue, 06 Aug 2024 11:35:12 GMT",data/raw/fangst_2017.zip
+2026-12-28T10:47:29+00:00,quartr,CALL,list_documents reports and slides 2024 on,answered,,,
+2026-12-28T10:47:29+00:00,quartr,CALL,list_documents slides to March 2024,answered,,,
+2026-12-28T10:47:42+00:00,register.fiskeridir.no,GET,https://register.fiskeridir.no/uttrekk/fangstdata_2018.csv.zip,200,60224309,"Tue, 06 Aug 2024 11:35:13 GMT",data/raw/fangst_2018.zip
+2026-12-28T10:47:56+00:00,register.fiskeridir.no,GET,https://register.fiskeridir.no/uttrekk/fangstdata_2020.csv.zip,200,44234729,"Wed, 04 Dec 2024 09:58:32 GMT",data/raw/fangst_2020.zip
+2026-12-28T10:48:08+00:00,quartr,CALL,list_documents slides to February 2017,answered,,,
+2026-12-28T10:48:11+00:00,register.fiskeridir.no,GET,https://register.fiskeridir.no/uttrekk/fangstdata_2021.csv.zip,200,61826991,"Tue, 06 Aug 2024 04:45:06 GMT",data/raw/fangst_2021.zip
+2026-12-28T10:48:29+00:00,register.fiskeridir.no,GET,https://register.fiskeridir.no/uttrekk/fangstdata_2022.csv.zip,200,53860217,"Fri, 03 Jan 2025 05:15:02 GMT",data/raw/fangst_2022.zip
+2026-12-28T10:48:44+00:00,register.fiskeridir.no,GET,https://register.fiskeridir.no/uttrekk/fangstdata_2023.csv.zip,200,54943248,"Tue, 27 Jan 2026 05:15:03 GMT",data/raw/fangst_2023.zip
+2026-12-28T10:48:58+00:00,register.fiskeridir.no,GET,https://register.fiskeridir.no/uttrekk/fangstdata_2025.csv.zip,200,50580957,"Mon, 28 Dec 2026 05:15:04 GMT",data/raw/fangst_2025.zip
+2026-12-28T10:50:24+00:00,register.fiskeridir.no,GET,https://register.fiskeridir.no/uttrekk/fangstdata_2013.csv.zip,200,48125095,"Thu, 12 Dec 2019 12:31:49 GMT",data/raw/fangst_2013.zip
+2026-12-28T10:51:18+00:00,quartr,CALL,search_documents Pelagia plants and Shetland (reports),answered,,,
+2026-12-28T10:51:18+00:00,quartr,CALL,"read_document 185352 page 13 (annual report 2016, text on Pelagia)",answered,,,
+2026-12-28T10:51:18+00:00,quartr,CALL,"search_documents layout of the volume slide, two decks",answered,,,
+2026-12-28T10:51:40+00:00,quartr,CALL,search_documents quota slides,answered,,,
+2026-12-28T10:52:01+00:00,www.fiskeridir.no,GET,https://www.fiskeridir.no/yrkesfiske/reguleringsmotet/reguleringsmote-november-2025/_/attachment/inline/b8aa329b-2fc8-4425-aaf5-5e84d697b8fa:c30656e96e8f9be539fc6da6cf4c82df653384c9/sak-21-2025-nvgsild.pdf,200,618629,,data/q/nvg25.pdf
+2026-12-28T10:52:13+00:00,www.fiskeridir.no,GET,https://www.fiskeridir.no/yrkesfiske/reguleringsmotet/reguleringsmote-november-2025/_/attachment/inline/9a442dfe-91cd-4c0d-8243-d2a2af9a8980:139438351254beabb63ec6470f302139e7e0a1c9/sak-23-2025-sild-nordsjoen-skagerrak.pdf,200,845320,,data/q/ns25.pdf
+2026-12-28T10:52:24+00:00,www.fiskeridir.no,GET,https://www.fiskeridir.no/yrkesfiske/reguleringsmotet/reguleringsmote-november-2025/_/attachment/inline/3d6dbb60-8ba5-445d-99f9-a623a59fbbfe:6646e8fc54df6910205da767af526d85960eb644/Forslag%20til%20regulering%20av%20fisket%20etter%20makrell%20i%202026.pdf,200,318498,,data/q/mak25.pdf
+2026-12-28T10:52:35+00:00,asd.ices.dk,GET,https://asd.ices.dk/robots.txt,404,0,,
+2026-12-28T10:52:36+00:00,ices-library.figshare.com,GET,https://ices-library.figshare.com/robots.txt,202,0,,
+2026-12-28T10:52:46+00:00,asd.ices.dk,GET,https://asd.ices.dk/viewAdvice/3969,200,78126,,data/q/v3969.html
+2026-12-28T10:53:09+00:00,www.hav.fo,GET,https://www.hav.fo/robots.txt,200,168,,
+2026-12-28T10:53:24+00:00,www.hav.fo,GET,https://www.hav.fo/wp-content/uploads/2025/09/ICES_makrel_mac.27.nea_2025.pdf,200,660424,"Tue, 30 Sep 2025 10:24:19 GMT",data/q/mac.pdf
+2026-12-28T10:53:35+00:00,www.hav.fo,GET,https://www.hav.fo/wp-content/uploads/2025/09/ICES_Nordhavssild_her.27.1-24a514a_2025.pdf,200,652903,"Tue, 30 Sep 2025 10:24:17 GMT",data/q/her.pdf
+2026-12-28T10:53:54+00:00,www.regjeringen.no,GET,https://www.regjeringen.no/robots.txt,403,3000,,
