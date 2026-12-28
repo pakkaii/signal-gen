@@ -1,0 +1,270 @@
+
+================ frozen formula again
+
+### grade A: 15 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = budget, usual split, else average of last 4; ours 8.2% / rival 6.0%; won 8 of 15; last 8: won 4, 4.0% / 4.5%; medians 4.7% / 6.1% -> skip; lost ['2019Q3', '2024Q2', '2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won  8 last8 4 rival 6.0% (ours 8.2%)
+      budget, usual split, else average of last 4 | fixed price                n=15 won  8 last8 4 rival 6.0% (ours 8.2%)
+      budget, usual split, else year ago                                       n=15 won  8 last8 4 rival 6.0% (ours 8.2%)
+  miss as % of the average quarter: hardest = budget, usual split, else average of last 4; ours 6.4% / rival 5.7%; won 8 of 15; last 8: won 4, 4.4% / 5.0%; medians 4.6% / 3.8% -> skip; lost ['2019Q3', '2024Q2', '2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won  8 last8 4 rival 5.7% (ours 6.4%)
+      budget, usual split, else average of last 4 | fixed price                n=15 won  8 last8 4 rival 5.7% (ours 6.4%)
+      budget, usual split, else year ago                                       n=15 won  8 last8 4 rival 5.7% (ours 6.4%)
+  GRADE (lower of the two): skip
+
+### grade B: 15 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = last quarter x gas sold; ours 8.2% / rival 5.2%; won 8 of 15; last 8: won 4, 4.0% / 4.1%; medians 4.7% / 3.3% -> skip; lost ['2019Q1', '2019Q3', '2024Q2', '2024Q4', '2025Q2', '2025Q3', '2026Q1']
+      last quarter x gas sold                                                  n=15 won  8 last8 4 rival 5.2% (ours 8.2%)
+      ours, power unchanged                                                    n=15 won 11 last8 6 rival 5.9% (ours 8.2%)
+      ours, all but power moves with gas                                       n=15 won  7 last8 3 rival 8.2% (ours 8.2%)
+      ours, half the gas at the fixed price                                    n=15 won  0 last8 0 rival 8.2% (ours 8.2%)
+      ours, all gas at the fixed price                                         n=15 won  1 last8 0 rival 8.3% (ours 8.2%)
+      year ago x gas sold                                                      n=15 won  9 last8 5 rival 8.5% (ours 8.2%)
+      ours, average gas price of the last 4                                    n=15 won  9 last8 4 rival 8.8% (ours 8.2%)
+      ours plus World Bank step                                                n=15 won 10 last8 7 rival 8.9% (ours 8.2%)
+      ours without the fixed-price step                                        n=15 won  2 last8 0 rival 9.0% (ours 8.2%)
+      half ours, half ours on the year-ago quarter                             n=15 won  9 last8 4 rival 9.1% (ours 8.2%)
+      ours built on the year-ago quarter                                       n=15 won  9 last8 4 rival 11.0% (ours 8.2%)
+  miss as % of the average quarter: hardest = last quarter x gas sold; ours 6.4% / rival 5.0%; won 8 of 15; last 8: won 4, 4.4% / 4.3%; medians 4.6% / 3.6% -> skip; lost ['2019Q1', '2019Q3', '2024Q2', '2024Q4', '2025Q2', '2025Q3', '2026Q1']
+      last quarter x gas sold                                                  n=15 won  8 last8 4 rival 5.0% (ours 6.4%)
+      ours, power unchanged                                                    n=15 won 11 last8 6 rival 5.6% (ours 6.4%)
+      ours, all but power moves with gas                                       n=15 won  7 last8 3 rival 6.3% (ours 6.4%)
+      ours, half the gas at the fixed price                                    n=15 won  0 last8 0 rival 6.4% (ours 6.4%)
+      ours, all gas at the fixed price                                         n=15 won  1 last8 0 rival 6.5% (ours 6.4%)
+      ours without the fixed-price step                                        n=15 won  2 last8 0 rival 6.9% (ours 6.4%)
+      ours, average gas price of the last 4                                    n=15 won  9 last8 4 rival 7.3% (ours 6.4%)
+      ours plus World Bank step                                                n=15 won 10 last8 7 rival 7.4% (ours 6.4%)
+      half ours, half ours on the year-ago quarter                             n=15 won  9 last8 4 rival 7.5% (ours 6.4%)
+      year ago x gas sold                                                      n=15 won  9 last8 5 rival 8.6% (ours 6.4%)
+      ours built on the year-ago quarter                                       n=15 won  9 last8 4 rival 9.4% (ours 6.4%)
+  GRADE (lower of the two): skip
+
+### blind quarters: 7 quarters 2019Q1 to 2025Q4
+  miss as % of the quarter itself: hardest = half budget (usual split), half year ago | fixed price; ours 10.8% / rival 7.0%; won 5 of 7; last 8: won 5, 10.8% / 7.0%; medians 4.7% / 6.1% -> too few; lost ['2019Q3', '2024Q3']
+      half budget (usual split), half year ago | fixed price                   n=7 won  5 last8 5 rival 7.0% (ours 10.8%)
+  miss as % of the average quarter: hardest = half budget (usual split), half year ago | fixed price; ours 7.9% / rival 6.7%; won 5 of 7; last 8: won 5, 7.9% / 6.7%; medians 5.1% / 5.0% -> too few; lost ['2019Q3', '2024Q3']
+      half budget (usual split), half year ago | fixed price                   n=7 won  5 last8 5 rival 6.7% (ours 7.9%)
+  GRADE (lower of the two): too few
+  leaving one out: ['2019Q3 -> caution']
+  ours, miss by quarter: 2019Q1 -4.7%, 2019Q2 +1.1%, 2019Q3 +55.9%, 2019Q4 +0.2%, 2024Q1 +0.2%, 2024Q2 +21.1%, 2024Q3 -8.1%, 2024Q4 -4.9%, 2025Q1 +0.1%, 2025Q2 +5.9%, 2025Q3 +0.7%, 2025Q4 +0.5%, 2026Q1 -7.9%, 2026Q2 +10.0%, 2026Q3 -1.7%
+
+================ amended: idle plant
+
+### grade A: 15 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = budget, usual split, else average of last 4; ours 4.6% / rival 6.0%; won 9 of 15; last 8: won 4, 4.0% / 4.5%; medians 2.1% / 6.1% -> caution; lost ['2024Q2', '2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won  9 last8 4 rival 6.0% (ours 4.6%)
+      budget, usual split, else average of last 4 | fixed price                n=15 won  9 last8 4 rival 6.0% (ours 4.6%)
+      budget, usual split, else year ago                                       n=15 won  9 last8 4 rival 6.0% (ours 4.6%)
+  miss as % of the average quarter: hardest = budget, usual split, else average of last 4; ours 4.6% / rival 5.7%; won 9 of 15; last 8: won 4, 4.4% / 5.0%; medians 1.7% / 3.8% -> caution; lost ['2024Q2', '2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won  9 last8 4 rival 5.7% (ours 4.6%)
+      budget, usual split, else average of last 4 | fixed price                n=15 won  9 last8 4 rival 5.7% (ours 4.6%)
+      budget, usual split, else year ago                                       n=15 won  9 last8 4 rival 5.7% (ours 4.6%)
+  GRADE (lower of the two): caution
+
+### grade B: 15 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = ours, half the gas at the fixed price; ours 4.6% / rival 4.6%; won 0 of 15; last 8: won 0, 4.0% / 4.0%; medians 2.1% / 2.1% -> skip; lost ['2019Q1', '2019Q2', '2019Q3', '2019Q4', '2024Q1', '2024Q2', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q3', '2025Q4', '2026Q1', '2026Q2', '2026Q3']
+      ours, half the gas at the fixed price                                    n=15 won  0 last8 0 rival 4.6% (ours 4.6%)
+      ours, all but power moves with gas                                       n=15 won  8 last8 3 rival 4.8% (ours 4.6%)
+      ours without the fixed-price step                                        n=15 won  1 last8 0 rival 5.1% (ours 4.6%)
+      last quarter x gas sold                                                  n=15 won  9 last8 4 rival 5.2% (ours 4.6%)
+      ours, all gas at the fixed price                                         n=15 won  2 last8 0 rival 5.2% (ours 4.6%)
+      ours, power unchanged                                                    n=15 won 12 last8 6 rival 5.9% (ours 4.6%)
+      half ours, half ours on the year-ago quarter                             n=15 won 10 last8 4 rival 6.3% (ours 4.6%)
+      ours, average gas price of the last 4                                    n=15 won 10 last8 4 rival 6.3% (ours 4.6%)
+      ours plus World Bank step                                                n=15 won 11 last8 7 rival 7.1% (ours 4.6%)
+      year ago x gas sold                                                      n=15 won 10 last8 5 rival 8.5% (ours 4.6%)
+      ours built on the year-ago quarter                                       n=15 won 10 last8 4 rival 8.8% (ours 4.6%)
+  miss as % of the average quarter: hardest = ours, all but power moves with gas; ours 4.6% / rival 4.6%; won 8 of 15; last 8: won 3, 4.4% / 3.6%; medians 1.7% / 2.8% -> skip; lost ['2019Q1', '2024Q2', '2024Q4', '2025Q2', '2025Q3', '2026Q1', '2026Q2']
+      ours, all but power moves with gas                                       n=15 won  8 last8 3 rival 4.6% (ours 4.6%)
+      ours, half the gas at the fixed price                                    n=15 won  0 last8 0 rival 4.6% (ours 4.6%)
+      ours without the fixed-price step                                        n=15 won  1 last8 0 rival 4.9% (ours 4.6%)
+      last quarter x gas sold                                                  n=15 won  9 last8 4 rival 5.0% (ours 4.6%)
+      ours, all gas at the fixed price                                         n=15 won  2 last8 0 rival 5.0% (ours 4.6%)
+      ours, power unchanged                                                    n=15 won 12 last8 6 rival 5.6% (ours 4.6%)
+      half ours, half ours on the year-ago quarter                             n=15 won 10 last8 4 rival 6.0% (ours 4.6%)
+      ours, average gas price of the last 4                                    n=15 won 10 last8 4 rival 6.0% (ours 4.6%)
+      ours plus World Bank step                                                n=15 won 11 last8 7 rival 6.5% (ours 4.6%)
+      ours built on the year-ago quarter                                       n=15 won 10 last8 4 rival 8.3% (ours 4.6%)
+      year ago x gas sold                                                      n=15 won 10 last8 5 rival 8.6% (ours 4.6%)
+  GRADE (lower of the two): skip
+
+### blind quarters: 7 quarters 2019Q1 to 2025Q4
+  miss as % of the quarter itself: hardest = half budget (usual split), half year ago | fixed price; ours 3.1% / rival 7.0%; won 6 of 7; last 8: won 6, 3.1% / 7.0%; medians 2.1% / 6.1% -> too few; lost ['2024Q3']
+      half budget (usual split), half year ago | fixed price                   n=7 won  6 last8 6 rival 7.0% (ours 3.1%)
+  miss as % of the average quarter: hardest = half budget (usual split), half year ago | fixed price; ours 3.4% / rival 6.7%; won 6 of 7; last 8: won 6, 3.4% / 6.7%; medians 1.2% / 5.0% -> too few; lost ['2024Q3']
+      half budget (usual split), half year ago | fixed price                   n=7 won  6 last8 6 rival 6.7% (ours 3.4%)
+  GRADE (lower of the two): too few
+  leaving one out: ['2019Q2 -> skip', '2019Q4 -> skip', '2024Q1 -> skip', '2025Q4 -> skip']
+  ours, miss by quarter: 2019Q1 -4.7%, 2019Q2 +1.1%, 2019Q3 -2.1%, 2019Q4 +0.2%, 2024Q1 +0.2%, 2024Q2 +21.1%, 2024Q3 -8.1%, 2024Q4 -4.9%, 2025Q1 +0.1%, 2025Q2 +5.9%, 2025Q3 +0.7%, 2025Q4 +0.5%, 2026Q1 -7.9%, 2026Q2 +10.0%, 2026Q3 -1.7%
+
+================ price known at once, frozen formula
+
+### grade A: 15 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = budget, usual split, else average of last 4; ours 6.6% / rival 6.0%; won 9 of 15; last 8: won 4, 3.3% / 4.5%; medians 2.9% / 6.1% -> skip; lost ['2019Q3', '2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won  9 last8 4 rival 6.0% (ours 6.6%)
+      budget, usual split, else average of last 4 | fixed price                n=15 won  9 last8 4 rival 6.0% (ours 6.6%)
+      budget, usual split, else year ago                                       n=15 won  9 last8 4 rival 6.0% (ours 6.6%)
+  miss as % of the average quarter: hardest = budget, usual split, else average of last 4; ours 5.0% / rival 5.7%; won 9 of 15; last 8: won 4, 3.7% / 5.0%; medians 2.7% / 3.8% -> caution; lost ['2019Q3', '2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won  9 last8 4 rival 5.7% (ours 5.0%)
+      budget, usual split, else average of last 4 | fixed price                n=15 won  9 last8 4 rival 5.7% (ours 5.0%)
+      budget, usual split, else year ago                                       n=15 won  9 last8 4 rival 5.7% (ours 5.0%)
+  GRADE (lower of the two): skip
+
+### grade B: 15 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = ours, power unchanged; ours 6.6% / rival 4.3%; won 11 of 15; last 8: won 6, 3.3% / 4.2%; medians 2.9% / 4.0% -> skip; lost ['2019Q1', '2019Q3', '2024Q4', '2026Q1']
+      ours, power unchanged                                                    n=15 won 11 last8 6 rival 4.3% (ours 6.6%)
+      last quarter x gas sold                                                  n=15 won  9 last8 4 rival 5.2% (ours 6.6%)
+      ours, all gas at the fixed price                                         n=15 won  1 last8 0 rival 6.5% (ours 6.6%)
+      ours, all but power moves with gas                                       n=15 won  7 last8 3 rival 6.6% (ours 6.6%)
+      ours, average gas price of the last 4                                    n=15 won  9 last8 4 rival 7.2% (ours 6.6%)
+      ours, half the gas at the fixed price                                    n=15 won  2 last8 1 rival 7.3% (ours 6.6%)
+      ours plus World Bank step                                                n=15 won 10 last8 7 rival 7.4% (ours 6.6%)
+      half ours, half ours on the year-ago quarter                             n=15 won  9 last8 4 rival 7.6% (ours 6.6%)
+      year ago x gas sold                                                      n=15 won 11 last8 6 rival 8.5% (ours 6.6%)
+      ours without the fixed-price step                                        n=15 won  4 last8 1 rival 9.0% (ours 6.6%)
+      ours built on the year-ago quarter                                       n=15 won  9 last8 4 rival 9.4% (ours 6.6%)
+  miss as % of the average quarter: hardest = ours, power unchanged; ours 5.0% / rival 4.1%; won 11 of 15; last 8: won 6, 3.7% / 4.5%; medians 2.7% / 3.1% -> skip; lost ['2019Q1', '2019Q3', '2024Q4', '2026Q1']
+      ours, power unchanged                                                    n=15 won 11 last8 6 rival 4.1% (ours 5.0%)
+      ours, all but power moves with gas                                       n=15 won  7 last8 3 rival 4.8% (ours 5.0%)
+      ours, all gas at the fixed price                                         n=15 won  1 last8 0 rival 4.9% (ours 5.0%)
+      last quarter x gas sold                                                  n=15 won  9 last8 4 rival 5.0% (ours 5.0%)
+      ours, half the gas at the fixed price                                    n=15 won  2 last8 1 rival 5.6% (ours 5.0%)
+      ours, average gas price of the last 4                                    n=15 won  9 last8 4 rival 5.9% (ours 5.0%)
+      ours plus World Bank step                                                n=15 won 10 last8 7 rival 6.0% (ours 5.0%)
+      half ours, half ours on the year-ago quarter                             n=15 won  9 last8 4 rival 6.0% (ours 5.0%)
+      ours without the fixed-price step                                        n=15 won  4 last8 1 rival 6.9% (ours 5.0%)
+      ours built on the year-ago quarter                                       n=15 won  9 last8 4 rival 8.0% (ours 5.0%)
+      year ago x gas sold                                                      n=15 won 11 last8 6 rival 8.6% (ours 5.0%)
+  GRADE (lower of the two): skip
+
+### blind quarters: 7 quarters 2019Q1 to 2025Q4
+  miss as % of the quarter itself: hardest = half budget (usual split), half year ago | fixed price; ours 10.8% / rival 7.0%; won 5 of 7; last 8: won 5, 10.8% / 7.0%; medians 4.7% / 6.1% -> too few; lost ['2019Q3', '2024Q3']
+      half budget (usual split), half year ago | fixed price                   n=7 won  5 last8 5 rival 7.0% (ours 10.8%)
+  miss as % of the average quarter: hardest = half budget (usual split), half year ago | fixed price; ours 7.9% / rival 6.7%; won 5 of 7; last 8: won 5, 7.9% / 6.7%; medians 5.1% / 5.0% -> too few; lost ['2019Q3', '2024Q3']
+      half budget (usual split), half year ago | fixed price                   n=7 won  5 last8 5 rival 6.7% (ours 7.9%)
+  GRADE (lower of the two): too few
+  leaving one out: ['2019Q3 -> caution']
+  ours, miss by quarter: 2019Q1 -4.7%, 2019Q2 +1.1%, 2019Q3 +55.9%, 2019Q4 +0.2%, 2024Q1 +0.2%, 2024Q2 +2.9%, 2024Q3 -8.1%, 2024Q4 -4.9%, 2025Q1 +0.1%, 2025Q2 +5.9%, 2025Q3 +0.7%, 2025Q4 +0.5%, 2026Q1 -7.9%, 2026Q2 +4.7%, 2026Q3 -1.7%
+
+================ amended and price known at once
+
+### grade A: 15 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = budget, usual split, else average of last 4; ours 3.0% / rival 6.0%; won 10 of 15; last 8: won 4, 3.3% / 4.5%; medians 2.1% / 6.1% -> caution; lost ['2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won 10 last8 4 rival 6.0% (ours 3.0%)
+      budget, usual split, else average of last 4 | fixed price                n=15 won 10 last8 4 rival 6.0% (ours 3.0%)
+      budget, usual split, else year ago                                       n=15 won 10 last8 4 rival 6.0% (ours 3.0%)
+  miss as % of the average quarter: hardest = budget, usual split, else average of last 4; ours 3.1% / rival 5.7%; won 10 of 15; last 8: won 4, 3.7% / 5.0%; medians 1.7% / 3.8% -> caution; lost ['2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won 10 last8 4 rival 5.7% (ours 3.1%)
+      budget, usual split, else average of last 4 | fixed price                n=15 won 10 last8 4 rival 5.7% (ours 3.1%)
+      budget, usual split, else year ago                                       n=15 won 10 last8 4 rival 5.7% (ours 3.1%)
+  GRADE (lower of the two): caution
+
+### grade B: 15 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = ours, all but power moves with gas; ours 3.0% / rival 3.3%; won 8 of 15; last 8: won 3, 3.3% / 2.6%; medians 2.1% / 3.0% -> skip; lost ['2019Q1', '2024Q2', '2024Q4', '2025Q2', '2025Q3', '2026Q1', '2026Q2']
+      ours, all but power moves with gas                                       n=15 won  8 last8 3 rival 3.3% (ours 3.0%)
+      ours, all gas at the fixed price                                         n=15 won  2 last8 0 rival 3.5% (ours 3.0%)
+      ours, half the gas at the fixed price                                    n=15 won  2 last8 1 rival 3.7% (ours 3.0%)
+      ours, power unchanged                                                    n=15 won 12 last8 6 rival 4.3% (ours 3.0%)
+      half ours, half ours on the year-ago quarter                             n=15 won 10 last8 4 rival 4.7% (ours 3.0%)
+      ours, average gas price of the last 4                                    n=15 won 10 last8 4 rival 4.7% (ours 3.0%)
+      ours without the fixed-price step                                        n=15 won  3 last8 1 rival 5.1% (ours 3.0%)
+      last quarter x gas sold                                                  n=15 won 10 last8 4 rival 5.2% (ours 3.0%)
+      ours plus World Bank step                                                n=15 won 11 last8 7 rival 5.6% (ours 3.0%)
+      ours built on the year-ago quarter                                       n=15 won 10 last8 4 rival 7.2% (ours 3.0%)
+      year ago x gas sold                                                      n=15 won 12 last8 6 rival 8.5% (ours 3.0%)
+  miss as % of the average quarter: hardest = ours, all but power moves with gas; ours 3.1% / rival 3.1%; won 8 of 15; last 8: won 3, 3.7% / 2.9%; medians 1.7% / 2.2% -> skip; lost ['2019Q1', '2024Q2', '2024Q4', '2025Q2', '2025Q3', '2026Q1', '2026Q2']
+      ours, all but power moves with gas                                       n=15 won  8 last8 3 rival 3.1% (ours 3.1%)
+      ours, all gas at the fixed price                                         n=15 won  2 last8 0 rival 3.3% (ours 3.1%)
+      ours, half the gas at the fixed price                                    n=15 won  2 last8 1 rival 3.8% (ours 3.1%)
+      ours, power unchanged                                                    n=15 won 12 last8 6 rival 4.1% (ours 3.1%)
+      half ours, half ours on the year-ago quarter                             n=15 won 10 last8 4 rival 4.6% (ours 3.1%)
+      ours, average gas price of the last 4                                    n=15 won 10 last8 4 rival 4.6% (ours 3.1%)
+      ours without the fixed-price step                                        n=15 won  3 last8 1 rival 4.9% (ours 3.1%)
+      last quarter x gas sold                                                  n=15 won 10 last8 4 rival 5.0% (ours 3.1%)
+      ours plus World Bank step                                                n=15 won 11 last8 7 rival 5.1% (ours 3.1%)
+      ours built on the year-ago quarter                                       n=15 won 10 last8 4 rival 6.9% (ours 3.1%)
+      year ago x gas sold                                                      n=15 won 12 last8 6 rival 8.6% (ours 3.1%)
+  GRADE (lower of the two): skip
+
+### blind quarters: 7 quarters 2019Q1 to 2025Q4
+  miss as % of the quarter itself: hardest = half budget (usual split), half year ago | fixed price; ours 3.1% / rival 7.0%; won 6 of 7; last 8: won 6, 3.1% / 7.0%; medians 2.1% / 6.1% -> too few; lost ['2024Q3']
+      half budget (usual split), half year ago | fixed price                   n=7 won  6 last8 6 rival 7.0% (ours 3.1%)
+  miss as % of the average quarter: hardest = half budget (usual split), half year ago | fixed price; ours 3.4% / rival 6.7%; won 6 of 7; last 8: won 6, 3.4% / 6.7%; medians 1.2% / 5.0% -> too few; lost ['2024Q3']
+      half budget (usual split), half year ago | fixed price                   n=7 won  6 last8 6 rival 6.7% (ours 3.4%)
+  GRADE (lower of the two): too few
+  leaving one out: never changes
+  ours, miss by quarter: 2019Q1 -4.7%, 2019Q2 +1.1%, 2019Q3 -2.1%, 2019Q4 +0.2%, 2024Q1 +0.2%, 2024Q2 +2.9%, 2024Q3 -8.1%, 2024Q4 -4.9%, 2025Q1 +0.1%, 2025Q2 +5.9%, 2025Q3 +0.7%, 2025Q4 +0.5%, 2026Q1 -7.9%, 2026Q2 +4.7%, 2026Q3 -1.7%
+
+================ other reading of 2026
+
+### grade A: 15 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = budget, usual split, else average of last 4; ours 8.9% / rival 6.0%; won 8 of 15; last 8: won 4, 5.3% / 4.5%; medians 4.7% / 6.1% -> skip; lost ['2019Q3', '2024Q2', '2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won  8 last8 4 rival 6.0% (ours 8.9%)
+      budget, usual split, else average of last 4 | fixed price                n=15 won  8 last8 4 rival 6.0% (ours 8.9%)
+      budget, usual split, else year ago                                       n=15 won  8 last8 4 rival 6.0% (ours 8.9%)
+  miss as % of the average quarter: hardest = budget, usual split, else average of last 4; ours 7.1% / rival 5.7%; won 8 of 15; last 8: won 4, 5.7% / 5.0%; medians 4.6% / 3.8% -> skip; lost ['2019Q3', '2024Q2', '2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won  8 last8 4 rival 5.7% (ours 7.1%)
+      budget, usual split, else average of last 4 | fixed price                n=15 won  8 last8 4 rival 5.7% (ours 7.1%)
+      budget, usual split, else year ago                                       n=15 won  8 last8 4 rival 5.7% (ours 7.1%)
+  GRADE (lower of the two): skip
+
+### grade B: 15 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = last quarter x gas sold; ours 8.9% / rival 5.2%; won 7 of 15; last 8: won 3, 5.3% / 4.1%; medians 4.7% / 3.3% -> skip; lost ['2019Q1', '2019Q3', '2024Q2', '2024Q4', '2025Q2', '2025Q3', '2026Q1', '2026Q2']
+      last quarter x gas sold                                                  n=15 won  7 last8 3 rival 5.2% (ours 8.9%)
+      ours, power unchanged                                                    n=15 won 11 last8 6 rival 6.6% (ours 8.9%)
+      year ago x gas sold                                                      n=15 won  9 last8 5 rival 8.5% (ours 8.9%)
+      ours, half the gas at the fixed price                                    n=15 won  0 last8 0 rival 8.7% (ours 8.9%)
+      ours, all but power moves with gas                                       n=15 won  8 last8 4 rival 9.0% (ours 8.9%)
+      ours without the fixed-price step                                        n=15 won  2 last8 0 rival 9.0% (ours 8.9%)
+      ours, all gas at the fixed price                                         n=15 won  2 last8 1 rival 9.2% (ours 8.9%)
+      ours, average gas price of the last 4                                    n=15 won  9 last8 4 rival 9.3% (ours 8.9%)
+      ours plus World Bank step                                                n=15 won 10 last8 7 rival 9.6% (ours 8.9%)
+      half ours, half ours on the year-ago quarter                             n=15 won  9 last8 4 rival 9.8% (ours 8.9%)
+      ours built on the year-ago quarter                                       n=15 won  9 last8 4 rival 11.5% (ours 8.9%)
+  miss as % of the average quarter: hardest = last quarter x gas sold; ours 7.1% / rival 5.0%; won 7 of 15; last 8: won 3, 5.7% / 4.3%; medians 4.6% / 3.6% -> skip; lost ['2019Q1', '2019Q3', '2024Q2', '2024Q4', '2025Q2', '2025Q3', '2026Q1', '2026Q2']
+      last quarter x gas sold                                                  n=15 won  7 last8 3 rival 5.0% (ours 7.1%)
+      ours, power unchanged                                                    n=15 won 11 last8 6 rival 6.3% (ours 7.1%)
+      ours, half the gas at the fixed price                                    n=15 won  0 last8 0 rival 6.9% (ours 7.1%)
+      ours without the fixed-price step                                        n=15 won  2 last8 0 rival 6.9% (ours 7.1%)
+      ours, all but power moves with gas                                       n=15 won  8 last8 4 rival 7.1% (ours 7.1%)
+      ours, all gas at the fixed price                                         n=15 won  2 last8 1 rival 7.4% (ours 7.1%)
+      ours, average gas price of the last 4                                    n=15 won  9 last8 4 rival 7.9% (ours 7.1%)
+      half ours, half ours on the year-ago quarter                             n=15 won  9 last8 4 rival 8.1% (ours 7.1%)
+      ours plus World Bank step                                                n=15 won 10 last8 7 rival 8.2% (ours 7.1%)
+      year ago x gas sold                                                      n=15 won  9 last8 5 rival 8.6% (ours 7.1%)
+      ours built on the year-ago quarter                                       n=15 won  9 last8 4 rival 10.0% (ours 7.1%)
+  GRADE (lower of the two): skip
+
+### blind quarters: 7 quarters 2019Q1 to 2025Q4
+  miss as % of the quarter itself: hardest = half budget (usual split), half year ago | fixed price; ours 10.8% / rival 7.0%; won 5 of 7; last 8: won 5, 10.8% / 7.0%; medians 4.7% / 6.1% -> too few; lost ['2019Q3', '2024Q3']
+      half budget (usual split), half year ago | fixed price                   n=7 won  5 last8 5 rival 7.0% (ours 10.8%)
+  miss as % of the average quarter: hardest = half budget (usual split), half year ago | fixed price; ours 7.9% / rival 6.7%; won 5 of 7; last 8: won 5, 7.9% / 6.7%; medians 5.1% / 5.0% -> too few; lost ['2019Q3', '2024Q3']
+      half budget (usual split), half year ago | fixed price                   n=7 won  5 last8 5 rival 6.7% (ours 7.9%)
+  GRADE (lower of the two): too few
+  leaving one out: never changes
+  ours, miss by quarter: 2019Q1 -4.7%, 2019Q2 +1.1%, 2019Q3 +55.9%, 2019Q4 +0.2%, 2024Q1 +0.2%, 2024Q2 +21.1%, 2024Q3 -8.1%, 2024Q4 -4.9%, 2025Q1 +0.1%, 2025Q2 +5.9%, 2025Q3 +0.7%, 2025Q4 +0.5%, 2026Q1 -7.9%, 2026Q2 +21.0%, 2026Q3 -1.7%
+
+================ how much of our miss sits in each line (frozen formula), million lei: gas, power, rest
+  2019Q1  gas before price step    -100  power      +5  rest     -19
+  2019Q2  gas before price step     -12  power      -4  rest    +119
+  2019Q3  gas before price step     +75  power    +531  rest     -58
+  2024Q1  gas before price step     +36  power     -12  rest     -20
+  2024Q2  gas before price step    +325  power      +7  rest     +12
+  2024Q3  gas before price step    -146  power     -21  rest     +26
+  2024Q4  gas before price step     -13  power      +0  rest    -100
+  2025Q1  gas before price step    -103  power     -23  rest    +129
+  2025Q2  gas before price step    +102  power     +16  rest      -8
+  2025Q3  gas before price step     +39  power      -5  rest     -21
+  2025Q4  gas before price step     -22  power      -5  rest     +37
+  2026Q1  gas before price step     -82  power     -55  rest     -31
+  2026Q2  gas before price step    +134  power     +37  rest      +3
+  2026Q3  gas before price step      -1  power     -26  rest      -3
+
+================ thought of after the score: last quarter's revenue x gas sold, against the hardest forecast without the notice
+
+### plain form: 15 quarters 2019Q1 to 2026Q3
+  miss as % of the quarter itself: hardest = budget, usual split, else average of last 4; ours 5.2% / rival 6.0%; won 8 of 15; last 8: won 4, 4.1% / 4.5%; medians 3.3% / 6.1% -> caution; lost ['2019Q4', '2024Q2', '2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won  8 last8 4 rival 6.0% (ours 5.2%)
+  miss as % of the average quarter: hardest = budget, usual split, else average of last 4; ours 5.0% / rival 5.7%; won 8 of 15; last 8: won 4, 4.3% / 5.0%; medians 3.6% / 3.8% -> caution; lost ['2019Q4', '2024Q2', '2024Q3', '2024Q4', '2025Q2', '2026Q2', '2026Q3']
+      budget, usual split, else average of last 4                              n=15 won  8 last8 4 rival 5.7% (ours 5.0%)
+  GRADE (lower of the two): caution

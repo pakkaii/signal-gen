@@ -28,3 +28,6 @@ if __name__ == "__main__":
         if a["G"] is None or l["G"] is None: continue
         n = note[q]; g = l["G"] * n["V"][0] / n["V"][1]; e = l["E"] / n["W"][1] * n["W"][0]
         print(f"  {qs(q)}  gas before price step {(g - a['G'])/1e3:+7.0f}  power {(e - a['E'])/1e3:+7.0f}  rest {(l['R']-l['G']-l['E']-a['R']+a['G']+a['E'])/1e3:+7.0f}")
+    print("\n================ thought of after the score: last quarter's revenue x gas sold, against the hardest forecast without the notice")
+    for r in F: r["main"] = r["short"]["last quarter x gas sold"]
+    m["table"](F, "plain form", show=1)
