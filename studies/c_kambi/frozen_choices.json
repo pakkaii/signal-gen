@@ -1,0 +1,53 @@
+{
+ "written": "28 December 2026, before any match file is read by this test and before any table of Kambi's margins is opened",
+ "figure": "Kambi Group: 'operator trading margin' of the quarter in percent, as first printed in the report of that quarter (stakes kept by the bookmakers Kambi serves, as a share of stakes)",
+ "quarters_scored": "January to March 2017 up to July to September 2026. Counted: 2017 to 2019 and 2024 to September 2026, 23 quarters. 2020 to 2023 are not counted; they are used as past figures and for learning the slope, and shown apart",
+ "signal": {
+  "source": "openfootball football.json (public domain), top divisions of England, Spain, Germany, Italy, France: en.1, es.1, de.1, it.1, fr.1; seasons 2015-16 to 2026-27, and 2014-15 where the file exists (one try each, no older seasons). No cups, no national teams, no second divisions",
+  "gaps": "If a current-season file stops before the end of September 2026, scores of matches dated later in that file's own fixture list are taken from Wikipedia's 2026-27 season pages (the two pages saved by the scout, the other three by the links on those pages). If that fails, the quarter is used with the matches there are",
+  "rating": "Elo rating per league, built only from results dated before the match day: K = 20, home side +65 points, every team starts at 1500 in the first season of its league; a team that enters later starts at the mean rating of the teams that have just left; no change between seasons. All matches of one day use the ratings of the evening before",
+  "win_chance": "r = 10^(d/400), d = rating difference with the home bonus. Chance that a side wins = sqrt(r) / (sqrt(r) + 1/sqrt(r) + 0.75); 0.75 gives 27% draws between equals. Constants set by hand, not fitted",
+  "surprise": "F = 100 x mean over the quarter's matches of (chance that the favourite wins - 1 if it won, else 0). Favourite = side with the higher chance. Only matches in which both teams have at least 10 earlier matches since entering the file set. A quarter needs at least 100 such matches, else F is missing",
+  "full_time": "score after 90 minutes ('ft'). A match without a score is left out",
+  "names": "Different spellings of one team are joined by a table made from the team names alone (aliases.json)"
+ },
+ "main_formula": "Forecast(t) = A(t) + k(t) x [F(t) - mean of F over the four quarters before t]. A(t) = mean of the four latest printed margins. k(t) = slope through zero of [margin - A] on [F - its four-quarter mean] over all quarters before t (learning starts with the first quarter that has both, from 2015 on; at least 3 quarters needed, else k = 0), held between 0 and 1",
+ "why": "The average carries level and drift; the match results carry luck. The luck that is inside the average is taken off again, so it does not count twice. A slope over 1 would mean that about half of all money lies on favourites of these five leagues",
+ "american_growth": "From 2018 on American sports take a growing share of bets. No adjustment in the main formula: one slope, learned from all earlier quarters, which will be too slow if football's share falls. Shown apart: 2017 to 2019 against 2024 on",
+ "definition": "Changes in how the margin is defined or in the customers covered are listed in margins.csv notes. The first-printed figure is used; no quarter is dropped for them. Printed year-ago figures that were restated are not used",
+ "side_versions": {
+  "V1": "goals added: surprise = (F + G) / 2, G = 100 x mean of (share of matches with 3 or more goals in the league's last 380 matches before the day - 1 if this match had 3 or more)",
+  "V2": "what a bookmaker keeps on one unit on each favourite at fair odds: 100 x mean of (1 - won / chance)",
+  "V3": "F over matches with a favourite of 50% or more only"
+ },
+ "grade_A_rivals_without_match_results": {
+  "single": ["last quarter", "year ago", "average of last 3, 4, 6, 8", "average of all past quarters (from January 2014)", "same-quarter average of all past years", "middle of Kambi's latest printed margin range in print at the cut-off (average of last 4 before the first range)", "that range less what is done in the calendar year: (4 x middle - sum of the year's printed quarters) / quarters left", "last quarter + usual step into this season", "average of last 4 + usual gap of this season to its last-4 average", "year ago x latest growth", "average of last 4 + its drift (0.625 x its change against the 4 before)"],
+  "mixes_half_half": "each of last, year ago, range, same-quarter, all-past with each of the averages 3, 4, 6, 8; and those five with each other",
+  "pre_announcement": "a margin that Kambi announced for the quarter itself before the report replaces the range rival if dated by the cut-off; if dated later it is reported in results.md with its date"
+ },
+ "grade_B_shorter_forms": {
+  "B1": "A + k x F (luck inside the average not taken off)",
+  "B2": "last quarter + k x (F - last F)",
+  "B3": "k learned up to the end of 2016 only",
+  "B4": "no expectation: minus the plain share of favourites that won, against its four-quarter mean",
+  "B5": "no ratings: minus the plain share of home wins, against its four-quarter mean",
+  "B6": "k = 0.25 by hand, nothing learned"
+ },
+ "cut_off": "5th day after the end of the quarter. All matches of the quarter are played and known; last quarter's report is out; Kambi reports 22 to 49 days after the quarter",
+ "judging": {
+  "measures": ["mean absolute miss / mean margin of the counted quarters", "mean of (absolute miss / margin of the quarter itself)"],
+  "hardest": "grade A rival with the smallest average miss on the counted quarters, on each measure; the lower verdict counts",
+  "worth building": "at least 12 quarters, at least 70% won, at least 5 of the last 8, smaller miss; if one more lost quarter breaks this, build with caution",
+  "build with caution": "miss at least 10% smaller and at least half won",
+  "else": "skip",
+  "ties": "a tie is not a win"
+ },
+ "checks_after_score_information_only": ["without quarters Kambi itself called unusual", "one league left out at a time", "K = 10, 30, 40 and home bonus 45, 85", "each quarter left out", "2017-2019 and 2024 on apart", "quarters whose margin was named in the scouts' notes apart"],
+ "seen_before_the_freeze": {
+  "margins": "from the scouts' notes: 9.7% for October to December 2017 (told 9 January 2018, with the words 'favourable sporting results'); 6.6% or about 6.3% for October to December 2016; range of quarters 6.2 to 9.7 in 2016-2019 and 9.0 to 14.0 in 2024-2026; October to December 2019 was low; printed ranges 6.5-7, 6.5-8, 7-8, 8-9, 9.5-11 with dates; about 11% expected for the rest of 2026",
+  "rivals": "the scout measured on 19 quarters: average of last 4 misses by 7.6%, mean of last and year ago 8.4%, last 9.9%, year ago 11.2%, range middle 10.3%. So the choice of the four-quarter average as base is not blind",
+  "results": "no football result was set beside a margin by the scouts or here. General knowledge of football seasons cannot be ruled out",
+  "scouts": "the scouts saw the margins of all quarters 2016-2019 and 2024-2026, so no counted quarter is unseen by the project; this tester had seen only the ones above"
+ },
+ "betsson": "not tested unless its margins turn up without extra work"
+}
