@@ -13,7 +13,7 @@ The first alone says "worth building". On the second, one flipped win leaves 9 o
 
 ## 2. September 2020
 
-Huntly's rows are missing. The frozen score stands. The gap touches two uncounted forecasts and the rivals' fitted lines from 2024 on, not the rival that decides. Repaired, the first measure falls to 10 wins (caution); with that quarter dropped, 11. The overall word is caution each time.
+Huntly's rows are missing. The frozen score stands. The gap touches two uncounted forecasts and the rivals' fitted lines from 2024 on, not the rival that decides. Repaired, the first measure falls to 10 wins (caution); with that quarter dropped, 11. Caution each time.
 
 ## 3. Order
 
@@ -21,7 +21,7 @@ The amendment changed no formula. It dropped lake-storage rivals (data not open)
 
 ## 4. Periods and leads
 
-Twelve figures read again, ten of them counted: all agree. October to December 2019 is the same row. Not read again: July to September 2019, January to June 2024. Year-ago columns cannot prove the first print; where both were read, they agree.
+Twelve figures read again (ten counted): all agree. October to December 2019 is the same row. Not read again: July to September 2019, January to June 2024. Year-ago columns cannot prove the first print; where both were read, they agree.
 
 - **Proven leads:** five quarters, 9 to 13 days. Alone: 3 of 5 won; 1.2% against 6.6%, 3.2% against 4.9%.
 - **File early enough, results date unknown:** three more. All eight: 6 won.
