@@ -88,7 +88,7 @@ It would need the arm's notice with the year 2026 and the first quarter of 2027,
 |---|---|---|
 | Rules, scorer, share check | 1c32258 | 11:32:16 |
 | Inputs, fingerprints, amendment | 75b7b84 | 11:43:25 |
-| First score, unchanged since | bac123c | 11:54:03 (run at 11:53:48) |
+| First score, unchanged since | 805cd6c | 11:54:03 (run at 11:53:48) |
 
 This file and `out_checks.txt` came in the commit after these.
 

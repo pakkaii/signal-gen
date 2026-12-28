@@ -1611,7 +1611,7 @@ Trade data runs six weeks behind, so this is an after-the-fact explanation, not 
 
 ---
 
-## 474. Portillo's (PTLO) — same-restaurant sales and transactions
+## 475. Portillo's (PTLO) — same-restaurant sales and transactions
 *Exposure: Medium. Lead: Useful (about 39 days).*
 *Sources: BestTime; Google Maps popular times.*
 
@@ -1632,7 +1632,7 @@ Trade data runs six weeks behind, so this is an after-the-fact explanation, not 
 
 ---
 
-## 481. PDD Holdings (PDD) — total and transaction services revenue
+## 482. PDD Holdings (PDD) — total and transaction services revenue
 *Exposure: Weak. Lead: Long (about 50 days).*
 *Sources: Meta Ad Library; Google Ads Transparency Center.*
 
@@ -1653,7 +1653,7 @@ Trade data runs six weeks behind, so this is an after-the-fact explanation, not 
 
 ---
 
-## 482. BASF (BAS) — sales volumes in low-water quarters
+## 483. BASF (BAS) — sales volumes in low-water quarters
 *Exposure: Weak. Lead: Useful (about 28 days).*
 *Sources: PEGELONLINE river levels.*
 
@@ -1674,7 +1674,7 @@ Trade data runs six weeks behind, so this is an after-the-fact explanation, not 
 
 ---
 
-## 486. DFDS (DFDS) — monthly ferry freight and passengers
+## 487. DFDS (DFDS) — monthly ferry freight and passengers
 *Exposure: Weak. Lead: Short (about 10 days).*
 *Sources: Danish Maritime Authority AIS archive.*
 
@@ -1694,7 +1694,7 @@ Trade data runs six weeks behind, so this is an after-the-fact explanation, not 
 
 ---
 
-## 487. Diamondback Energy (FANG) — quarterly oil production
+## 488. Diamondback Energy (FANG) — quarterly oil production
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: VIIRS Nightfire (EOG); Baker Hughes rig count.*
 
@@ -1715,7 +1715,7 @@ Trade data runs six weeks behind, so this is an after-the-fact explanation, not 
 
 ---
 
-## 488. SBS Transit (S61) — rail average daily ridership
+## 489. SBS Transit (S61) — rail average daily ridership
 *Exposure: Weak. Lead: Little or none (0 days).*
 *Sources: LTA DataMall (Singapore).*
 
@@ -1738,7 +1738,7 @@ The company posts the same figure itself, so the use is a running check or a sta
 
 ---
 
-## 490. AO World (AO.) — half-year revenue
+## 491. AO World (AO.) — half-year revenue
 *Exposure: Medium. Lead: Little or none (the company guides before the period ends).*
 *Sources: Trustpilot.*
 
@@ -1761,7 +1761,7 @@ This is a running check on service quality, not a forecast.
 
 ---
 
-## 491. Tallink Grupp (TAL1T) — monthly passengers and cargo units
+## 492. Tallink Grupp (TAL1T) — monthly passengers and cargo units
 *Exposure: Medium. Lead: Little or none (about 2 days).*
 *Sources: Digitraffic Marine (Finland).*
 
@@ -1784,7 +1784,7 @@ Tallink reports 3 days after month end, so the use is a running check during the
 
 ---
 
-## 495. Nvidia (NVDA) — Edge Computing revenue, which now holds gaming
+## 496. Nvidia (NVDA) — Edge Computing revenue, which now holds gaming
 *Exposure: Weak. Lead: Short (about 15 days).*
 *Sources: Steam Hardware Survey; Geizhals; PCPartPicker price trends.*
 
@@ -1804,7 +1804,7 @@ Tallink reports 3 days after month end, so the use is a running check during the
 
 ---
 
-## 498. Permian Resources (PR) — oil and gas production
+## 499. Permian Resources (PR) — oil and gas production
 *Exposure: Weak. Lead: Useful (about 30 days).*
 *Sources: Carbon Mapper; Baker Hughes rig count.*
 

@@ -31,11 +31,13 @@ The plain reason for the rest: exchange losses, legal claims, joint ventures and
 
 ## Remove before publishing
 
+*Done on 28 December 2026: these lines were taken out of every version before publishing. Full copies are kept locally.*
+
 | File, lines | Commits | Why |
 |---|---|---|
-| `out_first.txt` 2 to 24 | bac123c on | forecasts by half: give the arm's yearly change to within HK$11 million |
-| `out_first.txt` 207, 208 | bac123c on | view without one half: gives that half roughly |
-| `out_checks.txt` 4, 5, 9, 10, 14, 15, 40, 41, 45, 46 | 4bd9bce on | same |
-| `results.md` 29, 56, 57 | 4bd9bce, 84cc0ff | same (fixed now) |
+| `out_first.txt` 2 to 24 | 805cd6c on | forecasts by half: give the arm's yearly change to within HK$11 million |
+| `out_first.txt` 207, 208 | 805cd6c on | view without one half: gives that half roughly |
+| `out_checks.txt` 4, 5, 9, 10, 14, 15, 40, 41, 45, 46 | 0645064 on | same |
+| `results.md` 29, 56, 57 | 0645064, 09134aa | same (fixed now) |
 
 `score.py` prints the first block again when run. No printed figure of the arm, personal detail or headline found.

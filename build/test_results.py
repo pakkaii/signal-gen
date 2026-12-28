@@ -2750,6 +2750,21 @@ NEW_ROWS += [
       "Open, with credit (CC BY 4.0).",
       (5, 2, 5, 5, 5),
       "https://www.emi.ea.govt.nz/Wholesale/Datasets ; see studies/c_genesis_huntly/results.md"),
+    R("Gas utilities", "China Gas Holdings", "0384, Hong Kong (HKEX)",
+      "Half-year profit",
+      "The same half a year ago, moved by the yearly change in the profit of its mainland arm over the same six months.",
+      "China Gas: accounts of its mainland arm Zhongran (HKEXnews)",
+      "The arm holds most of the piped-gas business and must report by quarter; the group reports by half-year.",
+      "Volume targets; the arm's own notices.",
+      "27 to 60",
+      "Whole-company profit",
+      "2015 on",
+      "15 half-years scored outside 2020 to 2023",
+      "Quarterly",
+      "About half of the group's profit now lies outside the arm.",
+      "Hong Kong exchange, under a permission reported by the owner.",
+      (2, 4, 2, 4, 3),
+      "https://www1.hkexnews.hk/ ; see studies/c_china_gas/results.md"),
 ]
 TEST_RESULT.update({
     "Evergreen Marine": _ct("c_evergreen_marine") + "skip (one independent reviewer). Known revenue over last quarter's costs, moved by oil and the dollar, beat 'costs move partly with revenue' in 17 of 33 quarters outside 2020 to 2023 and missed by more (3.85 against 3.26 points of margin). Yang Ming and Wan Hai, tested beside it, had too few quarters to judge.",
@@ -2896,4 +2911,9 @@ TEST_RESULT.update({
     "RWE": _ct("c_rwe_gas") + "build with caution (one independent reviewer). Metered output of its British gas plants missed the printed figure by 2.5% against 7.2% for all British gas output times RWE's last share, and was closer in 12 of 16 periods outside 2020 to 2023 and 5 of the last 8. One lost win would break the bar. Since October 2025 count and printed figure differ by 5% to 10%, cause unknown.",
     "Austevoll Seafood": _ct("c_austevoll_pelagia") + "build with caution (one independent reviewer). Landings at Pelagia's plants missed the printed tonnes by 5.3% of an average quarter against 8.1% for the hardest simple forecast, and were closer in 18 of 31 quarters outside 2020 to 2023 and 4 of the last 8. Since 2024 national landings without plant names did better.",
     "Genesis Energy": _ct("c_genesis_huntly") + "build with caution (one independent reviewer). The regulator's count of Huntly's output missed the printed figure by 0.9% of an average quarter against 10.3% for the hardest simple forecast (12 of 13 quarters closer), and by 2.1% against 10.8% of the quarter itself (10 of 13, 5 of the last 8). One lost win would break the bar.",
+})
+
+# 28 December 2026: night, China Gas (one independent reviewer)
+TEST_RESULT.update({
+    "China Gas Holdings": _ct("c_china_gas") + "skip (one independent reviewer). The accounts of its mainland arm missed the group's half-year profit by 28.2% of an average half against 19.1% for the hardest simple forecast, its own volume target or the average of the last four halves, and were closer in 5 of 15 half-years outside 2020 to 2023 and 3 of the last 8. The arm's yearly change followed the group's only weakly.",
 })

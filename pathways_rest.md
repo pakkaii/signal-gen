@@ -2236,7 +2236,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 470. Chipotle Mexican Grill (CMG) — comparable restaurant transactions
+## 471. Chipotle Mexican Grill (CMG) — comparable restaurant transactions
 *Exposure: Strong. Lead: Useful (about 28 days).*
 
 **Data to collect.** The live busyness bar against the usual level for that hour from Google Maps popular times at a fixed sample of about 100 restaurants, drawn from the All The Places list, with BestTime as a small cross-check, and Chipotle's quarterly comparable restaurant transactions (visits at restaurants open over a year).
@@ -2256,7 +2256,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 472. APR Corp (278470) — quarterly overseas revenue
+## 473. APR Corp (278470) — quarterly overseas revenue
 *Exposure: Medium. Lead: Short (about 15 days).*
 
 **Data to collect.** South Korea's monthly export value of cosmetics to the US and Europe from Korea Customs Service trade data, the monthly headline from Korea trade ministry releases, and APR's quarterly overseas revenue.
@@ -2276,7 +2276,7 @@ These ideas have a pathway, but the first test is weaker than the others for the
 
 ---
 
-## 475. Tesla (TSLA) — quarterly vehicle deliveries
+## 476. Tesla (TSLA) — quarterly vehicle deliveries
 *Exposure: Medium. Lead: Little or none (about 2 days for the full quarter; weekly running count).*
 
 **Data to collect.** Daily Dutch registrations of Tesla models from RDW open data (Netherlands), other European countries from EU-EVs, monthly German registrations from KBA new registrations (Germany), weekly Chinese insurance registrations relayed by CnEVPost, and Tesla's quarterly deliveries (486,532 in Q3 2026).
