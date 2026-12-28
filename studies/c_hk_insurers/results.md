@@ -1,6 +1,8 @@
 # China Taiping, China Re and ZhongAn: net profit from their insurance companies' quarterly solvency notices
 
-**Draft of 28 December 2026. Tested today, not independently reviewed yet.**
+Tested and independently reviewed on 28 December 2026 (see `review.md`).
+
+**Final word: too few periods for a formal verdict (11 different half-years and years, 12 needed). What there is, is a clear loss: do not build it.** A twelfth period cannot rescue it. Even if all three companies won it against the same rival, we would stand at 16 of 33, or 5 of 12 different periods, and even caution needs half.
 
 ## Verdict
 
@@ -32,10 +34,13 @@ The owner has not ruled whether a company's own notice about part of the year co
 
 **There is no pooled win. What good there is comes from China Taiping alone.** There the notices beat "same as a year ago" (28.1% against 36.4%, 7 of 11 won), and the two changes pointed the same way 8 times of 11. But this was picked out after seeing the scores, on 11 periods, and one very large year does much of it: without 2025 the correlation falls from 0.74 to 0.24. (A correlation of 1 means they move together exactly, 0 means no link.) I would not build on it.
 
+**Added by the review, 28 December 2026:** the link at China Taiping is probably real. Dealt out at random among its periods, its notices did as well in only 3% of the tries. But that only beats "same as a year ago". Over all 19 periods, 2020 to 2023 included, we missed by 31.8% and China Taiping's own hardest rival by 31.9%, and we won 11. One line to remember, no more.
+
 ## Why it fails
 
 - **China Re: the change pointed the wrong way more often than not** (right in 3 of 11, correlation -0.20). The reading of the notices does not seem to be at fault: the sum of the three companies follows the group's own profit in the same notices (correlation 0.94, changes 0.86). Using that own figure in place of the three did not help either: the pool stays at 53.0%.
 - **China Re's notices follow other accounting rules than its results.** The notices of October 2025 and April 2026 say both the companies' and the group's figures are under the old Chinese insurance standards. The group's results are under the new international one since 2023. I found this only after the rules were fixed. It is not the whole reason: in 2017 to 2019, before the new standard, we won 0 of 6.
+- **China Re's yearly formula leaves out the printed half** (added by the review, 28 December 2026). It starts from last year's whole profit, although January to June is known by then. With the printed half put in, the pool misses by 50.7% instead of 53.1% and wins 14 of 30. Still skip.
 - **ZhongAn's year 2023 holds a one-off gain of 3,784 million yuan**, when its Hong Kong technology group left the accounts. Our frozen formula carries that gain into the forecast for 2024 and spoils it. Some rivals carry it too. With the gain taken out of the base for everybody, we miss by 40.2% against 37.8% and win 13 of 30. Still skip.
 - **One quarter says little about the other.** Insurers hold many shares, so profit in one quarter follows the stock market of that quarter. My explanation, not tested by itself. The split fits it: for whole years, where the open quarter is October to December, we won 3 of 14, for halves 7 of 16.
 
@@ -110,7 +115,7 @@ None was made and none was printed. The three October notices are out (29 and 30
 | Inputs, fingerprints, amendment | 7bb4085 | 12:44:55 |
 | First score, unchanged since | ab8b7ba | 12:55:31 (run at 12:55:30) |
 
-`score.py` has not changed since the first commit. This file and `out_checks.txt` came in the commit after these.
+`score.py` has not changed since the first commit. This file and `out_checks.txt` came in the commit after these. The review shortened `out_checks.txt`.
 
 ## Checks
 
@@ -122,7 +127,7 @@ None was made and none was printed. The three October notices are out (29 and 30
 1. **Decided before the score** (`frozen_amendment.json`): PICC had no usable group figures for 2017 and 2018, so "the five" are four companies there and the rival built on PICC alone dropped out. Rivals from the July to September growth of the five could not be built.
 2. To count the periods for that note I loaded the scorer before the inputs were committed. It worked out forecasts in memory. Only the names of the periods were printed, no score.
 3. The view without ZhongAn's one-off gain was written before the score, but after seeing the groups' profits. Points 5 to 7 of `out_checks.txt` were written after the score.
-4. The checks first printed the misses without single periods. Next to the full pool that would give one period's miss away. I had seen that output; the saved file shows only wins and grades there.
+4. The checks first printed the misses without single periods. Next to the full pool that would give one period's miss away. I had seen that output; the saved file shows only wins and grades there. **Correction, 28 December 2026 (review):** that was not enough. Other lines still gave single misses away, see the last section.
 5. One rule, that China Re's notices name no accounting standard, was wrong. The newer ones do.
 6. The two Quartr calls were logged afterwards with rough times. A helper script in another study's folder was started by mistake; it changed nothing.
 7. 17 reports of the rival insurers were read by eye, because the program missed the line or took the third quarter alone. The figures were then found again in the text.
@@ -133,7 +138,7 @@ None was made and none was printed. The three October notices are out (29 and 30
 - How much of China Re's profit comes from its London insurer, which the notices leave out.
 - Which accounting standard China Re's notices of 2023 and 2024 and ZhongAn's notices follow.
 - What China Taiping's switch to new standards does to the first half of 2024, where new is set against old. Without that half the grade is the same.
-- **For the reviewer:** whether the views with very few periods in `out_first.txt` (ZhongAn alone, years only) give away too much of a single notice before anything is published.
+- **Answered by the review, 28 December 2026:** yes, the small views gave too much away. Single misses could be worked back from their averages, middle misses and lists of lost periods. `out_checks.txt` has been shortened. `out_first.txt` must be shortened before anything is published.
 - The dates of the next results.
 
 Forecasts of a reported figure, not investment advice.

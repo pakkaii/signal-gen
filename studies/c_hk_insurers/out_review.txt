@@ -1,0 +1,26 @@
+1. My own code: 54 forecasts possible, 30 counted, in 11 different periods (6 halves, 5 years)
+   every notice used was printed by the forecast day and every result after it: True ; lead 112 to 151 days
+   reading 1 (grade A), share of the average half or year: hardest = average of last 6 halves; ours 53.1% / 40.7%; won 13 of 30; last 8 5; grade for information skip; 43 of 149 rivals miss by less than we do
+   reading 1 (grade A), share of the period itself: hardest = average of last 6 halves; ours 55.9% / 29.0%; won 10 of 26; last 8 5; grade for information skip; 77 of 149 rivals miss by less than we do
+   reading 2, share of the average half or year: hardest = average of last 6 halves; ours 53.1% / 40.7%; won 13 of 30; last 8 5; grade for information skip; 49 of 162 rivals miss by less than we do
+   reading 2, share of the period itself: hardest = average of last 6 halves; ours 55.9% / 29.0%; won 10 of 26; last 8 5; grade for information skip; 86 of 162 rivals miss by less than we do
+   grade B, share of the average half or year: hardest = half ours, half average of last 4 halves; ours 53.1% / 48.9%; won 14 of 30; last 8 3; grade for information skip; 6 of 13 rivals miss by less than we do
+   grade B, share of the period itself: hardest = last half + the arms' change; ours 55.9% / 43.8%; won 17 of 26; last 8 6; grade for information skip; 9 of 13 rivals miss by less than we do
+   reading 1 with five more rivals named by me after the score, share of the average half or year: hardest = average of last 6 halves; ours 53.1% / 40.7%; won 13 of 30; last 8 5; grade for information skip; 48 of 154 rivals miss by less than we do
+   reading 1 with five more rivals named by me after the score, share of the period itself: hardest = average of last 6 halves; ours 55.9% / 29.0%; won 10 of 26; last 8 5; grade for information skip; 82 of 154 rivals miss by less than we do
+
+2. Beside score.py: same periods True; 3860 single forecasts compared, 0 differ 
+
+3. The word. The frozen rules count different calendar periods: 11 ; 12 needed -> too few
+   share of the average half or year, same rival: a twelfth period won by all three companies would make 16 of 33 (48%) company-periods or 5 of 12 different periods; half is needed even for caution
+   share of the period itself, same rival: a twelfth period won by all three companies would make 13 of 29 (45%) company-periods or 5 of 12 different periods; half is needed even for caution
+
+4. A mix-up that hides a signal? China Re's yearly formula leaves out the printed half. With it (printed half + last year's second half + the arms' nine-month change):
+   whole pool, share of the average half or year: ours 50.7% / 40.7%; won 14 of 30; skip
+   whole pool, share of the period itself: ours 53.3% / 29.0%; won 11 of 26; skip
+
+5. China Taiping: its change in the notices dealt out at random 20,000 times among its periods; how often is the average miss as small as the real one?
+   11 counted periods: 3.1% of the shuffles; beside 'a year ago' won 7 of 11
+   19 periods with 2020 to 2023: 0.2% of the shuffles; beside 'a year ago' won 11 of 19
+
+6. Three companies picked apart after the score: chance that at least one of three coins wins 7 of 11 or better: 62%
