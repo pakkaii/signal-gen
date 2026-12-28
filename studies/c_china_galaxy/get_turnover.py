@@ -43,7 +43,7 @@ def main():
     for i, d in enumerate(todo[:limit], 1):
         s, h, b = fetch(URL.format(d.day, d.month, d.year))
         if s != 200 or not ok(b):
-            if isinstance(s, str):                              # line dropped: one more try after a minute
+            if isinstance(s, str) and "timed out" not in s.lower() and "timeout" not in s.lower():   # our line dropped: one more try
                 import time
                 print(d, s, "one more try in 60 seconds", flush=True)
                 time.sleep(60)
