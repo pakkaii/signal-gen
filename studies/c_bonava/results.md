@@ -1,6 +1,8 @@
 # Bonava: does its own calendar of homes to be finished tell the quarter's revenue?
 
-Draft, not yet independently reviewed. Tested on 28 December 2026.
+**Final word: skip, under both readings.** Tested and independently reviewed on 28 December 2026 (`review.md`).
+
+**Correction, 28 December 2026 (review):** past group figures for 2022 and January to March 2023 still held Norway, against the rules. With Norway taken out, reading 1 is 15.2% against 14.6% (9 of 20 won) and 18.9% against 19.9% (9 of 20). Reading 2 is 15.2% against 13.9% (9 of 20) and 18.9% against 17.2% (8 of 20). Last 8 won: 2 and 3, as before. Skip stays. The numbers below are the tester's, before this correction, unless marked.
 
 ## Verdict
 
@@ -34,7 +36,7 @@ There is a second problem. **Since the report of May 2025 the calendar is no lon
 
 Homes due next quarter x share already sold x revenue per home of that country, times a correction for slippage: the last four revenues divided by what the calendar had pointed to for those quarters.
 
-**Countries that were sold:** 2016 to 2019 includes Denmark, Norway and St Petersburg, as reported then. From 2024 the figure is without Norway and St Petersburg, and past revenues and the calendars of 2022 and 2023 were put on the same basis.
+**Countries that were sold:** 2016 to 2019 includes Denmark, Norway and St Petersburg, as reported then. From 2024 the figure is without Norway and St Petersburg, and the calendars of 2022 and 2023 were put on the same basis. *Corrected 28 December 2026:* past revenues were not, for 2022 and January to March 2023 (see the top).
 
 ## Which part helped
 
@@ -44,7 +46,7 @@ Grade B, against shorter forms of our own formula: **skip**. The best of them is
 - **The sold share hurts.** Homes not yet sold often are by the time they are finished.
 - **The slippage step hurts too.** The last four quarters say little about the next.
 
-Looked at after the scores, so it cannot change the verdict: that short form against year ago x order book growth misses less (12.2% against 14.3%; 13.7% against 19.2%), but is closer in only 9 of 20 quarters. Under half won is still skip.
+Looked at after the scores, so it cannot change the verdict: that short form against year ago x order book growth misses less (12.2% against 14.3%; 13.7% against 19.2%), but is closer in only 9 of 20 quarters. Under half won is still skip. *Corrected 28 December 2026:* with Norway out it is 12.2% against 14.6% and 13.7% against 19.9%, closer in 10 of 20. That would read "caution", but the form was picked after the scores and cannot raise the word. It is an idea for future quarters.
 
 ## How solid it is
 
@@ -95,9 +97,9 @@ Results on **4 February 2027** (financial calendar in the October report). The c
 
 ## Not verified
 
-- Past figures by country come from Excel files of 2026. I did not check one by one that each was printed in that form on the forecast day.
+- Past figures by country come from Excel files of 2026. I did not check one by one that each was printed in that form on the forecast day. *Review, 28 December 2026:* sales by country equal the first print in five quarters checked; the group figures of 2022 and early 2023 did not have Norway taken out.
 - Order book values for April to September 2018 were first printed in 2019, so the rivals got them slightly early in a few quarters.
-- The calendar page of the December 2022 report holds no text. I matched its colours to the legend by eye.
+- The calendar page of the December 2022 report holds no text. I matched its colours to the legend by eye. The review did the same and agrees.
 - The outlook for 2026 (sales up 20 to 25%) is for the other sales figure; I put it on IFRS sales. It touches one counted quarter.
 
 ## When things were fixed (28 December 2026, local time, UTC+8)
@@ -116,9 +118,11 @@ Results on **4 February 2027** (financial calendar in the October report). The c
 1. The wrong calendar, above.
 2. The inputs were committed by mistake, under the message "dry", five minutes after the last change of the rules instead of ten. They were confirmed unchanged after the full wait.
 3. The correction note gives 18:46 as its time. The clock at the commit said 18:44:39; I had guessed.
-4. That first inputs commit holds, inside `make_inputs.py`, page positions from which two counts of sold homes could be worked out. They have since been moved to the private folder, but the old version is still in the local history. **To be cleaned before any push.**
+4. That first inputs commit holds, inside `make_inputs.py`, page positions from which two counts of sold homes could be worked out. They have since been moved to the private folder, but the old version is still in the local history. **To be cleaned before any push** (commit f17a559, line 97).
 5. All reports were downloaded before the rules were fixed. Until then I read them with digits masked and looked at five charts to learn their layout. One picture also showed part of a table of homes sold and started in 2016. No revenue was seen.
 6. The scorer's side view still says "older calendars for four"; since the correction it is five.
 7. The scorer was tried once on random numbers before the score, to see that it runs.
+
+8. Found by the review: Norway was left in the past group figures of 2022 and January to March 2023.
 
 Forecasts of a reported figure, not investment advice.
