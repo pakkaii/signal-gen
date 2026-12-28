@@ -1,0 +1,47 @@
+all                                          a n=15 miss 1.84% | every rival 2.25% won  8, build with caution | without Alberta's total 12.76% won  9, build with caution
+all                                          b n=15 miss 1.90% | every rival 2.36% won  8, build with caution | without Alberta's total 12.72% won  9, build with caution
+summer half (April to September)             a n= 8 miss 1.61% | every rival 2.30% won  5, too few | without Alberta's total 13.72% won  6, too few
+summer half (April to September)             b n= 8 miss 1.65% | every rival 2.30% won  5, too few | without Alberta's total 13.27% won  7, too few
+winter half                                  a n= 7 miss 2.23% | every rival 2.17% won  3, too few | without Alberta's total 7.95% won  6, too few
+winter half                                  b n= 7 miss 2.18% | every rival 2.22% won  3, too few | without Alberta's total 8.50% won  6, too few
+2024 on                                      a n=11 miss 2.06% | every rival 1.90% won  4, too few | without Alberta's total 11.42% won  6, too few
+2024 on                                      b n=11 miss 2.10% | every rival 2.04% won  4, too few | without Alberta's total 11.75% won  6, too few
+2019                                         a n= 4 miss 1.23% | every rival 2.84% won  4, too few | without Alberta's total 10.72% won  3, too few
+2019                                         b n= 4 miss 1.34% | every rival 2.95% won  4, too few | without Alberta's total 8.80% won  3, too few
+without fourth quarters                      a n=12 miss 1.75% | every rival 2.07% won  6, build with caution | without Alberta's total 10.63% won  7, build with caution
+without fourth quarters                      b n=12 miss 1.82% | every rival 2.09% won  6, build with caution | without Alberta's total 9.45% won  7, build with caution
+last 8 alone                                 a n= 8 miss 1.81% | every rival 1.78% won  3, too few | without Alberta's total 11.67% won  5, too few
+last 8 alone                                 b n= 8 miss 1.87% | every rival 1.85% won  3, too few | without Alberta's total 12.05% won  5, too few
+
+leaving out one quarter, rival picked again:
+  a every rival: {'skip': 4, 'build with caution': 11} | without the total: {'build with caution': 15}
+  b every rival: {'skip': 2, 'build with caution': 13} | without the total: {'build with caution': 15}
+
+last days left out, filled with the average of the quarter's other days (rivals keep the full total):
+   3 days a: miss 2.06%, won 7, skip | without the total: won 10, build with caution
+   3 days b: miss 2.10%, won 7, skip | without the total: won 10, build with caution
+   7 days a: miss 3.09%, won 6, skip | without the total: won 10, build with caution
+   7 days b: miss 2.94%, won 6, skip | without the total: won 10, build with caution
+  10 days a: miss 4.11%, won 6, skip | without the total: won 11, worth building
+  10 days b: miss 3.87%, won 6, skip | without the total: won 11, worth building
+  20 days a: miss 6.88%, won 5, skip | without the total: won 8, build with caution
+  20 days b: miss 6.26%, won 5, skip | without the total: won 8, build with caution
+
+random error in our count (500 trials):
+  1% a: every rival {'skip': '66%', 'build with caution': '34%'} | without the total {'build with caution': '72%', 'worth building': '28%'}
+  1% b: every rival {'build with caution': '37%', 'skip': '63%', 'worth building': '0%'} | without the total {'worth building': '31%', 'build with caution': '69%'}
+  2% a: every rival {'skip': '85%', 'build with caution': '14%', 'worth building': '1%'} | without the total {'worth building': '32%', 'build with caution': '67%', 'skip': '1%'}
+  2% b: every rival {'skip': '80%', 'build with caution': '18%', 'worth building': '1%'} | without the total {'worth building': '35%', 'build with caution': '65%', 'skip': '0%'}
+  5% a: every rival {'skip': '100%'} | without the total {'build with caution': '79%', 'worth building': '9%', 'skip': '13%'}
+  5% b: every rival {'skip': '100%', 'build with caution': '0%'} | without the total {'build with caution': '77%', 'skip': '12%', 'worth building': '10%'}
+
+printed / counted: average 1.03, spread (standard deviation) 3.3%
+  summer half 1.05, winter half 1.01; 2019 0.99, 2024 on 1.04
+the 13 dams' share of the 12 hydro codes: average 85%
+direction against a year ago right: 15 of 15 where we forecast a move of over 2%
+biggest moves (upper third against a year ago): miss 1.32% against 30.65% for year ago
+rival chosen without hindsight (best record so far, from the 5th quarter on):
+  a every rival: 2.06% against 2.03%, won 4 of 11
+  a without the total: 2.06% against 16.57%, won 10 of 11
+  b every rival: 2.10% against 2.61%, won 4 of 11
+  b without the total: 2.10% against 17.22%, won 11 of 11

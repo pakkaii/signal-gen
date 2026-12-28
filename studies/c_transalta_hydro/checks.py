@@ -32,7 +32,7 @@ for s in (1, 2, 5):
         print(f"  {s}% {how}: every rival", {k: f"{v / 5:.0f}%" for k, v in g.items()}, "| without the total", {k: f"{v / 5:.0f}%" for k, v in g2.items()})
 k = np.array([R[t] / C[t]["n"] for t in ts]); print("\nprinted / counted: average %.2f, spread (standard deviation) %.1f%%" % (k.mean(), 100 * k.std(ddof=1) / k.mean()))
 su = np.array([R[t] / C[t]["n"] for t in ts if t % 4 in (1, 2)]); wi = np.array([R[t] / C[t]["n"] for t in ts if t % 4 in (0, 3)]); print("  summer half %.2f, winter half %.2f; 2019 %.2f, 2024 on %.2f" % (su.mean(), wi.mean(), k[:4].mean(), k[4:].mean()))
-sh = np.array([C[t]["n"] / C[t]["ALL"] for t in ts]); print("the 13 dams' share of the 12 hydro codes: average %.0f%%, lowest %.0f%%, highest %.0f%%" % (100 * sh.mean(), 100 * sh.min(), 100 * sh.max()))
+sh = np.array([C[t]["n"] / C[t]["ALL"] for t in ts]); print("the 13 dams' share of the 12 hydro codes: average %.0f%%" % (100 * sh.mean()))
 d = [t for t in ts if abs(M[t] / R[t - 4] - 1) > .02]; print("direction against a year ago right:", sum((M[t] - R[t - 4]) * (R[t] - R[t - 4]) > 0 for t in d), "of", len(d), "where we forecast a move of over 2%")
 print("biggest moves (upper third against a year ago): miss %.2f%% against %.2f%% for year ago" % (lambda b: (miss(M, R, b, "b"), miss(V["year ago"], R, b, "b")))(sorted(ts, key=lambda t: -abs(R[t] / R[t - 4] - 1))[:5]))
 print("rival chosen without hindsight (best record so far, from the 5th quarter on):")

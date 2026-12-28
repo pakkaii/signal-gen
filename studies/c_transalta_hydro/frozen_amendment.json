@@ -1,0 +1,8 @@
+{
+ "written_after": "the first score (f173633). Nothing in frozen_choices.json, score.py or out_first.txt was changed.",
+ "1_wrong_statement": "frozen_choices.json says the four small Alberta dams (TAY1, BLYR, STMY, WTRN) are not in the figure. That holds for 2019. From January 2023 at the latest the 'Merchant production' line includes them: 13 + 4 dams meet it within 0.14% on average, and within 1% in each of the 15 quarters of 2023 to September 2026 (small_dams.py). The company's footnote about 13 facilities describes the revenue line, not the output line.",
+ "2_what_it_means": "The printed line does not cover the same dams in 2019 and since 2023. It is the same set within each period, and the formula takes its ratio inside each period, so the frozen score stands. It is not the best use of the data.",
+ "3_should_have_been_found": "The four quarters of 2023 were on disk before the first score. The tester had also noticed, before fixing the rules, that the summer gap in the two quarters lined up earlier looked like these small dams, and did not write it down or test it.",
+ "4_hindsight_form": "Plain count of 13 dams for 2019 and 17 from 2023 (checks2.py). Scored for information only. It can count only on quarters not yet printed, from October to December 2026 on.",
+ "5_rivals_added_later": "Averages of the two hardest frozen rivals were not named before the score. With them the frozen formula wins 7 of 15 and the verdict would be skip (checks2.py)."
+}
