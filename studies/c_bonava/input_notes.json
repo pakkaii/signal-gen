@@ -4,5 +4,6 @@
  "past_figures": "Revenue, homes booked, sold, started and in production, by country, come from the company's Excel files of 2026, which carry the quarters back to 2014. 2018 figures are the same in the old and the new table except for rounding of the sales rate. Whether each of them was printed in exactly this form on the forecast day was not checked one by one",
  "order_book": "In money: 2018 and 2019 from the 2019 reports (rounded to 0.1 billion), 2021 on from the Excel files. 2018 values for April to September were first printed in 2019, so the rival gets them a little early",
  "outlook": "Reports of February, April and July 2026: sales for 2026 expected to grow by 20 to 25 per cent (segment sales); 22.5 per cent put on IFRS sales. No other yearly sales outlook was found in the reports used",
- "dry_run": "The scorer was tried once on made-up random revenue to see that it runs; no real figure went in"
+ "dry_run": "The scorer was tried once on made-up random revenue to see that it runs; no real figure went in",
+ "slip_commit": "The inputs were committed at 18:26:38 local time under the message 'dry', by mistake (a trial of the commit script), five minutes after the last change of the rules (18:21:43) instead of ten. They are confirmed here unchanged after the full wait; nothing was scored in between"
 }

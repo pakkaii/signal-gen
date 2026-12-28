@@ -94,7 +94,8 @@ def bar22(x0, x1, y0, ytop, mx, sold_y):
             n = next(n for c, n in names if max(abs(a - b) for a, b in zip(c, r[6])) < .02); d[n] = d.get(n, 0) + (r[4] - r[3]) * u
     return d, (y0 - sold_y) * u
 import os; os.chdir(H)
-a, sa = bar22(*P22["cons"]); b, sb = bar22(*P22["inv"])  # page positions kept local, taken out before publishing
+P22 = json.load(open(H / "data" / "bar_2022Q4.json"))          # ends of the drawn axis and first point of the sold line
+a, sa = bar22(*P22["cons"]); b, sb = bar22(*P22["inv"])
 share = sa / sum(a.values()); a.pop("Norway")
 cal["2023Q1"] = {"cons": a, "inv": b, "sold_cons": share * sum(a.values()), "sold_inv": sb}
 # Excel calendars of 4 February 2026 and 17 July 2026
