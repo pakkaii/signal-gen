@@ -1,0 +1,18 @@
+1. Height of the first bar against the total printed above it (company rounds to 10 from 2021):
+   25 bars with a printed total, 25 within 1.5 homes
+   all bars with a number near: 217, within 2 homes: 191
+2. Sold share of the calendar never above 1.02: True
+3. Homes booked in the quarter: company Excel against the text of the report:
+   2016Q4 found
+   2017Q2 found
+   2018Q2 found
+   2018Q4 found
+   2019Q2 found
+   2019Q3 found
+   2023Q3 found
+   2024Q1 found
+   2024Q3 found
+   2025Q2 found
+   2025Q4 found
+   2026Q2 found
+4. Sales of the countries added up against the group, %: {'2016Q2': 98.6, '2017Q4': 97.3, '2018Q4': 98.6, '2019Q3': 100.0, '2023Q4': 100.0, '2024Q4': 100.0}
