@@ -1,0 +1,3 @@
+{"when": "28 December 2026, after the rules commit d7fd747 and before any EBITDAF or cost figure was collected",
+ "change": "The saved power-price file starts in July 2014, so the price rivals named in the rules could not be worked out for January to June 2015 and would have dropped out of the contest. The twelve months before were downloaded from the same public page and score.py reads both files. Nothing else changed.",
+ "found_by": "the dry run on invented figures"}

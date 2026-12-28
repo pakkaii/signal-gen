@@ -15,7 +15,7 @@ C = {(r["report"], int(r["span"])): float(r["this_year"]) - float(r["last_year"]
 CD = {(r["report"], int(r["span"])): day(r["printed"]) for r in rd(IN / "data/costs.csv")}
 GUI = [r for r in rd(IN / "guidance.csv") if r["rival_ebitdaf_nzd_m"]]
 PR = {}
-for l in open(H.parent / "c_contact_energy/data/emi/price.csv", encoding="utf-8-sig"):
+for l in [l for f in (H.parent / "c_contact_energy/data/emi/price.csv", H / "data/price_2013_14.csv") for l in open(f, encoding="utf-8-sig")]:
     c = l.strip().split(",")
     if len(c) == 5 and c[0][:2].isdigit() and c[2] == "NZ": PR[(int(c[0][6:]), int(c[0][3:5]))] = float(c[4])
 def price(p):
