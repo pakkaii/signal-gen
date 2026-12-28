@@ -19,7 +19,7 @@ if __name__ == "__main__":
     for f in sorted((DATA / "md").glob("*.csv")):
         s = dict.fromkeys(COLS, 0.0)
         for r in csv.DictReader(open(f, encoding="utf-8-sig")):
-            v = sum(float(x) for k, x in r.items() if k and k.startswith("TP") and x not in ("", None)) / 1e6
+            v = sum(float(x) for k, x in r.items() if k and k.startswith("TP") and (x or "").strip("\x00 ")) / 1e6
             fu = fuel(r["Fuel_Code"])
             if fu.startswith("other"):
                 odd[(f.stem, fu)] += v

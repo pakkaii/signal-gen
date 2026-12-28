@@ -98,3 +98,105 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T11:14:16+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201905_Generation_MD.csv,200,860179,"Thu, 13 Jun 2019 00:05:08 GMT",data/md/201905.csv
 2026-12-28T11:14:28+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201904_Generation_MD.csv,200,838592,"Thu, 16 May 2019 05:23:58 GMT",data/md/201904.csv
 2026-12-28T11:14:40+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201903_Generation_MD.csv,200,864807,"Thu, 18 Apr 2019 11:22:35 GMT",data/md/201903.csv
+2026-12-28T11:14:52+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201902_Generation_MD.csv,200,790127,"Tue, 26 Mar 2019 10:22:13 GMT",data/md/201902.csv
+2026-12-28T11:15:03+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201901_Generation_MD.csv,200,880388,"Fri, 15 Feb 2019 10:22:16 GMT",data/md/201901.csv
+2026-12-28T11:15:15+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201812_Generation_MD.csv,200,881177,"Thu, 07 Feb 2019 23:01:06 GMT",data/md/201812.csv
+2026-12-28T11:15:28+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201811_Generation_MD.csv,200,853473,"Tue, 18 Dec 2018 10:22:12 GMT",data/md/201811.csv
+2026-12-28T11:15:40+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201810_Generation_MD.csv,200,886811,"Wed, 21 Nov 2018 10:22:08 GMT",data/md/201810.csv
+2026-12-28T11:15:52+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201809_Generation_MD.csv,200,856213,"Thu, 18 Oct 2018 10:22:07 GMT",data/md/201809.csv
+2026-12-28T11:16:04+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201808_Generation_MD.csv,200,894767,"Thu, 07 Feb 2019 23:01:34 GMT",data/md/201808.csv
+2026-12-28T11:16:16+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201807_Generation_MD.csv,200,894851,"Thu, 07 Feb 2019 23:00:24 GMT",data/md/201807.csv
+2026-12-28T11:16:28+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201806_Generation_MD.csv,200,855373,"Mon, 15 Oct 2018 05:24:02 GMT",data/md/201806.csv
+2026-12-28T11:16:41+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201805_Generation_MD.csv,200,873214,"Mon, 15 Oct 2018 05:24:02 GMT",data/md/201805.csv
+2026-12-28T11:16:53+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201804_Generation_MD.csv,200,856305,"Mon, 15 Oct 2018 05:24:01 GMT",data/md/201804.csv
+2026-12-28T11:17:05+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201803_Generation_MD.csv,200,877663,"Mon, 15 Oct 2018 05:24:01 GMT",data/md/201803.csv
+2026-12-28T11:17:17+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201802_Generation_MD.csv,200,803618,"Mon, 15 Oct 2018 05:24:00 GMT",data/md/201802.csv
+2026-12-28T11:17:29+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201801_Generation_MD.csv,200,870475,"Mon, 15 Oct 2018 05:24:01 GMT",data/md/201801.csv
+2026-12-28T11:17:41+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201712_Generation_MD.csv,200,874636,"Mon, 15 Oct 2018 05:24:00 GMT",data/md/201712.csv
+"2026-12-28 between 10:54 and 11:02 UTC, before the rules (time not noted)",quartr (connector),call,search company,200,,,
+"2026-12-28 between 10:54 and 11:02 UTC, before the rules (time not noted)",quartr (connector),call,list documents of company 17947,200,,,
+"2026-12-28 between 10:54 and 11:02 UTC, before the rules (time not noted)",quartr (connector),call,list events to January 2024,200,,,
+"2026-12-28 between 10:54 and 11:02 UTC, before the rules (time not noted)",quartr (connector),call,"document 480162, all pages (uncounted quarter; labels)",200,,,
+"2026-12-28 between 10:54 and 11:02 UTC, before the rules (time not noted)",quartr (connector),call,"document 3333373, page 1 (is it a quarterly report: no)",200,,,
+"2026-12-28 between 10:54 and 11:02 UTC, before the rules (time not noted)",quartr (connector),call,"document 480237, pages 1-5",200,,,
+"2026-12-28 between 10:54 and 11:02 UTC, before the rules (time not noted)",quartr (connector),call,"document 480237, pages 10-12",200,,,
+"2026-12-28 between 10:54 and 11:02 UTC, before the rules (time not noted)",quartr (connector),call,"document 480237, pages 7-8 (labels, 2019Q3)",200,,,
+"2026-12-28 between 10:54 and 11:02 UTC, before the rules (time not noted)",quartr (connector),call,"document 3594274, page 4 (labels, 2024Q1)",200,,,
+"2026-12-28 between 10:54 and 11:02 UTC, before the rules (time not noted)",quartr (connector),call,"document 3682816, pages 16-18 (glossary)",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 3682816, pages 4-7",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 3682816, pages 8-11",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 3682810, pages 8-9",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 3252812, pages 8-9",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 2795980, pages 8-9",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 2196492, pages 8-9",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 2024187, pages 6-8",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 480239, page 4",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 480240, page 4",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 480246, page 8",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 480229, page 8",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 480245, page 8",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 480192, page 8",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 480192, page 7",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 480244, page 7",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 480188, page 7",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 480188, page 6",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 480243, page 6",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"document 480247, page 4",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"search: generation by fuel, August 2019 to September 2020",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,"search: total and thermal generation, 2018 to 2020",200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,list events October 2024 to May 2025,200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,list events from November 2026,200,,,
+"2026-12-28 between 11:02 and 11:04 UTC, after the rules (time not noted)",quartr (connector),call,search: forward-looking words on thermal output,200,,,
+2026-12-28T11:17:53+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201711_Generation_MD.csv,200,855229,"Mon, 15 Oct 2018 05:24:00 GMT",data/md/201711.csv
+2026-12-28T11:18:05+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201710_Generation_MD.csv,200,874144,"Mon, 15 Oct 2018 05:24:00 GMT",data/md/201710.csv
+2026-12-28T11:18:17+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201709_Generation_MD.csv,200,860875,"Mon, 15 Oct 2018 05:23:59 GMT",data/md/201709.csv
+2026-12-28T11:18:29+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201708_Generation_MD.csv,200,899630,"Mon, 15 Oct 2018 05:23:59 GMT",data/md/201708.csv
+2026-12-28T11:18:41+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201707_Generation_MD.csv,200,906336,"Mon, 15 Oct 2018 05:23:59 GMT",data/md/201707.csv
+2026-12-28T11:18:53+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201706_Generation_MD.csv,200,858630,"Mon, 15 Oct 2018 05:23:59 GMT",data/md/201706.csv
+2026-12-28T11:19:04+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201705_Generation_MD.csv,200,863603,"Mon, 15 Oct 2018 05:23:59 GMT",data/md/201705.csv
+2026-12-28T11:19:16+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201704_Generation_MD.csv,200,830893,"Mon, 15 Oct 2018 05:23:58 GMT",data/md/201704.csv
+2026-12-28T11:19:28+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201703_Generation_MD.csv,200,864053,"Mon, 15 Oct 2018 05:23:58 GMT",data/md/201703.csv
+2026-12-28T11:19:40+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201702_Generation_MD.csv,200,777200,"Mon, 15 Oct 2018 05:23:58 GMT",data/md/201702.csv
+2026-12-28T11:19:52+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201701_Generation_MD.csv,200,868522,"Mon, 15 Oct 2018 05:23:58 GMT",data/md/201701.csv
+2026-12-28T11:20:04+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201612_Generation_MD.csv,200,860671,"Mon, 15 Oct 2018 05:23:57 GMT",data/md/201612.csv
+2026-12-28T11:20:16+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201611_Generation_MD.csv,200,837121,"Mon, 15 Oct 2018 05:23:57 GMT",data/md/201611.csv
+2026-12-28T11:20:28+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201610_Generation_MD.csv,200,865516,"Mon, 15 Oct 2018 05:23:57 GMT",data/md/201610.csv
+2026-12-28T11:20:40+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201609_Generation_MD.csv,200,872502,"Mon, 15 Oct 2018 05:23:57 GMT",data/md/201609.csv
+2026-12-28T11:20:52+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201608_Generation_MD.csv,200,891342,"Mon, 15 Oct 2018 05:23:57 GMT",data/md/201608.csv
+2026-12-28T11:21:04+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201607_Generation_MD.csv,200,712274,"Mon, 15 Oct 2018 05:23:56 GMT",data/md/201607.csv
+2026-12-28T11:21:16+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201606_Generation_MD.csv,200,676210,"Mon, 15 Oct 2018 05:23:56 GMT",data/md/201606.csv
+2026-12-28T11:21:28+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201605_Generation_MD.csv,200,686066,"Mon, 15 Oct 2018 05:23:56 GMT",data/md/201605.csv
+2026-12-28T11:21:39+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201604_Generation_MD.csv,200,661430,"Mon, 15 Oct 2018 05:23:56 GMT",data/md/201604.csv
+2026-12-28T11:21:51+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201603_Generation_MD.csv,200,686559,"Mon, 15 Oct 2018 05:23:56 GMT",data/md/201603.csv
+2026-12-28T11:22:03+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201602_Generation_MD.csv,200,657405,"Mon, 15 Oct 2018 05:23:55 GMT",data/md/201602.csv
+2026-12-28T11:22:15+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201601_Generation_MD.csv,200,712836,"Mon, 15 Oct 2018 05:23:55 GMT",data/md/201601.csv
+2026-12-28T11:22:27+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201512_Generation_MD.csv,200,708690,"Mon, 15 Oct 2018 05:23:55 GMT",data/md/201512.csv
+2026-12-28T11:22:39+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201511_Generation_MD.csv,200,686988,"Mon, 15 Oct 2018 05:23:55 GMT",data/md/201511.csv
+2026-12-28T11:22:51+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201510_Generation_MD.csv,200,711176,"Mon, 15 Oct 2018 05:23:55 GMT",data/md/201510.csv
+2026-12-28T11:23:03+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201509_Generation_MD.csv,200,697113,"Mon, 15 Oct 2018 05:23:54 GMT",data/md/201509.csv
+2026-12-28T11:23:14+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201508_Generation_MD.csv,200,728719,"Mon, 15 Oct 2018 05:23:54 GMT",data/md/201508.csv
+2026-12-28T11:23:27+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201507_Generation_MD.csv,200,723722,"Mon, 15 Oct 2018 05:23:54 GMT",data/md/201507.csv
+2026-12-28T11:23:39+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201506_Generation_MD.csv,200,686640,"Mon, 15 Oct 2018 05:23:53 GMT",data/md/201506.csv
+2026-12-28T11:23:50+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201505_Generation_MD.csv,200,705878,"Mon, 15 Oct 2018 05:23:53 GMT",data/md/201505.csv
+2026-12-28T11:24:03+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201504_Generation_MD.csv,200,693642,"Mon, 15 Oct 2018 05:23:53 GMT",data/md/201504.csv
+2026-12-28T11:24:14+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201503_Generation_MD.csv,200,698124,"Mon, 15 Oct 2018 05:23:52 GMT",data/md/201503.csv
+2026-12-28T11:24:26+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201502_Generation_MD.csv,200,636351,"Mon, 15 Oct 2018 05:23:52 GMT",data/md/201502.csv
+2026-12-28T11:24:38+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201501_Generation_MD.csv,200,714438,"Mon, 15 Oct 2018 05:23:52 GMT",data/md/201501.csv
+2026-12-28T11:24:50+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201412_Generation_MD.csv,200,721523,"Mon, 15 Oct 2018 05:23:52 GMT",data/md/201412.csv
+2026-12-28T11:25:01+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201411_Generation_MD.csv,200,693105,"Mon, 15 Oct 2018 05:23:52 GMT",data/md/201411.csv
+2026-12-28T11:25:13+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201410_Generation_MD.csv,200,890141,"Mon, 15 Oct 2018 05:23:51 GMT",data/md/201410.csv
+2026-12-28T11:25:25+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201409_Generation_MD.csv,200,870696,"Mon, 15 Oct 2018 05:23:51 GMT",data/md/201409.csv
+2026-12-28T11:25:37+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201408_Generation_MD.csv,200,906615,"Mon, 15 Oct 2018 05:23:51 GMT",data/md/201408.csv
+2026-12-28T11:25:49+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201407_Generation_MD.csv,200,903279,"Mon, 15 Oct 2018 05:23:51 GMT",data/md/201407.csv
+2026-12-28T11:26:00+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201406_Generation_MD.csv,200,851510,"Mon, 15 Oct 2018 05:23:51 GMT",data/md/201406.csv
+2026-12-28T11:26:12+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201405_Generation_MD.csv,200,865442,"Mon, 15 Oct 2018 05:23:50 GMT",data/md/201405.csv
+2026-12-28T11:26:24+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201404_Generation_MD.csv,200,839322,"Mon, 15 Oct 2018 05:23:50 GMT",data/md/201404.csv
+2026-12-28T11:26:37+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201403_Generation_MD.csv,200,868231,"Mon, 15 Oct 2018 05:23:50 GMT",data/md/201403.csv
+2026-12-28T11:26:48+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201402_Generation_MD.csv,200,793253,"Mon, 15 Oct 2018 05:23:50 GMT",data/md/201402.csv
+2026-12-28T11:27:00+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201401_Generation_MD.csv,200,843568,"Mon, 15 Oct 2018 05:23:50 GMT",data/md/201401.csv
+2026-12-28T11:27:12+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201312_Generation_MD.csv,200,883506,"Mon, 15 Oct 2018 05:23:49 GMT",data/md/201312.csv
+2026-12-28T11:27:24+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201311_Generation_MD.csv,200,847124,"Mon, 15 Oct 2018 05:23:49 GMT",data/md/201311.csv
+2026-12-28T11:27:36+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201310_Generation_MD.csv,200,890773,"Mon, 15 Oct 2018 05:23:49 GMT",data/md/201310.csv
+2026-12-28T11:27:48+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201309_Generation_MD.csv,200,856115,"Mon, 15 Oct 2018 05:23:49 GMT",data/md/201309.csv
+2026-12-28T11:28:00+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201308_Generation_MD.csv,200,892884,"Mon, 15 Oct 2018 05:23:48 GMT",data/md/201308.csv
+2026-12-28T11:28:12+00:00,www.emi.ea.govt.nz,GET,https://www.emi.ea.govt.nz/Wholesale/Datasets/Generation/Generation_MD/201307_Generation_MD.csv,200,903374,"Mon, 15 Oct 2018 05:23:48 GMT",data/md/201307.csv
