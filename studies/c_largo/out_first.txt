@@ -1,0 +1,90 @@
+
+== COUNTED (outside 2020 to 2023): 19 quarters, 216 forecasts without the signal
+measure 1: main against hardest [half YA half GD|p1|guide] skip            won  6/19 last8 3 miss  25.3% vs  11.7%
+   next hardest: half YA half GD|p1 12.1%; half M8 half YAG|p1|guide 12.2%; half M6 half YAG|p1|guide 12.2%; half L1 half YA|p1|guide 12.3%; half M3 half YAG|p1|guide 12.5%
+   verdicts if each named forecast were the judge: {'skip': 137, 'worth building': 31, 'caution': 48}
+   best plain, no price: L1|p0 29.5%
+   best full price: half YA half GD|p1 12.1%
+   B: main against B1 last ratio                           caution         won 10/19 last8 6 miss  25.3% vs  37.4%
+        B1 last ratio against hardest                      skip            won  6/19 last8 2 miss  37.4% vs  11.7%
+   B: main against B2 tonnes only                          caution         won 13/19 last8 4 miss  25.3% vs  41.9%
+        B2 tonnes only against hardest                     skip            won  6/19 last8 4 miss  41.9% vs  11.7%
+   B: main against B3 tonnes x benchmark                   skip            won  9/19 last8 5 miss  25.3% vs  23.9%
+        B3 tonnes x benchmark against hardest              skip            won  7/19 last8 2 miss  23.9% vs  11.7%
+   B: main against B4 customs price only                   skip            won  8/19 last8 4 miss  25.3% vs  14.0%
+        B4 customs price only against hardest              skip            won 11/19 last8 4 miss  14.0% vs  11.7%
+   B: main against B5 customs value only                   skip            won  7/19 last8 5 miss  25.3% vs  30.4%
+        B5 customs value only against hardest              skip            won  4/19 last8 2 miss  30.4% vs  11.7%
+   B: main against B6 made x per tonne                     caution         won 13/19 last8 5 miss  25.3% vs  48.4%
+        B6 made x per tonne against hardest                skip            won  4/19 last8 3 miss  48.4% vs  11.7%
+   B: main against B7 made x customs price                 skip            won  9/19 last8 6 miss  25.3% vs  17.0%
+        B7 made x customs price against hardest            skip            won  8/19 last8 4 miss  17.0% vs  11.7%
+   B: main against B8 made x benchmark                     skip            won  9/19 last8 5 miss  25.3% vs  18.4%
+        B8 made x benchmark against hardest                skip            won  7/19 last8 4 miss  18.4% vs  11.7%
+   B: main against B9 made x last per tonne                worth building  won 14/19 last8 7 miss  25.3% vs  35.3%
+        B9 made x last per tonne against hardest           skip            won  5/19 last8 3 miss  35.3% vs  11.7%
+   leave one out: {'skip': 19}
+   one win flipped still passes: False
+   lost: ['2018Q1', '2018Q2', '2018Q3', '2019Q1', '2019Q2', '2019Q3', '2019Q4', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q4', '2026Q1']
+measure 2: main against hardest [half YA half GD|p1|guide] skip            won  6/19 last8 3 miss  23.5% vs  14.6%
+   next hardest: half YA half GD|p1 14.9%; half L1 half YA|p1|guide 15.2%; half M6 half GD|p1|guide 15.6%; half M6 half YAG|p1|guide 15.6%; half L1 half M6|p1|guide 15.7%
+   verdicts if each named forecast were the judge: {'skip': 129, 'worth building': 33, 'caution': 54}
+   best plain, no price: L1|p0 28.4%
+   best full price: half YA half GD|p1 14.9%
+   B: main against B1 last ratio                           caution         won 10/19 last8 6 miss  23.5% vs  30.3%
+        B1 last ratio against hardest                      skip            won  6/19 last8 2 miss  30.3% vs  14.6%
+   B: main against B2 tonnes only                          caution         won 13/19 last8 4 miss  23.5% vs  43.1%
+        B2 tonnes only against hardest                     skip            won  6/19 last8 4 miss  43.1% vs  14.6%
+   B: main against B3 tonnes x benchmark                   skip            won  9/19 last8 5 miss  23.5% vs  23.4%
+        B3 tonnes x benchmark against hardest              skip            won  7/19 last8 2 miss  23.4% vs  14.6%
+   B: main against B4 customs price only                   skip            won  8/19 last8 4 miss  23.5% vs  15.9%
+        B4 customs price only against hardest              skip            won 11/19 last8 4 miss  15.9% vs  14.6%
+   B: main against B5 customs value only                   skip            won  7/19 last8 5 miss  23.5% vs  30.4%
+        B5 customs value only against hardest              skip            won  4/19 last8 2 miss  30.4% vs  14.6%
+   B: main against B6 made x per tonne                     caution         won 13/19 last8 5 miss  23.5% vs  52.0%
+        B6 made x per tonne against hardest                skip            won  4/19 last8 3 miss  52.0% vs  14.6%
+   B: main against B7 made x customs price                 skip            won  9/19 last8 6 miss  23.5% vs  23.7%
+        B7 made x customs price against hardest            skip            won  8/19 last8 4 miss  23.7% vs  14.6%
+   B: main against B8 made x benchmark                     skip            won  9/19 last8 5 miss  23.5% vs  25.9%
+        B8 made x benchmark against hardest                skip            won  7/19 last8 4 miss  25.9% vs  14.6%
+   B: main against B9 made x last per tonne                worth building  won 14/19 last8 7 miss  23.5% vs  41.0%
+        B9 made x last per tonne against hardest           skip            won  5/19 last8 3 miss  41.0% vs  14.6%
+   leave one out: {'skip': 19}
+   one win flipped still passes: False
+   lost: ['2018Q1', '2018Q2', '2018Q3', '2019Q1', '2019Q2', '2019Q3', '2019Q4', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q4', '2026Q1']
+
+lead in days (forecast date to results): (15, 33, 75)
+tonnes from own notice: ['2024Q1', '2024Q2', '2024Q4', '2025Q1', '2025Q2', '2025Q4', '2026Q1', '2026Q2', '2026Q3'] from exports: ['2018Q1', '2018Q2', '2018Q3', '2018Q4', '2019Q1', '2019Q2', '2019Q3', '2019Q4', '2024Q3', '2025Q3']
+signed miss, measure 2, average: 1.9%
+
+== 2018 to 2019: 8 quarters, 216 forecasts without the signal
+measure 1: main against hardest [half M3 half YAG|p1|guide] too few         won  0/ 8 last8 0 miss  29.6% vs   7.2%
+measure 2: main against hardest [half YA half GD|p1|guide] too few         won  1/ 8 last8 1 miss  28.8% vs   7.6%
+   same judge as in the count, measure 1                   too few         won  1/ 8 last8 1 miss  29.6% vs   7.3%
+   same judge as in the count, measure 2                   too few         won  1/ 8 last8 1 miss  28.8% vs   7.6%
+
+== 2024 to 2026: 11 quarters, 216 forecasts without the signal
+measure 1: main against hardest [half L1 half M6|p1]       too few         won  6/11 last8 5 miss  17.8% vs  17.9%
+measure 2: main against hardest [half L1 half M6|p1]       too few         won  6/11 last8 5 miss  19.7% vs  19.1%
+   same judge as in the count, measure 1                   too few         won  5/11 last8 3 miss  17.8% vs  19.2%
+   same judge as in the count, measure 2                   too few         won  5/11 last8 3 miss  19.7% vs  19.7%
+
+== without the two quarters with a revenue guide: 17 quarters, 216 forecasts without the signal
+measure 1: main against hardest [half YA half GD|p1]       skip            won  6/17 last8 3 miss  22.6% vs  13.8%
+measure 2: main against hardest [half YA half GD|p1]       skip            won  6/17 last8 3 miss  21.9% vs  16.2%
+   same judge as in the count, measure 1                   skip            won  6/17 last8 3 miss  22.6% vs  13.8%
+   same judge as in the count, measure 2                   skip            won  6/17 last8 3 miss  21.9% vs  16.2%
+
+== ALL incl. 2020 to 2023: 35 quarters, 216 forecasts without the signal
+measure 1: main against hardest [half M4 half M6|p1|guide] skip            won 17/35 last8 5 miss  19.4% vs  14.8%
+measure 2: main against hardest [half M6 half GD|p1|guide] skip            won 16/35 last8 4 miss  24.4% vs  21.0%
+
+SIDE VERSIONS (never decide)
+S1 last ratio, measure 1                                   skip            won  6/19 last8 2 miss  37.4% vs  11.7%
+S1 last ratio, measure 2                                   skip            won  6/19 last8 2 miss  30.3% vs  14.6%
+S2 customs price one quarter earlier, measure 1            skip            won  8/19 last8 5 miss  25.2% vs  11.7%
+S2 customs price one quarter earlier, measure 2            skip            won  8/19 last8 5 miss  23.2% vs  14.6%
+
+== S3 total revenue: 23 quarters, 216 forecasts without the signal
+measure 1: main against hardest [half L1 half M6|p1|guide] skip            won  8/23 last8 4 miss  31.6% vs  16.0%
+measure 2: main against hardest [half L1 half M6|p1|guide] skip            won  8/23 last8 4 miss  32.4% vs  20.1%
