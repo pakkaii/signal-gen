@@ -85,7 +85,7 @@ First figure: share of the average quarter. In brackets: share of the quarter it
 
 - **Comex Stat**, Brazil's trade ministry (MDIC): exports by town, heading 2825. The copy saved by the earlier idea search was used; it covers whole years.
 - **Largo:** reports from its investor pages' file store (mziq.com). The terms allow personal and non-commercial use and do not ban scripts. The project treats this as private use, so tables stay on this computer.
-- **www.largoinc.com refused one request** (403). I stopped there.
+- **Two refusals (403), nothing sent after them:** www.largoinc.com, for its list of posts, and cdn-sites-assets.mziq.com, for its robots file.
 - **[6ix.com](https://6ix.com):** Largo's dated early notices. Its robots file invites automated reading and asks to be cited.
 - **Quartr:** company search, calendar and document list, three calls. Not used as a signal.
 - **European Central Bank:** exchange rates.
