@@ -1,6 +1,6 @@
 # Ironwood: quarterly Linzess income from its partner's sales figure (28 December 2026)
 
-**Draft, not yet independently reviewed.**
+**Independently reviewed on 28 December 2026 (`review.md`): the verdict stands, with corrections below.**
 
 **Verdict: build with caution, and only just.** AbbVie (before 2020 Allergan) prints US sales of the bowel drug Linzess 6 to 27 days before Ironwood reports. Our sum, fixed in advance, missed Ironwood's Linzess income by **9.7% on average, against 17.4%** for the hardest forecast that does not use that sales figure. But it was closer in only **10 of 16 quarters** (7 of the last 8), and 12 were needed for a pass.
 
@@ -8,6 +8,13 @@
 - **The hard rival is Ironwood's own yearly guidance.** Against last quarter's income we win 12 of 16, with 9.7% against 38.9%.
 - **It has worked best lately.** In the seven quarters since January 2025 the average miss was 2.7%. Seven is too few to judge.
 - **It is mostly plain arithmetic.** Ironwood gets half of the US profit. Anyone who reads AbbVie's release can do the same sum that morning. We did not compare it with analysts' forecasts.
+
+**Corrections after the review (28 December 2026)**
+
+- **An early notice was missed.** On 8 January 2017, a month before Allergan's release, Ironwood printed that 2016 sales of Linzess would be about $625m. Put through our sum, that misses October to December 2016 by 1.3%; we missed by 0.9%. We still win the quarter, but only just. The hardest rival's average miss falls from 17.4% to 16.9% (from 14.7% to 14.4% the other way). Wins stay at 10 and 8 of 16.
+- **A notice of 8 January 2018 remains unread** and could matter. If it put 2017 sales between about $702m and $704m, we would have 7 wins of 16 on the second measure, and the verdict would be skip. At a round $700m nothing changes.
+- **The notice of 2 January 2026 said more than we wrote:** 2025 sales and revenue were heading for the low end of guidance. Read that way, the guidance rivals still lose October to December 2025 to us, and no win changes.
+- **The second measure is more fragile than the checks below say.** Leaving out any one of the eight quarters we won gives skip (7 of 15).
 
 ## The idea
 
@@ -52,13 +59,13 @@ It fails when Ironwood books a correction for earlier years. AbbVie's sales figu
 | January to March 2024 | Ironwood took $30m off for rebates of 2023 | 47% too high | 47% too high |
 | April to December 2024 | that correction was turned round in three steps | 7% to 14% too low | 2% to 17% |
 
-In the notices we read, nothing warned of the first two before the results. We could not read Ironwood's filings on the regulator's site, so a warning there is possible (unverified).
+In the notices we read, nothing warned of the first two before the results. The filing index shows no filing by Ironwood between the partner's release and its own in either quarter, and Ironwood said on its call of 9 May 2024 that AbbVie's information came after AbbVie had reported (added by the review). The partners' own quarterly filings of 31 October 2018 and 3 May 2024 were not read (unverified).
 
 **Without the six quarters that held a correction** we win 9 of 10 (3.3% against 16.2%). That is under 12 quarters, and nobody knows beforehand which quarters will hold one. Ironwood has printed no such line since January 2025.
 
 ## Checks
 
-- **Each quarter left out in turn:** caution in 13 cases, worth building without July to September 2018, skip without January to March 2024 or January to March 2025 (7 wins of 15 each).
+- **Each quarter left out in turn (first measure):** caution in 13 cases, worth building without July to September 2018, skip without January to March 2024 or January to March 2025 (7 wins of 15 each).
 - **Without the two quarters whose sales were read in a later release** (see below): 9 of 14 against the same rival, 7.8% against 17.0%, caution. If the hardest rival is picked again, it is 10 of 14, a pass by a hair.
 - **With three quarters where the lead was only 1 to 3 days:** 13 of 19 against the same rival, 12 of 19 against the hardest picked again. Caution both ways.
 - **By era:** 2016 to 2018, 2 of 5 and no better than the rival; 2024 on, 8 of 11.
@@ -74,7 +81,7 @@ In the notices we read, nothing warned of the first two before the results. We c
 - **Two sales figures were read in a later release.** Allergan's releases for October to December 2016 and July to September 2018 are not on that site. The first is the year-ago column a year later. The second is the full year less three quarters, and equals the year-ago column of 2019. The filing index shows that Allergan reported on 8 February 2017 and 30 October 2018.
 - **Quarters not scored:** January to June 2017 and January to September 2019 (Allergan reported after Ironwood or on the same day), and January to June 2020 (the takeover; no full sales figure from the partner). Before October 2016 Allergan was late, or a day early at most.
 - **Terms:** Ironwood's site may be used "only for your own private, non-commercial informational purposes"; AbbVie's for "informational and non-commercial or personal use only". The owner ruled this is private use. Tables stay local. Robots files: Ironwood's allows everything; AbbVie's news site has none.
-- **Early notices read:** 8 January 2024, 25 April 2025 and 2 January 2026 hold guidance, no quarter's income. On 25 April 2025 Ironwood repeated AbbVie's sales figure the same day. The notices of 8 January 2018 and 7 January 2019 could not be found (unverified).
+- **Early notices read:** 8 January 2024, 25 April 2025 and 2 January 2026 hold guidance, no quarter's income (but see the corrections at the top). On 25 April 2025 Ironwood repeated AbbVie's sales figure the same day. The notices of 8 January 2018 and 7 January 2019 could not be found (unverified).
 - **Seen before the freeze:** no digits in the pages. The tester had a general memory of rough revenue levels for 2023 to 2025 and of the fall in early 2025. The sum follows from the contract and was also the scout's proposal, but a fully blind choice cannot be claimed.
 - **Not tested:** prescription counts (not free), and Ironwood's yearly range for the brand's selling costs in 2017 and 2018, which is not a forecast of income.
 
@@ -84,6 +91,7 @@ In the notices we read, nothing warned of the first two before the results. We c
 
 - **Our sum: half of Linzess's US sales, less $32.6m.** With costs averaged over four quarters it is less $33.0m.
 - **What to beat:** Ironwood's guidance of 5 November leaves $129m to $154m by its revenue range, and $128m to $153m by its sales range (sales of $320m to $370m).
+- **Narrower since the review:** on its call of 5 November Ironwood said it expects October to December to be its strongest quarter of the year, so sales above $325m, and a margin of about 80%. By our sum that leaves $130m to $153m. The forecast to beat is the middle of that range.
 - **Before use:** look for a January notice from Ironwood that changes the guidance or mentions rebates of earlier periods.
 
 Forecasts of a reported figure, not investment advice.

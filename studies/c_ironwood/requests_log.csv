@@ -64,3 +64,11 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T04:46:26+00:00,investor.ironwoodpharma.com,GET,"https://investor.ironwoodpharma.com/ (press release, saved as jan_2023)",200,102339,,data/jan_2023.html
 2026-12-28T04:46:37+00:00,investor.ironwoodpharma.com,GET,"https://investor.ironwoodpharma.com/ (press release, saved as jan_2024)",200,97441,,data/jan_2024.html
 2026-12-28T04:46:47+00:00,investor.ironwoodpharma.com,GET,"https://investor.ironwoodpharma.com/ (press release, saved as jan_2026)",200,105598,,data/jan_2026.html
+2026-12-28T04:57:28+00:00,investor.ironwoodpharma.com,GET,"https://investor.ironwoodpharma.com/ (press release, saved as jan_2017; by the reviewer)",200,112978,,data/jan_2017.html
+2026-12-28T04:58:24+00:00,quartr,TOOL,search_companies Ironwood (reviewer; logged afterwards),200,,,
+2026-12-28T04:58:24+00:00,quartr,TOOL,list_documents 11860 Dec 2016 to Dec 2026 (reviewer; logged afterwards),200,,,
+2026-12-28T04:58:24+00:00,quartr,TOOL,read_transcript event 167516 (rebate correction) (reviewer; logged afterwards),200,,,
+2026-12-28T04:58:24+00:00,quartr,TOOL,search_documents 11860 phasing (reviewer; logged afterwards),200,,,
+2026-12-28T04:58:24+00:00,quartr,TOOL,read_transcript event 726135 phasing (no match) (reviewer; logged afterwards),200,,,
+2026-12-28T04:58:24+00:00,quartr,TOOL,read_transcript event 726135 fourth quarter (reviewer; logged afterwards),200,,,
+2026-12-28T04:58:24+00:00,quartr,TOOL,read_transcript event 241998 quarterly pattern (reviewer; logged afterwards),200,,,
