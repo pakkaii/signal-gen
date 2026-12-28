@@ -127,8 +127,8 @@ October to December 2026: the notice is expected in early February 2027 and the 
 | Rule for the cheap check | 14:03 | bde1987 |
 | Cheap check done | 14:07 | 3136b9e |
 | Rules, rivals and scorer fixed | 14:11:45 | f710377 |
-| Figures, notes and planned repairs locked | 14:26:41 | d0fa7aa |
-| Scored once, output unchanged | 14:37:06 | 78817de |
+| Figures, notes and planned repairs locked | 14:26:41 | fcd9800 |
+| Scored once, output unchanged | 14:37:06 | 4da0bb8 |
 
 ## Sources and permission
 

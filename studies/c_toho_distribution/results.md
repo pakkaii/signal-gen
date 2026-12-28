@@ -119,10 +119,10 @@ No forecast is saved or shown here. The formula needs only what is on disk, all 
 
 | Step | Local time | UTC | Commit |
 |---|---|---|---|
-| Rules and scorer | 14:32:10 | 06:32:10 | 2b62e49 |
-| Inputs, fingerprints | 14:42:54 | 06:42:54 | ed3a425 |
-| First score, unchanged | 14:53:26 | 06:53:26 | 48259ce |
-| Checks | 14:54:11 | 06:54:11 | dc835f7 |
+| Rules and scorer | 14:32:10 | 06:32:10 | 78a0217 |
+| Inputs, fingerprints | 14:42:54 | 06:42:54 | 9c470d3 |
+| First score, unchanged | 14:53:26 | 06:53:26 | 560ec68 |
+| Checks | 14:54:11 | 06:54:11 | fd34731 |
 
 - **Partly seen before.** From the scouts' note we knew revenue for March 2024 to February 2025, how far simple forecasts miss (year ago 27.7%, outlook less what is done 21.3%), and the cinema study's side score for distribution and cinemas together (6.9% against 11.8%). No takings were seen before the rules.
 - **Papers were opened before the rules with digits hidden,** but the words "up" and "down" and the length of numbers stayed visible.

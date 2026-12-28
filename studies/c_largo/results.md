@@ -99,7 +99,7 @@ First figure: share of the average quarter. In brackets: share of the quarter it
 |---|---|---|
 | Rules, simple forecasts, scorer | cb6f1b6 | 05:44:52 |
 | Fingerprints of the inputs, readings of the rules | 7362d27 | 06:01:58 |
-| First score, unchanged since | 31d3ca5 | 06:12:20 (run at 06:12:02) |
+| First score, unchanged since | c937c6b | 06:12:20 (run at 06:12:02) |
 
 One main formula was tried. Separate code gives the same 19 forecasts (`check.py`). Checks in `check.py` were written before the score, those in `check2.py` after it.
 

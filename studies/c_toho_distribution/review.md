@@ -21,7 +21,7 @@ In brackets: share of an average quarter. Both rows give caution.
 
 ## Further simple forecasts
 
-I committed the list (8a9ec65) before scoring: 269, mixes included, none using anything unprinted. The mix in the table was known from the draft, found with hindsight.
+I committed the list (58c47d3) before scoring: 269, mixes included, none using anything unprinted. The mix in the table was known from the draft, found with hindsight.
 
 - **None of all 332 gives skip:** 267 caution, 65 worth building. Fewest wins: 21.
 - **Film segment outlook less what is done:** 18.5% (21.2%), my best single one; we won 26, last eight 6.

@@ -7360,3 +7360,131 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T05:26:11+00:00,www.largoinc.com,GET,https://www.largoinc.com/news/,200,72179,,notes/round13/files/39_work/largo_news.html
 2026-12-28T05:26:37+00:00,www.largoinc.com,GET,https://www.largoinc.com/investors/financial-reports-and-filings/,200,84446,,notes/round13/files/39_work/largo_fin.html
 2026-12-28T05:28:10+00:00,api-comexstat.mdic.gov.br,POST,https://api-comexstat.mdic.gov.br/cities,200,381368,,notes/round13/files/39_work/c2825_full.json
+2026-12-28T05:36:56+00:00,www.omholdingsltd.com,GET,https://www.omholdingsltd.com/robots.txt,200,181,,
+2026-12-28T05:37:14+00:00,group.mercedes-benz.com,GET,https://group.mercedes-benz.com/robots.txt,200,201,"Thu, 30 Jan 2025 04:48:40 GMT",
+2026-12-28T05:37:20+00:00,www.omholdingsltd.com,GET,https://www.omholdingsltd.com/,200,66513,,notes/round13/files/40_work/om_home.html
+2026-12-28T05:37:32+00:00,ommaterialsholdingsltd.com,GET,https://ommaterialsholdingsltd.com/robots.txt,200,181,,
+2026-12-28T05:38:01+00:00,ommaterialsholdingsltd.com,GET,https://ommaterialsholdingsltd.com/terms-conditions/,200,51228,,notes/round13/files/40_work/om_terms.html
+2026-12-28T05:38:02+00:00,group.mercedes-benz.com,GET,https://group.mercedes-benz.com/provider/,200,148001,"Mon, 21 Dec 2026 23:21:28 GMT",notes/round13/files/40_work/mb_legal.html
+2026-12-28T05:38:17+00:00,group.mercedes-benz.com,GET,https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q2/mercedes-benz-interim-report-q2-2026.pdf,200,6685218,"Wed, 29 Jul 2026 22:26:16 GMT",notes/round13/files/40_work/mb_q2_2026.pdf
+2026-12-28T05:39:27+00:00,group.mercedes-benz.com,GET,https://group.mercedes-benz.com/investors/reports-news/interim-reports/download/,200,183384,"Mon, 21 Dec 2026 23:24:32 GMT",notes/round13/files/40_work/mb_list.html
+2026-12-28T05:39:35+00:00,group.mercedes-benz.com,GET,https://group.mercedes-benz.com/investors/reports-news/annual-reports/download/,200,219600,"Mon, 21 Dec 2026 23:24:29 GMT",notes/round13/files/40_work/mb_ar.html
+2026-12-28T05:39:56+00:00,group.mercedes-benz.com,GET,https://group.mercedes-benz.com/documents/investors/berichte/zwischenberichte/q2/daimler-ir-interimreport-q2-2015.pdf,200,2190800,"Wed, 30 Nov 2022 00:24:20 GMT",notes/round13/files/40_work/mb_q2_2015.pdf
+2026-12-28T05:40:03+00:00,group.mercedes-benz.com,GET,https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q2/mercedes-benz-zwischenbericht-q2-2024-en.pdf,200,2614497,"Mon, 09 Sep 2024 22:25:50 GMT",notes/round13/files/40_work/mb_q2_2024.pdf
+2026-12-28T05:40:11+00:00,group.mercedes-benz.com,GET,https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler/daimler-ir-annual-report-2015.pdf,200,9307533,"Wed, 30 Nov 2022 00:24:21 GMT",notes/round13/files/40_work/mb_ar2015.pdf
+2026-12-28T05:40:19+00:00,group.mercedes-benz.com,GET,https://group.mercedes-benz.com/documents/investors/reports/annual-report/mercedes-benz/mercedes-benz-annual-report-2025-incl-combined-management-report-mbg-ag.pdf,200,12379250,"Wed, 04 Mar 2026 23:24:18 GMT",notes/round13/files/40_work/mb_ar2025.pdf
+2026-12-28T05:42:14+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/robots.txt,200,85,"Thu, 09 Jan 2020 03:39:15 GMT",
+2026-12-28T05:42:28+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/,200,66053,,notes/round13/files/40_work/hp_home.html
+2026-12-28T05:42:36+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/trang/dieu-khoan-su-dung.html,200,39014,,notes/round13/files/40_work/hp_terms.html
+2026-12-28T05:42:47+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap.xml,200,4263,,notes/round13/files/40_work/hp_sitemap.xml
+2026-12-28T05:42:54+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/quan-he-co-dong/bao-cao-tai-chinh,200,37510,,notes/round13/files/40_work/hp_fin.html
+2026-12-28T05:43:04+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-1.xml,200,43411,,notes/round13/files/40_work/hp_s1.xml
+2026-12-28T05:43:57+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,35857,,notes/round13/files/40_work/hp_n1.html
+2026-12-28T05:44:04+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,35804,,notes/round13/files/40_work/hp_n2.html
+2026-12-28T05:44:11+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,34654,,notes/round13/files/40_work/hp_n3.html
+2026-12-28T05:44:32+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-9.xml,200,42016,,notes/round13/files/40_work/hp_s9.xml
+2026-12-28T05:44:40+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-14.xml,200,41137,,notes/round13/files/40_work/hp_s14.xml
+2026-12-28T05:45:27+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,37400,,notes/round13/files/40_work/hp_n4.html
+2026-12-28T05:53:19+00:00,www.hanatourcompany.com,GET,https://www.hanatourcompany.com/robots.txt,200,79,"Sun, 27 Dec 2026 07:32:24 GMT",notes/round13/files/41_work/hana_robots.txt
+2026-12-28T05:53:44+00:00,static.hanatour.com,GET,https://static.hanatour.com/robots.txt,403,111,,
+2026-12-28T05:54:05+00:00,m.irgo.co.kr,GET,https://m.irgo.co.kr/robots.txt,200,22,"Mon, 22 Apr 2019 01:45:52 GMT",notes/round13/files/41_work/irgo_robots.txt
+2026-12-28T05:54:15+00:00,m.irgo.co.kr,GET,https://m.irgo.co.kr/modal/modal_rule_terms.html,200,16855,,notes/round13/files/41_work/irgo_terms.html
+2026-12-28T05:54:36+00:00,www.modetournetwork.com,GET,https://www.modetournetwork.com/robots.txt,404,0,,
+2026-12-28T05:56:47+00:00,www.yamamacement.com,GET,https://www.yamamacement.com/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-28T05:57:29+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/robots.txt,200,1790,"Thu, 10 Dec 2026 21:10:11 GMT",notes/round13/files/41_work/romgaz_robots.txt
+2026-12-28T05:57:40+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/en/legal-disclaimer-and-notification,200,42816,"Thu, 24 Dec 2026 18:57:45 GMT",notes/round13/files/41_work/romgaz_terms.html
+2026-12-28T05:58:08+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/sites/default/files/2025-07/H1-2025-Preliminary-Key-Operational-Results.pdf,200,164513,"Tue, 29 Jul 2025 09:52:21 GMT",notes/round13/files/41_work/rg_h1_2025.pdf
+2026-12-28T05:58:25+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/en/interim-reports-0,200,99072,"Thu, 24 Dec 2026 17:40:07 GMT",notes/round13/files/41_work/rg_interim.html
+2026-12-28T05:58:43+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/sites/default/files/2020-02/Q1%202019%20Report%20on%20key%20operational%20results_0.pdf,200,1232342,"Sat, 22 Feb 2020 12:59:16 GMT",notes/round13/files/41_work/rg_q1_2019.pdf
+2026-12-28T05:58:54+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/sites/default/files/2026-10/Q3%202026%20Preliminary%20Key%20Operational%20Results.pdf,200,185595,"Tue, 27 Oct 2026 13:36:51 GMT",notes/round13/files/41_work/rg_q3_2026.pdf
+2026-12-28T05:59:05+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/en/annual-reports,200,96213,"Thu, 24 Dec 2026 17:41:00 GMT",notes/round13/files/41_work/rg_annual.html
+2026-12-28T06:00:23+00:00,www.romgaz.ro,GET,https://www.romgaz.ro/sites/default/files/2026-04/Referat%20privind%20aprobarea%20Bugetului%20de%20venituri%20%C8%99i%20cheltuieli%20al%20SNGN%20Romgaz%20SA%20pentru%20anul%202026.pdf,200,653165,"Tue, 28 Apr 2026 07:47:49 GMT",notes/round13/files/41_work/rg_budget26.pdf
+2026-12-28T06:06:12+00:00,newsroom.airasia.com,GET,https://newsroom.airasia.com/robots.txt,200,1511,,notes/round13/files/42_work/aa_robots.txt
+2026-12-28T06:06:33+00:00,www.hindustancopper.com,GET,https://www.hindustancopper.com/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2026-12-28T06:07:24+00:00,www.airasiax.com,GET,https://www.airasiax.com/robots.txt,"ERR URLError(gaierror(11001, 'getaddrinfo failed'))",0,,
+2026-12-28T06:07:25+00:00,investor.airasiax.com,GET,https://investor.airasiax.com/robots.txt,"ERR URLError(gaierror(11001, 'getaddrinfo failed'))",0,,
+2026-12-28T06:07:52+00:00,www.airasia.com,GET,https://www.airasia.com/robots.txt,200,956,"Tue, 08 Sep 2026 06:31:56 GMT",notes/round13/files/42_work/airasia_robots.txt
+2026-12-28T06:08:07+00:00,aavplc.com,GET,https://aavplc.com/robots.txt,200,646,"Tue, 08 Dec 2026 06:47:44 GMT",notes/round13/files/42_work/aav_robots.txt
+2026-12-28T06:08:24+00:00,aavplc.com,GET,https://aavplc.com/en/terms-and-conditions,200,146198,,notes/round13/files/42_work/aav_terms.html
+2026-12-28T06:08:24+00:00,www.airasia.com,GET,https://www.airasia.com/aa/about-us/en/gb/terms-of-use.html,200,14094,"Wed, 23 Dec 2026 03:28:25 GMT",notes/round13/files/42_work/aa_terms.html
+2026-12-28T06:08:37+00:00,aavplc.com,GET,https://aavplc.com/en/investor-relations/operating-statistics,200,217483,,notes/round13/files/42_work/aav_ops.html
+2026-12-28T06:08:49+00:00,www.aavplc.com,GET,https://www.aavplc.com/en/document/viewer/114906/operating-statistics-q1-2018,200,5478,,notes/round13/files/42_work/v_q118.html
+2026-12-28T06:09:01+00:00,hub.optiwise.io,GET,https://hub.optiwise.io/robots.txt,200,56,"Fri, 30 Oct 2026 23:02:15 GMT",notes/round13/files/42_work/optiwise_robots.txt
+2026-12-28T06:09:01+00:00,www.aavplc.com,GET,https://www.aavplc.com/storage/download/operating-statistic/2024/aav-pos-1q2024-en.pdf,404,3000,,
+2026-12-28T06:09:34+00:00,hub.optiwise.io,GET,https://hub.optiwise.io/en/documents/125829/20180426-aav-pos-1q2018-en.pdf,200,2523,,notes/round13/files/42_work/h_q118.html
+2026-12-28T06:09:53+00:00,hub.optiwise.io,GET,https://hub.optiwise.io/storage/26/operating-statistic/2018/20180426-aav-pos-1q2018-en.pdf,200,257196,"Mon, 15 Jul 2024 04:05:46 GMT",notes/round13/files/42_work/pos_1q18.pdf
+2026-12-28T06:09:54+00:00,www.aavplc.com,GET,https://www.aavplc.com/en/document/viewer/208265/operating-statistics-q3-2026,200,5469,,notes/round13/files/42_work/v_q326.html
+2026-12-28T06:10:04+00:00,www.aavplc.com,GET,https://www.aavplc.com/en/investor-relations/document/quarterly-reports,200,257566,,notes/round13/files/42_work/qr.html
+2026-12-28T06:10:15+00:00,hub.optiwise.io,GET,https://hub.optiwise.io/storage/26/operating-statistic/2026/aav-pos-3q2026-en.pdf,200,43295,"Tue, 17 Nov 2026 08:45:23 GMT",notes/round13/files/42_work/pos_3q26.pdf
+2026-12-28T06:10:40+00:00,static.airasia.com,GET,https://static.airasia.com/robots.txt,200,956,"Tue, 08 Sep 2026 06:31:56 GMT",notes/round13/files/42_work/static_robots.txt
+2026-12-28T06:10:50+00:00,static.airasia.com,GET,https://static.airasia.com/affiliate/about-us/terms-of-use/en-gb/file.json,200,11989,"Wed, 12 Aug 2026 08:25:16 GMT",notes/round13/files/42_work/aa_terms.json
+2026-12-28T06:11:02+00:00,www.aavplc.com,GET,https://www.aavplc.com/en/investor-relations/newsroom/set-announcements,200,172957,,notes/round13/files/42_work/set.html
+2026-12-28T06:18:38+00:00,www.wesdome.com,GET,https://www.wesdome.com/English/news-media/news/default.aspx,200,101217,,notes/round13/files/43_work/wes_news.html
+2026-12-28T06:18:51+00:00,www.wesdome.com,GET,https://www.wesdome.com/news/press-releases/index.php,403,3000,,
+2026-12-28T06:18:56+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-2.xml,200,43454,,notes/round13/files/43_work/hp_s2.xml
+2026-12-28T06:19:07+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-3.xml,200,42537,,notes/round13/files/43_work/hp_s3.xml
+2026-12-28T06:19:18+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-4.xml,200,42809,,notes/round13/files/43_work/hp_s4.xml
+2026-12-28T06:19:29+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-5.xml,200,42148,,notes/round13/files/43_work/hp_s5.xml
+2026-12-28T06:19:40+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-6.xml,200,42218,,notes/round13/files/43_work/hp_s6.xml
+2026-12-28T06:19:50+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-7.xml,200,41590,,notes/round13/files/43_work/hp_s7.xml
+2026-12-28T06:20:01+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-8.xml,200,42733,,notes/round13/files/43_work/hp_s8.xml
+2026-12-28T06:20:12+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-10.xml,200,42025,,notes/round13/files/43_work/hp_s10.xml
+2026-12-28T06:20:23+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-11.xml,200,41597,,notes/round13/files/43_work/hp_s11.xml
+2026-12-28T06:20:34+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-12.xml,200,42062,,notes/round13/files/43_work/hp_s12.xml
+2026-12-28T06:20:45+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-13.xml,200,42147,,notes/round13/files/43_work/hp_s13.xml
+2026-12-28T06:20:55+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-15.xml,200,41658,,notes/round13/files/43_work/hp_s15.xml
+2026-12-28T06:21:06+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-16.xml,200,41792,,notes/round13/files/43_work/hp_s16.xml
+2026-12-28T06:21:17+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/sitemap-tintuc-page-17.xml,200,29757,,notes/round13/files/43_work/hp_s17.xml
+2026-12-28T06:21:36+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,34461,,notes/round13/files/43_work/hp_n1.html
+2026-12-28T06:21:47+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,35385,,notes/round13/files/43_work/hp_n2.html
+2026-12-28T06:21:58+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,34843,,notes/round13/files/43_work/hp_n3.html
+2026-12-28T06:22:09+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,35303,,notes/round13/files/43_work/hp_n4.html
+2026-12-28T06:22:20+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,33824,,notes/round13/files/43_work/hp_n5.html
+2026-12-28T06:22:30+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,34835,,notes/round13/files/43_work/hp_n6.html
+2026-12-28T06:22:41+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,35062,,notes/round13/files/43_work/hp_n7.html
+2026-12-28T06:22:52+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,33754,,notes/round13/files/43_work/hp_n8.html
+2026-12-28T06:23:03+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,34883,,notes/round13/files/43_work/hp_n9.html
+2026-12-28T06:23:35+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,34681,,notes/round13/files/43_work/hp_n11.html
+2026-12-28T06:23:46+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,34374,,notes/round13/files/43_work/hp_n12.html
+2026-12-28T06:23:57+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,34251,,notes/round13/files/43_work/hp_n13.html
+2026-12-28T06:24:08+00:00,www.hoaphat.com.vn,GET,https://www.hoaphat.com.vn/tin-tuc/(title left out),200,36686,,notes/round13/files/43_work/hp_n14.html
+2026-12-28T06:31:11+00:00,www.football-data.co.uk,GET,https://www.football-data.co.uk/robots.txt,200,738,"Sat, 28 Nov 2026 18:14:50 GMT",notes/round13/files/44_work/fd_robots.txt
+2026-12-28T06:31:24+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/robots.txt,404,14,,
+2026-12-28T06:31:41+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/README.md,200,6730,,notes/round13/files/44_work/of_readme.md
+2026-12-28T06:31:52+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/nflverse/nfldata/master/README.md,200,1017,,notes/round13/files/44_work/nfl_readme.md
+2026-12-28T06:32:04+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/en.1.json,200,113631,,notes/round13/files/44_work/of_1516_en.json
+2026-12-28T06:32:15+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json,200,55359,,notes/round13/files/44_work/of_2627_en.json
+2026-12-28T06:33:29+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/en.1.json,200,108493,,notes/round13/files/44_work/of_2526_en.json
+2026-12-28T06:33:41+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/de.1.json,200,40409,,notes/round13/files/44_work/of_2627_de.json
+2026-12-28T06:34:52+00:00,www.eurojackpot.de,GET,https://www.eurojackpot.de/robots.txt,200,71,,notes/round13/files/44_work/ej_robots.txt
+2026-12-28T06:37:03+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/es.1.json,200,113118,,notes/round13/files/44_work/of_2015-16_es.1.json
+2026-12-28T06:37:15+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/en.1.json,200,113759,,notes/round13/files/44_work/of_2016-17_en.1.json
+2026-12-28T06:37:26+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/it.1.json,200,112024,,notes/round13/files/44_work/of_2017-18_it.1.json
+2026-12-28T06:37:37+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/fr.1.json,200,113091,,notes/round13/files/44_work/of_2018-19_fr.1.json
+2026-12-28T06:37:49+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/es.1.json,200,112137,,notes/round13/files/44_work/of_2019-20_es.1.json
+2026-12-28T06:38:00+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/de.1.json,200,92983,,notes/round13/files/44_work/of_2019-20_de.1.json
+2026-12-28T06:38:11+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2023-24/it.1.json,200,113014,,notes/round13/files/44_work/of_2023-24_it.1.json
+2026-12-28T06:38:23+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2024-25/es.1.json,200,109274,,notes/round13/files/44_work/of_2024-25_es.1.json
+2026-12-28T06:38:34+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2024-25/fr.1.json,200,87793,,notes/round13/files/44_work/of_2024-25_fr.1.json
+2026-12-28T06:38:46+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2025-26/de.1.json,200,88247,,notes/round13/files/44_work/of_2025-26_de.1.json
+2026-12-28T06:43:03+00:00,www.bonava.com,GET,https://www.bonava.com/robots.txt,200,1129,"Tue, 22 Dec 2026 12:19:57 GMT",notes/round13/files/45_work/bonava_robots.txt
+2026-12-28T06:43:22+00:00,www.yitgroup.com,GET,https://www.yitgroup.com/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)",0,,
+2026-12-28T06:43:30+00:00,www.bonava.com,GET,https://www.bonava.com/en/site-services/terms-and-conditions,200,197460,"Thu, 17 Dec 2026 19:16:17 GMT",notes/round13/files/45_work/bonava_terms.html
+2026-12-28T06:43:43+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations,200,205437,"Tue, 22 Dec 2026 15:16:22 GMT",notes/round13/files/45_work/bonava_reports.html
+2026-12-28T06:43:54+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/financial-data,200,196383,"Tue, 22 Dec 2026 13:07:15 GMT",notes/round13/files/45_work/bonava_fin.html
+2026-12-28T06:44:06+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/Bonava_Estimated_completions_2026%20Q3.xlsx,200,30215,"Thu, 22 Oct 2026 11:15:06 GMT",notes/round13/files/45_work/est.xlsx
+2026-12-28T06:44:16+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/bonava/investor/financial-information/bonava_finstat-20260930_download.xlsx,200,127467,"Fri, 23 Oct 2026 13:10:08 GMT",notes/round13/files/45_work/finstat.xlsx
+2026-12-28T06:44:26+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/2026-03/Finstat_Yearly_and_historical_2026.xlsx,200,199528,"Fri, 27 Mar 2026 09:50:06 GMT",notes/round13/files/45_work/finstat_hist.xlsx
+2026-12-28T06:45:19+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations?page=8,200,205148,"Thu, 17 Dec 2026 01:21:49 GMT",notes/round13/files/45_work/bonava_reports_last.html
+2026-12-28T06:45:31+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/bonavas-interim-report-january-june-2016,200,201121,"Fri, 18 Dec 2026 13:08:01 GMT",notes/round13/files/45_work/rep_2016h1.html
+2026-12-28T06:45:42+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/201607198702-1.pdf?ts=1740651911,200,1204310,"Thu, 27 Feb 2025 10:16:24 GMT",notes/round13/files/45_work/bonava_2016q2.pdf
+2026-12-28T06:48:34+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations?page=4,200,206171,"Sun, 27 Dec 2026 21:43:06 GMT",notes/round13/files/45_work/bonava_reports_p5.html
+2026-12-28T06:48:46+00:00,www.bonava.com,GET,https://www.bonava.com/en/investors/reports-and-presentations/bonavas-q2-interim-report-2021,200,203177,"Mon, 21 Dec 2026 13:20:22 GMT",notes/round13/files/45_work/rep_2021q2.html
+2026-12-28T06:49:05+00:00,www.bonava.com,GET,https://www.bonava.com/sites/bonava-d10/files/pr/202107191432-1.pdf?ts=1740651945,200,2360711,"Thu, 27 Feb 2025 10:22:23 GMT",notes/round13/files/45_work/bonava_2021q2.pdf
+2026-12-28T07:00:46+00:00,ec.europa.eu,GET,https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.BE.WORLD.28258000.2.QUANTITY_IN_100KG+VALUE_IN_EUROS/?format=SDMX-CSV&startPeriod=2010-01,200,38131,,notes/round13/files/46_work/be_sb.csv
+2026-12-28T07:01:00+00:00,ec.europa.eu,GET,https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.GR.WORLD.730511+730512+730519+730531+730611+730619.2.QUANTITY_IN_100KG+VALUE_IN_EUROS/?format=SDMX-CSV&startPeriod=2010-01,200,128243,,notes/round13/files/46_work/gr_pipe.csv
+2026-12-28T07:01:34+00:00,www.campine.com,GET,https://www.campine.com/robots.txt,200,133,,notes/round13/files/46_work/campine_robots.txt
+2026-12-28T07:02:06+00:00,www.campine.com,GET,https://www.campine.com/sitemap_index.xml,200,782,,notes/round13/files/46_work/campine_sitemap.xml
+2026-12-28T07:02:18+00:00,www.campine.com,GET,https://www.campine.com/page-sitemap.xml,200,19007,,notes/round13/files/46_work/campine_pages.xml
+2026-12-28T07:02:30+00:00,www.campine.com,GET,https://www.campine.com/privacyverklaring-eu/,200,67902,,notes/round13/files/46_work/campine_privacy.html
+2026-12-28T07:02:41+00:00,www.campine.com,GET,https://www.campine.com/disclaimer/,200,77029,,notes/round13/files/46_work/campine_disclaimer.html
