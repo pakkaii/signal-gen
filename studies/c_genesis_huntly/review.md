@@ -31,7 +31,7 @@ Too few for a word. We keep all 13 and call eight leads assumed: without the las
 
 ## 5. Rivals
 
-518 more, listed and committed before scoring. Hardest: a line on national coal and gas over 20 quarters (5.9%, we won 10) and a mix (8.8%, we won 11). With replaced files also moved 5% against us, we win 8 of 13. Still caution.
+518 more, committed before scoring. Hardest: a line on national coal and gas over 20 quarters (5.9%, we won 10) and a mix (8.8%, we won 11). With replaced files also moved 5% against us, we win 8 of 13. Caution.
 
 National output by fuel comes from the same file, the same day. Grid operator and ministry were not checked. Only three other thermal stations matter: subtracting all three *is* the Huntly count. Subtracting only Contact's leaves 8.2%. Naming the units cuts the miss from 6–10% to about 1%.
 
