@@ -73,6 +73,9 @@ def scope(h):
 try: SC26 = float(rows("scope2026.csv")[0]["ratio"])
 except FileNotFoundError: SC26 = 1.0
 
+try: ALERT = float(rows("alert2019.csv")[0]["growth_factor"])
+except FileNotFoundError: ALERT = None
+
 def forecasts(h, scoped=True):
     m = mwh(h); y, e = h // 2, "Q2" if h % 2 == 0 else "Q4"
     if m is None: return None
@@ -113,6 +116,9 @@ def forecasts(h, scoped=True):
         pairs += [(f"year ago x growth in {nm}", b) for b in ("last half-year", "year ago", G, "average of last 4", f"last half-year x growth in {nm} x usual season")]
     for a, b in pairs: s[f"half: {a} / half: {b}"] = mix(a, b)
     fell = [n for n in s if s[n] is None]; s = {n: (B if v is None else v) for n, v in s.items()}
+    # amendment 1: on 15 January 2019, the day of the notice, the company said how much revenue of 2018 would grow at least; every rival also in a form that uses it
+    al = ALERT * P[h - 2][2] - P[h - 1][2] if h == hi("2018H2") and ALERT else None
+    s |= {n + " (alert of January 2019 used)": al if al is not None else v for n, v in list(s.items())}
     lm = lambda k: sum(mwh(k).values()) if mwh(k) else None
     def unit(ks):
         a = [(raw(k), lm(k)) for k in ks]; return None if any(None in x for x in a) else sum(x for x, _ in a) / sum(x for _, x in a)

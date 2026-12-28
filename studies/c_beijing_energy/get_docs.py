@@ -27,18 +27,20 @@ def res(c, T, d, t, link, frm):
     if m and m[2] >= frm:
         p = m[2] + ("H1" if m[1] == "INTERIM" else "H2")
         return [(f"{c}_r_{p}" + ("b" if (d, p) in (("20200825", "2019H2"), ("20140331", "2013H2"), ("20170327", "2016H2")) else ""), c, "results", p, d, t, link)]
+    if c == "beh" and re.search(r"FINANCIAL INFORMATION FOR THE YEAR|VOLUNTARY ANNOUNCEMENT BUSINESS UPDATE", T) and d >= "2024": return [(f"{c}_a_{d}", c, "alert", "", d, t, link)]
     if re.search(r"PROFIT (ALERT|WARNING)|REDUCTION IN LOSS", T) and d >= frm: return [(f"{c}_a_{d}", c, "alert", "", d, t, link)]
     return []
 
 if __name__ == "__main__":
     L = items(); assert len({x[0] for x in L}) == len(L), "double names"
-    pr = {("beh", "results"): 0, ("beh", "notice"): 1, ("ks", "results"): 2, ("ks", "notice"): 3, ("beh", "alert"): 4, ("ks", "alert"): 5}
+    pr = {("beh", "results"): 0, ("beh", "notice"): 1, ("beh", "alert"): 2, ("ks", "results"): 3, ("ks", "notice"): 4, ("ks", "alert"): 5}
     L.sort(key=lambda x: (pr[x[1], x[2]], x[4]))
     with open(HERE / "documents.csv", "w", newline="", encoding="utf8") as f:
         w = csv.writer(f); w.writerow(["name", "company", "kind", "period", "date", "time", "url"]); w.writerows((*x[:6], B + x[6]) for x in L)
     from collections import Counter; print(Counter((x[1], x[2]) for x in L), len(L), flush=True)
     if "--list" in sys.argv: raise SystemExit
     for i, x in enumerate(L, 1):
+        if x[1:3] == ("ks", "alert"): continue                 # Kong Sun is a side member: its alerts are listed, not fetched
         p = DATA / "docs" / (x[0] + ".pdf")
         if p.exists(): continue
         if x[0] in HAVE: shutil.copy(SC / HAVE[x[0]], p); continue

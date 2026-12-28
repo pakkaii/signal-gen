@@ -1,0 +1,11 @@
+{
+ "amendment_1": {
+  "when": "28 December 2026, after the rules (f769a8d) and before any score. The alerts were read with digits masked; the one number needed is taken by script and was not shown.",
+  "what": "The company's profit alerts sometimes give revenue. After the notice, so no rival, but the first word on revenue is then earlier than the results: 14 August 2015 (first half 2015), 24 March 2016 (2015), 3 August 2018 (first half 2018), 19 March 2020 (2019), 13 March 2026 (2025, a range). One came out on the day of the notice, minutes before it: 15 January 2019, '2018 revenue up by more than x%'. For the second half of 2018 it gives year 2017 x (1 + x%) less the first half of 2018. Every rival now stands twice in the list: as frozen, and with this number put in for that half-year.",
+  "effect": "Can only make the rivals harder. The frozen list stays in the output unchanged."
+ },
+ "reading_notes": {
+  "names": "'Xichuan' in one paper is read as Sichuan; Xizang as Tibet; 'Others' in the 2016 and first-half 2017 papers matches no province, so those small provinces get the average price, as the rule says.",
+  "net.py": "waits its turn by looking more often (0.02 s); requests stay at least 10 seconds apart."
+ }
+}

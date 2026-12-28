@@ -42,7 +42,7 @@ if __name__ == "__main__":
                 if abs(y - blk) > 5 and abs(y - s.get(held, 0)) > 5: bad.append(f"{name} printed {y:.0f} rows {blk:.0f}")
                 blk = 0.0; continue
             s[held] = s.get(held, 0) + y; blk += y
-            out.append([n, r["period"], r["date"], {"United Kingdom": "UK", "Xizang": "Tibet"}.get(name, name), held, cap, q, y])
+            out.append([n, r["period"], r["date"], {"United Kingdom": "UK", "Xizang": "Tibet"}.get(name.replace(" Province", ""), name.replace(" Province", "")), held, cap, q, y])
         print(n, r["date"], {k: round(v) for k, v in s.items()}, "total ok" if "all" in tot else "TOTAL NOT MATCHED", "; ".join(bad))
     with open(H / "data/notices.csv", "w", newline="", encoding="utf8") as f:
         w = csv.writer(f); w.writerow(["name", "period", "date", "province", "held", "capacity", "quarter", "ytd"]); w.writerows(out)
