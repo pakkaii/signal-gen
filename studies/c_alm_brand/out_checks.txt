@@ -1,0 +1,29 @@
+Hardest rival is picked again in each line, which is hard on us in small groups.
+
+all counted: n=19 won 13, miss 0.61 against sameall 0.86 (+28%)
+without the biggest storm quarter (2024Q1): n=18 won 12, miss 0.59 against sameall 0.80 (+26%)
+lowest third by storm index: n=6 won 3, miss 0.67 against half_normal_yago 0.73 (+8%)
+middle third: n=7 won 5, miss 0.59 against avgall 0.65 (+9%)
+highest third: n=6 won 2, miss 0.58 against half_normal_avg3 0.38 (-54%)
+without the rain term: n=19 won 8, miss 0.82 against sameall 0.86 (+4%)
+without the storm term: n=19 won 12, miss 0.82 against sameall 0.86 (+5%)
+cube: n=19 won 10, miss 0.64 against sameall 0.86 (+25%)
+plain fitted line: n=19 won 14, miss 0.62 against sameall 0.86 (+28%)
+2018-2019: n=8 won 5, miss 0.55 against half_yago_avg4 0.74 (+26%)
+2024-2026: n=11 won 7, miss 0.67 against sameall 0.79 (+16%)
+without the quarter I had read about before (2026Q2): n=18 won 12, miss 0.62 against sameall 0.83 (+26%)
+quarter 1 of the year: n=5 won 4, miss 0.45 against avg3 0.58 (+22%)
+quarter 2 of the year: n=5 won 3, miss 0.58 against growth 0.69 (+15%)
+quarter 3 of the year: n=5 won 2, miss 0.85 against season8 0.70 (-22%)
+quarter 4 of the year: n=4 won 3, miss 0.56 against avgall 0.67 (+16%)
+leave one out, miss smaller by: +20% (without 2018Q4) to +35% (without 2024Q4)
+one win flipped: build with caution
+right side of the average of the last 8: 16 of 19
+correlation with the figure, all quarters (43): storm 0.69, rain 0.31, cube 0.69
+correlation with the figure, 2020-2023 left out (27): storm 0.31, rain 0.53, cube 0.39
+2022 with Alm. Brand alone: n=19 won 12, miss 0.64 against sameall 0.85 (+26%)
+2023 to March 2024 as restated later: n=19 won 10, miss 0.67 against sameall 0.88 (+24%)
+few storms: n=6 won 4, miss 0.67 against 0.83
+middle: n=7 won 4, miss 0.59 against 0.77
+most storms: n=6 won 5, miss 0.58 against 0.99
+July-September only: n=5 won 3, miss 0.85 against 0.92
