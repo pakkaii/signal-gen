@@ -25,10 +25,22 @@ def saved(r):
     return None
 
 
+def sealed(r):
+    """For a forecast whose numbers rest on private-use data: only its fingerprint and, after the results, who was closer are public. Returns (day saved, outcome row or None), or None."""
+    F = S / r['file'].split('/')[0]; per = r['match'].split('=')[1]; k = [x for x in read(F / 'live_fingerprint.csv') if x['period'] == per]
+    if not k: return None
+    t = dt.datetime.fromisoformat(k[0]['sealed_utc']); return max(t.astimezone().date(), t.date()), next((x for x in read(F / 'live_outcome.csv') if x['period'] == per and x['line'] == r['form_col'] and x['against'] == r['bench_col']), None)
+
+
 def score(r, a, today):
     s = saved(r); o = dict(r, forecast='', benchmark='', guidance_value='', saved_on='', reported='', reported_on='', our_miss_pct='', benchmark_miss_pct='', guidance_miss_pct='', result='')
     if s: o.update(forecast=s['form'], benchmark=s['bench'], guidance_value='' if s['guid'] is None else s['guid'], saved_on=s['on'].isoformat())
     if a and a['void_reason']: o['result'] = 'void'; return o
+    if not s and (k := sealed(r)):
+        on, w = k; o.update(saved_on=on.isoformat())
+        if w: o.update(reported=float(w['reported_gwh']), reported_on=w['reported_on'], result=w['result'] if on.isoformat() < w['reported_on'] else 'too late, not counted')
+        else: o['result'] = 'sealed, awaiting results' + (', overdue' if r['due'] < today else '')
+        return o
     if not a: o['result'] = ('awaiting results' if s else 'not saved yet') + (', overdue' if r['due'] < today else ''); return o
     y = float(a['actual']); o.update(reported=y, reported_on=a['reported_on'])
     if not s or s['form'] is None or s['bench'] is None: o['result'] = 'no forecast saved'; return o
@@ -44,7 +56,7 @@ def luck(w, n): return sum(math.comb(n, i) for i in range(w, n + 1)) / 2 ** n
 def build(today):
     A = {a['id']: a for a in read(ACT)}; O = [score(r, A.get(r['id']), today) for r in read(H / 'registry.csv')]
     with open(H / 'scoreboard.csv', 'w', newline='', encoding='utf-8') as f: w = csv.DictWriter(f, list(O[0])); w.writeheader(); w.writerows(O)
-    M = [o for o in O if o['role'] == 'main']; W = sum(o['result'] == 'won' for o in M); N = W + sum(o['result'] == 'lost' for o in M); left = sum(o['result'].startswith(('await', 'not saved')) for o in M)
+    M = [o for o in O if o['role'] == 'main']; W = sum(o['result'] == 'won' for o in M); N = W + sum(o['result'] == 'lost' for o in M); left = sum(o['result'].startswith(('await', 'sealed', 'not saved')) for o in M)
     n = lambda v: '' if v in ('', None) else f'{v:,.0f}' if abs(v) >= 1000 else f'{v:,.1f}' if abs(v) >= 100 else f'{v:,.2f}'
     p = lambda v: '' if v == '' else f'{v:.1f}%'
     def table(R):
@@ -79,7 +91,7 @@ if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8'); v = [x for x in sys.argv[1:] if x != '--sure']; today = dt.date.today().isoformat(); base = dict.fromkeys(AC, '') | dict(recorded_on=today)
     if v[:1] == ['--due']:
         day = v[1] if len(v) > 1 else today; A = {a['id'] for a in read(ACT)}; D = [r for r in read(H / 'registry.csv') if r['due'] <= day and r['id'] not in A]
-        for r in D: print(f"{r['id']} | {r['company']} | {r['figure']} | {r['unit']} | {r['period']} | due about {r['due']} ({r['due_basis']}) | {r['definition']} | forecast {'saved' if saved(r) else 'NOT saved'}")
+        for r in D: print(f"{r['id']} | {r['company']} | {r['figure']} | {r['unit']} | {r['period']} | due about {r['due']} ({r['due_basis']}) | {r['definition']} | forecast {'saved' if saved(r) else 'sealed' if sealed(r) else 'NOT saved'}")
         print(len(D), 'due,', len(read(H / 'registry.csv')) - len(A), 'not recorded in all'); sys.exit()
     if v[:1] == ['--add']:
         if len(v) != 6 or not v[4].strip() or not v[5].strip(): sys.exit('give ID VALUE DATE "source 1" "source 2"')

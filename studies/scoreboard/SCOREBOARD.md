@@ -132,6 +132,8 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | Genesis Energy | output of its Huntly power station (against its usual share), GWh | 2026Q4 |  |  (national gas and coal output without factories' own plants x Genesis's share of the last four quarters) |  |  |  | not saved yet | about 2027-01-21 |
 | Voltalia | electricity made in Brazil (output of its farms as counted), GWh | 2026Q4 |  |  (Rio Grande do Norte's wind output x the mean of three past shares (three quarters), output a year ago (one quarter)) |  |  |  | not saved yet | about 2027-03-04 |
 | Voltalia | electricity made in Brazil (against the hardest simple forecast of the last 8 quarters), GWh | 2026Q4 |  |  (Rio Grande do Norte's wind and the north-east's solar output x Voltalia's shares of the last four quarters) |  |  |  | not saved yet | about 2027-03-04 |
+| TransAlta | output of its Alberta river dams (17 dams, rule found after the test), GWh | 2026Q4 |  |  (half: output a year ago + change in all of Alberta's hydropower; half: all of Alberta's hydropower x the share a year ago) |  |  |  | not saved yet | about 2027-02-24 |
+| TransAlta | output of its Alberta river dams (tested formula, 13 dams), GWh | 2026Q4 |  |  (half: output a year ago + change in all of Alberta's hydropower; half: all of Alberta's hydropower x the share a year ago) |  |  |  | not saved yet | about 2027-02-24 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 

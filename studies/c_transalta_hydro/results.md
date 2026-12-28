@@ -145,3 +145,20 @@ No forecast is given. Quartr lists the results for 24 February 2027. Needed:
 - **TransAlta's reports** through Quartr, for example [July to September 2026](https://web.quartr.com/m/documents/3934902), [the year 2025](https://web.quartr.com/m/documents/3238083) and [July to September 2019](https://web.quartr.com/m/documents/4057691). Printed figures were checked against other places in the reports: 25 of 27 agree. The other two concern 2022, which only rivals use, and differ by 3 GWh.
 
 Forecasts of a reported figure, not investment advice.
+
+## Live forecast: October to December 2026
+
+*Set up on 28 December 2026. Nothing is saved or worked out yet: the quarter is not over.*
+
+- **Forecast:** the plain sum of the seven AESO codes, 17 dams. The rule was fixed today in `frozen_live_rule.json`. **It is not the tested formula.** It was found after the score, the word of the test stays skip, and its record starts at zero.
+- **Beside it:** the tested formula with 13 dams.
+- **To beat:** half and half of the two hardest simple forecasts (missed by 2.0% in the test).
+- **`forecast_live.py --check`:** rebuilds the test and runs the 15 quarters since 2023 from the raw files: 26 values, 0 differ.
+- **The deal of 3 June 2026** was for [two gas plants in Colorado](https://web.quartr.com/m/documents/3471336). It closed on 22 October. No dam was bought or sold in it.
+- **Dams:** the [newest list of plants](https://web.quartr.com/m/sources/s85482534148) (31 December 2025) still names exactly these 17 as selling at market prices. The [report of 3 November 2026](https://web.quartr.com/m/sources/s47560741594) names no dam bought or sold.
+- **The figure:** "Merchant production (GWh)" in the Hydro table. If only the year is printed: the year less [1,445 GWh](https://web.quartr.com/m/sources/s72923287476).
+- **Hours:** Alberta's clocks did not go back on 1 November 2026, so the quarter has 2,208 hours, not 2,209. `count.py` would have called it incomplete; the live script counts by itself.
+- **When:** first look on 8 January 2027, saving on 12 January, 20 January at the latest. The two looks show whether AESO corrects its rows. Results: 24 February 2027 (Quartr's calendar).
+- **Sealed:** a plain sum of the meters is a quarterly total of AESO's data, which is for private use. The numbers stay on our computer. Public are a fingerprint and the time, and after the results who was closer.
+
+Source: Alberta Electric System Operator (AESO), hourly metered volumes, added up by us. Not an official version of its data.

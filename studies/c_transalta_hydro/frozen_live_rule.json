@@ -1,0 +1,31 @@
+{
+ "written": "28 December 2026, after the test and its review, before October to December 2026 was over. No forecast, not even for October and November alone, had been worked out.",
+ "status": "NEW RULE, FOUND AFTER THE SCORE. The test's verdict was 'skip', narrowly, and it belongs to the old formula below. This rule corrects which dams are counted (17, not 13). It starts its record from zero: only quarters first printed after today count, from October to December 2026 on. The test's quarters are never added to its record.",
+ "older_files": "frozen_choices.json and frozen_amendment.json stay as they are. Where they differ, this file holds for the live forecast only.",
+ "period": "2026Q4",
+ "main": "Plain sum of the metered output of seven AESO codes over every hour of October, November and December 2026, in GWh. No ratio, no correction, nothing fitted.",
+ "codes": ["BIG", "BRA", "BOW1", "TAY1", "BLYR", "STMY", "WTRN"],
+ "codes_mean": {
+  "BIG": "Bighorn", "BRA": "Brazeau", "BOW1": "the 11 dams of the Bow River (our reading, see frozen_choices.json)",
+  "TAY1": "Taylor", "BLYR": "Belly River", "STMY": "St. Mary", "WTRN": "Waterton",
+  "checked": "28 December 2026: in AESO's files for October and November 2026 the owner codes TAHL (BIG, BRA, BOW1) and TAC2 (the other four) hold exactly these seven codes, as in the back-run months since 2023. The company's newest list of plants (annual information form for 2025, state of 31 December 2025, https://web.quartr.com/m/sources/s85482534148) names exactly 17 dams with the revenue source 'Merchant': 11 on the Bow, Bighorn, Brazeau and these four. Its other hydro plants, in British Columbia and Ontario, have long-term contracts that end in 2027 or later."
+ },
+ "figure": "Row 'Merchant production (GWh)' in the Hydro table of TransAlta's report, three months ended 31 December 2026, first print. The row covers all of TransAlta's hydropower sold at market prices; today that is the 17 Alberta dams. It is not the row 'Contract production', not the total, and not the revenue line of the '13 hydro facilities'.",
+ "if_only_the_year_is_printed": "The year 2026 less 1,445 GWh, the nine months as first printed on 3 November 2026 (page M15, https://web.quartr.com/m/sources/s72923287476; the three printed quarters 308, 565 and 572 add up to the same). 1,445 stays even if those months are restated later. If the quarter itself is printed, as it was for October to December 2025, the printed quarter counts.",
+ "benchmark": "Half and half of the two hardest simple forecasts, as in review.md point 2. (1) Output a year ago + change in all of Alberta's hydropower. (2) All of Alberta's hydropower x the share a year ago. All of Alberta = the 12 hydro codes of frozen_choices.json in the same files. It missed by 2.0% in the test, and by 1.5% (measure a) since 2024.",
+ "beside_it": {
+  "RIVAL_CHANGE": "part 1 alone", "RIVAL_SHARE": "part 2 alone", "YEAR_AGO": "printed output of October to December 2025, 266 GWh",
+  "OLD_FORMULA": "the exact formula that was tested: BIG + BRA + BOW1 x (printed / counted over the last four quarters). Judged against the same benchmark. The word 'skip' belongs to it."
+ },
+ "hours": "2,208: 92 days of 24 hours. The clocks in Alberta did not go back on 1 November 2026, so that day has 24 hours and not 25: AESO's meter file and its price file both show hours 1 to 24 with no extra hour, and the province's page says clocks no longer change from November 2026 (https://www.alberta.ca/albertas-new-time-system, read as a search result). count.py still expects 2,209 and would call the quarter incomplete, so the live script counts the hours by itself. All 12 codes must have every hour; otherwise nothing is saved.",
+ "dates": {
+  "nothing_before": "2027-01-01",
+  "first_look": "2027-01-08",
+  "saving_from": "2027-01-12",
+  "last_day": "2027-01-20",
+  "results": "2027-02-24, Quartr's calendar",
+  "why": "On 26 December in Alberta, rows for 21 December were up and a request that ran to 26 December came back empty. So 31 December should be there by about 6 January (one observation). How AESO corrects its newest rows is not known. So the files are fetched twice, on 8 January and on the evening of saving, and the change between the two is recorded with the forecast. Without an earlier whole look nothing is saved, except on the last day."
+ },
+ "publishing": "AESO's terms, saved 27 December 2026: material 'may be used and copied for non-commercial, personal or educational purposes, provided that the material is not modified', and 'any other use of this material without the AESO's written permission is prohibited'. This forecast IS a quarterly total of AESO's data, so the strict form is used. Forecast, benchmark and old formula stay in data/, which git leaves out. Public on the day of saving: a fingerprint and the time. Public after the results: TransAlta's printed figure and who was closer, no forecast and no size of a miss. The numbers go public only if the owner rules so in writing or AESO agrees.",
+ "judging": "MAIN has won if it is strictly closer to the printed figure than BENCHMARK. The same for OLD_FORMULA. One quarter changes no verdict. About 12 new quarters are needed before this rule could be judged by itself."
+}
