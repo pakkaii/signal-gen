@@ -100,7 +100,7 @@ Old files are today's versions, not those of the day. In the file of 28 December
 ## Not verified
 
 - Whether "received" means live weight, and whether Shetland is counted in full.
-- Quota rivals use the sums of declared quotas in the advice sheets; North Sea herring was treated as unchanged. They missed by 23% or more, so this does not matter.
+- Quota rivals use the sums of declared quotas in the advice sheets; North Sea herring was treated as unchanged. Alone they missed by 23% or more, mixed with the estimate by 18% or more: far from the hardest.
 - No early volume notice by Austevoll was found by the scout in one search. That is not proof.
 - The February 2015 estimate is not on Quartr. The 2014 figures come from year-ago columns printed in 2015. Without 2015: caution.
 
