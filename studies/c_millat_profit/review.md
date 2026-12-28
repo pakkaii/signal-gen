@@ -38,8 +38,8 @@ Each "worth building" here falls to caution with one win less, except the second
 
 I committed the list (cef70ad) before scoring it, but after reading the draft.
 
-- **The gap:** past tractor counts are public, so a guess of volume may use them. Last quarter's profit per tractor, or the latest price x recent margin, times 16 guesses of volume. These are the hardest on both measures.
-- Also three-year seasons, middle values, thirds and the averages of 3, 4, 6 and 8. None is harder.
+- **The gap:** past tractor counts are public, so a guess of volume may use them. Last quarter's profit per tractor, or the latest price x recent margin, times 19 guesses of volume. These are the hardest on both measures.
+- Also three-year seasons, middle values, thirds and the averages of 3, 4, 6 and 8. A few beat the tester's hardest on the second measure, none is the hardest of all.
 - **Tax:** a July 2019 tax rise is named in a news page on disk but not on the frozen list. Adding it changes no word.
 - **Price list:** still no dated history. As a bound I told every simple forecast the quarter's true sales per tractor, which nobody could know. We still win 35 and 32 of 47, 4 of the last 8: caution, not skip.
 - **Restated July to September 2024:** in print before October 2025. Using it changes nothing.
@@ -63,7 +63,7 @@ I committed the list (cef70ad) before scoring it, but after reading the draft.
 
 ## Corrected in results.md
 
-Status line, the harder forecasts, the 13 and 4 quarters, the checked counts, and the last column of the log.
+Status line, the harder forecasts, the 13 and 4 quarters, the checked counts and the 2019 tax rise.
 
 ## Doubts left
 
