@@ -142,3 +142,17 @@ def part3():
 if __name__ == "__main__":
     T, C = part1(); part2(T, C)
     if "--rivals" in sys.argv: part3()
+
+
+def later():
+    """after the scores above were seen: other days, and the proven quarters, with both lists"""
+    print("\nLATER CHECKS (after the scores)")
+    for d in (15, 21, 22):
+        T, X = table(d), table(d, (mine,), pre="R_"); A = {i: {**T[i], **X[i]} for i in T if i in X}; show(f"both lists, forecast on day {d}", A, counted(A, d))
+    T, X = table(), table(forms=(mine,), pre="R_"); A = {i: {**T[i], **X[i]} for i in T}; C = counted(A)
+    show("both lists, only quarters where the day is proven for tractors or the lead is over 12 days", A, [i for i in C if lead(i) > 12 or i2q(i) in NEWS])
+    print("one figure per page against the workbook (page, workbook):")
+    y = lambda a, b: sum(v for k, v in mu.items() if a <= k <= b)
+    for t, p, w in (("year to June 2017", 34491, y("2016-07", "2017-06")), ("December 2017", 3733, mu["2017-12"]), ("July-September 2018", 10014, y("2018-07", "2018-09")), ("September 2024", 743, mu["2024-09"]), ("July-November 2024", 5421, y("2024-07", "2024-11")),
+                    ("December 2024", 4686, mu["2024-12"]), ("September 2025", 620, mu["2025-09"]), ("July-November 2025", 6485, y("2025-07", "2025-11")), ("December 2025", 2027, mu["2025-12"])): print("  ", t, p, w)
+if __name__ == "__main__" and "--rivals" in sys.argv: later()

@@ -1,0 +1,154 @@
+PART 1. REBUILD
+figures: is each gross profit printed in its own report, with a cost that fits?
+  210 readings, 204 found in the report's own text; not found (scans or broken text): [('Annual_Report-2008.pdf', 'cum'), ('Annual_Report-2008.pdf', 'prior'), ('Annual_Report-2009.pdf', 'cum'), ('Annual_Report-2009.pdf', 'prior'), ('Annual-Report-2012.pdf', 'cum'), ('Annual-Report-2012.pdf', 'prior')]
+63 quarters, 47 counted, lead 3 to 59
+counted
+  main   36/47 last8 6   14.6% v  28.3%  worth building one win less: worth building hardest half_last_yearago|open
+  second 37/47 last8 5   11.9% v  39.5%  worth building one win less: caution        hardest yearagosales_x_lastmargin|all
+all
+  main   47/63 last8 6   16.2% v  28.2%  worth building one win less: worth building hardest half_last_yearago|open
+  second 47/63 last8 6   13.4% v  36.4%  worth building one win less: worth building hardest half_last_yearago|open
+last 8, signed misses in % (ours, hardest main, hardest second)
+   2024Q4 2025-02-19    +5.2   -14.7   -15.9 won True True
+   2025Q1 2025-04-25   -15.7   +49.9   +79.3 won True True
+   2025Q2 2025-09-15    -5.7   +33.2  +104.9 won True True
+   2025Q3 2025-10-27   -21.7   +35.7   +11.0 won True False
+   2025Q4 2026-02-17   -35.4   -52.1   -27.6 won True False
+   2026Q1 2026-04-28   -30.6   -14.8   -31.3 won False True
+   2026Q2 2026-09-16   +36.7    +2.3    -1.8 won False False
+   2026Q3 2026-10-22    +4.5   +12.4   -35.5 won True True
+
+PART 2. DAY OF THE COUNT
+counted quarters whose result came within 12 days of the 19th, with result day; * = dated page on tractors, + = page on cars only, blank = nothing
+   2011Q1:25 2011Q3:25 2012Q1:26 2012Q3:24 2012Q4:31 2013Q1:23 2013Q3:30 2014Q1:25 2014Q3:27 2015Q1:22 2015Q3:26 2016Q1:27 2016Q3:26 2017Q1:26* 2017Q3:25* 2018Q1:26+ 2018Q3:24* 2019Q1:25+ 2019Q3:24+ 2024Q1:25* 2024Q3:25* 2025Q1:25+ 2025Q3:27* 2026Q1:28* 2026Q3:22*
+without quarters before 2017 with a short lead
+  main   25/34 last8 6   15.2% v  25.3%  worth building one win less: worth building hardest half_last_yearago|open
+  second 24/34 last8 6   12.5% v  26.8%  worth building one win less: caution        hardest half_last_yearago|all
+and without 2017 on, short lead, page on cars only
+  main   22/30 last8 6   15.6% v  23.9%  worth building one win less: worth building hardest half_last_yearago|open
+  second 21/30 last8 5   12.8% v  24.4%  worth building one win less: caution        hardest half_last_yearago|all
+only 2017 on (dated page on the association's figures)
+  main   17/23 last8 6   15.6% v  25.2%  worth building one win less: caution        hardest half_last_yearago|open
+  second 16/23 last8 6   12.5% v  27.0%  caution        one win less: caution        hardest half_last_yearago|all
+only quarters with a dated page on tractors
+  main   12/15 last8 6   17.3% v  25.4%  worth building one win less: worth building hardest half_last_yearago|open
+  second 11/15 last8 5   13.2% v  22.2%  worth building one win less: caution        hardest half_last_yearago|all
+only results more than 12 days after the 19th
+  main   15/22 last8 5   16.2% v  23.5%  caution        one win less: caution        hardest half_last_yearago|open
+  second 15/22 last8 5   13.1% v  24.7%  caution        one win less: caution        hardest half_last_yearago|open
+only short leads
+  main   21/25 last8 6   13.0% v  31.3%  worth building one win less: worth building hardest half_last_yearago|all
+  second 22/25 last8 7   10.9% v  43.0%  worth building one win less: worth building hardest avg2y|open
+result as a share of tries if every unproven short quarter were lost to the rival, not dropped:
+   main 25/47 = 53%
+   second 26/47 = 55%
+
+PART 3. FURTHER SIMPLE FORECASTS (reviewer)
+505 added; 47 counted quarters
+frozen list on the same quarters
+  main   36/47 last8 6   14.6% v  28.3%  worth building one win less: worth building hardest half_last_yearago|open
+  second 37/47 last8 5   11.9% v  39.5%  worth building one win less: caution        hardest yearagosales_x_lastmargin|all
+reviewer's list alone
+  main   35/47 last8 5   14.6% v  26.3%  worth building one win less: caution        hardest R_ppt1*half_last_yearago|open
+  second 36/47 last8 5   11.9% v  36.9%  worth building one win less: caution        hardest R_ppt4*avg4_x_season3|open
+BOTH LISTS (sets grade A)
+  main   35/47 last8 5   14.6% v  26.3%  worth building one win less: caution        hardest R_ppt1*half_last_yearago|open
+  second 36/47 last8 5   11.9% v  36.9%  worth building one win less: caution        hardest R_ppt4*avg4_x_season3|open
+both, all quarters
+  main   44/63 last8 5   16.2% v  24.8%  caution        one win less: caution        hardest R_ppt1*half_2y_avg4|open
+  second 48/63 last8 5   13.4% v  35.1%  worth building one win less: caution        hardest R_ppt4*avg4_x_season3|open
+both, 2017 on
+  main   17/23 last8 5   15.6% v  22.8%  worth building one win less: caution        hardest R_ppt1*half_last_yearago|open
+  second 18/23 last8 6   12.5% v  26.1%  worth building one win less: worth building hardest R_ppt1*half_last_yearago|all
+both, without unproven short quarters
+  main   24/34 last8 5   15.2% v  22.8%  worth building one win less: caution        hardest R_ppt1*half_last_yearago|open
+  second 25/34 last8 6   12.5% v  25.5%  worth building one win less: worth building hardest R_ppt1*half_last_yearago|all
+both, without the five partly seen
+  main   35/42 last8 6    9.6% v  26.8%  worth building one win less: worth building hardest R_ppt1*half_2y_avg3|open
+  second 34/42 last8 7   10.3% v  38.6%  worth building one win less: worth building hardest R_ppt4*avg4_x_season3|open
+main word if each were the judge: {'worth building': 615, 'caution': 35}
+    not a pass: R_ppt1*yearago 32.7% 33/47 4/8
+    not a pass: R_ppt1*avg3 33.0% 37/47 4/8
+    not a pass: R_ppt1*half_2y_avg4 27.0% 36/47 4/8
+    not a pass: R_ppt4*half_yearago_avg8 31.3% 33/47 4/8
+    not a pass: R_price_m4*half_yearago_avg6 30.7% 33/47 4/8
+    not a pass: R_price_m4*avg8 33.3% 34/47 4/8
+    not a pass: R_price_m4*half_yearago_avg8 29.6% 33/47 4/8
+    not a pass: R_price_m8*3y 29.8% 38/47 4/8
+    not a pass: R_price_m8*half_2y_avg3 30.9% 36/47 4/8
+    not a pass: R_ppt1*yearago|open 31.9% 33/47 4/8
+    not a pass: R_ppt1*half_2y_avg6|open 27.8% 36/47 4/8
+    not a pass: R_ppt1*half_2y_avg8|open 28.1% 36/47 4/8
+    R_ppt1*half_last_yearago|open               26.3% 35/47 5/8 worth building
+    R_ppt1*half_2y_avg4|open                    26.6% 37/47 5/8 worth building
+    R_ppt1*half_yearago_avg3|all                26.9% 34/47 5/8 worth building
+    R_ppt1*half_2y_avg4                         27.0% 36/47 4/8 caution
+    R_ppt1*half_yearago_avg4|all                27.0% 33/47 5/8 worth building
+    R_ppt1*half_2y_avg3|open                    27.0% 38/47 5/8 worth building
+    R_ppt1*half_2y_avg4|price                   27.1% 36/47 4/8 caution
+    R_ppt1*half_last_yearago                    27.1% 35/47 5/8 worth building
+    R_ppt1*half_last_yearago|price              27.2% 35/47 5/8 worth building
+    R_price_m4*half_last_yearago|open           27.3% 34/47 6/8 worth building
+   one quarter left out: {'worth building': (46, ''), 'caution': (1, ['2024Q4'])}
+second word if each were the judge: {'worth building': 615, 'caution': 35}
+    not a pass: R_ppt1*yearago 43.4% 33/47 4/8
+    not a pass: R_ppt1*avg3 47.4% 37/47 4/8
+    not a pass: R_ppt1*half_2y_avg4 40.8% 36/47 4/8
+    not a pass: R_ppt4*half_yearago_avg8 41.9% 33/47 4/8
+    not a pass: R_price_m4*half_yearago_avg6 43.0% 33/47 4/8
+    not a pass: R_price_m4*avg8 47.7% 34/47 4/8
+    not a pass: R_price_m4*half_yearago_avg8 42.8% 33/47 4/8
+    not a pass: R_price_m8*3y 43.1% 38/47 4/8
+    not a pass: R_price_m8*half_2y_avg3 44.4% 36/47 4/8
+    not a pass: R_ppt1*yearago|open 41.9% 33/47 4/8
+    not a pass: R_ppt1*half_2y_avg6|open 41.2% 36/47 4/8
+    not a pass: R_ppt1*half_2y_avg8|open 41.6% 36/47 4/8
+    R_ppt4*avg4_x_season3|open                  36.9% 36/47 5/8 worth building
+    R_ppt4*avg4_x_season3|all                   37.8% 35/47 5/8 worth building
+    R_ppt4*half_yearago_avg4|open               38.4% 35/47 6/8 worth building
+    R_price_m4*avg4_x_season3|open              38.5% 38/47 5/8 worth building
+    R_half_yearagosales_x_lastmargin_avg4|all   38.5% 34/47 7/8 worth building
+    R_ppt1*avg4_x_season3|open                  38.6% 38/47 5/8 worth building
+    R_avg3y|open                                38.6% 38/47 6/8 worth building
+    R_ppt4*avg4_x_season3|tax                   38.6% 35/47 5/8 worth building
+    R_ppt4*avg4_x_season3                       38.6% 37/47 5/8 worth building
+    R_ppt1*half_yearago_avg4|all                38.6% 33/47 5/8 worth building
+   one quarter left out: {'worth building': (46, ''), 'caution': (1, ['2013Q3'])}
+own side form (latest price):
+   main 36/47 last8 5 13.1%
+   second 42/47 last8 7 11.1%
+
+Variants of the free steps, frozen list
+extra tax of July 2019 added
+  main   36/47 last8 6   14.6% v  28.3%  worth building one win less: worth building hardest half_last_yearago|open
+  second 37/47 last8 5   11.9% v  37.7%  worth building one win less: caution        hardest yearagosales_x_lastmargin|all
+restated July-September 2024 as year-ago figure
+  main   36/47 last8 6   14.6% v  28.4%  worth building one win less: worth building hardest half_last_yearago|open
+  second 37/47 last8 5   11.9% v  39.5%  worth building one win less: caution        hardest yearagosales_x_lastmargin|all
+bound, not a real forecast: rivals told the quarter's TRUE sales per tractor
+  main   35/47 last8 4   14.6% v  27.0%  caution        one win less: caution        hardest ppt1*half_yearago_avg4|open
+  second 32/47 last8 4   11.9% v  42.0%  caution        one win less: caution        hardest half_yearagosales_x_lastmargin_avg4|open
+
+LATER CHECKS (after the scores)
+both lists, forecast on day 15
+  main   35/47 last8 5   14.6% v  26.3%  worth building one win less: caution        hardest R_ppt1*half_last_yearago|open
+  second 36/47 last8 5   11.9% v  36.9%  worth building one win less: caution        hardest R_ppt4*avg4_x_season3|open
+both lists, forecast on day 21
+  main   35/47 last8 5   14.6% v  26.3%  worth building one win less: caution        hardest R_ppt1*half_last_yearago|open
+  second 36/47 last8 5   11.9% v  36.9%  worth building one win less: caution        hardest R_ppt4*avg4_x_season3|open
+both lists, forecast on day 22
+  main   33/45 last8 5   15.1% v  26.9%  worth building one win less: caution        hardest R_ppt1*half_last_yearago|open
+  second 34/45 last8 5   12.2% v  37.4%  worth building one win less: caution        hardest R_ppt4*avg4_x_season3|open
+both lists, only quarters where the day is proven for tractors or the lead is over 12 days
+  main   20/30 last8 5   15.6% v  20.9%  caution        one win less: caution        hardest R_ppt1*half_last_yearago|open
+  second 21/30 last8 5   12.8% v  22.6%  worth building one win less: caution        hardest R_ppt1*half_last_yearago|all
+one figure per page against the workbook (page, workbook):
+   year to June 2017 34491 34506
+   December 2017 3733 3733
+   July-September 2018 10014 10014
+   September 2024 743 743
+   July-November 2024 5421 5421
+   December 2024 4686 4686
+   September 2025 620 620
+   July-November 2025 6485 6485
+   December 2025 2027 2027

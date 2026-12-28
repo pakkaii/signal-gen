@@ -1,6 +1,13 @@
 # Millat Tractors (Pakistan): quarterly gross profit from the monthly count of its tractors
 
-Draft, not yet independently reviewed. Tested on 28 December 2026.
+Tested and independently reviewed on 28 December 2026 (`review.md`). The verdict stands.
+
+**Corrections of 28 December 2026, from the review**
+
+- **Harder easy guesses exist.** Past tractor counts are public, so a guess may multiply recent profit per tractor by a guess of volume. The hardest miss by 26.3% and 36.9%, not 28.3% and 39.5%. We win 35 and 36 of 47, and 5 of the last 8 on both measures. The score alone still says "worth building", but one flipped win now gives caution on both measures. The tables below show the first list.
+- **13 of the 47 quarters rest on the assumed day of the count** (2011 to 2016, results 3 to 12 days after the 19th). For 4 more (first quarters of 2018, 2019 and 2025, third of 2019) the dated page speaks of cars only. Without all 17 the main measure gives caution, 20 of 30.
+- **More counts checked:** December 2017 (3,733), July to November 2024 (5,421) and July to November 2025 (6,485) also equal the news pages.
+- **A tax rise of July 2019** was missing from the list. Adding it changes no verdict.
 
 ## Verdict
 
