@@ -1,0 +1,68 @@
+{
+ "written_utc": "2026-12-28T13:58+00:00",
+ "figure": "Output in GWh of TransAlta's 13 dams on the Bow and North Saskatchewan rivers in Alberta, by quarter, as first printed in the Hydro table of its reports.",
+ "which_line": {
+  "2019": "'Alberta hydro PPA assets (GWh)' under 'Energy contracted'. The footnote says 13 facilities on the two rivers. The 'Energy merchant' line of that year is other dams and is not used.",
+  "2024 to 2026": "'Merchant production (GWh)'. The company divides 'Alberta Hydro Assets revenues' by it, and defines those assets as the same 13 facilities. 'Contract production' holds the dams in British Columbia, Ontario and the small ones in Alberta outside the 13.",
+  "fourth quarters": "Year less nine months for 2019 and 2024 (rounding adds up to about 1 GWh). October to December 2025 is printed on its own.",
+  "2018, left out before the score": "The reports of 2018 print only 'Contract' and 'Merchant' for all dams together. The line for the 13 dams first appears on 27 February 2019, for whole years, and its 2018 quarters only as year-ago columns in 2019. Nothing to forecast at the time."
+ },
+ "meters": "AESO, hourly metered volumes by plant: BIG (Bighorn), BRA (Brazeau), BOW1 (Bow River). AESO's loss factor lists name 11 plants on the Bow (Barrier, Bearspaw, Cascade, Ghost, Horseshoe, Interlakes, Kananaskis, Pocaterra, Rundle, Spray, Three Sisters): 11 + 2 = 13, the company's number. That BOW1 adds up all 11 is our reading, not stated in the files. TransAlta's small Alberta dams outside the 13 (codes TAY1, BLYR, STMY, WTRN) are not in the figure and not in the count.",
+ "gaps": "Every hour of the three codes is there in every month looked at so far. Hours cannot show a missing unit inside a code: no second file by plant is on disk. The steadiness of printed / counted is the only test, and is looked at after the score.",
+ "counted_quarters": "2019Q1 to 2019Q4, 2024Q1 to 2026Q3: 15, by the quarter the figure reports. 2020 to 2023 not counted (project rule).",
+ "main_formula": "Counted output of the quarter x (printed, last four quarters / counted, last four quarters). Nothing fitted.",
+ "why": "Two July-to-September quarters lined up by a scout on 22 December showed the printed figure above the meter by a similar share in both (size taken out before publishing, 28 December 2026), so a ratio is needed. Four quarters cover a full year of water, in case the gap moves with the season, and smooth rounding. For January to March 2019 the four quarters are the printed year 2018.",
+ "side_versions": [
+  "S1 plain count",
+  "S2 last quarter's ratio",
+  "S3 year-ago ratio"
+ ],
+ "forecast_date": "20 days after the quarter ends. On 27 December 2026 rows for 21 December were up and those for 25 December were not (Maxim Power study), so a quarter should be complete after about a week. Every figure of earlier quarters used by the formula was in print by then; the shortest gap is January to March 2019, which uses the report of 27 February 2019.",
+ "file_as_it_stood": "Only today's version of the files exists. Later corrections of old rows are possible and are named as a doubt.",
+ "release_dates": {
+  "2019Q1": "2019-05-14",
+  "2019Q2": "2019-08-09",
+  "2019Q3": "2019-11-07",
+  "2019Q4": "2020-03-04",
+  "2024Q1": "2024-05-03",
+  "2024Q2": "2024-08-01",
+  "2024Q3": "2024-11-05",
+  "2024Q4": "2025-02-20",
+  "2025Q1": "2025-05-07",
+  "2025Q2": "2025-08-01",
+  "2025Q3": "2025-11-06",
+  "2025Q4": "2026-02-27",
+  "2026Q1": "2026-05-06",
+  "2026Q2": "2026-07-31",
+  "2026Q3": "2026-11-03",
+  "source": "filing dates on Quartr"
+ },
+ "rivals_grade_A": "All of rivals() in score.py: last quarter, year ago, averages of 2, 3, 4, 6 and 8, two-year season, growth forms, halves of last and year ago with each average; the company's long-term average for all its dams brought to the 13 by past share, alone, updated by last quarter's or last year's gap, and mixed with the others; pool price forms; and all hydropower of Alberta x past shares, alone and in halves and three-quarters with the others.",
+ "albertas_total": "Sum of the 12 hydro codes we know in the same meter file (BIG, BRA, BOW1, OMRH, CHIN, ICP1, RYMD, TAY1, DKSN, BLYR, STMY, WTRN). The 13 dams are most of it, so this rival is close to our own signal without the company's name. It counts as a rival, as national output by fuel did for Genesis Energy; the result without it is printed for information and does not decide.",
+ "gifts_to_rivals": "Year-ago figures of 2018 are used although printed only in 2019. Quarters of 2017 are stand-ins: contract output of all dams x the 13 dams' share in the same quarter of 2018, scaled to the printed year 2017. The long-term averages (Q1 to Q4, printed from 2022 on, in the form of 2023) are used for 2019 too. The newer first-quarter average was printed only with the report of January to March 2026 and is not used for that quarter.",
+ "company_outlook": "No GWh forecast found (Quartr search, 2024 on). On 3 May 2024 the finance chief expected water in line with 2023 and output at long-term average levels: that is year ago and long-term average, both rivals. Yearly guidance is for profit only.",
+ "not_tried": "River flow and snow data. A line fitted on Alberta's total needs more old quarters than we have.",
+ "hardest_rival": "Smallest average miss on the counted quarters, picked with hindsight, separately on each measure.",
+ "measures": {
+  "a": "sum of misses / sum of printed figures",
+  "b": "average of miss / printed figure"
+ },
+ "bar": "At least 12 quarters. 70% won, 5 of the last 8 and a smaller miss = worth building. Miss at least 10% smaller and half won = build with caution. Otherwise skip. The lower verdict of the two measures counts.",
+ "grade_B": "Main formula against its shorter forms (ours() in score.py). Printed beside the verdict.",
+ "seen_before": {
+  "printed figures": "All 15, by earlier scouts and by the tester while finding the right line.",
+  "meter": "Sums for 2025Q3 and 2026Q3 beside the printed figure, by a scout on 22 December, and read by the tester. The size, without sign, of year-on-year changes was averaged by another scout.",
+  "consequence": "All of the last 8 were seen, so a pass is capped at build with caution."
+ },
+ "missing_data": "A quarter with any missing hour of the three codes is not used.",
+ "publishing": "AESO's terms: 'non-commercial, personal or educational purposes'. The owner ruled this is private use. Only wins, averages and grades leave data/. No AESO amount, no miss or forecast by single quarter.",
+ "later_checks": [
+  "summer half (April to September) and winter half apart",
+  "2024 on alone",
+  "without fourth quarters",
+  "last 3, 7 and 10 days left out and filled with the average of the days before",
+  "random error in the count",
+  "leaving out quarters, result only as a range of verdicts",
+  "steadiness of printed / counted, as an average and a spread only"
+ ]
+}
