@@ -1,0 +1,59 @@
+{
+ "written": "28 December 2026, before counted output was put beside reported output. No total of Huntly's counted output had been worked out; the monthly files were still downloading. Three operating tables had been read for their labels (list at the end).",
+ "figure": "Genesis Energy (New Zealand), electricity made from gas, coal and oil in a calendar quarter, GWh, as printed in its quarterly performance report. All of it comes from the Huntly power station.",
+ "row": {
+  "October 2020 report and like it": "'Total Thermal (GWh)', which is 'Gas (GWh)' plus 'Coal (GWh)' and, with hydro and wind, adds up to 'Total Generation (GWh)'",
+  "2022/23 reports on": "'Generation Costs - Thermal', column Volume, GWh; with 'Generation Costs - Renewable' it adds up to 'Generation Costs - Total', which equals 'Wholesale Electricity Sales' (glossary: sale of generated electricity onto the spot market)",
+  "same thing": "yes: power sent out and sold, in both layouts. No label says gross or net; the tie to spot sales means sent out",
+  "if a report has neither row": "Total generation less renewable generation if both are printed; otherwise the quarter is left out"
+ },
+ "which print": "the quarter's own report where Quartr has it; otherwise the year-ago column, or the previous-quarter column, of the earliest later report that Quartr has. Known to need this: 2019Q3, 2019Q4, 2024Q3, 2024Q4, 2025Q1. Own report and later columns are compared where both exist",
+ "counted_output": "Electricity Authority, 'Generation output by plant', monthly files: all half-hours (columns TP1 to TP50) of rows with Site_Code HLY and a gas, coal, diesel or oil fuel code, summed, in GWh. Batteries and solar at Huntly are not taken. Units: huntly_1_4 (the old steam units, 'Rankines'), huntly_e3p (Unit 5), huntly_p40 (Unit 6)",
+ "main_formula": "forecast(T) = counted(T) x reported(T-1) / counted(T-1). If reported(T-1) is under 100 GWh, the ratio is that of the last four quarters together. For 2019Q3 the quarter before is not readable; the ratio is that of the year to June 2019 (reported year / counted year), printed in August 2019",
+ "why": "both sides measure power sent into the grid at one site; a small steady gap (metering point, own use) is carried forward from the newest print. Nothing is fitted",
+ "side_versions_cannot_decide": {"S1": "plain count, ratio 1", "S2": "ratio of the last four quarters together", "S3": "only the first two months, times 3/2, times last quarter's ratio (known about a month earlier)"},
+ "grade_B_shorter_forms": ["S1", "S2", "S3", "ratio of the same quarter a year ago", "counted + last quarter's difference", "old steam units counted, the rest as last quarter", "Units 5 and 6 counted, the rest as last quarter", "last quarter x change in the old steam units alone"],
+ "forecast_date": "the day after the third month's file was dated by the site. Files replaced after the results: taken as posted by the 13th, the latest usual day; the replaced date is not used. Dates come from the site's list (saved 18 December 2026) and the stamp sent with each file",
+ "replaced_files": {
+  "problem": "Only today's version of each file exists. Files of January to June 2024 are dated 28 July 2024; August to November 2024, 16 December 2024; January 2025, 28 April 2025; September 2026, 17 November 2026. So for 2024Q1, 2024Q2, 2024Q3, 2025Q1 and 2026Q3 the version in print on the forecast date cannot be seen",
+  "rule": "all quarters are scored on today's files. Then the harsh test: in those five quarters our forecast is moved 5% further from the reported figure. If the verdict drops, the lower one counts. Shown beside it: 2%, 10%, and the score of the quarters with files proven to be the original or an early enough version"
+ },
+ "missing_history_for_rivals": "Genesis printed quarterly thermal output before 2019Q3, but we cannot read it. So that the rivals are not short of memory, quarters 2013Q3 to 2019Q2 are stood in for by counted output x the ratio of the year to June 2019. Used only as history for rivals, never as a figure to forecast. This helps the rivals",
+ "grade_A_rivals_without_named_units": {
+  "memory": ["last quarter", "year ago", "averages of the last 2, 3, 4, 6, 8", "average of the same quarter one and two years ago; one to three years ago", "year ago x latest yearly growth", "year ago x half that growth", "last quarter x last year's season", "half year ago + half of each average or last quarter", "half last quarter + half of each average or season average"],
+  "national output by fuel (no unit named; from the same files summed by fuel)": {
+   "two scopes": "all gas, coal, diesel and oil plants; and only those coded 'Thrml' (factories' own cogeneration left out)",
+   "forms": ["national x Genesis's share of last quarter", "x share a year ago", "x share of the last four quarters together", "last quarter + national change", "year ago + national change", "average of last four + national now less its average of those four", "national coal + national gas x Genesis's share of gas last quarter / a year ago / last four", "half of each with last quarter, year ago, average of four"],
+   "warning": "the fuel total for coal is nearly the same thing as Huntly's old steam units, because no other power station burns coal. It is still put here, against us"
+  },
+  "weather, price, lakes": {
+   "price": "last quarter x change in the average national price; year ago x the same; half changes",
+   "lines fitted on all quarters in print (at least 12)": ["national hydro output", "hydro output and total national output", "average price", "log of price", "average lake storage less its 20-year mean", "storage at the end of the quarter less its mean", "inflows (hydro output + change in storage)", "storage and price", "hydro, total output and price", "national thermal output", "national coal and national gas"],
+   "storage source": "Electricity Authority, 'Historical electricity risk curves', series Controlled storage. If it does not reach back far enough, the storage lines are scored on what there is and cannot be the hardest"
+  },
+  "company words": "any number Genesis printed beforehand for the quarter's or year's thermal output (search of its papers in the inputs step); a year's number less the quarters done, split evenly or by last year's shares",
+  "not scored": "outage notices: they carry no output number, and turning them into one needs a named unit"
+ },
+ "hardest": "smallest average miss on the counted quarters among all grade A rivals that exist for every one of them, picked with hindsight, separately for each measure",
+ "miss_two_ways": {
+  "a": "sum of |forecast - reported| over the sum of reported figures (share of the average quarter)",
+  "b": "|forecast - reported| as a share of that quarter's own figure, each quarter capped at 100%, then averaged. The cap applies to us and to the rivals; it can only help the rivals, whose misses in tiny quarters are the large ones. Also shown: uncapped, and the middle (median) miss",
+  "which counts": "the lower verdict"
+ },
+ "wins": "smaller |forecast - reported| in GWh, same for both measures; a tie is a loss. Reported figures are whole GWh; forecasts are not rounded",
+ "counted_quarters": ["2019Q3", "2019Q4", "2024Q1", "2024Q2", "2024Q3", "2024Q4", "2025Q1", "2025Q2", "2025Q3", "2025Q4", "2026Q1", "2026Q2", "2026Q3"],
+ "not_counted_but_shown": "2020Q1 to 2023Q4",
+ "bar": "12 or more counted quarters; 70% won (10 of 13), 5 of the last 8, smaller average miss = worth building; average miss at least 10% smaller and at least half won = build with caution; otherwise skip; under 12 = too few. A 'worth building' that fails with one win flipped is held at caution. If the last 8 had all been seen beforehand a pass is capped at caution",
+ "second_set_before_2019": "not used. Quartr has no quarterly or half-year report before October 2020, only annual reports with whole years; years cannot be cut into quarters. The bar charts by station in the reports are not numbers. Every file before October 2018 is dated 15 October 2018, so no early date could be shown either",
+ "later_checks_fixed_now": ["without the largest and the smallest quarter", "2024 on alone", "half-years apart", "each quarter left out", "one win flipped", "last 8", "without quarters seen", "random error of 1%, 2%, 5% in the count", "Unit 5 outage: quarters where a unit was down", "own report against later columns", "what the named units add to national output by fuel"],
+ "missing_data": "a month with fewer than the full number of days of any Huntly row is normal (a unit that stands still has no rows). A missing file stops the quarter. A quarter without a reported figure is left out; nothing is filled in",
+ "seen_before_freezing": {
+  "from reports, exact": "thermal output of 2019Q3 (counted), 2024Q1 (counted), 2020Q2, 2020Q3, 2022Q3, 2023Q1, 2023Q3 (not counted); year to date to March 2023 and 2024",
+  "from charts, rough and unreliable": "output by station per quarter from 2018Q3 to 2023Q3; monthly output of the old steam units October 2019 to September 2020 and October 2022 to September 2023",
+  "from files": "in September 2026 the list of codes shows no rows for Unit 5; in November 2026 none for Unit 6. No totals",
+  "from the task": "that the figure swings very widely; that misses of simple forecasts are large",
+  "last 8 (2024Q4 to 2026Q3)": "none seen"
+ },
+ "not_opened": "studies/idea_scout/notes/round14/L54.json and round14/files/54_work",
+ "versions": "1 main, 3 side"
+}
