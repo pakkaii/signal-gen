@@ -106,19 +106,19 @@ Results on **4 February 2027** (financial calendar in the October report). The c
 
 | Step | Commit | Time |
 |---|---|---|
-| Rules and scorer | 22d641e | 18:18:07 |
-| Rules amended: calendars missing since 2025 | 43064db | 18:21:43 |
-| Inputs (message "dry") | f17a559 | 18:26:38 |
-| Inputs confirmed, later checks written | ad1739f | 18:33:01 |
-| First score | 01a1bf8 | 18:44:01 |
-| Correction, second score, later checks | d28493a | 18:44:39 |
+| Rules and scorer | 3fd4fac | 18:18:07 |
+| Rules amended: calendars missing since 2025 | 1b58297 | 18:21:43 |
+| Inputs (message "dry") | 0a0b2ec | 18:26:38 |
+| Inputs confirmed, later checks written | 57d099d | 18:33:01 |
+| First score | b4b1759 | 18:44:01 |
+| Correction, second score, later checks | 2b9c096 | 18:44:39 |
 
 ## Slips
 
 1. The wrong calendar, above.
 2. The inputs were committed by mistake, under the message "dry", five minutes after the last change of the rules instead of ten. They were confirmed unchanged after the full wait.
 3. The correction note gives 18:46 as its time. The clock at the commit said 18:44:39; I had guessed.
-4. That first inputs commit holds, inside `make_inputs.py`, page positions from which two counts of sold homes could be worked out. They have since been moved to the private folder, but the old version is still in the local history. **To be cleaned before any push** (commit f17a559, line 97).
+4. That first inputs commit holds, inside `make_inputs.py`, page positions from which two counts of sold homes could be worked out. They have since been moved to the private folder, but the old version is still in the local history. **To be cleaned before any push** (commit 0a0b2ec, line 97).
 5. All reports were downloaded before the rules were fixed. Until then I read them with digits masked and looked at five charts to learn their layout. One picture also showed part of a table of homes sold and started in 2016. No revenue was seen.
 6. The scorer's side view still says "older calendars for four"; since the correction it is five.
 7. The scorer was tried once on random numbers before the score, to see that it runs.

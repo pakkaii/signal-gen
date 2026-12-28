@@ -37,7 +37,7 @@ National output by fuel comes from the same file, the same day. Grid operator an
 
 ## 6. Before publishing
 
-No personal details, headlines or closed data in any commit; nothing must go. If the 27 December rule on company figures by period applies, Genesis's can be worked back from `out_first.txt` (6e72022), `checks2.txt` and the quarter table in `results.md` (1242ca9), and `out_review.txt`.
+No personal details, headlines or closed data in any commit; nothing must go. If the 27 December rule on company figures by period applies, Genesis's can be worked back from `out_first.txt` (cc05da5), `checks2.txt` and the quarter table in `results.md` (657ee94), and `out_review.txt`.
 
 ## 7. Live forecast
 

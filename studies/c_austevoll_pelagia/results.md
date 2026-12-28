@@ -130,9 +130,9 @@ Old files are today's versions, not those of the day. In the file of 28 December
 
 | Step | Commit | Time |
 |---|---|---|
-| Rules, scorer, plant owners | 96871c4 | 10:55:45 |
-| Fingerprints of the inputs, later checks written | 4aff2c9 | 11:06 |
-| First score, unchanged | 61f2874 | 11:16 |
+| Rules, scorer, plant owners | 211eec9 | 10:55:45 |
+| Fingerprints of the inputs, later checks written | e1fd92d | 11:06 |
+| First score, unchanged | 1e1238a | 11:16 |
 
 One main formula, 80 rivals, 5 shorter forms.
 

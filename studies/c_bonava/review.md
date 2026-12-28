@@ -32,8 +32,8 @@ Some order book rivals used 2018 values not printed until 2019. The hardest riva
 No mistake causes the skip: the sold share and slippage steps made the formula worse. **Idea for future quarters only:** homes due x revenue per home by country. With Norway out it misses 12.2% / 13.7% against 14.6% / 19.9% and wins 10 of 20 (last 8: 5). That would read "caution", but it cannot raise the word.
 
 ## Before any push
-- **Must go:** `make_inputs.py`, commit f17a559, line 97 (page positions). Later versions are clean.
-- **Your choice:** `out_first.txt`, commit 01a1bf8 on, row 2026Q3. It used October's calendar, so it is close to an unpublished forecast for October to December 2026.
+- **Must go:** `make_inputs.py`, commit 0a0b2ec, line 97 (page positions). Later versions are clean.
+- **Your choice:** `out_first.txt`, commit b4b1759 on, row 2026Q3. It used October's calendar, so it is close to an unpublished forecast for October to December 2026.
 - Nothing else found in any version of any file.
 
 Requests: 2, both Quartr.

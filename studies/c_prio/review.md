@@ -26,8 +26,8 @@ Plain barrels × Brent beats our formula (6.3%, 6.1%, 4.3%) and would be "cautio
 
 ## To take out before publishing
 
-- `frozen_choices.json`, line 26, `by_me`: the rounded size of the sale agreed for April to June 2019. In every version since 44572d0.
-- `frozen_amendment.json`, line 10, `plan`: the rounded size of the hedge for early 2020. In every version since 6abbfee.
+- `frozen_choices.json`, line 26, `by_me`: the rounded size of the sale agreed for April to June 2019. In every version since 7cbccb1.
+- `frozen_amendment.json`, line 10, `plan`: the rounded size of the hedge for early 2020. In every version since 2534433.
 
 I searched every file version for all barrel, production and stock figures we hold. Nothing else.
 

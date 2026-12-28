@@ -113,7 +113,7 @@ No forecast is given here. Results are listed for 21 January 2027, New Zealand t
 
 ## Order, sources, slips
 
-- **Order (UTC, 28 December):** rules and scorer 11:01 (2eb0cc2); amendment before any count, 11:14 (26a930e); inputs 11:29 (559429f); first score, unchanged, 11:39 (6e72022); September 2020 checks 11:40, after the score. Rules to inputs 27 minutes, inputs to score 10.
+- **Order (UTC, 28 December):** rules and scorer 11:01 (dbeaa01); amendment before any count, 11:14 (058ba27); inputs 11:29 (8a60c9f); first score, unchanged, 11:39 (cc05da5); September 2020 checks 11:40, after the score. Rules to inputs 27 minutes, inputs to score 10.
 - **Electricity Authority Te Mana Hiko** (www.emi.ea.govt.nz), "Generation output by plant" and average prices, CC BY 4.0; summed by us. 161 monthly files, July 2013 to November 2026.
 - **[Quartr](https://web.quartr.com/m/companies/17947):** Genesis's quarterly reports. The table of figures stays local; its fingerprint is in `inputs_sha256.txt`. All 29 quarters agree with total less renewable output, and 20 of them add up to the printed years within 1 GWh.
 - **Seen before the rules were fixed:** July to September 2019 and January to March 2024 exactly (counted), five uncounted quarters, and rough charts for 2018 to 2023. None of the last 8.

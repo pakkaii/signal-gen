@@ -24,7 +24,7 @@ Both pass the bar and both fail with one win flipped: caution.
 
 Since October 2025 the formula won 1 of 4 against the draft's rivals and missed by 7.2%; the best added rival missed by 2.7%. Before: 11 of 12.
 
-**5. Rivals.** Eleven more were committed before scoring (b582aff): British gas output times some RWE share. The word stays. Outage notices and power and gas prices are not saved, so not scored.
+**5. Rivals.** Eleven more were committed before scoring (da17aad): British gas output times some RWE share. The word stays. Outage notices and power and gas prices are not saved, so not scored.
 
 The bare count's 2.4% flatters it: before 2019 it uses a factor known only in mid-2019. On the 11 quarters it missed by 3.1%, the formula by 2.9%. Since the break it lost all four. The formula stays the live line, the bare count beside it.
 

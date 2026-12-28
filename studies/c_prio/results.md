@@ -126,10 +126,10 @@ Misses and wins are on the first measure; the verdict is the lowest of the three
 | Step | Commit | Time |
 |---|---|---|
 | First stop, no access | a668cc5 | 09:17:21 |
-| Rules and scorer | 44572d0 | 09:30:38 |
-| Inputs (fingerprints) | 6abbfee | 09:46:16 |
-| Scorer repaired, later checks written | 04f5034 | 09:47:14 |
-| First score, unchanged since | efad886 | 09:58:08 (run at 09:58:00) |
+| Rules and scorer | 7cbccb1 | 09:30:38 |
+| Inputs (fingerprints) | 2534433 | 09:46:16 |
+| Scorer repaired, later checks written | a494dd1 | 09:47:14 |
+| First score, unchanged since | f10f2d6 | 09:58:08 (run at 09:58:00) |
 
 One main formula was tried and never changed. A second calculation with separate code gave the same 17 forecasts.
 
