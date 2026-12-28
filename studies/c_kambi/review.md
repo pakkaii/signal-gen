@@ -33,11 +33,11 @@ The shortcut for 2015 was not mentioned; added to results.md. So "14 of 23 won" 
 
 ## Slips
 
-- **Score 3 minutes 36 seconds after the inputs,** instead of 10. Commit times confirm it. Rules, signal builder and scorer did not change in between.
-- **Seen before:** the project had seen all 23 margins and knew the four-quarter average was the best simple guess. That could only flatter our formula, and it failed anyway.
+- **Score 3 minutes 36 seconds after the inputs,** instead of 10. Rules, signal builder and scorer did not change in between.
+- **Seen before:** the project had seen all 23 margins and knew the four-quarter average was the best simple guess.
 - **Private data:** the table of margins is not in git. Three restated 2016 margins are typed in `checks.py` and printed in `checks.txt`: public company figures, but the rule asked for no typed lists.
 - No personal details or press headlines found in the committed files.
-- My own: two Quartr calls ran beside a command on this computer. Nothing was refused.
+- My own: two Quartr calls ran beside a command on this computer.
 
 ## Left open
 
