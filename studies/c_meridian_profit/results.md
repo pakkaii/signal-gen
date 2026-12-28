@@ -1,10 +1,10 @@
 # Meridian Energy: half-year operating profit from its own monthly reports (28 December 2026)
 
-**Verdict: worth building.** 14 half-years counted, 12 won, all of the last 8. Our average miss was 2.6% (about NZ$10m); the hardest simple forecast missed by 10.9%. Independently reviewed: see [`review.md`](review.md).
+**Verdict: worth building.** 14 half-years counted, 12 won, all of the last 8. Our average miss was 2.6% (about NZ$10m); the hardest simple forecast missed by 10.9%. [Independently reviewed](review.md).
 
-**This is not a second proof of the margin signal.** It uses the same monthly table, formula and 14 half-years as the [energy margin test](../c_meridian/results.md). Margin and profit moved together almost perfectly from year to year (correlation 0.995). What is new is only that the last step, from margin to profit, holds too.
+**This is not a second proof of the margin signal.** It uses the same monthly table, formula and 14 half-years as the [energy margin test](../c_meridian/results.md). Margin and profit moved together almost perfectly from year to year (correlation 0.995). Only the last step, from margin to profit, is new.
 
-**Most of it is addition.** Meridian runs large hydro stations in New Zealand. Each month it prints volumes and prices, and since June 2019 its operating costs too. From 2024 on, what it had not printed was worth 10% to 15% of the profit: grid charges, metering, market levies, contract swaps and other income. For that part we use last year's figure. The monthly reports never print the profit, and it cannot be worked out exactly. Analysts may well do this sum already.
+**Most of it is addition.** Meridian runs large hydro stations in New Zealand. Each month it prints volumes and prices, and since June 2019 its operating costs too. From 2024 on, what it had not printed was worth 10% to 15% of the profit: grid charges, metering, market levies, contract swaps and other income. For that part we use last year's figure. The reports never print the profit itself. Analysts may well do this sum already.
 
 ## Words
 
@@ -19,7 +19,7 @@
 1. The energy margin forecast is the passed formula, unchanged.
 2. The cost rise comes from the same monthly report, which prints this year and last year side by side. It is the company's own provisional figure: for the last three years it equalled the reported cost to the million, for the year to June 2019 it was NZ$2m lower. Reports before June 2019 lack the line; there the rise is taken as zero.
 
-Nothing is fitted. One main rule and three side versions, all fixed before any profit figure was collected.
+Nothing is fitted. The rule and three side versions were fixed before any profit figure was collected.
 
 ## Scores
 
@@ -60,7 +60,7 @@ July to December 2024 is left out, as in the margin test, because the monthly re
 - **Flipped wins:** one or two change nothing. Three bring it down to caution.
 - **Over 300 rivals,** named and added later, all give "worth building".
 - **An unfair test:** straight lines fitted with hindsight on last half, year ago, averages, power prices and generation still missed by 5.6% at best.
-- **Losses:** January to June 2015 (6.4% off) and January to June 2016 (1.2% off).
+- **Losses:** January to June 2015 and January to June 2016.
 - **Direction:** right side of last half and of year ago in all 14.
 
 ## Do the extra steps earn their place? (second grade)
@@ -77,8 +77,8 @@ July to December 2024 is left out, as in the margin test, because the monthly re
 
 ## Doubts
 
-1. **The gap is growing:** NZ$202m and NZ$218m in the last two halves. A jump in grid charges or a new business shows only on results day. That step is the larger part of our error: about NZ$8m, against NZ$4m for the margin. The part not printed early rose by NZ$10m and NZ$15m in the last two halves, after four small falls.
-2. **The figure changes meaning.** Until 2021 it holds the Australian business, sold in January 2022. No counted half has a base from the other side of that sale.
+1. **The gap is growing:** NZ$202m and NZ$218m in the last two halves. A jump in grid charges or a new business shows only on results day. The part not printed early rose by NZ$10m and NZ$15m in those halves, after four small falls. This step is the larger part of our error: about NZ$8m, against NZ$4m for the margin.
+2. **The figure changes meaning.** Until 2021 it holds the Australian business, sold in January 2022. Every counted half is compared with one on the same side of that sale.
 3. **First prints:** the year to June 2017 was restated by NZ$4m a year later. With the 2018 chart's half-year figures the verdict is the same.
 
 ## Timing
@@ -113,11 +113,11 @@ Results are expected on 24 February 2027 ([Quartr's calendar](https://web.quartr
 ## Order, sources, slips
 
 - **Order (UTC, 28 December):** rules and scorer 05:00 (d7fd747); missing 2013/14 power prices added 05:01 (56d2b15), which feed only the price rivals and leave our formula untouched; inputs 05:11 (ad84dd6); list of later checks 05:12 (a5cbb60); first score, unchanged, 05:19 (e89a0b7).
-- **Meridian Energy,** monthly reports and results papers already on disk. No new request was sent. Its terms allow copies "for your personal, non-commercial use"; the owner ruled this is private use. The monthly table, cost line included, stays local. Papers and pages are in `ebitdaf.csv`.
+- **Meridian Energy,** monthly reports and results papers already on disk. Its terms allow copies "for your personal, non-commercial use"; the owner ruled this is private use. The monthly table, cost line included, stays local. Papers and pages are in `ebitdaf.csv`.
 - **Power price:** Electricity Authority Te Mana Hiko, www.emi.ea.govt.nz, CC BY 4.0.
 - **[Quartr](https://web.quartr.com/m/companies/17910):** search for guidance and dates.
 - **Seen before the rules were fixed:** profit for both halves of 2025/26, the range from 2024 to 2026 (257 to 545, the low one being July to December 2024), the size of the gap, and that last year's gap would miss by 2.3% if the margin were known. The scout chose the gap idea after seeing the gaps. The cost step was ours, chosen with the digits hidden.
-- **Slips:** 7½ minutes between inputs and score, not the 10 asked for. The times of the Quartr calls were not noted.
-- **Corrected in review, 28 December 2026:** the live plan had made the plain sum the line that counts; it is now the tested main rule. The simple forecasts to beat were named wrongly there too. No score changed.
+- **Slips:** 7½ minutes between inputs and score, not the 10 asked for. Times of the Quartr calls not noted.
+- **Corrected in review, 28 December 2026:** the live plan had made the plain sum the line that counts, and did not name the two hardest simple forecasts. No score changed.
 
 Forecasts of a reported figure, not investment advice.
