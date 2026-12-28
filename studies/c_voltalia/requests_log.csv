@@ -90,3 +90,5 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document 4169634,,,,"yearly report 2018, pages 24 to 31"
 2026-12-28 between 12:44 and 13:00 (by hand),quartr,MCP,document search,,,,one search for the 2018 and 2019 output tables
 2026-12-28T13:03:00+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_eolica_detail_tm/RESTRICAO_COFF_EOLICA_DETAIL_2026_12.parquet,200,12839514,"Sun, 27 Dec 2026 22:08:10 GMT",data/raw/wind_2026_12.parquet
+2026-12-28T13:10:17+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/geracao_usina_2_ho/GERACAO_USINA-2_2026_11.parquet,200,4475630,"Sun, 27 Dec 2026 22:06:11 GMT",data/raw/hourly_2026_11_now.parquet
+2026-12-28T13:10:30+00:00,ons-aws-prod-opendata.s3.amazonaws.com,GET,https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/geracao_usina_2_ho/GERACAO_USINA-2_2026_10.parquet,200,4629287,"Mon, 30 Nov 2026 22:07:45 GMT",data/raw/hourly_2026_10_now.parquet
