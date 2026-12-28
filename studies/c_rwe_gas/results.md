@@ -1,6 +1,6 @@
 # RWE: does the meter of its British gas plants forecast its printed output? (28 December 2026)
 
-**Tested and independently reviewed on 28 December 2026.** Final word: build with caution. The review (`review.md`) rebuilt every number and corrected three points and added evidence on the break, all marked below.
+**Tested and independently reviewed on 28 December 2026.** Final word: build with caution. The review (`review.md`) rebuilt the forecasts and the score, corrected three points and added evidence on the break, all marked below.
 
 **Verdict: build with caution.** Counting the half-hourly output of RWE's British gas plants came closer than the hardest simple forecast in 12 of 16 periods. Its average miss was 2.5%, against 7.2%. By the numbers that is just "worth building". But one win fewer would make it 11 of 16, or 69%, under the 70% bar, and our rules hold such a result at caution. There is a second reason for care. From October 2025 the count and RWE's printed figure drifted apart, and we do not know why.
 
