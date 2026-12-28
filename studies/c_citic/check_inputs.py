@@ -33,7 +33,7 @@ def main():
             S[q][0] += v[0]
             S[q][1] += v[2]
     off = [q for q in QUARTERS if abs(S[q][0] - float(Q[q]["sh_a_sum"])) > 1 or abs(S[q][1] - float(Q[q]["sz_a_sum"])) > 1]
-    print("quarters whose second sum differs:", off, "| pages where an exchange's own date is another day:", stale)
+    print("quarters whose second sum differs:", off, "| days on which Hong Kong itself was shut (its own date is another day; Shanghai and Shenzhen are checked in make_turnover.py):", stale)
     order = sorted(D)
     jump = [(b, round(sum(float(D[b][k]) for k in ("sh_a", "sz_a")) / sum(float(D[a][k]) for k in ("sh_a", "sz_a")), 2))
             for a, b in zip(order, order[1:])]
