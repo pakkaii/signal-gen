@@ -1,10 +1,10 @@
 # Genesis Energy: electricity from its Huntly power station, by quarter (28 December 2026)
 
-**Draft, not yet independently reviewed.**
+**Build with caution. Tested and independently reviewed on 28 December 2026.** See [the review](review.md).
 
 **Verdict: build with caution.** 13 quarters counted. Our average miss was 0.9% of the average quarter; the hardest simple forecast missed by 10.3%. Measured as a share of each quarter's own figure, it was 2.1% against 10.8%. We won 12 and 10 of 13, and 7 and 5 of the last 8. On the second measure, one more loss would break the 70% rule. The rules fixed beforehand hold such a pass at caution.
 
-**This is counting, not predicting.** New Zealand's electricity regulator publishes what each power station sent out, half-hour by half-hour. Genesis prints the same thing for its one gas and coal station about 8 to 13 days later. Anyone can do this sum.
+**This is counting, not predicting.** New Zealand's electricity regulator publishes what each power station sent out, half-hour by half-hour. Genesis prints the same thing for its one gas and coal station about 9 to 13 days later. Anyone can do this sum.
 
 ## Words
 
@@ -47,6 +47,7 @@ The two hardest are a line fitted on national coal and gas output, and national 
 - **Leaving out any one quarter** keeps the 70% rule on both measures.
 - **A gap in the open data.** The file for September 2020 has no Huntly rows. The quarter is not counted, but the fitted rivals learn from it. We noticed only after the first score. With the gap repaired, the hardest rival on the first measure changes and we win 10 of 13 instead of 12. The verdict stays at caution. The gap also explains the poor 2020 to 2023 row: we missed by 35% and 54% in the two quarters it touches.
 - **Harder rivals added afterwards:** lines fitted on the last 12 or 16 quarters only miss by 6.3% and 10.2% at best. We win 12 of 13 against each.
+- *(Added by the review, 28 December 2026: of 518 more rivals, the hardest miss by 5.9% and 8.8%. We win 10 and 11 of 13 against them. The verdict stays at caution.)*
 - **Replaced files.** For five counted quarters only a later version of a file exists. Moving our forecast 5% against us in all five still gives 10 of 13, last 8: 7 and 5, misses of 3.2% and 4.0%.
 - **The eight quarters with proven files:** 8 and 6 won, misses of 0.8% and 2.4%.
 - **Random error in the count:** with 1%, the pass on the first measure holds in 79% of trials; with 2%, in 45%, otherwise caution.
@@ -84,7 +85,9 @@ The fixed-difference form was listed before the score, but preferring it now is 
 | Apr–Jun 2026 | -1.8 | -9.6 | 10 Jul 2026 | 22 Jul 2026 | 12 |
 | Jul–Sep 2026 | +4.9 | +8.0 | 14 Oct 2026, assumed | 21 or 22 Oct 2026 | 7 or 8, assumed |
 
-"Assumed": a file was replaced later, so we take the latest usual day, the 13th. File dates are the site's own stamps; result dates are those on Quartr. **Proven leads: 8 to 13 days, five quarters.**
+"Assumed": a file was replaced later, so we take the latest usual day, the 13th. File dates are the site's own stamps; result dates are those on Quartr. **Proven leads: 9 to 13 days, five quarters.**
+
+*(Corrected by the review, 28 December 2026: the results dates above are in world time. In New Zealand it was already the next day for the results of April to June 2025 and for all three of 2026 after January: 22 July 2025, 23 April, 23 July and 22 October 2026. The shortest proven lead is 9 days, not 8. The report for July to September 2022, not counted, is dated 13 October 2022, so a lead in October can be close to nothing.)*
 
 ## What it means for Genesis's money
 
@@ -95,7 +98,7 @@ It is an operating figure, not profit. More thermal output means a larger fuel b
 1. **13 quarters only,** eleven of them since 2024.
 2. **Small quarters.** The fixed gap weighs most when Huntly hardly runs: we were 11% too high at 85 GWh.
 3. **Huntly's new battery** has no row of its own under the station. If it were mixed into the station's rows, the count would drift. No sign of that so far.
-4. **Year-ago columns.** Five counted figures come from the next year's report, as the original is not on Quartr. Wherever we read both prints, they agreed.
+4. **Year-ago columns.** Five counted figures come from the next year's report, as the original is not on Quartr. Wherever we read both prints, they agreed. The review read ten of the 13 counted figures again; all matched.
 5. **Lake levels were not tried.** The regulator's page says this data is "not available for download". A rival using it could be harder, though it would have to beat national output by fuel.
 
 ## Next: October to December 2026
@@ -106,7 +109,7 @@ No forecast is given here. Results are listed for 21 January 2027, New Zealand t
 - A check that every month has Huntly rows, and why a unit's rows are absent: standing still or missing data.
 - A fresh look at the September file, replaced on 17 November, since it sets the ratio.
 - The main rule exactly as tested, with the fixed-difference form beside it, not counted.
-- The hardest rivals' forecasts, saved at the same time.
+- The hardest rivals' forecasts, saved at the same time, by 18 January. The review lists them.
 
 ## Order, sources, slips
 
@@ -115,6 +118,6 @@ No forecast is given here. Results are listed for 21 January 2027, New Zealand t
 - **[Quartr](https://web.quartr.com/m/companies/17947):** Genesis's quarterly reports. The table of figures stays local; its fingerprint is in `inputs_sha256.txt`. All 29 quarters agree with total less renewable output, and 20 of them add up to the printed years within 1 GWh.
 - **Seen before the rules were fixed:** July to September 2019 and January to March 2024 exactly (counted), five uncounted quarters, and rough charts for 2018 to 2023. None of the last 8.
 - **Company forecasts:** one search of its slides and calls since November 2023 found no number for thermal output.
-- **Slips.** Quartr was called beside another tool four times, against instructions; no refusal followed. The regulator's copyright page was opened before its robots file was read again; the file allows it. One request asked for lake levels before we had read the note that they are not for download; the file came without them and was deleted. Three uncounted quarters were read from year-ago columns, not from their own reports as the rules say. The count showed 160 months of coal rows out of 161 before the score, and we did not follow it up until after. The times of the Quartr calls were not noted.
+- **Slips.** Quartr was called beside another tool four times, against instructions; no refusal followed. The regulator's copyright page was opened before its robots file was read again; the file allows it. One request asked for lake levels before we had read the note that they are not for download; the file came without them and was deleted. Three uncounted quarters were read from year-ago columns, not from their own reports as the rules say. The count showed 160 months of coal rows out of 161 before the score, and we did not follow it up until after. The times of the Quartr calls were not noted. *(Added by the review: the log puts 24 of them in the two minutes between the rules and the saved table of figures. That is hardly possible, so some reports may have been opened before the rules were fixed.)* *(Also: the rules say total output equals wholesale electricity sales. Since April to June 2025 those sales include customers' rooftop solar, so the two differ slightly. The thermal row is not affected.)*
 
 Forecasts of a reported figure, not investment advice.

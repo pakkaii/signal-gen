@@ -112,7 +112,7 @@ if __name__ == "__main__":
     print("  figures read again on Quartr: %d, of them counted quarters %d, differing: %d" % (len(pr), sum(q in CNT for q in pr), sum(pr[q] != R[q] for q in pr)))
     G1 = {t: line(t, ["coal", "gasA"]) for t in CNT}; G2 = {t: share4(t) for t in CNT}
     print("\n2. FROZEN FORMULA AND FROZEN RIVALS"); show("line on coal and gas", G1, CNT); show("thermal without factories x four-quarter share", G2, CNT)
-    print("  quarter by quarter, %% of the figure (ours, line, share): " + "; ".join("%s %+.1f %+.1f %+.1f" % (qn(t), *[100 * (F[t] / R[t] - 1) for F in (OUR, G1, G2)]) for t in CNT))
+    print("  quarter by quarter, % of the figure (ours, line, share): " + "; ".join("%s %+.1f %+.1f %+.1f" % (qn(t), *[100 * (F[t] / R[t] - 1) for F in (OUR, G1, G2)]) for t in CNT))
 
     print("\n3. SEPTEMBER 2020")
     for m in ("202007", "202008", "202009", "202010"): print("  %s: Huntly rows %d days, %.0f GWh; other thermal %.0f GWh" % (m, sum(1 for d in day["H"] if d[1] == m), sum(v for d, v in day["H"].items() if d[1] == m), sum(v for d, v in day["fA"].items() if d[1] == m) - sum(v for d, v in day["H"].items() if d[1] == m)))
@@ -127,8 +127,9 @@ if __name__ == "__main__":
     import datetime as dt
     P = {m: dt.datetime.strptime(s, "%a, %d %b %Y %H:%M:%S GMT") for m, s in st.items()}
     def after(m): y, k = int(m[:4]), int(m[4:]); return dt.datetime(y + k // 12, k % 12 + 1, 1)
-    first = {m: (d - after(m)).total_seconds() / 86400 for m, d in P.items() if m >= "201810" and (d - after(m)).days < 20}
-    print("  files since October 2018 whose stamp is within 20 days of the month's end: %d; days after the month's end: %.1f to %.1f; since November 2023: %d files, %.1f to %.1f" % (len(first), min(first.values()), max(first.values()), sum(m >= "202311" for m in first), min(v for m, v in first.items() if m >= "202311"), max(v for m, v in first.items() if m >= "202311")))
+    batch = collections.Counter(d.date() for d in P.values())                    # stamps shared by several files = put up again together
+    first = {m: (d - after(m)).total_seconds() / 86400 for m, d in P.items() if m >= "201810" and (d - after(m)).days < 20 and batch[d.date()] == 1}
+    print("  files since October 2018 that look like the first copy (own stamp within 20 days of the month's end): %d; days after the month's end: %.1f to %.1f; since November 2023: %d files, %.1f to %.1f" % (len(first), min(first.values()), max(first.values()), sum(m >= "202311" for m in first), min(v for m, v in first.items() if m >= "202311"), max(v for m, v in first.items() if m >= "202311")))
     a5 = [qi(x) for x in ("2025Q2", "2025Q3", "2025Q4", "2026Q1", "2026Q2")]; a8 = [t for t in CNT if t not in LATER_FILE]
     for nm, ts in (("five proven leads", a5), ("eight with an early enough file", a8), ("without 2019Q3 and 2024Q3", [t for t in CNT if t not in (qi("2019Q3"), qi("2024Q3"))])):
         print(" ", nm); show("share rival", G2, ts); show("line rival", G1, ts)
