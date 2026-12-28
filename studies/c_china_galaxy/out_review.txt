@@ -1,0 +1,87 @@
+pages with an older own date (closed day): 28 | days with own figures: 1457 | days lacking one exchange: []
+same turnover on two dates: [('sh', ['2017-12-05', '2019-06-25']), ('sh', ['2018-05-28', '2018-06-07']), ('sh', ['2019-03-27', '2024-01-02'])]
+quarters: 24 | largest gap to turnover_quarters.csv: 0.000000% | market value: 0.000139% | day counts differ: []
+result dates without a document of that date: []
+
+main against the recorded rival: 13 of 22, last 8 4, 8.23% against 12.52%  caution
+hardest of the named ones rebuilt here: ['avg3 +price', 'mean +days+price', 'avg4 +price', 'NP else last +days+price', 'avg4 +days+price', 'C2 else avg4 +days+price']
+as a share of the average quarter: hardest avg3 +price 13 of 22, last 8 4, 8.90% against 12.01%  caution
+
+RIVALS NOBODY NAMED: 161
+  half NP half (avg3 +price), else avg3 +price   12 of 22, last 8 3, 8.23% against 9.15%  caution
+  half NP half (avg3 +days+price), else avg3 +days+price 13 of 22, last 8 2, 8.23% against 10.30%  caution
+  half NP half (avg2 +price), else avg2 +price   13 of 22, last 8 4, 8.23% against 10.38%  caution
+  half NP half (avg4 +price), else avg4 +price   16 of 22, last 8 4, 8.23% against 10.41%  caution
+  half N2 half (avg3 +price), else avg3 +price   11 of 22, last 8 4, 8.23% against 10.53%  caution
+  half NP half (last +price), else last +price   13 of 22, last 8 5, 8.23% against 10.88%  caution
+  half N3 half (avg3 +price), else avg3 +price   13 of 22, last 8 4, 8.23% against 11.01%  caution
+  half N2 half (avg4 +price), else avg4 +price   14 of 22, last 8 6, 8.23% against 11.47%  caution
+  half N2 half (avg3 +days+price), else avg3 +days+price 11 of 22, last 8 4, 8.23% against 11.57%  caution
+  half N2 half (avg2 +price), else avg2 +price   10 of 22, last 8 4, 8.23% against 11.72%  skip
+  half N3 half (avg4 +price), else avg4 +price   18 of 22, last 8 6, 8.23% against 11.73%  worth building
+  half N3 half (avg2 +price), else avg2 +price   10 of 22, last 8 4, 8.23% against 11.81%  skip
+  half C2 half (avg3 +price), else avg3 +price   14 of 22, last 8 5, 8.23% against 12.08%  caution
+  half last half avg3 +price                     13 of 22, last 8 5, 8.23% against 12.11%  caution
+  half N3 half (avg3 +days+price), else avg3 +days+price 14 of 22, last 8 4, 8.23% against 12.19%  caution
+  half last half avg6 +price                     14 of 22, last 8 5, 8.23% against 12.23%  caution
+  half last half avg4 +price                     14 of 22, last 8 5, 8.23% against 12.26%  caution
+  half C2 half (avg2 +price), else avg2 +price   13 of 22, last 8 4, 8.23% against 12.27%  caution
+  C2 else avg3 +price                            11 of 22, last 8 5, 8.23% against 12.30%  caution
+  half last half avg4 +days+price                16 of 22, last 8 4, 8.23% against 12.36%  caution
+  half N3 half (last +price), else last +price   13 of 22, last 8 6, 8.23% against 12.39%  caution
+  half NP half (mean +price), else mean +price   17 of 22, last 8 6, 8.23% against 12.53%  worth building
+  -- the unnamed averages, trends and quarter-end prices by themselves
+  avg2 +price                                    13 of 22, last 8 4, 8.23% against 13.05%  caution
+  avg4 +price at quarter end                     18 of 22, last 8 6, 8.23% against 13.37%  worth building
+  avg3 +price at quarter end                     15 of 22, last 8 4, 8.23% against 13.42%  caution
+  avg2 +days+price                               15 of 22, last 8 4, 8.23% against 14.85%  caution
+  avg5 +price                                    18 of 22, last 8 5, 8.23% against 15.35%  worth building
+  last +price at quarter end                     15 of 22, last 8 5, 8.23% against 15.35%  caution
+  -- by share of the average quarter
+  half NP half (avg3 +price), else avg3 +price   12 of 22, last 8 3, 8.90% against 8.04%  skip
+  half NP half (avg3 +days+price), else avg3 +days+price 13 of 22, last 8 2, 8.90% against 9.23%  skip
+  half NP half (avg4 +price), else avg4 +price   16 of 22, last 8 4, 8.90% against 9.38%  skip
+  half NP half (avg2 +price), else avg2 +price   13 of 22, last 8 4, 8.90% against 9.82%  skip
+  half N2 half (avg3 +price), else avg3 +price   11 of 22, last 8 4, 8.90% against 10.34%  caution
+  half N3 half (avg3 +price), else avg3 +price   13 of 22, last 8 4, 8.90% against 10.69%  caution
+  half NP half (last +price), else last +price   13 of 22, last 8 5, 8.90% against 10.85%  caution
+  NP else avg3 +price                            12 of 22, last 8 4, 8.90% against 11.49%  caution
+
+LEAVING OUT ONE QUARTER, three hardest named rivals
+  without 2018Q2: NP else last +days+price         14 of 21, last 8 5, 7.99% against 11.19%  caution
+  without 2018Q2: avg3 +price                      12 of 21, last 8 4, 7.99% against 11.89%  caution
+  without 2018Q2: NP else avg4 +days+price         13 of 21, last 8 5, 7.99% against 12.08%  caution
+  without 2018Q4: N3 else avg4 +days+price         13 of 21, last 8 5, 8.58% against 12.55%  caution
+  without 2018Q4: avg3 +price                      12 of 21, last 8 4, 8.58% against 12.88%  caution
+  without 2018Q4: C2 else avg4 +days+price         11 of 21, last 8 5, 8.58% against 13.18%  caution
+  without 2024Q3: mean +days+price                 15 of 21, last 8 5, 8.35% against 13.03%  worth building
+  without 2024Q3: avg3 +price                      13 of 21, last 8 4, 8.35% against 13.09%  caution
+  without 2024Q3: avg4 +price                      18 of 21, last 8 6, 8.35% against 13.69%  worth building
+  without 2025Q3: mean +days+price                 15 of 21, last 8 4, 7.79% against 12.30%  caution
+  without 2025Q3: avg3 +price                      13 of 21, last 8 4, 7.79% against 12.51%  caution
+  without 2025Q3: C2 else mean +days+price         13 of 21, last 8 4, 7.79% against 13.16%  caution
+
+THE BRIEF'S OWN MIXES (TEST_BRIEF_R13, points 1 and 2): half company notice with half of an average, else that average
+notice = the company's early profit notice, in print in ['2018Q2', '2019Q4', '2024Q4', '2025Q1', '2025Q2']
+  half NP half avg3 +price     own quarter: 12 of 22, last 8 3, 8.23% against 9.15%  caution | average quarter: 12 of 22, last 8 3, 8.90% against 8.04%  skip
+  half NP half avg4 +price     own quarter: 16 of 22, last 8 4, 8.23% against 10.41%  caution | average quarter: 16 of 22, last 8 4, 8.90% against 9.38%  skip
+  half NP half avg6 +price     own quarter: 15 of 22, last 8 4, 8.23% against 12.33%  caution | average quarter: 15 of 22, last 8 4, 8.90% against 11.08%  caution
+  half NP half avg3            own quarter: 15 of 22, last 8 4, 8.23% against 13.69%  caution | average quarter: 15 of 22, last 8 4, 8.90% against 13.06%  caution
+  half NP half avg4            own quarter: 18 of 22, last 8 6, 8.23% against 15.29%  worth building | average quarter: 18 of 22, last 8 6, 8.90% against 14.83%  worth building
+  hardest mix, leaving out one quarter, own quarter: skip 12, caution 10 of 22
+  hardest mix, leaving out one quarter, average quarter: skip 22, caution 0 of 22
+  half main half last (side version S2) against it: 13 of 22, last 8 3, 7.79% against 9.15%  caution | 13 of 22, last 8 3, 7.47% against 8.04%  skip
+
+EAST MONEY (another broker; total revenue, read through Quartr; table kept in data/). Last quarter x its change
+  in print five days before in 10 quarters: ['2024Q1', '2024Q2', '2024Q3', '2024Q4', '2025Q1', '2025Q2', '2025Q3', '2025Q4', '2026Q2', '2026Q3']
+  those quarters alone:  3 of 10, last 8 3, 8.03% against 5.04%  skip | average quarter:  3 of 10, last 8 3, 11.46% against 7.26%  skip
+  East Money, else avg3 +price        11 of 22, last 8 3, 8.23% against 10.14%  caution | average quarter: 11 of 22, last 8 3, 8.90% against 8.68%  skip
+  East Money, else mean +days+price   12 of 22, last 8 3, 8.23% against 8.93%  skip | average quarter: 12 of 22, last 8 3, 8.90% against 8.11%  skip
+  East Money, else last +price        12 of 22, last 8 3, 8.23% against 9.83%  caution | average quarter: 12 of 22, last 8 3, 8.90% against 8.40%  skip
+  East Money, else the mix         11 of 22, last 8 3, 8.23% against 9.01%  skip | average quarter: 11 of 22, last 8 3, 8.90% against 8.00%  skip
+
+FUTURES BROKER: 2017 inputs raised by 8.2% (its share in the 2017 fee note) for every forecast from 2018 on
+  avg3 +price: 14 of 22, last 8 4, 7.89% against 13.12%  caution | average quarter: 14 of 22, last 8 4, 8.64% against 12.37%  caution
+  avg4 +price: 20 of 22, last 8 6, 7.89% against 14.26%  worth building | average quarter: 20 of 22, last 8 6, 8.64% against 13.66%  worth building
+  2018Q1 alone: main 0.8%, avg3 +price 5.5%
+  without the four quarters of 2018: 11 of 18, last 8 4, 7.82% against 12.70%  caution

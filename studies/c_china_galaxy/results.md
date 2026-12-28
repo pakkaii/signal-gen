@@ -1,8 +1,21 @@
 # China Galaxy Securities: quarterly brokerage fees from China's daily share trading
 
-Draft, not yet independently reviewed. Tested on 27 and 28 December 2026.
+Tested on 27 and 28 December 2026. Independently reviewed on 28 December 2026 (`review.md`).
 
 ## Verdict
+
+**Skip.** Lowered from "build with caution" by the independent review on 28 December 2026. The score below is unchanged, but two harder simple forecasts were missing from the list. Both were found after the score.
+
+| Harder simple forecast | We were closer in | Last 8 | Miss as share of the quarter | Miss as share of the average quarter |
+|---|---|---|---|---|
+| Half the company's early profit notice, half the average of the last three quarters with market value; without a notice, that average | 12 of 22 | 3 | 8.2% against 9.2% | 8.9% against 8.0% |
+| Last quarter x the change in revenue of East Money, a broker that reports earlier; when it is not out yet, the mean of last quarter and a year ago with market value and trading days | 12 of 22 | 3 | 8.2% against 8.9% | 8.9% against 8.1% |
+
+A miss is now measured both ways, and the lower verdict counts. In the ten quarters since 2024 when East Money's report was out in time, its simple step beat our formula in seven.
+
+**Everything from here on is the text before the review,** except for lines marked as corrections.
+
+### Verdict before the review
 
 **Build with caution.** The forecast missed by 8.2% on average, against 12.5% for the hardest simple forecast. But it was closer in only 13 of 22 quarters (59%) and 4 of the last 8. "Worth building" needs 70% and 5 of 8.
 
@@ -90,13 +103,14 @@ On this grade alone: **skip**. Our formula does not beat its own variants. Three
 | Half main, half last quarter | 7.8% | 17 | 5 |
 | "Total market turnover" row instead of A shares | 7.1% | 13 | 4 |
 
+- **Correction, 28 December 2026:** against the harder forecasts found in the review, "half and half" does not meet the bar either (13 of 22, last eight 3).
 - **"Half and half" would have met the bar,** but one flipped win in the last eight would undo it, and it was not the main formula. It fits the finding that fees move less than turnover. It is worth fixing as the main formula for a future test on new quarters.
 - **Shanghai alone** did slightly better (7.4%) and **Shenzhen alone** worse (9.4%). Number of shares traded: 8.5%. Daily average instead of the sum: 10.8%. Year-ago version, on the 16 quarters where it can be made: 11.0% against our 9.9%.
 
 ## How solid it is
 
 - **One win flipped:** still caution.
-- **Leaving out one quarter:** caution in 21 of 22 cases. Without 2024 Q3 it would be "worth building".
+- **Leaving out one quarter:** caution in 21 of 22 cases. Without 2024 Q3 it would be "worth building". **Correction, 28 December 2026:** this comes only from a change of rival. Without that quarter another forecast becomes the hardest by a hair (13.03% against 13.09%). Against the same rival as before it is 13 of 21, still caution.
 - **Without the one quarter whose figure I had seen beforehand (2018 Q1):** 13 of 21 won, 8.2% against 13.0%. Without all eight quarters partly seen: 9 of 14, 7.5% against 12.8%.
 - **The restated quarter:** January to March 2018 was printed as 1,188 and a year later as 1,074. The second quarter of 2018 is the half-year less the later figure. With the first print instead: 13 of 22, 9.0% against 13.4%, still caution. With the restated figures as input for 2018 Q3: 14 of 22, 7.7% against 12.7%, still caution.
 - **Versions tried:** one main formula and three side versions, all named beforehand.
@@ -110,6 +124,8 @@ On this grade alone: **skip**. Our formula does not beat its own variants. Three
 
 ## Next live forecast: October to December 2026
 
+**Correction, 28 December 2026:** with the verdict at skip, no live forecast is recommended. The sum is kept for the record.
+
 - **Forecast:** A-share turnover of the quarter, in trillion yuan, x 19.84 = million yuan. This is last quarter's 2,457 million over 123.8 trillion yuan of turnover.
 - **Data complete:** a few days after 31 December 2026.
 - **Results:** not announced; last year 30 March.
@@ -118,7 +134,7 @@ On this grade alone: **skip**. Our formula does not beat its own variants. Three
 ## Limits
 
 - It is a national count. It does not see China Galaxy's own market share.
-- **The line changed in 2018.** From then on it holds the futures broker as well, about 8% of it. The 2017 figures do not. No quarter was left out for this.
+- **The line changed in 2018.** From then on it holds the futures broker as well, about 8% of it. The 2017 figures do not. No quarter was left out for this. **Added by the review:** the change breaks one step, into the first quarter of 2018. With futures added to the 2017 inputs that miss falls from 8.3% to 0.8% and the count is 14 of 22, still caution against the rival used then.
 - The Shanghai A-share column seems to leave out the STAR board, opened in July 2019. The "total market" row holds much more, about twice the A-share value since 2023, probably funds and bonds.
 - 22 quarters in two blocks, with 2020 to 2023 left out on purpose.
 - Anyone can do this sum. The test says nothing about share prices.
