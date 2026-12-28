@@ -1,0 +1,54 @@
+1. The rivals nearest to the hardest one (miss as % of the quarter | as % of the average quarter)
+half plan (even split), half average of last 6 x metal prices                            won 17, last8 6, 5.74% / 12.86% worth building | won 17, last8 6, 4.72% / 9.92% worth building
+half plan (even split), half average of last 3 x metal prices                            won 15, last8 6, 5.74% / 12.89% caution | won 15, last8 6, 4.72% / 10.55% caution
+half plan (even split), half average of last 4 x metal prices                            won 15, last8 7, 5.74% / 13.05% caution | won 15, last8 7, 4.72% / 10.40% caution
+half plan (even split), half average of last 8 x metal prices                            won 18, last8 6, 5.74% / 13.13% worth building | won 18, last8 6, 4.72% / 9.88% worth building
+plan (middle, even split), else average of last 4 x metal prices                         won 16, last8 5, 5.74% / 13.63% caution | won 16, last8 5, 4.72% / 10.44% caution
+plan (middle, even split), else last quarter x metal prices                              won 16, last8 5, 5.74% / 13.63% caution | won 16, last8 5, 4.72% / 10.44% caution
+plan (middle, even split), else average of last 6 x metal prices                         won 16, last8 5, 5.74% / 13.63% caution | won 16, last8 5, 4.72% / 10.44% caution
+plan (middle, even split), else year ago x metal prices                                  won 16, last8 5, 5.74% / 13.63% caution | won 16, last8 5, 4.72% / 10.44% caution
+half plan (even split), half last quarter x metal prices                                 won 15, last8 5, 5.74% / 13.93% caution | won 15, last8 5, 4.72% / 12.40% caution
+average of last 6 x metal prices                                                         won 18, last8 7, 5.74% / 14.18% worth building | won 18, last8 7, 4.72% / 12.22% worth building
+grade against each of the 64 simple forecasts on its own (lower of two): {'worth building': 54, 'caution': 10}
+
+2. Independent calculation of our formula
+39 forecasts, different: 0
+revenue / value of metal sold: 2017 to 2019 68% on average, 2024 on 95%; middle change from one quarter to the next 4.0%, largest 18.7%
+
+3. Harder rivals thought of after the score: last quarter's ratio instead of the 4-quarter one, three-way mixes, other weights
+half plan, half average metal of last 8, last quarter's ratio                            won 17, last8 5, 5.74% / 11.37% caution | won 17, last8 5, 4.72% / 9.04% caution
+half plan, half average metal of last 6, last quarter's ratio                            won 14, last8 5, 5.74% / 11.39% caution | won 14, last8 5, 4.72% / 9.05% caution
+plan, last quarter's ratio                                                               won 14, last8 7, 5.74% / 11.66% caution | won 14, last8 7, 4.72% / 9.89% caution
+half plan, half average metal of last 4, last quarter's ratio                            won 15, last8 6, 5.74% / 11.66% caution | won 15, last8 6, 4.72% / 9.44% caution
+half plan, half average metal of last 3, last quarter's ratio                            won 17, last8 7, 5.74% / 11.95% worth building | won 17, last8 7, 4.72% / 9.87% worth building
+half plan, half average metal of last 8, 4-quarter ratio                                 won 16, last8 6, 5.74% / 12.65% caution | won 16, last8 6, 4.72% / 9.78% caution
+two thirds plan, one third average of last 3                                             won 17, last8 6, 5.74% / 12.71% worth building | won 17, last8 6, 4.72% / 9.90% worth building
+two thirds plan, one third average of last 6                                             won 17, last8 6, 5.74% / 12.75% worth building | won 17, last8 6, 4.72% / 9.53% worth building
+two thirds plan, one third average of last 4                                             won 16, last8 6, 5.74% / 12.82% caution | won 16, last8 6, 4.72% / 9.80% caution
+half plan, half average metal of last 6, 4-quarter ratio                                 won 16, last8 7, 5.74% / 12.88% caution | won 16, last8 7, 4.72% / 10.04% caution
+half plan, half average metal of last 3, 4-quarter ratio                                 won 14, last8 6, 5.74% / 12.95% caution | won 14, last8 6, 4.72% / 10.65% caution
+two thirds plan, one third average of last 8                                             won 18, last8 6, 5.74% / 12.99% worth building | won 18, last8 6, 4.72% / 9.56% worth building
+29 tried; grades: {'caution': 13, 'worth building': 16} ; hardest as % of the average quarter: (0.09038883166193726, "half plan, half average metal of last 8, last quarter's ratio")
+
+4. Simplest version that works: metal sold x prices x last quarter's ratio, against the first-score rivals
+half plan (even split), half average of last 6 x metal prices                            won 20, last8 8, 4.79% / 12.86% worth building | won 20, last8 8, 3.52% / 9.92% worth building
+half plan (even split), half average of last 3 x metal prices                            won 16, last8 7, 4.79% / 12.89% caution | won 16, last8 7, 3.52% / 10.55% caution
+half plan (even split), half average of last 8 x metal prices                            won 19, last8 7, 4.79% / 13.13% worth building | won 19, last8 7, 3.52% / 9.88% worth building
+half plan, half average metal of last 8, last quarter's ratio                            won 16, last8 5, 4.79% / 11.37% caution | won 16, last8 5, 3.52% / 9.04% caution
+half plan, half average metal of last 6, last quarter's ratio                            won 15, last8 6, 4.79% / 11.39% caution | won 15, last8 6, 3.52% / 9.05% caution
+plan, last quarter's ratio                                                               won 15, last8 7, 4.79% / 11.66% caution | won 15, last8 7, 3.52% / 9.89% caution
+our formula, 17 quarters not partly seen:
+half plan (even split), half average of last 6 x metal prices                            won 14, last8 5, 5.85% / 13.66% caution | won 14, last8 5, 4.68% / 10.88% caution
+half plan (even split), half average of last 3 x metal prices                            won 11, last8 5, 5.85% / 13.67% caution | won 11, last8 5, 4.68% / 11.02% caution
+half plan (even split), half average of last 8 x metal prices                            won 15, last8 6, 5.85% / 13.99% worth building | won 15, last8 6, 4.68% / 11.03% worth building
+plan (middle, even split), else average of last 4 x metal prices                         won 12, last8 4, 5.85% / 14.33% caution | won 12, last8 4, 4.68% / 10.42% caution
+
+5. By quarter: does the notice help most when sales are far from the plan? (miss of ours / of the hardest)
+the 8 quarters the rival missed most: ours 7.5% rival 23.3% ['2019Q1', '2019Q4', '2018Q2', '2017Q1', '2025Q1', '2018Q4', '2019Q3', '2017Q3']
+the other 14: ours 4.7% rival 6.9%
+
+6. Next, 2026Q4: ratio of last four quarters 0.99 ; of last quarter 0.95
+
+7. 2026Q4 with October and November prices only: {'gold': 3963.0, 'silver': 52.2, 'copper': 6.26, 'zinc': 1.71, 'lead': 0.84} 
+   rivals (million dollars): {'average of last 6 x metal prices': 293, 'plan (middle, even split), else average of last 4 x metal prices': 355, 'half plan (even split), half average of last 3 x metal prices': 321, 'half plan (even split), half average of last 6 x metal prices': 324, 'half plan (even split), half average of last 8 x metal prices': 317} 
+   plan alone: {'middle, even split': 355, 'low, even split': 265, 'high, even split': 445}

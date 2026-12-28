@@ -113,3 +113,5 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T04:36:56+00:00,www.dundeeprecious.com,GET,https://www.dundeeprecious.com/site/assets/files/10085/,200,2439443,"Thu, 13 Oct 2022 21:22:05 GMT",data/reports/10085_composite-binder-final.pdf
 2026-12-28T04:37:10+00:00,www.dundeeprecious.com,GET,https://www.dundeeprecious.com/site/assets/files/10083/,200,1820107,"Thu, 13 Oct 2022 21:21:31 GMT",data/reports/10083_q2-composite.pdf
 2026-12-28T04:37:24+00:00,www.dundeeprecious.com,GET,https://www.dundeeprecious.com/site/assets/files/10081/,200,1540761,"Thu, 13 Oct 2022 21:20:56 GMT",data/reports/10081_composite-file-to-jr.pdf
+2026-12-28T04:40:21+00:00,quartr,CALL,"company 11819: search by name (time of logging, a minute or two after the call)",answered,,,
+2026-12-28T04:40:21+00:00,quartr,CALL,"company 11819: next event date (time of logging, a minute or two after the call)",answered,,,
