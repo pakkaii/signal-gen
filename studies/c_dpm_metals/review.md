@@ -49,6 +49,8 @@ The shorter form (last quarter's share) also gets "caution" against the hardest 
 2. The frozen file gives the 8th as the earliest notice day. Same slip, no effect. Not altered.
 3. The share of 57% to 63% of group revenue in 2017 to 2019 is by year. Single quarters range wider (70% in the first quarter of 2017). Line added.
 
+4. The local table of metal counts holds one misread number: silver PRODUCED by Vares in the third quarter of 2026 (the 1 of Ada Tepe was read as a thousand). No score uses it: the metal sold is right. The local table is left as fingerprinted; correct it before any forecast that uses metal produced.
+
 ## Private-use material
 
 - No table of metal sold or revenue by quarter is in any committed file.
