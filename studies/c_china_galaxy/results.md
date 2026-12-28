@@ -148,6 +148,6 @@ On this grade alone: **skip**. Our formula does not beat its own variants. Three
 1. Three trial day pages were fetched before the freeze, to learn the layout.
 2. Two rivals made from CITIC's reports were changed after the freeze, before any score or turnover table (`frozen_amendment.json`), because CITIC's 2025 third-quarter report prints nine months only.
 3. In the CITIC rival, the step from fees before costs to fees after costs is an estimate.
-4. The mainland holiday list was typed from memory. It fits the known number of trading days per year, and every page fetched carried the date asked for.
+4. The mainland holiday list was typed from memory. It fits the known number of trading days per year, and every listed trading day had its own page. The 14 closed weekdays of 2026 showed the last open day, as expected.
 
 Forecasts of a reported figure, not investment advice.
