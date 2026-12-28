@@ -17,7 +17,7 @@ Huntly's rows are missing. The frozen score stands. The gap touches two uncounte
 
 ## 3. Order
 
-The amendment changed no formula. It dropped lake-storage rivals (data not open) and noted three uncounted year-ago figures. By then (11:14 UTC) all reported figures and 93 monthly files were on disk; the count was saved at 11:28. We saw no sign of an early look but cannot exclude one. The log puts 24 Quartr calls in the two minutes after the rules, so some reports may have been opened earlier. Gaps of 27 and 10 minutes meet the brief.
+The amendment changed no formula. It dropped lake-storage rivals (data not open) and noted three uncounted year-ago figures. By then (11:14 UTC) all reported figures and 93 monthly files were on disk; the count was saved at 11:28. An early look cannot be excluded; we saw no sign of one. The log puts 24 Quartr calls in the two minutes after the rules, so some reports may have been opened earlier. Gaps of 27 and 10 minutes meet the brief.
 
 ## 4. Periods and leads
 
@@ -27,13 +27,13 @@ Twelve figures read again, ten of them counted: all agree. October to December 2
 - **File early enough, results date unknown:** three more. All eight: 6 won.
 - **File replaced later:** five.
 
-Five or eight are too few for a word. We keep all 13 and call eight leads assumed: without the last 1, 3, 5 or 10 days we still win at least 10. One warning: the report for July to September 2022 is dated 13 October, so an October lead can vanish.
+Too few for a word. We keep all 13 and call eight leads assumed: without the last 1, 3, 5 or 10 days we still win at least 10. The report for July to September 2022 is dated 13 October: an October lead can vanish.
 
 ## 5. Rivals
 
 518 more, listed and committed before scoring. Hardest: a line on national coal and gas over 20 quarters (5.9%, we won 10) and a mix (8.8%, we won 11). With replaced files also moved 5% against us, we win 8 of 13. Still caution.
 
-National output by fuel comes from the same file, the same day. Whether the grid operator or ministry is earlier was not checked. Only three other thermal stations matter: subtracting all three *is* the Huntly count. Subtracting only Contact's leaves 8.2%. Naming the units cuts the miss from 6–10% to about 1%.
+National output by fuel comes from the same file, the same day. Grid operator and ministry were not checked. Only three other thermal stations matter: subtracting all three *is* the Huntly count. Subtracting only Contact's leaves 8.2%. Naming the units cuts the miss from 6–10% to about 1%.
 
 ## 6. Before publishing
 
