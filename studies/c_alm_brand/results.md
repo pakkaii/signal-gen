@@ -1,10 +1,20 @@
 # Alm. Brand: weather claims from Danish gusts and rain
 
-*Draft, not yet independently reviewed. Written 28 December 2026.*
+**Final word: build with caution.** *Tested and independently reviewed on 28 December 2026.*
+
+The reviewer rebuilt the index and all forecasts with separate code: same counts, same misses. Of 36 simple forecasts on the review list (30 of them new; list written before scoring), the hardest leaves 12 of 19 won, last 8: 4, miss 0.61 against 0.80 points; as a share of the own figure 11 of 16, last 8: 5, 26% against 34%. Both give caution. See `review.md`.
+
+**Corrections, 28 December 2026 (review):**
+
+- One more win would *not* have meant a pass. By the rules fixed beforehand, 14 of 19 falls below 70% when one win is flipped, so it would have been held at caution.
+- The rain file's day label is one day early: "30 September" is the rain of 1 October. So each quarter's rain runs from its 2nd day to the 1st day of the next quarter. Still before the forecast date; with true days the score is the same (13 of 19, 0.61).
+- The company did once print a storm cost early: 50 to 75 million kroner for the January 2022 storm, on 10 February 2022 ([report of that day](https://web.quartr.com/m/sources/s69957490519)). 2022 is not counted. None was found for a counted quarter.
+- Rain values for all of 2018 and 2019 and for April to September 2026 were also recalculated later (April and November 2026), not only those of 2016.
+- The gain is small lately: 2024 and 2025 alone give 5 of 8, 0.67 against 0.69.
 
 ## Verdict
 
-**Build with caution.** Danish gusts and rain forecast this insurer's weather claims better than every simple rule named beforehand. The average miss was 0.61 percentage points against 0.86, 28% smaller. It was closer in 13 of 19 quarters (68%). The bar for "worth building" is 70%, so it fell one quarter short. The last 8 quarters give 5 wins, but there the miss is only 7% smaller (0.62 against 0.67).
+**Build with caution.** Danish gusts and rain forecast this insurer's weather claims better than every simple rule named beforehand. The average miss was 0.61 percentage points against 0.86, 28% smaller. It was closer in 13 of 19 quarters (68%). The bar for "worth building" is 70%, so it fell short (one more win would still have been held at caution, see the corrections). The last 8 quarters give 5 wins, but there the miss is only 7% smaller (0.62 against 0.67).
 
 ## What was tested
 
@@ -29,7 +39,7 @@ The forecast is dated the 3rd day after the quarter ends. The company reported 1
 | Miss as a share of the quarter's own figure (16 quarters of at least 1.0%) | **26%** | 35% | 12 of 16 | 5 of 8 |
 
 - By points: caution. By share of own figure: worth building. The lower one counts. Quarters under 1.0% were left out of the second measure, as fixed beforehand, because a share of a near-zero number says little.
-- **Hardest simple forecast** on both measures: the average of the same quarter in all earlier years. 25 simple forecasts were ranked; one of them, an early company notice, was never found and falls back to the last 8 quarters. Others in points: average of all quarters 0.93, last 8 quarters 1.01, half a year ago and half last quarter 1.03, a year ago 1.26, last quarter 1.46.
+- **Hardest simple forecast** on both measures: the average of the same quarter in all earlier years. 25 simple forecasts were ranked; one of them, an early company notice, was not found for any counted quarter and falls back to the last 8 quarters. Others in points: average of all quarters 0.93, last 8 quarters 1.01, half a year ago and half last quarter 1.03, a year ago 1.26, last quarter 1.46.
 - **The company's own printed normal** missed by 1.56. It is too high (3 to 4% a year). Even with its split by season, printed only since October 2025, given to all years in hindsight, it misses by 1.59.
 - **Not used as rivals, because they come after the forecast date:** the report of Tryg, a larger Danish insurer, and the analysts' forecasts that the company publishes about a week before results. Whether those contain this line was not checked. Anyone who waits for Tryg may do better than our simple rivals.
 
@@ -57,7 +67,7 @@ The forecast is dated the 3rd day after the quarter ends. The company reported 1
 1. **Was it public then?** Not shown for the old years. The gust file for 2016 was calculated in January 2018, the rain file for 2016 in April 2026, and both were loaded later. The measurements are of those days, but this product was not proven to be downloadable in 2016 to 2019. For 2024 to 2026 it is likely; the newest day was there the next morning.
 2. **The figures for 2016 to 2018 are not first prints.** They come from year-ago columns of the 2019 decks, and two (October to December 2016 and 2017) are worked out from the year. Report dates of 2016 to 2018 are mostly unverified; this does not touch the forecast dates.
 3. **Few storms.** The slopes rest on a handful of big quarters, most of them between 2020 and 2023.
-4. 13 of 19 is not far from luck. One more win would have meant a pass, one fewer still caution.
+4. 13 of 19 is not far from luck. One win more or fewer still gives caution (corrected 28 December 2026).
 5. The company raised its yearly outlook on 5 October 2026, partly for low weather claims. Our date, 3 October, is before that. Such notices can shorten the lead.
 
 ## What was seen before the rules were fixed

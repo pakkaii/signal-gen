@@ -86,5 +86,94 @@ def part1():
     return ix, o, s
 
 
+def fdate(p):
+    return dt.date(int(p[:4]) + (p[5] == "4"), int(p[5]) * 3 % 12 + 1, 3).isoformat()
+
+
+def more_rivals(y):
+    """the list committed in review.md (7a2c1c1) before scoring; only figures printed before the forecast date"""
+    nm = pd.read_csv(H / "normals.csv").sort_values("print_date"); out = {}
+    def normal(p):
+        r = nm[nm.print_date < fdate(p)].iloc[-1]
+        yr = (r.low + r.high) / 2
+        return yr, (r["q" + p[5]] if pd.notna(r["q" + p[5]]) else yr)
+    for i in range(8, len(y)):
+        p = y.index[i]; v = y.iloc[:i]; s = v[v.index.str[-1] == p[-1]]; top = v.idxmax(); vn, sn = v.drop(top), s.drop(top, errors="ignore")
+        f = {}
+        for k in (2, 3, 5): f[f"same quarter, last {k} years"] = s[-k:].mean(); f[f"same quarter, last {k} years, no top"] = sn[-k:].mean()
+        f["same quarter, all years"] = s.mean(); f["same quarter, all years, no top"] = sn.mean(); f["same quarter, middle value"] = s.median()
+        f["all quarters"] = v.mean(); f["all quarters, no top"] = vn.mean(); f["all quarters, middle value"] = v.median()
+        for k in (4, 5, 8, 10, 12, 16): f[f"last {k}"] = v[-k:].mean()
+        for a in (.1, .2, .3): f[f"smoothed {a}"] = v.ewm(alpha=a, adjust=False).mean().iloc[-1]
+        m = lambda a, b: (a + b) / 2
+        A = f["same quarter, all years"]
+        for k in ("all quarters", "last 4", "last 8", "last 12"): f["half same quarter all years, half " + k] = m(A, f[k])
+        f["half same quarter all years, half a year ago"] = m(A, s.iloc[-1]); f["half same quarter all years, half last quarter"] = m(A, v.iloc[-1])
+        f["half same quarter 5 years, half all quarters"] = m(f["same quarter, last 5 years"], v.mean())
+        f["last 8 x season"] = f["last 8"] * A / v.mean(); f["last 4 x season"] = f["last 4"] * A / v.mean()
+        win = p[5] in "14"; f["winter or summer half, all years"] = v[[(q[5] in "14") == win for q in v.index]].mean()
+        yr, no = normal(p); f["half normal, half same quarter all years"] = m(no, A); f["half normal, half all quarters"] = m(no, v.mean())
+        sofar = [y[q] for q in v.index if q[:4] == p[:4]]; g = max(0, (4 * yr - sum(sofar)) / (4 - len(sofar)))
+        f["yearly guidance left over"] = g; f["half guidance left over, half same quarter all years"] = m(g, A)
+        past = [normal(q)[1] for q in v.index if fdate(q) > nm.print_date.iloc[0]]; pv = [y[q] for q in v.index if fdate(q) > nm.print_date.iloc[0]]
+        f["normal corrected for past error"] = no * (np.mean(pv) / np.mean(past) if past else v.mean() / no)
+        out[p] = f
+    return pd.DataFrame(out).T
+
+
+def part2(o):
+    print("\n2. MORE SIMPLE FORECASTS (list committed before scoring)"); R = more_rivals(y); g = {}
+    for own in (False, True):
+        t = {k: grade(o, R[k], own=own) for k in R}
+        print("miss as % of own figure" if own else "miss in points")
+        for k, x in sorted(t.items(), key=lambda z: z[1]["rival"]): print(f"   {k}: {x['rival']:.3f}; ours won {x['won']} of {x['n']}, last 8 {x['last8']} -> {x['v']}")
+        h = min(t, key=lambda k: t[k]["rival"]); show("   hardest = " + h, t[h]); g[own] = h
+    return R, g
+
+
+def part3(ix, o, R):
+    print("\n3. FRAGILITY (nothing here can raise the word)")
+    s = R["same quarter, all years"]; h = R.columns
+    best = lambda ps, own=False: min(h, key=lambda k: grade(o, R[k], ps=ps, own=own)["rival"])
+    from collections import Counter
+    v = {}
+    for p in counted:
+        ps = [q for q in counted if q != p]; b = best(ps); v[p] = (grade(o, R[b], ps=ps)["v"], b)
+    print("one quarter removed, hardest of the whole list picked again:", Counter(v.values()))
+    for t, ps in (("2018-2019", counted[:8]), ("2024-2026", counted[8:])): show(f"{t} against same quarter of all years", grade(o, s, ps=ps)); b = best(ps); show(f"{t} against {b} (picked again)", grade(o, R[b], ps=ps))
+    show("plain fitted line", grade(forecasts(y, ix, True), s))
+    for t, i in (("rain day moved to its true date (label is one day early)", index(shift=1)), ("equal weights", index(w=weights() * 0 + 1 / 98)),
+                 ("gust limit 22", index(gust=22)), ("gust limit 27", index(gust=27)), ("rain limit 8", index(rain=8)), ("rain limit 12", index(rain=12)), ("rain limit 15", index(rain=15))):
+        show(t, grade(forecasts(y, i), s))
+    y2, o2, s2 = y.copy(), {}, {}      # restated January 2023 to March 2024 used as the past once in print
+    y2.update(pd.Series({"2023Q1": 2.4, "2023Q2": .6, "2023Q3": 5.0, "2023Q4": 8.6, "2024Q1": 4.7}))
+    late = [p for p in y.index[8:] if p >= "2025Q2"]; a, b = forecasts(y2, ix), same_all(y2)
+    show("restated past used from the forecast of July 2025 on", grade(pd.Series({p: (a if p in late else o)[p] for p in o.index}), pd.Series({p: (b if p in late else s)[p] for p in s.index})))
+
+
+def part4(o, s):
+    print("\n4. WHEN THE WEATHER VALUES WERE LAST CALCULATED (rows that carry the index: gust over 24.5, rain over 10)")
+    w = weights()
+    for par, lim in (("max_wind_speed_3sec", 24.5), ("max_precip_30m", 10)):
+        d = pd.concat([pd.read_csv(f) for f in sorted((H / "data/daily").glob(par + "_*.csv"))]); d = d[d.value > lim]
+        d["x"] = (d.value - lim) * d.muni.map(w); t = pd.to_datetime(d.date); d["p"] = t.dt.year.astype(str) + "Q" + t.dt.quarter.astype(str)
+        d["ok"] = d.calculated <= d.p.map(fdate); z = d.groupby("p").apply(lambda g: g.x[g.ok].sum() / g.x.sum(), include_groups=False)
+        print("  ", par, "share of the index standing as calculated by the forecast date:", ", ".join(f"{p} {z[p]:.0%}" for p in counted if p in z.index))
+
+
+    ps = [p for p in counted if "2024" <= p[:4] <= "2025"]; g = grade(o, s, ps=ps)
+    print(f"2024 and 2025 only, where nearly all of the index stands as calculated by the forecast date: won {g['won']} of {g['n']}, miss {g['ours']:.3f} against {g['rival']:.3f} (same quarter, all years)")
+    a8 = pd.Series({p: y.iloc[:i][-8:].mean() for i, p in enumerate(y.index) if i >= 8}); print("right side of the average of the last 8:", int((np.sign((o - a8)[counted]) == np.sign((y - a8)[counted])).sum()), "of", len(counted))
+    print("quarters with a second reading in claims.csv:", int(claims.second_reading.notna().sum()), "of", len(claims))
+    print("derived quarters from the yearly percentages alone: 2016Q4", round(4 * 2.2 - y["2016Q1":"2016Q3"].sum(), 1), "| 2017Q4", round(4 * 1.5 - y["2017Q1":"2017Q3"].sum(), 1),
+          "| 2018Q4", round(4 * 1.2 - y["2018Q1":"2018Q3"].sum(), 1), "| nine months of 2017 and 2018:", round(y["2017Q1":"2017Q3"].mean(), 2), round(y["2018Q1":"2018Q3"].mean(), 2), "(printed 1.6 and 1.4)")
+
+
+def part5(ix):
+    print("\n5. LIVE FORMULA, October to December 2026 (no forecast printed)")
+    a, b = fit(y.values, ix.loc[y.index]); l8 = y.index[-8:]
+    print(f"average of {l8[0]} to {l8[-1]} {y[l8].mean():.3f}; slopes storm {b.S:.4f}, rain {b.R:.4f}; averages of those 8: storm {ix.S[l8].mean():.4f}, rain {ix.R[l8].mean():.4f}; plain line: constant {a:.3f}, same slopes")
+
+
 if __name__ == "__main__":
-    part1()
+    ix, o, s = part1(); R, g = part2(o); part3(ix, o, R); part4(o, s); part5(ix)
