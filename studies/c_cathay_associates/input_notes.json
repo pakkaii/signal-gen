@@ -1,0 +1,8 @@
+{
+ "inputs": "data/line.csv, airchina.csv, stake.csv (local; HKEX's rule: no tables by period published), eurofxref-hist.zip (European Central Bank), CMO-Historical-Data-Monthly.xlsx (World Bank). Fingerprints in local_files.sha256.",
+ "cathay_line": "34 papers, March 2010 to August 2026, 35 halves. First prints; 2009's first half from the year-ago column of August 2010. The first half of 2012 was printed as a loss about twice as large as the figure shown for it a year later (accounting change for joint ventures); the first print is used, as frozen.",
+ "air_china": "51 figures under Chinese rules, each found again by script in its own paper; 45 of 48 found unchanged a year later. 2012's and 2014's full years and the first quarter of 2015 were restated later (small); first prints used.",
+ "stakes": "18.1% (March 2010), 18.7% (March 2011), 19.53% (March 2012), 19.28% (March 2013), 20.13% (March 2014), 18.13% (March 2017), 16.26% (January 2023), 15.87% (February 2024), 15.09% (December 2024).",
+ "not_read": "Air China's papers of 30 August and 29 October 2026.",
+ "state": "I have now seen Cathay's line and Air China's figures in two separate listings. No forecast worked out yet."
+}
