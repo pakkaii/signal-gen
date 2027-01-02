@@ -1,0 +1,46 @@
+{
+ "study": "Olympique Lyonnais Groupe / Eagle Football Group: quarterly revenue without player sales, from matches",
+ "figure": "Produits des activites hors contrats (trading) joueurs, EUR m, by quarter. Year runs July to June. Q1 = printed; Q2, Q3, Q4 = cumulative less cumulative before, as first printed. If only a comparative one year later can be found, it is used and marked.",
+ "quarter_names": "2014Q3 = July to September 2014 (calendar quarters throughout)",
+ "first_target": "2014Q3; base year July 2013 to June 2014",
+ "counted": "quarters ending outside 2020 to 2023: 2014Q3 to 2019Q4 and 2024Q1 to the last printed. 2020Q1 to 2023Q4 shown apart. At least 12 needed; Step 1 asks for 16 chainable.",
+ "forecast_date": "the day after the quarter ends. Every earlier quarter is printed by then (notices come 28 to 86 days after the end)",
+ "main_formula": {
+  "total": "year-ago total + change in four lines; sponsors, brand, events and concerts stay as a year ago (no clean public count; partners are season contracts)",
+  "league_ticketing": "year-ago line x home league matches now / home league matches a year ago. For 2016Q2, 2016Q3, 2016Q4 (new stadium opened January 2016): last quarter's league takings per home match x home matches now",
+  "european_ticketing": "year-ago line + T x (European home matches now less a year ago); T = the European line per European home match in the latest four printed quarters that had one (pooled). For 2016Q2 to 2016Q4: T x matches now, T from the latest printed quarter with one",
+  "league_tv": "year-ago line x all league matches now / a year ago (the notes say: booked by progress of the season and matches played)",
+  "uefa_tv": "year-ago line + k x (L now less L a year ago), not below 0. L = UEFA's printed prize list applied to the club: fee for the group or league phase in the quarter of the first such match; win and draw money in the quarter of the match; fee for each next round in the quarter in which it was reached; money for losing a Champions League play-off in the quarter of the second leg. k = UEFA line / L over the latest completed earlier season in the same competition (the one the club is in now; if it is out of Europe, the one of a year ago); if none on file, over the latest completed season with L above 0. Ranking money of the league phase since 2024 is left out",
+  "missing_lines": "if a notice does not split ticketing, all ticketing x all home matches (league and European) now / a year ago; if it does not split TV, the whole TV line is treated as league TV + the k term"
+ },
+ "why_this_form": "logic only: the money of a match is booked in the quarter of the match. That the group fee comes at the start is taken from the scout's remark and figures seen (July to September 2018), not from the notes, which say pro rata at a half-year",
+ "what_moves_with_matches": "both ticketing lines, league TV, UEFA TV",
+ "what_is_new_at_the_forecast_date": "fixture lists are public before the season. New: whether qualifiers were survived, group results, whether the next round was reached, matches moved from one quarter to another. League rank decides part of league TV: no amounts per place in the notices, so left out",
+ "rivals_grade_A": {
+  "L1": "last quarter", "YA": "year ago", "A2,A3,A4,A6,A8": "average of last 2, 3, 4, 6, 8",
+  "S2,S3": "same quarter, average of two and of three years",
+  "YAG": "year ago x latest year-on-year growth", "SL": "last quarter x (year-ago quarter / the quarter before it)",
+  "HL": "half last, half year ago", "H_YA_Ak": "half year ago, half each average", "H_S2_Ak": "half S2, half each average",
+  "F1": "FREE STEP: year ago with league ticketing and league TV moved exactly as in the main formula (rivals get the exact league count, moved matches included)",
+  "F2": "F1 + European ticketing moved by the home matches certain at the start of the quarter: stages already reached then. In July to September the club is assumed to survive its qualifiers; if the group was then missed, the year-ago number of home matches stands in",
+  "F3": "F2 + UEFA TV moved with L_free: group fee if the club starts the season in Europe (survival of qualifiers assumed) + half a win for each group match scheduled; no money for rounds not yet reached",
+  "H_Fi_A4, H_Fi_S2, H_Fi_L1": "half each F, half average of four / S2 / last",
+  "G": "company goal for the year less what is done, where a number for this line is in print before the forecast date (only October goals to June quarters can be pinned); elsewhere year ago. Also half G with each average",
+  "TOP2": "average of the two hardest"
+ },
+ "prices": "ticket and shirt prices have no free series; UEFA's prize list is a published price and is given to F3. The league's TV contract totals (known years ahead) are left out on both sides",
+ "hardest": "smallest average miss on the counted quarters, worked out for each measure",
+ "grade_B": {"B1": "main without the UEFA line", "B2": "UEFA line only", "B3": "year-ago total x all home matches now / a year ago", "B4": "main without the European ticketing step", "B5": "main without league TV step"},
+ "ties": "a tie is not a win. The main formula equals F3 or F1 in quarters without European news; the count of such quarters is shown, and the record with them left out",
+ "bar": "worth building: 70% won, 5 of last 8, smaller average miss, 12 quarters or more; caution: average miss at least 10% smaller and at least half won; else skip; under 12 too few. Two measures (miss / the quarter itself; miss / the average quarter); lower word counts. One flipped win losing the bar: caution",
+ "also_shown": "without periods seen; without 2016 (stadium year); the verdict if the free fixture steps F1 to F3 were not given to rivals",
+ "scope_changes_fixed_now": "stadium January 2016 (kept, rule above); agency contract gross from July 2016, US women's club from about January 2020 to 2024, women's team and arena sold in 2024, hospitality moved from partners to ticketing from July 2025 (total untouched). All quarters kept. If a year-ago figure restated for the sold parts was in print before the forecast date, it replaces the first one",
+ "seen_before_freeze": {
+  "by_scout": "company lines for 2017Q3, years 2017/18 and 2018/19, quarters 2018Q3 to 2019Q2, half-year to December 2019, 2024Q3 to 2026Q2 by quarter, 2026Q3 total with player sales; home league matches per quarter of 2018/19 and 2024/25. The quarterly totals of 2018/19, 2024/25, 2025/26 and the match counts stand in the scout's file, which the tester read",
+  "by_tester_in_search_summaries": "2016Q3: total without player sales, growth, European ticketing now and a year ago, UEFA line now and a year ago, partners; July to December 2014: ticketing; January to March 2015 ticketing; nine months to March 2016 and March 2015: total without player sales and ticketing",
+  "both_sides_seen": "2018Q3 to 2019Q2 and 2024Q3 to 2025Q2 (totals and league home matches). All of the last 8 counted quarters were seen on the money side; 4 of them on the match side",
+  "match_side_by_tester": "season pages downloaded, not opened, no count made"
+ },
+ "manchester_united": "the same idea lost all four quarters to year ago (big matches are worth several small ones). Hence league and European matches are kept apart here",
+ "guidance_rule": "multi-year goals ('by 2019/20') do not pin a quarter and are not used"
+}
