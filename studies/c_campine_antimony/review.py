@@ -137,3 +137,15 @@ for m in (1, 2):
     for k in sorted(C[0]["X"], key=lambda k: miss(lambda r: r["X"][k], m)):
         if k[0] not in done: done.add(k[0]); show("best of " + k, lambda r: r["X"][k], m)
     g, n = hardest(lambda k: True, m); show("year ago x exports v hardest (shorter form)", g, m, lambda r: r["b4"])
+
+if "extra" in sys.argv:      # checks added after the extras were scored; they cannot change the verdict
+    rank = ["skip", "caution", "caution (one flipped win)", "caution (bar met, capped)"]; both = []; alone = []
+    for m in (1, 2):
+        v = []
+        for s in C:
+            Q = [r for r in C if r is not s]; g = hardest(lambda k: True, m, Q=Q)[0]; w = [abs(r["f"] - r["y"]) < abs(g(r) - r["y"]) for r in Q]; v.append(word(sum(w), sum(w[-8:]), miss(lambda r: r["f"], m, Q), miss(g, m, Q), 11))
+        both.append(v); alone.append(sum(word(sum(w := [abs(r["f"] - r["y"]) < abs(r["O"][k] - r["y"]) for r in C]), sum(w[-8:]), miss(lambda r: r["f"], m), miss(lambda r: r["O"][k], m)) == "skip" for k in C[0]["O"]))
+    low = [min(a, b, key=rank.index) for a, b in zip(*both)]; print("\nleaving out each half-year in turn and choosing the hardest guess again (eleven are too few for a verdict): lower word skip", low.count("skip"), "of 12; first measure alone", both[0].count("skip"), "; second", both[1].count("skip"))
+    print("listed guesses that give skip on their own, first and second measure:", alone, "of", len(C[0]["O"]))
+    a, b = ([tonne("81", M6(g), g < (2021, 1)) for g in [prev((2026, 1), n) for n in range(21)]], [E(g, g < (2021, 1)) for g in [prev((2026, 1), n) for n in range(21)]]); c = [(x / y - 1, u / v - 1) for x, y, u, v in zip(a, a[1:], b, b[1:])]
+    print("change on the half-year before, metal price against Belgian oxide exports, 20 half-years: correlation %.2f" % st.correlation(*zip(*c)))

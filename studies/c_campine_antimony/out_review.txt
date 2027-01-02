@@ -1,0 +1,53 @@
+company figures read again from the papers: 27 | rows of the tester: 27 | differ: 0 | company forecasts differ: 0
+unit split of 2018: new antimony + metals recovery / old antimony 1.0000 (first half 2017), 1.0000 (year 2017)
+largest gap to the tester's forecasts and figures, thousand euros: ours 0.4, figure 0.0 | leads in days [7, 15, 15, 16, 23, 27, 32, 37, 37, 41, 41, 43] | easy guesses 504
+
+measure 1: share of the half-year itself
+  A whole list (the verdict)                                         5 of 12, last 8 3   6.07% v  6.77%  skip
+        two: ('half last 8, half year ago', 'metal, whole') + ('half last 3, half same half 2y', 'metal, whole')
+  B without company forecasts                                        5 of 12, last 8 3   6.07% v  6.77%  skip
+        two: ('half last 8, half year ago', 'metal, whole') + ('half last 3, half same half 2y', 'metal, whole')
+  C without customs records                                          7 of 12, last 8 4   6.07% v 14.63%  caution
+        two: ('last 4', 'as it is | company less other') + ('last 6', 'as it is | company less other')
+  D without both                                                     9 of 12, last 8 6   6.07% v 21.96%  caution (one flipped win)
+        ('half last half, half same half 3y', 'as it is')
+  E sixth month of metal price late, easy guesses only               5 of 12, last 8 3   6.07% v  6.15%  skip
+  E sixth month late on both sides                                   6 of 12, last 8 4   5.33% v  6.15%  caution
+  F hardest chosen on the other 11                                   9 of 12, last 8 5   6.07% v 13.25%  caution (one flipped win)
+  extra simple forecasts: 69 | miss less than ours: 3 | give skip alone: 7
+  best of 3 price 1 month earlier, same half 2y, whole               6 of 12, last 8 2   6.07% v  5.61%  skip
+  best of 7 company less other of last 2, else best without company  4 of 12, last 8 2   6.07% v  5.66%  skip
+  best of 6 two prices, last 3, whole                                7 of 12, last 8 4   6.07% v  7.52%  caution
+  best of 2 smoothed price, same half 2y, whole                      7 of 12, last 8 3   6.07% v  8.51%  caution
+  best of 1 steady rate, last 3                                      5 of 12, last 8 3   6.07% v  8.83%  skip
+  best of 8 middle, metal price                                      7 of 12, last 8 3   6.07% v  9.37%  caution
+  best of 5 value of metal entering, last 3, antimony                7 of 12, last 8 4   6.07% v 10.04%  caution
+  best of 4 straight line                                            7 of 12, last 8 4   6.07% v 11.86%  caution
+  year ago x exports v hardest (shorter form)                        5 of 12, last 8 3   4.64% v  6.77%  skip
+
+measure 2: share of the average half-year
+  A whole list (the verdict)                                         8 of 12, last 8 4   6.75% v  4.75%  skip
+        ('last 2', 'metal, antimony | company less other')
+  B without company forecasts                                        5 of 12, last 8 3   6.75% v  9.00%  skip
+        ('half last 8, half year ago', 'metal, whole')
+  C without customs records                                          8 of 12, last 8 5   6.75% v 16.48%  caution
+        ('last half', 'as it is | company less other')
+  D without both                                                     8 of 12, last 8 6   6.75% v 31.96%  caution
+        ('last half', 'dollar, antimony')
+  E sixth month of metal price late, easy guesses only               6 of 12, last 8 3   6.75% v  4.78%  skip
+  E sixth month late on both sides                                   8 of 12, last 8 4   4.81% v  4.78%  skip
+  F hardest chosen on the other 11                                  10 of 12, last 8 6   6.75% v 17.28%  caution (bar met, capped)
+  extra simple forecasts: 69 | miss less than ours: 8 | give skip alone: 11
+  best of 7 company less other of last 2, else last 2                8 of 12, last 8 4   6.75% v  4.38%  skip
+  best of 3 price 1 month earlier, same half 2y, whole               6 of 12, last 8 2   6.75% v  6.16%  skip
+  best of 6 two prices, last 3, whole                                7 of 12, last 8 4   6.75% v 10.18%  caution
+  best of 2 smoothed price, same half 2y, whole                      7 of 12, last 8 3   6.75% v 10.54%  caution
+  best of 1 steady rate, last 2                                      7 of 12, last 8 3   6.75% v 11.33%  caution
+  best of 5 value of metal entering, last 3, whole                   7 of 12, last 8 4   6.75% v 11.51%  caution
+  best of 8 middle, metal price                                      7 of 12, last 8 3   6.75% v 12.75%  caution
+  best of 4 straight line                                            7 of 12, last 8 4   6.75% v 13.70%  caution
+  year ago x exports v hardest (shorter form)                       10 of 12, last 8 6   5.03% v  4.75%  skip
+
+leaving out each half-year in turn and choosing the hardest guess again (eleven are too few for a verdict): lower word skip 12 of 12; first measure alone 11 ; second 12
+listed guesses that give skip on their own, first and second measure: [13, 14] of 504
+change on the half-year before, metal price against Belgian oxide exports, 20 half-years: correlation 0.88

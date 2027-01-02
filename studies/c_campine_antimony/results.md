@@ -1,10 +1,12 @@
 # Campine (Belgium): half-year sales of Specialty Chemicals from Belgium's exports of antimony oxide
 
-Draft, not yet independently reviewed. Tested on 2 January 2027.
+Tested on 2 January 2027. Independently reviewed the same day: the skip stands (`review.md`). Corrections are dated below.
 
 ## Verdict: skip
 
 Belgium's export records do follow Campine's sales closely: our forecast missed by about 6%. But a free price of antimony metal, put on averages of past half-years, did almost as well and was closer more often. Under our rules the early data must beat that, and it did not.
+
+*Correction, 2 January 2027 (review): "almost as well and closer more often" holds for the first measure only. On the second, the hardest guess missed by less than we did but was closer less often (4 of 12), and it also uses the company's own sales forecasts.*
 
 | | Share of the half-year itself | Share of the average half-year |
 |---|---|---|
@@ -68,6 +70,8 @@ Some did better, so our steps do not earn their place. None reaches more than "c
 
 Forecast day: 48 days after the half-year ends. Results came 7 to 43 days later, 30 in the middle. **This rests on Eurostat's timetable, not on proof.** The real first-release days of 2017 to 2020 are not known. We also used today's revised trade figures; the first prints are not kept.
 
+*Added 2 January 2027 (review): the metal price comes from the same Eurostat release, so it follows the same rule as our signal. If its sixth month is treated as late, the word stays skip. No copy of Eurostat's page with the 46-day rule was saved.*
+
 ## What had been seen beforehand
 
 - The scout had seen sales and exports for every counted half-year, in separate tables.
@@ -77,10 +81,11 @@ Forecast day: 48 days after the half-year ends. Results came 7 to 43 days later,
 ## Changes and slips
 
 1. Inputs and first score were committed within the same minute (19:24 local). The rules were committed about a minute earlier. The order is right, but the gaps are shorter than our rules ask.
-2. The first output held four lines showing the score without one named half-year. Our rules forbid such lines for private-use tables. They are now taken out of `out_first.txt` and the full output is kept locally; nothing else in it changed. **The commit of the first score still holds them: decide before any push.**
+2. The first output held four lines showing the score without one named half-year. Our rules forbid such lines for private-use tables. They are now taken out of `out_first.txt` and the full output is kept locally; nothing else in it changed. *Correction, 2 January 2027 (review): the four lines were taken out of `out_first.txt` and of its unpublished history the same evening. The commit of the first score no longer holds them; the file is otherwise unchanged.*
 3. The rules promised a view with the paid price list. It was possible for three half-years only.
-4. The day of the January to June 2025 results (1 September 2025) comes from the scout's notes. The paper itself says 2 September, and so does the 2026 one.
-5. Eight papers were reused from the scout's folder instead of being fetched again.
+4. The day of the January to June 2025 results (1 September 2025) comes from the scout's notes. *Correction, 2 January 2027 (review): both papers, and the company's own list, say 1 September. The remark about 2 September, also in `dates.csv`, is wrong. The dates used were right, so no number changes.*
+5. *Added 2 January 2027 (review): one remark on the size of a yearly sales change was taken out of the section above, because tables under private-use terms may not be quoted by period.*
+6. Eight papers were reused from the scout's folder instead of being fetched again.
 
 ## Next half-year
 
