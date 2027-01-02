@@ -1,0 +1,23 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2027-01-02T11:08:56+00:00,www.metoffice.gov.uk,GET,https://www.metoffice.gov.uk/robots.txt,200,408,,
+2027-01-02T11:08:57+00:00,api.solar.sheffield.ac.uk,GET,https://api.solar.sheffield.ac.uk/robots.txt,404,146,,
+2027-01-02T11:08:58+00:00,nextenergysolarfund.com,GET,https://nextenergysolarfund.com/robots.txt,200,1248,,
+2027-01-02T11:09:10+00:00,www.metoffice.gov.uk,GET,https://www.metoffice.gov.uk/policies/legal,200,93010,,data/terms/metoffice_legal.html
+2027-01-02T11:09:11+00:00,api.solar.sheffield.ac.uk,GET,https://api.solar.sheffield.ac.uk/tandc,200,11020,,data/terms/sheffield_tandc.html
+2027-01-02T11:09:13+00:00,bluefieldsif.com,GET,https://bluefieldsif.com/robots.txt,404,0,,
+2027-01-02T11:09:25+00:00,bluefieldsif.com,GET,https://bluefieldsif.com/?p=923,200,214479,,data/terms/bluefield_terms.html
+2027-01-02T11:09:37+00:00,nextenergysolarfund.com,GET,https://nextenergysolarfund.com/,200,457876,,data/terms/nesf_home.html
+2027-01-02T11:09:38+00:00,www.foresight.group,GET,https://www.foresight.group/robots.txt,200,1179,"Tue, 08 Dec 2026 04:39:04 GMT",
+2027-01-02T11:09:40+00:00,foresight.group,GET,https://foresight.group/robots.txt,200,1179,"Tue, 08 Dec 2026 04:39:04 GMT",
+2027-01-02T11:09:46+00:00,www.metoffice.gov.uk,GET,https://www.metoffice.gov.uk/policies/tandc,200,112587,,data/terms/metoffice_tandc.html
+2027-01-02T11:09:49+00:00,nextenergysolarfund.com,GET,https://nextenergysolarfund.com/terms-conditions/,200,446783,,data/terms/nesf_terms.html
+2027-01-02T11:09:51+00:00,www.foresight.group,GET,https://www.foresight.group/statutory-disclaimer,200,316339,,data/terms/foresight_disc.html
+2027-01-02T11:09:57+00:00,www.foresightsolar.com,GET,https://www.foresightsolar.com/robots.txt,200,424,"Fri, 22 May 2026 06:52:05 GMT",
+2027-01-02T11:10:08+00:00,www.foresightsolar.com,GET,https://www.foresightsolar.com/,200,69025,,data/terms/fsfl_home.html
+2027-01-02T11:10:10+00:00,www.foresight.group,GET,https://www.foresight.group/legal/terms-conditions/,200,308998,,data/terms/foresight_tc.html
+2027-01-02T11:11:07+00:00,quartr (connector),CALL,search_companies NESF (time = when logged),200,,,
+2027-01-02T11:11:07+00:00,quartr (connector),CALL,list_documents 15086 (time = when logged),200,,,
+2027-01-02T11:11:07+00:00,quartr (connector),CALL,search_companies FSFL (time = when logged),200,,,
+2027-01-02T11:11:07+00:00,quartr (connector),CALL,list_documents 15083 (time = when logged),200,,,
+2027-01-02T11:11:07+00:00,quartr (connector),CALL,search_companies BSIF (time = when logged),200,,,
+2027-01-02T11:11:07+00:00,quartr (connector),CALL,list_documents 15079 (time = when logged),200,,,

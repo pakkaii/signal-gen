@@ -1,0 +1,10 @@
+{
+ "written": "2027-01-02T11:11Z",
+ "status": "Written from the lists of documents only. No generation figure and no signal value had been read by this tester.",
+ "signal_under_test": "PV_Live (Sheffield Solar) regional output. Chosen on access alone: the Met Office site terms forbid automated copying, so its sunshine files cannot be fetched by script.",
+ "figure": "Electricity made by the British solar farms in the half-year, GWh. Farms abroad are left out; a half where only the whole portfolio is printed does not count.",
+ "dates": "The three funds are averaged for each calendar half in which their period ends: January to June (NESF March, FSFL and BSIF June) and July to December (NESF September, FSFL and BSIF December).",
+ "needed": "At least 12 such dates outside 2020 to 2023.",
+ "first_print": "A fund-half counts only if it can be shown that no earlier update printed the figure, or if the earlier update itself can be read and dated.",
+ "next_step": "If half-year papers alone give fewer than 12, look once whether annual papers before 2020 print the two halves apart. If not, stop: too few periods to judge. Yearly figures are not put in their place."
+}
