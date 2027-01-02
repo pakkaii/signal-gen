@@ -1,0 +1,47 @@
+{
+ "written": "2 January 2027, before any head count of INAC or SENACSA and before any head count or revenue by country from the company workbook was listed or put side by side",
+ "figure_main": "Cattle slaughtered by Minerva in Uruguay, thousand head, by quarter (workbook sheet 'Operational Data')",
+ "figure_second": "Minerva's gross revenue in Uruguay, R$ million, by quarter (workbook sheet 'P&L' or 'Operational Data'). Never changes the verdict on the main figure",
+ "why_uruguay_only": "Paraguay's counts by plant are pictures on Google Drive, closed to scripts by the robots file of the download address. Only national totals are open there",
+ "signal": "Cattle slaughtered by month and by named company, INAC (Uruguay's state meat institute), summed over the plants Minerva owned",
+ "plants_owned": {
+  "source": "Minerva's own reports read through Quartr: interim accounts Q2 2018 to Q3 2024 (Canelones bought 31 July 2017 by Pulsa S.A.); interim accounts Q3 2026 (Breeders and Packers Uruguay, BPU: bought January 2023, approved by the regulators 16 August 2023); corporate presentation September 2026 (four Uruguayan plants: Pul 900, Carrasco 800, Canelones 800, BPU 1,200 head a day); accounts of Q3 2024 to Q4 2025 (the three Marfrig plants at San Jose, Salto and Colonia were refused by the competition authority and never joined)",
+  "PULSA (Pul)": "all months from January 2019",
+  "CARRASCO": "all months from January 2019",
+  "CANELONES": "all months from January 2019",
+  "BREEDERS (BPU)": "from September 2023 (rule: a plant counts from the first month that begins after the approval)",
+  "never": "INALER (San Jose), CLEDINOR (Salto), ESTABLECIMIENTOS COLONIA"
+ },
+ "purchase_rule": "A purchase of 5% or more of Uruguayan capacity changes the signal from the date above. BPU is 1,200 of 3,700 head a day. No quarter is left out for it, because last quarter's ratio for the first counted quarter of 2024 comes from the fourth quarter of 2023, when BPU was inside for all three months. The rivals get the same knowledge: see 'stepped'",
+ "main_formula": "Heads = (sum of owned plants in the quarter) x (company's figure last quarter / sum of owned plants last quarter). Chosen on logic: the state count and the company's count may differ by a steady share (cattle killed for others), and the latest ratio is the freshest measure of it",
+ "side_versions": ["plain sum, nothing fitted", "sum x average of the last four ratios"],
+ "main_formula_second_figure": "Revenue = last quarter's revenue x growth of the sum of owned plants x change of the quarter's average dollar rate in reais",
+ "gate_1": "At least 12 counted quarters, or stop with no score. Counted: quarters outside 2020 to 2023, from April to June 2019 on (the first quarter of 2019 has no quarter before it), with all three months by company in INAC's files. The weekly PDF of December 2026 may fill 2026 only if it gives whole months or quarters by company up to September 2026; a sum for the year so far is not split up. Nothing after September 2026 is used",
+ "gate_2": "Shown before any forecast with plants: national total in the quarter x the company's share last quarter. If it misses by under 4% the plant rows have almost nothing to add, and that is said near the top",
+ "national_total_which_side": "Same register, so grade B by this project's rule. The verdict is shown both ways: without it among the rivals (the verdict) and with it among them",
+ "grade_A_rivals_no_signal": {
+  "last": "last quarter", "year_ago": "same quarter a year ago",
+  "avg_n": "average of the last n quarters, n = 2,3,4,5,6,7,8",
+  "same_q_2": "average of the same quarter over two years", "same_q_3": "over three years",
+  "growth": "year ago x latest yearly growth (last quarter / the quarter a year before it)",
+  "mix": "half and half: year ago with last, and year ago or last with each average",
+  "top2": "average of the two rivals with the smallest miss",
+  "stepped": "every one of these again with the quarters before BPU lifted by capacity (3,700/2,500; the third quarter of 2023 by half of the step)",
+  "missing_history": "where a rival needs a quarter before January 2019 it uses what there is: fewer quarters in the average, last quarter for year ago, last quarter for growth. So every rival covers every counted quarter",
+  "price_steps": "None for heads: a head count has no price in it. For revenue every rival is also moved by the dollar rate, and by the dollar rate x the World Bank beef price",
+  "guidance": "None known by country"
+ },
+ "grade_B_with_signal": ["national total x last share", "plain sum", "sum x average of four ratios", "last quarter x growth of the sum is the main formula itself", "year ago x yearly growth of the sum", "last quarter x growth of the national total is the same as national total x last share"],
+ "how_the_hardest_is_picked": "Smallest average miss on the counted quarters, separately for each of the two measures",
+ "measures": ["miss as a share of the quarter itself", "miss as a share of the average counted quarter"],
+ "bar": "At least 12 counted quarters. Worth building: 70% won, 5 of the last 8 won, smaller average miss. Caution: average miss at least 10% smaller and at least half won. Otherwise skip. The lower word of the two measures counts. A pass or caution that fails with one won quarter turned to lost goes one word down. A tie is lost",
+ "timing": "By rule, not proven: INAC publishes its slaughter report every week, so the last week of a quarter is taken to be out within 10 days of the quarter's end. Minerva reports 26 to 85 days after it. The monthly file used here is a later, settled copy of the same register. If posting days cannot be shown, this is a doubt that stays in the results",
+ "company_figures": "For each quarter the oldest workbook on disk that shows it by country; the newest one is compared with it. For 2019 no workbook of that time shows countries, so those values come from a later workbook and could not have been used live in 2019. Said openly in the results",
+ "paraguay_side_table": "Only if gate 1 is passed: national total of export plants x last share for January 2024 to June 2026 (10 quarters), no verdict",
+ "seen_before": {
+  "company_side": "In the scout's notes: size of the misses of 'last quarter' for each quarter from January 2024 to September 2026 for both countries (no signs), average misses of three simple forecasts, lowest and highest heads since 2024. In Quartr search results: revenue by country for the twelve months to June 2026 and shares of July to September 2026",
+  "signal_side": "In the scout's notes: a few monthly counts of Paraguayan plants (2022, 2025), three national months of Paraguay. Uruguay: one weekly row of a plant that is not Minerva's. Layouts seen with digits masked: INAC sheep file, SENACSA 2021 file",
+  "both_sides_of_one_quarter_in_uruguay": "none"
+ },
+ "not_done": "No forecast for October to December 2026 is worked out or shown"
+}
