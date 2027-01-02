@@ -1,0 +1,99 @@
+1. papers read again from the PDF: 17; home-column figures equal to the held table: 34 of 34; papers to look at by eye: 0 []
+
+2. The frozen score rebuilt: rivals without this half's Registry figures (594)
+   measure 1: hardest ('last + avg6', 'as it is')
+      19 of 25, last 8 7, 10.2% v 14.5%: worth building | each alone as the judge: {'worth building': 387, 'caution': 207}
+   measure 2: hardest ('average of', ('last + avg6', 'as it is'), ('last + avg3', 'as it is'))
+      16 of 25, last 8 5, 10.4% v 15.4%: caution | each alone as the judge: {'worth building': 387, 'caution': 207}
+   2020 to 2023: ['6 of 8, last 8 6, 9.3% v 26.6%: too few', '6 of 8, last 8 6, 8.9% v 25.1%: too few']
+
+3a. Second reading as the tester printed it: total deals of this half, full move, no mixes (22)
+   measure 1: hardest ('average of', ('last', 'total number'), ('avg2', 'total number'))
+      14 of 25, last 8 4, 10.2% v 12.2%: caution | each alone as the judge: {'caution': 21, 'worth building': 1}
+   measure 2: hardest ('average of', ('last', 'total number'), ('avg2', 'total number'))
+      14 of 25, last 8 4, 10.4% v 11.2%: skip | each alone as the judge: {'caution': 19, 'skip': 2, 'worth building': 1}
+
+3b. Second reading done in full: the same with half moves, mixes and the one-month shift (528)
+   measure 1: hardest ('last + avg3', 'total value, a month later, half')
+      10 of 25, last 8 4, 10.2% v 7.7%: skip | each alone as the judge: {'caution': 338, 'worth building': 24, 'skip': 166}
+   measure 2: hardest ('last + avg3', 'total value, a month later, half')
+      10 of 25, last 8 4, 10.4% v 8.3%: skip | each alone as the judge: {'caution': 335, 'skip': 169, 'worth building': 24}
+   does total deals alone beat the no-signal rivals? ['16 of 25, last 8 6, 12.2% v 14.5%: caution', '15 of 25, last 8 6, 11.2% v 15.4%: caution']
+
+4a. Smoother averages, medians, usual season over 2 and 3 years, and their mixes (528)
+   measure 1: hardest ('avg3 + smooth0.8', 'as it is')
+      17 of 25, last 8 6, 10.2% v 14.5%: caution | each alone as the judge: {'worth building': 248, 'caution': 280}
+   measure 2: hardest ('avg3 + smooth0.8', 'as it is')
+      17 of 25, last 8 6, 10.4% v 15.3%: caution | each alone as the judge: {'worth building': 248, 'caution': 280}
+
+4b. Newest Registry month(s) of the half before, full and half move (1716)
+   measure 1: hardest ('average of', ('same3 + avg2', 'allv, last month before v whole half, half'), ('last + same3', 'allv, last month before v whole half, half'))
+      14 of 25, last 8 5, 10.2% v 15.6%: caution | each alone as the judge: {'worth building': 897, 'caution': 819}
+   measure 2: hardest ('last + same3', 'allv, last month before v whole half, half')
+      16 of 25, last 8 5, 10.4% v 16.1%: caution | each alone as the judge: {'worth building': 897, 'caution': 819}
+
+4c. This half's share turnover, other strengths (396)
+   measure 1: hardest ('average of', ('last + same3', 'turnover, quarter move, half'), ('last + avg6', 'turnover, quarter move, half'))
+      17 of 25, last 8 6, 10.2% v 14.0%: caution | each alone as the judge: {'caution': 245, 'worth building': 151}
+   measure 2: hardest ('average of', ('same3 + avg3', 'turnover, quarter move'), ('avg3 + avg6', 'turnover, root, half'))
+      18 of 25, last 8 4, 10.4% v 14.8%: caution | each alone as the judge: {'caution': 245, 'worth building': 151}
+
+4d. Official home price index given to every frozen base and mix (660)
+   measure 1: hardest ('last + avg3', 'home price, newest month, half')
+      14 of 25, last 8 5, 10.2% v 14.0%: caution | each alone as the judge: {'caution': 259, 'worth building': 401}
+   measure 2: hardest ('last + avg3', 'home price, newest month, half')
+      14 of 25, last 8 5, 10.4% v 14.5%: caution | each alone as the judge: {'caution': 259, 'worth building': 401}
+
+4e. Price rise inside the half as a sign of a busy market, one for one (no number chosen) (66)
+   measure 1: hardest ('average of', ('last + avg6', 'x price rise within the half, strength 1'), ('last + avg8', 'x price rise within the half, strength 1'))
+      14 of 25, last 8 5, 10.2% v 11.8%: caution | each alone as the judge: {'caution': 56, 'worth building': 10}
+   measure 2: hardest ('average of', ('last + avg3', 'x price rise within the half, strength 1'), ('last + avg6', 'x price rise within the half, strength 1'))
+      14 of 25, last 8 4, 10.4% v 12.4%: caution | each alone as the judge: {'caution': 56, 'worth building': 10}
+   other strengths, chosen with the results in view, so a warning and not a judge; rivals of 66 that would turn the word to skip: {0.5: 0, 1: 0, 1.5: 3, 2: 7, 2.5: 7, 3: 6}
+   strength learned only from halves already in print; the smallest number of halves to learn from is my choice, so five are shown (measure 1 || measure 2)
+      from 4: last + avg8: 12 of 21, last 8 4, 10.4% v 11.7%: caution || last + avg3: 13 of 21, last 8 5, 10.6% v 12.2%: caution
+      from 6: last + avg8: 10 of 19, last 8 4, 11.3% v 12.5%: skip || last + avg4: 12 of 19, last 8 5, 11.2% v 12.9%: caution
+      from 8: last + avg8: 9 of 17, last 8 4, 10.8% v 12.5%: caution || last + avg4: 11 of 17, last 8 5, 11.0% v 12.9%: caution
+      from 10: avg3 + avg8: 9 of 15, last 8 4, 11.0% v 12.7%: caution || last + avg4: 9 of 15, last 8 5, 11.1% v 12.9%: caution
+      from 12: avg2 + avg6: 5 of 13, last 8 3, 11.5% v 13.2%: skip || last + avg3: 8 of 13, last 8 5, 11.4% v 13.3%: caution
+
+4f. All of these together (3894)
+   measure 1: hardest ('average of', ('last + avg6', 'x price rise within the half, strength 1'), ('last + avg8', 'x price rise within the half, strength 1'))
+      14 of 25, last 8 5, 10.2% v 11.8%: caution | each alone as the judge: {'worth building': 2055, 'caution': 1839}
+   measure 2: hardest ('average of', ('last + avg3', 'x price rise within the half, strength 1'), ('last + avg6', 'x price rise within the half, strength 1'))
+      14 of 25, last 8 4, 10.4% v 12.4%: caution | each alone as the judge: {'worth building': 2055, 'caution': 1839}
+
+4g. Lines learned from past halves (at least 10), scored on 19 halves
+   price rise, all: 12 of 19, last 8 4, 11.3% v 15.3%: caution || 12 of 19, last 8 4, 11.2% v 15.2%: caution
+   price rise, last 16: 13 of 19, last 8 6, 11.3% v 17.4%: caution || 13 of 19, last 8 6, 11.2% v 17.5%: caution
+   turnover, all: 13 of 19, last 8 6, 11.3% v 28.5%: caution || 13 of 19, last 8 6, 11.2% v 26.4%: caution
+   turnover, last 16: 14 of 19, last 8 6, 11.3% v 30.5%: caution || 14 of 19, last 8 6, 11.2% v 28.7%: caution
+   distance from the average, all: 13 of 19, last 8 5, 11.3% v 18.2%: caution || 13 of 19, last 8 5, 11.2% v 18.3%: caution
+   distance from the average, last 16: 13 of 19, last 8 5, 11.3% v 18.8%: caution || 13 of 19, last 8 5, 11.2% v 19.0%: caution
+   price rise + distance, all: 11 of 19, last 8 4, 11.3% v 14.7%: caution || 11 of 19, last 8 4, 11.2% v 15.8%: caution
+   price rise + distance, last 16: 11 of 19, last 8 4, 11.3% v 14.5%: caution || 11 of 19, last 8 4, 11.2% v 15.3%: caution
+   price rise + turnover + distance, all: 13 of 19, last 8 5, 11.3% v 18.4%: caution || 13 of 19, last 8 5, 11.2% v 18.1%: caution
+   price rise + turnover + distance, last 16: 12 of 19, last 8 5, 11.3% v 18.4%: caution || 12 of 19, last 8 5, 11.2% v 17.7%: caution
+
+5. What is in print on 7 January and 7 July, v the hardest frozen rival
+   as frozen: split figures of the June or December month used: 19 of 25, last 8 7, 10.2% v 14.5%: worth building || 16 of 25, last 8 5, 10.4% v 15.4%: caution
+   split only to May or November (four months, scaled up): 14 of 25, last 8 6, 11.9% v 14.5%: caution || 13 of 25, last 8 5, 11.5% v 15.4%: caution
+   the same + the total for homes of June or December at the four months' mix: 19 of 25, last 8 6, 10.4% v 14.5%: worth building || 15 of 25, last 8 5, 10.5% v 15.4%: caution
+   no shift, June or December included: 18 of 25, last 8 7, 10.9% v 14.5%: caution || 14 of 25, last 8 5, 10.7% v 15.4%: caution
+   no shift, five months only: 15 of 25, last 8 6, 12.4% v 14.5%: caution || 14 of 25, last 8 5, 11.7% v 15.4%: caution
+   and v the hardest rival of 4f: as frozen 14 of 25, last 8 5, 10.2% v 11.8%: caution || 14 of 25, last 8 4, 10.4% v 12.4%: caution 
+      split only to May or November: 11 of 25, last 8 6, 11.9% v 11.8%: skip || 9 of 25, last 8 4, 11.5% v 12.4%: skip
+
+6. Fragility, v the hardest frozen rival (measure 1 || measure 2)
+   any one half out: [{'worth building': 25}, {'caution': 25}] | any two out: [{'worth building': 129, 'caution': 171}, {'caution': 300}]
+   new homes count 1.25: 18 of 25, last 8 6, 11.9% v 14.5%: caution || 17 of 25, last 8 6, 12.0% v 15.4%: caution
+   new homes count 1.5: 18 of 25, last 8 6, 11.2% v 14.5%: caution || 16 of 25, last 8 5, 11.4% v 15.4%: caution
+   new homes count 1.75: 18 of 25, last 8 6, 10.6% v 14.5%: caution || 16 of 25, last 8 5, 10.8% v 15.4%: caution
+   new homes count 2.25: 19 of 25, last 8 7, 9.8% v 14.5%: worth building || 16 of 25, last 8 6, 10.1% v 15.4%: caution
+   new homes count 2.5: 19 of 25, last 8 7, 9.6% v 14.5%: worth building || 16 of 25, last 8 6, 9.8% v 15.4%: caution
+   new homes count 3: 17 of 25, last 8 6, 9.1% v 14.5%: caution || 15 of 25, last 8 6, 9.5% v 15.4%: caution
+   rate of the last 1 halves: 18 of 25, last 8 6, 9.1% v 14.5%: caution || 16 of 25, last 8 6, 9.3% v 15.4%: caution
+   rate of the last 3 halves: 12 of 25, last 8 4, 11.9% v 14.5%: skip || 11 of 25, last 8 4, 12.4% v 15.4%: skip
+   rate of the last 4 halves: 12 of 25, last 8 4, 12.1% v 14.5%: skip || 12 of 25, last 8 4, 12.6% v 15.4%: skip
+   share of the gain (measure 2) made in second halves: 65%
+   the two second halves that move the score most come from papers read again above: True

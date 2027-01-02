@@ -1,6 +1,6 @@
 # Midland Holdings (1200, Hong Kong): half-year revenue of its home agency, from home sales at the Land Registry
 
-Draft, not yet independently reviewed. Tested on 2 January 2027. The first score (`out_first.txt`) is unchanged.
+Independently reviewed on 2 January 2027 (`review.md`): the word "caution" stands, at the bottom of its range. Lines marked "Correction" are the reviewer's. Tested on 2 January 2027. The first score (`out_first.txt`) is unchanged.
 
 ## Verdict: build with caution
 
@@ -30,12 +30,15 @@ Revenue per dollar of home sales over the last twelve months × home sales of th
 - **One month later.** For January to June I count registrations from February on. Midland's own papers name a one-month lag and do the same.
 - **The sixth month** is not out on the forecast day, so the average of the other five stands in for it.
 - **Forecast day:** 7 July or 7 January. Results followed 45 to 54 days later for first halves, 67 to 82 days later for second halves.
+  - **Correction, 2 January 2027 (review): 7 January and 7 July are too early.** The totals come out around the 2nd to 5th. The split into new and used homes seems to follow on the 10th: the Registry's own split files were last changed at noon on 10 February and 10 December 2026. The forecast uses that split for June and December. The forecast day should be the 12th, five days later, which leaves 40 to 77 days. The score does not change. With only what is out on the 7th, both grades are caution (14 and 13 of 25).
 
 **Hardest simple forecast.** I named 594 beforehand, plus the average of the two hardest. They are last half, year ago, averages and half-and-half mixes, each also moved by stock market turnover or by the Registry's figures of the half before. The hardest was half last half and half the average of the last six. On the second measure it was the average of that one and its twin with the last three. None of the movers helped.
 
 ## What the signal is
 
 The signal is the Registry's figures for the half being forecast. "Total property deals" for that half come from the same release, so I did not treat them as a forecast without the signal. This was fixed before scoring. Had they been treated as free knowledge for everybody, the grades would be caution and skip, so the verdict would be **skip**.
+
+**Correction, 2 January 2027 (review).** "The same release" is not exact: the totals seem to come out about a week before the split. They are still the Registry's count for the same half, so the reading stands. The skip under the other reading is also clearer than printed here. Give the rivals half moves, mixes and the one-month shift too, and the hardest misses by 7.7% and 8.3%, less than ours. We win 10 of 25. Anyone who trusts the Registry's totals does not need our split.
 
 ## How solid it is
 
@@ -86,7 +89,8 @@ The signal is the Registry's figures for the half being forecast. "Total propert
 
 1. The second measure falls two wins short. The first passes by one win to spare.
 2. House prices and a share index are not held here, so no simple forecast uses them. A house price index could make the rivals harder.
-3. Dated government notices prove the Registry's release day for only 7 of the 25 halves, all first halves. For the rest I rely on its usual timetable (third to fifth day of the month).
+   - **Correction, 2 January 2027 (review): tried, and it does.** With the government's home price index the hardest simple forecast misses by 11.8% and 12.4%, not 14.5% and 15.4%, and we win 14 of 25. Both grades are then caution. Some stronger uses of the index, chosen with the results in view, would give skip.
+3. Dated government notices prove the Registry's release day for only 7 of the 25 halves, all first halves. For the rest I rely on its usual timetable (third to fifth day of the month). *Correction, 2 January 2027 (review): that timetable is for the totals, not for the split; see "Forecast day".*
 4. It is a city total times a share. Midland's share of the market moves.
 
 ## Slips
@@ -105,7 +109,7 @@ The signal is the Registry's figures for the half being forecast. "Total propert
 
 ## Next forecast, if built
 
-July to December 2026: the Registry's December figures are due about 5 January 2027, and the company reports on 30 March 2027 by its calendar. Nothing was worked out, and no month after June 2026 was opened.
+July to December 2026: the Registry's December figures are due about 5 January 2027 (*correction, review: the split of new and used homes about 11 January*), and the company reports on 30 March 2027 by its calendar. Nothing was worked out, and no month after June 2026 was opened.
 
 ## Sources and terms
 
