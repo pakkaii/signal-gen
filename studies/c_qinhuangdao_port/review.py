@@ -36,13 +36,15 @@ def part_a():
                 if z % 4 == 2 and v and abs(v[0] - (float(r["ytd"]) - float(R[z - 1]["ytd"]) if z - 1 in R else -1)) < .01 and not hit: q3 += 1
         ok += hit; bad += not hit
     print(f"revenue, year to date and year-ago column: {ok} of {ok + bad} papers agree to the last digit")
-    T = {ix(r["year"], r["quarter"]): r for r in rd("data/tonnes.csv")}; P = {ix(r["year"], r["quarter"]): r for r in rd("data/ports.csv")}; g = tot = 0
+    T = {ix(r["year"], r["quarter"]): r for r in rd("data/tonnes.csv")}; P = {ix(r["year"], r["quarter"]): r for r in rd("data/ports.csv")}; g = tot = loose = 0
     for z, r in T.items():
         t = pdf(H / f"data/docs/notice_{z // 4}Q{z % 4 + 1}.pdf")
         want = [(r[k], r[k + "_c"]) for k in C5 + ("total",)] + [(P[z][k], P[z][k + "_c"]) for k in PO]
         flat = re.sub(r"\s+", " ", t); tot += 1
-        g += all(re.search(rf"(?<![\d.]){float(a):,.2f} {float(b):,.2f}(?![\d])", flat) for a, b in want)
-    print(f"tonnes by cargo, total and by port, both columns: {g} of {tot} notices agree")
+        f = lambda x: rf"{float(x):,.2f}".replace(".", r"\.") if not float(x) * 10 % 1 == 0 else rf"{float(x):,.1f}0?".replace(".", r"\.", 1)
+        row = all(re.search(rf"(?<![\d.]){f(a)} {f(b)}(?![\d])", flat) for a, b in want); g += row
+        loose += not row and all(re.search(rf"(?<![\d.]){f(a)}(?![\d])", flat) for w in want for a in w)
+    print(f"tonnes by cargo, total and by port, both columns: {g} of {tot} notices agree side by side, {loose} more with the columns printed apart")
     # the December quarter as the yearly reports print it
     n = m = 0
     for y in range(2016, 2026):
@@ -65,8 +67,8 @@ class Book:
     def ytd(s, z, D):
         o = []
         if z in s.rows and DAY[(s.kind, z)] <= D: o.append((s.rows[z][0], 0))
+        elif z in s.early and s.early[z][1] <= D: o.append((s.early[z][0], 0))
         if z + 4 in s.rows and DAY[(s.kind, z + 4)] <= D: o.append((s.rows[z + 4][1], 1))
-        if z in s.early and s.early[z][1] <= D and not o: o.append((s.early[z][0], 0))
         return {k: v for v, k in o}
 
     def q(s, z, D):
@@ -196,6 +198,16 @@ def main():
     low = [k for k in N if "skip" in [word(wins(C, ours, lambda o: X[o["z"]][k]), miss(C, ours, m), miss(C, lambda o: X[o["z"]][k], m)) for m in (1, 2)]]; print(f" new guesses against which ours is a skip: {len(low)}", low[:12])
     nw = [sum(wins(C, ours, lambda o: X[o["z"]][k])) for k in N]; print(f" wins against the new guesses: {min(nw)} to {max(nw)}, middle {st.median(nw)}")
     line("average of the hardest new one and the frozen hardest", C, lambda o: (X[o["z"]][r[0]] + hard(o)) / 2); line("average of the two hardest new ones", C, lambda o: (X[o["z"]][r[0]] + X[o["z"]][r[1]]) / 2)
+    print(" the frozen procedure carried further (the k hardest with different bases, all 594 guesses together):")
+    val = lambda k: (lambda o: o["G"][k]) if isinstance(k, tuple) else (lambda o: X[o["z"]][k]); pool = sorted(rk + N, key=lambda k: miss(C, val(k), 1)); seen, pick = set(), []
+    for k in pool:
+        u = k[0] if isinstance(k, tuple) else k.split(" | ")[0]
+        if u not in seen: seen.add(u); pick.append(k)
+    for k in (2, 3, 4, 5, 8, 10, 20): line(f"average of the {k} hardest", C, lambda o: av([val(i)(o) for i in pick[:k]]))
+    act = [o["act"] for o in C]; eo = [abs(ours(o) / o["act"] - 1) for o in C]; m0 = av(eo); V = [[val(k)(o) for o in C] for k in pool]; sk = tot = 0
+    for p, q in itertools.combinations(V, 2):
+        e = [abs((i + j) / 2 / a - 1) for i, j, a in zip(p, q, act)]; tot += 1; sk += not (m0 <= .9 * av(e) and 2 * sum(i < j for i, j in zip(eo, e)) >= n)
+    print(f"  all {tot:,} pairs of guesses, picked with hindsight: ours would be a skip against {sk / tot:.1%} of them")
     print("\n== D. fragility and luck ==")
     c = {}
     for i in range(n): S = C[:i] + C[i + 1:]; s = word(wins(S, ours, hard), miss(S, ours, 1), miss(S, hard, 1)); c[s] = c.get(s, 0) + 1
@@ -208,6 +220,7 @@ def main():
     S = [o for o in C if o["z"] % 4 == 3]; print(f"  October-December: ours too high in {sum(ours(o) > o['act'] for o in S)} of {len(S)}; 2020 to 2023 too high in {sum(ours(o) > o['act'] for o in ALL if o['z'] % 4 == 3 and o not in C)} of 4")
     tail = lambda k, m: sum(math.comb(m, i) for i in range(k, m + 1)) / 2 ** m; D = [d(o) for o in C]; rnd = random.Random(1); big = 20000
     print(f"luck: coin toss gives {sum(wins(C, ours, hard))} or more of {n} in {tail(sum(wins(C, ours, hard)), n):.0%}; swapping the two at random gives a lead this large in {sum(av([x * rnd.choice((1, -1)) for x in D]) >= av(D) for _ in range(big)) / big:.0%}")
+    k = sum(wins(ALL, ours, hard)); print(f"all 37 quarters, 2020 to 2023 included: coin toss gives {k} or more of 37 in {tail(k, 37):.1%} (looked at after the score)")
     gs = [(o["W"](o["now"]) / (o["W"](o["t4"]) / 4)) for o in C]; base = [o["r4"] / 4 for o in C]; act = [o["act"] for o in C]; hs = [abs(hard(o) / o["act"] - 1) for o in C]; m0 = miss(C, ours, 1); k1 = k2 = 0
     for _ in range(big):
         p = gs[:]; rnd.shuffle(p); e = [abs(x * y / z - 1) for x, y, z in zip(base, p, act)]; k1 += av(e) <= m0; k2 += sum(i < j for i, j in zip(e, hs)) * 2 >= n and av(e) <= .9 * av(hs)

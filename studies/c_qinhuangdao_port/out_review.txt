@@ -1,0 +1,75 @@
+== A. papers read again with another reader ==
+revenue, year to date and year-ago column: 40 of 40 papers agree to the last digit
+tonnes by cargo, total and by port, both columns: 40 of 41 notices agree side by side, 1 more with the columns printed apart
+yearly reports that print all four quarters themselves: 7; December quarter and the other three agree with year less nine months in 7
+year-ago figure differs from first print: revenue 3 papers, largest 0.019%; total tonnes 1, largest 0.029%
+
+== B. rebuild ==
+counted 21, shown apart 16, lead 13 to 85 days, leaning on a stand-in 2, easy guesses 432
+largest gap to the tester's own file: ours 2.9e-10; hardest two the same by both measures: True
+hardest two: ('half last, half s3', 'weighted tonnes average of four') + ('a2', 'plain') | alone 4.53%, 4.55%
+  VERDICT LINE: ours v average of the two hardest                13 of 21 last8 6 | 3.25% v 4.40% caution | 3.26% v 4.45% caution
+  ours v hardest single                                          11 of 21 last8 5 | 3.25% v 4.53% caution | 3.26% v 4.59% caution
+  ours v average of last 2                                       13 of 21 last8 6 | 3.25% v 4.55% caution | 3.26% v 4.59% caution
+  of the 432 named guesses, one by one, ours would be a skip against 1
+
+== C. harder easy guesses nobody named ==
+tried 162 | hardest first:
+  half s3, half ya x growth                                      13 of 21 last8 7 | 3.25% v 4.60% caution | 3.26% v 4.63% caution
+  half s3, half last x step                                      13 of 21 last8 7 | 3.25% v 4.60% caution | 3.26% v 4.63% caution
+  half a2, half a3                                               13 of 21 last8 6 | 3.25% v 4.77% caution | 3.26% v 4.82% caution
+  plain average of 12 bases                                      14 of 21 last8 7 | 3.25% v 4.86% caution | 3.26% v 4.90% caution
+  half a2, half a4                                               12 of 21 last8 6 | 3.25% v 4.88% caution | 3.26% v 4.94% caution
+  smoothed 0.5                                                   10 of 21 last8 5 | 3.25% v 4.98% skip | 3.26% v 5.03% skip
+  half last, half a2                                             13 of 21 last8 7 | 3.25% v 5.00% caution | 3.26% v 5.04% caution
+  middle of 12 bases                                             12 of 21 last8 6 | 3.25% v 5.06% caution | 3.26% v 5.11% caution
+ the plain ones:
+  plain average of 12 bases                                      14 of 21 last8 7 | 3.25% v 4.86% caution | 3.26% v 4.90% caution
+  middle of 12 bases                                             12 of 21 last8 6 | 3.25% v 5.06% caution | 3.26% v 5.11% caution
+  plain average of first six                                     13 of 21 last8 6 | 3.25% v 5.25% caution | 3.26% v 5.32% caution
+  plain average of other six                                     16 of 21 last8 7 | 3.25% v 5.08% worth building | 3.26% v 5.09% worth building
+  average of last 12                                             14 of 21 last8 6 | 3.25% v 6.24% caution | 3.26% v 6.34% caution
+  smoothed 0.5                                                   10 of 21 last8 5 | 3.25% v 4.98% skip | 3.26% v 5.03% skip
+  same quarter of 4 years                                        16 of 21 last8 5 | 3.25% v 6.78% caution (one flip) | 3.26% v 6.89% caution (one flip)
+  last x season of 3 years                                       16 of 21 last8 7 | 3.25% v 7.31% worth building | 3.26% v 7.28% worth building
+  average of four x season share of 2 years                      16 of 21 last8 6 | 3.25% v 8.59% worth building | 3.26% v 8.56% worth building
+  fee of last x tonnes of same quarter over 1                    14 of 21 last8 8 | 3.25% v 6.42% caution | 3.26% v 6.55% caution
+ new guesses against which ours is a skip: 2 ['smoothed 0.5', 'half a2, half s3 | half move, tonnes of the quarter before']
+ wins against the new guesses: 10 to 20, middle 13.0
+  average of the hardest new one and the frozen hardest          10 of 21 last8 7 | 3.25% v 3.80% skip | 3.26% v 3.84% skip
+  average of the two hardest new ones                            13 of 21 last8 7 | 3.25% v 4.60% caution | 3.26% v 4.63% caution
+ the frozen procedure carried further (the k hardest with different bases, all 594 guesses together):
+  average of the 2 hardest                                       13 of 21 last8 6 | 3.25% v 4.40% caution | 3.26% v 4.45% caution
+  average of the 3 hardest                                       13 of 21 last8 7 | 3.25% v 4.42% caution | 3.26% v 4.49% caution
+  average of the 4 hardest                                       13 of 21 last8 7 | 3.25% v 4.04% caution | 3.26% v 4.10% caution
+  average of the 5 hardest                                       11 of 21 last8 7 | 3.25% v 3.85% caution | 3.26% v 3.91% caution
+  average of the 8 hardest                                       13 of 21 last8 7 | 3.25% v 4.07% caution | 3.26% v 4.12% caution
+  average of the 10 hardest                                      13 of 21 last8 7 | 3.25% v 4.13% caution | 3.26% v 4.19% caution
+  average of the 20 hardest                                      12 of 21 last8 6 | 3.25% v 4.33% caution | 3.26% v 4.39% caution
+  all 176,121 pairs of guesses, picked with hindsight: ours would be a skip against 0.8% of them
+
+== D. fragility and luck ==
+one quarter out: {'caution': 21}
+any two out (of 210 pairs): {'caution': 209, 'skip': 1}
+  the best 1 out                                                 12 of 20 last8 6 | 3.40% v 4.13% caution | 3.43% v 4.14% caution
+  the best 2 out                                                 11 of 19 last8 6 | 3.47% v 3.84% skip | 3.50% v 3.87% skip
+  the best 3 out                                                 10 of 18 last8 6 | 3.29% v 3.34% skip | 3.31% v 3.33% skip
+  October-December, counted                                       0 of 5  last8 0 | 5.65% v 3.46% too few | 5.68% v 3.49% too few
+  October-December, 2020 to 2023                                  4 of 4  last8 4 | 2.10% v 7.98% too few | 2.07% v 7.99% too few
+  the other three seasons, counted                               13 of 16 last8 8 | 2.50% v 4.69% worth building | 2.49% v 4.75% worth building
+  2017 to 2019                                                    5 of 10 last8 4 | 4.47% v 3.67% too few | 4.52% v 3.75% too few
+  2024 on                                                         8 of 11 last8 6 | 2.13% v 5.06% too few | 2.12% v 5.09% too few
+  2020 to 2023                                                   12 of 16 last8 5 | 2.11% v 6.63% caution (one flip) | 2.11% v 6.52% caution (one flip)
+  all 37                                                         25 of 37 last8 6 | 2.76% v 5.36% caution | 2.77% v 5.33% caution
+  October-December: ours too high in 3 of 5; 2020 to 2023 too high in 1 of 4
+luck: coin toss gives 13 or more of 21 in 19%; swapping the two at random gives a lead this large in 12%
+all 37 quarters, 2020 to 2023 included: coin toss gives 25 or more of 37 in 2.4% (looked at after the score)
+tonnes moves handed to the wrong quarters: as small a miss in 0.00%, at least caution in 0.01%
+
+== E. the associate's tonnes (second grade, after the score, cannot change the word) ==
+associate's port as a share of all tonnes, middle: 30%
+  whole Caofeidian port left out, no weights                     11 of 21 last8 5 | 3.27% v 4.40% caution | 3.28% v 4.45% caution
+  ore counted by Huanghua's tonnes, weights by cargo             13 of 21 last8 6 | 3.36% v 4.40% caution | 3.36% v 4.45% caution
+  same, from last quarter's revenue                              13 of 21 last8 7 | 2.85% v 4.40% caution | 2.85% v 4.45% caution
+  ore counted by Huanghua's tonnes, 2017 to 2019                  5 of 10 last8 4 | 4.35% v 3.67% too few | 4.38% v 3.75% too few
+  ore counted by Huanghua's tonnes, 2024 on                       8 of 11 last8 6 | 2.46% v 5.06% too few | 2.45% v 5.09% too few
