@@ -81,6 +81,6 @@ There are 42 quarters outside 2020 to 2023 from April 2012. Seven have no chain 
 ## Slips
 
 - The tester's log shows several Quartr calls within one second, in line with the slip the tester reported.
-- Mine: none known. 10 Quartr calls, the limit, each alone in its message and logged in the next one. No other web request.
+- Mine: the last of my 10 Quartr calls (the limit) was logged late, after the first commit of this review. Each call was alone in its message. No other web request.
 
 Forecasts of a reported figure, not investment advice.
