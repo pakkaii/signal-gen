@@ -1,22 +1,26 @@
 # Reading International (cinemas): quarterly revenue from the cinema chains that report first
 
-*Draft, not yet independently reviewed. Tested on 2 January 2027.*
+*Tested on 2 January 2027 and independently reviewed the same day (`review.md`).*
+
+**Corrected by the reviewer, 2 January 2027: the verdict word changes from "skip" to "caution".** The rule fixed beforehand leaves a chain out while a purchase of more than a tenth of its size lifts its growth, and it says the sizes were from memory and had to be checked. Marcus's purchase of the Wehrenberg cinemas (December 2016) was missing from the list. Marcus's annual report of March 2017 settles the size: 11.8% of its revenue. So the rule as written required leaving Marcus out from October 2016 to December 2017. All other purchases were measured the same way, and none of them changes the score. The first score ("skip") is kept below and in `out_first.txt`.
 
 ## Verdict
 
-**Skip.** The cinema chains that report one to five weeks earlier do show which way Reading's revenue is going, but the forecast made from them is hardly closer than a plain average of Reading's own past. Our average miss was 6.8%, the best simple forecast's 7.3%. We were closer in 19 of 35 quarters. "Caution" would have needed a miss at least 10% smaller; it is 7% smaller.
+**Caution.** The cinema chains that report one to five weeks earlier gave a closer forecast of Reading's revenue than any simple forecast from Reading's own past: an average miss of 6.1% against 7.6%. We were closer in 20 of 33 quarters, too few for "worth building" (70%). Up to 2019 a plain average was still better than the chains. The gain comes from the quarters since 2024, and those are only 11.
 
-| Quarters outside 2020 to 2023 | Share of the quarter itself | Share of the average quarter |
-|---|---|---|
-| Quarters counted | 35 | 35 |
-| Our average miss | 6.8% | 6.7% |
-| Hardest simple forecast | half the same quarter of the last three years, half the average of the last four quarters | the same one |
-| Its average miss | 7.3% | 7.2% |
-| Closer than it | 19 of 35 (54%) | 19 of 35 (54%) |
-| Last 8 | 6 | 6 |
-| Grade | skip | **skip** |
+| Quarters outside 2020 to 2023 | Share of the quarter itself | Share of the average quarter | First score, before the correction (quarter / average) |
+|---|---|---|---|
+| Quarters counted | 33 | 33 | 35 |
+| Our average miss | 6.1% | 6.0% | 6.8% / 6.7% |
+| Hardest simple forecast | half the same quarter of the last three years, half the average of the last four quarters | the same one | the same one |
+| Its average miss | 7.6% | 7.4% | 7.3% / 7.2% |
+| Closer than it | 20 of 33 (61%) | 20 of 33 (61%) | 19 of 35 (54%) |
+| Last 8 | 6 | 6 | 6 |
+| Grade | caution | **caution** | skip |
 
-It is a near miss. Of the 65 simple forecasts, ours would be graded "caution" against 60 and "skip" against 5, and the rule takes the hardest. Against none of them would it be "worth building".
+The grade is "caution" against each of the 65 simple forecasts, and it stays "caution" whichever single quarter is left out. The correction was found after the first score, by looking for the reason behind two bad quarters. Anyone who does not accept it should read the result as "skip".
+
+**Everything below this line was written for the first score** unless a line says otherwise.
 
 ## The words
 
@@ -31,7 +35,7 @@ Reading's revenue a year ago x the average growth of the chains that had reporte
 
 - **Forecast day:** the day after the last chain that was out at least 5 days before Reading. Middle lead 11 days, from 5 to 33.
 - **Growth** is this year over last year as printed in the same report, so accounting changes stay out of it.
-- **Chains that had just bought others** were left out: AMC from October 2016 to March 2018, Marcus from January 2019 to March 2020.
+- **Chains that had just bought others** were left out: AMC from October 2016 to March 2018, Marcus from January 2019 to March 2020. *(Corrected 2 January 2027: Marcus also from October 2016 to December 2017.)*
 - **Marcus's calendar:** its quarters fitted ours only from 2016. Where its quarter was four days longer or shorter than the year before, growth is taken per day.
 - **Cinemark** has no value in the data file after March 2026, so the last two quarters use Marcus and AMC only.
 
@@ -43,7 +47,7 @@ Reading's revenue a year ago x the average growth of the chains that had reporte
 | Since 2024 | 11 | 7.9% | same quarter, last three years, with currency | 10.6% | 7 |
 | 2020 to 2023, not counted | 16 | 101% | last quarter, with currency | 110% | 10 |
 
-(Share of the quarter itself.)
+(Share of the quarter itself. *Corrected 2 January 2027: with Marcus left out by the rule, October 2012 to 2019 is 22 quarters, our miss 5.3% against 4.4%, closer in 12. The other two lines do not change.*)
 
 - **Before 2020** Reading's revenue was calm, and a plain average was clearly better than the chains.
 - **Since 2024** it has jumped by a fifth and more with the big films, and the chains helped. But 11 quarters are too few for a verdict, and choosing the good years afterwards is not a test.
@@ -73,13 +77,15 @@ Grade here: **skip**. This comparison never decides.
 
 Marcus, which gives the longest lead, is the weakest guide. Cinemark is the best, but that was seen only afterwards and is no finding.
 
+*Added 2 January 2027: with Marcus left out by the rule, ours misses by 6.1%, Cinemark alone by 5.6%, the lowest growth 6.1%, the latest chain 6.3%, AMC alone 6.2%, no currency step 6.6%, the first chain 6.6%, Marcus alone 7.4%. The grade here stays "skip".*
+
 Three side versions were fixed beforehand and never decide: ours corrected for Reading's recent gap to the chains (6.7%, skip); last quarter x the chains' step since last quarter (5.9%, caution); half ours and half the average of the last four (6.1%, caution).
 
 ## Doubts
 
-1. **Marcus in 2017. This could change the grade.** Marcus bought the Wehrenberg cinemas in December 2016. My list of purchases, made from memory, did not mention it. With Marcus left out in 2017 as well, the score is 6.2% against 7.6%, 20 of 33 won, last eight 6: **"caution"**. I kept the first score for two reasons. I found this only after looking for a reason behind our two worst quarters before 2018. And it is not clear that the purchase passes the limit of a tenth that I had set: it adds 6% or 12%, depending on which printed figure for 2016 is used (`frozen_amendment.json`).
-2. **Leaving out one quarter** gives "caution" in 5 of 35 cases and "skip" in 30.
-3. **The half for Australia and New Zealand** is a fixed round number. Reading's 2014 report shows about half from the US. Later years were not checked. With 40% or 60% abroad, or no currency step at all, the grade stays "skip".
+1. **Marcus in 2017.** *(Rewritten by the reviewer, 2 January 2027.)* The draft kept "skip" because the purchase seemed to add 6% or 12%, depending on which figure for 2016 is used. The 6% was a mistake. It set 607.9 million (2016 as if the cinemas had been owned all year, first printed in March 2017) against 574.3 million, which is 2016 worked out again in 2019 under new accounting. Against the figure of the same report, 543.9 million, it is 11.8%. What remains doubtful: the correction came after the score, and the rule says "size" without adding "revenue". It speaks of what "is in this year's figure", and that figure is revenue. By price paid against total assets it would be 7%, and the word would be "skip".
+2. **Leaving out one quarter** gives "caution" in 5 of 35 cases and "skip" in 30. *(After the correction: "caution" in all 33.)*
+3. **The half for Australia and New Zealand** is a fixed round number. Reading's 2014 report shows about half from the US. Later years were not checked. With 40% or 60% abroad, or no currency step at all, the grade stays "skip". *(After the correction: "caution" in all of them.)*
 4. **Early hints by Reading.** In some years it sent a notice that its report would be late. The day of that notice counts as Reading's first print. What those notices say was not read.
 5. **If chains out only one day before Reading also count,** the score is 6.0% against 7.4%, 22 of 41 won: "caution". The lead is then too short to use.
 
@@ -113,7 +119,7 @@ The steps are in the right order but only about a minute apart.
 
 - The purchase by Marcus described above.
 - Six Quartr calls were sent in the same message as my own log entry, and not alone as the rules ask. No refusal came. 12 calls were used, the limit.
-- The sizes of AMC's purchases and of Movie Tavern were taken from memory and not looked up.
+- The sizes of AMC's purchases and of Movie Tavern were taken from memory and not looked up. *(Looked up by the reviewer, 2 January 2027: Movie Tavern 18% of Marcus; AMC's three purchases together 62%; Cinemark's Rave 9.7%, just under the limit.)*
 
 ## Sources and their terms
 

@@ -1,0 +1,155 @@
+1. AS FROZEN, rebuilt
+
+frozen list of purchases
+    share of the quarter: ours 6.77% / 7.31% (ratio 0.926), won 19 of 35 (54%), last 8: 6, hardest: three years + avg4 -> skip
+    share of the average: ours 6.72% / 7.17% (ratio 0.936), won 19 of 35 (54%), last 8: 6, hardest: three years + avg4 -> skip
+    WORD: skip
+    forecasts that differ from out_first.txt by more than 0.01: 0 of 35; simple forecasts per quarter: 64 + the average of the two hardest
+up to 2019
+    share of the quarter: ours 6.26% / 4.67% (ratio 1.341), won 8 of 24 (33%), last 8: 2, hardest: mean of two hardest (avg4 fx; two years + avg3) -> skip
+    share of the average: ours 6.32% / 4.79% (ratio 1.320), won 10 of 24 (42%), last 8: 2, hardest: mean of two hardest (avg4 fx; avg4) -> skip
+    WORD: skip
+since 2024
+    share of the quarter: ours 7.89% / 10.60% (ratio 0.744), won 7 of 11 (64%), last 8: 4, hardest: three years fx -> caution
+    share of the average: ours 7.83% / 10.75% (ratio 0.729), won 7 of 11 (64%), last 8: 4, hardest: three years fx -> caution
+    WORD: too few
+
+2. WHICH QUARTERS COUNT (days between each chain and Reading's first print)
+
+    outside 2020 to 2023 from April 2012: 42; counted 35; not counted:
+      2012Q2 Cinemark 3 days
+      2012Q3 Cinemark 2 days
+      2013Q1 Cinemark 2 days
+      2013Q2 Cinemark 2 days
+      2013Q3 Cinemark -1 days
+      2015Q3 Cinemark 1 days; AMC 4 days
+      2019Q1 Marcus 15 days (purchase); Cinemark 3 days; AMC 1 days
+
+3. HOW LARGE WERE THE PURCHASES (revenue, from the companies' own reports)
+
+    Marcus, Wehrenberg (16 Dec 2016): 2016 as if owned all year 607.934 less printed 543.864: 64.1 of 543.9 million = 11.8% -> over a tenth
+       the same, two weeks already in (5.111) moved to Wehrenberg's side: 69.2 of 538.8 million = 12.8% -> over a tenth
+       the tester's other reading: less 574.324, 2016 re-stated in 2019 under new accounting: 33.6 of 574.3 million = 5.9% -> under a tenth
+    Marcus, Movie Tavern (1 Feb 2019): 125.839 in 2019 against Marcus's 2018: 125.8 of 707.1 million = 17.8% -> over a tenth
+    Cinemark, Rave (29 May 2013): 2012 as if owned 2714.131 less printed 2473.531: 240.6 of 2473.5 million = 9.7% -> under a tenth
+    AMC, all three (2016-17): 2016 as if owned 5256.5 less printed 3235.846: 2020.7 of 3235.8 million = 62.4% -> over a tenth
+    AMC, January to March 2018, only Nordic not fully in the year before: 1359.3 less 1281.4: 77.9 of 1281.4 million = 6.1% -> under a tenth
+    AMC, Starplex (Dec 2015): 346 screens; Rave's 483 screens brought Cinemark 241 million a year, so about 172 of AMC's 2947 = 6% -> under a tenth
+    for comparison only, price paid against the buyer's total assets, Wehrenberg: 65.0 of 911.3 million = 7.1% -> under a tenth
+    for comparison only, price paid against the buyer's total assets, Rave: 236.9 of 3863.2 million = 6.1% -> under a tenth
+
+4. THE PURCHASE RULE APPLIED TO EVERY PURCHASE
+
+by measured size: Marcus also out October 2016 to December 2017; AMC back in January to March 2018; Rave and Starplex stay in
+    share of the quarter: ours 6.14% / 7.57% (ratio 0.811), won 20 of 33 (61%), last 8: 6, hardest: three years + avg4 -> caution
+    share of the average: ours 6.04% / 7.44% (ratio 0.812), won 20 of 33 (61%), last 8: 6, hardest: three years + avg4 -> caution
+    WORD: caution
+    quarters lost: ['2017Q2', '2017Q3'] ; quarters whose chains changed: ['2016Q4', '2017Q1', '2017Q4']
+    up to 2019
+    share of the quarter: ours 5.26% / 4.44% (ratio 1.185), won 12 of 22 (55%), last 8: 3, hardest: mean of two hardest (avg4 fx; avg3 fx) -> skip
+    share of the average: ours 5.34% / 4.62% (ratio 1.156), won 12 of 22 (55%), last 8: 3, hardest: mean of two hardest (avg4 fx; avg3 fx) -> skip
+    WORD: skip
+    since 2024
+    share of the quarter: ours 7.89% / 10.60% (ratio 0.744), won 7 of 11 (64%), last 8: 4, hardest: three years fx -> caution
+    share of the average: ours 7.83% / 10.75% (ratio 0.729), won 7 of 11 (64%), last 8: 4, hardest: three years fx -> caution
+    WORD: too few
+    leaving out one quarter: Counter({'caution': 33}) ; two: Counter({'caution': 517, 'skip': 11})
+    against each simple forecast alone (share of the quarter): Counter({'caution': 65})
+
+5. NEIGHBOURS (they can lower trust, never raise the word)
+
+Marcus out only January to December 2017
+    share of the quarter: ours 6.20% / 7.57% (ratio 0.819), won 20 of 33 (61%), last 8: 6, hardest: three years + avg4 -> caution
+    share of the average: ours 6.11% / 7.44% (ratio 0.821), won 20 of 33 (61%), last 8: 6, hardest: three years + avg4 -> caution
+    WORD: caution
+and Cinemark out for Rave, April 2013 to June 2014 (9.7%, just under)
+    share of the quarter: ours 6.24% / 7.72% (ratio 0.809), won 19 of 32 (59%), last 8: 6, hardest: three years + avg4 -> caution
+    share of the average: ours 6.15% / 7.58% (ratio 0.811), won 19 of 32 (59%), last 8: 6, hardest: three years + avg4 -> caution
+    WORD: caution
+frozen list, but Cinemark out for Rave
+    share of the quarter: ours 6.89% / 7.45% (ratio 0.925), won 18 of 34 (53%), last 8: 6, hardest: three years + avg4 -> skip
+    share of the average: ours 6.84% / 7.31% (ratio 0.936), won 18 of 34 (53%), last 8: 6, hardest: three years + avg4 -> skip
+    WORD: skip
+no purchase taken out at all
+    share of the quarter: ours 7.99% / 7.66% (ratio 1.044), won 19 of 36 (53%), last 8: 6, hardest: three years + avg4 -> skip
+    share of the average: ours 8.03% / 7.51% (ratio 1.069), won 19 of 36 (53%), last 8: 6, hardest: three years + avg4 -> skip
+    WORD: skip
+all 35 quarters kept: Marcus in, but its 2017 growth divided by 1.118 (the purchase taken out of it)
+    share of the quarter: ours 6.16% / 7.31% (ratio 0.842), won 20 of 35 (57%), last 8: 6, hardest: three years + avg4 -> caution
+    share of the average: ours 6.07% / 7.17% (ratio 0.846), won 20 of 35 (57%), last 8: 6, hardest: three years + avg4 -> caution
+    WORD: caution
+the 33 quarters of point 4, scored with the frozen forecasts
+    share of the quarter: ours 6.52% / 7.57% (ratio 0.862), won 19 of 33 (58%), last 8: 6, hardest: three years + avg4 -> caution
+    share of the average: ours 6.46% / 7.44% (ratio 0.869), won 19 of 33 (58%), last 8: 6, hardest: three years + avg4 -> caution
+    WORD: caution
+lead of at least 1 days
+    share of the quarter: ours 5.63% / 7.37% (ratio 0.764), won 23 of 41 (56%), last 8: 6, hardest: mean of two hardest (three years + avg4; three years + avg4 fx) -> caution
+    share of the average: ours 5.52% / 7.25% (ratio 0.762), won 25 of 41 (61%), last 8: 6, hardest: three years + avg4 -> caution
+    WORD: caution
+lead of at least 3 days
+    share of the quarter: ours 6.03% / 7.60% (ratio 0.795), won 23 of 38 (61%), last 8: 6, hardest: three years + avg4 -> caution
+    share of the average: ours 5.93% / 7.44% (ratio 0.796), won 23 of 38 (61%), last 8: 6, hardest: three years + avg4 -> caution
+    WORD: caution
+lead of at least 4 days
+    share of the quarter: ours 6.21% / 7.61% (ratio 0.816), won 21 of 35 (60%), last 8: 6, hardest: three years + avg4 -> caution
+    share of the average: ours 6.11% / 7.44% (ratio 0.821), won 20 of 35 (57%), last 8: 6, hardest: mean of two hardest (three years + avg4; year ago + avg3 fx) -> caution
+    WORD: caution
+lead of at least 7 days
+    share of the quarter: ours 6.12% / 7.58% (ratio 0.809), won 18 of 32 (56%), last 8: 6, hardest: three years + avg4 -> caution
+    share of the average: ours 6.03% / 7.44% (ratio 0.810), won 18 of 32 (56%), last 8: 6, hardest: three years + avg4 -> caution
+    WORD: caution
+lead of at least 10 days
+    share of the quarter: ours 6.05% / 8.19% (ratio 0.739), won 15 of 27 (56%), last 8: 6, hardest: three years + avg4 -> caution
+    share of the average: ours 5.91% / 8.02% (ratio 0.737), won 17 of 27 (63%), last 8: 6, hardest: mean of two hardest (three years + avg4; last + year ago fx) -> caution
+    WORD: caution
+0% of revenue abroad in the currency step, for us and the rivals
+    share of the quarter: ours 6.56% / 7.57% (ratio 0.867), won 21 of 33 (64%), last 8: 7, hardest: mean of two hardest (three years + avg4; three years + avg4 fx) -> caution
+    share of the average: ours 6.50% / 7.44% (ratio 0.875), won 21 of 33 (64%), last 8: 7, hardest: mean of two hardest (three years + avg4; three years + avg4 fx) -> caution
+    WORD: caution
+40% of revenue abroad in the currency step, for us and the rivals
+    share of the quarter: ours 6.12% / 7.57% (ratio 0.809), won 20 of 33 (61%), last 8: 6, hardest: three years + avg4 -> caution
+    share of the average: ours 6.03% / 7.44% (ratio 0.810), won 20 of 33 (61%), last 8: 6, hardest: three years + avg4 -> caution
+    WORD: caution
+60% of revenue abroad in the currency step, for us and the rivals
+    share of the quarter: ours 6.30% / 7.57% (ratio 0.832), won 20 of 33 (61%), last 8: 6, hardest: three years + avg4 -> caution
+    share of the average: ours 6.20% / 7.44% (ratio 0.834), won 20 of 33 (61%), last 8: 6, hardest: three years + avg4 -> caution
+    WORD: caution
+
+5b. SHORTER FORMS WITH THE SIGNAL (grade B, never decides), purchases by the rule; average miss, share of the quarter / of the average
+
+    ours 6.1% / 6.0%
+    no currency step 6.6% / 6.5%
+    first chain only 6.6% / 6.5%
+    latest chain only 6.3% / 6.2%
+    lowest growth 6.1% / 6.1%
+    purchases kept in 7.5% / 7.5%
+    Marcus alone where out 7.4% / 7.1%
+    Cinemark alone where out 5.6% / 5.6%
+    AMC alone where out 6.2% / 6.2%
+    grade B: skip | hardest: Cinemark alone where out
+    right direction against a year ago: 26 of 33; average signed miss up to 2019 -0.0%, since 2024 +4.7%
+    days between the last chain used and Reading: 5 to 33 , middle 11
+2020 to 2023, not counted
+    share of the quarter: ours 101.04% / 110.13% (ratio 0.917), won 10 of 16 (62%), last 8: 7, hardest: last fx -> skip
+    share of the average: ours 28.34% / 33.03% (ratio 0.858), won 10 of 16 (62%), last 8: 7, hardest: last fx -> caution
+    WORD: skip
+
+6. SIMPLE FORECASTS NOBODY NAMED
+
+frozen list, with more mixes
+    share of the quarter: ours 6.77% / 7.30% (ratio 0.928), won 19 of 35 (54%), last 8: 6, hardest: mean of two hardest (three years + avg4; three years + avg2) -> skip
+    share of the average: ours 6.72% / 7.15% (ratio 0.939), won 19 of 35 (54%), last 8: 6, hardest: mean of two hardest (three years + avg4; three years + avg2) -> skip
+    WORD: skip
+purchases by the rule, with more mixes
+    share of the quarter: ours 6.14% / 7.54% (ratio 0.814), won 21 of 33 (64%), last 8: 6, hardest: mean of two hardest (three years + avg4; three years + avg2) -> caution
+    share of the average: ours 6.04% / 7.40% (ratio 0.816), won 21 of 33 (64%), last 8: 6, hardest: mean of two hardest (three years + avg2; three years + avg4) -> caution
+    WORD: caution
+    hardest five, share of the quarter: [('mean of two hardest (three years + avg4; three years + avg2)', '7.54%'), ('three years + avg4', '7.57%'), ('three years + avg2', '7.57%'), ('three years + avg6', '7.66%'), ('three years + avg3', '7.70%')]
+
+7. VALUES AGAINST QUARTR (Reading, million dollars)
+
+    equal: 13 of 13
+    Cinemark 2012: four quarters add up to 2473.5; annual report on Quartr 2473.5
+    Cinemark 2013: four quarters add up to 2682.9; annual report on Quartr 2682.9
+    chain values and results days that differ from inputs_chains.csv: 0 of 155 ; missing: []
+    Reading's first prints and first days that differ from inputs_reading.csv: 0 of 66
