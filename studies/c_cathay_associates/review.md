@@ -34,7 +34,7 @@ I scored about 1,900 more: the year-ago half moved by Cathay's new stake, by oil
 
 - **The word stays caution** with all of them in the pool. The hardest then misses 42.8% and 45.9%, and we win 13 and 15.
 - One of them alone would give "skip": two thirds of the year-ago half, moved by oil. We beat it in only 11 of 23. It is not the hardest (49.8% and 58.4%), so it does not decide.
-- **Cathay's own early words** cannot be scored. Of 28 traffic notices and 7 other notices, those of January 2023, July 2023 and July 2026 mention the associates' results, without a figure, and all come after our forecast day.
+- **Cathay's own early words** cannot be scored. Of the 28 traffic notices and 6 other notices on disk, those of January 2023, July 2023 and July 2026 mention the associates' results, without a figure, and all come after our forecast day.
 - **Air China's early profit notices** cover a whole delayed half only three times in the counted halves. They are the same signal about two weeks sooner, not a rival.
 - **Not scored:** China Eastern's profit. The papers on disk start in 2014, too late for most of the 23 halves.
 
@@ -66,6 +66,6 @@ The owner may want the two yearly figures out before a push. I left them.
 
 1. Freeze, inputs and first score lie within four minutes. The order of commits is right, but it cannot prove that nothing was looked at earlier. The study says so.
 2. The remainder has grown since 2024, when we were too low by HK$105 million on average. An average of four halves follows such a change slowly.
-3. Before March 2014 the stake counts from the day Cathay printed it, not the day it changed. In 2010 it was 19.3% for a time, while 18.1% was used. Small.
+3. Up to March 2014 the stake counts from the day Cathay printed it, not the day it changed. In 2010 it was 19.3% for a time, while 18.1% was used. Small.
 
 Forecasts of a reported figure, not investment advice.

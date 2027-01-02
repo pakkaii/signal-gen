@@ -15,7 +15,7 @@ Tested on 2 January 2027. Independently reviewed the same day (`review.md`): ver
 
 - **The first row of the table is too kind.** This page first said "about half as much". The simple forecast that decides the second row also fits the frozen rules on the first measure. There it misses by 43.5%, we win 13 of 23 and 3 of the last 8. The grade stays caution. So our miss is about a third smaller on both measures, not half.
 - **Against the hardest simple forecast the edge has been gone since 2024.** In those five halves our miss was 55% of the average half, about twice the hardest forecast's. Against plain "year ago" we still won 3 of 5. Details are under "How solid it is".
-- **The edge is in first halves only.** In the 11 second halves (July to December) our miss was 22.1% and the hardest simple forecast's 21.6%.
+- **The edge is in first halves only.** In the 11 second halves (July to December) our miss was 22.1% and the hardest simple forecast's 21.6% (that forecast was picked afterwards, for these halves alone).
 - **One change inside the line was left out below.** Cathay's share of Air China Cargo fell from 49% to 34.78% in October 2019, to 24% in September 2021 and to about 21% from December 2024.
 
 **What the other lines mean**
