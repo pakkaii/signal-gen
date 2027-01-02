@@ -1,0 +1,9 @@
+{
+ "written": "after the inputs were tabulated, before the first score",
+ "1_2016_quarters": "Worked back from growth rates and running totals the company printed in 2017. For the third and fourth quarter of 2016 the growth rate came out on 17 October 2017, so they stand as 'not in print' for earlier forecast days; averages then use the quarters that exist, as frozen.",
+ "2_running_totals": "Where a nine-month total was printed only as a rounded 'nearly X million', the same number is taken from its more exact pieces in print that day: the last exact running total plus the months after it (2018, 2019), or nine times the printed monthly average (2017). The year total for 2017 was printed to one decimal only, so October to December 2017 is known to about 50 thousand tonnes.",
+ "3_no_growth_printed": "For April to June 2018 the notice says only 'slightly up': side form S3 falls back on the main form there.",
+ "4_steel_price": "April to June 2018 had no readable page on disk; five readings there and two in 2016 were read by eye from pictures saved by an earlier study.",
+ "5_rounded_revenue": "The company's own news rounds some quarters to the nearest 100 or 1,000 billion dong. They are used as first printed, as frozen.",
+ "6_file_host": "file.hoaphat.com.vn answered 403 to its robots address. One picture was fetched by the next line of the same command, before the answer was read. It was deleted unopened and the host was not asked again. So no accounts were opened: all revenue comes from the company's news pages."
+}
