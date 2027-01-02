@@ -1,0 +1,98 @@
+1. NOTICES OPENED (own quarter as printed in the company's table, own day printed in the text, cross-sum)
+  2017Q1 printed  5,73: in text True; equals revenue.csv True; day '11 avril 2017' in text True, 08h00; 11 days after the end; parts add to printed total: 15.71 v 15.71
+  2018Q4 printed  8,84: in text True; equals revenue.csv True; day '8 janvier 2018' in text True, 17h45; 8 days after the end; parts add to printed total: 13.78 v 13.78
+  2019Q1 printed  6,54: in text True; equals revenue.csv True; day '3 avril 2019' in text True, 17h45; 3 days after the end; parts add to printed total: 20.32 v 20.32
+  2019Q2 printed  4,01: in text True; equals revenue.csv True; day '4 juillet 2019' in text True, 17h45; 4 days after the end; parts add to printed total: 24.33 v 24.36
+  2024Q1 printed   7,7: in text True; equals revenue.csv True; day '8 avril 2024' in text True, 7h45; 8 days after the end; parts add to printed total: 34.40 v 34.40
+  2024Q2 printed   4,6: in text True; equals revenue.csv True; day '8 juillet 2024' in text True, 7h45; 8 days after the end; parts add to printed total: 39.00 v 39.00
+  2024Q3 printed   8,5: in text True; equals revenue.csv True; day '8 octobre 2024' in text True, 7h45; 8 days after the end; parts add to printed total: 8.50 v 8.50
+  2025Q1 printed  11,5: in text True; equals revenue.csv True; day '8 avril 2025' in text True, 7h45; 8 days after the end; parts add to printed total: 30.30 v 30.30
+  2025Q2 printed   4,1: in text True; equals revenue.csv True; day '8 juillet 2025' in text True, 7h45; 8 days after the end; parts add to printed total: 34.40 v 34.40
+  2025Q4 printed  12,7: in text True; equals revenue.csv True; day '6 janvier 2026' in text True, 17h45; 6 days after the end; parts add to printed total: 22.60 v 22.60
+  2026Q1 printed  13,6: in text True; equals revenue.csv True; day '8 avril 2026' in text True, 17h45; 8 days after the end; parts add to printed total: 36.20 v 36.20
+  2026Q2 printed   6,2: in text True; equals revenue.csv True; day '8 juillet 2026' in text True, 17h45; 8 days after the end; parts add to printed total: 42.40 v 42.40
+  counted quarters match the frozen list: 12 and 20; all 12 own notices on disk
+
+2. WEATHER REBUILT FROM THE RAW FILES: 28 stations kept, same list as stations.csv: True
+  largest difference from degree_days.csv over 67 quarters: whole quarter 0.05, without last 10 days 0.05, three stations 0.05 degree days
+  2017Q1: Clermont-Ferrand 90 of 90 days, mean 6.12 C, degree days 978.9; lowest coverage of the 28 stations 97.8%; 28-station mean 924.6 (file 924.6)
+  2019Q2: Clermont-Ferrand 91 of 91 days, mean 14.82 C, degree days 336.8; lowest coverage of the 28 stations 97.8%; 28-station mean 316.7 (file 316.7)
+  2024Q1: Clermont-Ferrand 91 of 91 days, mean 7.74 C, degree days 842.8; lowest coverage of the 28 stations 96.7%; 28-station mean 808.1 (file 808.1)
+  2026Q1: Clermont-Ferrand 90 of 90 days, mean 7.23 C, degree days 879.3; lowest coverage of the 28 stations 95.6%; 28-station mean 826.9 (file 826.9)
+  lowest coverage of any kept station in any counted quarter: 92.4%
+  entry stamp in the file, hours after the reading (readings, middle, 99 in 100, latest):
+    2025Q3: 28739, 0.09, 0.16, 1.1
+    2025Q4: 102031, 0.09, 0.17, 1.1
+    2026Q1: 99258, 0.09, 0.17, 1.1
+    2026Q2: 98025, 0.07, 0.16, 1.1
+    2026Q3: 100680, 0.06, 0.15, 1.1
+  quarters without any entry stamp: 2017Q1, 2018Q4, 2019Q1, 2019Q2, 2024Q1, 2024Q2, 2024Q3, 2025Q1, 2025Q2
+
+3. FROZEN SCORE REBUILT (miss as share of the quarter itself = own, of the average quarter = pool)
+  strict 12 own : main 36.9, hardest of 392 ('pellet', 'same3+ya_g1') 19.5, won 4/12, last 8: 2 -> skip | plain single ya_g1 28.6, won 4 | no price step ya_g1+ya_half 26.3 | year ago 39.1 | weather to 10 days before the end 36.8 -> skip
+  strict 12 pool: main 35.3, hardest of 392 ('pellet', 'same3+ya_g1') 18.4, won 4/12, last 8: 2 -> skip | plain single ya_g1 25.7, won 4 | no price step same3+ya_g1 21.9 | year ago 36.3 | weather to 10 days before the end 35.3 -> skip
+  wide 20 own : main 30.3, hardest of 392 ('pellet', 'ya+ya_half') 15.7, won 6/20, last 8: 2 -> skip | plain single ya_g1 22.3, won 7 | no price step ya_g1+ya_half 20.5 | year ago 31.5 | weather to 10 days before the end 30.1 -> skip
+  wide 20 pool: main 30.4, hardest of 392 ('pellet', 'ya+ya_half') 15.7, won 6/20, last 8: 2 -> skip | plain single ya_g1 21.1, won 7 | no price step ya_g1+ya_half 19.1 | year ago 30.7 | weather to 10 days before the end 30.3 -> skip
+  word: skip
+  second view, winters, strict (7): main 33.7, hardest 18.8, won 0
+  second view, winters, wide (11): main 30.0, hardest 17.5, won 2
+  second view, to 2019, wide (10): main 17.8, hardest 12.8, won 4
+  second view, from 2024, wide (10): main 42.7, hardest 16.0, won 2
+  second view, 2023 apart (2): main 30.2, hardest 1.8, won 0
+
+4. READINGS OF THE FROZEN WORDS AND DATA DOUBTS: word of the main formula (strict own, strict pool, wide own, wide pool)
+  import price counted from the base quarter itself ('price_detail' read word for word): 36.9 v 24.1 skip; 35.3 v 19.0 skip; 30.3 v 19.3 skip; 30.4 v 17.1 skip
+  import price one more quarter late: 36.9 v 16.5 skip; 35.3 v 17.0 skip; 30.3 v 14.7 skip; 30.4 v 15.5 skip
+  no prices at all, no 'normal weather': 36.9 v 26.3 skip; 35.3 v 21.9 skip; 30.3 v 20.5 skip; 30.4 v 19.1 skip
+  only the 13 plain rules: 36.9 v 28.6 skip; 35.3 v 25.7 skip; 30.3 v 22.3 skip; 30.4 v 21.1 skip
+  April to June 2025 = 4.0: 37.0 v 19.9 skip; 35.4 v 18.7 skip; 30.3 v 16.0 skip; 30.5 v 15.9 skip
+  October to December 2017 = 7.82: 37.0 v 19.6 skip; 35.3 v 18.5 skip; 30.3 v 15.8 skip; 30.4 v 15.7 skip
+  each quarter left out in turn, both views: words {('skip', 'skip')} (bar applied to 11 and to 19 quarters)
+
+5. HINDSIGHT, MAY NOT RAISE THE WORD
+  grid of 288 versions (6 kinds of growth x 4 station sets x 6 slopes x with/without floor) against the hardest rival:
+    strict own: 0 reach caution
+    strict pool: 0 reach caution
+    wide own: 0 reach caution
+    wide pool: 0 reach caution
+    all four: 0; both strict measures: 0
+    best with no growth                     : east, slope 1.25, floor True: strict 35.0/33.6, wide 29.4/29.9, won 4/12, 6/20
+    best with half latest                   : east, slope 1.5, floor True: strict 24.2/23.5, wide 21.8/21.6, won 4/12, 6/20
+    best with latest                        : south (below 46 N), slope 1.5, floor True: strict 18.0/17.5, wide 16.6/15.9, won 8/12, 10/20
+    best with two-quarter                   : east, slope 1.25, floor True: strict 23.2/23.7, wide 20.1/19.5, won 7/12, 9/20
+    best with four-quarter                  : east, slope 0.8, floor True: strict 29.6/28.8, wide 24.1/23.8, won 6/12, 8/20
+    best with latest, cleaned of its weather: 28 stations, slope 1.5, floor True: strict 20.1/20.6, wide 21.7/20.2, won 6/12, 10/20
+  the scout's own form: year ago x (degree days now / a year ago) ^ power x growth; power learned from earlier quarters on file (0 to 1.5), 0.8 until 4 are there
+    winters only learned, latest growth: strict 25.5/22.4, wide 19.2/17.7, words ['skip', 'skip', 'skip', 'skip']
+    winters only learned, four-quarter growth: strict 30.3/29.4, wide 23.5/23.6, words ['skip', 'skip', 'skip', 'skip']
+    all quarters learned, latest growth: strict 27.6/24.9, wide 30.4/24.7, words ['skip', 'skip', 'skip', 'skip']
+    all quarters learned, four-quarter growth: strict 33.2/32.2, wide 35.6/31.2, words ['skip', 'skip', 'skip', 'skip']
+  winters, strict (7, under 12 so no word possible): hardest 18.8, best of the grid 19.4 (latest, east, 1.5), 0 of 288 would clear the caution bar on own, 0 on both measures
+  winters, wide (11, under 12 so no word possible): hardest 17.5, best of the grid 14.6 (latest, east, 1.0), 22 of 288 would clear the caution bar on own, 8 on both measures
+
+6. WEATHER PUT ON TOP OF THE RIVALS (after the score)
+  strict 12 own  ('pellet', 'same3+ya_g1'): 19.5 -> 15.8 (19% smaller; bar for caution 10%), better in 8/12, word would be caution
+  strict 12 pool ('pellet', 'same3+ya_g1'): 18.4 -> 16.4 (11% smaller; bar for caution 10%), better in 8/12, word would be caution
+  wide 20 own  ('pellet', 'ya+ya_half'): 15.7 -> 14.4 (9% smaller; bar for caution 10%), better in 10/20, word would be skip
+  wide 20 pool ('pellet', 'ya+ya_half'): 15.7 -> 14.3 (9% smaller; bar for caution 10%), better in 10/20, word would be skip
+  gain by quarter, points: 2017Q1 -0.3, 2018Q4 -7.5, 2019Q1 +8.1, 2019Q2 +14.6, 2024Q1 +8.4, 2024Q2 +2.1, 2024Q3 +4.9, 2025Q1 +4.6, 2025Q2 +17.1, 2025Q4 +0.9, 2026Q1 -6.8, 2026Q2 -1.2 | total 44.9, largest two 31.7
+  the strict view's rival on the wide 20: 16.8 -> 15.4, better in 11/20
+  on the 8 extra quarters alone: 12.7 -> 14.9, better in 3/8
+  strict: of 364 rivals 275 get better with weather on top; middle change -1.1 points
+  wide: of 364 rivals 305 get better with weather on top; middle change -0.9 points
+  luck test, 20000 draws: the quarter gets the weather factor of a random other year of the same season (2016 to mid-2026); share of draws at least as good as the real weather
+    strict, hardest rival: 19.5 -> 15.8; random weather gives 22.2 on average; as good by luck 0.4%
+    strict, year ago x latest growth: 28.6 -> 22.3; random weather gives 29.5 on average; as good by luck 0.7%
+    strict, year ago: 39.1 -> 36.9; random weather gives 39.4 on average; as good by luck 25.7%
+    wide, hardest rival: 15.7 -> 14.4; random weather gives 17.3 on average; as good by luck 4.4%
+    wide, year ago x latest growth: 22.3 -> 18.4; random weather gives 23.4 on average; as good by luck 0.5%
+    wide, year ago: 31.5 -> 30.3; random weather gives 31.7 on average; as good by luck 27.0%
+  coin test, as many or more better quarters by chance: 8/12 19%, 10/20 59%, 10/12 2%, 13/20 13%
+  any of the 364 rivals with weather on top, against the hardest rival: 5 reach caution on both strict measures, 2 on all four
+    all four: ('pellet', 'ya_half') ['caution', 'caution', 'caution', 'caution'] [14.9, 15.1, 14.0, 14.0]
+    all four: ('pellet', 'ya+ya_g1') ['caution', 'caution', 'caution', 'caution'] [14.9, 15.1, 14.0, 14.0]
+  the one version behind those lines (year ago x half latest growth and year ago + year ago x latest growth, halved, are the same sum): side version S1 moved by the import price
+    as frozen: 14.9 v 19.5, won 7/12, last 8 6, caution; 15.1 v 18.4, won 7/12, last 8 6, caution; 14.0 v 15.7, won 12/20, last 8 5, caution; 14.0 v 15.7, won 12/20, last 8 5, caution | same without weather 20.0 and 16.4
+    import price one more quarter late: 14.5 v 16.5, won 7/12, last 8 4, caution; 14.9 v 17.0, won 7/12, last 8 5, caution; 13.9 v 14.7, won 11/20, last 8 4, skip; 14.0 v 15.5, won 11/20, last 8 4, skip | same without weather 17.8 and 16.2
+    import price counted from the base quarter itself: 20.3 v 24.1, won 6/12, last 8 5, caution; 19.2 v 19.0, won 6/12, last 8 5, skip; 16.5 v 19.3, won 10/20, last 8 4, caution; 16.2 v 17.1, won 11/20, last 8 4, skip | same without weather 26.8 and 21.0
+    quarters whose removal turns it back to skip: {'strict': '4 of 12', 'wide': '8 of 20'}

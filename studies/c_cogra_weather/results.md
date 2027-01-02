@@ -1,6 +1,6 @@
 # Cogra: does a cold quarter tell us the sales of a wood-pellet maker?
 
-*Draft, not yet independently reviewed. 2 January 2027.*
+*Written 2 January 2027. Independently reviewed the same day: score rebuilt, skip confirmed (`review.md`). Corrections are marked with their date.*
 
 **Verdict: skip.** Revenue a year ago, moved by how much colder or warmer the quarter was, missed by 36.9% on average. The hardest simple forecast missed by 19.5%. Our formula was closer in only 4 of 12 quarters, and in 2 of the last 8. With the weather known only up to 10 days before the quarter's end, the verdict is the same: skip.
 
@@ -76,11 +76,12 @@ None of this changes the verdict.
 
 - Put on top of other rules, this quarter's weather usually helps a little. "A year ago x latest growth" falls from 28.6% to 22.3% and is improved in 10 of 12 quarters (13 of 20 in the wider view). The hardest rival itself falls from 19.5% to 15.8%, improved in 8 of 12 (wider view: 15.7% to 14.4%, 10 of 20).
 - These pairs were looked at after the score, on the same few quarters, so they are a hint and not evidence. They could only be tested on new quarters, and four a year arrive.
+- *Added 2 January 2027 (review), hindsight only:* our formula x half the latest growth, moved also by the import price of pellets, would have said caution (14.9% / 15.1% on the 12, won 7; 14.0% / 14.0% on the 20, won 12). It was picked after the score from 364 pairs, and leaving out any one of 4 of the 12 quarters turns it back to skip.
 - Leaving out January to June 2024 does not rescue the formula: 24.1% against 14.9%, won 3 of 10.
 
 ## Lead
 
-Short by nature. The quarter's weather is complete the evening it ends, and the notice comes 3 to 11 days later. With weather up to 10 days before the end, the lead is 13 to 21 days, and nothing is lost. In the 2026 file, station readings at the end of September were entered within minutes. That the older readings were openly available at the time is likely but unverified: today's yearly files were rewritten in August 2026.
+Short by nature. The quarter's weather is complete the evening it ends, and the notice comes 3 to 11 days later. With weather up to 10 days before the end, the lead is 13 to 21 days, and nothing is lost. In the 2026 file, station readings at the end of September were entered within minutes. That the older readings were openly available at the time is likely but unverified: today's yearly files were rewritten in August 2026. *Added 2 January 2027 (review): entry times in the files show the same for three counted quarters, October 2025 to June 2026. Earlier counted quarters carry no entry time.*
 
 ## Seen before the freeze
 
@@ -93,7 +94,7 @@ Short by nature. The quarter's weather is complete the evening it ends, and the 
 - **Exactly 12 quarters,** the bare minimum. The 8 extra in the wider view stand in later archive papers, and their own notices were not found. Both views say skip.
 - Two old quarters used only inside the simple forecasts (April to June 2016 and 2017) come from search extracts, unverified.
 - April to June 2025 was first printed as 4.1 and later as 4.0. The first was used; with 4.0 nothing changes.
-- The pellet import price of the quarter before may not always have been out on the forecast day (Eurostat is about three months late today). This favours the rival. Without it the verdict is the same.
+- The pellet import price of the quarter before may not always have been out on the forecast day (Eurostat is about three months late today). ~~This favours the rival.~~ Without it the verdict is the same. *Correction, 2 January 2027 (review): a later price does not weaken the rival. With the price one more quarter old, the hardest forecast misses by less (16.5% on the 12, 14.7% on the 20). Still skip.*
 - The 2025 and 2026 weather files hold many more stations than before. Only the 28 stations with full records since 2010 were used.
 
 ## Slips
@@ -103,6 +104,7 @@ Short by nature. The quarter's weather is complete the evening it ends, and the 
 - Both Quartr calls were spent finding that Quartr does not cover Cogra.
 - The web searches meant to find dates also showed revenue figures, all of them already seen by the scouts.
 - The scorer was tried on made-up numbers in a temporary folder of this computer before the freeze. That small folder is still there: a safety check stopped its removal.
+- *Added 2 January 2027 (review):* the first four weather files (2010 to 2013) were downloaded in the 46 seconds before the rules were committed. They hold no counted quarter and no year-ago quarter of one.
 - The French archive's terms and robots file were not read again; the scouts' reading was relied on.
 
 ## Clock (2 January 2027, this computer's clock)
