@@ -1,0 +1,43 @@
+1. Same simple forecast with and without this quarter's weather factor (share of own quarter / of average quarter; quarters improved)
+  strict year ago                         without  39.1 /  36.3   with  36.9 /  35.3   improved 6/12
+  strict year ago x latest growth         without  28.6 /  25.7   with  22.3 /  20.5   improved 10/12
+  strict year ago x half latest growth    without  29.9 /  27.0   with  27.2 /  25.8   improved 6/12
+  strict year ago x four-quarter growth   without  33.2 /  32.2   with  30.8 /  29.7   improved 7/12
+  strict same quarter, 3 years            without  38.8 /  31.9   with  38.4 /  33.5   improved 3/12
+  wide   year ago                         without  31.5 /  30.7   with  30.2 /  30.4   improved 9/20
+  wide   year ago x latest growth         without  22.3 /  21.1   with  18.4 /  17.2   improved 13/20
+  wide   year ago x half latest growth    without  23.0 /  22.0   with  22.0 /  21.7   improved 8/20
+  wide   year ago x four-quarter growth   without  26.7 /  27.0   with  25.0 /  24.6   improved 10/20
+  wide   same quarter, 3 years            without  33.9 /  30.3   with  33.7 /  31.6   improved 7/20
+2. Correlation of yearly revenue growth with the weather factor, and of the CHANGE in growth against the quarter before with the change in the factor
+  strict          +0.24 (n=12)   changes +0.49 (n=12)
+                  typical size: revenue growth 36%, weather factor 7%
+  wide            +0.22 (n=20)   changes +0.43 (n=19)
+                  typical size: revenue growth 30%, weather factor 7%
+  wide to 2019    +0.47 (n=10)   changes +0.27 (n=9)
+                  typical size: revenue growth 24%, weather factor 9%
+  wide from 2024  +0.08 (n=10)   changes +0.72 (n=10)
+                  typical size: revenue growth 36%, weather factor 6%
+  wide winter     +0.35 (n=11)   changes +0.22 (n=11)
+                  typical size: revenue growth 31%, weather factor 8%
+3. Best side version S3 (weather-cleaned growth) against the hardest rival of each view, and against the same form without weather
+  strict        own  S3  23.0  hardest  19.5 (won 6/12)  same without weather  28.6 (won 10/12, last 8 8)
+  strict        pool S3  22.0  hardest  18.4 (won 6/12)  same without weather  25.7 (won 10/12, last 8 8)
+  wide          own  S3  19.9  hardest  15.7 (won 10/20)  same without weather  22.3 (won 14/20, last 8 8)
+  wide          pool S3  18.8  hardest  15.7 (won 10/20)  same without weather  21.1 (won 14/20, last 8 8)
+  winter strict own  S3  27.4  hardest  18.8 (won 3/7)  same without weather  27.1 (won 5/7, last 8 5)
+  winter strict pool S3  24.3  hardest  16.6 (won 3/7)  same without weather  24.8 (won 5/7, last 8 5)
+  winter wide   own  S3  20.9  hardest  17.5 (won 5/11)  same without weather  21.0 (won 7/11, last 8 6)
+  winter wide   pool S3  19.6  hardest  15.9 (won 5/11)  same without weather  20.1 (won 7/11, last 8 6)
+4. Main formula if the first half of 2024 (the price and stock crash) is left out; and with 4.0 instead of 4.1 for 2025Q2
+  strict without 2024 first half     own  n=10 main  24.1  hardest  14.9  won 3/10; year ago  25.7
+  strict without 2024 first half     pool n=10 main  25.2  hardest  11.8  won 2/10; year ago  25.2
+  wide without 2024 first half       own  n=18 main  22.4  hardest  14.1  won 5/18; year ago  23.2
+  wide without 2024 first half       pool n=18 main  23.9  hardest  12.4  won 7/18; year ago  23.6
+  strict, 2025Q2 = 4.0               own  n=12 main  37.0  hardest  19.9  won 4/12; year ago  39.5
+  strict, 2025Q2 = 4.0               pool n=12 main  35.4  hardest  18.7  won 4/12; year ago  36.5
+5. The hardest rival of each view with this quarter's weather factor put on top (picked after the score, so weak evidence)
+  strict own  without  19.5  with  15.8  improved 8/12, last 8 6
+  strict pool without  18.4  with  16.4  improved 8/12, last 8 6
+  wide   own  without  15.7  with  14.4  improved 10/20, last 8 5
+  wide   pool without  15.7  with  14.3  improved 10/20, last 8 5
