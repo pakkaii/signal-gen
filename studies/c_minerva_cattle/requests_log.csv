@@ -34,3 +34,9 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2027-01-02T12:32:26+00:00,docs.google.com,GET,https://docs.google.com/spreadsheets/d/15K1EEZlQwn44cRxdaL62dXvnfmzhisne/htmlview,200,72197,,data/sen/py_2021_view.html
 2027-01-02T12:32:36+00:00,docs.google.com,GET,https://docs.google.com/spreadsheets/d/1zR7Yzpvgbo1MmXPmtPh3qcJ_ZACH71Pd/htmlview,200,72138,,data/sen/py_2021_res_view.html
 2027-01-02T12:32:47+00:00,docs.google.com,GET,https://docs.google.com/spreadsheets/d/1zR7Yzpvgbo1MmXPmtPh3qcJ_ZACH71Pd/gviz/tq?tqx=out:csv,200,1888,,data/sen/py_2021_res.csv
+2027-01-02T12:39:30+00:00,www.inac.uy,GET,https://www.inac.uy/innovaportal/file/4468/1/serie-mensual-faena-bovinos-por-establecimiento-y-categoria-desde-2005_c4468.xls,200,3811328,,data/inac/bovinos.xls
+2027-01-02T12:39:43+00:00,www.inac.uy,GET,https://www.inac.uy/innovaportal/file/18785/1/informe-de-faena---20261226.pdf,200,2005261,,data/inac/informe_faena.pdf
+2027-01-02T12:40:58+00:00,docs.google.com,GET,https://docs.google.com/spreadsheets/d/12Cod48sd01tvkCLWnx3YwCvifThddUoT/gviz/tq?tqx=out:csv,200,6464,,data/sen/py_2023.csv
+2027-01-02T12:41:09+00:00,docs.google.com,GET,https://docs.google.com/spreadsheets/d/1VcUbgzXpRKhcFnKQ7cE5yIeRYEG-rz9l/gviz/tq?tqx=out:csv,200,6205,,data/sen/py_2024.csv
+2027-01-02T12:41:20+00:00,docs.google.com,GET,https://docs.google.com/spreadsheets/d/10YYfl38oSlFpBNg2vV_VqwgGCbFSMH2E/gviz/tq?tqx=out:csv,200,5095,,data/sen/py_2025.csv
+2027-01-02T12:41:30+00:00,docs.google.com,GET,https://docs.google.com/spreadsheets/d/1OS4qnbiywXe5AxY_JZKLx5--4YbQWl0Q/gviz/tq?tqx=out:csv,200,3787,,data/sen/py_2026.csv
