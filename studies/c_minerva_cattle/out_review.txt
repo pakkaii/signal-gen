@@ -1,0 +1,55 @@
+== 1. Inputs, read again
+INAC workbook: 8343 rows, rows whose classes do not add up to their total: 0; last month in it: 2025-12
+2026 from the PDF, own reader equals the study's saved sums: True
+PDF made 20261228; pages that call the 2026 figures preliminary: 16; pages that name Carrasco: 0
+quarters where the workbooks disagree on Uruguayan heads: 0
+plain sum v company, judged: exact to the head in 10 of 14, average gap 1.1, largest 10; 2020 to 2023: exact in 10 of 16, over 50 head off in 1; all 31: 20 exact
+INAC's yearbook of May 2024 against today's monthly file, national totals of 2022 and 2023: same to the head: [True, True]
+== 2. When the heads by country were first shown (posting day in the company's own file list)
+workbooks with heads by country on disk: 10 | earliest posted 2023-02-24
+judged quarters whose own results-season workbook is on disk: 8 of 14; posted 36 to 79 days after quarter end
+   days from the results call to the posting day: -1 to 12, 7 of 8 within one day
+judged quarters where last quarter's heads by country are shown to be in print ten days after the quarter's end: 8 (2019: 0, 2024: 1, 2025 on: 7)
+== 3. Score rebuilt
+simple forecasts: study 54 with the review's 88
+Heads, study's list | 14 quarters | share of the quarter itself: ours 0.00% v 12.9% (half last, half avg 8) | closer 14/14, last 8 8/8 | worth building
+Heads, study's list | 14 quarters | share of the average quarter: ours 0.00% v 12.1% (half last, half avg 6) | closer 14/14, last 8 8/8 | worth building
+Heads, national total allowed | 14 quarters | share of the quarter itself: ours 0.00% v 9.7% (national) | closer 14/14, last 8 8/8 | worth building
+Heads, national total allowed | 14 quarters | share of the average quarter: ours 0.00% v 9.2% (national) | closer 14/14, last 8 8/8 | worth building
+Heads, 2020 to 2023 | 16 quarters | share of the quarter itself: ours 2.40% v 20.1% (average of the best two) | closer 15/16, last 8 8/8 | worth building
+Heads, 2020 to 2023 | 16 quarters | share of the average quarter: ours 2.79% v 18.1% (average of the best two) | closer 15/16, last 8 8/8 | worth building
+gate 2, national total x last share: 9.7% and 9.2%
+== 4. With the review's extra simple forecasts
+Heads, longer list | 14 quarters | share of the quarter itself: ours 0.00% v 11.4% (half last, half same quarter 3) | closer 14/14, last 8 8/8 | worth building
+Heads, longer list | 14 quarters | share of the average quarter: ours 0.00% v 10.9% (half last, half same quarter 3) | closer 14/14, last 8 8/8 | worth building
+Heads, plain sum, longer list | 14 quarters | share of the quarter itself: ours 0.00% v 11.4% (half last, half same quarter 3) | closer 14/14, last 8 8/8 | worth building
+Heads, plain sum, longer list | 14 quarters | share of the average quarter: ours 0.00% v 10.9% (half last, half same quarter 3) | closer 14/14, last 8 8/8 | worth building
+   extra ones, share of the quarter itself: middle 3 17.0, middle 4 16.1, middle 5 17.2, middle 8 16.4, smoothed 0.3 14.5, smoothed 0.5 13.8, smoothed 0.7 14.0, all so far 13.6, line 4 19.3, line 8 15.1, season on avg 4 24.6, season on last 22.6, half last, half same quarter 2 12.2, half last, half same quarter 3 11.4, last per working day 14.7, avg 4 per working day 16.7, average of the study's list 13.9
+== 5. Readings of the count
+all 14 | 14 quarters | share of the quarter itself: ours 0.00% v 11.4% (half last, half same quarter 3) | closer 14/14, last 8 8/8 | worth building
+all 14 | 14 quarters | share of the average quarter: ours 0.00% v 10.9% (half last, half same quarter 3) | closer 14/14, last 8 8/8 | worth building
+without 2019 | 11 quarters | share of the quarter itself: ours 0.00% v 10.4% (half last, half same quarter 3) | closer 11/11, last 8 8/8 | too few
+without 2019 | 11 quarters | share of the average quarter: ours 0.00% v 10.3% (half last, half same quarter 3) | closer 11/11, last 8 8/8 | too few
+without 2026 | 11 quarters | share of the quarter itself: ours 0.00% v 10.5% (average of the best two) | closer 11/11, last 8 8/8 | too few
+without 2026 | 11 quarters | share of the average quarter: ours 0.00% v 9.9% (average of the best two) | closer 11/11, last 8 8/8 | too few
+without both | 8 quarters | share of the quarter itself: ours 0.00% v 8.7% (average of the best two) | closer 8/8, last 8 8/8 | too few
+without both | 8 quarters | share of the average quarter: ours 0.00% v 8.9% (average of the best two) | closer 8/8, last 8 8/8 | too few
+2023 on, when heads by country were being printed (not a counting rule) | 15 quarters | share of the quarter itself: ours 0.00% v 10.4% (average of the best two) | closer 15/15, last 8 8/8 | worth building
+2023 on, when heads by country were being printed (not a counting rule) | 15 quarters | share of the average quarter: ours 0.00% v 12.0% (half last, half same quarter 3) | closer 15/15, last 8 8/8 | worth building
+== 6. Other forms with the signal (second grade)
+   national x average share of four: 8.9%
+   plain sum without BPU: 17.9%
+   plain sum without Carrasco: 20.9%
+   BPU counted from August, September, October 2023: miss in that quarter under ['no, over 5%', '0.1%', 'no, over 5%']
+== 7. The quarter of 2020 to 2023 that does not match
+four countries add up to the total printed in February 2022 within 0.000 thousand
+tonnes sold per head: with the company's count +18% from the six quarters around it, with the state's count -2%; the company's count is the lower one
+== 8. Revenue
+Revenue, study's list | 14 quarters | share of the quarter itself: ours 16.68% v 13.8% (average of the best two) | closer 3/14, last 8 1/8 | skip
+Revenue, study's list | 14 quarters | share of the average quarter: ours 18.00% v 12.9% (average of the best two) | closer 4/14, last 8 2/8 | skip
+Revenue, longer list | 14 quarters | share of the quarter itself: ours 16.68% v 12.9% (middle 3) | closer 4/14, last 8 2/8 | skip
+Revenue, longer list | 14 quarters | share of the average quarter: ours 18.00% v 12.4% (average of the best two) | closer 4/14, last 8 1/8 | skip
+   plants x revenue per head of four quarters: 20.3% and 21.0%
+   the same x dollar: 19.0% and 20.6%
+== 9. Weight of Uruguay
+Uruguay's share of gross revenue over all country blocks ['Argentina', 'Australia', 'Brazil', 'Chile', 'Colombia', 'Others', 'Paraguay', 'Uruguay']: last four quarters 11%, since 2024 10%; share of heads, last four 8%

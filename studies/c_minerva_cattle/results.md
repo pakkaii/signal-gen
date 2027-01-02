@@ -1,6 +1,21 @@
 # Minerva (Brazil, beef): cattle slaughtered in Uruguay, from the state's count by company
 
-Draft, not yet independently reviewed.
+Reviewed independently on 2 January 2027 (`review.md`).
+
+**Corrected verdict (2 January 2027, review): too few quarters to judge the head count, 11 where 12 are needed.** All 11 were read almost to the head. Revenue stays skip. Paraguay stays untested. The numbers below were rebuilt and are right; what changes is which quarters may count.
+
+**Corrections of 2 January 2027**
+1. **The three quarters of 2019 should not count.** Our fixed formula needs the company's head count for Uruguay of the quarter before. The company first showed heads by country in a workbook posted on 24 February 2023. The project counts only forecasts whose inputs were in print on the day (`TEST_BRIEF_R4.md`), and earlier studies left such quarters out. That leaves 11. With all 14 the word would be "worth building", as first written below.
+2. **Three quarters of 2024 rest on workbooks we do not hold.** To forecast April to December 2024 one needs the company's workbook of the quarter before, and no copy of those is on disk. It was probably posted and later replaced. If that had to be proven too, 8 quarters would be left.
+3. **When the workbook is posted is known after all.** The company's own file list gives the day. For the eight judged quarters with their own workbook on disk it came 36 to 79 days after the quarter's end. In seven of the eight that was within a day of the results call; once it was 12 days later.
+4. **INAC calls its 2026 figures "preliminary", on most pages of the weekly report.** The first version left that out. No revision was found: INAC's yearbook of May 2024 gives the same national totals for 2022 and 2023 as today's file, and the company's 2026 figures, posted in May, August and November, equal INAC's December report. Whether a count changes in its first weeks is not known.
+5. **The monthly file is a year behind.** On 2 January 2027 it ended in December 2025, so it could not serve a live forecast. Only the weekly report could. That an equal report by company existed in past years is assumed, not shown.
+6. **The rule "Carrasco counts as zero in 2026" was committed together with the inputs,** after the files had been opened and before the first score. The commits do not prove that it came before any number was read. The use of the weekly report for 2026 was committed beforehand.
+7. **The hardest simple forecast is a little harder than first shown:** 11.4% and 10.9% for all 14 quarters (half last quarter, half the same quarter over three years), from a list committed before it was scored. No word changes.
+
+What follows is the first version, unchanged.
+
+---
 
 **Verdict: worth building for the head count in Uruguay. Skip for the revenue there. Paraguay could not be tested.**
 

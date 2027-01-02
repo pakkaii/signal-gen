@@ -40,3 +40,4 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2027-01-02T12:41:09+00:00,docs.google.com,GET,https://docs.google.com/spreadsheets/d/1VcUbgzXpRKhcFnKQ7cE5yIeRYEG-rz9l/gviz/tq?tqx=out:csv,200,6205,,data/sen/py_2024.csv
 2027-01-02T12:41:20+00:00,docs.google.com,GET,https://docs.google.com/spreadsheets/d/10YYfl38oSlFpBNg2vV_VqwgGCbFSMH2E/gviz/tq?tqx=out:csv,200,5095,,data/sen/py_2025.csv
 2027-01-02T12:41:30+00:00,docs.google.com,GET,https://docs.google.com/spreadsheets/d/1OS4qnbiywXe5AxY_JZKLx5--4YbQWl0Q/gviz/tq?tqx=out:csv,200,3787,,data/sen/py_2026.csv
+2027-01-02T12:49:44+00:00,www.inac.uy,GET,https://www.inac.uy/innovaportal/file/26633/1/anuario-estadistico-2023.pdf,200,3999635,,data/inac/anuario2023.pdf
