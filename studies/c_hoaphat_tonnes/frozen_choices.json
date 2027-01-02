@@ -1,0 +1,56 @@
+{
+ "study": "Hoa Phat Group (HPG, Ho Chi Minh City): quarterly group revenue from its own notices of tonnes sold",
+ "written": "2 January 2027, before any tonnage or revenue was tabulated or set side by side. News pages were looked at with the digits before tonnes, per cent and dong hidden.",
+ "figure": "Group revenue of the quarter, gross sales line ('doanh thu ban hang va cung cap dich vu'), as the company first printed it: its own results news if that gives the quarter, otherwise the quarter worked out from running totals it printed, otherwise the accounts. Dong.",
+ "gate": {
+  "rule": "A quarter counts only if (a) a notice with a day stamp on the company's site gives tonnes sold for the whole quarter, or all three months, or running totals that give it; (b) the quarter before is known the same way, same group of products, in print by the same day; (c) the company first printed the revenue at least 5 days after the notice.",
+  "counted_expected": ["2017Q2","2017Q3","2017Q4","2018Q1","2018Q2","2018Q3","2019Q2","2019Q3","2019Q4","2025Q2","2025Q3","2025Q4","2026Q2","2026Q3"],
+  "number": 14,
+  "left_out": {
+   "before October 2015": "all older news carries the day it was moved to a new site (October 2015 to February 2016), so no notice is dated",
+   "2015Q4": "no notice found",
+   "2016Q1": "notice of 14 April 2016, but no figure for the quarter before",
+   "2016Q2, 2016Q3": "no notice with the quarter's tonnes in the lists for July and October 2016",
+   "2016Q4, 2017Q1": "year total printed 4 January 2017, but nine months of 2016 were never given, so October to December is unknown",
+   "2018Q4, 2019Q1": "no year total for 2018 in text before the results",
+   "2024Q1": "notice 8 April, shareholders' meeting with first-quarter results 11 April: 3 days",
+   "2024Q2": "no notice in the list for July 2024",
+   "2024Q3": "revenue itself printed on 9 October 2024, no tonnes before",
+   "2024Q4": "no notice in January 2025",
+   "2025Q1": "notice 14 April, meeting 17 April: 3 days; quarter before unknown",
+   "2026Q1": "left out by the first-quarter rule (side score only): notice 16 April, meeting 21 April, 5 days"
+  },
+  "first_quarter_rule": "First quarters are left out where the April meeting, at which the chairman gives the quarter's revenue, falls between the quarter's end and the accounts (2024, 2025, 2026). In 2018 the meeting was in March, so the first quarter of 2018 stays in."
+ },
+ "tonnes_rule": [
+  "Up to 2019: construction steel (the only product in the notices all along). From 2025: the notices' headline total of construction steel, high-quality steel, hot-rolled coil and billet. Pipe and coated sheet stay out. No forecast crosses from one group to the other.",
+  "Quarter total in the notice itself first; else the sum of three monthly figures; else the running total less the earlier running total. The most exact print of the same number is used. 'Over', 'nearly', 'about' X is taken as X.",
+  "The quarter before is taken from the notices in print by the forecast day, never from a later correction."
+ ],
+ "main_form": "last quarter's revenue x (tonnes of the quarter / tonnes of the quarter before). Chosen by the scout as the simplest form. No price step.",
+ "second_form_by_product": "Dropped: the notices print no price per product.",
+ "side_forms": {
+  "S1": "main x half of the change in the public steel price",
+  "S2": "main x the full change in the public steel price",
+  "S3": "revenue a year ago x the growth in tonnes on a year earlier, as printed in the notice (quarter's growth; if only the running total's growth is printed, that)"
+ },
+ "forecast_day": "the day of the notice that completes the quarter's tonnes",
+ "simple_forecasts": {
+  "base": ["last quarter", "year ago", "year ago x latest growth", "last quarter x last year's step", "average of last 2, 3, 4, 6, 8", "same quarter over two and three years", "half year ago + half last quarter or each average", "half last quarter + half each average", "guidance A: yearly revenue target less what is done, spread evenly over the quarters left", "guidance B: yearly target x the quarter's share of last year", "half guidance (A or B) + half of each of: last quarter, year ago, each average"],
+  "free_price_step": "each of them also x the change of a public price between the quarters it rests on and the forecast quarter: steel in full, steel by half, iron ore in full, iron ore by half",
+  "steel": "China's statistics bureau, ten-day market price, rebar (up to 2019), mean of rebar and hot-rolled plain coil (from 2024); tax taken out, US dollars at ECB rates; mean of the ten-day readings on disk that fall in the quarter. For the forecast quarter the last ten days are left out, since they are printed about the 4th of the next month.",
+  "iron_ore": "World Bank monthly, cfr spot; for the forecast quarter its first two months",
+  "last": "the average of the two hardest of all the above (different base forecasts)",
+  "short_history": "an average that lacks quarters uses those that exist (at least 2, else last quarter). A missing target or missing year-ago figure: last quarter.",
+  "hardest": "smallest average miss on the counted quarters, picked separately for each measure"
+ },
+ "measures": "share of the average period (mean absolute miss / mean revenue of the counted quarters) and share of the period itself (mean of miss / revenue). The lower verdict counts.",
+ "bar": "at least 12 counted quarters outside 2020 to 2023; 70% won, 5 of the last 8 won and smaller average miss = worth building; miss at least 10% smaller and at least half won = build with caution; otherwise skip. A pass that one flipped win would lose is held at caution.",
+ "years_2020_2023": "not collected: the product group in the notices changed in those years and the request budget is limited",
+ "seen_before": {
+  "by the scouts, read by the tester": "revenue: years 2016 to 2019, 2024, 2025; first and second quarters of 2018 and 2019; April to June and October to December 2024; every quarter of 2025 and 2026. Tonnes: April to June 2025, July to September 2025 (parts), nine months of 2025, January to March, half-year and nine months of 2026, some months of 2019, January to March 2018 and first half of 2018.",
+  "both sides": "2018Q1, 2018Q2, 2025Q2, 2025Q3, 2026Q2, 2026Q3 (2025Q4 revenue, and tonnes of the nine months only)",
+  "by the tester": "no tonnes or revenue beyond that; digits were hidden",
+  "not blind": "the last five counted quarters; not all of the last eight"
+ }
+}
