@@ -1,6 +1,6 @@
 # Olympique Lyonnais (Eagle Football Group, Paris: EFG): quarterly revenue from the number of matches
 
-Draft, not yet independently reviewed. Tested on 2 January 2027.
+Tested on 2 January 2027. Independently reviewed the same day (`review.md`): skip confirmed. Four corrections are at the end.
 
 ## Verdict
 
@@ -115,5 +115,14 @@ In the past year the notices came 28 to 86 days after the quarter: 10 November 2
 - **Revenue:** the company's notices in the French state's archive of regulated information (DILA, echanges.dila.gouv.fr, open licence), 62 requests. Gaps filled from Quartr, 12 calls, for the company's own past figures only.
 - **Matches and UEFA price lists:** Wikipedia in English, German and French (CC BY-SA), 45 requests. Dates of 2014/15 were compared with openfootball: 31 of 38 agree to the day, and the count per quarter agrees for every quarter.
 - Requests were at least ten seconds apart. Documents stay in `data/`, which is not in git.
+
+## Corrections from the review, 2 January 2027
+
+None changes the verdict or a number in the table at the top.
+
+1. **April to June 2024 is not a first print.** The July 2024 notice gave a year total that works out at EUR 263.6 million without player sales; we used 264.1, printed in November 2024. The quarter would be 108.3, not 108.8.
+2. **Comparatives** are 16 of the 39 figures, not "about half".
+3. **Requests** were at least ten seconds apart on each site. Between different sites four gaps were shorter (0 to 9 seconds).
+4. **Company goals:** the notice of 13 May 2024 said that the league's last EUR 50 million could come in by June 2024. That pins a part of the quarter, not the whole, and would help both sides alike. The view without one-offs deals with it.
 
 Forecasts of a reported figure, not investment advice.

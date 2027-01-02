@@ -1,0 +1,107 @@
+0. quarters built from cum.csv against lines.csv
+  quarters: 34 34 | differences: [] | targets 23 counted 19 2015Q1 to 2026Q2
+
+1. the score (share of the quarter itself | share of the average quarter)
+as printed                                                         35.8 v 28.7 (H_F3_L1) won 8/19, last 8 4 | 38.1 v 30.1 (H_F3_L1) won 8/19, last 8 4 | SKIP
+one-offs out                                                       23.6 v 17.8 (H_F3_L1) won 8/19, last 8 4 | 24.2 v 17.8 (H_F3_L1) won 8/19, last 8 4 | SKIP
+as printed, 2020 to 2023 apart                                     20.7 v 19.9 (F1) won 0/4, last 8 0 | 22.0 v 20.8 (F1) won 0/4, last 8 0 | too few
+as printed, against year ago only                                  35.8 v 35.9 (YA) won 11/19, last 8 3 | 38.1 v 37.2 (YA) won 11/19, last 8 3 | SKIP
+as printed, rivals without the free fixture steps                  35.8 v 30.9 (TOP2) won 10/19, last 8 5 | 38.1 v 31.7 (TOP2) won 10/19, last 8 5 | SKIP
+   shorter form B1, as printed (grade B)                           36.8 v 28.7 (H_F3_L1) won 6/19, last 8 5 | 38.9 v 30.1 (H_F3_L1) won 6/19, last 8 5 | SKIP
+   shorter form B2, as printed (grade B)                           34.3 v 28.7 (H_F3_L1) won 8/19, last 8 4 | 35.6 v 30.1 (H_F3_L1) won 8/19, last 8 4 | SKIP
+   shorter form B3, as printed (grade B)                           54.5 v 28.7 (H_F3_L1) won 6/19, last 8 4 | 56.1 v 30.1 (H_F3_L1) won 6/19, last 8 4 | SKIP
+   shorter form B4, as printed (grade B)                           35.9 v 28.7 (H_F3_L1) won 8/19, last 8 4 | 38.2 v 30.1 (H_F3_L1) won 8/19, last 8 4 | SKIP
+   shorter form B5, as printed (grade B)                           34.2 v 28.7 (H_F3_L1) won 9/19, last 8 4 | 35.7 v 30.1 (H_F3_L1) won 9/19, last 8 4 | SKIP
+as printed, any half-and-half of two named rivals allowed (after the fact) 35.8 v 25.2 ((H_F3_L1+SL)/2) won 6/19, last 8 2 | 38.1 v 24.1 ((A6+SL)/2) won 8/19, last 8 3 | SKIP
+one-offs out, against year ago only                                23.6 v 23.7 (YA) won 11/19, last 8 3 | 24.2 v 24.1 (YA) won 11/19, last 8 3 | SKIP
+one-offs out, rivals without the free fixture steps                23.6 v 20.4 (TOP2) won 9/19, last 8 4 | 24.2 v 21.3 (YAG) won 7/19, last 8 2 | SKIP
+   shorter form B1, one-offs out (grade B)                         24.6 v 17.8 (H_F3_L1) won 6/19, last 8 5 | 25.2 v 17.8 (H_F3_L1) won 6/19, last 8 5 | SKIP
+   shorter form B2, one-offs out (grade B)                         22.0 v 17.8 (H_F3_L1) won 8/19, last 8 4 | 22.4 v 17.8 (H_F3_L1) won 8/19, last 8 4 | SKIP
+   shorter form B3, one-offs out (grade B)                         36.1 v 17.8 (H_F3_L1) won 6/19, last 8 4 | 37.3 v 17.8 (H_F3_L1) won 6/19, last 8 4 | SKIP
+   shorter form B4, one-offs out (grade B)                         23.7 v 17.8 (H_F3_L1) won 8/19, last 8 4 | 24.3 v 17.8 (H_F3_L1) won 8/19, last 8 4 | SKIP
+   shorter form B5, one-offs out (grade B)                         22.1 v 17.8 (H_F3_L1) won 8/19, last 8 4 | 22.5 v 17.8 (H_F3_L1) won 8/19, last 8 4 | SKIP
+one-offs out, any half-and-half of two named rivals allowed (after the fact) 23.6 v 14.5 ((F3+SL)/2) won 4/19, last 8 0 | 24.2 v 14.0 ((F3+SL)/2) won 4/19, last 8 0 | SKIP
+  counted quarters where ours differs from F3: 8 ['2017Q3', '2018Q3', '2024Q3', '2024Q4', '2025Q1', '2025Q3', '2025Q4', '2026Q1']
+those 8 quarters, as printed                                       31.4 v 20.2 (H_F3_S2) won 3/8, last 8 3 | 31.2 v 18.8 (H_F3_S2) won 3/8, last 8 3 | too few
+those 8 quarters, one-offs out                                     22.6 v 10.0 (H_F3_S2) won 1/8, last 8 1 | 22.9 v 9.2 (H_F3_S2) won 1/8, last 8 1 | too few
+
+2. leave one quarter out: words found
+   as printed {'SKIP': 19}
+   one-offs out {'SKIP': 19}
+
+3. neighbours (cannot raise the verdict)
+k = latest season of any competition                               36.2 v 28.6 (H_F3_L1) won 7/19, last 8 4 | 38.4 v 30.0 (H_F3_L1) won 7/19, last 8 4 | SKIP
+k = latest season of any competition, one-offs out                 24.0 v 17.7 (H_F3_L1) won 7/19, last 8 4 | 24.6 v 17.7 (H_F3_L1) won 7/19, last 8 4 | SKIP
+k = average of all earlier seasons                                 36.2 v 28.9 (H_F3_L1) won 7/19, last 8 4 | 38.2 v 30.3 (TOP2) won 9/19, last 8 5 | SKIP
+k = average of all earlier seasons, one-offs out                   24.0 v 18.0 (H_F3_L1) won 7/19, last 8 4 | 24.3 v 18.1 (H_F3_L1) won 7/19, last 8 4 | SKIP
+k = 1 (list alone)                                                 33.8 v 30.0 (TOP2) won 10/19, last 8 5 | 36.0 v 31.0 (TOP2) won 10/19, last 8 5 | SKIP
+k = 1 (list alone), one-offs out                                   21.6 v 19.4 (H_F3_L1) won 9/19, last 8 4 | 21.9 v 19.8 (H_F3_L1) won 9/19, last 8 4 | SKIP
+group fee spread over the group matches                            35.1 v 29.9 (TOP2) won 8/19, last 8 5 | 37.1 v 30.8 (TOP2) won 8/19, last 8 5 | SKIP
+group fee spread over the group matches, one-offs out              22.9 v 20.2 (TOP2) won 7/19, last 8 3 | 23.2 v 17.3 (TOP2) won 8/19, last 8 2 | SKIP
+takings per European match: latest 1                               36.3 v 28.7 (TOP2) won 7/19, last 8 2 | 38.6 v 30.1 (H_F3_L1) won 7/19, last 8 3 | SKIP
+takings per European match: latest 1, one-offs out                 24.1 v 17.9 (H_F3_L1) won 7/19, last 8 3 | 24.8 v 17.8 (H_F3_L1) won 7/19, last 8 3 | SKIP
+latest 2                                                           35.7 v 28.6 (H_F3_L1) won 7/19, last 8 3 | 37.9 v 29.9 (H_F3_L1) won 7/19, last 8 3 | SKIP
+latest 2, one-offs out                                             23.5 v 17.7 (H_F3_L1) won 7/19, last 8 3 | 24.1 v 17.7 (H_F3_L1) won 7/19, last 8 3 | SKIP
+latest 8                                                           35.8 v 28.7 (H_F3_L1) won 8/19, last 8 4 | 38.1 v 30.1 (H_F3_L1) won 8/19, last 8 4 | SKIP
+latest 8, one-offs out                                             23.6 v 17.8 (H_F3_L1) won 8/19, last 8 4 | 24.2 v 17.8 (H_F3_L1) won 8/19, last 8 4 | SKIP
+October 2018 match behind closed doors not counted                 35.8 v 28.7 (H_F3_L1) won 8/19, last 8 4 | 38.1 v 30.1 (H_F3_L1) won 8/19, last 8 4 | SKIP
+October 2018 match behind closed doors not counted, one-offs out   23.6 v 17.8 (H_F3_L1) won 8/19, last 8 4 | 24.2 v 17.8 (H_F3_L1) won 8/19, last 8 4 | SKIP
+half-years not split (left out of averages)                        35.8 v 29.3 (H_F3_L1) won 9/19, last 8 4 | 38.1 v 30.4 (H_F3_L1) won 9/19, last 8 4 | SKIP
+half-years not split (left out of averages), one-offs out          23.6 v 18.4 (H_F3_L1) won 9/19, last 8 4 | 24.2 v 18.2 (H_F3_L1) won 9/19, last 8 4 | SKIP
+2015/16 entry fee 12.0 instead of 12.7                             35.8 v 28.7 (H_F3_L1) won 8/19, last 8 4 | 38.0 v 30.0 (TOP2) won 9/19, last 8 5 | SKIP
+2015/16 entry fee 12.0 instead of 12.7, one-offs out               23.5 v 17.8 (H_F3_L1) won 8/19, last 8 4 | 24.2 v 17.8 (H_F3_L1) won 8/19, last 8 4 | SKIP
+2013/14 list about half of the stand-in                            36.3 v 28.6 (H_F3_L1) won 7/19, last 8 4 | 38.4 v 30.0 (H_F3_L1) won 7/19, last 8 4 | SKIP
+2013/14 list about half of the stand-in, one-offs out              24.1 v 17.7 (H_F3_L1) won 7/19, last 8 4 | 24.6 v 17.7 (H_F3_L1) won 7/19, last 8 4 | SKIP
+without the brand-licence and CVC quarters and the year after      17.1 v 16.6 (TOP2) won 7/15, last 8 4 | 17.4 v 16.5 (TOP2) won 7/15, last 8 4 | SKIP
+without the brand-licence and CVC quarters and the year after, one-offs out 17.1 v 15.5 (TOP2) won 8/15, last 8 4 | 17.4 v 15.1 (TOP2) won 8/15, last 8 4 | SKIP
+without July to September 2018                                     35.9 v 30.3 (H_F3_L1) won 8/18, last 8 4 | 38.4 v 31.3 (TOP2) won 9/18, last 8 5 | SKIP
+without July to September 2018, one-offs out                       23.0 v 18.8 (H_F3_L1) won 8/18, last 8 4 | 23.4 v 14.8 (TOP2) won 6/18, last 8 2 | SKIP
+without 2016                                                       39.4 v 31.9 (TOP2) won 5/15, last 8 2 | 43.0 v 34.1 (TOP2) won 5/15, last 8 2 | SKIP
+without 2016, one-offs out                                         23.9 v 17.4 (H_F3_S2) won 4/15, last 8 2 | 25.3 v 17.4 (H_F3_S2) won 4/15, last 8 2 | SKIP
+from 2016Q3                                                        39.5 v 33.3 (TOP2) won 6/15, last 8 2 | 40.3 v 33.4 (TOP2) won 6/15, last 8 2 | SKIP
+from 2016Q3, one-offs out                                          24.0 v 19.2 (H_F3_S2) won 5/15, last 8 2 | 24.0 v 18.9 (TOP2) won 8/15, last 8 4 | SKIP
+all 23 with 2020 to 2023                                           33.2 v 29.0 (TOP2) won 10/23, last 8 2 | 35.2 v 30.5 (TOP2) won 10/23, last 8 2 | SKIP
+all 23 with 2020 to 2023, one-offs out                             20.1 v 17.2 (TOP2) won 11/23, last 8 3 | 20.6 v 17.2 (TOP2) won 11/23, last 8 3 | SKIP
+only targets whose figures are first prints                        22.6 v 18.6 (H_F3_L1) won 5/13, last 8 3 | 28.0 v 22.6 (H_F3_L1) won 5/13, last 8 3 | SKIP
+only targets whose figures are first prints, one-offs out          19.6 v 15.4 (H_F3_L1) won 5/13, last 8 3 | 20.8 v 15.6 (H_F3_L1) won 5/13, last 8 3 | SKIP
+
+4. the frozen demand (all eight quarters before on file), which the amendment dropped
+  quarters that meet it strictly: 10 | counting halves of half-years as on file: 14
+  those (halves allowed), as printed                               43.2 v 30.8 (YAG) won 6/14, last 8 4 | 43.2 v 32.8 (YAG) won 6/14, last 8 4 | SKIP
+  those (halves allowed), one-offs out                             26.6 v 15.2 (YAG) won 3/14, last 8 2 | 25.9 v 15.5 (YAG) won 3/14, last 8 2 | SKIP
+  strict, as printed                                               51.5 v 37.9 (YAG) won 5/10, last 8 4 | 51.8 v 39.6 (TOP2) won 5/10, last 8 5 | too few
+  strict, one-offs out                                             28.3 v 16.0 (YAG) won 2/10, last 8 2 | 28.3 v 16.4 (YAG) won 2/10, last 8 2 | too few
+
+5. could the missing quarters change the word? Every added quarter won, our miss there 0, the rival's miss as on average
+   as printed added 0 | 35.8 v 28.7, 8/19: SKIP; 38.1 v 30.1, 8/19: SKIP
+   as printed added 1 | 34.0 v 28.7, 9/20: SKIP; 36.2 v 30.1, 9/20: SKIP
+   as printed added 2 | 32.4 v 28.7, 10/21: SKIP; 34.4 v 30.1, 10/21: SKIP
+   as printed added 3 | 30.9 v 28.7, 11/22: SKIP; 32.9 v 30.1, 11/22: SKIP
+   as printed added 4 | 29.6 v 28.7, 12/23: SKIP; 31.4 v 30.1, 12/23: SKIP
+   as printed added 5 | 28.4 v 28.7, 13/24: SKIP; 30.1 v 30.1, 13/24: SKIP
+   as printed added 6 | 27.2 v 28.7, 14/25: SKIP; 28.9 v 30.1, 14/25: SKIP
+   as printed added 7 | 26.2 v 28.7, 15/26: SKIP; 27.8 v 30.1, 15/26: SKIP
+   as printed added 8 | 25.2 v 28.7, 16/27: CAUTION; 26.8 v 30.1, 16/27: CAUTION
+   one-offs out added 0 | 23.6 v 17.8, 8/19: SKIP; 24.2 v 17.8, 8/19: SKIP
+   one-offs out added 1 | 22.4 v 17.8, 9/20: SKIP; 23.0 v 17.8, 9/20: SKIP
+   one-offs out added 2 | 21.4 v 17.8, 10/21: SKIP; 21.9 v 17.8, 10/21: SKIP
+   one-offs out added 3 | 20.4 v 17.8, 11/22: SKIP; 20.9 v 17.8, 11/22: SKIP
+   one-offs out added 4 | 19.5 v 17.8, 12/23: SKIP; 20.0 v 17.8, 12/23: SKIP
+   one-offs out added 5 | 18.7 v 17.8, 13/24: SKIP; 19.2 v 17.8, 13/24: SKIP
+   one-offs out added 6 | 17.9 v 17.8, 14/25: SKIP; 18.4 v 17.8, 14/25: SKIP
+   one-offs out added 7 | 17.3 v 17.8, 15/26: SKIP; 17.7 v 17.8, 15/26: SKIP
+   one-offs out added 8 | 16.6 v 17.8, 16/27: SKIP; 17.0 v 17.8, 16/27: SKIP
+
+6. matches per quarter (league home, league all, European home), for the check against the notices
+  2013Q3 5,8,2; 2013Q4 5,11,3; 2014Q1 6,12,2; 2014Q2 3,7,1; 2014Q3 4,8,2; 2014Q4 6,11,0; 2015Q1 5,11,0; 2015Q2 4,8,0; 2015Q3 4,8,1; 2015Q4 5,11,2; 2016Q1 7,12,0; 2016Q2 3,7,0; 2016Q3 3,7,1; 2016Q4 6,11,2; 2017Q1 6,11,2; 2017Q2 4,9,2; 2017Q3 4,7,1; 2017Q4 5,12,2; 2018Q1 5,11,2; 2018Q2 5,8,0; 2018Q3 5,8,0; 2018Q4 5,10,3; 2019Q1 5,12,1; 2019Q2 4,8,0; 2019Q3 4,8,1; 2019Q4 5,11,2; 2020Q1 4,9,1; 2020Q2 0,0,0; 2020Q3 2,5,1; 2020Q4 6,12,0; 2021Q1 7,13,0; 2021Q2 4,8,0; 2021Q3 5,8,1; 2021Q4 4,10,2; 2022Q1 7,12,1; 2022Q2 4,9,1; 2022Q3 5,8,0; 2022Q4 3,8,0; 2023Q1 5,11,0; 2023Q2 5,10,0; 2023Q3 3,6,0; 2023Q4 6,11,0; 2024Q1 5,10,0; 2024Q2 3,7,0; 2024Q3 3,6,1; 2024Q4 4,9,2; 2025Q1 6,12,2; 2025Q2 4,7,1; 2025Q3 3,6,0; 2025Q4 5,10,3; 2026Q1 5,11,2; 2026Q2 4,7,0
+
+7. half-years (July to December) whose quarters are missing, forecast whole: ours, F3, year ago, reported
+   July to December 2014: 40.5, 43.6, 49.6, 48.6
+   July to December 2015: 71.0, 74.9, 48.6, 81.7
+   July to December 2019: 130.1, 110.9, 130.3, 128.1
+
+8. April to June 2024 with the first total of July 2024 (368.3 less 104.7 = 263.6, not 264.1)
+as printed                                                         35.7 v 28.7 (H_F3_L1) won 8/19, last 8 4 | 38.0 v 30.0 (H_F3_L1) won 8/19, last 8 4 | SKIP
+one-offs out                                                       23.5 v 17.7 (H_F3_L1) won 8/19, last 8 4 | 24.1 v 17.7 (H_F3_L1) won 8/19, last 8 4 | SKIP
+
+highest word found in the views and neighbours: SKIP
