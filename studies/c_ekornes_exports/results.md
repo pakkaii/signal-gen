@@ -1,6 +1,6 @@
 # Ekornes (Norway, Stressless chairs): quarterly Stressless revenue from Norway's exports of upholstered seats
 
-Tested on 2 January 2027. Draft, not yet independently reviewed.
+Tested on 2 January 2027. Independently reviewed the same evening (`review.md`): the skip stands. Three descriptions were corrected, marked below; no score in the tables changed.
 
 ## Verdict: skip
 
@@ -14,6 +14,8 @@ Norway's monthly export figures for upholstered seats do not help to forecast St
 | Quarters won | 4 of 17 | 4 of 17 |
 | Last 8 won | 2 | 2 |
 | Word | **skip** | **skip** |
+
+**Without anything from the order book or order intake** the result is the same as in the next line: skip, 7 of 17 won, 10.2% against 6.6% on both measures. With past revenue only, it is 6 of 17 and 10.2% against 8.8% and 8.6%, also skip. *(Added on 2 January 2027, review.)*
 
 **Without the "half order book" guess** the word is still skip on both measures: the hardest guess then misses by 6.6%, and we won 7 of 17 (3 of the last 8). This view is shown because the scout picked the half after seeing figures of 2024 to 2026. The verdict counts it.
 
@@ -29,6 +31,11 @@ Norway's monthly export figures for upholstered seats do not help to forecast St
 Stressless revenue a year ago x growth in three months' seat exports. Nothing is fitted.
 
 **The hardest guess** is the average of two mixes. Each mix takes half the average of the last two quarters and half a year-ago figure moved by the latest trend. The result is then moved by half the growth in the order book.
+
+*Corrected on 2 January 2027 (review):* two parts of this were described wrongly.
+
+- The order book at the start of the quarter is compared with the order books of the same quarters the guess is built from, not simply with a year ago.
+- One of the two mixes uses a seasonal step that the code does not work out in the usual way: it compares each year-ago quarter with a quarter three later instead of the one just before. With the usual step the hardest guess misses by 5.8% and 5.4% (instead of 5.6% and 5.2%), and we win 5 of 17. Still skip on both measures.
 
 ## Why it fails
 
@@ -58,6 +65,8 @@ Stressless revenue a year ago x growth in three months' seat exports. Nothing is
 
 None reaches more than skip against the hardest guess. The best were half our formula and half the half-order-book rule (7.6%), and a version on the ratio of the last four quarters (8.3%). Moving the export window one month earlier, to allow for goods on the road, did not help (10.7%). Number of seats instead of money was worse (13.4%).
 
+**Does adding exports to the order-book rule help?** Not enough. Half our formula and half the plain rule (year ago x half the order book) misses by 7.6% against 8.6% for the plain rule alone, but wins only 8 of 17: skip. *(Added on 2 January 2027, review.)*
+
 ## Timing
 
 - **Forecast day:** the 16th of the month after the quarter. Release days seen for 2024 to 2026 were the 11th to the 17th. For earlier years this is the usual timetable, not proof.
@@ -80,7 +89,7 @@ None reaches more than skip against the hardest guess. The best were half our fo
 1. **Rule changed before any export value was read** (`frozen_amendment.json`). The company restated its 2015 figures in 2016. The first rule would have dropped two quarters for that. Now the restated figure is used once it was in print. Scored as first frozen: 15 quarters, 2 won, also skip.
 2. I opened a small script in the scout's folder that printed revenue and order figures for 2023 to 2026. That was not asked for. It is declared in the rules.
 3. Inputs were committed five and a half minutes after the rules, and three minutes after the change to them. The first score was run one minute after the inputs.
-4. In one early report the company also printed its order book one month into the next quarter. That was not named as a guess. It touches one counted quarter.
+4. In its early reports the company also said how its order book stood one month into the next quarter. That was not named as a guess. It touches one counted quarter. *Corrected on 2 January 2027 (review):* this was said in words only, without a size, and in all four reports for 2015. So no guess could be built from it.
 5. Sixteen reports for 2011 to 2014 were downloaded and only used to see where the Stressless line begins.
 6. The order book at the end of 2025 comes from rounded percentages in the yearly report.
 

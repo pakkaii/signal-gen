@@ -1,0 +1,96 @@
+== 1. Rebuild ==
+quarters 38 | counted 17 | simple forecasts 541 with the average of the two hardest | lead 8 to 103 days, middle 18
+forecasts of ours and of the twelve other forms that differ from the tester's by more than 0.1: 0 of 494
+hardest guess: differing by more than 0.1: 0 of 38
+-- measure 1: share of the quarter itself
+  all                             4 of 17, last 8: 2, 10.24% v  5.59%  skip | average of [half avg2, half ya x latest growth | half order book] and [half avg2, half last x season | half order book]
+  without the half order book     7 of 17, last 8: 3, 10.24% v  6.55%  skip | avg2 | other furniture exports
+  nothing from orders at all      7 of 17, last 8: 3, 10.24% v  6.55%  skip | avg2 | other furniture exports
+  past revenue only               6 of 17, last 8: 3, 10.24% v  8.81%  skip | half avg2, half ya x growth4 | none
+  single guess: last             12 of 17, last 8: 5, 10.24% v 12.74%  caution
+  single guess: year ago          7 of 17, last 8: 2, 10.24% v  9.50%  skip
+-- measure 2: share of the average quarter
+  all                             4 of 17, last 8: 2, 10.24% v  5.18%  skip | average of [half avg2, half ya x latest growth | half order book] and [half avg2, half last x season | half order book]
+  without the half order book     7 of 17, last 8: 3, 10.24% v  6.60%  skip | avg2 | other furniture exports
+  nothing from orders at all      7 of 17, last 8: 3, 10.24% v  6.60%  skip | avg2 | other furniture exports
+  past revenue only               6 of 17, last 8: 3, 10.24% v  8.60%  skip | half avg2, half ya x growth4 | none
+  single guess: last             12 of 17, last 8: 5, 10.24% v 12.48%  caution
+  single guess: year ago          7 of 17, last 8: 2, 10.24% v  9.39%  skip
+-- with the usual season (see review.md, mistake 1)
+  measure 1:  5 of 17, last 8: 2, 10.24% v  5.81%  skip | half avg2, half ya x latest growth | half order book
+     nothing from orders:  7 of 17, last 8: 3, 10.24% v  6.55%  skip | avg2 | other furniture exports
+  measure 2:  5 of 17, last 8: 2, 10.24% v  5.41%  skip | half avg2, half ya x latest growth | half order book
+     nothing from orders:  7 of 17, last 8: 3, 10.24% v  6.60%  skip | avg2 | other furniture exports
+
+== 2. Was it in print? ==
+counted quarters whose order book and its year-ago figure were both printed before the forecast day: 17 of 17 | fewest days between 48
+order book is that of the start of the quarter: 15 of 17 | older one used: 2
+forecasts later than the results: 0
+
+== 3. Company figures against the reports ==
+typed figures found somewhere in the reports: 219 of 225 (the rest are worked out from two printed figures)
+
+== 4. Counting ==
+as first frozen, measure 1: 2 of 15 won, skip
+as first frozen, measure 2: 2 of 15 won, skip
+Contract line not added (its move was printed after one forecast day): skip | skip
+leaving out each quarter in turn, hardest picked anew, measure 1: {'skip': 17} | nothing from orders: {'skip': 17}
+leaving out each quarter in turn, hardest picked anew, measure 2: {'skip': 17} | nothing from orders: {'skip': 17}
+2020 to 2023, not counted, all: 10 of 16, last 8: 3,  9.36% v 12.38%  caution (hardest as picked on the counted quarters)
+2020 to 2023, not counted, without the half order book:  8 of 16, last 8: 4,  9.36% v 11.47%  caution (hardest as picked on the counted quarters)
+2020 to 2023, not counted, nothing from orders at all:  8 of 16, last 8: 4,  9.36% v 11.47%  caution (hardest as picked on the counted quarters)
+2020 to 2023, not counted, past revenue only: 13 of 16, last 8: 7,  9.36% v 16.40%  worth building (hardest as picked on the counted quarters)
+
+== 5. Extra simple forecasts of this review ==
+-- measure 1
+  1 working days                                 5 of 17, last 8: 1, 10.24% v  9.21%  skip | ya x growth4
+  2 order book, plain reading                    9 of 17, last 8: 4, 10.24% v 15.03%  caution | half avg2, half ya x growth4
+  2 order book, plain reading, half              6 of 17, last 8: 2, 10.24% v  8.59%  skip | year ago
+  3 order book v three months before             7 of 17, last 8: 3, 10.24% v 11.93%  skip | avg2
+  3 order book v three months before, half       9 of 17, last 8: 4, 10.24% v  8.90%  skip | last
+  4 order book made comparable                   9 of 17, last 8: 4, 10.24% v 14.38%  caution | year ago
+  4 order book made comparable, half             5 of 17, last 8: 2, 10.24% v  5.75%  skip | half avg2, half ya x latest growth
+  5 year ago plus change in kroner              10 of 17, last 8: 4, 10.24% v 12.05%  caution | 
+  6 middle of last four                          9 of 17, last 8: 4, 10.24% v 10.17%  skip | 
+  6 middle of last four, half year ago           8 of 17, last 8: 2, 10.24% v  9.19%  skip | 
+  7 no picking: average of all                   7 of 17, last 8: 2, 10.24% v  7.81%  skip | 
+  7 no picking: middle of all                    7 of 17, last 8: 2, 10.24% v  8.55%  skip | 
+-- measure 2
+  1 working days                                 5 of 17, last 8: 1, 10.24% v  9.28%  skip | ya x growth4
+  2 order book, plain reading                    9 of 17, last 8: 4, 10.24% v 14.61%  caution | half avg2, half ya x growth4
+  2 order book, plain reading, half              6 of 17, last 8: 2, 10.24% v  7.88%  skip | year ago
+  3 order book v three months before             7 of 17, last 8: 3, 10.24% v 11.97%  skip | avg2
+  3 order book v three months before, half       9 of 17, last 8: 4, 10.24% v  8.72%  skip | last
+  4 order book made comparable                   9 of 17, last 8: 4, 10.24% v 14.02%  caution | year ago
+  4 order book made comparable, half             5 of 17, last 8: 2, 10.24% v  5.38%  skip | half avg2, half ya x latest growth
+  5 year ago plus change in kroner              10 of 17, last 8: 4, 10.24% v 12.41%  caution | 
+  6 middle of last four                          9 of 17, last 8: 4, 10.24% v  9.72%  skip | 
+  6 middle of last four, half year ago           8 of 17, last 8: 2, 10.24% v  8.91%  skip | 
+  7 no picking: average of all                   7 of 17, last 8: 2, 10.24% v  7.43%  skip | 
+  7 no picking: middle of all                    7 of 17, last 8: 2, 10.24% v  8.18%  skip | 
+
+== 6. Other forms with exports, fixed beforehand, against each pool ==
+measure 1, all                            better than skip: none | smallest miss: B10 half OURS, half year ago x half order book  8 of 17, last 8: 4,  7.59% v  5.59%  skip
+measure 1, without the half order book    better than skip: none | smallest miss: B10 half OURS, half year ago x half order book  7 of 17, last 8: 5,  7.59% v  6.55%  skip
+measure 1, nothing from orders at all     better than skip: none | smallest miss: B10 half OURS, half year ago x half order book  7 of 17, last 8: 5,  7.59% v  6.55%  skip
+measure 1, past revenue only              better than skip: ['B10 half OURS, half year ago x half order book'] | smallest miss: B10 half OURS, half year ago x half order book 10 of 17, last 8: 5,  7.59% v  8.81%  caution
+measure 2, all                            better than skip: none | smallest miss: B10 half OURS, half year ago x half order book  8 of 17, last 8: 4,  7.12% v  5.18%  skip
+measure 2, without the half order book    better than skip: none | smallest miss: B10 half OURS, half year ago x half order book  7 of 17, last 8: 5,  7.12% v  6.60%  skip
+measure 2, nothing from orders at all     better than skip: none | smallest miss: B10 half OURS, half year ago x half order book  7 of 17, last 8: 5,  7.12% v  6.60%  skip
+measure 2, past revenue only              better than skip: ['B10 half OURS, half year ago x half order book'] | smallest miss: B10 half OURS, half year ago x half order book 10 of 17, last 8: 5,  7.12% v  8.60%  caution
+measure 1, B10 v the same order-book rule without exports:  8 of 17, last 8: 4,  7.59% v  8.59%  skip
+measure 2, B10 v the same order-book rule without exports:  8 of 17, last 8: 4,  7.12% v  7.88%  skip
+
+== 7. Hindsight, hints only ==
+-- measure 1
+  window two months earlier v hardest       3 of 17, last 8: 0, 15.38% v  5.59%  skip
+  half hardest, half OURS v hardest         7 of 17, last 8: 4,  6.37% v  5.59%  skip
+  hardest x half export growth v hardest    6 of 17, last 8: 3,  6.85% v  5.59%  skip
+  line fitted to earlier quarters v hardest  2 of 11, last 8: 2, 14.34% v  3.69%  too few
+  best share of OURS in a blend with the hardest: 23%
+-- measure 2
+  window two months earlier v hardest       3 of 17, last 8: 0, 15.08% v  5.18%  skip
+  half hardest, half OURS v hardest         7 of 17, last 8: 4,  6.08% v  5.18%  skip
+  hardest x half export growth v hardest    6 of 17, last 8: 3,  6.62% v  5.18%  skip
+  line fitted to earlier quarters v hardest  2 of 11, last 8: 2, 13.79% v  3.59%  too few
+  best share of OURS in a blend with the hardest: 23%
