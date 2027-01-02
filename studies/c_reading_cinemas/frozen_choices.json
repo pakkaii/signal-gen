@@ -1,0 +1,31 @@
+{
+ "fixed_on": "2 January 2027, before any revenue of Reading or of a chain was listed or set beside another number",
+ "company": "Reading International (RDI, Nasdaq): cinemas in the United States, Australia and New Zealand",
+ "figure": "Total revenue of the quarter, US dollars, as first filed (data.sec.gov, line Revenues). October to December: the quarter printed in the annual report where there is one, otherwise the year less the newest nine months in print that day",
+ "main_formula": "Revenue a year ago (newest print on the forecast date) x average growth on a year ago of the chains whose results were out x currency step",
+ "forecast_date": "The day after the last chain that reported at least 5 days before Reading's first print. First print = the earliest of Reading's 10-Q or 10-K, its results notice (8-K item 2.02) and its late-filing notice (NT form), US Eastern date",
+ "chains": {
+  "which": "Marcus, Cinemark, AMC. Simple average of those out in time, no weights",
+  "results_day": "The last 8-K with item 2.02 in the 28 days up to the chain's own 10-Q or 10-K, otherwise the filing day. The last one is taken because AMC and Marcus sometimes gave rough early numbers first",
+  "growth": "This quarter over the quarter a year before AS PRINTED IN THE SAME REPORT, same line. October to December: year less nine months on both sides. So accounting changes do not enter",
+  "days": "Marcus closed its quarters on the last Thursday until 2024 and at month end since 2025. Where its two quarters differ by 4 days or more, growth is taken per day",
+  "before_2016": "Marcus's quarters ended in February, May, August and November, so it is not used before January to March 2016",
+  "purchases": "A chain is left out for the quarters in which a purchase of more than a tenth of its size is in this year's figure but not (fully) in last year's: AMC October 2016 to March 2018 (Odeon, Carmike, Nordic), Marcus January 2019 to March 2020 (Movie Tavern). Smaller ones stay in: Starplex by AMC in December 2015, Rave by Cinemark in May 2013. Sizes from memory, to be checked",
+  "cap": "One chain's growth is held between half and double",
+  "missing": "Cinemark has no value in the data file after March 2026: it is left out of the average for the two quarters since. A quarter with no chain out 5 days before is not counted",
+  "hotels_and_abroad": "Marcus's hotels, Cinemark's Latin America and AMC's Europe stay in the growth, because the totals are all that is printed in the file"
+ },
+ "currency_step": "50% US, 42% Australia, 8% New Zealand, fixed for all years (the scout's 53% from a search, rounded to half; the split within from memory). Quarter averages of the ECB's daily rates. To be checked against Reading's own split after the score; the weights will not be changed",
+ "grade_A_rivals": "None uses the chains. Each in two forms, without and with the currency step (every past quarter brought to this quarter's rates): last quarter; year ago; same quarter over two and three years; averages of the last 2, 3, 4, 6, 8; half last quarter and half year ago, or half two years; half year ago and half each average; half two years and half each average; half three years and half the last four; year ago x latest growth, x half of it, x growth of the last four, x half of it; two years x half that growth; last quarter x last year's step; last four x usual season; weighted average; the average and the middle one of all; the average of the two hardest. Reading gives no guidance that is known to us",
+ "hardest": "The smallest average miss on the counted quarters, for each of the two measures (share of the quarter itself; share of the average quarter). The lower grade of the two counts",
+ "bar": "At least 12 quarters outside 2020 to 2023. Worth building: 70% won, 5 of the last 8 and a smaller miss. Caution: miss at least 10% smaller and at least half won, or a worth building that one more lost quarter undoes. Otherwise skip",
+ "grade_B_shorter_forms": "No currency; the first chain out only; the latest only; each chain alone; no cap; no correction for days; purchases kept in; the smallest growth. Shown, never decides",
+ "side_versions": ["ours x how far Reading ran behind or ahead of the chains in the last four quarters", "last quarter x the chains' step since last quarter", "half ours, half the average of the last four"],
+ "counted": "35 quarters by dates alone: 24 from October 2012 to December 2019, 11 from January 2024 to September 2026. Not counted for want of a chain in time: April to September 2012, January to September 2013, July to September 2015, January to March 2019",
+ "closures": "Reading closed and sold cinemas. Nothing is corrected for it: the year-ago figure holds them, for the rivals as for us",
+ "seen_before": {
+  "scout": "Reading, July to September 2026 (about 65.3, up about a quarter) and that 2025 fell in the same season. His rival table was worked out on all 42 quarters, so how hard the simple forecasts are was known. No value of a chain",
+  "tester": "No value opened: dates, line names and filing lists only; the scorer was tried with invented numbers. From general knowledge I have a rough idea of cinema revenue in 2024 and 2025 (AMC and Reading, a few quarters), and that 2023 and mid 2025 were strong and early 2024 and early 2025 weak. It was not looked up",
+  "share_of_last_8": "Not all of the last eight were seen on both sides, so the verdict is not capped for that reason"
+ }
+}
