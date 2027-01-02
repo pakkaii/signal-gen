@@ -59,7 +59,7 @@ def report(t):
     """first 'Revenue' line of the income statement with two amounts: this year, last year"""
     i = max(t.find("CONSOLIDATED INCOME STATEMENT"), 0) or t.upper().find("CONSOLIDATED INCOME STATEMENT")
     for l in t[i:].split("\n"):
-        m = re.match(r"\s*(?:I\.\s*|Including:\s*)?(?:Operating\s+)?[Rr]evenue\b\D*?(?:\s\d{1,2}(?:\(\d+\))?)?\s+(\d[\d,]{6,}(?:\.\d+)?)\s+(\d[\d,]{6,}(?:\.\d+)?)", l)
+        m = re.match(r"\s*(?:I\.\s*|1\.\s*|Including:\s*)?(?:Operating\s+)?[Rr]evenue\b\D*?(?:\s\d{1,2}(?:\(\d+\))?)?\s+(\d[\d,]{6,}(?:\.\d+)?)\s+(\d[\d,]{6,}(?:\.\d+)?)", l)
         if m:
             v = re.findall(r"\d[\d,]{6,}\.\d\d", l)          # older nine-month papers: July-September twice, then nine months twice
             return (num(v[2]), num(v[3])) if len(v) == 4 else (num(m[1]), num(m[2]))

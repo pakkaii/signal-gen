@@ -5,7 +5,7 @@ R, T, P = rd("revenue.csv"), rd("tonnes.csv"), rd("ports.csv"); ok = bad = none 
 for (y, q), x in R.items():                       # the table against the sentence or the summary table
     s = r.text(H / f"data/docs/report_{y}Q{q}.pdf"); v = float(x["ytd"])
     c = [float(a.replace(",", "")) * {"million": 1e6, "thousand": 1e3, "billion": 1e9}[u] for a, u in re.findall(r"RMB\s?([\d,]+(?:\.\d+)?)\s+(million|thousand|billion)", s)]
-    z = [r.num(a) for a in re.findall(r"^\s*Revenue\s+(\d[\d,]{6,}\.\d\d)", s, re.M)] + [r.num(a) for l in re.findall(r"^\s*Revenue\s+\d.*$", s, re.M) for a in re.findall(r"\d[\d,]{6,}\.\d\d", l)]
+    z = [r.num(a) for a in re.findall(r"^\s*Revenue\s+(\d[\d,]{6,}\.\d\d)", s, re.M)] + [r.num(a) for l in re.findall(r"^\s*(?:Operating r|R)evenue\s+\d.*$", s, re.M) for a in re.findall(r"\d[\d,]{6,}\.\d\d", l)]
     hit = any(abs(a / v - 1) < 1e-4 for a in c) or sum(abs(a - v) < 1 for a in z) >= 1
     ok += hit; bad += not hit
     if not hit: print("revenue not found again in words", y, q)
