@@ -1,6 +1,6 @@
 """Hong Kong Land Registry (source: The Land Registry, Hong Kong; its notice allows reuse for non-commercial purposes with the source named).
 24 files, one at a time, 10 s apart. Months after June 2026 are thrown away before anything is saved or shown. Stops at the first refusal.
--> data/lr/*.json (local) and data/registry.csv (local): year, month, and number and value (HK$ million) of agreements"""
+-> data/lr/*.json (local) and data/registry.csv (local): year, month, and number and value (HK$ thousand) of agreements"""
 import csv, json, pathlib, sys
 import net
 H = pathlib.Path(__file__).resolve().parent
