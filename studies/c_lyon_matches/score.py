@@ -10,7 +10,7 @@ if "--clean" in sys.argv:                                  # second view: one-of
     for q_, (a_, l_) in ONE.items():
         LINES[q_]["total"] -= a_
         if l_: LINES[q_][l_] -= a_
-M = [r | {"d": dt.date.fromisoformat(r["date"])} for r in rd("matches.csv")]
+M = [r | {"d": dt.date.fromisoformat(r["date"])} for r in rd("matches.csv") if r["date"] and r["result"]]   # cancelled matches carry no date
 P = {(r["season"], r["comp"], r["item"]): float(r["eur_m"]) for r in rd("prize.csv")}
 G = {r["q"]: float(r["year_goal"]) for r in rd("guidance.csv")}
 def qof(d): return f"{d.year}Q{(d.month - 1) // 3 + 1}"
