@@ -16,7 +16,7 @@ Hong Kong's Land Registry prints how many homes were sold, and for how much, 45 
 
 ## The words
 
-- **Home agency revenue:** commission from selling and letting homes. It is the column "Residential properties" in the company's table by business. It was 75 to 99% of group revenue.
+- **Home agency revenue:** commission the group earns as an estate agent for homes. It is the column "Residential properties" in the company's table by business. It was 75 to 99% of group revenue.
 - **Agreement for sale and purchase:** the contract for a flat. It must be registered, and the Registry counts it about 16 days after signature.
 - **New homes** are sold by developers, **used homes** by anyone else.
 - **Simple forecast:** an easy guess that does not use the Registry's figures for the half being forecast.
@@ -35,7 +35,7 @@ Revenue per dollar of home sales over the last twelve months × home sales of th
 
 ## What the signal is
 
-The signal is the Registry's figures for the half being forecast. "Total property deals" for that half come from the same release, so I did not treat them as a forecast without the signal. This was fixed before scoring. Had they been treated as free knowledge for everybody, the grades would be **caution** and **skip**.
+The signal is the Registry's figures for the half being forecast. "Total property deals" for that half come from the same release, so I did not treat them as a forecast without the signal. This was fixed before scoring. Had they been treated as free knowledge for everybody, the grades would be caution and skip, so the verdict would be **skip**.
 
 ## How solid it is
 
