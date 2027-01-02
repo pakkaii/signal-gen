@@ -1,0 +1,30 @@
+
+proven notices: 10 quarters
+  ours                     miss  10.0% of the average quarter,  10.5% of the quarter; ours nearer in 0
+  last                     miss  46.0% of the average quarter,  41.5% of the quarter; ours nearer in 9
+  year_ago                 miss  31.1% of the average quarter,  36.0% of the quarter; ours nearer in 6
+  average_of_4             miss  37.2% of the average quarter,  42.7% of the quarter; ours nearer in 9
+  half_year_ago_half_4     miss  33.1% of the average quarter,  38.3% of the quarter; ours nearer in 8
+  target_else_average      miss  48.7% of the average quarter,  64.5% of the quarter; ours nearer in 9
+  largest difference from score.py: 0.0048 million zloty
+
+with January to March 2024, notice not proven: 11 quarters
+  ours                     miss   9.1% of the average quarter,   9.5% of the quarter; ours nearer in 0
+  last                     miss  43.9% of the average quarter,  39.9% of the quarter; ours nearer in 10
+  year_ago                 miss  31.2% of the average quarter,  35.7% of the quarter; ours nearer in 7
+  average_of_4             miss  34.3% of the average quarter,  39.5% of the quarter; ours nearer in 10
+  half_year_ago_half_4     miss  31.2% of the average quarter,  36.0% of the quarter; ours nearer in 9
+  target_else_average      miss  44.4% of the average quarter,  59.0% of the quarter; ours nearer in 10
+
+rental-fund contracts (score.py left these out: known contracts in fewer than 90% of the quarters). Where none was known, the same forecast without them:
+  average of last 4 + change in rental-fund contracts                              miss  38.0% of the average quarter,  44.1% of the quarter; ours nearer in 9
+  year ago + change in rental-fund contracts                                       miss  32.8% of the average quarter,  38.5% of the quarter; ours nearer in 8
+  target (even split), else average of last 4, + change in rental-fund contracts   miss  49.8% of the average quarter,  66.1% of the quarter; ours nearer in 8
+  half year ago, half last 4, + change in rental-fund contracts                    miss  34.2% of the average quarter,  40.2% of the quarter; ours nearer in 7
+  ours with the same correction: miss 9.5% and 9.7%
+ours too low in 8 of 10; the largest miss is 33% of the average quarter, the next 20%
+quarters in which none of the simple forecasts was nearer than ours: 2 of 10
+with January to March 2024 (percent): won 9 of 11; a twelfth quarter, if won, makes 10 of 12 = 83% against the same rival (bar 70%)
+with January to March 2024 (scaled): won 7 of 11; a twelfth quarter, if won, makes 8 of 12 = 67% against the same rival (bar 70%)
+proven quarters only (percent): won 7 of 10
+proven quarters only (scaled): won 7 of 10
