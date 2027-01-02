@@ -11,6 +11,7 @@ KEYS = "own_t tr_t own_inc tr_inc aus_inc".split()
 tab = {}
 for r in rd("data/tables.csv"):
     tab[(Q(int(r["year"]), int(r["quarter"])), r["column"])] = {k: float(r[k] or 0) for k in KEYS}
+nytd = {Q(int(r["year"]), int(r["quarter"])): float(r["own_ytd"]) for r in rd("data/notices.csv") if r["own_ytd"]}
 notice = {Q(int(r["year"]), int(r["quarter"])): (float(r["own"]), float(r["total"]) - float(r["own"])) for r in rd("data/notices.csv")}
 yanc = {Q(int(r["year"]), int(r["quarter"])): float(r["price_aud"]) for r in rd("data/yancoal.csv") if r["price_aud"]}
 plan = {int(r["year"]): (float(r["own_plan_kt"]), dt.date.fromisoformat(r["printed"])) for r in rd("data/plan.csv")}
@@ -30,8 +31,15 @@ def minus(a, b):
 
 
 def gap(x, q):
-    n = sum(notice[q])
-    return abs(x["own_t"] + x["tr_t"] - n) / n
+    return abs(x["own_t"] + x["tr_t"] - sum(notice[q])) / sum(notice[q])
+
+
+def footing(q):
+    """frozen_amendment.json: does this paper stand on another footing than the one before? Own coal, seen from the notice's own year to date."""
+    if q not in nytd or q % 4 == 0:
+        return False
+    o = notice[q][0]
+    return abs(nytd[q] - o - tab[(q - 1, "cur")]["own_t"]) > .05 * o or abs(nytd[q] - tab[(q, "cur")]["own_t"]) > .25 * o
 
 
 def known(q, D):
@@ -47,7 +55,7 @@ def known(q, D):
     if not c:
         return None
     P = [minus(c, z) for z in (d, b) if z]
-    if q not in notice:
+    if not footing(q):
         return (P[0], [q]) if P else None
     P.sort(key=lambda x: gap(x, q))
     if P and gap(P[0], q) <= .05:
@@ -172,13 +180,14 @@ def main():
         x = tab[(q, "cur")] if q % 4 == 0 else minus(tab[(q, "cur")], tab[(q - 1, "cur")])
         o = ours(q)
         if not o: print("no base", nm(q)); continue
-        gp = gap(x, q)
+        gp = 1 if footing(q) else 0
         act = x
-        if gp > .05:                                     # only for the extra view: newest footing in print today
+        if gp:                                     # only for the extra view: newest footing in print today
             k = known(q, dt.date(2027, 1, 1)); act = k[0]
         y = q // 4
         lead = (day[("report", q)] - day[("notice", q)]).days
-        rows.append(dict(q=q, act=act["own_inc"] + act["tr_inc"], gap=gp, lead=lead, mid=2020 <= y <= 2023, ok=gp <= .05 and lead >= 5, f=o[0], refs=o[1], yp=o[2], r=rivals(q)))
+        tot = gap(x, q)
+        rows.append(dict(q=q, tot=tot, act=act["own_inc"] + act["tr_inc"], gap=gp, lead=lead, mid=2020 <= y <= 2023, ok=gp <= .05 and lead >= 5, f=o[0], refs=o[1], yp=o[2], r=rivals(q)))
     C = [r for r in rows if r["ok"] and not r["mid"]]
     print("quarters worked out", len(rows), "| counted", len(C), "| left out for footing (all years)", sum(r["gap"] > .05 for r in rows), "| for lead", sum(r["lead"] < 5 for r in rows),
           "| counted with Yancoal's own price", sum(r["yp"] for r in C), "| lead", min(r["lead"] for r in C), "to", max(r["lead"] for r in C), "days")
@@ -214,6 +223,7 @@ def main():
              "counted and 2020 to 2023": [r for r in rows if r["ok"]], "without quarters the scouts saw on both sides": [r for r in C if nm(r["q"]) not in S],
              "without quarters needing a stand-in price": [r for r in C if r["q"] > Q(2016, 1)], "without July to December 2017 (Coal & Allied)": [r for r in C if r["q"] not in (Q(2017, 3), Q(2017, 4))],
              "January-March and July-September": [r for r in C if r["q"] % 2 == 0], "April-June and October-December": [r for r in C if r["q"] % 2],
+             "first wording of the 5% rule (all tonnes)": [r for r in C if r["tot"] <= .05],
              "with the quarters left out for footing or lead": [r for r in rows if not r["mid"]]}
         for t, R in V.items(): line(t, R)
         print(" second question in the same views (ours v last prices x new tonnes)")
@@ -233,7 +243,7 @@ def main():
         w = csv.writer(f); fn = list(C[-1]["f"])
         w.writerow(["quarter", "counted", "lead", "gap", "actual", *fn, "hard1", "hard2", "yancoal_price", "refs"])
         for r in rows:
-            w.writerow([nm(r["q"]), r["ok"] and not r["mid"], r["lead"], round(r["gap"], 4), round(r["act"]), *[round(r["f"].get(n, 0)) for n in fn], *[round(r["r"][h]) for h in hard], r["yp"], len(r["refs"])])
+            w.writerow([nm(r["q"]), r["ok"] and not r["mid"], r["lead"], round(r["tot"], 4), round(r["act"]), *[round(r["f"].get(n, 0)) for n in fn], *[round(r["r"][h]) for h in hard], r["yp"], len(r["refs"])])
 
 
 if __name__ == "__main__":
