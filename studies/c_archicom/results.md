@@ -129,3 +129,18 @@ One main formula was tried. All 37 forecasts were worked out again with separate
 5. `net.py`, which was given to me, was changed so that it waits its turn more fairly and logs press links by number only.
 
 Forecasts of a reported figure, not investment advice.
+
+## Live forecast: October to December 2026
+
+*Set up on 2 January 2027. Nothing is saved yet: the notice is not out.*
+
+- **Forecast:** own flats handed over, without Echo's, x revenue per own flat of the last four reported quarters (0.667 million zloty). This is the exact formula that was tested. `forecast_live.py --check` rebuilds the test and all 37 past forecasts first: 19 values, 0 differ.
+- **To beat:** half of what is left of the company's yearly target, half the average of the last eight quarters (413 million zloty today). Two second lines set our forecast against the hardest guess of the first score (508 million) and against the company's own plan for the quarter.
+- **Where the notice comes from now:** the Warsaw exchange's site refused a request on 28 December, so it is not asked any more. biznesradar.pl has carried the company's notices word for word since September 2026. strefainwestorow.pl carries the press agency's copy on the same day. Both are read by script, 10 seconds apart.
+- **Tried on past notices:** October 2026 stands on both pages, with Echo's flats apart. July and January 2026 stand with that split on strefainwestorow.pl only. Each was up on the day of the notice. The reader got all 18 saved notices and copies right.
+- **When it saves by itself:** only if all flats and Echo's flats stand in one sentence and the year's total fits, or if both pages say the same. Otherwise someone reads the page and types the numbers in.
+- **Saving:** looked for every evening from 5 to 25 January 2027. **Results:** 24 March 2027, by Quartr's calendar.
+- **The figure:** the year as first printed less 1,078.103 million zloty for nine months.
+- **Doubts this time:** the company said in November that two dearer projects were finished in the second half of the year. If many of those flats are in the count, revenue per flat will be higher than ours and the forecast too low. The land sale of April 2025 is no longer in the four-quarter average. On 10 December 2026 Archicom bought a company that owns property in Kraków from Echo for 204 million zloty; that is a purchase, so nothing is added.
+
+The count itself, last quarter's revenue and last year's stay on this computer.

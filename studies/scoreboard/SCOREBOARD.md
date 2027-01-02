@@ -1,21 +1,21 @@
 # Live forecast scoreboard
 
-Built 2026-12-28 by `scoreboard.py`; do not edit by hand. How a win is counted: [RULES.md](RULES.md). These are forecasts of reported figures, not investment advice.
+Built 2027-01-02 by `scoreboard.py`; do not edit by hand. How a win is counted: [RULES.md](RULES.md). These are forecasts of reported figures, not investment advice.
 
 No main forecast has been scored yet.
 
-## Main forecasts (52)
+## Main forecasts (54)
 
 These count toward the joint test and, over time, toward each verdict.
 
 | Company | Figure | Period | Ours | To beat | Reported | Our miss | Its miss | Result | Results due |
 |---|---|---|---|---|---|---|---|---|---|
-| Ryanair | guests (saved late December), m | 2026-12 |  |  (same growth as last month) |  |  |  | not saved yet | about 2027-01-05 |
-| Wizz Air | seats (saved late December), thousand | 2026-12 |  |  (same growth as last month) |  |  |  | not saved yet | about 2027-01-05 |
+| Ryanair | guests (saved late December), m | 2026-12 | 14.52 | 14.50 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
+| Wizz Air | seats (saved late December), thousand | 2026-12 | 7,843 | 8,082 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
 | Eneva | thermal generation, net, GWh | 2026Q4 |  |  (average of the last 4 quarters) |  |  |  | not saved yet | about 2027-01-18 |
 | Adani Power | units sold, billion units | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-01-22 |
 | Canadian Pacific Kansas City | total revenue, C$ m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-01-27 |
-| easyJet | seats flown (saved late December), thousand | 2026Q4 |  |  (average growth of the last 3 quarters) |  |  |  | not saved yet | about 2027-01-28 |
+| easyJet | seats flown (saved late December), thousand | 2026Q4 | 25,620 | 25,857 (average growth of the last 3 quarters) |  |  |  | awaiting results | about 2027-01-28 |
 | Atlas Honda | net sales, PKR m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-01-29 |
 | Great Wall Motor | group revenue, RMB m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-01-30 |
 | USS | auction segment sales, yen m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-02-09 |
@@ -25,7 +25,7 @@ These count toward the joint test and, over time, toward each verdict.
 | Millat Tractors | net sales, PKR m | 2026Q4 |  |  (average of the same quarter 1 and 2 years ago) |  |  |  | not saved yet | about 2027-02-17 |
 | Indus Motor | net sales, PKR m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-02-19 |
 | MARA | bitcoin produced, BTC | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-02-26 |
-| Lufthansa group | flights (saved late December), flights | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-03-05 |
+| Lufthansa group | flights (saved late December), flights | 2026Q4 | 226,202 | 232,667 (a year ago x latest growth) |  |  |  | awaiting results | about 2027-03-05 |
 | Labrador Iron Ore Royalty | revenue (Vale prices), C$ m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-03-10 |
 | Embraer | commercial jet revenue, US$ m | 2026Q4 |  |  (same quarter a year ago) |  |  |  | not saved yet | about 2027-03-11 |
 | Embraer | business jet revenue, US$ m | 2026Q4 |  |  (average of the same quarter 1 and 2 years ago) |  |  |  | not saved yet | about 2027-03-11 |
@@ -62,6 +62,8 @@ These count toward the joint test and, over time, toward each verdict.
 | Genesis Energy | output of its Huntly power station, GWh | 2026Q4 |  |  (line fitted on national coal and gas output over the last 20 quarters) |  |  |  | not saved yet | about 2027-01-21 |
 | Voltalia | electricity made in Brazil, GWh | 2026Q4 |  |  (Rio Grande do Norte's wind output x the mean of three past shares (three quarters), output a year ago (one quarter)) |  |  |  | not saved yet | about 2027-03-04 |
 | CPFL Energia | electricity made by its wind farms, GWh | 2026Q4 |  |  (wind output per megawatt in three states x CPFL's megawatts there x a past share (half the average of the last two quarters of the same half-year, half the share a year ago x its change over four quarters)) |  |  |  | not saved yet | about 2027-03-18 |
+| Archicom | group revenue, PLN m | 2026Q4 |  |  (half of what is left of the company's target of 3,000 to 3,200 flats (cut to own flats, at recent revenue per flat), half the average of the last eight quarters) |  |  |  | not saved yet | about 2027-03-24 |
+| MMG | revenue, July to December, US$ m | 2026H2 |  |  (average of two forecasts at the half-year's new metal prices: last half's revenue, and the same with copper and zinc scaled to what is left of MMG's yearly output plan (September report)) |  |  |  | not saved yet | about 2027-03-02 |
 
 ## Other forecasts
 
@@ -72,11 +74,11 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | CD Projekt | sales of products, PLN thousand | 2026Q3 | 345,332 | 228,068 (average of the last 4 quarters) | 202,756 | 70.3% | 12.5% | **lost** | 2026-11-24 |
 | 11 bit studios | revenue, PLN thousand | 2026Q3 | 48,892 | 32,214 (average of the last 4 quarters) | 35,022 | 39.6% | 8.0% | **lost** | 2026-11-25 |
 | Ryanair | guests (saved 16 December), m | 2026-12 | 14.09 | 14.50 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
-| Wizz Air | passengers (saved late December), thousand | 2026-12 |  |  (same growth as last month) |  |  |  | not saved yet | about 2027-01-05 |
+| Wizz Air | passengers (saved late December), thousand | 2026-12 | 6,588 | 6,424 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
 | Wizz Air | passengers (saved 16 December), thousand | 2026-12 | 6,582 | 6,424 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
 | Wizz Air | seats (saved 16 December), thousand | 2026-12 | 7,835 | 8,082 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
 | Canadian Pacific Kansas City | total revenue (second fuel term), C$ m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-01-27 |
-| easyJet | passengers (saved late December), thousand | 2026Q4 |  |  (average growth of the last 3 quarters) |  |  |  | not saved yet | about 2027-01-28 |
+| easyJet | passengers (saved late December), thousand | 2026Q4 | 22,823 | 23,257 (average growth of the last 3 quarters) |  |  |  | awaiting results | about 2027-01-28 |
 | easyJet | passengers (saved 16 December), thousand | 2026Q4 | 22,752 | 23,257 (average growth of the last 3 quarters) |  |  |  | awaiting results | about 2027-01-28 |
 | easyJet | seats flown (saved 16 December), thousand | 2026Q4 | 25,540 | 25,857 (average growth of the last 3 quarters) |  |  |  | awaiting results | about 2027-01-28 |
 | Orsted | UK offshore generation (accounting share), GWh | 2026Q4 |  |  (average of the same quarter 1 and 2 years ago) |  |  |  | not saved yet | about 2027-02-05 |
@@ -137,6 +139,9 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | TransAlta | output of its Alberta river dams (tested formula, 13 dams), GWh | 2026Q4 |  |  (half: output a year ago + change in all of Alberta's hydropower; half: all of Alberta's hydropower x the share a year ago) |  |  |  | not saved yet | about 2027-02-24 |
 | CPFL Energia | electricity made by its wind farms (ratio of the same quarter a year ago), GWh | 2026Q4 |  |  (wind output per megawatt in three states x CPFL's megawatts there x a past share (half the average of the last two quarters of the same half-year, half the share a year ago x its change over four quarters)) |  |  |  | not saved yet | about 2027-03-18 |
 | CPFL Energia | electricity made by its wind farms (output as counted), GWh | 2026Q4 |  |  (wind output per megawatt in three states x CPFL's megawatts there x a past share (half the average of the last two quarters of the same half-year, half the share a year ago x its change over four quarters)) |  |  |  | not saved yet | about 2027-03-18 |
+| Archicom | group revenue (against the hardest simple forecast of the first score), PLN m | 2026Q4 |  |  (half the company's plan for the quarter (1,100 to 1,300 flats, cut to own flats, at recent revenue per flat), half the average of the last four quarters) |  |  |  | not saved yet | about 2027-03-24 |
+| Archicom | group revenue (against the company's plan alone), PLN m | 2026Q4 |  |  (the company's plan for the quarter, printed 26 May 2026: 1,100 to 1,300 flats, cut to own flats, at recent revenue per flat) |  |  |  | not saved yet | about 2027-03-24 |
+| MMG | revenue, July to December (one ratio for all metals), US$ m | 2026H2 |  |  (average of two forecasts at the half-year's new metal prices: last half's revenue, and the same with copper and zinc scaled to what is left of MMG's yearly output plan (September report)) |  |  |  | not saved yet | about 2027-03-02 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 

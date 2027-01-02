@@ -146,3 +146,18 @@ The tester says no revenue figure was opened before the 15:09 commit. The result
 4. "No revenue opened" is the tester's statement, not something the files prove.
 
 Forecasts of a reported figure, not investment advice.
+
+## Live forecast: July to December 2026
+
+*Set up on 2 January 2027. Nothing is saved yet: the production report and December's prices were not used or not out. The choices are in `frozen_live_rule.json`.*
+
+- **Forecast:** total revenue in US$ million, by the exact formula that was tested. `forecast_live.py --check` rebuilds the test and reads three past reports again (17 values, 0 differ).
+- **Beside it:** the one-ratio sum, which did better in the test (2.4% against 3.0%). It is a second line.
+- **To beat:** the average of last half's revenue and MMG's yearly output plan, both at new prices. The verdict rests on it (8.7%, we won 13 of 19). Plan x market price (8.0%) and two parts plan to one part last half (8.3%) are saved as columns only: a rival found after the score may lower the verdict, never raise it.
+- **When:** the evening the production report is out, 20 January 2027 by MMG's calendar ("subject to change"). Last evening 26 January, because last year a profit notice came on 27 January. **Results:** 2 March 2027 by Quartr's calendar.
+- **Hedges:** the production reports print none, so the main formula supposes none. The interim accounts (page 29) do list hedges open on 30 June 2026 for July to December: 35,600 tonnes of copper and 29,375 tonnes of zinc. A column for information shows the forecast with them. The test never used such lists.
+- **Nickel in Brazil:** not closed by any notice on the exchange's list up to 2 January 2027. The European Commission had to decide by 21 December 2026, and the contract's last date was 31 December. The outcome is unverified. At most eleven days of nickel sales could be missing; they would be left out of every column.
+- **Output plan used (report of 14 October 2026):** Las Bambas 390,000 to 400,000 tonnes of copper, Kinsevere 70,000 to 75,000, Khoemacau 43,000 to 48,000; Dugald River 175,000 to 180,000 tonnes of zinc, Rosebery 32,000 to 37,000. "Upper end" of a range is its upper half, as in the test.
+- **Doubt:** the main formula will be too high if hedge losses go on. In January to June 2026 they were US$126.6 million and it was 6.3% too high.
+
+Forecasts of a reported figure, not investment advice.

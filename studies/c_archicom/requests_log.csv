@@ -104,3 +104,16 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-27T16:10:05+00:00,www.gpw.pl,GET,"https://www.gpw.pl/attachment/Skonsolidowany_Raport_Kwartalny_Grupy_Kapitalowej_Archicom_SA.pdf,20160516_194739_0000329931,20160516",200,5798,,data/gpw/q1_2016.pdf
 2026-12-27T16:13:38+00:00,quartr,CALL,"search_documents: calendar for 2027 in slides from September 2026, company 20725",answered,,,
 2026-12-27T16:14:30+00:00,quartr,CALL,"list_events from December 2026, company 20725",answered,,,
+2027-01-02T04:37:31+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/robots.txt,200,2027,"Sun, 04 Jan 2026 16:12:09 GMT",data/live/proof/si_robots.txt
+2027-01-02T04:37:45+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ARH,1",200,65922,,data/live/proof/ARH_list.html
+2027-01-02T04:37:52+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLARHCM00016,200,150611,"Sat, 02 Jan 2027 04:37:50 GMT",data/live/proof/si_arh.html
+2027-01-02T04:38:04+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20261009/(title removed),200,94463,"Sat, 02 Jan 2027 04:38:02 GMT",data/live/proof/si_20261009.html
+2027-01-02T04:38:15+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20260709/(title removed),200,94430,"Sat, 02 Jan 2027 04:38:14 GMT",data/live/proof/si_20260709.html
+2027-01-02T04:38:27+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLARHCM00016?page=1,200,148216,"Sat, 02 Jan 2027 04:38:21 GMT",data/live/proof/si_arh_p1.html
+2027-01-02T04:38:39+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20260109/(title removed),200,95159,"Sat, 02 Jan 2027 04:38:38 GMT",data/live/proof/si_20260109.html
+2027-01-02T04:38:51+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20260109/(title removed),200,96647,"Sat, 02 Jan 2027 04:38:49 GMT",data/live/proof/si_20260109_opis.html
+2027-01-02T04:41:00+00:00,quartr,CALL,"list_events from November 2026, company 20725",answered,,,
+2027-01-02T04:41:00+00:00,quartr,CALL,"search_documents: revenue in the report for July to September 2026, company 20725",answered,,,
+2027-01-02T04:41:00+00:00,quartr,CALL,"read_document 3945536, pages 14 and 15",answered,,,
+2027-01-02T04:42:23+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ARH,1",200,65918,,data/live/lists/ARH_list_2027-01-02.html
+2027-01-02T04:42:27+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLARHCM00016,200,150611,"Sat, 02 Jan 2027 04:42:24 GMT",data/live/lists/si_list_2027-01-02.html

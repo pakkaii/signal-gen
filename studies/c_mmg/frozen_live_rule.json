@@ -1,0 +1,39 @@
+{
+ "written": "2 January 2027, before MMG's production report for October to December 2026 (due 20 January 2027) and before the World Bank file with December 2026 was opened. It adds to frozen_choices.json and frozen_amendment.json, which stay unchanged.",
+ "figure": "MMG (1208, Hong Kong): total revenue July to December 2026 in US$ million = revenue of the year 2026 as first printed in the annual results, less 4,540.1, the first half as first printed on 11 August 2026. A later change of the first half does not alter this number.",
+ "first_half_revenue": 4540.1,
+ "main": "Column MAIN: the exact formula that was tested (score.py, ours): for copper, zinc, lead, gold and silver, last half's revenue less the hedge results inside it / tonnes sold last half / average price last half x average price this half x tonnes sold this half; molybdenum with the price held. Missed by 3.0% in the test. Last half's tonnes are read from the new report, as in the test.",
+ "second_line": "Column ONE_RATIO: last half's whole revenue x (all tonnes x prices this half / the same last half). Missed by 2.4% in the test and was closer than the main formula in 10 of 19 half-years. It was a shorter form, not the fixed formula, so it stays a second line and never moves the verdict. It carries last half's hedge losses forward by itself.",
+ "benchmark": {
+  "column": "BENCHMARK",
+  "formula": "Average of two forecasts without this half's tonnes: (1) last half's revenue at the new prices; (2) the same with copper and zinc scaled to what is left of MMG's yearly output plan. Plan: September report, middle of the range.",
+  "why": "RULES.md point 4: the benchmark is the hardest simple forecast the study named. This one had the smallest average miss on the frozen list (8.67%) and the verdict rests on it: won 13 of 19, caution.",
+  "not_taken": "Two others missed by a little less, both found after the score: plan x market price (7.98%, column GUIDED_X_MARKET) and two parts plan to one part last half (8.30%, column TWO_PARTS_PLAN). The review fixed beforehand that a rival added later may lower the verdict but never raise it. The first would raise it (won 16 of 19), so it is not the benchmark. The second leaves the verdict at caution (won 12 of 19). Both are saved as columns, without a line of their own."
+ },
+ "guidance_2026": {
+  "source": "production report of 14 October 2026, page 14, table '2026 Guidance Summary', read by eye in the table and in the text on 2 January 2027",
+  "rule": "frozen_amendment.json, point 3: 'upper end' of a range = its upper half. The text says 'approximately 400,000 tonnes' for Las Bambas; the table counts, as in the test.",
+  "used": [["Las Bambas", "copper", 390000, 400000], ["Kinsevere", "copper", 70000, 75000], ["Khoemacau", "copper", 43000, 48000], ["Dugald River", "zinc", 175000, 180000], ["Rosebery", "zinc", 32000, 37000]],
+  "note": "guidance.csv holds only the last two of these for July to December 2026, because its reader skips words. It is an input of the test and stays as it is."
+ },
+ "prices": "World Bank monthly averages (Pink Sheet, monthly file), as in the test: copper, zinc, lead, gold, silver, simple average of the six months. One file for every month: the newest on the saving day; it must hold all of July to December 2026. Nothing is saved if a month is missing (no estimate for December, no other source) or if a price since 2025 differs by more than 2% from the test's file of 2 December 2026.",
+ "hedges": {
+  "main": "As in the test: only hedges published in the production reports, with volume, price and the months they settle in, inside July to December 2026. The reports of June and September 2026 hold none, so today this is nil. If the report of January 2027 prints such a table, its volumes are spread evenly over the named months, price ranges at their middle. Contracts for 2027, and totals without months, count as nothing.",
+  "what_this_means": "The main formula takes last half's hedge losses (126.6) out of the base and then supposes no hedge result at all. If copper stays above MMG's limits it will be too high, as it was for January to June 2026 (6.3%). That is known and not repaired: it is the formula that was tested.",
+  "in_the_accounts_of_30_June_2026": [["copper", "collar", "35600", "11550/13585", "7-12"], ["zinc", "swap", "29375", "3035", "7-12"]],
+  "account_hedges_column": "Column MAIN_ACCOUNT_HEDGES = MAIN + these. The interim results of 11 August 2026 (page 29) list them as open on 30 June 2026, settling from July to December 2026: 35,600 tonnes of copper, lower limit 10,600 to 12,500 and upper limit 11,200 to 15,970 dollars a tonne; 29,375 tonnes of zinc fixed at 3,000 to 3,070. Middle of each range, spread evenly over six months. Hedges made after 30 June are not in it. The test never used the accounts' lists, so this column is for information: no line, no verdict. results.md speaks only of the production reports, which no longer print hedges; the accounts do, every half-year.",
+  "profit_notices": "A hedge loss named in a notice is not used in any column."
+ },
+ "nickel_brazil": {
+  "state_on_2_January_2027": "Not closed, as far as MMG's notices show. Its notice of 3 November 2026: the European Commission had to finish by 21 December 2026 and the contract's last date was moved to 31 December 2026. The exchange's list of MMG's notices, read on 2 January 2027, shows nothing on it after 3 November, neither closing, extension nor end. The outcome is unverified.",
+  "rule": "Nickel is left out of every column and nothing is estimated for it. If it closed between 21 and 31 December 2026, at most eleven days of sales would be missing; the line still counts and the gap is named in the results. If it closed before 21 December 2026, or the report prints nickel among its production tables, nothing is saved and the owner decides."
+ },
+ "mines": "Five: Las Bambas, Kinsevere, Khoemacau, Dugald River, Rosebery. If the report has another mine or lacks one of these, nothing is saved and the owner decides. No notice of a purchase or sale that closed between July 2026 and 2 January 2027 is on the list (titles read, not every notice opened).",
+ "cobalt": "Kinsevere sells a little cobalt again. The reports give tonnes of hydroxide, not payable metal, and the test never read them, so the main formula counts cobalt as nothing (2.6 of 4,540.1 in January to June 2026). Kept.",
+ "first_day": "the evening the production report is out: 20 January 2027 at the earliest by MMG's calendar",
+ "last_day": "26 January 2027. Last year a profit notice came on 27 January. If the report itself is late: three days after its filing, never after 12 February. Results are due on 2 March.",
+ "profit_notice_before_saving": "It has to be opened and read. If it prints revenue for the half or the year, nothing is saved. If not, the forecast may be saved, as in the test (January 2019).",
+ "stop_points": "Two separate readers must agree on every tonnage. Quarters must add up to the year. October to December must equal the year less the nine months of the September report, and earlier quarters must be those of that report; a difference has to be looked at and named. A quarter over three times or under a third of the average of the four before has to be looked at. score.py and review.py must give the same four forecasts. The two forms with tonnes may not be more than 20% apart.",
+ "seen_when_written": "The report of 14 October 2026: text, yearly plan, and the September tables with their digits hidden; its tonnes were read by script for checks only and not shown. Prices for July to December 2026: not looked at. No forecast or part of one was worked out.",
+ "source": "hkexnews.hk by script under the written permission the project owner reported on 21 December 2026 (not seen by us); World Bank, Commodity Price Data (The Pink Sheet)"
+}
