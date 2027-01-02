@@ -103,7 +103,7 @@ One main formula was tried. All 31 forecasts were worked out again with other co
 
 ## Slips
 
-- Only about 20 seconds lie between the commit of the inputs and the first score. The rules ask for real time between them. The rules and scorer were fixed three minutes before the inputs were read.
+- Only about 20 seconds lie between the commit of the inputs and the first score. The rules ask for real time between them. The rules and scorer were committed before any input was opened with its digits showing, about three minutes before the inputs were committed.
 - Before the freeze the scorer was tried once on made-up random numbers, which were then deleted.
 - The percentage for 2011 named above was missing from the frozen list of things seen.
 
