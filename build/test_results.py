@@ -2907,7 +2907,7 @@ NEW_ROWS += [
       "Coal sales are tonnes times price; the company prints the tonnes first and the price follows public prices.",
       "A yearly output plan.",
       "7 to 72; 30 to 72 for the June and December quarters",
-      "Most of the group's sales are coal",
+      "About 64% of group revenue in January to September 2026; about 38% in 2018",
       "2015 on",
       "26 quarters scored outside 2020 to 2023",
       "Quarterly",
