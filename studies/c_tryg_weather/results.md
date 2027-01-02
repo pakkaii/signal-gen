@@ -1,6 +1,17 @@
 # Tryg: weather claims from Danish gusts and rain
 
-**Final word: skip.** *Tested on 2 January 2027. Draft, not yet independently reviewed.*
+**Final word: skip.** *Tested and independently reviewed on 2 January 2027.*
+
+The reviewer rebuilt the index, every forecast and the score with separate code: same numbers. 24 more simple forecasts, listed before they were scored, make the test slightly harder: 0.78 against 0.64 points, 8 of 27 won. Still skip. See `review.md`.
+
+**Corrections, 2 January 2027 (review):**
+
+- **The company's split by quarter was in print earlier than stated.** "Found in full only from April 2025" is wrong. 40% for January to March was printed on [20 April 2023](https://web.quartr.com/m/sources/s72962159109), 20% for July to September on [13 October 2023](https://web.quartr.com/m/sources/s74687891741), all four shares on [23 January 2025](https://web.quartr.com/m/sources/s48918677116). With the right dates that simple forecast still misses by 0.89, and the score does not change.
+- **"Stormy quarters were the worst" is true only beside the simple forecast.** Our own miss was the same, 0.82, in the 9 stormiest and the 9 calmest quarters. The simple forecast was much better in the stormy ones (0.37 against 0.88).
+- **The figure for July to September 2024 holds about 59 of its 178 million kroner from earlier quarters** ([report](https://web.quartr.com/m/sources/s53947520001)). Without them: still skip.
+- **Winter damage is part of the company's line** ("storm, cloudbursts, natural perils and winter"). Our index has no snow or frost. That was decided beforehand, but it is a fourth reason why the formula does less well here.
+- **The first score was saved one second after the inputs were committed,** so in one go, not as a separate later step. The rules were committed about three minutes before the inputs.
+- **Rain days:** the weather office's rain label is one day early (found in the Alm. Brand review), so each quarter's rain includes the first day of the next. Still before the forecast date.
 
 ## Verdict
 
