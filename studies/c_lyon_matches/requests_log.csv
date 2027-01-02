@@ -106,3 +106,15 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2027-01-02T06:13:38+00:00,fr.wikipedia.org,GET,https://fr.wikipedia.org/wiki/Ligue_Europa,200,836778,"Fri, 01 Jan 2027 22:32:27 GMT",data/wiki/fr_main_Ligue_Europa.html
 2027-01-02T06:13:49+00:00,fr.wikipedia.org,GET,https://fr.wikipedia.org/wiki/Ligue_des_champions_de_l%27UEFA_2015-2016,200,1279971,"Fri, 01 Jan 2027 22:39:29 GMT",data/wiki/fr_main_Ligue_des_champions_de_l27UEF.html
 2027-01-02T06:14:00+00:00,fr.wikipedia.org,GET,https://fr.wikipedia.org/wiki/Ligue_Europa_2013-2014,200,1757531,"Fri, 01 Jan 2027 22:36:53 GMT",data/wiki/fr_main_Ligue_Europa_2013-2014.html
+2027-01-02T06:17:13+00:00,Quartr (logged by hand afterwards),CALL,search_companies (1),,,,company's own past figures
+2027-01-02T06:17:13+00:00,Quartr (logged by hand afterwards),CALL,search_companies (2),,,,company's own past figures
+2027-01-02T06:17:13+00:00,Quartr (logged by hand afterwards),CALL,list_documents,,,,company's own past figures
+2027-01-02T06:17:13+00:00,Quartr (logged by hand afterwards),CALL,search_documents,,,,company's own past figures
+2027-01-02T06:17:13+00:00,Quartr (logged by hand afterwards),CALL,read_document 4178295,,,,company's own past figures
+2027-01-02T06:17:13+00:00,Quartr (logged by hand afterwards),CALL,read_document 4178289,,,,company's own past figures
+2027-01-02T06:17:13+00:00,Quartr (logged by hand afterwards),CALL,read_document 4178287,,,,company's own past figures
+2027-01-02T06:17:13+00:00,Quartr (logged by hand afterwards),CALL,read_document 1802240,,,,company's own past figures
+2027-01-02T06:17:13+00:00,Quartr (logged by hand afterwards),CALL,read_document 2038543,,,,company's own past figures
+2027-01-02T06:17:13+00:00,Quartr (logged by hand afterwards),CALL,read_document 4178299,,,,company's own past figures
+2027-01-02T06:17:13+00:00,Quartr (logged by hand afterwards),CALL,read_document 4178303,,,,company's own past figures
+2027-01-02T06:17:13+00:00,Quartr (logged by hand afterwards),CALL,read_document 143913,,,,company's own past figures
