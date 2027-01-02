@@ -9,3 +9,13 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2027-01-02T11:34:13+00:00,arendalsfoss-site.files.svdcdn.com,GET,https://arendalsfoss-site.files.svdcdn.com/production/website/documents/AFK-Kvartalsrapport-Q1-2019.pdf,200,836163,"Mon, 13 Nov 2023 09:50:30 GMT",data/pap/Q1-2019.pdf
 2027-01-02T11:34:24+00:00,arendalsfoss-site.files.svdcdn.com,GET,https://arendalsfoss-site.files.svdcdn.com/production/website/documents/AFK-Kvartalsrapport-Q2-2019.pdf,200,1481328,"Mon, 13 Nov 2023 09:49:30 GMT",data/pap/Q2-2019.pdf
 2027-01-02T11:34:34+00:00,arendalsfoss-site.files.svdcdn.com,GET,https://arendalsfoss-site.files.svdcdn.com/production/website/documents/AFK-Kvartalsrapport-Q3-2019.pdf,200,1114965,"Mon, 13 Nov 2023 09:49:31 GMT",data/pap/Q3-2019.pdf
+2027-01-02T11:36:19+00:00,api.nve.no,GET,https://api.nve.no/robots.txt,404,3000,,
+2027-01-02T11:36:30+00:00,api.nve.no,GET,https://api.nve.no/,200,9164,,data/list/api_nve.html
+2027-01-02T11:36:41+00:00,api.nve.no,GET,https://api.nve.no/terms-of-use,200,7168,,data/list/api_terms.html
+2027-01-02T11:37:06+00:00,api.nve.no,GET,https://api.nve.no/doc,200,21651,,data/list/api_doc.html
+2027-01-02T11:37:19+00:00,api.nve.no,GET,https://api.nve.no/doc/vannkraftdatabase/,200,51740,,data/list/doc_vannkraftdatabase.html
+2027-01-02T11:37:30+00:00,api.nve.no,GET,https://api.nve.no/doc/magasinstatistikk/,200,15045,,data/list/doc_magasinstatistikk.html
+2027-01-02T11:37:41+00:00,api.nve.no,GET,https://api.nve.no/doc/vassmagasinstatistikk/,200,21650,,data/list/doc_vassmagasinstatistikk.html
+2027-01-02T11:37:53+00:00,api.nve.no,GET,https://api.nve.no/web/Powerplant/GetHydroPowerPlantsInOperation,200,2001851,,data/list/plants.json
+2027-01-02T11:37:54+00:00,biapi.nve.no,GET,https://biapi.nve.no/robots.txt,404,0,,
+2027-01-02T11:38:06+00:00,biapi.nve.no,GET,https://biapi.nve.no/magasinstatistikk/swagger/v1/swagger.json,200,7187,,data/list/biapi.json

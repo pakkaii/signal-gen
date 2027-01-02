@@ -1,0 +1,45 @@
+{
+ "written": "2 January 2027, before any river flow, reservoir, zone output or hourly price value was downloaded, and before any hydropower revenue of 2017 to 2019 was read with its digits showing",
+ "figure": "Quarterly 'revenue and other income' of AFK Vannkraft (in 2018 and 2019: 'Driftsinntekter' of AFK Kraftproduksjon, in Norwegian), million kroner, first print. 2017 from the year-ago columns of 2018. First quarters of 2017 and 2018 = half-year less second quarter.",
+ "signal": "River flow at the gauge Rygene total (NVE 19.127.0, 'Vannføring', version 1). This single thing is the signal. The power price is public and free to the rivals.",
+ "main_form": "F = revenue a year ago x V(this quarter) / V(same quarter a year ago). V = sum over all hours of [energy the two plants can make from the river] x [day-ahead price NO2, euro, same hour] x [euro in kroner, ECB, that day, last known rate on days without one]. Nothing is fitted.",
+ "energy": {
+  "formula": "kWh in an hour = 3600 x (0.146 x min(s x Q, 124) + 0.0247 x min(s x Q, 140) x a)",
+  "turbine_limits": "NVE's public list of hydropower plants in operation (api.nve.no, licence NLOD): Bøylefoss takes at most 124 m3/s and makes 0.146 kWh per m3; Flatenfoss 140 m3/s and 0.0247 kWh per m3",
+  "s": 0.868,
+  "s_why": "The gauge lies below other plants and side streams. Catchment at Nelaug, the lake just above both plants, 3426.747 km2, divided by 3946.203 km2 at Rygene, both from NVE's station list. Taken as constant.",
+  "a": "Flatenfoss at work: 1 normally; 0.5 for all of October to December 2025 (the report of 7 November 2025 says one of its turbines is being rehabilitated; no dates); 0 from 16 May to 15 November 2026 (the report of 13 February 2026: dam work 'from mid Q2 to mid Q4'). Both were in print on the forecast days. Used also where such a quarter is the base.",
+  "negative_prices": "used as they are"
+ },
+ "hour_rule": "Quarters by Norwegian clock time. A missing hour of flow takes that day's daily value; a missing day is filled in a straight line between its neighbours if no more than 5 days; a quarter with more than 10% of hours filled is flagged and not counted. A missing price hour takes the day's average.",
+ "forecast_day": "5th day after the quarter. Flow, price and euro rate are then complete.",
+ "idea_parts": "All parts of the scouts' formula are kept: year ago, cap, hourly price, euro rate. Added: the plants' own energy per m3, the area share and the downtime rule.",
+ "counted": "January to September 2018, January to September 2019, January 2024 to September 2026 = 17, if each has its figure, base, flow and price, a lead of at least 5 days and no flag. Fewer than 12: too few periods to judge. 2022 and 2023 shown apart with daily prices.",
+ "one_off_rule": "The line is taken as printed. A quarter is flagged and not counted if its own report names a single item (compensation, sale of property or a right, insurance) worth 5% or more of the line, or a purchase, sale or first-time inclusion of a plant worth 5% or more. Kilandsfoss (in operation July 2026, jointly owned, a separate company, 38 GWh in a full year) is flagged only if the report says it is in the line at 5% or more. A base quarter with such an item is corrected by that item if its size is printed, otherwise the quarter it serves is flagged. Cost-price power for municipalities: no figure found; a constant share cancels in the ratio.",
+ "restated": "First print always, except that a year-ago figure restated by 5% or more in a paper in print on the forecast day replaces it.",
+ "rivals_grade_A": {
+  "rule": "None uses the river flow of the quarter being forecast. Price, euro rate, reservoirs, zone output and river flow of EARLIER quarters are allowed.",
+  "singles": "last quarter; averages of the last 2, 3, 4, 6, 8 (those in print); year ago; same quarter of 2 and of 3 years; year ago x latest growth; last x last year's season",
+  "mixes": "half of each of the first six with half of each of the other five",
+  "moved_by": "nothing; average price in kroner (plain average over days); half of that move; normal water (average capped energy of the same quarter in the 10 years before, against the base quarter's own); normal water x price; average reservoir filling of NO2 in the quarter, alone and x price; filling at the start of the quarter, alone and x price; river of the quarter before x price; hydropower output of zone NO2 x price (Statistics Norway table 14093, from 2020; for 2018 and 2019 price only). Each past quarter is divided by its own value of the mover before averaging.",
+  "pooled": "sum of revenue of the last 4 (8) divided by the sum of the mover over the same quarters, x the mover now, for price, normal water x price and zone output x price",
+  "company_words": "The outlook gives a number only where it says revenue will be 'in line with' the year before. In print on the forecast day: one quarter of 2019 (taken out before publishing, 2 January 2027), October to December 2025 (report of November 2025), January to March 2026 (report of February 2026). Reading: last year's total less what is already printed this year, split over the remaining quarters as last year. In all other counted quarters the papers say only 'higher', 'lower' or 'somewhat', or were not found (first and second quarter of 2018, first quarter of 2019); there the simple forecast itself stands. Alone and half-and-half, with every single and mix, as it is and moved by price.",
+  "timing_note": "Zone output and the last reservoir week may be printed after the forecast day. They are given to the rivals all the same; the hardest without them is shown too.",
+  "two_hardest": "average of the two hardest with different movers or bases",
+  "hardest": "smallest average miss on the counted quarters, separately for each measure"
+ },
+ "grade_B_shorter_forms": "B1 daily instead of hourly; B2 quarter averages of capped energy and of price; B3 flow alone (year ago x energy); B4 price alone (also among the rivals); B5 no turbine limit; B6 euro, no kroner; B7 no area share; B8 Bøylefoss only; B9 no downtime rule; B10 last quarter instead of year ago; B11 half B10, half main; B12 last four quarters pooled; B13 no base at all: V itself; B14 half of the move. They do not change the verdict.",
+ "measures": "(1) average of miss / the quarter's own figure; (2) sum of misses / sum of figures. The lower word counts.",
+ "bar": "At least 70% won, at least 5 of the last 8 and a smaller miss = worth building, unless one flipped win loses it (then caution). Miss at least 10% smaller and at least half won = caution. Otherwise skip. Fewer than 12 counted: too few.",
+ "cap": "Brief R15, rule 3: if all of the last 8 were seen on both sides, 'caution' is the most. The river flow was not seen by anyone here. But the scouts saw revenue beside the company's own output and price, and zone output and price, for all 11 recent quarters, and output is what the flow stands for. So the cap is applied: the most this test can give is 'caution'. The word without the cap is printed too.",
+ "seen": {
+  "revenue": "All 11 quarters January 2024 to September 2026 (from the scouts' notes, by me too). One report page (July to September 2025) opened for its wording: revenue, output and price of that quarter and a year earlier. 2023, 2022 and 2021: none by me.",
+  "2017_2019": "No hydropower revenue. By accident: output of July to September 2019 (one number, taken out before publishing, 2 January 2027: private-use paper), in one line of a file. In words: whether revenue rose or fell in four quarters (taken out before publishing, 2 January 2027: private-use paper). Group revenue of a few quarters in search extracts.",
+  "flow": "none",
+  "price": "the scouts saw monthly NO2 prices of 2016, 2018 and 2024 to 2026; as a language model I know roughly that they were calm in 2018 and 2019",
+  "zone": "zone output by month 2024 to 2026 and its use as a rival (scouts)"
+ },
+ "not_used": "October to December 2026 is not reported: no forecast is worked out, no flow or price of it is used.",
+ "publication": "No figure, forecast or signed miss by quarter in tracked files; no score without one named quarter.",
+ "missing_quarters": "The fourth quarters of 2017 and 2019 were not found. Where a simple forecast or a shorter form needs the last quarter and it is missing, the newest quarter in print stands in; averages take the quarters that exist. Quarters of 2017 and the first and fourth of 2018 come from later papers; they are treated as printed within 60 days of their end."
+}
