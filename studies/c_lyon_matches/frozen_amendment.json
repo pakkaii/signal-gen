@@ -1,0 +1,13 @@
+{
+ "written": "after the rule, before any score; figures and match rows were on screen by then, no forecast had been worked out",
+ "1_gaps": "five half-years were found only whole (July to December 2013, 2014, 2019 and 2021; October 2017 to March 2018) and January to June 2017 was not found at all. Their quarters are no targets and give no year-ago base. In averages and 'last quarter' half the half-year stands for each of its quarters; a missing quarter is left out of the average; a rival that cannot be worked out falls back to year ago",
+ "2_targets": "every printed quarter from July 2014 whose year-ago quarter has printed lines. The frozen demand that all eight quarters before be on file is dropped (it would leave about ten)",
+ "3_k": "season totals of the UEFA line (season_uefa.csv) instead of the sum of four quarters; same number, fewer gaps",
+ "4_prize_list": "no list for 2013/14 (Europa League) and 2015/16 (Champions League) in an allowed place: the nearest opened list of the same competition (2016/17) stands in",
+ "5_one_offs": "the company named money from outside the normal business: 16.5 (July to September 2022), 23.5 (April to June 2023) and 50.0 (April to June 2024) from the league's sale of a share to the fund CVC, 26.9 (January to March 2024) for a brand licence to the women's team. The frozen figure is the printed one and stays the main view. Second view: taken out of both sides. The lower word counts",
+ "6_estimate": "April to June 2014: split between European ticketing and UEFA money estimated (cum.csv)",
+ "7_guidance": "no goal in the opened notices pins a quarter: G equals year ago",
+ "8_abandoned": "a match broken off and replayed counts on the day of the replay",
+ "9_not_done": "2026Q3 (July to September 2026): notice not found within about 60 requests; the scout's press total is not used",
+ "10_comparatives": "about half of the printed figures are comparatives from the notice one year later (cum.csv, column first_print)"
+}
