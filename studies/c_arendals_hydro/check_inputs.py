@@ -1,5 +1,4 @@
 """Checks the inputs before the score. Nothing here sets a river or price value beside the company's revenue."""
-# The printed yearly revenues and prices typed here taken out before publishing, 2 January 2027: private-use paper
 import csv, datetime as dt, sys
 import score as s
 sys.stdout.reconfigure(encoding="utf-8"); mean = s.mean
@@ -24,7 +23,7 @@ yr = [sum(s.E(q, stop=False) for q in range(y * 4, y * 4 + 4)) for y in range(20
 print("energy by the formula, average year 2007 to 2025:", round(mean(yr)), "GWh; NVE's normal 1991 to 2020 for both plants: 489 GWh")
 print("share of days at the limit of Bøylefoss:", f"{100 * mean([s.SHARE * s.QD[d] >= 124 for d in D if d in s.QD]):.0f}%")
 R = {y: [s.REV[q][0] for q in range(y * 4, y * 4 + 4) if q in s.REV] for y in range(2017, 2027)}
-for y, t in (): print("quarters of", y, "against the printed year: gap", round(sum(R[y]) - t))
-pr = {}
+for y, t in [(int(r["year"]), float(r["revenue"])) for r in s.rd("data/printed_years.csv")]: print("quarters of", y, "against the printed year: gap", round(sum(R[y]) - t))
+pr = {r["quarter"]: float(r["eur"]) for r in s.rd("data/printed_prices.csv")}
 print("average NO2 price against the company's printed one, 13 quarters: largest gap", round(max(abs(s.PE(s.ix(k)) - v) for k, v in pr.items()), 2), "euro")
 print("reservoir weeks", len(s.RD), min(s.RD), max(s.RD), "| filling", min(s.RD.values()), max(s.RD.values()), "| zone months", len(s.ZM))
