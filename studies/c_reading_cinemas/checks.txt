@@ -1,0 +1,42 @@
+1. First score again
+  as scored                                                    percent  n=35 won 19 last8 6 ours 6.8% hardest 7.3% (half three years, half average of last 4) -> skip
+  as scored                                                    scaled   n=35 won 19 last8 6 ours 6.7% hardest 7.2% (half three years, half average of last 4) -> skip
+
+2. All forecasts worked out again from the two input lists, with separate code
+  35 forecasts, 0 differ by more than 0.01 million
+
+3. Against every named simple forecast alone (share of the quarter itself)
+   Counter({'caution': 60, 'skip': 5}) of 65
+
+4. Leaving out one quarter, and two
+   one: Counter({'skip': 30, 'caution': 5}) ['2014Q3', '2017Q3', '2019Q2', '2019Q3', '2025Q4']
+
+5. Other weights for Australia and New Zealand (half in the rules)
+  abroad 0%                                                    percent  n=35 won 20 last8 7 ours 7.0% hardest 7.3% (average of the two hardest (half three years, half average of last 4; ) -> skip
+  abroad 0%                                                    scaled   n=35 won 20 last8 7 ours 6.9% hardest 7.2% (average of the two hardest (half three years, half average of last 4; ) -> skip
+  abroad 40%                                                   percent  n=35 won 19 last8 6 ours 6.7% hardest 7.3% (half three years, half average of last 4) -> skip
+  abroad 40%                                                   scaled   n=35 won 19 last8 6 ours 6.7% hardest 7.2% (half three years, half average of last 4) -> skip
+  abroad 60%                                                   percent  n=35 won 18 last8 6 ours 7.0% hardest 7.3% (half three years, half average of last 4) -> skip
+  abroad 60%                                                   scaled   n=35 won 18 last8 6 ours 6.9% hardest 7.2% (half three years, half average of last 4) -> skip
+
+6. Marcus also left out while the Wehrenberg cinemas (bought December 2016) lift its growth
+  Marcus out October 2016 to December 2017                     percent  n=33 won 20 last8 6 ours 6.1% hardest 7.6% (half three years, half average of last 4) -> caution
+  Marcus out October 2016 to December 2017                     scaled   n=33 won 20 last8 6 ours 6.0% hardest 7.4% (half three years, half average of last 4) -> caution
+   -> caution
+   quarters lost: ['2017Q2', '2017Q3']
+  Marcus out January to December 2017                          percent  n=33 won 20 last8 6 ours 6.2% hardest 7.6% (half three years, half average of last 4) -> caution
+  Marcus out January to December 2017                          scaled   n=33 won 20 last8 6 ours 6.1% hardest 7.4% (half three years, half average of last 4) -> caution
+   -> caution
+   quarters lost: ['2017Q2', '2017Q3']
+     side 1: ours x Reading's gap to the chains, last four qua percent  n=33 won 20 last8 6 ours 6.2% hardest 7.6% (half three years, half average of last 4) -> caution
+     side 1: ours x Reading's gap to the chains, last four qua scaled   n=33 won 20 last8 6 ours 6.2% hardest 7.4% (half three years, half average of last 4) -> caution
+     side 2: last quarter x the chains' step since last quarte percent  n=32 won 17 last8 5 ours 5.6% hardest 7.6% (half three years, half average of last 4) -> caution
+     side 2: last quarter x the chains' step since last quarte scaled   n=32 won 17 last8 5 ours 5.3% hardest 7.5% (half three years, half average of last 4) -> caution
+     side 3: half ours, half average of last 4                 percent  n=33 won 20 last8 5 ours 6.0% hardest 7.6% (half three years, half average of last 4) -> caution
+     side 3: half ours, half average of last 4                 scaled   n=33 won 20 last8 5 ours 5.6% hardest 7.4% (half three years, half average of last 4) -> caution
+   leaving out one quarter: Counter({'caution': 33})
+
+7. Way of missing, and the quarters that moved most on a year ago
+   up to 2019: +1.5%; since 2024: +4.7%; within 5%: 14 of 35, within 10%: 26
+   12 largest moves: ours 7.1%, hardest 11.4%, year ago 17.8%; ours closer than the hardest in 9
+   right direction against a year ago: 27 of 35; since 2024: 10 of 11

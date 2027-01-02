@@ -10,3 +10,6 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2027-01-02T05:51:15+00:00,quartr,CALL,"read document 3669608 page 1 (AMC, second quarter 2026 notice)",answered,,,
 2027-01-02T05:51:23+00:00,quartr,CALL,"read document 105135 page 1 (AMC, first quarter 2019 notice)",answered,,,
 2027-01-02T05:51:35+00:00,quartr,CALL,"read document 1923371 page 1 (Marcus, first quarter 2025 notice)",answered,,,
+2027-01-02T05:53:00+00:00,quartr,CALL,search documents Marcus Wehrenberg (after the score),answered,,,
+2027-01-02T05:53:00+00:00,quartr,CALL,"read document 277849 page 34 (Marcus annual report 2016, after the score)",answered,,,
+2027-01-02T05:53:00+00:00,quartr,CALL,search documents Reading split by country (after the score),answered,,,
