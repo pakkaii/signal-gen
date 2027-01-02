@@ -1,5 +1,5 @@
 """Hong Kong Land Registry (source: The Land Registry, Hong Kong; its notice allows reuse for non-commercial purposes with the source named).
-12 files at most, one at a time, 10 s apart. Months after June 2026 are thrown away before anything is saved or shown. Stops at the first refusal.
+24 files, one at a time, 10 s apart. Months after June 2026 are thrown away before anything is saved or shown. Stops at the first refusal.
 -> data/lr/*.json (local) and data/registry.csv (local): year, month, and number and value (HK$ million) of agreements"""
 import csv, json, pathlib, sys
 import net
@@ -20,11 +20,11 @@ def month(r):
 
 
 out = {}
-for d, n in F:
-    p = H / f"data/lr/{n}.json"
+for (d, n), t1 in [(f, t) for t in ("t1", "t2") for f in F]:      # t1 numbers, t2 values
+    p = H / f"data/lr/{n}{'' if t1 == 't1' else '_t2'}.json"
     if not p.exists():
-        s, h, b = net.fetch(B + d + "/" + n + "/t1.json")
-        print(n, s, len(b), flush=True)
+        s, h, b = net.fetch(B + d + "/" + n + f"/{t1}.json")
+        print(n, t1, s, len(b), flush=True)
         if s != 200: sys.exit("refused: stop")
         L = [r for r in json.loads(b.decode("utf-8-sig")) if str(r["Year"]).strip().isdigit() and month(r) and (int(r["Year"]), month(r)) <= (2026, 6)]
         p.write_text(json.dumps(L), encoding="utf-8")
