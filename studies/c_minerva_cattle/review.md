@@ -22,7 +22,7 @@
 ## What was rebuilt
 Both files were read with new code, the weekly PDF by position on the page. All 54 simple forecasts, both measures, the national-total check, 2020 to 2023 and revenue agree with the first score to the decimals shown. The Paraguayan side table was not rebuilt; it carries no verdict.
 
-My 34 extra simple forecasts were listed in commit 5166915 before scoring. I had then already seen both sides by quarter on screen. The best of them lowers the hardest miss for heads from 12.9% to 11.4%, and for revenue from 13.8% to 12.9%. No word changes.
+My 34 extra simple forecasts were listed in commit 36b8f8a before scoring (5166915 until the branch was rewritten at 20:47; same contents). I had then already seen both sides by quarter on screen. The best of them lowers the hardest miss for heads from 12.9% to 11.4%, and for revenue from 13.8% to 12.9%. No word changes.
 
 ## Can a match this exact be real?
 Yes. I found no mix-up.
