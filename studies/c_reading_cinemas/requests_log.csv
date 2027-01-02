@@ -1,3 +1,12 @@
 utc_time,host,method,url,status,bytes,last_modified,saved_as
 2027-01-02T05:46:23+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000716634-submissions-001.json,200,104879,,data/sub_rdi_old.json
 2027-01-02T05:46:34+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001411579-submissions-001.json,200,58555,,data/sub_amc_old.json
+2027-01-02T05:50:59+00:00,quartr,CALL,search company Marcus,answered,,,
+2027-01-02T05:51:00+00:00,quartr,CALL,list Marcus results notices (dates),answered,,,
+2027-01-02T05:51:00+00:00,quartr,CALL,"read document 1855325 (Marcus, fourth quarter 2024 notice)",answered,,,
+2027-01-02T05:51:10+00:00,quartr,CALL,search company AMC,answered,,,
+2027-01-02T05:51:10+00:00,quartr,CALL,list AMC results notices (dates),answered,,,
+2027-01-02T05:51:10+00:00,quartr,CALL,"read document 2909740 pages 1-2 (AMC, fourth quarter 2025 notice)",answered,,,
+2027-01-02T05:51:15+00:00,quartr,CALL,"read document 3669608 page 1 (AMC, second quarter 2026 notice)",answered,,,
+2027-01-02T05:51:23+00:00,quartr,CALL,"read document 105135 page 1 (AMC, first quarter 2019 notice)",answered,,,
+2027-01-02T05:51:35+00:00,quartr,CALL,"read document 1923371 page 1 (Marcus, first quarter 2025 notice)",answered,,,
