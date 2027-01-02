@@ -1,0 +1,15 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2027-01-02T04:37:10+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,1",200,63524,,data/lists/MUR_1.html
+2027-01-02T04:37:22+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,2",200,63290,,data/lists/MUR_2.html
+2027-01-02T04:37:34+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,3",200,72214,,data/lists/MUR_3.html
+2027-01-02T04:37:51+00:00,quartr,CALL,search_companies Murapol (number 20755),answered,,,
+2027-01-02T04:37:51+00:00,quartr,CALL,list_events company 20755 (dates and document numbers only),answered,,,
+2027-01-02T04:37:57+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,4",200,68046,,data/lists/MUR_4.html
+2027-01-02T04:38:08+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,5",200,61296,,data/lists/MUR_5.html
+2027-01-02T04:38:19+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,6",200,60256,,data/lists/MUR_6.html
+2027-01-02T04:38:31+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,7",200,60025,,data/lists/MUR_7.html
+2027-01-02T04:38:42+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,8",200,60366,,data/lists/MUR_8.html
+2027-01-02T04:38:53+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,9",200,60420,,data/lists/MUR_9.html
+2027-01-02T04:39:05+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,10",200,60730,,data/lists/MUR_10.html
+2027-01-02T04:39:16+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,11",200,53026,,data/lists/MUR_11.html
+2027-01-02T04:39:48+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/157483,200,88000,,data/art/a_157483.html
