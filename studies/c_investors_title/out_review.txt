@@ -1,0 +1,152 @@
+1. REBUILD
+forecasts possible 46, counted 31, both rivals 24, lead 5 to 15, middle 11
+premiums that differ from the tester's list: [] | first day out that differs: [('2020Q4', '2021-02-16', '2021-02-15')]
+rivals' money or results day that differs: [] of 128
+our forecasts that differ from out_first.txt by more than 0.006 million: [] of 46
+
+Main formula, every simple forecast
+   share of the quarter itself : 9.08% v 7.36%, closer in 12 of 31, last 8: 1 -> skip   | hardest of 217: half last half year ago ~half homes
+   share of the average quarter: 9.57% v 6.76%, closer in 11 of 30, last 8: 2 -> skip   | hardest of 217: average of [half last half year ago ~half homes] and [last x usual step ~homes of 4 states]
+   word: skip
+
+2. Main formula, WITHOUT every forecast that uses Redfin
+   share of the quarter itself : 9.08% v 7.82%, closer in 16 of 31, last 8: 2 -> skip   | hardest of 147: half two years half last 4 x half rivals' growth before
+   share of the average quarter: 9.37% v 6.67%, closer in 9 of 31, last 8: 2 -> skip   | hardest of 147: average of [half two years half last 4 x half rivals' growth before] and [last x usual step ~bond 10]
+   word: skip
+
+   the same, with two fitted rules on the bond rate alone put in their place (mine)
+   share of the quarter itself : 9.08% v 7.82%, closer in 16 of 31, last 8: 2 -> skip   | hardest of 149: half two years half last 4 x half rivals' growth before
+   share of the average quarter: 9.37% v 6.67%, closer in 9 of 31, last 8: 2 -> skip   | hardest of 149: average of [half two years half last 4 x half rivals' growth before] and [last x usual step ~bond 10]
+   word: skip
+
+   own past only
+   share of the quarter itself : 9.08% v 8.04%, closer in 13 of 31, last 8: 2 -> skip   | hardest of 31: average of [last x usual step] and [average of all own]
+   share of the average quarter: 9.37% v 7.99%, closer in 13 of 31, last 8: 2 -> skip   | hardest of 31: average of [last x usual step] and [average of all own]
+   word: skip
+
+   word when one quarter is left out, with Redfin: {'skip': 31}
+
+   word when one quarter is left out, without Redfin: {'skip': 31}
+
+   without Redfin, up to 2019
+   share of the quarter itself : 8.49% v 6.29%, closer in 7 of 20, last 8: 2 -> skip   | hardest of 147: average of [year ago x half rivals' growth before] and [last x usual step ~bond 10]
+   share of the average quarter: 8.22% v 6.21%, closer in 7 of 20, last 8: 2 -> skip   | hardest of 147: average of [last x usual step ~bond 10] and [year ago x half rivals' growth before]
+   word: skip
+
+   without Redfin, 2020 to 2023 (not counted)
+   share of the quarter itself : 6.99% v 9.97%, closer in 6 of 11, last 8: 6 -> too few   | hardest of 147: half two years half last 8 x rivals' growth before
+   share of the average quarter: 6.26% v 8.56%, closer in 6 of 11, last 8: 6 -> too few   | hardest of 147: half two years half last 8 x rivals' growth before
+   word: too few
+
+
+3. SIDE VERSION: last quarter x the rivals' step since last quarter (fixed beforehand, cannot set the word)
+
+every simple forecast
+   share of the quarter itself : 6.44% v 7.36%, closer in 18 of 31, last 8: 4 -> caution   | hardest of 217: half last half year ago ~half homes
+   share of the average quarter: 6.29% v 6.76%, closer in 16 of 30, last 8: 4 -> skip   | hardest of 217: average of [half last half year ago ~half homes] and [last x usual step ~homes of 4 states]
+   word: skip
+
+WITHOUT Redfin
+   share of the quarter itself : 6.44% v 7.82%, closer in 19 of 31, last 8: 4 -> caution   | hardest of 147: half two years half last 4 x half rivals' growth before
+   share of the average quarter: 6.26% v 6.67%, closer in 13 of 31, last 8: 4 -> skip   | hardest of 147: average of [half two years half last 4 x half rivals' growth before] and [last x usual step ~bond 10]
+   word: skip
+
+without Redfin, seasonal rivals of its own added (mine, later)
+   share of the quarter itself : 6.44% v 7.46%, closer in 19 of 31, last 8: 5 -> caution   | hardest of 156: average of [last x rivals' usual step ~bond 10] and [last x half own, half rivals' usual step ~bond 10]
+   share of the average quarter: 6.26% v 6.67%, closer in 13 of 31, last 8: 4 -> skip   | hardest of 156: average of [half two years half last 4 x half rivals' growth before] and [last x usual step ~bond 10]
+   word: skip
+
+without Redfin, single forecasts only (the average of the two hardest left aside)
+   share of the quarter itself : 6.44% v 7.82%, closer in 19 of 31, last 8: 4 -> caution   | hardest of 147: half two years half last 4 x half rivals' growth before
+   share of the average quarter: 6.26% v 7.81%, closer in 19 of 31, last 8: 4 -> caution   | hardest of 147: half two years half last 4 x half rivals' growth before
+   word: caution
+
+with Redfin, single forecasts only
+   share of the quarter itself : 6.44% v 7.36%, closer in 18 of 31, last 8: 4 -> caution   | hardest of 217: half last half year ago ~half homes
+   share of the average quarter: 6.26% v 7.38%, closer in 18 of 31, last 8: 4 -> caution   | hardest of 217: half last half year ago ~half homes
+   word: caution
+
+own past only
+   share of the quarter itself : 6.44% v 8.04%, closer in 21 of 31, last 8: 6 -> caution   | hardest of 31: average of [last x usual step] and [average of all own]
+   share of the average quarter: 6.26% v 7.99%, closer in 21 of 31, last 8: 6 -> caution   | hardest of 31: average of [last x usual step] and [average of all own]
+   word: caution
+
+   word when one quarter is left out, with Redfin: {'skip': 28, 'caution': 3}
+
+   word when one quarter is left out, without Redfin: {'skip': 27, 'caution': 4}
+
+without Redfin, up to 2019
+   share of the quarter itself : 6.58% v 6.29%, closer in 9 of 20, last 8: 4 -> skip   | hardest of 147: average of [year ago x half rivals' growth before] and [last x usual step ~bond 10]
+   share of the average quarter: 6.41% v 6.21%, closer in 9 of 20, last 8: 4 -> skip   | hardest of 147: average of [last x usual step ~bond 10] and [year ago x half rivals' growth before]
+   word: skip
+
+without Redfin, since 2024
+   share of the quarter itself : 6.20% v 6.30%, closer in 5 of 11, last 8: 4 -> too few   | hardest of 147: average of [half two years half last 4 x half rivals' growth before] and [half two years half last 8 x rivals' growth before]
+   share of the average quarter: 6.10% v 6.48%, closer in 5 of 11, last 8: 4 -> too few   | hardest of 147: average of [half two years half last 8 x rivals' growth before] and [half two years half last 4 x half rivals' growth before]
+   word: too few
+
+without Redfin, 2020 to 2023
+   share of the quarter itself : 6.51% v 9.97%, closer in 8 of 11, last 8: 6 -> too few   | hardest of 147: half two years half last 8 x rivals' growth before
+   share of the average quarter: 5.84% v 8.56%, closer in 8 of 11, last 8: 6 -> too few   | hardest of 147: half two years half last 8 x rivals' growth before
+   word: too few
+
+without Redfin, last quarters of the year left out
+   share of the quarter itself : 6.57% v 6.63%, closer in 15 of 27, last 8: 3 -> skip   | hardest of 147: average of [year ago x half rivals' growth before] and [half two years half last 4 x half rivals' growth before]
+   share of the average quarter: 6.39% v 6.19%, closer in 14 of 27, last 8: 3 -> skip   | hardest of 147: average of [half two years half last 4 x half rivals' growth before] and [last x usual step]
+   word: skip
+
+without Redfin, only quarters with both rivals
+   share of the quarter itself : 6.74% v 7.01%, closer in 14 of 24, last 8: 4 -> skip   | hardest of 147: half two years half last 4 x half rivals' growth before
+   share of the average quarter: 6.51% v 6.57%, closer in 14 of 24, last 8: 4 -> skip   | hardest of 147: half two years half last 4 x half rivals' growth before
+   word: skip
+
+   Against single seasonal rivals (miss of the side version v theirs; closer in; last 8)
+   last                                                    6.44% v 13.53%, 23 of 31, 5 -> worth building  |  6.26% v 12.63%, 23 of 31, 5 -> worth building
+   last x usual step                                       6.44% v 8.48%, 16 of 31, 5 -> caution  |  6.26% v 8.34%, 16 of 31, 5 -> caution
+   last x last year's step                                 6.44% v 11.86%, 22 of 31, 6 -> worth building  |  6.26% v 11.72%, 22 of 31, 6 -> worth building
+   last x usual step ~bond 10                              6.44% v 8.34%, 20 of 31, 5 -> caution  |  6.26% v 8.15%, 20 of 31, 5 -> caution
+   last x usual step ~bond 20                              6.44% v 9.05%, 19 of 31, 4 -> caution  |  6.26% v 8.73%, 19 of 31, 4 -> caution
+   last x half own, half rivals' usual step                6.44% v 8.02%, 19 of 31, 5 -> caution  |  6.26% v 8.00%, 19 of 31, 5 -> caution
+   last x half own, half rivals' usual step ~bond 10       6.44% v 7.72%, 17 of 31, 5 -> caution  |  6.26% v 7.75%, 17 of 31, 5 -> caution
+   last x half own, half rivals' usual step ~bond 20       6.44% v 8.29%, 17 of 31, 4 -> caution  |  6.26% v 8.33%, 17 of 31, 4 -> caution
+   last x rivals' step of last year                        6.44% v 8.51%, 18 of 31, 4 -> caution  |  6.26% v 8.52%, 18 of 31, 4 -> caution
+   last x rivals' usual step                               6.44% v 7.76%, 22 of 31, 5 -> worth building  |  6.26% v 7.84%, 22 of 31, 5 -> worth building
+   last x rivals' usual step ~bond 10                      6.44% v 7.50%, 21 of 31, 5 -> caution  |  6.26% v 7.57%, 21 of 31, 5 -> caution
+   last x rivals' usual step ~bond 20                      6.44% v 8.15%, 21 of 31, 4 -> caution  |  6.26% v 8.18%, 21 of 31, 4 -> caution
+
+   Neighbours of the side version (mine, later; misses on both measures)
+   as fixed                                                6.44%  6.26% | word without Redfin: skip
+   half of the step                                        9.50%  8.96% | word without Redfin: skip
+   own usual step x the rivals' step over their usual one  8.07%  7.62% | word without Redfin: skip
+   First American alone, else the average                  6.48%  6.17% | word without Redfin: skip
+   Stewart alone, else the average                         6.65%  6.61% | word without Redfin: skip
+
+   Is the lead over the hardest simple forecast more than luck? (share of the quarter itself; the hardest is a single named one or the average of two)
+   with Redfin: lead 0.91% points, t 0.7, 90% range -1.2% to +3.0%, zero or less in 23% of redraws
+   without Redfin: lead 1.37% points, t 0.9, 90% range -1.2% to +3.9%, zero or less in 19% of redraws
+   misses of the side version by quarter (company figures only): 2013Q1 +9.0%, 2013Q2 -7.9%, 2013Q3 +3.7%, 2013Q4 -7.6%, 2014Q1 -1.6%, 2014Q2 -5.8%, 2014Q3 +27.6%, 2015Q1 +0.6%, 2015Q2 -2.8%, 2015Q3 +3.6%, 2016Q1 +6.2%, 2016Q2 -18.7%, 2016Q3 -8.9%, 2018Q1 +3.6%, 2018Q2 -5.3%, 2018Q3 -8.5%, 2019Q1 -1.5%, 2019Q2 -1.9%, 2019Q3 -3.5%, 2019Q4 -3.2%, 2024Q1 -8.4%, 2024Q2 -11.6%, 2024Q3 +1.0%, 2024Q4 -5.1%, 2025Q1 +13.6%, 2025Q2 -0.4%, 2025Q3 +4.3%, 2025Q4 +6.6%, 2026Q1 -1.6%, 2026Q2 -14.5%, 2026Q3 -1.3%
+
+
+4. TAGS, LAST QUARTERS AND DAYS
+premiums outside 60 to 98% of revenue in the same report: [('2020Q1', 3), ('2022Q2', 3)] | quarters counted with the line PremiumsWrittenNet in the report of the quarter itself: 31 of 31
+   2017: the four first prints add to 139.375, the year as first filed is 138.589
+direct values for October to December in annual reports: 0
+rivals' money taken from a report filed later than 5 days before Investors Title's first day (results notice was out, filing was not): 23 of 55 [('2013Q1', 'stc'), ('2013Q2', 'stc'), ('2013Q3', 'stc'), ('2013Q4', 'faf'), ('2013Q4', 'stc'), ('2014Q3', 'stc'), ('2015Q1', 'stc'), ('2015Q3', 'stc'), ('2016Q3', 'stc'), ('2018Q2', 'stc'), ('2018Q3', 'stc'), ('2019Q1', 'stc'), ('2019Q2', 'stc'), ('2019Q3', 'stc'), ('2019Q4', 'stc'), ('2024Q1', 'stc'), ('2024Q2', 'stc'), ('2024Q3', 'stc'), ('2024Q4', 'stc'), ('2025Q1', 'stc'), ('2025Q2', 'stc'), ('2025Q3', 'stc'), ('2025Q4', 'faf')]
+
+2017 as reprinted (new sorting of fees) used for 2018 on both sides, without Redfin
+   share of the quarter itself : 8.82% v 7.73%, closer in 16 of 31, last 8: 2 -> skip   | hardest of 147: half two years half last 4 x half rivals' growth before
+   share of the average quarter: 9.14% v 6.59%, closer in 9 of 31, last 8: 2 -> skip   | hardest of 147: average of [half two years half last 4 x half rivals' growth before] and [last x usual step ~bond 10]
+   word: skip
+
+the same, side version
+   share of the quarter itself : 6.44% v 7.73%, closer in 19 of 31, last 8: 4 -> caution   | hardest of 147: half two years half last 4 x half rivals' growth before
+   share of the average quarter: 6.26% v 6.59%, closer in 13 of 31, last 8: 4 -> skip   | hardest of 147: average of [half two years half last 4 x half rivals' growth before] and [last x usual step ~bond 10]
+   word: skip
+
+Forecasts left out by the 90% rule (home sales start in 2012), on their own quarters, at least 20: any harder than the hardest?
+   quarter itself [('half last half two years ~half homes', 'ours 9.41% v 7.51%, 11 of 27'), ('half two years half last 3 ~half homes', 'ours 9.41% v 8.35%, 13 of 27')]
+   average quarter [('half last half two years ~half homes', 'ours 10.01% v 7.68%, 11 of 27'), ('half two years half last 2 ~half homes', 'ours 10.01% v 8.56%, 14 of 27')]
+
+October to December: results out 2013Q4 49, 2014Q4 43, 2015Q4 41, 2016Q4 40, 2017Q4 38, 2018Q4 39, 2019Q4 42, 2020Q4 47, 2021Q4 45, 2022Q4 45, 2023Q4 44, 2024Q4 44, 2025Q4 48 days after the year; a rival in time in 6 of 13
+
+Sentences of results.md: within 5%: 9 of 31; direction against a year ago right: 27; correlation of growth 0.50, in 2020 to 2023 0.95

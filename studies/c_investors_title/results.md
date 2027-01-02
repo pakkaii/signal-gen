@@ -1,6 +1,6 @@
 # Investors Title: quarterly premiums from two bigger rivals that report first
 
-*Draft of 2 January 2027, not yet independently reviewed.*
+*Reviewed independently on 2 January 2027 (`review.md`): every forecast rebuilt, word confirmed as skip, four corrections marked below.*
 
 ## Verdict
 
@@ -17,6 +17,8 @@
 | Grade | skip | **skip** |
 
 One quarter has no value for the second hardest forecast, hence 30; over all 31 our miss on that measure is 9.4%. The word stays "skip" whichever single quarter is left out.
+
+**Correction, 2 January 2027 (review):** the home sales above come from Redfin, whose terms bar downloads by script (see Sources). Without every forecast that uses them the word is the same: 9.1% against 7.8%, closer in 16 of 31, and 9.4% against 6.7%, closer in 9 of 31; 2 of the last 8 on both.
 
 ## The words
 
@@ -51,7 +53,7 @@ Premiums a year ago x the average growth of the two rivals on a year ago.
 
 ## Why it fails
 
-- **In calm years the small company goes its own way.** Its growth and the rivals' moved together closely in 2020 to 2023 (correlation 0.95), when the whole market boomed and fell. In the counted quarters the link was only 0.50. In October to December 2024 its premiums rose by half while Stewart grew 15%; the company named its own expansion as one reason.
+- **In calm years the small company goes its own way.** Its growth and the rivals' moved together closely in 2020 to 2023 (correlation 0.95), when the whole market boomed and fell. In the counted quarters the link was only 0.50. In October to December 2024 its premiums rose by half while Stewart grew 15%; the company named its own expansion as one reason. *Correction, 2 January 2027 (review): it also named lower mortgage rates and higher home prices, and [a year later](https://web.quartr.com/m/sources/s85324246959) it said that its estimate for premiums not yet reported had helped that quarter. So part of the jump rested on an estimate.*
 - **A year ago is an old starting point.** Each jump of its own, such as that one, comes back as a miss a year later: the forecast for October to December 2025 was 21% too high.
 - **Direction is right, size is not.** We had the direction against a year ago in 27 of 31 quarters, but were within 5% in only 9.
 - **Home sales are free and do as much.** Without home sales on the simple side it is still a skip (9.1% against 7.8%), and also against the company's own past alone (9.1% against 8.0%, closer in 13 of 31).
@@ -82,8 +84,8 @@ Three side versions were fixed beforehand and never decide. Ours corrected for t
 
 1. **The simple side is large:** 218 forecasts, and the hardest is picked afterwards. Ours misses less than 181 of them on average. But "skip" also holds against the company's own past alone.
 2. **Home sales are today's revised numbers** (Redfin), not those printed on the day. That helps the simple side a little.
-3. **No mortgage rate was available from an open government file.** The ten-year government bond rate stands in for it. It is in none of the hardest forecasts for the counted quarters.
-4. **First-printed values** were compared with a results notice only once (Investors Title, October to December 2024: the same to the thousand). The rivals' notices were not compared with their filings.
+3. **No mortgage rate was available from an open government file.** The ten-year government bond rate stands in for it. It is in none of the hardest forecasts for the counted quarters. *Correction, 2 January 2027 (review): once Redfin is taken out, it is in the hardest one on the second measure.*
+4. **First-printed values** were compared with a results notice only once (Investors Title, October to December 2024: the same to the thousand). The rivals' notices were not compared with their filings. *Added 2 January 2027 (review): this matters in 23 of 55 cases, where the full report came later than 5 days before Investors Title. October to December 2025 was also compared for Investors Title and agrees.*
 5. **Some small parts of the rivals' revenue** (First American's investment income in 2013 and 2014, Stewart's gains in a few quarters of 2014 to 2016) could not be taken out, or came from a later report of the company.
 6. **Investors Title's purchases of 2025** cost 4.6% of its revenue, just under the limit of 5%.
 7. **Its 2017 quarters were reprinted** 2 to 4% away from the first print after fees were sorted differently in 2018. Nothing was corrected.
@@ -110,7 +112,7 @@ All 46 forecasts were worked out again with separate code from the two input lis
 
 - **data.sec.gov** (US company filings, open data): premiums, revenue and filing dates. Six files were already held, one more with older dates was fetched. www.sec.gov was not used.
 - **Federal Reserve Board**, release H.15, ten-year government bond rate: public domain, source to be named. It has no robots file.
-- **Redfin**, monthly home sales: the file the project already held. Its terms allow personal, non-commercial use; the owner ruled this project is private use. Nothing was fetched and no number by period is shown.
+- **Redfin**, monthly home sales: the file the project already held. Its terms allow personal, non-commercial use; the owner ruled this project is private use. Nothing was fetched and no number by period is shown. *Correction, 2 January 2027 (review): this left out that the terms also forbid automated downloading without written permission, and that the project's file was fetched by script on 20 November 2026 for the D.R. Horton test. The owner's private-use ruling does not lift such a ban, and Redfin is on the project's list of sites not to be requested. The word does not need this file.*
 - **Quartr** (the owner's subscription): dates, purchases and one check of Investors Title's own figure: [results notice of 13 February 2025](https://web.quartr.com/m/documents/1842490), [purchase of University Title](https://web.quartr.com/m/sources/s63922192716), [Stewart's purchase](https://web.quartr.com/m/sources/s62510659101).
 
 No forecast for October to December 2026 was worked out.
