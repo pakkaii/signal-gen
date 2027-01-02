@@ -95,7 +95,7 @@ Nothing is fitted. It is dated the evening of the notice: **7 to 72 days before 
 
 ## Next chance for a live forecast
 
-October to December 2026. The notice came on 19 January last year and the yearly results on 27 March. Nothing for that quarter was read or worked out. If it is done, freeze the main form and the one-line version together. Kestrel, an Australian mine whose purchase was signed in April 2026, may upset the tonnes.
+October to December 2026. The notice came on 19 January last year and the yearly results on 27 March. Nothing for that quarter was read or worked out. *(Updated 2 January 2027: set up, see "Live forecast" below. The purchase of Kestrel, an Australian coking coal mine, was completed on 1 October 2026.)*
 
 ## Checks
 
@@ -130,5 +130,20 @@ October to December 2026. The notice came on 19 January last year and the yearly
 - **Hong Kong's exchange** (www1.hkexnews.hk): 47 results papers, 45 notices, 12 Yancoal notices; 87 requests, the rest on disk. Written permission reported by the owner on 21 December 2026; I have not seen it. The tables by quarter stay on this computer.
 - **National Bureau of Statistics of China** (www.stats.gov.cn, ordinary pages): prices. Statistics may be used with the source named. 2 new pages; the rest, with reprints by China's State Council, were saved by the Mongolian Mining study. 35 prices were read by eye from pictures.
 - **World Bank** commodity prices and **European Central Bank** rates, already on disk.
+
+Forecasts of a reported figure, not investment advice.
+
+## Live forecast: October to December 2026
+
+*Set up on 2 January 2027. Nothing is saved yet: the company's notice is not out, and no price of October to December was looked at. The choices are in `frozen_live_rule.json`.*
+
+- **Forecast:** coal sales income in million yuan, by the exact formula that was tested. `forecast_live.py --check` rebuilds the test and runs six past quarters from their own notices (22 values, 0 differ).
+- **Beside it:** last quarter's average price x all coal sold x growth of official power coal (6.2% in the test against 5.5%). It is a second line.
+- **To beat:** the average of the last two and of the last four quarters' income, moved to today's coal prices (10.8%; we won 18 of 26). Two harder pairs found with hindsight, the yearly plan and "last prices x new tonnes" are saved as columns only.
+- **When:** the evening of the notice, about 19 to 29 January 2027 (the last two came on 20 and 19 January). Last evening: 5 February. **Results:** 26 March 2027 by Quartr's calendar; unverified, and that day is Good Friday.
+- **Kestrel (Australia, coking coal):** the purchase was completed on 1 October 2026. Its coal counts from that day, as the rule for mines bought outright says. Last quarter's prices do not hold this dearer coal, so the forecast may be too low.
+- **Power plants bought from the parent (17 November 2026):** booked as if they had always been in the group. Coal sold to them, if any, would drop out of the year's sales but not out of the nine months already printed. Unverified.
+- **Mines counted in hindsight:** if the notice's year less its quarter does not fit the nine-month paper by more than 5% of the quarter, nothing is saved.
+- **Not published:** the company's own past tonnes, prices and income; they come from exchange papers and stay on the computer.
 
 Forecasts of a reported figure, not investment advice.
