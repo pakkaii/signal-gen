@@ -1,6 +1,6 @@
 # Automotive Stampings (India): quarterly revenue from Tata Motors' monthly vehicle sales
 
-Tried on 2 January 2027. Draft, not independently reviewed.
+Tried on 2 January 2027. Nothing was scored, so there was nothing to review.
 
 ## Verdict
 
