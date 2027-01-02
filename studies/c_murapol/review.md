@@ -89,3 +89,7 @@ Nothing was removed and no history was rewritten. All of it is in commits that a
 - I removed one small helper script of my own from `data/`.
 
 No other web request was made. Nothing was sent to gpw.pl, murapol.pl, biznesradar.pl or strefainwestorow.pl.
+
+## Note added before publishing, 2 January 2027
+
+The figures listed in the table above were taken out of these files and out of the unpublished commits; the full texts stay on the tester's computer. Nothing in the score changed: `check_inputs.py` still agrees everywhere, and `forecast_live.py --check` now compares 18 values instead of 19, because one average was removed.

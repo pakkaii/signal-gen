@@ -2840,6 +2840,21 @@ NEW_ROWS += [
       "Free, with credit (CC BY).",
       (4, 2, 5, 5, 4),
       "https://dados.ons.org.br/dataset/geracao-usina-2 ; see studies/c_cpfl_wind/results.md"),
+    R("Homebuilding", "Murapol", "MUR, Warsaw Stock Exchange",
+      "Quarterly group revenue",
+      "Flats handed over to private buyers in the quarter, from its early notice, times recent revenue per flat.",
+      "Polish flat builders' quarterly handover notices (Lokum, Atal, Develia)",
+      "A Polish builder books a flat as revenue when the buyer receives it.",
+      "Yearly target of flats to hand over, sometimes a plan for the quarter.",
+      "33 to 90, middle 52",
+      "Whole company",
+      "2024 on",
+      "10 quarters scored outside 2020 to 2023; 12 needed",
+      "Quarterly",
+      "One early notice (January to March 2024) is not proven. Revenue from whole blocks for rental funds does not follow the handover count.",
+      "Private use; tables kept local.",
+      (5, 4, 4, 2, 5),
+      "https://www.biznesradar.pl/ ; see studies/c_murapol/results.md"),
 ]
 TEST_RESULT.update({
     "Evergreen Marine": _ct("c_evergreen_marine") + "skip (one independent reviewer). Known revenue over last quarter's costs, moved by oil and the dollar, beat 'costs move partly with revenue' in 17 of 33 quarters outside 2020 to 2023 and missed by more (3.85 against 3.26 points of margin). Yang Ming and Wan Hai, tested beside it, had too few quarters to judge.",
@@ -3008,4 +3023,9 @@ TEST_RESULT.update({
     "IDACORP (Idaho Power)": _ct("c_idacorp_hydro") + "build with caution (one independent reviewer). Output a year ago, moved by the change in the Snake river's flow, missed by 7.4% against 11.1% for the hardest simple forecast named beforehand, and was closer in 13 of 19 quarters outside 2020 to 2023 and 6 of the last 8. Narrow: against the hardest forecast the reviewer added (10.3%) it was closer in 10 of 19, and one fewer would mean skip. It hardly moves profit.",
     "TransAlta (Alberta river dams)": _ct("c_transalta_hydro") + "skip, narrowly (one independent reviewer). The fixed rule missed by 1.84%; half and half of the two hardest simple forecasts missed by 2.00%, and the rule was closer in only 7 of 15 quarters. The rule counted 13 dams while the printed line holds 17. Adding up the right dams misses by 0.35% and was closer in all 15 against the hardest forecast named beforehand, but this was found after the score and needs new quarters.",
     "CPFL Energia (wind farms)": _ct("c_cpfl_wind") + "build with caution (one independent reviewer). Output of its named wind farms in the grid operator's file missed the printed figure by 1.7% against 4.5% for the hardest simple forecast without farm names, and was closer in 8 of 13 quarters outside 2020 to 2023 and 5 of the last 8. Capped at caution because all printed figures had been seen beforehand. Nothing proves that the files were public in time for three of the 13 quarters; without them only 10 are left, which would be too few.",
+})
+
+# 2 January 2027: Murapol (one independent reviewer)
+TEST_RESULT.update({
+    "Murapol": _ct("c_murapol") + "too few quarters to judge (one independent reviewer). Only 10 quarters can be proven and 12 are needed. So far, flats handed over times recent revenue per flat missed by 10.5% of the quarter against 35.6% for the hardest simple forecast, and by 10.0% of an average quarter against 27.1%; it was closer in 7 of 10 on both. At the twelfth quarter caution is the best that can realistically come out.",
 })

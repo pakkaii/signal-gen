@@ -4,7 +4,7 @@ Built 2027-01-02 by `scoreboard.py`; do not edit by hand. How a win is counted: 
 
 No main forecast has been scored yet.
 
-## Main forecasts (54)
+## Main forecasts (55)
 
 These count toward the joint test and, over time, toward each verdict.
 
@@ -64,6 +64,7 @@ These count toward the joint test and, over time, toward each verdict.
 | CPFL Energia | electricity made by its wind farms, GWh | 2026Q4 |  |  (wind output per megawatt in three states x CPFL's megawatts there x a past share (half the average of the last two quarters of the same half-year, half the share a year ago x its change over four quarters)) |  |  |  | not saved yet | about 2027-03-18 |
 | Archicom | group revenue, PLN m | 2026Q4 |  |  (half of what is left of the company's target of 3,000 to 3,200 flats (cut to own flats, at recent revenue per flat), half the average of the last eight quarters) |  |  |  | not saved yet | about 2027-03-24 |
 | MMG | revenue, July to December, US$ m | 2026H2 |  |  (average of two forecasts at the half-year's new metal prices: last half's revenue, and the same with copper and zinc scaled to what is left of MMG's yearly output plan (September report)) |  |  |  | not saved yet | about 2027-03-02 |
+| Murapol | group revenue, PLN m | 2026Q4 |  |  (average of two simple forecasts: half the company's plan of about 1,500 flats (at recent revenue per flat), half the average of the last four quarters; and the average of 18 simple forecasts) |  |  |  | not saved yet | about 2027-04-05 |
 
 ## Other forecasts
 
@@ -142,6 +143,8 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | Archicom | group revenue (against the hardest simple forecast of the first score), PLN m | 2026Q4 |  |  (half the company's plan for the quarter (1,100 to 1,300 flats, cut to own flats, at recent revenue per flat), half the average of the last four quarters) |  |  |  | not saved yet | about 2027-03-24 |
 | Archicom | group revenue (against the company's plan alone), PLN m | 2026Q4 |  |  (the company's plan for the quarter, printed 26 May 2026: 1,100 to 1,300 flats, cut to own flats, at recent revenue per flat) |  |  |  | not saved yet | about 2027-03-24 |
 | MMG | revenue, July to December (one ratio for all metals), US$ m | 2026H2 |  |  (average of two forecasts at the half-year's new metal prices: last half's revenue, and the same with copper and zinc scaled to what is left of MMG's yearly output plan (September report)) |  |  |  | not saved yet | about 2027-03-02 |
+| Murapol | group revenue (against the hardest simple forecast as % of the quarter itself), PLN m | 2026Q4 |  |  (average of two simple forecasts: last year's quarter; and half last year's quarter, half the average of the last eight quarters) |  |  |  | not saved yet | about 2027-04-05 |
+| Murapol | group revenue (against the company's plan alone), PLN m | 2026Q4 |  |  (the company's plan for the quarter, said on 15 September 2026: about 1,500 flats, at recent revenue per flat) |  |  |  | not saved yet | about 2027-04-05 |
 
 Due dates come from a public events calendar or from last year's date, and are not confirmed. "Its miss" is the miss of the forecast to beat, followed by guidance where there is one.
 
