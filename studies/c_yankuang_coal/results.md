@@ -57,7 +57,7 @@ Nothing is fitted. It is dated the evening of the notice: **7 to 72 days before 
 | Without quarters whose both sides the scouts had seen | 11 of 17 | 4.8% | 8.8% | caution |
 | Without July-December 2017 (Coal & Allied bought) | 17 of 24 | 5.7% | 10.4% | caution, one flipped win loses the 70% |
 | With the three left-out quarters put back | 20 of 29 | 5.6% | 11.0% | caution |
-| Under the first wording of the bought-mines rule | 15 of 23 | 5.4% | 10.7% | caution |
+| Under the first wording of the bought-mines rule (corrected, see below) | 17 of 23 | 5.2% | 10.9% | caution; 15 of 23 on the second measure |
 
 - Leaving out any one quarter never gives a pass and never a skip. One win more would still be caution under our rule, because one flipped win would lose it again.
 - Against a coin toss, 18 or more wins of 26 has a 4% chance. 495 rivals were searched for the hardest, which works against us.
@@ -101,7 +101,14 @@ October to December 2026. The notice came on 19 January last year and the yearly
 
 - A second calculation with separate code gives the same 26 forecasts (largest difference 0.5 million yuan).
 - All 47 totals of tonnes and the 34 incomes that the papers also state in a sentence match the tables.
-- No independent reviewer yet.
+- Independent review, 2 January 2027 (`review.md`): rebuilt with separate code, same word.
+
+## Corrections after the review (2 January 2027)
+
+- **First wording of the bought-mines rule:** the table said 15 of 23 and 5.4% against 10.7%. That only dropped three quarters. The first wording also changes the starting price of the quarters after them. Done in full it gives 17 of 23, 5.2% against 10.9%; on the second measure 15 of 23, 5.0% against 9.3%. Still caution. `out_first.txt` keeps the old line.
+- **Whom the change of that rule helped:** both sides a little. We won all three quarters it put back, but they raise our average miss.
+- **A second change was not declared:** for past quarters the changed scorer no longer picks the pair of papers closer to the notice. Put back, it changes none of the figures in the verdict table.
+- **How far from a pass:** two wins, not one. 19 of 26 would still be caution.
 
 ## Seen beforehand, changes and slips
 
