@@ -98,3 +98,7 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2027-01-02T05:10:59+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,1",200,63318,,data/live/lists/MUR_list_2027-01-02.html
 2027-01-02T05:11:01+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLMURPL00190,200,148266,"Sat, 02 Jan 2027 05:11:00 GMT",data/live/lists/si_list_2027-01-02.html
 2027-01-02T05:11:50+00:00,quartr,CALL,"read_document 4811133 pages 3 to 6 (report, January to September 2026: nine months' revenue)",answered,,,
+2027-01-02T05:15:49+00:00,quartr,CALL,read_document 4811133 page 4 (reviewer: nine months' revenue),answered,,,
+2027-01-02T05:15:54+00:00,quartr,CALL,list_events company 20755 (reviewer: results days),answered,,,
+2027-01-02T05:15:59+00:00,quartr,CALL,read_document 1988750 page 31 (reviewer: plan for 2025),answered,,,
+2027-01-02T05:16:04+00:00,quartr,CALL,read_document 3239348 page 33 (reviewer: plan for 2026),answered,,,

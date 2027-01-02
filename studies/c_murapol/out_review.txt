@@ -1,0 +1,50 @@
+1. INPUTS
+  revenue and results days read again from the saved page: 0 of 16 differ
+  counted quarters whose saved page shows the day, the count of private buyers' flats and a lead of at least 5 days: 10 of 10; not proven: none
+  January to March 2024: the saved page of 9 April 2024 names Murapol: True; gives flats handed over: False; earliest day on which a saved page shows the count: 2024-05-22 (results: 2024-05-22) -> rightly left out
+
+2. SCORE, REBUILT
+  proven quarters, of the quarter itself: ours 10.5%, hardest 35.6% [average of two: year ago; half year ago, half average of last 8]; won 7 of 10, last 8: 6; too few
+  proven quarters, of the average quarter: ours 10.0%, hardest 27.1% [average of two: half plan or target, half average of last 4; average of the first 18]; won 7 of 10, last 8: 5; too few
+  lower of the two grades: too few
+  44 simple forecasts and ours against the study's own table: largest difference 0.0050 million zloty; not in that table: none
+  other reading of 'yearly growth' (two quarters a year earlier are enough): hardest 35.6% and 27.0%, won 7 and 7
+  ours too low in 8 of 10; leads 33 to 90 days; bases shorter than four quarters: 0
+  shorter form, last year's revenue x growth in flats: 9.9% and 9.4%; nearer than ours in 7
+  shorter form, last quarter's revenue per flat: 13.1% and 11.3%; nearer than ours in 4
+  wins against any one named simple forecast: 6 to 10 of 10
+  with January to March 2024, not proven, of the quarter itself: ours 9.5%, hardest 33.6% [half year ago, half average of last 8]; won 9 of 11, last 8: 7; too few
+  with January to March 2024, not proven, of the average quarter: ours 9.1%, hardest 26.2% [average of two: half plan or target, half average of last 4; last year's revenue less what is done, split evenly]; won 7 of 11, last 8: 4; too few
+
+3. HARDER SIMPLE FORECASTS NOBODY NAMED (looked for after the score; they can lower a verdict, never raise it)
+  rental-fund rivals named in the frozen file, zero change where no contract was known: 38.5% of the quarter; 32.8% of the average quarter
+  half target by last year's split (else average of last 4), half year ago: 38.6% of the quarter; 32.2% of the average quarter
+  thirds: year ago, average of last 4, target: 39.1% of the quarter; 27.9% of the average quarter
+  thirds: year ago, average of last 8, plan or target: 36.4% of the quarter; 27.3% of the average quarter
+  half plan or target, half year ago: 39.5% of the quarter; 30.4% of the average quarter
+  best of all 903 averages of two named ones, of the quarter: 35.0% [half last, half year ago; plan for the quarter, else target (even split), else average of last 4]; ours nearer in 6
+  best of all 903 averages of two named ones, of the average quarter: 25.6% [half last, half year ago; plan for the quarter, else target (even split), else average of last 4]; ours nearer in 6
+
+4. FRAGILITY
+  one quarter out, of the quarter: won 5 to 8 of 9; ours 8.1% to 11.6%; rival 25.3% to 39.0%
+  one quarter out, of the average quarter: won 5 to 7 of 9; ours 8.1% to 12.0%; rival 23.1% to 31.2%
+  revenue per flat over the last 2 quarters: 14.0% and 15.1%
+  revenue per flat over the last 3 quarters: 11.3% and 11.8%
+  revenue per flat over the last 5 quarters: 10.2% and 9.5%
+  revenue per flat over the last 6 quarters: 10.4% and 9.6%
+  revenue per flat over the last 8 quarters: 10.9% and 10.0%
+
+5. THE TWELFTH QUARTER
+  January to March 2024 still unproven: 11 quarters after October to December 2026; grades over 492 made-up outcomes: {'too few': 492}; another forecast becomes the hardest (average-quarter measure) in 456
+  January to March 2024 proven: 12 quarters after October to December 2026; grades over 492 made-up outcomes: {'caution': 457, 'skip': 35}; another forecast becomes the hardest (average-quarter measure) in 480
+  January to March 2024 proven and our next forecast exactly right, revenue anywhere from 150 to 1,500 million: {'caution': 136}
+  8 of 12: 67%; with one more lost 7 of 12: 58% -> under the bar
+  9 of 12: 75%; with one more lost 8 of 12: 67% -> held at caution
+  10 of 12: 83%; with one more lost 9 of 12: 75% -> worth building can stand
+  route without January to March 2024: now 7 and 7 of 10 (each measure); the twelfth is January to March 2027, so at most 9 and 9 of 12 against the same rivals
+
+6. LIVE FORECAST
+  base quarters 2025Q4 to 2026Q3; revenue per flat 0.477; nine months 819.426 million zloty; hardest (average quarter) 536, hardest (quarter itself) 483, plan 716
+  agree with live_expected.json: True
+
+7. PRIVATE FIGURES IN TRACKED FILES: found in five files and one commit title; cleaned before publishing (see review.md)

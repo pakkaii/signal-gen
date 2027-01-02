@@ -1,6 +1,6 @@
 # Murapol (Poland): quarterly revenue from its own early count of flats handed over
 
-Tested on 2 January 2027. Not reviewed yet.
+Tested on 2 January 2027. Reviewed the same day by someone else (`review.md`): the score was rebuilt and agrees; one correction below.
 
 ## Verdict
 
@@ -79,6 +79,11 @@ October to December 2026 is scored with the same rule in April 2027.
 
 - **If January to March 2024 is still unproven**, that makes 11 quarters and there is still no word. January to March 2027 would be the twelfth.
 - **If it is proven**, there are 12 and the word is given. 9 wins of 12 pass; 10 are needed if one lost quarter more must not undo it. Measured against the average quarter we stand at 7 of 11, so one more win makes 8 of 12 (67%), under the bar of 70%. **"Worth building" is then out of reach in April unless another guess becomes the hardest.** "Caution" would be possible.
+
+**Correction, 2 January 2027 (review).** The passage above is too hopeful in two places.
+
+- **9 wins of 12 are not enough for "worth building".** The frozen bar holds such a pass at "caution", because one more lost quarter would undo it. It takes 10.
+- **So "worth building" is out of reach at the twelfth quarter.** If January to March 2024 is proven, the twelfth comes in April 2027. The reviewer tried 628 made-up outcomes, choosing the hardest guess anew each time. None reached it, not even with our forecast exactly right. If it stays unproven, the twelfth is January to March 2027. Two more wins then make 9 of 12 against today's hardest guesses, again "caution". Only a change of the hardest guess could alter that.
 
 ## Checks made after the score
 
