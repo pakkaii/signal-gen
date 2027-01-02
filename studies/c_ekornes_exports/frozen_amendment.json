@@ -1,0 +1,8 @@
+{
+ "written": "2 January 2027, after the company's figures were typed and before any export value was read.",
+ "1_restated_2015": "The report for January to March 2016 restated the quarters of 2015 (an error in the group accounts since 2014, by its own words). The frozen rule used first prints only, so two quarters would have dropped out because their year-ago figure had been restated by more than 5%. The older project rule (TEST_BRIEF_R6, point 3) says: if the restated figure was in print before the forecast day, use it. So from the day of its print the restated figure is used, for us and for every rival. The quarters of 2014, never restated one by one, are then moved by the ratio of the two prints of the year 2015.",
+ "2_company_corrections": "A base is corrected for deferred goods or currency losses only where the report prints an amount for that very quarter. As frozen, a quarter without a printed amount would have been corrected by its neighbour's amount. Touches rivals only (and form B11).",
+ "3_currency_losses": "Amount used = the loss that lowered revenue: realised loss plus the change in value up to realisation, both as printed in the report's own table.",
+ "4_order_figures_end_2025": "Worked out from the two rounded percentages in the yearly report 2025.",
+ "shown": "Both scores are printed: as amended (the verdict) and as first frozen (score.py --as-frozen)."
+}

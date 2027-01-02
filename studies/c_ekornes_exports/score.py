@@ -9,7 +9,12 @@ nm = lambda q: f"{q // 4}Q{q % 4 + 1}"
 day = dt.date.fromisoformat
 num = lambda s: float(s) if s not in ("", None) else None
 results = {ix(r["quarter"]): day(r["results"]) for r in rd((DD if "--data" in sys.argv else H) / "dates.csv")}
-P = {ix(r["quarter"]): {k: (v if k in ("quarter", "printed", "orders_printed") else num(v)) for k, v in r.items()} for r in rd(DD / "prints.csv")}
+AMEND = "--as-frozen" not in sys.argv                               # frozen_amendment.json; with --as-frozen the score as first frozen
+P, REV = {}, {}                                                    # first prints; restated prints (note = restated)
+for r in rd(DD / "prints.csv"):
+    r = {k: (v if k in ("quarter", "printed", "orders_printed", "note") else num(v)) for k, v in r.items()}
+    if r.get("note"): REV.setdefault(ix(r["quarter"]), []).append((day(r["printed"]), r["stressless"]))
+    else: P[ix(r["quarter"])] = r
 T = {}
 for r in rd(DD / "series.csv"): T.setdefault(r["name"], {})[int(r["month"][:4]) * 12 + int(r["month"][5:]) - 1] = float(r["value"])
 with zipfile.ZipFile(DD / "eurofxref-hist.zip") as z:
@@ -28,12 +33,15 @@ def known(q, D):
     S, real = {}, set()
     for g, r in P.items():
         if g < q and day(r["printed"]) <= D:
-            S[g] = r["stressless"] + ((r["contract"] or 0) if q >= C18 > g else 0)
+            new = [v for d, v in sorted(REV.get(g, [])) if d <= D] if AMEND else []
+            S[g] = (new[-1] if new else r["stressless"]) + ((r["contract"] or 0) if q >= C18 > g else 0)
             if not r["standin"]: real.add(g)
     L = max(real); df = lambda g: (P[g]["deferred"] or 0) if g in S else 0; hl = lambda g: (P[g]["hedge_loss"] or 0) if g in S else 0
     now = hl(L) if q <= H18 else 0
-    V = {"as it is": S, "corrected for deferred goods": {g: v + df(g) - df(g - 1) for g, v in S.items()}, "corrected for currency losses": {g: v + hl(g) - now for g, v in S.items()}}
-    V["corrected for both"] = {g: V["corrected for deferred goods"][g] + hl(g) - now for g in S}
+    cd = lambda g: df(g) - df(g - 1) if not AMEND or P[g]["deferred"] is not None else 0
+    ch = lambda g: hl(g) - now if not AMEND or P[g]["hedge_loss"] is not None or g > H18 else 0
+    V = {"as it is": S, "corrected for deferred goods": {g: v + cd(g) for g, v in S.items()}, "corrected for currency losses": {g: v + ch(g) for g, v in S.items()}}
+    V["corrected for both"] = {g: V["corrected for deferred goods"][g] + ch(g) for g in S}
     R = {g: (r["reserve"], r["intake"]) for g, r in P.items() if g < q and r["reserve"] and r["orders_printed"] and day(r["orders_printed"]) <= D}
     return V, real, L, R
 
