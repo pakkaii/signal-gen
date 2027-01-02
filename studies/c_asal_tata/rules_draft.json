@@ -1,0 +1,23 @@
+{
+ "status": "DRAFT, never used. Written after the access stop and before any revenue file or sales release was opened in this study. No scorer exists and nothing was scored. If access is settled, turn this into frozen_choices.json and commit it before opening a release",
+ "signal": "Tata Motors' own monthly count for the quarter being forecast. Nothing else counts as the signal",
+ "figure": "ASAL's total revenue from operations, first print, excise duty taken off before July 2017. The quarterly files opened by an earlier scout print no parts line, so total revenue is expected; confirm on one file from 2020 to 2023",
+ "units": "Tata's domestic passenger cars (electric cars included, Fiat and exports left out) plus the row for small trucks and pickups, added as plain units. Fallback where a release has no such row: to be fixed from one 2020 to 2023 release before the freeze",
+ "main_formula": "revenue of the same quarter a year ago x growth of those units on the same quarter a year ago",
+ "why_this_base": "It is the form in the old notes, kept whole. A release prints this year and last year side by side under one definition, so a changed layout does not break the growth. Last quarter as the base would chain two releases that may define the row differently",
+ "side_version": "last quarter's revenue x change of the units on the quarter before",
+ "grade_B_shorter_forms": ["cars only", "small trucks and pickups only", "all domestic vehicles of Tata"],
+ "rivals_without_the_signal": {
+  "bases": ["last quarter", "averages of the last 2, 3, 4, 6, 8", "year ago", "same quarter over two and three years", "half-and-half mixes of these", "average of the two hardest"],
+  "each_also_moved_by": ["latest yearly growth of revenue", "Tata's units of the quarter before", "a steel price, if the project holds one with cleared terms"],
+  "not_available": "India's car total: no cleared copy was looked for or found in this study"
+ },
+ "purchase_rule": "leave out any quarter whose base differs by a purchase, sale or consolidation worth 5% of revenue or more, in ASAL or in Tata's count. New plants are not purchases: those quarters stay in, and the score without 2024 is shown beside",
+ "restated_quarters": "first print is the target; a restated year-ago figure is used as the base if it was in print on the forecast day",
+ "bar": "at least 12 quarters outside 2020 to 2023; worth building at 70% won, 5 of the last 8, smaller miss; caution at a miss 10% smaller and half won; otherwise skip; both measures, lower word",
+ "seen_before": {
+  "ASAL_revenue": "July to September 2026 and a year earlier, and the yearly growth of April to June and July to September 2026, in the old notes; the notes' author had also seen July to September 2019",
+  "Tata": "total domestic sales of December 2019 (it stands in the release's address). Growth rates of 2019 were seen by the old notes' author, not by me",
+  "both_sides": "no quarter in full"
+ }
+}

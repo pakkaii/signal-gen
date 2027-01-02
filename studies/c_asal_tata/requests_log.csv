@@ -1,0 +1,16 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2027-01-02T09:40:50+00:00,www.tatamotors.com,GET,https://www.tatamotors.com/robots.txt,200,642,"Fri, 18 Sep 2026 12:52:11 GMT",data/robots_www.txt
+2027-01-02T09:40:51+00:00,cars.tatamotors.com,GET,https://cars.tatamotors.com/robots.txt,200,102,"Fri, 06 Nov 2026 10:22:37 GMT",data/robots_cars.txt
+2027-01-02T09:40:51+00:00,cv.tatamotors.com,GET,https://cv.tatamotors.com/robots.txt,200,2068,"Fri, 01 Jan 2027 05:50:12 GMT",data/robots_cv.txt
+2027-01-02T09:40:53+00:00,www.autostampings.com,GET,https://www.autostampings.com/robots.txt,200,118,,data/robots_asal.txt
+2027-01-02T09:41:04+00:00,www.tatamotors.com,GET,https://www.tatamotors.com/terms-and-conditions/,200,62216,,data/t_terms.html
+2027-01-02T09:41:15+00:00,www.tatamotors.com,GET,https://www.tatamotors.com/disclaimer/,200,66896,,data/t_disc.html
+2027-01-02T09:41:16+00:00,autostampings.com,GET,https://autostampings.com/terms-of-use-disclaimer/,200,86681,,data/a_terms.html
+2027-01-02T09:41:17+00:00,cars.tatamotors.com,GET,https://cars.tatamotors.com/,200,1018067,,data/cars_home.html
+2027-01-02T09:41:18+00:00,cv.tatamotors.com,GET,https://cv.tatamotors.com/,200,131987,,data/cv_home.html
+2027-01-02T09:41:24+00:00,tata.cars,GET,https://tata.cars/robots.txt,200,102,"Fri, 06 Nov 2026 10:22:37 GMT",data/robots_tatacars.txt
+2027-01-02T09:41:28+00:00,cv.tatamotors.com,GET,https://cv.tatamotors.com/disclaimer,200,97911,,data/cv_terms.html
+2027-01-02T09:41:42+00:00,tata.cars,GET,https://tata.cars/terms-conditions.html,200,196068,,data/cars_terms.html
+2027-01-02T09:41:51+00:00,www.tatamotors.com,GET,https://www.tatamotors.com/sitemap_index.xml,403,14,,
+2027-01-02T09:42:47+00:00,quartr,CALL,search_companies Tata Motors (time of logging; ids 5884 and 22005),200,,,
+2027-01-02T09:42:47+00:00,quartr,CALL,list_documents company 5884 first 50 titles (time of logging; no monthly sales notice among them),200,,,
