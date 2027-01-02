@@ -1,12 +1,12 @@
 # Arendals Fossekompani: hydropower revenue from the river and the power price
 
-**Draft, not yet independently reviewed.** *Tested on 2 January 2027.*
+*Tested and independently reviewed on 2 January 2027 (`review.md`). The verdict stands. Corrections are listed at the end.*
 
 ## Verdict
 
-**Caution.** River flow times the power price forecast this line about twice as well as the best simple forecast. Our average miss was 8%. The hardest simple forecast missed by 16 to 17%. Ours was closer in 13 of 17 quarters by one measure and in 11 of 17 by the other. "Worth building" needs 12 of 17, so the second measure falls one win short, and the lower word counts.
+**Caution.** River flow times the power price forecast this line about twice as well as the best simple forecast. Our average miss was 8%. The hardest simple forecast missed by 16 to 17%. Ours was closer in 13 of 17 quarters by one measure and in 11 of 17 by the other. "Worth building" needs 12 of 17 and must survive losing one win, so in practice 13 of 17, with 6 of the last 8. The second measure falls two wins short, and the lower word counts.
 
-Caution was also the most this test could give. The scouts had already seen the company's revenue, output and average price for all 11 recent quarters, though never the river flow.
+Caution was also the most this test could give, as the tester read the rule. Without that limit the word would still be caution. The scouts had already seen the company's revenue, output and average price for all 11 recent quarters, though never the river flow.
 
 Much of this is arithmetic. The company sells what its two plants make at the day's market price. The price is public. What is new is that a public river gauge shows what the plants made, five to eight weeks before the company says so.
 
@@ -19,7 +19,7 @@ Arendals Fossekompani is a Norwegian investment company listed in Oslo. It owns 
 - **Water:** flow at the gauge Rygene, times 0.868, because the gauge lies below the plants and gets extra water from side streams. The share comes from catchment areas.
 - **Turbine limit:** Bøylefoss can take 124 m³ a second and Flatenfoss 140. More water than that runs past and earns nothing. Both numbers, and the energy per m³, come from the water directorate's public list of plants.
 - **Price:** the hourly price of zone Norway 2, in euro, turned into kroner at the day's rate.
-- **Announced stops at Flatenfoss** in late 2025 and from May to November 2026 are taken out.
+- **Announced work at Flatenfoss:** the plant counts half in late 2025 and not at all from mid-May to mid-November 2026. The reports speak of one turbine under repair and of dam work, with output "somewhat" and "slightly" lower. They do not say the plant stands still; that is the tester's reading.
 
 Nothing was fitted to the company's figures.
 
@@ -94,12 +94,12 @@ They were written down before the score and run after it.
 ## Doubts
 
 1. **The company side of the 11 recent quarters was known** when the idea was chosen, the good fit of output times price included. Only 2018 and 2019 are clean.
-2. **The river values are today's.** Older ones have been corrected since; the newest are raw. What the gauge showed five days after each quarter is not kept. Another power company runs the gauge and could deliver late.
+2. **The river values are today's.** Those of 2018 and 2019 have been corrected since; nearly all from 2024 on are still marked raw or only checked. What the gauge showed five days after each quarter is not kept. Another power company runs the gauge and could deliver late.
 3. **Work at Flatenfoss in 2025.** Reports of May and August 2025 speak of lower output through dam work, without a size. This was found after the rules were fixed and is not in the formula. Taking Flatenfoss out for those months gives 8.2%.
 4. **January to March 2018** was worked out as half-year less second quarter. Its report and report date were not found, so its lead is not proven.
 5. **The fourth quarters of 2017 and 2019** were not found. Simple forecasts that need them use the newest quarter in print.
-6. **The figure for July to September 2026** comes from the scout's note (company slides). I read that report only on the group page.
-7. **From 2026 on** there is a third plant on the river, Kilandsfoss, owned one third by the company. No report read says it is in this line.
+6. **The figure for July to September 2026** came from the scout's note. The reviewer confirmed it in the company's [report of 10 November 2026](https://web.quartr.com/m/sources/s44118981934).
+7. **From 2026 on** there is a third plant on the river, Kilandsfoss, owned one third by the company. No report read says it is in this line. All of its output would be about 8% of the other two plants', a third of it under 3%.
 
 ## What was seen before the rules were fixed
 
@@ -109,7 +109,7 @@ They were written down before the score and run after it.
 
 ## Slips
 
-- **Two numbers from the private-use papers got into committed files:** the output of one quarter of 2019 in `frozen_choices.json` (commit 1e5e59f) and the yearly revenue of 2018 in `check_inputs.py` (commit 9791d8e). They are taken out now, but **the older commits still hold them. They have not been pushed.** The same script also held some yearly figures and average prices read on Quartr; these are moved out too.
+- **Two numbers from the private-use papers got into committed files:** the output of one quarter of 2019 in `frozen_choices.json` (commit a04b398) and the yearly revenue of 2018 in `check_inputs.py` (commit 435ab31). They were taken out the same evening, from the unpushed older commits too. The same script also held some yearly figures and average prices read on Quartr; these are moved out too.
 - Two Quartr calls were once sent in one message, and three times a Quartr call shared a message with a shell command.
 - The five reports of 2018 and 2019 are not on the company's reports page, which starts in 2022. Their addresses came from a web search. They stand on the company's own file store, none was guessed, and none was refused. Whether the owner's ruling also covers files the page no longer links to is for the owner to confirm.
 - The line "2022 and 2023" in `out_first.txt` holds 2023 only.
@@ -130,6 +130,15 @@ October to December 2026 is not reported yet; by the last two years the report c
 
 ## Times (computer's clock, 2 January 2027, UTC)
 
-Count 11:35 (b06f840), rules and scorer 11:42 (1e5e59f), downloads from 11:43, inputs 12:43 (9791d8e), first score 12:45 (5964bf5), checks 12:45.
+Count 11:35 (b06f840), rules and scorer 11:42 (a04b398), downloads from 11:43, inputs 12:43 (435ab31), first score 12:45 (5e296ab), checks 12:45.
 
 *Forecasts of a reported figure, not investment advice.*
+
+## Corrections by the reviewer (2 January 2027)
+
+- **Distance to the bar:** the second measure is two wins short of "worth building", not one.
+- **Flatenfoss:** "announced stops" said more than the company's reports do. Without this step the miss is 7.3% and 7.1%, with the same number of wins.
+- **Harder simple forecasts:** the reviewer found mixes that miss by 14.6% and 12.6% instead of 17.4% and 15.7%. They use the river of the month before the quarter and the output and reservoirs of the zone. Ours still wins 12 of 17 by both measures: caution.
+- **River values from 2024 on** carry almost no later correction yet. The doubt about changed values is therefore mainly about 2018 and 2019.
+- **July to September 2026** is confirmed.
+- **Commit numbers** now point to the rewritten history.
