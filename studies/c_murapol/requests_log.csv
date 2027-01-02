@@ -13,3 +13,85 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2027-01-02T04:39:05+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,10",200,60730,,data/lists/MUR_10.html
 2027-01-02T04:39:16+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/MUR,11",200,53026,,data/lists/MUR_11.html
 2027-01-02T04:39:48+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/157483,200,88000,,data/art/a_157483.html
+2027-01-02T04:41:47+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/122973,200,92115,,data/art/a_122973.html
+2027-01-02T04:41:59+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/124830,200,92947,,data/art/a_124830.html
+2027-01-02T04:42:12+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/127827,200,92280,,data/art/a_127827.html
+2027-01-02T04:42:36+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/130272,200,92020,,data/art/a_130272.html
+2027-01-02T04:42:39+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLMURPL00190,200,148249,"Sat, 02 Jan 2027 04:42:37 GMT",data/si/list_0.html
+2027-01-02T04:42:48+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/132360,200,93034,,data/art/a_132360.html
+2027-01-02T04:42:51+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLMURPL00190?page=1,200,151661,"Sat, 02 Jan 2027 04:42:50 GMT",data/si/list_1.html
+2027-01-02T04:43:01+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/134595,200,93501,,data/art/a_134595.html
+2027-01-02T04:43:04+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLMURPL00190?page=2,200,150460,"Sat, 02 Jan 2027 04:43:02 GMT",data/si/list_2.html
+2027-01-02T04:43:13+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/138243,200,88858,,data/art/a_138243.html
+2027-01-02T04:43:16+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLMURPL00190?page=3,200,158609,"Sat, 02 Jan 2027 04:43:14 GMT",data/si/list_3.html
+2027-01-02T04:43:26+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/140358,200,91416,,data/art/a_140358.html
+2027-01-02T04:43:29+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLMURPL00190?page=4,200,151900,"Sat, 02 Jan 2027 04:43:27 GMT",data/si/list_4.html
+2027-01-02T04:43:38+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/142767,200,91367,,data/art/a_142767.html
+2027-01-02T04:43:41+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLMURPL00190?page=5,200,149804,"Sat, 02 Jan 2027 04:43:40 GMT",data/si/list_5.html
+2027-01-02T04:43:51+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/145702,200,91429,,data/art/a_145702.html
+2027-01-02T04:43:53+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLMURPL00190?page=6,200,90604,"Sat, 02 Jan 2027 04:43:52 GMT",data/si/list_6.html
+2027-01-02T04:44:03+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/149382,200,91921,,data/art/a_149382.html
+2027-01-02T04:44:05+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLMURPL00190?page=7,200,90604,"Sat, 02 Jan 2027 04:44:04 GMT",data/si/list_7.html
+2027-01-02T04:44:16+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/126558,200,93440,,data/art/a_126558.html
+2027-01-02T04:44:17+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLMURPL00190?page=8,200,90604,"Sat, 02 Jan 2027 04:44:16 GMT",data/si/list_8.html
+2027-01-02T04:44:28+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/136314,200,93909,,data/art/a_136314.html
+2027-01-02T04:44:29+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLMURPL00190?page=9,200,90604,"Sat, 02 Jan 2027 04:44:27 GMT",data/si/list_9.html
+2027-01-02T04:45:02+00:00,www.propertynews.pl,GET,https://www.propertynews.pl/robots.txt,200,8922,,data/pn_robots.txt
+2027-01-02T04:45:09+00:00,bigdata.rynekpierwotny.pl,GET,https://bigdata.rynekpierwotny.pl/robots.txt,200,70,"Thu, 17 Dec 2026 10:26:24 GMT",data/rp_robots.txt
+2027-01-02T04:45:11+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20250409/(title removed)/,200,95878,"Sat, 02 Jan 2027 04:45:10 GMT",data/si/20250409_232c5f.html
+2027-01-02T04:45:23+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20240409/(title removed)/,200,99543,"Sat, 02 Jan 2027 04:45:22 GMT",data/si/20240409_d6fc4f.html
+2027-01-02T04:45:36+00:00,bigdata.rynekpierwotny.pl,GET,https://bigdata.rynekpierwotny.pl/,200,422122,,data/rp_home.html
+2027-01-02T04:45:38+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20240522/(title removed)/,200,100322,"Sat, 02 Jan 2027 04:45:37 GMT",data/si/20240522_fc69cb.html
+2027-01-02T04:45:50+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20260414/(title removed)/,200,98823,"Sat, 02 Jan 2027 04:45:49 GMT",data/si/20260414_6942f8.html
+2027-01-02T04:46:02+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20260520/(title removed)/,200,99329,"Sat, 02 Jan 2027 04:46:01 GMT",data/si/20260520_be86fc.html
+2027-01-02T04:46:14+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20260915/(title removed)/,200,98308,"Sat, 02 Jan 2027 04:46:13 GMT",data/si/20260915_0caadb.html
+2027-01-02T04:46:26+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20251118/(title removed)/,200,99391,"Sat, 02 Jan 2027 04:46:25 GMT",data/si/20251118_78ef4c.html
+2027-01-02T04:46:38+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20240926/(title removed)/,200,97526,"Sat, 02 Jan 2027 04:46:37 GMT",data/si/20240926_edba04.html
+2027-01-02T04:46:50+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20241120/(title removed)/,200,96561,"Sat, 02 Jan 2027 04:46:48 GMT",data/si/20241120_c464d0.html
+2027-01-02T04:47:05+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20231128/(title removed)/,200,98012,"Sat, 02 Jan 2027 04:47:00 GMT",data/si/20231128_2fac31.html
+2027-01-02T04:47:20+00:00,bigdata.rynekpierwotny.pl,GET,https://bigdata.rynekpierwotny.pl/regulamin/,200,122552,"Thu, 17 Dec 2026 10:26:24 GMT",data/rp_terms.html
+2027-01-02T04:47:23+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20261125/(title removed)/,200,99482,"Sat, 02 Jan 2027 04:47:21 GMT",data/si/20261125_922212.html
+2027-01-02T04:47:35+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20250401/(title removed)/,200,102102,"Sat, 02 Jan 2027 04:47:33 GMT",data/si/20250401_492368.html
+2027-01-02T04:47:46+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20250113/(title removed)/,200,103296,"Sat, 02 Jan 2027 04:47:45 GMT",data/si/20250113_d769df.html
+2027-01-02T04:47:58+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20250709/(title removed)/,200,96034,"Sat, 02 Jan 2027 04:47:57 GMT",data/si/20250709_3c357b.html
+2027-01-02T04:48:10+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20251009/(title removed)/,200,102086,"Sat, 02 Jan 2027 04:48:09 GMT",data/si/20251009_9284a4.html
+2027-01-02T04:48:22+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20260716/(title removed)/,200,95162,"Sat, 02 Jan 2027 04:48:21 GMT",data/si/20260716_ae82ed.html
+2027-01-02T04:48:34+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20261019/(title removed)/,200,97963,"Sat, 02 Jan 2027 04:48:33 GMT",data/si/20261019_968375.html
+2027-01-02T04:48:46+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20260114/(title removed)/,200,96452,"Sat, 02 Jan 2027 04:48:45 GMT",data/si/20260114_6ccca2.html
+2027-01-02T04:48:58+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20250512/(title removed)/,200,99280,"Sat, 02 Jan 2027 04:48:57 GMT",data/si/20250512_3facaa.html
+2027-01-02T04:49:10+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20250924/(title removed)/,200,100353,"Sat, 02 Jan 2027 04:49:09 GMT",data/si/20250924_e6e435.html
+2027-01-02T04:49:22+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20241116/(title removed)/,200,95114,"Sat, 02 Jan 2027 04:49:20 GMT",data/si/20241116_d7907b.html
+2027-01-02T04:49:33+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20241119/(title removed)/,200,100442,"Sat, 02 Jan 2027 04:49:32 GMT",data/si/20241119_27726b.html
+2027-01-02T04:50:23+00:00,quartr,CALL,search_documents company 20755: notice of April 2024 (sent in one message with a web search: slip),answered,,,
+2027-01-02T04:50:23+00:00,quartr,CALL,"read_document 1988748 (slides, January to March 2024)",answered,,,
+2027-01-02T04:50:23+00:00,quartr,CALL,read_document 1984802 pages 1 to 17 (parent company only),answered,,,
+2027-01-02T04:51:09+00:00,quartr,CALL,search_documents company 20755: April 2024 current report (none found),answered,,,
+2027-01-02T04:51:10+00:00,biznes.interia.pl,GET,https://biznes.interia.pl/robots.txt,200,1829,"Thu, 17 Dec 2026 09:03:10 GMT",data/rob_biznes.interia.pl.txt
+2027-01-02T04:51:10+00:00,dziennikzachodni.pl,GET,https://dziennikzachodni.pl/robots.txt,403,3000,,
+2027-01-02T04:51:28+00:00,biznes.interia.pl,GET,https://biznes.interia.pl/,200,836668,,data/in_home.html
+2027-01-02T04:51:33+00:00,prywatnosc.interia.pl,GET,https://prywatnosc.interia.pl/robots.txt,200,25,"Thu, 17 Dec 2026 14:55:35 GMT",data/rob_prywatnosc.txt
+2027-01-02T04:51:44+00:00,prywatnosc.interia.pl,GET,https://prywatnosc.interia.pl/regulamin,200,41523,,data/in_terms.html
+2027-01-02T04:52:16+00:00,www.sii.org.pl,GET,https://www.sii.org.pl/robots.txt,200,7341,"Mon, 05 Feb 2024 18:07:29 GMT",data/rob_sii.txt
+2027-01-02T04:52:57+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20250401/(title removed)/,200,96831,"Sat, 02 Jan 2027 04:52:55 GMT",data/si/20250401_855153.html
+2027-01-02T04:53:08+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20251009/(title removed)/,200,96003,"Sat, 02 Jan 2027 04:53:07 GMT",data/si/20251009_38b7e8.html
+2027-01-02T04:53:20+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20260929/(title removed)/,200,95323,"Sat, 02 Jan 2027 04:53:19 GMT",data/si/20260929_347a3e.html
+2027-01-02T04:53:55+00:00,quartr,CALL,search_documents company 20755: target for flats handed over,answered,,,
+2027-01-02T04:53:55+00:00,quartr,CALL,"read_document 1988750 pages 12 to 29 (slides, year 2024)",answered,,,
+2027-01-02T04:53:55+00:00,quartr,CALL,read_document 1988750 pages 30 to 32 (sent in one message with the next: slip),answered,,,
+2027-01-02T04:53:55+00:00,quartr,CALL,search_documents company 20755: rental-fund contracts,answered,,,
+2027-01-02T04:53:56+00:00,quartr,CALL,"read_document 1984799 page 42 (report, September 2024)",answered,,,
+2027-01-02T04:54:30+00:00,quartr,CALL,"get_financials company 20755: revenue (mixed units, parent and group mixed; three values usable)",answered,,,
+2027-01-02T04:54:33+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20240926/(title removed)/,200,96053,"Sat, 02 Jan 2027 04:54:32 GMT",data/si/20240926_4f3216.html
+2027-01-02T04:54:34+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/139932,200,93219,,data/art/a_139932.html
+2027-01-02T04:54:45+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20241120/(title removed)/,200,96160,"Sat, 02 Jan 2027 04:54:44 GMT",data/si/20241120_f0d4dc.html
+2027-01-02T04:54:46+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/147490,200,94657,,data/art/a_147490.html
+2027-01-02T04:54:57+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20250401/(title removed)/,200,96174,"Sat, 02 Jan 2027 04:54:55 GMT",data/si/20250401_af7ae2.html
+2027-01-02T04:54:58+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/153805,200,88488,,data/art/a_153805.html
+2027-01-02T04:55:09+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20250512/(title removed)/,200,95607,"Sat, 02 Jan 2027 04:55:07 GMT",data/si/20250512_f3e5dd.html
+2027-01-02T04:55:11+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/172455,200,89830,,data/art/a_172455.html
+2027-01-02T04:55:20+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20250924/(title removed)/,200,95909,"Sat, 02 Jan 2027 04:55:19 GMT",data/si/20250924_5fd155.html
+2027-01-02T04:55:32+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20251118/(title removed)/,200,96029,"Sat, 02 Jan 2027 04:55:31 GMT",data/si/20251118_7193b9.html
+2027-01-02T04:55:44+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20260414/(title removed)/,200,96192,"Sat, 02 Jan 2027 04:55:43 GMT",data/si/20260414_878168.html
+2027-01-02T04:55:56+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20260520/(title removed)/,200,95733,"Sat, 02 Jan 2027 04:55:55 GMT",data/si/20260520_5e72b6.html
+2027-01-02T04:56:08+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20260915/(title removed)/,200,96146,"Sat, 02 Jan 2027 04:56:07 GMT",data/si/20260915_5da272.html
+2027-01-02T04:56:20+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/wiadomosci/20261125/(title removed)/,200,96025,"Sat, 02 Jan 2027 04:56:19 GMT",data/si/20261125_2012ad.html

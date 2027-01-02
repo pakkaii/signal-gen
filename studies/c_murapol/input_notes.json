@@ -1,0 +1,8 @@
+{
+ "counts": "Flats handed over to private buyers, per quarter, with the day the page carrying them was published. 17 printed counts and 3 split by rule; 10 quarters from April 2024 to September 2026 have an early notice that is proven by a page we may open. January to March 2024 is missing (frozen_amendment.json).",
+ "revenue": "Quarterly table of biznesradar.pl with its publication days (local). Checked against totals in company slides, results articles and Quartr: check_inputs.txt, all agree.",
+ "results_days": "From the same table; they agree with the dates of the results articles. Quartr shows later days for three quarters of 2024 (conference or upload days); the earlier day is used.",
+ "notice_days": "9 July, 8 October 2024; 13 January, 9 April, 9 July, 9 October 2025; 14 January, 14 April, 16 July, 19 October 2026. On 14 April 2026 the notice and the yearly results came out the same day.",
+ "targets": "2024: about 2,900 (28 November 2023). 2025: about 3,000 (1 April 2025). 2026: about 3,000 (14 April 2026). The targets the company gave before the first notice of a year were not found for 2025 and 2026; the January and April forecasts of those years have no target to lean on.",
+ "places": {"biznesradar.pl": "private use, tables local", "strefainwestorow.pl": "private use, tables local", "Quartr": "company slides and reports, by standing permission of the owner"}
+}

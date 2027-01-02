@@ -132,11 +132,13 @@ def forecasts(q, on, n, nf=None, sameday=False):
     out["all_flats"] = (n + nf) * al if nf is not None and al else None
     return out
 
-def cases(first=False, sameday=False):
-    """One row per quarter with a proven early notice."""
-    out = []
+def cases(first=False, sameday=False, unproven=False):
+    """One row per quarter with a proven early notice. unproven (frozen_amendment.json): adds the quarter whose early notice is not proven, for a side view only."""
+    out, more = [], {}
+    for r in rows("unproven.csv") if unproven else []: more.setdefault(qi(r["quarter"]), []).append((D(r["printed"]), float(r["flats"]), r["kind"], None))
     for q, v in sorted(counts.items()):
         if q not in rev: continue
+        v = v + more.get(q, [])
         a, rd = rev[q]
         no = sorted((x for x in v if x[2] == "notice" and x[0] <= rd - dt.timedelta(CUT)), key=lambda x: x[0])
         if not no: continue
@@ -205,6 +207,7 @@ if __name__ == "__main__":
     side([r for r in C if r["all_flats"] is not None], "private and rental-fund flats together (only where both are printed)", fc=lambda r: r["all_flats"])
     side([r for r in cases(sameday=True) if out23(r["q"])], "results printed on the day of the notice allowed in the base")
     side([r for r in C if r["q"] not in SEEN], "without quarters partly seen beforehand")
+    table([r for r in cases(unproven=True) if out23(r["q"])], "with January to March 2024, whose early notice is NOT proven (added by frozen_amendment.json)", show=True)
     print("\nleave one quarter out: wins / quarters, both measures")
     for r in C:
         x = compare([z for z in C if z is not r]); print(" ", qs(r["q"]), *[f"{k}: {v[0][3]}/{v[0][2]} ours {v[0][6]:.1%} rival {v[0][0]:.1%};" for k, v in x.items() if v])

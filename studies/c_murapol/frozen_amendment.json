@@ -1,0 +1,16 @@
+{
+ "written": "2 January 2027, after the rules (commit 33e1570) and before the inputs were committed or anything was scored",
+ "what": "One side view is added: the score with January to March 2024, whose early notice I could not prove.",
+ "why": "The frozen rule counts a quarter only if a page we may open shows the count with an early date. For January to March 2024 no such page was found. Summaries of a web search name 9 April 2024 and a number of flats, 43 days before the results of 22 May 2024. An article of that day on strefainwestorow.pl reports the same notice (flats sold) but leaves out the flats handed over. The pages that show both are on sites closed to us (see results.md). So the main score has 10 quarters, not 11.",
+ "effect": "None on the main score. The main formula, the rivals and the bar are unchanged. In score.py only the option 'unproven' and one printed side view are new.",
+ "consequence": "Unless that notice is proven before the results of 5 April 2027, October to December 2026 is the eleventh proven quarter and no word is given. If it is proven (for example if the owner reads the company's notice of 9 April 2024), it counts as the rule says.",
+ "choices_made_while_reading": {
+  "second_quarter_2025": "The July notice gives the half year; the results print 6 flats more. The forecast for that quarter uses the notice less the first quarter; later bases, and the third quarter (nine months less half year), use the later number. Numbers (taken out before publishing, 2 January 2027: private-use tables; the full text stays on the tester's computer).",
+  "third_quarter_2024": "Nine months less half year is one flat below the number the notice itself prints for the quarter, which is used. Numbers (taken out before publishing, 2 January 2027: private-use tables; the full text stays on the tester's computer).",
+  "first_three_quarters_2023": "Only their sum was in print on 10 January 2024 in what I found. Split by revenue until the separate figures appear. This touches only the side view with the unproven quarter, and there the whole year is in the base.",
+  "plans_for_a_quarter": "On 1 April 2025 the company planned about 3,000 flats for 2025, about 2,000 of them in the second half; on 18 November 2025 it saw a risk for about 10% of the year; on 15 September 2026 it spoke of about 1,500 left for the last quarter. They are turned into plans for single quarters (quarter_plans.csv), because the rules ask for every way of reading the company's own outlook.",
+  "rental_fund_contracts": "Three contracts with date and sum were found (November 2024 two, September 2026 one). Those of 2021 to 2023 were not found with sums, so this rival knows only part of the work.",
+  "flats_handed_to_funds": "Printed only for whole years (670 in 2024, 249 in 2025), so the side view with both kinds together cannot be made."
+ },
+ "known_when_written": "Revenue and counts of all quarters stood in separate tables. No revenue per flat and no forecast had been worked out. Company slides read for targets also show average prices of flats handed over (391, 405.6, 438.5 thousand zloty)."
+}
