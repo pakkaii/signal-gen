@@ -1,0 +1,46 @@
+{
+ "written": "see commit time; before any Tryg figure of a counted quarter was collected and before any weather value was set beside one",
+ "figure": "Tryg, 'Weather claims, net of reinsurance (%)' of the quarter: percentage points of premiums, as first printed in the report of that quarter (2014: year-ago column of the 2015 reports). Chosen over kroner on comparability alone: the group about doubled in April 2022. Large claims are a separate printed line and are not added",
+ "forecast_date": "the 3rd day after the quarter's end (3 April, 3 July, 3 October, 3 January), as in the Alm. Brand study. Shortest time to the report on the list of documents: 6 days after that date (report on the 9th)",
+ "the_signal": {
+  "what": "the Danish storm and rain indexes S and R of studies/c_alm_brand/index.csv, unchanged: same thresholds (24.5 m/s; 10 mm in 30 minutes), same weights by population, same quarters. Nothing is downloaded and nothing is tuned for Tryg",
+  "not_new": "the index was built for Alm. Brand and matched to that insurer's claims on 28 December 2026 (caution). Its shape is therefore not new: part of a good score here would be the same storms seen twice",
+  "kept_and_left_out": "scout's formula: 'as idea 1, one k per country'. Kept: Denmark. Left out: Norway and Sweden, and frost and snow. Norway's station service is, to my general knowledge, open only with a registered key, and sign-ups are not allowed; Sweden alone would help little before 2022, when Tryg was small there. Their claims are carried at the average level",
+  "missing_days": "a quarter with less than 90% of its days is not scored"
+ },
+ "break_of_April_2022": {
+  "rule": "a purchase worth 5% of premiums or more needs a scale. Codan Norway and Trygg-Hansa are in the lines from April 2022. (1) Size: percent of premiums takes care of it. (2) Mix: from April to June 2022 on, S and R are multiplied by Denmark's share of premiums after the purchase divided by its share before, two printed numbers from the annual reports for 2021 and 2022 (shares.csv). If no split by country is found: factor 1. (3) Level: our level is the average of the last 8 quarters, which for the counted quarters of 2024 to 2026 holds at most one quarter from before. (4) Rivals also get averages of quarters after the break only (same_post, avg_post)",
+  "Alka": "bought in November 2018, about 8% of premiums or more (general knowledge), Danish. No scale: percent of premiums. Check after the score: without its first four quarters"
+ },
+ "main_formula": {
+  "words": "Average of the last 8 reported quarters + b1 x (S of this quarter less its average over those 8) + b2 x (the same for R). Never below zero. S and R carry the mix factor",
+  "slopes": "least squares with a constant on ALL earlier quarters (2020 to 2023 included for learning); a negative slope is set to zero and the other fitted again",
+  "minimum_learning": "8 earlier quarters"
+ },
+ "counted": "January to March 2016 to October to December 2019, and January 2024 to September 2026, where the figure is printed and 8 earlier ones exist: at most 27. 2020 to 2023 shown apart. A missing figure is left out, not estimated",
+ "rivals_grade_A_no_weather": {
+  "averages": "last; last 2, 3, 4, 6, 8; all quarters; all since April 2022",
+  "season": "year ago; same quarter over the last 2 and 3 years; same quarter of all earlier years; the same without the dearest quarter ever; the same since April 2022 only; last 8 plus the usual season; year ago x latest growth (capped 0 to 10)",
+  "mixes": "half year ago with half of last, 3, 4, 6, 8; half same-quarter-of-all-years with half of 3, 4, 6, 8, all, and with half year ago",
+  "company_level": "the printed expected yearly weather claims (million kroner), newest in print on the forecast date, divided by 4 x the latest printed quarterly premiums: flat (normal), and split by season (normal_season: printed split by quarter if the company prints one in numbers, otherwise average of the same quarter in all earlier years / average of all quarters); half of each with half of 3, 4, 6, 8, year ago, same 3, same all",
+  "notice": "if the company printed a cost of this quarter's weather before the forecast date, that number over the latest quarterly premiums, but not less than nothing; otherwise last 8",
+  "two_hardest": "average of the two hardest of all these, picked afterwards",
+  "when_a_rival_lacks_a_figure": "falls back to the last 8; post-break averages fall back to all quarters",
+  "other_insurers": "none reports before Tryg. Alm. Brand, Topdanmark and Gjensidige come later by the scouts' dates; in any case nobody reports by the 3rd day"
+ },
+ "grade_B_with_weather": "storm only; rain only; the fitted line without the last 8 (plain_fit); the cube storm index; no mix factor (no_factor). Shown, not chosen among",
+ "hardest_rival": "smallest average miss on the counted quarters, separately for each measure",
+ "measures": {
+  "1": "average miss in percentage points, also as a share of the average level",
+  "2": "average of miss / the quarter's own figure, over quarters with at least 1.0% (as in the Alm. Brand study). If fewer than 12 such quarters: over those with at least 0.5%. Both are shown",
+  "rule": "the lower verdict counts"
+ },
+ "bar": "at least 12 counted; worth building: 70% won, 5 of the last 8, smaller miss; caution: miss at least 10% smaller and at least half won; otherwise skip. A tie is a loss. A pass that fails with one win flipped is held at caution",
+ "checks_after_score": ["2016-2019 and 2024-2026 (the last three years) apart", "without the biggest storm quarter", "each quarter removed once", "without quarters seen before", "without Alka's first four quarters", "right side of the last 8", "thirds by storm index", "2020 to 2023"],
+ "seen_before_the_freeze": {
+  "figures": ["July to September 2021: 2.4%; July to September 2020: 1.1%; nine months 2021 1.8% and 2020 1.3%; year 2020 1.6% (layout check, not counted)", "scout's note: July to September 2024 178m kroner, a year before 611m; yearly values of 2019 to 2023 between 370m and 1,274m; expected yearly level 600m to 2021, 800m since"],
+  "counted_quarters_partly_seen": ["2024Q3"],
+  "other": "Alm. Brand's results and review: its formula, its biggest quarters (January to March 2024 a storm quarter; July to September 2019 cloudbursts; storm in April 2026). Index values: the rows of 2011 only"
+ },
+ "versions": "one main formula, five shorter or other forms"
+}
