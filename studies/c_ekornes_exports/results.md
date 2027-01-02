@@ -108,11 +108,11 @@ No forecast for October to December 2026 was worked out, and no export figure af
 
 | Step | Commit | Time |
 |---|---|---|
-| Count of quarters | ade2301 | 12:41 |
-| Rules, easy guesses, scorer | 431936f | 12:43 |
-| Change to the rules | a8f481b | 12:46 |
-| Inputs | d91f77f | 12:49 |
-| First score | c0ac313 | 12:50 |
+| Count of quarters | 8a15234 | 12:41 |
+| Rules, easy guesses, scorer | 5b5d3ae | 12:43 |
+| Change to the rules | 3175d40 | 12:46 |
+| Inputs | 3fb35ed | 12:49 |
+| First score | 48ae1ba | 12:50 |
 
 The first three commits got new numbers between 12:46 and 12:49, when someone else's work rewrote the local history. Their contents for this folder are the same (compared). The numbers above are the present ones.
 

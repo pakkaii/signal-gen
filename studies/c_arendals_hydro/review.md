@@ -46,7 +46,7 @@ Revenue of the last four quarters in print, divided by the river's value in thos
 ## Private figures and key
 
 - New commits and tracked files: no revenue, output or price by quarter from the 2018 and 2019 papers or from SMARD, no signed misses, no score without one named quarter.
-- **One thing for the main session to decide:** `frozen_choices.json` (`company_words`) and the list `INLINE` in `score.py` show in words what one private paper of 2019 expected for that year. That is a statement about one named period. It is in the commits from a04b398 on. I did not change frozen files.
+- **One thing for the main session to decide:** `frozen_choices.json` (`company_words`) and the list `INLINE` in `score.py` show in words what one private paper of 2019 expected for that year. That is a statement about one named period. It is in the commits from f25fca6 on. I did not change frozen files.
 - The key: `get_data.py` reads it from a git-ignored file, sends it as a header to NVE only, and does not print or log it. The request log holds no key. I did not open the key file.
 - No personal details or account names were found.
 

@@ -20,7 +20,7 @@ All twelve forms fixed by the tester are scored against each pool. Found afterwa
 
 ---
 
-*The list above was committed (aed5d46) before anything was scored. Everything below was written afterwards.*
+*The list above was committed (a0aaf50) before anything was scored. Everything below was written afterwards.*
 
 ## Verdict: I agree. Skip, on both measures
 

@@ -12,9 +12,9 @@ Reviewed independently on 2 January 2027 (`review.md`).
 5. **The monthly file is a year behind.** On 2 January 2027 it ended in December 2025, so it could not serve a live forecast. Only the weekly report could. That an equal report by company existed in past years is assumed, not shown.
 6. **The rule "Carrasco counts as zero in 2026" was committed together with the inputs,** after the files had been opened and before the first score. The commits do not prove that it came before any number was read. The use of the weekly report for 2026 was committed beforehand.
 7. **The hardest simple forecast is a little harder than first shown:** 11.4% and 10.9% for all 14 quarters (half last quarter, half the same quarter over three years), from a list committed before it was scored. No word changes.
-8. **Commit numbers.** The branch was rewritten at 20:47 that evening, not by the tester or the reviewer. The contents of this folder and the recorded times stayed the same, but the numbers changed. In the clock below 60a4122 is now 9f134fb, 97b9c6c is a7a532f, ed857c6 is 80cf815 and 7427581 is 6d3e2d6.
+8. **Commit numbers and details left out.** Before anything was published, the evening's commits were rewritten twice to take out details: the figures of the Paraguayan side look, and when single plants had cattle. Each place is marked. The commit numbers in the clock below are the new ones. No rule and no score for Uruguay changed.
 
-What follows is the first version, unchanged.
+What follows is the first version, unchanged except for what point 8 names.
 
 ---
 
@@ -75,11 +75,11 @@ From the scout's notes: the size, without direction, of the misses of "last quar
 ## Clock (UTC, 2 January 2027)
 | Time | Step | Commit |
 |---|---|---|
-| 12:33 | Count of periods | 60a4122 |
-| 12:36 | Rules, simple forecasts, scorer | 97b9c6c |
+| 12:33 | Count of periods | 02c93df |
+| 12:36 | Rules, simple forecasts, scorer | c5fe54e |
 | 12:39 | First file with head counts downloaded | |
-| 12:42 | Inputs, with the note on 2026 | ed857c6 |
-| 12:42 | First score, unchanged | 7427581 |
+| 12:42 | Inputs, with the note on 2026 | ecf45f2 |
+| 12:42 | First score, unchanged | 137d3ea |
 
 ## Sources and terms
 - **INAC, www.inac.uy:** monthly cattle by company and the weekly slaughter report. No robots file (404) and no terms page found among the pages opened. The owner allowed private downloads on 2 January 2027. Tables stay local.

@@ -472,3 +472,6 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-26T16:07:49+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-12-04&endDate=2026-12-05,200,108099,,data/chain/2026-12-05.html
 2026-12-26T16:08:00+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-12-11&endDate=2026-12-12,200,108207,,data/chain/2026-12-12.html
 2026-12-26T16:08:12+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-12-18&endDate=2026-12-19,200,108039,,data/chain/2026-12-19.html
+2027-01-02T11:37:12+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2026,200,53035,,data/live/month_2026.html
+2027-01-02T11:37:24+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/them/findMonthlyTotalList.do?loadVal=0&searchType=search&selectYear=2025,200,53020,,data/live/month_2025.html
+2027-01-02T11:37:35+00:00,www.kobis.or.kr,GET,https://www.kobis.or.kr/kobis/business/stat/boxs/findDailyMultichainList.do?loadEnd=0&dmlMode=search&startDate=2026-12-25&endDate=2026-12-26,200,108316,,data/live/chain_2026-12-26.html

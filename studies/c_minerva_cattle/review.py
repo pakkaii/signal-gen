@@ -75,7 +75,7 @@ def study(a, t):
     for n in range(2, 9): r[f"avg {n}"] = m(n); r[f"half last, half avg {n}"] = (L + m(n)) / 2; r[f"half year ago, half avg {n}"] = (Y + m(n)) / 2
     return r
 def extra(a, t):
-    """the reviewer's list, committed in 36b8f8a before scoring"""
+    """the reviewer's list, committed in 675c02b before scoring"""
     ks = sorted(a); L = a[t - 1]; r = {}; back = lambda n: [a[t - i] for i in range(1, n + 1) if t - i in a]
     for n in (3, 4, 5, 8): r[f"middle {n}"] = st.median(back(n))
     for al in (.3, .5, .7):

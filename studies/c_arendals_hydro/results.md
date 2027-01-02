@@ -109,7 +109,7 @@ They were written down before the score and run after it.
 
 ## Slips
 
-- **Two numbers from the private-use papers got into committed files:** the output of one quarter of 2019 in `frozen_choices.json` (commit a04b398) and the yearly revenue of 2018 in `check_inputs.py` (commit 435ab31). They were taken out the same evening, from the unpushed older commits too. The same script also held some yearly figures and average prices read on Quartr; these are moved out too.
+- **Two numbers from the private-use papers got into committed files:** the output of one quarter of 2019 in `frozen_choices.json` (commit f25fca6) and the yearly revenue of 2018 in `check_inputs.py` (commit 4723674). They were taken out the same evening, from the unpushed older commits too. The same script also held some yearly figures and average prices read on Quartr; these are moved out too.
 - Two Quartr calls were once sent in one message, and three times a Quartr call shared a message with a shell command.
 - The five reports of 2018 and 2019 are not on the company's reports page, which starts in 2022. Their addresses came from a web search. They stand on the company's own file store, none was guessed, and none was refused. Whether the owner's ruling also covers files the page no longer links to is for the owner to confirm.
 - The line "2022 and 2023" in `out_first.txt` holds 2023 only.
@@ -130,7 +130,7 @@ October to December 2026 is not reported yet; by the last two years the report c
 
 ## Times (computer's clock, 2 January 2027, UTC)
 
-Count 11:35 (b06f840), rules and scorer 11:42 (a04b398), downloads from 11:43, inputs 12:43 (435ab31), first score 12:45 (5e296ab), checks 12:45.
+Count 11:35 (b06f840), rules and scorer 11:42 (f25fca6), downloads from 11:43, inputs 12:43 (4723674), first score 12:45 (183fbe0), checks 12:45.
 
 *Forecasts of a reported figure, not investment advice.*
 
@@ -142,3 +142,4 @@ Count 11:35 (b06f840), rules and scorer 11:42 (a04b398), downloads from 11:43, i
 - **River values from 2024 on** carry almost no later correction yet. The doubt about changed values is therefore mainly about 2018 and 2019.
 - **July to September 2026** is confirmed.
 - **Commit numbers** now point to the rewritten history.
+- **Left out before publishing** (main session, 2 January 2027): what one private paper of 2019 expected for that year, in `frozen_choices.json` and in a list in `score.py`, now read from a local file. The scorer gives the same output, line for line.
