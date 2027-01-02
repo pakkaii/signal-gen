@@ -20,6 +20,12 @@ GAP = {}
 DEFAULT_GAP = 10
 
 
+def mask(u):
+    """News titles can hold tonnes or money: the log keeps the folder only."""
+    i = u.find(".html")
+    return u[:u.find("/tin-tuc/")] + "/tin-tuc/(title left out)" if "/tin-tuc/" in u and i > 0 else u
+
+
 def fetch(url, dest=None, head=False, refresh=False):
     """GET (or HEAD) one URL. Returns (status, headers, body). Saves body to dest when status is 200.
     A file already at dest is kept (no request) unless refresh."""
@@ -72,7 +78,7 @@ def fetch(url, dest=None, head=False, refresh=False):
             lm = next((v for k, v in hdr.items() if k.lower() == "last-modified"), "")
             ok = status == 200 and dest is not None and body
             w.writerow([dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), host,
-                        "HEAD" if head else "GET", url, status, len(body), lm,
+                        "HEAD" if head else "GET", mask(url), status, len(body), lm,
                         dest.relative_to(HERE).as_posix() if ok else ""])
         if status == 200 and dest is not None and body:
             dest.parent.mkdir(parents=True, exist_ok=True)
