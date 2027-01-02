@@ -1,0 +1,12 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2027-01-02T09:48:12+00:00,quartr,CALL,company search: Investors Title (number 5632),answered,,,
+2027-01-02T09:48:19+00:00,quartr,CALL,text search in Investors Title's reports: purchases of agencies,answered,,,
+2027-01-02T09:48:36+00:00,quartr,CALL,"text search in Investors Title's 2016, 2017 and 2025 reports: purchase notes",answered,,,
+2027-01-02T09:49:03+00:00,quartr,CALL,"Investors Title, annual report 2016 (document 220103), page 71: purchase note",answered,,,
+2027-01-02T09:49:22+00:00,quartr,CALL,text search in Stewart's papers since October 2025: purchase of Mortgage Contracting Services,answered,,,
+2027-01-02T09:49:44+00:00,quartr,CALL,text search in Stewart's papers since September 2025: when Mortgage Contracting Services was bought,answered,,,
+2027-01-02T09:49:45+00:00,www.federalreserve.gov,GET,https://www.federalreserve.gov/robots.txt,404,3000,,
+2027-01-02T09:49:55+00:00,www.federalreserve.gov,GET,https://www.federalreserve.gov/disclaimer.htm,200,85306,"Thu, 26 Feb 2026 21:38:50 GMT",data/terms_fed.html
+2027-01-02T09:50:06+00:00,www.federalreserve.gov,GET,https://www.federalreserve.gov/datadownload/Choose.aspx?rel=H15,200,82116,,data/h15_choose.html
+2027-01-02T09:50:55+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000094344-submissions-001.json,200,105337,,data/sub_stc_old.json
+2027-01-02T09:51:03+00:00,www.federalreserve.gov,GET,https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=bf17364827e38702b42a58cf8eaa3f78&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package,200,1012028,"Sat, 02 Jan 2027 09:51:03 GMT",data/h15_treasury.csv

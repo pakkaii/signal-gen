@@ -1,0 +1,56 @@
+{
+ "fixed_on": "2 January 2027, before any premium of Investors Title or any revenue of a rival outside 2022 was listed, and before the two were set side by side",
+ "company": "Investors Title Company (ITIC, Nasdaq), a small US insurer of property ownership, strongest in North Carolina and Texas",
+ "figure": "Net title premiums written in the quarter, US dollars, as first filed (data.sec.gov, line PremiumsWrittenNet). October to December: the quarter printed in the annual report where there is one, otherwise the year less the newest nine months in print",
+ "the_signal": "One thing only: the results of Stewart and First American for the SAME quarter. Everything else (own past, home sales, interest rates, the rivals' results of the quarter before) is given to the simple side",
+ "main_formula": "Net premiums a year ago (newest print on the forecast day) x plain average of the two rivals' growth on a year ago. Kept as in the scout's note, nothing left out",
+ "rival_line": "What customers paid: total revenue less net investment gains less investment income. Chosen on logic: gains swing with the stock market (since 2018 also unrealised ones, by a new accounting rule) and investment income with interest rates; neither says anything about title orders. Title lines alone cannot be read in the open data: the companies use own names for them, which the file leaves out",
+ "growth": "This quarter over the quarter a year before AS PRINTED IN THE SAME REPORT. October to December: year less nine months on both sides. So changes of accounting, the 2018 one too, do not enter. Held between half and double",
+ "unreadable_parts": "If gains or investment income are not in that report for both years, they come from another report of the same company; if not there either, they stay in for both years. Touches First American's investment income from July 2013 to September 2014 and Stewart's small gains in some quarters of 2014 to 2016",
+ "which_gains_line": {
+  "Stewart": "OtherNonoperatingGainsLosses, else GainLossOnInvestments, else RealizedInvestmentGainsLosses (they agree wherever two are filled)",
+  "First American": "RealizedInvestmentGainsLosses in reports up to June 2023, GainLossOnInvestments from July 2023: the company swapped the two labels then (seen on 2021 to 2023 values)"
+ },
+ "forecast_day": "The day after the last rival that was out at least 5 days before Investors Title's first print. First print = the earliest of its results notice (8-K item 2.02) and its 10-Q or 10-K. A rival's results day = the last 8-K with item 2.02 in the 28 days up to its own 10-Q or 10-K, otherwise the filing day",
+ "one_rival_late": "The other one is used alone. Neither out 5 days before: the quarter is not counted. By dates alone this removes October to December of 2014, 2015, 2017 and 2018; one rival only in April to June 2014, October to December 2019 and October to December 2024",
+ "purchase_rule": {
+  "rule": "A purchase with a price of 5% or more of the buyer's revenue of the year before (all purchases of a calendar year added together), or known to add 5% or more to revenue, counts. A rival is then left out from the quarter of closing to the same quarter a year later. For Investors Title the four quarters from the closing are not counted",
+  "Investors Title": "University Title, Texas, October 2016, 10.9 million dollars, about 8% of revenue: October 2016 to September 2017 not counted. 2012 and 2014: 1.0 and 0.5 million. 2022: 4.9 million. 2025: 12.0 million, about 4.6% of 2024 revenue: under the limit, but close",
+  "Stewart": "2020: 199.5 million (10%), 2021: 600 million (26%), 2022: 142.9 million (4.3%), 2025: 370 million (15%; Mortgage Contracting Services, fourth quarter). Left out July 2020 to December 2022 and from October 2025 on. 2012 to 2019: at most 40 million a year (2%)",
+  "First American": "2014: 162.5 million (3%), 2020: 397.6 million (6%): left out January 2020 to March 2021. All other years under 5%. Its home and property insurance was given up in 2020 to 2022, under 5% of revenue (from memory) and inside years that are not counted",
+  "revenues_for_the_shares": "from memory or the 2022 values, rounded; the shares are not near the limit except 2022 at Stewart and 2025 at Investors Title"
+ },
+ "counted": "January 2013 to September 2026 without 2020 to 2023, by the quarter reported. 2013 is the first year with home sales a year before and eight own quarters behind. 31 quarters by dates: 20 up to 2019, 11 since 2024; 24 of them with both rivals",
+ "change_of_line": "In 2018 Investors Title sorted some fees differently: its 2017 quarters were reprinted 2 to 4% away from the first print. Nothing is corrected, for us or for the simple side",
+ "grade_A_rivals": {
+  "own_past": "last quarter; year ago; same quarter over two and three years; averages of the last 2, 3, 4, 6, 8; half last quarter with half year ago or half two years; half year ago and half two years, each with half of each average; year ago x latest growth, x half of it, x growth of the last four, x half of it; half year ago x latest growth with half the last four; last quarter x last year's step; last quarter x usual step over up to three years; last four x usual season",
+  "each_also_moved_by": [
+   "US home sales in money (number x middle price, Redfin file already held)",
+   "half the change in them",
+   "home sales in money of North Carolina 50%, Texas 25%, South Carolina 12.5%, Georgia 12.5%",
+   "the ten-year government bond rate, 10% fewer premiums for each point up (Federal Reserve Board; stands in for the mortgage rate, which has no open government file we may use)",
+   "the same with 20%",
+   "US home sales and the rate together",
+   "the rivals' growth of the quarter BEFORE",
+   "half of it"
+  ],
+  "others": "two rules fitted afresh each quarter on past quarters only (home sales and rate; the same with own latest growth; home sales alone until there are 12 past quarters); the average and the middle one of all own-past forecasts; the average of the two hardest",
+  "help_given": "Home sales are today's revised numbers, not those of the day. That favours the simple side",
+  "company_outlook": "Investors Title gives no guidance and no early figure that we know of"
+ },
+ "hardest": "The smallest average miss on the counted quarters, for each of the two measures (share of the quarter itself; share of the average quarter). The lower grade of the two counts",
+ "bar": "At least 12 quarters outside 2020 to 2023. Worth building: 70% won, 5 of the last 8 and a smaller miss. Caution: miss at least 10% smaller and at least half won, or a worth building that one more lost quarter undoes. Otherwise skip",
+ "grade_B_shorter_forms": "total revenue as it stands; only gains taken out; what agents kept of the premiums at both rivals; each rival alone; the first or the latest only; the smaller or larger growth; purchases kept in. Shown, never decides",
+ "side_versions": [
+  "ours x Investors Title's gap to the rivals in the last four quarters",
+  "last quarter x the rivals' step since last quarter",
+  "half ours, half year ago"
+ ],
+ "seen_before": {
+  "scout": "Investors Title July to September 2026: revenue 81.9 million, up 12.1%; premiums and fees up 21.2%. Medians of its moves (9.7% on a year ago, 13.5% on the quarter before) and of the miss of year ago x latest growth (10.9%), 2015 on. No rival's figure beside it",
+  "tester": "Quarterly revenue, gains and investment income of both rivals in 2022 and First American's gains 2021 to 2023 (to tell the lines apart). By accident, in a search for the date of Stewart's purchase: Stewart's agency premiums up 25% in April to June 2026 and up 7% in July to September 2026, and its other segment up 75% and 68%. So July to September 2026 was partly seen on both sides, April to June 2026 on the signal side. No premium of Investors Title. General knowledge: US home sales and refinancing boomed in 2020 and 2021 and fell in 2022 and 2023",
+  "share_of_last_8": "Not all of the last eight were seen on both sides: no cap for that reason. The score is also shown without the two quarters"
+ },
+ "redfin": "Private use (the owner's ruling); a copy of the file already held by c_dr_horton, nothing fetched. No home-sales number by period is printed",
+ "trial": "The scorer was tried with invented money only (--dry)"
+}
