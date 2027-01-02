@@ -142,7 +142,9 @@ def verdict(w, n, l8, mo, mr, cap=True):
 def build():
     rows = []
     for h in [*range(ix("2018Q1"), ix("2018Q3") + 1), *range(ix("2019Q1"), ix("2019Q3") + 1), *range(ix("2022Q1"), LAST + 1)]:
-        D = first(h + 1) + dt.timedelta(4); mid = 2020 <= h // 4 <= 2023; o = ours(h, D, not mid); why = FLAG.get(h, ""); lead = (RES[h] - D).days if h in RES else None
+        D = first(h + 1) + dt.timedelta(4); mid = 2020 <= h // 4 <= 2023
+        if mid and rev(h - 4, D) is None: continue                # amendment 1: no figures of 2021 by quarter
+        o = ours(h, D, not mid); why = FLAG.get(h, ""); lead = (RES[h] - D).days if h in RES else None
         if lead is not None and lead < 5: why += " lead"
         if not mid and max(FILLED[h], FILLED[h - 4]) > .1: why += " gaps"
         rows.append(dict(h=h, act=REV[h][0], lead=lead, mid=mid, ok=not why.strip(), why=why.strip(), f=o, r=rivals(h, D)))

@@ -11,7 +11,7 @@ def out(name, head, rows):
 def flow():
     key = (pathlib.Path(__file__).resolve().parents[1] / "idea_scout/data/nve_key.txt").read_text(encoding="utf-8-sig").strip()
     def ask(res, a, b):
-        f = DATA / f"raw/flow_{res}_{a}.json"
+        f = DATA / f"raw/flow_{res}_{a[:10]}{'_x' if 'T' in a else ''}.json"
         if not f.exists():
             u = f"https://hydapi.nve.no/api/v1/Observations?StationId=19.127.0&Parameter=1001&VersionNumber=1&ResolutionTime={res}&ReferenceTime={a}/{b}"; time.sleep(10)
             try:
@@ -23,12 +23,15 @@ def flow():
             f.parent.mkdir(exist_ok=True); f.write_bytes(body)
         d = json.loads(f.read_text("utf-8"))["data"][0]; print(d["stationName"], d["parameterName"], d["unit"], d["method"], d["observationCount"]); return [(o["time"], o["value"], o.get("quality"), o.get("correction")) for o in d["observations"]]
     D = [o for a, b in (("2007-01-01", "2016-12-31"), ("2017-01-01", "2026-09-30")) for o in ask(1440, a, b)]
+    X = lambda d: (d + "T00:00:00Z", d + "T23:59:00Z")            # the service stops at midnight before the last day asked for: the missing last days are asked for singly
+    D += ask(1440, *X("2026-09-30"))
     out("flow_d.csv", ["date", "m3s", "quality"], [(t[:10], v, q) for t, v, q, c in D if v is not None])
     L = [o for a, b in (("2016-12-31", "2017-12-31"), ("2018-01-01", "2018-12-31"), ("2019-01-01", "2019-12-31"), ("2022-12-31", "2023-12-31"), ("2024-01-01", "2024-12-31"), ("2025-01-01", "2025-12-31"), ("2026-01-01", "2026-09-30")) for o in ask(60, a, b)]
-    X = {}
+    L += [o for d in ("2023-12-31", "2024-12-31", "2025-12-31", "2026-09-30") for o in ask(60, *X(d))]
+    X = {}                                                        # -9999 marks a missing hour: left out
     for t, v, q, c in L:
         u = dt.datetime.fromisoformat(t.replace("Z", "+00:00")).astimezone(UTC)
-        if v is not None and u < END: X[u.strftime("%Y-%m-%dT%H")] = (v, q)
+        if v is not None and v > 0 and u < END: X[u.strftime("%Y-%m-%dT%H")] = (v, q)
     out("flow_h.csv", ["utc", "m3s", "quality"], [(u, *X[u]) for u in sorted(X)])
 
 

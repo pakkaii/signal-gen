@@ -1,0 +1,5 @@
+{
+ "1": "2 January 2027, before any flow or price value was seen. Quarterly figures of 2021 are not on Quartr, so 2022 has no year-ago base. The part that is not counted therefore shows 2023 only. score.py skips those four quarters. Nothing that is counted changes.",
+ "2": "Before the score, while checking the flow file alone: 18 hours carry the mark -9999, which means missing. They are left out, so the frozen rule for missing hours applies (the day's daily value).",
+ "note_found_after_the_freeze": "The reports of May and August 2025 say output in the second and third quarter of 2025 would be lower, partly through work on the Flatenfoss dam, without a size. The frozen rule has Flatenfoss at work in those quarters. It stays; a check after the score shows what it does."
+}
