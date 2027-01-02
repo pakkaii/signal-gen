@@ -1,0 +1,77 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2027-01-02T09:40:47+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/en/imp-notice.htm,200,54012,,data/lr/notice.html
+2027-01-02T09:40:58+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/js/custom/past_statistic.js,200,8312,"Wed, 10 Mar 2021 08:42:17 GMT",data/lr/past_statistic.js
+2027-01-02T09:41:01+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=01200&market=SEHK,200,96,,data/hk/px1200.txt
+2027-01-02T09:41:14+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=2679&documentType=-1&fromDate=20080101&toDate=20270102&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=3000&lang=E,200,418475,,data/hk/list1200.json
+2027-01-02T09:41:24+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/en/monthly/stat0622.htm,200,53765,,data/lr/stat0622.html
+2027-01-02T09:41:34+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/js/load-agt-primary.js,200,135194,"Tue, 10 Feb 2026 04:00:04 GMT",data/lr/load-agt-primary.js
+2027-01-02T09:41:45+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/js/load-agt.js,200,156034,"Tue, 03 Feb 2026 06:00:08 GMT",data/lr/load-agt.js
+2027-01-02T09:41:55+00:00,www.landreg.gov.hk,GET,https://www.landreg.gov.hk/en/monthly/agt-pri-5.htm,200,51030,,data/lr/agt-pri-5.html
+2027-01-02T09:42:23+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2008/0317/ltn20080317197.pdf,200,153540,"Mon, 17 Mar 2008 08:45:00 GMT",data/pdf/results_2007FY.pdf
+2027-01-02T09:42:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2008/0918/ltn20080918390.pdf,200,112302,"Thu, 18 Sep 2008 08:57:56 GMT",data/pdf/results_2008H1.pdf
+2027-01-02T09:42:43+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2009/0123/ltn20090123294.pdf,200,76746,"Fri, 23 Jan 2009 10:10:46 GMT",data/pdf/alert_2009-01-23.pdf
+2027-01-02T09:42:53+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2009/0320/ltn20090320101.pdf,200,98623,"Fri, 20 Mar 2009 08:25:02 GMT",data/pdf/results_2008FY.pdf
+2027-01-02T09:43:04+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2009/0320/ltn20090320226.pdf,200,93551,"Fri, 20 Mar 2009 09:57:19 GMT",data/pdf/correction_2009-03-20.pdf
+2027-01-02T09:43:14+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2009/0804/ltn20090804995.pdf,200,76915,"Tue, 04 Aug 2009 10:01:34 GMT",data/pdf/alert_2009-08-04.pdf
+2027-01-02T09:43:24+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2009/0916/ltn20090916179.pdf,200,116834,"Wed, 16 Sep 2009 05:51:53 GMT",data/pdf/results_2009H1.pdf
+2027-01-02T09:43:34+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2010/0118/ltn20100118017.pdf,200,77795,"Mon, 18 Jan 2010 00:36:35 GMT",data/pdf/alert_2010-01-18.pdf
+2027-01-02T09:43:44+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2010/0318/ltn20100318132.pdf,200,528689,"Thu, 18 Mar 2010 05:59:20 GMT",data/pdf/results_2009FY.pdf
+2027-01-02T09:43:55+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2010/0825/ltn20100825290.pdf,200,96936,"Wed, 25 Aug 2010 08:50:21 GMT",data/pdf/results_2010H1.pdf
+2027-01-02T09:44:05+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2011/0317/ltn20110317262.pdf,200,79508,"Thu, 17 Mar 2011 08:36:06 GMT",data/pdf/results_2010FY.pdf
+2027-01-02T09:44:15+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2011/0825/ltn20110825308.pdf,200,160926,"Thu, 25 Aug 2011 08:40:43 GMT",data/pdf/results_2011H1.pdf
+2027-01-02T09:44:25+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0112/ltn20120112317.pdf,200,69899,"Thu, 12 Jan 2012 10:27:46 GMT",data/pdf/alert_2012-01-12.pdf
+2027-01-02T09:44:35+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0316/ltn20120316281.pdf,200,226887,"Fri, 16 Mar 2012 08:15:01 GMT",data/pdf/results_2011FY.pdf
+2027-01-02T09:44:46+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0824/ltn20120824176.pdf,200,214667,"Fri, 24 Aug 2012 08:18:26 GMT",data/pdf/results_2012H1.pdf
+2027-01-02T09:44:56+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0315/ltn20130315350.pdf,200,227216,"Fri, 15 Mar 2013 08:24:53 GMT",data/pdf/results_2012FY.pdf
+2027-01-02T09:45:06+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0703/ltn20130703344.pdf,200,102094,"Wed, 03 Jul 2013 04:01:15 GMT",data/pdf/alert_2013-07-03.pdf
+2027-01-02T09:45:16+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0823/ltn20130823196.pdf,200,202054,"Fri, 23 Aug 2013 08:30:15 GMT",data/pdf/results_2013H1.pdf
+2027-01-02T09:45:26+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2013/1212/ltn20131212569.pdf,200,104843,"Thu, 12 Dec 2013 10:49:15 GMT",data/pdf/alert_2013-12-12.pdf
+2027-01-02T09:45:37+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0328/ltn20140328378.pdf,200,211702,"Fri, 28 Mar 2014 08:34:15 GMT",data/pdf/results_2013FY.pdf
+2027-01-02T09:45:47+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0716/ltn20140716612.pdf,200,114689,"Wed, 16 Jul 2014 11:09:15 GMT",data/pdf/alert_2014-07-16.pdf
+2027-01-02T09:45:57+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0826/ltn20140826197.pdf,200,214592,"Tue, 26 Aug 2014 08:31:15 GMT",data/pdf/results_2014H1.pdf
+2027-01-02T09:46:07+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2014/1210/ltn20141210480.pdf,200,102123,"Wed, 10 Dec 2014 09:50:15 GMT",data/pdf/alert_2014-12-10.pdf
+2027-01-02T09:46:17+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0326/ltn20150326369.pdf,200,226025,"Thu, 26 Mar 2015 08:28:15 GMT",data/pdf/results_2014FY.pdf
+2027-01-02T09:46:27+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0709/ltn20150709792.pdf,200,109317,"Thu, 09 Jul 2015 09:21:15 GMT",data/pdf/alert_2015-07-09.pdf
+2027-01-02T09:46:38+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0826/ltn20150826802.pdf,200,521529,"Wed, 26 Aug 2015 10:43:15 GMT",data/pdf/results_2015H1.pdf
+2027-01-02T09:46:48+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2015/1216/ltn20151216735.pdf,200,127777,"Wed, 16 Dec 2015 14:19:15 GMT",data/pdf/alert_2015-12-16.pdf
+2027-01-02T09:46:58+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0323/ltn20160323292.pdf,200,241856,"Wed, 23 Mar 2016 08:34:15 GMT",data/pdf/results_2015FY.pdf
+2027-01-02T09:47:08+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0615/ltn20160615896.pdf,200,123231,"Wed, 15 Jun 2016 14:42:15 GMT",data/pdf/alert_2016-06-15.pdf
+2027-01-02T09:47:18+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0826/ltn20160826227.pdf,200,554331,"Fri, 26 Aug 2016 08:33:15 GMT",data/pdf/results_2016H1.pdf
+2027-01-02T09:47:28+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2016/1206/ltn201612061069.pdf,200,123026,"Tue, 06 Dec 2016 12:38:15 GMT",data/pdf/alert_2016-12-06.pdf
+2027-01-02T09:47:39+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0329/ltn20170329341.pdf,200,571219,"Wed, 29 Mar 2017 08:47:15 GMT",data/pdf/results_2016FY.pdf
+2027-01-02T09:47:49+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0620/ltn20170620561.pdf,200,199062,"Tue, 20 Jun 2017 11:25:15 GMT",data/pdf/alert_2017-06-20.pdf
+2027-01-02T09:47:59+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/0830/ltn20170830350.pdf,200,823793,"Wed, 30 Aug 2017 08:45:20 GMT",data/pdf/results_2017H1.pdf
+2027-01-02T09:48:09+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2017/1222/ltn20171222287.pdf,200,91856,"Fri, 22 Dec 2017 08:40:15 GMT",data/pdf/alert_2017-12-22.pdf
+2027-01-02T09:48:19+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0328/ltn20180328610.pdf,200,320101,"Wed, 28 Mar 2018 08:32:15 GMT",data/pdf/results_2017FY.pdf
+2027-01-02T09:48:30+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0829/ltn20180829261.pdf,200,321048,"Wed, 29 Aug 2018 08:32:15 GMT",data/pdf/results_2018H1.pdf
+2027-01-02T09:48:40+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2018/1205/ltn201812051364.pdf,200,136868,"Wed, 05 Dec 2018 14:02:15 GMT",data/pdf/alert_2018-12-05.pdf
+2027-01-02T09:48:50+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0328/ltn20190328486.pdf,200,754612,"Thu, 28 Mar 2019 08:40:15 GMT",data/pdf/results_2018FY.pdf
+2027-01-02T09:49:00+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/0828/ltn20190828145.pdf,200,571525,"Wed, 28 Aug 2019 08:32:46 GMT",data/pdf/results_2019H1.pdf
+2027-01-02T09:49:11+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2019/1219/2019121901133.pdf,200,65659,"Thu, 19 Dec 2019 14:05:14 GMT",data/pdf/alert_2019-12-19.pdf
+2027-01-02T09:49:21+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0327/2020032700905.pdf,200,909909,"Fri, 27 Mar 2020 09:31:52 GMT",data/pdf/results_2019FY.pdf
+2027-01-02T09:49:31+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0731/2020073101704.pdf,200,404733,"Fri, 31 Jul 2020 14:06:55 GMT",data/pdf/alert_2020-07-31.pdf
+2027-01-02T09:49:41+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0828/2020082800764.pdf,200,827222,"Fri, 28 Aug 2020 09:01:11 GMT",data/pdf/results_2020H1.pdf
+2027-01-02T09:49:51+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2020/1224/2020122400659.pdf,200,300697,"Thu, 24 Dec 2020 08:14:13 GMT",data/pdf/alert_2020-12-24.pdf
+2027-01-02T09:50:02+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0330/2021033000828.pdf,200,838513,"Tue, 30 Mar 2021 08:49:55 GMT",data/pdf/results_2020FY.pdf
+2027-01-02T09:50:12+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0622/2021062200783.pdf,200,312292,"Tue, 22 Jun 2021 10:02:32 GMT",data/pdf/alert_2021-06-22.pdf
+2027-01-02T09:50:22+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0826/2021082600317.pdf,200,981040,"Thu, 26 Aug 2021 08:30:49 GMT",data/pdf/results_2021H1.pdf
+2027-01-02T09:50:32+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0330/2022033000942.pdf,200,1161469,"Wed, 30 Mar 2022 09:06:47 GMT",data/pdf/results_2021FY.pdf
+2027-01-02T09:50:42+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0630/2022063002851.pdf,200,265978,"Thu, 30 Jun 2022 14:02:05 GMT",data/pdf/alert_2022-06-30.pdf
+2027-01-02T09:50:52+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0830/2022083000964.pdf,200,575217,"Tue, 30 Aug 2022 10:00:31 GMT",data/pdf/results_2022H1.pdf
+2027-01-02T09:51:03+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2022/1227/2022122700003.pdf,200,281053,"Tue, 27 Dec 2022 10:02:24 GMT",data/pdf/alert_2022-12-27.pdf
+2027-01-02T09:51:13+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0328/2023032801055.pdf,200,1090953,"Tue, 28 Mar 2023 11:41:52 GMT",data/pdf/results_2022FY.pdf
+2027-01-02T09:51:23+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0718/2023071800475.pdf,200,295411,"Tue, 18 Jul 2023 09:27:33 GMT",data/pdf/alert_2023-07-18.pdf
+2027-01-02T09:51:33+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0830/2023083000622.pdf,200,1035254,"Wed, 30 Aug 2023 09:03:53 GMT",data/pdf/results_2023H1.pdf
+2027-01-02T09:51:44+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1114/2023111400954.pdf,200,447700,"Tue, 14 Nov 2023 11:00:52 GMT",data/pdf/alert_2023-11-14.pdf
+2027-01-02T09:51:54+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1229/2023122902292.pdf,200,281661,"Fri, 29 Dec 2023 14:30:25 GMT",data/pdf/alert_2023-12-29.pdf
+2027-01-02T09:52:04+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0318/2024031801128.pdf,200,332017,"Mon, 18 Mar 2024 10:31:18 GMT",data/pdf/alert_2024-03-18.pdf
+2027-01-02T09:52:14+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0326/2024032601047.pdf,200,576642,"Tue, 26 Mar 2024 10:00:34 GMT",data/pdf/results_2023FY.pdf
+2027-01-02T09:52:24+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0626/2024062600303.pdf,200,310132,"Wed, 26 Jun 2024 08:30:27 GMT",data/pdf/alert_2024-06-26.pdf
+2027-01-02T09:52:35+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0827/2024082700495.pdf,200,583146,"Tue, 27 Aug 2024 09:00:27 GMT",data/pdf/results_2024H1.pdf
+2027-01-02T09:52:45+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1217/2024121700297.pdf,200,336090,"Tue, 17 Dec 2024 08:30:37 GMT",data/pdf/alert_2024-12-17.pdf
+2027-01-02T09:52:55+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0328/2025032800646.pdf,200,613179,"Fri, 28 Mar 2025 08:33:06 GMT",data/pdf/results_2024FY.pdf
+2027-01-02T09:53:05+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0821/2025082100286.pdf,200,613379,"Thu, 21 Aug 2025 08:30:33 GMT",data/pdf/results_2025H1.pdf
+2027-01-02T09:53:16+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0128/2026012800982.pdf,200,337390,"Wed, 28 Jan 2026 13:03:27 GMT",data/pdf/alert_2026-01-28.pdf
+2027-01-02T09:53:26+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033000448.pdf,200,612378,"Mon, 30 Mar 2026 08:30:52 GMT",data/pdf/results_2025FY.pdf
+2027-01-02T09:53:36+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0615/2026061500496.pdf,200,169124,"Mon, 15 Jun 2026 08:36:55 GMT",data/pdf/alert_2026-06-15.pdf
+2027-01-02T09:53:46+00:00,www1.hkexnews.hk,GET,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600318.pdf,200,654813,"Wed, 26 Aug 2026 08:30:43 GMT",data/pdf/results_2026H1.pdf
