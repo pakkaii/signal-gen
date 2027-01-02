@@ -7739,3 +7739,181 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2026-12-28T12:53:15+00:00,opendata.usac.org,GET,"https://opendata.usac.org/resource/tfxa-gt3x.json?$select=sac_name,state,disbursement_year,count(*)%20as%20rows_held&$group=sac_name,state,disbursement_year&$limit=50000",200,1916322,"Tue, 15 Dec 2026 12:25:49 GMT",notes/round14/files/66_work/names.json
 2026-12-28T12:55:31+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/ffd/TtlOfferingAmt/USD/CY2025Q4I.json,200,1946,,notes/round14/files/66_work/ffd_2025Q4.json
 2026-12-28T12:55:42+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/frames/ffd/TtlOfferingAmt/USD/CY2024Q4I.json,404,324,,
+2027-01-02T04:46:43+00:00,sildre.nve.no,GET,https://sildre.nve.no/robots.txt,200,66,"Mon, 09 Nov 2026 11:21:00 GMT",
+2027-01-02T04:46:44+00:00,www.nve.no,GET,https://www.nve.no/robots.txt,200,73,"Tue, 17 Mar 2026 11:54:46 GMT",
+2027-01-02T04:46:45+00:00,arendalsfossekompani.no,GET,https://arendalsfossekompani.no/robots.txt,404,3000,,
+2027-01-02T04:46:57+00:00,hydapi.nve.no,GET,https://hydapi.nve.no/robots.txt,404,0,,
+2027-01-02T04:46:58+00:00,sildre.nve.no,GET,https://sildre.nve.no/,200,13593,"Mon, 09 Nov 2026 11:21:00 GMT",
+2027-01-02T04:47:15+00:00,hydapi.nve.no,GET,https://hydapi.nve.no/UserDocumentation/,200,31774,,
+2027-01-02T04:47:40+00:00,arendalsfoss-site.files.svdcdn.com,GET,https://arendalsfoss-site.files.svdcdn.com/robots.txt,404,390,,
+2027-01-02T04:48:02+00:00,www.energidataservice.dk,GET,https://www.energidataservice.dk/terms-and-conditions,200,23746,,
+2027-01-02T04:48:22+00:00,www.smard.de,GET,https://www.smard.de/app/chart_data/4997/DE/index_month.json,200,184,"Wed, 30 Dec 2026 12:03:09 GMT",
+2027-01-02T04:48:41+00:00,www.smard.de,GET,https://www.smard.de/en/datennutzung,200,23320,,
+2027-01-02T04:48:49+00:00,www.smard.de,GET,https://www.smard.de/app/chart_data/4997/DE/4997_DE_month_1514761200000.json,200,325,"Tue, 07 Oct 2025 22:24:10 GMT",
+2027-01-02T04:49:35+00:00,www.smard.de,GET,https://www.smard.de/app/chart_data/4997/DE/4997_DE_month_1451602800000.json,200,325,"Wed, 08 Oct 2025 00:05:54 GMT",
+2027-01-02T04:55:04+00:00,ceypetco.gov.lk,GET,https://ceypetco.gov.lk/robots.txt,200,2055,"Mon, 21 Dec 2026 08:35:19 GMT",notes/round15/files/69_work/ceypetco_robots.txt
+2027-01-02T04:55:06+00:00,www.j-oil.com,GET,https://www.j-oil.com/robots.txt,404,3000,,
+2027-01-02T04:55:07+00:00,www.nisshin-oillio.com,GET,https://www.nisshin-oillio.com/robots.txt,404,315,,
+2027-01-02T04:55:08+00:00,www.tvothai.com,GET,https://www.tvothai.com/robots.txt,200,141,"Thu, 01 Jul 2021 06:58:33 GMT",notes/round15/files/69_work/tvo_robots.txt
+2027-01-02T04:55:09+00:00,www.lankaioc.com,GET,https://www.lankaioc.com/robots.txt,200,201,"Mon, 21 Sep 2026 05:02:23 GMT",notes/round15/files/69_work/lioc_robots.txt
+2027-01-02T04:55:31+00:00,www.j-oil.com,GET,https://www.j-oil.com/en/kiyaku.html,200,74334,,notes/round15/files/69_work/joil_terms.html
+2027-01-02T04:55:31+00:00,www.lankaioc.com,GET,https://www.lankaioc.com/legal-terms/,200,215652,,notes/round15/files/69_work/lioc_terms.html
+2027-01-02T04:55:43+00:00,www.j-oil.com,GET,https://www.j-oil.com/kiyaku.html,200,56228,,notes/round15/files/69_work/joil_terms_ja.html
+2027-01-02T04:56:15+00:00,www.j-oil.com,GET,https://www.j-oil.com/ir/library/brief_announcement.html,200,56246,,notes/round15/files/69_work/joil_tanshin.html
+2027-01-02T04:56:36+00:00,www.j-oil.com,GET,https://www.j-oil.com/ir/business_highlight/financial_table.html,200,56146,,notes/round15/files/69_work/joil_fin.html
+2027-01-02T04:57:00+00:00,www.j-oil.com,GET,https://www.j-oil.com/ir/library/financial_report.html,200,56329,,notes/round15/files/69_work/joil_yuho.html
+2027-01-02T04:57:13+00:00,www.j-oil.com,GET,https://www.j-oil.com/press/,200,73561,,notes/round15/files/69_work/joil_press.html
+2027-01-02T04:57:29+00:00,www.j-oil.com,GET,https://www.j-oil.com/common/js/list_viewer.js,200,12786,"Thu, 19 Mar 2026 02:42:57 GMT",notes/round15/files/69_work/joil_lv.js
+2027-01-02T04:57:41+00:00,www.j-oil.com,GET,https://www.j-oil.com/press/json/all_finance.json,200,87033,"Thu, 12 Nov 2026 04:00:07 GMT",notes/round15/files/69_work/joil_fin.json
+2027-01-02T04:58:10+00:00,www.nisshin-oillio.com,GET,https://www.nisshin-oillio.com/terms/,200,16376,,notes/round15/files/69_work/oillio_terms.html
+2027-01-02T04:58:11+00:00,www.showa-sangyo.co.jp,GET,https://www.showa-sangyo.co.jp/robots.txt,200,52,"Wed, 05 Mar 2025 04:11:10 GMT",notes/round15/files/69_work/showa_robots.txt
+2027-01-02T04:58:23+00:00,www.showa-sangyo.co.jp,GET,https://www.showa-sangyo.co.jp/corporate/terms/,200,47109,,notes/round15/files/69_work/showa_terms.html
+2027-01-02T04:58:43+00:00,www.j-oil.com,GET,https://www.j-oil.com/press/materials/6c400b4da45057c715689b1089141ed34cabeef6.pdf,200,1283851,"Tue, 16 May 2023 02:17:35 GMT",notes/round15/files/69_work/joil_sup_2305.pdf
+2027-01-02T04:58:56+00:00,www.j-oil.com,GET,https://www.j-oil.com/press/materials/ji2E.pdf,200,1559535,"Tue, 02 Aug 2022 02:04:29 GMT",notes/round15/files/69_work/joil_sup_2011.pdf
+2027-01-02T04:59:48+00:00,www.stat-search.boj.or.jp,GET,"https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=csv&lang=en&db=PR01&startDate=202101&endDate=202303&code=PRCG20_2200150041,PRCG20_2200150042,PRCG20_2600150023",200,13815,,notes/round15/files/69_work/boj_oil_2021_2023.csv
+2027-01-02T05:00:30+00:00,m.mahanagargas.com,GET,https://m.mahanagargas.com/robots.txt,200,14626,,notes/round15/files/69_work/mgl_robots.txt
+2027-01-02T05:01:03+00:00,ppac.gov.in,GET,https://ppac.gov.in/natural-gas/gas-price,200,260612,,notes/round15/files/69_work/ppac_gasprice.html
+2027-01-02T05:01:15+00:00,ppac.gov.in,GET,https://ppac.gov.in/reports-and-analysis,200,39187,,notes/round15/files/69_work/ppac_reports.html
+2027-01-02T05:01:29+00:00,ppac.gov.in,GET,https://ppac.gov.in/uploads/rep_studies/1710505208_Snapshot-of-India's-Oil-and-Gas%20Data-February-2024.pdf,200,2704660,"Thu, 09 Oct 2025 04:32:40 GMT",notes/round15/files/69_work/ppac_snap_2402.pdf
+2027-01-02T05:10:50+00:00,www.pacific-metals.co.jp,GET,https://www.pacific-metals.co.jp/robots.txt,404,3000,,
+2027-01-02T05:11:04+00:00,www.pacific-metals.co.jp,GET,https://www.pacific-metals.co.jp/,200,22351,,notes/round15/files/70_work/pm_home.html
+2027-01-02T05:11:20+00:00,www.pacific-metals.co.jp,GET,https://www.pacific-metals.co.jp/policy/,200,19222,,notes/round15/files/70_work/pm_policy.html
+2027-01-02T05:11:21+00:00,nickelasia.com,GET,https://nickelasia.com/robots.txt,200,68,"Fri, 25 Dec 2026 08:59:08 GMT",
+2027-01-02T05:11:35+00:00,nickelasia.com,GET,https://nickelasia.com/,200,308486,"Fri, 01 Jan 2027 19:00:06 GMT",notes/round15/files/70_work/nac_home.html
+2027-01-02T05:12:54+00:00,www.hawpar.com,GET,https://www.hawpar.com/robots.txt,404,236,,
+2027-01-02T05:13:11+00:00,www.hawpar.com,GET,https://www.hawpar.com/,200,25812,,notes/round15/files/70_work/hp_home.html
+2027-01-02T05:13:33+00:00,www.hawpar.com,GET,https://www.hawpar.com/legal-privacy.html,200,60860,,notes/round15/files/70_work/hp_legal.html
+2027-01-02T05:13:33+00:00,www.uob.com.sg,GET,https://www.uob.com.sg/robots.txt,200,3078,"Mon, 23 Nov 2026 03:27:12 GMT",
+2027-01-02T05:27:04+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000716634.json,200,150265,,notes/round15/files/71_work/sub_rdi.json
+2027-01-02T05:27:15+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000716634.json,200,3722565,,notes/round15/files/71_work/facts_rdi.json
+2027-01-02T05:27:26+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001385280.json,200,162662,,notes/round15/files/71_work/sub_cnk.json
+2027-01-02T05:27:38+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000062234.json,200,152260,,notes/round15/files/71_work/sub_mcs.json
+2027-01-02T05:27:49+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0001411579.json,200,164966,,notes/round15/files/71_work/sub_amc.json
+2027-01-02T05:28:07+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001385280.json,200,3134303,,notes/round15/files/71_work/facts_cnk.json
+2027-01-02T05:28:19+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000062234.json,200,3895905,,notes/round15/files/71_work/facts_mcs.json
+2027-01-02T05:29:03+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2018/11/FCACT044849_20181112.pdf,200,287126,"Tue, 13 Nov 2018 12:50:09 GMT",notes/round15/files/71_work/ol_2018_11.pdf
+2027-01-02T05:29:16+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2019/05/FCACT046969_20190514.pdf,200,237322,"Tue, 14 May 2019 20:00:02 GMT",notes/round15/files/71_work/ol_2019_05.pdf
+2027-01-02T05:29:29+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2019/07/FCACT047835_20190723.pdf,200,317204,"Thu, 25 Jul 2019 16:12:20 GMT",notes/round15/files/71_work/ol_2019_07.pdf
+2027-01-02T05:29:41+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2026/05/FCACT079681_20260512.pdf,200,369590,"Tue, 12 May 2026 09:00:12 GMT",notes/round15/files/71_work/ol_2026_05a.pdf
+2027-01-02T05:29:55+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2026/07/FCACT080771_20260728.pdf,200,437121,"Tue, 28 Jul 2026 18:05:15 GMT",notes/round15/files/71_work/ol_2026_07.pdf
+2027-01-02T05:30:44+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2025/11/FCACT077118_20251110.pdf,200,288806,"Mon, 10 Nov 2025 19:05:13 GMT",notes/round15/files/71_work/ol_2025_11.pdf
+2027-01-02T05:31:08+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2026/05/FCACT079730_20260513.pdf,200,7674371,"Wed, 13 May 2026 21:00:12 GMT",notes/round15/files/71_work/ol_2026_05b.pdf
+2027-01-02T05:31:23+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2020/02/FCACT050135_20200214.pdf,200,1980067,"Fri, 14 Feb 2020 21:00:01 GMT",notes/round15/files/71_work/ol_2020_02.pdf
+2027-01-02T05:32:01+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/fr.1.json,200,112903,,notes/round15/files/71_work/of_2014-15_fr1.json
+2027-01-02T05:32:12+00:00,raw.githubusercontent.com,GET,https://raw.githubusercontent.com/openfootball/champions-league/master/README.md,200,2129,,notes/round15/files/71_work/of_cl_readme.md
+2027-01-02T05:33:20+00:00,www.ecologie.gouv.fr,GET,https://www.ecologie.gouv.fr/robots.txt,"ERR URLError(TimeoutError(10060, 'A connection attempt failed because the connected party did not properly respond after a period of time, or established ",0,,
+2027-01-02T05:33:21+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0001411579.json,200,3095548,,notes/round15/files/71_work/facts_amc.json
+2027-01-02T05:38:37+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/robots.txt,200,153,"Sat, 24 Oct 2026 18:21:59 GMT",notes/round15/files/72_work/br_robots.txt
+2027-01-02T05:39:01+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/VRG,Q,0",200,823487,,notes/round15/files/72_work/vrg_q.html
+2027-01-02T05:39:18+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/VRG,1",200,66153,,notes/round15/files/72_work/VRG_1.html
+2027-01-02T05:39:34+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/VRG,5",200,59393,,notes/round15/files/72_work/VRG_5.html
+2027-01-02T05:40:24+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/RBW,Q,0",200,227717,,notes/round15/files/72_work/rbw_q.html
+2027-01-02T05:40:38+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/RAINBOW-TOURS,Q",200,713272,,notes/round15/files/72_work/rain_q.html
+2027-01-02T05:40:52+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/RAINBOW-TOURS,1",200,65973,,notes/round15/files/72_work/RBW_1.html
+2027-01-02T05:41:04+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/RAINBOW-TOURS,4",200,69909,,notes/round15/files/72_work/RBW_4.html
+2027-01-02T05:41:17+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/RAINBOW-TOURS,9",200,60689,,notes/round15/files/72_work/RBW_9.html
+2027-01-02T05:41:31+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/a/181245,200,89709,,notes/round15/files/72_work/rbw_181245.html
+2027-01-02T05:41:45+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/ESOTIQ-HENDERSON,Q",200,576481,,notes/round15/files/72_work/eso_q.html
+2027-01-02T05:41:59+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/INTER-CARS,Q",200,850412,,notes/round15/files/72_work/car_q.html
+2027-01-02T05:42:19+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/robots.txt,404,51,,
+2027-01-02T05:42:34+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/instrument/LT0000102337/reports,200,127246,,notes/round15/files/72_work/apg_rep.html
+2027-01-02T05:42:47+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2019_q3_en_eur_con_ias.pdf,200,483884,"Thu, 31 Oct 2019 12:22:03 GMT",notes/round15/files/72_work/apg_2019q3.pdf
+2027-01-02T05:43:08+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2019_q1_en_eur_con_ias.pdf,200,457981,"Fri, 26 Apr 2019 15:09:34 GMT",notes/round15/files/72_work/apg_2019q1.pdf
+2027-01-02T05:43:21+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2019_q2_en_eur_con_ias.pdf,200,624575,"Wed, 31 Jul 2019 06:08:57 GMT",notes/round15/files/72_work/apg_2019q2.pdf
+2027-01-02T05:43:34+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2019_q4_en_eur_con_ias.pdf,200,478533,"Thu, 27 Feb 2020 08:30:19 GMT",notes/round15/files/72_work/apg_2019q4.pdf
+2027-01-02T05:43:47+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2016_q1_en_eur_con_ias.pdf,200,324938,"Fri, 29 Apr 2016 07:09:22 GMT",notes/round15/files/72_work/apg_2016q1.pdf
+2027-01-02T05:43:59+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2016_q2_en_eur_con_ias.pdf,200,517173,"Fri, 29 Jul 2016 11:21:16 GMT",notes/round15/files/72_work/apg_2016q2.pdf
+2027-01-02T05:44:12+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2016_q3_en_eur_con_ias.pdf,200,419523,"Mon, 31 Oct 2016 09:39:29 GMT",notes/round15/files/72_work/apg_2016q3.pdf
+2027-01-02T05:44:25+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2016_q4_en_eur_con_ias.pdf,200,412266,"Tue, 28 Feb 2017 12:15:01 GMT",notes/round15/files/72_work/apg_2016q4.pdf
+2027-01-02T05:45:00+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/RAINBOW-TOURS,14",200,55920,,notes/round15/files/72_work/RBW_14.html
+2027-01-02T05:45:13+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/RAINBOW-TOURS,12",200,60300,,notes/round15/files/72_work/RBW_12.html
+2027-01-02T05:45:28+00:00,ir.r.pl,GET,https://ir.r.pl/robots.txt,200,24,,notes/round15/files/72_work/rir_robots.txt
+2027-01-02T05:45:47+00:00,ir.r.pl,GET,https://ir.r.pl/,200,45234,,notes/round15/files/72_work/rir_home.html
+2027-01-02T05:46:41+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/instrument/LT0000102337/news?date=2016-10-31,200,33304,,notes/round15/files/72_work/apg_news16.html
+2027-01-02T05:47:05+00:00,data.sec.gov,GET,https://data.sec.gov/api/xbrl/companyfacts/CIK0000885245.json,200,2337594,,notes/round15/files/72_work/bke_facts.json
+2027-01-02T05:47:16+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000885245.json,200,158486,,notes/round15/files/72_work/bke_sub.json
+2027-01-02T05:47:56+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/RAINBOW-TOURS,6",200,64886,,notes/round15/files/72_work/RBW_6.html
+2027-01-02T05:48:08+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/RAINBOW-TOURS,8",200,60751,,notes/round15/files/72_work/RBW_8.html
+2027-01-02T05:48:21+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ESOTIQ-HENDERSON,3",200,62759,,notes/round15/files/72_work/ESO_3.html
+2027-01-02T05:48:34+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/ESOTIQ-HENDERSON,7",200,61144,,notes/round15/files/72_work/ESO_7.html
+2027-01-02T05:57:19+00:00,www.cnmv.es,GET,https://www.cnmv.es/robots.txt,"ERR URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c",0,,
+2027-01-02T05:57:33+00:00,www.fsma.be,GET,https://www.fsma.be/robots.txt,"ERR URLError(gaierror(11002, 'getaddrinfo failed'))",0,,
+2027-01-02T05:57:44+00:00,www.afm.nl,GET,https://www.afm.nl/robots.txt,200,292,"Mon, 05 Dec 2022 17:03:01 GMT",notes/round15/files/73_work/r_afm.txt
+2027-01-02T05:57:55+00:00,web3.cmvm.pt,GET,https://web3.cmvm.pt/robots.txt,404,1245,,
+2027-01-02T05:58:06+00:00,www.sentiweb.fr,GET,https://www.sentiweb.fr/robots.txt,200,51,"Thu, 05 Nov 2015 11:55:08 GMT",notes/round15/files/73_work/r_senti.txt
+2027-01-02T05:59:45+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2016/04/FC122135795_20160414.pdf,200,549122,"Thu, 14 Apr 2016 23:01:28 GMT",notes/round15/files/73_work/cg_160414.pdf
+2027-01-02T06:00:02+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2020/02/FC122328241_20200225.pdf,200,770093,"Tue, 25 Feb 2020 19:00:01 GMT",notes/round15/files/73_work/cg_200225.pdf
+2027-01-02T06:00:31+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2023/10/FCEQS005158_20231010.pdf,200,125750,"Tue, 10 Oct 2023 07:00:11 GMT",notes/round15/files/73_work/cg_231010.pdf
+2027-01-02T06:00:47+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2024/01/FCEQS005448_20240109.pdf,200,135285,"Tue, 09 Jan 2024 08:00:12 GMT",notes/round15/files/73_work/cg_240109.pdf
+2027-01-02T06:01:16+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2024/04/FCEQS005802_20240408.pdf,200,321774,"Mon, 08 Apr 2024 07:00:13 GMT",notes/round15/files/73_work/cg_240408.pdf
+2027-01-02T06:01:56+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2024/10/FCEQS006407_20241008.pdf,200,120133,"Tue, 08 Oct 2024 07:00:12 GMT",notes/round15/files/73_work/cg_241008.pdf
+2027-01-02T06:03:06+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/01/FCECO080589_20260106.pdf,200,103241,"Tue, 06 Jan 2026 18:00:12 GMT",notes/round15/files/73_work/cg_260106.pdf
+2027-01-02T06:03:33+00:00,www.data.gouv.fr,GET,https://www.data.gouv.fr/robots.txt,200,2446,"Mon, 03 Aug 2026 08:42:19 GMT",notes/round15/files/73_work/r_dg.txt
+2027-01-02T06:03:50+00:00,www.data.gouv.fr,GET,https://www.data.gouv.fr/pages/legal/cgu,200,106108,,notes/round15/files/73_work/t_dg.html
+2027-01-02T06:04:21+00:00,www.data.gouv.fr,GET,https://www.data.gouv.fr/api/1/datasets/6569b51ae64326786e4e8e1a/,200,1518934,,notes/round15/files/73_work/mf_daily.json
+2027-01-02T06:04:54+00:00,meteofrance.s3.sbg.io.cloud.ovh.net,GET,https://meteofrance.s3.sbg.io.cloud.ovh.net/robots.txt,404,206,,
+2027-01-02T06:04:58+00:00,ec.europa.eu,GET,https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/DS-045409/M.FR.WORLD.381800+440131.1+2.VALUE_IN_EUROS+QUANTITY_IN_100KG/?format=SDMX-CSV&startPeriod=2012-01,200,131871,,notes/round15/files/73_work/es_fr.csv
+2027-01-02T06:05:48+00:00,www.tgs.com,GET,https://www.tgs.com/robots.txt,200,305,"Thu, 01 Oct 2026 22:31:08 GMT",notes/round15/files/73_work/r_tgs.txt
+2027-01-02T06:06:07+00:00,www.cogra.fr,GET,https://www.cogra.fr/robots.txt,200,30,"Mon, 07 Oct 2024 08:41:45 GMT",notes/round15/files/73_work/r_cogra.txt
+2027-01-02T06:06:55+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2017/04/FC122166760_20170410.pdf,200,393819,"Mon, 10 Apr 2017 23:00:15 GMT",notes/round15/files/73_work/cg_170410.pdf
+2027-01-02T06:13:51+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/news?issuer=Apranga,200,50667,,notes/round15/files/75_work/nb_news_apg.html
+2027-01-02T06:14:23+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/news?rss=1&num=100&issuer=Apranga,200,35372,,notes/round15/files/75_work/nb_rss_apg.xml
+2027-01-02T06:14:36+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/statistics/en/news?rss=1&num=100&issuer=Apranga&start=2012-01-01&end=2016-06-30,200,35372,,notes/round15/files/75_work/nb_rss_apg_old.xml
+2027-01-02T06:14:52+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2018_ar_en_eur_con_ias.pdf,200,6846598,"Fri, 26 Apr 2019 15:23:55 GMT",notes/round15/files/75_work/apg_2018ar.pdf
+2027-01-02T06:15:05+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2012_ar_en_ltl_con_ias.pdf,200,2723979,"Tue, 30 Apr 2013 11:50:00 GMT",notes/round15/files/75_work/apg_2012ar.pdf
+2027-01-02T06:15:18+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2013_ar_en_ltl_con_ias.pdf,200,2648036,"Tue, 29 Apr 2014 10:35:07 GMT",notes/round15/files/75_work/apg_2013ar.pdf
+2027-01-02T06:15:30+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2014_ar_en_ltl_con_ias.pdf,200,2650867,"Wed, 29 Apr 2015 12:04:47 GMT",notes/round15/files/75_work/apg_2014ar.pdf
+2027-01-02T06:15:43+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2015_ar_en_eur_con_ias.pdf,200,2777064,"Thu, 28 Apr 2016 13:09:58 GMT",notes/round15/files/75_work/apg_2015ar.pdf
+2027-01-02T06:15:56+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2016_ar_en_eur_con_ias.pdf,200,3765916,"Thu, 27 Apr 2017 14:28:02 GMT",notes/round15/files/75_work/apg_2016ar.pdf
+2027-01-02T06:16:09+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2017_ar_en_eur_con_ias.pdf,200,4664984,"Fri, 27 Apr 2018 12:59:52 GMT",notes/round15/files/75_work/apg_2017ar.pdf
+2027-01-02T06:16:22+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2019_ar_en_eur_con_ias.pdf,200,6252025,"Fri, 10 Apr 2020 09:21:59 GMT",notes/round15/files/75_work/apg_2019ar.pdf
+2027-01-02T06:16:44+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2025_q1_en_eur_con_ias.pdf,200,860376,"Tue, 29 Apr 2025 14:14:05 GMT",notes/round15/files/75_work/apg_2025q1.pdf
+2027-01-02T06:16:57+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2025_q2_en_con.pdf,200,1580202,"Tue, 29 Jul 2025 13:02:58 GMT",notes/round15/files/75_work/apg_2025q2.pdf
+2027-01-02T06:17:13+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2025_q3_en_con.pdf,200,1917447,"Wed, 29 Oct 2025 18:38:01 GMT",notes/round15/files/75_work/apg_2025q3.pdf
+2027-01-02T06:17:26+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2025_q4_en_con.pdf,200,1445170,"Fri, 27 Feb 2026 16:26:48 GMT",notes/round15/files/75_work/apg_2025q4.pdf
+2027-01-02T06:17:39+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2026_q1_en_con.pdf,200,1263928,"Wed, 29 Apr 2026 13:27:03 GMT",notes/round15/files/75_work/apg_2026q1.pdf
+2027-01-02T06:17:54+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2026_q2_en_con.pdf,200,1466729,"Wed, 29 Jul 2026 14:11:48 GMT",notes/round15/files/75_work/apg_2026q2.pdf
+2027-01-02T06:18:07+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2026_q3_en_con.pdf,200,1211936,"Fri, 30 Oct 2026 08:58:47 GMT",notes/round15/files/75_work/apg_2026q3.pdf
+2027-01-02T06:18:54+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2024_q1_en_eur_con_ias.pdf,200,1020614,"Fri, 26 Apr 2024 06:06:38 GMT",notes/round15/files/75_work/apg_2024q1.pdf
+2027-01-02T06:19:11+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2024_q2_en_eur_con_ias.pdf,200,2210348,"Fri, 26 Jul 2024 06:08:02 GMT",notes/round15/files/75_work/apg_2024q2.pdf
+2027-01-02T06:19:25+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2024_q3_en_eur_con_ias.pdf,200,895671,"Tue, 29 Oct 2024 07:06:29 GMT",notes/round15/files/75_work/apg_2024q3.pdf
+2027-01-02T06:19:39+00:00,nasdaqbaltic.com,GET,https://nasdaqbaltic.com/market/upload/reports/apg/2024_q4_en_eur_con_ias.pdf,200,1178160,"Fri, 28 Feb 2025 08:14:24 GMT",notes/round15/files/75_work/apg_2024q4.pdf
+2027-01-02T06:21:45+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLRNBWT00031,200,152358,"Sat, 02 Jan 2027 06:21:44 GMT",notes/round15/files/75_work/siw_rbw0.html
+2027-01-02T06:21:58+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLRNBWT00031?page=15,200,90787,"Sat, 02 Jan 2027 06:21:57 GMT",notes/round15/files/75_work/siw_rbw15.html
+2027-01-02T06:22:11+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLRNBWT00031?page=8,200,90784,"Sat, 02 Jan 2027 06:22:10 GMT",notes/round15/files/75_work/siw_rbw8.html
+2027-01-02T06:22:24+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLRNBWT00031?page=5,200,90784,"Sat, 02 Jan 2027 06:22:23 GMT",notes/round15/files/75_work/siw_rbw5.html
+2027-01-02T06:22:45+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/RAINBOW-TOURS,3",200,72644,,notes/round15/files/75_work/RBW_3.html
+2027-01-02T06:22:58+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/RAINBOW-TOURS,5",200,73426,,notes/round15/files/75_work/RBW_5.html
+2027-01-02T06:23:11+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/RAINBOW-TOURS,7",200,60861,,notes/round15/files/75_work/RBW_7.html
+2027-01-02T06:23:23+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/RAINBOW-TOURS,10",200,60710,,notes/round15/files/75_work/RBW_10.html
+2027-01-02T06:23:36+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/RAINBOW-TOURS,13",200,60561,,notes/round15/files/75_work/RBW_13.html
+2027-01-02T06:23:39+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLRNBWT00031?page=1,200,153079,"Sat, 02 Jan 2027 06:23:38 GMT",notes/round15/files/75_work/siw_rbw1.html
+2027-01-02T06:23:52+00:00,strefainwestorow.pl,GET,https://strefainwestorow.pl/notowania/spolki/PLRNBWT00031?page=2,200,147526,"Sat, 02 Jan 2027 06:23:51 GMT",notes/round15/files/75_work/siw_rbw2.html
+2027-01-02T06:27:07+00:00,www.j-oil.com,GET,https://www.j-oil.com/press/materials/250513_JOYL_h9g3fj_Release-1.pdf,200,1217207,"Wed, 12 Nov 2025 00:33:04 GMT",notes/round15/files/75_work/joil_sup_2505.pdf
+2027-01-02T06:27:19+00:00,www.j-oil.com,GET,https://www.j-oil.com/press/materials/202611_JOYL_kgh312_Release-1.pdf,200,1493967,"Thu, 12 Nov 2026 01:58:22 GMT",notes/round15/files/75_work/joil_sup_2611.pdf
+2027-01-02T06:28:11+00:00,data.ssb.no,GET,https://data.ssb.no/api/pxwebapi/v2/tables?lang=en&query=electric%20production%20price&pageSize=50,200,57824,,notes/round15/files/75_work/ssb_q.json
+2027-01-02T06:28:23+00:00,data.ssb.no,GET,https://data.ssb.no/api/pxwebapi/v2/tables/14093/data?lang=en&valueCodes[*]=*&outputFormat=csv,400,71,,
+2027-01-02T06:28:35+00:00,data.ssb.no,GET,https://data.ssb.no/api/pxwebapi/v2/tables/14093/metadata?lang=en,200,6276,,notes/round15/files/75_work/ssb_14093m.json
+2027-01-02T06:28:48+00:00,data.ssb.no,GET,https://data.ssb.no/api/pxwebapi/v2/tables/14093/data?lang=en&valueCodes[Prisomraade]=NO2&valueCodes[ContentsCode]=VannKraft&valueCodes[Tid]=*&outputFormat=json-stat2,200,5670,,notes/round15/files/75_work/ssb_14093.json
+2027-01-02T06:28:49+00:00,www.smard.de,GET,https://www.smard.de/app/chart_data/4997/DE/4997_DE_month_1704063600000.json,200,325,"Tue, 07 Oct 2025 16:04:28 GMT",notes/round15/files/75_work/smard_2024.json
+2027-01-02T06:29:01+00:00,www.smard.de,GET,https://www.smard.de/app/chart_data/4997/DE/4997_DE_month_1735686000000.json,200,326,"Tue, 30 Dec 2025 12:53:10 GMT",notes/round15/files/75_work/smard_2025.json
+2027-01-02T06:29:12+00:00,www.smard.de,GET,https://www.smard.de/app/chart_data/4997/DE/4997_DE_month_1767222000000.json,200,336,"Wed, 30 Dec 2026 12:03:08 GMT",notes/round15/files/75_work/smard_2026.json
+2027-01-02T06:30:53+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2019/07/,200,776,,notes/round15/files/75_work/dila_122_1907.html
+2027-01-02T06:31:26+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2019/07/FC122292381_20190704.pdf,200,207455,"Mon, 08 Jul 2019 18:02:41 GMT",notes/round15/files/75_work/FC122292381_20190704.pdf
+2027-01-02T06:31:59+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2019/07/FC122292382_20190704.pdf,200,142719,"Mon, 08 Jul 2019 18:02:41 GMT",notes/round15/files/75_work/FC122292382_20190704.pdf
+2027-01-02T06:32:30+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2017/07/,200,776,,notes/round15/files/75_work/dila_122_1707.html
+2027-01-02T06:33:03+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2017/07/FC122182128_20170705.pdf,200,201384,"Wed, 05 Jul 2017 17:00:13 GMT",notes/round15/files/75_work/FC122182128_20170705.pdf
+2027-01-02T06:42:04+00:00,balwin.co.za,GET,https://balwin.co.za/robots.txt,200,464,,
+2027-01-02T06:42:22+00:00,balwin.co.za,GET,https://balwin.co.za/reports,200,159022,,notes/round15/files/74_work/balwin_reports.html
+2027-01-02T06:42:35+00:00,balwin.co.za,GET,https://balwin.co.za/terms-and-conditions,200,147048,,notes/round15/files/74_work/balwin_terms.html
+2027-01-02T06:42:52+00:00,www.griffinmining.com,GET,https://www.griffinmining.com/robots.txt,403,52,,
+2027-01-02T06:45:45+00:00,www.pkpcargo.com,GET,https://www.pkpcargo.com/robots.txt,200,174,"Sat, 02 Jan 2027 06:45:45 GMT",notes/round15/files/74_work/pkp_robots.txt
+2027-01-02T06:45:56+00:00,www.pkpcargo.com,GET,https://www.pkpcargo.com/en/investor-relations/financial-and-operating-data/freight-turnover/,200,82814,,notes/round15/files/74_work/pkp_turnover.html
+2027-01-02T06:47:14+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/PKP-CARGO,Q",404,3000,,
+2027-01-02T06:47:27+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/wiadomosci/PKP-CARGO,404,3000,,
+2027-01-02T06:47:39+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/a/53151,przewozy-pkp-cargo-w-polsce-wzrosly-o-2-2-m-m-wg-masy-w-maju",200,90322,,notes/round15/files/74_work/br_a53151.html
+2027-01-02T06:47:51+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/raporty-finansowe-rachunek-zyskow-i-strat/PKPCARGO,Q",200,494649,,notes/round15/files/74_work/br_pkp_q.html
+2027-01-02T06:48:07+00:00,www.biznesradar.pl,GET,https://www.biznesradar.pl/wiadomosci/PKPCARGO,200,66208,,notes/round15/files/74_work/br_pkp_news1.html
+2027-01-02T06:48:46+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/PKPCARGO,4",200,68758,,notes/round15/files/74_work/br_pkp_news4.html
+2027-01-02T06:48:58+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/PKPCARGO,8",200,71288,,notes/round15/files/74_work/br_pkp_news8.html
+2027-01-02T06:49:10+00:00,www.biznesradar.pl,GET,"https://www.biznesradar.pl/wiadomosci/PKPCARGO,14",200,72119,,notes/round15/files/74_work/br_pkp_news14.html
