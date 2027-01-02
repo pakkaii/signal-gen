@@ -1,0 +1,22 @@
+all counted: n=27 ours 0.78; against two_hardest 0.66, won 9; against the fixed rival half_sameall_avg3 0.68, won 12
+2016 to 2019: n=16 ours 0.74; against half_sameall_avg4 0.66, won 6; against the fixed rival half_sameall_avg3 0.68, won 8
+2024 to 2026 (last three years): n=11 ours 0.85; against two_hardest 0.59, won 3; against the fixed rival half_sameall_avg3 0.69, won 4
+without the biggest storm quarter (2016Q4): n=26 ours 0.77; against two_hardest 0.65, won 8; against the fixed rival half_sameall_avg3 0.70, won 12
+without 2024Q3 (partly seen before): n=26 ours 0.77; against half_sameall_avg4 0.67, won 10; against the fixed rival half_sameall_avg3 0.68, won 12
+without Alka's first four quarters: n=23 ours 0.83; against two_hardest 0.67, won 7; against the fixed rival half_sameall_avg3 0.70, won 10
+9 quarters with the least storm: n=9 ours 0.82; against half_normal_season_sameall 0.35, won 2; against the fixed rival half_sameall_avg3 0.88, won 6
+9 with the most: n=9 ours 0.82; against half_sameall_avg3 0.37, won 1; against the fixed rival half_sameall_avg3 0.37, won 1
+January to March and October to December: n=13 ours 0.72; against two_hardest 0.47, won 4; against the fixed rival half_sameall_avg3 0.51, won 4
+April to September: n=14 ours 0.84; against two_hardest 0.44, won 5; against the fixed rival half_sameall_avg3 0.85, won 8
+each quarter removed once: {'skip': 27} smallest and largest gain -0.29 -0.09
+right side of the last 8: 18 of 27
+same, by the plain same-quarter average: 18 of 27
+S correlation with the figure, 51 quarters 0.59 | after taking out each calendar quarter's average 0.47
+R correlation with the figure, 51 quarters -0.06 | after taking out each calendar quarter's average 0.22
+AFTERTHOUGHT season + weather: n=27 ours 0.66; against two_hardest 0.66, won 12; against the fixed rival half_sameall_avg3 0.68, won 13
+   verdict words in points skip last 8: 4
+plain fit against the rivals, measure 0: won 9 of 27, last 8 3, 0.74 against 0.66 (two_hardest)
+plain fit against the rivals, measure 1.0: won 13 of 20, last 8 6, 0.27 against 0.34 (two_hardest)
+storm only against the rivals, measure 0: won 10 of 27, last 8 3, 0.71 against 0.66 (two_hardest)
+storm only against the rivals, measure 1.0: won 10 of 20, last 8 4, 0.30 against 0.34 (two_hardest)
+mean S, all years 3.92
