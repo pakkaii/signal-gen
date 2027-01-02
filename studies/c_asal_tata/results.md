@@ -13,7 +13,7 @@ Automotive Stampings and Assemblies (ASAL) presses car body parts, mostly for Ta
 | www.tatamotors.com, sales notices up to late 2025 | My first request for its list of pages (`/sitemap_index.xml`) was refused (403). The project's rule is that a 403 ends a site, so I sent nothing more | 0 |
 | cars.tatamotors.com, car sales since the split in late 2025 | Robots open. Its terms (on tata.cars) say the material "may not be copied" or used beyond viewing the site. Closed | 0 |
 | cv.tatamotors.com, truck sales since the split | Robots open, terms allow copies for personal use. Notices not opened: at most four quarters, and trucks only | 0 usable alone |
-| Quartr | The newest 50 documents of Tata's car company are results papers, reports and call records. No monthly sales notice. The results papers I compared by date came out after ASAL's own results, so they cannot stand in for an early count | 0 |
+| Quartr | The newest 50 documents of Tata's car company are results papers, reports and call records. No monthly sales notice. By the listed dates, Tata's results papers came out after ASAL's own results in 10 of the 11 quarters since March 2024 (the exception is April to June 2024, five days before). They cannot stand in for an early count | 0 |
 | autostampings.com, ASAL's results | Robots open, terms allow personal copies. An earlier list names a file for every quarter from March 2014 to December 2019 and from March 2024 to September 2026. None opened in this study | up to 31 outside 2020 to 2023, one side only |
 
 The project needs at least 12 quarters outside 2020 to 2023 with both sides.
