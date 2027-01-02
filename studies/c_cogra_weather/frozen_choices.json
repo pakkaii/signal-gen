@@ -1,0 +1,51 @@
+{
+ "study": "Cogra (wood pellets, Euronext Growth Paris): quarterly revenue from how cold the quarter was in France",
+ "frozen_before": "any temperature or degree-day value was opened or set beside revenue; the clock is the commit",
+ "figure": "Revenue of the quarter, EUR million, as first printed in the company's own notice (unaudited). Table rows of later notices are used only where said",
+ "gate": {
+  "strict_12": "Quarters outside 2020 to 2023 whose OWN notice was opened in the French state's archive, with its day: 2017Q1 (11 Apr 2017), 2018Q4 (8 Jan 2019), 2019Q1 (3 Apr), 2019Q2 (4 Jul), 2024Q1 (8 Apr), 2024Q2 (8 Jul), 2024Q3 (8 Oct), 2025Q1 (8 Apr), 2025Q2 (8 Jul), 2025Q4 (6 Jan 2026), 2026Q1 (8 Apr), 2026Q2 (8 Jul). Exactly 12: the gate is passed with nothing to spare",
+  "wide_20": "The 12 plus 8 whose figure stands in a later archive paper but whose own notice was not found there: 2016Q3, 2016Q4, 2017Q3, 2017Q4, 2018Q1, 2018Q3, 2024Q4, 2025Q3. Their days are planned dates or press mentions, so unproven",
+  "not_counted": "2015Q3 to 2016Q1 (no figure a year earlier by quarter), 2016Q2, 2017Q2, 2018Q2, 2019Q3, 2019Q4, 2026Q3 (own figure or the one a year earlier only from search extracts)",
+  "apart": "2023Q3 and 2023Q4 (own notices opened), the only quarters inside 2020 to 2023 with a year-ago figure"
+ },
+ "weather": {
+  "source": "Meteo-France, archive SYNOP (messages of the main weather stations), one file a year 2010 to 2026, licence ouverte v2, meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/SYNOP. The daily climate files named by the scout have no 2025 file today; this archive is on the same host, is listed on data.gouv.fr, and has 2025",
+  "daily_mean": "plain mean of the temperatures at 0, 3, 6, 9, 12, 15, 18 and 21 h UTC, at least 5 of 8 present",
+  "degree_days": "max(0, 17 C minus the daily mean); 17 C is the base the French state uses for its own climate correction (from memory)",
+  "stations": "every station of mainland France below 1000 m in the file (number 07xxx; Corsica and sea islands out) with at least 90% of days in EVERY quarter from 2010Q1 to 2026Q3; equal weights. A quarter's value is the mean over stations of (mean degree days per valid day) x days of the quarter",
+  "normal": "average of the same quarter in the five years before",
+  "cut_offs": {"A_full": "all days of the quarter; lead = days from quarter end to notice, 3 to 11", "B_10_days_before": "days up to 10 days before the quarter's end; the last 10 days count as no change on a year ago; lead 13 to 21 days"},
+  "not_worked_out": "October to December 2026: cut off in the script at 30 September 2026"
+ },
+ "main_formula": {
+  "text": "revenue a year ago x (1 + 0.8 x (D - D_year_ago) / max(D_year_ago, a quarter of a normal year's degree days))",
+  "slope": "0.8, one number for all quarters, argued from outside: pellets were 13.2 of 15.67 million of sales in July to December 2019 (84%), nearly all of it burnt for room heating, so about 0.8 of sales moves one for one with degree days. Not learned from any quarter",
+  "one_rule_for_summer_and_winter": "the floor (a quarter of a normal year) keeps a tiny summer number of degree days from producing wild percentages: in summer people stock up and do not burn"
+ },
+ "side_versions": {
+  "S1": "main x (1 + half of the latest quarter's yearly growth)",
+  "S2": "main x growth of the last four quarters",
+  "S3": "main x latest yearly growth with last quarter's own weather factor divided out"
+ },
+ "grade_B_shorter_forms": ["slope 1", "slope 0.4", "no floor (plain ratio)", "three stations nearest to the company's plants (Mende) instead of all", "D against the five-year normal instead of a year ago"],
+ "rivals_without_this_quarters_weather": {
+  "bases_13": ["last quarter", "average of last 2, 3, 4, 6, 8", "year ago", "average of the same quarter in the last 2 and 3 years", "year ago x latest growth", "year ago x half latest growth", "year ago x growth of last two quarters", "year ago x growth of last four quarters"],
+  "mixes": "the half-and-half average of every two of the 13 (78)",
+  "free_steps": "every one of the 91 as it is, and moved by: France's import price of wood pellets (customs code 440131, euro a tonne, Eurostat file on disk), last finished quarter against a year before it, in full and by half; the European gas price (World Bank, on disk), this quarter against a year ago, to the power 0.25; and, for every form built on the same quarter of earlier years, 'normal weather' (our own weather factor with the five-year normal in place of this quarter's degree days)",
+  "price_detail": "a base quarter i quarters back is moved by the price change between it and the newest known price",
+  "average_of_two_hardest": "also computed, from the two bases with the smallest miss on the counted quarters",
+  "company_guidance": "no number for revenue in any notice opened, so none",
+  "missing_history": "averages use the quarters that are known; growth over several quarters uses only the pairs known on both sides, and is 1 where there is none (only 2016Q3, wide view)",
+  "hardest": "smallest mean miss among all of these on the counted quarters, for each measure on its own. That is several hundred rivals for 12 quarters, so a few will look good by luck; the hardest of the plain 13 is printed beside it"
+ },
+ "measures": {"own": "mean of |forecast/figure - 1|", "pool": "sum of |forecast - figure| / sum of figures"},
+ "bar": "worth building: at least 70% won, at least 5 of the last 8, smaller miss. Caution: miss at least 10% smaller and at least half won. Otherwise skip. Lower word of the two measures; lower word of strict_12 and wide_20 as well, because 12 is the bare minimum; exactly at the bar with one flipped win losing it: caution. Verdict on cut-off A, with B printed beside it: if B's word is lower it is said in the first lines",
+ "second_views_never_the_verdict": ["winter only (quarters ending December and March)", "by era: to 2019, from 2024"],
+ "seen_before_the_freeze": {
+  "revenue": "every quarter from 2015Q3 to 2019Q4 and 2022Q3 to 2026Q3, by the scouts and by me, and the scouts' table of simple forecasts with their misses",
+  "weather": "no temperature or degree-day value for any period. Words in the company's notices: colder start of winter 2016/17, mild February and March 2017, March 2018 very cold, March 2019 warm, mild winter 2023/24, rather cold start of 2026, 'unfavourable weather' in July to September 2026; two warm winters before 2016. General memory of French winters cannot be excluded",
+  "both_sides": "no counted quarter was seen on both sides in numbers, so the 'all of the last 8 seen' rule does not bind",
+  "prices": "none of the pellet import or gas prices looked at for this study"
+ },
+ "known_weaknesses_named_now": ["main form has no growth in it, as the task set it; the best simple forecasts do", "dealers' stocks", "stoves are 16% of sales", "prices fell in 2024", "third plant from about 2023", "2025Q2 was first printed 4.1 and later 4.0: 4.1 is used", "2018Q4's year-ago figure is the 7.88 of the archive paper (a search extract had 7.82)"]
+}

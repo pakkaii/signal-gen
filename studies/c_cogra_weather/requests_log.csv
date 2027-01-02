@@ -1,0 +1,57 @@
+utc_time,host,method,url,status,bytes,last_modified,saved_as
+2027-01-02T06:36:02+00:00,meteofrance.s3.sbg.io.cloud.ovh.net,GET,https://meteofrance.s3.sbg.io.cloud.ovh.net/robots.txt,404,206,,
+2027-01-02T06:36:05+00:00,www.data.gouv.fr,GET,https://www.data.gouv.fr/api/1/datasets/donnees-climatologiques-de-base-quotidiennes/,200,1518761,,data/mf_daily.json
+2027-01-02T06:36:16+00:00,www.data.gouv.fr,GET,https://www.data.gouv.fr/api/1/datasets/?q=synop&page_size=20,200,177742,,data/dg_search_synop.json
+2027-01-02T06:36:43+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2015/10/,404,196,,
+2027-01-02T06:36:55+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2016/01/,200,645,,data/idx/122_2016_01.html
+2027-01-02T06:37:07+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2016/04/,200,645,,data/idx/122_2016_04.html
+2027-01-02T06:37:18+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2016/07/,200,645,,data/idx/122_2016_07.html
+2027-01-02T06:37:30+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2016/10/,404,196,,
+2027-01-02T06:37:42+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2017/01/,200,645,,data/idx/122_2017_01.html
+2027-01-02T06:37:54+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2017/10/,200,907,,data/idx/122_2017_10.html
+2027-01-02T06:38:06+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2018/01/,200,645,,data/idx/122_2018_01.html
+2027-01-02T06:38:18+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2018/04/,404,196,,
+2027-01-02T06:38:30+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2018/07/,404,196,,
+2027-01-02T06:38:41+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2018/10/,404,196,,
+2027-01-02T06:38:53+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2019/01/,200,776,,data/idx/122_2019_01.html
+2027-01-02T06:39:05+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2019/04/,200,776,,data/idx/122_2019_04.html
+2027-01-02T06:39:17+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2019/10/,200,645,,data/idx/122_2019_10.html
+2027-01-02T06:39+00:00,Quartr,call,search_companies: FR0011071570 (company not covered),200,,,
+2027-01-02T06:39+00:00,Quartr,call,search_companies: company name (company not covered),200,,,
+2027-01-02T06:39:29+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2024/07/,200,16234,,data/idx/EQS_2024_07.html
+2027-01-02T06:39:41+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2025/01/,200,15055,,data/idx/EQS_2025_01.html
+2027-01-02T06:39:53+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2025/04/,200,15980,,data/idx/EQS_2025_04.html
+2027-01-02T06:40:05+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2025/07/,200,16234,,data/idx/EQS_2025_07.html
+2027-01-02T06:40:16+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2025/10/,200,12959,,data/idx/EQS_2025_10.html
+2027-01-02T06:40:28+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/04/,200,53454,,data/idx/ECO_2026_04.html
+2027-01-02T06:40:41+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/07/,200,61036,,data/idx/ECO_2026_07.html
+2027-01-02T06:40:52+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/10/,200,41910,,data/idx/ECO_2026_10.html
+2027-01-02T06:41:07+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2016/01/FC122123860_20160106.pdf,200,316152,"Wed, 06 Jan 2016 19:00:06 GMT",data/pdf/FC122123860_20160106.pdf
+2027-01-02T06:41:20+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2016/07/FC122145377_20160704.pdf,200,206985,"Fri, 05 Aug 2016 13:30:00 GMT",data/pdf/FC122145377_20160704.pdf
+2027-01-02T06:41:33+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2017/01/FC122160518_20170104.pdf,200,212068,"Thu, 05 Jan 2017 00:00:13 GMT",data/pdf/FC122160518_20170104.pdf
+2027-01-02T06:41:45+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2018/01/FC122224063_20180109.pdf,200,292291,"Tue, 09 Jan 2018 18:00:12 GMT",data/pdf/FC122224063_20180109.pdf
+2027-01-02T06:41:58+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2019/01/FC122266653_20190108.pdf,200,178348,"Tue, 08 Jan 2019 19:00:02 GMT",data/pdf/FC122266653_20190108.pdf
+2027-01-02T06:42:10+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2019/04/FC122274061_20190403.pdf,200,179837,"Wed, 03 Apr 2019 18:00:01 GMT",data/pdf/FC122274061_20190403.pdf
+2027-01-02T06:42:23+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/122/2019/10/FC122309163_20191014.pdf,200,157085,"Mon, 14 Oct 2019 18:00:01 GMT",data/pdf/FC122309163_20191014.pdf
+2027-01-02T06:42:35+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/2024/07/FCEQS006145_20240708.pdf,200,115794,"Mon, 08 Jul 2024 07:00:12 GMT",data/pdf/FCEQS006145_20240708.pdf
+2027-01-02T06:43:16+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/07/FCECO082564_20260708.pdf,200,109245,"Wed, 08 Jul 2026 17:00:13 GMT",data/pdf/FCECO082564_20260708.pdf
+2027-01-02T06:43:28+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/10/FCECO083412_20261009.pdf,200,108549,"Fri, 09 Oct 2026 17:00:12 GMT",data/pdf/FCECO083412_20261009.pdf
+2027-01-02T06:43:40+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2025/04/,200,49798,,data/idx/ECO_2025_04.html
+2027-01-02T06:43:59+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2025/04/FCECO078099_20250408.pdf,200,139278,"Tue, 08 Apr 2025 07:00:12 GMT",data/pdf/FCECO078099_20250408.pdf
+2027-01-02T06:44:12+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/04/FCECO081534_20260408.pdf,200,296451,"Wed, 08 Apr 2026 17:00:12 GMT",data/pdf/FCECO081534_20260408.pdf
+2027-01-02T06:44:24+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2025/07/,200,57892,,data/idx/ECO_2025_07.html
+2027-01-02T06:44:36+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2025/10/,200,40469,,data/idx/ECO_2025_10.html
+2027-01-02T06:44:54+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2025/07/FCECO079042_20250708.pdf,200,130014,"Tue, 08 Jul 2025 07:00:12 GMT",data/pdf/FCECO079042_20250708.pdf
+2027-01-02T06:45:07+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2025/10/FCECO079895_20251008.pdf,200,180770,"Wed, 08 Oct 2025 07:00:12 GMT",data/pdf/FCECO079895_20251008.pdf
+2027-01-02T06:45:20+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/07/FCECO082566_20260708.pdf,200,298156,"Wed, 08 Jul 2026 17:00:11 GMT",data/pdf/FCECO082566_20260708.pdf
+2027-01-02T06:45:32+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2025/01/,200,46896,,data/idx/ECO_2025_01.html
+2027-01-02T06:45:47+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2025/07/FCECO079046_20250708.pdf,200,146496,"Tue, 08 Jul 2025 07:00:12 GMT",data/pdf/FCECO079046_20250708.pdf
+2027-01-02T06:46:00+00:00,echanges.dila.gouv.fr,GET,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/10/FCECO083416_20261009.pdf,200,308460,"Fri, 09 Oct 2026 18:05:13 GMT",data/pdf/FCECO083416_20261009.pdf
+2027-01-02T06:47:31+00:00,meteofrance.s3.sbg.io.cloud.ovh.net,HEAD,https://meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/SYNOP/synop_2010.csv.gz,200,0,"Thu, 06 Aug 2026 15:30:26 GMT",
+2027-01-02T06:47:42+00:00,meteofrance.s3.sbg.io.cloud.ovh.net,HEAD,https://meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/SYNOP/synop_2025.csv.gz,200,0,"Thu, 06 Aug 2026 15:31:02 GMT",
+2027-01-02T06:47:53+00:00,meteofrance.s3.sbg.io.cloud.ovh.net,HEAD,https://meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/SYNOP/synop_2026.csv.gz,200,0,"Fri, 01 Jan 2027 06:30:16 GMT",
+2027-01-02T06:48:04+00:00,meteofrance.s3.sbg.io.cloud.ovh.net,GET,https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/OBS/SYNOP/postes_synop.geojson,200,47733,"Mon, 07 Sep 2026 05:41:50 GMT",data/postes_synop.geojson
+2027-01-02T06:49:28+00:00,meteofrance.s3.sbg.io.cloud.ovh.net,GET,https://meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/SYNOP/synop_2010.csv.gz,200,5480275,"Thu, 06 Aug 2026 15:30:26 GMT",data/synop/synop_2010.csv.gz
+2027-01-02T06:49:40+00:00,meteofrance.s3.sbg.io.cloud.ovh.net,GET,https://meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/SYNOP/synop_2011.csv.gz,200,5390946,"Thu, 06 Aug 2026 15:30:28 GMT",data/synop/synop_2011.csv.gz
+2027-01-02T06:49:52+00:00,meteofrance.s3.sbg.io.cloud.ovh.net,GET,https://meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/SYNOP/synop_2012.csv.gz,200,5383984,"Thu, 06 Aug 2026 15:30:30 GMT",data/synop/synop_2012.csv.gz
+2027-01-02T06:50:05+00:00,meteofrance.s3.sbg.io.cloud.ovh.net,GET,https://meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/SYNOP/synop_2013.csv.gz,200,5580510,"Thu, 06 Aug 2026 15:30:32 GMT",data/synop/synop_2013.csv.gz
