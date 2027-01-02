@@ -13,7 +13,7 @@ These count toward the joint test and, over time, toward each verdict.
 | Ryanair | guests (saved late December), m | 2026-12 | 14.52 | 14.50 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
 | Wizz Air | seats (saved late December), thousand | 2026-12 | 7,843 | 8,082 (same growth as last month) |  |  |  | awaiting results | about 2027-01-05 |
 | Eneva | thermal generation, net, GWh | 2026Q4 |  |  (average of the last 4 quarters) |  |  |  | not saved yet | about 2027-01-18 |
-| Adani Power | units sold, billion units | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-01-22 |
+| Adani Power | units sold, billion units | 2026Q4 | 25.51 | 26.39 (same as last quarter) |  |  |  | awaiting results | about 2027-01-22 |
 | Canadian Pacific Kansas City | total revenue, C$ m | 2026Q4 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-01-27 |
 | easyJet | seats flown (saved late December), thousand | 2026Q4 | 25,620 | 25,857 (average growth of the last 3 quarters) |  |  |  | awaiting results | about 2027-01-28 |
 | Atlas Honda | net sales, PKR m | 2026Q4 |  |  (a year ago x latest growth) |  |  |  | not saved yet | about 2027-01-29 |
@@ -48,7 +48,7 @@ These count toward the joint test and, over time, toward each verdict.
 | Western Energy Services | drilling days in Canada, days | 2026Q4 |  |  (last quarter x change in all Alberta's rig-days) |  |  |  | not saved yet | about 2027-02-26 |
 | Tegma | vehicle logistics revenue, R$ thousand | 2026Q4 |  |  (a year ago x latest growth, with diesel prices) |  |  |  | not saved yet | about 2027-03-10 |
 | Bermaz Auto | group revenue (November to January), RM thousand | 2027-01 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-03-12 |
-| CJ CGV | cinema revenue in Korea, hundred million won | 2026Q4 |  |  (mix of a year ago, last quarter and latest growth) |  |  |  | not saved yet | about 2027-02-05 |
+| CJ CGV | cinema revenue in Korea, hundred million won | 2026Q4 | 1,425 | 2,259 (mix of a year ago, last quarter and latest growth) |  |  |  | awaiting results | about 2027-02-05 |
 | Lokum Deweloper | group revenue, PLN m | 2026Q4 |  |  (average of the last four quarters) |  |  |  | not saved yet | about 2027-03-25 |
 | Atal | group revenue, PLN m | 2026Q4 |  |  (half the company's yearly target, half the average of the last four quarters) |  |  |  | not saved yet | about 2027-03-26 |
 | Develia | group revenue, PLN m | 2026Q4 |  |  (what is left of the company's target of 3,750 to 3,950 flats) |  |  |  | not saved yet | about 2027-04-02 |
@@ -111,7 +111,7 @@ Second versions, studies recorded as skip, and early copies. They never move a v
 | Enanta | royalty from AbbVie (with the usual discount), US$ m | 2026Q4 |  |  (last quarter's drug sales through the contract) |  |  |  | not saved yet | about 2027-02-08 |
 | Tegma | vehicle logistics revenue (last quarter x change in cars), R$ thousand | 2026Q4 |  |  (a year ago x latest growth, with diesel prices) |  |  |  | not saved yet | about 2027-03-10 |
 | Bermaz Auto | group revenue (November to January), plainer form, RM thousand | 2027-01 |  |  (same as last quarter) |  |  |  | not saved yet | about 2027-03-12 |
-| CJ CGV | cinema revenue in Korea (simplest version), hundred million won | 2026Q4 |  |  (mix of a year ago, last quarter and latest growth) |  |  |  | not saved yet | about 2027-02-05 |
+| CJ CGV | cinema revenue in Korea (simplest version), hundred million won | 2026Q4 | 1,781 | 2,259 (mix of a year ago, last quarter and latest growth) |  |  |  | awaiting results | about 2027-02-05 |
 | Atal | group revenue (against the company's target alone), PLN m | 2026Q4 |  |  (what is left of the company's target of 3,000 flats) |  |  |  | not saved yet | about 2027-03-26 |
 | Develia | group revenue (our forecast without joint-venture flats), PLN m | 2026Q4 |  |  (what is left of the company's target of 3,750 to 3,950 flats) |  |  |  | not saved yet | about 2027-04-02 |
 | Volkswagen | deliveries in Western Europe (against last quarter's growth), vehicles | 2026Q4 | 823,281 | 854,813 (a year ago x last quarter's growth) |  |  |  | awaiting results | about 2027-01-09 |
