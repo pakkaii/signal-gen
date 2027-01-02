@@ -1,0 +1,81 @@
+1. INPUTS
+   Cathay's line read again from 34 papers: 35 halves, different from line.csv: 0; printed days different: 0
+   papers that do not state the three-month delay for Air China: 0 of 35
+   Air China's figures found in the paper of their day: 51 of 51
+
+2. SCORE REBUILT
+   our forecasts different from the study's by more than 0.1: 0 of 31; simple forecasts named: 330
+   23 counted halves, average size HK$756 million; lead 98 to 141 days, middle 112; every remainder used was in print on the forecast day
+   all counted, measure 1: ours 29.3%, hardest 43.5% (mean of [half year ago plus latest change, half middle of last 4 | oil] and [half zero, half year ago | oil]); won 13 of 23, last 8: 3 -> caution
+   all counted, measure 2: ours 32.7%, hardest 48.1% (mean of [half year ago plus latest change, half middle of last 4 | oil] and [half zero, half year ago | oil]); won 13 of 23, last 8: 3 -> caution
+   VERDICT WORD, named forecasts: caution
+   2011 to 2016, unseen, measure 1: ours 26.3%, hardest 39.8% (mean of [year ago] and [half same half, 2 years, half year ago plus latest change | dollar]); won 7 of 12, last 8: 4 -> caution
+   2011 to 2016, unseen, measure 2: ours 25.8%, hardest 44.6% (half zero, half year ago plus latest change | dollar); won 8 of 12, last 8: 6 -> caution
+   before 2024, measure 1: ours 25.6%, hardest 39.5% (mean of [year ago] and [half year ago, half same half, 3 years | oil]); won 10 of 18, last 8: 4 -> caution
+   before 2024, measure 2: ours 26.9%, hardest 43.8% (year ago); won 10 of 18, last 8: 4 -> caution
+   since 2024, measure 1: ours 55.1%, hardest 28.4% (mean of [half last half, half year ago | oil and dollar] and [half year ago plus latest change, half middle of last 4 | oil]); won 2 of 5, last 8: 2 -> too few
+   since 2024, measure 2: ours 63.9%, hardest 26.6% (mean of [half last half, half year ago | oil and dollar] and [half year ago plus latest change, half middle of last 4 | oil]); won 2 of 5, last 8: 2 -> too few
+   2020 to 2023, not counted, measure 1: ours 16.9%, hardest 76.4% (half zero, half year ago plus latest change | dollar); won 6 of 8, last 8: 6 -> too few
+   2020 to 2023, not counted, measure 2: ours 17.2%, hardest 84.0% (half zero, half year ago plus latest change | oil); won 6 of 8, last 8: 6 -> too few
+   against plain 'year ago': won 13 of 23, 29.3% against 55.1%; measure 2 32.7% against 72.9%
+   since 2024 against plain 'year ago': won 3 of 5, 55.1% against 159.4%
+   floor of measure 2 as a share of the average half: 0.10: 44% v 64%, won 13 -> caution; 0.25: 39% v 61%, won 13 -> caution; 0.50: 33% v 48%, won 13 -> caution; 0.75: 29% v 40%, won 13 -> caution; 1.00: 25% v 35%, won 13 -> caution
+
+3. HARDER SIMPLE FORECASTS NOBODY NAMED (found after the score; may lower, never raise)
+   -- plain ideas, one by one: 19 tried; 'skip' against ours on either measure: 0
+      measure 1: year ago, shrunk by the share that held in the past, halved with year ago: 52.5% against ours 29.3%, won 12 of 23, last 8 4 -> caution
+      measure 1: year ago, shrunk by the share that held in the past: 53.0% against ours 29.3%, won 13 of 23, last 8 4 -> caution
+      measure 1: average of all eleven singles, halved with year ago: 54.5% against ours 29.3%, won 16 of 23, last 8 7 -> caution
+      measure 1: year ago, moved by oil 1 months earlier, halved with year ago: 54.6% against ours 29.3%, won 13 of 23, last 8 4 -> caution
+      measure 2: year ago, shrunk by the share that held in the past: 58.4% against ours 32.7%, won 13 of 23, last 8 4 -> caution
+      measure 2: year ago, shrunk by the share that held in the past, halved with year ago: 63.9% against ours 32.7%, won 12 of 23, last 8 4 -> caution
+      measure 2: average of all eleven singles, halved with year ago: 71.6% against ours 32.7%, won 16 of 23, last 8 7 -> caution
+      measure 2: year ago, moved by oil 1 months earlier, halved with year ago: 71.9% against ours 32.7%, won 13 of 23, last 8 4 -> caution
+         year ago, shrunk by the share that held in the past: 53.0% and 58.4%, ours won 13, last 8 4
+         year ago, moved by Cathay's new stake: 55.5% and 72.3%, ours won 13, last 8 5
+         year ago, moved by stake and yuan: 56.2% and 72.4%, ours won 13, last 8 5
+         year ago, moved by oil 1 months earlier: 56.0% and 72.1%, ours won 12, last 8 4
+         year ago, moved by oil 2 months earlier: 56.5% and 72.3%, ours won 12, last 8 4
+         year ago, moved by oil 3 months earlier: 58.2% and 73.2%, ours won 12, last 8 4
+         year ago, moved by the change in Cathay's own last profit without associates: 59.1% and 75.1%, ours won 13, last 8 4
+         the single that had been best so far: 60.7% and 84.1%, ours won 14, last 8 5
+         middle one of all eleven singles: 69.7% and 91.2%, ours won 15, last 8 5
+         average of all eleven singles: 62.4% and 79.4%, ours won 17, last 8 5
+   -- uneven mixes of two singles (1:2, 2:1, 1:3, 3:1), each also moved by prices: 1100 tried; 'skip' against ours on either measure: 1
+      measure 1: 0.25 zero + 0.75 year ago | oil: 49.1% against ours 29.3%, won 12 of 23, last 8 3 -> caution
+      measure 1: 0.33 zero + 0.67 year ago | oil: 49.8% against ours 29.3%, won 11 of 23, last 8 2 -> skip
+      measure 1: 0.25 zero + 0.75 year ago: 50.9% against ours 29.3%, won 12 of 23, last 8 3 -> caution
+      measure 2: 0.33 zero + 0.67 year ago | oil: 58.4% against ours 32.7%, won 11 of 23, last 8 2 -> skip
+      measure 2: 0.25 zero + 0.75 year ago | oil: 59.9% against ours 32.7%, won 12 of 23, last 8 3 -> caution
+      measure 2: 0.33 zero + 0.67 year ago: 60.7% against ours 32.7%, won 13 of 23, last 8 3 -> caution
+   -- equal mixes of three singles, each also moved by prices: 825 tried; 'skip' against ours on either measure: 0
+      measure 1: zero + same half, 2 years + year ago plus latest change (thirds) | oil: 45.8% against ours 29.3%, won 15 of 23, last 8 5 -> caution
+      measure 1: zero + same half, 2 years + year ago plus latest change (thirds): 46.9% against ours 29.3%, won 16 of 23, last 8 5 -> caution
+      measure 1: zero + year ago plus latest change + middle of last 4 (thirds) | oil: 46.9% against ours 29.3%, won 15 of 23, last 8 4 -> caution
+      measure 2: zero + year ago plus latest change + middle of last 4 (thirds) | oil: 48.0% against ours 32.7%, won 15 of 23, last 8 4 -> caution
+      measure 2: zero + year ago + year ago plus latest change (thirds) | oil: 49.4% against ours 32.7%, won 12 of 23, last 8 4 -> caution
+      measure 2: zero + same half, 2 years + year ago plus latest change (thirds) | oil: 50.3% against ours 32.7%, won 15 of 23, last 8 5 -> caution
+   -- everything above together with the named ones, the hardest decides (picked from about 2,300 after the score, so partly luck)
+   all simple forecasts, measure 1: ours 29.3%, hardest 43.5% (mean of [half year ago plus latest change, half middle of last 4 | oil] and [half zero, half year ago | oil]); won 13 of 23, last 8: 3 -> caution
+   all simple forecasts, measure 2: ours 32.7%, hardest 48.0% (zero + year ago plus latest change + middle of last 4 (thirds) | oil); won 15 of 23, last 8: 4 -> caution
+   -- the same, with the mean of its two hardest added once more
+   all and their mean, measure 1: ours 29.3%, hardest 42.8% (mean of [mean of [half year ago plus latest change, half middle of last 4 | oil] and [half zero, half year ago | oil]] and [zero + same half, 2 years + year ago plus latest change (thirds) | oil]); won 13 of 23, last 8: 4 -> caution
+   all and their mean, measure 2: ours 32.7%, hardest 45.9% (mean of [zero + year ago plus latest change + middle of last 4 (thirds) | oil] and [mean of [half year ago plus latest change, half middle of last 4 | oil] and [half zero, half year ago | oil]]); won 15 of 23, last 8: 4 -> caution
+   WORD WITH THE UNNAMED ONES: caution
+   -- Air China's early profit notices cover a whole delayed half only in 3 counted halves; the same formula on them misses 13.8%, on the full reports 15.1%, about two weeks sooner. They are the same signal, not a rival.
+
+4. FRAGILITY
+   leaving out each half in turn, hardest forecast chosen afresh: caution 22, worth building 1
+   stake a year earlier: miss 27.9% and 31.6%, won 13 and 13, last 8 3 and 3 -> caution
+   stake half a year earlier: miss 29.3% and 32.5%, won 13 and 13, last 8 2 and 2 -> caution
+   the stake before the newest one, always: miss 29.6% and 35.1%, won 12 and 12, last 8 2 and 2 -> caution
+   Air China's part alone: miss 31.3% and 38.3%, won 14 and 14, last 8 3 and 3 -> caution
+   cross-holding taken out (hindsight): miss 34.4% and 41.0%, won 14 and 14, last 8 2 and 2 -> caution
+   currency: last day instead of average: miss 29.2% and 32.8%, won 14 and 14, last 8 3 and 3 -> caution
+   no currency: miss 34.4% and 40.7%, won 12 and 12, last 8 2 and 2 -> caution
+   others: average of last 1: miss 37.7% and 46.7%, won 11 and 11, last 8 1 and 1 -> skip
+   others: average of last 2: miss 31.2% and 37.2%, won 12 and 12, last 8 3 and 3 -> caution
+   others: average of last 3: miss 28.6% and 32.4%, won 12 and 12, last 8 3 and 3 -> caution
+   others: average of last 6: miss 29.9% and 33.7%, won 12 and 12, last 8 2 and 2 -> caution
+   others: average of last 8: miss 29.7% and 32.2%, won 12 and 12, last 8 2 and 2 -> caution
+   we were too low by HK$105 million on average since 2024, 1 before

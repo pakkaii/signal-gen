@@ -1,15 +1,24 @@
 # Cathay Pacific (0293, Hong Kong): its half-year share of associates, from Air China's own profit
 
-Draft, not yet independently reviewed. Tested on 2 January 2027.
+Tested on 2 January 2027. Independently reviewed the same day (`review.md`): verdict word unchanged, wording corrected below.
 
 ## Verdict
 
-**Build with caution.** Cathay owns part of Air China and books its share of Air China's profit three months late. Air China prints those months 98 to 141 days before Cathay reports. Stake times that profit, plus a recent average for the other associates, missed by about half as much as the best simple forecast. It did not win often enough to pass.
+**Build with caution.** Cathay owns part of Air China and books its share of Air China's profit three months late. Air China prints those months 98 to 141 days before Cathay reports. Stake times that profit, plus a recent average for the other associates, missed by about a third less than the best simple forecast. It did not win often enough to pass.
 
 | 23 half-years outside 2020 to 2023 | Ours | Hardest simple forecast | Won | Last 8 | Grade |
 |---|---|---|---|---|---|
 | Miss as a share of the average half | 29.3% | 53.3% | 18 of 23 | 4 | caution |
 | Miss as a share of the half itself (small halves capped, see below) | 32.7% | 48.1% | 13 of 23 | 3 | caution |
+
+**Corrections after the review, 2 January 2027**
+
+- **The first row of the table is too kind.** This page first said "about half as much". The simple forecast that decides the second row also fits the frozen rules on the first measure. There it misses by 43.5%, we win 13 of 23 and 3 of the last 8. The grade stays caution. So our miss is about a third smaller on both measures, not half.
+- **Against the hardest simple forecast the edge has been gone since 2024.** In those five halves our miss was 55% of the average half, about twice the hardest forecast's. Against plain "year ago" we still won 3 of 5. Details are under "How solid it is".
+- **The edge is in first halves only.** In the 11 second halves (July to December) our miss was 22.1% and the hardest simple forecast's 21.6%.
+- **One change inside the line was left out below.** Cathay's share of Air China Cargo fell from 49% to 34.78% in October 2019, to 24% in September 2021 and to about 21% from December 2024.
+
+**What the other lines mean**
 
 - "Worth building" needs 70% won and five of the last eight. The first measure fails on the last eight, the second on both.
 - Against the plainest forecast, "same as a year ago", we won only 13 of 23. But its average miss is 55.1%.
