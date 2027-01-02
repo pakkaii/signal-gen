@@ -10,3 +10,5 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2027-01-02T09:50:06+00:00,www.federalreserve.gov,GET,https://www.federalreserve.gov/datadownload/Choose.aspx?rel=H15,200,82116,,data/h15_choose.html
 2027-01-02T09:50:55+00:00,data.sec.gov,GET,https://data.sec.gov/submissions/CIK0000094344-submissions-001.json,200,105337,,data/sub_stc_old.json
 2027-01-02T09:51:03+00:00,www.federalreserve.gov,GET,https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=bf17364827e38702b42a58cf8eaa3f78&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package,200,1012028,"Sat, 02 Jan 2027 09:51:03 GMT",data/h15_treasury.csv
+2027-01-02T09:53:59+00:00,quartr,CALL,"list of Investors Title's results notices, 2021 to 2026 (dates)",answered,,,
+2027-01-02T09:53:59+00:00,quartr,CALL,"Investors Title, results notice October to December 2024 (document 1842490): premiums agree with the filing",answered,,,

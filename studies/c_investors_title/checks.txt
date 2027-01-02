@@ -1,0 +1,43 @@
+1. First score again
+  as scored                                                      percent  n=31 won 12 last8 1 ours 9.08% hardest 7.36% (half last, half year ago, with half the change in US home sales) -> skip
+  as scored                                                      scaled   n=30 won 11 last8 2 ours 9.57% hardest 6.76% (average of the two hardest (half last, half year ago, with half the change in US home sale) -> skip
+
+2. All forecasts worked out again from the two input lists, with separate code
+  46 forecasts, 0 differ by more than 0.01 million
+
+3. Simple side without some of its helps
+  own past only                                                  percent  n=31 won 13 last8 2 ours 9.08% hardest 8.04% (average of the two hardest (last quarter x usual step, up to three years; average of all o) -> skip
+  own past only                                                  scaled   n=31 won 13 last8 2 ours 9.37% hardest 7.99% (average of the two hardest (last quarter x usual step, up to three years; average of all o) -> skip
+  no home sales (own past, bond rate, rivals' quarter before)    percent  n=31 won 16 last8 2 ours 9.08% hardest 7.82% (half two years, half average of last 4, x half the rivals' growth of the quarter before) -> skip
+  no home sales (own past, bond rate, rivals' quarter before)    scaled   n=31 won 9 last8 2 ours 9.37% hardest 6.67% (average of the two hardest (half two years, half average of last 4, x half the rivals' gro) -> skip
+  home sales only                                                percent  n=31 won 12 last8 1 ours 9.08% hardest 7.36% (half last, half year ago, with half the change in US home sales) -> skip
+  home sales only                                                scaled   n=30 won 11 last8 2 ours 9.57% hardest 6.76% (average of the two hardest (half last, half year ago, with half the change in US home sale) -> skip
+
+4. Against every named simple forecast alone
+   percent Counter({'caution': 143, 'skip': 67, 'worth building': 8}) of 218 ; ours is closer on average than 181
+   scaled Counter({'caution': 128, 'skip': 82, 'worth building': 8}) of 218 ; ours is closer on average than 174
+
+5. Leaving out one quarter
+   Counter({'skip': 31})
+
+6. Side version 2 (last quarter x the rivals' step since last quarter)
+  all counted                                                    percent  n=31 won 18 last8 4 ours 6.44% hardest 7.36% (half last, half year ago, with half the change in US home sales) -> caution
+  all counted                                                    scaled   n=30 won 16 last8 4 ours 6.29% hardest 6.76% (average of the two hardest (half last, half year ago, with half the change in US home sale) -> skip
+  up to 2019                                                     percent  n=19 won 11 last8 5 ours 6.45% hardest 7.27% (average of the two hardest (half year ago, half average of last 3, with half the change in) -> caution
+  up to 2019                                                     scaled   n=20 won 10 last8 5 ours 6.41% hardest 7.50% (average of the two hardest (half year ago, half average of last 3, with half the change in) -> caution
+  since 2024                                                     percent  n=11 won 5 last8 4 ours 6.20% hardest 6.08% (average of the two hardest (last quarter, with half the change in US home sales; half last) -> too few
+  since 2024                                                     scaled   n=11 won 6 last8 5 ours 6.10% hardest 6.12% (last quarter, with half the change in US home sales) -> too few
+  2020 to 2023                                                   percent  n=11 won 8 last8 5 ours 6.51% hardest 6.34% (average of the two hardest (fitted on past quarters: home sales, rate and own latest growt) -> too few
+  2020 to 2023                                                   scaled   n=11 won 7 last8 4 ours 5.84% hardest 7.01% (fitted on past quarters: home sales, rate and own latest growth) -> too few
+  all counted, against own past only                             percent  n=31 won 21 last8 6 ours 6.44% hardest 8.04% (average of the two hardest (last quarter x usual step, up to three years; average of all o) -> caution
+  all counted, against own past only                             scaled   n=31 won 21 last8 6 ours 6.26% hardest 7.99% (average of the two hardest (last quarter x usual step, up to three years; average of all o) -> caution
+
+7. How it misses
+   up to 2019: too high on average by -1.1%
+   since 2024: too high on average by -1.0%
+   within 5%: 9, within 10%: 18 of 31; right direction against a year ago: 27, against last quarter: 26
+   growth of Investors Title against growth of the rivals, counted quarters: correlation 0.50; 2020 to 2023: 0.95
+
+8. Purchase rule loosened
+  Stewart kept in since October 2025                             percent  n=31 won 13 last8 2 ours 9.09% hardest 7.36% (half last, half year ago, with half the change in US home sales) -> skip
+  Stewart kept in since October 2025                             scaled   n=30 won 11 last8 2 ours 9.47% hardest 6.76% (average of the two hardest (half last, half year ago, with half the change in US home sale) -> skip
