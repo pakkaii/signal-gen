@@ -1,0 +1,30 @@
+forecasts without tonnes: 191
+lead in days: lowest 7 middle 20 highest 27
+share of the average quarter
+  MAIN: n 14, our miss 7.9%, hardest 'last quarter x half steel' 7.9%, won 7 of 14, last 8: 4  -> skip
+    hardest six: last quarter x half steel 7.9%; average of the two hardest 8.0%; half last quarter, half average 2 x half steel 8.1%; last quarter 8.3%; last quarter x steel 8.8%; half last quarter, half average 2 8.8%
+    last quarter repeated: 8.3%; main wins 6
+  S1 half steel: n 14, our miss 8.7%, hardest 'last quarter x half steel' 7.9%, won 5 of 14, last 8: 3  -> skip
+    grade B, main against this: main wins 9 of 14
+  S2 full steel: n 14, our miss 9.9%, hardest 'last quarter x half steel' 7.9%, won 4 of 14, last 8: 3  -> skip
+    grade B, main against this: main wins 9 of 14
+  S3 year ago x growth: n 14, our miss 12.9%, hardest 'last quarter x half steel' 7.9%, won 5 of 14, last 8: 3  -> skip
+    grade B, main against this: main wins 10 of 14
+  2017 to 2019: n 9, our miss 7.0%, hardest 'average of the two hardest' 5.3%, won 3 of 9, last 8: 2  -> too few quarters
+  2025 on: n 5, our miss 8.3%, hardest 'average of the two hardest' 8.6%, won 2 of 5, last 8: 2  -> too few quarters
+  not seen on both sides: n 8, our miss 6.4%, hardest 'half guidance A, half average 6 x steel' 5.1%, won 4 of 8, last 8: 4  -> too few quarters
+  one quarter left out, words: ['build with caution', 'skip'] our miss 7.1% to 8.7%
+share of the quarter itself
+  MAIN: n 14, our miss 7.5%, hardest 'half last quarter, half average 2 x half steel' 6.7%, won 8 of 14, last 8: 4  -> skip
+    hardest six: half last quarter, half average 2 x half steel 6.7%; average of the two hardest 6.7%; last quarter x half steel 6.8%; last quarter 6.8%; half last quarter, half average 3 x half steel 7.2%; half last quarter, half average 2 7.3%
+    last quarter repeated: 6.8%; main wins 6
+  S1 half steel: n 14, our miss 8.8%, hardest 'half last quarter, half average 2 x half steel' 6.7%, won 5 of 14, last 8: 3  -> skip
+    grade B, main against this: main wins 9 of 14
+  S2 full steel: n 14, our miss 10.8%, hardest 'half last quarter, half average 2 x half steel' 6.7%, won 4 of 14, last 8: 3  -> skip
+    grade B, main against this: main wins 9 of 14
+  S3 year ago x growth: n 14, our miss 11.6%, hardest 'half last quarter, half average 2 x half steel' 6.7%, won 5 of 14, last 8: 3  -> skip
+    grade B, main against this: main wins 10 of 14
+  2017 to 2019: n 9, our miss 6.8%, hardest 'average of the two hardest' 4.4%, won 3 of 9, last 8: 2  -> too few quarters
+  2025 on: n 5, our miss 8.7%, hardest 'last quarter x steel' 7.9%, won 2 of 5, last 8: 2  -> too few quarters
+  not seen on both sides: n 8, our miss 6.0%, hardest 'half guidance A, half year ago x steel' 6.3%, won 4 of 8, last 8: 4  -> too few quarters
+  one quarter left out, words: ['skip'] our miss 6.9% to 7.9%
