@@ -1,6 +1,6 @@
 # Hoa Phat (Vietnam, steel): quarterly revenue from its own notices of tonnes sold
 
-Draft, not yet independently reviewed. Tested on 2 January 2027.
+Tested on 2 January 2027. Independently reviewed the same day (`review.md`): **skip** confirmed. Lines marked "Correction" come from that review.
 
 ## Verdict
 
@@ -40,6 +40,7 @@ The rest fell out for these reasons:
 
 - **Before October 2015:** the site was rebuilt, and all older news carries the day it was moved. Nothing can be dated.
 - **October 2015 to March 2017:** notices are missing for three quarters. For the other three the quarter before is unknown.
+  *Correction, 2 January 2027 (review): the news lists for November and most of December 2016 were not read, so "not found" is right for these quarters, and "never given" in the frozen file says too much. With tonnes worked back from later prints, the two quarters around New Year 2017 would leave the word at skip.*
 - **October 2018 to March 2019:** no total for 2018 was found in text before the results.
 - **All of 2024:** two quarters had no notice. In one the company printed revenue without tonnes first. The first quarter's revenue came three days after the tonnes, at the shareholders' meeting.
 - **First quarters of 2025 and 2026:** left out by a rule fixed beforehand, because the chairman gives the revenue at the April meeting. Adding 2026 changes nothing (still skip).
@@ -60,6 +61,8 @@ The rest fell out for these reasons:
 - **Quarters not seen on both sides before (8):** 6.4% against 5.1%, 4 won; on the other measure 6.0% against 6.3%, 4 won.
 - **Against our own side versions** the main form wins 9, 9 and 10 of 14, on both measures. None of the three passes.
 - **A lead for later, not a result:** taking only half the change in tonnes misses by 6.9% and 6.0%, which would be "caution" on both measures. I tried it after seeing the score, so it proves nothing here. Only future quarters could test it.
+
+- *Correction, 2 January 2027 (review):* for April to June 2019 the tonnes were taken as a difference of two rounded totals. All three months were in print by the day of the notice, and the frozen order puts their sum first. Put right, the misses stay at 7.9% and 7.5% and the wins fall by one (6 and 7 of 14; last 8: 3 and 3). Still skip.
 
 ## Seen before the test
 

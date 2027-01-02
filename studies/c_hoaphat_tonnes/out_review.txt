@@ -1,0 +1,36 @@
+quarters: 14 | outside 2020 to 2023: 14
+quarters with revenue at least 5 days after the notice: 14 | quarter before in print by the notice: 14
+simple forecasts: 191
+AS FROZEN
+  share of the average period: ours 7.9%, hardest 'last quarter x half steel' 7.9% (ours is 0.99 of it), won 7, last 8: 4 -> skip
+  share of the period itself: ours 7.5%, hardest 'half last quarter, half average of last 2 x half steel' 6.7% (ours is 1.12 of it), won 8, last 8: 4 -> skip
+each measure's hardest, tried on the other measure too:
+  'last quarter x half steel' on the average period: its miss 7.9%, won 7, last 8: 4 -> skip
+  'half last quarter, half average of last 2 x half steel' on the average period: its miss 8.1%, won 8, last 8: 4 -> skip
+  'last quarter x half steel' on the period itself: its miss 6.8%, won 7, last 8: 4 -> skip
+  'half last quarter, half average of last 2 x half steel' on the period itself: its miss 6.7%, won 8, last 8: 4 -> skip
+WITHOUT THE SIX QUARTERS SEEN ON BOTH SIDES
+  share of the average period: ours 6.4%, hardest 'half guidance A, half average of last 6 x steel' 5.1% (ours is 1.24 of it), won 4, last 8: 4 -> too few
+  share of the period itself: ours 6.0%, hardest 'half guidance A, half year ago x steel' 6.3% (ours is 0.95 of it), won 4, last 8: 4 -> too few
+RIVALS WITHOUT ANY FREE PRICE
+  share of the average period: ours 7.9%, hardest 'last quarter' 8.3% (ours is 0.95 of it), won 6, last 8: 3 -> skip
+  share of the period itself: ours 7.5%, hardest 'last quarter' 6.8% (ours is 1.09 of it), won 6, last 8: 3 -> skip
+RIVALS WITHOUT THE HALF STEPS (full price or none)
+  share of the average period: ours 7.9%, hardest 'last quarter' 8.3% (ours is 0.95 of it), won 6, last 8: 3 -> skip
+  share of the period itself: ours 7.5%, hardest 'last quarter' 6.8% (ours is 1.09 of it), won 6, last 8: 3 -> skip
+  last quarter repeated, average period: 8.3%, ours won 6 -> skip
+  last quarter repeated, period itself: 6.8%, ours won 6 -> skip
+April to June 2019, sum of the three months against the tonnes used: less than 2% apart: True
+PUT RIGHT: April to June 2019 as the sum of its three months (frozen order)
+  share of the average period: ours 7.9%, hardest 'last quarter x half steel' 7.9% (ours is 0.99 of it), won 6, last 8: 3 -> skip
+  share of the period itself: ours 7.5%, hardest 'half last quarter, half average of last 2 x half steel' 6.7% (ours is 1.12 of it), won 7, last 8: 3 -> skip
+every mix of 5 other readings of the inputs (32 mixes), words (average period, period itself): {('skip', 'skip'): 30, ('caution', 'skip'): 2}
+  lowest share of the hardest's miss reached (0.90 is needed for caution): {'average period': 0.86, 'period itself': 0.95}
+one quarter left out, inputs put right, count of words: {'average period': {'skip': 14}, 'period itself': {'skip': 14}}
+TRIED AFTER THE SCORE, CANNOT RAISE THE WORD: half the tonnes change
+  share of the average period: ours 6.9%, hardest 'last quarter x half steel' 7.9% (ours is 0.87 of it), won 7, last 8: 4 -> caution
+  share of the period itself: ours 6.0%, hardest 'half last quarter, half average of last 2 x half steel' 6.7% (ours is 0.90 of it), won 8, last 8: 5 -> caution
+WHAT IF the two quarters around New Year 2017 had counted (tonnes from later prints)
+  share of the average period: ours 8.0%, hardest 'two hardest, average period' 8.0% (ours is 0.99 of it), won 8, last 8: 3 -> skip
+  share of the period itself: ours 7.8%, hardest 'half last quarter, half average of last 2 x half steel' 6.9% (ours is 1.13 of it), won 8, last 8: 3 -> skip
+tonnes and revenue moved the same way in 8 of 14, correlation 0.65
