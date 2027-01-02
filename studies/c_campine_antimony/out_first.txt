@@ -1,0 +1,111 @@
+half-years worked out 20 | counted 12 | left out outside 2020 to 2023 0 | lead [7, 15, 15, 16, 23, 27, 32, 37, 37, 41, 41, 43] | easy guesses 505
+
+== measure 1: share of the half-year itself ==
+hardest without the signal: ('average of the two hardest', "('half average of last 8, half year ago', 'metal price, whole line') + ('half average of last 3, half same half of 2 years', 'metal price, whole line')")
+    6.82%  half average of last 8, half year ago | metal price, whole line
+    6.84%  half average of last 3, half same half of 2 years | metal price, whole line
+    7.01%  same half of 2 years | metal price, whole line
+    7.03%  average of last 2 | metal price, antimony part | company's sales forecast less the other part
+    7.04%  half average of last 4, half same half of 2 years | metal price, whole line
+    7.08%  half average of last 6, half year ago | metal price, whole line
+    7.18%  half average of last 2, half same half of 2 years | metal price, whole line
+    7.18%  half average of last 4, half year ago | metal price, whole line
+  hardest nothing but past figures: 21.96% ('half last half, half same half of 3 years', 'as it is')
+  hardest with a public price, no company forecast: 6.82% ('half average of last 8, half year ago', 'metal price, whole line')
+  VERDICT: ours v hardest, counted                      5 of 12 last8 3   6.07% vs  6.77%  skip
+ views
+  last 8                                                3 of 8  last8 3   7.12% vs  6.89%  too few
+  before 2020                                           2 of 7  last8 2   5.42% vs  4.15%  too few
+  from 2024                                             3 of 5  last8 3   6.98% vs 10.45%  too few
+  2020 to 2023 (not counted)                            2 of 8  last8 2   8.10% vs  4.53%  too few
+  all half-years                                        7 of 20 last8 4   6.88% vs  5.88%  skip
+  first halves                                          3 of 6  last8 3   5.88% vs  8.00%  too few
+  second halves                                         2 of 6  last8 2   6.26% vs  5.54%  too few
+  ours v last half | as it is                           9 of 12 last8 6   6.07% vs 23.47%  caution (one flipped win loses the bar)
+  ours v year ago | as it is                           10 of 12 last8 7   6.07% vs 29.79%  bar for worth building met, capped at caution
+  ours v last half | metal price, antimony part        11 of 12 last8 7   6.07% vs 12.50%  bar for worth building met, capped at caution
+  ours v last half | metal price, whole line           10 of 12 last8 7   6.07% vs 14.70%  bar for worth building met, capped at caution
+ leaving out any one half-year: wins 4 to 5 of 11, our miss / rival's 0.79 to 1.07
+ grade B: each shorter form v hardest without the signal
+  OURS                                                  5 of 12 last8 3   6.07% vs  6.77%  skip
+  B1 whole line moved                                   6 of 12 last8 4   6.78% vs  6.77%  skip
+  B2 five months only                                   6 of 12 last8 4   5.33% vs  6.77%  caution
+  B3 outside the EU only                                5 of 12 last8 3   8.52% vs  6.77%  skip
+  B4 year ago x exports                                 5 of 12 last8 3   4.64% vs  6.77%  skip
+  B6 last two halves                                    7 of 12 last8 4   5.53% vs  6.77%  caution
+  B7 tonnes only                                        2 of 12 last8 0  20.60% vs  6.77%  skip
+  B8 Belgian price per tonne only                       4 of 12 last8 2  12.87% vs  6.77%  skip
+  B9 half of the move                                   4 of 12 last8 2  13.81% vs  6.77%  skip
+  B10 tonnes x metal price                              4 of 12 last8 2   6.69% vs  6.77%  skip
+  B11 all six months (not in time everywhere)           5 of 12 last8 3   5.38% vs  6.77%  skip
+  B12 sixth month scaled up                             5 of 12 last8 3   5.86% vs  6.77%  skip
+  B5 half OURS, half B4                                 6 of 12 last8 3   4.50% vs  6.77%  caution
+ grade B: ours v each shorter form
+  B1 whole line moved                                   7 of 12 last8 4   6.07% vs  6.78%  caution
+  B2 five months only                                   6 of 12 last8 4   6.07% vs  5.33%  skip
+  B3 outside the EU only                                5 of 12 last8 2   6.07% vs  8.52%  skip
+  B4 year ago x exports                                 5 of 12 last8 2   6.07% vs  4.64%  skip
+  B6 last two halves                                    5 of 12 last8 3   6.07% vs  5.53%  skip
+  B7 tonnes only                                        9 of 12 last8 6   6.07% vs 20.60%  caution (one flipped win loses the bar)
+  B8 Belgian price per tonne only                      10 of 12 last8 6   6.07% vs 12.87%  bar for worth building met, capped at caution
+  B9 half of the move                                   9 of 12 last8 6   6.07% vs 13.81%  caution (one flipped win loses the bar)
+  B10 tonnes x metal price                              7 of 12 last8 5   6.07% vs  6.69%  skip
+  B11 all six months (not in time everywhere)           5 of 12 last8 2   6.07% vs  5.38%  skip
+  B12 sixth month scaled up                             4 of 12 last8 3   6.07% vs  5.86%  skip
+  B5 half OURS, half B4                                 3 of 12 last8 1   6.07% vs  4.50%  skip
+ up or down on last half: ours right 10 of 12, hardest 11
+
+== measure 2: share of the average half-year ==
+hardest without the signal: ('average of last 2', "metal price, antimony part | company's sales forecast less the other part")
+    4.75%  average of last 2 | metal price, antimony part | company's sales forecast less the other part
+    6.35%  average of last 3 | metal price, antimony part | company's sales forecast less the other part
+    7.37%  average of last 2 | metal price, antimony part | half company's sales forecast less the other part
+    7.51%  average of last 4 | metal price, antimony part | company's sales forecast less the other part
+    8.40%  last half | metal price, antimony part | company's sales forecast less the other part
+    9.00%  half average of last 8, half year ago | metal price, whole line
+    9.13%  average of last 3 | metal price, antimony part | half company's sales forecast less the other part
+    9.25%  half average of last 6, half year ago | metal price, whole line
+  hardest nothing but past figures: 32.54% ('last half', 'as it is')
+  hardest with a public price, no company forecast: 9.00% ('half average of last 8, half year ago', 'metal price, whole line')
+  VERDICT: ours v hardest, counted                      8 of 12 last8 4   6.75% vs  4.75%  skip
+ views
+  last 8                                                4 of 8  last8 4   7.25% vs  3.97%  too few
+  before 2020                                           6 of 7  last8 6   5.16% vs  8.12%  too few
+  from 2024                                             2 of 5  last8 2   7.27% vs  3.64%  too few
+  2020 to 2023 (not counted)                            4 of 8  last8 4   9.04% vs  6.96%  too few
+  all half-years                                       12 of 20 last8 3   7.36% vs  5.35%  skip
+  first halves                                          3 of 6  last8 3   6.81% vs  3.25%  too few
+  second halves                                         5 of 6  last8 5   6.67% vs  6.59%  too few
+  ours v last half | as it is                           9 of 12 last8 6   6.75% vs 32.54%  caution (one flipped win loses the bar)
+  ours v year ago | as it is                           10 of 12 last8 7   6.75% vs 49.84%  bar for worth building met, capped at caution
+  ours v last half | metal price, antimony part        11 of 12 last8 7   6.75% vs 15.31%  bar for worth building met, capped at caution
+  ours v last half | metal price, whole line           10 of 12 last8 7   6.75% vs 17.83%  bar for worth building met, capped at caution
+ leaving out any one half-year: wins 7 to 8 of 11, our miss / rival's 1.13 to 1.87
+ grade B: each shorter form v hardest without the signal
+  OURS                                                  8 of 12 last8 4   6.75% vs  4.75%  skip
+  B1 whole line moved                                   6 of 12 last8 3   8.32% vs  4.75%  skip
+  B2 five months only                                   8 of 12 last8 4   4.81% vs  4.75%  skip
+  B3 outside the EU only                                5 of 12 last8 2   7.25% vs  4.75%  skip
+  B4 year ago x exports                                10 of 12 last8 6   5.03% vs  4.75%  skip
+  B6 last two halves                                    9 of 12 last8 5   5.80% vs  4.75%  skip
+  B7 tonnes only                                        4 of 12 last8 1  32.38% vs  4.75%  skip
+  B8 Belgian price per tonne only                       1 of 12 last8 1  15.03% vs  4.75%  skip
+  B9 half of the move                                   4 of 12 last8 1  18.22% vs  4.75%  skip
+  B10 tonnes x metal price                              7 of 12 last8 3   9.23% vs  4.75%  skip
+  B11 all six months (not in time everywhere)           8 of 12 last8 4   6.72% vs  4.75%  skip
+  B12 sixth month scaled up                             7 of 12 last8 3   7.24% vs  4.75%  skip
+  B5 half OURS, half B4                                 9 of 12 last8 5   5.43% vs  4.75%  skip
+ grade B: ours v each shorter form
+  B1 whole line moved                                   7 of 12 last8 4   6.75% vs  8.32%  caution
+  B2 five months only                                   6 of 12 last8 4   6.75% vs  4.81%  skip
+  B3 outside the EU only                                5 of 12 last8 2   6.75% vs  7.25%  skip
+  B4 year ago x exports                                 5 of 12 last8 2   6.75% vs  5.03%  skip
+  B6 last two halves                                    5 of 12 last8 3   6.75% vs  5.80%  skip
+  B7 tonnes only                                        9 of 12 last8 6   6.75% vs 32.38%  caution (one flipped win loses the bar)
+  B8 Belgian price per tonne only                      10 of 12 last8 6   6.75% vs 15.03%  bar for worth building met, capped at caution
+  B9 half of the move                                   9 of 12 last8 6   6.75% vs 18.22%  caution (one flipped win loses the bar)
+  B10 tonnes x metal price                              7 of 12 last8 5   6.75% vs  9.23%  caution
+  B11 all six months (not in time everywhere)           5 of 12 last8 2   6.75% vs  6.72%  skip
+  B12 sixth month scaled up                             4 of 12 last8 3   6.75% vs  7.24%  skip
+  B5 half OURS, half B4                                 3 of 12 last8 1   6.75% vs  5.43%  skip
+ up or down on last half: ours right 10 of 12, hardest 11
