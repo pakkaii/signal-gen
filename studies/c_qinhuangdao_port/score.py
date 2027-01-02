@@ -15,6 +15,9 @@ ton = {key(r): {"first": {k: float(r[k]) for k in K}, "comp": {k: float(r[k + "_
 fees = {int(r["year"]): {k: float(r[k]) for k in C5 + ["other"]} for r in rd("data/fees.csv")}
 scope = {key(r): r["reason"] for r in rd("data/scope.csv")}
 early = {key(r): (float(r["value"]), dt.date.fromisoformat(r["printed"])) for r in rd("data/early.csv")}
+PO = "Qinhuangdao Caofeidian Huanghua".split()                 # frozen_amendment.json: two more shorter forms, grade B only
+port = {key(r): {"first": {k: float(r[k]) for k in PO}, "comp": {k: float(r[k + "_c"]) for k in PO}} for r in rd("data/ports.csv")}
+region = {int(r["year"]): (float(r["Qinhuangdao"]), float(r["others"])) for r in rd("data/regions.csv")}
 px = {}
 for r in rd("../c_yankuang_coal/data/prices_q.csv"):
     px[Q(int(r["quarter"][:4]), int(r["quarter"][-1]))] = (float(r["power"]) if int(r["power_months"]) >= 2 else None, float(r["wb_usd"]) * float(r["usdcny"]))
@@ -124,6 +127,10 @@ def ours(q, S):
     o["B7 coal tonnes only"] = r4 * now["coal"] / t4["coal"]
     o["B8 half of the move in tonnes"] = r4 / 4 * (1 + (g - 1) / 2)
     o["B9 last year's fees, no levelling"] = W(now) + fees[y]["other"] / 4
+    pn = port[q]["first"] if q % 4 == 0 else sub(port[q]["first"], port[q - 1]["first"]); p4 = last_four(port, "notice", q, D); py = port[Q(y, 4)]["first"]
+    two = lambda p: region[y][0] * p["Qinhuangdao"] / py["Qinhuangdao"] + region[y][1] * (p["Caofeidian"] + p["Huanghua"]) / (py["Caofeidian"] + py["Huanghua"])
+    if y in region: o["B10 weights by port, not by cargo"] = r4 * two(pn) / two(p4)
+    o["B11 tonnes without Caofeidian"] = r4 * (pn["Qinhuangdao"] + pn["Huanghua"]) / (p4["Qinhuangdao"] + p4["Huanghua"])
     return o
 
 
@@ -203,15 +210,15 @@ def main():
             lo.append((verdict(sum(w), len(w), sum(w[-8:]), mo, mr), mo / mr))
         print(" leaving out any one quarter:", {v: sum(x[0] == v for x in lo) for v in sorted({x[0] for x in lo})}, f"our miss / rival's {min(x[1] for x in lo):.2f} to {max(x[1] for x in lo):.2f}")
         print(" grade B: each shorter form v hardest without the notice")
-        for n in C[0]["f"]: line(n, C, f=lambda r: r["f"][n])
+        for n in C[-1]["f"]: line(n, [r for r in C if n in r["f"]], f=lambda r: r["f"][n])
         print(" grade B: ours v each shorter form")
-        for n in C[0]["f"]:
-            if n != "OURS": line(n, C, riv=lambda r: r["f"][n])
+        for n in C[-1]["f"]:
+            if n != "OURS": line(n, [r for r in C if n in r["f"]], riv=lambda r: r["f"][n])
         up = lambda f: sum((f(r) > r["r"][("year ago", "as it is")]) == (r["act"] > r["r"][("year ago", "as it is")]) for r in C)
         print(f" up or down on a year ago: ours right {up(O)} of {len(C)}, hardest {up(lambda r: r['r'][h])}")
     with open(H / "data/out_periods.csv", "w", newline="", encoding="utf-8") as g:
         w = csv.writer(g); fn = list(C[-1]["f"]); w.writerow(["quarter", "counted", "why", "lead", "actual", *fn, "hard1", "hard2"])
-        for r in rows: w.writerow([f"{r['q'] // 4}Q{r['q'] % 4 + 1}", r["ok"] and not r["mid"], r["why"], r["lead"], round(r["act"]), *[round(r["f"][n]) for n in fn], *[round(r["r"][h]) for h in hard]])
+        for r in rows: w.writerow([f"{r['q'] // 4}Q{r['q'] % 4 + 1}", r["ok"] and not r["mid"], r["why"], r["lead"], round(r["act"]), *[round(r["f"].get(n, 0)) for n in fn], *[round(r["r"][h]) for h in hard]])
 
 
 if __name__ == "__main__":
