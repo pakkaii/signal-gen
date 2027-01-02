@@ -79,3 +79,4 @@ utc_time,host,method,url,status,bytes,last_modified,saved_as
 2027-01-02T12:40:41+00:00,ekornes.com,GET,https://ekornes.com/-/media/files/corporatesite/reports/kvartalsrapporter/2011/regnskap0211lr.pdf,200,413087,"Tue, 29 Jun 2021 17:47:51 GMT",data/papers/Q_2011_regnskap0211lr.pdf
 2027-01-02T12:40:52+00:00,ekornes.com,GET,https://ekornes.com/-/media/files/corporatesite/reports/kvartalsrapporter/2011/q32011.pdf,200,420113,"Tue, 29 Jun 2021 17:47:51 GMT",data/papers/Q_2011_q32011.pdf
 2027-01-02T12:41:03+00:00,ekornes.com,GET,https://ekornes.com/-/media/files/corporatesite/reports/kvartalsrapporter/2011/q4-11.pdf,200,359358,"Tue, 29 Jun 2021 17:47:51 GMT",data/papers/Q_2011_q4-11.pdf
+2027-01-02T12:42:58+00:00,data.ssb.no,GET,https://data.ssb.no/api/pxwebapi/v2/tables/08864/metadata?lang=en,200,16622,,data/ssb/m_08864.json

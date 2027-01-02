@@ -1,0 +1,41 @@
+{
+ "written": "2 January 2027, before any export value was read and before the company's figures were typed. Reports were read with every digit hidden (look.py, peek.py). score.py was tried on made-up numbers only.",
+ "gate": "count.md: 17 quarters counted outside 2020 to 2023; 12 is the minimum.",
+ "figure": "Quarterly revenue of the Stressless segment in million kroner, as first printed in the segment table (losses or gains on currency contracts stay in, as printed). October to December 2025 = year less nine months.",
+ "signal": "Norway's exports of upholstered seats in kroner, all countries, Statistics Norway table 11008, codes 940161xx (wooden frames) and 940171xx (metal frames). This single thing is the signal.",
+ "main_form": "F = Stressless revenue a year ago x (exports in the three months of the quarter / exports in the same three months a year ago). Nothing is fitted.",
+ "why_this_form": "The plainest form, named by the scout and in the order for this test. The year-ago base takes care of the season.",
+ "parts_left_out": "Goods on the road, order book, other makers in the same codes, factories abroad: not corrected in the main form; some appear as shorter or other forms (B).",
+ "timing": {
+  "forecast_day": "The 16th of the month after the quarter. Statistics Norway's release days seen: 11 to 17, mostly the 15th. First-release days before 2024 are not proven, only the usual timetable.",
+  "lead": "At least 5 days between forecast day and the day on the report (signature day, usually the day before publication). Where results came sooner (April to June of 2016, 2017, 2018) the forecast is made on 16 June from April and May only; shown apart, not counted.",
+  "revisions": "Values are today's revised ones. By the publisher's note, earlier months of the same year are revised with each release and twice more in the two following years. Revision of the whole furniture group is measured afterwards from table 12308 (first and final prints since 2016)."
+ },
+ "in_print": "Every company figure is used only from the day of the first paper that prints it. Newest quarter in print stands for 'last quarter'. July to December 2018 exists only as a half-year (yearly report 2018 less the first half): half of it stands in for each quarter inside averages, never as a year-ago base.",
+ "contract_line": "Since January 2018 the small Contract line is inside Stressless. For quarters from January to March 2018 on, older quarters are taken as Stressless + Contract, for us and for every rival.",
+ "rivals_grade_A": {
+  "rule": "None uses seat exports of the quarter being forecast.",
+  "bases": "last quarter; averages of the last 2, 3, 4, 6, 8; year ago; same quarter of 2 and of 3 years; year ago x latest growth; year ago x average growth of the last four quarters; last quarter x season of two years. Half-and-half mixes of the first six with the other six.",
+  "order_book": "Order reserve at the start of the quarter against the same a year before (whole move and half move), with all bases and mixes. Also order intake of the quarter before, and reserve + intake (whole and half, no mixes). If the newest reserve is older than the start of the quarter, the newest one in print is used against its own year-ago value. End of 2025: from the percentages in the yearly report.",
+  "half_order_book": "The half was picked by the scout after seeing figures of 2024 to 2026. It counts for the verdict; the verdict without it is printed beside it.",
+  "company_corrections": "Bases corrected with amounts the company printed: goods moved to the next quarter (from October to December 2016 on), losses on currency contracts inside revenue (to January to March 2018; the newest printed loss is assumed to go on), and both. With all mixes.",
+  "currencies": "ECB rates, quarter average: euro; dollar; a basket fixed here as half euro, 30% dollar, 10% pound, 5% yen, 5% Australian dollar (own choice, no company weights used). Basket whole and half, with mixes.",
+  "coarser_public_totals": "Statistics Norway: turnover of furniture and other manufacturing, in all and to export (table 07096), its production index (07095), turnover of all manufacturing (07096): first two months of the quarter, since the third comes about five weeks after the month. Other furniture exports = furniture group SITC 82 less our seat codes (08806); mainland exports (08864): three months.",
+  "signal_of_the_quarter_before": "Seat exports of the quarter before, same move.",
+  "guidance": "No sales forecast for a quarter or year found, only long-term ambitions. One notice with a number (26 October 2017, on goods moved at the end of 2016) is inside the company corrections.",
+  "two_hardest": "Average of the two hardest with different bases.",
+  "hardest": "Smallest average miss on the counted quarters, separately for each measure."
+ },
+ "grade_B": "B1 window one month earlier; B2 window half a month earlier; B3 half of the growth; B4 first two months only; B5 last quarter x exports; B6 half OURS, half B5; B7 ratio of the last four quarters; B8 number of seats instead of money; B9 wooden frames only; B10 half OURS, half the half-order-book rule; B11 year ago corrected for deferred goods; B12 two years' same quarter. They never change the verdict.",
+ "purchase_and_sale_rule": "5% of the line. A quarter is left out if its own report shows the year-ago figure more than 5% away from the first print on the same footing. IMG (bought November 2014) and Svane are lines of their own. No purchase inside Stressless is known.",
+ "counted": "Quarters reported for 2016 to 2019 and from 2024, with a report of their own (October to December 2025: the yearly report), a year-ago quarter in print, and a lead of at least 5 days.",
+ "bar": "At least 70% won, at least 5 of the last 8 and a smaller miss = worth building, unless one flipped win loses it (then caution). Miss at least 10% smaller and at least half won = caution. Otherwise skip. Fewer than 12 = too few. Two measures: share of the quarter itself, share of the average quarter; the lower word counts.",
+ "seen": {
+  "company_side": "The scout's entry names as seen: group and Stressless revenue, orders and order book of April 2023 to September 2026 in nearly every quarter, October to December 2015, July to December 2016 and all of 2017. By me: the scout's entry and, by opening a small script in the scout's folder, its typed list of Stressless and group revenue for January 2023 to September 2026 and the order book from 2024 (not asked for; a slip). So the company side of all nine counted quarters from 2024 on was seen.",
+  "misses": "Scout's simple forecasts on 11 quarters of 2024 to September 2026: last quarter 12.4%, year ago 9.6%, half and half 8.6%, last four 9.5%, year ago x latest growth 9.4%, year ago x order book 11.4%, year ago x half the order book 6.3%.",
+  "signal_side": "No monthly, quarterly or yearly export value, by the scout or by me. Only each code's share of the 23-year sum.",
+  "pairs": "None. So no cap on the word."
+ },
+ "not_used": "October to December 2026: no forecast is worked out.",
+ "publication": "Company reports are kept local (private use allowed by the owner). No company figure, forecast or signed miss by quarter in tracked files."
+}
